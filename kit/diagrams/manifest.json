@@ -97394,5 +97394,609 @@
     "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
+ },
+ "bio-gcse-key-energy-uses": {
+  "title": "What the energy from respiration is used for",
+  "caption": "Respiration in every living cell transfers the energy organisms use to build larger molecules, to move and to keep warm.",
+  "alt": "A picture of respiration (in every cell) at the top, linked to pictures of: building larger molecules (e.g. proteins); movement (muscles contract); keeping warm (body temperature).",
+  "description": [
+   "Respiration happens in every living cell.",
+   "Its energy is used to build larger molecules, such as proteins.",
+   "It is used for movement, as muscles contract.",
+   "It is used for keeping warm."
+  ],
+  "course": "biology",
+  "lesson": "Key ideas: energy and the cycling of matter",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Key ideas: energy and the cycling of matter"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_keyEnergyUses\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-key-evolutionary-tree": {
+  "title": "Evolutionary trees",
+  "caption": "An evolutionary tree shows how organisms are related, with common ancestors where branches join. It is built from classification data and fossils.",
+  "alt": "A picture of evolutionary trees (how organisms are related) at the top, linked to pictures of: common ancestor (where branches join); classification data (living organisms); fossils (extinct organisms).",
+  "description": [
+   "Evolutionary trees show how scientists think organisms are related.",
+   "A common ancestor is where two branches join.",
+   "Classification data is used for living organisms.",
+   "Fossils are used for extinct organisms."
+  ],
+  "course": "biology",
+  "lesson": "Key ideas: genes, environment and evolution",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Key ideas: genes, environment and evolution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_keyEvolutionaryTree\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-key-exchange-surfaces": {
+  "title": "Exchange surfaces",
+  "caption": "Exchange surfaces in animals and plants are adapted with a large surface area and a thin membrane, so enough materials can be exchanged.",
+  "alt": "A picture of exchange surfaces (large area, thin) at the top, linked to pictures of: lungs (alveoli); small intestine (villi); gills (in fish); roots and leaves (in plants).",
+  "description": [
+   "Exchange surfaces have a large surface area and a thin membrane.",
+   "Lungs: alveoli for gas exchange.",
+   "Small intestine: villi for absorbing food.",
+   "Gills in fish.",
+   "Roots and leaves in plants."
+  ],
+  "course": "biology",
+  "lesson": "Key ideas: molecules, cells and organ systems",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Key ideas: molecules, cells and organ systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_keyExchangeSurfaces\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-key-gene-to-enzyme": {
+  "title": "From gene to enzyme",
+  "caption": "A gene codes for the order of amino acids in a protein. The order decides the protein's shape, and an enzyme's active site fits only its own substrate.",
+  "alt": "Numbered picture panels joined by arrows: 1, gene (a section of DNA); 2, amino acids (in the coded order); 3, protein (a specific shape); 4, active site (the substrate fits).",
+  "description": [
+   "A gene is a section of DNA.",
+   "It codes for the order of amino acids.",
+   "The chain of amino acids makes a protein with a specific shape.",
+   "In an enzyme, only the matching substrate fits the active site."
+  ],
+  "course": "biology",
+  "lesson": "Key ideas: molecules, cells and organ systems",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Key ideas: molecules, cells and organ systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_keyGeneToEnzyme\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-key-matter-cycle": {
+  "title": "Carbon goes round",
+  "caption": "Carbon dioxide from the air is used in photosynthesis, passes to animals by feeding, and returns to the air by respiration.",
+  "alt": "Picture panels round a loop of arrows: carbon dioxide (in the air); then photosynthesis (plants take it in); then feeding (carbon passes on); then respiration (returns it to the air); then back to the start.",
+  "description": [
+   "Carbon dioxide is in the air.",
+   "Plants take it in for photosynthesis.",
+   "Feeding passes the carbon to animals.",
+   "Respiration by plants, animals and decomposers returns carbon dioxide to the air, and the cycle starts again."
+  ],
+  "course": "biology",
+  "lesson": "Key ideas: energy and the cycling of matter",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Key ideas: energy and the cycling of matter"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_keyMatterCycle\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the last step leads back to the first",
+    "ok": true,
+    "detail": "closesLoop"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-key-natural-selection": {
+  "title": "Natural selection in beetles",
+  "caption": "Brown beetles on brown soil are harder for birds to see, so more survive and reproduce. Over many generations the population becomes mostly brown.",
+  "alt": "Numbered picture panels joined by arrows: 1, variation (from mutations); 2, best suited (more likely to survive); 3, reproduce (genes passed on); 4, evolution (the population changes).",
+  "description": [
+   "Variation: the beetles differ in colour.",
+   "The brown beetles, best suited to the brown soil, are more likely to survive.",
+   "They reproduce and pass on their genes.",
+   "Over many generations, most of the population is brown: evolution."
+  ],
+  "course": "biology",
+  "lesson": "Key ideas: genes, environment and evolution",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Key ideas: genes, environment and evolution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_keyNaturalSelection\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-key-organisation": {
+  "title": "Levels of organisation",
+  "caption": "Cells are grouped into tissues, tissues into organs, and organs into organ systems, which together make up the organism.",
+  "alt": "Numbered picture panels joined by arrows: 1, cells (building blocks); 2, tissue (similar cells); 3, organ (e.g. the stomach); 4, organ system (e.g. digestive system); 5, organism (the whole body).",
+  "description": [
+   "Cells are the building blocks.",
+   "Similar cells form a tissue.",
+   "Tissues work together in an organ, such as the stomach.",
+   "Organs work together in an organ system, such as the digestive system.",
+   "Organ systems together make the organism."
+  ],
+  "course": "biology",
+  "lesson": "Key ideas: molecules, cells and organ systems",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Key ideas: molecules, cells and organ systems"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_keyOrganisation\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-key-phenotype": {
+  "title": "What decides the phenotype",
+  "caption": "An organism's phenotype, its characteristics, comes from its genome together with its environment.",
+  "alt": "A picture of phenotype (its characteristics) at the top, linked to pictures of: genome (inherited); environment (e.g. food, light).",
+  "description": [
+   "The phenotype is the set of characteristics an organism shows.",
+   "The genome is the genetic material it inherited.",
+   "The environment is the conditions it develops in."
+  ],
+  "course": "biology",
+  "lesson": "Key ideas: genes, environment and evolution",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Key ideas: genes, environment and evolution"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_keyPhenotype\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every picture links back to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gcse-key-photosynthesis": {
+  "title": "Photosynthesis",
+  "caption": "Plants and algae use light energy to turn carbon dioxide and water into glucose, giving off oxygen.",
+  "alt": "Numbered picture panels joined by arrows: 1, light (from the Sun); 2, carbon dioxide and water (taken in); 3, glucose (made in chloroplasts); 4, oxygen (released).",
+  "description": [
+   "Light from the Sun is absorbed by chlorophyll.",
+   "Carbon dioxide and water are taken in.",
+   "Glucose is made in the chloroplasts.",
+   "Oxygen is released."
+  ],
+  "course": "biology",
+  "lesson": "Key ideas: energy and the cycling of matter",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Key ideas: energy and the cycling of matter"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_keyPhotosynthesis\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are numbered and shown in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
  }
 }

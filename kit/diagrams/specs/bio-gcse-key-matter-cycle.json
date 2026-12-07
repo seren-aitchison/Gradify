@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-key-matter-cycle",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Key ideas: energy and the cycling of matter",
+ "title": "Carbon goes round",
+ "caption": "Carbon dioxide from the air is used in photosynthesis, passes to animals by feeding, and returns to the air by respiration.",
+ "alt": "Picture panels round a loop of arrows: carbon dioxide (in the air); then photosynthesis (plants take it in); then feeding (carbon passes on); then respiration (returns it to the air); then back to the start.",
+ "description": [
+  "Carbon dioxide is in the air.",
+  "Plants take it in for photosynthesis.",
+  "Feeding passes the carbon to animals.",
+  "Respiration by plants, animals and decomposers returns carbon dioxide to the air, and the cycle starts again."
+ ],
+ "template": "pic_keyMatterCycle",
+ "labels": [
+  "carbon dioxide",
+  "photosynthesis",
+  "feeding",
+  "respiration"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "closesLoop",
+   "text": "the last step leads back to the first"
+  }
+ ]
+}

@@ -1,7 +1,8 @@
 // Biology renderers, part 6: picture versions of the GCSE 4.3 (infection and response) and 4.5 (homeostasis and
-// response) summary diagrams, which began as box-and-arrow flow charts. They add to the anatomy renderer of
-// bio-renderers-4.js, which looks a template up by name when it draws, so the conventions are the same: every labelled
-// part has a function, and the facts are computed from the geometry the picture is drawn from.
+// response) summary diagrams, which began as box-and-arrow flow charts, and the pictures of the 4.8 key ideas
+// lessons. They add to the anatomy renderer of bio-renderers-4.js, which looks a template up by name when it draws,
+// so the conventions are the same: every labelled part has a function, and the facts are computed from the geometry
+// the picture is drawn from.
 //
 // Each diagram is a set of picture panels in one of three layouts, all 400 units wide so the panel names stay in place
 // on a phone:
@@ -146,6 +147,28 @@ const seedling = (x = 0, y = 0, k = 1, bend = 0) => G(x, y, R(-16, 12, 32, 12, {
 const germSeed = (x = 0, y = 0, k = 1) => G(x, y, E(0, 4, 12, 8, { fill: BROWN, op: 0.5, stroke: BROWN, w: 1.4 }) + P("M4 -2 Q8 -14 2 -22", { stroke: GREEN, w: 2.2 }) + P("M-2 10 Q-4 18 -8 24", { stroke: BROWN, w: 1.6 }), k);
 const cutting = (x = 0, y = 0, k = 1) => G(x, y, R(-16, 4, 32, 20, { fill: BROWN, op: 0.4, stroke: BROWN, w: 1.3 }, 2) + L(0, 10, 0, -26, GREEN, 2.4) + leafShape(8, -20, 0.4, LEAF, -30) + leafShape(-8, -10, 0.4, LEAF, 200) + P("M0 10 L-8 22 M0 10 L7 22 M0 12 L0 24", { stroke: "#fef3c7", w: 1.4, so: 1 }) + P("M0 10 L-8 22 M0 10 L7 22 M0 12 L0 24", { stroke: BROWN, w: 0.9 }), k);
 
+
+// 4.8 key ideas: molecules, cells, energy, cycling and evolution
+const helix = (x = 0, y = 0, k = 1) => { const a = [], b = []; for (let i = 0; i <= 24; i++) { const t = -36 + i * 3, u = Math.sin(i / 3.8) * 10; a.push(`${i ? "L" : "M"}${f1(t)} ${f1(u)}`); b.push(`${i ? "L" : "M"}${f1(t)} ${f1(-u)}`); }
+  const rungs = Array.from({ length: 9 }, (_, i) => { const t = -32 + i * 8, u = Math.sin((t + 36) / 3 / 3.8) * 10; return L(t, u, t, -u, [C.a1, C.a2, C.a3, C.a4][i % 4], 2); }).join("");
+  return G(x, y, rungs + P(a.join(" "), { stroke: PURPLE, w: 2.2 }) + P(b.join(" "), { stroke: BLUE, w: 2.2 }), k); };
+const enzyme = (x = 0, y = 0, k = 1, sub = 0) => G(x, y, P("M-26 -4 Q-28 -22 -6 -22 Q14 -24 22 -10 L10 -10 L4 -2 L10 6 L22 6 Q20 22 -2 22 Q-26 22 -26 -4 Z", { fill: C.a3, op: 0.3, stroke: C.a3, w: 1.6 }) +
+  (sub ? P(`M${10 + sub} -10 L${4 + sub} -2 L${10 + sub} 6 L${28 + sub} 6 L${28 + sub} -10 Z`, { fill: ORANGE, op: 0.5, stroke: ORANGE, w: 1.4 }) : ""), k);
+const tissue = (x = 0, y = 0, k = 1) => G(x, y, Array.from({ length: 12 }, (_, i) => { const cx = -27 + (i % 4) * 18, cy = -12 + Math.floor(i / 4) * 12; return R(cx - 9, cy - 6, 18, 12, { fill: PINK, op: 0.18, stroke: PINK, w: 1.1 }) + E(cx, cy, 2.4, 2.4, { fill: PINK, op: 0.6, stroke: "none", w: 0 }); }).join(""), k);
+const villi = (x = 0, y = 0, k = 1) => G(x, y, P("M-40 14 " + Array.from({ length: 5 }, (_, i) => `L${-36 + i * 16} 14 L${-36 + i * 16} -10 Q${-30 + i * 16} -20 ${-24 + i * 16} -10 L${-24 + i * 16} 14`).join(" ") + " L40 14 L40 22 L-40 22 Z", { fill: PINK, op: 0.3, stroke: PINK, w: 1.5 }) +
+  Array.from({ length: 5 }, (_, i) => P(`M${-33 + i * 16} 12 L${-33 + i * 16} -8 Q${-30 + i * 16} -13 ${-27 + i * 16} -8 L${-27 + i * 16} 12`, { stroke: RED, w: 1 })).join(""), k);
+const fish = (x = 0, y = 0, k = 1) => G(x, y, P("M-30 0 Q-10 -18 16 -4 L30 -14 L28 0 L30 14 L16 4 Q-10 18 -30 0 Z", { fill: BLUE, op: 0.3, stroke: C.ink, w: 1.4 }) + E(-20, -3, 2.2, 2.2, { fill: C.ink, stroke: "none", w: 0 }) +
+  P("M-12 -8 Q-8 0 -12 8 M-8 -9 Q-4 0 -8 9 M-4 -9 Q0 0 -4 9", { stroke: RED, w: 1.4 }), k);
+const roots = (x = 0, y = 0, k = 1) => G(x, y, L(0, -6, 0, 14, BROWN, 2) + P("M0 4 Q-12 10 -20 22 M0 8 Q10 14 18 24 M0 12 L-4 26", { stroke: BROWN, w: 1.5 }) + P("M-14 14 l-4 3 M-8 18 l-3 4 M12 16 l4 3 M6 20 l3 4", { stroke: BROWN, w: 0.9 }), k);
+const beetle = (x = 0, y = 0, col = GREEN, k = 1) => G(x, y, E(0, 2, 7, 9, { fill: col, op: 0.75, stroke: C.ink, w: 1 }) + E(0, -9, 4, 3.5, { fill: C.ink, op: 0.8, stroke: "none", w: 0 }) + L(0, -6, 0, 11, C.ink, 0.8) +
+  P("M-6 -2 L-11 -5 M-7 4 L-12 4 M-6 9 L-11 12 M6 -2 L11 -5 M7 4 L12 4 M6 9 L11 12", { stroke: C.ink, w: 0.9 }), k);
+const beetles = (cols, pts) => pts.map(([a, b], i) => beetle(a, b, cols[i % cols.length], 0.85)).join("");
+const branchTree = (x = 0, y = 0, k = 1, mark = false) => G(x, y, P("M0 30 L0 10 L-28 -14 L-28 -26 M0 10 L22 -8 L10 -26 M22 -8 L34 -26 M-28 -14 L-40 -26 M-14 -2 L-12 -26", { stroke: GREEN, w: 2.4 }) +
+  dots([[-28, -28], [10, -28], [34, -28], [-40, -28], [-12, -28]], 4, LEAF, 0.85) + (mark ? E(0, 10, 6, 6, { fill: ORANGE, op: 0.6, stroke: ORANGE, w: 1.6 }) : ""), k);
+const fossil = (x = 0, y = 0, k = 1) => G(x, y, R(-30, -20, 60, 40, { fill: GREY, op: 0.35, stroke: C.ink, w: 1.3 }, 6) + P("M-16 8 Q-18 -10 0 -12 Q16 -12 14 4 Q12 12 2 10 Q-6 8 -4 0 Q-2 -6 4 -4", { stroke: BROWN, w: 2 }), k);
+const atomsCO2 = (x = 0, y = 0, k = 1) => G(x, y, E(-9, 0, 5, 5, { fill: RED, op: 0.7, stroke: C.ink, w: 1 }) + E(0, 0, 6, 6, { fill: GREY, op: 0.9, stroke: C.ink, w: 1 }) + E(9, 0, 5, 5, { fill: RED, op: 0.7, stroke: C.ink, w: 1 }), k);
+const water = (x = 0, y = 0, k = 1) => G(x, y, P("M0 -10 Q8 0 8 4 A8 8 0 0 1 -8 4 Q-8 0 0 -10 Z", { fill: BLUE, op: 0.4, stroke: BLUE, w: 1.3 }), k);
+const o2 = (x = 0, y = 0, k = 1) => G(x, y, E(-5, 0, 5, 5, { fill: RED, op: 0.7, stroke: C.ink, w: 1 }) + E(5, 0, 5, 5, { fill: RED, op: 0.7, stroke: C.ink, w: 1 }), k);
 const ICON = {
   // 4.3 infection and response
   pathogens: () => virus(-30, -8, 0.8) + bacterium(16, -14, 0.8) + protist(-20, 18, 0.8) + fungus(30, 16, 0.8),
@@ -427,6 +450,43 @@ const ICON = {
   endDormancy: () => seed(-20, 6, 1.2) + AR(-6, 4, 6, 4, C.soft, 1.4) + germSeed(22, 0, 0.9),
   promoteFlowering: () => flower(-12, -6, 1) + flower(14, -2, 0.85),
   biggerFruit: () => grapes(-16, -4, 0.7, 4) + grapes(18, -6, 0.95, 6),
+  // 4.8 key ideas
+  dnaGene: () => helix(0, 0, 1.2) + R(-10, -16, 20, 32, { fill: YELLOW, op: 0.25, stroke: "#a16207", w: 1.4, dash: "3 2" }, 3),
+  aminoOrder: () => aminoChain(0, 0, 6),
+  proteinFold: () => P("M-30 10 Q-30 -14 -10 -14 Q8 -14 6 2 Q4 14 -10 10 Q-20 6 -12 -2 M6 2 Q20 -20 30 -4 Q38 12 20 14", { stroke: C.a3, w: 5, so: 0.75 }),
+  enzymeFit: () => enzyme(-6, 0, 1.2, 0) + G(30, 0, P("M-14 -10 L-20 -2 L-14 6 L4 6 L4 -10 Z", { fill: ORANGE, op: 0.5, stroke: ORANGE, w: 1.4 })) + AR(42, -18, 28, -12, C.soft, 1.4),
+  cellGroup: () => cell(-14, -6, 15) + cell(14, 6, 15, BLUE),
+  tissueGrid: () => tissue(0, 0, 1.2),
+  organ: () => stomach(0, 0, 1.25),
+  organSystem: () => G(0, 0, bodyIcon(stomach(0, -4, 0.45) + liver(-4, -12, 0.3) + P("M-6 6 Q-12 14 0 16 Q12 18 8 26", { stroke: PINK, w: 2 })), 1),
+  organism: () => person(0, 6, BLUE, 1.3),
+  exchangeTop: () => villi(-24, 0, 0.8) + lungs(30, 0, 0.8),
+  smallIntestine: () => villi(0, 0, 1.2),
+  gills: () => fish(0, 0, 1.4),
+  rootLeaf: () => roots(-22, -4, 1) + leafShape(24, 0, 0.8),
+  sunLight: () => sun(0, 0, 1.3) + AR(18, 16, 34, 30, YELLOW, 1.8),
+  co2Water: () => atomsCO2(-18, -6, 1.3) + water(18, 4, 1.4),
+  glucoseMade: () => leafShape(-16, 6, 0.9) + glucose(26, -4, 1.4),
+  oxygenOut: () => leafShape(-20, 6, 0.9) + o2(14, -10, 1.2) + o2(30, 6, 1.2),
+  respCell: () => cell(0, 0, 24) + flame(30, -10, 0.7),
+  buildMolecules: () => aminoChain(-6, -8, 4) + AR(-6, 4, -6, 16, C.ink, 1.6) + P("M-34 22 Q-20 10 -6 22 Q8 34 22 22", { stroke: C.a3, w: 4.5, so: 0.75 }),
+  moveMuscle: () => muscleArm(0, 0, 1.1),
+  keepWarm: () => person(-10, 6, BLUE, 1.1) + thermometer(24, 0, 0.7, 0.8),
+  co2Air: () => cloud(0, -4, GREY, 1.2) + atomsCO2(-10, -6) + atomsCO2(12, -4),
+  plantFix: () => plant(-8, -6, 1.1) + sun(30, -18, 0.7) + atomsCO2(30, 14),
+  feeding: () => plant(-28, -6, 0.8) + AR(-12, 4, 2, 4, C.ink, 1.6) + mouse(26, 6, 0.9),
+  respReturn: () => mouse(-20, 10, 0.8) + bacterium(18, 12, 0.6, GREEN) + atomsCO2(-20, -18) + atomsCO2(18, -14) + AR(-20, -2, -20, -12, C.soft, 1.3) + AR(18, 2, 18, -8, C.soft, 1.3),
+  phenotypeTop: () => person(-14, 4, BLUE, 0.9) + person(14, 2, C.a3, 1),
+  genome: () => helix(0, 0, 1.3),
+  environment: () => sun(-28, -10, 0.7) + plant(0, -4, 0.9) + water(28, 8, 1.2),
+  beetlesVary: () => beetles([GREEN, BROWN, GREEN, GREEN, BROWN, GREEN], [[-30, -10], [-10, -14], [10, -10], [30, -12], [-20, 12], [20, 12]]),
+  beetlesSelected: () => R(-44, -24, 88, 48, { fill: BROWN, op: 0.15, stroke: "none", w: 0 }, 6) + beetles([BROWN, BROWN, BROWN], [[-24, -6], [4, 8], [28, -4]]) + beetle(-6, -14, GREEN, 0.85) + cross(-6, -14, 7),
+  beetlesBreed: () => beetle(-26, 0, BROWN) + beetle(-8, 0, BROWN) + AR(4, 0, 18, 0, C.ink, 1.6) + beetles([BROWN], [[30, -12], [40, 4], [26, 12]]),
+  beetlesAfter: () => beetles([BROWN, BROWN, BROWN, BROWN, GREEN, BROWN], [[-30, -10], [-10, -14], [10, -10], [30, -12], [-20, 12], [20, 12]]),
+  evoTree: () => branchTree(0, 0, 1.1),
+  ancestor: () => branchTree(0, 0, 1.1, true),
+  classData: () => book(-16, 0, 0.8) + beetle(26, -4, GREEN, 1.2),
+  fossilIcon: () => fossil(0, 0, 1.2),
 };
 
 // ------------------------------------------------------------------ the three layouts
@@ -615,6 +675,16 @@ const D = {
   auxinUses: ["hub", [["auxins", "Plant hormones used by growers.", "auxins", ""], ["weed killers", "Herbicides.", "weedKillers", "herbicides"], ["rooting powders", "Cuttings grow roots.", "rootingPowder", "cuttings grow roots"], ["tissue culture", "Promotes growth.", "tissueCulture", "promotes growth"]]],
   etheneRipening: ["steps", [["picked unripe", "The fruit is picked before it is ripe.", "pickedUnripe", ""], ["stored and transported", "Ripening is controlled.", "storedTransported", "ripening controlled"], ["ethene added", "Ethene gas is added when the fruit is needed.", "etheneAdded", ""], ["ripe for sale", "The fruit ripens, ready to sell.", "ripeForSale", ""]]],
   gibberellinUses: ["hub", [["gibberellins", "Plant hormones used by growers.", "gibberellinsUse", ""], ["end seed dormancy", "Seeds germinate.", "endDormancy", "seeds germinate"], ["promote flowering", "Gibberellins promote flowering.", "promoteFlowering", ""], ["bigger fruit", "For example, grapes.", "biggerFruit", "e.g. grapes"]]],
+  // 4.8 key ideas
+  keyGeneToEnzyme: ["steps", [["gene", "A section of DNA that codes for a protein.", "dnaGene", "a section of DNA"], ["amino acids", "Joined in the order the gene codes for.", "aminoOrder", "in the coded order"], ["protein", "The chain folds into its own shape.", "proteinFold", "a specific shape"], ["active site", "Only the right substrate fits it.", "enzymeFit", "the substrate fits"]]],
+  keyOrganisation: ["steps", [["cells", "The basic building blocks.", "cellGroup", "building blocks"], ["tissue", "Similar cells working together.", "tissueGrid", "similar cells"], ["organ", "Tissues working together.", "organ", "e.g. the stomach"], ["organ system", "Organs working together.", "organSystem", "e.g. digestive system"], ["organism", "Systems working together.", "organism", "the whole body"]]],
+  keyExchangeSurfaces: ["hub", [["exchange surfaces", "Large surface area, thin, well supplied.", "exchangeTop", "large area, thin"], ["lungs", "Alveoli: oxygen in, carbon dioxide out.", "lungs", "alveoli"], ["small intestine", "Villi absorb digested food.", "smallIntestine", "villi"], ["gills", "Gas exchange in fish.", "gills", "in fish"], ["roots and leaves", "Exchange in plants.", "rootLeaf", "in plants"]]],
+  keyPhotosynthesis: ["steps", [["light", "Energy from the Sun, absorbed by chlorophyll.", "sunLight", "from the Sun"], ["carbon dioxide and water", "The raw materials.", "co2Water", "taken in"], ["glucose", "Made in the chloroplasts.", "glucoseMade", "made in chloroplasts"], ["oxygen", "Released into the air.", "oxygenOut", "released"]]],
+  keyEnergyUses: ["hub", [["respiration", "Transfers energy in every living cell.", "respCell", "in every cell"], ["building larger molecules", "E.g. proteins from amino acids.", "buildMolecules", "e.g. proteins"], ["movement", "Muscles contracting.", "moveMuscle", "muscles contract"], ["keeping warm", "Keeping body temperature steady.", "keepWarm", "body temperature"]]],
+  keyMatterCycle: ["cycle", [["carbon dioxide", "In the air.", "co2Air", "in the air"], ["photosynthesis", "Plants use it to make glucose.", "plantFix", "plants take it in"], ["feeding", "Carbon passes to animals.", "feeding", "carbon passes on"], ["respiration", "By plants, animals and decomposers.", "respReturn", "returns it to the air"]]],
+  keyPhenotype: ["hub", [["phenotype", "An organism's characteristics.", "phenotypeTop", "its characteristics"], ["genome", "All of its genetic material.", "genome", "inherited"], ["environment", "The conditions it develops in.", "environment", "e.g. food, light"]]],
+  keyNaturalSelection: ["steps", [["variation", "Mutations give new variants.", "beetlesVary", "from mutations"], ["best suited", "These are more likely to survive.", "beetlesSelected", "more likely to survive"], ["reproduce", "Their genes are passed on.", "beetlesBreed", "genes passed on"], ["evolution", "Over generations, the population changes.", "beetlesAfter", "the population changes"]]],
+  keyEvolutionaryTree: ["hub", [["evolutionary trees", "How scientists think organisms are related.", "evoTree", "how organisms are related"], ["common ancestor", "Where two branches join.", "ancestor", "where branches join"], ["classification data", "For living organisms.", "classData", "living organisms"], ["fossils", "For extinct organisms.", "fossilIcon", "extinct organisms"]]],
 };
 for (const [name, [layout, panels]] of Object.entries(D)) T[`pic_${name}`] = picture(layout, panels);
 export const PICTURES = D;

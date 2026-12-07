@@ -2642,6 +2642,83 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.3.6 "Maint
 SRC: Durrell Wildlife Conservation Trust, "Mauritius kestrel" | secondary | 2026-12-07 | https://www.durrell.org/wildlife/animals/mauritius-kestrel/
 SRC: OpenStax, Biology 2e, section 47.3 "Preserving Biodiversity" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/47-3-preserving-biodiversity
 
+## Key ideas: molecules, cells and organ systems
+TIER: AI-checked
+S: Biology covers an enormous range of living things, but a few big ideas run through all of it. This lesson pulls together two of them: the shape of a molecule decides what it can do, and living things are built from cells, organised into tissues, organs and systems, with structures adapted to do their jobs well.
+LV: GCSE · Foundation and Higher
+O: Explain how the shape of a molecule such as an enzyme is linked to its function
+O: Describe how cells are organised into tissues, organs, organ systems and whole organisms
+O: Explain how exchange surfaces are adapted so that they work effectively
+REQ: aqa-gcse-biology:4.2.2.1.e @1
+REQ: aqa-gcse-biology:4.6.1.4.c @1
+REQ: aqa-gcse-biology:4.2.1.a @2
+REQ: aqa-gcse-biology:4.2.1.b @2
+REQ: aqa-gcse-biology:4.2.1.c @2
+REQ: aqa-gcse-biology:4.2.1.d @2
+REQ: aqa-gcse-biology:4.1.3.1.j @3
+PRE: Enzymes
+PRE: Organisation and the digestive system
+PRE: Diffusion and exchange surfaces
+H: Shape and function @1
+HOOK: Your body makes thousands of different proteins, and most of them do just one job. The enzyme that breaks down starch does nothing to fat. Why is each one so choosy?
+P: One key idea in biology is that **structure** is linked to **function**: what something is like decides what it can do. This is true from single molecules up to whole organisms.
+P: Start with molecules. A **gene** is a short section of **DNA** on a chromosome. It codes for the order in which **amino acids** are joined to make a **protein**, and that order gives each protein its own **specific** shape.
+D: bio-gcse-key-gene-to-enzyme
+- **Enzymes** are proteins that **catalyse** (speed up) the reactions in living things.
+- Every enzyme's **active site** has its own particular shape. Only a substrate with the matching shape fits into it, like a key in a lock.
+- So each enzyme catalyses one **specific** reaction. If the shape of the active site changes, the enzyme stops working.
+!: "An enzyme works on any substance it meets." The substrate has to fit the shape of the active site, so each enzyme catalyses only its own specific reaction.
+M1@1: Why does amylase break down starch but not fat? | Only starch fits its active site | Fat is too large to be digested | Amylase is used up by starch | Fat isn't found in the gut | The shape of amylase's active site fits starch, not fat, so amylase catalyses only that reaction.
+SA1@1: Explain how a gene controls the shape of a protein. | The gene codes for the order of the amino acids, and that order gives the protein its shape. | Codes for the order of amino acids ; Order gives the protein its shape
+K: A **gene** codes for the order of **amino acids**, which gives a protein its **shape**. An enzyme's **active site** fits only its own substrate, so its **shape** decides its **function**.
+H: From cells to organisms @2
+P: The second key idea is that **cells** are the basic units that every living thing is built from. In a large organism such as a human, the cells are organised in levels:
+D: bio-gcse-key-organisation
+- **Cells**: many are specialised for one job, such as muscle cells, nerve cells and sperm cells.
+- **Tissue**: a group of similar cells that share one function, such as muscle tissue.
+- **Organ**: several tissues working together to do a particular job, such as the stomach.
+- **Organ system**: several organs working together, such as the digestive system, which digests food and absorbs it.
+- **Organism**: the organ systems working together make the whole living thing.
+!: "An organ is made of just one kind of cell." An organ contains several tissues. The stomach, for example, has muscular tissue to churn the food and glandular tissue to make digestive juices.
+M2@2: Which list is in order from smallest to largest? | Cell, tissue, organ, organ system | Tissue, cell, organ, organ system | Cell, organ, tissue, organ system | Organ, tissue, cell, organ system | Cells make up tissues, tissues make up organs, and organs make up organ systems.
+SA2@2: What is the difference between a tissue and an organ? | A tissue is a group of similar cells with one function; an organ is made of several tissues working together. | Tissue: group of similar cells ; Organ: several tissues working together
+K: **Cells** → **tissues** → **organs** → **organ systems** → **organisms**. Each level is made from the one before, working together.
+H: Adapted to work well @3
+P: At every level, structures are **adapted** so that living processes happen **effectively**. Exchange surfaces show this well. A large organism has a small surface area compared with its volume, so it needs special surfaces to exchange enough materials with its surroundings.
+D: bio-gcse-key-exchange-surfaces
+- **Lungs**: many tiny air sacs, the **alveoli**, give a huge surface area for oxygen to diffuse in and carbon dioxide to diffuse out.
+- **Small intestine**: the lining is folded into **villi**, giving a large surface area for absorbing digested food.
+- Fish exchange gases through their **gills**, and plants exchange materials through their **roots and leaves**.
+P: An exchange surface works better when it has a **large surface area**, a **thin** membrane, so that substances only have a short distance to diffuse, and, in animals, a good **blood supply**. Surfaces for gas exchange in animals are also **ventilated**.
+!: "A thick wall makes an exchange surface better because it's stronger." A thin wall gives a shorter diffusion path, so substances cross it faster.
+M3@3: Why do villi make the small intestine better at absorbing food? | They increase the surface area | They make the wall thicker | They slow digestion down | They store digested food | Villi give a much larger surface area, so more digested food can be absorbed at once.
+SA3@3: Give three features that make an exchange surface effective. | A large surface area, a thin membrane and a good blood supply. | Large surface area ; Thin membrane ; Good blood supply
+K: Exchange surfaces are adapted with a **large surface area**, a **thin** membrane and, in animals, a good **blood supply**, so that organisms exchange enough materials.
+EXAM3#biology-u15-105-e1@1: Explain why each enzyme catalyses only one reaction. | 3 | Every enzyme's active site has its own specific shape. Only a substrate with the matching shape fits into the active site. So the enzyme catalyses only the reaction of that one substrate. | Active site has a specific shape ; Only the matching substrate fits ; → So it catalyses only one reaction | Saying the enzyme is used up ; Saying enzymes are alive |  | Explain means give the reasons. One mark for the shape of the active site, one for the fit, and one for linking the fit to a single reaction.
+EXAM2#biology-u15-105-e2@2: Describe how the cells of a human are organised to make up the whole organism. | 4 | Similar cells are grouped together in tissues. Several tissues work together in an organ, such as the stomach. Organs work together in organ systems, such as the digestive system. The organ systems together form the organism. | Cells grouped into tissues ; Tissues form organs ; Organs form organ systems ; Organ systems form the organism | Putting the levels in the wrong order ; Saying an organ is one kind of cell |  | Describe means give the steps in order. One mark for each level.
+EXAM3#biology-u15-105-e3@3: Explain how the lungs are adapted for exchanging gases. | 3 | The many alveoli give the lungs a large surface area. Their walls are thin, so the diffusion path is short. They have a good blood supply, which carries the gases to and from them. | Large surface area from the alveoli ; Thin walls give a short diffusion path ; Good blood supply | Saying the lungs have thick walls ; Listing features without saying how they help |  | Explain means link each feature to how it helps. One mark for each adapted feature.
+EV: established | The specification states that the shape of an enzyme's active site is why it catalyses one specific reaction, and that each gene codes for the amino acid order of one protein.
+EV: established | The specification states the levels of organisation: cells, tissues, organs, organ systems and organisms; the stomach contains muscular tissue to churn its contents and glandular tissue to produce digestive juices.
+EV: established | Exchange surfaces are made more effective by a large surface area, a thin membrane, a good blood supply and ventilation (specification); alveoli and villi give large surface areas for gas exchange and absorption.
+T: Enzyme | A protein that catalyses (speeds up) a reaction in a living thing
+T: Active site | The part of an enzyme that the substrate fits into
+T: Tissue | A group of similar cells that share one function
+T: Organ | Several tissues working together to do a particular job
+T: Organ system | Several organs working together
+T: Exchange surface | A surface adapted for moving substances into or out of an organism
+Q: What does a gene code for? | The order of amino acids in a protein.
+Q: Why does each enzyme catalyse only one reaction? | Only its own substrate fits the shape of its active site.
+Q: Put in order: organ, cell, organ system, tissue. | Cell, tissue, organ, organ system.
+Q: Give an example of an organ system. | The digestive system.
+Q: What gives the small intestine a large surface area? | Villi.
+Q: Give three features of an effective exchange surface. | Large surface area, thin membrane and a good blood supply.
+SUM: The structure of a molecule, cell or organ is linked to its function.
+SUM: Genes code for proteins; an enzyme's active site fits only its own substrate.
+SUM: Cells are organised into tissues, organs, organ systems and organisms.
+SUM: Exchange surfaces have a large surface area, a thin membrane and a good blood supply.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.8 "Key ideas", 4.1.3.1 "Diffusion", 4.2.1 "Principles of organisation", 4.2.2.1 "The human digestive system" and 4.6.1.4 "DNA and the genome" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, sections 39.1 "Systems of Gas Exchange" (alveoli; ventilation) and 34.1 "Digestive Systems" (villi increase the surface area for absorption) | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange
+
 ## Organisation and the digestive system
 TIER: AI-checked
 S: A human is built from trillions of cells, but they aren't just piled together: they are organised, level by level, into tissues, organs and organ systems that each do a job. The digestive system is a good example. This lesson covers the levels of organisation, and how the organs of the digestive system work together to break food down and get it into the blood.
@@ -3763,6 +3840,81 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1, requi
 SRC: AQA, GCSE Biology (8461) Required practical handbook, "Enzymes": continuous sampling with iodine every 10 seconds at 35 °C, and trial results of 29 s at pH 5, 46 s at pH 6, 160 s at pH 7 and over 300 s at pH 8 | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": temperature and pH outside an optimal range affect the active site, and extreme pH can denature enzymes | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
 
+## Key ideas: energy and the cycling of matter
+TIER: AI-checked
+S: Almost every living thing depends, in the end, on energy from the Sun. This lesson links three key ideas: photosynthesis traps light energy to make glucose, respiration transfers that energy for life processes, and the chemicals involved keep cycling between living things and their surroundings.
+LV: GCSE · Foundation and Higher
+O: Explain why almost all life on Earth depends on photosynthesis
+O: Describe how respiration supplies the energy that organisms need
+O: Explain how photosynthesis and respiration cycle carbon between living things and the air
+REQ: aqa-gcse-biology:4.4.1.1.a @1
+REQ: aqa-gcse-biology:4.4.1.1.b @1
+REQ: aqa-gcse-biology:4.4.2.1.a @2
+REQ: aqa-gcse-biology:4.4.2.1.b @2
+REQ: aqa-gcse-biology:4.4.2.1.e @2
+REQ: aqa-gcse-biology:4.4.2.1.f @3
+PRE: Photosynthesis
+PRE: Aerobic and anaerobic respiration
+H: Trapping the Sun's energy @1
+HOOK: Whatever is on your plate, whether it's bread, beans or a burger, can be traced back to plants or algae using sunlight. How does sunlight end up as food?
+P: Green plants and algae carry out **photosynthesis**. In their **chloroplasts**, **chlorophyll** absorbs **light**, and the energy is used to make **glucose** from **carbon dioxide** and **water**. **Oxygen** is given off.
+D: bio-gcse-key-photosynthesis
+- Word equation: carbon dioxide + water → glucose + oxygen, using **light** energy.
+- With symbols: CO₂ + H₂O → C₆H₁₂O₆ + O₂. You need to recognise these formulas.
+- Light transfers energy from the surroundings into the chloroplasts, so photosynthesis takes in energy: it is **endothermic**.
+P: Plants and algae are **producers**: food chains begin with them. Animals get their energy by eating plants, or by eating animals that ate plants, so almost all life depends on photosynthesis.
+!: "Plants get their food from the soil." Plants make their own glucose by photosynthesis, from carbon dioxide and water. From the soil they take in water and mineral ions, not food.
+M1@1: Which substances does a plant use to make glucose in photosynthesis? | Carbon dioxide and water | Oxygen and water | Glucose and oxygen | Carbon dioxide and oxygen | Photosynthesis uses carbon dioxide and water, with energy from light, to make glucose and oxygen.
+SA1@1: Explain why photosynthesis is described as endothermic. | It takes in energy: light transfers energy from the surroundings into the chloroplasts. | Takes in energy ; Energy transferred by light
+K: **Photosynthesis**: carbon dioxide + water → **glucose** + **oxygen**, using **light**. It is **endothermic**, and almost all life depends on it.
+H: Releasing the energy @2
+P: Living things release the energy stored in glucose by **respiration**. It is an **exothermic** reaction that goes on all the time in every living **cell**, and it provides the energy for every living process.
+D: bio-gcse-key-energy-uses
+- **Building larger molecules**: for example, joining amino acids together to make proteins.
+- **Movement**: for example, muscles contracting.
+- **Keeping warm**: for example, keeping body temperature steady.
+P: Aerobic respiration uses oxygen: glucose + oxygen → carbon dioxide + water.
+!: "Respiration is the same as breathing." Breathing moves air into and out of the lungs. Respiration is a chemical reaction in every living cell that transfers energy from glucose.
+M2@2: Which is the best description of respiration? | A reaction in cells that transfers energy | Moving air into and out of the lungs | Making glucose using light energy | Taking in food through the mouth | Respiration is an exothermic reaction in every living cell; breathing only moves air in and out.
+SA2@2: Give three things organisms use the energy from respiration for. | Building larger molecules, movement and keeping warm. | Building larger molecules ; Movement ; Keeping warm
+K: **Respiration** is **exothermic** and happens in every living cell. Its energy is used for **building larger molecules**, **movement** and **keeping warm**.
+H: Matter goes round @3
+P: Energy passes through living things, but the chemicals they are made of are used again and again. Compare the two equations:
+- Photosynthesis: carbon dioxide + water → glucose + oxygen
+- Aerobic respiration: glucose + oxygen → carbon dioxide + water
+P: Each reaction makes what the other one uses. So **carbon** keeps **cycling** between the air and living things:
+D: bio-gcse-key-matter-cycle
+- Plants take in **carbon dioxide** from the air for **photosynthesis**, and the carbon becomes part of glucose and other molecules.
+- **Feeding** passes the carbon on to animals.
+- **Respiration** by plants, animals and **decomposers** (microorganisms that feed on dead organisms and waste) returns carbon dioxide to the air.
+!: "Plants photosynthesise and animals respire." Plants respire too, all the time, because respiration happens in every living cell.
+M3@3: How does respiration help to cycle carbon? | It returns carbon dioxide to the air | It takes carbon dioxide from the air | It turns carbon into oxygen | It locks carbon in the soil for ever | Respiration releases carbon dioxide, which plants can take in again for photosynthesis.
+SA3@3: Explain how carbon in the air could become part of an animal. | A plant takes in the carbon dioxide for photosynthesis and uses it to make glucose; the animal then eats the plant. | Photosynthesis makes glucose ; Animal eats the plant
+K: Photosynthesis and respiration are opposites: each makes what the other uses, so **carbon** keeps **cycling** between the air and living things.
+EXAM3#biology-u15-106-e1@1: Explain why almost all living things depend on photosynthesis. | 3 | Photosynthesis makes glucose using energy from light. Plants and algae are producers, so food chains begin with them, and animals get their energy by eating them. Photosynthesis also releases the oxygen used in aerobic respiration. | Makes glucose using light energy ; Food chains begin with producers ; Releases oxygen used in respiration | Saying plants make energy ; Not mentioning food chains |  | Explain means give the reasons. One mark for each reason.
+EXAM3#biology-u15-106-e2@2: Compare photosynthesis and aerobic respiration. | 4 | Photosynthesis is endothermic, but respiration is exothermic. Photosynthesis uses carbon dioxide and water, which respiration produces. Photosynthesis produces glucose and oxygen, which respiration uses. Photosynthesis happens only in cells with chloroplasts, but respiration happens in every living cell. | Endothermic compared with exothermic ; Photosynthesis uses carbon dioxide and water, respiration produces them ; Photosynthesis produces glucose and oxygen, respiration uses them ; Only cells with chloroplasts compared with every living cell | Describing only one process ; Saying plants don't respire |  | Compare means give similarities or differences between the two. One mark for each difference.
+EXAM2#biology-u15-106-e3@3: Describe how carbon is cycled between the air and living things. | 3 | Plants take in carbon dioxide from the air for photosynthesis. Feeding passes the carbon on to animals when they eat plants. Respiration by plants, animals and decomposers returns carbon dioxide to the air. | Photosynthesis takes in carbon dioxide ; Feeding passes carbon to animals ; Respiration returns carbon dioxide to the air | Saying only animals respire ; Leaving out decomposers |  | Describe means give the steps. One mark for each step.
+EV: established | The specification gives the photosynthesis and aerobic respiration equations, describes photosynthesis as endothermic and respiration as exothermic and continuous in living cells, and lists building larger molecules, movement and keeping warm as uses of the energy.
+EV: established | The specification states that food chains begin with a producer, usually a green plant or alga, and that respiration by microorganisms returns carbon to the atmosphere as carbon dioxide.
+T: Photosynthesis | The reaction in which plants and algae use light energy to make glucose from carbon dioxide and water
+T: Endothermic | Taking in energy from the surroundings
+T: Respiration | The reaction in every living cell that transfers energy from glucose
+T: Exothermic | Giving out energy to the surroundings
+T: Producer | An organism, usually a plant or alga, that makes its own food; food chains begin with it
+T: Decomposer | A microorganism that feeds on dead organisms and waste
+Q: What are the reactants and products of photosynthesis? | Carbon dioxide and water react to make glucose and oxygen.
+Q: Is photosynthesis endothermic or exothermic? | Endothermic.
+Q: Where does respiration happen? | In every living cell.
+Q: Give three uses of the energy from respiration. | Building larger molecules, movement and keeping warm.
+Q: What are the reactants and products of aerobic respiration? | Glucose and oxygen react to make carbon dioxide and water.
+Q: What returns carbon dioxide to the air? | Respiration by plants, animals and decomposers.
+SUM: Photosynthesis uses light energy to make glucose; almost all life depends on it.
+SUM: Respiration is exothermic and supplies the energy for all living processes.
+SUM: Photosynthesis and respiration are opposite reactions.
+SUM: Carbon cycles between the air and living things through photosynthesis, feeding and respiration.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.8 "Key ideas", 4.4.1.1 "Photosynthetic reaction", 4.4.2.1 "Aerobic and anaerobic respiration", 4.7.2.1 "Levels of organisation" and 4.7.2.2 "How materials are cycled" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, sections 8.1 "Overview of Photosynthesis" (photosynthesis is essential to almost all life; carbon dioxide and water used, oxygen released, using light absorbed by chlorophyll) and 46.3 "Biogeochemical Cycles" (consumers take in carbon by eating producers; respiration and decomposition return carbon dioxide) | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
+
 ## Photosynthesis
 TIER: AI-checked
 S: Almost every food chain on Earth starts with photosynthesis. This lesson gives the word and symbol equations for photosynthesis, explains why it is an endothermic reaction powered by light, and follows the glucose it makes into respiration, storage, cell walls and proteins.
@@ -4205,6 +4357,1492 @@ SUM: At low light intensity, light limits the rate; where the graph levels off, 
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.4.1.1 and 4.4.1.2: photosynthesis, limiting factors, the inverse square law, and required practical activity 6 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: AQA, GCSE Biology (8461) Required practical handbook, "Photosynthesis": pondweed under a funnel and measuring cylinder, a lamp at measured distances from 100 cm to 20 cm, gas measured over 3 minutes, and the temperature kept steady | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 SRC: OpenStax, Biology 2e, section 8.1 "Overview of Photosynthesis": photosynthesis releases oxygen | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
+
+## Key ideas: genes, environment and evolution
+TIER: AI-checked
+S: Why do living things look the way they do, and why are there so many kinds? This lesson brings together three key ideas: an organism's characteristics come from its genome and its environment, natural selection changes populations over time, and evolution explains both the variety of life and how all living things are related.
+LV: GCSE · Foundation and Higher
+O: Describe how the genome and the environment together affect an organism's phenotype
+O: Explain how natural selection leads to evolution
+O: Explain how evolution accounts for biodiversity and for how organisms are related
+REQ: aqa-gcse-biology:4.6.1.4.d @1
+REQ: aqa-gcse-biology:4.6.2.1.a @1
+REQ: aqa-gcse-biology:4.6.2.2.a @2
+REQ: aqa-gcse-biology:4.6.2.2.c @2
+REQ: aqa-gcse-biology:4.6.2.2.b @3
+REQ: aqa-gcse-biology:4.6.4.g @3
+PRE: Variation
+PRE: Evolution by natural selection
+H: Genes and environment @1
+HOOK: Identical twins have the same genes. So how can one of them have a scar, or speak a language, that the other doesn't?
+P: An organism's **genome** is the entire set of its genetic material. Its genes code for proteins, which affect its characteristics. The characteristics an organism actually shows are its **phenotype**.
+P: Scientists have now studied the whole human genome. Understanding it is of great importance to medicine.
+P: The phenotype depends on two things working together:
+D: bio-gcse-key-phenotype
+- The **genome**: the genes inherited from the parents. Blood group, for example, is decided by genes.
+- The **environment**: the conditions the organism develops in, such as its diet or light. A scar from an injury is caused by the environment.
+- Most characteristics, such as height and body mass, depend on both.
+!: "Your characteristics are fixed by your genes." Genes set what is possible, but the environment, such as diet, also affects how many characteristics develop.
+M1@1: Identical twins have the same genes. One has a scar on their arm. What causes this difference? | Their environment | Different genes | A new mutation | Their genome | The twins' genes are the same, so a difference such as a scar must come from the environment.
+SA1@1: What is meant by an organism's phenotype? | Its characteristics, which result from its genome and its environment. | Its characteristics ; From genome and environment
+K: An organism's **phenotype** comes from the **interaction** of its **genome** with its **environment**: both influence the development of its characteristics.
+H: Natural selection @2
+P: Individuals in a population vary, and new variants arise from **mutations**. Most mutations have no effect, but very occasionally one gives a new phenotype. Here is how such variation leads to change, using beetles living on brown soil, where birds eat the beetles they can see:
+D: bio-gcse-key-natural-selection
+- **Variation**: the beetles differ, for example in colour.
+- The individuals **best suited** to their environment, here the brown beetles that are hard to see, are more likely to **survive**.
+- The survivors **reproduce** and pass on their genes, so their offspring are likely to share the useful characteristic.
+- Over many generations, more and more of the population has it. This change is **evolution**.
+P: **Evolution** is how the inherited characteristics of a population change over many generations, by **natural selection**. If two populations change so much that they can't breed together and have fertile offspring, they have become separate **species**.
+!: "Animals change on purpose to suit their environment." Individuals can't choose their genes. Variants that already exist are selected, because those individuals survive and reproduce more.
+M2@2: In natural selection, which individuals are most likely to pass on their genes? | Those best suited to the environment | The largest ones in the population | Those that change during their life | The oldest ones in the population | The best-suited individuals are more likely to survive and reproduce, so they pass on their genes.
+SA2@2: Explain why a useful characteristic becomes more common in a population. | Individuals with it are more likely to survive and reproduce, so they pass on the genes for it. | More likely to survive and reproduce ; Pass on the genes
+K: **Natural selection**: individuals **best suited** to their environment survive and reproduce more, so their genes become more common. Over many generations, this is **evolution**.
+H: All life is related @3
+P: The theory of evolution by natural selection says that every species alive today evolved from **simple life forms**, which first appeared over three billion years ago. Over that time, natural selection and the formation of new species produced the enormous variety of life on Earth, its **biodiversity**.
+D: bio-gcse-key-evolutionary-tree
+- **Evolutionary trees** show how scientists believe organisms are related.
+- Branches that join share a **common ancestor**. The more recently two species shared an ancestor, the more closely related they are.
+- Scientists build the trees from **classification data** about living species and from **fossils** of extinct ones.
+!: "Evolution has finished: the species alive today have stopped changing." Natural selection is still happening, for example when bacteria become resistant to antibiotics.
+M3@3: On an evolutionary tree, what do two branches that join have in common? | A shared common ancestor | The oldest fossil ever found | Where one species died out | A species alive today | Branches that join share a common ancestor that both groups evolved from.
+SA3@3: Explain how evolution accounts for biodiversity. | Over billions of years, natural selection produced many new species from simple life forms, giving the variety of life. | Many new species formed ; From simple life forms over a long time
+K: All species evolved from **simple life forms** over more than three billion years, which explains **biodiversity**. **Evolutionary trees** show how organisms are related through **common ancestors**.
+EXAM2#biology-u15-107-e1@1: Explain why identical twins can have different phenotypes. | 2 | Identical twins have the same genes, so differences between them must be caused by their environment, such as their diet or an injury. | Same genes ; → Differences caused by the environment | Saying the twins have different genes ; Giving no example |  | Explain means give the reason. One mark for the genes and one for linking the differences to the environment.
+EXAM3#biology-u15-107-e2@2: Explain how natural selection could make most of a population of beetles brown, if the beetles live on brown soil and birds eat the beetles they can see. | 4 | There is variation in colour in the population, caused by mutations. Brown beetles are harder to see, so they are more likely to survive. They reproduce and pass on their genes for brown colour. Over many generations, most of the population becomes brown. | Variation in colour from mutations ; Brown beetles more likely to survive ; → Survivors reproduce and pass on their genes ; Over many generations most become brown | Saying the beetles change colour to hide ; Leaving out reproduction |  | Explain means give the steps and the reasons. One mark for each step.
+EXAM3#biology-u15-107-e3@3: Describe what an evolutionary tree shows and how scientists build one. | 3 | An evolutionary tree shows how scientists believe organisms are related, and branches that join share a common ancestor. Scientists build it from classification data for living organisms and from fossils for extinct organisms. | Shows how organisms are related ; Branches that join share a common ancestor ; Uses classification data and fossils | Saying it shows which species is the most advanced ; Leaving out fossils |  | Describe means give the facts. One mark for each point.
+EV: established | The specification defines the genome as all of an organism's genetic material, and says the phenotype develops from the genome interacting with the environment.
+EV: established | The specification describes evolution by natural selection of the variants best suited to their environment, the formation of new species when populations can no longer interbreed, the origin of life from simple life forms more than three billion years ago, and evolutionary trees built from classification and fossil data.
+T: Genome | The entire genetic material of an organism
+T: Phenotype | The characteristics an organism shows
+T: Natural selection | Individuals best suited to their environment survive and reproduce more
+T: Evolution | Change in a population's inherited characteristics over many generations, by natural selection
+T: Biodiversity | The variety of living things on Earth
+T: Common ancestor | A species that two or more later species evolved from
+Q: What two things affect an organism's phenotype? | Its genome and its environment.
+Q: Give a characteristic caused only by the environment. | A scar.
+Q: Where do new variants come from? | Mutations.
+Q: Which individuals are most likely to survive and reproduce? | Those best suited to their environment.
+Q: About how long ago did the first simple life forms appear? | More than three billion years ago.
+Q: What does an evolutionary tree show? | How organisms are related.
+SUM: The phenotype results from the genome together with the environment.
+SUM: Natural selection makes useful characteristics more common in a population over time.
+SUM: Evolution from simple life forms explains biodiversity.
+SUM: Evolutionary trees show how organisms are related through common ancestors.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.8 "Key ideas", 4.6.1.4 "DNA and the genome", 4.6.2.1 "Variation", 4.6.2.2 "Evolution", 4.6.3.7 "Resistant bacteria" and 4.6.4 "Classification of living organisms" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, sections 19.3 "Adaptive Evolution" (individuals best matched to their environment are most likely to survive and reproduce, passing on their genes; new alleles arise by mutation) and 20.1 "Organizing Life on Earth" (phylogenetic trees show evolutionary relationships; related groups share an ancestor) | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution
+
+## Sexual and asexual reproduction
+TIER: AI-checked
+S: Some living things need a partner to reproduce; others can copy themselves. This lesson compares sexual reproduction, where two gametes fuse, with asexual reproduction, where one parent makes identical copies, and weighs up the advantages of each, including organisms such as fungi and strawberries that can do both.
+LV: GCSE · Foundation and Higher
+O: Describe sexual reproduction as the fusion of male and female gametes, and asexual reproduction as one parent making clones
+O: Explain why sexual reproduction produces variation and asexual reproduction doesn't
+O: Evaluate the advantages and disadvantages of sexual and asexual reproduction, including for organisms that use both
+REQ: aqa-gcse-biology:4.6.1.1.b @1
+REQ: aqa-gcse-biology:4.6.1.1.d @1
+REQ: aqa-gcse-biology:4.6.1.1.a @2
+REQ: aqa-gcse-biology:4.6.1.1.c @2
+REQ: aqa-gcse-biology:4.6.1.3.a @3
+REQ: aqa-gcse-biology:4.6.1.3.b @3
+REQ: aqa-gcse-biology:4.6.1.3.c @3
+REQ: aqa-gcse-biology:4.6.1.3.d @3
+PRE: Mitosis and the cell cycle
+H: Two ways to reproduce @1
+HOOK: A single strawberry plant can fill a whole bed with new plants in one summer without ever flowering. Yet it flowers and makes seeds as well. Why would a plant bother with both?
+P: **Sexual reproduction** involves two parents. Each parent makes special sex cells called **gametes**. In animals the male gametes are **sperm** and the female gametes are **eggs**. In flowering plants the male gametes are in **pollen** and the female gametes are **egg cells** inside the flower.
+P: A male and a female gamete join, or **fuse**, in **fertilisation**. The fertilised egg then grows into a new individual.
+P: **Asexual reproduction** needs only **one parent**. No gametes are made and nothing fuses. The parent's cells divide by **mitosis** to make the new individuals, so they are genetically identical to the parent and to each other. Genetically identical offspring are called **clones**.
+D: bio-gcse-sexual-asexual
+!: "Asexual reproduction only happens in simple organisms like bacteria." Many plants, fungi and some animals, such as aphids, can reproduce asexually too.
+M1@1: How many parents are needed for asexual reproduction? | One | Two | Four | None at all | Asexual reproduction needs only one parent, and no gametes are involved.
+MATCH1@1: Match each term to its meaning. | Gamete = A sex cell such as a sperm or an egg ; Fertilisation = The fusion of a male and a female gamete ; Clone = A genetically identical copy ; Pollen = Carries the male gametes of a flowering plant | These are the key words for the two kinds of reproduction.
+K: **Sexual reproduction**: two parents; **gametes** (sperm and egg, or pollen and egg cell) fuse at **fertilisation**. **Asexual reproduction**: one parent, no gametes; cells divide by **mitosis** to make **clones**.
+H: Mixing genetic information @2
+P: Each gamete carries half of a parent's genetic information. When two gametes fuse, information from **two different parents is mixed**. So every offspring gets a new combination, and the offspring differ from each other and from their parents. This difference is called **variation**.
+P: Gametes are made by a special cell division called **meiosis**. Meiosis produces cells that are **not identical** to each other, which adds to the variety. Mitosis, by contrast, produces **identical** cells.
+P: In asexual reproduction there is **no mixing** of genetic information, and only **mitosis** happens. So the offspring are all clones, with no variation between them except any caused by the environment.
+!: "Brothers and sisters look alike because they are clones." Apart from identical twins, brothers and sisters each get a different mix of their parents' genetic information, so they vary.
+M2@2: Why do offspring of sexual reproduction show variation? | Two parents' genetic information mixes | Their cells divide only by mitosis | They have just one parent | Their gametes are all identical | Each offspring gets a new mix of information from two parents, and meiosis makes every gamete different.
+SEQ2@2: Put the steps of sexual reproduction in animals in order. | Each parent makes gametes by meiosis ; A sperm and an egg fuse at fertilisation ; The fertilised egg divides by mitosis ; The new individual grows and develops | Gametes are made, they fuse, and the fertilised egg then grows by mitosis.
+K: Sexual reproduction **mixes** genetic information from two parents, giving **variation**; gametes are made by **meiosis**, which makes non-identical cells. Asexual reproduction involves only **mitosis**, which makes identical cells, so there is no mixing.
+H: Advantages of each @3
+P: **Advantages of sexual reproduction:**
+- It produces **variation** among the offspring.
+- If the environment changes, for example a new disease or a hotter climate, some varied individuals may happen to survive it. They breed and pass on their alleles. This is **natural selection**, and variation gives the species a **survival advantage**.
+- Humans can use variation to speed up selection, choosing the best plants and animals to breed in **selective breeding**, which increases **food production**.
+D: bio-gcse-variation-survival
+P: **Advantages of asexual reproduction:**
+- Only **one parent** is needed.
+- It is more **time and energy efficient**, because the organism doesn't have to find a mate.
+- It is **quicker** than reproducing sexually.
+- **Many identical offspring** can be made quickly when conditions are good.
+P: Each method's advantage is the other's disadvantage. Sexual reproduction is slower, needs a mate and uses more energy. Asexual reproduction gives no variation, so a single new disease or change in conditions could wipe out every clone.
+P: Some organisms **use both methods**, depending on the circumstances:
+- The **malaria parasite** reproduces asexually inside a human, making huge numbers quickly, but reproduces sexually inside the mosquito.
+- Many **fungi** reproduce asexually by releasing **spores**, but they also reproduce sexually, which gives variation.
+- Many plants make **seeds** by sexual reproduction, but also reproduce asexually: strawberry plants send out **runners**, and daffodils form new bulbs as the **bulb** divides.
+D: bio-gcse-both-ways
+P: In the exam you may be given information about an organism you have never met. Use the same ideas: is speed and number most useful, or is variation most useful, in that organism's situation?
+!: "Asexual reproduction is always worse because there is no variation." When conditions are stable and good, making many well-suited copies quickly is a big advantage. That is why many organisms reproduce asexually when conditions suit them.
+M3@3: Which is an advantage of asexual reproduction? | It is faster and needs no mate | It gives variation in the offspring | It mixes genetic information | It helps survival when conditions change | Asexual reproduction is fast, needs only one parent and doesn't require finding a mate.
+SA3@3: Suggest why a strawberry plant reproduces using runners as well as by making seeds. | Runners are a fast way to make many identical new plants nearby, using only one parent, when conditions are good. Seeds come from sexual reproduction, so they give variation, which may help some offspring survive if conditions change. | Runners: quick, one parent, many offspring ; Seeds give variation ; Variation helps survival if conditions change
+K: Sexual: **variation**, so a better chance of **survival** when the environment changes, and **selective breeding** is possible. Asexual: **one parent**, **faster**, saves time and energy, **many offspring** when conditions are good. Some organisms, such as the malaria parasite, fungi and strawberries, use **both**.
+EXAM3#biology-u15-52-e1@2: Compare sexual and asexual reproduction. | 3 | Sexual reproduction needs two parents, but asexual reproduction needs only one. In sexual reproduction gametes fuse, so genetic information is mixed and the offspring vary; in asexual reproduction there are no gametes and only mitosis happens, so the offspring are clones. | Sexual needs two parents but asexual needs only one parent ; Gametes fuse in sexual, none in asexual ; → So sexual gives variation, asexual gives clones | Saying asexual reproduction uses meiosis ; Saying both kinds give variation ; Describing only one kind |  | One mark for each correct comparison; the comparison must cover both kinds.
+EXAM4#biology-u15-52-e2@3: Evaluate the advantages and disadvantages of asexual reproduction for a fungus growing on a large supply of food. | 4 | With plenty of food, asexual reproduction by spores lets the fungus quickly make huge numbers of offspring, and it needs only one parent and no mate, saving time and energy. However, all the offspring are clones with no variation, so if conditions change, for example the food runs out or a new disease appears, they could all die. Many fungi can also reproduce sexually, which gives variation. | Fast, many offspring while food lasts ; Only one parent; no mate needed, saving energy ; No variation, so all could die if conditions change ; → Conclusion linking the method to the conditions, e.g. sexual reproduction is useful when conditions change | Saying asexual reproduction gives variation ; Giving only advantages ; Not linking to the situation |  | Award marks for advantages and disadvantages, and one for a reasoned judgement.
+EV: established | Sexual reproduction combines genetic material from two parents through the fusion of gametes, producing genetically varied offspring; asexual reproduction produces offspring genetically identical to one parent.
+EV: established | Many organisms, including fungi and many plants, can reproduce both sexually and asexually; the malaria parasite reproduces asexually in humans and sexually in mosquitoes.
+T: Gamete | A sex cell: a sperm or egg in animals, or the male and female sex cells of a plant
+T: Fertilisation | The fusion of a male and a female gamete
+T: Clone | An organism that is genetically identical to another
+T: Variation | Differences between individuals of the same species
+T: Asexual reproduction | Reproduction with one parent and no gametes, giving clones
+Q: What fuses in sexual reproduction? | A male and a female gamete.
+Q: What are the gametes in flowering plants? | Pollen (male) and egg cells (female).
+Q: Why are the offspring of asexual reproduction clones? | There is no mixing of genetic information; only mitosis happens.
+Q: Give two advantages of sexual reproduction. | It gives variation, which can help survival when the environment changes; it allows selective breeding.
+Q: Give two advantages of asexual reproduction. | Only one parent is needed; it is faster and makes many offspring.
+Q: Name an organism that reproduces both sexually and asexually. | The malaria parasite, many fungi, strawberries or daffodils.
+SUM: Sexual reproduction: two parents' gametes fuse, mixing genetic information and giving variation.
+SUM: Asexual reproduction: one parent, no gametes, only mitosis, giving clones.
+SUM: Variation helps a species survive when the environment changes, and allows selective breeding.
+SUM: Asexual reproduction is faster and needs no mate, so it suits good, stable conditions.
+SUM: Some organisms, such as malaria parasites, fungi and strawberries, reproduce in both ways.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.1.1 "Sexual and asexual reproduction" and 4.6.1.3 "Advantages and disadvantages of sexual and asexual reproduction" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 11.2 "Sexual Reproduction": advantages of variation; life cycles that alternate asexual and sexual stages | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/11-2-sexual-reproduction
+SRC: OpenStax, Biology 2e, section 43.1 "Reproduction Methods": asexual and sexual reproduction compared | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-1-reproduction-methods
+
+## Meiosis
+TIER: AI-checked
+S: Your body cells have 46 chromosomes each, yet you grew from one cell made when a sperm met an egg. If each of those had 46 too, you would have 92. This lesson explains how meiosis gives gametes half the usual number of chromosomes, how fertilisation restores it, and how the embryo then grows by mitosis.
+LV: GCSE · Foundation and Higher
+O: Describe how cells in the reproductive organs divide by meiosis to form four genetically different gametes
+O: Explain how meiosis halves the chromosome number and fertilisation restores it
+O: Compare meiosis with mitosis
+REQ: aqa-gcse-biology:4.6.1.2.b @1
+REQ: aqa-gcse-biology:4.6.1.2.c @1
+REQ: aqa-gcse-biology:4.6.1.2.a @2
+REQ: aqa-gcse-biology:4.6.1.2.d @2
+PRE: Sexual and asexual reproduction
+PRE: Chromosomes
+H: How meiosis makes gametes @1
+HOOK: Two children of the same parents can have different eye colours, hair and heights. How can the same two people make children who are all different?
+P: Body cells hold their **chromosomes** in **pairs**: one chromosome of each pair came from the mother and one from the father. Humans have 23 pairs, 46 chromosomes in all.
+P: In the **reproductive organs**, the ovaries and testes in humans, and the anthers and ovaries of flowers, some cells divide by a special kind of cell division called **meiosis** to make **gametes**.
+P: In meiosis:
+- first, the cell makes **copies** of its genetic information, so each chromosome is copied;
+- then the cell **divides twice**, giving **four gametes**;
+- each gamete has a **single set** of chromosomes: one chromosome from each pair, so half the normal number;
+- every gamete is **genetically different** from the others, because the chromosomes are shared out in different combinations.
+D: bio-gcse-meiosis
+!: "Meiosis makes two cells, like mitosis." Meiosis involves two divisions, so one cell makes four gametes.
+M1@1: How many gametes does one cell make by meiosis? | Four | Two | One | Eight | The cell divides twice, giving four gametes.
+MS1@1: Which statements about meiosis are true? | It happens in the reproductive organs ; The cell divides twice ; The gametes are all genetically different | It makes two identical body cells ; It happens all over the body for growth ; Each gamete has the full number of chromosomes | Meiosis happens in reproductive organs; two divisions give four different gametes, each with half the chromosomes.
+K: In the **reproductive organs**, **meiosis** makes **gametes**: the genetic information is **copied**, then the cell **divides twice**, giving **four** gametes. Each has a **single set** of chromosomes and is **genetically different**.
+H: Halving and restoring the number @2
+P: A human body cell has 46 chromosomes. Because meiosis gives each gamete one chromosome from each pair, a human sperm has **23** chromosomes and a human egg has **23**.
+P: At **fertilisation** a sperm and an egg fuse. Their chromosomes come together: 23 + 23 = **46**, so the fertilised egg has the **normal number** again, in 23 pairs. Half its chromosomes came from each parent.
+P: If gametes weren't made by meiosis, the number of chromosomes would double in every generation. Halving it in the gametes keeps it the same from one generation to the next.
+P: The fertilised egg then divides by **mitosis**: one cell becomes two, then four, then many, all with 46 chromosomes. As the **embryo** develops, its cells **differentiate** into the specialised cells it needs, such as nerve and muscle cells.
+D: bio-gcse-fertilisation
+X: A dog's body cells have 78 chromosomes. How many chromosomes are in a dog's sperm, and how many in the fertilised egg?
+> Meiosis halves the number in gametes: 78 ÷ 2 = 39 in each sperm.
+> Fertilisation adds the sperm's and egg's chromosomes: 39 + 39 = 78 in the fertilised egg.
+!: "Fertilisation doubles the number of chromosomes, so the baby has more than its parents." The gametes each have half the number, so fertilisation just restores the normal number.
+NUM1@2: A pea plant's body cells have 14 chromosomes. How many chromosomes are in each of its gametes? | 7 | 0 | chromosomes | Meiosis halves the number: 14 ÷ 2 = 7.
+M2@2: Why must gametes have half the normal number of chromosomes? | So fertilisation restores the normal number | So the embryo can divide by mitosis | So the gametes are identical | So they can swim faster to the egg | Each gamete carries half, and fertilisation brings two halves together to make the full number again.
+K: **Meiosis halves** the chromosome number: human gametes have **23**. **Fertilisation restores** it: 23 + 23 = **46**. The new cell divides by **mitosis**, and as the **embryo** develops its cells **differentiate**.
+H: Mitosis and meiosis compared @3
+P: Mitosis and meiosis are both kinds of cell division, but they do different jobs:
+- **Mitosis** happens all over the body, for growth and repair, and in asexual reproduction. One division gives **two** cells, each with the **full number** of chromosomes, **genetically identical** to the parent cell.
+- **Meiosis** happens only in the reproductive organs, to make gametes. Two divisions give **four** cells, each with **half** the number, all **genetically different**.
+D: bio-gcse-mitosis-meiosis
+!: "Meiosis is just mitosis that happens twice." The second division doesn't copy the chromosomes again, so the number is halved, and the cells made are all different, unlike the identical cells of mitosis.
+M3@3: A cell divides once to make two cells with the full number of chromosomes. Which kind of division is this? | Mitosis | Meiosis | Fertilisation | Differentiation | One division giving two cells with the full number is mitosis.
+SA3@3: Compare the cells produced by mitosis with those produced by meiosis. | Mitosis makes two cells that are genetically identical and have the full number of chromosomes. Meiosis makes four cells that are genetically different and have half the number of chromosomes. | Mitosis: two cells, meiosis: four ; Mitosis: identical, meiosis: different ; Mitosis: full number, meiosis: half
+K: **Mitosis**: growth and repair; **two identical** cells with the **full** number. **Meiosis**: gametes; **four different** cells with **half** the number.
+EXAM3#biology-u15-53-e1@2: Explain how meiosis and fertilisation keep the number of chromosomes the same from one generation to the next. | 3 | Meiosis halves the number of chromosomes, so each gamete has one chromosome from each pair: 23 in humans. At fertilisation two gametes fuse, so their chromosomes add together to restore the full number, 46. Without the halving, the number would double every generation. | Meiosis halves the number in gametes ; Fertilisation joins two gametes ; → So the full number is restored (23 + 23 = 46) | Saying fertilisation halves the number ; Saying gametes have 46 chromosomes ; Not linking meiosis to fertilisation |  | Credit any correct numerical example.
+EXAM3#biology-u15-53-e2@1: Describe what happens when a cell in the testes divides to form sperm cells. | 3 | The cell divides by meiosis. First the genetic information is copied. Then the cell divides twice, forming four sperm cells, each with a single set of chromosomes, and each genetically different from the others. | The genetic information is copied first ; The cell divides twice, forming four sperm cells ; Each has a single set of chromosomes and is genetically different | Saying it divides by mitosis ; Saying two cells are made ; Saying the sperm are identical |  | Award one mark for each of any three correct points about meiosis.
+EV: established | Meiosis is a cell division that produces gametes with half the chromosome number of the parent cell; fertilisation restores the full number.
+EV: established | Meiosis involves one round of DNA replication followed by two divisions, producing four genetically different cells.
+T: Meiosis | Cell division in reproductive organs that makes four genetically different gametes with half the number of chromosomes
+T: Mitosis | Cell division that makes two genetically identical cells with the full number of chromosomes
+T: Embryo | The early stage of a new organism, growing from the fertilised egg by mitosis
+Q: Where does meiosis happen? | In the reproductive organs.
+Q: How many chromosomes are in a human gamete? | 23.
+Q: What does fertilisation do to the chromosome number? | Restores it to the full number, 46 in humans.
+Q: How does the fertilised egg grow into an embryo? | It divides by mitosis, and the cells then differentiate.
+Q: Name two differences between the cells made by mitosis and meiosis. | Mitosis: two, identical, full number. Meiosis: four, different, half the number.
+SUM: Meiosis in the reproductive organs copies the genetic information, then divides twice to make four different gametes.
+SUM: Each gamete has a single set of chromosomes: half the normal number.
+SUM: Fertilisation restores the full number; the fertilised egg then divides by mitosis and its cells differentiate.
+SUM: Mitosis makes two identical cells with the full number; meiosis makes four different cells with half.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.1.2 "Meiosis" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 11.1 "The Process of Meiosis": one round of replication and two divisions give four haploid cells; fertilisation restores the diploid number | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis
+
+## DNA and the genome
+TIER: AI-checked
+S: Every cell in your body carries a set of instructions about two metres long, folded into a nucleus far too small to see. This lesson describes DNA as a double helix of nucleotides, explains how three bases code for one amino acid, and asks why reading the whole human genome matters for medicine.
+LV: GCSE · Foundation and Higher (DNA structure: biology only)
+O: Describe DNA as a polymer of two strands in a double helix, found in chromosomes, and define a gene and the genome
+O: Describe DNA as made of nucleotides, each with a sugar, a phosphate and one of four bases
+O: Explain how the order of bases codes for the order of amino acids in a protein, and discuss the importance of the human genome
+REQ: aqa-gcse-biology:4.6.1.4.b @1
+REQ: aqa-gcse-biology:4.6.1.4.c @1
+REQ: aqa-gcse-biology:4.6.1.4.a @1,2
+REQ: aqa-gcse-biology:4.6.1.5.a @2
+REQ: aqa-gcse-biology:4.6.1.5.b @2
+REQ: aqa-gcse-biology:4.6.1.5.d @2
+REQ: aqa-gcse-biology:4.6.1.5.e @2
+REQ: aqa-gcse-biology:4.6.1.5.c @3
+REQ: aqa-gcse-biology:4.6.1.4.d @3
+REQ: aqa-gcse-biology:4.6.1.4.e @3
+PRE: Chromosomes
+H: DNA, genes and chromosomes @1
+HOOK: If you unwound all the DNA in one of your cells and laid it end to end, it would stretch about two metres. How does it fit, and how does it carry instructions?
+P: In the **nucleus** of a cell, the genetic material is a chemical called **DNA**, which is a **polymer**: a very long molecule made of many repeating units. It is made of **two strands** twisted round each other in a spiral called a **double helix**.
+P: The DNA is packed into structures called **chromosomes**. Each chromosome is one very long molecule of DNA, coiled up tightly.
+P: A **gene** is a short section of DNA on a chromosome. Every gene holds the code for one particular order of amino acids, which join together to make a **specific protein**: the gene **codes for** that protein. Proteins include enzymes, hormones and structural proteins such as collagen.
+D: bio-gcse-cell-to-gene
+!: "A gene is a whole chromosome." A chromosome carries hundreds or thousands of genes; each gene is just one small section of its DNA.
+M1@1: What is a gene? | A small section of DNA that codes for a protein | A whole chromosome found in the nucleus | The full set of DNA in an organism | A pair of matching chromosomes in a cell | A gene is a short section of DNA on a chromosome that codes for one protein.
+SEQ1@1: Put these in order from largest to smallest. | Nucleus ; Chromosome ; Gene ; Base | The nucleus holds chromosomes, each chromosome carries many genes, and each gene is a sequence of bases.
+K: **DNA** is a **polymer** of **two strands** in a **double helix**, packed into **chromosomes** in the **nucleus**. A **gene** is a short section of DNA that codes for a sequence of amino acids, making a **specific protein**.
+H: The structure of DNA @2
+P: DNA is a polymer made of repeating units called **nucleotides**. Each nucleotide has three parts:
+- a **sugar**, the same in every nucleotide;
+- a **phosphate** group, also the same in every nucleotide;
+- a **base**, attached to the sugar; there are four different bases.
+P: The four bases are **A**, **C**, **G** and **T**. Because there are four different bases, there are four different nucleotides.
+P: Along each strand the sugars and phosphates alternate, forming a long backbone of **sugar, phosphate, sugar, phosphate**. One base sticks out from each sugar. The bases on one strand link to the bases on the other strand, holding the two strands together like the rungs of a twisted ladder.
+D: bio-gcse-double-helix
+!: "DNA is made of amino acids." DNA is made of nucleotides. Amino acids are what proteins are made of; DNA carries the code for the order they join in.
+M2@2: What makes up one nucleotide? | A sugar, a phosphate and a base | A sugar, an amino acid and a base | Two strands of bases joined together | A phosphate and two different bases | Each nucleotide is a sugar, a phosphate group and one of four bases.
+MATCH2@2: Match each part of DNA to its description. | Base = One of A, C, G or T ; Sugar = Alternates with phosphate in the backbone, with a base attached ; Nucleotide = The repeating unit of the DNA polymer ; Double helix = Two strands twisted together | These are the parts of the DNA molecule.
+K: DNA is a polymer of repeating **nucleotides**. Each nucleotide is a **sugar**, a **phosphate** and one of four **bases**: **A, C, G and T**. The strands have a backbone of alternating sugar and phosphate, with a base attached to each sugar.
+H: The genetic code and the genome @3
+P: The order of the bases along DNA is a code. A group of **three bases** codes for one particular **amino acid**. The order of these groups decides the order in which amino acids are put together, and so which **protein** is made.
+D: bio-gcse-triplet-code
+X: A section of a gene is 18 bases long. How many amino acids does it code for?
+> Three bases code for one amino acid.
+> 18 ÷ 3 = 6, so the section codes for 6 amino acids.
+NUM2@3: A protein is 150 amino acids long. How many bases of its gene code for these amino acids? | 450 | 0 | bases | Each amino acid needs three bases: 150 × 3 = 450.
+P: The **genome** is the entire genetic material of an organism: all of its DNA. Scientists have now studied the **whole human genome**, reading the order of its bases.
+P: Understanding the human genome matters for **medicine**:
+- it helps scientists find the **genes linked to diseases**, such as cancers and inherited disorders;
+- it helps doctors **understand and treat inherited disorders**, and could lead to new treatments;
+- it can show how people's genes affect their response to medicines, so treatments could be chosen to suit each person;
+- it also lets scientists trace **human migration**: how our ancestors spread across the world.
+!: "Knowing the human genome means we can cure every inherited disease." Finding a gene linked to a disease is only a first step. Most characteristics and diseases involve many genes and the environment, and treatments take many years to develop.
+M3@3: What is the genome of an organism? | All of its genetic material | One gene that codes for a protein | The pair of sex chromosomes | The proteins its cells produce | The genome is the entire genetic material of an organism.
+SA3@3: Discuss why studying the human genome is important for medicine. | Knowing the order of bases in the human genome lets scientists find genes linked to diseases, such as inherited disorders and some cancers. This helps doctors understand and diagnose these diseases and may lead to new treatments, or to medicines matched to each person's genes. | Find genes linked to disease ; Helps understand and treat inherited disorders ; May lead to new or personalised treatments
+K: **Three bases** code for one **amino acid**; the base order sets the amino acid order, and so the **protein**. The **genome** is all of an organism's genetic material; studying the **human genome** helps find disease genes and develop treatments.
+EXAM4#biology-u15-54-e1@2: Describe the structure of DNA. | 4 | DNA is a polymer made of two strands twisted into a double helix. It is made of repeating units called nucleotides. Each nucleotide is a sugar and a phosphate with one of four bases, A, C, G or T, attached to the sugar. Each strand has a backbone of alternating sugar and phosphate. | Two strands in a double helix ; A polymer of nucleotides ; Each nucleotide: sugar, phosphate and one of four bases ; Alternating sugar and phosphate backbone | Saying DNA is made of amino acids ; Naming bases wrongly ; Saying DNA has one strand |  | One mark per point, up to four.
+EXAM2#biology-u15-54-e2@3: Explain how a gene controls the protein a cell makes. | 2 | A gene is a sequence of bases on DNA. Each group of three bases codes for one amino acid, so the order of the bases decides the order of the amino acids, which decides which protein is made. | Three bases code for one amino acid ; → So the base order decides the amino acid order, and so the protein | Saying each base codes for a protein ; Saying genes are made of protein ; Leaving out the order |  | One mark for the triplet code, one for the link to the order.
+EV: established | DNA is a double-stranded polymer of nucleotides, each consisting of a deoxyribose sugar, a phosphate group and one of four bases (A, C, G, T).
+EV: established | The sequence of DNA bases, read in groups of three, specifies the sequence of amino acids in a protein; the complete human genome sequence was published in the early 2000s.
+T: DNA | The polymer that carries genetic information: two strands forming a double helix
+T: Gene | A short section of DNA on a chromosome that codes for a particular protein
+T: Genome | The entire genetic material of an organism
+T: Nucleotide | The repeating unit of DNA: a sugar, a phosphate and one base
+T: Double helix | The shape of DNA: two strands twisted round each other
+Q: What shape is a DNA molecule? | A double helix.
+Q: What are the three parts of a nucleotide? | A sugar, a phosphate and a base.
+Q: Name the four bases in DNA. | A, C, G and T.
+Q: How many bases code for one amino acid? | Three.
+Q: Define the genome. | The entire genetic material of an organism.
+Q: Give one reason the human genome is important for medicine. | It helps find genes linked to diseases and develop treatments.
+SUM: DNA is a polymer of two strands in a double helix, packed into chromosomes in the nucleus.
+SUM: Each gene, a short stretch of DNA, codes for a specific protein.
+SUM: DNA is made of nucleotides: a sugar, a phosphate and one of four bases, A, C, G or T.
+SUM: Three bases code for one amino acid, so the order of bases sets the order of amino acids.
+SUM: The genome is all of an organism's genetic material; the human genome helps medicine find and treat disease.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.1.4 "DNA and the genome" and 4.6.1.5 "DNA structure" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 14.2 "DNA Structure and Sequencing": nucleotides of sugar, phosphate and base; the double helix and its sugar-phosphate backbone | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing
+SRC: OpenStax, Biology 2e, section 17.4 "Applying Genomics": using genome information to understand and treat disease | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/17-4-applying-genomics
+
+## Protein synthesis and mutations
+TIER: AI-checked
+S: A change to just one letter of DNA can leave a protein working perfectly, or stop it working at all. This Higher lesson follows how a gene's code is used to build a protein on a ribosome, and explains how changes in DNA, both in genes and in the stretches between them, can change a protein or how much of it is made.
+LV: GCSE · Higher (biology only)
+O: Describe how complementary base pairing holds the two strands of DNA together
+O: Describe simply how a protein is made on a ribosome and folds into its shape
+O: Explain how mutations and variants in coding and non-coding DNA can affect a protein and the phenotype
+REQ: aqa-gcse-biology:4.6.1.5.g @1
+REQ: aqa-gcse-biology:4.6.1.5.i @2
+REQ: aqa-gcse-biology:4.6.1.5.j @2
+REQ: aqa-gcse-biology:4.6.1.5.f @2,3
+REQ: aqa-gcse-biology:4.6.1.5.h @3
+REQ: aqa-gcse-biology:4.6.1.5.k @3
+REQ: aqa-gcse-biology:4.6.1.5.l @3
+REQ: aqa-gcse-biology:4.6.1.5.m @3
+PRE: DNA and the genome
+PRE: Enzymes
+H: Complementary strands @1
+HOOK: The two strands of DNA always match each other exactly. If you know the bases on one strand, you can write down the other. Why is that so useful to a cell?
+P: The two strands of DNA are **complementary**: each base on one strand links to a particular base opposite it on the other strand.
+- **C** always links to **G**.
+- **T** always links to **A**.
+P: So if one strand reads ATGC, the strand opposite reads TACG. This matching is what lets a cell make exact copies of its DNA, and use one strand as a pattern for making proteins.
+X: One strand of DNA reads CATTGA. Write the complementary strand.
+> C links to G, A to T, T to A, T to A, G to C and A to T.
+> The complementary strand reads GTAACT.
+!: "A pairs with C because they are next to each other in the alphabet." The pairs are fixed by the shapes of the bases: A always pairs with T, and C always pairs with G.
+M1@1: Which base links to G on the opposite DNA strand? | C | A | T | G | In complementary strands C always links to G, and T to A.
+K: The DNA strands are **complementary**: **C** always links to **G**, and **T** to **A**.
+H: Making a protein @2
+P: The DNA stays in the nucleus, but proteins are made on **ribosomes** in the cytoplasm. A simple description of **protein synthesis**:
+- A copy of the gene's base sequence is made in the **nucleus**. This copy is the **template**.
+- The template moves out of the nucleus to a **ribosome**.
+- **Carrier molecules** bring specific **amino acids** to the ribosome. Each carrier matches a particular group of three bases on the template, so the amino acids are added to the growing chain **in the correct order**.
+- When the chain is complete it **folds** up into a **unique shape**.
+D: bio-gcse-protein-synthesis
+P: The shape of a **protein** is what lets it do its job. Its shape lets an **enzyme** fit its substrate, a **hormone** fit its receptors, and structural proteins such as **collagen** form strong fibres in the body. The shape depends on the order of the amino acids, which depends on the order of bases in the gene.
+!: "Proteins are made in the nucleus, where the DNA is." The DNA stays in the nucleus, but a template copy leaves it, and the protein is built on ribosomes in the cytoplasm.
+M2@2: Where in a cell are proteins made? | On ribosomes | In the nucleus | On the cell membrane | In the vacuole | A template carries the code to ribosomes in the cytoplasm, where amino acids are joined.
+SEQ2@2: Put the steps of protein synthesis in order. | A template copy of the gene is made in the nucleus ; The template moves to a ribosome ; Carrier molecules bring amino acids in the right order ; The finished chain folds into its shape | The gene is copied, the copy goes to a ribosome, amino acids are joined in order, then the chain folds.
+K: A **template** copy of the gene goes from the **nucleus** to a **ribosome**. **Carrier molecules** bring **amino acids** in the order the template sets. The finished chain **folds** into a unique shape that lets it work as an **enzyme**, a **hormone** or a structural protein such as **collagen**.
+H: Mutations and genetic variants @3
+P: A **mutation** is a change in the DNA. Mutations **happen all the time**. Most have **no effect** on the protein, or change it so slightly that it still looks and works the same, for example when the changed base still codes for the same amino acid.
+P: A few mutations change one or more amino acids so that the protein folds into a **different shape**:
+- an **enzyme** may change shape so its **active site** no longer fits the **substrate**, so it stops working;
+- a **structural protein**, such as collagen, may lose its **strength**.
+D: bio-gcse-mutation-shape
+P: Changes like these are called **genetic variants**. A variant in **coding DNA**, the part of a gene that codes for a protein, can change how **active** the protein is.
+P: Not all DNA codes for proteins. **Non-coding DNA** includes stretches that act like switches, turning genes **on and off**. A variant in non-coding DNA doesn't change the protein itself, but it can change **how genes are expressed**: whether a gene is used, and how much of its protein is made.
+D: bio-gcse-gene-switch
+P: Either kind of variant can change the **phenotype**, the characteristics an organism shows.
+!: "All mutations are harmful." Most mutations have no effect, and a few are useful. Only a few change a protein in a way that causes harm.
+M3@3: A mutation changes one base in a gene for an enzyme. Why might the enzyme stop working? | Its active site changes shape | It is made in the nucleus | The enzyme gets bigger | Its substrate changes shape | A different amino acid can change how the protein folds, so the active site no longer fits the substrate.
+MS3@3: Which statements about mutations and variants are true? | Most mutations do not change the protein ; A variant in non-coding DNA can switch a gene off ; A mutation can change the shape of a protein | Every mutation makes a protein useless ; Non-coding DNA codes for enzymes ; Mutations only happen in old cells | Most mutations have no effect; some change a protein's shape; non-coding variants change gene expression.
+SA3@3: Explain how a change in one base of a gene could stop a structural protein such as collagen from working. | The change alters a group of three bases, so a different amino acid may be added to the chain. The protein then folds into a different shape. A structural protein with the wrong shape may lose its strength. | One base change alters a triplet ; A different amino acid in the chain ; The protein folds into a different shape ; So it may lose its strength
+K: **Mutations** happen continuously; most don't change the protein. A few change its **shape**: an **enzyme's active site** may not fit its **substrate**, or a structural protein may lose strength. Variants in **coding DNA** change protein activity; variants in **non-coding DNA** change **how genes are expressed**.
+EXAM4#biology-u15-55-e1@3: Explain how a change in the structure of DNA can result in an enzyme that does not work. | 4 | A mutation changes the sequence of bases in the gene. This can change a group of three bases, so a different amino acid is added to the protein chain. The chain then folds into a different shape. The active site has a different shape, so the substrate no longer fits and the enzyme cannot catalyse the reaction. | Base sequence changes ; Different amino acid added ; → Protein folds into a different shape ; → Active site no longer fits the substrate | Saying the substrate changes shape ; Saying all mutations stop proteins working ; Leaving out the folding step |  | One mark for each linked step.
+EXAM3#biology-u15-55-e2@2: Describe how a protein is made in a cell. | 3 | A template copy of the gene is made in the nucleus and moves to a ribosome. Carrier molecules bring specific amino acids, which are added to the growing chain in the order set by the template. The finished chain folds into its unique shape. | Template of the gene goes to a ribosome ; Carrier molecules bring amino acids in the right order ; The chain folds into a unique shape | Saying proteins are made in the nucleus ; Saying DNA leaves the nucleus ; Leaving out the order |  | Award one mark for each of any three correct steps of protein synthesis.
+EV: established | In DNA, adenine pairs with thymine and cytosine pairs with guanine; proteins are synthesised on ribosomes, with transfer molecules bringing amino acids in the order specified by a messenger copy of the gene.
+EV: established | Most mutations are neutral; some alter protein structure and function, and variants in non-coding regulatory DNA can change gene expression.
+T: Complementary | Matching: in DNA, C links to G and T links to A
+T: Ribosome | The part of a cell where proteins are made
+T: Mutation | A change in the DNA
+T: Non-coding DNA | DNA that doesn't code for a protein; some of it switches genes on and off
+T: Gene expression | Whether a gene is used to make its protein, and how much
+Q: Which bases link together in DNA? | C with G, and T with A.
+Q: Where are proteins made? | On ribosomes.
+Q: What do carrier molecules do? | Bring specific amino acids to the ribosome in the right order.
+Q: Why does a protein's shape matter? | It lets the protein do its job, for example as an enzyme.
+Q: How can a variant in non-coding DNA affect an organism? | It can switch genes on or off, changing how genes are expressed.
+SUM: The DNA strands are complementary: C with G, and T with A.
+SUM: A template of the gene goes to a ribosome, where carrier molecules bring amino acids in order.
+SUM: The finished chain folds into a unique shape, which lets it work as an enzyme, hormone or structural protein.
+SUM: Most mutations don't change the protein, but a few change its shape, so it may not work.
+SUM: Variants in non-coding DNA can change how genes are switched on and off.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.1.5 "DNA structure" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 15.5 "Ribosomes and Protein Synthesis": amino acids are brought to the ribosome and joined in the order set by the template | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis
+SRC: OpenStax, Biology 2e, section 16.1 "Regulation of Gene Expression": genes are switched on and off by regulatory regions of DNA | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/16-1-regulation-of-gene-expression
+
+## Genetic inheritance
+TIER: AI-checked
+S: Two brown mice can have a white baby. This lesson explains the words geneticists use, from alleles to phenotype, then shows how to use a Punnett square to predict the offspring of a cross, express the result as a ratio or probability, and read a family tree.
+LV: GCSE · Foundation and Higher
+O: Explain what is meant by allele, gene, chromosome, gamete, dominant and recessive, heterozygous and homozygous, phenotype and genotype
+O: Complete and interpret Punnett squares, and express outcomes as ratios, proportions and probabilities
+O: Extract and interpret information from family trees, and recall that most characteristics depend on many genes
+REQ: aqa-gcse-biology:4.6.1.6.a @1
+REQ: aqa-gcse-biology:4.6.1.6.b @1
+REQ: aqa-gcse-biology:4.6.1.6.c @1
+REQ: aqa-gcse-biology:4.6.1.6.d @1
+REQ: aqa-gcse-biology:4.6.1.6.e @1
+REQ: aqa-gcse-biology:4.6.1.6.h @2
+REQ: aqa-gcse-biology:4.6.1.6.i @2,3
+REQ: aqa-gcse-biology:4.6.1.6.j @2
+REQ: aqa-gcse-biology:4.6.1.6.f @3
+REQ: aqa-gcse-biology:4.6.1.6.g @3
+PRE: Meiosis
+PRE: DNA and the genome
+H: The language of inheritance @1
+HOOK: Two brown mice mate and one of their babies has white fur. Where did the white come from, if neither parent is white?
+P: A **gamete** is a sex cell. A **chromosome** is a long molecule of DNA carrying many genes. A **gene** is a short section of DNA that codes for a protein. Body cells have chromosomes in pairs, so they have two copies of each gene.
+P: A few characteristics depend on just one gene, a **single gene**. Examples are **fur colour in mice** and, in humans, **red-green colour blindness**. A gene can come in different forms called **alleles**. For mouse fur, one allele gives brown fur and another gives white fur.
+P: The alleles an organism has make up its **genotype**, written with letters, such as Bb. The alleles work at the level of molecules, through the proteins they code for, to produce the characteristic you see: the **phenotype**, such as brown fur.
+P: A **dominant** allele shows its effect whenever it is present, even as a single copy. It is shown by a capital letter, such as B for brown. A **recessive** allele only shows when there are **two copies** of it, with no dominant allele. It is shown by a small letter, such as b for white.
+P: If both alleles are the same, such as BB or bb, the organism is **homozygous** for that characteristic. If they are different, Bb, it is **heterozygous**.
+D: bio-gcse-allele-types
+!: "A dominant allele is more common than a recessive one." Dominant only means it is expressed when present. A dominant allele can be rare, as the allele for polydactyly is.
+M1@1: A mouse has the genotype Bb. B (brown) is dominant to b (white). What is its phenotype? | Brown fur | White fur | Patches of each colour | Pale brown fur | The dominant allele B is expressed even with only one copy, so the mouse is brown.
+MATCH1@1: Match each term to its meaning. | Allele = A different form of a gene ; Genotype = The alleles an organism has ; Phenotype = The characteristic that is shown ; Heterozygous = Having two different alleles ; Homozygous = Having two identical alleles | These are the words used to describe inheritance.
+K: **Alleles** are forms of a gene. **Genotype**: the alleles present; **phenotype**: the characteristic shown. **Dominant** alleles are expressed with one copy; **recessive** only with two. **Homozygous**: two the same; **heterozygous**: two different.
+H: Punnett squares @2
+P: A **genetic cross** predicts the offspring of two parents. A **Punnett square** sets it out:
+- write the genotypes of the two **parents**;
+- each parent's **gametes** carry one allele of each pair, so write each parent's possible gametes along one side of the square;
+- fill in each box by combining the allele above it with the allele beside it: each box is a possible **offspring** genotype;
+- then work out the phenotype for each box.
+P: Each box is **equally likely**, so with four boxes each has a probability of 1 in 4.
+D: bio-gcse-monohybrid
+X: Two brown mice, both Bb, are crossed. What proportion of the offspring are expected to be white?
+> Each parent makes gametes B and b.
+> The four boxes are BB, Bb, Bb and bb.
+> Only bb is white, so 1 out of 4 boxes is white.
+> The ratio is 3 brown : 1 white, and the probability of a white mouse is 1 ÷ 4 = 0.25, or 25%.
+P: You can express the outcome as a **ratio** (3 : 1), a **fraction** (1/4), a **proportion** (0.25) or a **percentage** (25%). It is only a **probability**: in a real litter of four, you might get two white mice or none, just as tossing a coin twice doesn't always give one head and one tail.
+!: "If a litter of four has one white mouse, the next litter must also have one." Each offspring is a separate chance. The 3 : 1 ratio is what you expect on average over many offspring.
+NUM1@2: A Bb mouse is crossed with a bb mouse. What percentage of the offspring are expected to be white? | 50 | 0 | % | Gametes B, b and b, b give Bb, Bb, bb, bb. Two of four are bb: 2 ÷ 4 × 100 = 50%.
+M2@2: Two heterozygous pea plants, Tt, are crossed. T (tall) is dominant. What is the expected ratio of tall to short plants? | 3 tall : 1 short | 1 tall : 1 short | 1 tall : 3 short | 2 tall : 2 short | The boxes are TT, Tt, Tt and tt: three tall to one short.
+K: In a **Punnett square**, each parent's **gametes** go along the sides and each box is a possible **offspring**, all **equally likely**. Express results as a **ratio**, fraction, proportion or percentage; they are **probabilities**, not certainties.
+H: Family trees and many genes @3
+P: A **family tree** shows how a characteristic passes through generations of a family. Squares are males, circles are females, and shaded symbols show people with the characteristic. A horizontal line joins two parents, and a vertical line leads down to their children.
+P: Family trees let you work out alleles. If two **unaffected** parents have an **affected** child, the allele for the characteristic must be **recessive**: each parent must carry one copy without showing it, and the child inherited one copy from each.
+D: bio-gcse-family-tree
+P: Single-gene characteristics are useful for learning genetics, but they are unusual. **Most characteristics** come from **multiple genes interacting**, not from one gene alone. Height, skin colour and eye colour are all controlled by many genes, as well as being affected by the environment. That is why simple Punnett square predictions only work for a few characteristics.
+!: "Eye colour is controlled by one gene, with brown dominant to blue." Eye colour is affected by several genes. A simple one-gene cross can't predict it reliably.
+M3@3: Two unaffected parents have a child with an inherited disorder. What does this show about the allele that causes it? | It is recessive | It is dominant | It is on the Y chromosome | It is caused by the environment | Each parent must carry the allele without showing it, so it is recessive.
+SA3@3: Explain why most human characteristics can't be predicted with a single Punnett square. | Most characteristics, such as height, are controlled by many genes interacting, not one gene. They are also affected by the environment. A Punnett square only follows one gene, so it can't predict these characteristics. | Most characteristics are controlled by many genes ; Environment also affects them ; A Punnett square follows only one gene
+K: In a **family tree**, two **unaffected** parents with an **affected** child show the allele is **recessive**. **Most characteristics** are controlled by **many genes** interacting, so single-gene crosses only predict a few.
+EXAM4#biology-u15-56-e1@2: Construct a Punnett square for a cross between a heterozygous brown mouse and a white mouse, and use it to predict the probability that an offspring is white. B is brown (dominant), b is white (recessive). | 4 | The heterozygous parent is Bb and the white parent is bb. The gametes are B and b from one parent and b and b from the other. The offspring genotypes are Bb, Bb, bb and bb. Two of the four are bb, so the probability of a white offspring is 2 in 4, which is 1/2 or 50%. | Parents Bb and bb ; Gametes B, b and b, b ; Offspring Bb, Bb, bb, bb ; → Probability of white 1/2 or 50% | Giving the white parent as Bb ; Writing gametes with two alleles ; Giving a ratio with no probability |  | Allow the probability as 0.5, 1/2 or 50%.
+EXAM2#biology-u15-56-e2@1: Define the terms genotype and phenotype. | 2 | The genotype is the combination of alleles an organism has, such as Bb. The phenotype is the characteristic that results, such as brown fur. | Genotype: the alleles present ; Phenotype: the characteristic shown | Swapping the two definitions ; Saying genotype means the genes on one chromosome ; Giving examples without definitions |  | One mark for each correct definition; examples alone earn nothing.
+EV: established | For a characteristic controlled by one gene with a dominant and a recessive allele, crossing two heterozygotes gives an expected 3 : 1 ratio of phenotypes in the offspring.
+EV: established | Most human traits, such as height and skin colour, are polygenic and influenced by the environment.
+T: Allele | A different form of the same gene
+T: Dominant | Describes an allele that shows its effect even when only one copy is there
+T: Recessive | Describes an allele that only shows its effect when two copies are there
+T: Homozygous | Having two identical alleles of a gene
+T: Heterozygous | Having two different alleles of a gene
+T: Genotype | The alleles an organism has
+T: Phenotype | The characteristic shown, resulting from the genotype
+Q: What is an allele? | A different form of a gene.
+Q: When is a recessive allele expressed? | Only when two copies are present.
+Q: What is the genotype of a heterozygous organism with alleles B and b? | Bb.
+Q: What ratio do you expect from a cross between two heterozygotes? | 3 dominant : 1 recessive.
+Q: What does a shaded circle show on a family tree? | A female with the characteristic.
+Q: Are most characteristics controlled by one gene? | No: most are controlled by many genes interacting.
+SUM: Alleles are different forms of a gene; the genotype is the alleles present, the phenotype the characteristic shown.
+SUM: A dominant allele is expressed with one copy; a recessive allele only with two.
+SUM: Homozygous means two identical alleles; heterozygous means two different alleles.
+SUM: A Punnett square predicts offspring as ratios and probabilities, not certainties.
+SUM: In a family tree, unaffected parents with an affected child show a recessive allele; most characteristics involve many genes.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.1.6 "Genetic inheritance" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 12.2 "Characteristics and Traits": alleles, dominant and recessive, genotype and phenotype, Punnett squares | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits
+SRC: OpenStax, Biology 2e, section 12.1 "Mendel's Experiments and the Laws of Probability": predicting offspring with probability | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability
+
+## Inherited disorders and sex determination
+TIER: AI-checked
+S: Some disorders are passed down through families by alleles, and whether a baby is a boy or a girl is decided by one pair of chromosomes. This lesson covers polydactyly and cystic fibrosis, how to use crosses to predict them and to show sex inheritance, and the economic, social and ethical issues of screening embryos.
+LV: GCSE · Foundation and Higher
+O: Describe polydactyly and cystic fibrosis as inherited disorders caused by a dominant and a recessive allele
+O: Weigh up the economic, social and ethical issues of embryo screening to reach an informed judgement
+O: Describe how sex is determined by the X and Y chromosomes, and use a genetic cross to show how sex is inherited
+REQ: aqa-gcse-biology:4.6.1.7.a @1
+REQ: aqa-gcse-biology:4.6.1.7.b @2
+REQ: aqa-gcse-biology:4.6.1.8.a @3
+REQ: aqa-gcse-biology:4.6.1.8.b @3
+REQ: aqa-gcse-biology:4.6.1.8.c @3
+REQ: aqa-gcse-biology:4.6.1.8.d @3
+PRE: Genetic inheritance
+H: Two inherited disorders @1
+HOOK: Two healthy parents are told their baby has a 1 in 4 chance of having cystic fibrosis. Neither of them has it. How can that be?
+P: Some disorders are **inherited**: they are caused by inheriting certain alleles.
+P: **Polydactyly** means having **extra fingers or toes**. It is caused by a **dominant allele**, so a person needs only one copy to have it, and anyone with the allele shows it. It isn't usually harmful, and an extra finger can be removed by surgery.
+P: **Cystic fibrosis** affects **cell membranes**, and is a disorder of them. It causes thick, sticky **mucus** to build up in the lungs and digestive system, making breathing difficult and causing infections. It is caused by a **recessive allele**, so a person must inherit **two copies**, one from each parent, to have it.
+D: bio-gcse-inherited-disorders
+P: Someone with one copy of the cystic fibrosis allele doesn't have the disorder, but can pass the allele on. They are a **carrier**. If two carriers have a child, there is a 1 in 4 chance the child has cystic fibrosis.
+D: bio-gcse-cf-cross
+X: A carrier of cystic fibrosis (Ff) has children with someone who has two normal alleles (FF). What is the chance that a child has cystic fibrosis?
+> The gametes are F and f from the carrier, and F and F from the other parent.
+> The offspring are FF, FF, Ff and Ff.
+> None is ff, so the chance of cystic fibrosis is 0 out of 4: 0%. Half the children are expected to be carriers.
+!: "If one parent has polydactyly, all their children will have it." A parent with polydactyly is usually heterozygous, so each child has a 1 in 2 chance of inheriting the dominant allele.
+M1@1: What kind of allele causes cystic fibrosis? | A recessive allele | A dominant allele | An allele on the Y chromosome | Two dominant alleles together | Cystic fibrosis is caused by a recessive allele, so two copies are needed.
+NUM1@1: Two carriers of cystic fibrosis have a child. What is the percentage chance that the child is a carrier? | 50 | 0 | % | The offspring are FF, Ff, Ff and ff. Two of four are carriers: 2 ÷ 4 × 100 = 50%.
+K: **Polydactyly**, extra fingers or toes: a **dominant** allele. **Cystic fibrosis**, which affects **cell membranes**: a **recessive** allele; **carriers** have one copy and don't have the disorder.
+H: Screening embryos @2
+P: Couples at risk of passing on a disorder can have **embryo screening**. Eggs are fertilised in a laboratory, as in IVF. When the embryos are a few days old, one cell is removed from each and its DNA is tested for the faulty allele. Only embryos without the disorder are put into the mother's womb.
+P: Screening raises issues you need to weigh up. You will be given information to base your judgement on.
+- **Economic:** screening is expensive, but the lifelong cost of treating some disorders may be greater.
+- **Social:** it can prevent suffering in families. Some people worry it could lead to people choosing embryos for other characteristics, or that disabled people may feel less valued.
+- **Ethical:** unused embryos are destroyed, which some people think is wrong because an embryo could become a person. There is a small risk of damaging the embryo, and tests are not always accurate.
+P: Laws control what screening is allowed. In the UK, embryos can only be screened for serious medical conditions, not chosen for characteristics such as eye colour.
+!: "Embryo screening changes the faulty allele so the baby is healthy." Screening doesn't change any genes. It only tests the embryos and selects those without the faulty allele.
+M2@2: Which is an ethical objection to embryo screening? | Embryos with the faulty allele are destroyed | It costs more than ordinary IVF | It needs specialist laboratories | It takes several weeks to get results | Some people believe destroying embryos is wrong, because each could become a person.
+SA2@2: Evaluate whether embryo screening for cystic fibrosis should be offered to couples who are both carriers. | For: it means the child won't have cystic fibrosis, preventing suffering, and may save the long-term costs of treatment. Against: it is expensive, embryos with the disorder are destroyed, which some think is wrong, and it could lead to choosing embryos for other reasons. A reasoned conclusion, for example that it is acceptable for a serious disorder if strictly controlled by law. | Benefit: prevents the disorder and suffering ; Economic point: cost of screening versus treatment ; Ethical point: embryos destroyed ; Reasoned conclusion
+K: **Embryo screening** tests a cell from an IVF embryo and selects embryos without the faulty allele. Weigh the **economic** (cost), **social** (suffering prevented; fears of choosing characteristics) and **ethical** (embryos destroyed) issues.
+H: Boy or girl? @3
+P: Ordinary body cells in humans contain **23 pairs** of chromosomes.
+D: bio-gcse-chromosome-pairs
+P: Twenty-two pairs carry genes for characteristics only. The 23rd pair are the **sex chromosomes**, which carry the genes that decide sex:
+- **females** have two of the same, **XX**;
+- **males** have two different ones, **XY**.
+P: All of a woman's eggs carry an X chromosome. A man's sperm carry **either** an X **or** a Y, half of each. So it is the sperm that decides the baby's sex.
+D: bio-gcse-sex-cross
+P: The cross shows two XX boxes and two XY boxes: a ratio of **1 : 1**, so each baby has a **50%** chance of being a boy. In direct proportion, about half of all babies born are boys and half are girls.
+!: "The mother decides whether the baby is a boy or a girl." Every egg carries an X; whether the baby is XX or XY depends on whether the sperm carries an X or a Y.
+M3@3: Why does a baby have a 50% chance of being a boy? | Half of sperm carry a Y chromosome | Half of eggs carry a Y chromosome | Eggs carry two X chromosomes | Boys need two Y chromosomes | Eggs always carry X; half of sperm carry X and half carry Y.
+NUM2@3: A couple already have three girls. What is the percentage chance that their next baby is a boy? | 50 | 0 | % | Each baby is a separate chance: 2 ÷ 4 × 100 = 50% of the boxes in the cross are XY, whatever happened before.
+K: Body cells have **23 pairs** of chromosomes; one pair are the **sex chromosomes**: **XX** in females, **XY** in males. Eggs carry X; sperm carry X or Y, so the chance of a boy is **50%**, a **1 : 1** ratio.
+EXAM3#biology-u15-57-e1@3: Explain, using a genetic cross, why there is an equal chance of a baby being a boy or a girl. | 3 | The mother is XX, so all her eggs carry X. The father is XY, so half his sperm carry X and half carry Y. The cross gives XX, XX, XY and XY: two girls and two boys, a 1 : 1 ratio, so a 50% chance of each. | Mother XX gives X gametes; father XY gives X or Y ; Offspring XX, XX, XY, XY ; → 1 : 1 ratio, 50% chance | Giving the mother as XY ; Saying eggs carry Y ; Giving a ratio with no explanation |  | The cross may be shown as a Punnett square.
+EXAM3#biology-u15-57-e2@1: Explain how two parents who do not have cystic fibrosis can have a child who has it. | 3 | Cystic fibrosis is caused by a recessive allele. Both parents are carriers: each has one normal allele and one cystic fibrosis allele (Ff), so they don't have the disorder. If the child inherits the recessive allele from both parents (ff), it has cystic fibrosis; the chance of this is 1 in 4. | Cystic fibrosis allele is recessive ; Both parents are carriers, Ff ; → Child inherits two recessive alleles, ff (1 in 4 chance) | Saying cystic fibrosis is dominant ; Saying the child caught it ; Not saying both parents carry it |  | Credit a correct Punnett square.
+EV: established | Cystic fibrosis is an autosomal recessive disorder affecting cell membranes, causing thick mucus; two carrier parents have a 1 in 4 chance of an affected child with each pregnancy.
+EV: established | Polydactyly is commonly inherited as a dominant trait; in humans, females are XX and males XY, so the father's sperm determines sex.
+T: Inherited disorder | A disorder caused by inheriting certain alleles
+T: Carrier | A person with one copy of a recessive allele who doesn't have the disorder but can pass it on
+T: Embryo screening | Testing the DNA of embryos for faulty alleles before implantation
+T: Sex chromosomes | The pair of chromosomes that determine sex: XX in females and XY in males
+Q: What causes polydactyly? | A dominant allele.
+Q: What causes cystic fibrosis? | A recessive allele.
+Q: What is a carrier? | Someone with one copy of a recessive allele who doesn't have the disorder.
+Q: Give one ethical issue with embryo screening. | Embryos with the faulty allele are destroyed.
+Q: How many pairs of chromosomes are in a human body cell? | 23.
+Q: What are the sex chromosomes of a male? | XY.
+SUM: Polydactyly comes from a dominant allele; cystic fibrosis, which affects cell membranes, from a recessive allele.
+SUM: Two carriers of cystic fibrosis have a 1 in 4 chance of an affected child.
+SUM: Embryo screening raises economic, social and ethical issues to weigh up.
+SUM: Body cells have 23 pairs of chromosomes; females are XX and males XY.
+SUM: Sperm carry X or Y, so each baby has a 50% chance of being a boy.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.1.7 "Inherited disorders" and 4.6.1.8 "Sex determination" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: NHS, "Cystic fibrosis: causes": a faulty gene inherited from both parents; carriers; chances when two carriers have a baby | guidance | 2026-12-06 | https://www.nhs.uk/conditions/cystic-fibrosis/causes/
+SRC: OpenStax, Biology 2e, section 13.2 "Chromosomal Basis of Inherited Disorders": sex chromosomes, XX and XY | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders
+
+## Variation
+TIER: AI-checked
+S: No two people, dogs or daisies are exactly alike. This lesson looks at where those differences come from: the genes an organism inherits, the conditions it grows up in, or both together. It also explains why variation in a population is so large, and how new variants appear through mutation.
+LV: GCSE · Foundation and Higher
+O: Describe variation and explain that it can have genetic causes, environmental causes or both
+O: Describe simply how the genome and the environment together shape the phenotype
+O: Explain that all variants arise from mutations, and how often a mutation changes the phenotype
+REQ: aqa-gcse-biology:4.6.2.1.b @1
+REQ: aqa-gcse-biology:4.6.2.1.a @2
+REQ: aqa-gcse-biology:4.6.2.1.c @3
+REQ: aqa-gcse-biology:4.6.2.1.d @3
+PRE: Genetic inheritance
+PRE: Protein synthesis and mutations
+H: Why individuals differ @1
+HOOK: Identical twins share exactly the same genes. Yet by the time they are adults, one may be taller, heavier or have a scar the other doesn't. If the genes are the same, where do the differences come from?
+P: The differences between individuals of the same species are called **variation**. In any **population** there is variation in almost every characteristic: height, eye colour, leaf size, milk yield, resistance to disease.
+P: Variation has three possible causes:
+- **Genetic causes**: differences in the **genes** (alleles) an individual inherited from its parents. Eye colour, blood group and inherited disorders such as cystic fibrosis are examples.
+- **Environmental causes**: differences in the **conditions** the individual grew up in, such as diet, light, climate, disease or accidents. A scar, a language you speak or a dyed hair colour are examples.
+- **A combination of both**: most characteristics, such as height and body mass, depend on genes **and** the environment together.
+D: bio-gcse-variation-causes
+P: Plants show this clearly. Cuttings from one parent plant are **clones** with identical genes, but if one grows in good light and the other in shade, the shaded one will be smaller. That difference must be environmental.
+!: "Characteristics are caused either by genes or by the environment." Most are affected by both. A plant can inherit genes for being tall but will still grow short in poor soil.
+M1@1: Two clones of a plant grow to very different heights. What is the most likely cause? | The conditions they grew in | Different alleles inherited | A mutation in every cell | Different numbers of chromosomes | Clones have identical genes, so the difference must come from the environment, such as light or soil.
+MATCH1@1: Match each characteristic to the main cause of its variation. | Blood group = Genetic ; A scar on the knee = Environmental ; Adult height = Both genes and environment ; Language spoken = Environmental | Blood group depends only on inherited alleles; height depends on genes and diet.
+K: **Variation**: differences between individuals of the same species. Causes: **genetic** (inherited genes), **environmental** (the conditions they develop in) or, most often, **a combination of both**.
+H: Genome plus environment @2
+P: An organism's **genome** is all of its genetic material. Its **phenotype** is the set of characteristics it actually shows.
+P: The genome sets the **range** of what is possible; the environment decides where in that range the organism ends up. A wheat plant's genes might allow it to grow 120 cm tall, but if it is short of water or nitrogen it may only reach 80 cm. A dwarf wheat variety can never reach 120 cm, however well it is fed.
+P: So a simple way to put it: **phenotype = genotype + environment**, with the two interacting.
+X: A gardener grows a tall variety and a dwarf variety of pea, each in rich soil and in poor soil.
+> Tall variety, rich soil: about 120 cm. Tall variety, poor soil: about 80 cm.
+> Dwarf variety, rich soil: about 50 cm. Dwarf variety, poor soil: about 34 cm.
+> Within each variety the genes are the same, so the difference between soils is environmental.
+> The dwarf plants never reach the height of the tall ones, even in rich soil, so genes also matter.
+> Height here depends on both genes and environment.
+M2@2: What sets the upper limit to how tall a plant can grow? | Its genes | The amount of light | The soil it grows in | The amount of water | The genome sets the possible range; the environment decides where in that range the plant ends up.
+SA3@2: Describe how a person's genes and environment can both affect their adult body mass. | Genes inherited from their parents affect things such as body build and how the body uses food, setting a likely range. Environmental factors such as diet and exercise then affect where in that range the person's body mass ends up. | Genes give a likely range or build ; Diet and exercise are environmental ; Body mass depends on both
+K: The **genome** sets the possible range; the **environment** affects where the **phenotype** falls within it. Most characteristics come from the two interacting.
+H: Where new variants come from @3
+P: There is usually a **large amount of genetic variation** within a population. Most of a species' genes come in several versions, called **variants** (alleles).
+P: Every variant first appeared as a **mutation**: a change in the base sequence of DNA. Mutations happen **all the time**, for example when DNA is copied before a cell divides.
+P: When a mutation happens, its effect on the phenotype depends on where it is and what it changes:
+- **Most** have **no effect** at all on the phenotype.
+- **Some** have a small effect: they **influence** the phenotype.
+- **Very few** decide a characteristic on their own: they **determine** the phenotype.
+D: bio-gcse-variant-effects
+P: Very occasionally a mutation produces a **new phenotype**. Usually this is no help. But if the environment changes and the new phenotype happens to suit the new conditions, individuals with it survive and breed better. The new variant can then spread through the species **relatively quickly**.
+D: bio-gcse-variation-survival
+!: "All mutations are harmful." Most mutations have no effect at all, a few are harmful, and a very few turn out to be useful.
+M3@3: What is the effect on the phenotype of most mutations? | Nothing at all | A brand-new characteristic | The death of the organism | A harmful genetic disorder | Most mutations don't change the phenotype; only very few determine a characteristic.
+MS3@3: Which statements about mutations are true? | Mutations happen continuously ; All variants first arose as mutations | Most mutations cause disease ; Most mutations change the phenotype | Mutations occur all the time and are the source of every variant. Most have no effect on the phenotype, and only a few are harmful.
+K: All variants come from **mutations**, which happen **continuously**. Most have **no effect**, some **influence** the phenotype, very few **determine** it. A rare new phenotype that suits a **changed environment** can spread quickly.
+EXAM2#biology-u15-58-e1@1: Explain why one identical twin may be 3 cm taller than the other, even though identical twins have the same genes. | 2 | Identical twins have identical genes, so the difference cannot be genetic. It must be caused by the environment, such as differences in their diet or illness while growing. | Same genes so the difference is not genetic ; → So it is caused by the environment, e.g. diet | Saying it is caused by genes ; Saying it is caused by a mutation without explanation |  | Accept any sensible environmental factor such as diet, exercise or illness.
+EXAM3#biology-u15-58-e2@3: Explain how a mutation could cause a rapid change in a species. | 3 | Mutations occur all the time and occasionally one produces a new phenotype. If the environment changes and the new phenotype is suited to the new conditions, individuals with it are more likely to survive and reproduce. They pass on the new variant, so it spreads quickly through the species. | A mutation produces a new phenotype ; It suits a change in the environment, so these individuals survive and reproduce ; → So the new variant is passed on and spreads quickly | Saying all mutations are useful ; Saying the organism decides to mutate ; Not linking to an environmental change |  | The final mark needs the link between survival and passing on the variant.
+EV: established | Phenotypic variation results from genetic variation, environmental influences and interactions between the two.
+EV: established | New alleles arise by mutation; most mutations are neutral, some are harmful and a small number are beneficial.
+T: Variation | The differences between individuals of the same species
+T: Genome | All of the genetic material of an organism
+T: Phenotype | The characteristics an organism actually shows
+T: Variant | One of the different versions of a gene in a population
+T: Mutation | A change in the base sequence of DNA
+Q: Name the three possible causes of variation. | Genetic, environmental, or a combination of both.
+Q: Give an example of a characteristic with a purely genetic cause. | Eye colour, blood group, or an inherited disorder such as cystic fibrosis.
+Q: Why must differences between clones be environmental? | Clones have identical genes.
+Q: Where do all variants come from? | Mutations.
+Q: What effect do most mutations have on the phenotype? | None at all: the phenotype is unchanged.
+Q: When can a new phenotype spread quickly? | When it suits a change in the environment.
+SUM: Variation can be genetic, environmental or, most often, both.
+SUM: The genome sets a range; the environment decides where the phenotype falls in it.
+SUM: Populations usually have lots of genetic variation, and every variant began as a mutation.
+SUM: Most mutations have no effect, some influence the phenotype and very few determine it.
+SUM: A rare new phenotype that suits an environmental change can spread quickly.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.1 "Variation" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 19.1 "Population Evolution": sources of genetic variation, mutation, and the effects of environment on phenotype | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/19-1-population-evolution
+SRC: OpenStax, Biology 2e, section 14.6 "DNA Repair": mutations and their consequences | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/14-6-dna-repair
+
+## Evolution by natural selection
+TIER: AI-checked
+S: All living things today descend from simple cells that lived over three billion years ago. This lesson explains how that happened: variation, a struggle to survive, and the passing on of the alleles that helped. It ends with how one species can split into two.
+LV: GCSE · Foundation and Higher
+O: Describe evolution as inherited characteristics of a population changing over time, driven by natural selection
+O: Explain, step by step, how natural selection leads to evolution
+O: Explain how two populations of one species can become two separate species
+REQ: aqa-gcse-biology:4.6.2.2.a @1
+REQ: aqa-gcse-biology:4.6.2.2.b @1
+REQ: aqa-gcse-biology:4.6.2.2.c @2
+REQ: aqa-gcse-biology:4.6.2.2.d @3
+PRE: Variation
+H: Life's long history @1
+HOOK: In the 1800s, the peppered moths around Manchester were almost all pale. Within fifty years of factory soot blackening the trees, almost all of them were dark. Nobody bred them. What changed them?
+P: **Evolution** is a change, over time, in the **inherited characteristics** of a **population**. It happens through a process called **natural selection**, and over long periods it can produce **new species**.
+P: The **theory of evolution by natural selection** says that **every species alive today**, including humans, evolved from **simple life forms**. These first living things were simple single cells, and they appeared **more than three billion years ago**.
+D: bio-gcse-life-timeline
+P: The theory was put forward by **Charles Darwin** in 1859. It is now supported by a huge amount of evidence, from fossils to DNA.
+!: "Evolution means an individual animal changes during its life." Individuals don't evolve. Evolution is a change in a **population** over many generations.
+M1@1: When did the first simple life forms appear on Earth? | More than three billion years ago | About ten thousand years ago | About one million years ago | About sixty-six million years ago | The theory says all species evolved from simple single cells that first appeared over three billion years ago.
+K: **Evolution**: the **inherited characteristics** of a **population** change over many generations, by **natural selection**. All species evolved from **simple life forms** that appeared **over three billion years ago**.
+H: How natural selection works @2
+P: Natural selection works in a series of linked steps:
+- **Variation**: individuals in a population differ, because of their different alleles. Some variants arose by mutation.
+- **Competition**: more young are born than can survive. They compete for food, water, mates and space, and face predators and disease.
+- **Survival of the best suited**: individuals with the phenotypes **best suited** to the environment are more likely to survive.
+- **Reproduction**: those survivors breed and **pass on their alleles** to their offspring.
+- **Change over generations**: the useful alleles become more common in the population. Over many generations the population changes: it evolves.
+D: bio-gcse-natural-selection
+X: Peppered moths in a polluted wood.
+> Variation: most moths were pale, but a few dark ones existed because of a mutation.
+> Soot made the tree bark dark, so pale moths stood out to birds and dark moths were camouflaged.
+> Birds ate more pale moths; more dark moths survived.
+> The surviving dark moths bred and passed on the allele for dark wings.
+> Over many generations most of the moths became dark.
+!: "The moths turned dark so that they would be camouflaged." Organisms can't change their genes on purpose. The dark variant already existed; the environment just selected it.
+SEQ2@2: Put the steps of natural selection in order. | Individuals in a population show variation ; Those best suited to the environment survive ; The survivors reproduce ; Their alleles are passed on to the offspring ; Over many generations the population changes | Variation comes first; the environment selects; the alleles of the survivors become more common.
+M2@2: Why did dark peppered moths become more common in polluted areas? | Birds saw and ate fewer of them | They chose to change their wing colour | Soot on the trees gave them a mutation | Pale moths were unable to breed at all | The dark variant already existed; being camouflaged on dark bark, more dark moths survived to breed.
+SA3@2: Bacteria in a hospital vary in their resistance to an antibiotic. Explain how the population could become resistant over time. | Some bacteria have a variant that makes them resistant. When the antibiotic is used, the non-resistant bacteria die but the resistant ones survive. The survivors reproduce and pass on the resistance allele, so over many generations most of the population is resistant. | Some bacteria vary and are resistant ; The antibiotic kills the others; resistant ones survive ; They reproduce and pass on the allele ; The population becomes mostly resistant over time
+K: Natural selection: **variation** → **competition** → the **best suited survive** → they **reproduce** → they **pass on their alleles** → over many generations the population **evolves**.
+H: From one species to two @3
+P: A **species** is a group of organisms that can **interbreed to produce fertile offspring**.
+P: Sometimes one population gets split into two **isolated** groups that can no longer meet, for example by a new river, a mountain range or the sea. Each group lives in different conditions, so natural selection favours different phenotypes in each.
+P: Over many generations the two groups become more and more different. Eventually their phenotypes differ **so much** that, even if they met again, they **could not breed together** and have **fertile** young. They have become **two new species**.
+D: bio-gcse-speciation
+!: "A horse and a donkey must be one species because they can produce a mule." Mules are infertile, so horses and donkeys are separate species.
+M3@3: When have two populations become separate species? | They can't produce fertile offspring together | They look slightly different from each other | They live on different sides of a wide river | They eat different foods from each other | The test of a species is the ability to interbreed and produce fertile offspring.
+K: Two populations have become **two new species** once their phenotypes differ so much that they **can't breed together** and have **fertile offspring**.
+EXAM4#biology-u15-59-e1@2: Some rabbits in a cold, snowy area have thicker fur than others. Explain how natural selection could lead to most rabbits in the area having thick fur. | 4 | Rabbits show variation in fur thickness because of different alleles. Rabbits with thicker fur are better suited to the cold, so they are more likely to survive the winter. They reproduce and pass on the alleles for thick fur to their offspring. Over many generations the allele for thick fur becomes more common, so most rabbits have thick fur. | Variation in fur thickness due to different alleles ; Thick-furred rabbits more likely to survive the cold ; They reproduce and pass on their alleles ; → Over many generations most of the population has thick fur | Saying rabbits grow thicker fur because they need it ; Saying the cold causes the mutation ; Missing the idea of many generations |  | Marks are for the steps of natural selection applied to the rabbits.
+EXAM2#biology-u15-59-e2@3: Explain what it tells you about two populations of birds on different islands if they can no longer produce fertile offspring together. | 2 | They have become two separate species. Over time, natural selection made their phenotypes so different that they can no longer produce fertile offspring together. | They are now two different species ; → Because their phenotypes have become so different that they cannot produce fertile offspring | Saying they are the same species ; Saying they cannot breed because they are on different islands |  | The second mark needs the link between different phenotypes and not producing fertile offspring.
+EV: established | Natural selection acts on heritable variation; individuals with advantageous traits leave more offspring, so the frequency of those alleles increases in the population.
+EV: established | Earliest evidence of life comes from microfossils and chemical traces over 3.5 billion years old.
+EV: established | The rise of dark (melanic) peppered moths in industrial Britain and their decline after clean-air laws is a well-studied case of natural selection.
+T: Evolution | How a population's inherited characteristics change across many generations
+T: Natural selection | The process by which individuals best suited to their environment survive and pass on their alleles
+T: Species | A group of organisms that can interbreed to produce fertile offspring
+T: Competition | The struggle between organisms for limited resources such as food, mates and space
+Q: What is evolution? | A population's inherited characteristics changing over time, by natural selection.
+Q: From what did all species evolve? | Simple life forms that appeared over three billion years ago.
+Q: Which individuals are most likely to survive and reproduce? | Those with phenotypes best suited to their environment.
+Q: What do survivors pass on to their offspring? | Their alleles.
+Q: Why did dark moths increase in polluted areas? | They were camouflaged on dark bark, so birds ate fewer of them.
+Q: How do you know two populations are different species? | They can't breed together to give fertile young.
+SUM: Evolution is a change in a population's inherited characteristics over time, through natural selection.
+SUM: All species evolved from simple life forms that first appeared over three billion years ago.
+SUM: Variation, competition, survival of the best suited and passing on alleles drive natural selection.
+SUM: Populations change over many generations, not individuals during their lifetimes.
+SUM: Two populations become two species when they can no longer produce fertile offspring together.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.2 "Evolution" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": natural selection, variation and the origin of species | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
+SRC: OpenStax, Biology 2e, section 18.2 "Formation of New Species": reproductive isolation and allopatric speciation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species
+
+## Selective breeding
+TIER: AI-checked
+S: Modern maize, Friesian cows and Labradors were all shaped by people choosing which animals and plants to breed. This lesson explains how selective breeding works, what people breed for, how it has changed our food, and why too much of it can harm a breed.
+LV: GCSE · Foundation and Higher
+O: Describe selective breeding as people choosing which plants and animals breed, to bring out chosen characteristics
+O: Describe the steps of selective breeding and give examples of characteristics chosen
+O: Explain the impact of selective breeding, including the problem of inbreeding
+REQ: aqa-gcse-biology:4.6.2.3.b @1
+REQ: aqa-gcse-biology:4.6.2.3.c @2
+REQ: aqa-gcse-biology:4.6.2.3.d @2
+REQ: aqa-gcse-biology:4.6.2.3.a @3
+REQ: aqa-gcse-biology:4.6.2.3.e @3
+PRE: Evolution by natural selection
+H: People doing the selecting @1
+HOOK: The wild grass that maize came from has ears the size of your little finger, with a handful of rock-hard seeds. Today a single maize cob holds about 500 soft, sweet grains. Nobody used a laboratory. How was it done?
+P: **Selective breeding**, also called **artificial selection**, is when **humans** decide which plants and animals breed, so that the offspring have particular **genetic characteristics**.
+P: It works like natural selection, except that **people** do the choosing instead of the environment. Humans have been doing it for **thousands of years**: since the first farmers bred **food crops** from **wild plants** and tamed wild animals to make **domesticated** ones such as cattle, sheep and dogs.
+D: bio-gcse-wild-to-crop
+M1@1: What is another name for selective breeding? | Artificial selection | Natural selection | Genetic engineering | Adult cell cloning | People, not the environment, choose which individuals breed, so it is called artificial selection.
+K: **Selective breeding** (**artificial selection**): **humans** choose which plants and animals breed, for particular characteristics. It has been done for **thousands of years**.
+H: How it is done @2
+P: The steps of selective breeding:
+- Start with a **mixed population** that shows variation.
+- Choose **parents** that show the **desired characteristic** most strongly, for example the cows that give the most milk.
+- **Breed** them together.
+- From the **offspring**, choose those that show the characteristic best, and breed them together.
+- **Repeat** for **many generations**, until **every** offspring has the characteristic.
+D: bio-gcse-selective-steps
+P: The characteristic may be chosen because it is **useful** or because people like its **appearance**. Examples:
+- **Disease resistance** in food crops such as wheat.
+- Cattle that give **more meat or milk**.
+- Pet dogs with a **gentle nature**.
+- Flowers that are **large or unusual**.
+D: bio-gcse-breeding-examples
+SEQ2@2: Put the steps of selective breeding in order. | Choose parents with the desired characteristic ; Breed them together ; Choose the offspring that show it best ; Breed these together ; Repeat over many generations | Each generation, the best are chosen to breed, until all offspring show the characteristic.
+M2@2: A farmer wants a herd of cattle that all give lots of milk. Which cows should she breed from? | The ones that give the most milk | Any healthy cows at random | The ones that give the least milk | The ones that are the youngest | Choosing parents with the desired characteristic makes the next generation more likely to show it.
+K: **Steps**: choose **parents** with the characteristic → breed → choose the best **offspring** → breed → **repeat** for many generations. Chosen for **usefulness** (disease resistance, more meat or milk) or **appearance** (large flowers, gentle dogs).
+H: Benefits and problems @3
+P: **Impact on food plants and animals:**
+- Crops give **higher yields** and better-tasting food, and resist disease, so more food can be grown on the same land.
+- Animals give more meat, milk, eggs or wool, so farming is more productive.
+- Selective breeding changes populations **much faster** than natural selection would.
+P: **Problems**: breeding the **closest relatives** with the best features again and again is called **inbreeding**. It reduces variation, so:
+- Harmful **recessive alleles** become more common, and more individuals inherit two copies. Some breeds are **prone to particular diseases** or **inherited defects**. Many pedigree dogs suffer from joint or breathing problems.
+- With little variation, a whole crop or breed could be wiped out by a **new disease** or a change in conditions, because none of them may resist it.
+!: "Selective breeding creates brand-new genes." It can only work with alleles already in the population. It changes how common they are.
+M3@3: Why are some pedigree dog breeds prone to inherited defects? | Inbreeding makes harmful recessive alleles common | Selective breeding causes many new mutations | The dogs are fed the wrong kind of diet | Their genes are changed in a laboratory first | Breeding close relatives reduces variation and makes it more likely that offspring inherit two harmful recessive alleles.
+SA3@3: Suggest one benefit and two problems of growing a field of wheat produced by many generations of selective breeding. | Benefit: it may give a high yield or resist a known disease. Problems: there is little variation, so a new disease could kill the whole crop; and inbreeding may have made harmful recessive alleles common. | A benefit such as higher yield or disease resistance ; Little variation, so a new disease could destroy it all ; Inbreeding may cause inherited defects
+K: **Benefits**: higher **yields**, better food, faster change than nature. **Problems**: **inbreeding** reduces variation, so breeds become **prone to disease** and **inherited defects**, and a new disease could wipe them out.
+EXAM4#biology-u15-60-e1@2: Describe how a plant breeder could produce a variety of tomato plant that is resistant to a disease. | 4 | Start with a mixed population of tomato plants and expose them to the disease. Choose the plants that resist the disease best and breed them together. From their offspring, again choose the most resistant plants and breed those. Repeat this over many generations until all the offspring are resistant. | Choose the most resistant plants as parents ; Breed them together ; Select the most resistant offspring and breed them ; Repeat over many generations until all offspring are resistant | Describing genetic engineering ; Saying the plants become resistant because they are exposed ; Missing the idea of many generations |  | One mark for each correct step in a logical sequence.
+EXAM3#biology-u15-60-e2@3: Explain why breeds of animal produced by selective breeding can suffer from inherited defects. | 3 | Selective breeding often involves breeding closely related animals, which is inbreeding. This reduces variation in the breed. So harmful recessive alleles become more common, and more offspring inherit two copies and show the defect. | Selective breeding often involves breeding close relatives (inbreeding) ; Variation in the breed is reduced ; → So harmful recessive alleles are more likely to be inherited in pairs | Saying selective breeding causes mutations ; Saying the defects are caused by the environment ; Not mentioning recessive alleles |  | The final mark needs the link from reduced variation to inheriting two harmful alleles.
+EV: established | Domestication of crops such as maize from teosinte, and of animals such as dogs and cattle, began about 10,000 years ago or earlier through human selection.
+EV: established | Inbreeding increases homozygosity, raising the frequency of disorders caused by recessive alleles in pedigree breeds.
+T: Selective breeding | People choosing which plants or animals breed, to bring out wanted characteristics
+T: Artificial selection | Another name for selective breeding
+T: Inbreeding | Breeding closely related individuals together
+T: Domesticated | Bred by people over generations from wild ancestors, for farming or as pets
+Q: What is selective breeding? | Humans choosing which plants and animals breed, for particular genetic characteristics.
+Q: How long have people been doing it? | Thousands of years.
+Q: Which individuals are chosen as parents? | Those that show the desired characteristic most strongly.
+Q: When does the process stop? | When all the offspring show the characteristic.
+Q: Give two characteristics people breed for. | Any two of: disease resistance, more meat or milk, gentle nature, large or unusual flowers.
+Q: What problem can inbreeding cause? | Breeds prone to disease or inherited defects.
+SUM: Selective breeding means humans choose which plants and animals breed.
+SUM: Choose the best parents, breed, choose the best offspring, and repeat for many generations.
+SUM: Characteristics are chosen for usefulness or appearance.
+SUM: It has greatly increased food production since farming began thousands of years ago.
+SUM: Inbreeding reduces variation, so breeds become prone to disease and inherited defects.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.3 "Selective breeding" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": artificial selection compared with natural selection | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
+SRC: Smithsonian National Museum of Natural History, "Teosinte to maize": domestication of maize by selection | secondary | 2026-12-06 | https://naturalhistory.si.edu/education/teaching-resources/life-science/teosinte-maize
+
+## Genetic engineering
+TIER: AI-checked
+S: Diabetics once injected insulin taken from pigs' pancreases. Today almost all of it is made by bacteria carrying a human gene. This lesson explains what genetic engineering is, how a gene is moved, what it is used for in farming and medicine, and why some people are worried about it.
+LV: GCSE · Foundation and Higher
+O: Describe genetic engineering as changing an organism's genome by adding a gene from another organism
+O: Give examples of genetic engineering in crops and bacteria, and explain its benefits, risks and objections
+O: Describe the main steps in genetic engineering (Higher)
+REQ: aqa-gcse-biology:4.6.2.4.a @1
+REQ: aqa-gcse-biology:4.6.2.4.e @1
+REQ: aqa-gcse-biology:4.6.2.4.b @2
+REQ: aqa-gcse-biology:4.6.2.4.c @2
+REQ: aqa-gcse-biology:4.6.2.4.d @2
+REQ: aqa-gcse-biology:4.6.2.4.f @2
+REQ: aqa-gcse-biology:4.6.2.4.g @2
+REQ: aqa-gcse-biology:4.6.2.4.h @2
+REQ: aqa-gcse-biology:4.6.2.4.i @3
+REQ: aqa-gcse-biology:4.6.2.4.j @3
+PRE: Selective breeding
+PRE: DNA and the genome
+H: Moving a gene between species @1
+HOOK: There are tobacco plants that glow in the dark, and goats whose milk contains spider-silk protein. Neither could ever have been made by selective breeding. How did the genes get there?
+P: **Genetic engineering** changes an organism's **genome** by adding a **gene taken from a different organism**, so that it gains a characteristic people want.
+P: Genes can be **cut out** of the chromosomes of humans and other organisms and **transferred** into the cells of a different organism, even one of a different species. Because the genetic code is the same in all living things, the new cell reads the gene and makes the protein.
+P: Unlike selective breeding, genetic engineering can add a characteristic the species never had, and it is much faster.
+!: "Genetic engineering is the same as selective breeding." Selective breeding works only with alleles already in the species, over many generations. Genetic engineering moves a gene from one organism into another, in one step.
+M1@1: What does genetic engineering do? | Adds a gene from another organism | Breeds the best parents together | Copies an organism exactly | Removes all mutations from a genome | A gene is cut from one organism and put into the genome of another.
+K: **Genetic engineering**: changing an organism's **genome** by putting in a **gene from another organism**, so it gains a characteristic people want. Genes are **cut out** and **transferred**.
+H: Uses, benefits and risks @2
+P: **In medicine:**
+- **Bacteria** have been engineered to make **human insulin** to treat **diabetes**. They grow fast in huge tanks, so large amounts can be made cheaply.
+- Medical research is exploring using genetic modification to treat some **inherited disorders**, such as cystic fibrosis, by giving cells a working copy of a gene. This is called **gene therapy**.
+P: **In agriculture:** crops whose genes have been modified are called **genetically modified (GM) crops**. Examples:
+- Crops that **resist insect attack** by making a substance that kills insects that eat them.
+- Crops that **resist herbicides** (weedkillers), so a field can be sprayed to kill weeds without killing the crop.
+- Crops that **resist diseases** or that give **bigger, better fruits**.
+P: GM crops **generally give higher yields**.
+D: bio-gcse-gm-crops
+P: **Concerns and objections:**
+- GM crops might affect **wild flowers and insects**. For example, pollen might carry herbicide resistance to wild plants, or insects that are not pests might be harmed.
+- Some people think the long-term effects on **human health** of eating GM food haven't yet been studied enough.
+- Some people object on **ethical** or religious grounds, feeling it is wrong to move genes between species.
+D: bio-gcse-ge-scales
+!: "GM food has been proved to be harmful." There is no good evidence that approved GM foods harm health, but some people feel long-term effects have not been studied enough.
+M2@2: Why are some GM crops made resistant to herbicides? | So weeds can be sprayed but the crop survives | So insects can no longer eat their leaves | So they can make their own human insulin | So they need no water at all to grow | Spraying weedkiller removes competition from weeds while the resistant crop survives.
+MS2@2: Which are concerns people have about GM crops? | Effects on wild flowers and insects ; Unknown long-term effects of eating them | Higher yields of food ; Making insulin for diabetes | The concerns are about wildlife and about health; higher yields and making insulin are benefits of genetic engineering.
+SA3@2: Evaluate the use of GM insect-resistant crops. | Benefit: the crop kills insects that eat it, so less is lost and yields are higher, and farmers need less insecticide spray. Risks: insects that are not pests might be harmed, genes might spread to wild plants, and some feel health effects are not fully known. A judgement weighing these, e.g. useful where insect damage is severe if wildlife is monitored. | Higher yield / less crop lost ; Less insecticide needed ; Possible harm to other insects or wild plants ; A reasoned judgement
+K: **Uses**: bacteria make **human insulin**; **GM crops** resist **insects**, **herbicides** or **disease**, or give **bigger fruits** and **higher yields**; research into treating **inherited disorders**. **Concerns**: **wild flowers and insects**, **human health** not fully explored, **ethical objections**.
+H: The main steps (Higher) @3
+P: The main steps of genetic engineering, using human insulin as the example:
+- **Enzymes** are used to **isolate** (cut out) the required gene, here the human insulin gene, from a chromosome.
+- The gene is inserted into a **vector**: something that will carry it into the target cell. The vector is usually a **bacterial plasmid** (a small ring of DNA) or a **virus**. The same enzymes cut the plasmid open, and the gene is joined in.
+- The vector then carries the gene **into the cells** that need it, here bacteria.
+- The bacteria multiply. Each one has the gene and makes **insulin**, which is collected and purified.
+D: bio-gcse-ge-steps
+P: When genes are transferred into **plants or animals**, it is done at an **early stage** of their **development**, for example into a fertilised egg or an embryo. Then every cell that grows from it contains the gene, and the organism develops with the desired characteristic.
+!: "The plasmid is the gene." The plasmid is only the carrier (vector). The useful gene is joined into it.
+SEQ3@3: Put the steps of making human insulin in bacteria in order. | Cut out the insulin gene with enzymes ; Cut open a plasmid with the same enzymes ; Insert the gene into the plasmid ; Put the plasmid into a bacterium ; The bacteria multiply and make insulin | The gene is isolated, put into a vector, and the vector carries it into the bacteria.
+M3@3: Why are genes put into plant or animal cells at an early stage of development? | So every cell that grows contains the gene | So the cells stop dividing at that point | So no vector is needed to carry the gene | So the gene can easily be removed later | All the cells of the organism come from that early cell, so they all carry the gene.
+K: **Steps (Higher)**: **enzymes** isolate the gene → it goes into a **vector** (**plasmid** or **virus**) → the vector inserts it into the **required cells** → for plants and animals, done at an **early stage** of development.
+EXAM4#biology-u15-61-e1@3: Describe how bacteria can be genetically engineered to produce human insulin. | 4 | Enzymes are used to cut the insulin gene out of a human chromosome. The same enzymes cut open a bacterial plasmid, and the insulin gene is inserted into it, so the plasmid becomes the vector. The plasmid is put into a bacterium. The bacteria multiply, and each makes human insulin, which is collected. | Enzymes isolate the insulin gene ; The gene is inserted into a plasmid (vector) ; The vector is put into bacteria ; The bacteria multiply and make insulin | Saying the bacteria are bred selectively ; Saying the whole chromosome is inserted ; Not naming a vector |  | One mark per correct step; accept a virus as the vector.
+EXAM4#biology-u15-61-e2@2: Some farmers grow GM maize that is resistant to herbicides. Evaluate the use of this GM maize. | 4 | Benefits: the field can be sprayed with herbicide to kill weeds without harming the maize, so the maize has less competition and gives a higher yield. Risks: the resistance gene might spread to wild plants, producing herbicide-resistant weeds, and wild flowers and the insects that depend on them could be reduced. Some people think health effects are not fully known. Overall it raises yields, but its effects on wildlife should be monitored. | Weeds killed without killing the crop ; Less competition, so a higher yield ; Gene could spread to wild plants, or wild flowers and insects reduced ; → A reasoned judgement weighing benefits against risks | Giving only benefits ; Saying GM maize kills insects ; No conclusion |  | Up to three marks for benefits and risks; one for a judgement linked to them.
+EV: established | Recombinant human insulin, produced by genetically modified bacteria, was approved for medical use in 1982 and has largely replaced animal insulin.
+EV: established | Insect-resistant (Bt) and herbicide-tolerant GM crops are widely grown; scientific reviews have found no evidence that approved GM foods are less safe to eat than conventional foods, while effects on wildlife remain studied and debated.
+T: Genetic engineering | Changing an organism's genome by putting in a gene from another organism
+T: GM crop | A crop plant whose genes have been changed by genetic engineering
+T: Vector | Something used to carry a gene into a cell, such as a plasmid or virus
+T: Plasmid | A small ring of DNA found in bacteria
+T: Herbicide | A chemical that kills weeds
+Q: What is genetic engineering? | Changing an organism's genome by adding a gene from another organism.
+Q: What useful substance is made by engineered bacteria? | Human insulin, to treat diabetes.
+Q: Give two ways crops have been genetically modified. | Any two of: resist insect attack, resist herbicides, resist disease, bigger better fruits.
+Q: Give two concerns about GM crops. | Effects on wild flowers and insects; health effects of eating them not fully explored.
+Q: Higher: what is used to cut out a gene? | Enzymes, which cut DNA at particular places.
+Q: Higher: name two types of vector. | A bacterial plasmid and a virus.
+SUM: Genetic engineering adds a gene from another organism to change a genome.
+SUM: Bacteria make human insulin; GM crops resist insects, herbicides or disease and give higher yields.
+SUM: Concerns include effects on wild flowers and insects and on human health.
+SUM: Research is exploring genetic modification to treat inherited disorders.
+SUM: Higher: enzymes isolate the gene, a vector carries it into cells, early in development.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.4 "Genetic engineering" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology": gene cloning with plasmids, restriction enzymes and transgenic organisms | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
+SRC: National Academies of Sciences, Engineering, and Medicine, "Genetically Engineered Crops: Experiences and Prospects" (2016) | secondary | 2016-05-17 | https://nap.nationalacademies.org/catalog/23395/genetically-engineered-crops-experiences-and-prospects
+
+## Cloning
+TIER: AI-checked
+S: In 1996 a sheep called Dolly was born with no father: she was a clone of an adult ewe. This lesson covers four ways of making clones, from a gardener's cuttings to adult cell cloning, and weighs up the benefits and risks of cloning plants and animals.
+LV: GCSE · Foundation and Higher
+O: Describe how plants are cloned by tissue culture and by cuttings
+O: Describe how animals are cloned by embryo transplants and by adult cell cloning
+O: Evaluate the benefits and risks of cloning
+REQ: aqa-gcse-biology:4.6.2.5.a @1
+REQ: aqa-gcse-biology:4.6.2.5.b @1
+REQ: aqa-gcse-biology:4.6.2.5.c @2
+REQ: aqa-gcse-biology:4.6.2.5.d @2
+PRE: Sexual and asexual reproduction
+PRE: Genetic engineering
+H: Cloning plants @1
+HOOK: Some orchids are so rare that only a few plants are left in the wild. Seeds from them are slow and unreliable. Yet a nursery can grow thousands of identical orchids from a single plant. How?
+P: A **clone** is genetically identical to its parent. Cloning is a kind of asexual reproduction: no gametes, only **mitosis**.
+P: **Tissue culture**: small groups of cells, often from a growing tip, are taken from part of a plant. They are grown on a sterile **growth medium** containing nutrients and **plant hormones**. The cells divide and develop into many **identical new plants**.
+- It is important for **preserving rare plant species**, because many plants can be grown from very little material.
+- It is used **commercially in nurseries** to produce large numbers of identical plants quickly, all year round.
+D: bio-gcse-plant-cloning
+P: **Cuttings**: an older, simpler method that gardeners use. A short piece of stem with a few leaves is cut from a **parent plant**, dipped in **rooting powder** (which contains hormones), and planted in damp **compost**. It grows roots and becomes a new plant. Many identical new plants can be made from one parent.
+D: bio-gcse-cuttings
+!: "Cuttings need pollination to grow." A cutting just grows roots by mitosis. No flowers, pollen or seeds are involved.
+M1@1: Why is tissue culture useful for conserving rare plants? | Many plants come from a few cells | It creates new varieties | It increases genetic variation | It needs pollination by insects | Tissue culture can make large numbers of identical plants from very little material.
+MATCH1@1: Match each plant cloning method to its description. | Tissue culture = Small groups of cells grown on a sterile medium ; Cuttings = A short piece of stem planted in compost ; Rooting powder = Contains hormones that help roots form ; Growth medium = Nutrients and hormones the cells grow on | Both methods give plants genetically identical to the parent.
+K: **Tissue culture**: small groups of cells grown on a **growth medium** into identical plants; used to **preserve rare species** and **in nurseries**. **Cuttings**: a piece of stem grows into a new plant; old, simple, used by **gardeners**.
+H: Cloning animals @2
+P: **Embryo transplants**: used to make many copies of prize farm animals.
+- Sperm from a prize bull fertilises an egg from a prize cow, and an embryo begins to develop.
+- While it is still a small ball of cells, **before the cells become specialised**, the embryo is **split apart** into several smaller embryos.
+- Each identical embryo is **transplanted** into a different **host mother**, which carries it to birth.
+- The calves are clones of **each other**, but not of their parents, because the embryo came from sexual reproduction.
+D: bio-gcse-embryo-transplant
+P: **Adult cell cloning**: makes a clone of an adult animal, as with Dolly the sheep.
+- An **unfertilised egg cell** is taken from a female, and its **nucleus** is removed.
+- A **skin cell** (or another **adult body cell**) is taken from the animal to be cloned, and its nucleus is put into the empty egg cell.
+- An **electric shock** makes the egg cell start to **divide**, forming an **embryo**.
+- The embryo's cells carry **the skin cell's genetic information**.
+- Once the embryo is a ball of cells, it is put into the **womb** of an adult female, a host mother, where it continues to develop.
+D: bio-gcse-adult-cloning
+X: Who is the lamb a clone of? A skin cell comes from sheep A, an egg cell from sheep B, and sheep C is the host mother.
+> The egg cell's own nucleus, from B, is removed.
+> The nucleus from A's skin cell goes into the egg, so almost all the genetic information is A's.
+> C only provides the womb; none of her genes are passed on.
+> So the lamb is a clone of sheep A.
+!: "A cloned lamb is a clone of the mother that gave birth to it." The host mother only carries it. The clone is of the animal that gave the nucleus.
+SEQ2@2: Put the steps of adult cell cloning in order. | Remove the nucleus from an unfertilised egg cell ; Insert the nucleus from an adult skin cell ; Give an electric shock to start division ; The embryo develops into a ball of cells ; Put the embryo into a host mother's womb | The nucleus swap comes first; the shock starts division; the embryo then goes into a womb.
+M2@2: In an embryo transplant, when is the embryo split apart? | Before its cells become specialised | After the calf is born | Before fertilisation takes place | After it has grown a heart | Unspecialised cells can still develop into a whole animal, so the split must happen early.
+M2@2: In adult cell cloning, what makes the egg cell start to divide? | An electric shock | A sperm cell | A plant hormone | Rooting powder | The shock stimulates the egg cell, now holding the adult nucleus, to divide and form an embryo.
+K: **Embryo transplants**: split an embryo **before its cells specialise**; put each piece into a **host mother**. **Adult cell cloning**: remove the **egg cell's nucleus** → insert an **adult skin cell nucleus** → **electric shock** → **embryo** → into a **womb**. The clone matches the **nucleus donor**.
+H: Is cloning a good idea? @3
+P: **Benefits:**
+- Plants and animals with useful characteristics, such as high milk yield or disease resistance, can be copied **quickly and in large numbers**.
+- **Rare or endangered** plants and animals can be saved.
+- Cloning research may help medicine, for example making cells for **therapeutic cloning**.
+P: **Risks and problems:**
+- Clones have **no variation**, so a single new disease could wipe out a whole crop or herd.
+- Adult cell cloning has a **low success rate**, and cloned animals may have health problems and shorter lives. Dolly developed arthritis and lung disease and died at six.
+- Some people have **ethical objections**, especially to the idea of cloning humans.
+!: "Cloning creates new characteristics." It only copies an existing genome. New characteristics need mutation, sexual reproduction or genetic engineering.
+M3@3: What is the main risk of planting a whole field with a single clone? | One disease could kill every plant | The plants will all grow to different heights | The plants will be unable to grow roots | The plants will produce no seeds at all | With no genetic variation, if one plant is not resistant to a disease, none of them are.
+SA3@3: Suggest why a farmer might use embryo transplants rather than natural breeding for a prize dairy herd. | Many calves can be produced from one pair of prize parents in a short time, because the embryos are split and carried by host mothers. All the calves have the same useful genes, so the herd is uniform. | Many offspring from the best parents quickly ; Host mothers carry them, not the prize cow ; All calves share the useful genes
+K: **Benefits**: copy useful organisms **quickly**, save **rare species**, medical research. **Risks**: **no variation** (disease could wipe them out), **low success rate** and health problems in animals, **ethical** concerns.
+EXAM4#biology-u15-62-e1@2: Describe how adult cell cloning is used to produce a clone of a sheep. | 4 | An unfertilised egg cell has its nucleus taken out. The nucleus of a skin cell from the sheep to be cloned is put into the empty egg. An electric shock makes the egg cell divide to form an embryo. The embryo is put into the womb of a host mother, where it develops into a lamb that is a clone of the sheep that gave the skin cell. | Remove the nucleus from an unfertilised egg cell ; Insert the nucleus from an adult body (skin) cell ; An electric shock makes it divide into an embryo ; The embryo is implanted into the womb of a host mother | Saying the egg is fertilised by sperm ; Saying the clone is of the egg donor ; Describing embryo transplants instead |  | One mark per correct step; steps should be in a logical order.
+EXAM3#biology-u15-62-e2@1: Explain why a nursery might use tissue culture rather than growing plants from seed. | 3 | Seeds come from sexual reproduction, so the plants would vary. Tissue culture gives plants that are genetically identical to a parent with the desired features, so the nursery can sell plants that are all the same. It also produces many plants quickly from a small amount of material, all year round. | Plants from seed vary, because of sexual reproduction ; → So tissue culture gives identical plants with the desired features ; Many plants quickly from little material | Saying tissue culture gives variation ; Saying seeds are clones ; Giving no reason |  | Credit any correct advantage of identical plants, such as uniform size or flowering time.
+EV: established | Plant tissue culture and micropropagation are widely used in horticulture and for conserving endangered plant species.
+EV: established | Dolly the sheep (1996) was the first mammal cloned from an adult somatic cell by nuclear transfer; she died in 2003 aged six.
+T: Clone | An organism that is genetically identical to its parent or to another organism
+T: Tissue culture | Growing new plants from small groups of cells on a growth medium
+T: Cuttings | Pieces of a plant that grow into new plants
+T: Embryo transplant | Splitting an embryo and putting the identical pieces into host mothers
+T: Adult cell cloning | Putting a body cell's nucleus into an empty egg cell to grow a clone of the adult
+Q: Give two uses of tissue culture. | Preserving rare plant species; producing plants commercially in nurseries.
+Q: What does rooting powder contain? | Plant hormones that help roots grow.
+Q: When must an embryo be split in an embryo transplant? | Before its cells become specialised.
+Q: What is removed from the egg cell in adult cell cloning? | Its nucleus.
+Q: What makes the egg cell start to divide? | An electric shock.
+Q: Who is a cloned animal genetically identical to? | The animal that gave the body cell nucleus.
+SUM: Tissue culture grows identical plants from small groups of cells; it preserves rare species and supplies nurseries.
+SUM: Cuttings are an old, simple way for gardeners to make identical plants.
+SUM: Embryo transplants split an early embryo before its cells specialise and use host mothers.
+SUM: Adult cell cloning: empty egg + adult nucleus + electric shock → embryo → womb.
+SUM: Clones lack variation, so disease is a risk; animal cloning has low success and raises ethical issues.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.5 "Cloning" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology": reproductive cloning by somatic cell nuclear transfer | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
+SRC: The Roslin Institute, University of Edinburgh, "Dolly the sheep" | secondary | 2026-12-06 | https://www.ed.ac.uk/roslin/about/dolly
+
+## Darwin and the theory of evolution
+TIER: AI-checked
+S: In 1859 Charles Darwin published a book that changed biology for ever. This lesson follows how he reached the theory of evolution by natural selection, how it differs from Lamarck's earlier idea, and why so many people took decades to accept it.
+LV: GCSE · Foundation and Higher
+O: Describe how Darwin developed the theory of evolution by natural selection and summarise its main ideas
+O: Explain why the theory was only accepted gradually
+O: Compare Lamarck's idea of inheritance with Darwin's theory
+REQ: aqa-gcse-biology:4.6.3.1.a @1
+REQ: aqa-gcse-biology:4.6.3.1.b @1
+REQ: aqa-gcse-biology:4.6.3.1.c @2
+REQ: aqa-gcse-biology:4.6.3.1.d @3
+PRE: Evolution by natural selection
+H: Darwin's journey to a theory @1
+HOOK: When Darwin visited the Galápagos Islands at the age of 26, he barely noticed the finches. Back in England, a bird expert told him they were over a dozen different species, each with a different beak. That puzzle stayed with him for twenty years.
+P: **Charles Darwin** sailed round the world on **HMS Beagle** from 1831 to 1836 as the ship's naturalist. He made careful **observations** of plants, animals, rocks and **fossils**. On the **Galápagos Islands** he found that each island had its own kinds of **finches**, with beaks suited to different foods.
+D: bio-gcse-darwin-voyage
+P: Back home he spent more than twenty years on **experiments** (for example, breeding pigeons), reading and **discussion** with other scientists. New ideas in **geology** showed that the Earth was very old, and **fossils** showed that living things had changed. These helped him to propose the **theory of evolution by natural selection**:
+- Individuals of a species show **a wide range of variation** in a characteristic.
+- Those whose characteristics **suit the environment best** are **more likely to survive** and breed successfully.
+- The characteristics that helped them survive are **passed on** to the next generation.
+P: Darwin published his ideas in the book **On the Origin of Species** in **1859**. The ideas were revolutionary, and caused great **controversy**.
+D: bio-gcse-natural-selection
+M1@1: In which year was On the Origin of Species published? | 1859 | 1831 | 1909 | 1953 | Darwin published his theory in 1859, after over twenty years of work following his voyage.
+MS1@1: Which helped Darwin develop his theory? | Observations made on his voyage ; Years of experiments and discussion ; Fossils and new ideas in geology | Knowledge of genes and DNA ; Studying bacteria with an electron microscope | Darwin used his observations, experiments, discussions, and the new knowledge of geology and fossils. Genes and DNA weren't understood until long after.
+K: **Darwin**: voyage on **HMS Beagle**, observations (e.g. **Galápagos finches**), experiments, discussion, **geology** and **fossils** → **natural selection**: **variation**; the **best suited survive** and breed; their characteristics are **passed on**. Published **On the Origin of Species**, **1859**.
+H: A slow acceptance @2
+P: Darwin's theory took many years to be accepted, for three main reasons:
+- It **challenged religious belief** (religion) that **God created every living thing** on Earth. Many people, including scientists, found that hard to accept.
+- In 1859 there **wasn't enough evidence** to convince many scientists.
+- Nobody knew **how** characteristics were inherited, or what caused variation. This **mechanism** wasn't understood until about **50 years later**, when genes were discovered.
+D: bio-gcse-slow-acceptance
+!: "Darwin's theory was accepted at once by scientists." Many scientists doubted it for decades, until genetics explained how variation and inheritance work.
+M2@2: Why couldn't Darwin explain how characteristics were inherited? | Genes hadn't been discovered yet | He never studied any animals | He didn't believe in variation | Fossils hadn't been found yet | The mechanism of inheritance only became clear about 50 years after his book.
+SA3@2: Suggest why many people in 1859 did not accept Darwin's theory. | It went against the religious belief that God created every living thing. There was little evidence at the time. Darwin could not explain how characteristics were inherited, because genes were unknown. | Challenged belief that God made all living things ; Not enough evidence at the time ; Mechanism of inheritance unknown
+K: Accepted **gradually** because it **challenged the idea that God made all living things**, there was **too little evidence** at first, and the **mechanism of inheritance** wasn't known for **50 years**.
+H: Lamarck's different idea @3
+P: Earlier, **Jean-Baptiste Lamarck** suggested a different theory. It was based mainly on one idea: changes that occur in an organism's body during its **lifetime** could be handed down to its offspring.
+- For example, he thought a giraffe stretching its neck to reach high leaves would get a slightly longer neck, and its young would be born with longer necks.
+- Similarly, he thought a muscle used a lot would grow bigger, and the bigger muscle would be inherited.
+P: Today we know this almost never works: in the **vast majority** of cases, such inheritance **can't occur**. A bodybuilder's children aren't born with big muscles. Only changes to the DNA in gametes can be inherited.
+D: bio-gcse-lamarck-darwin
+P: **Darwin's explanation** of long necks: giraffes already **varied** in neck length because of their alleles. In a drought, those with longer necks reached more food, survived and bred, passing on the alleles for long necks.
+!: "Lamarck's and Darwin's ideas are the same because both explain change." Lamarck said changes acquired during life are inherited; Darwin said existing variation is selected by the environment.
+M3@3: What was the main idea of Lamarck's theory? | Changes gained in life are inherited | Only the best-suited organisms survive | Variation comes from mutations | New species form when populations split | Lamarck thought characteristics acquired during an organism's life could be passed to its offspring.
+K: **Lamarck**: changes made **during an organism's life** are **inherited**. We now know this almost never happens. **Darwin**: existing **variation** is **selected**.
+EXAM3#biology-u15-63-e1@3: Compare how Lamarck and Darwin would explain why giraffes have long necks. | 3 | Lamarck would say giraffes stretched their necks to reach food during their lives, and this acquired change was inherited by their young. Darwin would say giraffes already varied in neck length; those with longer necks were more likely to survive and breed, and passed on the alleles for long necks. | Lamarck: necks stretched during life ; Lamarck: the acquired change was inherited ; → Darwin: variation already existed, and longer-necked giraffes survived and passed on their alleles | Saying Darwin thought giraffes stretched their necks ; Saying giraffes chose to grow longer necks ; Describing only one scientist |  | Marks need a point about each scientist; the third mark needs the link to survival and passing on alleles.
+EXAM3#biology-u15-63-e2@2: Give three reasons why Darwin's theory was only gradually accepted. | 3 | It went against the belief that God created every living thing. There was not enough evidence at the time to convince many scientists. How characteristics are inherited was not known until about 50 years later. | It went against the belief that God created every living thing ; Not enough evidence at the time ; How characteristics are inherited was not known | Saying Darwin was not a scientist ; Saying there were no fossils ; Giving the same reason twice |  | One mark for each different reason; accept equivalent wording.
+EV: established | Darwin's voyage on HMS Beagle (1831–1836), and later studies of Galápagos specimens, contributed to his theory, published in On the Origin of Species in 1859.
+EV: established | Inheritance of acquired characteristics (Lamarckism) is not supported for most traits; heritable change comes from changes in DNA passed on in gametes.
+T: Natural selection | The process by which the individuals best suited to their environment survive and pass on their characteristics
+T: Lamarckism | The idea that changes gained during an organism's life can be passed to its offspring
+T: Theory | A well-tested explanation supported by evidence
+Q: What ship did Darwin sail on? | HMS Beagle, from 1831 to 1836.
+Q: What did Darwin notice about Galápagos finches? | Each island had its own kinds, with beaks suited to different foods.
+Q: Name Darwin's book and its date. | On the Origin of Species, 1859.
+Q: Give one reason the theory was slow to be accepted. | It challenged the belief that God made all living things, there was little evidence, or inheritance wasn't understood.
+Q: How long after the book was the mechanism of inheritance known? | About 50 years.
+Q: What did Lamarck think was inherited? | Changes an organism developed during its life.
+SUM: Darwin's voyage, experiments, discussions, geology and fossils led to his theory of natural selection.
+SUM: Individuals vary; the best suited survive and breed; their characteristics are passed on.
+SUM: On the Origin of Species (1859) was controversial.
+SUM: It was accepted slowly: it challenged religious belief, lacked evidence and couldn't explain inheritance.
+SUM: Lamarck thought changes made during life are inherited; this almost never happens.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.1 "Theory of evolution" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": Darwin, the Galápagos and natural selection | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
+SRC: Natural History Museum, London, "Charles Darwin: history's most famous biologist" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html
+
+## Wallace and speciation
+TIER: AI-checked
+S: Darwin wasn't the only person to think of natural selection. This lesson tells the story of Alfred Russel Wallace, who reached the same idea on the other side of the world, his work on warning colours and on how new species form, and the steps by which one species can become two.
+LV: GCSE · Foundation and Higher
+O: Describe Wallace's work and how it led Darwin to publish the theory of natural selection
+O: Explain the impact of Darwin's and Wallace's ideas on biology
+O: Describe the steps that give rise to new species
+REQ: aqa-gcse-biology:4.6.3.2.a @1,2
+REQ: aqa-gcse-biology:4.6.3.2.b @1
+REQ: aqa-gcse-biology:4.6.3.2.c @1
+REQ: aqa-gcse-biology:4.6.3.2.d @3
+REQ: aqa-gcse-biology:4.6.3.2.e @3
+PRE: Darwin and the theory of evolution
+H: Alfred Russel Wallace @1
+HOOK: In 1858, lying ill with fever on an island in what is now Indonesia, Alfred Russel Wallace wrote out an idea and posted it to Darwin. It was almost exactly the theory Darwin had been working on, unpublished, for twenty years.
+P: **Alfred Russel Wallace** was a naturalist who **worked all over the world**, especially in the Amazon and South-East Asia, **collecting evidence** for evolution. Thinking about what he had seen, he came up with the **theory of evolution by natural selection** **independently** of Darwin.
+P: In **1858** Darwin and Wallace's ideas were presented together in **joint writings**: a joint paper read to scientists in London. This pushed Darwin to finish and publish **On the Origin of Species** the **following year**, **1859**.
+D: bio-gcse-darwin-wallace
+P: Wallace is best known for two things:
+- **Warning colouration**: he explained why some animals, such as wasps and poison frogs, have bright colours. Predators learn that the colours mean a sting or poison, so brightly coloured individuals are attacked less, survive and pass on their alleles.
+- His **theory of speciation**: how new species form.
+D: bio-gcse-warning-colours
+M1@1: What happened in 1858? | Darwin and Wallace's ideas were presented together | Darwin set off on his voyage on HMS Beagle | Mendel published his work on pea plants | The structure of DNA was finally discovered | After the joint writings of 1858, Darwin hurried to finish his book, which came out in 1859.
+M1@1: How does warning colouration help an animal survive? | Predators learn to avoid it | It keeps the animal warm | It hides it against the background | It helps it find a mate in the dark | Predators that have been stung or poisoned once learn to leave the brightly coloured pattern alone.
+K: **Wallace** gathered evidence **worldwide** and proposed natural selection **independently**. **Joint writings** with Darwin in **1858** prompted **On the Origin of Species** in **1859**. Best known for **warning colouration** and **speciation**.
+H: The impact of their ideas @2
+P: Darwin and Wallace's ideas changed biology completely:
+- Instead of each species being created separately and staying the same, all living things are seen as **related**, descended from **common ancestors**.
+- It gave one explanation for the huge **variety** of life, and for **adaptations**: features suited to the environment.
+- It changed how organisms are **classified**, so that groups reflect evolutionary relationships.
+- It underpins modern biology, from understanding **antibiotic resistance** to tracing how diseases spread.
+P: Some people still disagree with evolution for religious reasons, but in science the theory is now **widely accepted**, supported by evidence from fossils, genetics and observed change.
+M2@2: How did Darwin and Wallace's ideas change biology? | All species were seen as related | Species were shown never to change | Genes were found on chromosomes | Fossils were shown to be young | Natural selection means living things share common ancestors and change over time.
+K: **Impact**: all organisms are **related** through **common ancestors**; it explains **variety** and **adaptations**, shapes **classification**, and underpins modern biology.
+H: How new species form @3
+P: Wallace did a lot of **pioneering work** on speciation. Since then, much **more evidence** has built up, leading to our **current understanding** of how speciation happens.
+P: The steps that give rise to a new species:
+- **Isolation**: two populations of a species become separated, for example by a new river, a mountain range, or rising sea level, so they can't breed with each other.
+- **Genetic variation**: each population has a wide range of alleles, and the two populations have different ones.
+- **Natural selection**: conditions differ on each side, such as climate, food or predators. In each population the alleles for the best-suited phenotypes become more common, but they are **different** alleles in each.
+- **Speciation**: over a long time the two populations become so different that they can **no longer interbreed** to produce **fertile offspring**. They are now two species.
+D: bio-gcse-speciation-steps
+D: bio-gcse-speciation
+!: "Isolation alone makes a new species." Isolation only stops the populations mixing. They become new species only after natural selection has made them too different to produce fertile offspring together.
+SEQ3@3: Put the steps of speciation in order. | Two populations become isolated ; Each population has its own genetic variation ; Natural selection favours different alleles in each ; They can no longer produce fertile offspring together | Isolation, then different selection pressures, until the populations are too different to breed.
+SA3@3: A population of lizards is split by rising sea levels onto two islands, one hot and dry and one cool and wet. Suggest how this could lead to two new species. | The two populations are isolated, so they can't interbreed. Each has different variation. Different conditions on each island mean natural selection favours different alleles. Over many generations they become so different they can't produce fertile offspring together. | Isolated, so no interbreeding ; Different conditions favour different alleles ; Eventually can't produce fertile offspring: two species
+K: **Speciation**: **isolation** → **genetic variation** in each population → **natural selection** of different alleles → populations can **no longer produce fertile offspring** together.
+EXAM4#biology-u15-64-e1@3: Describe the steps that give rise to a new species. | 4 | Two populations of a species become isolated, for example by a river or the sea, so they can't interbreed. Each population has genetic variation. The conditions in each area are different, so natural selection favours different alleles in each population. Eventually the populations are so different that they cannot interbreed to produce fertile offspring, so they are two species. | Populations become isolated ; Genetic variation in each population ; Different conditions, so natural selection favours different alleles ; → So eventually they cannot produce fertile offspring together | Saying animals choose to change ; Missing isolation ; Saying isolation alone makes a new species |  | One mark per step; the last mark needs the link to fertile offspring.
+EXAM2#biology-u15-64-e2@1: Describe the part Alfred Russel Wallace played in the publication of Darwin's theory. | 2 | Wallace reached the theory of natural selection independently, from evidence he gathered around the world. His joint writings with Darwin in 1858 pushed Darwin into publishing On the Origin of Species in 1859. | Proposed the theory independently of Darwin ; Joint writings in 1858 led Darwin to publish in 1859 | Saying Wallace wrote On the Origin of Species ; Saying Wallace disagreed with natural selection ; Confusing Wallace with Mendel |  | Accept 'published with Darwin' for the second mark if the effect on Darwin is described.
+EV: established | Darwin's and Wallace's papers were read together at the Linnean Society in July 1858; On the Origin of Species was published in November 1859.
+EV: established | Allopatric speciation, in which geographically isolated populations diverge until reproductively isolated, is well documented.
+T: Speciation | The formation of a new species
+T: Isolation | When populations are separated and can't breed with each other
+T: Warning colouration | Bright colours that warn predators an animal is harmful or tastes bad
+T: Common ancestor | An earlier species from which two or more later species evolved
+Q: Who proposed natural selection independently of Darwin? | Alfred Russel Wallace.
+Q: What happened in 1858? | Darwin and Wallace's ideas were presented together in joint writings.
+Q: What is Wallace best known for? | His work on warning colours in animals, and on how new species form.
+Q: Why do some animals have warning colours? | Predators learn to avoid them, so they survive and pass on their alleles.
+Q: What must happen for two populations to be new species? | They can no longer interbreed to produce fertile offspring.
+Q: Name the four steps of speciation. | Isolation, genetic variation, natural selection, speciation.
+SUM: Wallace proposed natural selection independently, from evidence he collected worldwide.
+SUM: After joint writings in 1858, Darwin published On the Origin of Species in 1859.
+SUM: Wallace is known for work on warning colouration and on speciation.
+SUM: Their ideas showed all living things are related through common ancestors.
+SUM: Speciation: isolation, variation, natural selection, then no fertile offspring together.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.2 "Speciation" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: Natural History Museum, London, "Who was Alfred Russel Wallace?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/who-was-alfred-russel-wallace.html
+SRC: OpenStax, Biology 2e, section 18.2 "Formation of New Species": allopatric speciation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species
+
+## Understanding genetics
+TIER: AI-checked
+S: Today we know genes are sections of DNA on chromosomes. Working that out took about a hundred years and many scientists. This lesson follows the story from Mendel's pea plants to the structure of DNA, and asks why Mendel's discovery was ignored in his lifetime.
+LV: GCSE · Foundation and Higher
+O: Describe Mendel's breeding experiments and what he concluded about inheritance
+O: Explain why the importance of Mendel's work wasn't recognised until after his death
+O: Describe how later discoveries about chromosomes, genes and DNA led to the gene theory
+REQ: aqa-gcse-biology:4.6.3.3.b @1
+REQ: aqa-gcse-biology:4.6.3.3.a @1,2
+REQ: aqa-gcse-biology:4.6.3.3.c @3
+REQ: aqa-gcse-biology:4.6.3.3.d @3
+REQ: aqa-gcse-biology:4.6.3.3.e @3
+REQ: aqa-gcse-biology:4.6.3.3.f @3
+PRE: Genetic inheritance
+PRE: Darwin and the theory of evolution
+H: Mendel's peas @1
+HOOK: Gregor Mendel grew and counted almost 30,000 pea plants in a monastery garden. His results explained heredity, but when he died in 1884 hardly anyone had read them.
+P: In the **mid-19th century** (the 1850s and 1860s), **Gregor Mendel**, a monk in what is now the Czech Republic, did **breeding experiments** on **pea plants**. He studied clear-cut characteristics, such as **tall** or **dwarf** plants, and round or wrinkled seeds.
+P: He crossed pure-breeding tall plants with pure-breeding dwarf plants. **All** the offspring were tall. When he bred these offspring together, the dwarf characteristic **reappeared**: about **3 tall to 1 dwarf**.
+P: From his results he concluded that each characteristic is controlled by **'units'** that are **passed on to offspring unchanged**. The dwarf unit hadn't blended away in the tall offspring; it was hidden, then came back. Today we call these units **genes**, and the hidden version a **recessive allele**.
+D: bio-gcse-mendel-peas
+D: bio-gcse-monohybrid
+!: "Offspring are a blend of their parents." Mendel showed the units don't blend: a characteristic can skip a generation and reappear unchanged.
+M1@1: What did Mendel experiment on? | Pea plants | Fruit flies | Bacteria | Finches | Mendel bred pea plants and counted the characteristics of the offspring.
+NUM1@1: In Mendel's second generation, 300 plants were tall. Using a 3 : 1 ratio, how many plants would you expect to be dwarf? | 100 | 0 | plants | 3 tall : 1 dwarf, so dwarf = 300 ÷ 3 = 100.
+K: **Mendel** (mid-1800s) bred **pea plants**. Characteristics are controlled by **'units'** (genes) **passed on unchanged**; a hidden characteristic can reappear (e.g. **3 : 1**).
+H: Ignored for 35 years @2
+P: Mendel published his results in **1866**, but their importance wasn't recognised until after his death. Reasons include:
+- He published in a little-known journal, so few scientists read it.
+- He was a monk, not part of the main scientific community.
+- Nobody had seen **chromosomes** or **genes**, so there was no structure in the cell to explain his 'units'.
+- Many scientists believed characteristics **blended**, and his maths-based approach was unusual in biology.
+P: In **1900**, other scientists got similar results and found Mendel's paper. Only then was his work seen as important.
+M2@2: Why wasn't the importance of Mendel's work recognised in his lifetime? | Nobody knew of chromosomes or genes | His experiments gave no results | He studied animals, not plants | He worked after Darwin had died | With no known structure to explain his 'units', and little readership, his work was overlooked.
+SA3@2: Suggest why scientists in the 1860s did not see the importance of Mendel's work. | Few read it because it was in a little-known journal and he was not well known. Genes and chromosomes had not been discovered, so his 'units' could not be explained. Many believed characteristics blended. | Few scientists read it ; No knowledge of chromosomes or genes ; Belief in blending inheritance
+K: Mendel's work was **overlooked** until 1900: little-read, by an unknown monk, and **genes and chromosomes were unknown**.
+H: Building the gene theory @3
+P: The understanding of genetics developed step by step:
+- **Late 19th century**: improved microscopes and stains let scientists see **chromosomes** and how they behave when cells **divide**.
+- **Early 20th century**: scientists noticed that **chromosomes behaved in the same way as Mendel's 'units'**: they come in pairs and separate when gametes form. This suggested that the units, now called **genes**, are **located on chromosomes**.
+- **Mid-20th century**: in **1953** the **structure of DNA** was worked out by Watson and Crick, using X-ray images by Rosalind Franklin. Then scientists worked out **how genes work**: the base code that makes proteins.
+P: This work by **many scientists** over about a century led to the **gene theory**.
+D: bio-gcse-gene-timeline
+D: bio-gcse-double-helix
+SEQ3@3: Put these discoveries in order. | Mendel's 'units' from pea experiments ; Chromosomes seen during cell division ; Genes linked to chromosomes ; Structure of DNA worked out | Mid-1800s, late 1800s, early 1900s, then 1953.
+M3@3: What showed that genes are on chromosomes? | Chromosomes behaved like Mendel's units | The DNA structure was found in 1953 | Mendel saw them with a microscope | Darwin's finches had different beaks | Chromosomes pair and separate just as Mendel's units do, which suggested the units are on them.
+K: **Late 1800s**: chromosomes seen in cell division. **Early 1900s**: chromosomes behave like Mendel's units, so **genes are on chromosomes**. **1953**: **DNA structure**, then how genes work. Many scientists → **gene theory**.
+EXAM3#biology-u15-65-e1@1: Describe what Mendel did and what he concluded. | 3 | Mendel carried out breeding experiments on pea plants, crossing plants with different characteristics such as tall and dwarf and counting the offspring. He concluded that each characteristic is controlled by units that are passed on to offspring unchanged. | Breeding experiments on pea plants ; Counted characteristics of offspring over generations ; Concluded inheritance is by units passed on unchanged | Saying Mendel discovered DNA ; Saying he worked on fruit flies ; Saying characteristics blend |  | Accept 'genes' for 'units' in the final mark.
+EXAM4#biology-u15-65-e2@3: Describe how the understanding of genetics developed after Mendel's experiments. | 4 | In the late 19th century, scientists observed how chromosomes behave during cell division. In the early 20th century they saw that chromosomes behaved like Mendel's units, so they concluded the units, now called genes, were on chromosomes. In 1953 DNA's structure was worked out, and then how genes work. Many scientists' work together built the gene theory. | Late 1800s: chromosomes observed in cell division ; Early 1900s: chromosomes behave like Mendel's units ; → So genes are on chromosomes ; Mid-1900s: DNA structure and gene function worked out | Putting events in the wrong order ; Saying Mendel saw chromosomes ; Missing the link between units and chromosomes |  | Award marks for correct stages in the correct order.
+EV: established | Mendel presented his pea experiments in 1865 and published them in 1866; they were rediscovered independently in 1900 by de Vries, Correns and von Tschermak.
+EV: established | The Sutton–Boveri chromosome theory (about 1902–1903) proposed that Mendel's factors are carried on chromosomes; the double-helix structure of DNA was published in 1953.
+T: Gene | A short section of DNA on a chromosome that codes for a characteristic
+T: Gene theory | The theory that characteristics are inherited through genes on chromosomes
+T: Pure-breeding | Always producing offspring with the same characteristic when bred together
+Q: What did Mendel study? | Inheritance in pea plants.
+Q: What did Mendel call the things that control characteristics? | 'Units', now called genes.
+Q: What ratio did Mendel find in the second generation? | About 3 tall to 1 dwarf.
+Q: Give one reason Mendel's work was ignored. | Genes and chromosomes were unknown; few people read his paper.
+Q: What was observed in the late 19th century? | Chromosomes and how they behave during cell division.
+Q: When was the structure of DNA worked out? | 1953, the mid-20th century.
+SUM: Mendel bred pea plants and found characteristics are passed on as unchanged 'units'.
+SUM: His work was overlooked until after his death, partly because genes and chromosomes were unknown.
+SUM: Late 1800s: chromosomes observed during cell division.
+SUM: Early 1900s: chromosomes behave like Mendel's units, so genes are on chromosomes.
+SUM: 1953: DNA structure found, then how genes work; many scientists built the gene theory.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.3 "The understanding of genetics" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 12.1 "Mendel's Experiments and the Laws of Probability" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability
+SRC: OpenStax, Biology 2e, section 13.1 "Chromosomal Theory and Genetic Linkage" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage
+
+## Fossils and the evidence for evolution
+TIER: AI-checked
+S: How do we know life has changed over billions of years? This lesson looks at the evidence: genes, fossils and bacteria that evolve before our eyes. It explains the three ways fossils form, why the record of early life is patchy, and how to read an evolutionary tree.
+LV: GCSE · Foundation and Higher
+O: Describe the evidence for evolution, including genes, fossils and antibiotic resistance
+O: Describe how fossils form and explain why the fossil record of early life is incomplete
+O: Interpret evolutionary trees and other information about how organisms have changed
+REQ: aqa-gcse-biology:4.6.3.4.a @1
+REQ: aqa-gcse-biology:4.6.3.4.b @1
+REQ: aqa-gcse-biology:4.6.3.4.c @1
+REQ: aqa-gcse-biology:4.6.3.5.a @2
+REQ: aqa-gcse-biology:4.6.3.5.b @2
+REQ: aqa-gcse-biology:4.6.3.5.c @2
+REQ: aqa-gcse-biology:4.6.3.5.d @3
+REQ: aqa-gcse-biology:4.6.3.5.e @3
+PRE: Understanding genetics
+H: The evidence @1
+HOOK: In 2004, scientists predicted that a fish with leg-like fins should be found in rocks about 375 million years old. They searched those rocks in Arctic Canada and found Tiktaalik: half fish, half land animal.
+P: Today, natural selection is **widely accepted** by scientists as the explanation of evolution. Darwin had little evidence; now there is a lot:
+- **Genes**: we now know characteristics are **inherited through genes**, which explains how variation is inherited, the missing piece in Darwin's time. DNA also shows how closely species are related.
+- **The fossil record**: fossils show how living things have changed over millions of years.
+- **Antibiotic resistance**: we can watch bacteria **evolve resistance** to antibiotics in just a few years.
+M1@1: Which of these is evidence for evolution? | Bacteria becoming resistant to antibiotics | Clones being identical to their parent | Plants growing taller in sunlight | Muscles growing with exercise | We can observe natural selection making bacteria resistant, which shows evolution happening.
+K: Evolution is now **widely accepted**. Evidence: **genes** pass characteristics on; the **fossil record**; how **antibiotic resistance** evolves in bacteria.
+H: How fossils form @2
+P: **Fossils** are what is left of organisms that lived **millions of years ago**, found in **rocks**. They form in three ways:
+- From parts of organisms that **didn't decay**, because at least one condition that decay needs was missing. For example, insects trapped in **amber** (tree resin) or animals frozen in ice, where there is too little oxygen, warmth or moisture for microorganisms.
+- When parts of an organism are **replaced by minerals** as they slowly decay. This is how most bone and shell fossils form: a rock copy of the original.
+- As **preserved traces**: **footprints**, **burrows** and **rootlet traces** left in mud that later hardened into rock.
+D: bio-gcse-fossil-types
+P: **Why is the fossil record incomplete?** Many of the earliest life forms were **soft-bodied**, so they left few traces. And most of those traces have been **destroyed by geological activity**, such as rocks being folded, melted or worn away. So scientists **cannot be certain how life began** on Earth.
+!: "Every organism that died left a fossil." Fossils only form in rare conditions, and soft bodies rarely fossilise, so the record has big gaps.
+MATCH2@2: Match each fossil to how it formed. | Insect in amber = Conditions for decay were absent ; Dinosaur bone in rock = Replaced by minerals ; Dinosaur footprint = A preserved trace ; Worm burrow = A preserved trace | Fossils form when decay is prevented, when minerals replace tissue, or as traces.
+M2@2: Why can't scientists be sure how life began? | Early life was soft-bodied and left few traces | Fossils of early life are all too large | Early organisms decayed far too slowly | Fossils are only found in amber | Soft bodies rarely fossilise, and geological activity destroyed most early traces.
+K: **Fossils**: remains in rock. Formed by **no decay** (e.g. amber), **mineral replacement**, or **traces** (footprints, burrows, rootlet traces). Early life was **soft-bodied** and traces were **destroyed by geological activity**, so how life began is **uncertain**.
+H: Reading the record @3
+P: Rock forms in layers, with the **oldest at the bottom**: older rock lies below younger rock. Fossils in deeper layers are generally older. Comparing layers shows **how much or how little organisms have changed** as life developed. Some, like sharks and horseshoe crabs, have changed little over hundreds of millions of years; others, like horses, have changed a lot.
+D: bio-gcse-fossil-layers
+P: An **evolutionary tree** shows how scientists believe organisms are **related**. It uses **classification data** for living organisms and **fossil data** for extinct ones.
+- The base of the tree is the **common ancestor**.
+- Each branching point is a common ancestor of the organisms above it.
+- Two organisms whose branches join **more recently** (closer to the tips) are **more closely related**.
+- A branch that stops before the present is an **extinct** species.
+D: bio-gcse-evo-tree
+P: In the exam you may need to **extract** information from **charts**, **graphs** or **tables** and interpret it, as well as from evolutionary trees: for example, a table of fossil dates or a graph of a species' numbers over time.
+X: Using the evolutionary tree of dogs, cats, lions and the sabre-tooth.
+> Lions and cats meet at the most recent branching point, so they are the most closely related.
+> The dog branch splits off nearest the base, so dogs are least closely related to the cats.
+> The sabre-tooth branch ends before today, so it is extinct; scientists know it only from fossils.
+!: "Humans evolved from modern chimpanzees." Humans and chimpanzees share a common ancestor that lived millions of years ago; neither evolved from the other.
+M3@3: On an evolutionary tree, which two species are most closely related? | Those sharing the most recent common ancestor | Those at opposite ends of the tree | Those whose branches end at the same height | Those with the longest branches | The more recently two branches split, the more closely related the organisms are.
+SA3@3: Explain how fossils in different rock layers can show that organisms have changed over time. | Rock layers form one on top of another, so deeper layers are older. Comparing fossils from deeper and shallower layers shows how organisms looked at different times, so you can see how much they have changed. | Deeper layers are older ; Compare fossils in different layers ; Shows how much organisms changed
+K: Lower rock layers are **older**; fossils show **how much or how little** organisms have changed. **Evolutionary trees** use classification and fossil data; organisms with a **more recent common ancestor** are **more closely related**.
+EXAM3#biology-u15-66-e1@2: Describe three ways in which fossils can be formed. | 3 | Parts of an organism do not decay because a condition needed for decay, such as oxygen, is missing. Minerals gradually replace parts of the organism as it decays. Traces of an organism, such as footprints or burrows, are preserved in rock. | Parts not decayed because conditions for decay are absent ; Parts replaced by minerals as they decay ; Preserved traces such as footprints, burrows or rootlet traces | Saying fossils form when organisms decay completely ; Describing only one way ; Saying all fossils are in amber |  | One mark for each correct way; examples alone without the process gain no marks.
+EXAM2#biology-u15-66-e2@2: Explain why there are very few fossils of the earliest forms of life. | 2 | The earliest life forms were soft-bodied, so they left few traces. Most traces that did form have been destroyed by geological activity. | Early organisms were soft-bodied, so few traces formed ; Traces destroyed by geological activity | Saying there was no life then ; Saying fossils decay over time ; Saying scientists haven't looked |  | Accept 'rocks moved, melted or eroded' for geological activity.
+EV: established | Fossils form by permineralisation, preservation in conditions that prevent decay (e.g. amber, ice) and as trace fossils.
+EV: established | Tiktaalik roseae, a 375-million-year-old transitional fossil between fish and four-limbed animals, was found in 2004 in rocks predicted to contain such forms.
+T: Fossil | The remains or traces of an organism from millions of years ago, found in rock
+T: Evolutionary tree | A diagram showing how scientists think organisms are related
+T: Fossil record | The history of life shown by all the fossils found
+T: Trace fossil | A preserved sign of an organism, such as a footprint or burrow
+Q: Name three kinds of evidence for evolution. | Genes, the fossil record, and antibiotic resistance in bacteria.
+Q: Why don't insects in amber decay? | Conditions needed for decay, such as oxygen, are absent.
+Q: Give two examples of trace fossils. | Footprints, burrows or rootlet traces.
+Q: Why are early life forms rare as fossils? | They were soft-bodied, and traces were destroyed by geological activity.
+Q: In rock layers, where are the oldest fossils? | Usually in the deepest layers.
+Q: What data are used to build evolutionary trees? | Classification data for living organisms and fossil data for extinct ones.
+SUM: Evolution is widely accepted; evidence comes from genes, fossils and antibiotic resistance.
+SUM: Fossils are remains of ancient organisms found in rocks.
+SUM: They form where decay is prevented, by mineral replacement, or as traces.
+SUM: Early soft-bodied life left few traces, so how life began is uncertain.
+SUM: Fossils show how much organisms changed; evolutionary trees show relationships.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.3.4 "Evidence for evolution" and 4.6.3.5 "Fossils" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": evidence of evolution from fossils and molecular biology | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
+SRC: Natural History Museum, London, "What is a fossil?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/what-are-fossils.html
+
+## Extinction
+TIER: AI-checked
+S: More than 99% of all species that have ever lived are now extinct. This lesson explains what extinction means, the factors that can wipe a species out, from new predators to asteroid strikes, and why the rate of extinction today worries scientists.
+LV: GCSE · Foundation and Higher
+O: Define extinction
+O: Describe factors that can lead to a species becoming extinct
+O: Explain how a combination of factors drove a real species to extinction
+REQ: aqa-gcse-biology:4.6.3.6.a @1
+REQ: aqa-gcse-biology:4.6.3.6.b @2,3
+PRE: Fossils and the evidence for evolution
+H: What extinction means @1
+HOOK: The last passenger pigeon, a bird called Martha, died in Cincinnati Zoo in 1914. Only a century earlier, flocks of billions had darkened the skies of North America for days.
+P: A species becomes **extinct** when **no individuals** of it are **still alive** anywhere. Once a species is extinct, it can't come back.
+P: Extinction is a normal part of evolution: most species that have ever lived are extinct, and we know them only from **fossils**. A species that is still alive but in danger of extinction is called **endangered**.
+D: bio-gcse-life-timeline
+M1@1: When is a species extinct? | No individuals of it are left alive | Only a few individuals are left | It lives only in zoos | It has stopped reproducing for a year | Extinction means there are no living individuals of the species anywhere.
+K: **Extinct**: **no individuals** of the species remain **alive**. Most species that ever lived are extinct.
+H: Causes of extinction @2
+P: Factors that can contribute to extinction:
+- **New predators**: a predator arrives that the species has no defence against.
+- **New diseases**: a disease, often brought in by people or other animals, that kills many individuals.
+- **New, more successful competitors**: another species is better at getting the same food, water or space.
+- **Habitat destruction**: for example, forests cut down for farming or building.
+- **Climate change**: conditions change faster than the species can adapt by natural selection.
+- **Single catastrophic events**: such as a huge volcanic eruption or an asteroid collision. An asteroid strike 66 million years ago helped wipe out the dinosaurs.
+D: bio-gcse-extinction-factors
+P: Species are most at risk when they have **small populations**, **little genetic variation**, or live in **only one place**, because then one change can affect them all.
+!: "Extinction is always caused by humans." Extinctions happened long before humans, but human activity is now making them much more common.
+MS2@2: Which factors can contribute to extinction? | A new predator ; A new disease ; Rapid climate change ; Destruction of habitat | A large, varied population ; Plenty of food | New predators, diseases, competitors, habitat loss, climate change and catastrophes can all cause extinction.
+M2@2: Why is a species with little genetic variation at greater risk of extinction? | None may survive a new disease | It cannot find mates in its own area | Its members are all too large | It reproduces too quickly | Without variation, no individuals may have alleles that let them survive a change.
+K: **Factors**: new **predators**, new **diseases**, new **competitors**, **habitat destruction**, **climate change**, **catastrophic events**. Small, uniform or isolated populations are most at risk.
+H: The dodo @3
+P: The **dodo** was a large, flightless bird found only on the island of **Mauritius**. With no natural predators, it nested on the ground.
+- From 1598, sailors arrived. They hunted the birds.
+- They brought **new predators**: rats, pigs, dogs and monkeys, which ate dodo eggs and chicks.
+- Forests were cleared, destroying **habitat**.
+- The dodo reproduced slowly and lived only on one island, so it couldn't recover.
+P: By about **1662** no dodos were left: within about 70 years of people arriving.
+D: bio-gcse-dodo-story
+SA3@3: The dodo had no natural predators before sailors arrived. Explain why the dodo became extinct so quickly. | The dodo had no defences because it had evolved without predators, so it nested on the ground and couldn't fly. People hunted it, and introduced rats, pigs and dogs ate its eggs. Its forest habitat was destroyed. It lived only on one island and bred slowly, so the population couldn't recover. | No defences against new predators ; Hunting and introduced animals eating eggs ; Habitat destroyed ; Small, isolated population that bred slowly
+M3@3: Which factor contributed most to the dodo's extinction? | New predators brought by sailors | An asteroid collision | Competition from other birds | A lack of food on the island | Rats, pigs and dogs ate eggs, and people hunted adults; the dodo had no defences.
+K: **Dodo**: flightless, only on **Mauritius**, no predators. People and **introduced animals** (rats, pigs, dogs), plus **habitat loss**, made it **extinct** by about **1662**.
+EXAM2#biology-u15-67-e1@1: State what is meant by the term extinct. | 1 | A species is extinct when there are no individuals of that species left alive. | No individuals of the species remain alive | Saying only a few are left ; Saying it is in a zoo ; Confusing extinct with endangered |  | Accept 'none of the species is alive anywhere' as an equivalent answer.
+EXAM4#biology-u15-67-e2@2: Describe four factors that could cause a species to become extinct. | 4 | A new predator may eat it faster than it can reproduce. A new disease may kill many individuals. A new competitor may take its food or space. Its habitat may be destroyed, the climate may change, or a catastrophic event such as an asteroid strike may kill it. | New predators ; New diseases ; New, more successful competitors ; Habitat destruction, climate change or a catastrophic event | Listing the same factor twice ; Saying 'too many babies' ; Giving vague answers such as 'humans' with no detail |  | One mark per different factor, to a maximum of four.
+EV: established | Most species that have ever existed are extinct; estimates commonly exceed 99%.
+EV: established | The dodo of Mauritius was last reliably recorded in 1662; hunting, introduced animals and habitat change contributed to its extinction.
+T: Extinct | When no individuals of a species are still alive
+T: Endangered | At risk of becoming extinct
+T: Habitat | The place where an organism lives
+Q: What does extinct mean? | No individuals of the species are still alive.
+Q: Name four factors that can cause extinction. | Any four of: new predators, new diseases, new competitors, habitat destruction, climate change, catastrophic events.
+Q: What kind of event helped wipe out the dinosaurs? | An asteroid collision about 66 million years ago.
+Q: Where did the dodo live? | Only on the island of Mauritius.
+Q: Which animals introduced by sailors harmed the dodo? | Rats, pigs and dogs, which ate eggs and chicks.
+Q: Why are small, isolated populations at greater risk? | One change can affect them all and there is little variation.
+SUM: A species is extinct when none of it is left alive.
+SUM: Most species that have ever lived are now extinct.
+SUM: New predators, diseases and competitors can cause extinction.
+SUM: So can habitat destruction, climate change and catastrophic events.
+SUM: The dodo died out within about 70 years of people reaching Mauritius.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.6 "Extinction" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: Natural History Museum, London, "What happened to the dodo?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/dodo-extinction.html
+SRC: OpenStax, Biology 2e, section 47.2 "Biodiversity, Mass Extinctions and Human Impact" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/47-2-threats-to-biodiversity
+
+## Antibiotic-resistant bacteria
+TIER: AI-checked
+S: Antibiotics once turned deadly infections into minor illnesses. Now some bacteria shrug them off. This lesson explains how bacteria evolve resistance so fast, why resistant strains like MRSA spread, and what doctors, patients and farmers can do to slow it down.
+LV: GCSE · Foundation and Higher
+O: Explain why bacteria can evolve rapidly and how an antibiotic-resistant strain develops and spreads
+O: Describe ways of reducing the rate at which resistant strains develop
+O: Explain why developing new antibiotics is unlikely to solve the problem
+REQ: aqa-gcse-biology:4.6.3.7.a @1
+REQ: aqa-gcse-biology:4.6.3.7.b @1
+REQ: aqa-gcse-biology:4.6.3.7.c @1
+REQ: aqa-gcse-biology:4.6.3.7.d @2
+REQ: aqa-gcse-biology:4.6.3.7.e @3
+PRE: Evolution by natural selection
+PRE: Fossils and the evidence for evolution
+H: Evolution in a hurry @1
+HOOK: Penicillin was first mass-produced in the 1940s. Within a few years, doctors were already finding Staphylococcus bacteria it couldn't kill.
+P: Bacteria can **evolve very quickly** because they **reproduce at a fast rate**. In good conditions, a bacterium can be dividing every 20 minutes or so: one becomes eight in one hour, giving many generations in a day. Natural selection can act on every generation.
+D: bio-gcse-bacteria-doubling
+P: How a resistant strain develops:
+- When bacteria divide, **mutations** sometimes happen. These produce **new strains** of the bacterium.
+- By chance, a mutation may make a strain **resistant** to an antibiotic, so the antibiotic **doesn't kill** it.
+- When the antibiotic is used, the non-resistant bacteria die but the resistant ones **survive and reproduce**. So the number of resistant bacteria **rises**.
+- The resistant strain then **spreads**, because nobody is **immune** to it yet and no treatment **works** against it.
+D: bio-gcse-resistance-steps
+P: **MRSA** (methicillin-resistant *Staphylococcus aureus*) is a well-known bacterium that is **resistant to many antibiotics**. It can cause serious infections, especially in hospitals.
+!: "Antibiotics make bacteria mutate into resistant forms." The mutation happens randomly. The antibiotic only selects the bacteria that already happen to be resistant.
+NUM1@1: A bacterium divides every 20 minutes. How many bacteria will there be after 2 hours, starting from one? | 64 | 0 | bacteria | Number of divisions = 120 ÷ 20 = 6; bacteria = 2 × 2 × 2 × 2 × 2 × 2 = 64.
+SEQ1@1: Put the steps in the development of a resistant strain in order. | A mutation makes one bacterium resistant ; An antibiotic kills the non-resistant bacteria ; The resistant bacteria survive and reproduce ; The resistant strain spreads | Natural selection in action: random mutation, selection by the antibiotic, then multiplication and spread.
+M1@1: What is MRSA? | A bacterium resistant to many antibiotics | A virus that infects bacteria | A new type of antibiotic | A vaccine against hospital infections | MRSA is a strain of Staphylococcus aureus that most antibiotics can't kill.
+K: Bacteria **reproduce fast**, so they **evolve quickly**. **Mutations** give new **strains**; a **resistant** strain survives the antibiotic, **reproduces** and **spreads** (no immunity, no treatment). **MRSA** is resistant to antibiotics.
+H: Slowing resistance down @2
+P: To **reduce the rate** at which resistant strains develop:
+- **Doctors** should **not prescribe antibiotics inappropriately**, for example for **non-serious** infections or for viral infections. Antibiotics don't work on viruses, so using them only selects resistant bacteria.
+- **Patients** should **complete their course** of antibiotics, even when they feel better, so that **every** bacterium is killed, leaving none to mutate into a resistant strain.
+- The use of antibiotics in **agriculture** (for example, given routinely to farm animals) should be **restricted**.
+D: bio-gcse-slow-resistance
+P: Hospitals also reduce the spread of resistant bacteria such as MRSA with good **hygiene**: handwashing, alcohol gels, and isolating infected patients.
+M2@2: Why should antibiotics not be prescribed for a cold? | Colds are caused by viruses | Colds are not infectious at all | Antibiotics make colds last longer | Colds are caused by fungi | Antibiotics don't kill viruses; using them needlessly helps resistant bacteria to be selected.
+SA3@2: Explain why patients should finish their course of antibiotics even if they feel better. | Feeling better doesn't mean every bacterium is dead. If the course is stopped early, some bacteria may survive. These may be the more resistant ones, which could reproduce and form a resistant strain. | Some bacteria may still be alive ; The survivors may be more resistant ; They could reproduce, forming a resistant strain
+K: **Slow resistance**: don't prescribe for **viral** or **non-serious** infections; **complete the course**; **restrict** antibiotics in **agriculture**. Good **hygiene** limits spread.
+H: Can new antibiotics keep up? @3
+P: Developing a **new antibiotic** is **costly and slow**: it can take 10 to 15 years and huge sums of money to discover, test and approve one. Meanwhile, new resistant strains keep appearing within a few years of an antibiotic being introduced.
+P: So new antibiotics are **unlikely to keep up** with the appearance of new resistant strains. That is why preventing resistance, by using antibiotics carefully, matters so much.
+M3@3: Why is developing new antibiotics unlikely to solve the problem of resistance? | Resistance evolves faster than new drugs are made | New antibiotics never work on bacteria | Bacteria cannot become resistant to new drugs | There are no more bacteria to study | Developing antibiotics is slow and expensive, while resistant strains appear quickly.
+K: New antibiotics are **costly and slow** to develop, so they're **unlikely to keep up** with new **resistant strains**.
+EXAM4#biology-u15-68-e1@1: Explain how a population of bacteria can become resistant to an antibiotic. | 4 | A mutation in one bacterium makes it resistant to the antibiotic. When the antibiotic is used, the non-resistant bacteria are killed, but the resistant one survives. It reproduces quickly, passing on the resistance allele. So the number of resistant bacteria increases. | A mutation produces a resistant bacterium ; The antibiotic kills the non-resistant bacteria ; The resistant bacteria survive and reproduce ; → So the resistant strain increases in the population | Saying the antibiotic causes the mutation ; Saying the bacteria become immune ; Saying people become resistant |  | Do not accept 'immune' for resistant; the final mark needs the link to the population.
+EXAM3#biology-u15-68-e2@2: Describe three ways to reduce the rate at which antibiotic-resistant strains of bacteria develop. | 3 | Doctors should not prescribe antibiotics for viral or minor infections. Patients should finish the whole course so every bacterium is killed. The use of antibiotics in agriculture should be restricted. | Don't prescribe for viral or minor infections ; Finish the whole course ; Restrict agricultural use | Saying 'take more antibiotics' ; Saying 'use antibiotics on viruses' ; Repeating the same point |  | One mark per correct method; accept hospital hygiene as an alternative only for spread, not development.
+EV: established | Antimicrobial resistance arises by mutation and gene transfer and is selected by antibiotic use; misuse in medicine and agriculture accelerates it.
+EV: established | Bringing a new antibiotic to market typically takes over a decade, and few new classes have been introduced since the 1980s.
+T: Antibiotic | A medicine that kills bacteria or stops them growing
+T: Strain | A genetic variant of a species of bacterium
+T: Antibiotic resistance | When bacteria are not killed by an antibiotic
+T: MRSA | A strain of Staphylococcus aureus resistant to many antibiotics
+Q: Why can bacteria evolve quickly? | They reproduce at a fast rate.
+Q: What produces new strains of bacteria? | Mutations.
+Q: Why does a resistant strain spread? | People aren't immune to it and there's no effective treatment.
+Q: Name a bacterium resistant to many antibiotics. | MRSA.
+Q: Give three ways to slow resistance. | Don't prescribe for viral or non-serious infections; complete the course; restrict use in farming.
+Q: Why won't new antibiotics solve the problem? | They are costly and slow to develop, so can't keep up.
+SUM: Bacteria evolve quickly because they reproduce fast.
+SUM: Mutations make new strains; resistant ones survive antibiotics, reproduce and spread.
+SUM: MRSA is resistant to antibiotics.
+SUM: Use antibiotics only when needed, finish the course and restrict farm use.
+SUM: New antibiotics are costly and slow, so unlikely to keep up with resistance.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.7 "Resistant bacteria" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: World Health Organization, "Antimicrobial resistance" fact sheet | guidance | 2026-12-06 | https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance
+SRC: NHS, "Antibiotic resistance" | guidance | 2026-12-06 | https://www.nhs.uk/conditions/antibiotics/antibiotic-antimicrobial-resistance/
+
+## Classification and the Linnaean system
+TIER: AI-checked
+S: There are around nine million species on Earth. To make sense of them, biologists sort them into groups. This lesson explains the system Carl Linnaeus devised in the 1700s, its seven levels from kingdom to species, and the two-part Latin names used for every species.
+LV: GCSE · Foundation and Higher
+O: Describe how Linnaeus classified living things by their structure and characteristics
+O: Name the seven levels of the Linnaean system, in order
+O: Use the binomial system and other information to show understanding of the Linnaean system
+REQ: aqa-gcse-biology:4.6.4.a @1
+REQ: aqa-gcse-biology:4.6.4.b @2,3
+REQ: aqa-gcse-biology:4.6.4.c @3
+PRE: Fossils and the evidence for evolution
+H: Sorting life into groups @1
+HOOK: A "robin" in Britain and a "robin" in North America are completely different birds. Without an agreed naming system, scientists in different countries could spend years arguing about animals that turn out not to be the same at all.
+P: **Classification** means sorting living things into **groups**. Traditionally, organisms were grouped according to their **structure** and **characteristics**: features you can see, such as whether an animal has a backbone, feathers or fur, or whether a plant has flowers.
+P: The system most used was developed in the 1700s by the Swedish scientist **Carl Linnaeus**. He sorted organisms into large groups, then split each group into smaller and smaller ones, based on the features they share. He relied on external features; later, microscopes and chemical analysis added new evidence.
+D: bio-gcse-classify-evidence
+!: "Linnaeus used DNA to classify organisms." DNA was unknown until the 20th century. Linnaeus used only features he could see.
+M1@1: What did Linnaeus use to classify organisms? | Their structure and characteristics | Their DNA base sequences in cells | Their chemical reactions inside cells | Their record in fossils only | Linnaeus grouped living things by observable features such as body structure.
+K: **Classification**: sorting organisms into **groups**. **Carl Linnaeus** grouped them by their **structure** and **characteristics**.
+H: The seven levels @2
+P: Linnaeus's system has seven levels, from the largest group to the smallest:
+- **Kingdom**: e.g. the animal kingdom.
+- **Phylum**: e.g. chordates, animals with a nerve cord (nearly all with a backbone).
+- **Class**: e.g. mammals.
+- **Order**: e.g. carnivores.
+- **Family**: e.g. the cat family.
+- **Genus**: e.g. *Panthera*, the big cats that roar.
+- **Species**: e.g. the lion.
+P: Each level contains **fewer** kinds of organism than the one above it, and the organisms in it share **more** features. Organisms in the same species are the most similar of all: they can breed together to produce fertile offspring.
+D: bio-gcse-linnaeus-levels
+P: A memory aid for the order: **K**ing **P**hilip **C**ame **O**ver **F**or **G**ood **S**oup.
+SEQ2@2: Put the Linnaean levels in order, from largest to smallest. | Kingdom ; Phylum ; Class ; Order ; Family ; Genus ; Species | King Philip Came Over For Good Soup.
+M2@2: Which level contains the fewest kinds of organism? | Species | Kingdom | Family | Class | Groups get smaller at each level; a species is the smallest.
+K: **Kingdom → phylum → class → order → family → genus → species**. Lower levels hold **fewer**, **more similar** organisms.
+H: Two-part names @3
+P: Every species is given a scientific name using the **binomial system** ("two names"):
+- The first part is the **genus**, written with a capital letter.
+- The second part is the **species**, written in lower case.
+- Both are in Latin and printed in *italics* (or underlined when handwritten).
+P: For example, the lion is ***Panthera leo***, the tiger is ***Panthera tigris*** and the leopard is ***Panthera pardus***. Sharing the genus *Panthera* shows they are closely related. The pet cat, ***Felis catus***, is in a different genus.
+D: bio-gcse-binomial-names
+P: Binomial names are the **same in every language**, so scientists everywhere know exactly which organism is meant, unlike common names such as "robin".
+X: The wolf is *Canis lupus*, the coyote is *Canis latrans* and the red fox is *Vulpes vulpes*.
+> The wolf and coyote share the genus *Canis*, so they are more closely related to each other than either is to the fox.
+> All three are in the dog family, so they also share family, order, class, phylum and kingdom.
+> The fox is in a different genus, *Vulpes*.
+!: "Two organisms in the same genus are the same species." A genus can hold several species; lions and tigers are both *Panthera*, but they are different species.
+M3@3: The brown bear is Ursus arctos. What is its genus? | Ursus | arctos | Ursidae | Mammalia | In a binomial name, the first part (with a capital letter) is the genus.
+SA3@3: Explain how you can tell from their scientific names that Panthera leo and Panthera tigris are closely related. | Both names start with the same genus, Panthera. Organisms in the same genus share more features than those in different genera, so the lion and tiger are closely related, though they are different species. | Same genus, Panthera ; Same genus means many shared features ; Different second name means different species
+K: **Binomial system**: **genus** (capital) + **species** (lower case), in italics, e.g. ***Panthera leo***. The same genus means **closely related**.
+EXAM2#biology-u15-69-e1@3: Explain the advantage of using binomial names rather than common names. | 2 | Binomial names are the same in every country and language, whereas common names vary. So scientists everywhere know exactly which organism is meant. | Binomial names are the same in every language or country ; → So there is no confusion about which organism is meant | Saying binomial names are shorter ; Saying common names are in Latin ; Not explaining the benefit |  | Accept an example of a confusing common name as part of the explanation.
+EXAM3#biology-u15-69-e2@2: Name the levels of the Linnaean system between kingdom and genus, in order. | 3 | Phylum, then class, then order, then family. | Phylum then class ; Then order ; Then family | Including species or kingdom ; Putting order before class ; Missing a level |  | Three marks for all four in the correct order; two for one error; one for two errors.
+EV: established | Carl Linnaeus introduced consistent binomial nomenclature in Species Plantarum (1753) and Systema Naturae (10th edition, 1758).
+EV: established | Scientific names are governed by international codes of nomenclature so that each species has one accepted name worldwide.
+T: Classification | Sorting living things into groups
+T: Binomial system | Naming a species with two parts: genus then species
+T: Genus | A group of closely related species; the first part of a binomial name
+T: Species | The smallest group; organisms that can breed to give fertile offspring
+T: Kingdom | The largest group in the Linnaean system
+Q: Who developed the traditional system of classification? | Carl Linnaeus.
+Q: What did he base groups on? | Structure and characteristics.
+Q: List the seven levels from largest to smallest. | Kingdom, phylum, class, order, family, genus, species.
+Q: Which two levels make up a binomial name? | Genus and species.
+Q: How is a binomial name written? | Genus with a capital letter, species lower case, in italics.
+Q: Why are the lion and tiger closely related? | They share the genus Panthera.
+SUM: Linnaeus classified living things by structure and characteristics.
+SUM: Levels: kingdom, phylum, class, order, family, genus, species.
+SUM: Lower levels contain fewer, more similar organisms.
+SUM: Binomial names give genus then species, e.g. Panthera leo.
+SUM: Binomial names are the same worldwide, avoiding confusion.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.4 "Classification of living organisms" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 20.1 "Organizing Life on Earth": taxonomic levels and binomial nomenclature | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth
+SRC: Natural History Museum, London, "What is taxonomy?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/what-is-taxonomy.html
+
+## New models of classification
+TIER: AI-checked
+S: Linnaeus could only sort organisms by what he could see. Better microscopes and chemical analysis of DNA changed that. This lesson explains how new evidence led to Carl Woese's three-domain system, and how evolutionary trees show the relationships between living and extinct organisms.
+LV: GCSE · Foundation and Higher
+O: Describe how improvements in microscopes and biochemistry led to new models of classification
+O: Describe the three-domain system and what each domain contains
+O: Interpret evolutionary trees and explain the data they are built from
+REQ: aqa-gcse-biology:4.6.4.d @1
+REQ: aqa-gcse-biology:4.6.4.e @1
+REQ: aqa-gcse-biology:4.6.4.f @2
+REQ: aqa-gcse-biology:4.6.4.g @3
+PRE: Classification and the Linnaean system
+H: New evidence, new groups @1
+HOOK: In 1977, Carl Woese compared a molecule found in every cell. Some "bacteria" from hot springs and salty lakes turned out to be as different from ordinary bacteria as bacteria are from humans.
+P: Linnaeus grouped organisms by external features he could see. As **biology developed**, scientists found new kinds of evidence, and **classification systems changed** to match:
+- **Microscopes improved**, especially the electron microscope, so scientists could study **internal structures** of cells, such as whether a cell has a nucleus.
+- Understanding of **biochemical processes** grew. Scientists could compare the chemicals inside cells, such as the base sequence of DNA and RNA, and the proteins they make.
+P: This evidence showed that some organisms that **looked** similar were not closely related, and some that looked different were. So **new models** of classification were proposed.
+D: bio-gcse-classify-evidence
+!: "A classification system, once made, never changes." Classification is a model that is updated as new evidence appears.
+M1@1: Which development allowed scientists to compare the DNA of organisms? | Chemical analysis of cells | Better hand lenses | Larger collections of fossils | Counting the number of legs | Analysing the chemicals in cells, such as DNA, showed how closely organisms are related.
+K: Better **microscopes** revealed **internal structures**; understanding of **biochemical processes** (e.g. DNA) grew. So **new models** of classification were proposed.
+H: The three-domain system @2
+P: Using evidence from **chemical analysis**, **Carl Woese** developed the **three-domain system** in 1990. A domain is a level above kingdom. Every organism belongs to one of three domains:
+- **Archaea**: primitive bacteria, mostly found in **extreme environments** such as hot springs, salt lakes or deep-sea vents. They look like bacteria but are chemically very different.
+- **Bacteria**: the **true bacteria**, such as those that cause disease or live in soil and in our gut.
+- **Eukaryota**: all organisms whose cells have a **nucleus**: **protists**, **fungi**, **plants** and **animals**.
+D: bio-gcse-three-domains
+MATCH2@2: Match each organism to its domain. | Microbe living in a boiling hot spring = Archaea ; Salmonella in food = Bacteria ; Mushroom = Eukaryota ; Oak tree = Eukaryota | Archaea live in extreme places; true bacteria are bacteria; anything with a nucleus is a eukaryote.
+M2@2: Which domain includes fungi, plants and animals? | Eukaryota | Archaea | Bacteria | Protista | All organisms with a nucleus in their cells belong to the domain Eukaryota.
+K: **Three-domain system** (**Carl Woese**), from **chemical analysis**: **archaea** (primitive bacteria, **extreme environments**), **bacteria** (**true bacteria**), **eukaryota** (**protists**, **fungi**, **plants**, **animals**).
+H: Evolutionary trees @3
+P: **Evolutionary trees** are a method scientists use to show the **relationships** they think exist between organisms. Trees are built from:
+- **current classification data** for **living** organisms, such as DNA and structure;
+- **fossil data** for **extinct** organisms.
+P: To read a tree: the base is a **common ancestor**; organisms whose branches join **more recently** are **more closely related**; a branch that stops before the present represents an **extinct** organism.
+D: bio-gcse-evo-tree
+!: "The organism at the end of the longest branch is the most evolved." Every living species at the tips has been evolving for the same length of time.
+M3@3: What data are used to place extinct organisms on an evolutionary tree? | Fossil data | DNA from living cells | Blood samples | Their binomial names alone | Extinct organisms can only be studied from fossils.
+SA3@3: Suggest why classification based on DNA can differ from classification based on appearance. | Organisms can look similar because they live in similar environments, not because they are closely related. DNA shows how many genetic differences there are, which reflects how recently they shared a common ancestor. So DNA can reveal relationships that appearance hides. | Similar appearance can come from similar environments ; DNA shows genetic similarity ; Reflects how recently they shared a common ancestor
+K: **Evolutionary trees** show how scientists believe organisms are **related**, drawing on **classification data** about living species and **fossil data** for extinct ones.
+EXAM3#biology-u15-70-e1@1: Explain why new models of classification have been proposed since Linnaeus. | 3 | Better microscopes showed internal structures of cells. Chemical analysis of DNA became possible as understanding of biochemical processes improved. So relationships were found that appearance had hidden, and new models were needed. | Better microscopes showed internal structures ; Chemical analysis of DNA became possible ; → So relationships were found that appearance had hidden | Saying Linnaeus used DNA ; Saying new species were invented ; Not linking new evidence to new models |  | The third mark needs the link between new evidence and changing the classification.
+EXAM3#biology-u15-70-e2@2: Describe the three-domain system. | 3 | Carl Woese divided organisms into three domains using evidence from chemical analysis. Archaea are primitive bacteria, mostly found in extreme environments; bacteria are the true bacteria; eukaryota include protists, fungi, plants and animals. | Archaea: primitive bacteria, mostly found in extreme environments ; Bacteria: true bacteria ; Eukaryota: protists, fungi, plants and animals | Naming kingdoms instead of domains ; Saying archaea have a nucleus ; Missing one domain |  | One mark for each correctly described domain.
+EV: established | Carl Woese and colleagues identified the Archaea from ribosomal RNA sequences in 1977 and proposed the three domains Archaea, Bacteria and Eukarya in 1990.
+EV: established | Phylogenetic trees are built from morphological, molecular and fossil data and are revised as new data emerge.
+T: Domain | The highest level of classification, above kingdom
+T: Archaea | Primitive bacteria, mostly found in extreme environments
+T: Eukaryota | Organisms whose cells contain a nucleus: protists, fungi, plants and animals
+T: Evolutionary tree | A diagram showing how scientists believe organisms are related
+Q: What two developments led to new classification models? | Better microscopes and better understanding of biochemical processes.
+Q: Who developed the three-domain system? | Carl Woese.
+Q: What kind of evidence was it based on? | Chemical analysis, such as comparing DNA and RNA.
+Q: Name the three domains. | Archaea, bacteria and eukaryota.
+Q: Where do archaea usually live? | Extreme environments, such as hot springs.
+Q: What data are evolutionary trees built from? | Current classification data for living species, and fossils for extinct ones.
+SUM: Better microscopes and biochemistry gave new evidence about relationships.
+SUM: New evidence led to new models of classification.
+SUM: Carl Woese's three-domain system is based on chemical analysis.
+SUM: Domains: archaea, bacteria and eukaryota.
+SUM: Evolutionary trees use classification data and fossil data to show relationships.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.4 "Classification of living organisms" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: Woese, C. R., Kandler, O. and Wheelis, M. L., "Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya", PNAS 87 (12), 4576–4579 | primary | 1990-06-01 | https://doi.org/10.1073/pnas.87.12.4576
+SRC: OpenStax, Biology 2e, section 20.2 "Determining Evolutionary Relationships" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships
 
 ## Communicable diseases
 TIER: AI-checked
@@ -6466,1416 +8104,4 @@ SUM: Ethene controls fruit ripening during storage and transport.
 SUM: Gibberellins end seed dormancy, promote flowering and increase fruit size.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.4.2 "Use of plant hormones" (biology only, Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses", Growth Responses: synthetic auxins as herbicides; auxin as a rooting hormone for cuttings; gibberellins break dormancy and enlarge grapes; growers control ripening with ethylene | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
-
-## Sexual and asexual reproduction
-TIER: AI-checked
-S: Some living things need a partner to reproduce; others can copy themselves. This lesson compares sexual reproduction, where two gametes fuse, with asexual reproduction, where one parent makes identical copies, and weighs up the advantages of each, including organisms such as fungi and strawberries that can do both.
-LV: GCSE · Foundation and Higher
-O: Describe sexual reproduction as the fusion of male and female gametes, and asexual reproduction as one parent making clones
-O: Explain why sexual reproduction produces variation and asexual reproduction doesn't
-O: Evaluate the advantages and disadvantages of sexual and asexual reproduction, including for organisms that use both
-REQ: aqa-gcse-biology:4.6.1.1.b @1
-REQ: aqa-gcse-biology:4.6.1.1.d @1
-REQ: aqa-gcse-biology:4.6.1.1.a @2
-REQ: aqa-gcse-biology:4.6.1.1.c @2
-REQ: aqa-gcse-biology:4.6.1.3.a @3
-REQ: aqa-gcse-biology:4.6.1.3.b @3
-REQ: aqa-gcse-biology:4.6.1.3.c @3
-REQ: aqa-gcse-biology:4.6.1.3.d @3
-PRE: Mitosis and the cell cycle
-H: Two ways to reproduce @1
-HOOK: A single strawberry plant can fill a whole bed with new plants in one summer without ever flowering. Yet it flowers and makes seeds as well. Why would a plant bother with both?
-P: **Sexual reproduction** involves two parents. Each parent makes special sex cells called **gametes**. In animals the male gametes are **sperm** and the female gametes are **eggs**. In flowering plants the male gametes are in **pollen** and the female gametes are **egg cells** inside the flower.
-P: A male and a female gamete join, or **fuse**, in **fertilisation**. The fertilised egg then grows into a new individual.
-P: **Asexual reproduction** needs only **one parent**. No gametes are made and nothing fuses. The parent's cells divide by **mitosis** to make the new individuals, so they are genetically identical to the parent and to each other. Genetically identical offspring are called **clones**.
-D: bio-gcse-sexual-asexual
-!: "Asexual reproduction only happens in simple organisms like bacteria." Many plants, fungi and some animals, such as aphids, can reproduce asexually too.
-M1@1: How many parents are needed for asexual reproduction? | One | Two | Four | None at all | Asexual reproduction needs only one parent, and no gametes are involved.
-MATCH1@1: Match each term to its meaning. | Gamete = A sex cell such as a sperm or an egg ; Fertilisation = The fusion of a male and a female gamete ; Clone = A genetically identical copy ; Pollen = Carries the male gametes of a flowering plant | These are the key words for the two kinds of reproduction.
-K: **Sexual reproduction**: two parents; **gametes** (sperm and egg, or pollen and egg cell) fuse at **fertilisation**. **Asexual reproduction**: one parent, no gametes; cells divide by **mitosis** to make **clones**.
-H: Mixing genetic information @2
-P: Each gamete carries half of a parent's genetic information. When two gametes fuse, information from **two different parents is mixed**. So every offspring gets a new combination, and the offspring differ from each other and from their parents. This difference is called **variation**.
-P: Gametes are made by a special cell division called **meiosis**. Meiosis produces cells that are **not identical** to each other, which adds to the variety. Mitosis, by contrast, produces **identical** cells.
-P: In asexual reproduction there is **no mixing** of genetic information, and only **mitosis** happens. So the offspring are all clones, with no variation between them except any caused by the environment.
-!: "Brothers and sisters look alike because they are clones." Apart from identical twins, brothers and sisters each get a different mix of their parents' genetic information, so they vary.
-M2@2: Why do offspring of sexual reproduction show variation? | Two parents' genetic information mixes | Their cells divide only by mitosis | They have just one parent | Their gametes are all identical | Each offspring gets a new mix of information from two parents, and meiosis makes every gamete different.
-SEQ2@2: Put the steps of sexual reproduction in animals in order. | Each parent makes gametes by meiosis ; A sperm and an egg fuse at fertilisation ; The fertilised egg divides by mitosis ; The new individual grows and develops | Gametes are made, they fuse, and the fertilised egg then grows by mitosis.
-K: Sexual reproduction **mixes** genetic information from two parents, giving **variation**; gametes are made by **meiosis**, which makes non-identical cells. Asexual reproduction involves only **mitosis**, which makes identical cells, so there is no mixing.
-H: Advantages of each @3
-P: **Advantages of sexual reproduction:**
-- It produces **variation** among the offspring.
-- If the environment changes, for example a new disease or a hotter climate, some varied individuals may happen to survive it. They breed and pass on their alleles. This is **natural selection**, and variation gives the species a **survival advantage**.
-- Humans can use variation to speed up selection, choosing the best plants and animals to breed in **selective breeding**, which increases **food production**.
-D: bio-gcse-variation-survival
-P: **Advantages of asexual reproduction:**
-- Only **one parent** is needed.
-- It is more **time and energy efficient**, because the organism doesn't have to find a mate.
-- It is **quicker** than reproducing sexually.
-- **Many identical offspring** can be made quickly when conditions are good.
-P: Each method's advantage is the other's disadvantage. Sexual reproduction is slower, needs a mate and uses more energy. Asexual reproduction gives no variation, so a single new disease or change in conditions could wipe out every clone.
-P: Some organisms **use both methods**, depending on the circumstances:
-- The **malaria parasite** reproduces asexually inside a human, making huge numbers quickly, but reproduces sexually inside the mosquito.
-- Many **fungi** reproduce asexually by releasing **spores**, but they also reproduce sexually, which gives variation.
-- Many plants make **seeds** by sexual reproduction, but also reproduce asexually: strawberry plants send out **runners**, and daffodils form new bulbs as the **bulb** divides.
-D: bio-gcse-both-ways
-P: In the exam you may be given information about an organism you have never met. Use the same ideas: is speed and number most useful, or is variation most useful, in that organism's situation?
-!: "Asexual reproduction is always worse because there is no variation." When conditions are stable and good, making many well-suited copies quickly is a big advantage. That is why many organisms reproduce asexually when conditions suit them.
-M3@3: Which is an advantage of asexual reproduction? | It is faster and needs no mate | It gives variation in the offspring | It mixes genetic information | It helps survival when conditions change | Asexual reproduction is fast, needs only one parent and doesn't require finding a mate.
-SA3@3: Suggest why a strawberry plant reproduces using runners as well as by making seeds. | Runners are a fast way to make many identical new plants nearby, using only one parent, when conditions are good. Seeds come from sexual reproduction, so they give variation, which may help some offspring survive if conditions change. | Runners: quick, one parent, many offspring ; Seeds give variation ; Variation helps survival if conditions change
-K: Sexual: **variation**, so a better chance of **survival** when the environment changes, and **selective breeding** is possible. Asexual: **one parent**, **faster**, saves time and energy, **many offspring** when conditions are good. Some organisms, such as the malaria parasite, fungi and strawberries, use **both**.
-EXAM3#biology-u15-52-e1@2: Compare sexual and asexual reproduction. | 3 | Sexual reproduction needs two parents, but asexual reproduction needs only one. In sexual reproduction gametes fuse, so genetic information is mixed and the offspring vary; in asexual reproduction there are no gametes and only mitosis happens, so the offspring are clones. | Sexual needs two parents but asexual needs only one parent ; Gametes fuse in sexual, none in asexual ; → So sexual gives variation, asexual gives clones | Saying asexual reproduction uses meiosis ; Saying both kinds give variation ; Describing only one kind |  | One mark for each correct comparison; the comparison must cover both kinds.
-EXAM4#biology-u15-52-e2@3: Evaluate the advantages and disadvantages of asexual reproduction for a fungus growing on a large supply of food. | 4 | With plenty of food, asexual reproduction by spores lets the fungus quickly make huge numbers of offspring, and it needs only one parent and no mate, saving time and energy. However, all the offspring are clones with no variation, so if conditions change, for example the food runs out or a new disease appears, they could all die. Many fungi can also reproduce sexually, which gives variation. | Fast, many offspring while food lasts ; Only one parent; no mate needed, saving energy ; No variation, so all could die if conditions change ; → Conclusion linking the method to the conditions, e.g. sexual reproduction is useful when conditions change | Saying asexual reproduction gives variation ; Giving only advantages ; Not linking to the situation |  | Award marks for advantages and disadvantages, and one for a reasoned judgement.
-EV: established | Sexual reproduction combines genetic material from two parents through the fusion of gametes, producing genetically varied offspring; asexual reproduction produces offspring genetically identical to one parent.
-EV: established | Many organisms, including fungi and many plants, can reproduce both sexually and asexually; the malaria parasite reproduces asexually in humans and sexually in mosquitoes.
-T: Gamete | A sex cell: a sperm or egg in animals, or the male and female sex cells of a plant
-T: Fertilisation | The fusion of a male and a female gamete
-T: Clone | An organism that is genetically identical to another
-T: Variation | Differences between individuals of the same species
-T: Asexual reproduction | Reproduction with one parent and no gametes, giving clones
-Q: What fuses in sexual reproduction? | A male and a female gamete.
-Q: What are the gametes in flowering plants? | Pollen (male) and egg cells (female).
-Q: Why are the offspring of asexual reproduction clones? | There is no mixing of genetic information; only mitosis happens.
-Q: Give two advantages of sexual reproduction. | It gives variation, which can help survival when the environment changes; it allows selective breeding.
-Q: Give two advantages of asexual reproduction. | Only one parent is needed; it is faster and makes many offspring.
-Q: Name an organism that reproduces both sexually and asexually. | The malaria parasite, many fungi, strawberries or daffodils.
-SUM: Sexual reproduction: two parents' gametes fuse, mixing genetic information and giving variation.
-SUM: Asexual reproduction: one parent, no gametes, only mitosis, giving clones.
-SUM: Variation helps a species survive when the environment changes, and allows selective breeding.
-SUM: Asexual reproduction is faster and needs no mate, so it suits good, stable conditions.
-SUM: Some organisms, such as malaria parasites, fungi and strawberries, reproduce in both ways.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.1.1 "Sexual and asexual reproduction" and 4.6.1.3 "Advantages and disadvantages of sexual and asexual reproduction" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: OpenStax, Biology 2e, section 11.2 "Sexual Reproduction": advantages of variation; life cycles that alternate asexual and sexual stages | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/11-2-sexual-reproduction
-SRC: OpenStax, Biology 2e, section 43.1 "Reproduction Methods": asexual and sexual reproduction compared | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-1-reproduction-methods
-
-## Meiosis
-TIER: AI-checked
-S: Your body cells have 46 chromosomes each, yet you grew from one cell made when a sperm met an egg. If each of those had 46 too, you would have 92. This lesson explains how meiosis gives gametes half the usual number of chromosomes, how fertilisation restores it, and how the embryo then grows by mitosis.
-LV: GCSE · Foundation and Higher
-O: Describe how cells in the reproductive organs divide by meiosis to form four genetically different gametes
-O: Explain how meiosis halves the chromosome number and fertilisation restores it
-O: Compare meiosis with mitosis
-REQ: aqa-gcse-biology:4.6.1.2.b @1
-REQ: aqa-gcse-biology:4.6.1.2.c @1
-REQ: aqa-gcse-biology:4.6.1.2.a @2
-REQ: aqa-gcse-biology:4.6.1.2.d @2
-PRE: Sexual and asexual reproduction
-PRE: Chromosomes
-H: How meiosis makes gametes @1
-HOOK: Two children of the same parents can have different eye colours, hair and heights. How can the same two people make children who are all different?
-P: Body cells hold their **chromosomes** in **pairs**: one chromosome of each pair came from the mother and one from the father. Humans have 23 pairs, 46 chromosomes in all.
-P: In the **reproductive organs**, the ovaries and testes in humans, and the anthers and ovaries of flowers, some cells divide by a special kind of cell division called **meiosis** to make **gametes**.
-P: In meiosis:
-- first, the cell makes **copies** of its genetic information, so each chromosome is copied;
-- then the cell **divides twice**, giving **four gametes**;
-- each gamete has a **single set** of chromosomes: one chromosome from each pair, so half the normal number;
-- every gamete is **genetically different** from the others, because the chromosomes are shared out in different combinations.
-D: bio-gcse-meiosis
-!: "Meiosis makes two cells, like mitosis." Meiosis involves two divisions, so one cell makes four gametes.
-M1@1: How many gametes does one cell make by meiosis? | Four | Two | One | Eight | The cell divides twice, giving four gametes.
-MS1@1: Which statements about meiosis are true? | It happens in the reproductive organs ; The cell divides twice ; The gametes are all genetically different | It makes two identical body cells ; It happens all over the body for growth ; Each gamete has the full number of chromosomes | Meiosis happens in reproductive organs; two divisions give four different gametes, each with half the chromosomes.
-K: In the **reproductive organs**, **meiosis** makes **gametes**: the genetic information is **copied**, then the cell **divides twice**, giving **four** gametes. Each has a **single set** of chromosomes and is **genetically different**.
-H: Halving and restoring the number @2
-P: A human body cell has 46 chromosomes. Because meiosis gives each gamete one chromosome from each pair, a human sperm has **23** chromosomes and a human egg has **23**.
-P: At **fertilisation** a sperm and an egg fuse. Their chromosomes come together: 23 + 23 = **46**, so the fertilised egg has the **normal number** again, in 23 pairs. Half its chromosomes came from each parent.
-P: If gametes weren't made by meiosis, the number of chromosomes would double in every generation. Halving it in the gametes keeps it the same from one generation to the next.
-P: The fertilised egg then divides by **mitosis**: one cell becomes two, then four, then many, all with 46 chromosomes. As the **embryo** develops, its cells **differentiate** into the specialised cells it needs, such as nerve and muscle cells.
-D: bio-gcse-fertilisation
-X: A dog's body cells have 78 chromosomes. How many chromosomes are in a dog's sperm, and how many in the fertilised egg?
-> Meiosis halves the number in gametes: 78 ÷ 2 = 39 in each sperm.
-> Fertilisation adds the sperm's and egg's chromosomes: 39 + 39 = 78 in the fertilised egg.
-!: "Fertilisation doubles the number of chromosomes, so the baby has more than its parents." The gametes each have half the number, so fertilisation just restores the normal number.
-NUM1@2: A pea plant's body cells have 14 chromosomes. How many chromosomes are in each of its gametes? | 7 | 0 | chromosomes | Meiosis halves the number: 14 ÷ 2 = 7.
-M2@2: Why must gametes have half the normal number of chromosomes? | So fertilisation restores the normal number | So the embryo can divide by mitosis | So the gametes are identical | So they can swim faster to the egg | Each gamete carries half, and fertilisation brings two halves together to make the full number again.
-K: **Meiosis halves** the chromosome number: human gametes have **23**. **Fertilisation restores** it: 23 + 23 = **46**. The new cell divides by **mitosis**, and as the **embryo** develops its cells **differentiate**.
-H: Mitosis and meiosis compared @3
-P: Mitosis and meiosis are both kinds of cell division, but they do different jobs:
-- **Mitosis** happens all over the body, for growth and repair, and in asexual reproduction. One division gives **two** cells, each with the **full number** of chromosomes, **genetically identical** to the parent cell.
-- **Meiosis** happens only in the reproductive organs, to make gametes. Two divisions give **four** cells, each with **half** the number, all **genetically different**.
-D: bio-gcse-mitosis-meiosis
-!: "Meiosis is just mitosis that happens twice." The second division doesn't copy the chromosomes again, so the number is halved, and the cells made are all different, unlike the identical cells of mitosis.
-M3@3: A cell divides once to make two cells with the full number of chromosomes. Which kind of division is this? | Mitosis | Meiosis | Fertilisation | Differentiation | One division giving two cells with the full number is mitosis.
-SA3@3: Compare the cells produced by mitosis with those produced by meiosis. | Mitosis makes two cells that are genetically identical and have the full number of chromosomes. Meiosis makes four cells that are genetically different and have half the number of chromosomes. | Mitosis: two cells, meiosis: four ; Mitosis: identical, meiosis: different ; Mitosis: full number, meiosis: half
-K: **Mitosis**: growth and repair; **two identical** cells with the **full** number. **Meiosis**: gametes; **four different** cells with **half** the number.
-EXAM3#biology-u15-53-e1@2: Explain how meiosis and fertilisation keep the number of chromosomes the same from one generation to the next. | 3 | Meiosis halves the number of chromosomes, so each gamete has one chromosome from each pair: 23 in humans. At fertilisation two gametes fuse, so their chromosomes add together to restore the full number, 46. Without the halving, the number would double every generation. | Meiosis halves the number in gametes ; Fertilisation joins two gametes ; → So the full number is restored (23 + 23 = 46) | Saying fertilisation halves the number ; Saying gametes have 46 chromosomes ; Not linking meiosis to fertilisation |  | Credit any correct numerical example.
-EXAM3#biology-u15-53-e2@1: Describe what happens when a cell in the testes divides to form sperm cells. | 3 | The cell divides by meiosis. First the genetic information is copied. Then the cell divides twice, forming four sperm cells, each with a single set of chromosomes, and each genetically different from the others. | The genetic information is copied first ; The cell divides twice, forming four sperm cells ; Each has a single set of chromosomes and is genetically different | Saying it divides by mitosis ; Saying two cells are made ; Saying the sperm are identical |  | Award one mark for each of any three correct points about meiosis.
-EV: established | Meiosis is a cell division that produces gametes with half the chromosome number of the parent cell; fertilisation restores the full number.
-EV: established | Meiosis involves one round of DNA replication followed by two divisions, producing four genetically different cells.
-T: Meiosis | Cell division in reproductive organs that makes four genetically different gametes with half the number of chromosomes
-T: Mitosis | Cell division that makes two genetically identical cells with the full number of chromosomes
-T: Embryo | The early stage of a new organism, growing from the fertilised egg by mitosis
-Q: Where does meiosis happen? | In the reproductive organs.
-Q: How many chromosomes are in a human gamete? | 23.
-Q: What does fertilisation do to the chromosome number? | Restores it to the full number, 46 in humans.
-Q: How does the fertilised egg grow into an embryo? | It divides by mitosis, and the cells then differentiate.
-Q: Name two differences between the cells made by mitosis and meiosis. | Mitosis: two, identical, full number. Meiosis: four, different, half the number.
-SUM: Meiosis in the reproductive organs copies the genetic information, then divides twice to make four different gametes.
-SUM: Each gamete has a single set of chromosomes: half the normal number.
-SUM: Fertilisation restores the full number; the fertilised egg then divides by mitosis and its cells differentiate.
-SUM: Mitosis makes two identical cells with the full number; meiosis makes four different cells with half.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.1.2 "Meiosis" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: OpenStax, Biology 2e, section 11.1 "The Process of Meiosis": one round of replication and two divisions give four haploid cells; fertilisation restores the diploid number | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis
-
-## DNA and the genome
-TIER: AI-checked
-S: Every cell in your body carries a set of instructions about two metres long, folded into a nucleus far too small to see. This lesson describes DNA as a double helix of nucleotides, explains how three bases code for one amino acid, and asks why reading the whole human genome matters for medicine.
-LV: GCSE · Foundation and Higher (DNA structure: biology only)
-O: Describe DNA as a polymer of two strands in a double helix, found in chromosomes, and define a gene and the genome
-O: Describe DNA as made of nucleotides, each with a sugar, a phosphate and one of four bases
-O: Explain how the order of bases codes for the order of amino acids in a protein, and discuss the importance of the human genome
-REQ: aqa-gcse-biology:4.6.1.4.b @1
-REQ: aqa-gcse-biology:4.6.1.4.c @1
-REQ: aqa-gcse-biology:4.6.1.4.a @1,2
-REQ: aqa-gcse-biology:4.6.1.5.a @2
-REQ: aqa-gcse-biology:4.6.1.5.b @2
-REQ: aqa-gcse-biology:4.6.1.5.d @2
-REQ: aqa-gcse-biology:4.6.1.5.e @2
-REQ: aqa-gcse-biology:4.6.1.5.c @3
-REQ: aqa-gcse-biology:4.6.1.4.d @3
-REQ: aqa-gcse-biology:4.6.1.4.e @3
-PRE: Chromosomes
-H: DNA, genes and chromosomes @1
-HOOK: If you unwound all the DNA in one of your cells and laid it end to end, it would stretch about two metres. How does it fit, and how does it carry instructions?
-P: In the **nucleus** of a cell, the genetic material is a chemical called **DNA**, which is a **polymer**: a very long molecule made of many repeating units. It is made of **two strands** twisted round each other in a spiral called a **double helix**.
-P: The DNA is packed into structures called **chromosomes**. Each chromosome is one very long molecule of DNA, coiled up tightly.
-P: A **gene** is a short section of DNA on a chromosome. Every gene holds the code for one particular order of amino acids, which join together to make a **specific protein**: the gene **codes for** that protein. Proteins include enzymes, hormones and structural proteins such as collagen.
-D: bio-gcse-cell-to-gene
-!: "A gene is a whole chromosome." A chromosome carries hundreds or thousands of genes; each gene is just one small section of its DNA.
-M1@1: What is a gene? | A small section of DNA that codes for a protein | A whole chromosome found in the nucleus | The full set of DNA in an organism | A pair of matching chromosomes in a cell | A gene is a short section of DNA on a chromosome that codes for one protein.
-SEQ1@1: Put these in order from largest to smallest. | Nucleus ; Chromosome ; Gene ; Base | The nucleus holds chromosomes, each chromosome carries many genes, and each gene is a sequence of bases.
-K: **DNA** is a **polymer** of **two strands** in a **double helix**, packed into **chromosomes** in the **nucleus**. A **gene** is a short section of DNA that codes for a sequence of amino acids, making a **specific protein**.
-H: The structure of DNA @2
-P: DNA is a polymer made of repeating units called **nucleotides**. Each nucleotide has three parts:
-- a **sugar**, the same in every nucleotide;
-- a **phosphate** group, also the same in every nucleotide;
-- a **base**, attached to the sugar; there are four different bases.
-P: The four bases are **A**, **C**, **G** and **T**. Because there are four different bases, there are four different nucleotides.
-P: Along each strand the sugars and phosphates alternate, forming a long backbone of **sugar, phosphate, sugar, phosphate**. One base sticks out from each sugar. The bases on one strand link to the bases on the other strand, holding the two strands together like the rungs of a twisted ladder.
-D: bio-gcse-double-helix
-!: "DNA is made of amino acids." DNA is made of nucleotides. Amino acids are what proteins are made of; DNA carries the code for the order they join in.
-M2@2: What makes up one nucleotide? | A sugar, a phosphate and a base | A sugar, an amino acid and a base | Two strands of bases joined together | A phosphate and two different bases | Each nucleotide is a sugar, a phosphate group and one of four bases.
-MATCH2@2: Match each part of DNA to its description. | Base = One of A, C, G or T ; Sugar = Alternates with phosphate in the backbone, with a base attached ; Nucleotide = The repeating unit of the DNA polymer ; Double helix = Two strands twisted together | These are the parts of the DNA molecule.
-K: DNA is a polymer of repeating **nucleotides**. Each nucleotide is a **sugar**, a **phosphate** and one of four **bases**: **A, C, G and T**. The strands have a backbone of alternating sugar and phosphate, with a base attached to each sugar.
-H: The genetic code and the genome @3
-P: The order of the bases along DNA is a code. A group of **three bases** codes for one particular **amino acid**. The order of these groups decides the order in which amino acids are put together, and so which **protein** is made.
-D: bio-gcse-triplet-code
-X: A section of a gene is 18 bases long. How many amino acids does it code for?
-> Three bases code for one amino acid.
-> 18 ÷ 3 = 6, so the section codes for 6 amino acids.
-NUM2@3: A protein is 150 amino acids long. How many bases of its gene code for these amino acids? | 450 | 0 | bases | Each amino acid needs three bases: 150 × 3 = 450.
-P: The **genome** is the entire genetic material of an organism: all of its DNA. Scientists have now studied the **whole human genome**, reading the order of its bases.
-P: Understanding the human genome matters for **medicine**:
-- it helps scientists find the **genes linked to diseases**, such as cancers and inherited disorders;
-- it helps doctors **understand and treat inherited disorders**, and could lead to new treatments;
-- it can show how people's genes affect their response to medicines, so treatments could be chosen to suit each person;
-- it also lets scientists trace **human migration**: how our ancestors spread across the world.
-!: "Knowing the human genome means we can cure every inherited disease." Finding a gene linked to a disease is only a first step. Most characteristics and diseases involve many genes and the environment, and treatments take many years to develop.
-M3@3: What is the genome of an organism? | All of its genetic material | One gene that codes for a protein | The pair of sex chromosomes | The proteins its cells produce | The genome is the entire genetic material of an organism.
-SA3@3: Discuss why studying the human genome is important for medicine. | Knowing the order of bases in the human genome lets scientists find genes linked to diseases, such as inherited disorders and some cancers. This helps doctors understand and diagnose these diseases and may lead to new treatments, or to medicines matched to each person's genes. | Find genes linked to disease ; Helps understand and treat inherited disorders ; May lead to new or personalised treatments
-K: **Three bases** code for one **amino acid**; the base order sets the amino acid order, and so the **protein**. The **genome** is all of an organism's genetic material; studying the **human genome** helps find disease genes and develop treatments.
-EXAM4#biology-u15-54-e1@2: Describe the structure of DNA. | 4 | DNA is a polymer made of two strands twisted into a double helix. It is made of repeating units called nucleotides. Each nucleotide is a sugar and a phosphate with one of four bases, A, C, G or T, attached to the sugar. Each strand has a backbone of alternating sugar and phosphate. | Two strands in a double helix ; A polymer of nucleotides ; Each nucleotide: sugar, phosphate and one of four bases ; Alternating sugar and phosphate backbone | Saying DNA is made of amino acids ; Naming bases wrongly ; Saying DNA has one strand |  | One mark per point, up to four.
-EXAM2#biology-u15-54-e2@3: Explain how a gene controls the protein a cell makes. | 2 | A gene is a sequence of bases on DNA. Each group of three bases codes for one amino acid, so the order of the bases decides the order of the amino acids, which decides which protein is made. | Three bases code for one amino acid ; → So the base order decides the amino acid order, and so the protein | Saying each base codes for a protein ; Saying genes are made of protein ; Leaving out the order |  | One mark for the triplet code, one for the link to the order.
-EV: established | DNA is a double-stranded polymer of nucleotides, each consisting of a deoxyribose sugar, a phosphate group and one of four bases (A, C, G, T).
-EV: established | The sequence of DNA bases, read in groups of three, specifies the sequence of amino acids in a protein; the complete human genome sequence was published in the early 2000s.
-T: DNA | The polymer that carries genetic information: two strands forming a double helix
-T: Gene | A short section of DNA on a chromosome that codes for a particular protein
-T: Genome | The entire genetic material of an organism
-T: Nucleotide | The repeating unit of DNA: a sugar, a phosphate and one base
-T: Double helix | The shape of DNA: two strands twisted round each other
-Q: What shape is a DNA molecule? | A double helix.
-Q: What are the three parts of a nucleotide? | A sugar, a phosphate and a base.
-Q: Name the four bases in DNA. | A, C, G and T.
-Q: How many bases code for one amino acid? | Three.
-Q: Define the genome. | The entire genetic material of an organism.
-Q: Give one reason the human genome is important for medicine. | It helps find genes linked to diseases and develop treatments.
-SUM: DNA is a polymer of two strands in a double helix, packed into chromosomes in the nucleus.
-SUM: Each gene, a short stretch of DNA, codes for a specific protein.
-SUM: DNA is made of nucleotides: a sugar, a phosphate and one of four bases, A, C, G or T.
-SUM: Three bases code for one amino acid, so the order of bases sets the order of amino acids.
-SUM: The genome is all of an organism's genetic material; the human genome helps medicine find and treat disease.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.1.4 "DNA and the genome" and 4.6.1.5 "DNA structure" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: OpenStax, Biology 2e, section 14.2 "DNA Structure and Sequencing": nucleotides of sugar, phosphate and base; the double helix and its sugar-phosphate backbone | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing
-SRC: OpenStax, Biology 2e, section 17.4 "Applying Genomics": using genome information to understand and treat disease | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/17-4-applying-genomics
-
-## Protein synthesis and mutations
-TIER: AI-checked
-S: A change to just one letter of DNA can leave a protein working perfectly, or stop it working at all. This Higher lesson follows how a gene's code is used to build a protein on a ribosome, and explains how changes in DNA, both in genes and in the stretches between them, can change a protein or how much of it is made.
-LV: GCSE · Higher (biology only)
-O: Describe how complementary base pairing holds the two strands of DNA together
-O: Describe simply how a protein is made on a ribosome and folds into its shape
-O: Explain how mutations and variants in coding and non-coding DNA can affect a protein and the phenotype
-REQ: aqa-gcse-biology:4.6.1.5.g @1
-REQ: aqa-gcse-biology:4.6.1.5.i @2
-REQ: aqa-gcse-biology:4.6.1.5.j @2
-REQ: aqa-gcse-biology:4.6.1.5.f @2,3
-REQ: aqa-gcse-biology:4.6.1.5.h @3
-REQ: aqa-gcse-biology:4.6.1.5.k @3
-REQ: aqa-gcse-biology:4.6.1.5.l @3
-REQ: aqa-gcse-biology:4.6.1.5.m @3
-PRE: DNA and the genome
-PRE: Enzymes
-H: Complementary strands @1
-HOOK: The two strands of DNA always match each other exactly. If you know the bases on one strand, you can write down the other. Why is that so useful to a cell?
-P: The two strands of DNA are **complementary**: each base on one strand links to a particular base opposite it on the other strand.
-- **C** always links to **G**.
-- **T** always links to **A**.
-P: So if one strand reads ATGC, the strand opposite reads TACG. This matching is what lets a cell make exact copies of its DNA, and use one strand as a pattern for making proteins.
-X: One strand of DNA reads CATTGA. Write the complementary strand.
-> C links to G, A to T, T to A, T to A, G to C and A to T.
-> The complementary strand reads GTAACT.
-!: "A pairs with C because they are next to each other in the alphabet." The pairs are fixed by the shapes of the bases: A always pairs with T, and C always pairs with G.
-M1@1: Which base links to G on the opposite DNA strand? | C | A | T | G | In complementary strands C always links to G, and T to A.
-K: The DNA strands are **complementary**: **C** always links to **G**, and **T** to **A**.
-H: Making a protein @2
-P: The DNA stays in the nucleus, but proteins are made on **ribosomes** in the cytoplasm. A simple description of **protein synthesis**:
-- A copy of the gene's base sequence is made in the **nucleus**. This copy is the **template**.
-- The template moves out of the nucleus to a **ribosome**.
-- **Carrier molecules** bring specific **amino acids** to the ribosome. Each carrier matches a particular group of three bases on the template, so the amino acids are added to the growing chain **in the correct order**.
-- When the chain is complete it **folds** up into a **unique shape**.
-D: bio-gcse-protein-synthesis
-P: The shape of a **protein** is what lets it do its job. Its shape lets an **enzyme** fit its substrate, a **hormone** fit its receptors, and structural proteins such as **collagen** form strong fibres in the body. The shape depends on the order of the amino acids, which depends on the order of bases in the gene.
-!: "Proteins are made in the nucleus, where the DNA is." The DNA stays in the nucleus, but a template copy leaves it, and the protein is built on ribosomes in the cytoplasm.
-M2@2: Where in a cell are proteins made? | On ribosomes | In the nucleus | On the cell membrane | In the vacuole | A template carries the code to ribosomes in the cytoplasm, where amino acids are joined.
-SEQ2@2: Put the steps of protein synthesis in order. | A template copy of the gene is made in the nucleus ; The template moves to a ribosome ; Carrier molecules bring amino acids in the right order ; The finished chain folds into its shape | The gene is copied, the copy goes to a ribosome, amino acids are joined in order, then the chain folds.
-K: A **template** copy of the gene goes from the **nucleus** to a **ribosome**. **Carrier molecules** bring **amino acids** in the order the template sets. The finished chain **folds** into a unique shape that lets it work as an **enzyme**, a **hormone** or a structural protein such as **collagen**.
-H: Mutations and genetic variants @3
-P: A **mutation** is a change in the DNA. Mutations **happen all the time**. Most have **no effect** on the protein, or change it so slightly that it still looks and works the same, for example when the changed base still codes for the same amino acid.
-P: A few mutations change one or more amino acids so that the protein folds into a **different shape**:
-- an **enzyme** may change shape so its **active site** no longer fits the **substrate**, so it stops working;
-- a **structural protein**, such as collagen, may lose its **strength**.
-D: bio-gcse-mutation-shape
-P: Changes like these are called **genetic variants**. A variant in **coding DNA**, the part of a gene that codes for a protein, can change how **active** the protein is.
-P: Not all DNA codes for proteins. **Non-coding DNA** includes stretches that act like switches, turning genes **on and off**. A variant in non-coding DNA doesn't change the protein itself, but it can change **how genes are expressed**: whether a gene is used, and how much of its protein is made.
-D: bio-gcse-gene-switch
-P: Either kind of variant can change the **phenotype**, the characteristics an organism shows.
-!: "All mutations are harmful." Most mutations have no effect, and a few are useful. Only a few change a protein in a way that causes harm.
-M3@3: A mutation changes one base in a gene for an enzyme. Why might the enzyme stop working? | Its active site changes shape | It is made in the nucleus | The enzyme gets bigger | Its substrate changes shape | A different amino acid can change how the protein folds, so the active site no longer fits the substrate.
-MS3@3: Which statements about mutations and variants are true? | Most mutations do not change the protein ; A variant in non-coding DNA can switch a gene off ; A mutation can change the shape of a protein | Every mutation makes a protein useless ; Non-coding DNA codes for enzymes ; Mutations only happen in old cells | Most mutations have no effect; some change a protein's shape; non-coding variants change gene expression.
-SA3@3: Explain how a change in one base of a gene could stop a structural protein such as collagen from working. | The change alters a group of three bases, so a different amino acid may be added to the chain. The protein then folds into a different shape. A structural protein with the wrong shape may lose its strength. | One base change alters a triplet ; A different amino acid in the chain ; The protein folds into a different shape ; So it may lose its strength
-K: **Mutations** happen continuously; most don't change the protein. A few change its **shape**: an **enzyme's active site** may not fit its **substrate**, or a structural protein may lose strength. Variants in **coding DNA** change protein activity; variants in **non-coding DNA** change **how genes are expressed**.
-EXAM4#biology-u15-55-e1@3: Explain how a change in the structure of DNA can result in an enzyme that does not work. | 4 | A mutation changes the sequence of bases in the gene. This can change a group of three bases, so a different amino acid is added to the protein chain. The chain then folds into a different shape. The active site has a different shape, so the substrate no longer fits and the enzyme cannot catalyse the reaction. | Base sequence changes ; Different amino acid added ; → Protein folds into a different shape ; → Active site no longer fits the substrate | Saying the substrate changes shape ; Saying all mutations stop proteins working ; Leaving out the folding step |  | One mark for each linked step.
-EXAM3#biology-u15-55-e2@2: Describe how a protein is made in a cell. | 3 | A template copy of the gene is made in the nucleus and moves to a ribosome. Carrier molecules bring specific amino acids, which are added to the growing chain in the order set by the template. The finished chain folds into its unique shape. | Template of the gene goes to a ribosome ; Carrier molecules bring amino acids in the right order ; The chain folds into a unique shape | Saying proteins are made in the nucleus ; Saying DNA leaves the nucleus ; Leaving out the order |  | Award one mark for each of any three correct steps of protein synthesis.
-EV: established | In DNA, adenine pairs with thymine and cytosine pairs with guanine; proteins are synthesised on ribosomes, with transfer molecules bringing amino acids in the order specified by a messenger copy of the gene.
-EV: established | Most mutations are neutral; some alter protein structure and function, and variants in non-coding regulatory DNA can change gene expression.
-T: Complementary | Matching: in DNA, C links to G and T links to A
-T: Ribosome | The part of a cell where proteins are made
-T: Mutation | A change in the DNA
-T: Non-coding DNA | DNA that doesn't code for a protein; some of it switches genes on and off
-T: Gene expression | Whether a gene is used to make its protein, and how much
-Q: Which bases link together in DNA? | C with G, and T with A.
-Q: Where are proteins made? | On ribosomes.
-Q: What do carrier molecules do? | Bring specific amino acids to the ribosome in the right order.
-Q: Why does a protein's shape matter? | It lets the protein do its job, for example as an enzyme.
-Q: How can a variant in non-coding DNA affect an organism? | It can switch genes on or off, changing how genes are expressed.
-SUM: The DNA strands are complementary: C with G, and T with A.
-SUM: A template of the gene goes to a ribosome, where carrier molecules bring amino acids in order.
-SUM: The finished chain folds into a unique shape, which lets it work as an enzyme, hormone or structural protein.
-SUM: Most mutations don't change the protein, but a few change its shape, so it may not work.
-SUM: Variants in non-coding DNA can change how genes are switched on and off.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.1.5 "DNA structure" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: OpenStax, Biology 2e, section 15.5 "Ribosomes and Protein Synthesis": amino acids are brought to the ribosome and joined in the order set by the template | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis
-SRC: OpenStax, Biology 2e, section 16.1 "Regulation of Gene Expression": genes are switched on and off by regulatory regions of DNA | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/16-1-regulation-of-gene-expression
-
-## Genetic inheritance
-TIER: AI-checked
-S: Two brown mice can have a white baby. This lesson explains the words geneticists use, from alleles to phenotype, then shows how to use a Punnett square to predict the offspring of a cross, express the result as a ratio or probability, and read a family tree.
-LV: GCSE · Foundation and Higher
-O: Explain what is meant by allele, gene, chromosome, gamete, dominant and recessive, heterozygous and homozygous, phenotype and genotype
-O: Complete and interpret Punnett squares, and express outcomes as ratios, proportions and probabilities
-O: Extract and interpret information from family trees, and recall that most characteristics depend on many genes
-REQ: aqa-gcse-biology:4.6.1.6.a @1
-REQ: aqa-gcse-biology:4.6.1.6.b @1
-REQ: aqa-gcse-biology:4.6.1.6.c @1
-REQ: aqa-gcse-biology:4.6.1.6.d @1
-REQ: aqa-gcse-biology:4.6.1.6.e @1
-REQ: aqa-gcse-biology:4.6.1.6.h @2
-REQ: aqa-gcse-biology:4.6.1.6.i @2,3
-REQ: aqa-gcse-biology:4.6.1.6.j @2
-REQ: aqa-gcse-biology:4.6.1.6.f @3
-REQ: aqa-gcse-biology:4.6.1.6.g @3
-PRE: Meiosis
-PRE: DNA and the genome
-H: The language of inheritance @1
-HOOK: Two brown mice mate and one of their babies has white fur. Where did the white come from, if neither parent is white?
-P: A **gamete** is a sex cell. A **chromosome** is a long molecule of DNA carrying many genes. A **gene** is a short section of DNA that codes for a protein. Body cells have chromosomes in pairs, so they have two copies of each gene.
-P: A few characteristics depend on just one gene, a **single gene**. Examples are **fur colour in mice** and, in humans, **red-green colour blindness**. A gene can come in different forms called **alleles**. For mouse fur, one allele gives brown fur and another gives white fur.
-P: The alleles an organism has make up its **genotype**, written with letters, such as Bb. The alleles work at the level of molecules, through the proteins they code for, to produce the characteristic you see: the **phenotype**, such as brown fur.
-P: A **dominant** allele shows its effect whenever it is present, even as a single copy. It is shown by a capital letter, such as B for brown. A **recessive** allele only shows when there are **two copies** of it, with no dominant allele. It is shown by a small letter, such as b for white.
-P: If both alleles are the same, such as BB or bb, the organism is **homozygous** for that characteristic. If they are different, Bb, it is **heterozygous**.
-D: bio-gcse-allele-types
-!: "A dominant allele is more common than a recessive one." Dominant only means it is expressed when present. A dominant allele can be rare, as the allele for polydactyly is.
-M1@1: A mouse has the genotype Bb. B (brown) is dominant to b (white). What is its phenotype? | Brown fur | White fur | Patches of each colour | Pale brown fur | The dominant allele B is expressed even with only one copy, so the mouse is brown.
-MATCH1@1: Match each term to its meaning. | Allele = A different form of a gene ; Genotype = The alleles an organism has ; Phenotype = The characteristic that is shown ; Heterozygous = Having two different alleles ; Homozygous = Having two identical alleles | These are the words used to describe inheritance.
-K: **Alleles** are forms of a gene. **Genotype**: the alleles present; **phenotype**: the characteristic shown. **Dominant** alleles are expressed with one copy; **recessive** only with two. **Homozygous**: two the same; **heterozygous**: two different.
-H: Punnett squares @2
-P: A **genetic cross** predicts the offspring of two parents. A **Punnett square** sets it out:
-- write the genotypes of the two **parents**;
-- each parent's **gametes** carry one allele of each pair, so write each parent's possible gametes along one side of the square;
-- fill in each box by combining the allele above it with the allele beside it: each box is a possible **offspring** genotype;
-- then work out the phenotype for each box.
-P: Each box is **equally likely**, so with four boxes each has a probability of 1 in 4.
-D: bio-gcse-monohybrid
-X: Two brown mice, both Bb, are crossed. What proportion of the offspring are expected to be white?
-> Each parent makes gametes B and b.
-> The four boxes are BB, Bb, Bb and bb.
-> Only bb is white, so 1 out of 4 boxes is white.
-> The ratio is 3 brown : 1 white, and the probability of a white mouse is 1 ÷ 4 = 0.25, or 25%.
-P: You can express the outcome as a **ratio** (3 : 1), a **fraction** (1/4), a **proportion** (0.25) or a **percentage** (25%). It is only a **probability**: in a real litter of four, you might get two white mice or none, just as tossing a coin twice doesn't always give one head and one tail.
-!: "If a litter of four has one white mouse, the next litter must also have one." Each offspring is a separate chance. The 3 : 1 ratio is what you expect on average over many offspring.
-NUM1@2: A Bb mouse is crossed with a bb mouse. What percentage of the offspring are expected to be white? | 50 | 0 | % | Gametes B, b and b, b give Bb, Bb, bb, bb. Two of four are bb: 2 ÷ 4 × 100 = 50%.
-M2@2: Two heterozygous pea plants, Tt, are crossed. T (tall) is dominant. What is the expected ratio of tall to short plants? | 3 tall : 1 short | 1 tall : 1 short | 1 tall : 3 short | 2 tall : 2 short | The boxes are TT, Tt, Tt and tt: three tall to one short.
-K: In a **Punnett square**, each parent's **gametes** go along the sides and each box is a possible **offspring**, all **equally likely**. Express results as a **ratio**, fraction, proportion or percentage; they are **probabilities**, not certainties.
-H: Family trees and many genes @3
-P: A **family tree** shows how a characteristic passes through generations of a family. Squares are males, circles are females, and shaded symbols show people with the characteristic. A horizontal line joins two parents, and a vertical line leads down to their children.
-P: Family trees let you work out alleles. If two **unaffected** parents have an **affected** child, the allele for the characteristic must be **recessive**: each parent must carry one copy without showing it, and the child inherited one copy from each.
-D: bio-gcse-family-tree
-P: Single-gene characteristics are useful for learning genetics, but they are unusual. **Most characteristics** come from **multiple genes interacting**, not from one gene alone. Height, skin colour and eye colour are all controlled by many genes, as well as being affected by the environment. That is why simple Punnett square predictions only work for a few characteristics.
-!: "Eye colour is controlled by one gene, with brown dominant to blue." Eye colour is affected by several genes. A simple one-gene cross can't predict it reliably.
-M3@3: Two unaffected parents have a child with an inherited disorder. What does this show about the allele that causes it? | It is recessive | It is dominant | It is on the Y chromosome | It is caused by the environment | Each parent must carry the allele without showing it, so it is recessive.
-SA3@3: Explain why most human characteristics can't be predicted with a single Punnett square. | Most characteristics, such as height, are controlled by many genes interacting, not one gene. They are also affected by the environment. A Punnett square only follows one gene, so it can't predict these characteristics. | Most characteristics are controlled by many genes ; Environment also affects them ; A Punnett square follows only one gene
-K: In a **family tree**, two **unaffected** parents with an **affected** child show the allele is **recessive**. **Most characteristics** are controlled by **many genes** interacting, so single-gene crosses only predict a few.
-EXAM4#biology-u15-56-e1@2: Construct a Punnett square for a cross between a heterozygous brown mouse and a white mouse, and use it to predict the probability that an offspring is white. B is brown (dominant), b is white (recessive). | 4 | The heterozygous parent is Bb and the white parent is bb. The gametes are B and b from one parent and b and b from the other. The offspring genotypes are Bb, Bb, bb and bb. Two of the four are bb, so the probability of a white offspring is 2 in 4, which is 1/2 or 50%. | Parents Bb and bb ; Gametes B, b and b, b ; Offspring Bb, Bb, bb, bb ; → Probability of white 1/2 or 50% | Giving the white parent as Bb ; Writing gametes with two alleles ; Giving a ratio with no probability |  | Allow the probability as 0.5, 1/2 or 50%.
-EXAM2#biology-u15-56-e2@1: Define the terms genotype and phenotype. | 2 | The genotype is the combination of alleles an organism has, such as Bb. The phenotype is the characteristic that results, such as brown fur. | Genotype: the alleles present ; Phenotype: the characteristic shown | Swapping the two definitions ; Saying genotype means the genes on one chromosome ; Giving examples without definitions |  | One mark for each correct definition; examples alone earn nothing.
-EV: established | For a characteristic controlled by one gene with a dominant and a recessive allele, crossing two heterozygotes gives an expected 3 : 1 ratio of phenotypes in the offspring.
-EV: established | Most human traits, such as height and skin colour, are polygenic and influenced by the environment.
-T: Allele | A different form of the same gene
-T: Dominant | Describes an allele that shows its effect even when only one copy is there
-T: Recessive | Describes an allele that only shows its effect when two copies are there
-T: Homozygous | Having two identical alleles of a gene
-T: Heterozygous | Having two different alleles of a gene
-T: Genotype | The alleles an organism has
-T: Phenotype | The characteristic shown, resulting from the genotype
-Q: What is an allele? | A different form of a gene.
-Q: When is a recessive allele expressed? | Only when two copies are present.
-Q: What is the genotype of a heterozygous organism with alleles B and b? | Bb.
-Q: What ratio do you expect from a cross between two heterozygotes? | 3 dominant : 1 recessive.
-Q: What does a shaded circle show on a family tree? | A female with the characteristic.
-Q: Are most characteristics controlled by one gene? | No: most are controlled by many genes interacting.
-SUM: Alleles are different forms of a gene; the genotype is the alleles present, the phenotype the characteristic shown.
-SUM: A dominant allele is expressed with one copy; a recessive allele only with two.
-SUM: Homozygous means two identical alleles; heterozygous means two different alleles.
-SUM: A Punnett square predicts offspring as ratios and probabilities, not certainties.
-SUM: In a family tree, unaffected parents with an affected child show a recessive allele; most characteristics involve many genes.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.1.6 "Genetic inheritance" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: OpenStax, Biology 2e, section 12.2 "Characteristics and Traits": alleles, dominant and recessive, genotype and phenotype, Punnett squares | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits
-SRC: OpenStax, Biology 2e, section 12.1 "Mendel's Experiments and the Laws of Probability": predicting offspring with probability | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability
-
-## Inherited disorders and sex determination
-TIER: AI-checked
-S: Some disorders are passed down through families by alleles, and whether a baby is a boy or a girl is decided by one pair of chromosomes. This lesson covers polydactyly and cystic fibrosis, how to use crosses to predict them and to show sex inheritance, and the economic, social and ethical issues of screening embryos.
-LV: GCSE · Foundation and Higher
-O: Describe polydactyly and cystic fibrosis as inherited disorders caused by a dominant and a recessive allele
-O: Weigh up the economic, social and ethical issues of embryo screening to reach an informed judgement
-O: Describe how sex is determined by the X and Y chromosomes, and use a genetic cross to show how sex is inherited
-REQ: aqa-gcse-biology:4.6.1.7.a @1
-REQ: aqa-gcse-biology:4.6.1.7.b @2
-REQ: aqa-gcse-biology:4.6.1.8.a @3
-REQ: aqa-gcse-biology:4.6.1.8.b @3
-REQ: aqa-gcse-biology:4.6.1.8.c @3
-REQ: aqa-gcse-biology:4.6.1.8.d @3
-PRE: Genetic inheritance
-H: Two inherited disorders @1
-HOOK: Two healthy parents are told their baby has a 1 in 4 chance of having cystic fibrosis. Neither of them has it. How can that be?
-P: Some disorders are **inherited**: they are caused by inheriting certain alleles.
-P: **Polydactyly** means having **extra fingers or toes**. It is caused by a **dominant allele**, so a person needs only one copy to have it, and anyone with the allele shows it. It isn't usually harmful, and an extra finger can be removed by surgery.
-P: **Cystic fibrosis** affects **cell membranes**, and is a disorder of them. It causes thick, sticky **mucus** to build up in the lungs and digestive system, making breathing difficult and causing infections. It is caused by a **recessive allele**, so a person must inherit **two copies**, one from each parent, to have it.
-D: bio-gcse-inherited-disorders
-P: Someone with one copy of the cystic fibrosis allele doesn't have the disorder, but can pass the allele on. They are a **carrier**. If two carriers have a child, there is a 1 in 4 chance the child has cystic fibrosis.
-D: bio-gcse-cf-cross
-X: A carrier of cystic fibrosis (Ff) has children with someone who has two normal alleles (FF). What is the chance that a child has cystic fibrosis?
-> The gametes are F and f from the carrier, and F and F from the other parent.
-> The offspring are FF, FF, Ff and Ff.
-> None is ff, so the chance of cystic fibrosis is 0 out of 4: 0%. Half the children are expected to be carriers.
-!: "If one parent has polydactyly, all their children will have it." A parent with polydactyly is usually heterozygous, so each child has a 1 in 2 chance of inheriting the dominant allele.
-M1@1: What kind of allele causes cystic fibrosis? | A recessive allele | A dominant allele | An allele on the Y chromosome | Two dominant alleles together | Cystic fibrosis is caused by a recessive allele, so two copies are needed.
-NUM1@1: Two carriers of cystic fibrosis have a child. What is the percentage chance that the child is a carrier? | 50 | 0 | % | The offspring are FF, Ff, Ff and ff. Two of four are carriers: 2 ÷ 4 × 100 = 50%.
-K: **Polydactyly**, extra fingers or toes: a **dominant** allele. **Cystic fibrosis**, which affects **cell membranes**: a **recessive** allele; **carriers** have one copy and don't have the disorder.
-H: Screening embryos @2
-P: Couples at risk of passing on a disorder can have **embryo screening**. Eggs are fertilised in a laboratory, as in IVF. When the embryos are a few days old, one cell is removed from each and its DNA is tested for the faulty allele. Only embryos without the disorder are put into the mother's womb.
-P: Screening raises issues you need to weigh up. You will be given information to base your judgement on.
-- **Economic:** screening is expensive, but the lifelong cost of treating some disorders may be greater.
-- **Social:** it can prevent suffering in families. Some people worry it could lead to people choosing embryos for other characteristics, or that disabled people may feel less valued.
-- **Ethical:** unused embryos are destroyed, which some people think is wrong because an embryo could become a person. There is a small risk of damaging the embryo, and tests are not always accurate.
-P: Laws control what screening is allowed. In the UK, embryos can only be screened for serious medical conditions, not chosen for characteristics such as eye colour.
-!: "Embryo screening changes the faulty allele so the baby is healthy." Screening doesn't change any genes. It only tests the embryos and selects those without the faulty allele.
-M2@2: Which is an ethical objection to embryo screening? | Embryos with the faulty allele are destroyed | It costs more than ordinary IVF | It needs specialist laboratories | It takes several weeks to get results | Some people believe destroying embryos is wrong, because each could become a person.
-SA2@2: Evaluate whether embryo screening for cystic fibrosis should be offered to couples who are both carriers. | For: it means the child won't have cystic fibrosis, preventing suffering, and may save the long-term costs of treatment. Against: it is expensive, embryos with the disorder are destroyed, which some think is wrong, and it could lead to choosing embryos for other reasons. A reasoned conclusion, for example that it is acceptable for a serious disorder if strictly controlled by law. | Benefit: prevents the disorder and suffering ; Economic point: cost of screening versus treatment ; Ethical point: embryos destroyed ; Reasoned conclusion
-K: **Embryo screening** tests a cell from an IVF embryo and selects embryos without the faulty allele. Weigh the **economic** (cost), **social** (suffering prevented; fears of choosing characteristics) and **ethical** (embryos destroyed) issues.
-H: Boy or girl? @3
-P: Ordinary body cells in humans contain **23 pairs** of chromosomes.
-D: bio-gcse-chromosome-pairs
-P: Twenty-two pairs carry genes for characteristics only. The 23rd pair are the **sex chromosomes**, which carry the genes that decide sex:
-- **females** have two of the same, **XX**;
-- **males** have two different ones, **XY**.
-P: All of a woman's eggs carry an X chromosome. A man's sperm carry **either** an X **or** a Y, half of each. So it is the sperm that decides the baby's sex.
-D: bio-gcse-sex-cross
-P: The cross shows two XX boxes and two XY boxes: a ratio of **1 : 1**, so each baby has a **50%** chance of being a boy. In direct proportion, about half of all babies born are boys and half are girls.
-!: "The mother decides whether the baby is a boy or a girl." Every egg carries an X; whether the baby is XX or XY depends on whether the sperm carries an X or a Y.
-M3@3: Why does a baby have a 50% chance of being a boy? | Half of sperm carry a Y chromosome | Half of eggs carry a Y chromosome | Eggs carry two X chromosomes | Boys need two Y chromosomes | Eggs always carry X; half of sperm carry X and half carry Y.
-NUM2@3: A couple already have three girls. What is the percentage chance that their next baby is a boy? | 50 | 0 | % | Each baby is a separate chance: 2 ÷ 4 × 100 = 50% of the boxes in the cross are XY, whatever happened before.
-K: Body cells have **23 pairs** of chromosomes; one pair are the **sex chromosomes**: **XX** in females, **XY** in males. Eggs carry X; sperm carry X or Y, so the chance of a boy is **50%**, a **1 : 1** ratio.
-EXAM3#biology-u15-57-e1@3: Explain, using a genetic cross, why there is an equal chance of a baby being a boy or a girl. | 3 | The mother is XX, so all her eggs carry X. The father is XY, so half his sperm carry X and half carry Y. The cross gives XX, XX, XY and XY: two girls and two boys, a 1 : 1 ratio, so a 50% chance of each. | Mother XX gives X gametes; father XY gives X or Y ; Offspring XX, XX, XY, XY ; → 1 : 1 ratio, 50% chance | Giving the mother as XY ; Saying eggs carry Y ; Giving a ratio with no explanation |  | The cross may be shown as a Punnett square.
-EXAM3#biology-u15-57-e2@1: Explain how two parents who do not have cystic fibrosis can have a child who has it. | 3 | Cystic fibrosis is caused by a recessive allele. Both parents are carriers: each has one normal allele and one cystic fibrosis allele (Ff), so they don't have the disorder. If the child inherits the recessive allele from both parents (ff), it has cystic fibrosis; the chance of this is 1 in 4. | Cystic fibrosis allele is recessive ; Both parents are carriers, Ff ; → Child inherits two recessive alleles, ff (1 in 4 chance) | Saying cystic fibrosis is dominant ; Saying the child caught it ; Not saying both parents carry it |  | Credit a correct Punnett square.
-EV: established | Cystic fibrosis is an autosomal recessive disorder affecting cell membranes, causing thick mucus; two carrier parents have a 1 in 4 chance of an affected child with each pregnancy.
-EV: established | Polydactyly is commonly inherited as a dominant trait; in humans, females are XX and males XY, so the father's sperm determines sex.
-T: Inherited disorder | A disorder caused by inheriting certain alleles
-T: Carrier | A person with one copy of a recessive allele who doesn't have the disorder but can pass it on
-T: Embryo screening | Testing the DNA of embryos for faulty alleles before implantation
-T: Sex chromosomes | The pair of chromosomes that determine sex: XX in females and XY in males
-Q: What causes polydactyly? | A dominant allele.
-Q: What causes cystic fibrosis? | A recessive allele.
-Q: What is a carrier? | Someone with one copy of a recessive allele who doesn't have the disorder.
-Q: Give one ethical issue with embryo screening. | Embryos with the faulty allele are destroyed.
-Q: How many pairs of chromosomes are in a human body cell? | 23.
-Q: What are the sex chromosomes of a male? | XY.
-SUM: Polydactyly comes from a dominant allele; cystic fibrosis, which affects cell membranes, from a recessive allele.
-SUM: Two carriers of cystic fibrosis have a 1 in 4 chance of an affected child.
-SUM: Embryo screening raises economic, social and ethical issues to weigh up.
-SUM: Body cells have 23 pairs of chromosomes; females are XX and males XY.
-SUM: Sperm carry X or Y, so each baby has a 50% chance of being a boy.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.1.7 "Inherited disorders" and 4.6.1.8 "Sex determination" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: NHS, "Cystic fibrosis: causes": a faulty gene inherited from both parents; carriers; chances when two carriers have a baby | guidance | 2026-12-06 | https://www.nhs.uk/conditions/cystic-fibrosis/causes/
-SRC: OpenStax, Biology 2e, section 13.2 "Chromosomal Basis of Inherited Disorders": sex chromosomes, XX and XY | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders
-
-## Variation
-TIER: AI-checked
-S: No two people, dogs or daisies are exactly alike. This lesson looks at where those differences come from: the genes an organism inherits, the conditions it grows up in, or both together. It also explains why variation in a population is so large, and how new variants appear through mutation.
-LV: GCSE · Foundation and Higher
-O: Describe variation and explain that it can have genetic causes, environmental causes or both
-O: Describe simply how the genome and the environment together shape the phenotype
-O: Explain that all variants arise from mutations, and how often a mutation changes the phenotype
-REQ: aqa-gcse-biology:4.6.2.1.b @1
-REQ: aqa-gcse-biology:4.6.2.1.a @2
-REQ: aqa-gcse-biology:4.6.2.1.c @3
-REQ: aqa-gcse-biology:4.6.2.1.d @3
-PRE: Genetic inheritance
-PRE: Protein synthesis and mutations
-H: Why individuals differ @1
-HOOK: Identical twins share exactly the same genes. Yet by the time they are adults, one may be taller, heavier or have a scar the other doesn't. If the genes are the same, where do the differences come from?
-P: The differences between individuals of the same species are called **variation**. In any **population** there is variation in almost every characteristic: height, eye colour, leaf size, milk yield, resistance to disease.
-P: Variation has three possible causes:
-- **Genetic causes**: differences in the **genes** (alleles) an individual inherited from its parents. Eye colour, blood group and inherited disorders such as cystic fibrosis are examples.
-- **Environmental causes**: differences in the **conditions** the individual grew up in, such as diet, light, climate, disease or accidents. A scar, a language you speak or a dyed hair colour are examples.
-- **A combination of both**: most characteristics, such as height and body mass, depend on genes **and** the environment together.
-D: bio-gcse-variation-causes
-P: Plants show this clearly. Cuttings from one parent plant are **clones** with identical genes, but if one grows in good light and the other in shade, the shaded one will be smaller. That difference must be environmental.
-!: "Characteristics are caused either by genes or by the environment." Most are affected by both. A plant can inherit genes for being tall but will still grow short in poor soil.
-M1@1: Two clones of a plant grow to very different heights. What is the most likely cause? | The conditions they grew in | Different alleles inherited | A mutation in every cell | Different numbers of chromosomes | Clones have identical genes, so the difference must come from the environment, such as light or soil.
-MATCH1@1: Match each characteristic to the main cause of its variation. | Blood group = Genetic ; A scar on the knee = Environmental ; Adult height = Both genes and environment ; Language spoken = Environmental | Blood group depends only on inherited alleles; height depends on genes and diet.
-K: **Variation**: differences between individuals of the same species. Causes: **genetic** (inherited genes), **environmental** (the conditions they develop in) or, most often, **a combination of both**.
-H: Genome plus environment @2
-P: An organism's **genome** is all of its genetic material. Its **phenotype** is the set of characteristics it actually shows.
-P: The genome sets the **range** of what is possible; the environment decides where in that range the organism ends up. A wheat plant's genes might allow it to grow 120 cm tall, but if it is short of water or nitrogen it may only reach 80 cm. A dwarf wheat variety can never reach 120 cm, however well it is fed.
-P: So a simple way to put it: **phenotype = genotype + environment**, with the two interacting.
-X: A gardener grows a tall variety and a dwarf variety of pea, each in rich soil and in poor soil.
-> Tall variety, rich soil: about 120 cm. Tall variety, poor soil: about 80 cm.
-> Dwarf variety, rich soil: about 50 cm. Dwarf variety, poor soil: about 34 cm.
-> Within each variety the genes are the same, so the difference between soils is environmental.
-> The dwarf plants never reach the height of the tall ones, even in rich soil, so genes also matter.
-> Height here depends on both genes and environment.
-M2@2: What sets the upper limit to how tall a plant can grow? | Its genes | The amount of light | The soil it grows in | The amount of water | The genome sets the possible range; the environment decides where in that range the plant ends up.
-SA3@2: Describe how a person's genes and environment can both affect their adult body mass. | Genes inherited from their parents affect things such as body build and how the body uses food, setting a likely range. Environmental factors such as diet and exercise then affect where in that range the person's body mass ends up. | Genes give a likely range or build ; Diet and exercise are environmental ; Body mass depends on both
-K: The **genome** sets the possible range; the **environment** affects where the **phenotype** falls within it. Most characteristics come from the two interacting.
-H: Where new variants come from @3
-P: There is usually a **large amount of genetic variation** within a population. Most of a species' genes come in several versions, called **variants** (alleles).
-P: Every variant first appeared as a **mutation**: a change in the base sequence of DNA. Mutations happen **all the time**, for example when DNA is copied before a cell divides.
-P: When a mutation happens, its effect on the phenotype depends on where it is and what it changes:
-- **Most** have **no effect** at all on the phenotype.
-- **Some** have a small effect: they **influence** the phenotype.
-- **Very few** decide a characteristic on their own: they **determine** the phenotype.
-D: bio-gcse-variant-effects
-P: Very occasionally a mutation produces a **new phenotype**. Usually this is no help. But if the environment changes and the new phenotype happens to suit the new conditions, individuals with it survive and breed better. The new variant can then spread through the species **relatively quickly**.
-D: bio-gcse-variation-survival
-!: "All mutations are harmful." Most mutations have no effect at all, a few are harmful, and a very few turn out to be useful.
-M3@3: What is the effect on the phenotype of most mutations? | Nothing at all | A brand-new characteristic | The death of the organism | A harmful genetic disorder | Most mutations don't change the phenotype; only very few determine a characteristic.
-MS3@3: Which statements about mutations are true? | Mutations happen continuously ; All variants first arose as mutations | Most mutations cause disease ; Most mutations change the phenotype | Mutations occur all the time and are the source of every variant. Most have no effect on the phenotype, and only a few are harmful.
-K: All variants come from **mutations**, which happen **continuously**. Most have **no effect**, some **influence** the phenotype, very few **determine** it. A rare new phenotype that suits a **changed environment** can spread quickly.
-EXAM2#biology-u15-58-e1@1: Explain why one identical twin may be 3 cm taller than the other, even though identical twins have the same genes. | 2 | Identical twins have identical genes, so the difference cannot be genetic. It must be caused by the environment, such as differences in their diet or illness while growing. | Same genes so the difference is not genetic ; → So it is caused by the environment, e.g. diet | Saying it is caused by genes ; Saying it is caused by a mutation without explanation |  | Accept any sensible environmental factor such as diet, exercise or illness.
-EXAM3#biology-u15-58-e2@3: Explain how a mutation could cause a rapid change in a species. | 3 | Mutations occur all the time and occasionally one produces a new phenotype. If the environment changes and the new phenotype is suited to the new conditions, individuals with it are more likely to survive and reproduce. They pass on the new variant, so it spreads quickly through the species. | A mutation produces a new phenotype ; It suits a change in the environment, so these individuals survive and reproduce ; → So the new variant is passed on and spreads quickly | Saying all mutations are useful ; Saying the organism decides to mutate ; Not linking to an environmental change |  | The final mark needs the link between survival and passing on the variant.
-EV: established | Phenotypic variation results from genetic variation, environmental influences and interactions between the two.
-EV: established | New alleles arise by mutation; most mutations are neutral, some are harmful and a small number are beneficial.
-T: Variation | The differences between individuals of the same species
-T: Genome | All of the genetic material of an organism
-T: Phenotype | The characteristics an organism actually shows
-T: Variant | One of the different versions of a gene in a population
-T: Mutation | A change in the base sequence of DNA
-Q: Name the three possible causes of variation. | Genetic, environmental, or a combination of both.
-Q: Give an example of a characteristic with a purely genetic cause. | Eye colour, blood group, or an inherited disorder such as cystic fibrosis.
-Q: Why must differences between clones be environmental? | Clones have identical genes.
-Q: Where do all variants come from? | Mutations.
-Q: What effect do most mutations have on the phenotype? | None at all: the phenotype is unchanged.
-Q: When can a new phenotype spread quickly? | When it suits a change in the environment.
-SUM: Variation can be genetic, environmental or, most often, both.
-SUM: The genome sets a range; the environment decides where the phenotype falls in it.
-SUM: Populations usually have lots of genetic variation, and every variant began as a mutation.
-SUM: Most mutations have no effect, some influence the phenotype and very few determine it.
-SUM: A rare new phenotype that suits an environmental change can spread quickly.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.1 "Variation" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: OpenStax, Biology 2e, section 19.1 "Population Evolution": sources of genetic variation, mutation, and the effects of environment on phenotype | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/19-1-population-evolution
-SRC: OpenStax, Biology 2e, section 14.6 "DNA Repair": mutations and their consequences | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/14-6-dna-repair
-
-## Evolution by natural selection
-TIER: AI-checked
-S: All living things today descend from simple cells that lived over three billion years ago. This lesson explains how that happened: variation, a struggle to survive, and the passing on of the alleles that helped. It ends with how one species can split into two.
-LV: GCSE · Foundation and Higher
-O: Describe evolution as inherited characteristics of a population changing over time, driven by natural selection
-O: Explain, step by step, how natural selection leads to evolution
-O: Explain how two populations of one species can become two separate species
-REQ: aqa-gcse-biology:4.6.2.2.a @1
-REQ: aqa-gcse-biology:4.6.2.2.b @1
-REQ: aqa-gcse-biology:4.6.2.2.c @2
-REQ: aqa-gcse-biology:4.6.2.2.d @3
-PRE: Variation
-H: Life's long history @1
-HOOK: In the 1800s, the peppered moths around Manchester were almost all pale. Within fifty years of factory soot blackening the trees, almost all of them were dark. Nobody bred them. What changed them?
-P: **Evolution** is a change, over time, in the **inherited characteristics** of a **population**. It happens through a process called **natural selection**, and over long periods it can produce **new species**.
-P: The **theory of evolution by natural selection** says that **every species alive today**, including humans, evolved from **simple life forms**. These first living things were simple single cells, and they appeared **more than three billion years ago**.
-D: bio-gcse-life-timeline
-P: The theory was put forward by **Charles Darwin** in 1859. It is now supported by a huge amount of evidence, from fossils to DNA.
-!: "Evolution means an individual animal changes during its life." Individuals don't evolve. Evolution is a change in a **population** over many generations.
-M1@1: When did the first simple life forms appear on Earth? | More than three billion years ago | About ten thousand years ago | About one million years ago | About sixty-six million years ago | The theory says all species evolved from simple single cells that first appeared over three billion years ago.
-K: **Evolution**: the **inherited characteristics** of a **population** change over many generations, by **natural selection**. All species evolved from **simple life forms** that appeared **over three billion years ago**.
-H: How natural selection works @2
-P: Natural selection works in a series of linked steps:
-- **Variation**: individuals in a population differ, because of their different alleles. Some variants arose by mutation.
-- **Competition**: more young are born than can survive. They compete for food, water, mates and space, and face predators and disease.
-- **Survival of the best suited**: individuals with the phenotypes **best suited** to the environment are more likely to survive.
-- **Reproduction**: those survivors breed and **pass on their alleles** to their offspring.
-- **Change over generations**: the useful alleles become more common in the population. Over many generations the population changes: it evolves.
-D: bio-gcse-natural-selection
-X: Peppered moths in a polluted wood.
-> Variation: most moths were pale, but a few dark ones existed because of a mutation.
-> Soot made the tree bark dark, so pale moths stood out to birds and dark moths were camouflaged.
-> Birds ate more pale moths; more dark moths survived.
-> The surviving dark moths bred and passed on the allele for dark wings.
-> Over many generations most of the moths became dark.
-!: "The moths turned dark so that they would be camouflaged." Organisms can't change their genes on purpose. The dark variant already existed; the environment just selected it.
-SEQ2@2: Put the steps of natural selection in order. | Individuals in a population show variation ; Those best suited to the environment survive ; The survivors reproduce ; Their alleles are passed on to the offspring ; Over many generations the population changes | Variation comes first; the environment selects; the alleles of the survivors become more common.
-M2@2: Why did dark peppered moths become more common in polluted areas? | Birds saw and ate fewer of them | They chose to change their wing colour | Soot on the trees gave them a mutation | Pale moths were unable to breed at all | The dark variant already existed; being camouflaged on dark bark, more dark moths survived to breed.
-SA3@2: Bacteria in a hospital vary in their resistance to an antibiotic. Explain how the population could become resistant over time. | Some bacteria have a variant that makes them resistant. When the antibiotic is used, the non-resistant bacteria die but the resistant ones survive. The survivors reproduce and pass on the resistance allele, so over many generations most of the population is resistant. | Some bacteria vary and are resistant ; The antibiotic kills the others; resistant ones survive ; They reproduce and pass on the allele ; The population becomes mostly resistant over time
-K: Natural selection: **variation** → **competition** → the **best suited survive** → they **reproduce** → they **pass on their alleles** → over many generations the population **evolves**.
-H: From one species to two @3
-P: A **species** is a group of organisms that can **interbreed to produce fertile offspring**.
-P: Sometimes one population gets split into two **isolated** groups that can no longer meet, for example by a new river, a mountain range or the sea. Each group lives in different conditions, so natural selection favours different phenotypes in each.
-P: Over many generations the two groups become more and more different. Eventually their phenotypes differ **so much** that, even if they met again, they **could not breed together** and have **fertile** young. They have become **two new species**.
-D: bio-gcse-speciation
-!: "A horse and a donkey must be one species because they can produce a mule." Mules are infertile, so horses and donkeys are separate species.
-M3@3: When have two populations become separate species? | They can't produce fertile offspring together | They look slightly different from each other | They live on different sides of a wide river | They eat different foods from each other | The test of a species is the ability to interbreed and produce fertile offspring.
-K: Two populations have become **two new species** once their phenotypes differ so much that they **can't breed together** and have **fertile offspring**.
-EXAM4#biology-u15-59-e1@2: Some rabbits in a cold, snowy area have thicker fur than others. Explain how natural selection could lead to most rabbits in the area having thick fur. | 4 | Rabbits show variation in fur thickness because of different alleles. Rabbits with thicker fur are better suited to the cold, so they are more likely to survive the winter. They reproduce and pass on the alleles for thick fur to their offspring. Over many generations the allele for thick fur becomes more common, so most rabbits have thick fur. | Variation in fur thickness due to different alleles ; Thick-furred rabbits more likely to survive the cold ; They reproduce and pass on their alleles ; → Over many generations most of the population has thick fur | Saying rabbits grow thicker fur because they need it ; Saying the cold causes the mutation ; Missing the idea of many generations |  | Marks are for the steps of natural selection applied to the rabbits.
-EXAM2#biology-u15-59-e2@3: Explain what it tells you about two populations of birds on different islands if they can no longer produce fertile offspring together. | 2 | They have become two separate species. Over time, natural selection made their phenotypes so different that they can no longer produce fertile offspring together. | They are now two different species ; → Because their phenotypes have become so different that they cannot produce fertile offspring | Saying they are the same species ; Saying they cannot breed because they are on different islands |  | The second mark needs the link between different phenotypes and not producing fertile offspring.
-EV: established | Natural selection acts on heritable variation; individuals with advantageous traits leave more offspring, so the frequency of those alleles increases in the population.
-EV: established | Earliest evidence of life comes from microfossils and chemical traces over 3.5 billion years old.
-EV: established | The rise of dark (melanic) peppered moths in industrial Britain and their decline after clean-air laws is a well-studied case of natural selection.
-T: Evolution | How a population's inherited characteristics change across many generations
-T: Natural selection | The process by which individuals best suited to their environment survive and pass on their alleles
-T: Species | A group of organisms that can interbreed to produce fertile offspring
-T: Competition | The struggle between organisms for limited resources such as food, mates and space
-Q: What is evolution? | A population's inherited characteristics changing over time, by natural selection.
-Q: From what did all species evolve? | Simple life forms that appeared over three billion years ago.
-Q: Which individuals are most likely to survive and reproduce? | Those with phenotypes best suited to their environment.
-Q: What do survivors pass on to their offspring? | Their alleles.
-Q: Why did dark moths increase in polluted areas? | They were camouflaged on dark bark, so birds ate fewer of them.
-Q: How do you know two populations are different species? | They can't breed together to give fertile young.
-SUM: Evolution is a change in a population's inherited characteristics over time, through natural selection.
-SUM: All species evolved from simple life forms that first appeared over three billion years ago.
-SUM: Variation, competition, survival of the best suited and passing on alleles drive natural selection.
-SUM: Populations change over many generations, not individuals during their lifetimes.
-SUM: Two populations become two species when they can no longer produce fertile offspring together.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.2 "Evolution" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": natural selection, variation and the origin of species | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
-SRC: OpenStax, Biology 2e, section 18.2 "Formation of New Species": reproductive isolation and allopatric speciation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species
-
-## Selective breeding
-TIER: AI-checked
-S: Modern maize, Friesian cows and Labradors were all shaped by people choosing which animals and plants to breed. This lesson explains how selective breeding works, what people breed for, how it has changed our food, and why too much of it can harm a breed.
-LV: GCSE · Foundation and Higher
-O: Describe selective breeding as people choosing which plants and animals breed, to bring out chosen characteristics
-O: Describe the steps of selective breeding and give examples of characteristics chosen
-O: Explain the impact of selective breeding, including the problem of inbreeding
-REQ: aqa-gcse-biology:4.6.2.3.b @1
-REQ: aqa-gcse-biology:4.6.2.3.c @2
-REQ: aqa-gcse-biology:4.6.2.3.d @2
-REQ: aqa-gcse-biology:4.6.2.3.a @3
-REQ: aqa-gcse-biology:4.6.2.3.e @3
-PRE: Evolution by natural selection
-H: People doing the selecting @1
-HOOK: The wild grass that maize came from has ears the size of your little finger, with a handful of rock-hard seeds. Today a single maize cob holds about 500 soft, sweet grains. Nobody used a laboratory. How was it done?
-P: **Selective breeding**, also called **artificial selection**, is when **humans** decide which plants and animals breed, so that the offspring have particular **genetic characteristics**.
-P: It works like natural selection, except that **people** do the choosing instead of the environment. Humans have been doing it for **thousands of years**: since the first farmers bred **food crops** from **wild plants** and tamed wild animals to make **domesticated** ones such as cattle, sheep and dogs.
-D: bio-gcse-wild-to-crop
-M1@1: What is another name for selective breeding? | Artificial selection | Natural selection | Genetic engineering | Adult cell cloning | People, not the environment, choose which individuals breed, so it is called artificial selection.
-K: **Selective breeding** (**artificial selection**): **humans** choose which plants and animals breed, for particular characteristics. It has been done for **thousands of years**.
-H: How it is done @2
-P: The steps of selective breeding:
-- Start with a **mixed population** that shows variation.
-- Choose **parents** that show the **desired characteristic** most strongly, for example the cows that give the most milk.
-- **Breed** them together.
-- From the **offspring**, choose those that show the characteristic best, and breed them together.
-- **Repeat** for **many generations**, until **every** offspring has the characteristic.
-D: bio-gcse-selective-steps
-P: The characteristic may be chosen because it is **useful** or because people like its **appearance**. Examples:
-- **Disease resistance** in food crops such as wheat.
-- Cattle that give **more meat or milk**.
-- Pet dogs with a **gentle nature**.
-- Flowers that are **large or unusual**.
-D: bio-gcse-breeding-examples
-SEQ2@2: Put the steps of selective breeding in order. | Choose parents with the desired characteristic ; Breed them together ; Choose the offspring that show it best ; Breed these together ; Repeat over many generations | Each generation, the best are chosen to breed, until all offspring show the characteristic.
-M2@2: A farmer wants a herd of cattle that all give lots of milk. Which cows should she breed from? | The ones that give the most milk | Any healthy cows at random | The ones that give the least milk | The ones that are the youngest | Choosing parents with the desired characteristic makes the next generation more likely to show it.
-K: **Steps**: choose **parents** with the characteristic → breed → choose the best **offspring** → breed → **repeat** for many generations. Chosen for **usefulness** (disease resistance, more meat or milk) or **appearance** (large flowers, gentle dogs).
-H: Benefits and problems @3
-P: **Impact on food plants and animals:**
-- Crops give **higher yields** and better-tasting food, and resist disease, so more food can be grown on the same land.
-- Animals give more meat, milk, eggs or wool, so farming is more productive.
-- Selective breeding changes populations **much faster** than natural selection would.
-P: **Problems**: breeding the **closest relatives** with the best features again and again is called **inbreeding**. It reduces variation, so:
-- Harmful **recessive alleles** become more common, and more individuals inherit two copies. Some breeds are **prone to particular diseases** or **inherited defects**. Many pedigree dogs suffer from joint or breathing problems.
-- With little variation, a whole crop or breed could be wiped out by a **new disease** or a change in conditions, because none of them may resist it.
-!: "Selective breeding creates brand-new genes." It can only work with alleles already in the population. It changes how common they are.
-M3@3: Why are some pedigree dog breeds prone to inherited defects? | Inbreeding makes harmful recessive alleles common | Selective breeding causes many new mutations | The dogs are fed the wrong kind of diet | Their genes are changed in a laboratory first | Breeding close relatives reduces variation and makes it more likely that offspring inherit two harmful recessive alleles.
-SA3@3: Suggest one benefit and two problems of growing a field of wheat produced by many generations of selective breeding. | Benefit: it may give a high yield or resist a known disease. Problems: there is little variation, so a new disease could kill the whole crop; and inbreeding may have made harmful recessive alleles common. | A benefit such as higher yield or disease resistance ; Little variation, so a new disease could destroy it all ; Inbreeding may cause inherited defects
-K: **Benefits**: higher **yields**, better food, faster change than nature. **Problems**: **inbreeding** reduces variation, so breeds become **prone to disease** and **inherited defects**, and a new disease could wipe them out.
-EXAM4#biology-u15-60-e1@2: Describe how a plant breeder could produce a variety of tomato plant that is resistant to a disease. | 4 | Start with a mixed population of tomato plants and expose them to the disease. Choose the plants that resist the disease best and breed them together. From their offspring, again choose the most resistant plants and breed those. Repeat this over many generations until all the offspring are resistant. | Choose the most resistant plants as parents ; Breed them together ; Select the most resistant offspring and breed them ; Repeat over many generations until all offspring are resistant | Describing genetic engineering ; Saying the plants become resistant because they are exposed ; Missing the idea of many generations |  | One mark for each correct step in a logical sequence.
-EXAM3#biology-u15-60-e2@3: Explain why breeds of animal produced by selective breeding can suffer from inherited defects. | 3 | Selective breeding often involves breeding closely related animals, which is inbreeding. This reduces variation in the breed. So harmful recessive alleles become more common, and more offspring inherit two copies and show the defect. | Selective breeding often involves breeding close relatives (inbreeding) ; Variation in the breed is reduced ; → So harmful recessive alleles are more likely to be inherited in pairs | Saying selective breeding causes mutations ; Saying the defects are caused by the environment ; Not mentioning recessive alleles |  | The final mark needs the link from reduced variation to inheriting two harmful alleles.
-EV: established | Domestication of crops such as maize from teosinte, and of animals such as dogs and cattle, began about 10,000 years ago or earlier through human selection.
-EV: established | Inbreeding increases homozygosity, raising the frequency of disorders caused by recessive alleles in pedigree breeds.
-T: Selective breeding | People choosing which plants or animals breed, to bring out wanted characteristics
-T: Artificial selection | Another name for selective breeding
-T: Inbreeding | Breeding closely related individuals together
-T: Domesticated | Bred by people over generations from wild ancestors, for farming or as pets
-Q: What is selective breeding? | Humans choosing which plants and animals breed, for particular genetic characteristics.
-Q: How long have people been doing it? | Thousands of years.
-Q: Which individuals are chosen as parents? | Those that show the desired characteristic most strongly.
-Q: When does the process stop? | When all the offspring show the characteristic.
-Q: Give two characteristics people breed for. | Any two of: disease resistance, more meat or milk, gentle nature, large or unusual flowers.
-Q: What problem can inbreeding cause? | Breeds prone to disease or inherited defects.
-SUM: Selective breeding means humans choose which plants and animals breed.
-SUM: Choose the best parents, breed, choose the best offspring, and repeat for many generations.
-SUM: Characteristics are chosen for usefulness or appearance.
-SUM: It has greatly increased food production since farming began thousands of years ago.
-SUM: Inbreeding reduces variation, so breeds become prone to disease and inherited defects.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.3 "Selective breeding" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": artificial selection compared with natural selection | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
-SRC: Smithsonian National Museum of Natural History, "Teosinte to maize": domestication of maize by selection | secondary | 2026-12-06 | https://naturalhistory.si.edu/education/teaching-resources/life-science/teosinte-maize
-
-## Genetic engineering
-TIER: AI-checked
-S: Diabetics once injected insulin taken from pigs' pancreases. Today almost all of it is made by bacteria carrying a human gene. This lesson explains what genetic engineering is, how a gene is moved, what it is used for in farming and medicine, and why some people are worried about it.
-LV: GCSE · Foundation and Higher
-O: Describe genetic engineering as changing an organism's genome by adding a gene from another organism
-O: Give examples of genetic engineering in crops and bacteria, and explain its benefits, risks and objections
-O: Describe the main steps in genetic engineering (Higher)
-REQ: aqa-gcse-biology:4.6.2.4.a @1
-REQ: aqa-gcse-biology:4.6.2.4.e @1
-REQ: aqa-gcse-biology:4.6.2.4.b @2
-REQ: aqa-gcse-biology:4.6.2.4.c @2
-REQ: aqa-gcse-biology:4.6.2.4.d @2
-REQ: aqa-gcse-biology:4.6.2.4.f @2
-REQ: aqa-gcse-biology:4.6.2.4.g @2
-REQ: aqa-gcse-biology:4.6.2.4.h @2
-REQ: aqa-gcse-biology:4.6.2.4.i @3
-REQ: aqa-gcse-biology:4.6.2.4.j @3
-PRE: Selective breeding
-PRE: DNA and the genome
-H: Moving a gene between species @1
-HOOK: There are tobacco plants that glow in the dark, and goats whose milk contains spider-silk protein. Neither could ever have been made by selective breeding. How did the genes get there?
-P: **Genetic engineering** changes an organism's **genome** by adding a **gene taken from a different organism**, so that it gains a characteristic people want.
-P: Genes can be **cut out** of the chromosomes of humans and other organisms and **transferred** into the cells of a different organism, even one of a different species. Because the genetic code is the same in all living things, the new cell reads the gene and makes the protein.
-P: Unlike selective breeding, genetic engineering can add a characteristic the species never had, and it is much faster.
-!: "Genetic engineering is the same as selective breeding." Selective breeding works only with alleles already in the species, over many generations. Genetic engineering moves a gene from one organism into another, in one step.
-M1@1: What does genetic engineering do? | Adds a gene from another organism | Breeds the best parents together | Copies an organism exactly | Removes all mutations from a genome | A gene is cut from one organism and put into the genome of another.
-K: **Genetic engineering**: changing an organism's **genome** by putting in a **gene from another organism**, so it gains a characteristic people want. Genes are **cut out** and **transferred**.
-H: Uses, benefits and risks @2
-P: **In medicine:**
-- **Bacteria** have been engineered to make **human insulin** to treat **diabetes**. They grow fast in huge tanks, so large amounts can be made cheaply.
-- Medical research is exploring using genetic modification to treat some **inherited disorders**, such as cystic fibrosis, by giving cells a working copy of a gene. This is called **gene therapy**.
-P: **In agriculture:** crops whose genes have been modified are called **genetically modified (GM) crops**. Examples:
-- Crops that **resist insect attack** by making a substance that kills insects that eat them.
-- Crops that **resist herbicides** (weedkillers), so a field can be sprayed to kill weeds without killing the crop.
-- Crops that **resist diseases** or that give **bigger, better fruits**.
-P: GM crops **generally give higher yields**.
-D: bio-gcse-gm-crops
-P: **Concerns and objections:**
-- GM crops might affect **wild flowers and insects**. For example, pollen might carry herbicide resistance to wild plants, or insects that are not pests might be harmed.
-- Some people think the long-term effects on **human health** of eating GM food haven't yet been studied enough.
-- Some people object on **ethical** or religious grounds, feeling it is wrong to move genes between species.
-D: bio-gcse-ge-scales
-!: "GM food has been proved to be harmful." There is no good evidence that approved GM foods harm health, but some people feel long-term effects have not been studied enough.
-M2@2: Why are some GM crops made resistant to herbicides? | So weeds can be sprayed but the crop survives | So insects can no longer eat their leaves | So they can make their own human insulin | So they need no water at all to grow | Spraying weedkiller removes competition from weeds while the resistant crop survives.
-MS2@2: Which are concerns people have about GM crops? | Effects on wild flowers and insects ; Unknown long-term effects of eating them | Higher yields of food ; Making insulin for diabetes | The concerns are about wildlife and about health; higher yields and making insulin are benefits of genetic engineering.
-SA3@2: Evaluate the use of GM insect-resistant crops. | Benefit: the crop kills insects that eat it, so less is lost and yields are higher, and farmers need less insecticide spray. Risks: insects that are not pests might be harmed, genes might spread to wild plants, and some feel health effects are not fully known. A judgement weighing these, e.g. useful where insect damage is severe if wildlife is monitored. | Higher yield / less crop lost ; Less insecticide needed ; Possible harm to other insects or wild plants ; A reasoned judgement
-K: **Uses**: bacteria make **human insulin**; **GM crops** resist **insects**, **herbicides** or **disease**, or give **bigger fruits** and **higher yields**; research into treating **inherited disorders**. **Concerns**: **wild flowers and insects**, **human health** not fully explored, **ethical objections**.
-H: The main steps (Higher) @3
-P: The main steps of genetic engineering, using human insulin as the example:
-- **Enzymes** are used to **isolate** (cut out) the required gene, here the human insulin gene, from a chromosome.
-- The gene is inserted into a **vector**: something that will carry it into the target cell. The vector is usually a **bacterial plasmid** (a small ring of DNA) or a **virus**. The same enzymes cut the plasmid open, and the gene is joined in.
-- The vector then carries the gene **into the cells** that need it, here bacteria.
-- The bacteria multiply. Each one has the gene and makes **insulin**, which is collected and purified.
-D: bio-gcse-ge-steps
-P: When genes are transferred into **plants or animals**, it is done at an **early stage** of their **development**, for example into a fertilised egg or an embryo. Then every cell that grows from it contains the gene, and the organism develops with the desired characteristic.
-!: "The plasmid is the gene." The plasmid is only the carrier (vector). The useful gene is joined into it.
-SEQ3@3: Put the steps of making human insulin in bacteria in order. | Cut out the insulin gene with enzymes ; Cut open a plasmid with the same enzymes ; Insert the gene into the plasmid ; Put the plasmid into a bacterium ; The bacteria multiply and make insulin | The gene is isolated, put into a vector, and the vector carries it into the bacteria.
-M3@3: Why are genes put into plant or animal cells at an early stage of development? | So every cell that grows contains the gene | So the cells stop dividing at that point | So no vector is needed to carry the gene | So the gene can easily be removed later | All the cells of the organism come from that early cell, so they all carry the gene.
-K: **Steps (Higher)**: **enzymes** isolate the gene → it goes into a **vector** (**plasmid** or **virus**) → the vector inserts it into the **required cells** → for plants and animals, done at an **early stage** of development.
-EXAM4#biology-u15-61-e1@3: Describe how bacteria can be genetically engineered to produce human insulin. | 4 | Enzymes are used to cut the insulin gene out of a human chromosome. The same enzymes cut open a bacterial plasmid, and the insulin gene is inserted into it, so the plasmid becomes the vector. The plasmid is put into a bacterium. The bacteria multiply, and each makes human insulin, which is collected. | Enzymes isolate the insulin gene ; The gene is inserted into a plasmid (vector) ; The vector is put into bacteria ; The bacteria multiply and make insulin | Saying the bacteria are bred selectively ; Saying the whole chromosome is inserted ; Not naming a vector |  | One mark per correct step; accept a virus as the vector.
-EXAM4#biology-u15-61-e2@2: Some farmers grow GM maize that is resistant to herbicides. Evaluate the use of this GM maize. | 4 | Benefits: the field can be sprayed with herbicide to kill weeds without harming the maize, so the maize has less competition and gives a higher yield. Risks: the resistance gene might spread to wild plants, producing herbicide-resistant weeds, and wild flowers and the insects that depend on them could be reduced. Some people think health effects are not fully known. Overall it raises yields, but its effects on wildlife should be monitored. | Weeds killed without killing the crop ; Less competition, so a higher yield ; Gene could spread to wild plants, or wild flowers and insects reduced ; → A reasoned judgement weighing benefits against risks | Giving only benefits ; Saying GM maize kills insects ; No conclusion |  | Up to three marks for benefits and risks; one for a judgement linked to them.
-EV: established | Recombinant human insulin, produced by genetically modified bacteria, was approved for medical use in 1982 and has largely replaced animal insulin.
-EV: established | Insect-resistant (Bt) and herbicide-tolerant GM crops are widely grown; scientific reviews have found no evidence that approved GM foods are less safe to eat than conventional foods, while effects on wildlife remain studied and debated.
-T: Genetic engineering | Changing an organism's genome by putting in a gene from another organism
-T: GM crop | A crop plant whose genes have been changed by genetic engineering
-T: Vector | Something used to carry a gene into a cell, such as a plasmid or virus
-T: Plasmid | A small ring of DNA found in bacteria
-T: Herbicide | A chemical that kills weeds
-Q: What is genetic engineering? | Changing an organism's genome by adding a gene from another organism.
-Q: What useful substance is made by engineered bacteria? | Human insulin, to treat diabetes.
-Q: Give two ways crops have been genetically modified. | Any two of: resist insect attack, resist herbicides, resist disease, bigger better fruits.
-Q: Give two concerns about GM crops. | Effects on wild flowers and insects; health effects of eating them not fully explored.
-Q: Higher: what is used to cut out a gene? | Enzymes, which cut DNA at particular places.
-Q: Higher: name two types of vector. | A bacterial plasmid and a virus.
-SUM: Genetic engineering adds a gene from another organism to change a genome.
-SUM: Bacteria make human insulin; GM crops resist insects, herbicides or disease and give higher yields.
-SUM: Concerns include effects on wild flowers and insects and on human health.
-SUM: Research is exploring genetic modification to treat inherited disorders.
-SUM: Higher: enzymes isolate the gene, a vector carries it into cells, early in development.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.4 "Genetic engineering" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology": gene cloning with plasmids, restriction enzymes and transgenic organisms | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
-SRC: National Academies of Sciences, Engineering, and Medicine, "Genetically Engineered Crops: Experiences and Prospects" (2016) | secondary | 2016-05-17 | https://nap.nationalacademies.org/catalog/23395/genetically-engineered-crops-experiences-and-prospects
-
-## Cloning
-TIER: AI-checked
-S: In 1996 a sheep called Dolly was born with no father: she was a clone of an adult ewe. This lesson covers four ways of making clones, from a gardener's cuttings to adult cell cloning, and weighs up the benefits and risks of cloning plants and animals.
-LV: GCSE · Foundation and Higher
-O: Describe how plants are cloned by tissue culture and by cuttings
-O: Describe how animals are cloned by embryo transplants and by adult cell cloning
-O: Evaluate the benefits and risks of cloning
-REQ: aqa-gcse-biology:4.6.2.5.a @1
-REQ: aqa-gcse-biology:4.6.2.5.b @1
-REQ: aqa-gcse-biology:4.6.2.5.c @2
-REQ: aqa-gcse-biology:4.6.2.5.d @2
-PRE: Sexual and asexual reproduction
-PRE: Genetic engineering
-H: Cloning plants @1
-HOOK: Some orchids are so rare that only a few plants are left in the wild. Seeds from them are slow and unreliable. Yet a nursery can grow thousands of identical orchids from a single plant. How?
-P: A **clone** is genetically identical to its parent. Cloning is a kind of asexual reproduction: no gametes, only **mitosis**.
-P: **Tissue culture**: small groups of cells, often from a growing tip, are taken from part of a plant. They are grown on a sterile **growth medium** containing nutrients and **plant hormones**. The cells divide and develop into many **identical new plants**.
-- It is important for **preserving rare plant species**, because many plants can be grown from very little material.
-- It is used **commercially in nurseries** to produce large numbers of identical plants quickly, all year round.
-D: bio-gcse-plant-cloning
-P: **Cuttings**: an older, simpler method that gardeners use. A short piece of stem with a few leaves is cut from a **parent plant**, dipped in **rooting powder** (which contains hormones), and planted in damp **compost**. It grows roots and becomes a new plant. Many identical new plants can be made from one parent.
-D: bio-gcse-cuttings
-!: "Cuttings need pollination to grow." A cutting just grows roots by mitosis. No flowers, pollen or seeds are involved.
-M1@1: Why is tissue culture useful for conserving rare plants? | Many plants come from a few cells | It creates new varieties | It increases genetic variation | It needs pollination by insects | Tissue culture can make large numbers of identical plants from very little material.
-MATCH1@1: Match each plant cloning method to its description. | Tissue culture = Small groups of cells grown on a sterile medium ; Cuttings = A short piece of stem planted in compost ; Rooting powder = Contains hormones that help roots form ; Growth medium = Nutrients and hormones the cells grow on | Both methods give plants genetically identical to the parent.
-K: **Tissue culture**: small groups of cells grown on a **growth medium** into identical plants; used to **preserve rare species** and **in nurseries**. **Cuttings**: a piece of stem grows into a new plant; old, simple, used by **gardeners**.
-H: Cloning animals @2
-P: **Embryo transplants**: used to make many copies of prize farm animals.
-- Sperm from a prize bull fertilises an egg from a prize cow, and an embryo begins to develop.
-- While it is still a small ball of cells, **before the cells become specialised**, the embryo is **split apart** into several smaller embryos.
-- Each identical embryo is **transplanted** into a different **host mother**, which carries it to birth.
-- The calves are clones of **each other**, but not of their parents, because the embryo came from sexual reproduction.
-D: bio-gcse-embryo-transplant
-P: **Adult cell cloning**: makes a clone of an adult animal, as with Dolly the sheep.
-- An **unfertilised egg cell** is taken from a female, and its **nucleus** is removed.
-- A **skin cell** (or another **adult body cell**) is taken from the animal to be cloned, and its nucleus is put into the empty egg cell.
-- An **electric shock** makes the egg cell start to **divide**, forming an **embryo**.
-- The embryo's cells carry **the skin cell's genetic information**.
-- Once the embryo is a ball of cells, it is put into the **womb** of an adult female, a host mother, where it continues to develop.
-D: bio-gcse-adult-cloning
-X: Who is the lamb a clone of? A skin cell comes from sheep A, an egg cell from sheep B, and sheep C is the host mother.
-> The egg cell's own nucleus, from B, is removed.
-> The nucleus from A's skin cell goes into the egg, so almost all the genetic information is A's.
-> C only provides the womb; none of her genes are passed on.
-> So the lamb is a clone of sheep A.
-!: "A cloned lamb is a clone of the mother that gave birth to it." The host mother only carries it. The clone is of the animal that gave the nucleus.
-SEQ2@2: Put the steps of adult cell cloning in order. | Remove the nucleus from an unfertilised egg cell ; Insert the nucleus from an adult skin cell ; Give an electric shock to start division ; The embryo develops into a ball of cells ; Put the embryo into a host mother's womb | The nucleus swap comes first; the shock starts division; the embryo then goes into a womb.
-M2@2: In an embryo transplant, when is the embryo split apart? | Before its cells become specialised | After the calf is born | Before fertilisation takes place | After it has grown a heart | Unspecialised cells can still develop into a whole animal, so the split must happen early.
-M2@2: In adult cell cloning, what makes the egg cell start to divide? | An electric shock | A sperm cell | A plant hormone | Rooting powder | The shock stimulates the egg cell, now holding the adult nucleus, to divide and form an embryo.
-K: **Embryo transplants**: split an embryo **before its cells specialise**; put each piece into a **host mother**. **Adult cell cloning**: remove the **egg cell's nucleus** → insert an **adult skin cell nucleus** → **electric shock** → **embryo** → into a **womb**. The clone matches the **nucleus donor**.
-H: Is cloning a good idea? @3
-P: **Benefits:**
-- Plants and animals with useful characteristics, such as high milk yield or disease resistance, can be copied **quickly and in large numbers**.
-- **Rare or endangered** plants and animals can be saved.
-- Cloning research may help medicine, for example making cells for **therapeutic cloning**.
-P: **Risks and problems:**
-- Clones have **no variation**, so a single new disease could wipe out a whole crop or herd.
-- Adult cell cloning has a **low success rate**, and cloned animals may have health problems and shorter lives. Dolly developed arthritis and lung disease and died at six.
-- Some people have **ethical objections**, especially to the idea of cloning humans.
-!: "Cloning creates new characteristics." It only copies an existing genome. New characteristics need mutation, sexual reproduction or genetic engineering.
-M3@3: What is the main risk of planting a whole field with a single clone? | One disease could kill every plant | The plants will all grow to different heights | The plants will be unable to grow roots | The plants will produce no seeds at all | With no genetic variation, if one plant is not resistant to a disease, none of them are.
-SA3@3: Suggest why a farmer might use embryo transplants rather than natural breeding for a prize dairy herd. | Many calves can be produced from one pair of prize parents in a short time, because the embryos are split and carried by host mothers. All the calves have the same useful genes, so the herd is uniform. | Many offspring from the best parents quickly ; Host mothers carry them, not the prize cow ; All calves share the useful genes
-K: **Benefits**: copy useful organisms **quickly**, save **rare species**, medical research. **Risks**: **no variation** (disease could wipe them out), **low success rate** and health problems in animals, **ethical** concerns.
-EXAM4#biology-u15-62-e1@2: Describe how adult cell cloning is used to produce a clone of a sheep. | 4 | An unfertilised egg cell has its nucleus taken out. The nucleus of a skin cell from the sheep to be cloned is put into the empty egg. An electric shock makes the egg cell divide to form an embryo. The embryo is put into the womb of a host mother, where it develops into a lamb that is a clone of the sheep that gave the skin cell. | Remove the nucleus from an unfertilised egg cell ; Insert the nucleus from an adult body (skin) cell ; An electric shock makes it divide into an embryo ; The embryo is implanted into the womb of a host mother | Saying the egg is fertilised by sperm ; Saying the clone is of the egg donor ; Describing embryo transplants instead |  | One mark per correct step; steps should be in a logical order.
-EXAM3#biology-u15-62-e2@1: Explain why a nursery might use tissue culture rather than growing plants from seed. | 3 | Seeds come from sexual reproduction, so the plants would vary. Tissue culture gives plants that are genetically identical to a parent with the desired features, so the nursery can sell plants that are all the same. It also produces many plants quickly from a small amount of material, all year round. | Plants from seed vary, because of sexual reproduction ; → So tissue culture gives identical plants with the desired features ; Many plants quickly from little material | Saying tissue culture gives variation ; Saying seeds are clones ; Giving no reason |  | Credit any correct advantage of identical plants, such as uniform size or flowering time.
-EV: established | Plant tissue culture and micropropagation are widely used in horticulture and for conserving endangered plant species.
-EV: established | Dolly the sheep (1996) was the first mammal cloned from an adult somatic cell by nuclear transfer; she died in 2003 aged six.
-T: Clone | An organism that is genetically identical to its parent or to another organism
-T: Tissue culture | Growing new plants from small groups of cells on a growth medium
-T: Cuttings | Pieces of a plant that grow into new plants
-T: Embryo transplant | Splitting an embryo and putting the identical pieces into host mothers
-T: Adult cell cloning | Putting a body cell's nucleus into an empty egg cell to grow a clone of the adult
-Q: Give two uses of tissue culture. | Preserving rare plant species; producing plants commercially in nurseries.
-Q: What does rooting powder contain? | Plant hormones that help roots grow.
-Q: When must an embryo be split in an embryo transplant? | Before its cells become specialised.
-Q: What is removed from the egg cell in adult cell cloning? | Its nucleus.
-Q: What makes the egg cell start to divide? | An electric shock.
-Q: Who is a cloned animal genetically identical to? | The animal that gave the body cell nucleus.
-SUM: Tissue culture grows identical plants from small groups of cells; it preserves rare species and supplies nurseries.
-SUM: Cuttings are an old, simple way for gardeners to make identical plants.
-SUM: Embryo transplants split an early embryo before its cells specialise and use host mothers.
-SUM: Adult cell cloning: empty egg + adult nucleus + electric shock → embryo → womb.
-SUM: Clones lack variation, so disease is a risk; animal cloning has low success and raises ethical issues.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.5 "Cloning" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology": reproductive cloning by somatic cell nuclear transfer | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
-SRC: The Roslin Institute, University of Edinburgh, "Dolly the sheep" | secondary | 2026-12-06 | https://www.ed.ac.uk/roslin/about/dolly
-
-## Darwin and the theory of evolution
-TIER: AI-checked
-S: In 1859 Charles Darwin published a book that changed biology for ever. This lesson follows how he reached the theory of evolution by natural selection, how it differs from Lamarck's earlier idea, and why so many people took decades to accept it.
-LV: GCSE · Foundation and Higher
-O: Describe how Darwin developed the theory of evolution by natural selection and summarise its main ideas
-O: Explain why the theory was only accepted gradually
-O: Compare Lamarck's idea of inheritance with Darwin's theory
-REQ: aqa-gcse-biology:4.6.3.1.a @1
-REQ: aqa-gcse-biology:4.6.3.1.b @1
-REQ: aqa-gcse-biology:4.6.3.1.c @2
-REQ: aqa-gcse-biology:4.6.3.1.d @3
-PRE: Evolution by natural selection
-H: Darwin's journey to a theory @1
-HOOK: When Darwin visited the Galápagos Islands at the age of 26, he barely noticed the finches. Back in England, a bird expert told him they were over a dozen different species, each with a different beak. That puzzle stayed with him for twenty years.
-P: **Charles Darwin** sailed round the world on **HMS Beagle** from 1831 to 1836 as the ship's naturalist. He made careful **observations** of plants, animals, rocks and **fossils**. On the **Galápagos Islands** he found that each island had its own kinds of **finches**, with beaks suited to different foods.
-D: bio-gcse-darwin-voyage
-P: Back home he spent more than twenty years on **experiments** (for example, breeding pigeons), reading and **discussion** with other scientists. New ideas in **geology** showed that the Earth was very old, and **fossils** showed that living things had changed. These helped him to propose the **theory of evolution by natural selection**:
-- Individuals of a species show **a wide range of variation** in a characteristic.
-- Those whose characteristics **suit the environment best** are **more likely to survive** and breed successfully.
-- The characteristics that helped them survive are **passed on** to the next generation.
-P: Darwin published his ideas in the book **On the Origin of Species** in **1859**. The ideas were revolutionary, and caused great **controversy**.
-D: bio-gcse-natural-selection
-M1@1: In which year was On the Origin of Species published? | 1859 | 1831 | 1909 | 1953 | Darwin published his theory in 1859, after over twenty years of work following his voyage.
-MS1@1: Which helped Darwin develop his theory? | Observations made on his voyage ; Years of experiments and discussion ; Fossils and new ideas in geology | Knowledge of genes and DNA ; Studying bacteria with an electron microscope | Darwin used his observations, experiments, discussions, and the new knowledge of geology and fossils. Genes and DNA weren't understood until long after.
-K: **Darwin**: voyage on **HMS Beagle**, observations (e.g. **Galápagos finches**), experiments, discussion, **geology** and **fossils** → **natural selection**: **variation**; the **best suited survive** and breed; their characteristics are **passed on**. Published **On the Origin of Species**, **1859**.
-H: A slow acceptance @2
-P: Darwin's theory took many years to be accepted, for three main reasons:
-- It **challenged religious belief** (religion) that **God created every living thing** on Earth. Many people, including scientists, found that hard to accept.
-- In 1859 there **wasn't enough evidence** to convince many scientists.
-- Nobody knew **how** characteristics were inherited, or what caused variation. This **mechanism** wasn't understood until about **50 years later**, when genes were discovered.
-D: bio-gcse-slow-acceptance
-!: "Darwin's theory was accepted at once by scientists." Many scientists doubted it for decades, until genetics explained how variation and inheritance work.
-M2@2: Why couldn't Darwin explain how characteristics were inherited? | Genes hadn't been discovered yet | He never studied any animals | He didn't believe in variation | Fossils hadn't been found yet | The mechanism of inheritance only became clear about 50 years after his book.
-SA3@2: Suggest why many people in 1859 did not accept Darwin's theory. | It went against the religious belief that God created every living thing. There was little evidence at the time. Darwin could not explain how characteristics were inherited, because genes were unknown. | Challenged belief that God made all living things ; Not enough evidence at the time ; Mechanism of inheritance unknown
-K: Accepted **gradually** because it **challenged the idea that God made all living things**, there was **too little evidence** at first, and the **mechanism of inheritance** wasn't known for **50 years**.
-H: Lamarck's different idea @3
-P: Earlier, **Jean-Baptiste Lamarck** suggested a different theory. It was based mainly on one idea: changes that occur in an organism's body during its **lifetime** could be handed down to its offspring.
-- For example, he thought a giraffe stretching its neck to reach high leaves would get a slightly longer neck, and its young would be born with longer necks.
-- Similarly, he thought a muscle used a lot would grow bigger, and the bigger muscle would be inherited.
-P: Today we know this almost never works: in the **vast majority** of cases, such inheritance **can't occur**. A bodybuilder's children aren't born with big muscles. Only changes to the DNA in gametes can be inherited.
-D: bio-gcse-lamarck-darwin
-P: **Darwin's explanation** of long necks: giraffes already **varied** in neck length because of their alleles. In a drought, those with longer necks reached more food, survived and bred, passing on the alleles for long necks.
-!: "Lamarck's and Darwin's ideas are the same because both explain change." Lamarck said changes acquired during life are inherited; Darwin said existing variation is selected by the environment.
-M3@3: What was the main idea of Lamarck's theory? | Changes gained in life are inherited | Only the best-suited organisms survive | Variation comes from mutations | New species form when populations split | Lamarck thought characteristics acquired during an organism's life could be passed to its offspring.
-K: **Lamarck**: changes made **during an organism's life** are **inherited**. We now know this almost never happens. **Darwin**: existing **variation** is **selected**.
-EXAM3#biology-u15-63-e1@3: Compare how Lamarck and Darwin would explain why giraffes have long necks. | 3 | Lamarck would say giraffes stretched their necks to reach food during their lives, and this acquired change was inherited by their young. Darwin would say giraffes already varied in neck length; those with longer necks were more likely to survive and breed, and passed on the alleles for long necks. | Lamarck: necks stretched during life ; Lamarck: the acquired change was inherited ; → Darwin: variation already existed, and longer-necked giraffes survived and passed on their alleles | Saying Darwin thought giraffes stretched their necks ; Saying giraffes chose to grow longer necks ; Describing only one scientist |  | Marks need a point about each scientist; the third mark needs the link to survival and passing on alleles.
-EXAM3#biology-u15-63-e2@2: Give three reasons why Darwin's theory was only gradually accepted. | 3 | It went against the belief that God created every living thing. There was not enough evidence at the time to convince many scientists. How characteristics are inherited was not known until about 50 years later. | It went against the belief that God created every living thing ; Not enough evidence at the time ; How characteristics are inherited was not known | Saying Darwin was not a scientist ; Saying there were no fossils ; Giving the same reason twice |  | One mark for each different reason; accept equivalent wording.
-EV: established | Darwin's voyage on HMS Beagle (1831–1836), and later studies of Galápagos specimens, contributed to his theory, published in On the Origin of Species in 1859.
-EV: established | Inheritance of acquired characteristics (Lamarckism) is not supported for most traits; heritable change comes from changes in DNA passed on in gametes.
-T: Natural selection | The process by which the individuals best suited to their environment survive and pass on their characteristics
-T: Lamarckism | The idea that changes gained during an organism's life can be passed to its offspring
-T: Theory | A well-tested explanation supported by evidence
-Q: What ship did Darwin sail on? | HMS Beagle, from 1831 to 1836.
-Q: What did Darwin notice about Galápagos finches? | Each island had its own kinds, with beaks suited to different foods.
-Q: Name Darwin's book and its date. | On the Origin of Species, 1859.
-Q: Give one reason the theory was slow to be accepted. | It challenged the belief that God made all living things, there was little evidence, or inheritance wasn't understood.
-Q: How long after the book was the mechanism of inheritance known? | About 50 years.
-Q: What did Lamarck think was inherited? | Changes an organism developed during its life.
-SUM: Darwin's voyage, experiments, discussions, geology and fossils led to his theory of natural selection.
-SUM: Individuals vary; the best suited survive and breed; their characteristics are passed on.
-SUM: On the Origin of Species (1859) was controversial.
-SUM: It was accepted slowly: it challenged religious belief, lacked evidence and couldn't explain inheritance.
-SUM: Lamarck thought changes made during life are inherited; this almost never happens.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.1 "Theory of evolution" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": Darwin, the Galápagos and natural selection | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
-SRC: Natural History Museum, London, "Charles Darwin: history's most famous biologist" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html
-
-## Wallace and speciation
-TIER: AI-checked
-S: Darwin wasn't the only person to think of natural selection. This lesson tells the story of Alfred Russel Wallace, who reached the same idea on the other side of the world, his work on warning colours and on how new species form, and the steps by which one species can become two.
-LV: GCSE · Foundation and Higher
-O: Describe Wallace's work and how it led Darwin to publish the theory of natural selection
-O: Explain the impact of Darwin's and Wallace's ideas on biology
-O: Describe the steps that give rise to new species
-REQ: aqa-gcse-biology:4.6.3.2.a @1,2
-REQ: aqa-gcse-biology:4.6.3.2.b @1
-REQ: aqa-gcse-biology:4.6.3.2.c @1
-REQ: aqa-gcse-biology:4.6.3.2.d @3
-REQ: aqa-gcse-biology:4.6.3.2.e @3
-PRE: Darwin and the theory of evolution
-H: Alfred Russel Wallace @1
-HOOK: In 1858, lying ill with fever on an island in what is now Indonesia, Alfred Russel Wallace wrote out an idea and posted it to Darwin. It was almost exactly the theory Darwin had been working on, unpublished, for twenty years.
-P: **Alfred Russel Wallace** was a naturalist who **worked all over the world**, especially in the Amazon and South-East Asia, **collecting evidence** for evolution. Thinking about what he had seen, he came up with the **theory of evolution by natural selection** **independently** of Darwin.
-P: In **1858** Darwin and Wallace's ideas were presented together in **joint writings**: a joint paper read to scientists in London. This pushed Darwin to finish and publish **On the Origin of Species** the **following year**, **1859**.
-D: bio-gcse-darwin-wallace
-P: Wallace is best known for two things:
-- **Warning colouration**: he explained why some animals, such as wasps and poison frogs, have bright colours. Predators learn that the colours mean a sting or poison, so brightly coloured individuals are attacked less, survive and pass on their alleles.
-- His **theory of speciation**: how new species form.
-D: bio-gcse-warning-colours
-M1@1: What happened in 1858? | Darwin and Wallace's ideas were presented together | Darwin set off on his voyage on HMS Beagle | Mendel published his work on pea plants | The structure of DNA was finally discovered | After the joint writings of 1858, Darwin hurried to finish his book, which came out in 1859.
-M1@1: How does warning colouration help an animal survive? | Predators learn to avoid it | It keeps the animal warm | It hides it against the background | It helps it find a mate in the dark | Predators that have been stung or poisoned once learn to leave the brightly coloured pattern alone.
-K: **Wallace** gathered evidence **worldwide** and proposed natural selection **independently**. **Joint writings** with Darwin in **1858** prompted **On the Origin of Species** in **1859**. Best known for **warning colouration** and **speciation**.
-H: The impact of their ideas @2
-P: Darwin and Wallace's ideas changed biology completely:
-- Instead of each species being created separately and staying the same, all living things are seen as **related**, descended from **common ancestors**.
-- It gave one explanation for the huge **variety** of life, and for **adaptations**: features suited to the environment.
-- It changed how organisms are **classified**, so that groups reflect evolutionary relationships.
-- It underpins modern biology, from understanding **antibiotic resistance** to tracing how diseases spread.
-P: Some people still disagree with evolution for religious reasons, but in science the theory is now **widely accepted**, supported by evidence from fossils, genetics and observed change.
-M2@2: How did Darwin and Wallace's ideas change biology? | All species were seen as related | Species were shown never to change | Genes were found on chromosomes | Fossils were shown to be young | Natural selection means living things share common ancestors and change over time.
-K: **Impact**: all organisms are **related** through **common ancestors**; it explains **variety** and **adaptations**, shapes **classification**, and underpins modern biology.
-H: How new species form @3
-P: Wallace did a lot of **pioneering work** on speciation. Since then, much **more evidence** has built up, leading to our **current understanding** of how speciation happens.
-P: The steps that give rise to a new species:
-- **Isolation**: two populations of a species become separated, for example by a new river, a mountain range, or rising sea level, so they can't breed with each other.
-- **Genetic variation**: each population has a wide range of alleles, and the two populations have different ones.
-- **Natural selection**: conditions differ on each side, such as climate, food or predators. In each population the alleles for the best-suited phenotypes become more common, but they are **different** alleles in each.
-- **Speciation**: over a long time the two populations become so different that they can **no longer interbreed** to produce **fertile offspring**. They are now two species.
-D: bio-gcse-speciation-steps
-D: bio-gcse-speciation
-!: "Isolation alone makes a new species." Isolation only stops the populations mixing. They become new species only after natural selection has made them too different to produce fertile offspring together.
-SEQ3@3: Put the steps of speciation in order. | Two populations become isolated ; Each population has its own genetic variation ; Natural selection favours different alleles in each ; They can no longer produce fertile offspring together | Isolation, then different selection pressures, until the populations are too different to breed.
-SA3@3: A population of lizards is split by rising sea levels onto two islands, one hot and dry and one cool and wet. Suggest how this could lead to two new species. | The two populations are isolated, so they can't interbreed. Each has different variation. Different conditions on each island mean natural selection favours different alleles. Over many generations they become so different they can't produce fertile offspring together. | Isolated, so no interbreeding ; Different conditions favour different alleles ; Eventually can't produce fertile offspring: two species
-K: **Speciation**: **isolation** → **genetic variation** in each population → **natural selection** of different alleles → populations can **no longer produce fertile offspring** together.
-EXAM4#biology-u15-64-e1@3: Describe the steps that give rise to a new species. | 4 | Two populations of a species become isolated, for example by a river or the sea, so they can't interbreed. Each population has genetic variation. The conditions in each area are different, so natural selection favours different alleles in each population. Eventually the populations are so different that they cannot interbreed to produce fertile offspring, so they are two species. | Populations become isolated ; Genetic variation in each population ; Different conditions, so natural selection favours different alleles ; → So eventually they cannot produce fertile offspring together | Saying animals choose to change ; Missing isolation ; Saying isolation alone makes a new species |  | One mark per step; the last mark needs the link to fertile offspring.
-EXAM2#biology-u15-64-e2@1: Describe the part Alfred Russel Wallace played in the publication of Darwin's theory. | 2 | Wallace reached the theory of natural selection independently, from evidence he gathered around the world. His joint writings with Darwin in 1858 pushed Darwin into publishing On the Origin of Species in 1859. | Proposed the theory independently of Darwin ; Joint writings in 1858 led Darwin to publish in 1859 | Saying Wallace wrote On the Origin of Species ; Saying Wallace disagreed with natural selection ; Confusing Wallace with Mendel |  | Accept 'published with Darwin' for the second mark if the effect on Darwin is described.
-EV: established | Darwin's and Wallace's papers were read together at the Linnean Society in July 1858; On the Origin of Species was published in November 1859.
-EV: established | Allopatric speciation, in which geographically isolated populations diverge until reproductively isolated, is well documented.
-T: Speciation | The formation of a new species
-T: Isolation | When populations are separated and can't breed with each other
-T: Warning colouration | Bright colours that warn predators an animal is harmful or tastes bad
-T: Common ancestor | An earlier species from which two or more later species evolved
-Q: Who proposed natural selection independently of Darwin? | Alfred Russel Wallace.
-Q: What happened in 1858? | Darwin and Wallace's ideas were presented together in joint writings.
-Q: What is Wallace best known for? | His work on warning colours in animals, and on how new species form.
-Q: Why do some animals have warning colours? | Predators learn to avoid them, so they survive and pass on their alleles.
-Q: What must happen for two populations to be new species? | They can no longer interbreed to produce fertile offspring.
-Q: Name the four steps of speciation. | Isolation, genetic variation, natural selection, speciation.
-SUM: Wallace proposed natural selection independently, from evidence he collected worldwide.
-SUM: After joint writings in 1858, Darwin published On the Origin of Species in 1859.
-SUM: Wallace is known for work on warning colouration and on speciation.
-SUM: Their ideas showed all living things are related through common ancestors.
-SUM: Speciation: isolation, variation, natural selection, then no fertile offspring together.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.2 "Speciation" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: Natural History Museum, London, "Who was Alfred Russel Wallace?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/who-was-alfred-russel-wallace.html
-SRC: OpenStax, Biology 2e, section 18.2 "Formation of New Species": allopatric speciation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species
-
-## Understanding genetics
-TIER: AI-checked
-S: Today we know genes are sections of DNA on chromosomes. Working that out took about a hundred years and many scientists. This lesson follows the story from Mendel's pea plants to the structure of DNA, and asks why Mendel's discovery was ignored in his lifetime.
-LV: GCSE · Foundation and Higher
-O: Describe Mendel's breeding experiments and what he concluded about inheritance
-O: Explain why the importance of Mendel's work wasn't recognised until after his death
-O: Describe how later discoveries about chromosomes, genes and DNA led to the gene theory
-REQ: aqa-gcse-biology:4.6.3.3.b @1
-REQ: aqa-gcse-biology:4.6.3.3.a @1,2
-REQ: aqa-gcse-biology:4.6.3.3.c @3
-REQ: aqa-gcse-biology:4.6.3.3.d @3
-REQ: aqa-gcse-biology:4.6.3.3.e @3
-REQ: aqa-gcse-biology:4.6.3.3.f @3
-PRE: Genetic inheritance
-PRE: Darwin and the theory of evolution
-H: Mendel's peas @1
-HOOK: Gregor Mendel grew and counted almost 30,000 pea plants in a monastery garden. His results explained heredity, but when he died in 1884 hardly anyone had read them.
-P: In the **mid-19th century** (the 1850s and 1860s), **Gregor Mendel**, a monk in what is now the Czech Republic, did **breeding experiments** on **pea plants**. He studied clear-cut characteristics, such as **tall** or **dwarf** plants, and round or wrinkled seeds.
-P: He crossed pure-breeding tall plants with pure-breeding dwarf plants. **All** the offspring were tall. When he bred these offspring together, the dwarf characteristic **reappeared**: about **3 tall to 1 dwarf**.
-P: From his results he concluded that each characteristic is controlled by **'units'** that are **passed on to offspring unchanged**. The dwarf unit hadn't blended away in the tall offspring; it was hidden, then came back. Today we call these units **genes**, and the hidden version a **recessive allele**.
-D: bio-gcse-mendel-peas
-D: bio-gcse-monohybrid
-!: "Offspring are a blend of their parents." Mendel showed the units don't blend: a characteristic can skip a generation and reappear unchanged.
-M1@1: What did Mendel experiment on? | Pea plants | Fruit flies | Bacteria | Finches | Mendel bred pea plants and counted the characteristics of the offspring.
-NUM1@1: In Mendel's second generation, 300 plants were tall. Using a 3 : 1 ratio, how many plants would you expect to be dwarf? | 100 | 0 | plants | 3 tall : 1 dwarf, so dwarf = 300 ÷ 3 = 100.
-K: **Mendel** (mid-1800s) bred **pea plants**. Characteristics are controlled by **'units'** (genes) **passed on unchanged**; a hidden characteristic can reappear (e.g. **3 : 1**).
-H: Ignored for 35 years @2
-P: Mendel published his results in **1866**, but their importance wasn't recognised until after his death. Reasons include:
-- He published in a little-known journal, so few scientists read it.
-- He was a monk, not part of the main scientific community.
-- Nobody had seen **chromosomes** or **genes**, so there was no structure in the cell to explain his 'units'.
-- Many scientists believed characteristics **blended**, and his maths-based approach was unusual in biology.
-P: In **1900**, other scientists got similar results and found Mendel's paper. Only then was his work seen as important.
-M2@2: Why wasn't the importance of Mendel's work recognised in his lifetime? | Nobody knew of chromosomes or genes | His experiments gave no results | He studied animals, not plants | He worked after Darwin had died | With no known structure to explain his 'units', and little readership, his work was overlooked.
-SA3@2: Suggest why scientists in the 1860s did not see the importance of Mendel's work. | Few read it because it was in a little-known journal and he was not well known. Genes and chromosomes had not been discovered, so his 'units' could not be explained. Many believed characteristics blended. | Few scientists read it ; No knowledge of chromosomes or genes ; Belief in blending inheritance
-K: Mendel's work was **overlooked** until 1900: little-read, by an unknown monk, and **genes and chromosomes were unknown**.
-H: Building the gene theory @3
-P: The understanding of genetics developed step by step:
-- **Late 19th century**: improved microscopes and stains let scientists see **chromosomes** and how they behave when cells **divide**.
-- **Early 20th century**: scientists noticed that **chromosomes behaved in the same way as Mendel's 'units'**: they come in pairs and separate when gametes form. This suggested that the units, now called **genes**, are **located on chromosomes**.
-- **Mid-20th century**: in **1953** the **structure of DNA** was worked out by Watson and Crick, using X-ray images by Rosalind Franklin. Then scientists worked out **how genes work**: the base code that makes proteins.
-P: This work by **many scientists** over about a century led to the **gene theory**.
-D: bio-gcse-gene-timeline
-D: bio-gcse-double-helix
-SEQ3@3: Put these discoveries in order. | Mendel's 'units' from pea experiments ; Chromosomes seen during cell division ; Genes linked to chromosomes ; Structure of DNA worked out | Mid-1800s, late 1800s, early 1900s, then 1953.
-M3@3: What showed that genes are on chromosomes? | Chromosomes behaved like Mendel's units | The DNA structure was found in 1953 | Mendel saw them with a microscope | Darwin's finches had different beaks | Chromosomes pair and separate just as Mendel's units do, which suggested the units are on them.
-K: **Late 1800s**: chromosomes seen in cell division. **Early 1900s**: chromosomes behave like Mendel's units, so **genes are on chromosomes**. **1953**: **DNA structure**, then how genes work. Many scientists → **gene theory**.
-EXAM3#biology-u15-65-e1@1: Describe what Mendel did and what he concluded. | 3 | Mendel carried out breeding experiments on pea plants, crossing plants with different characteristics such as tall and dwarf and counting the offspring. He concluded that each characteristic is controlled by units that are passed on to offspring unchanged. | Breeding experiments on pea plants ; Counted characteristics of offspring over generations ; Concluded inheritance is by units passed on unchanged | Saying Mendel discovered DNA ; Saying he worked on fruit flies ; Saying characteristics blend |  | Accept 'genes' for 'units' in the final mark.
-EXAM4#biology-u15-65-e2@3: Describe how the understanding of genetics developed after Mendel's experiments. | 4 | In the late 19th century, scientists observed how chromosomes behave during cell division. In the early 20th century they saw that chromosomes behaved like Mendel's units, so they concluded the units, now called genes, were on chromosomes. In 1953 DNA's structure was worked out, and then how genes work. Many scientists' work together built the gene theory. | Late 1800s: chromosomes observed in cell division ; Early 1900s: chromosomes behave like Mendel's units ; → So genes are on chromosomes ; Mid-1900s: DNA structure and gene function worked out | Putting events in the wrong order ; Saying Mendel saw chromosomes ; Missing the link between units and chromosomes |  | Award marks for correct stages in the correct order.
-EV: established | Mendel presented his pea experiments in 1865 and published them in 1866; they were rediscovered independently in 1900 by de Vries, Correns and von Tschermak.
-EV: established | The Sutton–Boveri chromosome theory (about 1902–1903) proposed that Mendel's factors are carried on chromosomes; the double-helix structure of DNA was published in 1953.
-T: Gene | A short section of DNA on a chromosome that codes for a characteristic
-T: Gene theory | The theory that characteristics are inherited through genes on chromosomes
-T: Pure-breeding | Always producing offspring with the same characteristic when bred together
-Q: What did Mendel study? | Inheritance in pea plants.
-Q: What did Mendel call the things that control characteristics? | 'Units', now called genes.
-Q: What ratio did Mendel find in the second generation? | About 3 tall to 1 dwarf.
-Q: Give one reason Mendel's work was ignored. | Genes and chromosomes were unknown; few people read his paper.
-Q: What was observed in the late 19th century? | Chromosomes and how they behave during cell division.
-Q: When was the structure of DNA worked out? | 1953, the mid-20th century.
-SUM: Mendel bred pea plants and found characteristics are passed on as unchanged 'units'.
-SUM: His work was overlooked until after his death, partly because genes and chromosomes were unknown.
-SUM: Late 1800s: chromosomes observed during cell division.
-SUM: Early 1900s: chromosomes behave like Mendel's units, so genes are on chromosomes.
-SUM: 1953: DNA structure found, then how genes work; many scientists built the gene theory.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.3 "The understanding of genetics" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: OpenStax, Biology 2e, section 12.1 "Mendel's Experiments and the Laws of Probability" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability
-SRC: OpenStax, Biology 2e, section 13.1 "Chromosomal Theory and Genetic Linkage" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage
-
-## Fossils and the evidence for evolution
-TIER: AI-checked
-S: How do we know life has changed over billions of years? This lesson looks at the evidence: genes, fossils and bacteria that evolve before our eyes. It explains the three ways fossils form, why the record of early life is patchy, and how to read an evolutionary tree.
-LV: GCSE · Foundation and Higher
-O: Describe the evidence for evolution, including genes, fossils and antibiotic resistance
-O: Describe how fossils form and explain why the fossil record of early life is incomplete
-O: Interpret evolutionary trees and other information about how organisms have changed
-REQ: aqa-gcse-biology:4.6.3.4.a @1
-REQ: aqa-gcse-biology:4.6.3.4.b @1
-REQ: aqa-gcse-biology:4.6.3.4.c @1
-REQ: aqa-gcse-biology:4.6.3.5.a @2
-REQ: aqa-gcse-biology:4.6.3.5.b @2
-REQ: aqa-gcse-biology:4.6.3.5.c @2
-REQ: aqa-gcse-biology:4.6.3.5.d @3
-REQ: aqa-gcse-biology:4.6.3.5.e @3
-PRE: Understanding genetics
-H: The evidence @1
-HOOK: In 2004, scientists predicted that a fish with leg-like fins should be found in rocks about 375 million years old. They searched those rocks in Arctic Canada and found Tiktaalik: half fish, half land animal.
-P: Today, natural selection is **widely accepted** by scientists as the explanation of evolution. Darwin had little evidence; now there is a lot:
-- **Genes**: we now know characteristics are **inherited through genes**, which explains how variation is inherited, the missing piece in Darwin's time. DNA also shows how closely species are related.
-- **The fossil record**: fossils show how living things have changed over millions of years.
-- **Antibiotic resistance**: we can watch bacteria **evolve resistance** to antibiotics in just a few years.
-M1@1: Which of these is evidence for evolution? | Bacteria becoming resistant to antibiotics | Clones being identical to their parent | Plants growing taller in sunlight | Muscles growing with exercise | We can observe natural selection making bacteria resistant, which shows evolution happening.
-K: Evolution is now **widely accepted**. Evidence: **genes** pass characteristics on; the **fossil record**; how **antibiotic resistance** evolves in bacteria.
-H: How fossils form @2
-P: **Fossils** are what is left of organisms that lived **millions of years ago**, found in **rocks**. They form in three ways:
-- From parts of organisms that **didn't decay**, because at least one condition that decay needs was missing. For example, insects trapped in **amber** (tree resin) or animals frozen in ice, where there is too little oxygen, warmth or moisture for microorganisms.
-- When parts of an organism are **replaced by minerals** as they slowly decay. This is how most bone and shell fossils form: a rock copy of the original.
-- As **preserved traces**: **footprints**, **burrows** and **rootlet traces** left in mud that later hardened into rock.
-D: bio-gcse-fossil-types
-P: **Why is the fossil record incomplete?** Many of the earliest life forms were **soft-bodied**, so they left few traces. And most of those traces have been **destroyed by geological activity**, such as rocks being folded, melted or worn away. So scientists **cannot be certain how life began** on Earth.
-!: "Every organism that died left a fossil." Fossils only form in rare conditions, and soft bodies rarely fossilise, so the record has big gaps.
-MATCH2@2: Match each fossil to how it formed. | Insect in amber = Conditions for decay were absent ; Dinosaur bone in rock = Replaced by minerals ; Dinosaur footprint = A preserved trace ; Worm burrow = A preserved trace | Fossils form when decay is prevented, when minerals replace tissue, or as traces.
-M2@2: Why can't scientists be sure how life began? | Early life was soft-bodied and left few traces | Fossils of early life are all too large | Early organisms decayed far too slowly | Fossils are only found in amber | Soft bodies rarely fossilise, and geological activity destroyed most early traces.
-K: **Fossils**: remains in rock. Formed by **no decay** (e.g. amber), **mineral replacement**, or **traces** (footprints, burrows, rootlet traces). Early life was **soft-bodied** and traces were **destroyed by geological activity**, so how life began is **uncertain**.
-H: Reading the record @3
-P: Rock forms in layers, with the **oldest at the bottom**: older rock lies below younger rock. Fossils in deeper layers are generally older. Comparing layers shows **how much or how little organisms have changed** as life developed. Some, like sharks and horseshoe crabs, have changed little over hundreds of millions of years; others, like horses, have changed a lot.
-D: bio-gcse-fossil-layers
-P: An **evolutionary tree** shows how scientists believe organisms are **related**. It uses **classification data** for living organisms and **fossil data** for extinct ones.
-- The base of the tree is the **common ancestor**.
-- Each branching point is a common ancestor of the organisms above it.
-- Two organisms whose branches join **more recently** (closer to the tips) are **more closely related**.
-- A branch that stops before the present is an **extinct** species.
-D: bio-gcse-evo-tree
-P: In the exam you may need to **extract** information from **charts**, **graphs** or **tables** and interpret it, as well as from evolutionary trees: for example, a table of fossil dates or a graph of a species' numbers over time.
-X: Using the evolutionary tree of dogs, cats, lions and the sabre-tooth.
-> Lions and cats meet at the most recent branching point, so they are the most closely related.
-> The dog branch splits off nearest the base, so dogs are least closely related to the cats.
-> The sabre-tooth branch ends before today, so it is extinct; scientists know it only from fossils.
-!: "Humans evolved from modern chimpanzees." Humans and chimpanzees share a common ancestor that lived millions of years ago; neither evolved from the other.
-M3@3: On an evolutionary tree, which two species are most closely related? | Those sharing the most recent common ancestor | Those at opposite ends of the tree | Those whose branches end at the same height | Those with the longest branches | The more recently two branches split, the more closely related the organisms are.
-SA3@3: Explain how fossils in different rock layers can show that organisms have changed over time. | Rock layers form one on top of another, so deeper layers are older. Comparing fossils from deeper and shallower layers shows how organisms looked at different times, so you can see how much they have changed. | Deeper layers are older ; Compare fossils in different layers ; Shows how much organisms changed
-K: Lower rock layers are **older**; fossils show **how much or how little** organisms have changed. **Evolutionary trees** use classification and fossil data; organisms with a **more recent common ancestor** are **more closely related**.
-EXAM3#biology-u15-66-e1@2: Describe three ways in which fossils can be formed. | 3 | Parts of an organism do not decay because a condition needed for decay, such as oxygen, is missing. Minerals gradually replace parts of the organism as it decays. Traces of an organism, such as footprints or burrows, are preserved in rock. | Parts not decayed because conditions for decay are absent ; Parts replaced by minerals as they decay ; Preserved traces such as footprints, burrows or rootlet traces | Saying fossils form when organisms decay completely ; Describing only one way ; Saying all fossils are in amber |  | One mark for each correct way; examples alone without the process gain no marks.
-EXAM2#biology-u15-66-e2@2: Explain why there are very few fossils of the earliest forms of life. | 2 | The earliest life forms were soft-bodied, so they left few traces. Most traces that did form have been destroyed by geological activity. | Early organisms were soft-bodied, so few traces formed ; Traces destroyed by geological activity | Saying there was no life then ; Saying fossils decay over time ; Saying scientists haven't looked |  | Accept 'rocks moved, melted or eroded' for geological activity.
-EV: established | Fossils form by permineralisation, preservation in conditions that prevent decay (e.g. amber, ice) and as trace fossils.
-EV: established | Tiktaalik roseae, a 375-million-year-old transitional fossil between fish and four-limbed animals, was found in 2004 in rocks predicted to contain such forms.
-T: Fossil | The remains or traces of an organism from millions of years ago, found in rock
-T: Evolutionary tree | A diagram showing how scientists think organisms are related
-T: Fossil record | The history of life shown by all the fossils found
-T: Trace fossil | A preserved sign of an organism, such as a footprint or burrow
-Q: Name three kinds of evidence for evolution. | Genes, the fossil record, and antibiotic resistance in bacteria.
-Q: Why don't insects in amber decay? | Conditions needed for decay, such as oxygen, are absent.
-Q: Give two examples of trace fossils. | Footprints, burrows or rootlet traces.
-Q: Why are early life forms rare as fossils? | They were soft-bodied, and traces were destroyed by geological activity.
-Q: In rock layers, where are the oldest fossils? | Usually in the deepest layers.
-Q: What data are used to build evolutionary trees? | Classification data for living organisms and fossil data for extinct ones.
-SUM: Evolution is widely accepted; evidence comes from genes, fossils and antibiotic resistance.
-SUM: Fossils are remains of ancient organisms found in rocks.
-SUM: They form where decay is prevented, by mineral replacement, or as traces.
-SUM: Early soft-bodied life left few traces, so how life began is uncertain.
-SUM: Fossils show how much organisms changed; evolutionary trees show relationships.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.3.4 "Evidence for evolution" and 4.6.3.5 "Fossils" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": evidence of evolution from fossils and molecular biology | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
-SRC: Natural History Museum, London, "What is a fossil?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/what-are-fossils.html
-
-## Extinction
-TIER: AI-checked
-S: More than 99% of all species that have ever lived are now extinct. This lesson explains what extinction means, the factors that can wipe a species out, from new predators to asteroid strikes, and why the rate of extinction today worries scientists.
-LV: GCSE · Foundation and Higher
-O: Define extinction
-O: Describe factors that can lead to a species becoming extinct
-O: Explain how a combination of factors drove a real species to extinction
-REQ: aqa-gcse-biology:4.6.3.6.a @1
-REQ: aqa-gcse-biology:4.6.3.6.b @2,3
-PRE: Fossils and the evidence for evolution
-H: What extinction means @1
-HOOK: The last passenger pigeon, a bird called Martha, died in Cincinnati Zoo in 1914. Only a century earlier, flocks of billions had darkened the skies of North America for days.
-P: A species becomes **extinct** when **no individuals** of it are **still alive** anywhere. Once a species is extinct, it can't come back.
-P: Extinction is a normal part of evolution: most species that have ever lived are extinct, and we know them only from **fossils**. A species that is still alive but in danger of extinction is called **endangered**.
-D: bio-gcse-life-timeline
-M1@1: When is a species extinct? | No individuals of it are left alive | Only a few individuals are left | It lives only in zoos | It has stopped reproducing for a year | Extinction means there are no living individuals of the species anywhere.
-K: **Extinct**: **no individuals** of the species remain **alive**. Most species that ever lived are extinct.
-H: Causes of extinction @2
-P: Factors that can contribute to extinction:
-- **New predators**: a predator arrives that the species has no defence against.
-- **New diseases**: a disease, often brought in by people or other animals, that kills many individuals.
-- **New, more successful competitors**: another species is better at getting the same food, water or space.
-- **Habitat destruction**: for example, forests cut down for farming or building.
-- **Climate change**: conditions change faster than the species can adapt by natural selection.
-- **Single catastrophic events**: such as a huge volcanic eruption or an asteroid collision. An asteroid strike 66 million years ago helped wipe out the dinosaurs.
-D: bio-gcse-extinction-factors
-P: Species are most at risk when they have **small populations**, **little genetic variation**, or live in **only one place**, because then one change can affect them all.
-!: "Extinction is always caused by humans." Extinctions happened long before humans, but human activity is now making them much more common.
-MS2@2: Which factors can contribute to extinction? | A new predator ; A new disease ; Rapid climate change ; Destruction of habitat | A large, varied population ; Plenty of food | New predators, diseases, competitors, habitat loss, climate change and catastrophes can all cause extinction.
-M2@2: Why is a species with little genetic variation at greater risk of extinction? | None may survive a new disease | It cannot find mates in its own area | Its members are all too large | It reproduces too quickly | Without variation, no individuals may have alleles that let them survive a change.
-K: **Factors**: new **predators**, new **diseases**, new **competitors**, **habitat destruction**, **climate change**, **catastrophic events**. Small, uniform or isolated populations are most at risk.
-H: The dodo @3
-P: The **dodo** was a large, flightless bird found only on the island of **Mauritius**. With no natural predators, it nested on the ground.
-- From 1598, sailors arrived. They hunted the birds.
-- They brought **new predators**: rats, pigs, dogs and monkeys, which ate dodo eggs and chicks.
-- Forests were cleared, destroying **habitat**.
-- The dodo reproduced slowly and lived only on one island, so it couldn't recover.
-P: By about **1662** no dodos were left: within about 70 years of people arriving.
-D: bio-gcse-dodo-story
-SA3@3: The dodo had no natural predators before sailors arrived. Explain why the dodo became extinct so quickly. | The dodo had no defences because it had evolved without predators, so it nested on the ground and couldn't fly. People hunted it, and introduced rats, pigs and dogs ate its eggs. Its forest habitat was destroyed. It lived only on one island and bred slowly, so the population couldn't recover. | No defences against new predators ; Hunting and introduced animals eating eggs ; Habitat destroyed ; Small, isolated population that bred slowly
-M3@3: Which factor contributed most to the dodo's extinction? | New predators brought by sailors | An asteroid collision | Competition from other birds | A lack of food on the island | Rats, pigs and dogs ate eggs, and people hunted adults; the dodo had no defences.
-K: **Dodo**: flightless, only on **Mauritius**, no predators. People and **introduced animals** (rats, pigs, dogs), plus **habitat loss**, made it **extinct** by about **1662**.
-EXAM2#biology-u15-67-e1@1: State what is meant by the term extinct. | 1 | A species is extinct when there are no individuals of that species left alive. | No individuals of the species remain alive | Saying only a few are left ; Saying it is in a zoo ; Confusing extinct with endangered |  | Accept 'none of the species is alive anywhere' as an equivalent answer.
-EXAM4#biology-u15-67-e2@2: Describe four factors that could cause a species to become extinct. | 4 | A new predator may eat it faster than it can reproduce. A new disease may kill many individuals. A new competitor may take its food or space. Its habitat may be destroyed, the climate may change, or a catastrophic event such as an asteroid strike may kill it. | New predators ; New diseases ; New, more successful competitors ; Habitat destruction, climate change or a catastrophic event | Listing the same factor twice ; Saying 'too many babies' ; Giving vague answers such as 'humans' with no detail |  | One mark per different factor, to a maximum of four.
-EV: established | Most species that have ever existed are extinct; estimates commonly exceed 99%.
-EV: established | The dodo of Mauritius was last reliably recorded in 1662; hunting, introduced animals and habitat change contributed to its extinction.
-T: Extinct | When no individuals of a species are still alive
-T: Endangered | At risk of becoming extinct
-T: Habitat | The place where an organism lives
-Q: What does extinct mean? | No individuals of the species are still alive.
-Q: Name four factors that can cause extinction. | Any four of: new predators, new diseases, new competitors, habitat destruction, climate change, catastrophic events.
-Q: What kind of event helped wipe out the dinosaurs? | An asteroid collision about 66 million years ago.
-Q: Where did the dodo live? | Only on the island of Mauritius.
-Q: Which animals introduced by sailors harmed the dodo? | Rats, pigs and dogs, which ate eggs and chicks.
-Q: Why are small, isolated populations at greater risk? | One change can affect them all and there is little variation.
-SUM: A species is extinct when none of it is left alive.
-SUM: Most species that have ever lived are now extinct.
-SUM: New predators, diseases and competitors can cause extinction.
-SUM: So can habitat destruction, climate change and catastrophic events.
-SUM: The dodo died out within about 70 years of people reaching Mauritius.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.6 "Extinction" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: Natural History Museum, London, "What happened to the dodo?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/dodo-extinction.html
-SRC: OpenStax, Biology 2e, section 47.2 "Biodiversity, Mass Extinctions and Human Impact" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/47-2-threats-to-biodiversity
-
-## Antibiotic-resistant bacteria
-TIER: AI-checked
-S: Antibiotics once turned deadly infections into minor illnesses. Now some bacteria shrug them off. This lesson explains how bacteria evolve resistance so fast, why resistant strains like MRSA spread, and what doctors, patients and farmers can do to slow it down.
-LV: GCSE · Foundation and Higher
-O: Explain why bacteria can evolve rapidly and how an antibiotic-resistant strain develops and spreads
-O: Describe ways of reducing the rate at which resistant strains develop
-O: Explain why developing new antibiotics is unlikely to solve the problem
-REQ: aqa-gcse-biology:4.6.3.7.a @1
-REQ: aqa-gcse-biology:4.6.3.7.b @1
-REQ: aqa-gcse-biology:4.6.3.7.c @1
-REQ: aqa-gcse-biology:4.6.3.7.d @2
-REQ: aqa-gcse-biology:4.6.3.7.e @3
-PRE: Evolution by natural selection
-PRE: Fossils and the evidence for evolution
-H: Evolution in a hurry @1
-HOOK: Penicillin was first mass-produced in the 1940s. Within a few years, doctors were already finding Staphylococcus bacteria it couldn't kill.
-P: Bacteria can **evolve very quickly** because they **reproduce at a fast rate**. In good conditions, a bacterium can be dividing every 20 minutes or so: one becomes eight in one hour, giving many generations in a day. Natural selection can act on every generation.
-D: bio-gcse-bacteria-doubling
-P: How a resistant strain develops:
-- When bacteria divide, **mutations** sometimes happen. These produce **new strains** of the bacterium.
-- By chance, a mutation may make a strain **resistant** to an antibiotic, so the antibiotic **doesn't kill** it.
-- When the antibiotic is used, the non-resistant bacteria die but the resistant ones **survive and reproduce**. So the number of resistant bacteria **rises**.
-- The resistant strain then **spreads**, because nobody is **immune** to it yet and no treatment **works** against it.
-D: bio-gcse-resistance-steps
-P: **MRSA** (methicillin-resistant *Staphylococcus aureus*) is a well-known bacterium that is **resistant to many antibiotics**. It can cause serious infections, especially in hospitals.
-!: "Antibiotics make bacteria mutate into resistant forms." The mutation happens randomly. The antibiotic only selects the bacteria that already happen to be resistant.
-NUM1@1: A bacterium divides every 20 minutes. How many bacteria will there be after 2 hours, starting from one? | 64 | 0 | bacteria | Number of divisions = 120 ÷ 20 = 6; bacteria = 2 × 2 × 2 × 2 × 2 × 2 = 64.
-SEQ1@1: Put the steps in the development of a resistant strain in order. | A mutation makes one bacterium resistant ; An antibiotic kills the non-resistant bacteria ; The resistant bacteria survive and reproduce ; The resistant strain spreads | Natural selection in action: random mutation, selection by the antibiotic, then multiplication and spread.
-M1@1: What is MRSA? | A bacterium resistant to many antibiotics | A virus that infects bacteria | A new type of antibiotic | A vaccine against hospital infections | MRSA is a strain of Staphylococcus aureus that most antibiotics can't kill.
-K: Bacteria **reproduce fast**, so they **evolve quickly**. **Mutations** give new **strains**; a **resistant** strain survives the antibiotic, **reproduces** and **spreads** (no immunity, no treatment). **MRSA** is resistant to antibiotics.
-H: Slowing resistance down @2
-P: To **reduce the rate** at which resistant strains develop:
-- **Doctors** should **not prescribe antibiotics inappropriately**, for example for **non-serious** infections or for viral infections. Antibiotics don't work on viruses, so using them only selects resistant bacteria.
-- **Patients** should **complete their course** of antibiotics, even when they feel better, so that **every** bacterium is killed, leaving none to mutate into a resistant strain.
-- The use of antibiotics in **agriculture** (for example, given routinely to farm animals) should be **restricted**.
-D: bio-gcse-slow-resistance
-P: Hospitals also reduce the spread of resistant bacteria such as MRSA with good **hygiene**: handwashing, alcohol gels, and isolating infected patients.
-M2@2: Why should antibiotics not be prescribed for a cold? | Colds are caused by viruses | Colds are not infectious at all | Antibiotics make colds last longer | Colds are caused by fungi | Antibiotics don't kill viruses; using them needlessly helps resistant bacteria to be selected.
-SA3@2: Explain why patients should finish their course of antibiotics even if they feel better. | Feeling better doesn't mean every bacterium is dead. If the course is stopped early, some bacteria may survive. These may be the more resistant ones, which could reproduce and form a resistant strain. | Some bacteria may still be alive ; The survivors may be more resistant ; They could reproduce, forming a resistant strain
-K: **Slow resistance**: don't prescribe for **viral** or **non-serious** infections; **complete the course**; **restrict** antibiotics in **agriculture**. Good **hygiene** limits spread.
-H: Can new antibiotics keep up? @3
-P: Developing a **new antibiotic** is **costly and slow**: it can take 10 to 15 years and huge sums of money to discover, test and approve one. Meanwhile, new resistant strains keep appearing within a few years of an antibiotic being introduced.
-P: So new antibiotics are **unlikely to keep up** with the appearance of new resistant strains. That is why preventing resistance, by using antibiotics carefully, matters so much.
-M3@3: Why is developing new antibiotics unlikely to solve the problem of resistance? | Resistance evolves faster than new drugs are made | New antibiotics never work on bacteria | Bacteria cannot become resistant to new drugs | There are no more bacteria to study | Developing antibiotics is slow and expensive, while resistant strains appear quickly.
-K: New antibiotics are **costly and slow** to develop, so they're **unlikely to keep up** with new **resistant strains**.
-EXAM4#biology-u15-68-e1@1: Explain how a population of bacteria can become resistant to an antibiotic. | 4 | A mutation in one bacterium makes it resistant to the antibiotic. When the antibiotic is used, the non-resistant bacteria are killed, but the resistant one survives. It reproduces quickly, passing on the resistance allele. So the number of resistant bacteria increases. | A mutation produces a resistant bacterium ; The antibiotic kills the non-resistant bacteria ; The resistant bacteria survive and reproduce ; → So the resistant strain increases in the population | Saying the antibiotic causes the mutation ; Saying the bacteria become immune ; Saying people become resistant |  | Do not accept 'immune' for resistant; the final mark needs the link to the population.
-EXAM3#biology-u15-68-e2@2: Describe three ways to reduce the rate at which antibiotic-resistant strains of bacteria develop. | 3 | Doctors should not prescribe antibiotics for viral or minor infections. Patients should finish the whole course so every bacterium is killed. The use of antibiotics in agriculture should be restricted. | Don't prescribe for viral or minor infections ; Finish the whole course ; Restrict agricultural use | Saying 'take more antibiotics' ; Saying 'use antibiotics on viruses' ; Repeating the same point |  | One mark per correct method; accept hospital hygiene as an alternative only for spread, not development.
-EV: established | Antimicrobial resistance arises by mutation and gene transfer and is selected by antibiotic use; misuse in medicine and agriculture accelerates it.
-EV: established | Bringing a new antibiotic to market typically takes over a decade, and few new classes have been introduced since the 1980s.
-T: Antibiotic | A medicine that kills bacteria or stops them growing
-T: Strain | A genetic variant of a species of bacterium
-T: Antibiotic resistance | When bacteria are not killed by an antibiotic
-T: MRSA | A strain of Staphylococcus aureus resistant to many antibiotics
-Q: Why can bacteria evolve quickly? | They reproduce at a fast rate.
-Q: What produces new strains of bacteria? | Mutations.
-Q: Why does a resistant strain spread? | People aren't immune to it and there's no effective treatment.
-Q: Name a bacterium resistant to many antibiotics. | MRSA.
-Q: Give three ways to slow resistance. | Don't prescribe for viral or non-serious infections; complete the course; restrict use in farming.
-Q: Why won't new antibiotics solve the problem? | They are costly and slow to develop, so can't keep up.
-SUM: Bacteria evolve quickly because they reproduce fast.
-SUM: Mutations make new strains; resistant ones survive antibiotics, reproduce and spread.
-SUM: MRSA is resistant to antibiotics.
-SUM: Use antibiotics only when needed, finish the course and restrict farm use.
-SUM: New antibiotics are costly and slow, so unlikely to keep up with resistance.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.7 "Resistant bacteria" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: World Health Organization, "Antimicrobial resistance" fact sheet | guidance | 2026-12-06 | https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance
-SRC: NHS, "Antibiotic resistance" | guidance | 2026-12-06 | https://www.nhs.uk/conditions/antibiotics/antibiotic-antimicrobial-resistance/
-
-## Classification and the Linnaean system
-TIER: AI-checked
-S: There are around nine million species on Earth. To make sense of them, biologists sort them into groups. This lesson explains the system Carl Linnaeus devised in the 1700s, its seven levels from kingdom to species, and the two-part Latin names used for every species.
-LV: GCSE · Foundation and Higher
-O: Describe how Linnaeus classified living things by their structure and characteristics
-O: Name the seven levels of the Linnaean system, in order
-O: Use the binomial system and other information to show understanding of the Linnaean system
-REQ: aqa-gcse-biology:4.6.4.a @1
-REQ: aqa-gcse-biology:4.6.4.b @2,3
-REQ: aqa-gcse-biology:4.6.4.c @3
-PRE: Fossils and the evidence for evolution
-H: Sorting life into groups @1
-HOOK: A "robin" in Britain and a "robin" in North America are completely different birds. Without an agreed naming system, scientists in different countries could spend years arguing about animals that turn out not to be the same at all.
-P: **Classification** means sorting living things into **groups**. Traditionally, organisms were grouped according to their **structure** and **characteristics**: features you can see, such as whether an animal has a backbone, feathers or fur, or whether a plant has flowers.
-P: The system most used was developed in the 1700s by the Swedish scientist **Carl Linnaeus**. He sorted organisms into large groups, then split each group into smaller and smaller ones, based on the features they share. He relied on external features; later, microscopes and chemical analysis added new evidence.
-D: bio-gcse-classify-evidence
-!: "Linnaeus used DNA to classify organisms." DNA was unknown until the 20th century. Linnaeus used only features he could see.
-M1@1: What did Linnaeus use to classify organisms? | Their structure and characteristics | Their DNA base sequences in cells | Their chemical reactions inside cells | Their record in fossils only | Linnaeus grouped living things by observable features such as body structure.
-K: **Classification**: sorting organisms into **groups**. **Carl Linnaeus** grouped them by their **structure** and **characteristics**.
-H: The seven levels @2
-P: Linnaeus's system has seven levels, from the largest group to the smallest:
-- **Kingdom**: e.g. the animal kingdom.
-- **Phylum**: e.g. chordates, animals with a nerve cord (nearly all with a backbone).
-- **Class**: e.g. mammals.
-- **Order**: e.g. carnivores.
-- **Family**: e.g. the cat family.
-- **Genus**: e.g. *Panthera*, the big cats that roar.
-- **Species**: e.g. the lion.
-P: Each level contains **fewer** kinds of organism than the one above it, and the organisms in it share **more** features. Organisms in the same species are the most similar of all: they can breed together to produce fertile offspring.
-D: bio-gcse-linnaeus-levels
-P: A memory aid for the order: **K**ing **P**hilip **C**ame **O**ver **F**or **G**ood **S**oup.
-SEQ2@2: Put the Linnaean levels in order, from largest to smallest. | Kingdom ; Phylum ; Class ; Order ; Family ; Genus ; Species | King Philip Came Over For Good Soup.
-M2@2: Which level contains the fewest kinds of organism? | Species | Kingdom | Family | Class | Groups get smaller at each level; a species is the smallest.
-K: **Kingdom → phylum → class → order → family → genus → species**. Lower levels hold **fewer**, **more similar** organisms.
-H: Two-part names @3
-P: Every species is given a scientific name using the **binomial system** ("two names"):
-- The first part is the **genus**, written with a capital letter.
-- The second part is the **species**, written in lower case.
-- Both are in Latin and printed in *italics* (or underlined when handwritten).
-P: For example, the lion is ***Panthera leo***, the tiger is ***Panthera tigris*** and the leopard is ***Panthera pardus***. Sharing the genus *Panthera* shows they are closely related. The pet cat, ***Felis catus***, is in a different genus.
-D: bio-gcse-binomial-names
-P: Binomial names are the **same in every language**, so scientists everywhere know exactly which organism is meant, unlike common names such as "robin".
-X: The wolf is *Canis lupus*, the coyote is *Canis latrans* and the red fox is *Vulpes vulpes*.
-> The wolf and coyote share the genus *Canis*, so they are more closely related to each other than either is to the fox.
-> All three are in the dog family, so they also share family, order, class, phylum and kingdom.
-> The fox is in a different genus, *Vulpes*.
-!: "Two organisms in the same genus are the same species." A genus can hold several species; lions and tigers are both *Panthera*, but they are different species.
-M3@3: The brown bear is Ursus arctos. What is its genus? | Ursus | arctos | Ursidae | Mammalia | In a binomial name, the first part (with a capital letter) is the genus.
-SA3@3: Explain how you can tell from their scientific names that Panthera leo and Panthera tigris are closely related. | Both names start with the same genus, Panthera. Organisms in the same genus share more features than those in different genera, so the lion and tiger are closely related, though they are different species. | Same genus, Panthera ; Same genus means many shared features ; Different second name means different species
-K: **Binomial system**: **genus** (capital) + **species** (lower case), in italics, e.g. ***Panthera leo***. The same genus means **closely related**.
-EXAM2#biology-u15-69-e1@3: Explain the advantage of using binomial names rather than common names. | 2 | Binomial names are the same in every country and language, whereas common names vary. So scientists everywhere know exactly which organism is meant. | Binomial names are the same in every language or country ; → So there is no confusion about which organism is meant | Saying binomial names are shorter ; Saying common names are in Latin ; Not explaining the benefit |  | Accept an example of a confusing common name as part of the explanation.
-EXAM3#biology-u15-69-e2@2: Name the levels of the Linnaean system between kingdom and genus, in order. | 3 | Phylum, then class, then order, then family. | Phylum then class ; Then order ; Then family | Including species or kingdom ; Putting order before class ; Missing a level |  | Three marks for all four in the correct order; two for one error; one for two errors.
-EV: established | Carl Linnaeus introduced consistent binomial nomenclature in Species Plantarum (1753) and Systema Naturae (10th edition, 1758).
-EV: established | Scientific names are governed by international codes of nomenclature so that each species has one accepted name worldwide.
-T: Classification | Sorting living things into groups
-T: Binomial system | Naming a species with two parts: genus then species
-T: Genus | A group of closely related species; the first part of a binomial name
-T: Species | The smallest group; organisms that can breed to give fertile offspring
-T: Kingdom | The largest group in the Linnaean system
-Q: Who developed the traditional system of classification? | Carl Linnaeus.
-Q: What did he base groups on? | Structure and characteristics.
-Q: List the seven levels from largest to smallest. | Kingdom, phylum, class, order, family, genus, species.
-Q: Which two levels make up a binomial name? | Genus and species.
-Q: How is a binomial name written? | Genus with a capital letter, species lower case, in italics.
-Q: Why are the lion and tiger closely related? | They share the genus Panthera.
-SUM: Linnaeus classified living things by structure and characteristics.
-SUM: Levels: kingdom, phylum, class, order, family, genus, species.
-SUM: Lower levels contain fewer, more similar organisms.
-SUM: Binomial names give genus then species, e.g. Panthera leo.
-SUM: Binomial names are the same worldwide, avoiding confusion.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.4 "Classification of living organisms" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: OpenStax, Biology 2e, section 20.1 "Organizing Life on Earth": taxonomic levels and binomial nomenclature | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth
-SRC: Natural History Museum, London, "What is taxonomy?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/what-is-taxonomy.html
-
-## New models of classification
-TIER: AI-checked
-S: Linnaeus could only sort organisms by what he could see. Better microscopes and chemical analysis of DNA changed that. This lesson explains how new evidence led to Carl Woese's three-domain system, and how evolutionary trees show the relationships between living and extinct organisms.
-LV: GCSE · Foundation and Higher
-O: Describe how improvements in microscopes and biochemistry led to new models of classification
-O: Describe the three-domain system and what each domain contains
-O: Interpret evolutionary trees and explain the data they are built from
-REQ: aqa-gcse-biology:4.6.4.d @1
-REQ: aqa-gcse-biology:4.6.4.e @1
-REQ: aqa-gcse-biology:4.6.4.f @2
-REQ: aqa-gcse-biology:4.6.4.g @3
-PRE: Classification and the Linnaean system
-H: New evidence, new groups @1
-HOOK: In 1977, Carl Woese compared a molecule found in every cell. Some "bacteria" from hot springs and salty lakes turned out to be as different from ordinary bacteria as bacteria are from humans.
-P: Linnaeus grouped organisms by external features he could see. As **biology developed**, scientists found new kinds of evidence, and **classification systems changed** to match:
-- **Microscopes improved**, especially the electron microscope, so scientists could study **internal structures** of cells, such as whether a cell has a nucleus.
-- Understanding of **biochemical processes** grew. Scientists could compare the chemicals inside cells, such as the base sequence of DNA and RNA, and the proteins they make.
-P: This evidence showed that some organisms that **looked** similar were not closely related, and some that looked different were. So **new models** of classification were proposed.
-D: bio-gcse-classify-evidence
-!: "A classification system, once made, never changes." Classification is a model that is updated as new evidence appears.
-M1@1: Which development allowed scientists to compare the DNA of organisms? | Chemical analysis of cells | Better hand lenses | Larger collections of fossils | Counting the number of legs | Analysing the chemicals in cells, such as DNA, showed how closely organisms are related.
-K: Better **microscopes** revealed **internal structures**; understanding of **biochemical processes** (e.g. DNA) grew. So **new models** of classification were proposed.
-H: The three-domain system @2
-P: Using evidence from **chemical analysis**, **Carl Woese** developed the **three-domain system** in 1990. A domain is a level above kingdom. Every organism belongs to one of three domains:
-- **Archaea**: primitive bacteria, mostly found in **extreme environments** such as hot springs, salt lakes or deep-sea vents. They look like bacteria but are chemically very different.
-- **Bacteria**: the **true bacteria**, such as those that cause disease or live in soil and in our gut.
-- **Eukaryota**: all organisms whose cells have a **nucleus**: **protists**, **fungi**, **plants** and **animals**.
-D: bio-gcse-three-domains
-MATCH2@2: Match each organism to its domain. | Microbe living in a boiling hot spring = Archaea ; Salmonella in food = Bacteria ; Mushroom = Eukaryota ; Oak tree = Eukaryota | Archaea live in extreme places; true bacteria are bacteria; anything with a nucleus is a eukaryote.
-M2@2: Which domain includes fungi, plants and animals? | Eukaryota | Archaea | Bacteria | Protista | All organisms with a nucleus in their cells belong to the domain Eukaryota.
-K: **Three-domain system** (**Carl Woese**), from **chemical analysis**: **archaea** (primitive bacteria, **extreme environments**), **bacteria** (**true bacteria**), **eukaryota** (**protists**, **fungi**, **plants**, **animals**).
-H: Evolutionary trees @3
-P: **Evolutionary trees** are a method scientists use to show the **relationships** they think exist between organisms. Trees are built from:
-- **current classification data** for **living** organisms, such as DNA and structure;
-- **fossil data** for **extinct** organisms.
-P: To read a tree: the base is a **common ancestor**; organisms whose branches join **more recently** are **more closely related**; a branch that stops before the present represents an **extinct** organism.
-D: bio-gcse-evo-tree
-!: "The organism at the end of the longest branch is the most evolved." Every living species at the tips has been evolving for the same length of time.
-M3@3: What data are used to place extinct organisms on an evolutionary tree? | Fossil data | DNA from living cells | Blood samples | Their binomial names alone | Extinct organisms can only be studied from fossils.
-SA3@3: Suggest why classification based on DNA can differ from classification based on appearance. | Organisms can look similar because they live in similar environments, not because they are closely related. DNA shows how many genetic differences there are, which reflects how recently they shared a common ancestor. So DNA can reveal relationships that appearance hides. | Similar appearance can come from similar environments ; DNA shows genetic similarity ; Reflects how recently they shared a common ancestor
-K: **Evolutionary trees** show how scientists believe organisms are **related**, drawing on **classification data** about living species and **fossil data** for extinct ones.
-EXAM3#biology-u15-70-e1@1: Explain why new models of classification have been proposed since Linnaeus. | 3 | Better microscopes showed internal structures of cells. Chemical analysis of DNA became possible as understanding of biochemical processes improved. So relationships were found that appearance had hidden, and new models were needed. | Better microscopes showed internal structures ; Chemical analysis of DNA became possible ; → So relationships were found that appearance had hidden | Saying Linnaeus used DNA ; Saying new species were invented ; Not linking new evidence to new models |  | The third mark needs the link between new evidence and changing the classification.
-EXAM3#biology-u15-70-e2@2: Describe the three-domain system. | 3 | Carl Woese divided organisms into three domains using evidence from chemical analysis. Archaea are primitive bacteria, mostly found in extreme environments; bacteria are the true bacteria; eukaryota include protists, fungi, plants and animals. | Archaea: primitive bacteria, mostly found in extreme environments ; Bacteria: true bacteria ; Eukaryota: protists, fungi, plants and animals | Naming kingdoms instead of domains ; Saying archaea have a nucleus ; Missing one domain |  | One mark for each correctly described domain.
-EV: established | Carl Woese and colleagues identified the Archaea from ribosomal RNA sequences in 1977 and proposed the three domains Archaea, Bacteria and Eukarya in 1990.
-EV: established | Phylogenetic trees are built from morphological, molecular and fossil data and are revised as new data emerge.
-T: Domain | The highest level of classification, above kingdom
-T: Archaea | Primitive bacteria, mostly found in extreme environments
-T: Eukaryota | Organisms whose cells contain a nucleus: protists, fungi, plants and animals
-T: Evolutionary tree | A diagram showing how scientists believe organisms are related
-Q: What two developments led to new classification models? | Better microscopes and better understanding of biochemical processes.
-Q: Who developed the three-domain system? | Carl Woese.
-Q: What kind of evidence was it based on? | Chemical analysis, such as comparing DNA and RNA.
-Q: Name the three domains. | Archaea, bacteria and eukaryota.
-Q: Where do archaea usually live? | Extreme environments, such as hot springs.
-Q: What data are evolutionary trees built from? | Current classification data for living species, and fossils for extinct ones.
-SUM: Better microscopes and biochemistry gave new evidence about relationships.
-SUM: New evidence led to new models of classification.
-SUM: Carl Woese's three-domain system is based on chemical analysis.
-SUM: Domains: archaea, bacteria and eukaryota.
-SUM: Evolutionary trees use classification data and fossil data to show relationships.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.4 "Classification of living organisms" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: Woese, C. R., Kandler, O. and Wheelis, M. L., "Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya", PNAS 87 (12), 4576–4579 | primary | 1990-06-01 | https://doi.org/10.1073/pnas.87.12.4576
-SRC: OpenStax, Biology 2e, section 20.2 "Determining Evolutionary Relationships" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships
 `;

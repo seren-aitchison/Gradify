@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-key-evolutionary-tree",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Key ideas: genes, environment and evolution",
+ "title": "Evolutionary trees",
+ "caption": "An evolutionary tree shows how organisms are related, with common ancestors where branches join. It is built from classification data and fossils.",
+ "alt": "A picture of evolutionary trees (how organisms are related) at the top, linked to pictures of: common ancestor (where branches join); classification data (living organisms); fossils (extinct organisms).",
+ "description": [
+  "Evolutionary trees show how scientists think organisms are related.",
+  "A common ancestor is where two branches join.",
+  "Classification data is used for living organisms.",
+  "Fossils are used for extinct organisms."
+ ],
+ "template": "pic_keyEvolutionaryTree",
+ "labels": [
+  "evolutionary trees",
+  "common ancestor",
+  "classification data",
+  "fossils"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

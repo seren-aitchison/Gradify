@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-key-phenotype",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Key ideas: genes, environment and evolution",
+ "title": "What decides the phenotype",
+ "caption": "An organism's phenotype, its characteristics, comes from its genome together with its environment.",
+ "alt": "A picture of phenotype (its characteristics) at the top, linked to pictures of: genome (inherited); environment (e.g. food, light).",
+ "description": [
+  "The phenotype is the set of characteristics an organism shows.",
+  "The genome is the genetic material it inherited.",
+  "The environment is the conditions it develops in."
+ ],
+ "template": "pic_keyPhenotype",
+ "labels": [
+  "phenotype",
+  "genome",
+  "environment"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

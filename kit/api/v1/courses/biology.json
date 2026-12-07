@@ -2558,6 +2558,11 @@
      "module": "Ecology"
     },
     {
+     "id": "u15-105",
+     "title": "Key ideas: molecules, cells and organ systems",
+     "module": "Organisation"
+    },
+    {
      "id": "u15-13",
      "title": "Organisation and the digestive system",
      "module": "Organisation"
@@ -2633,6 +2638,11 @@
      "module": "Organisation"
     },
     {
+     "id": "u15-106",
+     "title": "Key ideas: energy and the cycling of matter",
+     "module": "Bioenergetics"
+    },
+    {
      "id": "u15-31",
      "title": "Photosynthesis",
      "module": "Bioenergetics"
@@ -2661,6 +2671,106 @@
      "id": "u15-47",
      "title": "Light intensity and photosynthesis",
      "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-107",
+     "title": "Key ideas: genes, environment and evolution",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-52",
+     "title": "Sexual and asexual reproduction",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-53",
+     "title": "Meiosis",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-54",
+     "title": "DNA and the genome",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-55",
+     "title": "Protein synthesis and mutations",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-56",
+     "title": "Genetic inheritance",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-57",
+     "title": "Inherited disorders and sex determination",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-58",
+     "title": "Variation",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-59",
+     "title": "Evolution by natural selection",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-60",
+     "title": "Selective breeding",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-61",
+     "title": "Genetic engineering",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-62",
+     "title": "Cloning",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-63",
+     "title": "Darwin and the theory of evolution",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-64",
+     "title": "Wallace and speciation",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-65",
+     "title": "Understanding genetics",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-66",
+     "title": "Fossils and the evidence for evolution",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-67",
+     "title": "Extinction",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-68",
+     "title": "Antibiotic-resistant bacteria",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-69",
+     "title": "Classification and the Linnaean system",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-70",
+     "title": "New models of classification",
+     "module": "Inheritance, variation and evolution"
     },
     {
      "id": "u15-36",
@@ -2816,101 +2926,6 @@
      "id": "u15-88",
      "title": "Using plant hormones",
      "module": "Homeostasis and response"
-    },
-    {
-     "id": "u15-52",
-     "title": "Sexual and asexual reproduction",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
-     "id": "u15-53",
-     "title": "Meiosis",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
-     "id": "u15-54",
-     "title": "DNA and the genome",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
-     "id": "u15-55",
-     "title": "Protein synthesis and mutations",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
-     "id": "u15-56",
-     "title": "Genetic inheritance",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
-     "id": "u15-57",
-     "title": "Inherited disorders and sex determination",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
-     "id": "u15-58",
-     "title": "Variation",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
-     "id": "u15-59",
-     "title": "Evolution by natural selection",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
-     "id": "u15-60",
-     "title": "Selective breeding",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
-     "id": "u15-61",
-     "title": "Genetic engineering",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
-     "id": "u15-62",
-     "title": "Cloning",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
-     "id": "u15-63",
-     "title": "Darwin and the theory of evolution",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
-     "id": "u15-64",
-     "title": "Wallace and speciation",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
-     "id": "u15-65",
-     "title": "Understanding genetics",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
-     "id": "u15-66",
-     "title": "Fossils and the evidence for evolution",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
-     "id": "u15-67",
-     "title": "Extinction",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
-     "id": "u15-68",
-     "title": "Antibiotic-resistant bacteria",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
-     "id": "u15-69",
-     "title": "Classification and the Linnaean system",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
-     "id": "u15-70",
-     "title": "New models of classification",
-     "module": "Inheritance, variation and evolution"
     }
    ]
   }
