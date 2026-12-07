@@ -10489,6 +10489,707 @@ SRC: OpenStax, Biology 2e, section 39.2 "Gas Exchange across Respiratory Surface
 SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange": the effects of cigarette smoke on cilia and mucus | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange
 SRC: AQA, A-level Biology 7402/1 mark scheme, June 2023, question 07.2: evaluating a model used to set a pollutant limit | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74021-MS-JUN23.PDF
 
+## Digestion in mammals
+TIER: AI-checked
+S: The food you eat is mostly large molecules: starch, proteins and fats. They are too big to cross cell membranes, so they must be broken down first. This lesson explains how amylases and membrane-bound disaccharidases digest carbohydrates, how three kinds of peptidase digest proteins, and how lipase and bile salts digest lipids.
+LV: A level · AS and A level
+O: Explain why large biological molecules are hydrolysed during digestion, and describe how carbohydrates are digested
+O: Describe the roles of endopeptidases, exopeptidases and membrane-bound dipeptidases
+O: Explain how lipase and bile salts digest lipids
+REQ: aqa-a-level-biology:3.3.3.a @1
+REQ: aqa-a-level-biology:3.3.3.b.1 @1
+REQ: aqa-a-level-biology:3.3.3.b.3 @2
+REQ: aqa-a-level-biology:3.3.3.b.2 @3
+PRE: Monosaccharides and disaccharides
+H: Hydrolysis and carbohydrates @1
+HOOK: A slice of bread is mostly starch: long chains of thousands of glucose units. Not one of those chains can get into your blood until enzymes have cut it right down to single sugars.
+P: **Digestion** breaks **large biological molecules** into **smaller molecules** that are small enough to be **absorbed** across the cell membranes of the gut lining. Every digestive enzyme catalyses **hydrolysis**: it breaks a bond by adding a molecule of water.
+P: Carbohydrates are digested in two stages:
+- **Amylase** hydrolyses the glycosidic bonds in **starch**, producing the disaccharide **maltose**. Amylase is made by the **salivary glands**, which release it into the mouth, and by the **pancreas**, which releases it into the small intestine.
+- **Membrane-bound disaccharidases** finish the job. They are attached to the cell-surface membranes of the **epithelial cells** lining the ileum, the last part of the small intestine. **Maltase** hydrolyses maltose into **glucose**.
+D: bio-carb-digestion-al
+P: Other disaccharides each have their own disaccharidase, also bound to the epithelial membranes:
+- **sucrase** hydrolyses **sucrose** into glucose and fructose;
+- **lactase** hydrolyses **lactose** into glucose and galactose.
+D: bio-disaccharides-al
+!: "Amylase digests starch all the way to glucose." Amylase produces maltose; the membrane-bound disaccharidase maltase hydrolyses maltose to glucose.
+M1@1: Where is maltase found in the digestive system? | Bound to membranes of ileum epithelial cells | Dissolved in saliva in the mouth | Made and released by the gall bladder | Free in the stomach, working in acid | Maltase is a membrane-bound disaccharidase on the epithelial cells lining the ileum.
+SA1@1: Describe how starch is digested to glucose. | Amylase from the salivary glands and pancreas hydrolyses starch to maltose. Maltase, bound to the membranes of the ileum's epithelial cells, hydrolyses maltose to glucose. | Amylase hydrolyses starch ; To maltose ; Maltase bound to the membranes of epithelial cells ; Hydrolyses maltose to glucose
+K: Digestion **hydrolyses** large molecules into small ones that can be **absorbed**. **Amylase**: starch → **maltose**. Membrane-bound **disaccharidases**: maltose → glucose (**maltase**), sucrose (**sucrase**), lactose (**lactase**).
+H: Digesting proteins @2
+P: Proteins are hydrolysed by **peptidases**, which break **peptide bonds**. Three kinds work together:
+- **Endopeptidases** hydrolyse peptide bonds **inside** a polypeptide chain, splitting it into many shorter chains.
+- **Exopeptidases** hydrolyse peptide bonds at the **ends** of a chain, releasing single amino acids and dipeptides.
+- **Membrane-bound dipeptidases**, on the epithelial cells of the ileum, hydrolyse **dipeptides** into two **amino acids**.
+D: bio-peptidases-al
+P: Endopeptidases make digestion faster. Each cut makes two new ends, so after endopeptidases have acted there are **more ends** for exopeptidases to work on.
+!: "Exopeptidases cut proteins into large pieces, and endopeptidases trim the ends." It's the other way round: endopeptidases cut inside the chain; exopeptidases act at the ends.
+M2@2: Which enzyme hydrolyses peptide bonds inside a polypeptide chain? | Endopeptidase | Exopeptidase | Dipeptidase | Disaccharidase | "Endo" means inside: endopeptidases break internal peptide bonds.
+SA2@2: Explain why endopeptidases increase the rate at which exopeptidases digest a protein. | Endopeptidases hydrolyse peptide bonds inside the chain, making many shorter polypeptides. This gives more ends for exopeptidases to act on. | Hydrolyse peptide bonds inside the chain ; Many shorter polypeptides ; More ends for exopeptidases
+K: **Endopeptidases**: internal peptide bonds. **Exopeptidases**: bonds at the **ends**. Membrane-bound **dipeptidases**: dipeptides → **amino acids**.
+H: Digesting lipids @3
+P: **Lipase**, made by the **pancreas**, hydrolyses the **ester bonds** in triglycerides, producing **monoglycerides** and **fatty acids**. But lipids don't mix with water, so in the gut they form large globules with little surface for lipase to act on.
+P: **Bile** solves this. It is made by the **liver**, stored in the **gall bladder**, and released into the **small intestine**. Bile contains **bile salts**, which have a hydrophobic part that faces the lipid and a hydrophilic part that faces the water.
+D: bio-gcse-bile
+P: Bile salts **emulsify** lipids: they break large globules into many **small droplets**. The droplets have a much larger total **surface area**, so **lipase** can hydrolyse the lipid faster.
+!: "Bile salts digest fats." Bile salts emulsify fats, increasing their surface area; lipase is the enzyme that hydrolyses them.
+M3@3: How do bile salts help the digestion of lipids? | They emulsify lipids, increasing their surface area | They hydrolyse ester bonds in triglycerides | They make lipase molecules bind more tightly | They turn lipids into monosaccharides | Emulsifying lipids into small droplets gives lipase a larger surface to act on.
+SA3@3: Describe the roles of lipase and bile salts in the digestion of lipids. | Lipase hydrolyses ester bonds in triglycerides to give monoglycerides and fatty acids. Bile salts emulsify the lipids into small droplets, increasing the surface area for lipase. | Lipase hydrolyses ester bonds ; Monoglycerides and fatty acids ; Bile salts emulsify lipids ; Increase the surface area for lipase
+K: **Lipase** hydrolyses **ester bonds**: triglycerides → **monoglycerides** + **fatty acids**. **Bile salts** **emulsify** lipids, increasing the **surface area** for lipase.
+EXAM3#biology-u15-189-e1@1: Describe the role of enzymes in the digestion of starch. | 3 | Amylase hydrolyses the glycosidic bonds in starch. This produces maltose. Maltase, a membrane-bound disaccharidase, hydrolyses maltose to glucose. | Amylase hydrolyses glycosidic bonds in starch ; Produces maltose ; Maltase hydrolyses maltose to glucose | Saying amylase produces glucose ; Saying maltase is in saliva |  | Describe means give the steps in order. One mark for each step.
+EXAM3#biology-u15-189-e2@2: Describe the digestion of proteins by peptidases. | 3 | Endopeptidases hydrolyse internal peptide bonds. Exopeptidases hydrolyse terminal peptide bonds at the ends of the chain. Membrane-bound dipeptidases hydrolyse dipeptides into amino acids. | Endopeptidases hydrolyse internal peptide bonds ; Exopeptidases hydrolyse terminal peptide bonds ; Dipeptidases hydrolyse dipeptides into amino acids | Swapping endopeptidases and exopeptidases ; Saying peptidases break glycosidic bonds |  | One mark for each enzyme and its action.
+EXAM2#biology-u15-189-e3@3: Explain how bile salts increase the rate of lipid digestion. | 2 | Bile salts emulsify lipids into small droplets. This increases the surface area for lipase to act on. | Emulsify lipids ; Increase the surface area for lipase | Saying bile salts are enzymes ; Saying bile salts hydrolyse lipids |  | One mark for each point.
+EV: established | Bile is produced in the liver and stored in the gallbladder; the ileum is the last of the three parts of the small intestine (OpenStax 34.1).
+EV: established | Salivary amylase begins breaking starch into maltose; pancreatic amylase continues the breakdown; maltase, sucrase and lactase in the brush border of the small intestine break disaccharides into monosaccharides: maltose to glucose, sucrose to glucose and fructose, lactose to glucose and galactose; carboxypeptidase, dipeptidase and aminopeptidase reduce peptides to amino acids; pancreatic lipase digests most lipid; bile salts are amphipathic and emulsify large lipid globules into small ones, increasing the surface area for lipases; lipases break lipids into fatty acids and glycerides (OpenStax 34.3).
+EV: established | Mark points: peptide bonds hydrolysed; endopeptidases break internal peptide bonds; exopeptidases break terminal peptide bonds; membrane-bound dipeptidases break dipeptides to amino acids (AQA A-level Biology 7402/1 mark scheme, June 2023, question 04.3).
+EV: established | Mark points: exopeptidases hydrolyse peptide bonds at the ends and endopeptidases hydrolyse internal peptide bonds; more ends for exopeptidases (AQA A-level Biology 7402/3 mark scheme, November 2021, question 05.1).
+EV: established | Mark points: lipase breaks ester bonds by adding water; bile salts emulsify lipids and increase the surface area for lipase (AQA AS Biology 7401/2 mark scheme, June 2023, question 06).
+T: Hydrolysis | Breaking a bond by adding a molecule of water
+T: Amylase | An enzyme that hydrolyses starch to maltose
+T: Disaccharidase | A membrane-bound enzyme, such as maltase, that hydrolyses a disaccharide
+T: Endopeptidase | A peptidase that hydrolyses peptide bonds inside a polypeptide chain
+T: Exopeptidase | A peptidase that hydrolyses peptide bonds at the ends of a chain
+T: Emulsification | Breaking lipids into many small droplets, increasing their surface area
+Q: What type of reaction do all digestive enzymes catalyse? | Hydrolysis.
+Q: What does amylase produce from starch? | Maltose.
+Q: Where are disaccharidases found? | Bound to the membranes of the epithelial cells lining the ileum.
+Q: What does lactase produce? | Glucose and galactose.
+Q: Which peptidase acts at the ends of a chain? | Exopeptidase.
+Q: What are the products of lipase action? | Monoglycerides and fatty acids.
+Q: What do bile salts do to lipids? | Emulsify them into small droplets.
+SUM: Digestion hydrolyses large molecules into small molecules that can be absorbed.
+SUM: Amylase hydrolyses starch to maltose; membrane-bound disaccharidases hydrolyse disaccharides.
+SUM: Endopeptidases cut inside chains, exopeptidases at the ends, and dipeptidases split dipeptides.
+SUM: Lipase hydrolyses triglycerides; bile salts emulsify lipids to increase their surface area.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.3 "Digestion and absorption" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 34.3 "Digestive System Processes": digestion of carbohydrates, proteins and lipids; bile salts | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/34-3-digestive-system-processes
+SRC: OpenStax, Biology 2e, section 34.1 "Digestive Systems": bile, the gallbladder and the ileum | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/34-1-digestive-systems
+SRC: AQA, A-level Biology 7402/1 mark scheme, June 2023, question 04.3: peptidases | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74021-MS-JUN23.PDF
+SRC: AQA, A-level Biology 7402/3 mark scheme, November 2021, question 05.1: endopeptidases and exopeptidases | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74023-MS-NOV21.PDF
+SRC: AQA, AS Biology 7401/2 mark scheme, June 2023, question 06: lipase and bile salts | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74012-MS-JUN23.PDF
+
+## Absorption in the ileum
+TIER: AI-checked
+S: Once food has been digested, its products must cross the lining of the ileum into the body. This lesson describes how the ileum is adapted for absorption, how glucose and amino acids are absorbed by co-transport with sodium ions, and how micelles help the products of lipid digestion reach the cells.
+LV: A level · AS and A level
+O: Describe how the villi and microvilli of the ileum are adapted for absorption
+O: Explain how glucose and amino acids are absorbed by co-transport with sodium ions
+O: Explain how micelles help the products of lipid digestion reach the epithelial cells
+REQ: aqa-a-level-biology:3.3.3.c.1 @1,2
+REQ: aqa-a-level-biology:3.3.3.c.2 @3
+PRE: Digestion in mammals
+H: An exchange surface for food @1
+HOOK: If the inside of your small intestine were smooth, you couldn't absorb your food fast enough. Its lining is folded again and again, down to folds on each single cell.
+P: Most absorption happens in the **ileum**. Its lining is adapted as an exchange surface:
+- It is covered in finger-like folds called **villi**, which give a very large surface area.
+- Each epithelial cell on a villus has many tiny projections on its surface called **microvilli**, which increase the surface area further. They form the **brush border**, where the membrane-bound disaccharidases and dipeptidases are found.
+- The wall of each villus is **thin**, a single layer of epithelial cells, so the diffusion distance is short.
+- Each villus has many **capillaries**, and the blood flowing through them carries the absorbed products away, keeping the concentration gradients steep.
+D: bio-gcse-exchange-surfaces
+!: "Villi and microvilli are the same thing." Villi are folds of the whole lining, many cells thick; microvilli are tiny projections on the membrane of each single epithelial cell.
+M1@1: How do microvilli increase the rate of absorption in the ileum? | They increase the membrane surface area | They make the epithelium thicker | They pump glucose into the capillaries | They release bile salts into the lumen | Microvilli are projections of each epithelial cell's membrane, giving more surface for absorption.
+SA1@1: Explain how villi are adapted for absorbing the products of digestion. | Villi give a large surface area. Their wall is thin, a single layer of epithelial cells, so the diffusion distance is short. Many capillaries carry the products away, keeping the concentration gradients steep. | Large surface area ; Thin wall or single layer of cells ; Short diffusion distance ; Capillaries keep concentration gradients steep
+K: **Villi** and **microvilli** give a **large surface area**; a **thin** epithelium gives a **short diffusion distance**; **capillaries** keep the gradients steep.
+H: Co-transport of glucose and amino acids @2
+P: Glucose and amino acids are absorbed by **co-transport** with **sodium ions**. The process depends on a sodium ion gradient set up on the other side of the cell:
+- **Sodium ions** are **actively transported** out of the epithelial cell into the blood, by a **sodium-potassium pump** that uses ATP. It moves three sodium ions out for every two potassium ions in.
+- This keeps the sodium ion concentration **lower inside** the cell than in the lumen of the ileum: a **sodium ion concentration gradient**.
+- Sodium ions **diffuse** into the cell down this gradient, through a **co-transporter protein** in the membrane facing the lumen. They carry **glucose**, or **amino acids**, in with them, even **against** the glucose or amino acid concentration gradient.
+- Glucose and amino acids then move out of the cell into the blood by **facilitated diffusion**, through other carrier proteins.
+D: bio-active-transport-gut
+P: The co-transporter itself doesn't use ATP. The energy comes indirectly from the ATP used by the sodium-potassium pump, which maintains the sodium ion gradient. This is why co-transport is also called **secondary active transport**.
+!: "Glucose is actively pumped into the epithelial cells using ATP." The co-transporter uses the sodium ion gradient; ATP is used by the sodium-potassium pump on the other side of the cell.
+M2@2: What maintains the sodium ion gradient used in co-transport? | Sodium ions actively transported out of the cell | Glucose diffusing out of the cell into the blood | Sodium ions diffusing out of the cell into the blood | Glucose actively transported into the cell | The sodium-potassium pump uses ATP to move sodium ions out, keeping their concentration low inside the cell.
+SA2@2: Describe how glucose is absorbed from the lumen of the ileum into the blood. | Sodium ions are actively transported out of the epithelial cell into the blood. This creates a sodium ion concentration gradient. Sodium ions diffuse into the cell with glucose through a co-transporter protein. Glucose moves into the blood by facilitated diffusion. | Sodium ions actively transported out of the cell ; Sodium ion concentration gradient ; Sodium ions and glucose enter through a co-transporter ; Glucose enters the blood by facilitated diffusion
+K: The **sodium-potassium pump** actively transports **Na⁺** out, creating a **gradient**; Na⁺ diffuses back in through a **co-transporter**, carrying **glucose** or **amino acids**; they leave by **facilitated diffusion**.
+H: Absorbing lipids with micelles @3
+P: Lipase hydrolyses triglycerides into **monoglycerides** and **fatty acids**. These are not soluble in water, so they need help to reach the epithelial cells:
+- **Bile salts** first **emulsify** the fat, giving **lipase** a larger surface to act on.
+- Bile salts then surround the monoglycerides and fatty acids, forming tiny spheres called **micelles**.
+- The micelles carry the monoglycerides and fatty acids through the watery contents of the ileum to the **epithelial cell** surface. There, the monoglycerides and fatty acids **diffuse** out of the micelles and into the cells, because they are **non-polar** and can cross the phospholipid bilayer.
+- Inside the cells they are made back into **triglycerides**, which are coated with proteins to form **chylomicrons**.
+- Chylomicrons leave the cell by **exocytosis** and enter the **lymphatic vessels**, and later the blood.
+D: bio-lipid-absorption-al
+!: "Micelles enter the epithelial cells." The micelles stay in the lumen; only the monoglycerides and fatty acids diffuse into the cells.
+M3@3: What is the role of micelles in lipid absorption? | Carry fatty acids to the epithelial cells | Hydrolyse ester bonds in triglycerides | Carry glucose into the lymphatic vessels | Pump fatty acids into the cells using ATP | Micelles carry monoglycerides and fatty acids to the cell surface, where they diffuse in.
+SA3@3: Describe how micelles help in absorbing the products of lipid digestion. | Bile salts surround monoglycerides and fatty acids to form micelles. The micelles carry them to the epithelial cells, where the monoglycerides and fatty acids diffuse into the cells. | Bile salts form micelles ; Contain monoglycerides and fatty acids ; Carry them to the epithelial cells ; Diffuse into the cells
+K: **Micelles**, made of **bile salts**, carry **monoglycerides** and **fatty acids** to the epithelium, where they **diffuse** in; they are made back into **triglycerides** and leave as **chylomicrons**.
+EXAM3#biology-u15-190-e1@1: Explain how the structure of a villus is adapted for absorption. | 3 | Villi and microvilli give a large surface area. The epithelium is one cell thick, so the diffusion distance is short. Many capillaries carry products away, keeping concentration gradients steep. | Villi and microvilli give a large surface area ; One cell thick so short diffusion distance ; Capillaries maintain concentration gradients | Saying villi are one cell wide ; Saying microvilli are on the outside of the gut |  | Explain means give reasons. One mark for each feature with its reason.
+EXAM3#biology-u15-190-e2@2: Describe the co-transport of amino acids into the cells lining the ileum. | 4 | Sodium ions are actively transported out of the cell into the blood. This creates a sodium ion concentration gradient. Sodium ions diffuse into the cell through a co-transporter protein. Amino acids enter with the sodium ions, against their own concentration gradient. | Sodium ions actively transported out of the cell ; Sodium ion concentration gradient ; Sodium ions enter through a co-transporter protein ; Amino acids enter with the sodium ions | Saying amino acids are pumped using ATP directly ; Saying sodium ions are actively transported into the cell |  | Describe means give the steps in order. One mark for each step.
+EXAM3#biology-u15-190-e3@3: Describe how the products of lipid digestion are absorbed into the cells lining the ileum. | 3 | Bile salts form micelles with the monoglycerides and fatty acids. The micelles carry them to the epithelial cells. The monoglycerides and fatty acids diffuse into the cells, through the phospholipid bilayer. | Micelles form with bile salts ; Carry them to the epithelial cells ; Diffuse into the cells | Saying micelles enter the cells ; Saying triglycerides are absorbed unchanged |  | Describe means give the steps in order. One mark for each step.
+EV: established | Villi are finger-like projections that increase the surface area; each epithelial cell has microvilli on its apical surface; villi and microvilli increase absorption; monosaccharides and amino acids are absorbed into the bloodstream (OpenStax 34.1 and 34.3).
+EV: established | Bile salts surround long-chain fatty acids and monoglycerides to form micelles, which move to the brush border, where the fatty acids and monoglycerides diffuse into the absorptive cells, leaving the micelles in the chyme; they recombine into triglycerides, coated with proteins as chylomicrons, which leave by exocytosis and enter the lymphatic vessels, then the blood (OpenStax 34.3).
+EV: established | The sodium-potassium pump moves three sodium ions out for every two potassium ions in; the energy in the sodium gradient moves glucose against its gradient by co-transport, or secondary active transport, which does not directly use ATP (OpenStax 5.3).
+EV: established | Mark points: co-transport; sodium ions actively transported from the cell to the blood, creating a sodium ion concentration gradient; facilitated diffusion of the amino acid into the blood (AQA AS Biology 7401/1 mark scheme, June 2022, question 01.2). Bile salts form micelles (AQA AS Biology 7401/2 mark scheme, June 2023, question 06.2).
+T: Villus | A finger-like fold of the lining of the small intestine that increases its surface area
+T: Microvilli | Tiny projections of the membrane of each epithelial cell, forming the brush border
+T: Co-transport | Movement of two substances together through one carrier protein, driven by the gradient of one of them
+T: Micelle | A tiny sphere of bile salts carrying monoglycerides and fatty acids to the epithelium
+T: Chylomicron | A droplet of triglycerides coated with proteins, which leaves the epithelial cell by exocytosis
+Q: What increases the surface area of each epithelial cell in the ileum? | Microvilli.
+Q: Which ions are co-transported with glucose? | Sodium ions.
+Q: What uses ATP in the absorption of glucose? | The sodium-potassium pump.
+Q: How does glucose leave the epithelial cell for the blood? | By facilitated diffusion.
+Q: What forms micelles? | Bile salts, with monoglycerides and fatty acids.
+Q: How do chylomicrons leave the epithelial cell? | By exocytosis.
+SUM: Villi and microvilli give the ileum a huge surface area for absorption.
+SUM: The sodium-potassium pump keeps Na⁺ low inside the epithelial cells.
+SUM: Na⁺ diffuses in through co-transporters, carrying glucose or amino acids with it.
+SUM: Micelles carry monoglycerides and fatty acids to the cells; they are re-formed into triglycerides and leave as chylomicrons.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.3 "Digestion and absorption" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 34.1 "Digestive Systems": villi and microvilli | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/34-1-digestive-systems
+SRC: OpenStax, Biology 2e, section 34.3 "Digestive System Processes": absorption of monosaccharides, amino acids and lipids; micelles and chylomicrons | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/34-3-digestive-system-processes
+SRC: OpenStax, Biology 2e, section 5.3 "Active Transport": the sodium-potassium pump and co-transport | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/5-3-active-transport
+SRC: AQA, AS Biology 7401/1 mark scheme, June 2022, question 01.2: co-transport of amino acids | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74011-MS-JUN22.PDF
+SRC: AQA, AS Biology 7401/2 mark scheme, June 2023, question 06.2: micelles | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74012-MS-JUN23.PDF
+
+## Haemoglobin and the transport of oxygen
+TIER: AI-checked
+S: Almost all the oxygen in your blood is carried by one protein, packed inside your red blood cells. This lesson explains the structure of haemoglobin, how it loads oxygen in the lungs and unloads it in respiring tissues, why its dissociation curve is S-shaped, how carbon dioxide shifts the curve, and how different haemoglobins suit different needs.
+LV: A level · AS and A level
+O: Describe the structure of haemoglobin and how red blood cells carry oxygen from the lungs to the tissues
+O: Use the oxyhaemoglobin dissociation curve to explain loading and unloading, including cooperative binding
+O: Explain the Bohr effect and how different haemoglobins suit different conditions
+REQ: aqa-a-level-biology:3.3.4.1.a.1 @1,2,3
+PRE: Amino acids and protein structure
+H: Haemoglobin and red blood cells @1
+HOOK: Only about 1.5% of the oxygen in your blood is simply dissolved. The other 98.5% rides on haemoglobin.
+P: **Haemoglobins** are a family of chemically related proteins, found in many kinds of organism. Human **haemoglobin** is a protein of **four polypeptide chains**, so it has a **quaternary structure**: there are two α chains and two β chains. Each chain holds a **haem group**, which contains an **iron ion**. Each iron ion can bind one oxygen molecule, so one haemoglobin molecule can carry up to **four oxygen molecules**.
+D: bio-haemoglobin-al
+P: **Red blood cells** are packed with haemoglobin. Oxygen binds to haemoglobin to form **oxyhaemoglobin**:
+- **Loading**, or associating: in the lungs, where the partial pressure of oxygen is high, oxygen binds to haemoglobin.
+- **Transport**: the red blood cells carry the oxyhaemoglobin in the blood around the body.
+- **Unloading**, or dissociating: in respiring tissues, where the partial pressure of oxygen is low, oxygen is released from haemoglobin and diffuses into the cells.
+!: "Each haemoglobin molecule carries one oxygen molecule." It has four haem groups, each with an iron ion, so it can carry four oxygen molecules.
+M1@1: How many oxygen molecules can one haemoglobin molecule carry? | Four | One | Two | Eight | Each of the four polypeptide chains has a haem group whose iron binds one oxygen molecule.
+SA1@1: Describe the structure of haemoglobin. | Haemoglobin has a quaternary structure: it is made of four polypeptide chains. Each chain has a haem group containing an iron ion, which binds oxygen. | Quaternary structure ; Four polypeptide chains ; Haem group in each chain ; Iron ion binds oxygen
+K: **Haemoglobin**: **quaternary structure**, **four polypeptide chains**, each with a **haem group** whose **iron** binds O₂. It **loads** O₂ in the lungs and **unloads** it in respiring tissues.
+H: The dissociation curve @2
+P: The **oxyhaemoglobin dissociation curve** shows the percentage saturation of haemoglobin with oxygen at each partial pressure of oxygen. It is **S-shaped** (sigmoid).
+D: bio-oxygen-dissociation
+P: The shape explains how haemoglobin works:
+- In the **lungs**, the partial pressure of oxygen is high, so haemoglobin becomes almost fully saturated: it **loads** oxygen.
+- In **respiring tissue**, the partial pressure is low. Here the curve is **steep**, so a small fall in partial pressure makes haemoglobin **unload** a lot of oxygen.
+P: The S shape comes from **cooperative binding**. The first oxygen molecule binds to haemoglobin with difficulty. Its binding **changes the shape** of the haemoglobin, which makes it **easier** for the second and third oxygen molecules to bind.
+D: bio-cooperative-binding-al
+!: "Haemoglobin binds oxygen most easily when it has no oxygen at all." The first oxygen binds with difficulty; it is the change in shape after that first binding that makes further oxygens bind more easily.
+M2@2: Why is the oxyhaemoglobin dissociation curve steep in the middle? | Binding the first oxygen makes more bind easily | All four oxygens bind with equal difficulty | Haemoglobin is fully saturated in this range | Carbon dioxide has stopped binding to haemoglobin | Cooperative binding: once the first oxygen binds, the shape change makes the next ones bind more easily.
+SA2@2: Explain the cooperative nature of oxygen binding to haemoglobin. | The first oxygen molecule binds with difficulty. Its binding changes the shape of the haemoglobin. This makes it easier for further oxygen molecules to bind. | First oxygen binds with difficulty ; Changes the shape of haemoglobin ; Easier for further oxygens to bind
+K: The curve is **S-shaped** because of **cooperative binding**: the first O₂ changes haemoglobin's **shape**, so more O₂ binds **easily**. High pO₂: **loading**; low pO₂: **unloading**.
+H: The Bohr effect and different haemoglobins @3
+P: **Respiring tissues** make **carbon dioxide**. In the blood, carbon dioxide forms an acid, lowering the pH, and this **reduces haemoglobin's affinity** for oxygen. So at a **higher carbon dioxide concentration**, the dissociation curve shifts to the **right**. This is the **Bohr effect**.
+- At any partial pressure in respiring tissue, haemoglobin is **less saturated**, so it **unloads more oxygen** to the cells that need it most.
+- In the lungs, carbon dioxide diffuses out of the blood, so the affinity rises again and oxygen loads easily.
+P: Different organisms, and different stages of life, have haemoglobins with **different oxygen transport properties**:
+- A curve to the **left** means a **higher affinity**: the haemoglobin loads oxygen at lower partial pressures. **Fetal haemoglobin** has a higher affinity than adult haemoglobin, so it can take oxygen from the mother's blood at the placenta. Haemoglobin with a higher affinity also suits an animal living where oxygen is scarce.
+- A curve to the **right** means a **lower affinity**: the haemoglobin unloads oxygen more readily, which suits tissues that respire quickly.
+!: "A higher carbon dioxide concentration makes haemoglobin hold oxygen more tightly." It lowers the affinity, shifting the curve right, so more oxygen is unloaded.
+M3@3: How does a higher carbon dioxide concentration affect the oxyhaemoglobin dissociation curve? | It shifts the curve to the right | It shifts the curve to the left | It makes the curve a straight line | It raises the curve's top plateau | More carbon dioxide lowers haemoglobin's affinity for oxygen, so the curve moves right: the Bohr effect.
+SA3@3: Explain how the Bohr effect helps supply oxygen to respiring muscle. | Respiring muscle produces carbon dioxide, which lowers haemoglobin's affinity for oxygen. The dissociation curve shifts right, so more oxygen is unloaded to the muscle. | Carbon dioxide produced ; Lowers haemoglobin's affinity for oxygen ; Curve shifts right ; More oxygen unloaded
+K: **Bohr effect**: more **CO₂** → lower **affinity** → curve shifts **right** → more O₂ **unloaded**. Curve **left** = higher affinity, e.g. **fetal haemoglobin**.
+EXAM3#biology-u15-191-e1@1: Describe how red blood cells and their haemoglobin carry oxygen from the lungs to respiring tissues. | 3 | Red blood cells contain haemoglobin. Haemoglobin loads oxygen in the lungs, where the partial pressure of oxygen is high. It unloads oxygen in respiring tissues, where the partial pressure of oxygen is low. | Red blood cells contain haemoglobin ; Loads oxygen where partial pressure is high ; Unloads oxygen where partial pressure is low | Saying haemoglobin is a carbohydrate ; Saying oxygen dissolves in red blood cells without haemoglobin |  | Describe means give the steps. One mark for each point.
+EXAM3#biology-u15-191-e2@2: Explain why the oxyhaemoglobin dissociation curve is S-shaped. | 3 | The first oxygen molecule binds to haemoglobin with difficulty. This changes the shape of the haemoglobin. So it is easier for further oxygen molecules to bind. | First oxygen binds with difficulty ; Changes the shape of haemoglobin ; Easier for further oxygens to bind | Saying the first oxygen binds most easily ; Saying the shape change makes binding harder |  | Explain means give reasons. One mark for each point.
+EXAM2#biology-u15-191-e3@3: Explain the advantage of fetal haemoglobin having a dissociation curve to the left of adult haemoglobin. | 2 | Fetal haemoglobin has a higher affinity for oxygen. So it can load oxygen from the mother's haemoglobin at the placenta, where the partial pressure of oxygen is low. | Higher affinity for oxygen ; Loads oxygen from the mother's blood at the placenta | Saying fetal haemoglobin has a lower affinity ; Saying oxygen diffuses from fetus to mother |  | One mark for each point.
+EV: established | About 98.5 percent of oxygen in the blood is bound to haemoglobin; haemoglobin, in red blood cells, has four subunits, two alpha and two beta, each with a haem group containing iron that binds one oxygen molecule; it is easier to bind the second and third oxygen molecules than the first, because the molecule changes shape as oxygen binds; the oxygen dissociation curve is sigmoidal; more carbon dioxide and lower pH reduce haemoglobin's affinity for oxygen (OpenStax Biology 2e 39.4).
+EV: established | The Bohr effect: a lower, more acidic pH promotes oxygen dissociation from haemoglobin; fetal haemoglobin has a greater affinity for oxygen than adult haemoglobin, because two of its subunits have a different structure (OpenStax Anatomy and Physiology 2e 22.5).
+EV: established | Mark points: haemoglobin with a higher affinity at low partial pressure of oxygen holds more oxygen and unloads less in respiring tissue (AQA A-level Biology 7402/1 mark scheme, June 2023, question 07.1).
+EV: established | Haemoglobins form a family of chemically related proteins found across many organisms, and many animals carry a haemoglobin whose oxygen transport properties suit their environment (paraphrasing AQA specification 3.3.4.1).
+T: Haemoglobin | A protein with a quaternary structure that carries oxygen in red blood cells
+T: Oxyhaemoglobin | Haemoglobin with oxygen bound to it
+T: Affinity | How readily haemoglobin binds oxygen
+T: Cooperative binding | Binding of one oxygen changing haemoglobin's shape so that more oxygen binds easily
+T: Bohr effect | The fall in haemoglobin's affinity for oxygen at higher carbon dioxide concentration, shifting the curve right
+Q: What type of protein structure does haemoglobin have? | Quaternary.
+Q: Which part of the haem group binds oxygen? | The iron ion.
+Q: Where does haemoglobin load oxygen? | In the lungs, where the partial pressure of oxygen is high.
+Q: What shape is the oxyhaemoglobin dissociation curve? | S-shaped (sigmoid).
+Q: Which way does more carbon dioxide shift the curve? | To the right.
+Q: Does fetal haemoglobin have a higher or lower affinity than adult haemoglobin? | Higher.
+SUM: Haemoglobin has a quaternary structure: four chains, each with a haem group whose iron binds oxygen.
+SUM: It loads oxygen at high partial pressure in the lungs and unloads it at low partial pressure in tissues.
+SUM: Cooperative binding gives the dissociation curve its S shape.
+SUM: More carbon dioxide shifts the curve right (the Bohr effect); a curve to the left means a higher affinity.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.4.1 "Mass transport in animals" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 39.4 "Transport of Gases in Human Bodily Fluids": haemoglobin, cooperative binding and the dissociation curve | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-4-transport-of-gases-in-human-bodily-fluids
+SRC: OpenStax, Anatomy and Physiology 2e, section 22.5 "Transport of Gases": the Bohr effect and fetal haemoglobin | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases
+SRC: AQA, A-level Biology 7402/1 mark scheme, June 2023, question 07.1: haemoglobin affinity | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74021-MS-JUN23.PDF
+
+## Blood vessels and tissue fluid
+TIER: AI-checked
+S: Blood leaves the heart at high pressure and returns to it at low pressure, and in between it must swap substances with every cell. This lesson relates the structure of arteries, arterioles, veins and capillaries to their jobs, and explains how tissue fluid forms at the capillaries and how it returns to the blood.
+LV: A level · AS and A level
+O: Explain how the structures of arteries, arterioles and veins relate to their functions
+O: Explain why capillaries and capillary beds are efficient exchange surfaces
+O: Explain how tissue fluid forms and how it returns to the circulatory system
+REQ: aqa-a-level-biology:3.3.4.1.b @1
+REQ: aqa-a-level-biology:3.3.4.1.c @2,3
+PRE: Haemoglobin and the transport of oxygen
+H: Arteries, arterioles and veins @1
+HOOK: Cut an artery and blood spurts out in time with your heartbeat; cut a vein and it oozes. The two kinds of vessel are built for very different pressures.
+P: **Arteries** carry blood **away from the heart** at **high pressure**. Arteries branch into smaller **arterioles**, which lead into **capillaries**. Capillaries join into **venules**, which join into **veins** that return blood to the heart.
+D: bio-gcse-blood-vessels
+P: Each **artery** has a structure suited to high pressure:
+- A **thick wall**, with **muscle and elastic fibres**, which withstands the high pressure.
+- The **elastic fibres** stretch as each surge of blood leaves the heart, then **recoil**, which helps maintain the pressure and smooth the flow.
+- A narrow **lumen**, which helps maintain the pressure.
+P: **Arterioles** have walls with **smooth muscle**. When the muscle contracts, the arteriole narrows (**vasoconstriction**) and less blood flows to the capillaries beyond it; when it relaxes, the arteriole widens (**vasodilation**). This controls how much blood each tissue receives.
+P: A **vein** carries blood **back to the heart** at **low pressure**. It has a **thin wall** with little muscle, a **wide lumen**, which offers little resistance to flow, and **valves**, which stop blood flowing backwards.
+!: "Arteries carry oxygenated blood, and veins carry deoxygenated blood." Arteries carry blood away from the heart and veins carry it back; the pulmonary artery carries deoxygenated blood.
+M1@1: Why do artery walls contain elastic fibres? | To stretch and recoil, maintaining pressure | To stop blood from flowing backwards | To let substances diffuse out of the blood | To control blood flow to each capillary | Elastic fibres stretch with each surge of blood and recoil, which keeps the pressure up.
+SA1@1: Explain how arterioles control the flow of blood to tissues. | Arterioles have smooth muscle in their walls. When it contracts, the arteriole narrows and less blood flows to the capillaries; when it relaxes, the arteriole widens and more blood flows. | Smooth muscle in the wall ; Contracts so the arteriole narrows ; Less blood flows to the capillaries ; Relaxes so more blood flows
+K: **Arteries**: thick wall, **muscle and elastic fibres**, narrow lumen, high pressure. **Arterioles**: **smooth muscle** controls flow. **Veins**: thin wall, wide lumen, **valves**, low pressure.
+H: Capillaries and capillary beds @2
+P: **Capillaries** are where substances are exchanged between the blood and the cells. Their structure suits exchange:
+- The **wall** is very thin, often a single layer of flattened **endothelial cells**: **one cell thick**, so the diffusion distance is short.
+- They are **very narrow**, so they can reach between the **cells** of a tissue, and no cell is far from a capillary.
+- Many capillaries branch into a **capillary bed**, which has a **large surface area** for exchange. Blood flows through it slowly, giving more time for exchange.
+D: bio-gcse-vessel-circuit
+P: A capillary bed links an **artery** to a **vein** through a network of **capillaries** that run between the cells. In a capillary bed, the blood doesn't directly touch the cells. Substances pass between the blood and the cells through the fluid around them: **tissue fluid**.
+!: "Blood flows out of the capillaries and around the cells." Blood stays in the capillaries; only part of the plasma leaves, forming tissue fluid, while the cells and large proteins stay in the blood.
+M2@2: How is a capillary wall adapted for exchange? | It is one cell thick, a short diffusion distance | It has thick muscle to push substances out | It has valves to stop backflow | It has elastic fibres that recoil | A wall of a single layer of flattened endothelial cells gives a very short diffusion distance.
+SA2@2: Explain why a capillary bed is an efficient exchange surface. | Its many capillaries give a large surface area. Their walls are one cell thick, so the diffusion distance is short. They run between the cells, so every cell is close to a capillary. | Large surface area ; Walls one cell thick ; Short diffusion distance ; Every cell close to a capillary
+K: **Capillaries**: walls **one cell thick**, very narrow, close to every cell. **Capillary beds** give a **large surface area** for exchange.
+H: Forming and returning tissue fluid @3
+P: **Tissue fluid** is the fluid that bathes the cells. It is formed from blood plasma, and two forces decide whether fluid leaves or enters a capillary:
+- **Hydrostatic pressure**, the pressure of the blood pushing on the capillary wall, forces fluid **out**.
+- The **plasma proteins** stay in the blood, so they give the blood a **lower water potential** than the tissue fluid. This draws water back **in** by **osmosis**: the **osmotic pressure**.
+D: bio-capillary-pressure-al
+P: The two forces change along the capillary:
+- At the **arteriole end**, the hydrostatic pressure is higher than the osmotic pressure, so fluid, with small molecules such as glucose and ions, is **forced out** to form tissue fluid. The cells take what they need from it and release wastes into it.
+- As fluid leaves, the hydrostatic pressure **falls**. At the **venule end**, it is lower than the osmotic pressure, so water **returns** to the blood by **osmosis**, carrying some wastes back with it.
+- More fluid leaves than returns. The **excess** tissue fluid drains into **lymph vessels**, which eventually return it to the blood.
+D: bio-tissue-fluid-al
+!: "Plasma proteins leave the capillaries with the tissue fluid." Plasma proteins are too large to leave, so they stay in the blood, keeping its water potential lower than the tissue fluid's.
+M3@3: Why does water return to the capillary at the venule end? | Plasma proteins lower the blood's water potential | Hydrostatic pressure is highest at the venule end | Red blood cells actively pump water back in | Tissue fluid has a lower water potential | Plasma proteins stay in the blood, so its water potential is lower and water moves in by osmosis.
+SA3@3: Explain how tissue fluid is formed at the arteriole end of a capillary. | The hydrostatic pressure of the blood is higher than the osmotic pressure there. So fluid and small molecules are forced out of the capillary, forming tissue fluid. | Hydrostatic pressure higher than osmotic pressure ; Fluid and small molecules forced out of the capillary ; Forms tissue fluid
+K: **Arteriole end**: high **hydrostatic pressure** forces fluid **out**. **Venule end**: **plasma proteins** lower the water potential, so water **returns by osmosis**. The excess returns to the blood through **lymph vessels**.
+EXAM3#biology-u15-192-e1@1: Explain how the structure of an artery is related to its function. | 3 | The thick wall, with muscle, withstands the high pressure. The elastic fibres stretch and recoil, maintaining the pressure. The narrow lumen also helps maintain the pressure. | Thick wall withstands high pressure ; Elastic fibres stretch and recoil to maintain pressure ; Narrow lumen maintains pressure | Saying arteries have valves ; Saying the elastic fibres pump the blood |  | Explain means link each feature to its function. One mark for each.
+EXAM2#biology-u15-192-e2@2: Explain how the structure of a capillary is adapted for exchange. | 2 | The wall is one cell thick, so the diffusion distance is short. Capillaries are narrow, so they run close to every cell. | One cell thick so short diffusion distance ; Narrow so close to every cell | Saying capillary walls are one cell wide ; Saying capillaries have thick walls |  | One mark for each feature with its reason.
+EXAM3#biology-u15-192-e3@3: Explain how tissue fluid returns to the circulatory system. | 3 | At the venule end, the hydrostatic pressure has fallen. The plasma proteins lower the water potential of the blood, so water returns by osmosis. Excess tissue fluid drains into lymph vessels, which return it to the blood. | Hydrostatic pressure has fallen ; Plasma proteins lower water potential so water returns by osmosis ; Excess drains into lymph vessels | Saying proteins leave the blood ; Saying water is actively transported back |  | Explain means give reasons. One mark for each point.
+EV: established | Arteries and arterioles have thicker walls than veins and venules because they receive blood at far greater pressure; arteries have smaller lumens, which helps maintain pressure; elastic fibres let arteries expand as blood is pumped, then recoil, which helps maintain the pressure gradient; vasoconstriction and vasodilation in the arterioles distribute blood flow; veins have thin walls and large lumens, allowing more blood to flow with less resistance, and many contain valves; a small capillary may be a single layer of endothelial cells; arterioles branch into capillaries, where nutrients and wastes are exchanged, which join into venules (OpenStax Anatomy and Physiology 2e 20.1).
+EV: established | Hydrostatic pressure forces fluid out of the capillary, and osmotic pressure from the plasma proteins draws it back; at the arterial end capillary hydrostatic pressure is about 35 mm Hg against an osmotic pressure of about 25 mm Hg, so fluid leaves; at the venous end hydrostatic pressure has fallen to about 18 mm Hg, so fluid is reabsorbed; more fluid is filtered than reabsorbed, and the excess is picked up by lymphatic capillaries, which drain into veins (OpenStax Anatomy and Physiology 2e 20.3).
+EV: established | The slow rate of travel through the capillary beds, which reach almost every cell, assists exchange (OpenStax Biology 2e 40.4).
+EV: established | Mark points: a lower water potential of tissue fluid means less water returns to the blood by osmosis (AQA A-level Biology 7402/1 mark scheme, June 2023, question 09.6).
+T: Arteriole | A small artery whose smooth muscle controls blood flow into the capillaries
+T: Capillary bed | A network of capillaries between an arteriole and a venule
+T: Tissue fluid | Fluid formed from blood plasma that bathes the cells of a tissue
+T: Hydrostatic pressure | The pressure of the blood pushing on the walls of a vessel
+T: Lymph vessel | A thin-walled vessel that collects excess tissue fluid and returns it to the blood
+Q: Which vessels carry blood away from the heart? | Arteries.
+Q: What controls blood flow through an arteriole? | Smooth muscle in its wall.
+Q: Which vessels contain valves? | Veins.
+Q: How thick is a capillary wall? | One cell thick.
+Q: What forces fluid out at the arteriole end of a capillary? | Hydrostatic pressure.
+Q: Why does water return at the venule end? | Plasma proteins lower the water potential of the blood.
+Q: Where does excess tissue fluid go? | Into lymph vessels, then back to the blood.
+SUM: Arteries have thick, muscular, elastic walls for high pressure; veins have thin walls, wide lumens and valves.
+SUM: Arterioles control blood flow with smooth muscle.
+SUM: Capillaries are one cell thick, and capillary beds give a large surface area for exchange.
+SUM: Hydrostatic pressure forms tissue fluid; osmosis and the lymph vessels return it.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.4.1 "Mass transport in animals" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Anatomy and Physiology 2e, section 20.1 "Structure and Function of Blood Vessels" | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels
+SRC: OpenStax, Anatomy and Physiology 2e, section 20.3 "Capillary Exchange": hydrostatic and osmotic pressure; lymphatic return | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/20-3-capillary-exchange
+SRC: AQA, A-level Biology 7402/1 mark scheme, June 2023, question 09.6: tissue fluid and water potential | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74021-MS-JUN23.PDF
+
+## The heart and the cardiac cycle
+TIER: AI-checked
+S: Your heart beats all your life without your thinking about it, and on each circuit of your body your blood passes through it twice. This lesson describes the general pattern of circulation in a mammal, the structure of the human heart, and how pressure changes and valve movements during the cardiac cycle keep blood flowing one way.
+LV: A level · AS and A level
+O: Describe the pattern of blood circulation in a mammal, naming the main vessels of the heart, lungs and kidneys
+O: Describe the gross structure of the human heart and relate the thickness of its walls to the pressures they produce
+O: Explain how pressure changes open and close the valves during the cardiac cycle, and interpret pressure and volume data
+REQ: aqa-a-level-biology:3.3.4.1.a.2 @1,2,3
+REQ: aqa-a-level-biology:3.3.4.1.d.1 @3
+PRE: Blood vessels and tissue fluid
+H: The pattern of circulation @1
+HOOK: On one complete trip round your body, your blood passes through your heart twice: once on the way to the lungs, and once on the way to everything else.
+P: Mammals have a **double circulation**: blood goes through the heart **twice** in one full trip round the body.
+- The **pulmonary circulation** takes blood from the heart to the **lungs**, where it is oxygenated, and back to the heart.
+- The **systemic circulation** takes oxygenated blood from the heart to the rest of the **body**, and brings deoxygenated blood back.
+D: bio-circulation-al
+P: You need to name the vessels that carry blood into and out of the heart, the lungs and the kidneys, and the coronary arteries:
+- **Heart**: the **vena cava** brings deoxygenated blood from the body into the right atrium; the **aorta** carries oxygenated blood from the left ventricle to the body.
+- **Lungs**: the **pulmonary artery** carries deoxygenated blood from the right ventricle to the lungs; the **pulmonary vein** returns oxygenated blood to the left atrium.
+- **Kidneys**: the **renal artery** brings blood to each kidney; the **renal vein** takes it back towards the vena cava.
+- **Heart muscle**: the **coronary arteries** branch from the aorta and supply the heart muscle itself with oxygenated blood.
+!: "The heart muscle gets its oxygen from the blood inside its chambers." Heart muscle is supplied by its own vessels, the coronary arteries, which branch from the aorta.
+M1@1: Which vessel carries blood from the heart to the lungs? | The pulmonary artery | The pulmonary vein | The aorta | The vena cava | The pulmonary artery leaves the right ventricle, carrying deoxygenated blood to the lungs.
+SA1@1: Explain what is meant by a double circulation. | Blood goes through the heart twice in one full trip round the body. The pulmonary circulation takes blood to the lungs and back, and the systemic circulation takes it to the rest of the body and back. | Goes through the heart twice ; Pulmonary circulation to the lungs ; Systemic circulation to the rest of the body
+K: **Double circulation**: **pulmonary** (heart → lungs → heart) and **systemic** (heart → body → heart). **Vena cava**, **aorta**, **pulmonary artery** and **vein**, **renal artery** and **vein**, **coronary arteries**.
+H: The structure of the heart @2
+P: The heart has **four chambers**. The right side pumps deoxygenated blood to the lungs; the left side pumps oxygenated blood to the body.
+- The two **atria** at the top receive blood from the veins: the **right atrium** from the **vena cava**, the **left atrium** from the **pulmonary vein**.
+- The two **ventricles** below pump blood out into arteries: the **right ventricle** into the **pulmonary artery**, the **left ventricle** into the **aorta**.
+- A wall of muscle, the **septum**, separates the right and left sides, so oxygenated and deoxygenated blood don't mix.
+D: bio-gcse-heart-path
+P: **Valves** stop blood flowing backwards:
+- An **atrioventricular valve** lies between each **atrium** and its **ventricle**.
+- A **semilunar valve** lies at the base of the **aorta** and of the **pulmonary artery**.
+P: The walls differ in thickness because they produce different pressures. The **atria** have thin walls: they only push blood into the ventricles below. The **left ventricle** has a much **thicker** muscular wall than the right ventricle. Both ventricles pump the same volume of blood, but the left must produce a much **higher pressure** to push blood all round the systemic circulation.
+!: "The left ventricle is thicker because it pumps more blood." Both ventricles pump the same volume; the left is thicker because it must produce a higher pressure.
+M2@2: Why does the left ventricle have a thicker wall than the right ventricle? | It must produce a higher pressure | It pumps a larger volume of blood | It receives deoxygenated blood | It pumps blood only to the lungs | The left ventricle pumps blood round the whole systemic circulation, which needs a higher pressure.
+SA2@2: Describe the route blood takes through the right side of the heart. | Deoxygenated blood enters the right atrium from the vena cava. It passes through the atrioventricular valve into the right ventricle. The right ventricle pumps it through a semilunar valve into the pulmonary artery. | Vena cava into the right atrium ; Atrioventricular valve into the right ventricle ; Semilunar valve into the pulmonary artery
+K: **Atria** receive blood; **ventricles** pump it out. **Atrioventricular valves** between atria and ventricles; **semilunar valves** in the aorta and pulmonary artery. The **left ventricle** wall is **thickest**: highest pressure.
+H: The cardiac cycle @3
+P: The **cardiac cycle** is the sequence of events in one heartbeat. Contraction of a chamber is **systole**; relaxation is **diastole**. The **valves** are not moved by muscles: they open and close **passively**, because of **differences in blood pressure** on each side of them.
+- A valve **opens** when the pressure **behind** it is higher than the pressure in front of it.
+- A valve **closes** when the pressure **in front** of it becomes higher, pushing it shut.
+P: The cycle has three stages:
+- **Diastole**: atria and ventricles are relaxed. Blood from the veins fills the atria and flows on through the open **atrioventricular valves** into the ventricles. The **semilunar valves** are closed, because pressure in the arteries is higher than in the ventricles.
+- **Atrial systole**: the atria contract, raising their pressure and pushing the rest of the blood into the ventricles.
+- **Ventricular systole**: the ventricles contract. As ventricular pressure rises **above** atrial pressure, the **atrioventricular valves close**. When it rises **above** the pressure in the aorta and pulmonary artery, the **semilunar valves open** and blood is forced out, so the **volume** of blood in the ventricles falls. When the ventricles relax and their pressure falls **below** arterial pressure, the **semilunar valves close**.
+D: bio-cardiac-cycle-al
+P: To read a pressure graph, find where two lines **cross**: each crossing is a valve opening or closing. The time for one cycle gives the **heart rate**: a cycle of 0.8 s means 60 ÷ 0.8 = **75 beats per minute**. The volume pumped by one ventricle in a minute is the **cardiac output**: **cardiac output = heart rate × stroke volume**, where stroke volume is the volume pumped in one beat.
+!: "Muscles in the heart pull the valves open and shut." The valves move passively: they open and close because of differences in blood pressure.
+M3@3: When do the semilunar valves open? | When ventricular pressure exceeds arterial pressure | When atrial pressure exceeds ventricular pressure | When the ventricles relax | When ventricular pressure falls below atrial pressure | Ventricular pressure must rise above the pressure in the aorta or pulmonary artery to push the valve open.
+SA3@3: Explain how the atrioventricular valves close during the cardiac cycle. | The ventricles contract, so the pressure in the ventricles rises. When ventricular pressure becomes higher than atrial pressure, it pushes the atrioventricular valves shut. This stops blood flowing back into the atria. | Ventricles contract ; Ventricular pressure higher than atrial pressure ; Valves pushed shut ; Stops blood flowing back into the atria
+K: Valves move **passively**: higher pressure **behind** opens, higher pressure **in front** closes. **Ventricular systole**: AV valves **close**, then semilunar valves **open**. **Cardiac output = heart rate × stroke volume**.
+EXAM2#biology-u15-193-e1@1: Name the blood vessels that carry blood into and out of a kidney. | 2 | The renal artery carries blood into the kidney. The renal vein carries blood out of the kidney. | Renal artery carries blood into the kidney ; Renal vein carries blood out of the kidney | Saying the renal artery carries blood out of the kidney ; Naming the hepatic vessels |  | Name means give the names only. One mark for each vessel.
+EXAM2#biology-u15-193-e2@2: Explain why the wall of the left ventricle is thicker than the wall of the right ventricle. | 2 | The left ventricle pumps blood round the whole body. So it must produce a higher pressure, needing more muscle. | Pumps blood round the whole body ; Must produce a higher pressure | Saying the left ventricle pumps a larger volume ; Saying the left ventricle pumps blood to the lungs |  | Explain means give a reason. One mark for each point.
+EXAM3#biology-u15-193-e3@3: Explain how the semilunar valve in the aorta opens and closes during the cardiac cycle. | 3 | The left ventricle contracts and its pressure rises above the pressure in the aorta, so the valve opens. When the ventricle relaxes, its pressure falls below the pressure in the aorta. So the valve closes, stopping blood flowing back into the ventricle. | Ventricle pressure rises above aortic pressure so the valve opens ; Ventricle pressure falls below aortic pressure ; Valve closes, stopping blood flowing back into the ventricle | Saying muscles open and close the valve ; Confusing the semilunar and atrioventricular valves |  | Explain means give reasons. One mark for each point.
+EV: established | Blood flows in two circuits, the pulmonary circulation through the lungs and the systemic circulation through the rest of the body, which is called double circulation; the mammalian circulatory system also has a coronary circuit, served by vessels from the aorta, which supplies the heart (OpenStax Biology 2e 40.1 and 40.3).
+EV: established | The heart has two atria and two ventricles; the left ventricle's muscle is much thicker than the right's, because, although both pump the same amount of blood, the left must produce a much greater pressure to overcome the resistance of the systemic circuit; atrioventricular valves lie between the atria and ventricles, and semilunar valves at the bases of the pulmonary trunk and aorta (OpenStax Anatomy and Physiology 2e 19.1).
+EV: established | In the cardiac cycle, contraction is systole and relaxation diastole; during diastole blood flows into the atria and through the open atrioventricular valves into the ventricles while the semilunar valves are closed; atrial systole pumps blood into the ventricles; in ventricular systole the rise in ventricular pressure closes the atrioventricular valves, and once it exceeds the pressure in the pulmonary trunk and aorta the semilunar valves open and blood is ejected (OpenStax Anatomy and Physiology 2e 19.3).
+EV: established | Cardiac output is the volume of blood pumped by each ventricle in one minute, and equals heart rate multiplied by stroke volume (OpenStax Anatomy and Physiology 2e 19.4).
+T: Double circulation | A circulation in which blood goes through the heart twice in one full trip round the body
+T: Coronary arteries | Arteries branching from the aorta that supply the heart muscle with blood
+T: Atrioventricular valve | A valve between an atrium and a ventricle
+T: Semilunar valve | A valve at the base of the aorta or the pulmonary artery
+T: Systole | Contraction of the heart muscle in a chamber
+T: Diastole | Relaxation of the heart muscle, when the chambers fill with blood
+T: Cardiac output | The volume of blood pumped by one ventricle in one minute: heart rate × stroke volume
+Q: Which vessel brings deoxygenated blood from the body to the heart? | The vena cava.
+Q: Which vessels supply the heart muscle with blood? | The coronary arteries.
+Q: Which chamber has the thickest wall? | The left ventricle.
+Q: Where are the semilunar valves? | At the bases of the aorta and the pulmonary artery.
+Q: What makes the valves open and close? | Differences in blood pressure on each side of them.
+Q: What happens to the AV valves when ventricular pressure rises above atrial pressure? | They close.
+Q: How do you calculate cardiac output? | Heart rate × stroke volume.
+SUM: Mammals have a double circulation: pulmonary and systemic.
+SUM: The atria receive blood and the ventricles pump it; the left ventricle's wall is thickest.
+SUM: Valves open and close passively, because of pressure differences, so blood flows one way.
+SUM: In ventricular systole the AV valves close, then the semilunar valves open; cardiac output = heart rate × stroke volume.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.4.1 "Mass transport in animals" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 40.3 "Mammalian Heart and Blood Vessels": circuits and the coronary circulation | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels
+SRC: OpenStax, Anatomy and Physiology 2e, section 19.1 "Heart Anatomy": chambers, valves and ventricle walls | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy
+SRC: OpenStax, Anatomy and Physiology 2e, section 19.3 "Cardiac Cycle": systole, diastole and valve movements | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle
+SRC: OpenStax, Anatomy and Physiology 2e, section 19.4 "Cardiac Physiology": cardiac output | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology
+
+## Cardiovascular disease and risk factors
+TIER: AI-checked
+S: Diseases of the heart and blood vessels are among the commonest causes of death, and many studies try to find out what raises the risk. This lesson explains how fatty plaques can block the coronary arteries, how to analyse data on risk factors and on how common cardiovascular disease is, and how to weigh studies whose findings disagree.
+LV: A level · AS and A level
+O: Describe how a blocked coronary artery affects the heart muscle, and name risk factors for cardiovascular disease
+O: Analyse and interpret data on risk factors and how common cardiovascular disease is
+O: Evaluate conflicting evidence about a risk factor, telling correlations from causal relationships
+REQ: aqa-a-level-biology:3.3.4.1.d.2 @1,2
+REQ: aqa-a-level-biology:3.3.4.1.d.3 @3
+REQ: aqa-a-level-biology:3.3.4.1.d.4 @3
+PRE: The heart and the cardiac cycle
+H: Blocked arteries and risk factors @1
+HOOK: The heart pumps blood to every organ, but its own muscle depends on two narrow arteries. A blockage in one of them can stop part of the heart working.
+P: **Cardiovascular disease** (CVD) is disease of the heart and blood vessels. Many cases begin with **atherosclerosis**: a build-up of **fatty plaque**, containing cholesterol, white blood cells and connective tissue, in the wall of an artery. The plaque narrows the artery and makes it less flexible.
+D: bio-gcse-coronary-arteries
+P: The **coronary arteries** branch from the **aorta** and supply the **heart muscle** with oxygenated blood. If **fatty material** narrows a coronary artery, the heart muscle beyond it gets too little blood. The **lack of oxygen** can cause chest pain, and a complete blockage causes a **heart attack** (myocardial infarction): part of the heart muscle dies.
+P: A **risk factor** increases the chance of getting a disease. Well-documented risk factors for CVD include:
+- **age** and **family history**;
+- **smoking**;
+- **high blood pressure** (hypertension);
+- high levels of **lipids**, such as **LDL cholesterol**, in the blood;
+- **obesity**, **diabetes**, **lack of exercise** and **high alcohol** consumption.
+!: "If you have a risk factor, you will get cardiovascular disease." A risk factor only raises the chance: many people with one never get CVD, and some people with none do.
+M1@1: Why can a narrowed coronary artery damage the heart? | The heart muscle beyond it gets too little oxygen | The heart chambers fill with fatty plaque | The valves can no longer close properly | Blood flows backwards into the atria | The coronary arteries supply the heart muscle, so a narrowing starves the muscle beyond it of oxygen.
+SA1@1: Explain how atherosclerosis in a coronary artery can cause a heart attack. | Fatty plaque builds up in the artery wall and narrows the artery. Less blood reaches the heart muscle beyond it, so the muscle gets too little oxygen. If the artery is blocked completely, part of the heart muscle dies. | Fatty plaque narrows the artery ; Less blood reaches the heart muscle ; Too little oxygen ; Part of the heart muscle dies
+K: **Atherosclerosis**: **fatty plaque** narrows arteries. A blocked **coronary artery** starves the **heart muscle** of oxygen: a **heart attack**. Risk factors include **age**, **smoking**, **high blood pressure** and high blood **LDL cholesterol**.
+H: Analysing data on risk factors @2
+P: **Incidence** is the number of new cases of a disease in a population over a set time. To compare groups of different sizes, incidence and death rates are usually given **per 100 000 people per year**.
+D: bio-cvd-age-al
+P: When you analyse a graph like this:
+- Describe each **trend**: in both groups, the death rate **rises with age**, so age is a risk factor.
+- **Compare** the groups: at every age the rate is **higher in smokers**, so smoking is also a risk factor.
+- Quote **values**: at 65, about 500 per 100 000 in smokers and about 220 in non-smokers.
+- **Process** the data: 500 ÷ 220 ≈ **2.3**, so in this example the death rate in smokers aged 65 is about 2.3 times greater.
+P: Risk factors often occur together. A smoker may also have high blood pressure, for example. So when two groups are compared, ask whether they differ in **other risk factors** too.
+!: "A death rate per 100 000 means 100 000 people were studied." It is a rate: the number of deaths is scaled to show how many there would be in every 100 000 people.
+M2@2: Why are CVD death rates often given per 100 000 people per year? | So groups of different sizes can be compared | To show that the risk factor causes the deaths | Because every study includes 100 000 people | To remove the effect of age on the results | Converting to a rate lets populations of different sizes be compared fairly.
+SA2@2: Use the graph to explain why age and smoking are both risk factors for coronary heart disease. | In both groups the death rate rises with age. At every age the death rate is higher in smokers than in non-smokers. | Death rate rises with age ; Rises in both groups ; Higher in smokers ; At every age
+K: Compare **rates per 100 000** so group size doesn't matter. Describe the **trend**, **compare** groups, quote **values** and **process** them, e.g. as a ratio. Look for **other risk factors** that differ between groups.
+H: Conflicting evidence, correlation and cause @3
+P: Different studies of the same risk factor sometimes reach **conflicting** conclusions. To decide which to trust, compare how each was done:
+- **Sample size**: a larger sample is more likely to be representative and less affected by chance. With a small sample, the result may be due to chance; and volunteers may not be representative of the whole population.
+- **Matching**: were the groups similar in **age**, **sex** and **other risk factors**, or were these variables controlled?
+- **Data collection**: were measurements taken directly, or did people **report** their own diet or habits, which may be inaccurate?
+- **Duration**: CVD develops over years, so short studies may miss effects.
+- **Statistics**: was a **statistical test** used to show that a difference is significant, not due to chance?
+- **Reliability and bias**: have other scientists **repeated** the study and found the same? Has it been **peer reviewed**? Who **funded** it?
+D: bio-cvd-scatter-al
+P: A **correlation** shows that two variables change together, like blood pressure and CVD deaths here. It is not proof of a **causal relationship**: another variable linked to both could be the real cause, or the link could be chance. Evidence for a cause comes from a known **mechanism** and from studies that **control** other variables. A causal relationship is strongest when several kinds of evidence agree.
+!: "If two studies disagree, the more recent one must be right." Judge each study by its method, such as its sample size, controls and statistics, not by its date.
+M3@3: Which feature makes a study of a risk factor most reliable? | Large sample, matched for other risk factors | A small sample studied in great detail | People reporting their own risk factors | Results that have not yet been repeated | A large, matched sample reduces the effect of chance and of other variables.
+SA3@3: Explain why a correlation between blood pressure and CVD deaths doesn't show that high blood pressure causes CVD. | Another variable, linked to both, could be the real cause. The correlation could also be due to chance. A correlation only shows that the variables change together. | Another variable could be the cause ; Could be due to chance ; Only shows the variables change together
+K: Weigh conflicting studies by **sample size**, **matching** of groups, **data collection**, **duration**, **statistics**, repeats and possible **bias**. A **correlation** isn't a **cause**; a **mechanism** and controlled studies support one.
+EXAM3#biology-u15-194-e1@1: Explain how atherosclerosis can lead to a heart attack. | 3 | Fatty plaque narrows a coronary artery. Less blood reaches the heart muscle, so it gets too little oxygen. If the artery is blocked, part of the heart muscle dies. | Fatty plaque narrows a coronary artery ; Heart muscle gets too little oxygen ; Part of the heart muscle dies | Saying the plaque forms inside the heart chambers ; Saying the heart muscle gets oxygen from blood in its chambers |  | Explain means give the steps with reasons. One mark for each point.
+EXAM2#biology-u15-194-e2@2: Calculate how many times greater the death rate is in smokers than in non-smokers at age 65, if the rates are 500 and 220 per 100 000 per year. | 2 | Divide the rate in smokers by the rate in non-smokers: 500 ÷ 220 = 2.27. So the rate in smokers is about 2.3 times greater. | Divide the rate in smokers by the rate in non-smokers ; About 2.3 times greater | Dividing 220 by 500 ; Subtracting the rates instead of dividing |  | Calculate means work out a value. One mark for the working, one for the answer.
+EXAM3#biology-u15-194-e3@3: Evaluate a claim from a study of 40 volunteers that a food supplement reduces the risk of CVD. | 3 | It is a small sample, so the result may be due to chance. The volunteers may not be representative of the population. Other risk factors may not have been controlled, and no statistical test is mentioned. | Small sample, so result may be due to chance ; Volunteers may not be representative ; Other risk factors not controlled or no statistical test | Saying the study proves the supplement works ; Saying a small sample is always more accurate |  | Evaluate means give points for and against. One mark for each point.
+EV: established | Atherosclerosis is a build-up of plaque, a fatty material including cholesterol, connective tissue, white blood cells and some smooth muscle cells, in the walls of arteries, which obstructs blood flow and decreases the flexibility of the vessels; well-documented risk factors include smoking, family history, hypertension, obesity, diabetes, high alcohol consumption, lack of exercise, stress, and high levels of lipids in the blood (OpenStax Biology 2e 40.3).
+EV: established | Blockage of a coronary artery by atherosclerotic plaque can cause myocardial infarction, the death of cardiac muscle tissue, commonly known as a heart attack; slowed blood flow and oxygen deprivation cause the pain of angina; risk factors include age, smoking, high LDL and low HDL, hypertension, diabetes, obesity, lack of exercise and excessive alcohol (OpenStax Anatomy and Physiology 2e 19.1).
+EV: established | The two graphs use made-up example data, labelled as such, for practice in analysing data; no real incidence figures are quoted.
+T: Cardiovascular disease | Disease of the heart and blood vessels
+T: Atherosclerosis | A build-up of fatty plaque in the wall of an artery, narrowing it
+T: Heart attack | Death of part of the heart muscle when its blood supply is blocked; myocardial infarction
+T: Incidence | The number of new cases of a disease in a population over a set time
+T: Causal relationship | A relationship in which a change in one variable produces a change in another
+Q: What is atherosclerosis? | A build-up of fatty plaque in the wall of an artery.
+Q: Which arteries supply the heart muscle? | The coronary arteries.
+Q: Name three risk factors for CVD. | Any three of: age, family history, smoking, high blood pressure, high blood lipids, obesity, diabetes, lack of exercise, high alcohol.
+Q: Why are rates given per 100 000 people? | To compare groups of different sizes.
+Q: Name two features of a reliable study. | Any two of: large sample, matched groups, controlled variables, a statistical test, repeated results.
+Q: Does a correlation prove a cause? | No: another variable or chance may explain it.
+SUM: Fatty plaque can narrow a coronary artery, starving the heart muscle of oxygen.
+SUM: Risk factors such as age, smoking and high blood pressure raise the chance of CVD.
+SUM: Compare rates per 100 000, describe trends, quote values and process them.
+SUM: Judge conflicting studies by their methods; a correlation alone doesn't prove a cause.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.4.1 "Mass transport in animals" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 40.3 "Mammalian Heart and Blood Vessels": atherosclerosis and its risk factors | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels
+SRC: OpenStax, Anatomy and Physiology 2e, section 19.1 "Heart Anatomy": coronary arteries and myocardial infarction | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy
+
+## Required practical 5: dissecting a heart
+TIER: AI-checked
+S: In this required practical you dissect an organ from a gas exchange or mass transport system. This lesson follows AQA's example, a sheep's heart: how to dissect it safely, what to look for and how to explain what you find, and how to record the dissection with labels and a drawing.
+LV: A level · AS and A level
+O: Dissect a mammalian heart safely, using instruments correctly and disposing of materials properly
+O: Identify the main structures of the heart in a dissection and relate them to their functions
+O: Record a dissection with pin labels, a photograph or a labelled body-plan drawing
+REQ: aqa-a-level-biology:3.3.4.1.RP5 @1,2,3
+PRE: The heart and the cardiac cycle
+H: Dissecting safely @1
+HOOK: The valves in a sheep's heart still work after it has been removed: run water in at the top and you can watch them close.
+P: In AQA's example, each student is given a **sheep's heart**, a dissecting tray and board, **dissecting instruments** (a **scalpel**, scissors and mounted needles), labels and pins, and a beaker of **disinfectant**. A heart from an abattoir is better than one from a butcher's shop, because more of the arteries, veins and atria are likely to be present.
+D: bio-heart-dissection-al
+P: The method follows the order in the diagram:
+- Before cutting, examine the outside and find the **coronary arteries**.
+- Run water into the top of the heart to see the valves in the aorta and pulmonary artery close; squeeze gently so they open and the water comes out.
+- Cut down each side to open the atria and ventricles.
+- Label the parts you can identify with **pin flags**, then photograph or draw the dissection.
+P: Safety and hygiene matter at every step:
+- Wear a **lab coat**, and cover any cuts on your skin with a **waterproof dressing**.
+- Carry a scalpel with the **blade protected** or pointing down, and **cut away from your body**, onto a **hard surface** such as the dissecting board.
+- Afterwards, put instruments in **disinfectant**, put the heart, gloves and paper towels in the disposal bag, disinfect the board and bench, and **wash your hands** thoroughly.
+!: "Wearing gloves is the main safety precaution." The biggest risk is a cut from a sharp instrument: carry and use the scalpel safely, and wash your hands and disinfect instruments and surfaces afterwards.
+M1@1: Which is a safe way to use a scalpel in a dissection? | Cut away from your body, onto the board | Cut towards you, so you can see the blade | Cut while holding the heart in your hand | Carry the scalpel with the blade pointing up | Cutting away from your body, onto a hard surface, keeps the blade away from your hands.
+SA1@1: Give two ways to reduce the risk of infection after a heart dissection. | Put the instruments in disinfectant and disinfect the board and bench. Wash your hands thoroughly afterwards. | Instruments in disinfectant ; Disinfect the board and bench ; Wash your hands
+K: Examine the outside, test the **valves** with water, cut open each side, then **label**. **Scalpel**: blade protected, cut **away from your body** onto the **board**. Afterwards: **disinfect**, dispose of the heart in the bag, **wash your hands**.
+H: What to look for @2
+P: Use your knowledge of the heart to identify what you see. The external view shows the **aorta**, the **pulmonary artery** and the **coronary arteries**. If you push a dissecting needle up behind the atrioventricular valves, you can see that the aorta and pulmonary artery **cross over** as they leave the heart.
+D: bio-gcse-heart-path
+P: Inside, look for:
+- The **atrioventricular valves**: thin flaps held by **tendinous cords**. The cords are strong: you can lift the heart by hanging one over a needle. When the ventricles contract, the cords stop the valve flaps being forced back into the atria.
+- The **ventricle walls**: the **left ventricle** wall is much **thicker** than the **right ventricle** wall, because it must produce a higher pressure to pump blood round the whole body.
+- The **atria**: their walls are much **thinner** than those of the ventricles, because they only need to push blood into the ventricles below.
+- The **semilunar valves** at the bases of the aorta and pulmonary artery, which you saw close when water was run in from above.
+!: "The thickest wall is the right ventricle, because it is on the side nearest the lungs." The left ventricle wall is thickest, because it pumps blood round the whole systemic circulation at a higher pressure.
+M2@2: When water is run into the aorta from above, the valve at its base closes. Which valve is this? | A semilunar valve | An atrioventricular valve | A tendinous cord | A coronary artery | Semilunar valves at the bases of the aorta and pulmonary artery close when the pressure above them is higher.
+SA2@2: Explain why the walls of the atria are thinner than the walls of the ventricles. | The atria only push blood into the ventricles below them, which needs only a low pressure. The ventricles must pump blood out of the heart at a higher pressure. | Atria only push blood into the ventricles ; Low pressure needed ; Ventricles pump blood out at a higher pressure
+K: Outside: **aorta**, **pulmonary artery** (they **cross over**), **coronary arteries**. Inside: thin **AV valves** on **tendinous cords**; **left ventricle** wall thickest; **atria** thin; **semilunar valves** close when water is run in.
+H: Recording the dissection @3
+P: You can record the dissection by labelling the parts with **pin flags**, so that your labels are legible as you look down on it, and taking a **photograph**. Or you can make a **body-plan drawing**: a lifelike drawing of the main parts exposed by the dissection. It is better to draw a small area carefully than the whole heart poorly.
+D: bio-gcse-drawing-rules
+P: AQA's rules for biological drawings:
+- Draw in sharp **pencil**, with clear outlines and **no colouring or shading**.
+- Keep the **relative sizes** of the structures accurate; add a note if any size has been exaggerated.
+- Use label lines that **don't cross** or cover the drawing, with brief notes about functions where needed.
+- Give the drawing a **title**, and show the real size or the **magnification**.
+!: "Shading makes a biological drawing more realistic and better." Biological drawings use clear outlines only, with no shading or colouring.
+M3@3: Which feature should a body-plan drawing of a dissected heart have? | Clear pencil outlines with no shading | Colour to show oxygenated blood | Label lines that cross for compactness | Shading to show the thickness of the walls | AQA's drawing rules call for clear outlines in pencil, with no colouring or shading.
+SA3@3: Give three features of a good body-plan drawing of a dissection. | It is drawn in pencil, with clear outlines and no shading. Its label lines don't cross the drawing. It has a title and shows the real size or magnification. | Pencil with no shading ; Label lines don't cross ; Title ; Real size or magnification
+K: Record with **pin flags** and a **photograph**, or a **body-plan drawing**: **pencil**, no **shading**, accurate relative sizes, label lines that **don't cross**, a **title** and the **magnification** or real size.
+EXAM2#biology-u15-195-e1@1: Describe two precautions when using a scalpel to dissect a heart. | 2 | Cut away from your body, onto a hard surface such as the dissecting board. Carry the scalpel with the blade protected or pointing down. | Cut away from your body onto a hard surface ; Carry with the blade protected | Saying wear gloves without a reason ; Saying take care without saying how |  | One mark for each precaution.
+EXAM2#biology-u15-195-e2@2: Suggest why the atrioventricular valves are attached to tendinous cords. | 2 | When the ventricles contract, the pressure in them rises. The cords stop the valve flaps being forced back into the atria, so blood doesn't flow back into the atria. | Stop the valve flaps being forced back ; So blood doesn't flow back into the atria | Saying the cords open the valves ; Saying the cords pump blood |  | Suggest means apply your knowledge. One mark for each point.
+EXAM3#biology-u15-195-e3@3: Explain how to make a body-plan drawing of a dissected heart. | 3 | Draw in pencil, with clear outlines and no shading, keeping relative sizes accurate. Use label lines that don't cross the drawing. Give it a title and show the real size or magnification. | Pencil with no shading ; Label lines that don't cross ; Title and real size or magnification | Saying colour the parts ; Saying shade to show depth |  | Explain means say what to do and why. One mark for each point.
+EV: established | AQA's example for this practical: a sheep's heart, dissecting tray and board, instruments (scalpel, scissors, mounted needles), labels and pins, disinfectant; examine the outside and find the coronary arteries; run water into the top to see the valves in the aorta and pulmonary arteries close, and squeeze to open them; cut down each side; look for the tendinous cords and lift the heart by one over a needle; the atrioventricular valves are thin; compare the ventricle walls; atrial walls are much thinner; the aorta and pulmonary arteries cross over; label with pin flags and photograph; hearts from an abattoir are better than from a butcher's shop, as more of the vessels and atria are likely to be present; wear lab coats, cover cuts with waterproof dressings, wash hands, put instruments in disinfectant, dispose of the heart in a bag (AQA A-level Biology practical handbook, required practical 5).
+EV: established | AQA's biological drawing guidance: pencil with a sharp point; outlines with no colouring or shading; accurate relative sizes; label lines that do not cross or obscure the drawing; a title and the real size or magnification; a body-plan drawing shows the main dissected parts as they really look, and drawing a small area carefully beats drawing everything poorly (AQA A-level Biology practical handbook).
+EV: established | Mark points for safe use of a scalpel: carry it with the blade protected; cut away from the body; cut onto a hard surface; disinfect or dispose of the used blade as instructed (AQA AS Biology 7401/2 mark scheme, June 2022, question 06.1). Disinfect instruments and surfaces; wash hands; dispose of the organ in a bag (AQA A-level Biology 7402/1 mark scheme, November 2021, question 04.3).
+EV: established | Strong strands of connective tissue, the chordae tendineae, attach each atrioventricular valve flap; if they break, a cusp can be forced backward (prolapse), and the valve fails to close properly (OpenStax Anatomy and Physiology 2e 19.1).
+T: Tendinous cords | Strong strands that hold the atrioventricular valve flaps and stop them being forced back into the atria
+T: Body-plan drawing | A lifelike drawing of the main parts exposed by a dissection
+T: Scalpel | A small, very sharp knife used for dissection
+Q: Which organ is used in AQA's example for this practical? | A sheep's heart.
+Q: What should you find on the outside of the heart before cutting? | The coronary arteries.
+Q: What happens when water is run into the aorta from above? | The semilunar valve closes.
+Q: What holds the atrioventricular valves? | Tendinous cords.
+Q: Which chamber has the thickest wall? | The left ventricle.
+Q: Which direction should you cut with a scalpel? | Away from your body, onto a hard surface.
+Q: Should a biological drawing be shaded? | No: clear pencil outlines only.
+SUM: Dissect a sheep's heart: examine the outside, test the valves with water, then cut open each side.
+SUM: Use a scalpel safely, and disinfect, dispose of the heart and wash your hands afterwards.
+SUM: Identify the valves, tendinous cords and walls, and explain why the left ventricle wall is thickest.
+SUM: Record the dissection with pin flags and a photograph, or a pencil body-plan drawing.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.4.1, required practical 5 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 5 (heart dissection) and "Biological drawing" | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
+SRC: AQA, AS Biology 7401/2 mark scheme, June 2022, question 06.1: safe use of a scalpel | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74012-MS-JUN22.PDF
+SRC: AQA, A-level Biology 7402/1 mark scheme, November 2021, question 04.3: dissection hygiene | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74021-MS-NOV21.PDF
+SRC: OpenStax, Anatomy and Physiology 2e, section 19.1 "Heart Anatomy": chordae tendineae | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy
+
+## Transport in the xylem
+TIER: AI-checked
+S: A tall tree lifts water many metres from its roots to its leaves without a pump and without using ATP. This lesson describes how the structure of xylem suits it for carrying water, explains the cohesion-tension theory, and looks at the evidence for it, including what happens when the water column breaks.
+LV: A level · AS and A level
+O: Describe how the structure of xylem vessels suits them for transporting water in the stem and leaves
+O: Explain how evaporation, tension and cohesion move water up the xylem
+O: Use evidence such as cavitation and potometer readings to evaluate the cohesion-tension theory, telling correlation from cause
+REQ: aqa-a-level-biology:3.3.4.2.a.1 @1,2,3
+REQ: aqa-a-level-biology:3.3.4.2.b.1 @3
+PRE: Gas exchange in leaves and xerophytes
+H: The structure of xylem @1
+HOOK: Water reaches the top leaves of a tall tree through tubes made of cells that are no longer alive.
+P: **Xylem** is the tissue that carries **water** and **mineral ions** up through the stem and into the leaves. Water is carried in **xylem vessels**, made of cells called **vessel elements** joined end to end:
+- The vessel elements are **dead** when mature, with no cytoplasm, so they form **hollow tubes**.
+- There is **no end wall** between them, or only a perforated one, so the vessel is a **continuous tube** and the water forms an **unbroken column**.
+- Their walls are thickened with **lignin**, which strengthens them so they don't collapse under tension, and makes them waterproof.
+- **Pits** in the walls, where the thick secondary wall is missing, let water move sideways between vessels.
+D: bio-xylem-vessel
+!: "Xylem vessels are living cells that pump water upwards." Mature vessel elements are dead, hollow tubes; water is pulled up passively, without ATP.
+M1@1: Why do xylem vessels have no end walls between the vessel elements? | So water forms an unbroken column | So the cells can divide to make more xylem | So sugars can be actively loaded | So the vessel can contract and pump water | Without end walls, the vessel is a continuous tube, so the water column is unbroken.
+SA1@1: Explain how the structure of a xylem vessel suits it for transporting water. | The cells are dead and hollow, with no end walls, forming a continuous tube, so the water column is unbroken. The walls are thickened with lignin, which strengthens them so the vessel doesn't collapse. | Dead and hollow ; No end walls ; Water column is unbroken ; Lignin strengthens the walls
+K: **Xylem vessels**: **dead**, **hollow** vessel elements with **no end walls**, forming an **unbroken column** of water. **Lignin** strengthens and waterproofs the walls; **pits** let water move sideways.
+H: The cohesion-tension theory @2
+P: Water moves through a plant from the soil, up the xylem, and out of the leaves: the **transpiration stream**.
+D: bio-gcse-transpiration-stream
+P: Water enters each **root hair cell** from the soil, travels up the **xylem**, moves into the **mesophyll cells** of the leaf, and leaves as **water vapour** through each **stoma**. The **cohesion-tension theory** explains how water is pulled up:
+- Water **evaporates** from the wet walls of the mesophyll cells, and the vapour diffuses out of the leaf through the stomata: **transpiration**.
+- Water is drawn from the xylem into the mesophyll cells to replace it. This **pulls** on the water in the xylem, putting the column under **tension**.
+- Water molecules are held together by **hydrogen bonds**: **cohesion**. So the whole **column of water** is pulled up as one unbroken column.
+- Water also sticks to the xylem walls by **adhesion**.
+- More water enters the roots from the soil to replace the water that moved up.
+D: bio-cohesion-tension-al
+P: Transpiration is **passive**: the plant doesn't use ATP to move water. The energy comes from the evaporation of water at the leaves.
+!: "Root pressure pushes water to the top of tall trees." In the cohesion-tension theory, water is pulled from above by tension created when water evaporates from the leaves.
+M2@2: What holds the water molecules together in a column in the xylem? | Hydrogen bonds between water molecules | Covalent bonds between water molecules | Lignin in the xylem walls | ATP produced by the xylem cells | Cohesion comes from hydrogen bonds between water molecules, so the column doesn't break.
+SA2@2: Explain how water moves up the xylem by the cohesion-tension theory. | Water evaporates from the leaves. This creates tension in the xylem, pulling water up. Hydrogen bonds between water molecules give cohesion, so water is pulled up as a continuous column. | Water evaporates from the leaves ; Creates tension in the xylem ; Hydrogen bonds give cohesion ; Pulled up as a continuous column
+K: **Evaporation** from the leaves creates **tension** in the xylem. **Cohesion** (hydrogen bonds) pulls water up as a **continuous column**; **adhesion** holds it to the walls. It is **passive**: no ATP.
+H: Evidence for the theory @3
+P: Several observations fit the cohesion-tension theory:
+- If a gas bubble forms in a xylem vessel (**cavitation**), the column of water breaks. The break, an **embolism**, stops water moving through that vessel. This fits the idea that water moves as one continuous column under tension.
+- The **taller** the plant, the **greater** the tension needed to pull water up, and the more cavitation events occur.
+- At night, when the stomata close and transpiration stops, water is held in the stem and leaves by **adhesion** and **cohesion**.
+P: A **potometer** measures how fast a **leafy shoot** takes up water. The shoot is sealed into a **reservoir** of water that leads to a **capillary tube**. As the shoot takes up water, an **air bubble** moves along the capillary tube, and its distance along the **scale** in a set time gives the rate.
+D: bio-gcse-potometer
+P: A potometer measures water **uptake**, not water **loss**: a little of the water taken up is used in the plant, for example in photosynthesis. If uptake rises whenever transpiration rises, that is a **correlation**. It fits the theory, but on its own it doesn't show that transpiration **causes** the uptake; a known **mechanism**, here evaporation creating tension, supports a causal relationship.
+!: "A potometer measures how much water a plant loses." It measures water uptake, which is close to, but not the same as, the rate of water loss.
+M3@3: What happens when a gas bubble forms in a xylem vessel? | The water column breaks and flow stops | The water column moves up much faster | The vessel fills with sucrose solution | The stomata open wider to let water in | Cavitation breaks the continuous column, so water can no longer be pulled up that vessel.
+SA3@3: Explain why an embolism in a xylem vessel supports the cohesion-tension theory. | A gas bubble breaks the column of water, and water stops moving through that vessel. This fits the theory that water is pulled up as a continuous column under tension. | Gas bubble breaks the column ; Water stops moving ; Continuous column under tension
+K: **Cavitation** breaks the column (an **embolism**), stopping flow: evidence for a **continuous column** under **tension**. A **potometer** measures **uptake**, not loss. A **correlation** isn't a **cause**; a **mechanism** supports one.
+EXAM3#biology-u15-196-e1@1: Explain how the structure of xylem vessels is related to their function. | 3 | They have no end walls, so the water column is unbroken. They are dead and hollow, so there is nothing to slow the flow. Lignin strengthens the walls, so the vessels don't collapse under tension. | No end walls so water column unbroken ; Dead and hollow ; Lignin strengthens the walls | Saying xylem cells use ATP to pump water ; Saying lignin lets water through the walls |  | Explain means link each feature to its function. One mark for each.
+EXAM3#biology-u15-196-e2@2: Explain how water moves up the xylem in a tall tree. | 3 | Water evaporates from the leaves, which creates tension in the xylem. Hydrogen bonds between water molecules give cohesion. So water is pulled up as a continuous column. | Evaporation creates tension ; Hydrogen bonds give cohesion ; Pulled up as a continuous column | Saying water is pushed up by root pressure ; Saying the xylem actively transports water |  | Explain means give reasons. One mark for each point.
+EXAM2#biology-u15-196-e3@3: Suggest why the rate of water uptake measured by a potometer is not the same as the rate of transpiration. | 2 | Some of the water taken up is used by the plant, for example in photosynthesis. So a potometer measures uptake, not water loss. | Some water is used by the plant ; Measures uptake, not water loss | Saying a potometer measures water loss directly ; Saying no water is used by the plant |  | Suggest means apply your knowledge. One mark for each point.
+EV: established | Tracheids and vessel elements conduct water and are dead at maturity; their secondary cell walls are thickened with lignin; vessel elements are joined by perforation plates at their end walls; water moves between tracheids through pits, where secondary walls are absent (OpenStax Biology 2e 30.2).
+EV: established | Transpiration is the evaporation of water at the leaf surface, which creates a negative pressure, a tension, that pulls water up from the roots; water evaporates from mesophyll cells into the leaf's internal air space; water is held by adhesion to the xylem walls and cohesion between water molecules, the cohesion-tension theory; transpiration is passive and does not need ATP; gas bubbles (cavitation) interrupt the continuous stream, causing an embolism; the taller the tree, the greater the tension and the more cavitation events (OpenStax Biology 2e 30.5).
+EV: established | Water molecules attract each other by hydrogen bonds, giving water its cohesive properties (OpenStax Biology 2e 2.2).
+EV: established | Mark points: no end walls allow an unbroken water column; cohesion from hydrogen bonds between water molecules; evaporation or transpiration creates tension (AQA A-level Biology 7402/1 mark scheme, June 2023, question 02.3).
+T: Xylem vessel | A tube of dead, hollow vessel elements with no end walls and lignified walls, carrying water
+T: Lignin | A substance that thickens and strengthens xylem walls and makes them waterproof
+T: Cohesion | The attraction between water molecules, due to hydrogen bonds
+T: Tension | A pulling force on the water column in the xylem, caused by evaporation from the leaves
+T: Cavitation | The formation of a gas bubble in a xylem vessel, which breaks the water column
+Q: What does xylem transport? | Water and mineral ions.
+Q: Why don't xylem vessels collapse under tension? | Their walls are strengthened with lignin.
+Q: What creates the tension in the xylem? | Evaporation of water from the leaves.
+Q: What causes cohesion between water molecules? | Hydrogen bonds.
+Q: Does transpiration use ATP? | No: it is passive.
+Q: What does a potometer measure? | The rate of water uptake by a leafy shoot.
+SUM: Xylem vessels are dead, hollow tubes with no end walls and lignified walls.
+SUM: Evaporation from the leaves creates tension that pulls water up the xylem.
+SUM: Cohesion, from hydrogen bonds, keeps the water column continuous.
+SUM: Cavitation breaks the column; a potometer measures uptake, a correlate of transpiration.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.4.2 "Mass transport in plants" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 30.2 "Stems": xylem structure | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/30-2-stems
+SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": cohesion-tension and cavitation | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
+SRC: OpenStax, Biology 2e, section 2.2 "Water": hydrogen bonds and cohesion | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/2-2-water
+SRC: AQA, A-level Biology 7402/1 mark scheme, June 2023, question 02.3: water movement in xylem | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74021-MS-JUN23.PDF
+
+## Translocation in the phloem
+TIER: AI-checked
+S: Sugar made in the leaves must reach roots, growing shoots and developing seeds, sometimes metres away. This lesson describes phloem, explains the mass flow hypothesis for how sugars are moved, and shows how ringing and radioactive tracer experiments are used as evidence, including the evidence for and against mass flow.
+LV: A level · AS and A level
+O: Describe how phloem carries organic substances, and the roles of sieve tube elements and companion cells
+O: Explain the mass flow hypothesis for translocation from source to sink
+O: Interpret ringing and tracer experiments, and evaluate the evidence for and against mass flow
+REQ: aqa-a-level-biology:3.3.4.2.a.2 @1,2,3
+REQ: aqa-a-level-biology:3.3.4.2.b.2 @3
+PRE: Transport in the xylem
+H: Phloem, sources and sinks @1
+HOOK: A potato tuber is full of starch, yet it grows underground in the dark. Every bit of that starch was made from sugar carried down from the leaves.
+P: **Phloem** is the tissue that transports **organic substances**, such as **sucrose** and **amino acids**, around a plant. This movement is called **translocation**. Substances move from a **source**, where they are made, to a **sink**, where they are used or stored:
+- **Sources** include photosynthesising **leaves**.
+- **Sinks** include **roots**, young shoots and developing seeds. Some organs, such as tubers, can be a source or a sink at different times.
+D: bio-phloem-cells
+P: Phloem is made of two main kinds of cell:
+- Each **sieve tube element** is a living cell, joined end to end with others to form a **sieve tube**. It has lost its **nucleus** and most other organelles, leaving room for sap to flow. The end walls are **sieve plates**, with pores that let the sap through.
+- Each **companion cell**, beside a sieve tube element, has a nucleus and many **mitochondria**. It carries out metabolism for the sieve tube element and provides the energy for loading sucrose. They are linked by channels called **plasmodesmata**.
+!: "Phloem only carries sugars downwards." Phloem carries substances from source to sink, which can be up or down the plant.
+M1@1: Which of these is a sink for sucrose in a plant? | A developing seed | A photosynthesising leaf | A xylem vessel | A stoma | Sinks use or store sucrose; a developing seed stores it, while a photosynthesising leaf is a source.
+SA1@1: Describe the roles of sieve tube elements and companion cells in phloem. | Sieve tube elements join end to end to form sieve tubes, through which sap flows; they have no nucleus. Companion cells carry out metabolism for them and provide energy for loading sucrose. | Sieve tube elements form sieve tubes ; No nucleus ; Companion cells carry out metabolism ; Provide energy for loading sucrose
+K: **Phloem** carries **organic substances** such as **sucrose** from **source** to **sink**: **translocation**. **Sieve tube elements** have no nucleus and **sieve plates**; **companion cells** have many **mitochondria** and supply energy.
+H: The mass flow hypothesis @2
+P: The **mass flow hypothesis** explains how sucrose moves through the phloem:
+- At the **source**, **companion cells** **actively transport** sucrose into the sieve tubes, using **ATP**. The sucrose is **co-transported** with **hydrogen ions**.
+- This **lowers the water potential** in the sieve tubes, so **water enters** from the nearby **xylem** by **osmosis**.
+- This raises the **hydrostatic pressure** inside the sieve tubes at the source.
+- At the **sink**, sucrose is **removed**, to be used in **respiration** or **stored**, for example as starch. So the pressure is **lower** at the sink.
+- The difference in pressure pushes the solution through the sieve tubes from source to sink: **mass flow**.
+D: bio-mass-flow-al
+!: "In mass flow, each sucrose molecule diffuses on its own along the phloem." In mass flow the whole solution moves, pushed by a difference in hydrostatic pressure.
+M2@2: Why does water enter the sieve tubes at the source? | Sucrose lowers the water potential there | The sink actively pumps water into them | Sucrose raises the water potential there | Water is pushed in by transpiration | Loading sucrose lowers the water potential of the sieve tubes, so water enters from the xylem by osmosis.
+SA2@2: Explain how the hydrostatic pressure at the source is raised during translocation. | Sucrose is actively transported into the sieve tubes, which lowers the water potential. Water enters from the xylem by osmosis, which raises the hydrostatic pressure. | Sucrose actively transported into the sieve tubes ; Lowers the water potential ; Water enters by osmosis ; Raises the hydrostatic pressure
+K: **Source**: sucrose **actively loaded** (ATP, **co-transport** with H⁺) → **lower water potential** → water enters by **osmosis** → **high pressure**. **Sink**: sucrose removed → **lower pressure**. Solution moves by **mass flow**.
+H: Ringing, tracers and the evidence @3
+P: In a **ringing** experiment, a ring of **bark**, which includes the **phloem**, is cut from the stem, but the **xylem** is left intact:
+- Sugars **accumulate above** the ring, and the stem **swells** there.
+- **Growth below** the ring is interrupted, because sugars no longer reach it.
+- The leaves are still supplied with water through the intact xylem.
+- So the **phloem**, not the xylem, carries sugars down the stem.
+D: bio-ringing-al
+P: In a **tracer** experiment, a plant is given carbon dioxide containing **radioactive carbon**, ¹⁴C. The leaves use it in photosynthesis, so the sugars they make are **labelled**. Detecting where and when the radioactivity appears shows the route and speed of translocation.
+D: bio-tracer-trunk-al
+P: In this example, the radioactivity peaks at the top of the trunk at 10 hours and at the bottom at 40 hours, so the sugars took **30 hours** to travel down. If the trunk is 12 m long, the rate is 12 ÷ 30 = **0.4 m per hour**.
+P: Evidence **for** mass flow includes the build-up of sugar above a ring, and the movement of labelled sugar from source to sink. Evidence that seemed to count **against** it centred on the **sieve plates**: for decades, the key question was whether their pores let solution through freely enough for pressure flow. A 2016 study measured sieve tubes in a climbing plant and found that their conductivity and their pressure both increase greatly with distance between source and sink, giving strong support for mass flow.
+!: "A ringing experiment shows that xylem carries sugars." When the phloem is removed, sugars build up above the ring, while water still moves in the xylem: so sugars travel in the phloem.
+M3@3: What does a swelling above a ring of removed bark show? | Sugars moving down in the phloem build up there | Water moving up in the xylem builds up there | The xylem carries sugars down the stem | The ring has stopped all transpiration | The ring removes the phloem, so sugars from the leaves can't pass and accumulate above it.
+SA3@3: Explain how a radioactive tracer can be used to find the rate of translocation in a tree trunk. | The leaves are given carbon dioxide with radioactive carbon, which is used to make labelled sugars. The time between the peak of radioactivity at the top and the bottom of the trunk is measured. The length of the trunk is divided by this time. | Carbon dioxide with radioactive carbon ; Labelled sugars ; Time between the peak at the top and the bottom ; Length of the trunk divided by this time
+K: **Ringing** removes the **phloem**: sugars **accumulate above** the ring. **Tracers** (¹⁴CO₂) label sugars; **rate = distance ÷ time**. **Sieve plates** were the main question mark over mass flow; new measurements support it.
+EXAM3#biology-u15-197-e1@1: Describe how sucrose is loaded into the phloem at a source. | 3 | Companion cells actively transport sucrose into the sieve tubes. This uses ATP. The sucrose is co-transported with hydrogen ions. | Companion cells actively transport sucrose ; Uses ATP ; Co-transported with hydrogen ions | Saying sucrose diffuses into the phloem ; Saying sucrose is loaded into the xylem |  | Describe means give the steps. One mark for each point.
+EXAM4#biology-u15-197-e2@2: Explain how sucrose moves from a source to a sink by the mass flow hypothesis. | 4 | Sucrose is actively loaded into the sieve tubes, which lowers the water potential. Water enters from the xylem by osmosis. This raises the hydrostatic pressure. At the sink, sucrose is removed, so the pressure is lower, and the solution moves by mass flow from source to sink. | Sucrose lowers the water potential ; Water enters by osmosis ; Raises the hydrostatic pressure ; Mass flow from source to sink | Saying sucrose moves by diffusion alone ; Saying water enters from the sink |  | Explain means give reasons. One mark for each point.
+EXAM2#biology-u15-197-e3@3: Calculate the rate of translocation if labelled sugar takes 30 hours to travel down a trunk 12 m long. | 2 | Rate = distance ÷ time = 12 ÷ 30 = 0.4 m per hour. | Distance ÷ time ; 0.4 m per hour | Dividing time by distance ; Giving no unit |  | Calculate means work out a value. One mark for the working, one for the answer with its unit.
+EV: established | Sieve-tube elements are arranged end to end into sieve tubes, which transport sugars and amino acids through perforated sieve plates; they are alive at maturity but their nucleus and other components have disintegrated; companion cells give them metabolic support (OpenStax Biology 2e 30.2).
+EV: established | Sources such as leaves produce photosynthates; sinks such as roots, young shoots and developing seeds receive them; seeds, tubers and bulbs can be a source or a sink; sucrose is actively transported into the phloem with ATP, by co-transport with hydrogen ions; this lowers the water potential so water moves by osmosis from the xylem into the phloem, raising the pressure and causing bulk flow from source to sink; at the sink, sucrose is used for growth or converted to starch, keeping its concentration low; companion cells provide the sieve-tube elements with energy (OpenStax Biology 2e 30.5).
+EV: established | Mark points: sucrose actively transported or co-transported with H⁺ into the phloem by companion cells; lowers water potential so water enters from the xylem by osmosis; higher hydrostatic pressure, a pressure gradient; mass flow to respiring cells or storage tissue (AQA A-level Biology 7402/1 mark scheme, June 2022, question 09.1). In a ¹⁴C tracer question, the time taken was found as the time between the peaks at the top and bottom of the trunk, and the length of trunk was needed to find the rate (AQA A-level Biology 7402/1 specimen mark scheme, question 09).
+EV: established | Girdling removes a strip of bark, including the phloem; the first visible effect is an increase in stem diameter above the girdle, as soluble sugars and starch accumulate, while growth below it is interrupted; girdling did not affect xylem embolism (López et al. 2015, Frontiers in Plant Science 6:285).
+EV: established | The pressure flow hypothesis of Münch (1930) long faced the challenge of whether sieve tube conductance, including sieve plate pores, is enough for pressure flow; in Ipomoea nil, sieve tube conductivity and turgor increase greatly with distance between source and sink, strongly supporting the hypothesis (Knoblauch et al. 2016, eLife 5:e15341).
+EV: established | The tracer graph and the 12 m trunk use made-up example data.
+T: Translocation | The movement of organic substances such as sucrose through the phloem
+T: Source | A part of a plant where sugars are made or released, such as a leaf
+T: Sink | A part of a plant where sugars are used or stored, such as a root or seed
+T: Mass flow | Movement of a whole solution, driven by a difference in hydrostatic pressure
+T: Ringing experiment | Removing a ring of bark, including the phloem, to see where sugars build up
+T: Tracer | A labelled substance, such as one with radioactive carbon, whose movement can be followed
+Q: What does phloem transport? | Organic substances, such as sucrose and amino acids.
+Q: Which phloem cells have many mitochondria? | Companion cells.
+Q: How is sucrose loaded at the source? | By active transport, co-transported with hydrogen ions.
+Q: How does water enter the sieve tubes? | By osmosis, from the xylem.
+Q: What happens above a ring of removed bark? | Sugars accumulate and the stem swells.
+Q: What is a ¹⁴C tracer used for? | To follow where and how fast labelled sugars move.
+SUM: Phloem translocates organic substances from source to sink.
+SUM: Active loading of sucrose lowers the water potential; water enters and raises the pressure.
+SUM: The pressure difference moves the solution by mass flow.
+SUM: Ringing and tracer experiments show that sugars travel in the phloem, and how fast.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.4.2 "Mass transport in plants" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 30.2 "Stems": phloem structure | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/30-2-stems
+SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": translocation from source to sink | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
+SRC: AQA, A-level Biology 7402/1 mark scheme, June 2022, question 09.1: mass flow | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74021-MS-JUN22.PDF
+SRC: AQA, A-level Biology 7402/1 specimen mark scheme, question 09: ¹⁴C tracer in a tree trunk | standard | 2015 | https://filestore.aqa.org.uk/resources/biology/AQA-74021-SMS.PDF
+SRC: López R, Brossa R, et al. (2015) Stem girdling evidences a trade-off between cambial activity and sprouting and dramatically reduces plant transpiration due to feedback inhibition of photosynthesis and hormone signaling. Frontiers in Plant Science 6:285 | primary | 2015 | https://doi.org/10.3389/fpls.2015.00285
+SRC: Knoblauch M, et al. (2016) Testing the Münch hypothesis of long distance phloem transport in plants. eLife 5:e15341 | primary | 2016 | https://doi.org/10.7554/eLife.15341
+
 ## DNA in prokaryotes, eukaryotes and organelles
 TIER: AI-checked
 S: Every cell stores its genes in DNA, but the way that DNA is arranged differs between bacteria, the nucleus of a eukaryotic cell, and the mitochondria and chloroplasts inside it. This lesson compares the three.

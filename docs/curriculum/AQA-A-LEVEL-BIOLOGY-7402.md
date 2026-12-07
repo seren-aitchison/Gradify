@@ -66,7 +66,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 
 
-498 of 579 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+498 of 588 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -168,16 +168,16 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.3.2.d | Gas exchange | content | 28 | Awaiting verification | undefined | u15-186 |
 | 3.3.2.e | Gas exchange | content | 28 | Awaiting verification | undefined | u15-187 |
 | 3.3.2.f | Gas exchange | skill | 28 | Awaiting verification | undefined | u15-188 |
-| 3.3.3.a | Digestion and absorption | content | 29 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.3.b | Digestion and absorption | content | 29 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.3.c | Digestion and absorption | content | 29 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.4.1.a | Mass transport in animals | content | 30 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.4.1.b | Mass transport in animals | content | 30 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.4.1.c | Mass transport in animals | content | 30 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.4.1.d | Mass transport in animals | skill | 30 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.4.1.RP5 | Mass transport in animals | practical | 30 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.4.2.a | Mass transport in plants | content | 31 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.4.2.b | Mass transport in plants | skill | 31 | Awaiting verification | likely gap | none (nearest –) |
+| 3.3.3.a | Digestion and absorption | content | 29 | Awaiting verification | undefined | u15-189 |
+| 3.3.3.b | Digestion and absorption | content | 29 | Awaiting verification | undefined | u15-189 |
+| 3.3.3.c | Digestion and absorption | content | 29 | Awaiting verification | undefined | u15-190 |
+| 3.3.4.1.a | Mass transport in animals | content | 30 | Awaiting verification | undefined | u15-191, u15-193 |
+| 3.3.4.1.b | Mass transport in animals | content | 30 | Awaiting verification | undefined | u15-192 |
+| 3.3.4.1.c | Mass transport in animals | content | 30 | Awaiting verification | undefined | u15-192 |
+| 3.3.4.1.d | Mass transport in animals | skill | 30 | Awaiting verification | undefined | u15-193, u15-194 |
+| 3.3.4.1.RP5 | Mass transport in animals | practical | 30 | Awaiting verification | undefined | u15-195 |
+| 3.3.4.2.a | Mass transport in plants | content | 31 | Awaiting verification | undefined | u15-196, u15-197 |
+| 3.3.4.2.b | Mass transport in plants | skill | 31 | Awaiting verification | undefined | u15-196, u15-197 |
 | 3.4.1.a | DNA, genes and chromosomes | content | 32 | Awaiting verification | undefined | u15-121 |
 | 3.4.1.b | DNA, genes and chromosomes | content | 32 | Awaiting verification | undefined | u15-121 |
 | 3.4.1.c | DNA, genes and chromosomes | content | 32 | Awaiting verification | undefined | u15-121 |

@@ -12,7 +12,13 @@
   ],
   "course": "biology",
   "lesson": "Oxygen transport",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Haemoglobin and the transport of oxygen"
+   }
+  ],
   "renderer": "graph",
   "status": "approved",
   "review": {
@@ -31,6 +37,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Haemoglobin and the transport of oxygen",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -24988,6 +24999,11 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "Water and inorganic ions"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Absorption in the ileum"
    }
   ],
   "renderer": "membrane",
@@ -25010,6 +25026,11 @@
    },
    {
     "name": "also placed in biology: Water and inorganic ions",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: Absorption in the ileum",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
    },
@@ -43529,7 +43550,13 @@
   ],
   "course": "biology",
   "lesson": "Phloem",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Translocation in the phloem"
+   }
+  ],
   "renderer": "section",
   "status": "validated",
   "review": null,
@@ -43542,6 +43569,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Translocation in the phloem",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -44650,7 +44682,13 @@
   ],
   "course": "biology",
   "lesson": "Xylem",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Transport in the xylem"
+   }
+  ],
   "renderer": "section",
   "status": "validated",
   "review": null,
@@ -44663,6 +44701,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Transport in the xylem",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -79373,7 +79416,13 @@
   ],
   "course": "biology",
   "lesson": "Diffusion and exchange surfaces",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Absorption in the ileum"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -79386,6 +79435,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Absorption in the ileum",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -79940,7 +79994,13 @@
   ],
   "course": "biology",
   "lesson": "Digestive enzymes and bile",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Digestion in mammals"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -79953,6 +80013,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Digestion in mammals",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -80820,7 +80885,13 @@
   ],
   "course": "biology",
   "lesson": "Blood vessels",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Blood vessels and tissue fluid"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -80833,6 +80904,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Blood vessels and tissue fluid",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -80897,7 +80973,18 @@
   ],
   "course": "biology",
   "lesson": "The heart and lungs",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "The heart and the cardiac cycle"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 5: dissecting a heart"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -80910,6 +80997,16 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: The heart and the cardiac cycle",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: Required practical 5: dissecting a heart",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -81116,7 +81213,13 @@
   ],
   "course": "biology",
   "lesson": "Blood vessels",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Blood vessels and tissue fluid"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -81129,6 +81232,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Blood vessels and tissue fluid",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -82167,7 +82275,13 @@
   ],
   "course": "biology",
   "lesson": "Coronary heart disease",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Cardiovascular disease and risk factors"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -82180,6 +82294,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Cardiovascular disease and risk factors",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -83006,7 +83125,13 @@
   ],
   "course": "biology",
   "lesson": "Observing cells with a light microscope",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 5: dissecting a heart"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -83019,6 +83144,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 5: dissecting a heart",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -83465,7 +83595,13 @@
   ],
   "course": "biology",
   "lesson": "Transpiration",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Transport in the xylem"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -83478,6 +83614,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Transport in the xylem",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -83664,7 +83805,13 @@
   ],
   "course": "biology",
   "lesson": "Transpiration",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Transport in the xylem"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -83677,6 +83824,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Transport in the xylem",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -103909,7 +104061,13 @@
   ],
   "course": "biology",
   "lesson": "Monosaccharides and disaccharides",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Digestion in mammals"
+   }
+  ],
   "renderer": "structures",
   "status": "validated",
   "review": null,
@@ -103922,6 +104080,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Digestion in mammals",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -112652,17 +112815,17 @@
   "lesson": "Digestion in mammals",
   "also": [],
   "renderer": "anatomy",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
-    "ok": false,
-    "detail": "biology: Digestion in mammals not found"
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Digestion in mammals"
    },
    {
     "name": "the lesson places this diagram (D: line)",
-    "ok": false
+    "ok": true
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -112680,6 +112843,11 @@
    },
    {
     "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
     "ok": true,
     "detail": ""
    },
@@ -112714,17 +112882,17 @@
   "lesson": "Digestion in mammals",
   "also": [],
   "renderer": "anatomy",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
-    "ok": false,
-    "detail": "biology: Digestion in mammals not found"
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Digestion in mammals"
    },
    {
     "name": "the lesson places this diagram (D: line)",
-    "ok": false
+    "ok": true
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -112742,6 +112910,11 @@
    },
    {
     "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
     "ok": true,
     "detail": ""
    },
@@ -112783,17 +112956,17 @@
   "lesson": "Absorption in the ileum",
   "also": [],
   "renderer": "anatomy",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
-    "ok": false,
-    "detail": "biology: Absorption in the ileum not found"
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Absorption in the ileum"
    },
    {
     "name": "the lesson places this diagram (D: line)",
-    "ok": false
+    "ok": true
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -112811,6 +112984,11 @@
    },
    {
     "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
     "ok": true,
     "detail": ""
    },
@@ -112845,17 +113023,17 @@
   "lesson": "Haemoglobin and the transport of oxygen",
   "also": [],
   "renderer": "anatomy",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
-    "ok": false,
-    "detail": "biology: Haemoglobin and the transport of oxygen not found"
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Haemoglobin and the transport of oxygen"
    },
    {
     "name": "the lesson places this diagram (D: line)",
-    "ok": false
+    "ok": true
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -112873,6 +113051,11 @@
    },
    {
     "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
     "ok": true,
     "detail": ""
    },
@@ -112907,17 +113090,17 @@
   "lesson": "Haemoglobin and the transport of oxygen",
   "also": [],
   "renderer": "anatomy",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
-    "ok": false,
-    "detail": "biology: Haemoglobin and the transport of oxygen not found"
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Haemoglobin and the transport of oxygen"
    },
    {
     "name": "the lesson places this diagram (D: line)",
-    "ok": false
+    "ok": true
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -112935,6 +113118,11 @@
    },
    {
     "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
     "ok": true,
     "detail": ""
    },
@@ -112969,17 +113157,17 @@
   "lesson": "Blood vessels and tissue fluid",
   "also": [],
   "renderer": "anatomy",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
-    "ok": false,
-    "detail": "biology: Blood vessels and tissue fluid not found"
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Blood vessels and tissue fluid"
    },
    {
     "name": "the lesson places this diagram (D: line)",
-    "ok": false
+    "ok": true
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -112997,6 +113185,11 @@
    },
    {
     "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
     "ok": true,
     "detail": ""
    },
@@ -113031,17 +113224,17 @@
   "lesson": "Blood vessels and tissue fluid",
   "also": [],
   "renderer": "graph",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
-    "ok": false,
-    "detail": "biology: Blood vessels and tissue fluid not found"
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Blood vessels and tissue fluid"
    },
    {
     "name": "the lesson places this diagram (D: line)",
-    "ok": false
+    "ok": true
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -113061,6 +113254,550 @@
     "name": "hydrostatic pressure about 18 mm Hg at the venule end",
     "ok": true,
     "detail": "35-17*x at 1 = 18; expected 17–19"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-circulation-al": {
+  "title": "The general pattern of circulation in a mammal",
+  "caption": "Mammals have a double circulation. The right ventricle pumps blood along the pulmonary artery to the lungs, and it returns along the pulmonary vein to the left atrium. The left ventricle pumps it along the aorta to the body; the renal arteries take blood to the kidneys, and the renal veins and the vena cava bring it back to the right atrium. The coronary arteries, branching from the aorta, supply the heart muscle.",
+  "alt": "A schematic: the lungs at the top, the four-chambered heart in the middle, and the body and kidneys at the bottom. Blue vessels carry deoxygenated blood: the vena cava, renal vein and pulmonary artery. Red vessels carry oxygenated blood: the pulmonary vein, aorta and renal artery. A thin red coronary artery curls over the heart.",
+  "description": [
+   "Pulmonary artery: right ventricle to the lungs.",
+   "Pulmonary vein: lungs to the left atrium.",
+   "Aorta: left ventricle to the body.",
+   "Renal artery and renal vein: to and from the kidneys.",
+   "Vena cava: body to the right atrium.",
+   "Coronary arteries: supply the heart muscle."
+  ],
+  "course": "biology",
+  "lesson": "The heart and the cardiac cycle",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The heart and the cardiac cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"circulationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "9 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "blood passes through the heart twice in one full circuit",
+    "ok": true,
+    "detail": "doubleCirculation"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-cardiac-cycle-al": {
+  "title": "Pressure changes in the left side of the heart",
+  "caption": "Pressure in the left atrium, left ventricle and aorta during one cardiac cycle of 0.8 s. Valves open and close passively: an atrioventricular valve closes when ventricular pressure rises above atrial pressure, and the semilunar valve opens when it rises above aortic pressure. Illustrative values.",
+  "alt": "Three lines of pressure in kilopascals against time from 0 to 0.8 seconds. The left ventricle line rises steeply from near zero to a peak of about 16 kPa between 0.1 and 0.45 s. The aorta line stays between about 11 and 16 kPa, rising with the ventricle while the semilunar valve is open. The left atrium line stays below 2 kPa, with a small bump at the start. Four dots mark when the valves open and close.",
+  "description": [
+   "0–0.1 s: the atrium contracts, pushing blood into the ventricle.",
+   "About 0.1 s: ventricular pressure rises above atrial pressure, so the atrioventricular valve closes.",
+   "About 0.18 s: ventricular pressure rises above aortic pressure, so the semilunar valve opens and blood is ejected.",
+   "About 0.35 s: ventricular pressure falls below aortic pressure, so the semilunar valve closes.",
+   "About 0.45 s: ventricular pressure falls below atrial pressure, so the atrioventricular valve opens and the ventricle fills."
+  ],
+  "course": "biology",
+  "lesson": "The heart and the cardiac cycle",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The heart and the cardiac cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "ventricle above atrium in systole: AV valve shut",
+    "ok": true,
+    "detail": "12.6 > 0.5"
+   },
+   {
+    "name": "ventricle below aorta before ejection: semilunar valve shut",
+    "ok": true,
+    "detail": "7.17 < 10.88"
+   },
+   {
+    "name": "ventricle below atrium in diastole: AV valve open",
+    "ok": true,
+    "detail": "0.4 < 0.69"
+   },
+   {
+    "name": "ventricle peaks at about 16 kPa",
+    "ok": true,
+    "detail": "0.4+15.6*sin(3.14159265*(x-0.1)/0.35) at 0.275 = 16; expected 15–17"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-cvd-age-al": {
+  "title": "Coronary heart disease deaths by age in smokers and non-smokers (example data)",
+  "caption": "Made-up example data. Deaths from coronary heart disease rise steeply with age in both groups, and at every age the rate is higher in smokers. The rates are given per 100 000 people per year, so groups of different sizes can be compared.",
+  "alt": "Two rising curves of deaths per 100 000 people per year against age from 35 to 75 years. The smokers' curve, solid, rises from about 45 to about 1100. The non-smokers' curve, dashed, rises from about 20 to about 490. The smokers' curve is above the non-smokers' at every age.",
+  "description": [
+   "Both curves rise with age: age is a risk factor.",
+   "The smokers' curve is higher at every age: smoking is a risk factor.",
+   "At 65 years: about 500 deaths per 100 000 in smokers, about 220 in non-smokers.",
+   "Made-up example data, for practice in reading graphs."
+  ],
+  "course": "biology",
+  "lesson": "Cardiovascular disease and risk factors",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cardiovascular disease and risk factors"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "smokers above non-smokers",
+    "ok": true,
+    "detail": "149.41 > 66.4"
+   },
+   {
+    "name": "about 500 per 100 000 smokers at 65",
+    "ok": true,
+    "detail": "45*exp(0.08*(x-35)) at 65 = 496.04; expected 480–520"
+   },
+   {
+    "name": "about 220 per 100 000 non-smokers at 65",
+    "ok": true,
+    "detail": "20*exp(0.08*(x-35)) at 65 = 220.46; expected 210–235"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-cvd-scatter-al": {
+  "title": "Blood pressure and cardiovascular disease in ten populations (example data)",
+  "caption": "Made-up example data. Each point is one population. Populations with a higher mean blood pressure tend to have more deaths from cardiovascular disease: a positive correlation. The points scatter around the trend line, so the correlation is not perfect, and on its own it doesn't show that blood pressure causes the deaths.",
+  "alt": "A scatter graph of deaths from cardiovascular disease per 100 000 people per year against mean systolic blood pressure from 110 to 150 mm Hg. Ten points rise from lower left to upper right, scattered around a dashed straight trend line.",
+  "description": [
+   "Each point is one population.",
+   "Higher mean blood pressure goes with more deaths: a positive correlation.",
+   "The points scatter about the line: the correlation is not perfect.",
+   "A correlation alone doesn't show a cause.",
+   "Made-up example data."
+  ],
+  "course": "biology",
+  "lesson": "Cardiovascular disease and risk factors",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cardiovascular disease and risk factors"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "trend about 310 at 130 mm Hg",
+    "ok": true,
+    "detail": "12*x-1250 at 130 = 310; expected 300–320"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-heart-dissection-al": {
+  "title": "Dissecting a mammalian heart",
+  "caption": "AQA's example for this practical: examine the outside of a sheep's heart and find the coronary arteries; run water into the arteries at the top to see the semilunar valves close; cut open each side to find the tendinous cords and the thin atrioventricular valves; compare the thickness of the walls; then label the parts with pin flags and photograph or draw the dissection.",
+  "alt": "Five numbered panels: a heart with red coronary arteries on its surface; water poured into the top of a heart with two valve cusps shut; a thin valve flap held by thread-like cords, lifted on a needle; a cross-section with a thick-walled left ventricle and a thin-walled right ventricle; a heart with three yellow pin flags labelled atrium, ventricle and aorta.",
+  "description": [
+   "Find the coronary arteries on the outside.",
+   "Run water in: the semilunar valves close.",
+   "Cut open each side: tendinous cords hold the atrioventricular valves.",
+   "Compare wall thickness: the left ventricle is thickest.",
+   "Label the parts with pin flags, then photograph or draw."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 5: dissecting a heart",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 5: dissecting a heart"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_heartDissectionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-cohesion-tension-al": {
+  "title": "The cohesion-tension theory",
+  "caption": "Water evaporates from the mesophyll cells into the air spaces and diffuses out through the stomata. Water is drawn out of the xylem to replace it, which puts the column of water in the xylem under tension. Hydrogen bonds between water molecules (cohesion) hold the column together, so it is pulled up as a continuous column, and more water enters the roots from the soil.",
+  "alt": "Four numbered panels: a leaf cell with water dots evaporating and an arrow of water vapour leaving; a xylem tube full of a chain of water dots with an upward arrow and the word tension; two chains of water dots joined by dashed lines marked cohesion; a root hair cell with arrows of water entering from the soil.",
+  "description": [
+   "Water evaporates from the leaves: transpiration.",
+   "Water is drawn out of the xylem, creating tension.",
+   "Cohesion, from hydrogen bonds, holds the water column together.",
+   "More water enters the roots from the soil."
+  ],
+  "course": "biology",
+  "lesson": "Transport in the xylem",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Transport in the xylem"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_cohesionTensionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mass-flow-al": {
+  "title": "The mass flow hypothesis",
+  "caption": "At the source, companion cells actively load sucrose into the sieve tubes, using ATP. This lowers the water potential in the sieve tubes, so water enters from the xylem by osmosis, raising the hydrostatic pressure. The solution flows by mass flow towards the sink, where the pressure is lower. At the sink, sucrose is removed and used in respiration or stored.",
+  "alt": "Four numbered panels: a green leaf cell next to a sieve tube with orange sucrose dots and ATP; blue arrows of water entering the sieve tube from a xylem vessel above; a sieve tube with an arrow from high pressure to low; sucrose leaving the end of a sieve tube into a brown storage organ.",
+  "description": [
+   "Source: sucrose actively loaded into the sieve tubes.",
+   "Water enters from the xylem by osmosis.",
+   "Higher hydrostatic pressure causes mass flow to the sink.",
+   "Sink: sucrose unloaded for respiration or storage."
+  ],
+  "course": "biology",
+  "lesson": "Translocation in the phloem",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Translocation in the phloem"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_massFlowAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-ringing-al": {
+  "title": "A ringing experiment",
+  "caption": "A ring of bark, which includes the phloem, is removed from a stem, leaving the xylem. Sugars build up above the ring and the stem swells there, while growth below it is interrupted. Water still reaches the leaves through the xylem. So the phloem, not the xylem, carries sugars down the stem.",
+  "alt": "Four numbered panels: a stem with a gap in its brown bark; the same stem bulging just above the gap, with orange sugar dots; the stem with few sugar dots below the gap; the stem with a blue arrow of water rising through the middle past the gap to a leaf.",
+  "description": [
+   "A ring of bark, including the phloem, is removed.",
+   "Sugars accumulate above the ring, which swells.",
+   "Growth below the ring is interrupted.",
+   "The xylem is intact, so water still reaches the leaves."
+  ],
+  "course": "biology",
+  "lesson": "Translocation in the phloem",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Translocation in the phloem"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_ringingAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-tracer-trunk-al": {
+  "title": "Radioactive carbon at the top and bottom of a tree trunk (example data)",
+  "caption": "Made-up example data. A tree is given carbon dioxide containing radioactive carbon, ¹⁴C, which its leaves use in photosynthesis. The radioactivity of the phloem sap is measured at the top and the bottom of the trunk. The peak reaches the bottom about 30 hours after the top. Dividing the length of trunk by this time gives the rate of translocation.",
+  "alt": "Two bell-shaped peaks of radioactivity, as a percentage of the maximum, against time from 0 to 50 hours. The top-of-trunk peak, solid, is at 10 hours; the bottom-of-trunk peak, dashed, is at 40 hours.",
+  "description": [
+   "The ¹⁴C peak at the top of the trunk is at about 10 hours.",
+   "The peak at the bottom is at about 40 hours.",
+   "So the labelled sugars took about 30 hours to travel down the trunk.",
+   "Rate = length of trunk ÷ 30 hours.",
+   "Made-up example data."
+  ],
+  "course": "biology",
+  "lesson": "Translocation in the phloem",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Translocation in the phloem"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "top peaks at 10 hours",
+    "ok": true,
+    "detail": "100*exp(-((x-10)/4)^2) at 10 = 100; expected 99–101"
+   },
+   {
+    "name": "bottom peaks at 40 hours",
+    "ok": true,
+    "detail": "100*exp(-((x-40)/4)^2) at 40 = 100; expected 99–101"
+   },
+   {
+    "name": "label reaches the top first",
+    "ok": true,
+    "detail": "77.88 > 0"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",

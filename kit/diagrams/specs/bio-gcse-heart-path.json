@@ -46,5 +46,17 @@
    "id": "bodyIntoRight",
    "text": "the vena cava brings blood into the right atrium"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "The heart and the cardiac cycle"
+  },
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Required practical 5: dissecting a heart"
+  }
  ]
 }

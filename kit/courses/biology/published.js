@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "Biology lessons",
- "syllabus": "15. Biology lessons\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Key ideas: molecules, cells and organ systems\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n> Bioenergetics\n* Key ideas: energy and the cycling of matter\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Light intensity and photosynthesis\n> Homeostasis and response\n* Measuring reaction time\n* Seedlings, light and gravity\n* Homeostasis\n* The nervous system and reflexes\n* The brain\n* The eye\n* Defects of the eye\n* Controlling body temperature\n* The endocrine system\n* Controlling blood glucose\n* Diabetes\n* Water balance and the kidneys\n* ADH, urea and kidney failure\n* Hormones in human reproduction\n* Hormone interactions in the menstrual cycle\n* Contraception\n* Treating infertility\n* Adrenaline and thyroxine\n* Plant hormones\n* Using plant hormones\n> Inheritance, variation and evolution\n* Key ideas: genes, environment and evolution\n* Sexual and asexual reproduction\n* Meiosis\n* DNA and the genome\n* Protein synthesis and mutations\n* Genetic inheritance\n* Inherited disorders and sex determination\n* Variation\n* Evolution by natural selection\n* Selective breeding\n* Genetic engineering\n* Cloning\n* Darwin and the theory of evolution\n* Wallace and speciation\n* Understanding genetics\n* Fossils and the evidence for evolution\n* Extinction\n* Antibiotic-resistant bacteria\n* Classification and the Linnaean system\n* New models of classification\n> Ecology\n* Trophic levels\n* Pyramids of biomass\n* Food security\n* Farming and fisheries\n* Biotechnology and food\n* Sampling with quadrats and transects\n* Temperature and the decay of milk\n* Ecosystems and interdependence\n* Abiotic and biotic factors\n* Adaptations\n* Food chains and predator–prey cycles\n* The carbon and water cycles\n* Decomposition\n* Environmental change and distribution\n* Biodiversity and pollution\n* Land use and deforestation\n* Global warming\n* Maintaining biodiversity\n> Biological molecules\n* Monomers, polymers, condensation and hydrolysis\n* Monosaccharides and disaccharides\n* Starch, glycogen and cellulose\n* Biochemical tests for biological molecules\n* Triglycerides and phospholipids\n* Amino acids and protein structure\n* How enzymes work\n* Factors that affect the rate of enzyme reactions\n* Required practical 1: how temperature affects an enzyme's rate\n* Structure of DNA and RNA\n* Semi-conservative replication of DNA\n* ATP: hydrolysis and resynthesis\n* Water and inorganic ions\n> Cells\n* Eukaryotic cell structure and organelles\n* Prokaryotic cells and virus particles\n* Microscopes, magnification and cell fractionation\n* The cell cycle and mitosis\n* Cancer, binary fission and virus replication\n* The fluid-mosaic model of membranes\n* Diffusion, osmosis and water potential\n* Active transport, co-transport and transport rates\n* Antigens and phagocytosis\n* T cells, B cells and antibodies\n* Vaccines and active and passive immunity\n* HIV, AIDS and antibiotics\n* Monoclonal antibodies and the ELISA test\n> Organisms exchange substances with their environment\n* Surface area to volume ratio and exchange\n* Gas exchange in single-celled organisms and insects\n* Gas exchange in fish\n* Gas exchange in leaves and xerophytes\n* The human gas exchange system\n* Ventilation of the lungs\n* Lung disease and risk factors\n> Genetic information, variation and relationships between organisms\n* DNA in prokaryotes, eukaryotes and organelles\n* Genes, loci and the triplet code\n* Genome, proteome, mRNA and tRNA\n* Transcription and splicing of pre-mRNA\n* Translation at the ribosome\n* Gene mutations and non-disjunction\n* Meiosis and genetic variation\n* Genetic diversity and natural selection\n* Directional and stabilising selection\n* Species, courtship and phylogenetic classification\n* Biodiversity and the index of diversity\n* Investigating genetic diversity\n> Organisms respond to changes in their internal and external environments\n* Plant growth factors, IAA and tropisms\n* Taxes, kineses and simple reflexes\n* The Pacinian corpuscle and generator potentials\n* Rods, cones and the human retina\n* Myogenic heartbeat and control of heart rate\n* Myelinated motor neurones and the resting potential\n* Action potentials and their conduction\n* Cholinergic synapses and the neuromuscular junction\n* Skeletal muscle structure and fibre types\n* The sliding filament model of contraction\n* Homeostasis, negative and positive feedback\n* Insulin, glucagon, adrenaline and the liver\n* Diabetes and measuring glucose concentration\n* Osmoregulation and the nephron\n> Genetics, populations, evolution and ecosystems\n* Genotype, phenotype and monohybrid inheritance\n* Dihybrid crosses and independent assortment\n* Sex linkage and X-linked disorders\n* Autosomal linkage and epistasis\n* The chi-squared test in genetics\n* Populations, gene pools and the Hardy–Weinberg principle\n* Variation, natural selection and types of selection\n* Speciation and genetic drift\n* Ecosystems, niches and carrying capacity\n* Estimating population size and RP12\n* Succession and the conservation of habitats\n> The control of gene expression\n* Gene mutations and their effects on polypeptides\n* Totipotent, pluripotent and induced stem cells\n* Transcription factors, RNA interference and phenotype\n* Epigenetic control of gene expression\n* Tumours, oncogenes and tumour suppressor genes\n* Genome projects, genomes and proteomes\n* Producing DNA fragments for gene technology\n* Amplifying DNA by PCR and in host cells\n* Recombinant DNA technology, its uses and gene therapy\n* DNA probes, screening and genetic counselling\n* Genetic fingerprinting and gel electrophoresis",
+ "syllabus": "15. Biology lessons\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Key ideas: molecules, cells and organ systems\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n> Bioenergetics\n* Key ideas: energy and the cycling of matter\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Light intensity and photosynthesis\n> Homeostasis and response\n* Measuring reaction time\n* Seedlings, light and gravity\n* Homeostasis\n* The nervous system and reflexes\n* The brain\n* The eye\n* Defects of the eye\n* Controlling body temperature\n* The endocrine system\n* Controlling blood glucose\n* Diabetes\n* Water balance and the kidneys\n* ADH, urea and kidney failure\n* Hormones in human reproduction\n* Hormone interactions in the menstrual cycle\n* Contraception\n* Treating infertility\n* Adrenaline and thyroxine\n* Plant hormones\n* Using plant hormones\n> Inheritance, variation and evolution\n* Key ideas: genes, environment and evolution\n* Sexual and asexual reproduction\n* Meiosis\n* DNA and the genome\n* Protein synthesis and mutations\n* Genetic inheritance\n* Inherited disorders and sex determination\n* Variation\n* Evolution by natural selection\n* Selective breeding\n* Genetic engineering\n* Cloning\n* Darwin and the theory of evolution\n* Wallace and speciation\n* Understanding genetics\n* Fossils and the evidence for evolution\n* Extinction\n* Antibiotic-resistant bacteria\n* Classification and the Linnaean system\n* New models of classification\n> Ecology\n* Trophic levels\n* Pyramids of biomass\n* Food security\n* Farming and fisheries\n* Biotechnology and food\n* Sampling with quadrats and transects\n* Temperature and the decay of milk\n* Ecosystems and interdependence\n* Abiotic and biotic factors\n* Adaptations\n* Food chains and predator–prey cycles\n* The carbon and water cycles\n* Decomposition\n* Environmental change and distribution\n* Biodiversity and pollution\n* Land use and deforestation\n* Global warming\n* Maintaining biodiversity\n> Biological molecules\n* Monomers, polymers, condensation and hydrolysis\n* Monosaccharides and disaccharides\n* Starch, glycogen and cellulose\n* Biochemical tests for biological molecules\n* Triglycerides and phospholipids\n* Amino acids and protein structure\n* How enzymes work\n* Factors that affect the rate of enzyme reactions\n* Required practical 1: how temperature affects an enzyme's rate\n* Structure of DNA and RNA\n* Semi-conservative replication of DNA\n* ATP: hydrolysis and resynthesis\n* Water and inorganic ions\n> Cells\n* Eukaryotic cell structure and organelles\n* Prokaryotic cells and virus particles\n* Microscopes, magnification and cell fractionation\n* The cell cycle and mitosis\n* Cancer, binary fission and virus replication\n* The fluid-mosaic model of membranes\n* Diffusion, osmosis and water potential\n* Active transport, co-transport and transport rates\n* Antigens and phagocytosis\n* T cells, B cells and antibodies\n* Vaccines and active and passive immunity\n* HIV, AIDS and antibiotics\n* Monoclonal antibodies and the ELISA test\n> Organisms exchange substances with their environment\n* Surface area to volume ratio and exchange\n* Gas exchange in single-celled organisms and insects\n* Gas exchange in fish\n* Gas exchange in leaves and xerophytes\n* The human gas exchange system\n* Ventilation of the lungs\n* Lung disease and risk factors\n* Digestion in mammals\n* Absorption in the ileum\n* Haemoglobin and the transport of oxygen\n* Blood vessels and tissue fluid\n* The heart and the cardiac cycle\n* Cardiovascular disease and risk factors\n* Required practical 5: dissecting a heart\n* Transport in the xylem\n* Translocation in the phloem\n> Genetic information, variation and relationships between organisms\n* DNA in prokaryotes, eukaryotes and organelles\n* Genes, loci and the triplet code\n* Genome, proteome, mRNA and tRNA\n* Transcription and splicing of pre-mRNA\n* Translation at the ribosome\n* Gene mutations and non-disjunction\n* Meiosis and genetic variation\n* Genetic diversity and natural selection\n* Directional and stabilising selection\n* Species, courtship and phylogenetic classification\n* Biodiversity and the index of diversity\n* Investigating genetic diversity\n> Organisms respond to changes in their internal and external environments\n* Plant growth factors, IAA and tropisms\n* Taxes, kineses and simple reflexes\n* The Pacinian corpuscle and generator potentials\n* Rods, cones and the human retina\n* Myogenic heartbeat and control of heart rate\n* Myelinated motor neurones and the resting potential\n* Action potentials and their conduction\n* Cholinergic synapses and the neuromuscular junction\n* Skeletal muscle structure and fibre types\n* The sliding filament model of contraction\n* Homeostasis, negative and positive feedback\n* Insulin, glucagon, adrenaline and the liver\n* Diabetes and measuring glucose concentration\n* Osmoregulation and the nephron\n> Genetics, populations, evolution and ecosystems\n* Genotype, phenotype and monohybrid inheritance\n* Dihybrid crosses and independent assortment\n* Sex linkage and X-linked disorders\n* Autosomal linkage and epistasis\n* The chi-squared test in genetics\n* Populations, gene pools and the Hardy–Weinberg principle\n* Variation, natural selection and types of selection\n* Speciation and genetic drift\n* Ecosystems, niches and carrying capacity\n* Estimating population size and RP12\n* Succession and the conservation of habitats\n> The control of gene expression\n* Gene mutations and their effects on polypeptides\n* Totipotent, pluripotent and induced stem cells\n* Transcription factors, RNA interference and phenotype\n* Epigenetic control of gene expression\n* Tumours, oncogenes and tumour suppressor genes\n* Genome projects, genomes and proteomes\n* Producing DNA fragments for gene technology\n* Amplifying DNA by PCR and in host cells\n* Recombinant DNA technology, its uses and gene therapy\n* DNA probes, screening and genetic counselling\n* Genetic fingerprinting and gel electrophoresis",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -193,7 +193,16 @@ export const PUBLISHED = {
   "u15-185": "Gas exchange in leaves and xerophytes",
   "u15-186": "The human gas exchange system",
   "u15-187": "Ventilation of the lungs",
-  "u15-188": "Lung disease and risk factors"
+  "u15-188": "Lung disease and risk factors",
+  "u15-189": "Digestion in mammals",
+  "u15-190": "Absorption in the ileum",
+  "u15-191": "Haemoglobin and the transport of oxygen",
+  "u15-192": "Blood vessels and tissue fluid",
+  "u15-193": "The heart and the cardiac cycle",
+  "u15-194": "Cardiovascular disease and risk factors",
+  "u15-195": "Required practical 5: dissecting a heart",
+  "u15-196": "Transport in the xylem",
+  "u15-197": "Translocation in the phloem"
  },
  "lessons": {
   "u15-01": {
@@ -2627,6 +2636,106 @@ export const PUBLISHED = {
     "aqa-a-level-biology:3.3.2.f.3",
     "aqa-a-level-biology:3.3.2.f.4",
     "aqa-a-level-biology:3.3.2.f.5"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-189": {
+   "topic": "biology/digestion-in-mammals",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "7a6f16d3df73d576",
+   "reqs": [
+    "aqa-a-level-biology:3.3.3.a",
+    "aqa-a-level-biology:3.3.3.b.1",
+    "aqa-a-level-biology:3.3.3.b.3",
+    "aqa-a-level-biology:3.3.3.b.2"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-190": {
+   "topic": "biology/absorption-in-the-ileum",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "0f93a8e922352bbe",
+   "reqs": [
+    "aqa-a-level-biology:3.3.3.c.1",
+    "aqa-a-level-biology:3.3.3.c.2"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-191": {
+   "topic": "biology/haemoglobin-and-the-transport-of-oxygen",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "303a3f8a85f6060b",
+   "reqs": [
+    "aqa-a-level-biology:3.3.4.1.a.1"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-192": {
+   "topic": "biology/blood-vessels-and-tissue-fluid",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "c5290bd3329fddf3",
+   "reqs": [
+    "aqa-a-level-biology:3.3.4.1.b",
+    "aqa-a-level-biology:3.3.4.1.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-193": {
+   "topic": "biology/the-heart-and-the-cardiac-cycle",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "45504f7ea3802771",
+   "reqs": [
+    "aqa-a-level-biology:3.3.4.1.a.2",
+    "aqa-a-level-biology:3.3.4.1.d.1"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-194": {
+   "topic": "biology/cardiovascular-disease-and-risk-factors",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "7ee6df6deb684c90",
+   "reqs": [
+    "aqa-a-level-biology:3.3.4.1.d.2",
+    "aqa-a-level-biology:3.3.4.1.d.3",
+    "aqa-a-level-biology:3.3.4.1.d.4"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-195": {
+   "topic": "biology/required-practical-5-dissecting-a-heart",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "9f4ff90614ca549f",
+   "reqs": [
+    "aqa-a-level-biology:3.3.4.1.RP5"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-196": {
+   "topic": "biology/transport-in-the-xylem",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "44f4d41c8731c7fe",
+   "reqs": [
+    "aqa-a-level-biology:3.3.4.2.a.1",
+    "aqa-a-level-biology:3.3.4.2.b.1"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-197": {
+   "topic": "biology/translocation-in-the-phloem",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "9e91dcc9fa14168c",
+   "reqs": [
+    "aqa-a-level-biology:3.3.4.2.a.2",
+    "aqa-a-level-biology:3.3.4.2.b.2"
    ],
    "publishedOn": "2026-12-07"
   }

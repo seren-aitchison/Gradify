@@ -1,0 +1,30 @@
+{
+ "id": "bio-ringing-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Translocation in the phloem",
+ "title": "A ringing experiment",
+ "caption": "A ring of bark, which includes the phloem, is removed from a stem, leaving the xylem. Sugars build up above the ring and the stem swells there, while growth below it is interrupted. Water still reaches the leaves through the xylem. So the phloem, not the xylem, carries sugars down the stem.",
+ "alt": "Four numbered panels: a stem with a gap in its brown bark; the same stem bulging just above the gap, with orange sugar dots; the stem with few sugar dots below the gap; the stem with a blue arrow of water rising through the middle past the gap to a leaf.",
+ "description": [
+  "A ring of bark, including the phloem, is removed.",
+  "Sugars accumulate above the ring, which swells.",
+  "Growth below the ring is interrupted.",
+  "The xylem is intact, so water still reaches the leaves."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_ringingAL",
+ "labels": [
+  "ring of bark",
+  "swelling above",
+  "growth below",
+  "intact xylem"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

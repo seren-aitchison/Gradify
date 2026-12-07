@@ -1,0 +1,30 @@
+{
+ "id": "bio-cohesion-tension-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Transport in the xylem",
+ "title": "The cohesion-tension theory",
+ "caption": "Water evaporates from the mesophyll cells into the air spaces and diffuses out through the stomata. Water is drawn out of the xylem to replace it, which puts the column of water in the xylem under tension. Hydrogen bonds between water molecules (cohesion) hold the column together, so it is pulled up as a continuous column, and more water enters the roots from the soil.",
+ "alt": "Four numbered panels: a leaf cell with water dots evaporating and an arrow of water vapour leaving; a xylem tube full of a chain of water dots with an upward arrow and the word tension; two chains of water dots joined by dashed lines marked cohesion; a root hair cell with arrows of water entering from the soil.",
+ "description": [
+  "Water evaporates from the leaves: transpiration.",
+  "Water is drawn out of the xylem, creating tension.",
+  "Cohesion, from hydrogen bonds, holds the water column together.",
+  "More water enters the roots from the soil."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_cohesionTensionAL",
+ "labels": [
+  "evaporation",
+  "tension",
+  "cohesion",
+  "water enters the roots"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "id": "bio-capillary-pressure-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Blood vessels and tissue fluid",
+ "title": "Pressures along a capillary",
+ "caption": "Hydrostatic pressure, which pushes fluid out, falls along the capillary as fluid leaves. The osmotic pressure of the plasma proteins, which draws water back in, stays about the same. Where hydrostatic pressure is higher, fluid leaves; where it is lower, water returns.",
+ "alt": "Two lines of pressure in mm Hg against distance along a capillary: hydrostatic pressure falls in a straight line from 35 to 18; osmotic pressure stays level at 25. They cross a little past the middle.",
+ "description": [
+  "Hydrostatic pressure: about 35 mm Hg at the arteriole end, falling to about 18 at the venule end.",
+  "Osmotic pressure from plasma proteins: about 25 mm Hg all along.",
+  "Arteriole end: hydrostatic is higher, so fluid is forced out.",
+  "Venule end: osmotic is higher, so water returns."
+ ],
+ "renderer": "graph",
+ "range": {
+  "x": [
+   0,
+   1
+  ],
+  "y": [
+   0,
+   40
+  ]
+ },
+ "ticks": [
+  [
+   0.5,
+   1
+  ],
+  [
+   10,
+   20,
+   30,
+   40
+  ]
+ ],
+ "height": [
+  300,
+  280
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "distance along capillary (arteriole end at 0)",
+  "pressure / mm Hg"
+ ],
+ "curves": [
+  {
+   "expr": "35-17*x",
+   "colour": "a2",
+   "label": "hydrostatic pressure",
+   "labelAt": [
+    0.22,
+    36
+   ]
+  },
+  {
+   "expr": "25+0*x",
+   "colour": "a1",
+   "dash": "7 5",
+   "label": "osmotic pressure",
+   "labelAt": [
+    0.78,
+    29
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "order",
+   "a": "35-17*x",
+   "b": "25+0*x",
+   "x": 0.05,
+   "rel": ">",
+   "name": "hydrostatic is higher at the arteriole end: fluid leaves"
+  },
+  {
+   "type": "order",
+   "a": "35-17*x",
+   "b": "25+0*x",
+   "x": 0.95,
+   "rel": "<",
+   "name": "osmotic is higher at the venule end: water returns"
+  },
+  {
+   "type": "value",
+   "expr": "35-17*x",
+   "x": 1,
+   "between": [
+    17,
+    19
+   ],
+   "name": "hydrostatic pressure about 18 mm Hg at the venule end"
+  }
+ ]
+}

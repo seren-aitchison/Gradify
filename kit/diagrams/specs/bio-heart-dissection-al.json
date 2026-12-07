@@ -1,0 +1,32 @@
+{
+ "id": "bio-heart-dissection-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 5: dissecting a heart",
+ "title": "Dissecting a mammalian heart",
+ "caption": "AQA's example for this practical: examine the outside of a sheep's heart and find the coronary arteries; run water into the arteries at the top to see the semilunar valves close; cut open each side to find the tendinous cords and the thin atrioventricular valves; compare the thickness of the walls; then label the parts with pin flags and photograph or draw the dissection.",
+ "alt": "Five numbered panels: a heart with red coronary arteries on its surface; water poured into the top of a heart with two valve cusps shut; a thin valve flap held by thread-like cords, lifted on a needle; a cross-section with a thick-walled left ventricle and a thin-walled right ventricle; a heart with three yellow pin flags labelled atrium, ventricle and aorta.",
+ "description": [
+  "Find the coronary arteries on the outside.",
+  "Run water in: the semilunar valves close.",
+  "Cut open each side: tendinous cords hold the atrioventricular valves.",
+  "Compare wall thickness: the left ventricle is thickest.",
+  "Label the parts with pin flags, then photograph or draw."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_heartDissectionAL",
+ "labels": [
+  "outside of the heart",
+  "test the valves",
+  "tendinous cords",
+  "ventricle walls",
+  "label the parts"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

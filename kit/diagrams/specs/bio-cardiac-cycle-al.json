@@ -1,0 +1,210 @@
+{
+ "id": "bio-cardiac-cycle-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The heart and the cardiac cycle",
+ "title": "Pressure changes in the left side of the heart",
+ "caption": "Pressure in the left atrium, left ventricle and aorta during one cardiac cycle of 0.8 s. Valves open and close passively: an atrioventricular valve closes when ventricular pressure rises above atrial pressure, and the semilunar valve opens when it rises above aortic pressure. Illustrative values.",
+ "alt": "Three lines of pressure in kilopascals against time from 0 to 0.8 seconds. The left ventricle line rises steeply from near zero to a peak of about 16 kPa between 0.1 and 0.45 s. The aorta line stays between about 11 and 16 kPa, rising with the ventricle while the semilunar valve is open. The left atrium line stays below 2 kPa, with a small bump at the start. Four dots mark when the valves open and close.",
+ "description": [
+  "0–0.1 s: the atrium contracts, pushing blood into the ventricle.",
+  "About 0.1 s: ventricular pressure rises above atrial pressure, so the atrioventricular valve closes.",
+  "About 0.18 s: ventricular pressure rises above aortic pressure, so the semilunar valve opens and blood is ejected.",
+  "About 0.35 s: ventricular pressure falls below aortic pressure, so the semilunar valve closes.",
+  "About 0.45 s: ventricular pressure falls below atrial pressure, so the atrioventricular valve opens and the ventricle fills."
+ ],
+ "renderer": "graph",
+ "range": {
+  "x": [
+   0,
+   0.8
+  ],
+  "y": [
+   0,
+   18
+  ]
+ },
+ "ticks": [
+  [
+   0.2,
+   0.4,
+   0.6,
+   0.8
+  ],
+  [
+   4,
+   8,
+   12,
+   16
+  ]
+ ],
+ "height": [
+  360,
+  330
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "time / s",
+  "pressure / kPa"
+ ],
+ "curves": [
+  {
+   "expr": "11.41-3.5*x",
+   "domain": [
+    0,
+    0.181
+   ],
+   "colour": "a2",
+   "label": "aorta",
+   "labelAt": [
+    0.6,
+    13.2
+   ]
+  },
+  {
+   "expr": "0.4+15.6*sin(3.14159265*(x-0.1)/0.35)",
+   "domain": [
+    0.181,
+    0.345
+   ],
+   "colour": "a2"
+  },
+  {
+   "expr": "13-3.5*(x-0.345)",
+   "domain": [
+    0.345,
+    0.8
+   ],
+   "colour": "a2"
+  },
+  {
+   "expr": "0.4+0.6*sin(3.14159265*x/0.1)",
+   "domain": [
+    0,
+    0.1
+   ],
+   "colour": "a1",
+   "dash": "7 5"
+  },
+  {
+   "expr": "0.4+15.6*sin(3.14159265*(x-0.1)/0.35)",
+   "domain": [
+    0.1,
+    0.45
+   ],
+   "colour": "a1",
+   "dash": "7 5",
+   "label": "left ventricle",
+   "labelAt": [
+    0.3,
+    17
+   ]
+  },
+  {
+   "expr": "0.4+0*x",
+   "domain": [
+    0.45,
+    0.8
+   ],
+   "colour": "a1",
+   "dash": "7 5"
+  },
+  {
+   "expr": "0.6-2*x+0.9*sin(3.14159265*x/0.1)",
+   "domain": [
+    0,
+    0.1
+   ],
+   "colour": "a3"
+  },
+  {
+   "expr": "0.4+1.0*(x-0.1)",
+   "domain": [
+    0.1,
+    0.45
+   ],
+   "colour": "a3"
+  },
+  {
+   "expr": "0.75-0.43*(x-0.45)",
+   "domain": [
+    0.45,
+    0.8
+   ],
+   "colour": "a3",
+   "label": "left atrium",
+   "labelAt": [
+    0.64,
+    1.7
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 0.1,
+   "y": 0.4,
+   "label": "AV valve closes",
+   "dx": 14,
+   "dy": -24,
+   "colour": "a3"
+  },
+  {
+   "x": 0.181,
+   "y": 10.76,
+   "label": "semilunar valve opens",
+   "dx": 12,
+   "dy": 26
+  },
+  {
+   "x": 0.345,
+   "y": 13,
+   "label": "semilunar valve closes",
+   "dx": 10,
+   "dy": -4
+  },
+  {
+   "x": 0.447,
+   "y": 0.75,
+   "label": "AV valve opens",
+   "dx": 8,
+   "dy": -26,
+   "colour": "a3"
+  }
+ ],
+ "checks": [
+  {
+   "type": "order",
+   "a": "0.4+15.6*sin(3.14159265*(x-0.1)/0.35)",
+   "b": "0.4+1.0*(x-0.1)",
+   "x": 0.2,
+   "rel": ">",
+   "name": "ventricle above atrium in systole: AV valve shut"
+  },
+  {
+   "type": "order",
+   "a": "0.4+15.6*sin(3.14159265*(x-0.1)/0.35)",
+   "b": "11.41-3.5*x",
+   "x": 0.15,
+   "rel": "<",
+   "name": "ventricle below aorta before ejection: semilunar valve shut"
+  },
+  {
+   "type": "order",
+   "a": "0.4+0*x",
+   "b": "0.75-0.43*(x-0.45)",
+   "x": 0.6,
+   "rel": "<",
+   "name": "ventricle below atrium in diastole: AV valve open"
+  },
+  {
+   "type": "value",
+   "expr": "0.4+15.6*sin(3.14159265*(x-0.1)/0.35)",
+   "x": 0.275,
+   "between": [
+    15,
+    17
+   ],
+   "name": "ventricle peaks at about 16 kPa"
+  }
+ ]
+}

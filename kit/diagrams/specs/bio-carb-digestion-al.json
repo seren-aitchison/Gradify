@@ -1,0 +1,30 @@
+{
+ "id": "bio-carb-digestion-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Digestion in mammals",
+ "title": "Digesting starch to glucose",
+ "caption": "Amylase, from the salivary glands and the pancreas, hydrolyses starch to maltose. Maltase, a disaccharidase bound to the membranes of the epithelial cells lining the ileum, hydrolyses maltose to glucose, which can then be absorbed.",
+ "alt": "Four numbered panels: a chain of glucose rings; the chain cut into pairs; a pair on an enzyme in a cell membrane, split into two rings; single rings passing through the membrane.",
+ "description": [
+  "Starch: a long chain of α-glucose.",
+  "Amylase hydrolyses starch to maltose.",
+  "Maltase, bound to the epithelial cell membrane, hydrolyses maltose to glucose.",
+  "Glucose is absorbed."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_carbDigestionAL",
+ "labels": [
+  "starch",
+  "amylase",
+  "maltase",
+  "glucose"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

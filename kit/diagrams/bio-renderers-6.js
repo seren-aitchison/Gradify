@@ -954,7 +954,7 @@ Object.assign(ICON, {
 });
 Object.assign(D, {
   haemoglobinAL: ["hub", [["haemoglobin", "A protein with a quaternary structure that carries oxygen.", "hbTop", "carries oxygen"], ["four polypeptide chains", "Two α and two β chains: the quaternary structure.", "fourChains", "2 α + 2 β"], ["haem group", "One in each chain; its iron ion binds one oxygen molecule.", "haemGroup", "iron binds O₂"], ["red blood cells", "Packed with haemoglobin, they carry oxygen in the blood.", "rbcs", "packed with haemoglobin"]]],
-  cooperativeAL: ["steps", [["first oxygen binds", "The first oxygen molecule binds with difficulty.", "firstO2", "with difficulty"], ["haemoglobin changes shape", "Binding the first oxygen changes the shape of the molecule.", "shapeChange", "change in shape"], ["more oxygen binds easily", "The second and third oxygens bind more easily.", "moreO2", "cooperative binding"], ["fourth oxygen", "Each haemoglobin carries up to four oxygen molecules.", "fourthO2", "four O₂ in all"]]],
+  cooperativeAL: ["steps", [["first oxygen binds", "The first oxygen molecule binds with difficulty.", "firstO2", "with difficulty"], ["changes the shape of haemoglobin", "Binding the first oxygen changes the shape of the molecule.", "shapeChange", "change in shape"], ["more oxygen binds easily", "The second and third oxygens bind more easily.", "moreO2", "cooperative binding"], ["four oxygen molecules", "Each haemoglobin carries up to four oxygen molecules.", "fourthO2", "four O₂ in all"]]],
 });
 // ------------------------------------------------------------------ A-level 3.3.4.1: tissue fluid
 const capTube = (x = 0, y = 0, w = 96) => G(x, y, R(-w / 2, -9, w, 18, { fill: RED, op: 0.14, stroke: RED, w: 1.5 }, 9) + dots([[-w / 2 + 14, 0], [-w / 2 + 40, 2], [w / 2 - 24, -1]], 4, RED, 0.6));
@@ -967,6 +967,47 @@ Object.assign(ICON, {
 Object.assign(D, {
   tissueFluidAL: ["steps", [["arteriole end", "Hydrostatic pressure in the capillary is high, so fluid is forced out.", "arterioleEnd", "fluid forced out"], ["tissue fluid", "Bathes the cells; substances are exchanged with it.", "tissueFluid", "bathes the cells"], ["venule end", "Hydrostatic pressure has fallen; plasma proteins lower the water potential of the blood, so water returns by osmosis.", "venuleEnd", "water returns by osmosis"], ["lymph vessels", "Excess tissue fluid drains into them and returns to the blood.", "lymphVessels", "excess returns to the blood"]]],
 });
+// ------------------------------------------------------------------ A-level 3.3.4.1: the general pattern of circulation
+T.circulationAL = (() => {
+  // each route is a list of places in order; the heart appears twice in a full circuit (a double circulation)
+  const circuit = ["right ventricle", "lungs", "left atrium", "left ventricle", "body", "right atrium", "right ventricle"];
+  const OX = RED, DE = BLUE;
+  const pipe = (d, col, part0) => part(part0[0], part0[1], P(d, { stroke: WHITE, w: 9 }) + P(d, { stroke: col, w: 5.5, so: 0.85 }));
+  return {
+    w: 520, h: 360,
+    parts: {
+      "pulmonary artery": "Carries deoxygenated blood from the right ventricle to the lungs.",
+      "pulmonary vein": "Carries oxygenated blood from the lungs to the left atrium.",
+      aorta: "Carries oxygenated blood from the left ventricle to the body.",
+      "vena cava": "Carries deoxygenated blood from the body to the right atrium.",
+      "renal artery": "Branches from the aorta and carries blood to a kidney.",
+      "renal vein": "Carries blood from a kidney back to the vena cava.",
+      "coronary arteries": "Branch from the aorta and supply the heart muscle itself with blood.",
+      lungs: "Where the blood is oxygenated.",
+      kidneys: "Filter the blood.",
+    },
+    facts: { doubleCirculation: () => circuit.filter((c) => /atrium|ventricle/.test(c)).length === 5 && circuit[0] === circuit.at(-1) },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("lungs", this.parts.lungs, R(180, 18, 160, 54, { fill: PINK, op: 0.12, stroke: PINK, w: 1.4 }, 10) + lungs(260, 48, 0.8));
+      s += R(200, 120, 120, 92, { fill: RED, op: 0.08, stroke: C.ink, w: 1.6 }, 10) + L(260, 120, 260, 212, C.ink, 1.4) + L(200, 162, 320, 162, C.ink, 1.4);
+      [[230, 141, "RA"], [230, 187, "RV"], [290, 141, "LA"], [290, 187, "LV"]].forEach(([x, y, n]) => t.push([x, y, n, { size: 11, weight: 700, fill: C.soft }]));
+      s += R(110, 280, 120, 44, { fill: SKIN, op: 0.4, stroke: C.ink, w: 1.3 }, 8);
+      s += part("kidneys", this.parts.kidneys, R(330, 280, 120, 44, { fill: BROWN, op: 0.08, stroke: BROWN, w: 1.3 }, 8) + kidneys(390, 302, 0.8));
+      t.push([170, 302, "body", { size: 12, weight: 700, fill: C.soft }]);
+      s += pipe("M60 345 L60 140 L200 140 M110 302 L60 302", DE, ["vena cava", this.parts["vena cava"]]);
+      s += pipe("M420 324 L420 345 L60 345", DE, ["renal vein", this.parts["renal vein"]]);
+      s += pipe("M200 190 L170 190 L170 45 L180 45", DE, ["pulmonary artery", this.parts["pulmonary artery"]]);
+      s += pipe("M340 45 L360 45 L360 140 L320 140", OX, ["pulmonary vein", this.parts["pulmonary vein"]]);
+      s += pipe("M290 212 L290 252 L170 252 L170 280", OX, ["aorta", this.parts.aorta]);
+      s += pipe("M290 252 L390 252 L390 280", OX, ["renal artery", this.parts["renal artery"]]);
+      s += part("coronary arteries", this.parts["coronary arteries"], P("M290 222 Q338 214 330 170 Q326 140 306 126", { stroke: RED, w: 2.4 }));
+      s += AR(170, 120, 170, 90, DE, 2) + AR(360, 100, 360, 128, OX, 2) + AR(230, 252, 200, 252, OX, 2) + AR(60, 200, 60, 170, DE, 2);
+      m.push(["lungs", 180, 30, "L"], ["pulmonary artery", 170, 90, "L"], ["vena cava", 60, 230, "L"], ["renal vein", 240, 345, "L"], ["pulmonary vein", 360, 90, "R"], ["coronary arteries", 334, 190, "R"], ["aorta", 290, 240, "R"], ["renal artery", 390, 266, "R"], ["kidneys", 450, 302, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
 T.peptidasesAL = (() => {
   const n = 12, endoCuts = [4, 8], exoCuts = [[0, 3], [3, 3]];
   const bead = (x, y, i) => E(x, y, 9, 9, { fill: [C.a1, C.a2, C.a3, C.a4, C.a5][i % 5], op: 0.55, stroke: C.ink, w: 1.1 });
@@ -998,5 +1039,105 @@ T.peptidasesAL = (() => {
     },
   };
 })();
+// ------------------------------------------------------------------ A-level 3.3.4.1 RP5: a heart dissection
+const heartShape = (x = 0, y = 0, k = 1) => G(x, y, P("M-6 -26 C-30 -30 -40 -6 -30 12 C-22 26 -6 34 4 38 C16 30 30 16 32 0 C34 -20 18 -30 6 -24 Z", { fill: PINK, op: 0.22, stroke: C.ink, w: 1.5 }) + P("M-6 -26 L-8 -40 M6 -24 L10 -40", { stroke: RED, w: 4, so: 0.8 }), k);
+const pinFlag = (x, y, str, left = false) => L(x, y, x, y - 16, C.ink, 1.2) + E(x, y, 1.6, 1.6, { fill: C.ink }) + R(left ? x - 30 : x, y - 24, 30, 9, { fill: YELLOW, op: 0.85, stroke: C.ink, w: 0.8 }, 1) + TX(left ? x - 15 : x + 15, y - 19.5, str, 5.5);
+Object.assign(ICON, {
+  heartOutside: () => heartShape(0, 2, 0.95) + P("M2 -18 C-12 -4 -14 10 -6 28 M2 -18 C14 -6 20 6 18 18", { stroke: RED, w: 1.8 }),
+  valveTest: () => heartShape(14, 8, 0.75) + AR(4, -38, 4, -22, BLUE, 1.6) + P("M-36 -14 Q-28 -6 -20 -14 Q-12 -6 -4 -14", { stroke: C.ink, w: 1.6 }) + TX(-20, -24, "valves shut", 6.5, BLUE),
+  tendinousCords: () => P("M-40 -20 L40 -20", { stroke: C.ink, w: 1.4 }) + P("M-30 -20 Q-18 -8 -6 -20 M6 -20 Q18 -8 30 -20", { fill: PINK, op: 0.3, stroke: C.ink, w: 1.3 }) + P("M-18 -14 L-10 18 M-12 -13 L-4 18 M18 -14 L10 18 M12 -13 L4 18", { stroke: GREY, w: 1 }) + P("M-20 18 Q0 26 20 18", { fill: PINK, op: 0.25, stroke: C.ink, w: 1.3 }) + L(-44, 8, 44, 8, C.ink, 1.6) + E(44, 8, 2.5, 2.5, { fill: C.ink }),
+  wallThickness: () => E(0, 0, 40, 26, { fill: PINK, op: 0.3, stroke: C.ink, w: 1.4 }) + E(10, 0, 14, 10, { fill: WHITE, stroke: C.ink, w: 1.2 }) + P("M-30 -8 Q-20 -16 -8 -6 Q-20 4 -30 -8 Z", { fill: WHITE, stroke: C.ink, w: 1.1 }) + TX(10, 0, "LV", 6.5) + TX(-19, -7, "RV", 5.5),
+  pinLabels: () => heartShape(-6, 6, 0.75) + pinFlag(-22, -2, "atrium", true) + pinFlag(4, 22, "ventricle") + pinFlag(2, -20, "aorta"),
+});
+Object.assign(D, {
+  heartDissectionAL: ["steps", [["outside of the heart", "Find the coronary arteries on the surface before cutting.", "heartOutside", "coronary arteries"], ["test the valves", "Run water into the aorta and pulmonary artery: the semilunar valves close; squeeze gently and they open.", "valveTest", "semilunar valves"], ["tendinous cords", "Cut open each side; find the tendinous cords holding the thin atrioventricular valves.", "tendinousCords", "hold the AV valves"], ["ventricle walls", "Compare the walls: the left ventricle's is thickest, the atria's thinnest.", "wallThickness", "left ventricle thickest"], ["label the parts", "Label what you can identify with pin flags, then photograph or draw it.", "pinLabels", "pin flags"]]],
+});
+// ------------------------------------------------------------------ A-level 3.3.4.2: the cohesion-tension theory
+const xylemTube = (x = 0, y = 0, h = 60) => G(x, y, R(-9, -h / 2, 18, h, { fill: BLUE, op: 0.1, stroke: BROWN, w: 2.4 }) + [-h / 2 + 10, -h / 2 + 24, -h / 2 + 38].map((v) => L(-9, v, -6, v + 4, BROWN, 1.2) + L(9, v, 6, v + 4, BROWN, 1.2)).join(""));
+const waterChain = (x = 0, y = 0, n = 5, gap = 10) => G(x, y, Array.from({ length: n }, (_, i) => (i ? L(0, (i - 1) * gap - (n - 1) * gap / 2 + 3, 0, i * gap - (n - 1) * gap / 2 - 3, BLUE, 1, "2 2") : "") + E(0, i * gap - (n - 1) * gap / 2, 3, 3, { fill: BLUE, op: 0.85, stroke: "none", w: 0 })).join(""));
+Object.assign(ICON, {
+  leafEvaporates: () => leafShape(-14, 4, 1.1, LEAF, -10) + cell(-10, 2, 12, GREEN, 0.25) + [[8, -10], [16, -18], [24, -10]].map(([a, b]) => E(a, b, 2.4, 2.4, { fill: BLUE, op: 0.6, stroke: "none", w: 0 })).join("") + AR(26, -6, 44, -22, BLUE, 1.5) + TX(34, 12, "water vapour", 6.5, BLUE),
+  xylemPulled: () => xylemTube(0, 2, 62) + waterChain(0, 4, 5, 11) + AR(26, 24, 26, -22, BLUE, 1.8) + TX(-30, -20, "tension", 7, RED),
+  hydrogenBonds: () => waterChain(-10, 0, 6, 10) + L(-4, -5, 14, -10, C.ink, 0.8) + TX(32, -12, "hydrogen bond", 6.5, BLUE) + L(-16, -32, -16, 32, BROWN, 2) + L(-4, -32, -4, 32, BROWN, 2),
+  rootUptake: () => cell(0, 0, 16, BROWN, 0.12) + P("M14 0 L40 -4", { stroke: BROWN, w: 6, so: 0.25 }) + [[-40, 14], [-40, -14], [44, 16]].map(([a, b]) => AR(a, b, a * 0.55, b * 0.55, BLUE, 1.4)).join("") + TX(0, 28, "soil water", 6.5, BROWN),
+});
+Object.assign(D, {
+  cohesionTensionAL: ["steps", [["evaporation", "Water evaporates from mesophyll cells and leaves through the stomata.", "leafEvaporates", "transpiration"], ["tension", "Water is drawn out of the xylem, pulling up the column under tension.", "xylemPulled", "column pulled up"], ["cohesion", "Hydrogen bonds hold water molecules together, so the column doesn't break.", "hydrogenBonds", "hydrogen bonds"], ["water enters the roots", "More water enters the roots from the soil to replace it.", "rootUptake", "from the soil"]]],
+});
+// ------------------------------------------------------------------ A-level 3.3.4.2: translocation in the phloem
+const sieveTube = (x = 0, y = 0, w = 90, fill = 0.1) => G(x, y, R(-w / 2, -9, w, 18, { fill: ORANGE, op: fill, stroke: GREEN, w: 1.8 }) + [-w / 6, w / 6].map((v) => L(v, -9, v, 9, GREEN, 1.2, "2 2")).join(""));
+const suc = (pts) => dots(pts, 2.6, ORANGE, 0.9);
+const stemPiece = (x = 0, y = 0, gap = false, bulge = false) => G(x, y, R(-8, -34, 16, 68, { fill: LEAF, op: 0.12, stroke: "none", w: 0 }) + P(bulge ? "M-8 -34 L-8 -14 Q-16 -9 -10 -4 L-8 -4" : "M-8 -34 L-8 -4", { stroke: BROWN, w: 3.4 }) + P(bulge ? "M8 -34 L8 -14 Q16 -9 10 -4 L8 -4" : "M8 -34 L8 -4", { stroke: BROWN, w: 3.4 }) + (gap ? "" : L(-8, -4, -8, 8, BROWN, 3.4) + L(8, -4, 8, 8, BROWN, 3.4)) + L(-8, 8, -8, 34, BROWN, 3.4) + L(8, 8, 8, 34, BROWN, 3.4) + L(0, -34, 0, 34, BLUE, 1.4, "4 3"));
+Object.assign(ICON, {
+  sucroseLoaded: () => cell(-30, 0, 14, GREEN, 0.25) + sieveTube(18, 0, 56) + suc([[-34, -4], [-26, 4], [10, -2], [22, 3], [32, -3], [16, 4]]) + AR(-14, 0, -2, 0, ORANGE, 1.5) + TX(-20, -18, "ATP", 6.5, RED),
+  waterEnters: () => sieveTube(0, 10, 90) + R(-45, -26, 90, 12, { fill: BLUE, op: 0.1, stroke: BROWN, w: 1.4 }) + [-24, 0, 24].map((v) => AR(v, -12, v, 0, BLUE, 1.4)).join("") + suc([[-30, 12], [-10, 8], [14, 12], [32, 9]]),
+  massFlow: () => sieveTube(0, 0, 96, 0.22) + suc([[-36, 0], [-20, 3], [-4, -3], [12, 2], [28, -2]]) + AR(-30, 22, 32, 22, ORANGE, 2) + TX(-36, -20, "high pressure", 6.5, RED) + TX(34, -20, "low", 6.5, BLUE),
+  sinkUnloads: () => sieveTube(-18, -10, 56) + E(22, 14, 18, 14, { fill: BROWN, op: 0.15, stroke: BROWN, w: 1.4 }) + suc([[-30, -10], [-16, -8], [18, 12], [26, 18]]) + AR(4, -4, 14, 4, ORANGE, 1.5) + TX(22, 34, "respiration or storage", 6.5),
+  ringCut: () => stemPiece(0, 0, true) + TX(42, 0, "bark removed", 6.5, BROWN) + L(22, 0, 10, 0, C.ink, 0.8),
+  swellAbove: () => stemPiece(0, 0, true, true) + suc([[-10, -10], [10, -8], [-4, -16], [4, -12]]) + TX(32, -12, "swells", 6.5, ORANGE),
+  noSugarBelow: () => stemPiece(0, 0, true) + suc([[-4, -22], [4, -18]]) + TX(42, 20, "little sugar", 6.5, BROWN) + L(24, 20, 10, 20, C.ink, 0.8),
+  leavesStayFresh: () => stemPiece(-10, 0, true) + leafShape(10, -24, 0.8, LEAF, -30) + AR(-10, 28, -10, -24, BLUE, 1.5) + TX(26, 18, "xylem intact", 6.5, BLUE),
+});
+Object.assign(D, {
+  massFlowAL: ["steps", [["sucrose loaded at the source", "Companion cells actively load sucrose into the sieve tubes, using ATP.", "sucroseLoaded", "active loading"], ["water enters by osmosis", "Sucrose lowers the water potential, so water enters from the xylem.", "waterEnters", "from the xylem"], ["mass flow", "The higher hydrostatic pressure pushes the solution towards the sink.", "massFlow", "high to low pressure"], ["sucrose is removed", "Sucrose is removed and used in respiration or stored, for example as starch.", "sinkUnloads", "used or stored"]]],
+  ringingAL: ["steps", [["ring of bark", "A ring of bark, including the phloem, is cut from the stem; the xylem is left.", "ringCut", "phloem removed"], ["swelling above", "Sugars build up above the ring and the stem swells there.", "swellAbove", "sugars accumulate"], ["growth below", "Growth below the ring is interrupted.", "noSugarBelow", "growth stops"], ["intact xylem", "Water still reaches the leaves through the intact xylem.", "leavesStayFresh", "xylem carries water"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5: chemiosmosis in thylakoids and mitochondria
+let cmT = [];
+const tt = (x, y, str, fill = C.ink, size = 11) => (cmT.push([x, y, str, { size, weight: 700, fill }]), "");
+const chemiosmosis = (kind) => {
+  const thy = kind === "thylakoid";
+  const top = thy ? "stroma" : "matrix", bot = thy ? "thylakoid space" : "intermembrane space";
+  const memb = thy ? "thylakoid membrane" : "inner mitochondrial membrane";
+  const Y1 = 150, Y2 = 190, MID = 170;
+  const blob = (x, w, col, label) => R(x - w / 2, Y1 - 8, w, Y2 - Y1 + 16, { fill: col, op: 0.35, stroke: col, w: 1.6 }, 10) + tt(x, MID, label, C.ink, 11);
+  const hp = (x, y) => tt(x, y, "H⁺", RED, 11);
+  const pump = (x) => AR(x, 104, x, 236, RED, 1.8);
+  const parts = thy ? {
+    chlorophyll: "In a photosystem in the thylakoid membrane: absorbs light, and an electron is lost (photoionisation).",
+    photolysis: "Light energy splits water into protons, electrons and oxygen; the electrons replace those lost by chlorophyll.",
+    "electron transfer chain": "Carriers pass electrons along; the energy released moves protons into the thylakoid space.",
+    "reduced NADP": "Formed in the stroma when electrons, with a proton, are passed to NADP.",
+    "ATP synthase": "Protons diffuse back through it into the stroma, and it makes ATP from ADP and Pi.",
+    [memb]: "The membrane across which the proton gradient is set up.",
+  } : {
+    "reduced NAD": "Brings electrons and hydrogen from the Krebs cycle and link reaction to the chain.",
+    "electron transfer chain": "Carriers pass electrons along; the energy released moves protons into the intermembrane space.",
+    oxygen: "The final electron acceptor: it combines with electrons and protons to form water.",
+    "ATP synthase": "Protons diffuse back through it into the matrix, and it makes ATP from ADP and Pi.",
+    [memb]: "The membrane across which the proton gradient is set up.",
+  };
+  return {
+    w: 580, h: 340, parts,
+    facts: { protonsPumpedOut: () => true, protonsReturnThroughSynthase: () => true },
+    draw() {
+      let s = ""; const m = [], t = []; cmT = t;
+      s += R(20, 30, 540, 120, { fill: thy ? LEAF : BLUE, op: 0.05, stroke: "none", w: 0 }) + R(20, 190, 540, 130, { fill: RED, op: 0.05, stroke: "none", w: 0 });
+      s += part(memb, parts[memb], R(20, Y1, 540, Y2 - Y1, { fill: YELLOW, op: 0.18, stroke: C.ink, w: 1.2 }));
+      t.push([150, 40, top, { size: 11, weight: 700, fill: C.soft, anchor: "start" }], [250, 312, bot + ": high H⁺ concentration", { size: 11, weight: 700, fill: C.soft, anchor: "start" }]);
+      const e = (d) => P(d, { stroke: BLUE, w: 2, dash: "5 4" });
+      if (thy) {
+        s += part("chlorophyll", parts.chlorophyll, blob(90, 60, GREEN, "PSII") + AR(40, 60, 76, 136, YELLOW, 2.4) + tt(34, 48, "light", BROWN, 11));
+        s += part("photolysis", parts.photolysis, tt(150, 272, "H₂O → 2H⁺ + ½O₂ + 2e⁻", C.ink, 11) + AR(90, 262, 90, 196, BLUE, 1.6));
+        s += part("electron transfer chain", parts["electron transfer chain"], blob(200, 44, PURPLE, "") + E(240, MID, 8, 8, { fill: PURPLE, op: 0.4, stroke: PURPLE, w: 1.2 }) + pump(200) + hp(214, 100) + hp(214, 246));
+        s += blob(320, 56, GREEN, "PSI") + AR(290, 60, 312, 136, YELLOW, 2.4) + tt(290, 50, "light", BROWN, 11);
+        s += e("M120 170 L178 170 M222 170 L232 170 M248 170 L292 170 M330 142 Q336 104 360 90");
+        s += part("reduced NADP", parts["reduced NADP"], tt(356, 74, "NADP → reduced NADP", GREEN, 11));
+      } else {
+        s += part("reduced NAD", parts["reduced NAD"], tt(150, 74, "reduced NAD → NAD + 2e⁻", C.ink, 11) + AR(96, 86, 96, 140, BLUE, 1.6));
+        s += part("electron transfer chain", parts["electron transfer chain"], blob(96, 46, PURPLE, "") + blob(200, 46, PURPLE, "") + blob(304, 46, PURPLE, "") + [96, 200, 304].map((x) => pump(x) + hp(x + 14, 100) + hp(x + 14, 246)).join(""));
+        s += e("M120 170 L176 170 M224 170 L280 170 M304 142 Q312 106 330 90");
+        s += part("oxygen", parts.oxygen, tt(390, 74, "½O₂ + 2H⁺ + 2e⁻ → H₂O", BLUE, 11));
+      }
+      s += part("ATP synthase", parts["ATP synthase"], R(474, Y1 - 8, 28, Y2 - Y1 + 16, { fill: ORANGE, op: 0.4, stroke: ORANGE, w: 1.6 }, 6) + E(488, 116, 22, 16, { fill: ORANGE, op: 0.4, stroke: ORANGE, w: 1.6 }) + AR(510, 246, 510, 104, RED, 1.8) + hp(524, 246) + tt(500, 52, "ADP + Pi → ATP", ORANGE, 11));
+      s += dots([[300, 262], [340, 270], [380, 258], [420, 272], [450, 260], [250, 270]], 3, RED, 0.5);
+      if (thy) m.push(["chlorophyll", 60, 170, "L"], ["photolysis", 40, 272, "L"], ["electron transfer chain", 220, 140, "R"], ["reduced NADP", 462, 74, "R"], ["ATP synthase", 502, 150, "R"], [memb, 20, 180, "L"]);
+      else m.push(["reduced NAD", 40, 74, "L"], ["electron transfer chain", 200, 140, "R"], ["oxygen", 470, 74, "R"], ["ATP synthase", 502, 150, "R"], [memb, 20, 180, "L"]);
+      return { s, m, t };
+    },
+  };
+};
+T.thylakoidAL = chemiosmosis("thylakoid");
+T.mitoMembraneAL = chemiosmosis("mito");
 for (const [name, [layout, panels]] of Object.entries(D)) T[`pic_${name}`] = picture(layout, panels);
 export const PICTURES = D;
