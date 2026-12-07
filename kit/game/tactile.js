@@ -76,3 +76,42 @@ export function bindSwipes(root, sel, onSwipe) {
   // a swipe shouldn't also count as a click on the row
   root.addEventListener("click", (e) => { if (e.target.closest(sel)?.dataset.swiped) { e.stopPropagation(); e.preventDefault(); delete e.target.closest(sel).dataset.swiped; } }, true);
 }
+
+// ---------- the dot loupe: press and hold on a dense grid, then slide; a bubble magnifies the dots under your finger ----------
+/** root: the element to listen on; sel: the grid (".dt-sgrid"); cells carry data-dayview. label(day, cell) → text. While
+ *  the loupe is up the page doesn't scroll, each new day gives a tiny haptic tick, and letting go opens nothing. */
+export function bindLoupe(root, sel, { label = (d) => d, hold = 320, span = 4 } = {}) {
+  let timer = null, on = false, bubble = null, cur = null, x0 = 0, y0 = 0, id = null, swallow = false;
+  const cellAt = (x, y) => { const e = document.elementFromPoint(x, y)?.closest?.("[data-dayview]"); return e && e.closest(sel) ? e : null; };
+  const draw = (x, y) => {
+    const c = cellAt(x, y);
+    if (bubble) { bubble.style.left = `${x}px`; bubble.style.top = `${y}px`; }
+    if (!c || c === cur) return;
+    cur = c; try { navigator.vibrate?.(3); } catch { /* fine */ }
+    const rail = [...c.parentElement.children], k = rail.indexOf(c), from = Math.max(0, k - span), near = rail.slice(from, k + span + 1);
+    bubble.querySelector(".dt-lrow").innerHTML = near.map((n) => { const m = n.cloneNode(false); m.removeAttribute("data-dayview"); m.removeAttribute("title"); m.style.removeProperty("--i"); if (n === c) m.classList.add("lhere"); return m.outerHTML; }).join("");
+    bubble.querySelector(".dt-ltext").textContent = label(c.dataset.dayview, c);
+  };
+  const stop = () => { clearTimeout(timer); timer = null; if (on) { on = false; bubble?.remove(); bubble = null; cur = null; document.documentElement.classList.remove("dt-louping"); } id = null; };
+  root.addEventListener("pointerdown", (e) => {
+    if (e.pointerType === "mouse" || !e.target.closest(`${sel} [data-dayview]`)) return;
+    x0 = e.clientX; y0 = e.clientY; id = e.pointerId; swallow = false;
+    timer = setTimeout(() => {
+      on = true; swallow = true; document.documentElement.classList.add("dt-louping");
+      bubble = document.createElement("div"); bubble.className = "dt-loupe"; bubble.setAttribute("aria-hidden", "true");
+      bubble.innerHTML = `<div class="dt-lrow"></div><b class="dt-ltext"></b>`;
+      const host = root.closest(".dt-board") || root; bubble.style.cssText = host.style.cssText; bubble.dataset.dark = host.dataset.dark || "";
+      document.body.append(bubble); draw(x0, y0);
+    }, hold);
+  });
+  root.addEventListener("pointermove", (e) => {
+    if (e.pointerId !== id) return;
+    if (!on) { if (Math.hypot(e.clientX - x0, e.clientY - y0) > 8) stop(); return; }
+    draw(e.clientX, e.clientY);
+  });
+  // while the loupe is up, the finger drags it, not the page
+  root.addEventListener("touchmove", (e) => { if (on) e.preventDefault(); }, { passive: false });
+  root.addEventListener("pointerup", stop); root.addEventListener("pointercancel", stop);
+  root.addEventListener("contextmenu", (e) => { if (on || timer) e.preventDefault(); });
+  root.addEventListener("click", (e) => { if (swallow && e.target.closest(sel)) { e.stopPropagation(); e.preventDefault(); swallow = false; } }, true);
+}

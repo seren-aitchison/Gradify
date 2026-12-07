@@ -36,8 +36,8 @@ export function posterSvg(story, { size = "a4", year = new Date().getFullYear(),
 }
 /** print it: a page sized to the paper, the browser's dialog (where Save as PDF lives). Falls back to a download. */
 export function printPoster(svg, size = "a4") {
-  const P = POSTER_SIZES[size] || POSTER_SIZES.a4, w = window.open("", "_blank");
-  if (!w) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([svg], { type: "image/svg+xml" })); a.download = `dot-story-${size}.svg`; a.click(); return false; }
+  const P = typeof size === "object" ? size : POSTER_SIZES[size] || POSTER_SIZES.a4, w = window.open("", "_blank");
+  if (!w) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([svg], { type: "image/svg+xml" })); a.download = `dot-story-${P.file || size}.svg`; a.click(); return false; }
   w.document.write(`<!DOCTYPE html><html><head><title>My Dot Story</title><style>@page { size: ${P.w}mm ${P.h}mm; margin: 0 } html, body { margin: 0; background: #fbf9f4 } svg { display: block; width: ${P.w}mm; height: ${P.h}mm }</style></head><body>${svg}<script>onload = () => setTimeout(() => print(), 200)<\/script></body></html>`);
   w.document.close();
   return true;
