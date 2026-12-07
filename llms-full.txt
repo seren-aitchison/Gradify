@@ -1979,6 +1979,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Glomerular filtration rate: The volume of plasma filtered by the glomeruli per minute (https://getgradify.com/terms/glomerular-filtration-rate/)
 - Glucagon: A hormone from the pancreas that raises blood glucose (https://getgradify.com/terms/glucagon/)
 - Glycogen: A carbohydrate made from glucose, stored in the liver and muscles (https://getgradify.com/terms/glycogen/)
+- Glycolysis: The first stage of respiration, in the cytoplasm, that splits glucose into two pyruvate (https://getgradify.com/terms/glycolysis/)
 - Goal-setting theory: The theory that specific, challenging goals improve performance when accepted (https://getgradify.com/terms/goal-setting-theory/)
 - Golden ratio: The proportion of about 1.618 to 1, in which the whole is to the larger part as the larger part is to the smaller (https://getgradify.com/terms/golden-ratio/)
 - Goodwill: The value of a business as a whole in excess of the fair value of its separable net assets (https://getgradify.com/terms/goodwill/)

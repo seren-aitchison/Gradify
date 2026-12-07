@@ -1124,15 +1124,15 @@ const chemiosmosis = (kind) => {
         s += e("M120 170 L178 170 M222 170 L232 170 M248 170 L292 170 M330 142 Q336 104 360 90");
         s += part("reduced NADP", parts["reduced NADP"], tt(356, 74, "NADP → reduced NADP", GREEN, 11));
       } else {
-        s += part("reduced NAD", parts["reduced NAD"], tt(150, 74, "reduced NAD → NAD + 2e⁻", C.ink, 11) + AR(96, 86, 96, 140, BLUE, 1.6));
+        s += part("reduced NAD", parts["reduced NAD"], E(70, 74, 10, 7, { fill: GREEN, op: 0.4, stroke: GREEN, w: 1.2 }) + AR(80, 80, 92, 140, BLUE, 1.6));
         s += part("electron transfer chain", parts["electron transfer chain"], blob(96, 46, PURPLE, "") + blob(200, 46, PURPLE, "") + blob(304, 46, PURPLE, "") + [96, 200, 304].map((x) => pump(x) + hp(x + 14, 100) + hp(x + 14, 246)).join(""));
         s += e("M120 170 L176 170 M224 170 L280 170 M304 142 Q312 106 330 90");
-        s += part("oxygen", parts.oxygen, tt(390, 74, "½O₂ + 2H⁺ + 2e⁻ → H₂O", BLUE, 11));
+        s += part("oxygen", parts.oxygen, tt(372, 74, "O₂ → H₂O", BLUE, 11));
       }
       s += part("ATP synthase", parts["ATP synthase"], R(474, Y1 - 8, 28, Y2 - Y1 + 16, { fill: ORANGE, op: 0.4, stroke: ORANGE, w: 1.6 }, 6) + E(488, 116, 22, 16, { fill: ORANGE, op: 0.4, stroke: ORANGE, w: 1.6 }) + AR(510, 246, 510, 104, RED, 1.8) + hp(524, 246) + tt(500, 52, "ADP + Pi → ATP", ORANGE, 11));
       s += dots([[300, 262], [340, 270], [380, 258], [420, 272], [450, 260], [250, 270]], 3, RED, 0.5);
       if (thy) m.push(["chlorophyll", 60, 170, "L"], ["photolysis", 40, 272, "L"], ["electron transfer chain", 220, 140, "R"], ["reduced NADP", 462, 74, "R"], ["ATP synthase", 502, 150, "R"], [memb, 20, 180, "L"]);
-      else m.push(["reduced NAD", 40, 74, "L"], ["electron transfer chain", 200, 140, "R"], ["oxygen", 470, 74, "R"], ["ATP synthase", 502, 150, "R"], [memb, 20, 180, "L"]);
+      else m.push(["reduced NAD", 60, 74, "L"], ["electron transfer chain", 200, 140, "R"], ["oxygen", 420, 74, "R"], ["ATP synthase", 502, 150, "R"], [memb, 20, 180, "L"]);
       return { s, m, t };
     },
   };
@@ -1181,6 +1181,59 @@ Object.assign(ICON, {
 Object.assign(D, {
   dcpipMethodAL: ["steps", [["isolation medium", "Blend spinach leaves in cold isolation medium.", "blendCold", "blend, keep cold"], ["chloroplast suspension", "Filter through muslin into a beaker on ice: the chloroplast suspension.", "filterIce", "filter on ice"], ["bright lamp", "Mix DCPIP and suspension in a tube near a bright lamp, and start the timer.", "addDcpip", "start the timer"], ["blue-green", "Time how long it takes to go from blue-green to green, matching tube C.", "blueToGreen", "time to turn green"]]],
   dcpipTubesAL: ["hub", [["tube X", "DCPIP with chloroplast suspension in the light: the blue disappears as DCPIP is reduced.", "dcpipTop", "turns green"], ["tube A", "No light: wrapped in foil: DCPIP is not reduced, so light is needed.", "tubeFoil", "control"], ["tube B", "No chloroplasts: isolation medium instead: DCPIP is not reduced, so chloroplasts are needed.", "tubeNoChl", "control"], ["tube C", "No DCPIP: suspension and water: shows the colour when the change is complete.", "tubeStandard", "standard"], ["tube Y", "Ammonium hydroxide. In AQA's trial no end point was timed within 300 s, so the factor slowed the reaction.", "tubeInhibitor", "named factor"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5.2: glycolysis and anaerobic respiration
+Object.assign(ICON, {
+  glucoseSix: () => carbons(0, -4, 6, ORANGE) + TX(0, 18, "6C", 7, C.ink),
+  glucosePhos: () => carbons(0, -8, 6, ORANGE, 2) + TX(0, 14, "uses 2 ATP", 7, RED),
+  twoTP: () => carbons(0, -14, 3, ORANGE, 1) + carbons(0, 8, 3, ORANGE, 1) + TX(36, -2, "×2", 8, ORANGE),
+  toPyruvate: () => carbons(-36, -12, 3, BLUE) + carbons(-36, 8, 3, BLUE) + TX(28, -12, "+4 ATP", 7, RED) + TX(28, 2, "+2 reduced NAD", 7, GREEN) + TX(28, 16, "(net 2 ATP)", 7, RED),
+  pyrTop: () => carbons(-30, 0, 3, BLUE) + TX(-30, 16, "pyruvate", 7, BLUE) + TX(30, -6, "reduced NAD", 7, GREEN) + TX(30, 10, "→ NAD", 7, GREEN),
+  lactateIcon: () => carbons(0, -8, 3, PINK) + TX(0, 12, "lactate, 3C", 7, PINK),
+  ethanolIcon: () => carbons(-10, -8, 2, PURPLE) + carbons(28, -8, 1, GREY) + TX(-10, 12, "ethanol, 2C", 7, PURPLE) + TX(28, 12, "CO₂", 7, C.ink),
+  nadBack: () => P("M-24 -10 A24 18 0 1 1 -20 12", { stroke: GREEN, w: 1.8 }) + AR(-20, 12, -26, 2, GREEN, 1.8) + TX(0, 32, "back to glycolysis", 7, GREEN),
+});
+Object.assign(D, {
+  glycolysisAL: ["steps", [["glucose", "A 6-carbon sugar, in the cytoplasm.", "glucoseSix", "6 carbons"], ["glucose phosphate", "Phosphorylated, using ATP.", "glucosePhos", "uses ATP"], ["triose phosphate", "Split into two 3-carbon triose phosphates.", "twoTP", "2 × 3C"], ["pyruvate", "Each triose phosphate is oxidised to pyruvate: a net gain of ATP and reduced NAD.", "toPyruvate", "net 2 ATP, 2 reduced NAD"]]],
+  anaerobicAL: ["hub", [["pyruvate and reduced NAD", "Without oxygen, reduced NAD passes its hydrogen to pyruvate, or a product made from it.", "pyrTop", "no oxygen"], ["lactate", "In animals and some bacteria, pyruvate is reduced to lactate.", "lactateIcon", "animals"], ["ethanol", "In yeast, pyruvate loses carbon dioxide and the product is reduced to ethanol.", "ethanolIcon", "yeast"], ["oxidised NAD", "The NAD is used again in glycolysis, so ATP can still be made.", "nadBack", "glycolysis continues"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5.2: the link reaction and the Krebs cycle
+const membraneBar = (y) => R(-44, y - 3, 88, 6, { fill: ORANGE, op: 0.3, stroke: C.ink, w: 0.8 });
+Object.assign(ICON, {
+  pyrIn: () => membraneBar(-4) + carbons(-18, -22, 3, BLUE) + AR(-18, -14, -18, 10, C.ink, 1.4) + TX(20, -18, "ATP", 7, RED) + TX(0, 26, "matrix", 7, C.ink),
+  toAcetate: () => carbons(-26, -6, 2, BLUE) + carbons(22, -18, 1, GREY) + TX(22, -32, "CO₂", 7, C.ink) + TX(18, 10, "reduced NAD", 7, GREEN),
+  acetylCoA: () => carbons(-22, 0, 2, BLUE) + R(-2, -8, 34, 16, { fill: PURPLE, op: 0.3, stroke: C.ink, w: 1 }) + TX(15, 4, "CoA", 7, PURPLE),
+  krebsIn: () => carbons(-28, -10, 2, BLUE) + TX(-28, 6, "acetyl", 7, BLUE) + carbons(22, -10, 4, PINK) + TX(22, 6, "4C", 7, PINK) + TX(0, 22, "CoA released", 7, PURPLE),
+  sixC: () => carbons(0, -4, 6, PINK) + TX(0, 14, "6C", 7, PINK),
+  krebsOut: () => carbons(-30, -12, 1, GREY) + carbons(-12, -12, 1, GREY) + TX(-21, -26, "2 CO₂", 7, C.ink) + TX(22, -14, "ATP", 7, RED) + TX(10, 4, "reduced NAD", 7, GREEN) + TX(10, 18, "reduced FAD", 7, ORANGE),
+  fourCBack: () => carbons(0, -4, 4, PINK) + TX(0, 14, "regenerated", 7, PINK),
+  substratesTop: () => carbons(-26, 0, 2, BLUE) + R(-6, -8, 34, 16, { fill: PURPLE, op: 0.3, stroke: C.ink, w: 1 }) + TX(11, 4, "CoA", 7, PURPLE) + AR(34, 0, 46, 0, C.ink, 1.2),
+  fatsIn: () => E(0, -10, 10, 7, { fill: YELLOW, op: 0.5, stroke: C.ink, w: 1 }) + L(10, -10, 40, -10, C.ink, 1.4) + L(10, -6, 40, 2, C.ink, 1.4) + L(10, -14, 40, -22, C.ink, 1.4) + TX(0, 14, "glycerol + fatty acids", 7, C.ink),
+  aminoIn: () => carbons(-6, -6, 3, GREEN) + TX(28, -6, "−NH₂", 7, BLUE) + TX(0, 14, "amino group removed", 7, C.ink),
+});
+Object.assign(D, {
+  linkReactionAL: ["steps", [["mitochondrial matrix", "Pyruvate enters the mitochondrial matrix by active transport.", "pyrIn", "active transport"], ["acetate", "Pyruvate is oxidised to acetate: carbon dioxide and reduced NAD are produced.", "toAcetate", "oxidised"], ["acetylcoenzyme A", "Acetate combines with coenzyme A.", "acetylCoA", "into the Krebs cycle"]]],
+  krebsCycleAL: ["cycle", [["acetylcoenzyme A", "Acetylcoenzyme A reacts with a 4-carbon molecule; coenzyme A is released.", "krebsIn", "joins the 4C molecule"], ["six-carbon molecule", "A 6-carbon molecule forms and enters the cycle.", "sixC", "6 carbons"], ["oxidation-reduction reactions", "Carbon dioxide is lost; reduced coenzymes and ATP are made.", "krebsOut", "per turn"], ["four-carbon molecule", "The 4-carbon molecule is regenerated, ready for the next acetyl.", "fourCBack", "regenerated"]]],
+  substratesAL: ["hub", [["acetylcoenzyme A", "Other respiratory substrates feed into the Krebs cycle, not just glucose.", "substratesTop", "into the Krebs cycle"], ["lipids", "Glycerol enters glycolysis; fatty acids are broken into 2-carbon units of acetyl.", "fatsIn", "fatty acids"], ["amino acids", "After their amino group is removed, some carbon skeletons enter the Krebs cycle.", "aminoIn", "after deamination"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5.2: where each stage of respiration happens
+Object.assign(ICON, {
+  etcIcon: () => membraneBar(0) + E(-24, 0, 8, 8, { fill: PURPLE, op: 0.4, stroke: C.ink, w: 1 }) + E(0, 0, 8, 8, { fill: PURPLE, op: 0.4, stroke: C.ink, w: 1 }) + R(18, -10, 14, 20, { fill: ORANGE, op: 0.5, stroke: C.ink, w: 1 }) + TX(0, -18, "H⁺", 8, RED) + TX(0, 24, "inner membrane", 7, C.ink),
+});
+Object.assign(D, {
+  respStagesAL: ["steps", [["glycolysis", "Cytoplasm: glucose → 2 pyruvate; net 2 ATP and 2 reduced NAD.", "glucoseSix", "cytoplasm"], ["link reaction", "Matrix: pyruvate → acetylcoenzyme A; carbon dioxide and reduced NAD.", "acetylCoA", "matrix"], ["Krebs cycle", "Matrix: reduced NAD, reduced FAD, ATP and carbon dioxide.", "krebsOut", "matrix"], ["oxidative phosphorylation", "Inner mitochondrial membrane: reduced coenzymes give up electrons; most ATP is made.", "etcIcon", "inner membrane"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5.2 RP9: yeast and methylene blue
+const bath = (w = 80) => R(-w / 2, -6, w, 34, { fill: BLUE, op: 0.12, stroke: C.ink, w: 1.2 });
+const yeastDots = (x, y) => dots([[x - 3, y], [x + 3, y + 5], [x - 2, y + 9], [x + 2, y - 4]], 1.6, BROWN, 0.7);
+Object.assign(ICON, {
+  tubesInBath: () => bath() + [-24, -8, 8, 24].map((x) => ttube(x, -4, "#fde68a", 0.5) + yeastDots(x, 10)).join("") + TX(0, 42, "35 °C", 7, C.ink),
+  addMethylene: () => ttube(-10, 0, "#2563eb", 0.45) + yeastDots(-10, 12) + AR(22, -30, 2, -14, C.ink, 1.2) + TX(26, -36, "methylene blue", 6.5, "#2563eb") + P("M18 6 Q24 0 30 6 Q36 12 42 6", { stroke: C.ink, w: 1.2 }) + TX(30, 22, "shake 10 s", 6.5, C.ink),
+  decolourise: () => ttube(-18, 0, "#2563eb", 0.45) + yeastDots(-18, 12) + AR(-4, 0, 6, 0, C.ink, 1.2) + ttube(20, 0, "#fde68a", 0.5) + yeastDots(20, 12) + TX(0, 42, "time it", 7, C.ink),
+  otherTemps: () => [-22, 0, 22].map((x, i) => R(x - 9, -14, 18, 26, { fill: [BLUE, ORANGE, RED][i], op: 0.2, stroke: C.ink, w: 1 }) + TX(x, 24, ["20", "35", "45"][i], 7, C.ink)).join("") + TX(0, 38, "°C", 7, C.ink),
+});
+Object.assign(D, {
+  yeastMethyleneAL: ["steps", [["water bath", "Warm tubes of yeast and glucose to the chosen temperature.", "tubesInBath", "same temperature"], ["methylene blue", "Add methylene blue, shake for 10 seconds once, and start the timer.", "addMethylene", "shake once"], ["decolourisation time", "Time how long the blue takes to disappear.", "decolourise", "blue to colourless"], ["other temperatures", "Repeat at other temperatures, with repeats at each.", "otherTemps", "repeat"]]],
 });
 for (const [name, [layout, panels]] of Object.entries(D)) T[`pic_${name}`] = picture(layout, panels);
 export const PICTURES = D;

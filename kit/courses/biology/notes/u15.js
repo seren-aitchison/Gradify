@@ -12292,6 +12292,283 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 8 (DCPIP and chloroplasts) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
 SRC: AQA, A-level Biology 7402/1 mark scheme, November 2021, question 05.1: isolating chloroplasts | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74021-MS-NOV21.PDF
 
+## Glycolysis and anaerobic respiration
+TIER: AI-checked
+S: Every cell makes ATP by respiration, and the first stage is the same with or without oxygen. This lesson steps through glycolysis in the cytoplasm, adds up its net gain of ATP and reduced NAD, and explains how cells without oxygen convert pyruvate to lactate or ethanol so that glycolysis can keep going.
+LV: A level · AS and A level
+O: Explain why respiration matters, and where and how glycolysis happens
+O: Calculate the net yield of ATP and reduced NAD from glycolysis
+O: Explain how making lactate or ethanol lets glycolysis continue without oxygen
+REQ: aqa-a-level-biology:3.5.2.a @1
+REQ: aqa-a-level-biology:3.5.2.b @1
+REQ: aqa-a-level-biology:3.5.2.c @1,2
+REQ: aqa-a-level-biology:3.5.2.d @3
+PRE: ATP: hydrolysis and resynthesis
+H: The stages of glycolysis @1
+HOOK: Your red blood cells have no mitochondria at all, so every molecule of ATP they use comes from glycolysis alone.
+P: **Respiration** releases energy from organic molecules such as glucose, and uses it to make **ATP**. Cells use ATP for active transport, muscle contraction and building molecules.
+P: The first stage of respiration is **glycolysis**. It happens in the **cytoplasm**, and it does not need oxygen: it is an **anaerobic** process. It is the first stage of both **aerobic** and **anaerobic respiration**:
+- **Phosphorylation**: glucose, a 6-carbon sugar, has phosphate groups added from **ATP**, forming **glucose phosphate**.
+- **Splitting**: glucose phosphate splits into two 3-carbon molecules of **triose phosphate**.
+- **Oxidation**: each triose phosphate is **oxidised** to **pyruvate**. Hydrogen is removed and taken up by the coenzyme **NAD**, forming **reduced NAD**. ATP is made in this step.
+D: bio-glycolysis-al
+!: "Glycolysis needs oxygen, because it is part of respiration." Glycolysis uses no oxygen; it happens in the cytoplasm of every cell, whether or not oxygen is present.
+M1@1: Where does glycolysis happen? | In the cytoplasm | In the mitochondrial matrix | On the inner mitochondrial membrane | In the stroma of the chloroplast | Glycolysis happens in the cytoplasm, and needs no oxygen.
+SA1@1: Describe the stages of glycolysis. | Glucose is phosphorylated to glucose phosphate, using ATP. It splits into two triose phosphate. Triose phosphate is oxidised to pyruvate, producing ATP and reduced NAD. | Phosphorylated to glucose phosphate ; Using ATP ; Two triose phosphate ; Oxidised to pyruvate ; ATP and reduced NAD
+K: **Glycolysis**: in the **cytoplasm**, **anaerobic**. Glucose → **glucose phosphate** (uses ATP) → 2 **triose phosphate** → oxidised to 2 **pyruvate**, making ATP and **reduced NAD**.
+H: The net yield of glycolysis @2
+P: Count the molecules for one glucose:
+- **2 ATP** are **used** to phosphorylate glucose.
+- **4 ATP** are **made** as the two triose phosphates are oxidised to pyruvate.
+- So the **net gain** is **2 ATP** per glucose.
+- **2 reduced NAD** are also made, and **2 pyruvate**.
+- So three glucose give 6 ATP, and 6 reduced NAD.
+D: bio-atp-al
+P: If oxygen is available, the pyruvate and reduced NAD go on to the mitochondria, where much more ATP is made. If the cell cannot break down pyruvate further, glycolysis is its only source of ATP: just 2 ATP per glucose.
+!: "Glycolysis makes 4 ATP per glucose." It makes 4 but uses 2, so the net gain is 2 ATP.
+M2@2: What is the net gain from glycolysis of one glucose molecule? | 2 ATP and 2 reduced NAD | 4 ATP and 2 reduced NAD | 2 ATP and 4 reduced NAD | 4 ATP and no reduced NAD | 4 ATP are made but 2 are used, so the net gain is 2 ATP, with 2 reduced NAD.
+SA2@2: Explain why glycolysis has a net gain of only two ATP per glucose. | Two ATP are used to phosphorylate glucose. Four ATP are made when triose phosphate is oxidised to pyruvate. So the net gain is 4 − 2 = 2 ATP. | Two ATP used to phosphorylate glucose ; Four ATP made ; Net gain is 2 ATP
+K: Per glucose: **2 ATP used**, **4 ATP made**, net **2 ATP**; plus **2 reduced NAD** and **2 pyruvate**.
+H: Anaerobic respiration @3
+P: Glycolysis needs a supply of **oxidised NAD** to take up hydrogen. Without oxygen, reduced NAD can't be oxidised in the mitochondria, so the cell would soon run out of NAD and glycolysis would stop. Instead, the reduced NAD passes its hydrogen on, and NAD is **regenerated**:
+- In animals and some bacteria, pyruvate is reduced to **lactate**, using reduced NAD.
+- In yeast, pyruvate loses carbon dioxide, and the product is reduced to **ethanol**, using reduced NAD.
+P: Either way, the **oxidised NAD** produced can be used in **further glycolysis**. So the cell can keep making 2 ATP per glucose without oxygen.
+D: bio-anaerobic-al
+P: Lactate is carried away from the muscles in the blood, to the liver. There it can be converted back to pyruvate and broken down further.
+D: bio-gcse-anaerobic
+!: "Anaerobic respiration converts pyruvate to lactate to make more ATP." No extra ATP is made in that step; its role is to regenerate oxidised NAD so that glycolysis can keep making ATP.
+M3@3: Why is pyruvate converted to lactate in anaerobic respiration? | To regenerate oxidised NAD for glycolysis | To make extra ATP from the pyruvate | To release carbon dioxide from the cell | To store energy as a 6-carbon molecule | Reducing pyruvate oxidises reduced NAD, so NAD can be used again in glycolysis.
+SA3@3: Explain why yeast can continue to make ATP when there is no oxygen. | Pyruvate is converted to ethanol and carbon dioxide, using reduced NAD. This regenerates oxidised NAD. The oxidised NAD is used in further glycolysis, which makes ATP. | Ethanol and carbon dioxide ; Using reduced NAD ; Regenerates oxidised NAD ; Further glycolysis, which makes ATP
+K: Without oxygen, reduced NAD reduces pyruvate to **lactate** (animals) or makes **ethanol** and CO₂ (yeast). This **regenerates oxidised NAD** for **further glycolysis**.
+EXAM3#biology-u15-203-e1@1: Describe how glucose is converted to pyruvate in glycolysis. | 3 | Glucose is phosphorylated to glucose phosphate using ATP. Glucose phosphate splits into two triose phosphate. Triose phosphate is oxidised to pyruvate, producing ATP and reduced NAD. | Phosphorylated using ATP ; Splits into two triose phosphate ; Oxidised to pyruvate, producing ATP and reduced NAD | Saying glycolysis happens in the mitochondria ; Saying triose phosphate is reduced |  | Describe means give the steps in order. One mark for each step.
+EXAM2#biology-u15-203-e2@2: Calculate the net gain of ATP from glycolysis of three glucose molecules. Show your working. | 2 | Each glucose: 4 ATP made − 2 ATP used, a net gain of 2 ATP per glucose. So three glucose give 6 ATP. | Net gain of 2 ATP per glucose ; Three glucose give 6 ATP | Answer of 12, from forgetting the ATP used ; Answer of 2, from ignoring the number of glucose |  | One mark for the working, one for the answer.
+EXAM3#biology-u15-203-e3@3: Explain why converting pyruvate to lactate allows a muscle cell to continue to make ATP without oxygen. | 3 | Reduced NAD is used to reduce pyruvate to lactate. This regenerates oxidised NAD. Oxidised NAD is needed to take up hydrogen in glycolysis, so glycolysis continues to make ATP. | Reduced NAD used ; Regenerates oxidised NAD ; Glycolysis continues to make ATP | Saying lactate formation makes ATP ; Saying lactate is made in yeast |  | Explain means give reasons. One mark for each point.
+EV: established | Glycolysis takes place in the cytoplasm; it begins with six-carbon glucose and ends with two three-carbon pyruvate; the first half uses two ATP to phosphorylate glucose, which then splits into two three-carbon molecules; each is oxidised to pyruvate, forming NADH and ATP; glycolysis produces four ATP and two NADH, a net gain of two ATP and two NADH; glycolysis does not use oxygen directly, so is anaerobic; mature mammalian red blood cells have no mitochondria and glycolysis is their sole source of ATP (OpenStax Biology 2e 7.2).
+EV: established | Fermentation regenerates NAD⁺ from NADH using an organic molecule; animals and certain bacteria reduce pyruvate to lactic acid; yeast remove carbon dioxide from pyruvate, and the acetaldehyde is reduced to ethanol; regenerating NAD⁺ allows glycolysis to continue making ATP; lactate is carried to the liver, where it can be reconverted to pyruvate (OpenStax Biology 2e 7.5).
+T: Glycolysis | The first stage of respiration, in the cytoplasm, that splits glucose into two pyruvate
+T: Phosphorylation | Adding a phosphate group to a molecule
+T: Triose phosphate | A 3-carbon sugar phosphate formed when glucose phosphate splits
+T: Pyruvate | The 3-carbon product of glycolysis
+T: NAD | A coenzyme that takes up hydrogen, becoming reduced NAD
+T: Anaerobic respiration | Respiration without oxygen, which makes ATP by glycolysis only
+Q: Where does glycolysis happen? | In the cytoplasm.
+Q: What is glucose phosphorylated to? | Glucose phosphate.
+Q: What is the net ATP gain of glycolysis per glucose? | Two ATP.
+Q: What does triose phosphate become? | Pyruvate.
+Q: What does pyruvate become in animal cells without oxygen? | Lactate.
+Q: Why is NAD regenerated in anaerobic respiration? | So glycolysis can continue.
+SUM: Respiration produces ATP; glycolysis is its first stage, in the cytoplasm, and needs no oxygen.
+SUM: Glucose is phosphorylated, split into two triose phosphate, then oxidised to pyruvate.
+SUM: Net gain per glucose: 2 ATP and 2 reduced NAD.
+SUM: Without oxygen, pyruvate becomes lactate or ethanol, regenerating NAD for further glycolysis.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.2 "Respiration" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 7.2 "Glycolysis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/7-2-glycolysis
+SRC: OpenStax, Biology 2e, section 7.5 "Metabolism without Oxygen": lactic acid and alcohol fermentation | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen
+
+## The link reaction and the Krebs cycle
+TIER: AI-checked
+S: With oxygen present, the pyruvate from glycolysis is broken down completely inside mitochondria. This lesson follows pyruvate into the mitochondrial matrix, through the link reaction to acetylcoenzyme A, and round the Krebs cycle, then shows how fats and proteins can be respired too.
+LV: A level · AS and A level
+O: Describe how pyruvate enters the mitochondrion and is converted to acetylcoenzyme A in the link reaction
+O: Describe the Krebs cycle and its products: reduced coenzymes, ATP and carbon dioxide
+O: Explain how lipids and amino acids can be used as respiratory substrates
+REQ: aqa-a-level-biology:3.5.2.e @1
+REQ: aqa-a-level-biology:3.5.2.f.1 @1
+REQ: aqa-a-level-biology:3.5.2.f.2 @1
+REQ: aqa-a-level-biology:3.5.2.f.3 @2
+REQ: aqa-a-level-biology:3.5.2.f.4 @2
+REQ: aqa-a-level-biology:3.5.2.f.6 @3
+PRE: Glycolysis and anaerobic respiration
+H: The link reaction @1
+HOOK: Hans Krebs worked out the steps of his cycle in the 1930s by studying the flight muscles of pigeons.
+P: If oxygen is available, respiration is **aerobic**. The pyruvate made in glycolysis enters the **mitochondrial matrix**, the fluid inside the inner membrane, by **active transport**. There, the **link reaction** happens:
+- Pyruvate (3 carbons) is **oxidised** to **acetate** (2 carbons). A molecule of **carbon dioxide** is removed, and hydrogen is taken up by NAD, producing **reduced NAD**.
+- Acetate combines with **coenzyme A** to form **acetylcoenzyme A** (acetyl CoA). Coenzyme A carries the acetate into the Krebs cycle.
+D: bio-link-reaction-al
+P: Each glucose gives two pyruvate, so the link reaction happens **twice** per glucose: 2 carbon dioxide, 2 reduced NAD and 2 acetylcoenzyme A. No ATP is made directly in the link reaction.
+!: "Pyruvate diffuses into the mitochondrion." Pyruvate enters the matrix by active transport, which uses ATP.
+M1@1: What is produced when pyruvate is oxidised to acetate in the link reaction? | Carbon dioxide and reduced NAD | ATP and oxidised NAD only | Oxygen and reduced FAD only | Lactate and oxidised NAD | A carbon is lost as carbon dioxide, and hydrogen reduces NAD.
+SA1@1: Describe the link reaction. | Pyruvate enters the mitochondrial matrix by active transport. It is oxidised to acetate, producing carbon dioxide and reduced NAD. Acetate combines with coenzyme A to form acetylcoenzyme A. | Mitochondrial matrix by active transport ; Oxidised to acetate ; Carbon dioxide and reduced NAD ; Combines with coenzyme A ; Acetylcoenzyme A
+K: Pyruvate enters the **mitochondrial matrix** by **active transport**. **Link reaction**: pyruvate **oxidised** to **acetate** (CO₂ and **reduced NAD** made); acetate + **coenzyme A** → **acetylcoenzyme A**.
+H: The Krebs cycle @2
+P: The **Krebs cycle** also happens in the **matrix**:
+- The acetyl group from acetylcoenzyme A joins a **four-carbon molecule**. **Coenzyme A** is released, and a **six-carbon molecule** forms, which enters the cycle.
+- Through several **oxidation-reduction reactions**, the six-carbon molecule is converted back to the four-carbon molecule, which is **regenerated** to accept the next acetyl group.
+- Along the way, two carbons are lost as **carbon dioxide**.
+- Hydrogen is removed and taken up by coenzymes, producing **reduced coenzymes**: **reduced NAD** and **reduced FAD**.
+- One **ATP** is made by **substrate-level phosphorylation**: a phosphate group is transferred directly to ADP from another molecule in the cycle.
+D: bio-krebs-al
+P: Per turn: **2 carbon dioxide**, **3 reduced NAD**, **1 reduced FAD** and **1 ATP**. The cycle turns once for each acetylcoenzyme A, so **twice** per glucose. Most of the energy is now held in the reduced coenzymes; they pass to oxidative phosphorylation, where most ATP is made.
+!: "The Krebs cycle makes most of the ATP in respiration." It makes only one ATP per turn; its main products are reduced coenzymes, which are used to make most ATP in oxidative phosphorylation.
+M2@2: In the Krebs cycle, which molecule does the acetyl group join? | A four-carbon molecule | A six-carbon molecule | A three-carbon molecule | A five-carbon molecule | It joins a 4-carbon molecule, forming a 6-carbon molecule.
+SA2@2: Describe how ATP and reduced coenzymes are made in the Krebs cycle. | The acetyl group joins a four-carbon molecule, making a six-carbon molecule. Oxidation-reduction reactions produce reduced NAD and reduced FAD. ATP is made by substrate-level phosphorylation. | Four-carbon molecule ; Six-carbon molecule ; Oxidation-reduction reactions ; Reduced NAD and reduced FAD ; Substrate-level phosphorylation
+K: **Krebs cycle** (matrix): acetyl group + **4C** → **6C** (CoA released); **oxidation-reduction reactions** regenerate the 4C. Per turn: 2 **CO₂**, 3 **reduced NAD**, 1 **reduced FAD**, 1 **ATP** (**substrate-level phosphorylation**).
+H: Other respiratory substrates @3
+P: Glucose is not the only **respiratory substrate**. Products from breaking down **lipids** and **amino acids** can also enter the Krebs cycle:
+- **Lipids**: triglycerides are hydrolysed to **glycerol** and **fatty acids**. Glycerol is phosphorylated and enters glycolysis. Fatty acids are broken down in the matrix into **2-carbon** acetyl units, which form acetylcoenzyme A.
+- **Amino acids**: these are mostly used to build new proteins. Excess amino acids first have their **amino group removed**, which forms ammonia, and then urea in mammals. Their carbon skeletons can then enter the Krebs cycle.
+D: bio-resp-substrates-al
+!: "Only glucose can be respired." Fatty acids and the carbon skeletons of amino acids also enter the Krebs cycle.
+M3@3: What must happen to an amino acid before it can be respired? | Its amino group must be removed | It must be converted to glycerol | It must be joined to two other amino acids | It must be phosphorylated twice by ATP | The amino group is removed, and the rest of the molecule can enter the Krebs cycle.
+SA3@3: Explain how fatty acids can be used as a respiratory substrate. | Triglycerides are hydrolysed to glycerol and fatty acids. Fatty acids are broken down into 2-carbon acetyl units. These form acetylcoenzyme A, which enters the Krebs cycle. | Hydrolysed to glycerol and fatty acids ; 2-carbon acetyl units ; Acetylcoenzyme A ; Enters the Krebs cycle
+K: **Lipids**: glycerol → glycolysis; **fatty acids** → 2-carbon acetyl units → acetyl CoA. **Amino acids**: **amino group removed**, then carbon skeletons enter the **Krebs cycle**.
+EXAM3#biology-u15-204-e1@1: Describe how pyruvate is converted to acetylcoenzyme A. | 3 | Pyruvate is oxidised to acetate. Carbon dioxide is removed and reduced NAD is produced. Acetate combines with coenzyme A. | Oxidised to acetate ; Carbon dioxide removed and reduced NAD produced ; Combines with coenzyme A | Saying pyruvate is reduced ; Saying ATP is made at this stage |  | Describe means give the steps. One mark for each step.
+EXAM4#biology-u15-204-e2@2: Describe the Krebs cycle. | 4 | The acetyl group joins a four-carbon molecule, making a six-carbon molecule. Oxidation-reduction reactions regenerate the four-carbon molecule, and carbon dioxide is lost. Reduced NAD and reduced FAD are produced. ATP is made by substrate-level phosphorylation. | Joins a four-carbon molecule, making a six-carbon molecule ; Carbon dioxide is lost ; Reduced NAD and reduced FAD ; Substrate-level phosphorylation | Saying the Krebs cycle happens in the cytoplasm ; Saying oxygen is used in the Krebs cycle |  | Describe means give the steps. One mark for each point.
+EXAM2#biology-u15-204-e3@3: Explain how amino acids can be used in respiration. | 2 | The amino group is removed from the amino acid. The carbon skeleton that remains can enter the Krebs cycle. | Amino group is removed ; Carbon skeleton can enter the Krebs cycle | Saying amino acids enter glycolysis unchanged ; Saying amino acids are made into fatty acids first |  | Explain means give reasons. One mark for each point.
+EV: established | On entering the mitochondrial matrix, pyruvate is converted into acetyl CoA: a carboxyl group is removed, releasing carbon dioxide, NAD⁺ is reduced to NADH, and the acetyl group is transferred to coenzyme A; in the citric acid (Krebs) cycle, in the matrix, the 2-carbon acetyl group joins 4-carbon oxaloacetate to form 6-carbon citrate; a series of redox and decarboxylation reactions releases two CO₂ per acetyl group, reduces three NAD⁺ and one FAD, and makes one ATP or GTP by substrate-level phosphorylation; the last step regenerates oxaloacetate; Krebs identified the steps in the 1930s in pigeon flight muscles (OpenStax Biology 2e 7.3).
+EV: established | Glycerol can be phosphorylated and continue through glycolysis; fatty acids are broken down in the mitochondrial matrix into two-carbon acetyl units; amino acids are mostly recycled into new proteins, but excess amino acids have their amino group removed, forming ammonia, and urea in mammals; the carbon skeletons of certain amino acids feed into the citric acid cycle (OpenStax Biology 2e 7.6).
+T: Mitochondrial matrix | The fluid inside the inner membrane of a mitochondrion, where the link reaction and Krebs cycle happen
+T: Link reaction | The oxidation of pyruvate to acetate, which then combines with coenzyme A
+T: Acetylcoenzyme A | Acetate joined to coenzyme A, which enters the Krebs cycle
+T: Krebs cycle | A cycle of oxidation-reduction reactions in the matrix that produces reduced coenzymes, ATP and carbon dioxide
+T: Substrate-level phosphorylation | Making ATP by transferring a phosphate group directly to ADP from another molecule
+T: Respiratory substrate | A molecule that can be broken down in respiration to release energy
+Q: How does pyruvate enter the mitochondrial matrix? | By active transport.
+Q: What is pyruvate oxidised to in the link reaction? | Acetate.
+Q: What does the acetyl group join in the Krebs cycle? | A four-carbon molecule.
+Q: How is ATP made in the Krebs cycle? | By substrate-level phosphorylation.
+Q: How many times does the Krebs cycle turn per glucose? | Twice.
+Q: What must be removed from amino acids before they are respired? | The amino group.
+SUM: Pyruvate enters the mitochondrial matrix by active transport.
+SUM: Link reaction: pyruvate is oxidised to acetate, which joins coenzyme A to form acetylcoenzyme A.
+SUM: Krebs cycle: oxidation-reduction reactions make reduced coenzymes, ATP and carbon dioxide.
+SUM: Lipids and amino acids also feed into the Krebs cycle.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.2 "Respiration" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 7.3 "Oxidation of Pyruvate and the Citric Acid Cycle" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle
+SRC: OpenStax, Biology 2e, section 7.6 "Connections of Carbohydrate, Protein, and Lipid Metabolic Pathways" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways
+
+## Oxidative phosphorylation
+TIER: AI-checked
+S: Most of the ATP from aerobic respiration is made in the last stage, on the inner membrane of the mitochondrion. This lesson explains how reduced coenzymes hand their electrons to the electron transfer chain, how a proton gradient drives ATP synthase, and why oxygen is essential as the final electron acceptor.
+LV: A level · AS and A level
+O: Describe how electrons from reduced coenzymes pass along the electron transfer chain and set up a proton gradient
+O: Explain how ATP synthase makes ATP by chemiosmosis, and the role of oxygen
+O: Use the chemiosmotic theory to explain the effects of poisons and lack of oxygen on respiration
+REQ: aqa-a-level-biology:3.5.2.f.5 @1,2,3
+PRE: The link reaction and the Krebs cycle
+H: The electron transfer chain @1
+HOOK: Cyanide is deadly because it blocks a single protein in the inner membrane of your mitochondria, and the whole chain of ATP production backs up behind it.
+P: Glycolysis, the link reaction and the Krebs cycle produce **reduced NAD** and **reduced FAD**. In **oxidative phosphorylation**, these reduced coenzymes give up their hydrogen, which splits into **protons** (H⁺) and **electrons**:
+- The electrons pass along the **electron transfer chain**: a series of carrier proteins in the **inner mitochondrial membrane**.
+- As the electrons move from carrier to carrier, they release energy. Some carriers use this energy to move **protons** from the **matrix** into the **intermembrane space**, the gap between the inner and outer membranes.
+- This builds up a **proton gradient**: a high concentration of H⁺ in the intermembrane space and a lower one in the matrix.
+D: bio-resp-stages-al
+!: "Protons diffuse into the intermembrane space." They are moved into it against their gradient, using energy released by the electrons; they diffuse back out through ATP synthase.
+M1@1: Where are protons moved to by the electron transfer chain in mitochondria? | Into the intermembrane space | Into the mitochondrial matrix | Into the cytoplasm of the cell | Into the stroma of the chloroplast | Energy from the electrons moves protons from the matrix into the intermembrane space.
+SA1@1: Describe how a proton gradient is set up across the inner mitochondrial membrane. | Reduced coenzymes give electrons to the electron transfer chain. As electrons pass along the carriers, they release energy. This energy moves protons from the matrix into the intermembrane space. | Reduced coenzymes give electrons ; Electron transfer chain ; Release energy ; Moves protons from the matrix into the intermembrane space
+K: **Reduced NAD** and **reduced FAD** give electrons to the **electron transfer chain** in the **inner mitochondrial membrane**. The energy moves **protons** from the **matrix** into the **intermembrane space**: a **proton gradient**.
+H: ATP synthase and oxygen @2
+P: The inner membrane is not permeable to protons, except through channels in **ATP synthase**, an enzyme embedded in the membrane:
+- Protons **diffuse** back into the matrix, down their gradient, through ATP synthase.
+- The flow of protons drives ATP synthase to join **ADP and Pi**, making **ATP**.
+- This is **chemiosmosis**, described by the **chemiosmotic theory**: the same way ATP is made in the thylakoids.
+D: bio-mito-membrane-al
+P: At the end of the chain, **oxygen** is the **final electron acceptor**. It combines with the electrons and with protons from the matrix to form **water**. This keeps electrons flowing along the chain.
+D: bio-atp-al
+!: "Oxygen is used to make carbon dioxide in respiration." The carbon dioxide comes from the link reaction and Krebs cycle; oxygen accepts electrons at the end of the chain and forms water.
+M2@2: What is the role of oxygen in oxidative phosphorylation? | It is the final electron acceptor, forming water | It is the source of the carbon dioxide released | It oxidises pyruvate to acetate in the matrix | It provides the energy to move protons | Oxygen accepts electrons and protons at the end of the chain, forming water.
+SA2@2: Explain how ATP is made by chemiosmosis in mitochondria. | Protons diffuse back into the matrix down their gradient. They pass through ATP synthase. The flow of protons drives ATP synthase to make ATP from ADP and Pi. | Protons diffuse back into the matrix ; Through ATP synthase ; Makes ATP from ADP and Pi
+K: Protons **diffuse** back through **ATP synthase**, which makes **ATP** from **ADP and Pi**: **chemiosmosis**. **Oxygen** is the **final electron acceptor**, forming **water**.
+H: When the chain stops @3
+P: The chemiosmotic theory explains what happens when oxidative phosphorylation is disrupted:
+- **No oxygen**: there is no final electron acceptor, so electrons stop flowing and no proton gradient is kept up. Reduced NAD and reduced FAD can't be oxidised, so the Krebs cycle and link reaction stop too. The cell must rely on glycolysis and anaerobic respiration, making only 2 ATP per glucose.
+- **Cyanide** blocks a carrier near the end of the chain. Electrons stop flowing, protons are no longer moved, and ATP synthesis falls.
+- **Dinitrophenol** (DNP) makes the inner membrane leaky to protons. Protons flow back into the matrix without passing through ATP synthase, so the gradient is lost and less ATP is made, though electrons keep flowing.
+!: "Without oxygen, the Krebs cycle still runs." Without oxygen, reduced coenzymes can't be oxidised, so the NAD and FAD the Krebs cycle needs run out and it stops.
+M3@3: Why does the Krebs cycle stop when there is no oxygen? | Reduced coenzymes are not oxidised, so NAD and FAD run out | Oxygen is needed to combine with acetylcoenzyme A | Carbon dioxide can't be removed without oxygen | Oxygen is the enzyme that catalyses the Krebs cycle | With no final electron acceptor, reduced NAD and reduced FAD can't be oxidised.
+SA3@3: Suggest why DNP, which makes the inner mitochondrial membrane leaky to protons, reduces ATP production. | Protons leak back into the matrix without passing through ATP synthase. So the proton gradient is lost. Fewer protons flow through ATP synthase, so less ATP is made. | Leak back without passing through ATP synthase ; Proton gradient is lost ; Less ATP is made
+K: **No oxygen**: no final electron acceptor, so coenzymes stay reduced and the **Krebs cycle** stops. **Cyanide** blocks the chain. **DNP** makes the membrane leaky, so the **proton gradient** is lost.
+EXAM4#biology-u15-205-e1@1: Describe how the electron transfer chain sets up a proton gradient in a mitochondrion. | 4 | Reduced NAD and reduced FAD give electrons to the electron transfer chain. Electrons pass along carriers in the inner mitochondrial membrane, releasing energy. The energy moves protons from the matrix into the intermembrane space. This gives a higher proton concentration in the intermembrane space. | Reduced NAD and reduced FAD give electrons ; Carriers in the inner mitochondrial membrane ; Moves protons from the matrix into the intermembrane space ; Higher proton concentration in the intermembrane space | Saying protons diffuse into the intermembrane space ; Saying the chain is in the matrix |  | Describe means give the steps. One mark for each point.
+EXAM3#biology-u15-205-e2@2: Explain the importance of oxygen in oxidative phosphorylation. | 3 | Oxygen is the final electron acceptor. It combines with electrons and protons to form water. This keeps electrons flowing along the chain, so protons are moved and ATP is made. | Final electron acceptor ; Combines with electrons and protons to form water ; Keeps electrons flowing, so ATP is made | Saying oxygen forms carbon dioxide ; Saying oxygen drives ATP synthase |  | Explain means give reasons. One mark for each point.
+EXAM3#biology-u15-205-e3@3: Explain why cyanide, which blocks a carrier near the end of the electron transfer chain, reduces ATP production. | 3 | Electrons stop flowing along the chain. So protons are no longer moved into the intermembrane space, and the proton gradient is not maintained. Fewer protons flow through ATP synthase, so less ATP is made. | Electrons stop flowing ; Proton gradient is not maintained ; Fewer protons flow through ATP synthase | Saying cyanide destroys ATP ; Saying cyanide blocks glycolysis |  | Explain means give reasons. One mark for each point.
+EV: established | The electron transport chain is a series of electron transporters embedded in the inner mitochondrial membrane that shuttles electrons from NADH and FADH₂ to molecular oxygen; protons are pumped from the matrix to the intermembrane space, establishing a hydrogen ion gradient; hydrogen ions can only pass back through the inner membrane via ATP synthase, and their flow powers ATP synthase to phosphorylate ADP; oxygen is the final electron acceptor and, with protons, forms water; cyanide inhibits cytochrome c oxidase, a component of the chain; dinitrophenol (DNP) makes the inner membrane leaky to protons (OpenStax Biology 2e 7.4).
+EV: established | Without oxygen, NADH can't be oxidised through the chain; fermentation regenerates NAD⁺ so glycolysis can continue, giving 2 ATP per glucose (OpenStax Biology 2e 7.2, 7.5).
+T: Oxidative phosphorylation | Making ATP using energy from electrons passed along the electron transfer chain, with oxygen as the final acceptor
+T: Electron transfer chain | Carrier proteins in a membrane that pass electrons along, releasing energy
+T: Intermembrane space | The space between the inner and outer membranes of a mitochondrion
+T: Chemiosmosis | Making ATP as protons diffuse through ATP synthase down a gradient across a membrane
+T: Final electron acceptor | The molecule that takes electrons from the end of the chain: oxygen, in aerobic respiration
+Q: Where is the electron transfer chain in a mitochondrion? | In the inner mitochondrial membrane.
+Q: Which coenzymes give electrons to the chain? | Reduced NAD and reduced FAD.
+Q: Where are protons moved to? | Into the intermembrane space.
+Q: What do protons pass through to return to the matrix? | ATP synthase.
+Q: What is the final electron acceptor? | Oxygen, which forms water.
+Q: What happens to the Krebs cycle without oxygen? | It stops.
+SUM: Reduced NAD and reduced FAD give electrons to the electron transfer chain in the inner mitochondrial membrane.
+SUM: Energy from the electrons moves protons into the intermembrane space, making a gradient.
+SUM: Protons diffuse back through ATP synthase, which makes ATP: chemiosmosis.
+SUM: Oxygen is the final electron acceptor; without it the chain, Krebs cycle and link reaction stop.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.2 "Respiration" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 7.4 "Oxidative Phosphorylation" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation
+SRC: OpenStax, Biology 2e, section 7.5 "Metabolism without Oxygen" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen
+
+## Required practical 9: the rate of respiration in yeast
+TIER: AI-checked
+S: Yeast cells respire fast enough to change the colour of a dye within minutes. This lesson takes you through AQA's example method, using methylene blue to compare the rate of respiration of yeast at different temperatures, how to control the other variables, and how to turn decolourisation times into rates.
+LV: A level · AS and A level
+O: Explain how methylene blue shows the rate of respiration in yeast
+O: Describe AQA's example method, including the variables that must be controlled
+O: Process decolourisation times into rates and evaluate the results
+REQ: aqa-a-level-biology:3.5.2.RP9 @1,2,3
+PRE: Oxidative phosphorylation
+H: Methylene blue and respiration @1
+HOOK: A drop of blue dye added to a tube of yeast can turn colourless in about two minutes, because the yeast cells are pulling electrons into it.
+P: **Yeast** is a **single-celled fungus**. It can respire **aerobically** and **anaerobically**.
+P: In aerobic respiration, electrons are transferred along the electron transfer chain, and this is linked to making ATP. **Methylene blue** can take up some of these electrons. When methylene blue is **reduced**, it changes from **blue to colourless**. So the faster the yeast respires, the faster the blue colour disappears.
+D: bio-mito-membrane-al
+!: "Methylene blue turns colourless because the yeast uses it up." Methylene blue is not used up; it is reduced by taking up electrons, and reduced methylene blue is colourless.
+M1@1: Why does methylene blue lose its colour when added to respiring yeast? | It is reduced by taking up electrons | It is broken down by yeast enzymes | It is absorbed into the yeast cells | It reacts with the glucose solution | Methylene blue takes up electrons, and reduced methylene blue is colourless.
+SA1@1: Explain how methylene blue can be used to compare rates of respiration in yeast. | In respiration, electrons are transferred along the electron transfer chain. Methylene blue takes up some of these electrons and is reduced. Reduced methylene blue is colourless. The faster the respiration, the faster the blue disappears. | Electrons are transferred ; Methylene blue takes up electrons and is reduced ; Reduced methylene blue is colourless ; Faster respiration, faster the blue disappears
+K: **Yeast**: a **single-celled fungus**. **Methylene blue** takes up electrons and is **reduced**: **blue → colourless**. Faster **respiration** → faster colour loss.
+H: The method @2
+P: In AQA's example, the named variable is **temperature**:
+- Set up a **water bath** at 35 °C, using a glass beaker so you can see the colour change.
+- Shake the yeast and glucose mixture, then put 2 cm³ into each of five test tubes. Stand them in the water bath until they reach 35 °C.
+- Add 2 cm³ of **methylene blue** to tube 1. Shake it for 10 seconds, put it back in the water bath, and start the timer. Don't shake it again.
+- Record the **decolourisation time**: how long it takes for the blue colour to disappear.
+- Repeat with the other four tubes, then repeat the whole method at **other temperatures**.
+D: bio-yeast-methylene-al
+P: To make it a fair test, control the other variables: the same **volumes** of yeast mixture and methylene blue, the same yeast and glucose mixture (shaken so the yeast is evenly spread), the same **shaking**, and a check with a thermometer that the water bath stays at the set temperature.
+P: The yeast must be **fresh and active**. In AQA's trials, freshly bought dried yeast worked, but older stock did not. If the yeast mixture bubbles, the yeast is active.
+!: "You can add the methylene blue as soon as the tubes go into the water bath." Leave them until the contents reach the water bath's temperature, or you won't know the temperature they were at.
+M2@2: Why are the tubes left in the water bath before the methylene blue is added? | So the contents reach the set temperature | So the yeast has time to use up the glucose | So the methylene blue dissolves fully first | So the yeast cells settle to the bottom of each tube | The yeast mixture must be at the temperature being tested before timing starts.
+SA2@2: Describe how you would make sure the only variable that changes is temperature. | Use the same volumes of yeast mixture and methylene blue. Use the same yeast and glucose mixture, shaken each time. Shake each tube for the same time. Check the water bath temperature with a thermometer. | Same volumes ; Same yeast and glucose mixture ; Shake each tube for the same time ; Check the temperature with a thermometer
+K: Water bath at the chosen **temperature**; 2 cm³ yeast mixture; add 2 cm³ **methylene blue**, shake 10 s once; time the **decolourisation time**. Control **volumes**, **shaking** and the yeast mixture; use **fresh** yeast.
+H: Results and evaluation @3
+P: AQA's trials gave these **mean** decolourisation times: **275 s** at 20 °C, **128 s** at 35 °C and **145 s** at 45 °C. Convert each time to a **rate** with **1 ÷ time**:
+- 20 °C: 1 ÷ 275 = 0.00364 s⁻¹ (3.64 × 10⁻³ s⁻¹).
+- 35 °C: 1 ÷ 128 = 0.00781 s⁻¹.
+- 45 °C: 1 ÷ 145 = 0.00690 s⁻¹.
+- So the rate at 35 °C was 0.00781 ÷ 0.00364 = 2.1 times faster than at 20 °C.
+D: bio-yeast-rate-al
+P: The rate rose from 20 °C to 35 °C, then fell at 45 °C. Respiration is controlled by **enzymes**, so a rise in temperature gives more enzyme-substrate complexes, until enzymes start to denature. With only three temperatures, you can't find the exact **optimum**: it could be anywhere between about 35 °C and 45 °C. Finding it would need more temperatures in that range, but AQA notes that finding the optimum is not the aim of this practical.
+P: Other ways to measure the rate: a **respirometer** can measure the rate of respiration, including anaerobic respiration. **Janus green** can be used in place of methylene blue; it turns pink instead of colourless.
+!: "The optimum temperature for yeast respiration is 35 °C." These results only show the rate was higher at 35 °C than at 20 °C or 45 °C; more temperatures would be needed to find the optimum.
+M3@3: A tube decolourised in 160 seconds. What was the rate? | 0.00625 s⁻¹ | 0.0160 s⁻¹ | 160 s⁻¹ | 6.25 s⁻¹ | Rate = 1 ÷ time, so 1 ÷ 160 = 0.00625 per second.
+SA3@3: Suggest how the method could be changed to find the optimum temperature more precisely. | Use more temperatures. Use smaller intervals between about 35 °C and 45 °C. Repeat at each temperature and calculate a mean. | More temperatures ; Smaller intervals between 35 °C and 45 °C ; Repeat and calculate a mean
+K: **Rate = 1 ÷ time**. AQA trial: fastest of the three at **35 °C**. Three temperatures can't fix the **optimum**: use more, closer temperatures, with repeats.
+EXAM4#biology-u15-206-e1@2: Describe how you would use methylene blue to find out how temperature affects how fast yeast respires. | 4 | Put the same volume of yeast and glucose mixture into tubes in a water bath at a set temperature. Add methylene blue and shake once. Time how long the blue colour takes to disappear. Repeat at other temperatures. | Same volume of yeast and glucose mixture in a water bath ; Add methylene blue ; Time how long the blue colour takes to disappear ; Repeat at other temperatures | Saying methylene blue turns green ; Leaving out the water bath |  | Describe means give the steps. One mark for each step.
+EXAM2#biology-u15-206-e2@1: Explain why methylene blue becomes colourless in a tube of respiring yeast. | 2 | Methylene blue takes up electrons from the electron transfer chain. Reduced methylene blue is colourless. | Takes up electrons ; Reduced methylene blue is colourless | Saying methylene blue is oxidised ; Saying the yeast digests it |  | Explain means give reasons. One mark for each point.
+EXAM3#biology-u15-206-e3@3: Calculate how many times faster the rate was at 35 °C than at 20 °C, if the decolourisation times were 128 s and 275 s. Show your working. | 3 | Rate at 20 °C = 1 ÷ 275 = 0.00364 s⁻¹. Rate at 35 °C = 1 ÷ 128 = 0.00781 s⁻¹. 0.00781 ÷ 0.00364 = 2.1 times faster. | 1 ÷ 275 = 0.00364 ; 1 ÷ 128 = 0.00781 ; 2.1 times faster | Dividing the times the wrong way round ; Giving the difference instead of the ratio |  | One mark for each rate, one for the answer.
+EV: established | AQA's example method for required practical 9: yeast is a single-celled fungus that respires aerobically and anaerobically; in aerobic respiration electron transport is linked to ATP synthesis, and methylene blue takes up these electrons and changes from blue to colourless when reduced; set up a glass-beaker water bath at 35 °C; put 2 cm³ yeast and glucose mixture in each of five tubes and let them reach temperature; add 2 cm³ methylene blue, shake 10 s, do not shake again, and time how long the blue takes to disappear; repeat at other temperatures; use fresh, active yeast (stock yeast gave poor results in trials; bubbling shows activity); Janus green, which turns pink, is an alternative indicator; a respirometer can measure anaerobic respiration; finding the optimum temperature is not the aim. Sample mean decolourisation times: 20 °C 275 s, 35 °C 128 s, 45 °C 145 s (AQA A-level Biology practical handbook, required practical 9).
+T: Methylene blue | A blue dye that becomes colourless when it is reduced by taking up electrons
+T: Decolourisation time | The time taken for the blue colour of the indicator to disappear
+T: Respirometer | Apparatus that measures the rate of respiration
+T: Optimum temperature | The temperature at which a process is fastest
+Q: What type of organism is yeast? | A single-celled fungus.
+Q: What colour is reduced methylene blue? | Colourless.
+Q: What is the named variable in AQA's example? | Temperature.
+Q: How do you turn a decolourisation time into a rate? | Rate = 1 ÷ time.
+Q: In AQA's trial, which temperature gave the fastest rate? | 35 °C.
+Q: Why must the yeast be fresh? | Old yeast is not active enough to give results.
+SUM: Methylene blue takes up electrons from respiration and is reduced, turning colourless.
+SUM: Time how long the blue takes to disappear at each temperature, with repeats.
+SUM: Control volumes, shaking and the yeast mixture; use fresh, active yeast.
+SUM: Rate = 1 ÷ time; more temperatures are needed to find the optimum.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.2 "Respiration", required practical 9 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 9 (respiration in yeast) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
+
 ## Plant growth factors, IAA and tropisms
 TIER: AI-checked
 S: Plants cannot walk towards light or water, but they can grow towards them. This lesson explains why responding to the environment helps survival, and how a growth factor called IAA bends shoots and roots.

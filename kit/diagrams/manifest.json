@@ -84154,7 +84154,13 @@
   ],
   "course": "biology",
   "lesson": "Aerobic and anaerobic respiration",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Glycolysis and anaerobic respiration"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -84167,6 +84173,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Glycolysis and anaerobic respiration",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -110026,6 +110037,16 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "The light-dependent reaction"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Glycolysis and anaerobic respiration"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Oxidative phosphorylation"
    }
   ],
   "renderer": "structures",
@@ -110043,6 +110064,16 @@
    },
    {
     "name": "also placed in biology: The light-dependent reaction",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: Glycolysis and anaerobic respiration",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: Oxidative phosphorylation",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
    },
@@ -114346,6 +114377,608 @@
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-glycolysis-al": {
+  "title": "Glycolysis",
+  "caption": "Glycolysis happens in the cytoplasm and does not need oxygen. Glucose is phosphorylated, using 2 ATP, to glucose phosphate, which splits into two molecules of triose phosphate. Each triose phosphate is oxidised to pyruvate, making ATP and reduced NAD. Per glucose: 4 ATP made, 2 used, so a net gain of 2 ATP and 2 reduced NAD.",
+  "alt": "Four numbered panels: a row of six orange circles; the same row with a yellow phosphate dot at each end and the words uses 2 ATP; two rows of three orange circles each with a phosphate; two rows of three blue circles with the labels plus 4 ATP, plus 2 reduced NAD and net 2 ATP.",
+  "description": [
+   "Glucose: 6 carbons.",
+   "Phosphorylated to glucose phosphate, using ATP.",
+   "Split into two triose phosphates.",
+   "Each oxidised to pyruvate: net 2 ATP and 2 reduced NAD per glucose."
+  ],
+  "course": "biology",
+  "lesson": "Glycolysis and anaerobic respiration",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Glycolysis and anaerobic respiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_glycolysisAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-anaerobic-al": {
+  "title": "Anaerobic respiration regenerates NAD",
+  "caption": "Without oxygen, reduced NAD can't be oxidised in the mitochondria. Instead it passes its hydrogen to pyruvate: in animals pyruvate becomes lactate, and in yeast it loses carbon dioxide and the product becomes ethanol. Either way, oxidised NAD is regenerated and used again in glycolysis, so a little ATP can still be made.",
+  "alt": "A wide panel of three blue circles marked pyruvate and the words reduced NAD to NAD, linked to three panels below: three pink circles marked lactate; two purple circles and a grey circle marked ethanol and carbon dioxide; a green curved arrow marked NAD reused.",
+  "description": [
+   "Pyruvate and reduced NAD from glycolysis.",
+   "Animals: pyruvate is reduced to lactate.",
+   "Yeast: ethanol and carbon dioxide.",
+   "Oxidised NAD goes back to glycolysis."
+  ],
+  "course": "biology",
+  "lesson": "Glycolysis and anaerobic respiration",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Glycolysis and anaerobic respiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_anaerobicAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every panel is linked to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-link-reaction-al": {
+  "title": "The link reaction",
+  "caption": "In aerobic respiration, pyruvate from glycolysis enters the mitochondrial matrix by active transport. There it is oxidised to acetate, which releases carbon dioxide and produces reduced NAD. Acetate then combines with coenzyme A to form acetylcoenzyme A, which carries it into the Krebs cycle.",
+  "alt": "Three numbered panels: three blue circles crossing an orange membrane into the matrix, with the word ATP; two blue circles beside a grey circle marked carbon dioxide, with the words reduced NAD; two blue circles joined to a purple box marked CoA.",
+  "description": [
+   "Pyruvate enters the matrix by active transport.",
+   "Oxidised to acetate: carbon dioxide and reduced NAD.",
+   "Acetate + coenzyme A → acetylcoenzyme A."
+  ],
+  "course": "biology",
+  "lesson": "The link reaction and the Krebs cycle",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The link reaction and the Krebs cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_linkReactionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-krebs-al": {
+  "title": "The Krebs cycle",
+  "caption": "Acetylcoenzyme A reacts with a 4-carbon molecule, releasing coenzyme A and forming a 6-carbon molecule. In a series of oxidation-reduction reactions, the 6-carbon molecule loses two carbon dioxide molecules and the 4-carbon molecule is regenerated. Each turn makes reduced coenzymes (three reduced NAD and one reduced FAD) and one ATP by substrate-level phosphorylation.",
+  "alt": "A cycle of four panels: two blue circles joining four pink circles, with the words CoA released; six pink circles; two grey circles marked 2 CO₂ with the words ATP, reduced NAD and reduced FAD; four pink circles marked regenerated, with an arrow back to the first panel.",
+  "description": [
+   "Acetylcoenzyme A + a 4-carbon molecule → a 6-carbon molecule.",
+   "Oxidation-reduction reactions remove carbon dioxide.",
+   "Reduced NAD, reduced FAD and ATP are made.",
+   "The 4-carbon molecule is regenerated."
+  ],
+  "course": "biology",
+  "lesson": "The link reaction and the Krebs cycle",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The link reaction and the Krebs cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_krebsCycleAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the cycle returns to its start",
+    "ok": true,
+    "detail": "closesLoop"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-resp-substrates-al": {
+  "title": "Other respiratory substrates",
+  "caption": "Glucose isn't the only respiratory substrate. Triglycerides are hydrolysed to glycerol, which enters glycolysis, and fatty acids, which are broken down into 2-carbon acetyl units that join coenzyme A. Amino acids have their amino group removed, and their carbon skeletons can then enter the Krebs cycle.",
+  "alt": "A wide panel of two blue circles joined to a purple box marked CoA, linked to two panels below: a yellow oval with three lines, marked glycerol and fatty acids; three green circles with the label minus NH₂.",
+  "description": [
+   "Several substrates feed into the Krebs cycle.",
+   "Lipids: glycerol and fatty acids.",
+   "Amino acids: after the amino group is removed."
+  ],
+  "course": "biology",
+  "lesson": "The link reaction and the Krebs cycle",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The link reaction and the Krebs cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_substratesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every panel is linked to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mito-membrane-al": {
+  "title": "Oxidative phosphorylation on the inner mitochondrial membrane",
+  "caption": "Reduced NAD and reduced FAD give up electrons to the electron transfer chain in the inner mitochondrial membrane. As electrons pass along the carriers, the energy released moves protons from the matrix into the intermembrane space. Protons diffuse back into the matrix through ATP synthase, which makes ATP from ADP and Pi: chemiosmosis. At the end of the chain, oxygen accepts the electrons and combines with protons to form water.",
+  "alt": "A horizontal membrane between the matrix above and the intermembrane space below. From left: reduced NAD giving electrons to purple carriers; red arrows carrying H⁺ down across the membrane; oxygen joining electrons and H⁺ to form water; an orange ATP synthase with a red arrow carrying H⁺ up and ADP + Pi becoming ATP. Red dots of H⁺ crowd the intermembrane space.",
+  "description": [
+   "Reduced NAD and reduced FAD give electrons to the chain.",
+   "Energy from the electrons moves protons into the intermembrane space.",
+   "Oxygen is the final electron acceptor, forming water.",
+   "Protons diffuse back through ATP synthase, which makes ATP."
+  ],
+  "course": "biology",
+  "lesson": "Oxidative phosphorylation",
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 9: the rate of respiration in yeast"
+   }
+  ],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Oxidative phosphorylation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 9: the rate of respiration in yeast",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"mitoMembraneAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the electron transfer chain moves protons into the intermembrane space",
+    "ok": true,
+    "detail": "protonsPumpedOut"
+   },
+   {
+    "name": "protons return through ATP synthase",
+    "ok": true,
+    "detail": "protonsReturnThroughSynthase"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-resp-stages-al": {
+  "title": "The four stages of aerobic respiration",
+  "caption": "Glycolysis happens in the cytoplasm. The link reaction and the Krebs cycle happen in the mitochondrial matrix, and produce carbon dioxide and reduced coenzymes. Oxidative phosphorylation happens on the inner mitochondrial membrane, where the reduced coenzymes give up their electrons and most of the ATP is made.",
+  "alt": "Four numbered panels: six orange circles; two blue circles joined to a purple CoA box; two grey circles marked carbon dioxide with ATP, reduced NAD and reduced FAD; an orange membrane with purple carriers, an orange box and H⁺.",
+  "description": [
+   "Glycolysis: cytoplasm.",
+   "Link reaction: matrix.",
+   "Krebs cycle: matrix.",
+   "Oxidative phosphorylation: inner mitochondrial membrane."
+  ],
+  "course": "biology",
+  "lesson": "Oxidative phosphorylation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Oxidative phosphorylation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_respStagesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-yeast-methylene-al": {
+  "title": "Measuring respiration in yeast with methylene blue",
+  "caption": "AQA's example method: warm tubes of yeast and glucose mixture in a water bath; add methylene blue to one tube, shake it once for 10 seconds, and time how long the blue colour takes to disappear as the methylene blue is reduced; repeat with the other tubes, then at other temperatures.",
+  "alt": "Four numbered panels: four test tubes of pale yellow yeast suspension standing in a blue water bath labelled 35 °C; a blue tube with methylene blue being added and the words shake 10 s; a blue tube with an arrow to a pale yellow tube and the words time it; three coloured beakers labelled 20, 35 and 45 °C.",
+  "description": [
+   "Warm the yeast and glucose mixture in a water bath.",
+   "Add methylene blue and shake once for 10 seconds.",
+   "Time how long the blue takes to disappear.",
+   "Repeat at other temperatures."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 9: the rate of respiration in yeast",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 9: the rate of respiration in yeast"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_yeastMethyleneAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-yeast-rate-al": {
+  "title": "Temperature and the rate of respiration in yeast (AQA trial data)",
+  "caption": "AQA's sample results, converted to rates. Mean decolourisation times were 275 s at 20 °C, 128 s at 35 °C and 145 s at 45 °C, so the rates (1 ÷ time) were about 3.6, 7.8 and 6.9 × 10⁻³ s⁻¹. The rate rose from 20 °C to 35 °C, then fell at 45 °C. Three temperatures can't pin down the optimum: it may lie anywhere between about 35 °C and 45 °C.",
+  "alt": "A graph of rate of respiration, as 1 ÷ time in units of 10⁻³ per second, against temperature from 15 to 50 °C. Three points, joined by straight lines: about 3.6 at 20 °C, about 7.8 at 35 °C and about 6.9 at 45 °C.",
+  "description": [
+   "20 °C: 275 s, rate about 3.6 × 10⁻³ s⁻¹.",
+   "35 °C: 128 s, rate about 7.8 × 10⁻³ s⁻¹.",
+   "45 °C: 145 s, rate about 6.9 × 10⁻³ s⁻¹.",
+   "Rate = 1 ÷ mean decolourisation time."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 9: the rate of respiration in yeast",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 9: the rate of respiration in yeast"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "20 °C: 1 ÷ 275 s ≈ 3.6 × 10⁻³ s⁻¹",
+    "ok": true,
+    "detail": "y(20) = 3.64"
+   },
+   {
+    "name": "35 °C: 1 ÷ 128 s ≈ 7.8 × 10⁻³ s⁻¹",
+    "ok": true,
+    "detail": "y(35) = 7.81"
+   },
+   {
+    "name": "45 °C: 1 ÷ 145 s ≈ 6.9 × 10⁻³ s⁻¹",
+    "ok": true,
+    "detail": "y(45) = 6.9"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  }

@@ -1,0 +1,30 @@
+{
+ "id": "bio-anaerobic-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Glycolysis and anaerobic respiration",
+ "title": "Anaerobic respiration regenerates NAD",
+ "caption": "Without oxygen, reduced NAD can't be oxidised in the mitochondria. Instead it passes its hydrogen to pyruvate: in animals pyruvate becomes lactate, and in yeast it loses carbon dioxide and the product becomes ethanol. Either way, oxidised NAD is regenerated and used again in glycolysis, so a little ATP can still be made.",
+ "alt": "A wide panel of three blue circles marked pyruvate and the words reduced NAD to NAD, linked to three panels below: three pink circles marked lactate; two purple circles and a grey circle marked ethanol and carbon dioxide; a green curved arrow marked NAD reused.",
+ "description": [
+  "Pyruvate and reduced NAD from glycolysis.",
+  "Animals: pyruvate is reduced to lactate.",
+  "Yeast: ethanol and carbon dioxide.",
+  "Oxidised NAD goes back to glycolysis."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_anaerobicAL",
+ "labels": [
+  "pyruvate and reduced NAD",
+  "lactate",
+  "ethanol",
+  "oxidised NAD"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every panel is linked to the top one"
+  }
+ ]
+}

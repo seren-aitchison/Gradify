@@ -66,7 +66,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 
 
-498 of 593 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+498 of 597 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -221,13 +221,13 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.5.1.d | Photosynthesis | skill | 38 | Awaiting verification | undefined | u15-200 |
 | 3.5.1.RP7 | Photosynthesis | practical | 39 | Awaiting verification | undefined | u15-201 |
 | 3.5.1.RP8 | Photosynthesis | practical | 39 | Awaiting verification | undefined | u15-202 |
-| 3.5.2.a | Respiration | content | 40 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.2.b | Respiration | content | 40 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.2.c | Respiration | content | 40 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.2.d | Respiration | content | 40 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.2.e | Respiration | content | 40 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.2.f | Respiration | content | 40 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.2.RP9 | Respiration | practical | 40 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.2.a | Respiration | content | 40 | Awaiting verification | undefined | u15-203 |
+| 3.5.2.b | Respiration | content | 40 | Awaiting verification | undefined | u15-203 |
+| 3.5.2.c | Respiration | content | 40 | Awaiting verification | undefined | u15-203 |
+| 3.5.2.d | Respiration | content | 40 | Awaiting verification | undefined | u15-203 |
+| 3.5.2.e | Respiration | content | 40 | Awaiting verification | undefined | u15-204 |
+| 3.5.2.f | Respiration | content | 40 | Awaiting verification | undefined | u15-204, u15-205 |
+| 3.5.2.RP9 | Respiration | practical | 40 | Awaiting verification | undefined | u15-206 |
 | 3.5.3.a | Energy and ecosystems | content | 41 | Awaiting verification | likely gap | none (nearest –) |
 | 3.5.3.b | Energy and ecosystems | content | 41 | Awaiting verification | likely gap | none (nearest –) |
 | 3.5.3.c | Energy and ecosystems | content | 41 | Awaiting verification | likely gap | none (nearest –) |
