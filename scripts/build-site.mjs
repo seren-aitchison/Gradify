@@ -30,7 +30,7 @@ export const PUBLISH = {
   folders: ["assets", "kit", "sitemaps",
     // search pages written by scripts/build-seo.mjs (SEO_FOLDERS there)
     "tools", "guides", "compare", "glossary", "templates", "topics", "study-plan", "pdf-to-flashcards", "lecture-notes-to-mind-map", "notes-to-cheat-sheet",
-    "checklists", "vs", "questions", "exam-traps", "exam-boards", "exam-prep", "subjects", "revision", "library", "changelog", "youtube-to-flashcards", "notes-to-study-chant", "notes-to-flashcards", "powerpoint-to-flashcards", "study-guide-maker", "what-is-a-good-gpa", "how-to-take-notes", "harvard-referencing", "gcse", "a-level", ".well-known", "terms", "research", "lessons", "features"],
+    "checklists", "vs", "questions", "exam-traps", "exam-boards", "exam-prep", "subjects", "revision", "library", "changelog", "youtube-to-flashcards", "notes-to-study-chant", "notes-to-flashcards", "powerpoint-to-flashcards", "study-guide-maker", "what-is-a-good-gpa", "how-to-take-notes", "harvard-referencing", "gcse", "a-level", "set-texts", "poems", ".well-known", "terms", "research", "lessons", "features"],
   subsite: /^[a-z]+gradify$/,
 };
 

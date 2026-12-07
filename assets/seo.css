@@ -783,3 +783,15 @@ main.seo .lesson-page .lesson-notes :is(.ll-callbox, .ll-bigidea) > .ll-hasmini 
 .eq-words { font-size: 15px; }
 .eq-tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .eq-tags span { font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; border: 1px solid currentColor; }
+
+/* quotes and poems (scripts/seo/ws7.mjs) */
+.quote-list { list-style: none; margin: 8px 0 24px; padding: 0; display: grid; gap: 12px; }
+.quote { border-left: 3px solid currentColor; padding: 2px 0 2px 14px; }
+.quote blockquote { margin: 0; }
+.quote blockquote p { font-size: 18px; font-weight: 600; margin: 0 0 4px; }
+.quote p { margin: 0 0 4px; }
+.poem { font-family: Georgia, "Times New Roman", serif; font-size: 18px; line-height: 1.6; margin: 12px 0 24px; }
+.poem .pl { display: block; position: relative; padding-left: 2.2em; }
+.poem .pn { position: absolute; left: 0; width: 1.6em; text-align: right; font: 12px/2.4 system-ui, sans-serif; opacity: .7; }
+.poem .pnote { display: block; font: 14px/1.5 system-ui, sans-serif; margin: 2px 0 8px; padding: 6px 10px; border-radius: 8px; border: 1px solid rgba(127,127,127,.35); }
+.poem .pgap { display: block; height: .8em; }
