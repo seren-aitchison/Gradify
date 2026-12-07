@@ -1,0 +1,28 @@
+{
+ "id": "bio-biomass-measure-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Biomass and primary production",
+ "title": "Measuring biomass and its energy store",
+ "caption": "Biomass can be measured as dry mass per given area: collect the organisms from a known area and dry them in an oven until the mass stops changing, so all the water has gone. The chemical energy store in the dry biomass can then be estimated by calorimetry: burn a sample and measure the temperature rise of a known volume of water.",
+ "alt": "Three numbered panels: plants in a square marked known area; a grey oven with a brown tray and the words to constant mass; a beaker of water with a thermometer above a flame and the words temperature rise.",
+ "description": [
+  "Sample a known area.",
+  "Dry to constant mass: dry mass per area.",
+  "Calorimetry: burn a sample and measure the temperature rise."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_biomassMeasureAL",
+ "labels": [
+  "sample",
+  "dry mass",
+  "calorimetry"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

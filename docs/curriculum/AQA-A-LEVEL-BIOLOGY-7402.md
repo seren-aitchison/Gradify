@@ -66,7 +66,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 
 
-498 of 597 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+498 of 601 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -228,17 +228,17 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.5.2.e | Respiration | content | 40 | Awaiting verification | undefined | u15-204 |
 | 3.5.2.f | Respiration | content | 40 | Awaiting verification | undefined | u15-204, u15-205 |
 | 3.5.2.RP9 | Respiration | practical | 40 | Awaiting verification | undefined | u15-206 |
-| 3.5.3.a | Energy and ecosystems | content | 41 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.3.b | Energy and ecosystems | content | 41 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.3.c | Energy and ecosystems | content | 41 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.3.d | Energy and ecosystems | content | 41 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.3.e | Energy and ecosystems | content | 41 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.3.f | Energy and ecosystems | content | 41 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.3.g | Energy and ecosystems | skill | 41 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.4.a | Nutrient cycles | content | 42 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.4.b | Nutrient cycles | content | 42 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.4.c | Nutrient cycles | content | 42 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.4.d | Nutrient cycles | content | 42 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.3.a | Energy and ecosystems | content | 41 | Awaiting verification | undefined | u15-207 |
+| 3.5.3.b | Energy and ecosystems | content | 41 | Awaiting verification | undefined | u15-207 |
+| 3.5.3.c | Energy and ecosystems | content | 41 | Awaiting verification | undefined | u15-207 |
+| 3.5.3.d | Energy and ecosystems | content | 41 | Awaiting verification | undefined | u15-207 |
+| 3.5.3.e | Energy and ecosystems | content | 41 | Awaiting verification | undefined | u15-208 |
+| 3.5.3.f | Energy and ecosystems | content | 41 | Awaiting verification | undefined | u15-207 |
+| 3.5.3.g | Energy and ecosystems | skill | 41 | Awaiting verification | undefined | u15-208 |
+| 3.5.4.a | Nutrient cycles | content | 42 | Awaiting verification | undefined | u15-209 |
+| 3.5.4.b | Nutrient cycles | content | 42 | Awaiting verification | undefined | u15-209 |
+| 3.5.4.c | Nutrient cycles | content | 42 | Awaiting verification | undefined | u15-210 |
+| 3.5.4.d | Nutrient cycles | content | 42 | Awaiting verification | undefined | u15-210 |
 | 3.6.1.1.a | Survival and response | content | 43 | Awaiting verification | undefined | u15-137 |
 | 3.6.1.1.b | Survival and response | content | 43 | Awaiting verification | undefined | u15-137 |
 | 3.6.1.1.c | Survival and response | content | 43 | Awaiting verification | undefined | u15-138 |

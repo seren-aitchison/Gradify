@@ -42093,7 +42093,13 @@
   ],
   "course": "biology",
   "lesson": "Energy flow",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Biomass and primary production"
+   }
+  ],
   "renderer": "pyramid",
   "status": "validated",
   "review": null,
@@ -42106,6 +42112,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Biomass and primary production",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -43283,7 +43294,18 @@
   ],
   "course": "biology",
   "lesson": "Nitrogen cycle",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Nutrient cycles and microorganisms"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Fertilisers, leaching and eutrophication"
+   }
+  ],
   "renderer": "biocycle",
   "status": "validated",
   "review": null,
@@ -43296,6 +43318,16 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Nutrient cycles and microorganisms",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: Fertilisers, leaching and eutrophication",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -95753,7 +95785,13 @@
   ],
   "course": "biology",
   "lesson": "Decomposition",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Fertilisers, leaching and eutrophication"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -95766,6 +95804,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Fertilisers, leaching and eutrophication",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -96651,7 +96694,13 @@
   ],
   "course": "biology",
   "lesson": "Pyramids of biomass",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Secondary production and farming practices"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -96664,6 +96713,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Secondary production and farming practices",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -96857,7 +96911,13 @@
   ],
   "course": "biology",
   "lesson": "Trophic levels",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Nutrient cycles and microorganisms"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -96870,6 +96930,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Nutrient cycles and microorganisms",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -96990,7 +97055,13 @@
   ],
   "course": "biology",
   "lesson": "Farming and fisheries",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Secondary production and farming practices"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -97003,6 +97074,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Secondary production and farming practices",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -97677,7 +97753,13 @@
   ],
   "course": "biology",
   "lesson": "Farming and fisheries",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Secondary production and farming practices"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -97690,6 +97772,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Secondary production and farming practices",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -114979,6 +115066,408 @@
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-biomass-measure-al": {
+  "title": "Measuring biomass and its energy store",
+  "caption": "Biomass can be measured as dry mass per given area: collect the organisms from a known area and dry them in an oven until the mass stops changing, so all the water has gone. The chemical energy store in the dry biomass can then be estimated by calorimetry: burn a sample and measure the temperature rise of a known volume of water.",
+  "alt": "Three numbered panels: plants in a square marked known area; a grey oven with a brown tray and the words to constant mass; a beaker of water with a thermometer above a flame and the words temperature rise.",
+  "description": [
+   "Sample a known area.",
+   "Dry to constant mass: dry mass per area.",
+   "Calorimetry: burn a sample and measure the temperature rise."
+  ],
+  "course": "biology",
+  "lesson": "Biomass and primary production",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Biomass and primary production"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_biomassMeasureAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-primary-production-al": {
+  "title": "Gross and net primary production",
+  "caption": "Plants store chemical energy in their biomass by photosynthesis: gross primary production (GPP). Some of this is lost to the environment as heat from respiration (R). What remains is net primary production: NPP = GPP − R. NPP is available for the plant's growth and reproduction, and to other trophic levels such as herbivores and decomposers.",
+  "alt": "Four numbered panels: the sun shining on a plant; a plant giving off red wavy heat lines; a larger plant marked new biomass; a plant with an arrow to a brown herbivore.",
+  "description": [
+   "GPP: chemical energy stored by photosynthesis.",
+   "Respiratory losses (R) as heat.",
+   "NPP = GPP − R.",
+   "NPP is available for growth, reproduction and other trophic levels."
+  ],
+  "course": "biology",
+  "lesson": "Biomass and primary production",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Biomass and primary production"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_primaryProductionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-consumer-production-al": {
+  "title": "Net production of consumers",
+  "caption": "The net production of a consumer is the chemical energy left for growth after losses: N = I − (F + R). I is the chemical energy store in the food ingested; F is the energy lost in faeces and urine; R is the energy lost as heat from respiration.",
+  "alt": "Four numbered panels: a brown animal shape eating a plant, marked I; the animal with brown droppings, marked F; the animal giving off red wavy heat lines, marked R; a larger animal shape with the equation N = I − (F + R).",
+  "description": [
+   "I: energy in the food ingested.",
+   "F: lost in faeces and urine.",
+   "R: lost as heat in respiration.",
+   "N = I − (F + R)."
+  ],
+  "course": "biology",
+  "lesson": "Secondary production and farming practices",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Secondary production and farming practices"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_consumerProductionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-phosphorus-cycle-al": {
+  "title": "The phosphorus cycle",
+  "caption": "Weathering of rocks releases phosphate ions into the soil and water. Plants absorb them and use them to make molecules such as DNA, ATP and phospholipids. Animals get phosphate by eating plants or other animals, and some is lost in excretion. Saprobionts decompose dead organisms and waste, returning phosphate ions to the soil. Over very long times, phosphate in ocean sediments forms new rock.",
+  "alt": "A cycle of four panels: grey rock with orange phosphate dots above it; a plant with an arrow of phosphate dots into its roots; a brown animal eating a plant, with droppings; brown dead matter with grey fungal threads and orange phosphate dots, with an arrow back to the first panel.",
+  "description": [
+   "Weathering releases phosphate ions.",
+   "Plants absorb phosphate ions.",
+   "Animals eat plants; some phosphate is excreted.",
+   "Saprobionts release phosphate ions from dead matter."
+  ],
+  "course": "biology",
+  "lesson": "Nutrient cycles and microorganisms",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Nutrient cycles and microorganisms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_phosphorusCycleAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the cycle returns to its start",
+    "ok": true,
+    "detail": "closesLoop"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mycorrhizae-al": {
+  "title": "Mycorrhizae",
+  "caption": "Mycorrhizae are associations between fungi and plant roots. The thin fungal hyphae spread far into the soil, increasing the surface area for absorption, so the plant takes up more water and inorganic ions, especially phosphate. In return the fungus obtains sugars from the plant, so both benefit.",
+  "alt": "A wide panel of a brown branching root with fine grey threads spreading out, linked to three panels below: the root and threads with the words more surface; the root and threads with a blue arrow of water and orange ion dots; a plant with an orange arrow of sugars to grey threads.",
+  "description": [
+   "Mycorrhizae: fungi associated with plant roots.",
+   "Hyphae increase the surface area for absorption.",
+   "More water and inorganic ions, especially phosphate, are taken up.",
+   "The fungus obtains sugars from the plant."
+  ],
+  "course": "biology",
+  "lesson": "Nutrient cycles and microorganisms",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Nutrient cycles and microorganisms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_mycorrhizaeAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every panel is linked to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-eutrophication-al": {
+  "title": "Eutrophication",
+  "caption": "Rain leaches soluble nitrates and phosphates from fields into rivers and lakes. Algae grow quickly into an algal bloom that blocks light, so plants below the surface can't photosynthesise and die. Saprobiotic bacteria decompose the dead matter and respire aerobically, using up dissolved oxygen, so fish and other animals die.",
+  "alt": "Five numbered panels: a brown field slope with blue nitrate dots running into a blue lake; a lake with a green layer of algae on top under the sun; the lake with green algae and brown dead plant stems, with the word shaded; the lake with brown dead matter and grey bacteria dots, with the words O₂ used; the lake with a fish and the words less O₂.",
+  "description": [
+   "Leaching: nitrates and phosphates wash into water.",
+   "Algal bloom blocks light.",
+   "Plants below can't photosynthesise and die.",
+   "Saprobionts decompose them and respire aerobically.",
+   "Dissolved oxygen falls, so fish die."
+  ],
+  "course": "biology",
+  "lesson": "Fertilisers, leaching and eutrophication",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Fertilisers, leaching and eutrophication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_eutrophicationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  }

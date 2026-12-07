@@ -26,5 +26,12 @@
    "id": "tenPercent",
    "text": "about 10%"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Secondary production and farming practices"
+  }
  ]
 }

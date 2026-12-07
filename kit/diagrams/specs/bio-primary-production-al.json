@@ -1,0 +1,30 @@
+{
+ "id": "bio-primary-production-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Biomass and primary production",
+ "title": "Gross and net primary production",
+ "caption": "Plants store chemical energy in their biomass by photosynthesis: gross primary production (GPP). Some of this is lost to the environment as heat from respiration (R). What remains is net primary production: NPP = GPP − R. NPP is available for the plant's growth and reproduction, and to other trophic levels such as herbivores and decomposers.",
+ "alt": "Four numbered panels: the sun shining on a plant; a plant giving off red wavy heat lines; a larger plant marked new biomass; a plant with an arrow to a brown herbivore.",
+ "description": [
+  "GPP: chemical energy stored by photosynthesis.",
+  "Respiratory losses (R) as heat.",
+  "NPP = GPP − R.",
+  "NPP is available for growth, reproduction and other trophic levels."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_primaryProductionAL",
+ "labels": [
+  "gross primary production",
+  "respiratory losses",
+  "net primary production",
+  "other trophic levels"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

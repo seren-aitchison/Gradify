@@ -1235,5 +1235,57 @@ Object.assign(ICON, {
 Object.assign(D, {
   yeastMethyleneAL: ["steps", [["water bath", "Warm tubes of yeast and glucose to the chosen temperature.", "tubesInBath", "same temperature"], ["methylene blue", "Add methylene blue, shake for 10 seconds once, and start the timer.", "addMethylene", "shake once"], ["decolourisation time", "Time how long the blue takes to disappear.", "decolourise", "blue to colourless"], ["other temperatures", "Repeat at other temperatures, with repeats at each.", "otherTemps", "repeat"]]],
 });
+// ------------------------------------------------------------------ A-level 3.5.3: energy and ecosystems
+const ecoPlant = (x = 0, y = 0, k = 1) => G(x, y, L(0, 20 * k, 0, -10 * k, LEAF, 2) + E(-9 * k, -8 * k, 9 * k, 5 * k, { fill: LEAF, op: 0.6, stroke: C.ink, w: 0.8 }) + E(9 * k, -14 * k, 9 * k, 5 * k, { fill: LEAF, op: 0.6, stroke: C.ink, w: 0.8 }) + E(0, -22 * k, 6 * k, 8 * k, { fill: LEAF, op: 0.6, stroke: C.ink, w: 0.8 }));
+const ecoSun = (x, y) => E(x, y, 8, 8, { fill: YELLOW, op: 0.9 }) + [0, 1, 2, 3, 4, 5, 6, 7].map((i) => { const a = i * Math.PI / 4; return L(x + 11 * Math.cos(a), y + 11 * Math.sin(a), x + 15 * Math.cos(a), y + 15 * Math.sin(a), YELLOW, 1.4); }).join("");
+const ecoFlame = (x, y) => P(`M${x} ${y - 14} Q${x + 10} ${y - 2} ${x + 5} ${y + 6} Q${x} ${y + 10} ${x - 5} ${y + 6} Q${x - 10} ${y - 2} ${x} ${y - 14} Z`, { fill: ORANGE, op: 0.7, stroke: RED, w: 1 });
+Object.assign(ICON, {
+  quadratSample: () => R(-30, -20, 60, 40, { fill: LEAF, op: 0.12, stroke: C.ink, w: 1.4 }) + ecoPlant(-14, 0, 0.8) + ecoPlant(4, 2, 0.7) + ecoPlant(18, -2, 0.75),
+  ovenDry: () => R(-30, -24, 60, 46, { fill: GREY, op: 0.25, stroke: C.ink, w: 1.4 }) + R(-20, -4, 40, 6, { fill: BROWN, op: 0.5 }) + TX(0, -12, "oven", 7, C.ink),
+  calorimeterIcon: () => R(-16, -26, 32, 30, { fill: BLUE, op: 0.15, stroke: C.ink, w: 1.3 }) + L(10, -36, 10, -6, C.ink, 1.5) + ecoFlame(0, 22) + TX(32, -24, "°C", 7, RED),
+  gppTop: () => ecoSun(-34, -14) + AR(-20, -6, -6, 2, YELLOW, 1.6) + ecoPlant(10, 4, 1),
+  respLoss: () => ecoPlant(-14, 4, 0.9) + P("M8 -10 Q14 -18 10 -26 M16 -8 Q22 -16 18 -24", { stroke: RED, w: 1.4 }) + TX(30, -2, "heat", 7, RED),
+  nppIcon: () => ecoPlant(0, 4, 1.1) + TX(0, 38, "new biomass", 7, LEAF),
+  nppUses: () => ecoPlant(-24, 4, 0.8) + AR(-10, 0, 4, 0, C.ink, 1.2) + E(18, 0, 10, 7, { fill: BROWN, op: 0.4, stroke: C.ink, w: 1 }) + TX(18, 22, "herbivore", 7, C.ink),
+  ingested: () => E(0, -2, 16, 10, { fill: BROWN, op: 0.4, stroke: C.ink, w: 1.2 }) + ecoPlant(-30, 0, 0.6) + AR(-22, 0, -16, 0, C.ink, 1.2) + TX(0, 26, "I", 10, C.ink),
+  faecesLoss: () => E(-10, -6, 16, 10, { fill: BROWN, op: 0.4, stroke: C.ink, w: 1.2 }) + E(18, 10, 5, 4, { fill: BROWN, op: 0.8 }) + E(26, 12, 4, 3, { fill: BROWN, op: 0.8 }) + TX(0, 30, "F", 10, C.ink),
+  respR: () => E(-6, 0, 16, 10, { fill: BROWN, op: 0.4, stroke: C.ink, w: 1.2 }) + P("M14 -10 Q20 -18 16 -26 M22 -8 Q28 -16 24 -24", { stroke: RED, w: 1.4 }) + TX(0, 30, "R", 10, C.ink),
+  netN: () => E(0, -2, 22, 14, { fill: BROWN, op: 0.5, stroke: C.ink, w: 1.2 }) + TX(0, 30, "N = I − (F + R)", 8, C.ink),
+});
+Object.assign(D, {
+  biomassMeasureAL: ["steps", [["sample", "Collect the plants from a known area.", "quadratSample", "collect"], ["dry mass", "Dry them in an oven until the mass stops changing.", "ovenDry", "constant mass"], ["calorimetry", "Burn a dried sample; the temperature rise of the water gives the energy released.", "calorimeterIcon", "chemical energy store"]]],
+  primaryProductionAL: ["steps", [["gross primary production", "The chemical energy store in the plant biomass made by photosynthesis.", "gppTop", "GPP"], ["respiratory losses", "Some is lost to the environment as heat from respiration.", "respLoss", "R"], ["net primary production", "What remains: NPP = GPP − R.", "nppIcon", "NPP"], ["other trophic levels", "NPP is available for the plant's growth and reproduction, and to herbivores and decomposers.", "nppUses", "and growth"]]],
+  consumerProductionAL: ["steps", [["ingested", "Chemical energy store in the food eaten: I.", "ingested", "I"], ["faeces and urine", "Lost in faeces and urine: F.", "faecesLoss", "F"], ["respiratory losses", "Lost as heat from respiration: R.", "respR", "R"], ["net production", "What is left for growth: N = I − (F + R).", "netN", "N"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5.4: nutrient cycles
+const ions = (x, y, lab = "PO₄³⁻", col = ORANGE) => dots([[x - 10, y], [x, y - 6], [x + 10, y + 2], [x + 4, y + 8]], 3, col, 0.85) + TX(x + 30, y + 4, lab, 7, col);
+const rootHyphae = (x = 0, y = 0) => G(x, y, P("M0 -24 L0 18 M0 0 L-14 14 M0 6 L12 18", { stroke: BROWN, w: 3 }) + P("M-14 14 Q-26 10 -34 18 M-14 14 Q-20 24 -30 28 M12 18 Q22 12 34 16 M12 18 Q18 28 30 30 M0 18 Q4 28 -2 34", { stroke: GREY, w: 1 }));
+Object.assign(ICON, {
+  rockWeather: () => P("M-30 14 L-20 -6 L-4 -12 L10 -2 L24 -8 L32 14 Z", { fill: GREY, op: 0.5, stroke: C.ink, w: 1.2 }) + ions(18, -26),
+  plantUptake: () => ecoPlant(-10, 0, 1) + ions(22, 16) + AR(14, 14, 0, 12, ORANGE, 1.2),
+  animalEats: () => E(0, -2, 20, 12, { fill: BROWN, op: 0.4, stroke: C.ink, w: 1.2 }) + ecoPlant(-34, 2, 0.6) + E(26, 16, 4, 3, { fill: BROWN, op: 0.8 }) + TX(0, 28, "excretion", 7, C.ink),
+  saprobRelease: () => P("M-26 10 Q-10 -4 10 8 Q20 14 28 6", { fill: BROWN, op: 0.3, stroke: BROWN, w: 1.4 }) + P("M-10 4 Q-14 -10 -8 -16 M2 6 Q6 -8 12 -12", { stroke: GREY, w: 1 }) + ions(18, -20),
+  mycoTop: () => rootHyphae(0, -4),
+  hyphaeSA: () => rootHyphae(-8, -6) + TX(26, -20, "more surface", 7, C.ink),
+  waterIonsIn: () => rootHyphae(-10, -6) + AR(34, 26, 22, 20, BLUE, 1.2) + ions(32, -10, "ions"),
+  sugarsToFungus: () => ecoPlant(-14, 0, 0.9) + AR(0, 10, 22, 22, ORANGE, 1.2) + P("M22 22 Q32 18 40 26", { stroke: GREY, w: 1.2 }) + TX(16, -14, "sugars", 7, ORANGE),
+});
+Object.assign(D, {
+  phosphorusCycleAL: ["cycle", [["phosphate ions", "Weathering of rocks releases phosphate ions into soil and water.", "rockWeather", "weathering"], ["plants", "Plants absorb phosphate ions and use them to make DNA, ATP and phospholipids.", "plantUptake", "absorbed"], ["animals", "Animals get phosphate by eating plants or other animals; some leaves in excretion.", "animalEats", "food chains"], ["saprobionts", "Saprobionts decompose dead organisms and waste, releasing phosphate ions.", "saprobRelease", "decomposition"]]],
+  mycorrhizaeAL: ["hub", [["mycorrhizae", "Associations between fungi and plant roots.", "mycoTop", "fungus + root"], ["surface area", "Thin hyphae spread far into the soil, increasing the surface area for absorption.", "hyphaeSA", "hyphae"], ["water and inorganic ions", "The plant takes up more water and ions, especially phosphate.", "waterIonsIn", "uptake"], ["sugars", "The fungus gets sugars from the plant: both benefit.", "sugarsToFungus", "mutualism"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5.4: fertilisers and eutrophication
+const lake = (x = 0, y = 0) => G(x, y, P("M-34 -4 Q0 -8 34 -4 L34 22 L-34 22 Z", { fill: BLUE, op: 0.18, stroke: C.ink, w: 1.2 }));
+const algaeTop = (x = 0, y = 0) => G(x, y, R(-34, -8, 68, 6, { fill: GREEN, op: 0.7, stroke: "none", w: 0 }));
+Object.assign(ICON, {
+  leachRun: () => P("M-36 -24 L-6 -4", { stroke: BROWN, w: 3 }) + ions(-26, -30, "NO₃⁻", BLUE) + AR(-16, -10, 4, 2, BLUE, 1.2) + lake(8, 10),
+  bloomIcon: () => lake(0, 4) + algaeTop(0, 4) + ecoSun(-24, -26) + L(-18, -18, -10, -6, YELLOW, 1.2),
+  plantsDie: () => lake(0, 0) + algaeTop(0, 0) + P("M-16 22 Q-22 10 -14 6 M8 22 Q14 12 6 8", { stroke: BROWN, w: 1.6 }) + TX(0, 34, "shaded", 7, C.ink),
+  saprobResp: () => lake(0, 0) + P("M-20 18 Q0 12 20 18", { stroke: BROWN, w: 2 }) + dots([[-8, 10], [2, 8], [12, 11]], 2.4, GREY, 0.9) + TX(0, -20, "O₂ used", 7, RED),
+  fishDie: () => lake(0, 0) + G(0, 10, fish(0, 0, 0.5)) + TX(0, -20, "less O₂", 7, RED),
+});
+Object.assign(D, {
+  eutrophicationAL: ["steps", [["leaching", "Rain washes soluble nitrates and phosphates from fields into lakes and rivers.", "leachRun", "runoff"], ["algal bloom", "Algae grow fast and cover the surface, blocking light.", "bloomIcon", "more nutrients"], ["plants die", "Plants below get too little light, so photosynthesis falls and they die.", "plantsDie", "less light"], ["saprobionts", "Saprobiotic bacteria decompose the dead matter and respire aerobically.", "saprobResp", "decomposition"], ["oxygen falls", "Dissolved oxygen falls, so fish and other animals die.", "fishDie", "fish die"]]],
+});
 for (const [name, [layout, panels]] of Object.entries(D)) T[`pic_${name}`] = picture(layout, panels);
 export const PICTURES = D;

@@ -12569,6 +12569,313 @@ SUM: Rate = 1 ÷ time; more temperatures are needed to find the optimum.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.2 "Respiration", required practical 9 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 9 (respiration in yeast) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
 
+## Biomass and primary production
+TIER: AI-checked
+S: Every food chain starts with the energy that plants store when they photosynthesise. This lesson explains what biomass is and how to measure it, the difference between gross and net primary production, and how to calculate productivity in a given area and time.
+LV: A level · AS and A level
+O: Explain how plants make biomass, and how biomass and its chemical energy store are measured
+O: Define gross and net primary production, and calculate one from the other
+O: Explain what primary and secondary productivity mean, and use their units
+REQ: aqa-a-level-biology:3.5.3.a @1
+REQ: aqa-a-level-biology:3.5.3.b @1
+REQ: aqa-a-level-biology:3.5.3.c @1,2
+REQ: aqa-a-level-biology:3.5.3.d @2
+REQ: aqa-a-level-biology:3.5.3.f @3
+PRE: The light-independent reaction
+H: Biomass @1
+HOOK: In the Silver Springs ecosystem studied by ecologists, plants lost almost two thirds of the energy they captured to their own respiration before any animal took a bite.
+P: In any ecosystem, plants make **organic compounds** from **carbon dioxide**, taken from the air or, in water, dissolved in it. They do this by photosynthesis.
+- **Most** of the sugars a plant makes are used as **respiratory substrates**: the plant respires them to release energy.
+- The **rest** are built into other biological molecules, such as cellulose, lipids and proteins.
+- These molecules make up the **biomass** of the plant.
+P: **Biomass** can be measured as the **mass of carbon**, or as the **dry mass** of tissue, in a given area. Dry mass is used because the amount of water in living tissue varies a lot, so dry mass gives a fairer comparison:
+- Collect the plants from a **known area**.
+- Heat them in an oven, weighing them again and again until the mass stops changing: **constant mass**. All the water has then gone.
+D: bio-biomass-measure-al
+P: You can estimate the **chemical energy store** in dried biomass by **calorimetry**. A known mass of dry biomass is burned in a **calorimeter**, and the temperature rise of a known volume of water shows how much energy was released.
+!: "Biomass is measured as fresh mass." Fresh mass includes water, which varies from hour to hour; biomass is measured as dry mass, or as mass of carbon.
+M1@1: Why is biomass measured as dry mass rather than fresh mass? | The water content of living tissue varies | Dry tissue releases more energy when burned | Fresh tissue can't be weighed accurately | Water is part of the plant's biomass | Water content varies a lot, so dry mass gives a fairer comparison.
+SA1@1: Describe how the chemical energy store in a sample of plant biomass could be estimated. | Dry the sample in an oven until it reaches constant mass. Burn a known mass of the dry biomass in a calorimeter. Measure the temperature rise of a known volume of water. | Dry until constant mass ; Burn a known mass in a calorimeter ; Measure the temperature rise of a known volume of water
+K: Plants make **organic compounds** from **CO₂**. Most sugars are **respiratory substrates**; the rest form **biomass**. Measure as **mass of carbon** or **dry mass** per area; estimate the energy store by **calorimetry**.
+H: Gross and net primary production @2
+P: **Gross primary production** (**GPP**) is the total chemical energy that plants store in their biomass, per area (or per volume, in water). But plants respire, and some of this energy is lost to the environment as heat. What is left is **net primary production** (**NPP**):
+- **NPP = GPP − R**: NPP is GPP minus **R**, the **respiratory losses** to the environment.
+- For example, if GPP is 20 000 kJ m⁻² and R is 12 000 kJ m⁻², then NPP = 20 000 − 12 000 = **8 000 kJ m⁻²**.
+D: bio-primary-production-al
+P: The plant uses NPP for its own **growth and reproduction**. NPP is also the energy that passes on to **other trophic levels**: **herbivores** that eat the plants, and **decomposers** that feed on dead plant material.
+D: bio-energy-pyramid
+!: "Net primary production is the energy plants get from sunlight." That is closer to GPP; NPP is what remains after the plants' own respiratory losses.
+M2@2: GPP is 15 000 kJ m⁻² and respiratory losses are 9 000 kJ m⁻². What is NPP? | 6 000 kJ m⁻² | 24 000 kJ m⁻² | 9 000 kJ m⁻² | 1.67 kJ m⁻² | NPP = GPP − R = 15 000 − 9 000 = 6 000 kJ m⁻².
+SA2@2: Explain the difference between gross primary production and net primary production. | GPP is the total chemical energy plants store in their biomass. NPP is the energy left after respiratory losses to the environment. So NPP is GPP minus R. | GPP is the total chemical energy plants store ; NPP is left after respiratory losses ; NPP is GPP minus R
+K: **GPP**: total chemical energy plants store in their biomass, per area. **NPP = GPP − R**. NPP is available for **growth and reproduction**, and to **herbivores** and **decomposers**.
+H: Productivity @3
+P: **Productivity** is the **rate** of production: the biomass, or energy, produced per unit area per unit of **time**.
+- **Primary productivity** is how fast producers, such as plants, make new biomass.
+- **Secondary productivity** is the rate of secondary production, by consumers.
+- A typical unit is **kJ ha⁻¹ year⁻¹**: kilojoules per hectare per year. A hectare is 10 000 m².
+P: Giving production per area per year lets you compare ecosystems of different sizes, or measured over different lengths of time. For example, 8 000 kJ m⁻² in one year is 8 000 × 10 000 = 80 000 000 kJ ha⁻¹ year⁻¹.
+!: "Productivity and production mean the same thing." Production is an amount; productivity is a rate, so it always includes time.
+M3@3: Which is a suitable unit for primary productivity? | kJ ha⁻¹ year⁻¹ | kJ ha⁻¹ | kg per plant | kJ per gram of dry mass | Productivity is a rate, so it needs area and time.
+SA3@3: Explain why productivity is given per unit area per year. | Productivity is a rate, so it needs a unit of time. Giving it per unit area lets ecosystems of different sizes be compared. Giving it per year also allows for seasonal changes. | Productivity is a rate ; Ecosystems of different sizes compared ; Seasonal changes
+K: **Productivity** = **rate** of production, e.g. **kJ ha⁻¹ year⁻¹**. **Primary** = producers; **secondary** = consumers. Per area per year lets you **compare** ecosystems.
+EXAM2#biology-u15-207-e1@1: Explain why biomass is measured as dry mass. | 2 | The water content of living tissue varies a lot. So dry mass, heated to constant mass, gives a fairer comparison. | Water content varies a lot ; Dry mass gives a fairer comparison | Saying water has energy ; Saying fresh mass is more accurate |  | Explain means give reasons. One mark for each point.
+EXAM2#biology-u15-207-e2@2: Calculate the net primary production when GPP is 21 000 kJ m⁻² year⁻¹ and respiratory losses are 13 000 kJ m⁻² year⁻¹. | 2 | NPP is GPP minus R: 21 000 − 13 000 = 8 000 kJ m⁻² year⁻¹. | NPP is GPP minus R ; 8 000 kJ m⁻² year⁻¹ | Adding instead of subtracting ; Leaving out units |  | One mark for the working, one for the answer with units.
+EXAM3#biology-u15-207-e3@3: Explain why net primary production is important to the other organisms in an ecosystem. | 3 | NPP is the energy left in plant biomass after respiratory losses. It is available to herbivores that eat the plants. It is also available to decomposers that feed on dead plant material. | Energy left after respiratory losses ; Available to herbivores ; Available to decomposers | Saying all of GPP passes to herbivores ; Saying decomposers make NPP |  | Explain means give reasons. One mark for each point.
+EV: established | Biomass is the total mass, in a unit area, of living or previously living organisms within a trophic level; gross primary productivity is the rate at which photosynthetic producers incorporate energy; net primary productivity is the energy remaining after respiration and heat loss, and is available to primary consumers; in the Silver Springs ecosystem, GPP was 20 810 kcal m⁻² yr⁻¹, of which 13 187 were used in respiration or lost as heat (OpenStax Biology 2e 46.2).
+EV: established | Mark points for 3.5.3: plants make organic compounds; most sugars are used in respiration; biomass can be measured as mass of carbon; the chemical energy store is estimated by calorimetry (calorimeter accepted, colorimeter rejected) (AQA A-level Biology 7402/2 mark scheme, June 2022, question 01.1).
+T: Biomass | The mass of living material, measured as mass of carbon or dry mass in a given area
+T: Calorimetry | Estimating the energy in a sample by burning it and measuring the heat released
+T: Gross primary production | The total chemical energy plants store in their biomass, per area
+T: Net primary production | The energy left in plant biomass after the plants' respiratory losses: GPP − R
+T: Productivity | The rate of production, in a given area and time
+Q: What are most of the sugars made by plants used for? | As respiratory substrates.
+Q: How is dry mass found? | Heat the sample until it reaches constant mass.
+Q: How is the energy in dry biomass estimated? | By calorimetry.
+Q: What is the equation for NPP? | NPP = GPP − R.
+Q: Who can use NPP? | The plant, herbivores and decomposers.
+Q: Give a unit of productivity. | kJ ha⁻¹ year⁻¹.
+SUM: Plants make organic compounds from CO₂; most sugars are respired, the rest form biomass.
+SUM: Biomass is measured as mass of carbon or dry mass per area; its energy store by calorimetry.
+SUM: NPP = GPP − R, and is available for growth, reproduction and other trophic levels.
+SUM: Productivity is a rate, such as kJ ha⁻¹ year⁻¹.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.3 "Energy and ecosystems" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 46.2 "Energy Flow through Ecosystems" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems
+SRC: AQA, A-level Biology 7402/2 mark scheme, June 2022, question 01.1: biomass and calorimetry | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74022-MS-JUN22.PDF
+
+## Secondary production and farming practices
+TIER: AI-checked
+S: Only a small part of the energy in an animal's food ends up as new animal tissue. This lesson shows how to calculate the net production of consumers, why so much energy is lost, and how farmers simplify food webs and reduce respiratory losses to get more food from the same land.
+LV: A level · AS and A level
+O: Calculate the net production of consumers using N = I − (F + R)
+O: Calculate the efficiency of energy transfer, and explain why it is low
+O: Explain how farming practices increase the efficiency of energy transfer to humans
+REQ: aqa-a-level-biology:3.5.3.e @1,2
+REQ: aqa-a-level-biology:3.5.3.g @3
+PRE: Biomass and primary production
+H: Net production of consumers @1
+HOOK: Growing beef can cost around nineteen times as much as growing corn or soybeans for the same number of food calories.
+P: Animals get their chemical energy from the food they eat. Not all of it becomes new tissue. The **net production** of a consumer (**N**) is calculated as:
+- **N = I − (F + R)**
+- **I**: the chemical energy store in the food **ingested**.
+- **F**: the energy that leaves the animal in its **faeces and urine**.
+- **R**: the **respiratory losses** to the environment, as heat.
+D: bio-consumer-production-al
+P: For example, a herbivore ingests 2 000 kJ m⁻² year⁻¹. It loses 1 200 kJ m⁻² year⁻¹ in faeces and urine, and 650 kJ m⁻² year⁻¹ in respiration. Subtract the losses from the energy ingested: N = 2 000 − (1 200 + 650) = **150 kJ m⁻² year⁻¹**.
+!: "Energy is used up in respiration." Energy is not used up; it is transferred, and most is lost to the environment as heat.
+M1@1: A consumer ingests 500 kJ. It loses 300 kJ in faeces and urine and 150 kJ in respiration. What is N? | 50 kJ | 350 kJ | 200 kJ | 950 kJ | N = I − (F + R) = 500 − (300 + 150) = 50 kJ.
+SA1@1: State what each letter stands for in N = I − (F + R). | N is the net production of the consumer. I is the chemical energy store in the food ingested. F is the energy lost in faeces and urine. R is the respiratory losses. | N is the net production ; I is the chemical energy store in the food ingested ; F is the energy lost in faeces and urine ; R is the respiratory losses
+K: **N = I − (F + R)**: **I** = energy **ingested**; **F** = lost in **faeces and urine**; **R** = **respiratory losses** as heat.
+H: Efficiency of energy transfer @2
+P: The **efficiency** of energy transfer from one trophic level to the next is:
+- efficiency (%) = energy in the next trophic level ÷ energy in the previous trophic level × 100.
+- For example, if herbivores produce 150 kJ m⁻² year⁻¹ from plants with an NPP of 1 500 kJ m⁻² year⁻¹, the efficiency is 150 ÷ 1 500 × 100 = **10%**.
+D: bio-gcse-biomass-losses
+P: Efficiency is low because energy is lost at each step:
+- Not all of the plant is **eaten**: roots, woody parts and dead material go to decomposers.
+- Some of what is eaten can't be **digested**, and is lost in **faeces**. Some is lost in **urine**.
+- Much is lost as **heat** from **respiration**, used for movement and, in mammals and birds, for keeping warm.
+P: Birds and mammals lose far more energy as heat than animals such as insects and fish. One study found that a caterpillar eating leaves converted about 18% of the energy it assimilated into new biomass, but a squirrel eating acorns only about 1.6%.
+!: "About 90% of the energy is destroyed at each trophic level." Energy is never destroyed; it is transferred to the environment, mostly as heat, or passes to decomposers.
+M2@2: Why do mammals usually have a lower efficiency of energy transfer than insects? | More energy is lost as heat to keep warm | Mammals digest their food more completely | Mammals produce less urine than insects | Mammals respire less of the energy they eat | Mammals use much of their energy to keep their body temperature up.
+SA2@2: Explain why only a small proportion of the energy in plants becomes biomass in herbivores. | Not all of the plant is eaten. Some of what is eaten is not digested and is lost in faeces. Much is lost as heat from respiration. | Not all of the plant is eaten ; Not digested and lost in faeces ; Lost as heat from respiration
+K: **Efficiency** = next ÷ previous × 100. Losses: **not eaten**, **not digested** (faeces), **urine**, and **heat** from **respiration**, highest in mammals and birds.
+H: Farming practices @3
+P: Farming aims to increase the **efficiency of energy transfer** to humans. There are two main ways:
+- **Simplifying food webs**: removing other organisms that take energy from the crop, so less energy goes into **non-human food chains**. **Pesticides** kill insects and other pests that eat crops. **Herbicides** kill weeds that compete with crops for light, water and mineral ions. **Fungicides** kill fungi that cause disease.
+- **Reducing respiratory losses** in a **human food chain**: animals kept indoors in pens move less, and warm sheds mean less energy is used keeping warm. So more of the energy in their food becomes new tissue.
+D: bio-gcse-intensive-farming
+P: These methods raise **production**, but have costs. Some pesticides, such as DDT, build up in food chains and harm other species. Keeping animals indoors raises welfare concerns, disease spreads quickly between crowded animals, and heating sheds uses fuel.
+D: bio-gcse-energy-housing
+!: "Keeping animals in warm sheds makes them eat more." It reduces the energy lost as heat from respiration, so more of the energy they eat goes into growth.
+M3@3: How do herbicides increase the efficiency of energy transfer to humans? | They kill weeds that compete with the crop | They kill insects that eat the crop leaves | They reduce respiration in the crop plants | They add nitrates to the soil for the crop | Removing weeds means more light, water and ions for the crop, so less energy goes to non-human food chains.
+SA3@3: Explain how keeping cattle in warm sheds can increase the efficiency of energy transfer to humans. | The cattle move less, and less energy is used to keep warm. So respiratory losses are reduced. More of the energy in their food is converted to biomass. | Move less ; Less energy used to keep warm ; Respiratory losses reduced ; More energy converted to biomass
+K: **Simplify food webs**: **pesticides**, **herbicides**, **fungicides** reduce losses to **non-human food chains**. **Reduce respiratory losses**: limit **movement**, keep animals **warm**. Weigh against **welfare**, **disease** and wider harm.
+EXAM2#biology-u15-208-e1@1: Calculate the net production of a consumer that ingests 3 500 kJ m⁻² year⁻¹, loses 2 100 kJ m⁻² year⁻¹ in faeces and urine and 1 050 kJ m⁻² year⁻¹ in respiration. | 2 | Subtract the losses from the energy ingested: 3 500 − (2 100 + 1 050) = 350 kJ m⁻² year⁻¹. | Subtract the losses from the energy ingested ; 350 kJ m⁻² year⁻¹ | Subtracting only F or only R ; Adding all three values |  | One mark for the working, one for the answer.
+EXAM3#biology-u15-208-e2@2: Explain why there is a low efficiency of energy transfer between plants and herbivores. | 3 | Not all of the plant is eaten. Some of the food is not digested and is lost in faeces. Much of the energy is lost as heat from respiration. | Not all of the plant is eaten ; Not digested and lost in faeces ; Lost as heat from respiration | Saying energy is used up in respiration ; Saying energy is destroyed |  | Explain means give reasons. One mark for each point.
+EXAM4#biology-u15-208-e3@3: Explain how farmers can increase the efficiency of energy transfer to humans. | 4 | Pesticides kill pests that eat the crops. Herbicides kill weeds that compete with the crops. This simplifies food webs, so less energy goes to non-human food chains. Keeping animals warm and limiting their movement reduces respiratory losses. | Pesticides kill pests ; Herbicides kill weeds ; Less energy goes to non-human food chains ; Reduces respiratory losses | Saying farmers stop the animals respiring ; Saying fertilisers simplify food webs |  | Explain means give reasons. One mark for each point.
+EV: established | Mark points: N = I − (F + R); energy is lost between trophic levels via respiration (as heat), excretion and faeces, food not eaten and not digested, and movement and maintaining body temperature; reject 'energy used in respiration' and 'energy produced' (AQA A-level Biology 7402/2 mark scheme, June 2022, questions 02.1 and 02.4).
+EV: established | Endotherms such as birds and mammals use far more of the energy they obtain for respiration and heat than ectotherms; net production efficiency was measured at 18 percent for a caterpillar eating leaves but may be as low as 1.6 percent for a squirrel eating acorns; it costs about $0.01 to produce 1000 kcal of corn or soybeans but about $0.19 for beef, largely because of the low efficiency of cattle (OpenStax Biology 2e 46.2).
+EV: established | Limiting the movement of farm animals and controlling the temperature of their surroundings reduce the energy they transfer to the environment, making food production more efficient (AQA GCSE Biology specification, section 4.7.5.2).
+T: Net production | The chemical energy store left in a consumer for growth: N = I − (F + R)
+T: Respiratory losses | Energy lost to the environment as heat from respiration
+T: Efficiency of energy transfer | The percentage of energy in one trophic level that passes to the next
+T: Pesticide | A chemical that kills pests, such as insects, that feed on crops
+T: Herbicide | A chemical that kills weeds that compete with crops
+Q: What is the equation for the net production of consumers? | N = I − (F + R).
+Q: What does F stand for? | Energy lost in faeces and urine.
+Q: How is efficiency of energy transfer calculated? | Next level ÷ previous level × 100.
+Q: Why do mammals have low efficiency? | They lose much energy as heat keeping warm.
+Q: How do pesticides help farmers? | They reduce energy lost to pests: non-human food chains.
+Q: How do warm sheds help farmers? | They reduce respiratory losses from animals.
+SUM: N = I − (F + R) gives the net production of consumers.
+SUM: Energy transfer is inefficient: food not eaten, not digested, and heat from respiration.
+SUM: Pesticides, herbicides and fungicides simplify food webs.
+SUM: Limiting movement and keeping animals warm reduce respiratory losses.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.3 "Energy and ecosystems" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, A-level Biology 7402/2 mark scheme, June 2022, questions 02.1 and 02.4: net production and energy losses | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74022-MS-JUN22.PDF
+SRC: OpenStax, Biology 2e, section 46.2 "Energy Flow through Ecosystems": net production efficiency | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.5.2 "Farming techniques" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+
+## Nutrient cycles and microorganisms
+TIER: AI-checked
+S: The nitrogen and phosphorus in your DNA have been used by other organisms many times before. This lesson explains how saprobionts recycle nutrients, follows the bacteria that drive the nitrogen cycle, and shows how the phosphorus cycle and mycorrhizae get phosphate into plants.
+LV: A level · AS and A level
+O: Explain why nutrients must be recycled, and the role of saprobionts in decomposition
+O: Describe the roles of bacteria in the nitrogen cycle
+O: Describe the phosphorus cycle and the role of mycorrhizae in plant uptake of water and ions
+REQ: aqa-a-level-biology:3.5.4.a @1,2,3
+REQ: aqa-a-level-biology:3.5.4.b.1 @1
+REQ: aqa-a-level-biology:3.5.4.b.2 @3
+REQ: aqa-a-level-biology:3.5.4.b.3 @2
+PRE: Biomass and primary production
+H: Saprobionts and decomposition @1
+HOOK: Without decomposers, the nitrogen and phosphate locked in dead leaves and bodies would never return to the soil, and plants would soon run short.
+P: Energy flows through an ecosystem and is lost as heat, but **nutrients** such as nitrogen and phosphorus are **recycled**. Plants take them up from the soil, they pass along food chains, and they return to the soil when organisms die or excrete. **Microorganisms** are vital at every step.
+P: **Saprobionts** are decomposers, such as many bacteria and fungi, that feed on dead organisms and waste. This is **saprobiotic nutrition**:
+- They **secrete enzymes** onto the dead matter, digesting it outside their cells (**extracellular digestion**).
+- The small soluble molecules produced **diffuse** into the saprobionts.
+- As they break down organic molecules, they release inorganic ions, such as **ammonium** and **phosphate**, back into the soil.
+D: bio-gcse-decomposer-enzymes
+!: "Decomposers just make dead things disappear." They recycle nutrients: the nitrogen and phosphorus in dead matter return to the soil as inorganic ions that plants can absorb.
+M1@1: How do saprobionts digest dead matter? | They secrete enzymes and absorb the soluble products | They engulf the dead matter by phagocytosis | They digest it inside a food vacuole after ingesting it | They photosynthesise using the nutrients in it | Saprobionts digest food outside their cells and absorb the small soluble molecules.
+SA1@1: Explain the role of saprobionts in recycling nutrients. | Saprobionts secrete enzymes onto dead organisms and waste. The soluble products diffuse into the saprobionts. They release inorganic ions, such as ammonium and phosphate, which plants can absorb. | Secrete enzymes ; Soluble products diffuse in ; Release inorganic ions ; Plants can absorb
+K: **Nutrients** are **recycled**. **Saprobionts** secrete **enzymes** (**extracellular digestion**), absorb the soluble products, and release **ammonium** and **phosphate** ions.
+H: Bacteria in the nitrogen cycle @2
+P: Plants need nitrogen to make proteins and nucleic acids, but they can't use nitrogen gas (N₂) from the air. Bacteria convert nitrogen between forms:
+- **Nitrogen fixation**: **nitrogen-fixing bacteria** convert nitrogen gas into ammonia, which forms nitrogen compounds. Some live free in the soil; others live in **root nodules** of legumes, such as peas and beans, where the plant gets nitrogen compounds and the bacteria get carbon compounds from photosynthesis.
+- **Ammonification**: **saprobionts** convert nitrogen compounds in dead organisms and waste, such as urea, into **ammonium** ions.
+- **Nitrification**: **nitrifying bacteria** oxidise ammonium to **nitrite**, then nitrite to **nitrate**. Nitrification needs **oxygen**, so it happens in well-aerated soil.
+- **Denitrification**: **denitrifying bacteria** convert nitrate to **nitrogen gas**. They need **anaerobic conditions**, such as waterlogged soil, so they reduce the nitrate available to plants.
+P: Plants absorb **nitrate** from the soil through their roots, and use it to make proteins and nucleic acids. Animals get their nitrogen by eating plants or other animals.
+D: bio-nitrogen-cycle
+!: "Nitrifying bacteria turn nitrogen gas into nitrate." Nitrogen-fixing bacteria act on nitrogen gas; nitrifying bacteria convert ammonium to nitrite and then to nitrate.
+M2@2: Which process converts ammonium ions into nitrate ions? | Nitrification | Ammonification | Denitrification | Nitrogen fixation | Nitrifying bacteria oxidise ammonium to nitrite, then to nitrate.
+SA2@2: Explain why waterlogged soil contains less nitrate. | Waterlogged soil is anaerobic. Nitrifying bacteria need oxygen, so less ammonium is converted to nitrate. Denitrifying bacteria need anaerobic conditions, so more nitrate is converted to nitrogen gas. | Anaerobic ; Nitrifying bacteria need oxygen ; Less ammonium converted to nitrate ; More nitrate converted to nitrogen gas
+K: **Nitrogen fixation**: N₂ → ammonia (free-living and **root nodule** bacteria). **Ammonification**: dead matter → **ammonium** (**saprobionts**). **Nitrification**: ammonium → **nitrite** → **nitrate** (needs **oxygen**). **Denitrification**: nitrate → N₂ (**anaerobic**).
+H: The phosphorus cycle and mycorrhizae @3
+P: Phosphorus is used to make DNA, RNA, ATP and phospholipids. It is found in nature as **phosphate ions** (PO₄³⁻). The cycle runs through rocks, soil, water and living things:
+- **Weathering** of rocks releases phosphate ions into the soil and water.
+- **Plants** absorb phosphate ions through their roots. Animals get phosphate by eating plants or other animals; some is lost in their **excretion**.
+- **Saprobionts** decompose dead organisms and waste, releasing phosphate ions back into the soil.
+- Phosphate washed into the oceans builds up in sediments, from the bodies and wastes of ocean organisms. Over geological time, these can be lifted up to form new rock on land.
+D: bio-phosphorus-cycle-al
+P: **Mycorrhizae** are associations between **fungi** and plant **roots**. They help plants take up **water and inorganic ions**:
+- The thin fungal **hyphae** spread far into the soil, beyond the roots, and into small soil pores.
+- This greatly increases the **surface area** for absorption, so the plant takes up more water and ions, especially **phosphate**.
+- In return, the fungus gets **sugars** from the plant. Both benefit.
+D: bio-mycorrhizae-al
+!: "Mycorrhizae are a disease of roots." They are a beneficial association: the fungus helps the plant absorb water and phosphate, and gets sugars in return.
+M3@3: How do mycorrhizae help plants? | They increase the surface area for absorption | They fix nitrogen gas from the air into ammonia | They photosynthesise and pass sugars to the plant | They convert nitrate to nitrogen gas in the soil | The fungal hyphae spread far into the soil, increasing the surface area for absorption.
+SA3@3: Describe how phosphate ions in dead leaves become available to plants again. | Saprobionts secrete enzymes and decompose the dead leaves. Phosphate ions are released into the soil. Plants absorb the phosphate ions through their roots, helped by mycorrhizae. | Saprobionts decompose the dead leaves ; Phosphate ions released into the soil ; Plants absorb the phosphate ions ; Helped by mycorrhizae
+K: **Phosphorus cycle**: **weathering** of rock → **phosphate ions** → **plants** → animals → **saprobionts** release phosphate. **Mycorrhizae**: **hyphae** increase **surface area** for **water and inorganic ions**; fungus gets **sugars**.
+EXAM3#biology-u15-209-e1@1: Describe how saprobionts release ions from dead organisms. | 3 | Saprobionts secrete enzymes onto the dead matter, so digestion is extracellular. The soluble products diffuse into the saprobionts. Inorganic ions, such as ammonium and phosphate, are released into the soil. | Secrete enzymes, so digestion is extracellular ; Soluble products diffuse into the saprobionts ; Ammonium and phosphate released into the soil | Saying saprobionts engulf dead matter ; Saying saprobionts photosynthesise |  | Describe means give the steps. One mark for each point.
+EXAM4#biology-u15-209-e2@2: Describe the roles of bacteria in converting nitrogen in dead organisms into nitrate. | 4 | Saprobionts break down proteins and other nitrogen compounds in the dead organisms. They release ammonium ions: ammonification. Nitrifying bacteria oxidise ammonium to nitrite. Nitrite is then oxidised to nitrate: nitrification. | Saprobionts break down nitrogen compounds ; Ammonium ions, ammonification ; Nitrifying bacteria oxidise ammonium to nitrite ; Nitrite to nitrate, nitrification | Saying nitrogen-fixing bacteria make nitrate from dead matter ; Getting nitrite and nitrate in the wrong order |  | Describe means give the steps in order. One mark for each point.
+EXAM3#biology-u15-209-e3@3: Explain how mycorrhizae increase the uptake of phosphate by plants. | 3 | Mycorrhizae are fungi associated with plant roots. Their hyphae spread far into the soil. This increases the surface area for absorbing phosphate. | Fungi associated with plant roots ; Hyphae spread far into the soil ; Increases the surface area | Saying mycorrhizae make phosphate ; Saying mycorrhizae are bacteria |  | Explain means give reasons. One mark for each point.
+EV: established | Nitrogen enters the living world through nitrogen fixation by free-living and symbiotic bacteria; Rhizobium lives in root nodules of legumes, where the plant obtains nitrogen compounds and the bacteria obtain carbon compounds from photosynthesis; ammonification by certain bacteria and fungi converts nitrogenous waste and remains into ammonium; nitrifying bacteria convert ammonium to nitrite, then nitrite to nitrate; denitrifying bacteria convert nitrate into nitrogen gas; phosphorus occurs as phosphate ions, released from rock by weathering; ocean sediments form from the bodies and excretions of ocean organisms and are uplifted over geological time (OpenStax Biology 2e 46.3, 31.3).
+EV: established | Mycorrhizae are symbiotic associations of fungi with plant roots; hyphae spread beyond the nutrient depletion zone and into small soil pores, increasing the surface area for water and mineral absorption; the plant obtains mainly phosphate and other minerals, and the fungus obtains sugars from the root (OpenStax Biology 2e 31.3).
+EV: established | Mark points: nitrifying bacteria require oxygen and convert ammonium to nitrite and then nitrate; denitrifying bacteria require anaerobic conditions and convert nitrate to nitrogen gas (AQA A-level Biology 7402/3 mark scheme, November 2021, question 04.2).
+EV: established | Decomposers release enzymes that digest dead material outside their cells, and they take in the small soluble products by diffusion (AQA GCSE Biology specification, section 4.7.4.1, paraphrased).
+T: Saprobiont | An organism that feeds on dead organisms and waste by extracellular digestion
+T: Ammonification | Conversion of nitrogen compounds in dead matter and waste into ammonium ions
+T: Nitrification | Oxidation of ammonium to nitrite and then to nitrate by nitrifying bacteria
+T: Nitrogen fixation | Conversion of nitrogen gas into ammonia by nitrogen-fixing bacteria
+T: Denitrification | Conversion of nitrate to nitrogen gas by bacteria in anaerobic conditions
+T: Mycorrhizae | Associations between fungi and plant roots that increase uptake of water and ions
+Q: How do saprobionts digest their food? | By secreting enzymes: extracellular digestion.
+Q: What does ammonification produce? | Ammonium ions.
+Q: What are the two steps of nitrification? | Ammonium → nitrite → nitrate.
+Q: What conditions do denitrifying bacteria need? | Anaerobic conditions.
+Q: How is phosphate released from rocks? | By weathering.
+Q: What do the fungi in mycorrhizae get from the plant? | Sugars.
+SUM: Saprobionts digest dead matter with secreted enzymes, releasing ammonium and phosphate ions.
+SUM: Nitrogen fixation, ammonification, nitrification and denitrification are carried out by bacteria.
+SUM: Phosphate is released from rock by weathering and recycled by saprobionts.
+SUM: Mycorrhizae increase the surface area for absorbing water and inorganic ions.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.4 "Nutrient cycles" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 46.3 "Biogeochemical Cycles": the nitrogen and phosphorus cycles | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles
+SRC: OpenStax, Biology 2e, section 31.3 "Nutritional Adaptations of Plants": mycorrhizae and root nodules | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/31-3-nutritional-adaptations-of-plants
+SRC: AQA, A-level Biology 7402/3 mark scheme, November 2021, question 04.2: nitrification and denitrification | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74023-MS-NOV21.PDF
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.4.1 "Trophic levels" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+
+## Fertilisers, leaching and eutrophication
+TIER: AI-checked
+S: Every harvest carries nitrogen and phosphorus away from a field. This lesson explains why farmers add fertilisers to replace them, compares natural and artificial fertilisers, and shows how fertilisers washed into rivers and lakes can starve the water of oxygen.
+LV: A level · AS and A level
+O: Explain why fertilisers are needed to replace the nitrates and phosphates removed by farming
+O: Compare natural and artificial fertilisers
+O: Explain how leaching of fertilisers can cause eutrophication
+REQ: aqa-a-level-biology:3.5.4.c @1
+REQ: aqa-a-level-biology:3.5.4.d @2,3
+PRE: Nutrient cycles and microorganisms
+H: Replacing lost nutrients @1
+HOOK: Nutrients washed off farmland help cause a dead zone in the Gulf of Mexico that has been measured at more than 8 000 square miles of sea.
+P: In a natural ecosystem, nitrogen and phosphorus are **recycled**. When plants and animals die, **saprobionts** decompose them and the ions return to the same soil.
+P: Farming breaks this cycle. When **crops are harvested**, or **livestock are removed** to be sold, the nitrogen and phosphorus in their tissues leave the field with them. So the soil loses **nitrates** and **phosphates** every year. Plants need:
+- **nitrates** to make amino acids, proteins and nucleic acids;
+- **phosphates** to make nucleic acids, ATP and phospholipids.
+P: Without these ions, crops grow less and **productivity** falls. Farmers add **fertilisers** to replace the lost ions.
+D: bio-nitrogen-cycle
+!: "Plants get their nitrogen from the air." Most plants can't use nitrogen gas; they absorb nitrate and ammonium ions from the soil.
+M1@1: Why do farmers need to add fertilisers to fields? | Harvesting removes nitrates and phosphates from the field | Crops release nitrates into the air as they grow | Saprobionts in farm soil destroy nitrates and phosphates | Fertilisers kill the weeds that compete with crops | Ions in the harvested crops leave the field, so they are not recycled.
+P: There are two types of fertiliser:
+- **Natural fertilisers** are organic matter, such as **manure** and **compost**. Saprobionts must decompose them first, releasing **ammonium** and **phosphate** ions slowly.
+- **Artificial fertilisers** are inorganic chemicals, mined or made in factories. They contain soluble ions, such as **nitrate** and **phosphate**, in known amounts, so crops can absorb them straight away.
+D: bio-gcse-compost-bin
+P: Planting **legumes**, such as peas, beans or clover, also adds nitrogen to the soil. The **nitrogen-fixing bacteria** in their root nodules make nitrogen compounds, and the roots left in the soil after harvest add them to it.
+!: "Natural fertilisers can't pollute water." Any fertiliser can cause pollution if too much is used, or if it is spread just before heavy rain.
+SA1@1: Describe the differences between natural and artificial fertilisers. | Natural fertilisers are organic, such as manure and compost. They must be decomposed by saprobionts first, so ions are released slowly. Artificial fertilisers are inorganic and contain soluble ions in known amounts. | Natural fertilisers are organic ; Decomposed by saprobionts first ; Artificial fertilisers are inorganic ; Soluble ions in known amounts
+K: **Harvesting** and **removing livestock** take **nitrates** and **phosphates** away; **fertilisers** replace them. **Natural**: organic, e.g. **manure**, **compost**; ions released slowly after **decomposition**. **Artificial**: **inorganic**, **soluble** ions in known amounts.
+H: Leaching @2
+P: **Leaching** is when water washes **soluble** ions, such as **nitrates**, out of the soil, so they drain into **rivers and lakes**. Phosphates can also be washed into the water.
+- Leaching is more likely when fertiliser is spread just before **heavy rain**, or when more is added than the crops can absorb.
+- Artificial fertilisers are more easily leached, because their ions are **soluble** straight away.
+P: So fertilisers raise **environmental issues**, arising when their ions leave the field. Leaching wastes the farmer's money, and the ions that reach the water cause **eutrophication**.
+!: "Leaching only happens with artificial fertilisers." Natural fertilisers can be leached too, especially if too much is spread or heavy rain follows.
+M2@2: Which fertiliser is most likely to be leached? | Artificial fertiliser spread just before heavy rain | Manure spread in dry weather on growing crops | Compost dug into soil in dry weather | Artificial fertiliser spread on dry, growing crops | Soluble ions are washed out of the soil before the crops can absorb them.
+SA2@2: Explain why artificial fertilisers are more likely to be leached than natural fertilisers. | Artificial fertilisers contain soluble ions straight away. Natural fertilisers release ions slowly as saprobionts decompose them. So more soluble ions are in the soil at once, which water can wash out. | Artificial fertilisers contain soluble ions ; Natural fertilisers release ions slowly ; More soluble ions can be washed out at once
+K: **Leaching**: water washes **soluble** ions out of the soil into **rivers and lakes**. Worst with **artificial fertilisers**, **heavy rain**, or too much fertiliser.
+H: Eutrophication @3
+P: **Eutrophication** is what happens when extra nutrients get into water:
+- **Leaching** adds nitrates and phosphates to the water.
+- **Algae** at the surface grow very fast: an **algal bloom**.
+- The bloom **blocks light** from reaching plants below the surface.
+- With little light, these plants can't photosynthesise enough, so the **plants die**.
+- **Saprobiotic bacteria** decompose the dead plants and algae. Their numbers rise, and they **respire aerobically**, using up dissolved oxygen.
+- So the **oxygen falls**, and **fish** and other animals die because they can't respire aerobically.
+D: bio-eutrophication-al
+P: In large areas of sea near river mouths, eutrophication can make **dead zones**, where there is too little oxygen for most animals to survive. One is in the Gulf of Mexico.
+!: "The fish die because the algae use up the oxygen." The main cause is aerobic respiration by the large numbers of saprobiotic bacteria that decompose the dead plants and algae.
+M3@3: In eutrophication, what mainly uses up the dissolved oxygen in the water? | Aerobic respiration by saprobiotic bacteria | Photosynthesis by the algae in the bloom | Nitrates reacting with oxygen in the water | Fish respiring faster in warm water | Saprobionts decomposing the dead plants and algae respire aerobically, using oxygen.
+SA3@3: Explain how the leaching of fertiliser into a lake can cause fish to die. | Nitrates cause an algal bloom. The algae block light, so plants below can't photosynthesise and die. Saprobiotic bacteria decompose the dead plants and respire aerobically. Oxygen in the water falls, so fish can't respire aerobically. | Algal bloom ; Blocks light, so plants die ; Saprobiotic bacteria respire aerobically ; Oxygen falls, so fish die
+K: **Eutrophication**: leaching → **algal bloom** → **blocks light** → **plants die** → **saprobionts** **respire aerobically** → **oxygen falls** → **fish die**.
+EXAM2#biology-u15-210-e1@1: Explain why farmers need to add fertilisers to fields where crops are harvested. | 2 | Harvesting removes the crop, and the nitrates and phosphates in it, from the field. So these ions are not returned to the soil by decomposition. | Harvesting removes nitrates and phosphates ; Not returned to the soil by decomposition | Saying plants use up the soil ; Saying crops release nitrates into the air |  | Explain means give reasons. One mark for each point.
+EXAM3#biology-u15-210-e2@2: Explain why spreading artificial fertiliser just before heavy rain can pollute rivers. | 3 | Artificial fertilisers contain soluble ions. Heavy rain washes the ions out of the soil before the crops can absorb them. The ions drain into rivers. | Soluble ions ; Washed out before crops absorb them ; Drain into rivers | Saying rain dissolves the soil ; Saying fertiliser kills fish directly |  | Explain means give reasons. One mark for each point.
+EXAM5#biology-u15-210-e3@3: Explain how nitrates leached from fields can lead to the death of fish in a lake. | 5 | Nitrates cause rapid growth of algae: an algal bloom. The algae block light from plants below the surface. These plants can't photosynthesise and die. Saprobiotic bacteria decompose them and respire aerobically. Dissolved oxygen falls, so fish can't respire aerobically and die. | Algal bloom ; Blocks light ; Plants can't photosynthesise and die ; Saprobiotic bacteria respire aerobically ; Dissolved oxygen falls | Saying algae use up the oxygen by photosynthesis ; Saying nitrates poison the fish |  | Explain means give reasons. One mark for each point.
+EV: established | Mark points for eutrophication: algal bloom blocks light; reduced photosynthesis so submerged plants die; saprobiotic microorganisms decompose them and respire aerobically; less oxygen is available for fish to respire (AQA A-level Biology 7402/2 mark scheme, November 2021, question 10.3).
+EV: established | Artificial fertilisers are washed into lakes, streams and rivers by surface runoff; the extra nutrients cause excess growth of microorganisms, which depletes dissolved oxygen and kills fauna; dead zones occur in many places, including the Gulf of Mexico, with one measured at over 8 463 square miles; water movement leaches nitrogen and phosphate into rivers, lakes and oceans (OpenStax Biology 2e 46.3).
+EV: established | Legumes and their rhizobia provide a natural source of nitrogen; crop rotation with soybeans adds nitrogen because their roots are left in the soil (OpenStax Biology 2e 31.3).
+EV: established | Gardeners and farmers use the compost from decay of waste plant material as a natural fertiliser (AQA GCSE Biology specification, section 4.7.2.3).
+T: Fertiliser | A substance added to soil to replace mineral ions, such as nitrates and phosphates
+T: Natural fertiliser | Organic matter, such as manure or compost, that releases ions as it is decomposed
+T: Artificial fertiliser | An inorganic fertiliser containing soluble ions in known amounts
+T: Leaching | Water washing soluble ions out of the soil into rivers and lakes
+T: Eutrophication | Extra nutrients in water causing algal blooms, plant death and a fall in dissolved oxygen
+Q: What removes nitrates and phosphates from farmland? | Harvesting crops and removing livestock.
+Q: Give two natural fertilisers. | Manure and compost.
+Q: Why do natural fertilisers act slowly? | Saprobionts must decompose them first.
+Q: What is leaching? | Water washing soluble ions out of the soil.
+Q: Why do plants below an algal bloom die? | The bloom blocks light, so they can't photosynthesise.
+Q: What uses up the oxygen in eutrophication? | Saprobiotic bacteria respiring aerobically.
+SUM: Harvesting and removing livestock take nitrates and phosphates from the soil; fertilisers replace them.
+SUM: Natural fertilisers release ions slowly after decomposition; artificial ones contain soluble ions.
+SUM: Leaching washes soluble ions into rivers and lakes.
+SUM: Eutrophication: algal bloom, plants die, saprobionts respire aerobically, oxygen falls, fish die.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.4 "Nutrient cycles" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, A-level Biology 7402/2 mark scheme, November 2021, question 10.3: eutrophication | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74022-MS-NOV21.PDF
+SRC: OpenStax, Biology 2e, section 46.3 "Biogeochemical Cycles" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles
+SRC: OpenStax, Biology 2e, section 31.3 "Nutritional Adaptations of Plants" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/31-3-nutritional-adaptations-of-plants
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.2.3 "Decay" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+
 ## Plant growth factors, IAA and tropisms
 TIER: AI-checked
 S: Plants cannot walk towards light or water, but they can grow towards them. This lesson explains why responding to the environment helps survival, and how a growth factor called IAA bends shoots and roots.
