@@ -219,3 +219,45 @@
 .st-pacer .st-rank svg { width: 14px; height: 14px; color: var(--ci); }
 .st-pav { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: color-mix(in srgb, var(--ci) 14%, transparent); color: var(--ci); } .st-pav svg { width: 16px; height: 16px; }
 .st-pacer b { display: grid; flex: 1; min-width: 0; } .st-pacer b small { font-weight: 500; font-size: 12px; color: var(--g-sub); }
+
+/* open sessions, the hall of fame, the shelf, duels and partners (kit/game/rivals.js) */
+.st-open { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 12px; border: 1px solid color-mix(in srgb, var(--c) 22%, transparent); background: color-mix(in srgb, var(--c) 6%, transparent); }
+.st-open.live { background: color-mix(in srgb, var(--c) 12%, transparent); border-color: color-mix(in srgb, var(--c) 36%, transparent); }
+.st-open > svg { width: 20px; height: 20px; flex: none; color: var(--ci); }
+.st-open span { display: grid; gap: 2px; min-width: 0; } .st-open b { font-weight: 650; }
+.st-hall, .st-shelf, .st-duels, .st-partners { display: grid; gap: 10px; }
+.st-hall ol, .st-peers, .st-duels ul, .st-partners ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.st-hall li { display: grid; gap: 1px; padding: 10px 12px; border-radius: 12px; border: 1px solid color-mix(in srgb, var(--c) 18%, transparent); background: color-mix(in srgb, var(--c) 5%, transparent); }
+.st-mine { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px 12px; padding: 12px; border-radius: 12px; border: 1px solid var(--g-edge); }
+.st-mine > span, .st-peers li > span:first-child, .st-duelh, .st-partners li > span { display: grid; gap: 1px; min-width: 0; }
+.st-mine b, .st-duelh b, .st-partners b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.st-prog { grid-column: 1 / -1; } .st-prog input { width: 100%; accent-color: var(--ci); }
+.st-peers li { display: grid; grid-template-columns: minmax(0, 9em) 1fr; align-items: center; gap: 12px; }
+.st-bar { height: 6px; border-radius: 3px; background: var(--off); overflow: hidden; } .st-bar i { display: block; height: 100%; border-radius: 3px; background: var(--ci); }
+.st-titles { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; } .st-titles small { width: 100%; }
+.st-titles .chip b { margin-left: 6px; font-weight: 700; color: var(--g-sub); }
+.st-duo-c { --c: #5b55f0; }
+.st-duel { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--g-edge); }
+.st-duel.done { opacity: .75; }
+.st-duelb { display: flex; gap: 6px; }
+.st-duelrow { display: flex; gap: 4px; }
+/* a day: left half you, right half them; both is a full dot */
+.st-duelrow i { width: 14px; height: 14px; border-radius: 50%; background: var(--off); }
+.st-duelrow i.m { background: linear-gradient(90deg, var(--ci) 50%, var(--off) 50%); }
+.st-duelrow i.t { background: linear-gradient(90deg, var(--off) 50%, color-mix(in srgb, var(--ci) 55%, transparent) 50%); }
+.st-duelrow i.m.t { background: linear-gradient(90deg, var(--ci) 50%, color-mix(in srgb, var(--ci) 55%, transparent) 50%); }
+.st-duelrow i.f { background: none; box-shadow: inset 0 0 0 1.5px var(--off); }
+.st-partners li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 8px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--g-edge); }
+.st-partners .btn svg { width: 15px; height: 15px; }
+.st-unp { display: inline-grid; place-items: center; width: 32px; height: 32px; border: 0; border-radius: 50%; background: none; color: var(--g-sub); cursor: pointer; }
+.st-unp:hover { background: rgba(var(--ink-rgb), .06); color: var(--g-ink); } .st-unp svg { width: 16px; height: 16px; }
+.st-duels > .btn, .st-partners > .btn, .st-shelf > .btn { justify-self: start; }
+.st-pick { display: grid; gap: 8px; }
+.st-pickr { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--g-edge); background: var(--g-tile); color: var(--g-ink); font: inherit; text-align: left; cursor: pointer; }
+.st-pickr:hover { border-color: var(--line-strong); } .st-pickr > svg { width: 18px; height: 18px; color: var(--g-sub); }
+.st-shelff { display: grid; gap: 12px; }
+.st-mine > .btn { grid-row: 1; grid-column: 2; }
+.st-fld { display: grid; gap: 6px; font-size: 13px; font-weight: 600; color: var(--g-sub); }
+.st-fld input { font: inherit; font-size: 16px; font-weight: 500; color: var(--g-ink); padding: 11px 12px; border-radius: 12px; border: 1px solid var(--line-strong); background: var(--g-tile); }
+.st-fld input:focus-visible { outline: 2px solid var(--g-accent); outline-offset: 1px; }
+.st-shelff .row-actions { display: flex; gap: 8px; flex-wrap: wrap; }

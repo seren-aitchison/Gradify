@@ -30,6 +30,7 @@ import { hybridBadges, blockOf } from "./stream.js";
 import { sealCapsule, capsuleState, capsuleDays, capsuleSuggestions, opensIn, CAPSULE_MAX, orbitOf, orbitSvg, stackLift, stackLine, ringsSvg } from "./story-more.js";
 import { rhythmOf, rhythmLine, rhythmSvg, hourName, newSkill, dueSkills, checkSkill, skillLine, SKILL_STEPS, runwayOf, dailyMin, resetDue, weekOf, topThree, isMorning, briefOf } from "./rhythm.js";
 import { TRAINS, trainState, clock, hoursFor, chime, LAYERS, mixer, mixOf, bindSwipes, bindLoupe } from "./tactile.js";
+import { sessionAt } from "./rivals.js";
 import { shareable, AUDIENCES, postFor, cardHtml, streamCss, clubFor, CLUBS, levelTitle, ghostPace, ghostLine, lifeShape } from "./stream.js";
 
 const KEY = "gradify.dots";
@@ -233,7 +234,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     if (c.future) return "fut";
     const e = eraOf(c.d);
     const pz = !c.lvl && pausedNow().get(c.d);
-    return `l${c.lvl}${c.perfect ? " pf" : ""}${pz ? ` pz pz-${pz}` : c.shield ? " sh" : ""}${!c.lvl && !c.shield && !c.today ? " miss" : ""}${msNow().has(c.d) ? " ms" : ""}${!D.sample && D.notes?.[c.d] ? " nt" : ""}${!D.sample && D.voice?.[c.d] ? " vm" : ""}${capsNow().has(c.d) ? " cap" : ""}${c.today ? " now" : ""}${e ? " era" : ""}${e && e.from === c.d ? " eras" : ""}`;
+    return `l${c.lvl}${c.perfect ? " pf" : ""}${pz ? ` pz pz-${pz}` : c.shield ? " sh" : ""}${!c.lvl && !c.shield && !c.today ? " miss" : ""}${msNow().has(c.d) ? " ms" : ""}${!D.sample && D.notes?.[c.d] ? " nt" : ""}${!D.sample && D.voice?.[c.d] ? " vm" : ""}${capsNow().has(c.d) ? " cap" : ""}${!D.sample && D.stamps?.[c.d] ? " evt" : ""}${c.today ? " now" : ""}${e ? " era" : ""}${e && e.from === c.d ? " eras" : ""}`;
   }
   const eraStyle = (c) => { const e = !c.future && eraOf(c.d); return e ? ` style="--eh:${eraHex(e)}"` : ""; };
   const dayTitle = (c) => `${longDate(c.d)}: ${c.shield ? "covered by a shield" : c.total ? `${c.done} of ${c.total}` : "nothing tracked"}${c.perfect ? ", a perfect day" : ""}${msNow().has(c.d) ? ` · ${msNow().get(c.d).join(", ")}` : ""}${eraOf(c.d) ? ` · ${eraOf(c.d).name}` : ""}`;
@@ -428,6 +429,20 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     const rows = pinned().filter((t) => !t.sensitive && t.kind === "logged").map((t) => { const v = values(t); let n = 0; for (let i = 1; i <= 30; i++) if ((v.get(keyOf(now() - i * DAY)) || 0) > 0) n++; return { id: t.id, name: t.name, done: (v.get(today) || 0) > 0, c: n / 30 }; });
     const roots = Object.values(anchors()), first = [D.deadline?.habit, ...roots].filter(Boolean);
     return briefOf({ yesterday: { done: y.done, total: y.total }, streak: st.run, top: topThree(rows, { first }), slips: slips || [], due: dueSkills(D.skills, now()), runway: runwayNow(), deadline: D.deadline });
+  }
+  // the brief on the lock screen (push-send delivers it at the digest hour): tomorrow's, written from tonight's board.
+  // Only names of non-private habits go up; mood, crying and period never do.
+  function tomorrowBrief() {
+    const tm = now() + DAY, list = pinned().filter((t) => !t.sensitive).map((t) => ({ tracker: t, values: values(t) })), y = checkIn(list, keyOf(now())), st = checkInStreak(list, { now: now(), frozen: frozenNow() });
+    const rows = pinned().filter((t) => !t.sensitive && t.kind === "logged").map((t) => { const v = values(t); let n = 0; for (let i = 0; i < 30; i++) if ((v.get(keyOf(now() - i * DAY)) || 0) > 0) n++; return { id: t.id, name: t.name, done: false, c: n / 30 }; });
+    const roots = Object.values(anchors()), first = [D.deadline?.habit, ...roots].filter(Boolean), rw = D.deadline ? runwayOf(D.deadline, 0, { now: tm }) : null;
+    const b = briefOf({ yesterday: { done: y.done, total: y.total }, streak: y.done === y.total && y.total ? st.run : 0, top: topThree(rows, { first }), due: dueSkills(D.skills, tm), runway: rw, deadline: D.deadline });
+    return b.lines.join(" ").slice(0, 300);
+  }
+  let briefT = 0;
+  function briefSoon() {
+    if (!D.briefPush || D.sample || soc.state !== "ready") return;
+    clearTimeout(briefT); briefT = setTimeout(() => { soc.db.from("dot_briefs").upsert({ user_id: soc.me?.user_id, for_day: keyOf(now() + DAY), body: tomorrowBrief(), updated_at: new Date().toISOString() }).then(() => {}, () => {}); }, 4000);
   }
   function briefHtml() {
     if (D.sample || !hasOwnData() || !isMorning(now()) || D.briefSeen === keyOf(now())) return "";
@@ -1186,6 +1201,13 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     if (after === before) return;
     // when in the day things get done (the rhythm finder): the moment a habit is first ticked today
     if (after > 0 && !(before > 0) && day === keyOf(now())) { const cut = keyOf(now() - 120 * DAY); D.times = Object.fromEntries(Object.entries({ ...(D.times || {}), [`${t.id}|${day}`]: now() }).filter(([k]) => k.slice(-10) >= cut)); save(); }
+    if (after > 0 && !(before > 0) && !t.sensitive) {
+      // a duel point (today or yesterday) and an open-session stamp (logged inside the club's weekend window)
+      if (soc.state === "ready" && shareable(t) && (day === keyOf(now()) || day === keyOf(now() - DAY))) soc.db.rpc("dot_duel_mark", { p_tracker: t.id, p_day: day }).then(({ data }) => { if (data > 0) toast(`A point in your ${t.name} duel`, { key: "dt-duel" }); }).catch(() => {});
+      const ses = day === keyOf(now()) && clubFor(t) ? sessionAt([clubFor(t)], Date.now()) : null;
+      if (ses && !D.stamps?.[day]) { D.stamps = { ...(D.stamps || {}), [day]: ses.name }; save(); toast(`${ses.name} stamp: you checked in during the open session. Post it to count for the club.`, { key: "dt-evt" }); }
+      briefSoon();
+    }
     if (after > 0 && !(before > 0) && D.sound !== false && !quiet) { const n = Date.now() - chimeAt < 90000 ? chimeRun + 1 : 0; chimeRun = n; chimeAt = Date.now(); chime(n); }
     const what = after == null ? `${t.name} cleared` : after === NOT_DONE ? `${t.name}: not done` : t.options.length === 1 ? `${t.name}: done` : `${t.name}: ${valueLabel(t, after)}`;
     // the wins: a level reached, the last thing of the day ticked off, a quest, a trophy
@@ -1567,12 +1589,14 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
             <input type="checkbox" role="switch" data-pin="${esc(t.id)}" ${D.pinned.includes(t.id) ? "checked" : ""} aria-label="${esc(`Show ${t.name} on the overview`)}"></li>`).join("")}</ul>
           <div class="dt-field"><span>Theme</span><div class="dt-themes dt-tgrid2" role="radiogroup" aria-label="Theme"><button type="button" role="radio" aria-checked="${D.surface === "auto"}" data-mtheme="auto"><i class="auto" style="--a:#ffffff;--b:#08080c;--c:#1d1d1f"></i>Match the site</button>${BOARD_THEMES.map((k) => `<button type="button" role="radio" aria-checked="${D.surface === k}" data-mtheme="${k}"><i style="--a:${SURFACES[k].bg};--b:${SURFACES[k].card};--c:${SURFACES[k].ink}"></i>${SURFACES[k].name}</button>`).join("")}</div></div>
           <label class="dt-switch"><span>Sounds and haptics <small>a soft chime with each dot</small></span><input type="checkbox" role="switch" data-sound-in ${D.sound !== false ? "checked" : ""}></label>
+          ${soc.state === "ready" ? `<label class="dt-switch"><span>Morning brief on my lock screen <small>yesterday, today's three and any countdown, at your digest hour, when notifications are on. Private trackers stay out.</small></span><input type="checkbox" role="switch" data-briefpush ${D.briefPush ? "checked" : ""}></label>` : ""}
           <button type="button" class="dt-btn soft" data-new>${icon("sparkles")}New tracker</button>
           <button type="button" class="dt-link" data-sample-toggle>${D.sample ? "Clear the sample year" : "Preview a sample year"}</button>`;
         box.querySelectorAll("[data-pin]").forEach((c) => c.addEventListener("change", () => { const id = c.dataset.pin; D.pinned = c.checked ? [...D.pinned.filter((x) => x !== id), id] : D.pinned.filter((x) => x !== id); save(); paint(); }));
         box.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", () => { close(); openSettings(b.dataset.open); }));
         box.querySelector("[data-new]").addEventListener("click", () => { close(); openNew(); });
         box.querySelector("[data-sound-in]").addEventListener("change", (e) => { D.sound = e.target.checked; save(); if (e.target.checked) chime(0); });
+        box.querySelector("[data-briefpush]")?.addEventListener("change", (e) => { D.briefPush = e.target.checked; save(); if (D.briefPush) { briefSoon(); toast("Your brief will arrive with your morning notification. Turn notifications on in Settings if they're off.", { key: "dt-brief" }); } else soc.db.from("dot_briefs").delete().eq("for_day", keyOf(now() + DAY)).then(() => {}, () => {}); });
         box.querySelector("[data-sample-toggle]").addEventListener("click", () => { close(); setSample(!D.sample); });
         box.querySelectorAll("[data-mtheme]").forEach((b) => b.addEventListener("click", () => { D.surface = b.dataset.mtheme; save(); paint(); box.setAttribute("style", el.style.cssText); box.dataset.dark = el.dataset.dark; box.dataset.surface = el.dataset.surface; draw(); box.querySelector(`[data-mtheme="${D.surface}"]`)?.focus(); }));
       };
@@ -1841,6 +1865,15 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     soc = createSocial({ onChange: () => { if (el.isConnected) paint(); } });
     return soc.start().then(() => {
       if (soc.state === "ready" && !D.sample && soc.story !== "private" && D.storySync !== keyOf(now())) soc.syncStory(storyLevels()).then(() => { D.storySync = keyOf(now()); save(); }).catch(() => {});
+      // ripples from accountability partners: felt once, here, as well as on the lock screen
+      if (soc.state === "ready") soc.db.rpc("dot_pings_take").then(({ data, error }) => {
+        if (error || !data?.length || !el.isConnected) return;
+        const names = [...new Set(data.map((p) => p.from_name))], h = data.find((p) => p.habit)?.habit;
+        navigator.vibrate?.([8, 60, 8, 60, 8]);
+        const t = el.querySelector(".dt-today"); if (t && !reduced()) { t.classList.remove("rippled"); void t.offsetWidth; t.classList.add("rippled"); }
+        toast(`${names.join(" and ")} sent you a ripple${h ? ` about ${h}` : ""}: still time tonight.`, { key: "dt-ripple" });
+      }).catch(() => {});
+      briefSoon();
       // the morning brief names friends with a slipstream open
       if (soc.state === "ready" && isMorning(now()) && D.briefSeen !== keyOf(now())) soc.db.rpc("dot_slipstreams").then(({ data }) => { slips = (data || []).map((x) => ({ name: x.name, habit: x.habit })); if (slips.length && el.isConnected) paint(); }).catch(() => {});
     });

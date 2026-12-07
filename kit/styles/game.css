@@ -1287,3 +1287,10 @@ html.dt-louping, html.dt-louping body { -webkit-user-select: none; user-select: 
 .dt-iconimg i { position: absolute; right: -4px; bottom: -4px; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--dt-card); color: var(--dt-mute); box-shadow: 0 0 0 1px var(--dt-line); } .dt-iconimg i .ico { width: 13px; height: 13px; }
 .dt-iconpick.locked .dt-iconimg { opacity: .55; filter: saturate(0); }
 .dt-iconpick b { font-size: 13.5px; } .dt-iconpick small { font-size: 11.5px; line-height: 1.3; color: var(--dt-mute); }
+
+/* an open-session stamp: a small ring round the day's dot (kit/game/rivals.js) */
+.dt-board .dt-srail i.evt, .dt-board .dt-scells .evt { box-shadow: 0 0 0 1.5px var(--dt-card, rgb(255, 255, 255)), 0 0 0 3px color-mix(in srgb, var(--dt-accent) 75%, transparent); }
+/* a partner's ripple: one soft ring out from today's card, once */
+.dt-today.rippled { animation: dt-ripple 1.4s ease-out 1; }
+@keyframes dt-ripple { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--dt-accent) 45%, transparent); } 100% { box-shadow: 0 0 0 22px color-mix(in srgb, var(--dt-accent) 0%, transparent); } }
+@media (prefers-reduced-motion: reduce) { .dt-today.rippled { animation: none; } }
