@@ -13,10 +13,30 @@ the same standard, so every board's chemistry specification can then be covered 
   the course's own units) and wires it into `syllabus.js`, `ids.js`, `qa.js` and `course.js` (`installHooks`).
 - Written: AQA GCSE 4.1.1.1 (u21-01 Atoms, elements and compounds) and 4.1.1.2 (u21-02 Mixtures and how to separate
   them). **Next: 4.1.1.3** (the development of the model of the atom), then on through 4.1 to 4.10 in order.
-- AQA A level Chemistry (7404/7405) is not registered in `kit/curriculum/uk.js` yet; register it (as
-  `aqa-a-level-biology` is) before writing A level lessons, so `REQ:` lines can name its statements.
 
-## Writing a lesson
+## Writing the rest: packets for cheap writers (the default)
+
+`scripts/curriculum/write-aqa.mjs` plans every statement no lesson teaches yet into lessons (whole AQA subsections,
+5–9 statements each), and writes one self-contained packet per writer (about 8k tokens: brief, the published u21-01
+lesson as the template, each lesson's statements and the ten library diagrams that best fit them). Plans and packets
+are private (AQA text): `data/curriculum/workbook/aqa/chemistry/`.
+
+```bash
+node scripts/curriculum/write-aqa.mjs plan && node scripts/curriculum/write-aqa.mjs packets
+```
+
+Then one Sonnet subagent per packet, up to 10 at once, each with only this prompt (it writes, runs `check` itself and
+fixes until clean, and replies with one line; the main session never reads drafts):
+
+> Read /home/user/Gradify/data/curriculum/workbook/aqa/chemistry/write-NN.md in one call and follow it exactly.
+
+`write-aqa.mjs status` lists what is drafted. `write-aqa.mjs ship` re-checks every draft, refuses a reused title,
+publishes the clean ones in one publish and rebuilds once; then `npm test`, commit, `clean-test.sh`, push. Plan
+(2026-12-07): 132 lessons in 45 packets, 71 GCSE (430 statements) and 61 A level (366). AQA A level Chemistry is now
+registered (`kit/curriculum/uk.js`) and imports with `engine.mjs import aqa-a-level-chemistry` (PDF:
+AQA-7404-7405-SP-2015). Lessons with a DNEED: line need their diagram drawn later (a `chem-gcse-` spec).
+
+## Writing a lesson by hand
 
 1. The specification text, once per container (git-ignored, as biology's):
    ```bash

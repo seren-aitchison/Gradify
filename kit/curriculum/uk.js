@@ -61,6 +61,12 @@ export const SPECS = [
   spec({ id: "aqa-gcse-chemistry", subject: "chemistry", body: "aqa", qual: "gcse", title: "AQA GCSE Chemistry", code: "8462", firstTeaching: 2016, firstExams: 2018,
     confirmed: true, version: "1.1", source: "https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF", checkedOn: "2026-11-25", statements: "imported", applies: { from: "2016", to: null },
     document: { url: "https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF", sha1: "9e1579c8cdada254bf7726b794379cf4c1a56036", version: "1.1", versionDate: "2019-10-04", pages: 112, checkedOn: "2026-11-25" } }),
+  // Checked 2026-12-07 against the PDF on AQA's file host: "AQA AS and A-level Chemistry 7404 7405 … Version 1.1
+  // 1 December 2015". The SHA-1 is the file's own (AQA's page wasn't compared).
+  spec({ id: "aqa-a-level-chemistry", subject: "chemistry", body: "aqa", qual: "a-level", title: "AQA A level Chemistry", code: "7405", firstTeaching: 2015, firstExams: 2016,
+    confirmed: true, version: "1.1", source: "https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF", checkedOn: "2026-12-07", statements: "imported", applies: { from: "2015", to: null },
+    content: { first: "3.1", stop: "^4\\s+Scheme", split: true },
+    document: { url: "https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF", sha1: "9bc48d822ce0f2a5b8a6ce62de590a4c06281535", version: "1.1", versionDate: "2015-12-01", pages: 96, checkedOn: "2026-12-07" } }),
   spec({ id: "aqa-gcse-combined-trilogy", body: "aqa", qual: "gcse-combined", title: "AQA GCSE Combined Science: Trilogy (biology content)", code: "8464", firstTeaching: 2016, part: "biology" }),
   spec({ id: "pearson-gcse-biology", body: "pearson", qual: "gcse", title: "Pearson Edexcel GCSE Biology", code: "1BI0", firstTeaching: 2016 }),
   spec({ id: "pearson-gcse-combined", body: "pearson", qual: "gcse-combined", title: "Pearson Edexcel GCSE Combined Science (biology content)", code: "1SC0", firstTeaching: 2016, part: "biology" }),
