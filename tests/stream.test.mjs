@@ -100,7 +100,7 @@ test("studying now: you first, friends after, names escaped, nothing when no one
   const h = liveHtml([{ user_id: "b", display_name: "<Ben>", what: "Vectors", started_at: at }, { user_id: "a", display_name: "Ann", what: "", started_at: at, me: true }], { now });
   assert.ok(h.includes("1 friend") && h.includes("&lt;Ben&gt;") && !h.includes("<Ben>"));
   assert.ok(h.indexOf("You") < h.indexOf("&lt;Ben&gt;"), "you first");
-  assert.ok(h.includes("Vectors · 12 min"));
+  assert.ok(h.includes('<a class="st-topic" href="#/search?q=Vectors"') && h.includes("Vectors</a> · 12 min"), "a friend's topic links into search");
 });
 
 test("studying now: the everyone count shows from five up, as a number only", async () => {
@@ -140,4 +140,17 @@ test("hybrid titles: both sides kept up; the closest one next", async () => {
   assert.deepEqual(r.got.map((x) => x.name), ["Scholar-Athlete"]);
   assert.equal(r.next.name, "Builder-Scholar"); assert.equal(r.next.need, 5);
   assert.deepEqual(hybridBadges({}).got, []); assert.equal(hybridBadges({}).next, null);
+});
+
+test("stream flow: topic links into search, haptics stay quiet without a device", async () => {
+  const { topicHref, haptic, HAPTICS } = await import("../kit/game/stream.js");
+  assert.equal(topicHref("Vectors"), "#/search?q=Vectors");
+  assert.equal(topicHref("  Organic   chemistry "), "#/search?q=Organic%20chemistry");
+  assert.equal(topicHref("x"), ""); assert.equal(topicHref(""), "");
+  assert.equal(haptic("light"), false); assert.deepEqual(HAPTICS.success, [10, 40, 14]);
+  const { shelfHtml, sessionHtml } = await import("../kit/game/rivals.js");
+  assert.match(shelfHtml("study", {}), /What are you studying right now\?/);
+  assert.match(shelfHtml("study", { mine: { title: "Vectors", progress: 40 } }), /href="#\/search\?q=Vectors"/);
+  const now = Date.now(), live = sessionHtml({ name: "Deep Work", from: now - 6e5, to: now + 36e5, live: true }, { now });
+  assert.match(live, /journey\.html#focus=1/); assert.doesNotMatch(sessionHtml({ name: "Deep Work", from: now - 6e5, to: now + 36e5, live: true }, { now, me: true }), /focus=1/);
 });
