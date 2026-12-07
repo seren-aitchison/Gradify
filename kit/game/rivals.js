@@ -8,6 +8,7 @@
 //   Partners         up to three friends who pick each other; a ripple when a shared habit is still open late
 import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
+import { topicHref } from "./stream.js";
 
 const DAY = 864e5;
 const dayKey = (t) => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
@@ -62,7 +63,7 @@ export function sessionHtml(s, { members = 0, me = false, now = Date.now() } = {
   const when = `${dayName(s.from, now)} ${clock(s.from)} to ${clock(s.to)}`;
   return `<div class="st-open${s.live ? " live" : ""}">${icon(s.live ? "flame" : "calendar")}<span><b>${esc(s.name)}</b><small>${s.live
     ? `On now until ${clock(s.to)} · ${members ? `${members} checked in` : "be the first in"}${me ? " · you've got the stamp" : ""}`
-    : `Open session ${when}. Check in and post inside it for a shared stamp.`}</small></span></div>`;
+    : `Open session ${when}. Check in and post inside it for a shared stamp.`}</small></span>${s.live && !me ? `<a class="btn btn-light lg btn-sm st-ojoin" href="/journey.html#focus=1"><span>Focus in it</span></a>` : ""}</div>`;
 }
 
 // ---------- duels ----------
@@ -117,11 +118,11 @@ export function shelfHtml(club, { mine = null, peers = [], titles = [] } = {}) {
   const what = club === "reading" ? "reading" : "studying";
   const others = (peers || []).filter((p) => !p.me);
   return `<div class="st-shelf"><h4>${icon("book")}The shelf</h4>
-    ${mine ? `<div class="st-mine"><span><b>${esc(mine.title)}</b><small>${mine.hidden ? "Hidden after reports. Change the title to show it again." : `You're ${mine.progress}% through`}</small></span>
+    ${mine ? `<div class="st-mine"><span><b>${what === "studying" && topicHref(mine.title) ? `<a class="st-topic" href="${esc(topicHref(mine.title))}">${esc(mine.title)}</a>` : esc(mine.title)}</b><small>${mine.hidden ? "Hidden after reports. Change the title to show it again." : `You're ${mine.progress}% through`}</small></span>
       <label class="st-prog"><span class="sr-only">How far through</span><input type="range" min="0" max="100" step="5" value="${Number(mine.progress) || 0}" data-shelfp></label>
       <button type="button" class="btn btn-ghost lg btn-sm" data-shelfset><span>Change</span></button></div>
       ${others.length ? `<ol class="st-peers">${others.map((p) => `<li><span><b>${esc(p.display_name)}</b><small>${Number(p.progress)}%</small></span><span class="st-bar"><i style="width:${Math.max(2, Math.min(100, Number(p.progress) || 0))}%"></i></span></li>`).join("")}</ol>` : `<p class="sub">No one else in the club is on this one yet.</p>`}`
-      : `<p class="sub">Say what you're ${what} and see how far along everyone on the same one is.</p><button type="button" class="btn btn-light lg btn-sm" data-shelfset><span>Put something on the shelf</span></button>`}
+      : `<button type="button" class="st-shelfq" data-shelfset><i class="st-plus" aria-hidden="true">+</i><span><b>What are you ${what} right now?</b><small>See how far along everyone on the same one is</small></span></button>`}
     ${titles.length ? `<div class="st-titles"><small>On the club's shelf</small>${titles.map((t) => `<button type="button" class="chip" data-shelfpick="${esc(t.title)}" data-kind="${esc(t.kind)}">${esc(t.title)}<b>${Number(t.readers)}</b></button>`).join("")}</div>` : ""}</div>`;
 }
 

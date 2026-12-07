@@ -2807,6 +2807,9 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     else openLog(t.id);
   };
   setTimeout(tapIn, 0); window.addEventListener("hashchange", tapIn);
+  // #focus=1 (an open club session on Stream): straight into the focus sheet, then the address is tidied
+  const focusIn = () => { if (!/(?:^#|&)focus=1\b/.test(location.hash)) return; history.replaceState(null, "", location.pathname + location.search); if (D.sample) return; D.tab = "today"; save(); paint(); openFocus(); };
+  setTimeout(focusIn, 0); window.addEventListener("hashchange", focusIn);
   const bpIn = () => {
     const m = /(?:^#|&)bp=([A-Za-z0-9_-]+)/.exec(location.hash); if (!m) return;
     history.replaceState(null, "", location.pathname + location.search);
