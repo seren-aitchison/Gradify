@@ -5,31 +5,31 @@
   "sitesServingCourses": 31,
   "courses": 34,
   "coursesWithPlan": 6,
-  "lessons": 10236,
-  "written": 10103,
+  "lessons": 10248,
+  "written": 10115,
   "assessed": 2920,
   "plannedVisual": 1484,
   "plannedDiagram": 1347,
   "plannedLab": 409,
   "excluded": 1436,
-  "notAssessed": 7183,
-  "withDiagram": 1473,
+  "notAssessed": 7195,
+  "withDiagram": 1485,
   "withLab": 870,
   "withBoth": 306,
-  "withAny": 2037,
+  "withAny": 2049,
   "plannedNotDelivered": 0,
-  "placements": 1787,
+  "placements": 1832,
   "withInteractiveDiagram": 275,
   "withSimulation": 397,
   "withLabActivity": 232
  },
  "diagrams": {
-  "manifest": 1655,
-  "uniquePlaced": 1655,
-  "placements": 1787,
-  "reused": 118,
-  "byStatus": {"ai-reviewed":4,"approved":11,"validated":1640},
-  "placedByStatus": {"ai-reviewed":4,"approved":11,"validated":1640},
+  "manifest": 1692,
+  "uniquePlaced": 1692,
+  "placements": 1832,
+  "reused": 124,
+  "byStatus": {"ai-reviewed":4,"approved":11,"validated":1677},
+  "placedByStatus": {"ai-reviewed":4,"approved":11,"validated":1677},
   "failing": [],
   "unplaced": []
  },
@@ -601,20 +601,20 @@
    "pages": ["scigradify/biology/index.html","scigradify/chemistry/index.html","scigradify/physics/index.html"],
    "courses": ["biology","chemistry","physics"],
    "totals": {
-    "lessons": 2283,
-    "written": 2233,
+    "lessons": 2295,
+    "written": 2245,
     "assessed": 1935,
     "plannedVisual": 953,
     "plannedDiagram": 852,
     "plannedLab": 322,
     "excluded": 982,
-    "notAssessed": 298,
-    "withDiagram": 977,
+    "notAssessed": 310,
+    "withDiagram": 989,
     "withLab": 346,
     "withBoth": 246,
-    "withAny": 1077,
+    "withAny": 1089,
     "plannedNotDelivered": 0,
-    "placements": 1287,
+    "placements": 1332,
     "withInteractiveDiagram": 88,
     "withSimulation": 228,
     "withLabActivity": 43
@@ -1505,20 +1505,20 @@
    "plan": ["kit/diagrams/plans/biology.mjs"],
    "labs": 35,
    "totals": {
-    "lessons": 515,
-    "written": 515,
+    "lessons": 527,
+    "written": 527,
     "assessed": 391,
     "plannedVisual": 217,
     "plannedDiagram": 174,
     "plannedLab": 100,
     "excluded": 174,
-    "notAssessed": 124,
-    "withDiagram": 299,
+    "notAssessed": 136,
+    "withDiagram": 311,
     "withLab": 103,
     "withBoth": 61,
-    "withAny": 341,
+    "withAny": 353,
     "plannedNotDelivered": 0,
-    "placements": 606,
+    "placements": 651,
     "withInteractiveDiagram": 34,
     "withSimulation": 61,
     "withLabActivity": 8
@@ -3267,20 +3267,20 @@
      "title": "Biology lessons",
      "writtenUnit": true,
      "totals": {
-      "lessons": 124,
-      "written": 124,
+      "lessons": 136,
+      "written": 136,
       "assessed": 0,
       "plannedVisual": 0,
       "plannedDiagram": 0,
       "plannedLab": 0,
       "excluded": 0,
-      "notAssessed": 124,
-      "withDiagram": 124,
+      "notAssessed": 136,
+      "withDiagram": 136,
       "withLab": 3,
       "withBoth": 3,
-      "withAny": 124,
+      "withAny": 136,
       "plannedNotDelivered": 0,
-      "placements": 411,
+      "placements": 456,
       "withInteractiveDiagram": 3,
       "withSimulation": 0,
       "withLabActivity": 0
@@ -4278,7 +4278,7 @@
        "plan": {"verdict":"not yet assessed"}
       },
       {
-       "id": "u15-121",
+       "id": "u15-133",
        "title": "Monomers, polymers, condensation and hydrolysis",
        "written": true,
        "diagrams": [{"id":"bio-monomers-al","status":"validated"},{"id":"bio-peptide-bond","status":"validated"},{"id":"bio-hydrolysis-al","status":"validated"}],
@@ -4286,7 +4286,7 @@
        "plan": {"verdict":"not yet assessed"}
       },
       {
-       "id": "u15-122",
+       "id": "u15-134",
        "title": "Monosaccharides and disaccharides",
        "written": true,
        "diagrams": [{"id":"bio-hexose-isomers","status":"validated"},{"id":"bio-alpha-beta-glucose","status":"validated"},{"id":"bio-disaccharides-al","status":"validated"}],
@@ -4294,7 +4294,7 @@
        "plan": {"verdict":"not yet assessed"}
       },
       {
-       "id": "u15-123",
+       "id": "u15-135",
        "title": "Starch, glycogen and cellulose",
        "written": true,
        "diagrams": [{"id":"bio-alpha-beta-glucose","status":"validated"},{"id":"bio-starch-branch-al","status":"validated"},{"id":"bio-cellulose-al","status":"validated"}],
@@ -4302,7 +4302,7 @@
        "plan": {"verdict":"not yet assessed"}
       },
       {
-       "id": "u15-124",
+       "id": "u15-136",
        "title": "Biochemical tests for biological molecules",
        "written": true,
        "diagrams": [{"id":"bio-gcse-food-tests","status":"validated"},{"id":"bio-gcse-benedicts-test","status":"validated"},{"id":"bio-sucrose-hydrolysis-al","status":"validated"}],
@@ -4437,6 +4437,130 @@
        "title": "Monoclonal antibodies and the ELISA test",
        "written": true,
        "diagrams": [{"id":"bio-mab-drug-al","status":"validated"},{"id":"bio-pregnancy-test-al","status":"validated"},{"id":"bio-elisa-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-121",
+       "title": "DNA in prokaryotes, eukaryotes and organelles",
+       "written": true,
+       "diagrams": [{"id":"bio-dna-types-al","status":"validated"},{"id":"bio-prokaryotic-cell","status":"validated"},{"id":"bio-dna-packing-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-122",
+       "title": "Genes, loci and the triplet code",
+       "written": true,
+       "diagrams": [{"id":"bio-gene-locus-al","status":"validated"},{"id":"bio-triplet-code-al","status":"validated"},{"id":"bio-intron-exon-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-123",
+       "title": "Genome, proteome, mRNA and tRNA",
+       "written": true,
+       "diagrams": [{"id":"bio-genome-proteome-al","status":"validated"},{"id":"bio-dna-rna-al","status":"validated"},{"id":"bio-mrna-trna-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-124",
+       "title": "Transcription and splicing of pre-mRNA",
+       "written": true,
+       "diagrams": [{"id":"bio-transcription-al","status":"validated"},{"id":"bio-splicing-al","status":"validated"},{"id":"bio-prok-euk-gene-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-125",
+       "title": "Translation at the ribosome",
+       "written": true,
+       "diagrams": [{"id":"bio-translation-al","status":"validated"},{"id":"bio-atp-translation-al","status":"validated"},{"id":"bio-genetic-code","status":"validated"},{"id":"bio-poly-u-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-126",
+       "title": "Gene mutations and non-disjunction",
+       "written": true,
+       "diagrams": [{"id":"bio-gene-mutation-al","status":"validated"},{"id":"bio-mutagens-al","status":"validated"},{"id":"bio-non-disjunction-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-127",
+       "title": "Meiosis and genetic variation",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-meiosis-al","status":"validated"},
+        {"id":"bio-gcse-meiosis","status":"validated"},
+        {"id":"bio-independent-seg-al","status":"validated"},
+        {"id":"bio-crossing-over-al","status":"validated"},
+        {"id":"bio-random-fertilisation-al","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-128",
+       "title": "Genetic diversity and natural selection",
+       "written": true,
+       "diagrams": [{"id":"bio-genetic-diversity-al","status":"validated"},{"id":"bio-natural-selection-al","status":"validated"},{"id":"bio-adaptations-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-129",
+       "title": "Directional and stabilising selection",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-selection-directional","status":"validated"},
+        {"id":"bio-antibiotic-resistance-al","status":"validated"},
+        {"id":"bio-selection-stabilising","status":"validated"},
+        {"id":"bio-birth-weight-al","status":"validated"},
+        {"id":"bio-gcse-aseptic-technique","status":"validated"},
+        {"id":"bio-rp6-al","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-130",
+       "title": "Species, courtship and phylogenetic classification",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-courtship-al","status":"validated"},
+        {"id":"bio-phylo-tree-al","status":"validated"},
+        {"id":"bio-taxa-hierarchy-al","status":"validated"},
+        {"id":"bio-immunology-compare-al","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-131",
+       "title": "Biodiversity and the index of diversity",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-habitat-scale-al","status":"validated"},
+        {"id":"bio-diversity-index-al","status":"validated"},
+        {"id":"bio-farming-conservation-al","status":"validated"},
+        {"id":"bio-gcse-hedgerow-farm","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-132",
+       "title": "Investigating genetic diversity",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-diversity-methods-al","status":"validated"},
+        {"id":"bio-sequence-compare-al","status":"validated"},
+        {"id":"bio-mean-sd-al","status":"validated"},
+        {"id":"bio-normal-distribution","status":"validated"}
+       ],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       }

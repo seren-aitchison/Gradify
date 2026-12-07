@@ -1,0 +1,42 @@
+{
+ "id": "bio-dna-types-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "DNA in prokaryotes, eukaryotes and organelles",
+ "title": "DNA in prokaryotes, the nucleus and organelles",
+ "caption": "A bacterium's DNA is a short circular loop, free in the cytoplasm and not bound to histones, often with plasmids. Nuclear DNA in eukaryotes is very long and linear and wound round histones. Mitochondria and chloroplasts carry their own short, circular DNA without histones, like a prokaryote's.",
+ "alt": "Three panels. A green bacterium with a wavy blue loop of DNA and two small plasmid loops among dots of ribosomes. A purple nucleus with long wavy threads, and a zoomed circle showing a blue strand wrapped round orange histone beads. An orange mitochondrion and a green chloroplast, each with a small blue DNA loop.",
+ "description": [
+  "Circular DNA.",
+  "Linear DNA.",
+  "Histones.",
+  "Mitochondrial DNA.",
+  "Chloroplast DNA."
+ ],
+ "template": "dnaTypesAL",
+ "labels": [
+  "circular DNA",
+  "linear DNA",
+  "histones",
+  "mitochondrial DNA",
+  "chloroplast DNA"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "prokCircular",
+   "text": "prokaryotic DNA is circular with no histones"
+  },
+  {
+   "type": "fact",
+   "id": "eukLinear",
+   "text": "nuclear DNA is linear and wound round histones"
+  },
+  {
+   "type": "fact",
+   "id": "organelleLikeProk",
+   "text": "organelle DNA is like prokaryotic DNA"
+  }
+ ]
+}

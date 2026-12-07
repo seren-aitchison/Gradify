@@ -24,5 +24,12 @@
    "id": "two",
    "text": "two farms compared"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Biodiversity and the index of diversity"
+  }
  ]
 }

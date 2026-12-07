@@ -1,0 +1,28 @@
+{
+ "id": "bio-farming-conservation-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Biodiversity and the index of diversity",
+ "title": "Farming and conservation",
+ "caption": "Left: an intensive monoculture with hedgerows grubbed out and pesticide sprayed from a tractor. Right: the same land with hedges, a wildflower margin and a pond kept, supporting bees, birds and moths.",
+ "alt": "Two panels. Left: a yellow cereal field, a red tractor with a spray boom of blue droplets, and hedge stumps. Right: a field edged by green hedges, a row of coloured flowers, a blue pond, a bee, a moth and a bird.",
+ "description": [
+  "Pesticides.",
+  "Hedgerow removal.",
+  "Conservation."
+ ],
+ "template": "farmingConservationAL",
+ "labels": [
+  "pesticides",
+  "hedgerow removal",
+  "conservation"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "conservationMore",
+   "text": "the conserved farm supports more species"
+  }
+ ]
+}

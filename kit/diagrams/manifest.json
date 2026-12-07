@@ -27068,7 +27068,13 @@
   ],
   "course": "biology",
   "lesson": "Genetic code",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Translation at the ribosome"
+   }
+  ],
   "renderer": "codontable",
   "status": "validated",
   "review": null,
@@ -27081,6 +27087,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Translation at the ribosome",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -28825,7 +28836,13 @@
   ],
   "course": "biology",
   "lesson": "Statistical foundations",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Investigating genetic diversity"
+   }
+  ],
   "renderer": "graph",
   "status": "validated",
   "review": null,
@@ -28838,6 +28855,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Investigating genetic diversity",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -29610,6 +29632,11 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "Prokaryotic cells and virus particles"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "DNA in prokaryotes, eukaryotes and organelles"
    }
   ],
   "renderer": "cellmap",
@@ -29632,6 +29659,11 @@
    },
    {
     "name": "also placed in biology: Prokaryotic cells and virus particles",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: DNA in prokaryotes, eukaryotes and organelles",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
    },
@@ -30275,7 +30307,13 @@
   ],
   "course": "biology",
   "lesson": "Natural selection",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Directional and stabilising selection"
+   }
+  ],
   "renderer": "graph",
   "status": "validated",
   "review": null,
@@ -30288,6 +30326,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Directional and stabilising selection",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -30382,7 +30425,13 @@
   ],
   "course": "biology",
   "lesson": "Natural selection",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Directional and stabilising selection"
+   }
+  ],
   "renderer": "graph",
   "status": "validated",
   "review": null,
@@ -30395,6 +30444,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Directional and stabilising selection",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -78203,7 +78257,13 @@
   ],
   "course": "biology",
   "lesson": "Culturing microorganisms",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Directional and stabilising selection"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -78216,6 +78276,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Directional and stabilising selection",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -88028,7 +88093,13 @@
   ],
   "course": "biology",
   "lesson": "Meiosis",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Meiosis and genetic variation"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -88041,6 +88112,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Meiosis and genetic variation",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -96781,7 +96857,13 @@
   ],
   "course": "biology",
   "lesson": "Maintaining biodiversity",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Biodiversity and the index of diversity"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -96794,6 +96876,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Biodiversity and the index of diversity",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -100743,26 +100830,26 @@
    }
   ]
  },
- "bio-monomers-al": {
-  "title": "Three kinds of monomer",
-  "caption": "A monosaccharide, an amino acid and a nucleotide: three of the small units, or monomers, that cells join into larger molecules. Many glucose units make a polysaccharide, many amino acids a polypeptide and many nucleotides a polynucleotide.",
-  "alt": "Structures of alpha-glucose, the amino acid glycine and a DNA nucleotide containing adenine, side by side.",
+ "bio-adaptations-al": {
+  "title": "Anatomical, physiological and behavioural adaptations",
+  "caption": "Anatomical: a cactus with spines and a thick water-storing stem. Physiological: a desert rat's kidney makes a few drops of very concentrated urine. Behavioural: woodlice move from dry, light places to damp, dark ones.",
+  "alt": "Three panels. A green cactus with spines on sand. A brown bean-shaped kidney with a yellow tube to a small vessel of dark urine. A box half white and half shaded, with grey woodlice gathered on the shaded side and an arrow showing one moving there.",
   "description": [
-   "α-glucose, a monosaccharide: the monomer of starch, glycogen and cellulose.",
-   "Glycine, an amino acid: the monomer of polypeptides.",
-   "A DNA nucleotide (deoxyribose, a phosphate group and the base adenine): the monomer of DNA."
+   "Anatomical.",
+   "Physiological.",
+   "Behavioural."
   ],
   "course": "biology",
-  "lesson": "Monomers, polymers, condensation and hydrolysis",
+  "lesson": "Genetic diversity and natural selection",
   "also": [],
-  "renderer": "structures",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
     "ok": true,
-    "detail": "kit/courses/biology/notes/u15.js: Monomers, polymers, condensation and hydrolysis"
+    "detail": "kit/courses/biology/notes/u15.js: Genetic diversity and natural selection"
    },
    {
     "name": "the lesson places this diagram (D: line)",
@@ -100773,57 +100860,62 @@
     "ok": true
    },
    {
-    "name": "monosaccharide: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "amino acid: formula C2H5NO2",
-    "ok": true,
-    "detail": "RDKit: C2H5NO2"
-   },
-   {
-    "name": "amino acid: contains carboxylic acid",
+    "name": "the template \"adaptationsAL\" is known",
     "ok": true,
     "detail": ""
    },
    {
-    "name": "amino acid: contains primary amine",
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
     "ok": true,
     "detail": ""
    },
    {
-    "name": "nucleotide: formula C10H14N5O6P",
+    "name": "every label is named in the lesson",
     "ok": true,
-    "detail": "RDKit: C10H14N5O6P"
+    "detail": ""
+   },
+   {
+    "name": "three kinds of adaptation are shown",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  },
- "bio-hydrolysis-al": {
-  "title": "Hydrolysis splits maltose into two glucose molecules",
-  "caption": "Hydrolysis uses a molecule of water to break the glycosidic bond in maltose, giving two α-glucose molecules: the reverse of the condensation reaction that joined them.",
-  "alt": "Maltose plus water gives two alpha-glucose molecules.",
+ "bio-antibiotic-resistance-al": {
+  "title": "Antibiotic resistance as directional selection",
+  "caption": "One bacterium in ten has a resistance allele. The antibiotic kills the others, and the resistant survivor divides until the whole population is resistant: selection shifts the population one way.",
+  "alt": "Three Petri dishes. The first has nine green bacteria and one red. In the second, a blue dropper adds antibiotic, the green bacteria are crossed out and the red survives. The third is crowded with red bacteria.",
   "description": [
-   "Maltose, a disaccharide, C₁₂H₂₂O₁₁, with its glycosidic bond shaded.",
-   "A molecule of water is used.",
-   "The bond breaks, giving two α-glucose molecules, each C₆H₁₂O₆."
+   "Resistant bacterium.",
+   "Antibiotic.",
+   "Resistant population."
   ],
   "course": "biology",
-  "lesson": "Monomers, polymers, condensation and hydrolysis",
+  "lesson": "Directional and stabilising selection",
   "also": [],
-  "renderer": "structures",
+  "renderer": "anatomy",
   "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
     "ok": true,
-    "detail": "kit/courses/biology/notes/u15.js: Monomers, polymers, condensation and hydrolysis"
+    "detail": "kit/courses/biology/notes/u15.js: Directional and stabilising selection"
    },
    {
     "name": "the lesson places this diagram (D: line)",
@@ -100834,34 +100926,2463 @@
     "ok": true
    },
    {
-    "name": "maltose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "maltose: contains [CX4;R][OX2;!R][CX4;R]",
+    "name": "the template \"antibioticResistanceAL\" is known",
     "ok": true,
     "detail": ""
    },
    {
-    "name": "water: formula H2O",
+    "name": "every labelled part is drawn, and has a name and a function",
     "ok": true,
-    "detail": "RDKit: H2O"
+    "detail": "3 parts"
    },
    {
-    "name": "α-glucose: formula C6H12O6",
+    "name": "at least two parts are labelled",
     "ok": true,
-    "detail": "RDKit: C6H12O6"
+    "detail": ""
    },
    {
-    "name": "α-glucose: formula C6H12O6",
+    "name": "every label is named in the lesson",
     "ok": true,
-    "detail": "RDKit: C6H12O6"
+    "detail": ""
    },
    {
-    "name": "the equation balances (atoms on both sides)",
+    "name": "resistant bacteria increase",
     "ok": true,
-    "detail": "{'C': 12, 'H': 24, 'O': 12} → {'C': 12, 'H': 24, 'O': 12}"
+    "detail": "shiftsOneWay"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-atp-translation-al": {
+  "title": "ATP in translation",
+  "caption": "ATP is hydrolysed to attach an amino acid to its tRNA, and energy from ATP is used when the ribosome forms a peptide bond.",
+  "alt": "Two panels. Left: a tRNA, a green Ser bead and a yellow ATP lozenge, then an arrow labelled ADP + Pi to the tRNA carrying Ser. Right: a ribosome on mRNA with Ala and Ser beads joined by a red dashed bond, and an ATP lozenge.",
+  "description": [
+   "Amino acid.",
+   "ATP.",
+   "Ribosome."
+  ],
+  "course": "biology",
+  "lesson": "Translation at the ribosome",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Translation at the ribosome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"atpTranslationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "ATP is used in two places",
+    "ok": true,
+    "detail": "twoUses"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-birth-weight-al": {
+  "title": "Human birth weight and stabilising selection",
+  "caption": "Bars show how many babies are born at each weight; the red line shows mortality, highest for very low and very high birth weights and lowest near 3.0–3.5 kg, so selection favours the middle.",
+  "alt": "A bar chart of birth weight from 1.5 to 4.5 kg with the tallest bars in the middle. A red line of mortality falls steeply from the left, is lowest in the middle and rises again at the right. A small baby is drawn at the left and a large baby at the right.",
+  "description": [
+   "Low birth weight.",
+   "High birth weight.",
+   "Birth weight."
+  ],
+  "course": "biology",
+  "lesson": "Directional and stabilising selection",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Directional and stabilising selection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"birthWeightAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "mortality is lowest in the middle",
+    "ok": true,
+    "detail": "middleBest"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-courtship-al": {
+  "title": "Courtship in sticklebacks",
+  "caption": "A male stickleback with a red belly performs a zigzag dance. A female of the same species, swollen with eggs, responds with the right signal, and the male leads her to his nest, where she lays eggs that he fertilises.",
+  "alt": "An aquarium scene. A grey fish with a red belly and a red zigzag trail, an arrow to a grey female fish tilted head up, an arrow to a green nest of weed on the gravel with a fish leading towards it.",
+  "description": [
+   "Courtship display.",
+   "Species recognition.",
+   "Nest."
+  ],
+  "course": "biology",
+  "lesson": "Species, courtship and phylogenetic classification",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Species, courtship and phylogenetic classification"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"courtshipAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "courtship is a sequence of steps",
+    "ok": true,
+    "detail": "sequence"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-crossing-over-al": {
+  "title": "Crossing over",
+  "caption": "In meiosis I the homologous chromosomes pair as a bivalent. Chromatids cross at a chiasma, break and rejoin, exchanging lengths of DNA. Two of the four chromatids are now recombinant, with new combinations of alleles.",
+  "alt": "Left: two blue and two pink rods side by side. Middle: one blue and one pink rod crossing in an X with a red circle at the crossing. Right: four rods, the outer two plain blue and pink, the inner two half blue and half pink, labelled AB, Ab, aB and ab.",
+  "description": [
+   "Bivalent.",
+   "Chiasma.",
+   "Recombinant chromatids."
+  ],
+  "course": "biology",
+  "lesson": "Meiosis and genetic variation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Meiosis and genetic variation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"crossingOverAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two of the four chromatids are recombinant",
+    "ok": true,
+    "detail": "twoRecombinant"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-diversity-index-al": {
+  "title": "Species richness and the index of diversity",
+  "caption": "Two meadows each have three species and 30 plants. In meadow A there are 10 of each, so d = 870 ÷ 270 = 3.22. In meadow B one species dominates (26, 2, 2), so d = 870 ÷ 654 = 1.33. Their species richness is the same, but meadow A is more diverse.",
+  "alt": "Two green rectangles of scattered plants: pink flowers, yellow flowers and green sprigs. Meadow A has similar numbers of each; meadow B is almost all pink flowers. Under each is the calculation.",
+  "description": [
+   "Species richness.",
+   "Index of diversity."
+  ],
+  "course": "biology",
+  "lesson": "Biodiversity and the index of diversity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Biodiversity and the index of diversity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"diversityIndexAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "both meadows have the same species richness",
+    "ok": true,
+    "detail": "sameRichness"
+   },
+   {
+    "name": "the even meadow has the higher index",
+    "ok": true,
+    "detail": "evenHigher"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-diversity-methods-al": {
+  "title": "Inferring versus reading DNA differences",
+  "caption": "Before gene technology, genetic diversity was inferred from observable characteristics such as beak length. Now DNA sequencing reads the base sequences directly.",
+  "alt": "Two panels. Left: three bird heads with beaks of different lengths above a ruler. Right: a gel with coloured bands in four lanes beside a trace of coloured peaks and the letters ATGGCTTAC.",
+  "description": [
+   "Observable characteristics.",
+   "DNA sequencing."
+  ],
+  "course": "biology",
+  "lesson": "Investigating genetic diversity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Investigating genetic diversity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"diversityMethodsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "DNA is now read directly",
+    "ok": true,
+    "detail": "nowDirect"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-dna-packing-al": {
+  "title": "Packing DNA into a chromosome",
+  "caption": "The DNA double helix winds round histone proteins like thread on bobbins; the string of beads coils and loops into a thicker fibre; before division it condenses into a chromosome, here as two sister chromatids.",
+  "alt": "Left to right: a blue and pink double helix, an arrow, the strand looping round four orange beads, an arrow, a coiled fibre of many beads, an arrow, and a purple X-shaped chromosome.",
+  "description": [
+   "DNA double helix.",
+   "Histones.",
+   "Coiled fibre.",
+   "Chromosome."
+  ],
+  "course": "biology",
+  "lesson": "DNA in prokaryotes, eukaryotes and organelles",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: DNA in prokaryotes, eukaryotes and organelles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"dnaPackingAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the DNA wraps round histones",
+    "ok": true,
+    "detail": "wrapsHistones"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-dna-rna-al": {
+  "title": "DNA and RNA compared",
+  "caption": "A DNA nucleotide has deoxyribose and may carry thymine; an RNA nucleotide has ribose and carries uracil instead. DNA is a long double strand; RNA is a shorter single strand.",
+  "alt": "Two panels. Left: a yellow phosphate circle, a blue pentagon sugar and a red base tile marked T, above a long blue and pink double helix. Right: a phosphate, an orange pentagon sugar and an orange tile marked U, above a single orange strand with coloured base pegs.",
+  "description": [
+   "Deoxyribose.",
+   "Thymine.",
+   "Ribose.",
+   "Uracil.",
+   "Double-stranded DNA.",
+   "Single-stranded RNA."
+  ],
+  "course": "biology",
+  "lesson": "Genome, proteome, mRNA and tRNA",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genome, proteome, mRNA and tRNA"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"dnaRnaAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "DNA has two strands",
+    "ok": true,
+    "detail": "dnaTwo"
+   },
+   {
+    "name": "RNA has one strand",
+    "ok": true,
+    "detail": "rnaOne"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-dna-types-al": {
+  "title": "DNA in prokaryotes, the nucleus and organelles",
+  "caption": "A bacterium's DNA is a short circular loop, free in the cytoplasm and not bound to histones, often with plasmids. Nuclear DNA in eukaryotes is very long and linear and wound round histones. Mitochondria and chloroplasts carry their own short, circular DNA without histones, like a prokaryote's.",
+  "alt": "Three panels. A green bacterium with a wavy blue loop of DNA and two small plasmid loops among dots of ribosomes. A purple nucleus with long wavy threads, and a zoomed circle showing a blue strand wrapped round orange histone beads. An orange mitochondrion and a green chloroplast, each with a small blue DNA loop.",
+  "description": [
+   "Circular DNA.",
+   "Linear DNA.",
+   "Histones.",
+   "Mitochondrial DNA.",
+   "Chloroplast DNA."
+  ],
+  "course": "biology",
+  "lesson": "DNA in prokaryotes, eukaryotes and organelles",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: DNA in prokaryotes, eukaryotes and organelles"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"dnaTypesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "prokaryotic DNA is circular with no histones",
+    "ok": true,
+    "detail": "prokCircular"
+   },
+   {
+    "name": "nuclear DNA is linear and wound round histones",
+    "ok": true,
+    "detail": "eukLinear"
+   },
+   {
+    "name": "organelle DNA is like prokaryotic DNA",
+    "ok": true,
+    "detail": "organelleLikeProk"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-farming-conservation-al": {
+  "title": "Farming and conservation",
+  "caption": "Left: an intensive monoculture with hedgerows grubbed out and pesticide sprayed from a tractor. Right: the same land with hedges, a wildflower margin and a pond kept, supporting bees, birds and moths.",
+  "alt": "Two panels. Left: a yellow cereal field, a red tractor with a spray boom of blue droplets, and hedge stumps. Right: a field edged by green hedges, a row of coloured flowers, a blue pond, a bee, a moth and a bird.",
+  "description": [
+   "Pesticides.",
+   "Hedgerow removal.",
+   "Conservation."
+  ],
+  "course": "biology",
+  "lesson": "Biodiversity and the index of diversity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Biodiversity and the index of diversity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"farmingConservationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the conserved farm supports more species",
+    "ok": true,
+    "detail": "conservationMore"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gene-locus-al": {
+  "title": "A gene at its locus",
+  "caption": "A pair of chromosomes with the same locus highlighted on each. Zoomed in, the gene is one stretch of the DNA molecule; it codes either for the amino acid sequence of a polypeptide or for a functional RNA such as tRNA.",
+  "alt": "Two banded rods, blue and pink, side by side, with a yellow band at the same height on both. Dashed lines lead to a box showing a double helix with one coloured stretch bracketed as the gene, arrows from it to a chain of purple beads and to an orange tRNA clover-leaf.",
+  "description": [
+   "Chromosome.",
+   "Locus.",
+   "Gene.",
+   "Functional RNA."
+  ],
+  "course": "biology",
+  "lesson": "Genes, loci and the triplet code",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genes, loci and the triplet code"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"geneLocusAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the gene sits at the same locus on both chromosomes",
+    "ok": true,
+    "detail": "sameLocus"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gene-mutation-al": {
+  "title": "Substitution and deletion",
+  "caption": "The original template strand codes for Met Pro Gly Lys. A substitution of T for A in the second triplet changes nothing, because the code is degenerate. A different substitution changes Gly to Val. Deleting one base shifts the frame, so every later triplet changes.",
+  "alt": "Four rows of base tiles, each above a chain of amino acid beads. In row two one tile is outlined in red but the beads are unchanged. In row three a red-outlined tile and one changed bead. Row four is one tile shorter and its beads are red, ending in a question mark.",
+  "description": [
+   "Original DNA.",
+   "Substitution.",
+   "Deletion."
+  ],
+  "course": "biology",
+  "lesson": "Gene mutations and non-disjunction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Gene mutations and non-disjunction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"geneMutationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "one substitution changes no amino acid",
+    "ok": true,
+    "detail": "silentPossible"
+   },
+   {
+    "name": "the other substitution changes one amino acid",
+    "ok": true,
+    "detail": "missenseOne"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-genetic-diversity-al": {
+  "title": "High and low genetic diversity",
+  "caption": "A large population of snails with many alleles for shell colour and banding, beside a small population where every snail looks the same.",
+  "alt": "Two panels. Left: twelve snails with yellow, pink, brown, orange and cream shells, some banded. Right: six identical yellow snails.",
+  "description": [
+   "High genetic diversity.",
+   "Low genetic diversity."
+  ],
+  "course": "biology",
+  "lesson": "Genetic diversity and natural selection",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genetic diversity and natural selection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"geneticDiversityAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the left population has more alleles",
+    "ok": true,
+    "detail": "moreAlleles"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-genome-proteome-al": {
+  "title": "Genome and proteome",
+  "caption": "The genome is the complete set of genes in the cell's nucleus. The proteome is the full range of proteins the cell can make from them: enzymes, carriers, channel proteins, antibodies and hormones.",
+  "alt": "A large pink cell. In its purple nucleus, six banded chromosomes each with a yellow gene band. An arrow leads to the cytoplasm, which holds many protein shapes: blobs, Y-shaped antibodies, a pair of channel proteins and small hormone beads.",
+  "description": [
+   "Genome.",
+   "Proteome."
+  ],
+  "course": "biology",
+  "lesson": "Genome, proteome, mRNA and tRNA",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genome, proteome, mRNA and tRNA"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"genomeProteomeAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the cell makes many kinds of protein",
+    "ok": true,
+    "detail": "proteinsFromGenes"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-habitat-scale-al": {
+  "title": "Biodiversity at different scales",
+  "caption": "Biodiversity can be measured in a pond, in a whole woodland or across the Earth.",
+  "alt": "Three panels with arrows between them. A small blue pond with a fish and weed. A woodland of three trees with a rabbit, a bird and a flower. The globe with green continents.",
+  "description": [
+   "Local habitat.",
+   "Ecosystem.",
+   "Earth."
+  ],
+  "course": "biology",
+  "lesson": "Biodiversity and the index of diversity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Biodiversity and the index of diversity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"habitatScaleAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three scales are shown",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-immunology-compare-al": {
+  "title": "Comparing proteins with antibodies",
+  "caption": "A rabbit injected with human serum makes anti-human antibodies. Added to human serum they give 100% precipitate; chimpanzee serum gives 64% and dog serum 8%, so the chimpanzee is more closely related to humans.",
+  "alt": "A grey rabbit and a syringe, an arrow to blue Y-shaped antibodies, an arrow to three test tubes labelled human, chimpanzee and dog serum, with dark precipitate at the bottom: deep, medium and very little.",
+  "description": [
+   "Anti-human antibodies.",
+   "Precipitate."
+  ],
+  "course": "biology",
+  "lesson": "Species, courtship and phylogenetic classification",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Species, courtship and phylogenetic classification"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"immunologyCompareAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the closer relative gives more precipitate",
+    "ok": true,
+    "detail": "closerMore"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-independent-seg-al": {
+  "title": "Independent segregation",
+  "caption": "Two ways two homologous pairs can line up. In arrangement 1, both maternal chromosomes face the same pole, giving all-maternal and all-paternal gametes; in arrangement 2 they face opposite poles, giving mixed gametes. With two pairs there are 2² = 4 combinations.",
+  "alt": "Two panels, each with a cell with two pairs of blue and pink chromosomes on a dashed equator and arrows to two gametes. In the left panel the gametes are all blue and all pink; in the right panel each gamete has one blue and one pink.",
+  "description": [
+   "Independent segregation.",
+   "Arrangement 1.",
+   "Arrangement 2."
+  ],
+  "course": "biology",
+  "lesson": "Meiosis and genetic variation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Meiosis and genetic variation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"independentSegAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two pairs give four combinations",
+    "ok": true,
+    "detail": "combos"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-intron-exon-al": {
+  "title": "Exons, introns and repeats",
+  "caption": "A stretch of eukaryotic DNA. Between genes are non-coding repeats. Within the gene, three exons that code for amino acids are separated by two introns that do not.",
+  "alt": "A long horizontal bar. Grey blocks at each end mark repeated sequences. In the middle, a bracket labelled one gene spans three blue blocks (exons) with two pink hatched blocks (introns) between them.",
+  "description": [
+   "Exon.",
+   "Intron.",
+   "Non-coding repeats."
+  ],
+  "course": "biology",
+  "lesson": "Genes, loci and the triplet code",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genes, loci and the triplet code"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"intronExonAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the introns separate the exons",
+    "ok": true,
+    "detail": "intronsBetweenExons"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mean-sd-al": {
+  "title": "Random sampling, mean and standard deviation",
+  "caption": "Leaves sampled at random coordinates. Two samples have the same mean, 50 mm, but sample B is more spread out: its standard deviation is 13.2 mm against 5.0 mm.",
+  "alt": "Left: a grid with leaves at a few random squares. Right: two rows of blue dots along a scale from 30 to 70 mm, each with a red line at 50 and a purple bar showing ± one standard deviation; sample B's dots and bar are much wider.",
+  "description": [
+   "Random sample.",
+   "Mean.",
+   "Standard deviation."
+  ],
+  "course": "biology",
+  "lesson": "Investigating genetic diversity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Investigating genetic diversity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"meanSdAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "both samples have the same mean",
+    "ok": true,
+    "detail": "sameMean"
+   },
+   {
+    "name": "sample B has the larger standard deviation",
+    "ok": true,
+    "detail": "bWider"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-meiosis-al": {
+  "title": "Meiosis",
+  "caption": "A diploid cell (2n = 4) copies its DNA; homologous pairs line up together. Meiosis I separates the pairs, giving two cells with n = 2. Meiosis II separates the chromatids, giving four haploid daughter cells, all different.",
+  "alt": "A purple cell with two blue and two pink X-shaped chromosomes, an arrow to a cell with the pairs side by side on a dashed equator, two arrows to two cells with two X chromosomes each, and four arrows to four small cells each with two V-shaped chromatids in different colour mixes.",
+  "description": [
+   "Homologous pair.",
+   "Meiosis I.",
+   "Meiosis II.",
+   "Haploid daughter cells."
+  ],
+  "course": "biology",
+  "lesson": "Meiosis and genetic variation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Meiosis and genetic variation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"meiosisAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "meiosis I halves the chromosome number",
+    "ok": true,
+    "detail": "halves"
+   },
+   {
+    "name": "four cells are made",
+    "ok": true,
+    "detail": "four"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mrna-trna-al": {
+  "title": "mRNA and tRNA",
+  "caption": "mRNA is a long single strand with its bases exposed, read in codons. tRNA is a single strand folded into a clover-leaf held by base pairing, with an anticodon at one end and an amino acid binding site at the other.",
+  "alt": "Left: an orange strand with coloured base pegs, bracketed into codons. Right: a purple clover-leaf shape with a green bead at the top, short rungs in its stems and three base tiles, UAC, at the bottom loop.",
+  "description": [
+   "MRNA.",
+   "Codon.",
+   "TRNA.",
+   "Anticodon.",
+   "Amino acid binding site."
+  ],
+  "course": "biology",
+  "lesson": "Genome, proteome, mRNA and tRNA",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genome, proteome, mRNA and tRNA"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"mrnaTrnaAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "an anticodon has three bases like a codon",
+    "ok": true,
+    "detail": "anticodonMatchesCodon"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mutagens-al": {
+  "title": "Mutagenic agents",
+  "caption": "Ultraviolet light, ionising radiation such as X-rays, and chemical mutagens such as those in tobacco smoke all damage DNA, raising the rate of mutation.",
+  "alt": "A long double helix with three red dashed circles of damage. Above, a yellow sun with purple zigzag rays, a grey X-ray tube with dashed blue beams, and a green flask of chemical with drips.",
+  "description": [
+   "Ultraviolet light.",
+   "Ionising radiation.",
+   "Chemical mutagens.",
+   "Damaged DNA."
+  ],
+  "course": "biology",
+  "lesson": "Gene mutations and non-disjunction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Gene mutations and non-disjunction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"mutagensAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three kinds of mutagen are shown",
+    "ok": true,
+    "detail": "threeKinds"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-natural-selection-al": {
+  "title": "Natural selection in a beetle population",
+  "caption": "A mutation produces a dark allele. On dark soil birds eat more pale beetles, so dark beetles have greater reproductive success, and over many generations the allele frequency rises from 1 in 8 to 7 in 8.",
+  "alt": "Four panels of eight beetles on brown soil. Panel 1 has one dark beetle; panel 2 has two and a bird swooping; panel 3 has four and a clutch of mostly dark eggs; panel 4 has seven dark beetles.",
+  "description": [
+   "Mutation.",
+   "Predation.",
+   "Reproductive success.",
+   "Allele frequency."
+  ],
+  "course": "biology",
+  "lesson": "Genetic diversity and natural selection",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genetic diversity and natural selection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"naturalSelectionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the number of dark beetles rises each generation",
+    "ok": true,
+    "detail": "rises"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-non-disjunction-al": {
+  "title": "Non-disjunction in meiosis",
+  "caption": "A cell with 2n = 4. In meiosis I the large pair fails to separate, so one cell gets both and the other none. After meiosis II, two gametes have n + 1 chromosomes and two have n − 1. An n + 1 gamete fertilised by a normal one gives three copies of one chromosome.",
+  "alt": "A large cell with two pairs of chromosomes, arrows to two cells: one with both large chromosomes and a small one, the other with only a small one. Arrows lead to four small gametes labelled n + 1, n + 1, n − 1, n − 1. A box shows an n + 1 gamete plus a normal one giving a zygote with three of the large chromosome.",
+  "description": [
+   "Non-disjunction.",
+   "Extra chromosome.",
+   "Missing chromosome."
+  ],
+  "course": "biology",
+  "lesson": "Gene mutations and non-disjunction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Gene mutations and non-disjunction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"nonDisjunctionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "some gametes have too many chromosomes and some too few",
+    "ok": true,
+    "detail": "unequal"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-phylo-tree-al": {
+  "title": "A phylogenetic tree",
+  "caption": "Five present-day species at the tips; red dots mark common ancestors. The mouse and the human share the most recent common ancestor, so they are most closely related.",
+  "alt": "A green branching tree with its root at the bottom. Its five tips are a shark, a frog, a mouse, a human and a pigeon. Red dots mark the branch points.",
+  "description": [
+   "Common ancestor.",
+   "Present-day species."
+  ],
+  "course": "biology",
+  "lesson": "Species, courtship and phylogenetic classification",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Species, courtship and phylogenetic classification"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"phyloTreeAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "five species are shown",
+    "ok": true,
+    "detail": "fiveTips"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-poly-u-al": {
+  "title": "Cracking the code with synthetic mRNA",
+  "caption": "Each tube holds cell-free extract (ribosomes, tRNA, enzymes and ATP from bacteria), a synthetic mRNA of one repeated base, and labelled amino acids. Poly-U gives a chain of phenylalanine only, so UUU codes for Phe; poly-C gives proline and poly-A lysine.",
+  "alt": "Three test tubes of yellow liquid with grey ribosome dots, an orange wavy strand and two coloured amino acid dots. Above them UUUUUU, CCCCCC and AAAAAA. An arrow from each to a short chain of purple beads labelled Phe only, Pro only and Lys only.",
+  "description": [
+   "Cell-free extract.",
+   "Synthetic mRNA.",
+   "Radioactive amino acids."
+  ],
+  "course": "biology",
+  "lesson": "Translation at the ribosome",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Translation at the ribosome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"polyUAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "poly-U gives phenylalanine",
+    "ok": true,
+    "detail": "polyUPhe"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-prok-euk-gene-al": {
+  "title": "Transcription in prokaryotes and eukaryotes",
+  "caption": "In a prokaryotic cell, mRNA comes straight from the DNA and ribosomes start on it at once. In a eukaryotic cell, transcription in the nucleus gives pre-mRNA, which is spliced; the mRNA leaves through a nuclear pore to ribosomes in the cytoplasm.",
+  "alt": "Left: a green bacterium with a double helix and an orange strand coming off it, with two grey ribosomes already on it. Right: a purple nucleus with a helix, coloured blocks joined after a pink loop is cut out, and an orange strand leaving through a gap in the envelope to a grey ribosome.",
+  "description": [
+   "Prokaryotic cell.",
+   "Splicing.",
+   "Nuclear pore."
+  ],
+  "course": "biology",
+  "lesson": "Transcription and splicing of pre-mRNA",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Transcription and splicing of pre-mRNA"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"prokEukGeneAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "only the eukaryotic cell splices",
+    "ok": true,
+    "detail": "onlyEukSplice"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-random-fertilisation-al": {
+  "title": "Random fertilisation",
+  "caption": "Four genetically different sperm and four genetically different eggs give sixteen possible zygotes; which sperm meets which egg is down to chance.",
+  "alt": "A row of four sperm across the top and a column of four eggs down the left, each with coloured marks. A four-by-four grid of zygotes, each with a different set of four coloured bars.",
+  "description": [
+   "Sperm.",
+   "Eggs.",
+   "Zygote."
+  ],
+  "course": "biology",
+  "lesson": "Meiosis and genetic variation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Meiosis and genetic variation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"randomFertilisationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four sperm and four eggs give sixteen combinations",
+    "ok": true,
+    "detail": "combinations"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-rp6-al": {
+  "title": "Required practical 6: antimicrobial discs",
+  "caption": "An agar plate covered with a bacterial lawn. Four paper discs hold 0 (water control), 1, 2 and 4% antimicrobial; the clear zones of inhibition widen as the concentration rises. A ruler measures each zone's diameter. The steps of aseptic technique are listed alongside.",
+  "alt": "A round plate of beige bacterial growth with four white discs numbered 0, 1, 2 and 4. Discs 1, 2 and 4 have clear rings of increasing size round them; disc 0 has none. A ruler lies below. A box lists seven numbered steps.",
+  "description": [
+   "Bacterial lawn.",
+   "Antimicrobial disc.",
+   "Zone of inhibition.",
+   "Ruler."
+  ],
+  "course": "biology",
+  "lesson": "Directional and stabilising selection",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Directional and stabilising selection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"rp6AL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "higher concentrations give wider zones",
+    "ok": true,
+    "detail": "zoneGrows"
+   },
+   {
+    "name": "the control disc has no zone",
+    "ok": true,
+    "detail": "controlNone"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-sequence-compare-al": {
+  "title": "Comparing DNA and amino acid sequences",
+  "caption": "The same nine bases from four species, with differences from the human sequence outlined: chimpanzee 1, gorilla 2, mouse 4. The counts give the branching order. The human and mouse amino acid sequences also differ.",
+  "alt": "Four rows of coloured base tiles labelled human, chimpanzee, gorilla and mouse, with red outlines on differing bases and a box at the end of each row with the count. A green branching tree beside the counts. Below, two rows of three amino acid beads.",
+  "description": [
+   "Base sequence.",
+   "Amino acid sequence.",
+   "Differences."
+  ],
+  "course": "biology",
+  "lesson": "Investigating genetic diversity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Investigating genetic diversity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"sequenceCompareAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "differences increase down the list",
+    "ok": true,
+    "detail": "ordered"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-splicing-al": {
+  "title": "Splicing pre-mRNA",
+  "caption": "Pre-mRNA contains three exons and two introns. The introns loop out and are removed, and the exons are joined to make mature mRNA.",
+  "alt": "Top: three coloured blocks joined by pink lines labelled intron. Middle: the same three blocks closer together with the pink introns hanging below as loops. Bottom right: the three blocks joined end to end.",
+  "description": [
+   "Pre-mRNA.",
+   "Introns removed.",
+   "Exons joined."
+  ],
+  "course": "biology",
+  "lesson": "Transcription and splicing of pre-mRNA",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Transcription and splicing of pre-mRNA"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"splicingAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "all three exons are kept",
+    "ok": true,
+    "detail": "allExonsKept"
+   },
+   {
+    "name": "no introns are left",
+    "ok": true,
+    "detail": "noIntronsLeft"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-taxa-hierarchy-al": {
+  "title": "Taxonomic hierarchy for the lion",
+  "caption": "Eight nested taxa from domain Eukarya, kingdom Animalia, phylum Chordata, class Mammalia, order Carnivora, family Felidae and genus Panthera to the species Panthera leo. Each group sits wholly inside the next with no overlap; the tiger shares the genus but not the species.",
+  "alt": "Eight coloured rounded boxes nested inside one another, each labelled with its rank and its name. A lion sits in the innermost box. A tiger sits inside the genus box but outside the species box; a dog is in the order box, a mouse, fish and bird in outer boxes, and a leaf and a cell in the domain box.",
+  "description": [
+   "Domain.",
+   "Kingdom.",
+   "Phylum.",
+   "Class.",
+   "Order.",
+   "Family.",
+   "Genus.",
+   "Species."
+  ],
+  "course": "biology",
+  "lesson": "Species, courtship and phylogenetic classification",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Species, courtship and phylogenetic classification"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"taxaHierarchyAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "8 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "there are eight ranks",
+    "ok": true,
+    "detail": "eight"
+   },
+   {
+    "name": "the groups do not overlap",
+    "ok": true,
+    "detail": "nested"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-transcription-al": {
+  "title": "Transcription",
+  "caption": "Hydrogen bonds between the DNA strands break and the helix unwinds. Free RNA nucleotides pair with the exposed bases of the template strand, and RNA polymerase joins them, so an mRNA strand peels away as the enzyme moves along.",
+  "alt": "A double helix opens into a bubble in the middle. The lower blue template strand has coloured bases. A green oval enzyme sits at the right of the bubble, with an orange strand paired to the template behind it and peeling away to the lower left. Loose nucleotides float near the enzyme.",
+  "description": [
+   "Template strand.",
+   "RNA polymerase.",
+   "MRNA strand.",
+   "RNA nucleotides.",
+   "Hydrogen bonds."
+  ],
+  "course": "biology",
+  "lesson": "Transcription and splicing of pre-mRNA",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Transcription and splicing of pre-mRNA"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"transcriptionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "adenine in DNA pairs with uracil in RNA",
+    "ok": true,
+    "detail": "uracilForAdenine"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-translation-al": {
+  "title": "Translation at a ribosome",
+  "caption": "A ribosome on the mRNA holds two tRNAs. Each anticodon pairs with a codon; a peptide bond joins Gly to Pro, and the polypeptide grows. A used tRNA leaves and a new one arrives carrying Lys. ATP supplies the energy.",
+  "alt": "An orange mRNA strand with coloured bases and letters. A grey two-part ribosome sits on it, holding a purple and a blue clover-leaf tRNA whose base tiles pair with the codons below. Purple beads Met and Gly are joined; a red dashed line joins Gly to Pro. A grey tRNA leaves on the left; an orange tRNA carrying Lys arrives on the right. A box lists six steps.",
+  "description": [
+   "Ribosome.",
+   "TRNA.",
+   "Anticodon.",
+   "Codon.",
+   "Peptide bond.",
+   "Polypeptide."
+  ],
+  "course": "biology",
+  "lesson": "Translation at the ribosome",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Translation at the ribosome"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"translationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the ribosome holds two tRNAs at once",
+    "ok": true,
+    "detail": "twoTRNAs"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-triplet-code-al": {
+  "title": "The triplet code",
+  "caption": "DNA is read three bases at a time with no overlap: TAC CCG AAA TGG gives Met Gly Phe Thr. The code is degenerate: four different triplets all code for glycine. It is universal: TAC codes for methionine in a bacterium, a plant and a human.",
+  "alt": "Top: a row of coloured base tiles bracketed in threes with arrows to four purple amino acid beads, and four groups of three tiles with arrows converging on one bead. Bottom: a bacterium, a plant and a person, each above TAC tiles and an arrow to a Met bead.",
+  "description": [
+   "Triplet.",
+   "Non-overlapping.",
+   "Degenerate.",
+   "Universal."
+  ],
+  "course": "biology",
+  "lesson": "Genes, loci and the triplet code",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genes, loci and the triplet code"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"tripletCodeAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "each base is in only one triplet",
+    "ok": true,
+    "detail": "nonOverlap"
+   },
+   {
+    "name": "several triplets code for one amino acid",
+    "ok": true,
+    "detail": "degenerate"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-cellulose-al": {
+  "title": "A piece of a cellulose chain",
+  "caption": "Three β-glucose units joined by β-1,4 glycosidic bonds (shaded). In cellulose many thousands are joined in long, straight, unbranched chains, and hydrogen bonds link neighbouring chains into microfibrils.",
+  "alt": "Structure of three beta-glucose units joined in a chain by beta-1,4 glycosidic bonds.",
+  "description": [
+   "Three β-glucose units, each joined by a β-1,4 glycosidic bond (shaded).",
+   "In cellulose each glucose is flipped relative to the next, so the chain is straight.",
+   "Parallel chains are held together by hydrogen bonds to form microfibrils."
+  ],
+  "course": "biology",
+  "lesson": "Starch, glycogen and cellulose",
+  "also": [],
+  "renderer": "structures",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Starch, glycogen and cellulose"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "cellulose chain: formula C18H32O16",
+    "ok": true,
+    "detail": "RDKit: C18H32O16"
+   },
+   {
+    "name": "cellulose chain: contains [CX4;R][OX2;!R][CX4;R]",
+    "ok": true,
+    "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
@@ -100937,6 +103458,133 @@
    }
   ]
  },
+ "bio-hydrolysis-al": {
+  "title": "Hydrolysis splits maltose into two glucose molecules",
+  "caption": "Hydrolysis uses a molecule of water to break the glycosidic bond in maltose, giving two α-glucose molecules: the reverse of the condensation reaction that joined them.",
+  "alt": "Maltose plus water gives two alpha-glucose molecules.",
+  "description": [
+   "Maltose, a disaccharide, C₁₂H₂₂O₁₁, with its glycosidic bond shaded.",
+   "A molecule of water is used.",
+   "The bond breaks, giving two α-glucose molecules, each C₆H₁₂O₆."
+  ],
+  "course": "biology",
+  "lesson": "Monomers, polymers, condensation and hydrolysis",
+  "also": [],
+  "renderer": "structures",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Monomers, polymers, condensation and hydrolysis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "maltose: formula C12H22O11",
+    "ok": true,
+    "detail": "RDKit: C12H22O11"
+   },
+   {
+    "name": "maltose: contains [CX4;R][OX2;!R][CX4;R]",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "water: formula H2O",
+    "ok": true,
+    "detail": "RDKit: H2O"
+   },
+   {
+    "name": "α-glucose: formula C6H12O6",
+    "ok": true,
+    "detail": "RDKit: C6H12O6"
+   },
+   {
+    "name": "α-glucose: formula C6H12O6",
+    "ok": true,
+    "detail": "RDKit: C6H12O6"
+   },
+   {
+    "name": "the equation balances (atoms on both sides)",
+    "ok": true,
+    "detail": "{'C': 12, 'H': 24, 'O': 12} → {'C': 12, 'H': 24, 'O': 12}"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-monomers-al": {
+  "title": "Three kinds of monomer",
+  "caption": "A monosaccharide, an amino acid and a nucleotide: three of the small units, or monomers, that cells join into larger molecules. Many glucose units make a polysaccharide, many amino acids a polypeptide and many nucleotides a polynucleotide.",
+  "alt": "Structures of alpha-glucose, the amino acid glycine and a DNA nucleotide containing adenine, side by side.",
+  "description": [
+   "α-glucose, a monosaccharide: the monomer of starch, glycogen and cellulose.",
+   "Glycine, an amino acid: the monomer of polypeptides.",
+   "A DNA nucleotide (deoxyribose, a phosphate group and the base adenine): the monomer of DNA."
+  ],
+  "course": "biology",
+  "lesson": "Monomers, polymers, condensation and hydrolysis",
+  "also": [],
+  "renderer": "structures",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Monomers, polymers, condensation and hydrolysis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "monosaccharide: formula C6H12O6",
+    "ok": true,
+    "detail": "RDKit: C6H12O6"
+   },
+   {
+    "name": "amino acid: formula C2H5NO2",
+    "ok": true,
+    "detail": "RDKit: C2H5NO2"
+   },
+   {
+    "name": "amino acid: contains carboxylic acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "amino acid: contains primary amine",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "nucleotide: formula C10H14N5O6P",
+    "ok": true,
+    "detail": "RDKit: C10H14N5O6P"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
  "bio-starch-branch-al": {
   "title": "Chains and branches in starch and glycogen",
   "caption": "Short pieces of the polysaccharides. α-glucose units joined by 1,4 glycosidic bonds make an unbranched chain, as in amylose. At a branch point, as in amylopectin and glycogen, a glucose is joined by a 1,6 glycosidic bond to carbon 6 of a glucose in the chain.",
@@ -100983,52 +103631,6 @@
    },
    {
     "name": "branch point: contains [CX4;R][OX2;!R][CH2X4;!R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
-   }
-  ]
- },
- "bio-cellulose-al": {
-  "title": "A piece of a cellulose chain",
-  "caption": "Three β-glucose units joined by β-1,4 glycosidic bonds (shaded). In cellulose many thousands are joined in long, straight, unbranched chains, and hydrogen bonds link neighbouring chains into microfibrils.",
-  "alt": "Structure of three beta-glucose units joined in a chain by beta-1,4 glycosidic bonds.",
-  "description": [
-   "Three β-glucose units, each joined by a β-1,4 glycosidic bond (shaded).",
-   "In cellulose each glucose is flipped relative to the next, so the chain is straight.",
-   "Parallel chains are held together by hydrogen bonds to form microfibrils."
-  ],
-  "course": "biology",
-  "lesson": "Starch, glycogen and cellulose",
-  "also": [],
-  "renderer": "structures",
-  "status": "validated",
-  "review": null,
-  "checks": [
-   {
-    "name": "the lesson exists",
-    "ok": true,
-    "detail": "kit/courses/biology/notes/u15.js: Starch, glycogen and cellulose"
-   },
-   {
-    "name": "the lesson places this diagram (D: line)",
-    "ok": true
-   },
-   {
-    "name": "has alt text, a caption and a step-by-step description",
-    "ok": true
-   },
-   {
-    "name": "cellulose chain: formula C18H32O16",
-    "ok": true,
-    "detail": "RDKit: C18H32O16"
-   },
-   {
-    "name": "cellulose chain: contains [CX4;R][OX2;!R][CX4;R]",
     "ok": true,
     "detail": ""
    },
