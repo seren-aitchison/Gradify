@@ -1,0 +1,28 @@
+{
+ "id": "bio-intron-exon-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genes, loci and the triplet code",
+ "title": "Exons, introns and repeats",
+ "caption": "A stretch of eukaryotic DNA. Between genes are non-coding repeats. Within the gene, three exons that code for amino acids are separated by two introns that do not.",
+ "alt": "A long horizontal bar. Grey blocks at each end mark repeated sequences. In the middle, a bracket labelled one gene spans three blue blocks (exons) with two pink hatched blocks (introns) between them.",
+ "description": [
+  "Exon.",
+  "Intron.",
+  "Non-coding repeats."
+ ],
+ "template": "intronExonAL",
+ "labels": [
+  "exon",
+  "intron",
+  "non-coding repeats"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "intronsBetweenExons",
+   "text": "the introns separate the exons"
+  }
+ ]
+}

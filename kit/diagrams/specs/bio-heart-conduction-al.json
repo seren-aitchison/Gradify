@@ -1,0 +1,32 @@
+{
+ "id": "bio-heart-conduction-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Myogenic heartbeat and control of heart rate",
+ "title": "The heart's conducting system",
+ "caption": "The sinoatrial node sends a wave of excitation over the atria, which contract. A layer of non-conducting tissue holds it back; the atrioventricular node passes it on after a short delay, down the bundle of His to the Purkyne tissue, so the ventricles contract from the apex upwards.",
+ "alt": "A heart in section. A node in the right atrium wall, waves over both atria, a band of non-conducting tissue between atria and ventricles, a second node, fibres down the septum and branching up the ventricle walls.",
+ "description": [
+  "Sinoatrial node.",
+  "Atrioventricular node.",
+  "Bundle of His.",
+  "Purkyne tissue.",
+  "Non-conducting tissue."
+ ],
+ "template": "heartConductionAL",
+ "labels": [
+  "sinoatrial node",
+  "atrioventricular node",
+  "bundle of His",
+  "Purkyne tissue",
+  "non-conducting tissue"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "order",
+   "text": "SAN, then AVN, then bundle of His"
+  }
+ ]
+}

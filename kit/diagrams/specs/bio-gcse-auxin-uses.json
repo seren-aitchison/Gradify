@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-auxin-uses",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Using plant hormones",
+ "title": "Uses of auxins",
+ "caption": "Auxins are used as weed killers, in rooting powders to make cuttings grow roots, and to promote growth in tissue culture.",
+ "alt": "A picture of auxins at the top, linked to pictures of: weed killers (herbicides); rooting powders (cuttings grow roots); tissue culture (promotes growth).",
+ "description": [
+  "Weed killers: many synthetic auxins are used as herbicides.",
+  "Rooting powders: a cutting dipped in auxin grows roots.",
+  "Tissue culture: auxins promote the growth of new plants from small pieces of tissue."
+ ],
+ "template": "pic_auxinUses",
+ "labels": [
+  "auxins",
+  "weed killers",
+  "rooting powders",
+  "tissue culture"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

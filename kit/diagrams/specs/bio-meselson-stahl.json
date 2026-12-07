@@ -47,5 +47,12 @@
    "hybrid": 0.5,
    "light": 0.5
   }
- }
+ },
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Semi-conservative replication of DNA"
+  }
+ ]
 }

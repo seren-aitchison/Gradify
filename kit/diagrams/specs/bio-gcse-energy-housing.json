@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-energy-housing",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Farming and fisheries",
+ "title": "Free range and housed animals",
+ "caption": "Outdoors, a chicken loses more energy moving and keeping warm; housed, more goes into growth.",
+ "alt": "Left: a chicken outdoors on grass with big red arrows of energy lost and a thin green arrow for growth. Right: a chicken inside a shed with a small red arrow and a thick green growth arrow.",
+ "description": [
+  "Free range.",
+  "Housed.",
+  "Growth."
+ ],
+ "template": "energyHousing",
+ "labels": [
+  "free range",
+  "housed",
+  "growth"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "moreGrowth",
+   "text": "housed animals grow more"
+  }
+ ]
+}

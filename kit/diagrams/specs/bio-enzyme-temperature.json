@@ -98,5 +98,17 @@
    ],
    "name": "by 50 °C the enzyme has denatured and the rate is almost zero"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Factors that affect the rate of enzyme reactions"
+  },
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Required practical 1: how temperature affects an enzyme's rate"
+  }
  ]
 }

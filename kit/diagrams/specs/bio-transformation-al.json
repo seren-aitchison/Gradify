@@ -1,0 +1,28 @@
+{
+ "id": "bio-transformation-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Amplifying DNA by PCR and in host cells",
+ "title": "Transforming bacteria",
+ "caption": "Bacteria and plasmids are mixed in ice-cold calcium ions, then given a heat shock at about 42 °C. Only a few become transformed bacteria carrying the plasmid.",
+ "alt": "Three panels: a cold tube with purple ions, a bacterium and a plasmid; a warm tube beside a thermometer at 42 °C; six bacteria, two with a red plasmid inside.",
+ "description": [
+  "Calcium ions.",
+  "Heat shock.",
+  "Transformed bacteria."
+ ],
+ "template": "transformationAL",
+ "labels": [
+  "calcium ions",
+  "heat shock",
+  "transformed bacteria"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "few",
+   "text": "only a few take it up"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "bio-atp-translation-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Translation at the ribosome",
+ "title": "ATP in translation",
+ "caption": "ATP is hydrolysed to attach an amino acid to its tRNA, and energy from ATP is used when the ribosome forms a peptide bond.",
+ "alt": "Two panels. Left: a tRNA, a green Ser bead and a yellow ATP lozenge, then an arrow labelled ADP + Pi to the tRNA carrying Ser. Right: a ribosome on mRNA with Ala and Ser beads joined by a red dashed bond, and an ATP lozenge.",
+ "description": [
+  "Amino acid.",
+  "ATP.",
+  "Ribosome."
+ ],
+ "template": "atpTranslationAL",
+ "labels": [
+  "amino acid",
+  "ATP",
+  "ribosome"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "twoUses",
+   "text": "ATP is used in two places"
+  }
+ ]
+}

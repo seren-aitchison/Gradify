@@ -1,0 +1,28 @@
+{
+ "id": "bio-saltatory-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Action potentials and their conduction",
+ "title": "Conduction along non-myelinated and myelinated axons",
+ "caption": "In a non-myelinated axon, local currents depolarise the next stretch of membrane, so the action potential moves as a continuous wave. In a myelinated axon, depolarisation happens only at the nodes, so the impulse jumps from node to node: saltatory conduction, which is faster.",
+ "alt": "Two axons. The top, bare one has a continuous band of depolarisation with short local current loops. The bottom one has myelin with gaps, and long arcing arrows jumping from gap to gap.",
+ "description": [
+  "Non-myelinated axon.",
+  "Myelinated axon.",
+  "Local currents."
+ ],
+ "template": "saltatoryAL",
+ "labels": [
+  "non-myelinated axon",
+  "myelinated axon",
+  "local currents"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "faster",
+   "text": "the myelinated axon is faster"
+  }
+ ]
+}

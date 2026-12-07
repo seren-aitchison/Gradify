@@ -1,0 +1,26 @@
+{
+ "id": "bio-enzyme-limits-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Homeostasis, negative and positive feedback",
+ "title": "Why core temperature and blood pH are kept steady",
+ "caption": "Enzyme activity peaks near a core temperature of 37 °C and a blood pH of about 7.4. Away from these the reaction rate falls; too hot, or the wrong pH, and active sites change shape.",
+ "alt": "Two graphs of enzyme activity. Activity against temperature rises to a peak at 37 °C then drops steeply; activity against pH makes a hill with its top at 7.4.",
+ "description": [
+  "Core temperature.",
+  "Blood pH."
+ ],
+ "template": "enzymeLimitsAL",
+ "labels": [
+  "core temperature",
+  "blood pH"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "optima",
+   "text": "peaks at 37 °C and pH 7.4"
+  }
+ ]
+}

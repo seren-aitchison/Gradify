@@ -70,7 +70,10 @@ test("extracting AQA's layout: sections, one statement per paragraph, columns, f
 
 test("reading pdftotext's bbox layout", () => {
   const html = '<doc><page width="595" height="842"><flow><block xMin="48" yMin="100" xMax="300" yMax="120"><line><word>Cells &amp;</word><word>tissues</word></line><line><word>next</word></line></block></flow></page><page width="595" height="842"></page></doc>';
-  assert.deepEqual(parseBboxLayout(html), [{ page: 1, width: 595, height: 842, blocks: [{ x: 48, y: 100, x2: 300, y2: 120, lines: ["Cells & tissues", "next"] }] }, { page: 2, width: 595, height: 842, blocks: [] }]);
+  const pages = parseBboxLayout(html);
+  // each block also keeps its lines' words (with their positions, where the layout gives them) for splitting columns
+  assert.deepEqual(pages[0].blocks[0].words.map((l) => l.map((w) => w.w)), [["Cells &", "tissues"], ["next"]]);
+  assert.deepEqual(pages.map((p) => ({ ...p, blocks: p.blocks.map(({ words, ...b }) => b) })), [{ page: 1, width: 595, height: 842, blocks: [{ x: 48, y: 100, x2: 300, y2: 120, lines: ["Cells & tissues", "next"] }] }, { page: 2, width: 595, height: 842, blocks: [] }]);
 });
 
 // ---------- the committed import ----------
@@ -85,8 +88,8 @@ test("AQA GCSE Biology 8461 is registered with the official document it was impo
   for (const k of ["version", "versionDate", "source", "sha1", "checkedOn"]) assert.ok(idx[k], `the index records ${k}`);
   assert.equal(idx.version, s.version); assert.equal(idx.sha1, s.document.sha1); assert.equal(idx.source, s.document.url);
   assert.match(checkRegistry([{ ...s, document: { ...s.document, sha1: "x" } }])[0], /document needs/);
-  // the only other confirmed specification is AQA GCSE Chemistry, also checked against its own document
-  assert.deepEqual(SPECS.filter((x) => x.id !== ID && x.confirmed).map((x) => x.id), ["aqa-gcse-chemistry"]);
+  // the other confirmed specifications, AQA GCSE Chemistry and AQA AS and A-level Biology, each checked against its own document
+  assert.deepEqual(SPECS.filter((x) => x.id !== ID && x.confirmed).map((x) => x.id), ["aqa-gcse-chemistry", "aqa-a-level-biology"]);
   assert.ok(SPECS.filter((x) => x.confirmed).every((x) => /^[0-9a-f]{40}$/.test(x.document?.sha1 || "")), "every confirmed specification names its official document");
 });
 

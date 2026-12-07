@@ -1,0 +1,26 @@
+{
+ "id": "bio-genetic-diversity-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genetic diversity and natural selection",
+ "title": "High and low genetic diversity",
+ "caption": "A large population of snails with many alleles for shell colour and banding, beside a small population where every snail looks the same.",
+ "alt": "Two panels. Left: twelve snails with yellow, pink, brown, orange and cream shells, some banded. Right: six identical yellow snails.",
+ "description": [
+  "High genetic diversity.",
+  "Low genetic diversity."
+ ],
+ "template": "geneticDiversityAL",
+ "labels": [
+  "high genetic diversity",
+  "low genetic diversity"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "moreAlleles",
+   "text": "the left population has more alleles"
+  }
+ ]
+}

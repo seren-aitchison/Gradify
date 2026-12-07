@@ -1,57 +1,30 @@
 {
  "id": "bio-gcse-deamination",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "ADH, urea and kidney failure",
  "title": "From excess protein to urea",
  "caption": "Excess amino acids can't be stored. In the liver they are deaminated, forming ammonia. Ammonia is toxic, so it is immediately converted to urea, which the kidneys excrete.",
- "alt": "Four boxes in a line: excess amino acids; deamination in the liver; ammonia (toxic); urea, excreted by the kidneys.",
+ "alt": "Numbered picture panels joined by arrows: 1, excess amino acids (from protein); 2, deamination (in the liver); 3, ammonia (toxic); 4, urea (safe to excrete).",
  "description": [
   "Digesting protein can give more amino acids than the body needs.",
   "In the liver, the excess amino acids are deaminated.",
   "Deamination forms ammonia, which is toxic.",
   "The ammonia is immediately converted to urea, which the kidneys excrete safely."
  ],
- "layout": "line",
- "nodes": [
-  {
-   "id": "a",
-   "label": "excess amino acids",
-   "sub": "from protein digestion",
-   "tone": "a1"
-  },
-  {
-   "id": "b",
-   "label": "deamination",
-   "sub": "in the liver",
-   "tone": "a2"
-  },
-  {
-   "id": "c",
-   "label": "ammonia",
-   "sub": "toxic",
-   "tone": "a4"
-  },
-  {
-   "id": "d",
-   "label": "urea",
-   "sub": "safe to excrete",
-   "tone": "a3"
-  }
+ "template": "pic_deamination",
+ "labels": [
+  "excess amino acids",
+  "deamination",
+  "ammonia",
+  "urea"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "a",
-   "to": "b"
-  },
-  {
-   "from": "b",
-   "to": "c"
-  },
-  {
-   "from": "c",
-   "to": "d"
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
   }
  ]
 }

@@ -35,5 +35,12 @@
    "id": "twoSynapses",
    "text": "there are two synapses in the arc"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Taxes, kineses and simple reflexes"
+  }
  ]
 }

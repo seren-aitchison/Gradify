@@ -34,5 +34,12 @@
    "id": "insulinLast",
    "text": "insulin is the product"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Biotechnology and food"
+  }
  ]
 }

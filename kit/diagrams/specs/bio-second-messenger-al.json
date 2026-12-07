@@ -1,0 +1,30 @@
+{
+ "id": "bio-second-messenger-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Insulin, glucagon, adrenaline and the liver",
+ "title": "The second messenger model",
+ "caption": "Adrenaline or glucagon binds to a receptor outside a liver cell. This activates adenylate cyclase, which turns ATP into cyclic AMP. Cyclic AMP activates protein kinase, which activates enzymes that break glycogen down to glucose.",
+ "alt": "A membrane with a red triangle hormone on a receptor. A green enzyme turns ATP into a yellow cAMP oval, which activates an orange protein kinase box, which turns a glycogen chain into glucose.",
+ "description": [
+  "Adrenaline or glucagon.",
+  "Adenylate cyclase.",
+  "Cyclic AMP.",
+  "Protein kinase."
+ ],
+ "template": "secondMessengerAL",
+ "labels": [
+  "adrenaline or glucagon",
+  "adenylate cyclase",
+  "cyclic AMP",
+  "protein kinase"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "cascade",
+   "text": "cAMP acts before protein kinase"
+  }
+ ]
+}

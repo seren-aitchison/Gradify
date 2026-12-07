@@ -1,0 +1,29 @@
+{
+ "id": "bio-phosphodiester-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Structure of DNA and RNA",
+ "title": "Two nucleotides joined by a phosphodiester bond",
+ "caption": "A condensation reaction joins the phosphate group of one nucleotide to the sugar of the next, forming a phosphodiester bond (shaded). Repeating this builds a polynucleotide, with a backbone of alternating sugar and phosphate and the bases sticking out to one side.",
+ "alt": "Structure of two DNA nucleotides, one with adenine and one with cytosine, joined through a phosphate group between their sugars.",
+ "description": [
+  "Two DNA nucleotides, with the bases adenine and cytosine.",
+  "The phosphate group of the cytosine nucleotide is bonded to the sugar of the adenine nucleotide: a phosphodiester bond (shaded).",
+  "Sugar and phosphate alternate along the backbone; the bases stick out from the sugars."
+ ],
+ "renderer": "structures",
+ "panels": [
+  {
+   "smiles": "Nc1ccn([C@H]2C[C@H](O)[C@@H](COP(=O)(O)O[C@H]3C[C@H](n4cnc5c(N)ncnc54)O[C@@H]3COP(=O)(O)O)O2)c(=O)n1",
+   "label": "dinucleotide",
+   "sub": "sugar–phosphate–sugar backbone",
+   "formula": "C19H26N8O12P2",
+   "highlight": [
+    {
+     "group": "[PX4](=O)(O)(OC)OC",
+     "colour": "a2"
+    }
+   ]
+  }
+ ]
+}

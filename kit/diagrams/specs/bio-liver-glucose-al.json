@@ -1,0 +1,28 @@
+{
+ "id": "bio-liver-glucose-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Insulin, glucagon, adrenaline and the liver",
+ "title": "Three ways the liver handles glucose",
+ "caption": "Glycogenesis turns glucose into glycogen; glycogenolysis breaks glycogen back into glucose; gluconeogenesis makes new glucose from glycerol and amino acids.",
+ "alt": "A liver cell outline. Single glucose hexagons on the left, a branched chain of glycogen on the right; a blue arrow from glucose to glycogen, a red arrow back, and an orange arrow from glycerol and amino acids to glucose.",
+ "description": [
+  "Glycogenesis.",
+  "Glycogenolysis.",
+  "Gluconeogenesis."
+ ],
+ "template": "liverGlucoseAL",
+ "labels": [
+  "glycogenesis",
+  "glycogenolysis",
+  "gluconeogenesis"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three processes"
+  }
+ ]
+}

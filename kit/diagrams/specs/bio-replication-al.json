@@ -1,0 +1,46 @@
+{
+ "id": "bio-replication-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Semi-conservative replication of DNA",
+ "title": "Semi-conservative replication of DNA",
+ "caption": "DNA helicase unwinds the double helix and breaks the hydrogen bonds between the bases, so the strands separate. Free DNA nucleotides pair with the exposed bases of each template strand, and DNA polymerase joins them by condensation. Each daughter molecule has one original strand and one new strand.",
+ "alt": "A double helix on the left opens at a purple enzyme into two blue template strands. Orange new strands, built by green enzymes, pair with each template; loose nucleotides float near the fork. On the right, each pair of one blue and one orange strand is bracketed as a daughter molecule.",
+ "description": [
+  "Original molecule: the double helix before it is copied.",
+  "DNA helicase: unwinds the helix and breaks the hydrogen bonds.",
+  "Template: each separated original strand.",
+  "Free DNA nucleotides: pair with the exposed complementary bases.",
+  "DNA polymerase: joins the nucleotides by condensation reactions.",
+  "Hydrogen bonds: form between each template base and its new partner.",
+  "Daughter DNA: each has one original strand and one new strand."
+ ],
+ "renderer": "anatomy",
+ "template": "replicationAL",
+ "labels": [
+  "original molecule",
+  "DNA helicase",
+  "template",
+  "free DNA nucleotides",
+  "DNA polymerase",
+  "hydrogen bonds",
+  "daughter DNA"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "complementary",
+   "text": "every new base pairs with its complementary template base (A–T, G–C)"
+  },
+  {
+   "type": "fact",
+   "id": "semiConservative",
+   "text": "each daughter molecule has one original and one new strand"
+  },
+  {
+   "type": "fact",
+   "id": "sameSequence",
+   "text": "each new strand has the same sequence as the strand it replaces"
+  }
+ ]
+}

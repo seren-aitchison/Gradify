@@ -1,0 +1,30 @@
+{
+ "id": "bio-muscle-structure-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Skeletal muscle structure and fibre types",
+ "title": "From whole muscle to sarcomere",
+ "caption": "A muscle is made of bundles of muscle fibres. Each fibre is a long cell with many nuclei, packed with myofibrils. A myofibril is a chain of sarcomeres, each running from one Z-line to the next, with thin actin and thick myosin filaments.",
+ "alt": "Left to right: a muscle in cross-section, a long fibre with nuclei and mitochondria, a banded myofibril, and an enlarged sarcomere with pink and green filaments between two lines.",
+ "description": [
+  "Muscle.",
+  "Muscle fibre.",
+  "Myofibril.",
+  "Sarcomere."
+ ],
+ "template": "muscleStructureAL",
+ "labels": [
+  "muscle",
+  "muscle fibre",
+  "myofibril",
+  "sarcomere"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "multinucleate",
+   "text": "a fibre has many nuclei"
+  }
+ ]
+}

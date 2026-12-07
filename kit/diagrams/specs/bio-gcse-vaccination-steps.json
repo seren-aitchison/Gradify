@@ -1,12 +1,12 @@
 {
  "id": "bio-gcse-vaccination-steps",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Vaccination",
  "title": "How a vaccine protects you",
  "caption": "A vaccine contains a small amount of a dead or inactive pathogen. White blood cells respond by making antibodies, and the body is left able to respond quickly. If the real pathogen gets in later, the right antibodies are made fast enough to stop you becoming ill.",
- "alt": "Five boxes in a line: vaccine with dead or inactive pathogen; white blood cells make antibodies; the body can now respond quickly; the real pathogen enters; antibodies are made fast and you don't become ill.",
+ "alt": "Numbered picture panels joined by arrows: 1, vaccine (dead or inactive pathogen); 2, antibodies made (white blood cells respond); 3, white blood cells (kept, ready to respond); 4, real pathogen (enters later); 5, respond quickly (no illness).",
  "description": [
   "A small amount of a dead or inactive form of the pathogen is put into the body.",
   "White blood cells respond to its antigens by making antibodies.",
@@ -14,55 +14,19 @@
   "Later, the real pathogen enters the body.",
   "White blood cells quickly make the right antibodies, destroying the pathogen before you become ill."
  ],
- "layout": "line",
- "nodes": [
-  {
-   "id": "a",
-   "label": "vaccine",
-   "sub": "dead or inactive pathogen",
-   "tone": "a1"
-  },
-  {
-   "id": "b",
-   "label": "antibodies made",
-   "sub": "white blood cells respond",
-   "tone": "a2"
-  },
-  {
-   "id": "c",
-   "label": "ready to respond",
-   "sub": "the body 'remembers' it",
-   "tone": "a4"
-  },
-  {
-   "id": "d",
-   "label": "real pathogen enters",
-   "sub": "later on",
-   "tone": "a3"
-  },
-  {
-   "id": "e",
-   "label": "fast response",
-   "sub": "no illness",
-   "tone": "a5"
-  }
+ "template": "pic_vaccinationSteps",
+ "labels": [
+  "vaccine",
+  "antibodies made",
+  "white blood cells",
+  "real pathogen",
+  "respond quickly"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "a",
-   "to": "b"
-  },
-  {
-   "from": "b",
-   "to": "c"
-  },
-  {
-   "from": "c",
-   "to": "d"
-  },
-  {
-   "from": "d",
-   "to": "e"
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
   }
  ]
 }

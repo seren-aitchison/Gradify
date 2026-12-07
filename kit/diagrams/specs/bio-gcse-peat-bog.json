@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-peat-bog",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Land use and deforestation",
+ "title": "Destroying a peat bog",
+ "caption": "A bog's moss and flowers sit on deep layers of peat. Digging it out for garden compost destroys the habitat, and decaying or burning peat releases carbon dioxide.",
+ "alt": "A cross-section of a bog: green moss and flowers on top, brown peat layers below, part dug away by a yellow digger. An arrow leads to green compost bags and a potted plant; arrows marked CO₂ rise from the bog and the bags.",
+ "description": [
+  "Peat bog.",
+  "Peat.",
+  "Compost.",
+  "Carbon dioxide."
+ ],
+ "template": "peatBog",
+ "labels": [
+  "peat bog",
+  "peat",
+  "compost",
+  "carbon dioxide"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "co2",
+   "text": "carbon dioxide is released"
+  }
+ ]
+}

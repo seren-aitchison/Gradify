@@ -1,0 +1,28 @@
+{
+ "id": "bio-ecg-rate-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Myogenic heartbeat and control of heart rate",
+ "title": "ECG traces at rest and during exercise",
+ "caption": "Each beat on an ECG shows a P wave (atria excited) then a QRS complex (ventricles excited). Heart rate is 60 divided by the time for one beat: 1.0 s per beat gives 60 beats per minute; 0.5 s gives 120.",
+ "alt": "Two traces on graph paper. The top one has a beat every second, with a marked 1.0 s gap. The bottom one has beats twice as often.",
+ "description": [
+  "P wave.",
+  "QRS complex.",
+  "Heart rate."
+ ],
+ "template": "ecgRateAL",
+ "labels": [
+  "P wave",
+  "QRS complex",
+  "heart rate"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "faster",
+   "text": "the exercise trace is faster"
+  }
+ ]
+}

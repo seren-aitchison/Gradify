@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-decomposer-enzymes",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Trophic levels",
+ "title": "How decomposers feed",
+ "caption": "A fungus secretes enzymes into a dead leaf; they digest large molecules into small soluble molecules, which diffuse into the fungus.",
+ "alt": "Pale fungal threads lying over a brown dead leaf. Blue enzyme shapes leave the threads and sit in the leaf; small green molecules move back up into the fungus.",
+ "description": [
+  "Dead leaf.",
+  "Fungus.",
+  "Enzymes.",
+  "Soluble molecules."
+ ],
+ "template": "decomposerEnzymes",
+ "labels": [
+  "dead leaf",
+  "fungus",
+  "enzymes",
+  "soluble molecules"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three stages"
+  }
+ ]
+}

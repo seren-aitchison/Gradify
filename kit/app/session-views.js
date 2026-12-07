@@ -7,6 +7,7 @@
 // (gradify.sessions, the last 30), as their own evidence for later sessions.
 import { composeSession, adapt, untilNext, PHASES } from "../intel/session.js";
 import { esc } from "../core/text.js";
+import { liveOn, canLive, setLive, goLive, endLive, myCheers } from "../game/live.js";
 
 const KEY = "gradify.session", LOG = "gradify.sessions";
 const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
@@ -52,7 +53,22 @@ export function renderSession({ view, store, toast }) {
       <div class="ss-timer" role="timer" aria-live="off"><span class="ss-clock">${x.mins}:00</span><span class="goal-bar"><i class="ss-tbar"></i></span></div>
       <div class="row-actions">${x.phase === "break" ? `<button type="button" class="btn btn-primary lg" data-felt="ok"><span>Back to it</span></button>` : `${x.href ? `<a class="btn btn-primary lg" href="${esc(x.href)}" data-open><span>Open it</span></a>` : ""}`}</div>
       ${x.phase !== "break" ? `<div class="ss-felt"><span>How did it go?</span><button type="button" class="btn btn-light lg btn-sm" data-felt="ok"><span>Done, it went well</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-felt="struggle"><span>Done, but I struggled</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-felt="skip"><span>Skip</span></button></div>` : ""}</article>
+    ${canLive() ? `<label class="ss-live"><input type="checkbox" role="switch" data-live ${liveOn() ? "checked" : ""}><span><b>Show friends I'm studying</b><small>Friends (you follow each other) see "Studying now" on the dots stream until this session ends. Off by default.</small><em class="ss-cheers" aria-live="polite"></em></span></label>` : ""}
     <h2 class="lo-h">This session</h2>${stepsHtml(s.steps, s.i)}</section>`;
+  // studying now: until the session's planned end, from this step on (kit/game/live.js; nothing unless switched on)
+  const left = () => Math.max(1, s.steps.slice(s.i).reduce((a, y) => a + (y.mins || 0), 0) - Math.floor((Date.now() - s.stepStart) / 60000));
+  const what = () => (x.phase === "break" ? "On a break" : x.title || "");
+  goLive({ what: what(), minutes: left() }).catch(() => {});
+  view.querySelector("[data-live]")?.addEventListener("change", async (e) => {
+    await setLive(e.target.checked);
+    if (e.target.checked) toast((await goLive({ what: what(), minutes: left() }).catch(() => false)) ? "Friends can see you're studying." : "Saved. Friends will see you once your community profile is set up.");
+    else toast("Off: no one sees you studying.");
+  });
+  view.querySelector(".sess-top .back")?.addEventListener("click", () => { endLive(); });
+  // cheers from friends while you study: checked once a minute, quietly
+  const cheersEl = view.querySelector(".ss-cheers");
+  const cheersTick = async () => { if (!cheersEl?.isConnected) return clearInterval(cheersT); const n = await myCheers(); cheersEl.textContent = n ? `${n} cheer${n === 1 ? "" : "s"} from friends this session. Keep going.` : ""; };
+  const cheersT = cheersEl ? setInterval(cheersTick, 60000) : 0; if (cheersEl) cheersTick();
   const clock = view.querySelector(".ss-clock"), bar = view.querySelector(".ss-tbar"), total = x.mins * 60000;
   const draw = () => { const left = Math.max(0, total - (Date.now() - s.stepStart)), m = Math.floor(left / 60000), sec = Math.floor((left % 60000) / 1000); clock.textContent = left ? `${m}:${String(sec).padStart(2, "0")}` : "Time's up"; bar.style.width = `${100 - (left / total) * 100}%`; if (!left) { clearInterval(tick); clock.parentElement.classList.add("up"); } };
   draw(); tick = setInterval(() => { if (!clock.isConnected) { clearInterval(tick); return; } draw(); }, 1000);
@@ -69,7 +85,7 @@ export function renderSession({ view, store, toast }) {
   function finish() {
     const done = s.felt.filter((f) => f.felt !== "skip" && f.phase !== "break"), mins = done.reduce((a, f) => a + Math.max(1, f.mins), 0), hard = done.filter((f) => f.felt === "struggle");
     write(LOG, [...read(LOG, []), { at: new Date().toISOString(), minutes: s.minutes, steps: s.felt }].slice(-30));
-    write(KEY, null);
+    write(KEY, null); endLive();
     if (done.length) store.logActivity?.({ kind: "session", xp: Math.min(60, 5 + done.length * 5), detail: { steps: done.length, struggles: hard.length, minutes: mins } }).catch(() => {});
     view.innerHTML = `<section class="ss"><article class="panel glass ss-now"><span class="ss-ph">Session complete</span><h1>${done.length} ${done.length === 1 ? "step" : "steps"} done</h1>
       <p>${hard.length ? `You found ${hard.map((f) => esc(f.title)).join(", ")} hard. That's useful: Gradify will bring ${hard.length === 1 ? "it" : "them"} back, and next time it will start with a different way in.` : "Nothing felt like a struggle. Gradify will keep the next session moving forward."}</p>

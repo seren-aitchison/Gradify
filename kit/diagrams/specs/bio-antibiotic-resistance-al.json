@@ -1,0 +1,28 @@
+{
+ "id": "bio-antibiotic-resistance-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Directional and stabilising selection",
+ "title": "Antibiotic resistance as directional selection",
+ "caption": "One bacterium in ten has a resistance allele. The antibiotic kills the others, and the resistant survivor divides until the whole population is resistant: selection shifts the population one way.",
+ "alt": "Three Petri dishes. The first has nine green bacteria and one red. In the second, a blue dropper adds antibiotic, the green bacteria are crossed out and the red survives. The third is crowded with red bacteria.",
+ "description": [
+  "Resistant bacterium.",
+  "Antibiotic.",
+  "Resistant population."
+ ],
+ "template": "antibioticResistanceAL",
+ "labels": [
+  "resistant bacterium",
+  "antibiotic",
+  "resistant population"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "shiftsOneWay",
+   "text": "resistant bacteria increase"
+  }
+ ]
+}

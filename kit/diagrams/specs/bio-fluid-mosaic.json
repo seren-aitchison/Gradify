@@ -64,5 +64,12 @@
    "kind": "receptor",
    "value": 1
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "The fluid-mosaic model of membranes"
+  }
  ]
 }

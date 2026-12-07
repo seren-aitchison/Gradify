@@ -1,0 +1,31 @@
+{
+ "id": "bio-gcse-gas-rise",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Global warming",
+ "title": "Rising greenhouse gases",
+ "caption": "Carbon dioxide rose from about 317 ppm in 1960 to 414 ppm in 2020; methane from about 1650 ppb in 1985 to 1879 ppb in 2020.",
+ "alt": "Two line graphs side by side: carbon dioxide in parts per million rising from 1960 to 2020, and methane in parts per billion rising from 1985 to 2020.",
+ "description": [
+  "Carbon dioxide.",
+  "Methane."
+ ],
+ "template": "gasRise",
+ "labels": [
+  "carbon dioxide",
+  "methane"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "co2Rising",
+   "text": "CO₂ rises"
+  },
+  {
+   "type": "fact",
+   "id": "ch4Rising",
+   "text": "methane rises"
+  }
+ ]
+}

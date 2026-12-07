@@ -34,5 +34,12 @@
    "id": "allDifferent",
    "text": "the gametes are all different"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Meiosis and genetic variation"
+  }
  ]
 }

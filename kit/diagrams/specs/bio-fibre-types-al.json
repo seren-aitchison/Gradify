@@ -1,0 +1,28 @@
+{
+ "id": "bio-fibre-types-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Skeletal muscle structure and fibre types",
+ "title": "Slow and fast muscle fibres",
+ "caption": "Slow fibres are red with myoglobin, with many mitochondria and capillaries: they respire aerobically and resist fatigue. Fast fibres are paler, with few mitochondria and plenty of glycogen: they contract powerfully but tire quickly.",
+ "alt": "Two fibre cross-sections. A deep red one full of orange mitochondria with capillaries round it, and a pale pink one with few mitochondria and yellow glycogen hexagons.",
+ "description": [
+  "Slow fibres.",
+  "Fast fibres.",
+  "Myoglobin."
+ ],
+ "template": "fibreTypesAL",
+ "labels": [
+  "slow fibres",
+  "fast fibres",
+  "myoglobin"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "slowMoreMito",
+   "text": "slow fibres have more mitochondria"
+  }
+ ]
+}

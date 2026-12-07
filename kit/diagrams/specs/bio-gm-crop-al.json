@@ -1,0 +1,28 @@
+{
+ "id": "bio-gm-crop-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Recombinant DNA technology, its uses and gene therapy",
+ "title": "A GM crop and a concern about it",
+ "caption": "A pest-resistant crop makes its own insecticide, so a pest dies and less spraying is needed. Pollen from it could carry the gene into a wild relative nearby.",
+ "alt": "A row of maize plants with a crossed-out insect, a trail of yellow pollen grains, and purple wild flowers on the right.",
+ "description": [
+  "Pest-resistant crop.",
+  "Wild relative.",
+  "Pollen."
+ ],
+ "template": "gmCropAL",
+ "labels": [
+  "pest-resistant crop",
+  "wild relative",
+  "pollen"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "spread",
+   "text": "the gene could spread"
+  }
+ ]
+}

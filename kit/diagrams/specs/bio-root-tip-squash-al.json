@@ -1,0 +1,35 @@
+{
+ "id": "bio-root-tip-squash-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The cell cycle and mitosis",
+ "title": "Required practical 2: a root tip squash",
+ "caption": "Cut the last 5 mm of a root tip; warm it in 1 M hydrochloric acid at 60 °C; stain it with toluidine blue; squash it under a coverslip to one cell thick.",
+ "alt": "Four panels: a garlic clove with roots and a scalpel cutting a root tip; a tube of acid in a water bath with a thermometer; a dropper adding blue stain to the tip on a slide; a thumb pressing down on a coverslip.",
+ "description": [
+  "Root tip.",
+  "Hydrochloric acid.",
+  "Stain.",
+  "Squash."
+ ],
+ "template": "rootTipSquashAL",
+ "labels": [
+  "root tip",
+  "hydrochloric acid",
+  "stain",
+  "squash"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "fiveMm",
+   "text": "the last 5 mm is cut"
+  },
+  {
+   "type": "fact",
+   "id": "sixty",
+   "text": "the acid is at 60 °C"
+  }
+ ]
+}

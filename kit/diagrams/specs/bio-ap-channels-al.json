@@ -1,0 +1,32 @@
+{
+ "id": "bio-ap-channels-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Action potentials and their conduction",
+ "title": "Ion channels during an action potential",
+ "caption": "At rest the voltage-gated channels are closed. In depolarisation, voltage-gated sodium channels open and Na⁺ floods in to about +40 mV. In repolarisation they close and voltage-gated potassium channels open, so K⁺ leaves. Too many leave, giving hyperpolarisation, before the resting potential returns.",
+ "alt": "Four panels of membrane: resting at −70 mV; sodium channels open with Na⁺ moving in at +40 mV; potassium channels open with K⁺ moving out, falling; potassium channels still open at −80 mV.",
+ "description": [
+  "Depolarisation.",
+  "Repolarisation.",
+  "Hyperpolarisation.",
+  "Voltage-gated sodium channels.",
+  "Voltage-gated potassium channels."
+ ],
+ "template": "apChannelsAL",
+ "labels": [
+  "depolarisation",
+  "repolarisation",
+  "hyperpolarisation",
+  "voltage-gated sodium channels",
+  "voltage-gated potassium channels"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "fourStages",
+   "text": "four stages"
+  }
+ ]
+}

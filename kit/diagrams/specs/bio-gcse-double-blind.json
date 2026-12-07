@@ -1,51 +1,27 @@
 {
  "id": "bio-gcse-double-blind",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Discovering and testing new drugs",
  "title": "A double blind trial",
  "caption": "Patients are split into two groups at random: one gets the drug and the other a placebo. In a double blind trial, neither the patients nor the doctors know who is getting which, so their expectations can't affect the results.",
- "alt": "A box labelled patients split at random linked to two boxes: drug group (given the new drug); placebo group (given a dummy with no drug). Neither patients nor doctors know who is in which group.",
+ "alt": "A picture of double blind trial (groups chosen at random) at the top, linked to pictures of: drug group (given the new drug); placebo group (given a dummy).",
  "description": [
   "One group is given the new drug.",
   "The other group is given a placebo, which looks the same but contains no drug."
  ],
- "layout": "grid",
- "nodes": [
-  {
-   "id": "m",
-   "label": "patients, split at random",
-   "sub": "neither they nor doctors know which group",
-   "tone": "a4",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "a",
-   "label": "drug group",
-   "sub": "given the new drug",
-   "tone": "a1",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "b",
-   "label": "placebo group",
-   "sub": "given a dummy with no drug",
-   "tone": "a2",
-   "col": 2,
-   "row": 1
-  }
+ "template": "pic_doubleBlind",
+ "labels": [
+  "double blind trial",
+  "drug group",
+  "placebo group"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "m",
-   "to": "a"
-  },
-  {
-   "from": "m",
-   "to": "b"
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
   }
  ]
 }

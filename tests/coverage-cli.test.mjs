@@ -29,8 +29,11 @@ test("refresh: rewrites every derived output from the map, and never writes a de
   const out = sandbox(), r = engine(out, "refresh", FW);
   assert.equal(r.status, 0, r.stderr || "refresh hung or failed");
   // the map is unchanged, so the derived files are the repository's (dates aside)
-  for (const f of WATCH.slice(1)) assert.equal(undate(read(out, f)), undate(readFileSync(join(repo, f), "utf8")), f);
-  assert.deepEqual(files(out).sort(), WATCH.slice(1).sort(), "only derived outputs: no decisions, history or learner data written");
+  // the subject's report also rewrites the page of every other imported specification of the subject (A level beside GCSE)
+  const wrote = files(out);
+  for (const f of wrote) assert.equal(undate(read(out, f)), undate(readFileSync(join(repo, f), "utf8")), f);
+  for (const f of WATCH.slice(1)) assert.ok(wrote.includes(f), `${f} was rewritten`);
+  assert.ok(wrote.every((f) => WATCH.includes(f) || /^docs\/curriculum\/[A-Z0-9-]+\.md$/.test(f)), "only derived outputs: no decisions, history or learner data written");
   repoUnchanged(); rmSync(out, { recursive: true, force: true });
 });
 
@@ -49,10 +52,12 @@ test("refresh: a partial failure is loud and names what's stale; running it agai
   repoUnchanged(); rmSync(out, { recursive: true, force: true });
 });
 
-// a statement in a section no lesson is linked to yet (lessons are added section by section, so pick it from the map)
-const UNLINKED = (() => {
+// a statement in a section no lesson is linked to yet (lessons are added section by section, so pick it from the map);
+// once every section is linked, a one-statement section, so a person's decision on its statement decides the whole section
+const { UNLINKED, WAS_LINKED } = (() => {
   const links = JSON.parse(readFileSync(join(repo, WATCH[3]), "utf8").match(/export const LINKS = (\{[\s\S]*\});/)[1]);
-  return Object.keys(links).find((s) => links[s].state === "unchecked" && !links[s].lessons.length && !links[s].partial.length);
+  const free = Object.keys(links).find((s) => links[s].state === "unchecked" && !links[s].lessons.length && !links[s].partial.length);
+  return free ? { UNLINKED: free, WAS_LINKED: false } : { UNLINKED: Object.keys(links).filter((s) => links[s].statements.total === 1).at(-1), WAS_LINKED: true };
 })();
 test("apply then revoke: a person's decision reaches every derived view, and its revocation removes it everywhere", () => {
   const out = sandbox(), csv = join(out, "review.csv"), REF = `${UNLINKED}.a`;
@@ -71,7 +76,9 @@ test("apply then revoke: a person's decision reaches every derived view, and its
   const after = JSON.parse(read(out, WATCH[0])).links[REF];
   assert.equal(after.status, "proposed"); assert.equal(after.revoked[0].was.reviewer, "A Reviewer"); assert.equal(after.revoked[0].why, "the lesson never covers this");
   assert.match(read(out, WATCH[2]), /^\| 0 \| 0 \| 0 \| 475 \|$/m, "the report no longer counts it");
-  assert.equal(read(out, WATCH[3]), readFileSync(join(repo, WATCH[3]), "utf8"), "the pages are back to the repository's");
+  // an unlinked section returns to exactly the repository's pages; a linked one loses its AI link too, since the revocation says the lesson never covers it
+  if (!WAS_LINKED) assert.equal(read(out, WATCH[3]), readFileSync(join(repo, WATCH[3]), "utf8"), "the pages are back to the repository's");
+  else assert.doesNotMatch(read(out, WATCH[3]), new RegExp(`"${UNLINKED.replace(/\./g, "\\.")}": \\{[^}]*"evidence": "verified"`), "the pages no longer show it verified");
   repoUnchanged(); rmSync(out, { recursive: true, force: true });
 });
 

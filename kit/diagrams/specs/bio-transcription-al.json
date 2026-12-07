@@ -1,0 +1,32 @@
+{
+ "id": "bio-transcription-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Transcription and splicing of pre-mRNA",
+ "title": "Transcription",
+ "caption": "Hydrogen bonds between the DNA strands break and the helix unwinds. Free RNA nucleotides pair with the exposed bases of the template strand, and RNA polymerase joins them, so an mRNA strand peels away as the enzyme moves along.",
+ "alt": "A double helix opens into a bubble in the middle. The lower blue template strand has coloured bases. A green oval enzyme sits at the right of the bubble, with an orange strand paired to the template behind it and peeling away to the lower left. Loose nucleotides float near the enzyme.",
+ "description": [
+  "Template strand.",
+  "RNA polymerase.",
+  "MRNA strand.",
+  "RNA nucleotides.",
+  "Hydrogen bonds."
+ ],
+ "template": "transcriptionAL",
+ "labels": [
+  "template strand",
+  "RNA polymerase",
+  "mRNA strand",
+  "RNA nucleotides",
+  "hydrogen bonds"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "uracilForAdenine",
+   "text": "adenine in DNA pairs with uracil in RNA"
+  }
+ ]
+}

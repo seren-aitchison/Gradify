@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-key-exchange-surfaces",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Key ideas: molecules, cells and organ systems",
+ "title": "Exchange surfaces",
+ "caption": "Exchange surfaces in animals and plants are adapted with a large surface area and a thin membrane, so enough materials can be exchanged.",
+ "alt": "A picture of exchange surfaces (large area, thin) at the top, linked to pictures of: lungs (alveoli); small intestine (villi); gills (in fish); roots and leaves (in plants).",
+ "description": [
+  "Exchange surfaces have a large surface area and a thin membrane.",
+  "Lungs: alveoli for gas exchange.",
+  "Small intestine: villi for absorbing food.",
+  "Gills in fish.",
+  "Roots and leaves in plants."
+ ],
+ "template": "pic_keyExchangeSurfaces",
+ "labels": [
+  "exchange surfaces",
+  "lungs",
+  "small intestine",
+  "gills",
+  "roots and leaves"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

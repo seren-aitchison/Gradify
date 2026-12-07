@@ -1,0 +1,28 @@
+{
+ "id": "bio-antagonistic-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Skeletal muscle structure and fibre types",
+ "title": "Biceps and triceps as an antagonistic pair",
+ "caption": "Muscles can only pull. To bend the arm the biceps contracts and the triceps relaxes; to straighten it the triceps contracts and the biceps relaxes. They pull on bones, which cannot be squashed.",
+ "alt": "Two arm drawings. Flexed: a short fat biceps above the upper arm bone and a thin triceps below. Straight: a thin biceps and a fat triceps.",
+ "description": [
+  "Biceps.",
+  "Triceps.",
+  "Bones."
+ ],
+ "template": "antagonisticAL",
+ "labels": [
+  "biceps",
+  "triceps",
+  "bones"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "antagonistic",
+   "text": "different muscles contract"
+  }
+ ]
+}

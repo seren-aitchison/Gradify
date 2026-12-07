@@ -5,6 +5,10 @@
 //   drawMilestone  a poster for the biggest milestone (a 100-day run, 1,000 hours…)
 //   drawMastery    a subject (or all of them): a ring for the share of lessons done, a bar per topic in turn colours
 //   drawReceipt / drawGrade, fitted to the format
+//   drawSticker    the last 30 days as dots on a see-through PNG, to lay over a photo
+//   drawPostcard   one chapter or bookmarked day: its days as dots, three numbers and the win
+//   drawWrapped    "My year in dots": the year, its number of days, four stats
+//   replayCanvas / recordReplay   the year filling in dot by dot, as a short video
 // One look across all of them: a quiet surface (Obsidian, Paper, or Tinted with the colour), one raised card,
 // hairlines, line icons (kit/core/icons.js), a small getgradify.com mark. `priv` (Hide numbers) leaves every number
 // off, so a period or mood grid can be shared without the figures. The numbers come from kit/game/dots.js.
@@ -363,6 +367,63 @@ function fit(src, theme, format, { mark: withMark = false } = {}) {
 /** share the canvas as a PNG (the phone's share sheet where there is one), otherwise save it */
 /** mark a card made from the sample year, on the image itself: a pill at the top of the card and a faint word across
  *  it, so a cropped or forwarded copy still can't pass for someone's real year */
+/** a sticker: the last 30 days as dots on a see-through PNG (1080×720), to lay over a photo or a story. No surface:
+ *  light ink for Obsidian (dark photos), dark ink for Paper and Tinted. cells: 30 days, oldest first, { lvl }.
+ *  style "grid" is a strict 10×3; "constellation" nudges each dot a little off the grid and joins the days of a run with
+ *  a hairline (about 1.5px on screen, half the accent's strength), the last day of a 3-day run or longer glowing.
+ *  bare (Hide stats): only the dots and the getgradify.com mark, for a quiet background. */
+export function drawSticker({ tracker, cells, theme, streak = 0, title = "", club = null, shape = "", style = "grid", bare = false }) {
+  const H = 720, [c, g] = canvas(H), ink = theme.dark ? "#ffffff" : "#16161a", soft = theme.dark ? "rgba(255,255,255,.72)" : "rgba(22,22,26,.66)";
+  const glowInk = theme.dark ? "rgba(0,0,0,.45)" : "rgba(255,255,255,.6)", star = style === "constellation";
+  g.clearRect(0, 0, W, H);
+  // a soft shadow keeps the ink legible on a busy photo
+  g.shadowColor = glowInk; g.shadowBlur = 18;
+  const days = cells.slice(-30), on = days.filter((x) => x.lvl > 0).length;
+  if (!bare) {
+    drawIcon(g, tracker.icon || "check", 72, 66, 64, theme.accent);
+    text(g, tracker.name, 158, 116, { size: 56, weight: 800, colour: ink, max: 560, track: -1 });
+    text(g, `${on}/30`, W - 72, 116, { size: 64, weight: 800, colour: ink, align: "right", track: -1.5 });
+  }
+  const top = bare ? 150 : 196, pitch = (W - 144) / 10, r = pitch * (star ? .3 : .38);
+  // where each day sits: on the grid, or (constellation) nudged by a fixed pattern so the same days always look the same
+  const jit = (i, k) => { const x = Math.sin((i + 1) * (k ? 78.233 : 12.9898)) * 43758.5453; return (x - Math.floor(x) - .5) * pitch * .34; };
+  // constellation runs as a snake (the middle row right to left), so the next day is always beside the last
+  const col = (i) => (star && Math.floor(i / 10) % 2 ? 9 - (i % 10) : i % 10);
+  const pos = days.map((_, i) => [72 + col(i) * pitch + pitch / 2 + (star ? jit(i, 0) : 0), top + Math.floor(i / 10) * pitch + pitch / 2 + (star ? jit(i, 1) : 0)]);
+  if (star) {
+    g.save(); g.shadowBlur = 0; g.strokeStyle = theme.accent; g.globalAlpha = .5; g.lineWidth = 4; g.lineCap = "round";
+    for (let i = 1; i < days.length; i++) if (days[i].lvl > 0 && days[i - 1].lvl > 0) { g.beginPath(); g.moveTo(...pos[i - 1]); g.lineTo(...pos[i]); g.stroke(); }
+    g.restore();
+  }
+  let run = 0;
+  days.forEach((x, i) => {
+    const [cx, cy] = pos[i];
+    run = x.lvl > 0 ? run + 1 : 0;
+    if (x.lvl > 0) {
+      const peak = star && run >= 3 && !(days[i + 1]?.lvl > 0);
+      g.save(); if (peak) { g.shadowColor = theme.accent; g.shadowBlur = 34; } else if (star) g.shadowBlur = 0;
+      g.fillStyle = colourOf(tracker, x.lvl, theme); g.beginPath(); g.arc(cx, cy, peak ? r * 1.15 : r, 0, Math.PI * 2); g.fill(); g.restore();
+    } else if (star) { g.save(); g.shadowBlur = 0; g.fillStyle = soft; g.globalAlpha = .45; g.beginPath(); g.arc(cx, cy, 5, 0, Math.PI * 2); g.fill(); g.restore(); }
+    else { g.save(); g.shadowBlur = 0; g.strokeStyle = soft; g.globalAlpha = .55; g.lineWidth = 5; g.beginPath(); g.arc(cx, cy, r - 3, 0, Math.PI * 2); g.stroke(); g.restore(); }
+  });
+  if (!bare) {
+    const by = top + 3 * pitch + 78; let x = 72;
+    const pill = (label, ic) => {
+      g.font = `700 36px ${SANS}`; const w = g.measureText(label).width + (ic ? 76 : 44);
+      if (x + w > W - 72) return;
+      g.save(); g.shadowBlur = 0; g.globalAlpha = theme.dark ? .16 : .1; fill(g, ink, x, by - 50, w, 70, 35); g.restore();
+      if (ic) drawIcon(g, ic, x + 22, by - 32, 34, theme.accent);
+      text(g, label, x + (ic ? 64 : 22), by, { size: 36, weight: 700, colour: ink }); x += w + 18;
+    };
+    if (streak > 1) pill(`${streak}-day streak`, "flame");
+    if (title) pill(title, "trophy");
+    if (shape) pill(shape, "sparkles"); else if (club) pill(club.name, club.icon);
+  }
+  g.shadowBlur = 0;
+  text(g, "getgradify.com", 72, H - 48, { size: 30, weight: 600, colour: soft });
+  return c;
+}
+
 export function stampSample(c) {
   const g = c.getContext("2d"), H = c.height, dark = (() => { const [r, gg, b] = g.getImageData(W / 2, 100, 1, 1).data; return r + gg + b < 384; })();
   g.save();
@@ -385,4 +446,115 @@ export async function shareCanvas(c, { file = "gradify.png", title = "Gradify" }
   saveBlob(blob, file); return "saved";
 }
 export async function saveCanvas(c, file = "gradify.png") { const blob = await new Promise((r) => c.toBlob(r, "image/png")); if (blob) saveBlob(blob, file); return blob ? "saved" : "failed"; }
+/** share a video (or any file) where the device can, else save it */
+export async function shareBlob(blob, { file, title = "Gradify" } = {}) {
+  const f = new File([blob], file, { type: blob.type });
+  if (navigator.canShare?.({ files: [f] })) { try { await navigator.share({ files: [f], title }); return "shared"; } catch (e) { if (e?.name === "AbortError") return "cancelled"; } }
+  saveBlob(blob, file); return "saved";
+}
 function saveBlob(blob, file) { const a = document.createElement("a"), u = URL.createObjectURL(blob); a.href = u; a.download = file; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 4000); }
+
+// ---------- the story of a year: the wrapped card and the replay ----------
+// the story's own amber, deeper on a light surface so it reads like ink on paper
+export const storyRamp = (theme) => (theme.dark ? ["#4a3a1c", "#8a6a2a", "#c9952f", "#f5b84b"] : ["#f1dcae", "#e2b45a", "#c4851a", "#93600a"]);
+function yearDots(g, months, theme, { x, y, w, upto = Infinity, label = true, rowGap = 1.18 }) {
+  const ramp = storyRamp(theme), labelW = label ? 70 : 0, pitch = (w - labelW) / 31, r = pitch * .36;
+  let i = 0;
+  months.forEach((month, m) => {
+    const ry = y + m * pitch * rowGap;
+    if (label) text(g, MONTH_NAMES[m], x, ry + 9, { size: 24, weight: 600, colour: theme.mute });
+    for (const c of month) {
+      const cx = x + labelW + (c.day - .5) * pitch, cy = ry; i++;
+      g.beginPath(); g.arc(cx, cy, c.lvl && i <= upto ? r : r * .5, 0, Math.PI * 2);
+      g.fillStyle = c.future ? "transparent" : c.lvl && i <= upto ? ramp[c.lvl - 1] : theme.track; g.fill();
+      if (c.perfect && i <= upto) { g.strokeStyle = theme.dark ? "#ffd27a" : "#c4851a"; g.lineWidth = 3; g.beginPath(); g.arc(cx, cy, r + 4, 0, Math.PI * 2); g.stroke(); }
+    }
+  });
+  return 12 * pitch * rowGap;
+}
+/** a postcard of one chapter (a run of days) or one bookmarked day and the fortnight around it: a title, the days
+ *  as dots a week to a row, up to three stats and the top win. `priv` leaves the numbers off */
+export function drawPostcard({ card, theme, format = "story", priv = false }) {
+  const story = format === "story", H = FORMATS[format].h, [c, g] = canvas(H), L = 144, R = W - 144, ramp = storyRamp(theme);
+  surface(g, theme, H);
+  drawIcon(g, card.icon || "flag", L, 150, 38, theme.accent);
+  kicker(g, `Gradify · ${card.kind === "mark" ? "Bookmark" : "Chapter"}`, L + 56, 180, theme);
+  let y = story ? 360 : 300;
+  text(g, card.title, L, y, { size: story ? 96 : 84, weight: 800, colour: theme.ink, track: -3, max: R - L }); y += story ? 70 : 60;
+  text(g, card.range, L, y, { size: 34, weight: 500, colour: theme.mute, max: R - L }); y += story ? 110 : 80;
+  // the days, a week to a row
+  const cols = 7, rows = Math.ceil(card.days.length / cols), pitch = Math.min((R - L) / cols, (story ? 620 : 420) / Math.max(rows, 1)), r = pitch * .34;
+  card.days.forEach((d, i) => {
+    const cx = L + (i % cols + .5) * pitch, cy = y + Math.floor(i / cols) * pitch + pitch / 2;
+    g.beginPath(); g.arc(cx, cy, d.lvl ? r : r * .45, 0, Math.PI * 2); g.fillStyle = d.lvl ? ramp[Math.min(4, d.lvl) - 1] : theme.track; g.fill();
+    if (d.pf) { g.strokeStyle = theme.dark ? "#ffd27a" : "#c4851a"; g.lineWidth = 3; g.beginPath(); g.arc(cx, cy, r + 6, 0, Math.PI * 2); g.stroke(); }
+    if (d.mark) { g.strokeStyle = theme.ink; g.lineWidth = 4; g.beginPath(); g.arc(cx, cy, r + 12, 0, Math.PI * 2); g.stroke(); }
+  });
+  y += rows * pitch + (story ? 80 : 50);
+  if (!priv && card.stats?.length) {
+    hair(g, theme, L, R, y); y += story ? 110 : 90;
+    const cw = (R - L) / card.stats.length;
+    card.stats.forEach(([v, l], i) => { text(g, v, L + i * cw, y, { size: story ? 80 : 68, weight: 800, colour: theme.ink, track: -2, max: cw - 20 }); text(g, l, L + i * cw, y + 48, { size: 28, weight: 500, colour: theme.mute, max: cw - 20 }); });
+    y += story ? 130 : 100;
+  }
+  if (card.win && y < H - 330) {
+    kicker(g, card.kind === "mark" ? "The win" : "Top win", L, y, theme); y += 64;
+    text(g, `“${card.win}”`, L, y, { size: story ? 50 : 44, weight: 700, colour: theme.ink, max: R - L });
+  }
+  mark(g, theme, H);
+  return c;
+}
+/** "My year in dots": the year, the number of days, four stats and the shape it took */
+export function drawWrapped({ story, theme, year, rows = [], shape = "", format = "story", priv = false }) {
+  const H = FORMATS[format].h, [c, g] = canvas(H), L = 144, R = W - 144, isStory = format === "story";
+  surface(g, theme, H);
+  let y = isStory ? 230 : 190;
+  kicker(g, `My ${year} in dots`, L, y, theme); y += isStory ? 150 : 120;
+  if (!priv) { figure(g, fmt(story.stats.days), "days", L, y, { size: isStory ? 168 : 132, theme }); y += isStory ? 70 : 50; }
+  else y -= 40;
+  if (shape) { text(g, shape, L, y + 10, { size: 40, weight: 700, colour: storyRamp(theme)[3] }); y += 40; }
+  y += isStory ? 70 : 46;
+  y += yearDots(g, story.months, theme, { x: L, y, w: R - L, rowGap: isStory ? 1.75 : 1.18 }) + (isStory ? 40 : 18);
+  if (!priv && rows.length) {
+    hair(g, theme, L, R, y); y += isStory ? 80 : 64;
+    const colW = (R - L) / 2;
+    rows.slice(0, 4).forEach(([k, v], i) => {
+      const x = L + (i % 2) * colW, yy = y + Math.floor(i / 2) * (isStory ? 150 : 118);
+      text(g, k, x, yy, { size: 28, weight: 600, colour: theme.mute });
+      text(g, v, x, yy + (isStory ? 66 : 56), { size: isStory ? 58 : 48, weight: 800, colour: theme.ink, track: -1, max: colW - 30 });
+    });
+  }
+  mark(g, theme, H);
+  return c;
+}
+/** the replay: the year filling in dot by dot. frame(p) draws it p (0–1) of the way through */
+export function replayCanvas({ story, theme, year, format = "post" }) {
+  const H = FORMATS[format].h, [c, g] = canvas(H), L = 144, R = W - 144, cells = story.months.flat(), total = cells.filter((x) => !x.future).length;
+  const frame = (p) => {
+    const upto = Math.round(Math.min(1, p) * total);
+    let n = 0, i = 0; for (const x of cells) { i++; if (i > upto) break; if (x.lvl) n++; }
+    surface(g, theme, H);
+    kicker(g, `${year} in dots`, L, 200, theme);
+    figure(g, fmt(n), n === 1 ? "day" : "days", L, 330, { size: 120, theme });
+    yearDots(g, story.months, theme, { x: L, y: 430, w: R - L, upto });
+    mark(g, theme, H);
+  };
+  frame(0);
+  return { canvas: c, frame };
+}
+/** record the replay as a short video (4 seconds filling in, then a beat on the full year). null where the browser
+ *  can't record a canvas */
+export async function recordReplay(opts, { seconds = 4, hold = 1.2 } = {}) {
+  const types = ["video/mp4;codecs=avc1", "video/mp4", "video/webm;codecs=vp9", "video/webm"];
+  const type = typeof MediaRecorder !== "undefined" && types.find((t) => MediaRecorder.isTypeSupported?.(t));
+  const { canvas: c, frame } = replayCanvas(opts);
+  if (!type || !c.captureStream) return null;
+  const rec = new MediaRecorder(c.captureStream(30), { mimeType: type, videoBitsPerSecond: 4e6 }), parts = [];
+  rec.ondataavailable = (e) => e.data.size && parts.push(e.data);
+  const done = new Promise((ok) => { rec.onstop = ok; });
+  rec.start(250);
+  const t0 = performance.now();
+  await new Promise((ok) => { const tick = () => { const s = (performance.now() - t0) / 1000; frame(s / seconds); if (s < seconds + hold) requestAnimationFrame(tick); else ok(); }; tick(); });
+  rec.stop(); await done;
+  return { blob: new Blob(parts, { type: type.split(";")[0] }), ext: type.includes("mp4") ? "mp4" : "webm" };
+}

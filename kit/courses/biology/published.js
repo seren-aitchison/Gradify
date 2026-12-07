@@ -3,8 +3,8 @@
 export const PUBLISHED = {
  "n": 15,
  "id": "u15",
- "title": "GCSE Biology",
- "syllabus": "15. GCSE Biology\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Bioenergetics\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Light intensity and photosynthesis\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n> Homeostasis and response\n* Measuring reaction time\n* Seedlings, light and gravity\n* Homeostasis\n* The nervous system and reflexes\n* The brain\n* The eye\n* Defects of the eye\n* Controlling body temperature\n* The endocrine system\n* Controlling blood glucose\n* Diabetes\n* Water balance and the kidneys\n* ADH, urea and kidney failure\n* Hormones in human reproduction\n* Hormone interactions in the menstrual cycle\n* Contraception\n* Treating infertility\n* Adrenaline and thyroxine\n> Ecology\n* Sampling with quadrats and transects\n* Temperature and the decay of milk\n> Inheritance, variation and evolution\n* Sexual and asexual reproduction\n* Meiosis\n* DNA and the genome\n* Protein synthesis and mutations\n* Genetic inheritance\n* Inherited disorders and sex determination\n* Variation\n* Evolution by natural selection\n* Selective breeding\n* Genetic engineering\n* Cloning\n* Darwin and the theory of evolution\n* Wallace and speciation\n* Understanding genetics\n* Fossils and the evidence for evolution\n* Extinction\n* Antibiotic-resistant bacteria\n* Classification and the Linnaean system\n* New models of classification",
+ "title": "Biology lessons",
+ "syllabus": "15. Biology lessons\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Key ideas: molecules, cells and organ systems\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n> Bioenergetics\n* Key ideas: energy and the cycling of matter\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Light intensity and photosynthesis\n> Homeostasis and response\n* Measuring reaction time\n* Seedlings, light and gravity\n* Homeostasis\n* The nervous system and reflexes\n* The brain\n* The eye\n* Defects of the eye\n* Controlling body temperature\n* The endocrine system\n* Controlling blood glucose\n* Diabetes\n* Water balance and the kidneys\n* ADH, urea and kidney failure\n* Hormones in human reproduction\n* Hormone interactions in the menstrual cycle\n* Contraception\n* Treating infertility\n* Adrenaline and thyroxine\n* Plant hormones\n* Using plant hormones\n> Inheritance, variation and evolution\n* Key ideas: genes, environment and evolution\n* Sexual and asexual reproduction\n* Meiosis\n* DNA and the genome\n* Protein synthesis and mutations\n* Genetic inheritance\n* Inherited disorders and sex determination\n* Variation\n* Evolution by natural selection\n* Selective breeding\n* Genetic engineering\n* Cloning\n* Darwin and the theory of evolution\n* Wallace and speciation\n* Understanding genetics\n* Fossils and the evidence for evolution\n* Extinction\n* Antibiotic-resistant bacteria\n* Classification and the Linnaean system\n* New models of classification\n> Ecology\n* Trophic levels\n* Pyramids of biomass\n* Food security\n* Farming and fisheries\n* Biotechnology and food\n* Sampling with quadrats and transects\n* Temperature and the decay of milk\n* Ecosystems and interdependence\n* Abiotic and biotic factors\n* Adaptations\n* Food chains and predator–prey cycles\n* The carbon and water cycles\n* Decomposition\n* Environmental change and distribution\n* Biodiversity and pollution\n* Land use and deforestation\n* Global warming\n* Maintaining biodiversity\n> Biological molecules\n* Monomers, polymers, condensation and hydrolysis\n* Monosaccharides and disaccharides\n* Starch, glycogen and cellulose\n* Biochemical tests for biological molecules\n* Triglycerides and phospholipids\n* Amino acids and protein structure\n* How enzymes work\n* Factors that affect the rate of enzyme reactions\n* Required practical 1: how temperature affects an enzyme's rate\n* Structure of DNA and RNA\n* Semi-conservative replication of DNA\n* ATP: hydrolysis and resynthesis\n* Water and inorganic ions\n> Cells\n* Eukaryotic cell structure and organelles\n* Prokaryotic cells and virus particles\n* Microscopes, magnification and cell fractionation\n* The cell cycle and mitosis\n* Cancer, binary fission and virus replication\n* The fluid-mosaic model of membranes\n* Diffusion, osmosis and water potential\n* Active transport, co-transport and transport rates\n* Antigens and phagocytosis\n* T cells, B cells and antibodies\n* Vaccines and active and passive immunity\n* HIV, AIDS and antibiotics\n* Monoclonal antibodies and the ELISA test\n> Genetic information, variation and relationships between organisms\n* DNA in prokaryotes, eukaryotes and organelles\n* Genes, loci and the triplet code\n* Genome, proteome, mRNA and tRNA\n* Transcription and splicing of pre-mRNA\n* Translation at the ribosome\n* Gene mutations and non-disjunction\n* Meiosis and genetic variation\n* Genetic diversity and natural selection\n* Directional and stabilising selection\n* Species, courtship and phylogenetic classification\n* Biodiversity and the index of diversity\n* Investigating genetic diversity\n> Organisms respond to changes in their internal and external environments\n* Plant growth factors, IAA and tropisms\n* Taxes, kineses and simple reflexes\n* The Pacinian corpuscle and generator potentials\n* Rods, cones and the human retina\n* Myogenic heartbeat and control of heart rate\n* Myelinated motor neurones and the resting potential\n* Action potentials and their conduction\n* Cholinergic synapses and the neuromuscular junction\n* Skeletal muscle structure and fibre types\n* The sliding filament model of contraction\n* Homeostasis, negative and positive feedback\n* Insulin, glucagon, adrenaline and the liver\n* Diabetes and measuring glucose concentration\n* Osmoregulation and the nephron\n> The control of gene expression\n* Gene mutations and their effects on polypeptides\n* Totipotent, pluripotent and induced stem cells\n* Transcription factors, RNA interference and phenotype\n* Epigenetic control of gene expression\n* Tumours, oncogenes and tumour suppressor genes\n* Genome projects, genomes and proteomes\n* Producing DNA fragments for gene technology\n* Amplifying DNA by PCR and in host cells\n* Recombinant DNA technology, its uses and gene therapy\n* DNA probes, screening and genetic counselling\n* Genetic fingerprinting and gel electrophoresis",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -91,7 +91,91 @@ export const PUBLISHED = {
   "u15-83": "Hormone interactions in the menstrual cycle",
   "u15-84": "Contraception",
   "u15-85": "Treating infertility",
-  "u15-86": "Adrenaline and thyroxine"
+  "u15-86": "Adrenaline and thyroxine",
+  "u15-87": "Plant hormones",
+  "u15-88": "Using plant hormones",
+  "u15-89": "Ecosystems and interdependence",
+  "u15-90": "Abiotic and biotic factors",
+  "u15-91": "Adaptations",
+  "u15-92": "Food chains and predator–prey cycles",
+  "u15-93": "The carbon and water cycles",
+  "u15-94": "Decomposition",
+  "u15-95": "Environmental change and distribution",
+  "u15-96": "Biodiversity and pollution",
+  "u15-97": "Land use and deforestation",
+  "u15-98": "Global warming",
+  "u15-99": "Maintaining biodiversity",
+  "u15-100": "Trophic levels",
+  "u15-101": "Pyramids of biomass",
+  "u15-102": "Food security",
+  "u15-103": "Farming and fisheries",
+  "u15-104": "Biotechnology and food",
+  "u15-105": "Eukaryotic cell structure and organelles",
+  "u15-106": "Prokaryotic cells and virus particles",
+  "u15-107": "Microscopes, magnification and cell fractionation",
+  "u15-108": "The cell cycle and mitosis",
+  "u15-109": "Cancer, binary fission and virus replication",
+  "u15-110": "The fluid-mosaic model of membranes",
+  "u15-111": "Diffusion, osmosis and water potential",
+  "u15-112": "Active transport, co-transport and transport rates",
+  "u15-113": "Antigens and phagocytosis",
+  "u15-114": "T cells, B cells and antibodies",
+  "u15-115": "Vaccines and active and passive immunity",
+  "u15-116": "HIV, AIDS and antibiotics",
+  "u15-117": "Monoclonal antibodies and the ELISA test",
+  "u15-118": "Key ideas: molecules, cells and organ systems",
+  "u15-119": "Key ideas: energy and the cycling of matter",
+  "u15-120": "Key ideas: genes, environment and evolution",
+  "u15-121": "DNA in prokaryotes, eukaryotes and organelles",
+  "u15-122": "Genes, loci and the triplet code",
+  "u15-123": "Genome, proteome, mRNA and tRNA",
+  "u15-124": "Transcription and splicing of pre-mRNA",
+  "u15-125": "Translation at the ribosome",
+  "u15-126": "Gene mutations and non-disjunction",
+  "u15-127": "Meiosis and genetic variation",
+  "u15-128": "Genetic diversity and natural selection",
+  "u15-129": "Directional and stabilising selection",
+  "u15-130": "Species, courtship and phylogenetic classification",
+  "u15-131": "Biodiversity and the index of diversity",
+  "u15-132": "Investigating genetic diversity",
+  "u15-133": "Monomers, polymers, condensation and hydrolysis",
+  "u15-134": "Monosaccharides and disaccharides",
+  "u15-135": "Starch, glycogen and cellulose",
+  "u15-136": "Biochemical tests for biological molecules",
+  "u15-137": "Plant growth factors, IAA and tropisms",
+  "u15-138": "Taxes, kineses and simple reflexes",
+  "u15-139": "The Pacinian corpuscle and generator potentials",
+  "u15-140": "Rods, cones and the human retina",
+  "u15-141": "Myogenic heartbeat and control of heart rate",
+  "u15-142": "Myelinated motor neurones and the resting potential",
+  "u15-143": "Action potentials and their conduction",
+  "u15-144": "Cholinergic synapses and the neuromuscular junction",
+  "u15-145": "Skeletal muscle structure and fibre types",
+  "u15-146": "The sliding filament model of contraction",
+  "u15-147": "Homeostasis, negative and positive feedback",
+  "u15-148": "Insulin, glucagon, adrenaline and the liver",
+  "u15-149": "Diabetes and measuring glucose concentration",
+  "u15-150": "Osmoregulation and the nephron",
+  "u15-151": "Triglycerides and phospholipids",
+  "u15-152": "Amino acids and protein structure",
+  "u15-153": "How enzymes work",
+  "u15-154": "Factors that affect the rate of enzyme reactions",
+  "u15-155": "Required practical 1: how temperature affects an enzyme's rate",
+  "u15-156": "Gene mutations and their effects on polypeptides",
+  "u15-157": "Totipotent, pluripotent and induced stem cells",
+  "u15-158": "Transcription factors, RNA interference and phenotype",
+  "u15-159": "Epigenetic control of gene expression",
+  "u15-160": "Tumours, oncogenes and tumour suppressor genes",
+  "u15-161": "Genome projects, genomes and proteomes",
+  "u15-162": "Producing DNA fragments for gene technology",
+  "u15-163": "Amplifying DNA by PCR and in host cells",
+  "u15-164": "Recombinant DNA technology, its uses and gene therapy",
+  "u15-165": "DNA probes, screening and genetic counselling",
+  "u15-166": "Genetic fingerprinting and gel electrophoresis",
+  "u15-167": "Structure of DNA and RNA",
+  "u15-168": "Semi-conservative replication of DNA",
+  "u15-169": "ATP: hydrolysis and resynthesis",
+  "u15-170": "Water and inorganic ions"
  },
  "lessons": {
   "u15-01": {
@@ -1258,11 +1342,1077 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.5.3.7.d"
    ],
    "publishedOn": "2026-12-06"
+  },
+  "u15-87": {
+   "topic": "biology/plant-hormones",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "bd07f5255a6d4583",
+   "reqs": [
+    "aqa-gcse-biology:4.5.4.1.a",
+    "aqa-gcse-biology:4.5.4.1.b",
+    "aqa-gcse-biology:4.5.4.1.c"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-88": {
+   "topic": "biology/using-plant-hormones",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "dd7f6a00b007a821",
+   "reqs": [
+    "aqa-gcse-biology:4.5.4.2.a",
+    "aqa-gcse-biology:4.5.4.2.b",
+    "aqa-gcse-biology:4.5.4.2.c",
+    "aqa-gcse-biology:4.5.4.2.d",
+    "aqa-gcse-biology:4.5.4.2.e"
+   ],
+   "publishedOn": "2026-12-06"
+  },
+  "u15-89": {
+   "topic": "biology/ecosystems-and-interdependence",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "e382dfe7b8ca2fcc",
+   "reqs": [
+    "aqa-gcse-biology:4.7.1.1.a",
+    "aqa-gcse-biology:4.7.1.1.c",
+    "aqa-gcse-biology:4.7.1.1.d",
+    "aqa-gcse-biology:4.7.1.1.b",
+    "aqa-gcse-biology:4.7.1.1.e",
+    "aqa-gcse-biology:4.7.1.1.f",
+    "aqa-gcse-biology:4.7.1.1.g"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-90": {
+   "topic": "biology/abiotic-and-biotic-factors",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "aa7329ce0ecb0314",
+   "reqs": [
+    "aqa-gcse-biology:4.7.1.2.b",
+    "aqa-gcse-biology:4.7.1.3.b",
+    "aqa-gcse-biology:4.7.1.2.a",
+    "aqa-gcse-biology:4.7.1.2.c",
+    "aqa-gcse-biology:4.7.1.3.a",
+    "aqa-gcse-biology:4.7.1.3.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-91": {
+   "topic": "biology/adaptations",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "1068e88ebd72cc71",
+   "reqs": [
+    "aqa-gcse-biology:4.7.1.4.b",
+    "aqa-gcse-biology:4.7.1.4.a",
+    "aqa-gcse-biology:4.7.1.4.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-92": {
+   "topic": "biology/food-chains-and-predator-prey-cycles",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "5c82d4bbfb219351",
+   "reqs": [
+    "aqa-gcse-biology:4.7.2.1.a",
+    "aqa-gcse-biology:4.7.2.1.b",
+    "aqa-gcse-biology:4.7.2.1.e",
+    "aqa-gcse-biology:4.7.2.1.f",
+    "aqa-gcse-biology:4.7.2.1.g",
+    "aqa-gcse-biology:4.7.2.1.c",
+    "aqa-gcse-biology:4.7.2.1.d"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-93": {
+   "topic": "biology/the-carbon-and-water-cycles",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "ac63f1267681a083",
+   "reqs": [
+    "aqa-gcse-biology:4.7.2.2.a",
+    "aqa-gcse-biology:4.7.2.2.b",
+    "aqa-gcse-biology:4.7.2.2.c",
+    "aqa-gcse-biology:4.7.2.2.d",
+    "aqa-gcse-biology:4.7.2.2.e"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-94": {
+   "topic": "biology/decomposition",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "5411a34c46ce392a",
+   "reqs": [
+    "aqa-gcse-biology:4.7.2.3.a",
+    "aqa-gcse-biology:4.7.2.3.b",
+    "aqa-gcse-biology:4.7.2.3.c",
+    "aqa-gcse-biology:4.7.2.3.d"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-95": {
+   "topic": "biology/environmental-change-and-distribution",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "19cc317bbf3aa3fa",
+   "reqs": [
+    "aqa-gcse-biology:4.7.2.4.b",
+    "aqa-gcse-biology:4.7.2.4.c",
+    "aqa-gcse-biology:4.7.2.4.a"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-96": {
+   "topic": "biology/biodiversity-and-pollution",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "9eaca5d5a1116a17",
+   "reqs": [
+    "aqa-gcse-biology:4.7.3.1.a",
+    "aqa-gcse-biology:4.7.3.1.b",
+    "aqa-gcse-biology:4.7.3.1.c",
+    "aqa-gcse-biology:4.7.3.2.a",
+    "aqa-gcse-biology:4.7.3.2.b",
+    "aqa-gcse-biology:4.7.3.2.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-97": {
+   "topic": "biology/land-use-and-deforestation",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "408995dfbb572f63",
+   "reqs": [
+    "aqa-gcse-biology:4.7.3.3.a",
+    "aqa-gcse-biology:4.7.3.3.b",
+    "aqa-gcse-biology:4.7.3.3.c",
+    "aqa-gcse-biology:4.7.3.4.a"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-98": {
+   "topic": "biology/global-warming",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "c66e356b31f33399",
+   "reqs": [
+    "aqa-gcse-biology:4.7.3.5.b",
+    "aqa-gcse-biology:4.7.3.5.a"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-99": {
+   "topic": "biology/maintaining-biodiversity",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "b52706464e85db6c",
+   "reqs": [
+    "aqa-gcse-biology:4.7.3.6.a",
+    "aqa-gcse-biology:4.7.3.6.b",
+    "aqa-gcse-biology:4.7.3.6.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-100": {
+   "topic": "biology/trophic-levels",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "ce92388a195f29d0",
+   "reqs": [
+    "aqa-gcse-biology:4.7.4.1.a",
+    "aqa-gcse-biology:4.7.4.1.b",
+    "aqa-gcse-biology:4.7.4.1.c",
+    "aqa-gcse-biology:4.7.4.1.d",
+    "aqa-gcse-biology:4.7.4.1.e",
+    "aqa-gcse-biology:4.7.4.1.f",
+    "aqa-gcse-biology:4.7.4.1.g"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-101": {
+   "topic": "biology/pyramids-of-biomass",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "29a4e06549aaf6fb",
+   "reqs": [
+    "aqa-gcse-biology:4.7.4.2.a",
+    "aqa-gcse-biology:4.7.4.2.b",
+    "aqa-gcse-biology:4.7.4.3.a",
+    "aqa-gcse-biology:4.7.4.3.b",
+    "aqa-gcse-biology:4.7.4.3.c",
+    "aqa-gcse-biology:4.7.4.3.d",
+    "aqa-gcse-biology:4.7.4.3.e",
+    "aqa-gcse-biology:4.7.4.3.g",
+    "aqa-gcse-biology:4.7.4.3.f"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-102": {
+   "topic": "biology/food-security",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "4263e8df276d9f96",
+   "reqs": [
+    "aqa-gcse-biology:4.7.5.1.b",
+    "aqa-gcse-biology:4.7.5.1.a",
+    "aqa-gcse-biology:4.7.5.1.c",
+    "aqa-gcse-biology:4.7.5.1.d"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-103": {
+   "topic": "biology/farming-and-fisheries",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "52190c73859a1b55",
+   "reqs": [
+    "aqa-gcse-biology:4.7.5.2.a",
+    "aqa-gcse-biology:4.7.5.2.b",
+    "aqa-gcse-biology:4.7.5.3.a",
+    "aqa-gcse-biology:4.7.5.3.b"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-104": {
+   "topic": "biology/biotechnology-and-food",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "b21948cff0f315da",
+   "reqs": [
+    "aqa-gcse-biology:4.7.5.4.b",
+    "aqa-gcse-biology:4.7.5.4.c",
+    "aqa-gcse-biology:4.7.5.4.d",
+    "aqa-gcse-biology:4.7.5.4.a",
+    "aqa-gcse-biology:4.7.5.4.e"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-105": {
+   "topic": "biology/eukaryotic-cell-structure-and-organelles",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "61bfef7a32ed5915",
+   "reqs": [
+    "aqa-a-level-biology:3.2.1.1.a",
+    "aqa-a-level-biology:3.2.1.1.b",
+    "aqa-a-level-biology:3.2.1.1.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-106": {
+   "topic": "biology/prokaryotic-cells-and-virus-particles",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "2a06367de3050b5f",
+   "reqs": [
+    "aqa-a-level-biology:3.2.1.2.a",
+    "aqa-a-level-biology:3.2.1.2.b",
+    "aqa-a-level-biology:3.2.1.2.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-107": {
+   "topic": "biology/microscopes-magnification-and-cell-fractionation",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "f5048359773281a9",
+   "reqs": [
+    "aqa-a-level-biology:3.2.1.3.a",
+    "aqa-a-level-biology:3.2.1.3.b",
+    "aqa-a-level-biology:3.2.1.3.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-108": {
+   "topic": "biology/the-cell-cycle-and-mitosis",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "f1a09596e66e7d84",
+   "reqs": [
+    "aqa-a-level-biology:3.2.2.a",
+    "aqa-a-level-biology:3.2.2.b",
+    "aqa-a-level-biology:3.2.2.c",
+    "aqa-a-level-biology:3.2.2.d",
+    "aqa-a-level-biology:3.2.2.e",
+    "aqa-a-level-biology:3.2.2.RP2",
+    "aqa-a-level-biology:3.2.2.i"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-109": {
+   "topic": "biology/cancer-binary-fission-and-virus-replication",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "c5281b689dfdc918",
+   "reqs": [
+    "aqa-a-level-biology:3.2.2.f",
+    "aqa-a-level-biology:3.2.2.g",
+    "aqa-a-level-biology:3.2.2.h"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-110": {
+   "topic": "biology/the-fluid-mosaic-model-of-membranes",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "fa153a22cb61751c",
+   "reqs": [
+    "aqa-a-level-biology:3.2.3.a",
+    "aqa-a-level-biology:3.2.3.b"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-111": {
+   "topic": "biology/diffusion-osmosis-and-water-potential",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "01ad67a2f4c09bce",
+   "reqs": [
+    "aqa-a-level-biology:3.2.3.RP3",
+    "aqa-a-level-biology:3.2.3.RP4"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-112": {
+   "topic": "biology/active-transport-co-transport-and-transport-rates",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "f3e33787098d4b9c",
+   "reqs": [
+    "aqa-a-level-biology:3.2.3.c",
+    "aqa-a-level-biology:3.2.3.d",
+    "aqa-a-level-biology:3.2.3.e"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-113": {
+   "topic": "biology/antigens-and-phagocytosis",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "25b23ea261857ad9",
+   "reqs": [
+    "aqa-a-level-biology:3.2.4.a",
+    "aqa-a-level-biology:3.2.4.b",
+    "aqa-a-level-biology:3.2.4.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-114": {
+   "topic": "biology/t-cells-b-cells-and-antibodies",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "3a4b374511187bb0",
+   "reqs": [
+    "aqa-a-level-biology:3.2.4.d",
+    "aqa-a-level-biology:3.2.4.e"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-115": {
+   "topic": "biology/vaccines-and-active-and-passive-immunity",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "e390883e2a09cfc6",
+   "reqs": [
+    "aqa-a-level-biology:3.2.4.f",
+    "aqa-a-level-biology:3.2.4.g"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-116": {
+   "topic": "biology/hiv-aids-and-antibiotics",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "1aeb02c2fbbf8036",
+   "reqs": [
+    "aqa-a-level-biology:3.2.4.h",
+    "aqa-a-level-biology:3.2.4.i"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-117": {
+   "topic": "biology/monoclonal-antibodies-and-the-elisa-test",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "2d6d6e4f4492f9a1",
+   "reqs": [
+    "aqa-a-level-biology:3.2.4.j",
+    "aqa-a-level-biology:3.2.4.l",
+    "aqa-a-level-biology:3.2.4.k",
+    "aqa-a-level-biology:3.2.4.m"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-118": {
+   "topic": "biology/key-ideas-molecules-cells-and-organ-systems",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "5425126ce46df741",
+   "reqs": [
+    "aqa-gcse-biology:4.2.2.1.e",
+    "aqa-gcse-biology:4.6.1.4.c",
+    "aqa-gcse-biology:4.2.1.a",
+    "aqa-gcse-biology:4.2.1.b",
+    "aqa-gcse-biology:4.2.1.c",
+    "aqa-gcse-biology:4.2.1.d",
+    "aqa-gcse-biology:4.1.3.1.j"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-119": {
+   "topic": "biology/key-ideas-energy-and-the-cycling-of-matter",
+   "module": "Bioenergetics",
+   "tier": "AI-checked",
+   "hash": "cd89135d5c689e0e",
+   "reqs": [
+    "aqa-gcse-biology:4.4.1.1.a",
+    "aqa-gcse-biology:4.4.1.1.b",
+    "aqa-gcse-biology:4.4.2.1.a",
+    "aqa-gcse-biology:4.4.2.1.b",
+    "aqa-gcse-biology:4.4.2.1.e",
+    "aqa-gcse-biology:4.4.2.1.f"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-120": {
+   "topic": "biology/key-ideas-genes-environment-and-evolution",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "406581090e82cc59",
+   "reqs": [
+    "aqa-gcse-biology:4.6.1.4.d",
+    "aqa-gcse-biology:4.6.2.1.a",
+    "aqa-gcse-biology:4.6.2.2.a",
+    "aqa-gcse-biology:4.6.2.2.c",
+    "aqa-gcse-biology:4.6.2.2.b",
+    "aqa-gcse-biology:4.6.4.g"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-121": {
+   "topic": "biology/dna-in-prokaryotes-eukaryotes-and-organelles",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "b287803bee6d39a9",
+   "reqs": [
+    "aqa-a-level-biology:3.4.1.a",
+    "aqa-a-level-biology:3.4.1.b",
+    "aqa-a-level-biology:3.4.1.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-122": {
+   "topic": "biology/genes-loci-and-the-triplet-code",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "3e2f06d499f77d07",
+   "reqs": [
+    "aqa-a-level-biology:3.4.1.d",
+    "aqa-a-level-biology:3.4.1.e",
+    "aqa-a-level-biology:3.4.1.f",
+    "aqa-a-level-biology:3.4.1.g"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-123": {
+   "topic": "biology/genome-proteome-mrna-and-trna",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "7ab2a4f049b1bb93",
+   "reqs": [
+    "aqa-a-level-biology:3.4.2.a",
+    "aqa-a-level-biology:3.4.2.b"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-124": {
+   "topic": "biology/transcription-and-splicing-of-pre-mrna",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "619ef2bd4d9c4fca",
+   "reqs": [
+    "aqa-a-level-biology:3.4.2.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-125": {
+   "topic": "biology/translation-at-the-ribosome",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "15e188763f22407f",
+   "reqs": [
+    "aqa-a-level-biology:3.4.2.d",
+    "aqa-a-level-biology:3.4.2.e"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-126": {
+   "topic": "biology/gene-mutations-and-non-disjunction",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "aec4446547a63c56",
+   "reqs": [
+    "aqa-a-level-biology:3.4.3.a",
+    "aqa-a-level-biology:3.4.3.b"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-127": {
+   "topic": "biology/meiosis-and-genetic-variation",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "a6aceb0effc253c3",
+   "reqs": [
+    "aqa-a-level-biology:3.4.3.c",
+    "aqa-a-level-biology:3.4.3.d"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-128": {
+   "topic": "biology/genetic-diversity-and-natural-selection",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "a4cdd9bef4e8a4d6",
+   "reqs": [
+    "aqa-a-level-biology:3.4.4.a",
+    "aqa-a-level-biology:3.4.4.b",
+    "aqa-a-level-biology:3.4.4.c",
+    "aqa-a-level-biology:3.4.4.e",
+    "aqa-a-level-biology:3.4.4.f"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-129": {
+   "topic": "biology/directional-and-stabilising-selection",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "96e118503998544c",
+   "reqs": [
+    "aqa-a-level-biology:3.4.4.d",
+    "aqa-a-level-biology:3.4.4.RP6"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-130": {
+   "topic": "biology/species-courtship-and-phylogenetic-classification",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "9dd76805a9f39064",
+   "reqs": [
+    "aqa-a-level-biology:3.4.5.a",
+    "aqa-a-level-biology:3.4.5.b",
+    "aqa-a-level-biology:3.4.5.c",
+    "aqa-a-level-biology:3.4.5.d",
+    "aqa-a-level-biology:3.4.5.e",
+    "aqa-a-level-biology:3.4.5.f"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-131": {
+   "topic": "biology/biodiversity-and-the-index-of-diversity",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "e14b672bf3a20281",
+   "reqs": [
+    "aqa-a-level-biology:3.4.6.a",
+    "aqa-a-level-biology:3.4.6.b",
+    "aqa-a-level-biology:3.4.6.c",
+    "aqa-a-level-biology:3.4.6.d"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-132": {
+   "topic": "biology/investigating-genetic-diversity",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "66fc0632a084e49a",
+   "reqs": [
+    "aqa-a-level-biology:3.4.7.a",
+    "aqa-a-level-biology:3.4.7.b",
+    "aqa-a-level-biology:3.4.7.c",
+    "aqa-a-level-biology:3.4.7.d"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-133": {
+   "topic": "biology/monomers-polymers-condensation-and-hydrolysis",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "63af85a0365d584b",
+   "reqs": [
+    "aqa-a-level-biology:3.1.1.a",
+    "aqa-a-level-biology:3.1.1.b",
+    "aqa-a-level-biology:3.1.1.c",
+    "aqa-a-level-biology:3.1.1.d",
+    "aqa-a-level-biology:3.1.1.e",
+    "aqa-a-level-biology:3.1.1.f"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-134": {
+   "topic": "biology/monosaccharides-and-disaccharides",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "47dcf35b8ba6ca20",
+   "reqs": [
+    "aqa-a-level-biology:3.1.2.a",
+    "aqa-a-level-biology:3.1.2.d",
+    "aqa-a-level-biology:3.1.2.b",
+    "aqa-a-level-biology:3.1.2.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-135": {
+   "topic": "biology/starch-glycogen-and-cellulose",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "14bd876c31ed4a83",
+   "reqs": [
+    "aqa-a-level-biology:3.1.2.d",
+    "aqa-a-level-biology:3.1.2.e"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-136": {
+   "topic": "biology/biochemical-tests-for-biological-molecules",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "98f0898fc798691a",
+   "reqs": [
+    "aqa-a-level-biology:3.1.2.f",
+    "aqa-a-level-biology:3.1.3.g",
+    "aqa-a-level-biology:3.1.4.1.f"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-137": {
+   "topic": "biology/plant-growth-factors-iaa-and-tropisms",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "10a4bc619a26b3e9",
+   "reqs": [
+    "aqa-a-level-biology:3.6.1.1.a",
+    "aqa-a-level-biology:3.6.1.1.b"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-138": {
+   "topic": "biology/taxes-kineses-and-simple-reflexes",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "8291dbfdc44bed89",
+   "reqs": [
+    "aqa-a-level-biology:3.6.1.1.c",
+    "aqa-a-level-biology:3.6.1.1.RP10"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-139": {
+   "topic": "biology/the-pacinian-corpuscle-and-generator-potentials",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "e2a458bd63cb0a0f",
+   "reqs": [
+    "aqa-a-level-biology:3.6.1.2.b",
+    "aqa-a-level-biology:3.6.1.2.c",
+    "aqa-a-level-biology:3.6.1.2.a"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-140": {
+   "topic": "biology/rods-cones-and-the-human-retina",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "87a5494cd5d80d67",
+   "reqs": [
+    "aqa-a-level-biology:3.6.1.2.d"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-141": {
+   "topic": "biology/myogenic-heartbeat-and-control-of-heart-rate",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "cc6b4061fed51763",
+   "reqs": [
+    "aqa-a-level-biology:3.6.1.3.a",
+    "aqa-a-level-biology:3.6.1.3.b"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-142": {
+   "topic": "biology/myelinated-motor-neurones-and-the-resting-potential",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "32d594a19b4a0e54",
+   "reqs": [
+    "aqa-a-level-biology:3.6.2.1.a",
+    "aqa-a-level-biology:3.6.2.1.b"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-143": {
+   "topic": "biology/action-potentials-and-their-conduction",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "d152e0ccbb1325ae",
+   "reqs": [
+    "aqa-a-level-biology:3.6.2.1.c",
+    "aqa-a-level-biology:3.6.2.1.d",
+    "aqa-a-level-biology:3.6.2.1.e",
+    "aqa-a-level-biology:3.6.2.1.f"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-144": {
+   "topic": "biology/cholinergic-synapses-and-the-neuromuscular-junction",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "217b31f3fffd670b",
+   "reqs": [
+    "aqa-a-level-biology:3.6.2.2.a",
+    "aqa-a-level-biology:3.6.2.2.b",
+    "aqa-a-level-biology:3.6.2.2.c",
+    "aqa-a-level-biology:3.6.2.2.d"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-145": {
+   "topic": "biology/skeletal-muscle-structure-and-fibre-types",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "bf03b85afaa3df00",
+   "reqs": [
+    "aqa-a-level-biology:3.6.3.a",
+    "aqa-a-level-biology:3.6.3.b",
+    "aqa-a-level-biology:3.6.3.f"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-146": {
+   "topic": "biology/the-sliding-filament-model-of-contraction",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "b8854c40ff31c4ac",
+   "reqs": [
+    "aqa-a-level-biology:3.6.3.c",
+    "aqa-a-level-biology:3.6.3.d",
+    "aqa-a-level-biology:3.6.3.e"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-147": {
+   "topic": "biology/homeostasis-negative-and-positive-feedback",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "1bd349c87509103a",
+   "reqs": [
+    "aqa-a-level-biology:3.6.4.1.a",
+    "aqa-a-level-biology:3.6.4.1.b",
+    "aqa-a-level-biology:3.6.4.1.c",
+    "aqa-a-level-biology:3.6.4.1.d",
+    "aqa-a-level-biology:3.6.4.1.e",
+    "aqa-a-level-biology:3.6.4.1.f"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-148": {
+   "topic": "biology/insulin-glucagon-adrenaline-and-the-liver",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "5dde6f5f38e5efdc",
+   "reqs": [
+    "aqa-a-level-biology:3.6.4.2.a",
+    "aqa-a-level-biology:3.6.4.2.b",
+    "aqa-a-level-biology:3.6.4.2.c",
+    "aqa-a-level-biology:3.6.4.2.d",
+    "aqa-a-level-biology:3.6.4.2.e",
+    "aqa-a-level-biology:3.6.4.2.f"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-149": {
+   "topic": "biology/diabetes-and-measuring-glucose-concentration",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "8fe561961053eb14",
+   "reqs": [
+    "aqa-a-level-biology:3.6.4.2.g",
+    "aqa-a-level-biology:3.6.4.2.h",
+    "aqa-a-level-biology:3.6.4.2.RP11"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-150": {
+   "topic": "biology/osmoregulation-and-the-nephron",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "2d930c2d7428d58e",
+   "reqs": [
+    "aqa-a-level-biology:3.6.4.3.c",
+    "aqa-a-level-biology:3.6.4.3.a",
+    "aqa-a-level-biology:3.6.4.3.b"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-151": {
+   "topic": "biology/triglycerides-and-phospholipids",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "739fb93284607c3a",
+   "reqs": [
+    "aqa-a-level-biology:3.1.3.a",
+    "aqa-a-level-biology:3.1.3.b",
+    "aqa-a-level-biology:3.1.3.c",
+    "aqa-a-level-biology:3.1.3.d",
+    "aqa-a-level-biology:3.1.3.h",
+    "aqa-a-level-biology:3.1.3.e",
+    "aqa-a-level-biology:3.1.3.f"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-152": {
+   "topic": "biology/amino-acids-and-protein-structure",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "bae826b53354e691",
+   "reqs": [
+    "aqa-a-level-biology:3.1.4.1.a",
+    "aqa-a-level-biology:3.1.4.1.b",
+    "aqa-a-level-biology:3.1.4.1.c",
+    "aqa-a-level-biology:3.1.4.1.d",
+    "aqa-a-level-biology:3.1.4.1.e",
+    "aqa-a-level-biology:3.1.4.1.g"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-153": {
+   "topic": "biology/how-enzymes-work",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "8d33c365a7fe4dd2",
+   "reqs": [
+    "aqa-a-level-biology:3.1.4.2.a",
+    "aqa-a-level-biology:3.1.4.2.b",
+    "aqa-a-level-biology:3.1.4.2.d"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-154": {
+   "topic": "biology/factors-that-affect-the-rate-of-enzyme-reactions",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "dacf51043d7ec018",
+   "reqs": [
+    "aqa-a-level-biology:3.1.4.2.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-155": {
+   "topic": "biology/required-practical-1-how-temperature-affects-an-enzyme-s-rate",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "75424a8629e1385a",
+   "reqs": [
+    "aqa-a-level-biology:3.1.4.2.RP1"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-156": {
+   "topic": "biology/gene-mutations-and-their-effects-on-polypeptides",
+   "module": "The control of gene expression",
+   "tier": "AI-checked",
+   "hash": "acb16b65c0de40c3",
+   "reqs": [
+    "aqa-a-level-biology:3.8.1.a",
+    "aqa-a-level-biology:3.8.1.b",
+    "aqa-a-level-biology:3.8.1.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-157": {
+   "topic": "biology/totipotent-pluripotent-and-induced-stem-cells",
+   "module": "The control of gene expression",
+   "tier": "AI-checked",
+   "hash": "05da7d0eb5a3cf35",
+   "reqs": [
+    "aqa-a-level-biology:3.8.2.1.a",
+    "aqa-a-level-biology:3.8.2.1.c",
+    "aqa-a-level-biology:3.8.2.1.b",
+    "aqa-a-level-biology:3.8.2.1.d",
+    "aqa-a-level-biology:3.8.2.1.e"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-158": {
+   "topic": "biology/transcription-factors-rna-interference-and-phenotype",
+   "module": "The control of gene expression",
+   "tier": "AI-checked",
+   "hash": "1fce78b4b1606c85",
+   "reqs": [
+    "aqa-a-level-biology:3.8.2.2.a",
+    "aqa-a-level-biology:3.8.2.2.e",
+    "aqa-a-level-biology:3.8.2.2.f"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-159": {
+   "topic": "biology/epigenetic-control-of-gene-expression",
+   "module": "The control of gene expression",
+   "tier": "AI-checked",
+   "hash": "ee0aa7ff76d4e42a",
+   "reqs": [
+    "aqa-a-level-biology:3.8.2.2.b",
+    "aqa-a-level-biology:3.8.2.2.c",
+    "aqa-a-level-biology:3.8.2.2.d"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-160": {
+   "topic": "biology/tumours-oncogenes-and-tumour-suppressor-genes",
+   "module": "The control of gene expression",
+   "tier": "AI-checked",
+   "hash": "1c01bd36159b0b78",
+   "reqs": [
+    "aqa-a-level-biology:3.8.2.3.a",
+    "aqa-a-level-biology:3.8.2.3.b",
+    "aqa-a-level-biology:3.8.2.3.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-161": {
+   "topic": "biology/genome-projects-genomes-and-proteomes",
+   "module": "The control of gene expression",
+   "tier": "AI-checked",
+   "hash": "cca254320a2bb8f6",
+   "reqs": [
+    "aqa-a-level-biology:3.8.3.a",
+    "aqa-a-level-biology:3.8.3.b",
+    "aqa-a-level-biology:3.8.3.c",
+    "aqa-a-level-biology:3.8.3.d"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-162": {
+   "topic": "biology/producing-dna-fragments-for-gene-technology",
+   "module": "The control of gene expression",
+   "tier": "AI-checked",
+   "hash": "e240e608aa9d25f0",
+   "reqs": [
+    "aqa-a-level-biology:3.8.4.1.a",
+    "aqa-a-level-biology:3.8.4.1.b"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-163": {
+   "topic": "biology/amplifying-dna-by-pcr-and-in-host-cells",
+   "module": "The control of gene expression",
+   "tier": "AI-checked",
+   "hash": "977f07f5c685bddd",
+   "reqs": [
+    "aqa-a-level-biology:3.8.4.1.c",
+    "aqa-a-level-biology:3.8.4.1.d",
+    "aqa-a-level-biology:3.8.4.1.e"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-164": {
+   "topic": "biology/recombinant-dna-technology-its-uses-and-gene-therapy",
+   "module": "The control of gene expression",
+   "tier": "AI-checked",
+   "hash": "6c0c571b81b9db7c",
+   "reqs": [
+    "aqa-a-level-biology:3.8.4.1.f"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-165": {
+   "topic": "biology/dna-probes-screening-and-genetic-counselling",
+   "module": "The control of gene expression",
+   "tier": "AI-checked",
+   "hash": "bbd933781877015f",
+   "reqs": [
+    "aqa-a-level-biology:3.8.4.2.a",
+    "aqa-a-level-biology:3.8.4.2.b",
+    "aqa-a-level-biology:3.8.4.2.c",
+    "aqa-a-level-biology:3.8.4.2.d"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-166": {
+   "topic": "biology/genetic-fingerprinting-and-gel-electrophoresis",
+   "module": "The control of gene expression",
+   "tier": "AI-checked",
+   "hash": "59613de42be67315",
+   "reqs": [
+    "aqa-a-level-biology:3.8.4.3.a",
+    "aqa-a-level-biology:3.8.4.3.b",
+    "aqa-a-level-biology:3.8.4.3.c",
+    "aqa-a-level-biology:3.8.4.3.d"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-167": {
+   "topic": "biology/structure-of-dna-and-rna",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "5abca95bda368c52",
+   "reqs": [
+    "aqa-a-level-biology:3.1.5.1.c",
+    "aqa-a-level-biology:3.1.5.1.d",
+    "aqa-a-level-biology:3.1.5.1.e",
+    "aqa-a-level-biology:3.1.5.1.a",
+    "aqa-a-level-biology:3.1.5.1.b",
+    "aqa-a-level-biology:3.1.5.1.f"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-168": {
+   "topic": "biology/semi-conservative-replication-of-dna",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "0a81b6b3e478bad8",
+   "reqs": [
+    "aqa-a-level-biology:3.1.5.2.b",
+    "aqa-a-level-biology:3.1.5.2.a",
+    "aqa-a-level-biology:3.1.5.2.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-169": {
+   "topic": "biology/atp-hydrolysis-and-resynthesis",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "fce05a5a95666e70",
+   "reqs": [
+    "aqa-a-level-biology:3.1.6.a",
+    "aqa-a-level-biology:3.1.6.b",
+    "aqa-a-level-biology:3.1.6.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-170": {
+   "topic": "biology/water-and-inorganic-ions",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "63b678825acd873b",
+   "reqs": [
+    "aqa-a-level-biology:3.1.7.a",
+    "aqa-a-level-biology:3.1.8.a",
+    "aqa-a-level-biology:3.1.8.b",
+    "aqa-a-level-biology:3.1.8.c"
+   ],
+   "publishedOn": "2026-12-07"
   }
  },
  "blurb": "Lessons written at exam level, each teaching the requirements of the qualifications that need it, and checked against cited sources. Each one says whether AI or a subject expert checked it.",
  "track": {
-  "name": "GCSE Biology",
+  "name": "Biology lessons",
   "units": [
    15
   ],

@@ -1,0 +1,34 @@
+{
+ "id": "bio-fluidity-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The fluid-mosaic model of membranes",
+ "title": "Phospholipids, glycoproteins and cholesterol",
+ "caption": "A phospholipid has a hydrophilic head and two hydrophobic tails. In the bilayer, glycoproteins and glycolipids face outwards and the phospholipids move sideways. Cholesterol between the tails restricts their movement.",
+ "alt": "Three panels: one large phospholipid with an orange P head and two wavy grey tails; a bilayer with a purple protein carrying a green branched carbohydrate chain, a lipid with a green chain, and arrows pointing left and right below; a bilayer with yellow cholesterol rods tucked between the tails.",
+ "description": [
+  "Hydrophilic head.",
+  "Hydrophobic tails.",
+  "Glycoprotein.",
+  "Glycolipid.",
+  "Phospholipids move.",
+  "Cholesterol."
+ ],
+ "template": "fluidityAL",
+ "labels": [
+  "hydrophilic head",
+  "hydrophobic tails",
+  "glycoprotein",
+  "glycolipid",
+  "phospholipids move",
+  "cholesterol"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "restricts",
+   "text": "cholesterol restricts movement"
+  }
+ ]
+}

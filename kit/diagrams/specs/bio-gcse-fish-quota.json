@@ -1,0 +1,26 @@
+{
+ "id": "bio-gcse-fish-quota",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Farming and fisheries",
+ "title": "Fishing quotas and fish stocks",
+ "caption": "A quota limits a boat's catch. Model data: a stock falls with overfishing and recovers after quotas start.",
+ "alt": "Left: a fishing boat above a sign showing its catch limit. Right: a line graph of fish stock falling from 1970 to 2000, then rising after a dashed line marked quotas start.",
+ "description": [
+  "Fishing quotas.",
+  "Fish stocks."
+ ],
+ "template": "fishQuota",
+ "labels": [
+  "fishing quotas",
+  "fish stocks"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "recovers",
+   "text": "stock recovers"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "bio-independent-seg-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Meiosis and genetic variation",
+ "title": "Independent segregation",
+ "caption": "Two ways two homologous pairs can line up. In arrangement 1, both maternal chromosomes face the same pole, giving all-maternal and all-paternal gametes; in arrangement 2 they face opposite poles, giving mixed gametes. With two pairs there are 2² = 4 combinations.",
+ "alt": "Two panels, each with a cell with two pairs of blue and pink chromosomes on a dashed equator and arrows to two gametes. In the left panel the gametes are all blue and all pink; in the right panel each gamete has one blue and one pink.",
+ "description": [
+  "Independent segregation.",
+  "Arrangement 1.",
+  "Arrangement 2."
+ ],
+ "template": "independentSegAL",
+ "labels": [
+  "independent segregation",
+  "arrangement 1",
+  "arrangement 2"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "combos",
+   "text": "two pairs give four combinations"
+  }
+ ]
+}

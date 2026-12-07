@@ -1,12 +1,12 @@
 {
  "id": "bio-gcse-drug-testing",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Discovering and testing new drugs",
  "title": "Testing a new drug",
  "caption": "A new drug is first tested in the laboratory on cells, tissues and live animals. If it passes, clinical trials begin on healthy volunteers at very low doses, then on patients to find the best dose. Only then can it be approved.",
- "alt": "Six boxes in order: drug discovered or made; preclinical tests on cells and tissues; preclinical tests on live animals; clinical trial with healthy volunteers at very low doses; clinical trials with patients to find the optimum dose; approved for use.",
+ "alt": "Numbered picture panels joined by arrows: 1, new drug (made or extracted); 2, cells and tissues (preclinical, in the lab); 3, live animals (preclinical); 4, healthy volunteers (very low doses); 5, patients (find the optimum dose); 6, it works (safe and effective).",
  "description": [
   "A possible new drug is made by chemists, or extracted from a plant or microorganism.",
   "Preclinical testing: the drug is tested on cells and tissues in a laboratory.",
@@ -15,77 +15,20 @@
   "If it is safe, further trials on patients find the optimum dose and whether it works.",
   "If it is safe and effective, the drug can be approved for use."
  ],
- "layout": "grid",
- "nodes": [
-  {
-   "id": "a",
-   "label": "new drug",
-   "sub": "made by chemists, or extracted",
-   "tone": "a4",
-   "col": 0,
-   "row": 0
-  },
-  {
-   "id": "b",
-   "label": "cells and tissues",
-   "sub": "preclinical, in the lab",
-   "tone": "a1",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "c",
-   "label": "live animals",
-   "sub": "preclinical",
-   "tone": "a2",
-   "col": 2,
-   "row": 0
-  },
-  {
-   "id": "d",
-   "label": "healthy volunteers",
-   "sub": "clinical trial; very low doses",
-   "tone": "a5",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "e",
-   "label": "patients",
-   "sub": "find the optimum dose",
-   "tone": "a3",
-   "col": 1,
-   "row": 1
-  },
-  {
-   "id": "f",
-   "label": "approved",
-   "sub": "if safe and effective",
-   "tone": "a1",
-   "col": 2,
-   "row": 1
-  }
+ "template": "pic_drugTesting",
+ "labels": [
+  "new drug",
+  "cells and tissues",
+  "live animals",
+  "healthy volunteers",
+  "patients",
+  "it works"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "a",
-   "to": "b"
-  },
-  {
-   "from": "b",
-   "to": "c"
-  },
-  {
-   "from": "c",
-   "to": "d"
-  },
-  {
-   "from": "d",
-   "to": "e"
-  },
-  {
-   "from": "e",
-   "to": "f"
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
   }
  ]
 }

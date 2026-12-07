@@ -1,64 +1,29 @@
 {
  "id": "bio-gcse-plant-identify",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Detecting and identifying plant diseases",
  "title": "Identifying a plant disease",
  "caption": "Once you know a plant is diseased, you can identify the cause by checking a gardening manual or website, by sending a sample to a laboratory, or with a testing kit that uses monoclonal antibodies.",
- "alt": "A box labelled identify the disease linked to three boxes: gardening manual or website; laboratory tests; testing kits with monoclonal antibodies.",
+ "alt": "A picture of identify the disease at the top, linked to pictures of: manual or website (compare the symptoms); laboratory (identify the pathogen); testing kit (monoclonal antibodies).",
  "description": [
   "Compare the symptoms with a gardening manual or website.",
   "Send infected plants to a laboratory, where the pathogen can be identified.",
   "Use a testing kit containing monoclonal antibodies that bind to a particular pathogen."
  ],
- "layout": "grid",
- "nodes": [
-  {
-   "id": "m",
-   "label": "identify the disease",
-   "sub": "",
-   "tone": "a4",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "a",
-   "label": "manual or website",
-   "sub": "compare the symptoms",
-   "tone": "a1",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "b",
-   "label": "laboratory",
-   "sub": "identify the pathogen",
-   "tone": "a2",
-   "col": 1,
-   "row": 1
-  },
-  {
-   "id": "c",
-   "label": "testing kit",
-   "sub": "uses monoclonal antibodies",
-   "tone": "a4",
-   "col": 2,
-   "row": 1
-  }
+ "template": "pic_plantIdentify",
+ "labels": [
+  "identify the disease",
+  "manual or website",
+  "laboratory",
+  "testing kit"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "m",
-   "to": "a"
-  },
-  {
-   "from": "m",
-   "to": "b"
-  },
-  {
-   "from": "m",
-   "to": "c"
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
   }
  ]
 }

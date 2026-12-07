@@ -1,0 +1,30 @@
+{
+ "id": "bio-choice-chamber-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Taxes, kineses and simple reflexes",
+ "title": "A choice chamber for woodlice",
+ "caption": "Woodlice are placed on the gauze in the centre of a choice chamber. A drying agent under one side makes it dry; water makes the other humid; black paper over half makes it dark. Count the woodlice in each quarter after a set time.",
+ "alt": "A round dish divided into four quarters under a gauze platform. Black paper covers two quarters; a drying agent sits under one side and water under the other. Most woodlice are in the damp, dark quarter.",
+ "description": [
+  "Choice chamber.",
+  "Drying agent.",
+  "Gauze.",
+  "Black paper."
+ ],
+ "template": "choiceChamberAL",
+ "labels": [
+  "choice chamber",
+  "drying agent",
+  "gauze",
+  "black paper"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "dampDarkMost",
+   "text": "most woodlice end in the damp, dark quarter"
+  }
+ ]
+}

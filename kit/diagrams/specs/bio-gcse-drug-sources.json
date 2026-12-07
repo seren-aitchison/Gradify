@@ -1,64 +1,29 @@
 {
  "id": "bio-gcse-drug-sources",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Discovering and testing new drugs",
  "title": "Drugs that came from living things",
  "caption": "Many drugs were first extracted from plants and microorganisms: digitalis from foxgloves, aspirin from willow, and penicillin from Penicillium mould, discovered by Alexander Fleming.",
- "alt": "A box labelled drugs from nature linked to three boxes: digitalis, a heart drug, from foxgloves; aspirin, a painkiller, from willow; penicillin, an antibiotic, from Penicillium mould.",
+ "alt": "A picture of where drugs come from (from plants and microbes) at the top, linked to pictures of: digitalis (heart drug, foxgloves); aspirin (painkiller, willow); penicillin (antibiotic, mould).",
  "description": [
   "Digitalis, a heart drug, originally came from foxgloves.",
   "Aspirin, a painkiller, originally came from willow.",
   "Penicillin, an antibiotic, was discovered by Alexander Fleming from Penicillium mould."
  ],
- "layout": "grid",
- "nodes": [
-  {
-   "id": "m",
-   "label": "drugs from living things",
-   "sub": "extracted from plants and microbes",
-   "tone": "a4",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "a",
-   "label": "digitalis",
-   "sub": "heart drug, from foxgloves",
-   "tone": "a1",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "b",
-   "label": "aspirin",
-   "sub": "painkiller, from willow",
-   "tone": "a2",
-   "col": 1,
-   "row": 1
-  },
-  {
-   "id": "c",
-   "label": "penicillin",
-   "sub": "antibiotic, from Penicillium mould",
-   "tone": "a4",
-   "col": 2,
-   "row": 1
-  }
+ "template": "pic_drugSources",
+ "labels": [
+  "where drugs come from",
+  "digitalis",
+  "aspirin",
+  "penicillin"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "m",
-   "to": "a"
-  },
-  {
-   "from": "m",
-   "to": "b"
-  },
-  {
-   "from": "m",
-   "to": "c"
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
   }
  ]
 }

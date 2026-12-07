@@ -122,5 +122,12 @@
    ],
    "name": "non-competitive: Vmax falls to 60, and more substrate cannot restore it"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Factors that affect the rate of enzyme reactions"
+  }
  ]
 }

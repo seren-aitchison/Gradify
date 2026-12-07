@@ -1,64 +1,29 @@
 {
  "id": "bio-gcse-homeostasis-examples",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Homeostasis",
  "title": "What the body keeps steady",
  "caption": "In the human body, homeostasis controls blood glucose concentration, body temperature and water levels.",
- "alt": "A box labelled homeostasis linked to three boxes: blood glucose concentration; body temperature; water levels.",
+ "alt": "A picture of homeostasis (keeps conditions steady) at the top, linked to pictures of: blood glucose (concentration); body temperature (about 37 °C); water levels.",
  "description": [
   "Blood glucose concentration.",
   "Body temperature, kept at about 37 °C.",
   "Water levels in the body."
  ],
- "layout": "grid",
- "nodes": [
-  {
-   "id": "m",
-   "label": "homeostasis",
-   "sub": "keeps internal conditions steady",
-   "tone": "a4",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "a",
-   "label": "blood glucose",
-   "sub": "concentration",
-   "tone": "a1",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "b",
-   "label": "body temperature",
-   "sub": "about 37 °C",
-   "tone": "a2",
-   "col": 1,
-   "row": 1
-  },
-  {
-   "id": "c",
-   "label": "water levels",
-   "sub": "",
-   "tone": "a4",
-   "col": 2,
-   "row": 1
-  }
+ "template": "pic_homeostasisExamples",
+ "labels": [
+  "homeostasis",
+  "blood glucose",
+  "body temperature",
+  "water levels"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "m",
-   "to": "a"
-  },
-  {
-   "from": "m",
-   "to": "b"
-  },
-  {
-   "from": "m",
-   "to": "c"
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
   }
  ]
 }

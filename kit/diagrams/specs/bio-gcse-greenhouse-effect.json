@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-greenhouse-effect",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Global warming",
+ "title": "The greenhouse effect",
+ "caption": "Sunlight warms the Earth. Carbon dioxide and methane absorb heat radiated by the Earth and re-radiate some back, so more of these gases means more warming.",
+ "alt": "The sun shines an arrow down through a blue band of atmosphere dotted with gas molecules to the green Earth. Red heat arrows rise; one escapes to space, another is turned back down.",
+ "description": [
+  "Sunlight.",
+  "Greenhouse gases.",
+  "Heat."
+ ],
+ "template": "greenhouseEffect",
+ "labels": [
+  "sunlight",
+  "greenhouse gases",
+  "heat"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "two",
+   "text": "two gases"
+  }
+ ]
+}

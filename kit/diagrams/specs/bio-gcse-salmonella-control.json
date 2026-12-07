@@ -1,64 +1,29 @@
 {
  "id": "bio-gcse-salmonella-control",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Bacterial diseases",
  "title": "Controlling Salmonella",
  "caption": "In the UK, chickens and other poultry are given a Salmonella vaccine. Cooking food thoroughly and preparing it hygienically also stop the bacteria spreading.",
- "alt": "A box labelled controlling Salmonella linked to three boxes: vaccinate poultry; cook food thoroughly; prepare food hygienically.",
+ "alt": "A picture of food poisoning (stopping Salmonella) at the top, linked to pictures of: vaccinating poultry (done in the UK); cooking food thoroughly (heat kills the bacteria); preparing food hygienically (clean hands and surfaces).",
  "description": [
   "UK poultry are given a Salmonella vaccine.",
   "Cooking food thoroughly kills the bacteria.",
   "Preparing food hygienically, with clean hands and surfaces, stops the bacteria spreading to food."
  ],
- "layout": "grid",
- "nodes": [
-  {
-   "id": "m",
-   "label": "controlling Salmonella",
-   "sub": "",
-   "tone": "a4",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "a",
-   "label": "vaccinate poultry",
-   "sub": "done in the UK",
-   "tone": "a1",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "b",
-   "label": "cook thoroughly",
-   "sub": "heat kills the bacteria",
-   "tone": "a2",
-   "col": 1,
-   "row": 1
-  },
-  {
-   "id": "c",
-   "label": "hygienic preparation",
-   "sub": "clean hands and surfaces",
-   "tone": "a4",
-   "col": 2,
-   "row": 1
-  }
+ "template": "pic_salmonellaControl",
+ "labels": [
+  "food poisoning",
+  "vaccinating poultry",
+  "cooking food thoroughly",
+  "preparing food hygienically"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "m",
-   "to": "a"
-  },
-  {
-   "from": "m",
-   "to": "b"
-  },
-  {
-   "from": "m",
-   "to": "c"
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
   }
  ]
 }

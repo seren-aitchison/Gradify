@@ -1,0 +1,32 @@
+{
+ "id": "bio-humoral-response-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "T cells, B cells and antibodies",
+ "title": "The humoral response: clonal selection",
+ "caption": "Of many B cells, only the one with a complementary receptor binds the antigen and, signalled by a helper T cell, divides into a clone of plasma cells, which secrete antibodies, and memory cells.",
+ "alt": "A column of blue B cells with differently shaped receptors; one is circled in green with a red antigen bound and a small green helper T cell beside it. Arrows lead to a cluster of clone cells, then to two large plasma cells releasing many blue Y-shaped antibodies, and to two purple memory cells below.",
+ "description": [
+  "B cells.",
+  "Clonal selection.",
+  "Plasma cells.",
+  "Antibodies.",
+  "Memory cells."
+ ],
+ "template": "humoralResponseAL",
+ "labels": [
+  "B cells",
+  "clonal selection",
+  "plasma cells",
+  "antibodies",
+  "memory cells"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "oneSelected",
+   "text": "one B cell of several is selected"
+  }
+ ]
+}

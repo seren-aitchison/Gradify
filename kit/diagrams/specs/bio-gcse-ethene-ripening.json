@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-ethene-ripening",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Using plant hormones",
+ "title": "Controlling ripening with ethene",
+ "caption": "Fruit can be picked unripe, and its ripening controlled during storage and transport, then ripened with ethene when it is needed.",
+ "alt": "Numbered picture panels joined by arrows: 1, picked unripe; 2, stored and transported (ripening controlled); 3, ethene added; 4, ripe for sale.",
+ "description": [
+  "Fruit is picked before it is ripe.",
+  "Its ripening is controlled while it is stored and transported.",
+  "Ethene gas is added when the fruit is needed.",
+  "The fruit ripens, ready to sell."
+ ],
+ "template": "pic_etheneRipening",
+ "labels": [
+  "picked unripe",
+  "stored and transported",
+  "ethene added",
+  "ripe for sale"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

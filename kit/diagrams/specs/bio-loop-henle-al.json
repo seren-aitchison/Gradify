@@ -1,0 +1,30 @@
+{
+ "id": "bio-loop-henle-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Osmoregulation and the nephron",
+ "title": "The loop of Henle and the medulla",
+ "caption": "The ascending limb pumps sodium ions out into the medulla but lets no water out. The descending limb lets water out by osmosis. The medulla becomes saltier deeper down, so water leaves the collecting duct by osmosis too.",
+ "alt": "A hairpin tube in a background that gets more yellow lower down. Blue H₂O arrows leave the left limb; orange Na⁺ arrows leave the thicker right limb; blue H₂O arrows leave a straight collecting duct.",
+ "description": [
+  "Descending limb.",
+  "Ascending limb.",
+  "Collecting duct.",
+  "Medulla."
+ ],
+ "template": "loopHenleAL",
+ "labels": [
+  "descending limb",
+  "ascending limb",
+  "collecting duct",
+  "medulla"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "asc",
+   "text": "ascending limb impermeable to water"
+  }
+ ]
+}

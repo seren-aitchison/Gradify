@@ -1,61 +1,30 @@
 {
  "id": "bio-gcse-adh-feedback",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "ADH, urea and kidney failure",
  "title": "ADH and water balance",
  "caption": "When the blood is too concentrated, the pituitary releases ADH. ADH makes the kidney tubules reabsorb more water, so the blood becomes less concentrated, and less ADH is released: negative feedback.",
- "alt": "A cycle of four boxes: blood too concentrated; pituitary releases ADH; tubules reabsorb more water; blood less concentrated, so less ADH released.",
+ "alt": "Picture panels round a loop of arrows: blood too concentrated (too little water); then ADH released (by the pituitary); then more water reabsorbed (tubules permeable); then back to normal (less ADH released); then back to the start.",
  "description": [
   "The blood becomes too concentrated, for example after sweating a lot.",
   "The pituitary gland releases more ADH into the blood.",
   "ADH makes the kidney tubules more permeable, so more water returns to the blood.",
   "The blood concentration returns to normal, so less ADH is released."
  ],
- "layout": "cycle",
- "nodes": [
-  {
-   "id": "a",
-   "label": "blood too concentrated",
-   "sub": "too little water",
-   "tone": "a1"
-  },
-  {
-   "id": "b",
-   "label": "ADH released",
-   "sub": "by the pituitary gland",
-   "tone": "a2"
-  },
-  {
-   "id": "c",
-   "label": "more water reabsorbed",
-   "sub": "tubules more permeable",
-   "tone": "a4"
-  },
-  {
-   "id": "d",
-   "label": "back to normal",
-   "sub": "less ADH released",
-   "tone": "a3"
-  }
+ "template": "pic_adhFeedback",
+ "labels": [
+  "blood too concentrated",
+  "ADH released",
+  "more water reabsorbed",
+  "back to normal"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "a",
-   "to": "b"
-  },
-  {
-   "from": "b",
-   "to": "c"
-  },
-  {
-   "from": "c",
-   "to": "d"
-  },
-  {
-   "from": "d",
-   "to": "a"
+   "type": "fact",
+   "id": "closesLoop",
+   "text": "the last step leads back to the first"
   }
  ]
 }

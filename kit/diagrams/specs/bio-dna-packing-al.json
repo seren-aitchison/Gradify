@@ -1,0 +1,30 @@
+{
+ "id": "bio-dna-packing-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "DNA in prokaryotes, eukaryotes and organelles",
+ "title": "Packing DNA into a chromosome",
+ "caption": "The DNA double helix winds round histone proteins like thread on bobbins; the string of beads coils and loops into a thicker fibre; before division it condenses into a chromosome, here as two sister chromatids.",
+ "alt": "Left to right: a blue and pink double helix, an arrow, the strand looping round four orange beads, an arrow, a coiled fibre of many beads, an arrow, and a purple X-shaped chromosome.",
+ "description": [
+  "DNA double helix.",
+  "Histones.",
+  "Coiled fibre.",
+  "Chromosome."
+ ],
+ "template": "dnaPackingAL",
+ "labels": [
+  "DNA double helix",
+  "histones",
+  "coiled fibre",
+  "chromosome"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "wrapsHistones",
+   "text": "the DNA wraps round histones"
+  }
+ ]
+}
