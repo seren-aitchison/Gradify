@@ -7218,6 +7218,1339 @@ T.dnaRnaAL = (() => {
   };
 })();
 
+// ================================================================== AQA A level 3.6 Responses (part 1: plants, taxes, receptors, heart rate, nerve impulses)
+// axes from (x0, y0) bottom-left, w wide, h tall; returns path
+const axesG = (x0, y0, w, h) => P(`M${x0} ${y0 - h} L${x0} ${y0} L${x0 + w} ${y0}`, { stroke: C.ink, w: 1.4 });
+const lineG = (pts, col, w = 2.4, dash = "") => P(pts.map(([x, y], i) => (i ? "L" : "M") + f1(x) + " " + f1(y)).join(" "), { stroke: col, w, dash });
+const smoothG = (pts, col, w = 2.4, dash = "") => { let d = `M${f1(pts[0][0])} ${f1(pts[0][1])}`; for (let i = 1; i < pts.length; i++) { const [x0, y0] = pts[i - 1], [x1, y1] = pts[i], mx = (x0 + x1) / 2; d += ` C${f1(mx)} ${f1(y0)} ${f1(mx)} ${f1(y1)} ${f1(x1)} ${f1(y1)}`; } return P(d, { stroke: col, w, dash }); };
+// an ion: small circle; its symbol goes into t
+const ionG = (x, y, sym, col, t, r = 6) => { t.push([x, y + 3, sym, { size: 7.5, weight: 700 }]); return E(x, y, r, r, { fill: col, op: 0.35, stroke: col, w: 1.1 }); };
+// a channel protein across a horizontal membrane at x, spanning y1..y2; open leaves a gap
+const chanG = (x, y1, y2, col, open = true, w = 7) => { const g = open ? 5 : 0.5; return R(x - g - w, y1, w, y2 - y1, { fill: col, op: 0.55, stroke: C.ink, w: 1 }, 3) + R(x + g, y1, w, y2 - y1, { fill: col, op: 0.55, stroke: C.ink, w: 1 }, 3); };
+const memH = (x, y, len) => R(x, y - 7, len, 14, { fill: ORANGE, op: 0.18, stroke: ORANGE, w: 1 }, 2);
+const SKIN = "#fcd9b6", NERVE = "#ca8a04", MYELIN = "#fef3c7";
+
+// ------------------------------------------------------------------ phototropism and IAA
+T.phototropismAL = (() => {
+  const G = { iaaSide: "shaded", bendTowards: "light" };
+  return {
+    w: 600, h: 240,
+    parts: {
+      "shoot tip": "Makes IAA, which moves down the shoot; when light comes from one side the IAA is moved to the shaded side.",
+      IAA: "Indoleacetic acid, a plant growth factor; in shoots a higher concentration makes cells elongate more.",
+      "cell elongation": "Cells on the shaded side elongate more than those on the lit side, so the shoot bends towards the light.",
+    },
+    facts: { shaded: () => G.iaaSide === "shaded" && G.bendTowards === "light" },
+    draw() {
+      let s = panelsN(3, 220); const m = [], t = []; const X = colX(3);
+      const lamp = (x, y) => sun(x, y, 12);
+      // 1: light from left, IAA dots move to shaded (right) side
+      s += lamp(X[0] - 70, 60) + P(`M${X[0] - 52} 70 L${X[0] - 16} 86 M${X[0] - 52} 90 L${X[0] - 16} 100`, { stroke: YELLOW, w: 2, dash: "5 3" });
+      s += R(X[0] - 8, 80, 16, 120, { fill: GREEN, op: 0.35, stroke: C.ink, w: 1.2 }, 6);
+      s += part("shoot tip", this.parts["shoot tip"], P(`M${X[0] - 8} 88 Q${X[0]} 64 ${X[0] + 8} 88 Z`, { fill: GREEN, op: 0.8, stroke: C.ink, w: 1.2 }));
+      let iaa = ""; for (const [dx, dy] of [[4, 100], [4, 116], [3, 132], [4, 148], [-4, 124]]) iaa += E(X[0] + dx, dy, 2.6, 2.6, { fill: FLESH, stroke: FLESH, w: 0 });
+      s += part("IAA", this.parts.IAA, iaa) + AR(X[0] - 2, 98, X[0] + 3, 110, FLESH, 1);
+      m.push(["shoot tip", X[0] + 40, 70, "T"], ["IAA", X[0] + 40, 120, "T"]);
+      t.push([X[0], 214, "IAA moves to the shaded side", { size: 9, fill: C.soft }]);
+      // 2: cells close-up: lit side short, shaded side long
+      let ce = ""; for (let k = 0; k < 4; k++) { ce += R(X[1] - 40, 70 + k * 26, 30, 22, { fill: GREEN, op: 0.15, stroke: GREEN, w: 1.2 }, 3); } for (let k = 0; k < 3; k++) ce += R(X[1] + 4, 66 + k * 42, 36, 38, { fill: GREEN, op: 0.15, stroke: GREEN, w: 1.2 }, 3);
+      for (const [dx, dy] of [[22, 80], [16, 120], [26, 160], [12, 100]]) ce += E(X[1] + dx, dy, 2.4, 2.4, { fill: FLESH, stroke: FLESH, w: 0 });
+      s += part("cell elongation", this.parts["cell elongation"], ce);
+      t.push([X[1] - 25, 60, "lit side", { size: 9, fill: C.soft }], [X[1] + 22, 60, "shaded side", { size: 9, fill: C.soft }], [X[1], 214, "shaded cells elongate more", { size: 9, fill: C.soft }]);
+      m.push(["cell elongation", X[1], 30, "T"]);
+      // 3: shoot bent towards the light
+      s += lamp(X[2] - 70, 60) + P(`M${X[2] + 10} 200 Q${X[2] + 12} 120 ${X[2] - 30} 80`, { stroke: GREEN, w: 14, so: 0.5 }) + P(`M${X[2] - 38} 74 Q${X[2] - 34} 66 ${X[2] - 24} 74 Z`, { fill: GREEN, op: 0.8, stroke: C.ink, w: 1 });
+      t.push([X[2], 214, "shoot bends towards the light", { size: 9, fill: C.soft }], [X[2], 30, "positive phototropism", { size: 10.5, weight: 700 }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ gravitropism in a horizontal seedling
+T.gravitropismAL = (() => {
+  const G = { iaaLower: true, shootUp: true, rootDown: true };
+  return {
+    w: 600, h: 220,
+    parts: {
+      shoot: "IAA collects on the lower side; in shoots it stimulates elongation, so the lower side grows more and the shoot curves up.",
+      root: "IAA also collects on the lower side; in roots it inhibits elongation, so the upper side grows more and the root curves down.",
+      "IAA on the lower side": "Gravity causes IAA to accumulate on the lower side of both shoot and root.",
+    },
+    facts: { opposite: () => G.iaaLower && G.shootUp && G.rootDown },
+    draw() {
+      let s = panelsN(2, 200); const m = [], t = []; const [x1, x2] = colX(2);
+      // seed and horizontal seedling, left panel: just placed
+      s += E(x1, 110, 16, 12, { fill: SOIL, op: 0.6, stroke: C.ink, w: 1.2 }) + R(x1 + 14, 104, 100, 10, { fill: GREEN, op: 0.4, stroke: C.ink, w: 1 }, 4) + R(x1 - 114, 106, 100, 8, { fill: "#fef3c7", stroke: C.ink, w: 1 }, 4);
+      let low = ""; for (let i = 0; i < 6; i++) low += E(x1 + 24 + i * 15, 112, 2.2, 2.2, { fill: FLESH, stroke: FLESH, w: 0 }) + E(x1 - 104 + i * 15, 113, 2.2, 2.2, { fill: FLESH, stroke: FLESH, w: 0 });
+      s += part("IAA on the lower side", this.parts["IAA on the lower side"], low) + AR(x1, 140, x1, 176, C.soft, 1.6);
+      t.push([x1 + 26, 166, "gravity", { size: 9, fill: C.soft, anchor: "start" }], [x1 - 64, 96, "root", { size: 9, fill: C.soft }], [x1 + 64, 96, "shoot", { size: 9, fill: C.soft }]);
+      m.push(["IAA on the lower side", x1, 40, "T"]);
+      // right panel: a day later
+      s += E(x2, 120, 16, 12, { fill: SOIL, op: 0.6, stroke: C.ink, w: 1.2 });
+      s += part("shoot", this.parts.shoot, P(`M${x2 + 14} 118 Q${x2 + 80} 118 ${x2 + 88} 60`, { stroke: GREEN, w: 10, so: 0.55 }));
+      s += part("root", this.parts.root, P(`M${x2 - 14} 122 Q${x2 - 80} 122 ${x2 - 88} 178`, { stroke: "#d6a86a", w: 8, so: 0.8 }));
+      m.push(["shoot", x2 + 112, 66, "T"], ["root", x2 - 116, 170, "T"]);
+      t.push([x2, 40, "a day later", { size: 10.5, weight: 700 }], [x2 + 60, 150, "lower side grew more", { size: 9, fill: C.soft }], [x2 - 40, 90, "lower side grew less", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ effect of IAA concentration on roots and shoots
+T.iaaCurveAL = (() => {
+  const G = { rootPeak: 1e-10, shootPeak: 1e-6 };
+  return {
+    w: 600, h: 240,
+    parts: {
+      "root growth": "Roots are stimulated by very low IAA concentrations and inhibited by higher ones.",
+      "shoot growth": "Shoots need much higher IAA concentrations for most elongation.",
+      inhibition: "Below the line, IAA slows elongation compared with no IAA.",
+    },
+    facts: { rootLower: () => G.rootPeak < G.shootPeak },
+    draw() {
+      let s = ""; const m = [], t = []; const x0 = 70, y0 = 120, W = 480;
+      s += axesG(x0, 210, W, 190) + P(`M${x0} ${y0} L${x0 + W} ${y0}`, { stroke: C.soft, w: 1, dash: "4 3" });
+      const X = (e) => x0 + ((e + 12) / 10) * W; // log10 conc from -12 to -2
+      s += part("root growth", this.parts["root growth"], smoothG([[X(-12), y0], [X(-10), 50], [X(-8.5), y0], [X(-6), 196], [X(-3), 200]], "#a16207"));
+      s += part("shoot growth", this.parts["shoot growth"], smoothG([[X(-12), y0], [X(-9), y0 - 6], [X(-6), 40], [X(-4), y0], [X(-2.5), 196]], GREEN));
+      s += part("inhibition", this.parts.inhibition, R(x0 + 2, y0 + 2, W - 4, 86, { fill: RED, op: 0.05, stroke: "none", w: 0 }));
+      [["10⁻¹²", -12], ["10⁻¹⁰", -10], ["10⁻⁸", -8], ["10⁻⁶", -6], ["10⁻⁴", -4], ["10⁻²", -2]].forEach(([l, e]) => t.push([X(e), 222, l, { size: 9 }]));
+      m.push(["root growth", X(-10), 40, "T"], ["shoot growth", X(-6), 30, "T"], ["inhibition", X(-10.5), 190, "T"]);
+      t.push([x0 - 8, y0 + 4, "0", { size: 9, anchor: "end" }], [x0 + 4, 14, "stimulation of elongation", { size: 9.5, fill: C.soft, anchor: "start" }], [x0 + W, 206, "IAA concentration / mol dm⁻³", { size: 9.5, fill: C.soft, anchor: "end" }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ taxis
+T.taxisAL = (() => {
+  const G = { euglena: "towards", woodlouse: "away" };
+  return {
+    w: 600, h: 200,
+    parts: {
+      "positive phototaxis": "A single-celled alga such as Euglena swims towards light, where it can photosynthesise.",
+      "negative phototaxis": "A woodlouse moves directly away from light, towards dark places where it is less likely to dry out or be eaten.",
+    },
+    facts: { directional: () => G.euglena === "towards" && G.woodlouse === "away" },
+    draw() {
+      let s = panelsN(2, 180); const m = [], t = []; const [x1, x2] = colX(2);
+      s += sun(x1 - 110, 100, 16) + sun(x2 - 110, 100, 16);
+      let eu = ""; for (const [x, y] of [[x1 + 10, 80], [x1 + 60, 120], [x1 + 100, 92]]) eu += E(x, y, 14, 6, { fill: GREEN, op: 0.45, stroke: GREEN, w: 1.2 }) + P(`M${x - 14} ${y} q-8 -6 -14 2`, { stroke: GREEN, w: 1.2 }) + E(x - 8, y - 2, 2, 2, { fill: RED, stroke: RED, w: 0 }) + AR(x - 22, y + 10, x - 50, y + 10, GREEN, 1.4);
+      s += part("positive phototaxis", this.parts["positive phototaxis"], eu);
+      let wl = ""; for (const [x, y] of [[x2 - 40, 84], [x2 + 10, 120], [x2 + 30, 76]]) wl += E(x, y, 12, 7, { fill: "#78716c", stroke: C.ink, w: 1 }) + P(`M${x - 6} ${y - 7} L${x - 6} ${y + 7} M${x} ${y - 7} L${x} ${y + 7} M${x + 6} ${y - 7} L${x + 6} ${y + 7}`, { stroke: C.ink, w: 0.6 }) + AR(x + 16, y, x + 50, y, C.soft, 1.4);
+      s += part("negative phototaxis", this.parts["negative phototaxis"], wl) + R(x2 + 90, 30, 40, 150, { fill: "#57534e", op: 0.3, stroke: "none", w: 0 });
+      m.push(["positive phototaxis", x1, 30, "T"], ["negative phototaxis", x2, 30, "T"]);
+      t.push([x1, 174, "Euglena swims towards light", { size: 9, fill: C.soft }], [x2, 174, "woodlice move away from light", { size: 9, fill: C.soft }], [x2 + 110, 110, "dark", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ kinesis: woodlice turning in dry and humid air
+T.kinesisAL = (() => {
+  const G = { dryTurns: 14, dampTurns: 3 };
+  return {
+    w: 600, h: 220,
+    parts: {
+      "dry conditions": "In dry air a woodlouse moves faster and changes direction more often, so it soon leaves the unfavourable area.",
+      "humid conditions": "In damp air it slows down and turns less, so it tends to stay in the favourable area.",
+    },
+    facts: { moreTurningInDry: () => G.dryTurns > G.dampTurns },
+    draw() {
+      let s = panelsN(2, 200); const m = [], t = []; const [x1, x2] = colX(2);
+      const r = rng(3); let d1 = `M${x1 - 120} 110`; let x = x1 - 120, y = 110;
+      for (let i = 1; i <= G.dryTurns; i++) { x = x1 - 120 + i * (240 / G.dryTurns) + (r() - 0.5) * 30; y = 110 + (i % 2 ? -1 : 1) * (20 + r() * 40); d1 += ` L${f1(x)} ${f1(y)}`; }
+      s += part("dry conditions", this.parts["dry conditions"], P(d1, { stroke: RED, w: 1.8 }) + E(x, y, 8, 5, { fill: "#78716c", stroke: C.ink, w: 1 }));
+      let d2 = `M${x2 - 100} 120 Q${x2 - 40} 80 ${x2} 110 Q${x2 + 40} 140 ${x2 + 60} 120`;
+      s += R(x2 - 140, 40, 280, 150, { fill: BLUE, op: 0.06, stroke: "none", w: 0 }) + part("humid conditions", this.parts["humid conditions"], P(d2, { stroke: BLUE, w: 1.8 }) + E(x2 + 60, 120, 8, 5, { fill: "#78716c", stroke: C.ink, w: 1 }));
+      m.push(["dry conditions", x1, 30, "T"], ["humid conditions", x2, 30, "T"]);
+      t.push([x1, 196, "fast, many turns", { size: 9, fill: C.soft }], [x2, 196, "slow, few turns", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ RP10: a choice chamber
+T.choiceChamberAL = (() => {
+  const G = { counts: { dampDark: 7, dampLight: 2, dryDark: 1, dryLight: 0 } };
+  return {
+    w: 600, h: 240,
+    parts: {
+      "choice chamber": "A round dish divided underneath into sections; woodlice walk on gauze above them and choose where to settle.",
+      "drying agent": "Anhydrous calcium chloride under one half keeps that air dry.",
+      gauze: "A mesh platform that keeps the animals away from the chemicals and water.",
+      "black paper": "Covers half the lid to make it dark, so light and humidity can be varied separately.",
+    },
+    facts: { dampDarkMost: () => { const c = G.counts; return c.dampDark > c.dampLight && c.dampDark > c.dryDark; } },
+    draw() {
+      let s = ""; const m = [], t = []; const cx = 250, cy = 120;
+      s += part("choice chamber", this.parts["choice chamber"], E(cx, cy, 104, 104, { fill: WHITE, stroke: C.ink, w: 1.8 }));
+      s += part("drying agent", this.parts["drying agent"], P(`M${cx} ${cy - 98} A98 98 0 0 0 ${cx} ${cy + 98} Z`, { fill: "#e7e5e4", op: 0.8, stroke: "none", w: 0 }));
+      s += P(`M${cx} ${cy - 98} A98 98 0 0 1 ${cx} ${cy + 98} Z`, { fill: BLUE, op: 0.15, stroke: "none", w: 0 });
+      s += part("black paper", this.parts["black paper"], P(`M${cx - 98} ${cy} A98 98 0 0 1 ${cx + 98} ${cy} Z`, { fill: C.ink, op: 0.25, stroke: "none", w: 0 }));
+      let gz = ""; for (let k = -90; k <= 90; k += 12) gz += P(`M${cx + k} ${cy - Math.sqrt(98 * 98 - k * k)} L${cx + k} ${cy + Math.sqrt(98 * 98 - k * k)} M${cx - Math.sqrt(98 * 98 - k * k)} ${cy + k} L${cx + Math.sqrt(98 * 98 - k * k)} ${cy + k}`, { stroke: C.soft, w: 0.4 });
+      s += part("gauze", this.parts.gauze, gz) + P(`M${cx} ${cy - 104} L${cx} ${cy + 104} M${cx - 104} ${cy} L${cx + 104} ${cy}`, { stroke: C.ink, w: 1.2 });
+      const wl = (x, y) => E(x, y, 7, 4.5, { fill: "#78716c", stroke: C.ink, w: 0.8 });
+      const r = rng(9), Q = { dampDark: [1, -1], dampLight: [1, 1], dryDark: [-1, -1], dryLight: [-1, 1] };
+      for (const [k, [sx, sy]] of Object.entries(Q)) for (let i = 0; i < G.counts[k]; i++) s += wl(cx + sx * (22 + r() * 56), cy + sy * (18 + r() * 52));
+      t.push([cx + 50, cy - 70, "damp, dark: 7", { size: 9, weight: 700 }], [cx + 50, cy + 84, "damp, light: 2", { size: 9, weight: 700 }], [cx - 50, cy - 70, "dry, dark: 1", { size: 9, weight: 700 }], [cx - 50, cy + 84, "dry, light: 0", { size: 9, weight: 700 }]);
+      m.push(["choice chamber", cx, 10, "T"], ["drying agent", cx - 70, cy + 40, "L"], ["gauze", cx + 84, cy + 24, "R"], ["black paper", cx + 40, cy - 86, "R"]);
+      s += R(386, 150, 204, 86, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+      ["10 woodlice in the centre", "count after 10 minutes", "repeat, rotating the chamber", "water under the right half"].forEach((q, i) => t.push([396, 168 + i * 19, q, { size: 9, anchor: "start" }]));
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the Pacinian corpuscle
+T.pacinianAL = (() => {
+  const G = { lamellae: 7 };
+  return {
+    w: 600, h: 230,
+    parts: {
+      lamellae: "Many layers of connective tissue separated by gel, wrapped like an onion round the nerve ending.",
+      "sensory neurone ending": "The unmyelinated tip of a sensory neurone at the centre, whose membrane has stretch-mediated sodium ion channels.",
+      "myelin sheath": "Insulates the sensory neurone's axon as it leaves the corpuscle.",
+      "capillary": "Supplies the corpuscle with blood.",
+    },
+    facts: { layered: () => G.lamellae > 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(10, 20, 580, 40, { fill: SKIN, op: 0.5, stroke: C.soft, w: 1 }, 4) + R(10, 60, 580, 160, { fill: SKIN, op: 0.2, stroke: "none", w: 0 });
+      t.push([40, 44, "skin surface", { size: 9, fill: C.soft, anchor: "start" }], [40, 80, "deep in the skin", { size: 9, fill: C.soft, anchor: "start" }]);
+      let la = ""; for (let k = G.lamellae; k >= 1; k--) la += E(240, 140, 26 + k * 12, 14 + k * 7, { fill: k % 2 ? "#fde68a" : WHITE, op: 0.6, stroke: "#a16207", w: 1.1 });
+      s += part("lamellae", this.parts.lamellae, la);
+      s += part("sensory neurone ending", this.parts["sensory neurone ending"], P("M230 140 L360 140", { stroke: NERVE, w: 4 }) + E(228, 140, 4, 4, { fill: NERVE, stroke: NERVE, w: 0 }));
+      let my = ""; for (let x = 360; x < 560; x += 34) my += R(x, 132, 30, 16, { fill: MYELIN, stroke: NERVE, w: 1.2 }, 8);
+      s += P("M360 140 L580 140", { stroke: NERVE, w: 3 }) + part("myelin sheath", this.parts["myelin sheath"], my);
+      s += part("capillary", this.parts.capillary, P("M140 210 Q160 180 200 196 Q240 214 280 192", { stroke: RED, w: 5, so: 0.6 }));
+      m.push(["lamellae", 240, 64, "T"], ["sensory neurone ending", 240, 112, "T"], ["myelin sheath", 470, 118, "T"], ["capillary", 110, 214, "T"]);
+      t.push([470, 172, "to the spinal cord", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ stretch-mediated sodium ion channels and the generator potential
+T.stretchChannelAL = (() => {
+  const G = { restOpen: false, pressedOpen: true };
+  return {
+    w: 600, h: 230,
+    parts: {
+      "stretch-mediated sodium ion channels": "Channels in the neurone membrane that open when the membrane is deformed.",
+      "sodium ions": "Diffuse in through the open channels, making the inside less negative.",
+      "generator potential": "The depolarisation that builds up; if it reaches threshold, an action potential starts.",
+    },
+    facts: { opensUnderPressure: () => !G.restOpen && G.pressedOpen },
+    draw() {
+      let s = panelsN(2, 210); const m = [], t = []; const [x1, x2] = colX(2);
+      for (const [x, open] of [[x1, false], [x2, true]]) {
+        const y = 120; s += memH(x - 130, y, 260);
+        s += open ? part("stretch-mediated sodium ion channels", this.parts["stretch-mediated sodium ion channels"], chanG(x, y - 14, y + 14, PURPLE, true)) : chanG(x, y - 14, y + 14, PURPLE, false);
+        if (open) { s += P(`M${x - 60} 40 L${x - 60} 70 M${x + 60} 40 L${x + 60} 70`, { stroke: C.ink, w: 3 }) + P(`M${x - 66} 64 L${x - 60} 74 L${x - 54} 64 M${x + 54} 64 L${x + 60} 74 L${x + 66} 64`, { stroke: C.ink, w: 2 }); }
+        let na = ""; const pts = open ? [[x - 40, 84], [x + 30, 80], [x - 10, 92], [x, 108], [x + 2, 150], [x - 20, 164]] : [[x - 40, 84], [x + 30, 80], [x - 10, 92], [x + 60, 90]];
+        for (const [a, b] of pts) na += ionG(a, b, "Na⁺", BLUE, t);
+        s += open ? part("sodium ions", this.parts["sodium ions"], na) : na;
+        if (open) s += AR(x + 16, 100, x + 16, 150, BLUE, 1.6);
+        t.push([x + 116, 96, "outside", { size: 9, fill: C.soft, anchor: "end" }], [x + 116, 152, "inside", { size: 9, fill: C.soft, anchor: "end" }]);
+      }
+      t.push([x1, 30, "no pressure: channels closed", { size: 10, weight: 700 }], [x2, 30, "pressure deforms the lamellae", { size: 10, weight: 700 }], [x1, 198, "resting potential", { size: 9, fill: C.soft }]);
+      m.push(["stretch-mediated sodium ion channels", x2, 204, "T"], ["sodium ions", x2 - 84, 160, "T"], ["generator potential", x2 + 76, 176, "T"]);
+      s += part("generator potential", this.parts["generator potential"], E(x2 + 4, 160, 3, 3, { fill: BLUE, stroke: BLUE, w: 0 }));
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ generator potentials and threshold
+T.generatorThresholdAL = (() => {
+  const G = { gp: [6, 12, 20, 30], threshold: 20 };
+  return {
+    w: 600, h: 230,
+    parts: {
+      "generator potential": "Its size depends on the strength of the stimulus: more pressure opens more channels.",
+      threshold: "If the generator potential reaches threshold, an action potential is sent along the sensory neurone.",
+      "action potential": "All-or-nothing: the same size whatever the stimulus, once threshold is reached.",
+    },
+    facts: { strongerFires: () => G.gp.filter((v) => v >= G.threshold).length === 2 },
+    draw() {
+      let s = ""; const m = [], t = []; const x0 = 70, y0 = 200, base = 170;
+      s += axesG(x0, y0, 500, 190);
+      const yv = (v) => base - v * 2.4; s += P(`M${x0} ${yv(G.threshold)} L${x0 + 500} ${yv(G.threshold)}`, { stroke: RED, w: 1.4, dash: "5 4" });
+      let gp = "", ap = "";
+      G.gp.forEach((v, i) => { const x = x0 + 40 + i * 120; gp += smoothG([[x, base], [x + 20, yv(v)], [x + 50, base]], BLUE); if (v >= G.threshold) ap += lineG([[x + 20, yv(v)], [x + 30, yv(60)], [x + 42, base + 10], [x + 56, base]], FLESH); s += P(`M${x + 6} 30 L${x + 6} ${30 + 8 + i * 6}`, { stroke: C.ink, w: 2 + i }); t.push([x + 20, 26, ["light touch", "firmer", "strong", "very strong"][i], { size: 9, fill: C.soft }]); });
+      s += part("generator potential", this.parts["generator potential"], gp) + part("action potential", this.parts["action potential"], ap) + part("threshold", this.parts.threshold, P(`M${x0} ${yv(G.threshold) - 1} L${x0 + 30} ${yv(G.threshold) - 1}`, { stroke: RED, w: 3 }));
+      m.push(["generator potential", 140, 190, "T"], ["threshold", 540, yv(G.threshold) - 8, "T"], ["action potential", 470, 34 + 8 + 12, "T"]);
+      t.push([x0 - 6, 218, "time →", { size: 9, fill: C.soft, anchor: "start" }], [x0 - 10, 100, "p.d.", { size: 9, fill: C.soft, anchor: "end" }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ rods and cones in the retina
+T.retinaAL = (() => {
+  const G = { rodsPerBipolar: 3, conesPerBipolar: 1 };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "rod cells": "Contain rhodopsin; several rods share one bipolar neurone.",
+      "cone cells": "Contain iodopsin; each cone at the fovea has its own bipolar neurone.",
+      "bipolar neurones": "Link rods and cones to ganglion cells.",
+      "optic nerve": "Made of the ganglion cells' axons, carrying impulses to the brain.",
+    },
+    facts: { convergence: () => G.rodsPerBipolar > G.conesPerBipolar },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += AR(20, 40, 20, 210, YELLOW, 2.4); t.push([34, 60, "light", { size: 9, fill: C.soft, anchor: "start" }]);
+      s += R(60, 222, 520, 18, { fill: "#57534e", op: 0.25, stroke: "none", w: 0 }); t.push([320, 235, "pigment layer at the back of the eye", { size: 8.5, fill: C.ink }]);
+      let rods = "", cones = "", bip = "", gang = "";
+      const rodX = [90, 112, 134, 196, 218, 240], coneX = [330, 380, 430, 480];
+      for (const x of rodX) rods += R(x - 5, 150, 10, 50, { fill: PURPLE, op: 0.4, stroke: PURPLE, w: 1.2 }, 5);
+      for (const x of coneX) cones += P(`M${x - 8} 150 L${x + 8} 150 L${x + 3} 200 L${x - 3} 200 Z`, { fill: GREEN, op: 0.4, stroke: GREEN, w: 1.2 });
+      for (const [bx, xs] of [[112, [90, 112, 134]], [218, [196, 218, 240]]]) { bip += E(bx, 110, 9, 9, { fill: BLUE, op: 0.4, stroke: BLUE, w: 1.2 }); for (const x of xs) bip += P(`M${x} 150 L${bx} 119`, { stroke: BLUE, w: 1.2 }); gang += P(`M${bx} 101 L${bx} 74`, { stroke: BLUE, w: 1.2 }) + E(bx, 66, 9, 9, { fill: ORANGE, op: 0.4, stroke: ORANGE, w: 1.2 }); }
+      for (const x of coneX) { bip += E(x, 110, 9, 9, { fill: BLUE, op: 0.4, stroke: BLUE, w: 1.2 }) + P(`M${x} 150 L${x} 119`, { stroke: BLUE, w: 1.2 }); gang += P(`M${x} 101 L${x} 74`, { stroke: BLUE, w: 1.2 }) + E(x, 66, 9, 9, { fill: ORANGE, op: 0.4, stroke: ORANGE, w: 1.2 }); }
+      s += part("rod cells", this.parts["rod cells"], rods) + part("cone cells", this.parts["cone cells"], cones) + part("bipolar neurones", this.parts["bipolar neurones"], bip) + gang;
+      s += part("optic nerve", this.parts["optic nerve"], P("M112 57 Q112 30 300 28 M218 57 Q218 34 300 30 M330 57 Q330 36 300 32 M380 57 L310 32 M430 57 L320 32 M480 57 L330 34 M300 30 L580 30", { stroke: ORANGE, w: 1.4 }));
+      m.push(["rod cells", 165, 214, "T"], ["cone cells", 405, 214, "T"], ["bipolar neurones", 280, 110, "T"], ["optic nerve", 520, 20, "T"]);
+      t.push([165, 140, "3 rods → 1 bipolar", { size: 9, fill: C.soft }], [405, 140, "1 cone → 1 bipolar", { size: 9, fill: C.soft }], [540, 70, "ganglion", { size: 8.5, fill: C.soft }], [540, 80, "cells", { size: 8.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ sensitivity versus visual acuity
+T.rodConeAcuityAL = (() => {
+  const G = { rodSignals: 1, coneSignals: 2 };
+  return {
+    w: 600, h: 230,
+    parts: {
+      summation: "Small generator potentials from several rods add together in one bipolar neurone, reaching threshold in dim light: high sensitivity.",
+      "visual acuity": "Two points of light falling on separate cones send separate impulses, so they are seen as two: high acuity.",
+    },
+    facts: { conesResolve: () => G.coneSignals > G.rodSignals },
+    draw() {
+      let s = panelsN(2, 210); const m = [], t = []; const [x1, x2] = colX(2);
+      // rods: two light spots, both on rods sharing a bipolar → one signal
+      let su = ""; for (const dx of [-30, 0, 30]) su += R(x1 + dx - 5, 120, 10, 60, { fill: PURPLE, op: 0.4, stroke: PURPLE, w: 1.2 }, 5) + P(`M${x1 + dx} 120 L${x1} 92`, { stroke: BLUE, w: 1.2 });
+      su += E(x1, 84, 9, 9, { fill: BLUE, op: 0.4, stroke: BLUE, w: 1.2 }) + P(`M${x1} 75 L${x1} 50`, { stroke: BLUE, w: 1.4 }) + AR(x1, 50, x1, 40, BLUE, 1.6);
+      s += part("summation", this.parts.summation, su) + E(x1 - 30, 196, 6, 6, { fill: YELLOW, stroke: YELLOW, w: 0 }) + E(x1 + 30, 196, 6, 6, { fill: YELLOW, stroke: YELLOW, w: 0 });
+      t.push([x1, 30, "one impulse: seen as one blur", { size: 9.5, weight: 700 }], [x1 + 60, 150, "rods", { size: 9, fill: C.soft, anchor: "start" }]);
+      let va = ""; for (const dx of [-30, 30]) va += P(`M${x2 + dx - 8} 120 L${x2 + dx + 8} 120 L${x2 + dx + 3} 180 L${x2 + dx - 3} 180 Z`, { fill: GREEN, op: 0.4, stroke: GREEN, w: 1.2 }) + P(`M${x2 + dx} 120 L${x2 + dx} 92`, { stroke: BLUE, w: 1.2 }) + E(x2 + dx, 84, 9, 9, { fill: BLUE, op: 0.4, stroke: BLUE, w: 1.2 }) + P(`M${x2 + dx} 75 L${x2 + dx} 50`, { stroke: BLUE, w: 1.4 }) + AR(x2 + dx, 50, x2 + dx, 40, BLUE, 1.6);
+      s += part("visual acuity", this.parts["visual acuity"], va) + E(x2 - 30, 196, 6, 6, { fill: YELLOW, stroke: YELLOW, w: 0 }) + E(x2 + 30, 196, 6, 6, { fill: YELLOW, stroke: YELLOW, w: 0 });
+      t.push([x2, 30, "two impulses: seen as two points", { size: 9.5, weight: 700 }], [x2 + 60, 150, "cones", { size: 9, fill: C.soft, anchor: "start" }]);
+      m.push(["summation", x1 - 80, 84, "T"], ["visual acuity", x2 + 90, 84, "T"]);
+      t.push([x1, 214, "two spots of light", { size: 9, fill: C.soft }], [x2, 214, "two spots of light", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ cone pigments and colour
+T.conePigmentsAL = (() => {
+  const G = { coneTypes: 3 };
+  return {
+    w: 600, h: 230,
+    parts: {
+      rhodopsin: "The rod pigment: broken down even by dim light, but rods have only one pigment, so give no colour vision.",
+      iodopsin: "The cone pigments: three types, each most sensitive to a different range of wavelengths, giving colour vision.",
+    },
+    facts: { threeCones: () => G.coneTypes === 3 },
+    draw() {
+      let s = ""; const m = [], t = []; const x0 = 70, y0 = 200, W = 500;
+      s += axesG(x0, y0, W, 180);
+      const X = (nm) => x0 + ((nm - 350) / 350) * W, bell = (c, h, col, dash = "") => smoothG([[X(c - 80), y0], [X(c - 36), y0 - h * 0.55], [X(c), y0 - h], [X(c + 36), y0 - h * 0.55], [X(c + 80), y0]], col, 2.4, dash);
+      s += part("rhodopsin", this.parts.rhodopsin, bell(498, 150, C.soft, "6 4"));
+      s += part("iodopsin", this.parts.iodopsin, bell(430, 130, BLUE) + bell(535, 160, GREEN) + bell(565, 150, RED));
+      for (const nm of [400, 500, 600, 700]) t.push([X(nm), 216, String(nm), { size: 9 }]);
+      t.push([x0 + W, 230, "wavelength / nm", { size: 9.5, fill: C.soft, anchor: "end" }], [x0 + 4, 18, "relative absorption", { size: 9.5, fill: C.soft, anchor: "start" }]);
+      m.push(["rhodopsin", X(470), 34, "T"], ["iodopsin", X(620), 60, "T"]);
+      t.push([X(430), 84, "blue cones", { size: 9, fill: BLUE }], [X(620), 80, "green and red cones", { size: 9, fill: RED }], [X(470), 48, "(rods, dashed)", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the heart's conducting system
+T.heartConductionAL = (() => {
+  const G = { order: ["SAN", "atria", "AVN", "bundle of His", "Purkyne"] };
+  return {
+    w: 600, h: 290,
+    parts: {
+      "sinoatrial node": "The pacemaker in the wall of the right atrium: sends out regular waves of electrical activity, so cardiac muscle is myogenic.",
+      "atrioventricular node": "Delays the wave briefly, so the atria finish contracting first, then passes it on.",
+      "bundle of His": "Conducting tissue that carries the wave down the septum to the apex.",
+      "Purkyne tissue": "Fibres that spread the wave up through the ventricle walls, so they contract from the base upwards.",
+      "non-conducting tissue": "A layer between atria and ventricles that stops the wave passing straight to the ventricles.",
+    },
+    facts: { order: () => G.order.indexOf("AVN") > G.order.indexOf("atria") },
+    draw() {
+      let s = ""; const m = [], t = [];
+      // stylised heart, viewed from the front (patient's right on the left)
+      s += P("M150 70 Q150 30 200 30 L270 30 Q300 30 300 70 L300 110 L150 110 Z", { fill: FLESH, op: 0.15, stroke: FLESH, w: 2 }) + P("M300 70 Q300 30 340 30 L400 30 Q450 30 450 70 L450 110 L300 110 Z", { fill: FLESH, op: 0.15, stroke: FLESH, w: 2 });
+      s += P("M150 116 L450 116 Q450 200 300 270 Q150 200 150 116 Z", { fill: RED, op: 0.12, stroke: RED, w: 2.2 });
+      s += part("non-conducting tissue", this.parts["non-conducting tissue"], R(146, 110, 308, 6, { fill: C.ink, op: 0.55, stroke: "none", w: 0 }));
+      t.push([225, 70, "right atrium", { size: 9, fill: C.soft }], [375, 70, "left atrium", { size: 9, fill: C.soft }], [225, 160, "right ventricle", { size: 9, fill: C.soft }], [375, 160, "left ventricle", { size: 9, fill: C.soft }]);
+      s += part("sinoatrial node", this.parts["sinoatrial node"], E(176, 46, 9, 7, { fill: ORANGE, stroke: C.ink, w: 1.2 }));
+      s += part("atrioventricular node", this.parts["atrioventricular node"], E(296, 100, 8, 6, { fill: ORANGE, stroke: C.ink, w: 1.2 }));
+      s += part("bundle of His", this.parts["bundle of His"], P("M300 106 L300 240", { stroke: ORANGE, w: 4 }));
+      s += part("Purkyne tissue", this.parts["Purkyne tissue"], P("M300 240 Q220 220 180 150 M300 240 Q380 220 420 150 M260 228 Q210 200 196 170 M340 228 Q390 200 404 170", { stroke: ORANGE, w: 2 }));
+      for (const [x1, y1, x2, y2] of [[190, 56, 240, 90], [190, 56, 340, 60]]) s += AR(x1, y1, x2, y2, YELLOW, 1.4);
+      m.push(["sinoatrial node", 176, 46, "L"], ["atrioventricular node", 296, 100, "R"], ["bundle of His", 300, 200, "R"], ["Purkyne tissue", 196, 180, "L"], ["non-conducting tissue", 440, 113, "R"]);
+      t.push([300, 286, "wave of excitation: SAN → atria → AVN → bundle of His → Purkyne tissue", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ nervous control of heart rate
+T.heartRateControlAL = (() => {
+  const G = { sympathetic: "faster", parasympathetic: "slower" };
+  return {
+    w: 600, h: 290,
+    parts: {
+      "medulla oblongata": "Its cardiac centre receives impulses from receptors and sends impulses to the SAN.",
+      chemoreceptors: "In the aorta and carotid arteries: detect a fall in blood pH (more carbon dioxide) during exercise.",
+      "pressure receptors": "In the aorta and carotid arteries: detect changes in blood pressure.",
+      "sympathetic nerve": "Part of the autonomic nervous system: more impulses to the SAN speed up the heart.",
+      "parasympathetic nerve": "The vagus nerve: more impulses to the SAN slow the heart down.",
+    },
+    facts: { antagonistic: () => G.sympathetic === "faster" && G.parasympathetic === "slower" },
+    draw() {
+      let s = ""; const m = [], t = [];
+      // head with brain
+      s += E(300, 70, 70, 56, { fill: SKIN, op: 0.5, stroke: C.ink, w: 1.4 }) + E(300, 60, 52, 38, { fill: PINKC, op: 0.5, stroke: FLESH, w: 1.2 });
+      s += part("medulla oblongata", this.parts["medulla oblongata"], E(300, 104, 12, 10, { fill: PURPLE, op: 0.6, stroke: C.ink, w: 1.2 }));
+      s += R(280, 120, 40, 40, { fill: SKIN, op: 0.4, stroke: C.ink, w: 1.2 });
+      // heart
+      s += P("M300 270 Q230 230 240 196 Q250 170 280 178 Q300 184 300 196 Q300 184 320 178 Q350 170 360 196 Q370 230 300 270 Z", { fill: RED, op: 0.25, stroke: RED, w: 2 }) + E(282, 192, 6, 5, { fill: ORANGE, stroke: C.ink, w: 1 });
+      t.push([282, 182, "SAN", { size: 8.5, weight: 700 }]);
+      // carotid artery and aorta
+      s += P("M330 186 Q340 150 334 120 L334 96", { stroke: RED, w: 6, so: 0.6 }) + P("M320 182 Q380 150 400 200 L400 250", { stroke: RED, w: 8, so: 0.6 });
+      s += part("chemoreceptors", this.parts.chemoreceptors, E(334, 130, 5, 5, { fill: GREEN, stroke: C.ink, w: 1 }) + E(392, 170, 5, 5, { fill: GREEN, stroke: C.ink, w: 1 }));
+      s += part("pressure receptors", this.parts["pressure receptors"], E(334, 146, 5, 5, { fill: BLUE, stroke: C.ink, w: 1 }) + E(398, 186, 5, 5, { fill: BLUE, stroke: C.ink, w: 1 }));
+      s += P("M338 132 Q330 118 306 108 M338 148 Q326 120 308 110", { stroke: C.soft, w: 1.2, dash: "3 2" });
+      s += part("sympathetic nerve", this.parts["sympathetic nerve"], P("M292 110 Q230 140 278 188", { stroke: RED, w: 2.2 }));
+      s += part("parasympathetic nerve", this.parts["parasympathetic nerve"], P("M296 112 Q260 150 284 186", { stroke: BLUE, w: 2.2 }));
+      m.push(["medulla oblongata", 300, 104, "L"], ["chemoreceptors", 334, 130, "R"], ["pressure receptors", 334, 146, "R"], ["sympathetic nerve", 252, 150, "L"], ["parasympathetic nerve", 272, 166, "L"]);
+      t.push([300, 286, "red: sympathetic, speeds up the heart; blue: parasympathetic (vagus), slows it", { size: 9, fill: C.soft }], [440, 236, "aorta", { size: 9, fill: C.soft }], [370, 104, "carotid artery", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a myelinated motor neurone
+T.motorNeuroneAL = (() => {
+  const G = { nodes: 5 };
+  return {
+    w: 600, h: 200,
+    parts: {
+      "cell body": "Contains the nucleus and much rough ER, making proteins and neurotransmitters.",
+      dendrites: "Branches that carry impulses towards the cell body from other neurones.",
+      axon: "A long fibre carrying impulses away from the cell body to the effector.",
+      "Schwann cells": "Wrap round the axon many times, forming the myelin sheath.",
+      "myelin sheath": "Lipid-rich insulation that stops ions moving across the membrane except at the nodes.",
+      "nodes of Ranvier": "Gaps in the myelin sheath, about every 1 mm, where action potentials happen.",
+      "axon terminals": "Branched endings forming neuromuscular junctions with muscle fibres.",
+    },
+    facts: { myelinated: () => G.nodes > 1 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      let de = ""; for (const a of [-2.4, -1.9, 2.2, 2.7, 3.4, -3.0]) de += P(`M${f1(70 + 26 * Math.cos(a))} ${f1(100 + 26 * Math.sin(a))} L${f1(70 + 56 * Math.cos(a))} ${f1(100 + 56 * Math.sin(a))} l${f1(10 * Math.cos(a + 0.5))} ${f1(10 * Math.sin(a + 0.5))}`, { stroke: NERVE, w: 2 });
+      s += part("dendrites", this.parts.dendrites, de);
+      s += part("cell body", this.parts["cell body"], E(70, 100, 30, 26, { fill: NERVE, op: 0.3, stroke: NERVE, w: 1.6 }) + E(70, 100, 9, 9, { fill: PURPLE, op: 0.5, stroke: PURPLE, w: 1 }));
+      s += part("axon", this.parts.axon, P("M100 100 L500 100", { stroke: NERVE, w: 3 }));
+      let my = "", sc = ""; for (let i = 0; i < G.nodes + 1; i++) { const x = 116 + i * 62; my += R(x, 90, 54, 20, { fill: MYELIN, stroke: NERVE, w: 1.2 }, 10); sc += E(x + 27, 88, 5, 3.5, { fill: PURPLE, op: 0.6, stroke: PURPLE, w: 0.6 }); }
+      s += part("myelin sheath", this.parts["myelin sheath"], my) + part("Schwann cells", this.parts["Schwann cells"], sc);
+      s += part("nodes of Ranvier", this.parts["nodes of Ranvier"], [170, 232, 294].map((x) => E(x + 4, 100, 3, 3, { fill: RED, stroke: RED, w: 0 })).join(""));
+      let te = ""; for (const dy of [-30, -10, 10, 30]) te += P(`M500 100 Q520 ${100 + dy / 2} 540 ${100 + dy}`, { stroke: NERVE, w: 2 }) + E(544, 100 + dy, 5, 4, { fill: NERVE, stroke: NERVE, w: 0 });
+      s += part("axon terminals", this.parts["axon terminals"], te) + R(552, 60, 34, 80, { fill: RED, op: 0.2, stroke: RED, w: 1.2 }, 6);
+      m.push(["cell body", 70, 160, "T"], ["dendrites", 70, 30, "T"], ["axon", 420, 140, "T"], ["Schwann cells", 270, 60, "T"], ["myelin sheath", 200, 140, "T"], ["nodes of Ranvier", 300, 170, "T"], ["axon terminals", 520, 168, "T"]);
+      t.push([569, 54, "muscle", { size: 8.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the resting potential
+T.restingPotentialAL = (() => {
+  const G = { naOut: 3, kIn: 2 };
+  return {
+    w: 600, h: 260,
+    parts: {
+      "sodium-potassium pump": "Actively transports 3 Na⁺ out for every 2 K⁺ in, using ATP.",
+      "potassium ion channels": "Many are open, so K⁺ diffuses back out, making the inside more negative.",
+      "sodium ion channels": "Mostly closed at rest, so the membrane is far less permeable to Na⁺.",
+      "resting potential": "About −70 mV: the inside is negative compared with the outside.",
+    },
+    facts: { moreNaOut: () => G.naOut > G.kIn },
+    draw() {
+      let s = ""; const m = [], t = []; const y = 130;
+      s += R(20, 40, 560, 76, { fill: BLUE, op: 0.05, stroke: "none", w: 0 }) + R(20, 144, 560, 76, { fill: ORANGE, op: 0.05, stroke: "none", w: 0 }) + memH(20, y, 560);
+      t.push([30, 56, "outside: more Na⁺, positive", { size: 9.5, anchor: "start", weight: 700 }], [30, 212, "inside: more K⁺, negative", { size: 9.5, anchor: "start", weight: 700 }]);
+      let pump = R(120, y - 20, 50, 40, { fill: PURPLE, op: 0.45, stroke: C.ink, w: 1.2 }, 10) + AR(130, y + 30, 130, y - 46, BLUE, 1.8) + AR(160, y - 40, 160, y + 36, ORANGE, 1.8);
+      s += part("sodium-potassium pump", this.parts["sodium-potassium pump"], pump);
+      for (const [x, yy] of [[112, 70], [128, 82], [144, 70]]) s += ionG(x, yy, "Na⁺", BLUE, t);
+      for (const [x, yy] of [[156, 182], [172, 192]]) s += ionG(x, yy, "K⁺", ORANGE, t);
+      t.push([145, y + 4, "ATP", { size: 8.5, weight: 700 }]);
+      s += part("potassium ion channels", this.parts["potassium ion channels"], chanG(300, y - 14, y + 14, ORANGE, true) + chanG(360, y - 14, y + 14, ORANGE, true));
+      s += AR(300, y + 30, 300, y - 40, ORANGE, 1.6) + AR(360, y + 30, 360, y - 40, ORANGE, 1.6) + ionG(316, 84, "K⁺", ORANGE, t) + ionG(316, 180, "K⁺", ORANGE, t);
+      s += part("sodium ion channels", this.parts["sodium ion channels"], chanG(480, y - 14, y + 14, BLUE, false));
+      s += ionG(470, 84, "Na⁺", BLUE, t) + ionG(496, 92, "Na⁺", BLUE, t);
+      s += part("resting potential", this.parts["resting potential"], R(250, 230, 100, 24, { fill: WHITE, stroke: C.ink, w: 1.4 }, 6));
+      t.push([300, 246, "−70 mV", { size: 11, weight: 700 }]);
+      m.push(["sodium-potassium pump", 145, 30, "T"], ["potassium ion channels", 330, 30, "T"], ["sodium ion channels", 490, 180, "T"], ["resting potential", 420, 244, "T"]);
+      t.push([490, 196, "(closed)", { size: 9, fill: C.soft }], [330, 44, "(open: K⁺ leaks out)", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ channels during an action potential
+T.apChannelsAL = (() => {
+  const G = { stages: ["resting", "depolarisation", "repolarisation", "hyperpolarisation"] };
+  return {
+    w: 600, h: 256,
+    parts: {
+      depolarisation: "A stimulus opens some voltage-gated sodium channels; Na⁺ floods in and the inside becomes positive (to about +40 mV).",
+      repolarisation: "The sodium channels close and voltage-gated potassium channels open; K⁺ diffuses out and the inside becomes negative again.",
+      hyperpolarisation: "The potassium channels are slow to close, so the potential briefly dips below −70 mV before the pump restores it.",
+      "voltage-gated sodium channels": "Open when the membrane reaches threshold (about −55 mV).",
+      "voltage-gated potassium channels": "Open at the peak of the action potential.",
+    },
+    facts: { fourStages: () => G.stages.length === 4 },
+    draw() {
+      let s = panelsN(4, 210); const m = [], t = []; const X = colX(4); const y = 120;
+      const setup = [[false, false, "−70 mV"], [true, false, "+40 mV"], [false, true, "falling"], [false, true, "−80 mV"]];
+      setup.forEach(([na, k, v], i) => {
+        const x = X[i]; s += memH(x - 66, y, 132);
+        const nc = chanG(x - 30, y - 14, y + 14, BLUE, na), kc = chanG(x + 30, y - 14, y + 14, ORANGE, k);
+        s += i === 1 ? part("voltage-gated sodium channels", this.parts["voltage-gated sodium channels"], nc) : nc;
+        s += i === 2 ? part("voltage-gated potassium channels", this.parts["voltage-gated potassium channels"], kc) : kc;
+        if (na) s += AR(x - 30, y - 40, x - 30, y + 36, BLUE, 1.8) + ionG(x - 46, 76, "Na⁺", BLUE, t);
+        if (k) s += AR(x + 30, y + 40, x + 30, y - 36, ORANGE, 1.8) + ionG(x + 46, 164, "K⁺", ORANGE, t);
+        t.push([x, 196, v, { size: 10, weight: 700 }]);
+      });
+      s += part("depolarisation", this.parts.depolarisation, R(X[1] - 70, 12, 140, 4, { fill: BLUE, stroke: "none", w: 0 })) + part("repolarisation", this.parts.repolarisation, R(X[2] - 70, 12, 140, 4, { fill: ORANGE, stroke: "none", w: 0 })) + part("hyperpolarisation", this.parts.hyperpolarisation, R(X[3] - 70, 12, 140, 4, { fill: PURPLE, stroke: "none", w: 0 }));
+      t.push([X[0], 32, "resting", { size: 10.5, weight: 700 }]);
+      m.push(["depolarisation", X[1], 32, "T"], ["repolarisation", X[2], 32, "T"], ["hyperpolarisation", X[3], 32, "T"], ["voltage-gated sodium channels", X[1], 230, "T"], ["voltage-gated potassium channels", X[2] + 30, 248, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ conduction along non-myelinated and myelinated axons
+T.saltatoryAL = (() => {
+  const G = { myelinFaster: true };
+  return {
+    w: 600, h: 220,
+    parts: {
+      "non-myelinated axon": "Each action potential depolarises the next stretch of membrane: the impulse travels as a continuous wave.",
+      "myelinated axon": "Depolarisation happens only at the nodes of Ranvier, so the impulse jumps from node to node.",
+      "local currents": "Na⁺ ions diffuse along the axon from the depolarised region, depolarising the next region.",
+    },
+    facts: { faster: () => G.myelinFaster },
+    draw() {
+      let s = ""; const m = [], t = [];
+      let nm = R(40, 50, 520, 26, { fill: NERVE, op: 0.15, stroke: NERVE, w: 1.4 }, 12) + R(220, 50, 70, 26, { fill: BLUE, op: 0.3, stroke: "none", w: 0 }, 6);
+      for (let x = 60; x < 540; x += 22) t.push([x, 46, x >= 220 && x < 290 ? "−" : "+", { size: 10 }]);
+      s += part("non-myelinated axon", this.parts["non-myelinated axon"], nm) + AR(296, 63, 360, 63, BLUE, 1.8);
+      s += part("local currents", this.parts["local currents"], P("M260 82 Q300 96 330 82", { stroke: BLUE, w: 1.4, dash: "3 2" }) + AR(320, 86, 332, 80, BLUE, 1));
+      let my = R(40, 150, 520, 26, { fill: NERVE, op: 0.15, stroke: NERVE, w: 1.4 }, 12);
+      for (let i = 0; i < 6; i++) my += R(50 + i * 86, 144, 74, 38, { fill: MYELIN, stroke: NERVE, w: 1.2 }, 14);
+      for (let i = 0; i < 3; i++) my += P(`M${130 + i * 86} 138 Q${173 + i * 86} 108 ${216 + i * 86} 138`, { stroke: BLUE, w: 1.8, dash: "5 3" }) + AR(212 + i * 86, 132, 218 + i * 86, 140, BLUE, 1.2);
+      s += part("myelinated axon", this.parts["myelinated axon"], my);
+      m.push(["non-myelinated axon", 120, 30, "T"], ["local currents", 300, 106, "T"], ["myelinated axon", 120, 200, "T"]);
+      t.push([420, 30, "continuous: about 1 m/s", { size: 9.5, fill: C.soft }], [420, 200, "saltatory conduction: up to 120 m/s", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ refractory period and the speed of conduction
+T.refractorySpeedAL = (() => {
+  const G = { refractoryBehind: true, speeds: { thick: 2, thin: 1 } };
+  return {
+    w: 600, h: 230,
+    parts: {
+      "refractory period": "Just after an action potential the sodium channels cannot reopen, so the membrane behind the impulse cannot fire again yet.",
+      "axon diameter": "A wider axon has less resistance to ions flowing along it, so impulses travel faster.",
+      temperature: "Higher temperatures speed diffusion of ions, up to about 40 °C, when proteins begin to denature.",
+    },
+    facts: { oneWay: () => G.refractoryBehind, wider: () => G.speeds.thick > G.speeds.thin },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(20, 30, 360, 24, { fill: NERVE, op: 0.15, stroke: NERVE, w: 1.4 }, 12);
+      s += part("refractory period", this.parts["refractory period"], R(120, 30, 90, 24, { fill: C.soft, op: 0.35, stroke: "none", w: 0 }, 6)) + R(210, 30, 50, 24, { fill: BLUE, op: 0.35, stroke: "none", w: 0 }, 6) + AR(262, 42, 320, 42, BLUE, 1.8);
+      t.push([235, 72, "action potential", { size: 9, fill: BLUE }], [165, 72, "can't fire yet", { size: 9, fill: C.soft }], [200, 92, "so impulses go one way, as separate pulses", { size: 9, fill: C.soft }]);
+      // axon diameter
+      s += part("axon diameter", this.parts["axon diameter"], R(30, 130, 160, 34, { fill: NERVE, op: 0.2, stroke: NERVE, w: 1.4 }, 16) + R(30, 184, 160, 12, { fill: NERVE, op: 0.2, stroke: NERVE, w: 1.4 }, 6) + AR(196, 147, 240, 147, BLUE, 2.4) + AR(196, 190, 214, 190, BLUE, 1.6));
+      t.push([110, 152, "wide: faster", { size: 9, weight: 700 }], [110, 214, "narrow: slower", { size: 9, weight: 700 }]);
+      // temperature
+      s += part("temperature", this.parts.temperature, thermoI(340, 140, 50) + thermoI(420, 160, 30));
+      t.push([340, 214, "warmer: faster", { size: 9 }], [420, 214, "cooler: slower", { size: 9 }]);
+      m.push(["refractory period", 450, 42, "T"], ["axon diameter", 110, 118, "T"], ["temperature", 380, 118, "T"]);
+      s += R(470, 120, 120, 100, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+      t.push([530, 140, "faster when", { size: 9.5, weight: 700 }], [530, 160, "myelinated", { size: 9 }], [530, 178, "wider", { size: 9 }], [530, 196, "warmer", { size: 9 }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ================================================================== AQA A level 3.6 Responses (part 2: synapses, muscle, homeostasis, glucose, kidney)
+const vesG = (x, y, r = 7) => E(x, y, r, r, { fill: WHITE, stroke: PURPLE, w: 1.2 }) + E(x - 2, y - 1, 1.3, 1.3, { fill: PURPLE, stroke: "none", w: 0 }) + E(x + 2, y + 1.5, 1.3, 1.3, { fill: PURPLE, stroke: "none", w: 0 }) + E(x + 1, y - 2.5, 1.3, 1.3, { fill: PURPLE, stroke: "none", w: 0 });
+const ACH = (x, y) => E(x, y, 2, 2, { fill: PURPLE, stroke: "none", w: 0 });
+const hexG = (x, y, r = 6, col = YELLOW) => hexV(x, y, r, col);
+
+// ------------------------------------------------------------------ a cholinergic synapse
+T.synapseAL = (() => {
+  const G = { vesiclesIn: "presynaptic", receptorsOn: "postsynaptic" };
+  return {
+    w: 600, h: 290,
+    parts: {
+      "synaptic knob": "The swollen end of the presynaptic neurone, packed with mitochondria and vesicles.",
+      "synaptic vesicles": "Contain the neurotransmitter acetylcholine; they fuse with the presynaptic membrane.",
+      "calcium ion channels": "Voltage-gated channels that open when an action potential arrives, letting Ca²⁺ in.",
+      "synaptic cleft": "The gap, about 20 nm wide, that acetylcholine diffuses across.",
+      "receptor proteins": "On the postsynaptic membrane only; acetylcholine binds and opens sodium ion channels.",
+      acetylcholinesterase: "An enzyme in the cleft that hydrolyses acetylcholine into choline and ethanoic acid, which are recycled.",
+      mitochondria: "Supply ATP for re-making acetylcholine and for active transport.",
+    },
+    facts: { oneWay: () => G.vesiclesIn === "presynaptic" && G.receptorsOn === "postsynaptic" },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("synaptic knob", this.parts["synaptic knob"], P("M200 20 L200 60 Q120 70 110 140 Q120 190 200 196 L400 196 Q480 190 490 140 Q480 70 400 60 L400 20", { fill: NERVE, op: 0.12, stroke: NERVE, w: 2 }));
+      let ve = ""; for (const [x, y] of [[230, 100], [260, 120], [300, 100], [340, 126], [370, 104], [290, 150], [330, 160], [250, 160], [380, 150], [220, 140]]) ve += vesG(x, y);
+      s += part("synaptic vesicles", this.parts["synaptic vesicles"], ve) + vesG(320, 190);
+      s += part("mitochondria", this.parts.mitochondria, E(160, 120, 22, 10, { fill: ORANGE, op: 0.3, stroke: ORANGE, w: 1.4 }) + E(440, 120, 22, 10, { fill: ORANGE, op: 0.3, stroke: ORANGE, w: 1.4 }));
+      s += part("calcium ion channels", this.parts["calcium ion channels"], R(190, 188, 8, 14, { fill: GREEN, stroke: C.ink, w: 0.8 }) + R(400, 188, 8, 14, { fill: GREEN, stroke: C.ink, w: 0.8 }));
+      s += AR(194, 216, 194, 190, GREEN, 1.4) + ionG(176, 222, "Ca²⁺", GREEN, t);
+      s += part("synaptic cleft", this.parts["synaptic cleft"], R(110, 198, 380, 22, { fill: BLUE, op: 0.05, stroke: "none", w: 0 }));
+      for (const [x, y] of [[300, 206], [312, 212], [326, 208], [340, 214], [290, 214], [350, 206]]) s += ACH(x, y);
+      s += P("M100 222 L500 222", { stroke: NERVE, w: 2 }) + R(100, 222, 400, 50, { fill: RED, op: 0.08, stroke: "none", w: 0 });
+      let rp = ""; for (const x of [250, 290, 330, 370]) rp += P(`M${x - 6} 222 L${x - 6} 214 L${x - 2} 218 L${x + 2} 214 L${x + 6} 214 L${x + 6} 222`, { fill: BLUE, op: 0.6, stroke: C.ink, w: 0.8 });
+      s += part("receptor proteins", this.parts["receptor proteins"], rp);
+      s += part("acetylcholinesterase", this.parts.acetylcholinesterase, E(420, 212, 9, 5, { fill: RED, op: 0.6, stroke: C.ink, w: 0.8 }) + E(200, 214, 8, 4, { fill: RED, op: 0.6, stroke: C.ink, w: 0.8 }));
+      m.push(["synaptic knob", 400, 40, "R"], ["synaptic vesicles", 230, 100, "L"], ["mitochondria", 440, 120, "R"], ["calcium ion channels", 194, 196, "L"], ["synaptic cleft", 470, 208, "R"], ["receptor proteins", 370, 218, "R"], ["acetylcholinesterase", 420, 212, "R"]);
+      t.push([300, 30, "presynaptic neurone", { size: 9.5, fill: C.soft }], [300, 262, "postsynaptic neurone", { size: 9.5, fill: C.soft }], [300, 282, "action potential arrives at the knob → Ca²⁺ in → vesicles release acetylcholine", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ summation and inhibition
+T.summationAL = (() => {
+  const G = { spatialInputs: 3, temporalImpulses: 3 };
+  return {
+    w: 600, h: 230,
+    parts: {
+      "spatial summation": "Several presynaptic neurones release neurotransmitter together onto one postsynaptic neurone; their effects add up to reach threshold.",
+      "temporal summation": "One presynaptic neurone fires several times in quick succession; the neurotransmitter builds up until threshold is reached.",
+      "inhibitory synapse": "Its neurotransmitter opens chloride ion channels (and potassium channels), so Cl⁻ moves in, hyperpolarising the membrane and making an action potential less likely.",
+    },
+    facts: { summation: () => G.spatialInputs > 1 && G.temporalImpulses > 1 },
+    draw() {
+      let s = panelsN(3, 210); const m = [], t = []; const X = colX(3);
+      const cell = (x, y) => E(x, y, 22, 18, { fill: NERVE, op: 0.25, stroke: NERVE, w: 1.4 }) + P(`M${x} ${y + 18} L${x} ${y + 70}`, { stroke: NERVE, w: 2.4 });
+      let sp = cell(X[0], 120); for (const dx of [-50, 0, 50]) sp += P(`M${X[0] + dx} 50 L${X[0] + dx * 0.4} 96`, { stroke: NERVE, w: 2 }) + E(X[0] + dx * 0.4, 99, 4, 4, { fill: NERVE, stroke: C.ink, w: 0.6 }) + P(`M${X[0] + dx - 6} 66 l6 -8 l6 8`, { stroke: BLUE, w: 1.6 });
+      s += part("spatial summation", this.parts["spatial summation"], sp);
+      let tp = cell(X[1], 120) + P(`M${X[1]} 50 L${X[1]} 98`, { stroke: NERVE, w: 2 }) + E(X[1], 100, 4, 4, { fill: NERVE, stroke: C.ink, w: 0.6 });
+      for (const y of [56, 68, 80]) tp += P(`M${X[1] - 8} ${y + 6} l8 -8 l8 8`, { stroke: BLUE, w: 1.6 });
+      s += part("temporal summation", this.parts["temporal summation"], tp);
+      let ih = cell(X[2], 120) + P(`M${X[2] - 40} 50 L${X[2] - 12} 98`, { stroke: NERVE, w: 2 }) + P(`M${X[2] + 40} 50 L${X[2] + 12} 98`, { stroke: RED, w: 2 }) + E(X[2] + 12, 100, 4, 4, { fill: RED, stroke: C.ink, w: 0.6 }) + E(X[2] - 12, 100, 4, 4, { fill: NERVE, stroke: C.ink, w: 0.6 });
+      ih += ionG(X[2] + 40, 140, "Cl⁻", GREEN, t) + AR(X[2] + 30, 136, X[2] + 18, 128, GREEN, 1.2);
+      s += part("inhibitory synapse", this.parts["inhibitory synapse"], ih);
+      m.push(["spatial summation", X[0], 30, "T"], ["temporal summation", X[1], 30, "T"], ["inhibitory synapse", X[2], 30, "T"]);
+      t.push([X[0], 206, "three neurones at once", { size: 9, fill: C.soft }], [X[1], 206, "one neurone, rapid impulses", { size: 9, fill: C.soft }], [X[2], 206, "Cl⁻ in: hyperpolarised", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the neuromuscular junction
+T.nmjAL = (() => {
+  const G = { alwaysExcitatory: true };
+  return {
+    w: 600, h: 220,
+    parts: {
+      "motor neurone": "Its axon terminal releases acetylcholine onto the muscle fibre.",
+      "motor end plate": "The folded postsynaptic membrane of the muscle fibre, with many acetylcholine receptors.",
+      "muscle fibre": "The effector; its sarcolemma depolarises when acetylcholine binds.",
+    },
+    facts: { excitatory: () => G.alwaysExcitatory },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("muscle fibre", this.parts["muscle fibre"], R(30, 120, 540, 80, { fill: RED, op: 0.15, stroke: RED, w: 1.6 }, 12) + [0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => P(`M${50 + i * 60} 130 L${50 + i * 60} 190`, { stroke: RED, w: 1, so: 0.4 })).join(""));
+      s += part("motor neurone", this.parts["motor neurone"], P("M300 20 L300 70", { stroke: NERVE, w: 4 }) + P("M300 70 Q240 80 230 112 L370 112 Q360 80 300 70 Z", { fill: NERVE, op: 0.3, stroke: NERVE, w: 1.6 }));
+      for (const [x, y] of [[270, 96], [300, 90], [330, 98], [286, 104], [316, 106]]) s += vesG(x, y, 5);
+      let ep = "M220 120"; for (let x = 220; x < 380; x += 16) ep += ` L${x + 4} 120 L${x + 4} 132 L${x + 12} 132 L${x + 12} 120`;
+      s += part("motor end plate", this.parts["motor end plate"], P(ep + " L380 120", { stroke: C.ink, w: 1.4 }) + R(220, 114, 160, 4, { fill: BLUE, op: 0.4, stroke: "none", w: 0 }));
+      m.push(["motor neurone", 300, 20, "R"], ["motor end plate", 380, 126, "R"], ["muscle fibre", 60, 170, "L"]);
+      s += R(400, 20, 190, 86, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+      ["vs a cholinergic synapse:", "always excitatory", "neurone to muscle", "more receptors (folded)"].forEach((q, i) => t.push([412, 40 + i * 19, q, { size: 9, anchor: "start", weight: i ? 400 : 700 }]));
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ how drugs affect a synapse
+T.synapseDrugsAL = (() => {
+  const G = { effects: ["more", "less", "more"] };
+  return {
+    w: 600, h: 220,
+    parts: {
+      "mimics the neurotransmitter": "A drug the same shape as the neurotransmitter binds the receptors and opens channels itself: more action potentials.",
+      "blocks the receptors": "A drug that fits the receptor but does not open the channel stops the neurotransmitter binding: fewer action potentials.",
+      "inhibits the enzyme": "A drug that inhibits acetylcholinesterase leaves acetylcholine in the cleft longer: more action potentials.",
+    },
+    facts: { threeWays: () => G.effects.length === 3 },
+    draw() {
+      let s = panelsN(3, 200); const m = [], t = []; const X = colX(3);
+      const base = (x) => P(`M${x - 70} 140 L${x + 70} 140`, { stroke: NERVE, w: 2 }) + [x - 30, x, x + 30].map((rx) => P(`M${rx - 6} 140 L${rx - 6} 132 L${rx - 2} 136 L${rx + 2} 132 L${rx + 6} 132 L${rx + 6} 140`, { fill: BLUE, op: 0.6, stroke: C.ink, w: 0.8 })).join("");
+      s += base(X[0]) + part("mimics the neurotransmitter", this.parts["mimics the neurotransmitter"], [X[0] - 30, X[0], X[0] + 30].map((x) => tri(x, 126, 5, ORANGE, 180)).join(""));
+      s += base(X[1]) + part("blocks the receptors", this.parts["blocks the receptors"], [X[1] - 30, X[1] + 30].map((x) => R(x - 7, 120, 14, 10, { fill: RED, op: 0.7, stroke: C.ink, w: 0.8 }, 2)).join("")) + ACH(X[1] - 20, 104) + ACH(X[1] + 10, 100);
+      s += base(X[2]) + part("inhibits the enzyme", this.parts["inhibits the enzyme"], E(X[2] + 46, 120, 10, 6, { fill: RED, op: 0.6, stroke: C.ink, w: 0.8 }) + P(`M${X[2] + 36} 110 L${X[2] + 56} 130 M${X[2] + 56} 110 L${X[2] + 36} 130`, { stroke: C.ink, w: 2 }));
+      for (const [x, y] of [[-30, 122], [0, 120], [30, 122], [-14, 104], [16, 98], [-40, 98]]) s += ACH(X[2] + x, y);
+      m.push(["mimics the neurotransmitter", X[0], 40, "T"], ["blocks the receptors", X[1], 40, "T"], ["inhibits the enzyme", X[2], 40, "T"]);
+      t.push([X[0], 176, "more action potentials", { size: 9, fill: GREEN, weight: 700 }], [X[1], 176, "fewer action potentials", { size: 9, fill: RED, weight: 700 }], [X[2], 176, "more action potentials", { size: 9, fill: GREEN, weight: 700 }], [X[2] - 6, 70, "acetylcholine stays", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ antagonistic muscles at the elbow
+T.antagonisticAL = (() => {
+  const G = { flexContracts: "biceps", extendContracts: "triceps" };
+  return {
+    w: 600, h: 240,
+    parts: {
+      biceps: "Contracts to bend (flex) the arm at the elbow while the triceps relaxes.",
+      triceps: "Contracts to straighten (extend) the arm while the biceps relaxes.",
+      bones: "The incompressible skeleton: muscles pull on bones through tendons, and the bones act as levers at the joint.",
+    },
+    facts: { antagonistic: () => G.flexContracts !== G.extendContracts },
+    draw() {
+      let s = panelsN(2, 220); const m = [], t = []; const [x1, x2] = colX(2);
+      const BONE = "#e7e5e4";
+      // flexed arm
+      let b1 = R(x1 - 110, 140, 110, 12, { fill: BONE, stroke: C.ink, w: 1.2 }, 6) + P(`M${x1} 146 L${x1 + 60} 66`, { stroke: C.ink, w: 13 }) + P(`M${x1} 146 L${x1 + 60} 66`, { stroke: BONE, w: 10 });
+      s += part("bones", this.parts.bones, b1);
+      s += part("biceps", this.parts.biceps, E(x1 - 56, 126, 44, 14, { fill: RED, op: 0.55, stroke: C.ink, w: 1.2 }) + P(`M${x1 - 12} 128 L${x1 + 18} 122`, { stroke: C.ink, w: 1.4 }));
+      s += part("triceps", this.parts.triceps, E(x1 - 56, 164, 46, 8, { fill: RED, op: 0.25, stroke: C.ink, w: 1.2 }) + P(`M${x1 - 10} 164 L${x1 + 4} 156`, { stroke: C.ink, w: 1.4 }));
+      t.push([x1, 30, "flexing: biceps contracts", { size: 10.5, weight: 700 }], [x1, 200, "triceps relaxes", { size: 9, fill: C.soft }]);
+      // extended arm
+      s += R(x2 - 110, 140, 110, 12, { fill: BONE, stroke: C.ink, w: 1.2 }, 6) + R(x2, 140, 110, 12, { fill: BONE, stroke: C.ink, w: 1.2 }, 6);
+      s += E(x2 - 56, 130, 46, 8, { fill: RED, op: 0.25, stroke: C.ink, w: 1.2 }) + E(x2 - 56, 166, 44, 13, { fill: RED, op: 0.55, stroke: C.ink, w: 1.2 }) + P(`M${x2 - 10} 166 L${x2 + 8} 150`, { stroke: C.ink, w: 1.4 }) + P(`M${x2 - 10} 130 L${x2 + 18} 140`, { stroke: C.ink, w: 1.4 });
+      t.push([x2, 30, "extending: triceps contracts", { size: 10.5, weight: 700 }], [x2, 200, "biceps relaxes", { size: 9, fill: C.soft }]);
+      m.push(["biceps", x1 - 56, 126, "L"], ["triceps", x1 - 56, 164, "L"], ["bones", x2 + 80, 146, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ from muscle to myofibril
+T.muscleStructureAL = (() => {
+  const G = { nucleiPerFibre: 5 };
+  return {
+    w: 600, h: 250,
+    parts: {
+      muscle: "A skeletal muscle is made of bundles of muscle fibres, wrapped in connective tissue.",
+      "muscle fibre": "One long cell formed from many fused cells: many nuclei, a sarcolemma, and sarcoplasm full of mitochondria.",
+      myofibril: "Long bundles of actin and myosin filaments, banded light and dark.",
+      sarcomere: "The repeating unit of a myofibril, from one Z-line to the next.",
+    },
+    facts: { multinucleate: () => G.nucleiPerFibre > 1 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("muscle", this.parts.muscle, E(70, 110, 50, 70, { fill: RED, op: 0.3, stroke: C.ink, w: 1.4 }) + [[-20, -20], [10, -30], [-10, 10], [20, 20], [0, 40]].map(([dx, dy]) => E(70 + dx, 110 + dy, 12, 12, { fill: RED, op: 0.3, stroke: RED, w: 1 })).join(""));
+      s += AR(124, 110, 154, 110, C.soft, 1.6);
+      let mf = R(160, 80, 200, 60, { fill: RED, op: 0.12, stroke: RED, w: 1.6 }, 24);
+      for (let i = 0; i < G.nucleiPerFibre; i++) mf += E(180 + i * 40, 86, 8, 4, { fill: PURPLE, op: 0.6, stroke: PURPLE, w: 0.8 });
+      for (let i = 0; i < 4; i++) mf += E(200 + i * 44, 130, 9, 4, { fill: ORANGE, op: 0.6, stroke: ORANGE, w: 0.8 });
+      for (let k = 0; k < 4; k++) mf += P(`M176 ${98 + k * 8} L346 ${98 + k * 8}`, { stroke: RED, w: 2.6, dash: "8 4", so: 0.6 });
+      s += part("muscle fibre", this.parts["muscle fibre"], mf);
+      s += AR(366, 110, 390, 110, C.soft, 1.6);
+      let my = R(396, 96, 190, 28, { fill: WHITE, stroke: C.ink, w: 1.2 }, 12);
+      for (let i = 0; i < 4; i++) my += R(406 + i * 46, 98, 28, 24, { fill: RED, op: 0.45, stroke: "none", w: 0 });
+      s += part("myofibril", this.parts.myofibril, my);
+      let sc = P("M403 180 L403 232 M495 180 L495 232", { stroke: C.ink, w: 2 });
+      for (const y of [190, 206, 222]) sc += P(`M403 ${y} L440 ${y} M458 ${y} L495 ${y}`, { stroke: FLESH, w: 2 });
+      for (const y of [198, 214]) sc += P(`M420 ${y} L478 ${y}`, { stroke: GREEN, w: 4 });
+      s += part("sarcomere", this.parts.sarcomere, sc) + P("M410 124 L403 180 M456 124 L495 180", { stroke: C.soft, w: 1, dash: "3 3" });
+      m.push(["muscle", 70, 30, "T"], ["muscle fibre", 260, 60, "T"], ["myofibril", 490, 80, "T"], ["sarcomere", 540, 206, "T"]);
+      t.push([260, 158, "many nuclei; sarcolemma; sarcoplasm", { size: 9, fill: C.soft }], [449, 246, "Z-line to Z-line: actin (pink), myosin (green)", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ slow and fast muscle fibres
+T.fibreTypesAL = (() => {
+  const G = { slowMito: 9, fastMito: 3 };
+  return {
+    w: 600, h: 230,
+    parts: {
+      "slow fibres": "Contract slowly for long periods; red with myoglobin; many mitochondria and capillaries; aerobic. Common in calf and back muscles.",
+      "fast fibres": "Contract quickly and powerfully but tire fast; pale; few mitochondria; much glycogen and phosphocreatine; anaerobic. Common in arm muscles.",
+      myoglobin: "A red protein that stores oxygen in slow fibres.",
+    },
+    facts: { slowMoreMito: () => G.slowMito > G.fastMito },
+    draw() {
+      let s = panelsN(2, 210); const m = [], t = []; const [x1, x2] = colX(2);
+      let sl = E(x1, 110, 60, 60, { fill: RED, op: 0.5, stroke: RED, w: 1.8 }); const r = rng(4);
+      for (let i = 0; i < G.slowMito; i++) sl += E(x1 - 40 + r() * 80, 70 + r() * 80, 8, 4, { fill: ORANGE, op: 0.8, stroke: C.ink, w: 0.6 });
+      for (const a of [0, 1.2, 2.4, 3.6, 4.8]) sl += E(x1 + 70 * Math.cos(a), 110 + 70 * Math.sin(a), 5, 5, { fill: RED, stroke: RED, w: 0 });
+      s += part("slow fibres", this.parts["slow fibres"], sl) + part("myoglobin", this.parts.myoglobin, E(x1 + 20, 130, 3, 3, { fill: "#7f1d1d", stroke: "none", w: 0 }) + E(x1 - 20, 90, 3, 3, { fill: "#7f1d1d", stroke: "none", w: 0 }));
+      let fa = E(x2, 110, 60, 60, { fill: PINKC, op: 0.35, stroke: FLESH, w: 1.8 });
+      for (let i = 0; i < G.fastMito; i++) fa += E(x2 - 30 + i * 30, 100, 8, 4, { fill: ORANGE, op: 0.8, stroke: C.ink, w: 0.6 });
+      for (const [x, y] of [[-20, 130], [10, 140], [26, 76], [-34, 80]]) fa += hexG(x2 + x, y, 5);
+      s += part("fast fibres", this.parts["fast fibres"], fa);
+      m.push(["slow fibres", x1, 30, "T"], ["fast fibres", x2, 30, "T"], ["myoglobin", x1 - 70, 44, "T"]);
+      t.push([x1, 196, "aerobic; many mitochondria and capillaries", { size: 9, fill: C.soft }], [x2, 196, "anaerobic; glycogen stores (hexagons)", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the actinomyosin cross-bridge cycle
+T.crossBridgeAL = (() => {
+  const G = { steps: 4 };
+  return {
+    w: 600, h: 250,
+    parts: {
+      tropomyosin: "A protein strand that covers the myosin-binding sites on actin in relaxed muscle.",
+      "calcium ions": "Released from the sarcoplasmic reticulum; they move tropomyosin off the binding sites.",
+      "myosin head": "Binds to actin, forming an actinomyosin cross-bridge, then pivots in the power stroke.",
+      ATP: "Binds to the myosin head so it detaches; hydrolysis of ATP by ATPase re-cocks the head.",
+    },
+    facts: { four: () => G.steps === 4 },
+    draw() {
+      let s = panelsN(4, 230); const m = [], t = []; const X = colX(4);
+      X.forEach((x, i) => {
+        let ac = ""; for (let k = -3; k <= 3; k++) ac += E(x + k * 17, 80, 8, 8, { fill: FLESH, op: 0.35, stroke: FLESH, w: 1 });
+        s += ac + E(x - 17, 80, 3, 3, { fill: GREEN, stroke: "none", w: 0 });
+        const tm = P(`M${x - 66} ${i === 0 ? 80 : 68} L${x + 66} ${i === 0 ? 80 : 68}`, { stroke: BLUE, w: 3 });
+        s += i === 0 ? part("tropomyosin", this.parts.tropomyosin, tm) : tm;
+        s += R(x - 66, 160, 132, 16, { fill: GREEN, op: 0.45, stroke: GREEN, w: 1.2 }, 6);
+        const ang = [0, 0, 1, 0][i], head = i === 3 ? P(`M${x - 10} 160 L${x - 30} 120`, { stroke: GREEN, w: 4 }) + E(x - 32, 116, 9, 7, { fill: GREEN, op: 0.7, stroke: C.ink, w: 1 }) : P(`M${x - 10} 160 L${x - 17 + ang * 20} 96`, { stroke: GREEN, w: 4 }) + E(x - 17 + ang * 20, 92, 9, 7, { fill: GREEN, op: 0.7, stroke: C.ink, w: 1 });
+        s += i === 1 ? part("myosin head", this.parts["myosin head"], head) : head;
+        if (i === 1) s += part("calcium ions", this.parts["calcium ions"], ionG(x + 40, 52, "Ca²⁺", PURPLE, t));
+        if (i === 2) s += AR(x - 40, 72, x - 6, 72, RED, 1.6);
+        if (i === 3) s += part("ATP", this.parts.ATP, R(x - 20, 128, 34, 16, { fill: YELLOW, op: 0.6, stroke: YELLOW, w: 1 }, 6));
+      });
+      t.push([X[3] - 3, 140, "ATP", { size: 8.5, weight: 700 }]);
+      [["1 relaxed", "tropomyosin blocks"], ["2 Ca²⁺ arrives", "head binds actin"], ["3 power stroke", "actin pulled; ADP + Pi off"], ["4 ATP binds", "head detaches, re-cocks"]].forEach(([a, b], i) => t.push([X[i], 206, a, { size: 9.5, weight: 700 }], [X[i], 222, b, { size: 9, fill: C.soft }]));
+      m.push(["tropomyosin", X[0], 40, "T"], ["calcium ions", X[1] - 30, 40, "T"], ["myosin head", X[2] + 30, 40, "T"], ["ATP", X[3], 40, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ from impulse to calcium release
+T.sarcoplasmicAL = (() => {
+  const G = { caFrom: "sarcoplasmic reticulum" };
+  return {
+    w: 600, h: 220,
+    parts: {
+      "T-tubules": "Infoldings of the sarcolemma that carry the depolarisation deep into the fibre.",
+      "sarcoplasmic reticulum": "Stores calcium ions; when depolarised it releases Ca²⁺ into the sarcoplasm round the myofibrils.",
+      myofibrils: "The calcium ions start the cross-bridge cycle in the myofibrils.",
+    },
+    facts: { store: () => G.caFrom === "sarcoplasmic reticulum" },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(20, 40, 560, 160, { fill: RED, op: 0.06, stroke: RED, w: 1.6 }, 16);
+      let my = ""; for (const y of [76, 136]) { my += R(40, y - 16, 520, 32, { fill: RED, op: 0.2, stroke: RED, w: 1 }, 10); for (let x = 60; x < 560; x += 60) my += R(x, y - 16, 26, 32, { fill: RED, op: 0.35, stroke: "none", w: 0 }); }
+      s += part("myofibrils", this.parts.myofibrils, my);
+      let tt = ""; for (const x of [150, 330, 510]) tt += P(`M${x} 40 L${x} 196`, { stroke: NERVE, w: 3 });
+      s += part("T-tubules", this.parts["T-tubules"], tt);
+      let sr = ""; for (const x of [150, 330, 510]) for (const d of [-1, 1]) sr += R(x + d * 6 - (d < 0 ? 40 : 0), 98, 40, 16, { fill: BLUE, op: 0.3, stroke: BLUE, w: 1.2 }, 8);
+      s += part("sarcoplasmic reticulum", this.parts["sarcoplasmic reticulum"], sr);
+      for (const [x, y] of [[120, 92], [182, 92], [300, 120], [362, 120], [470, 92], [548, 120]]) s += ionG(x, y, "Ca²⁺", PURPLE, t, 5);
+      s += AR(150, 14, 150, 40, NERVE, 1.6);
+      m.push(["T-tubules", 150, 210, "T"], ["sarcoplasmic reticulum", 330, 210, "T"], ["myofibrils", 470, 30, "T"]);
+      t.push([170, 18, "depolarisation spreads", { size: 9, fill: C.soft, anchor: "start" }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ phosphocreatine and ATP during a sprint
+T.phosphocreatineAL = (() => {
+  const G = { pcrSeconds: 10, atpSeconds: 2 };
+  return {
+    w: 600, h: 220,
+    parts: {
+      phosphocreatine: "Stored in muscle; donates its phosphate to ADP, regenerating ATP very fast without oxygen.",
+      ATP: "The only direct energy source for contraction; muscles hold only a few seconds' worth.",
+      "anaerobic respiration": "Takes over as phosphocreatine runs out, making lactate.",
+    },
+    facts: { pcrLonger: () => G.pcrSeconds > G.atpSeconds },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("phosphocreatine", this.parts.phosphocreatine, R(40, 50, 90, 30, { fill: PURPLE, op: 0.35, stroke: PURPLE, w: 1.4 }, 8));
+      t.push([85, 70, "PCr", { size: 11, weight: 700 }], [158, 70, "+ ADP →", { size: 11 }], [300, 70, "+ creatine", { size: 11 }]);
+      s += part("ATP", this.parts.ATP, R(200, 50, 60, 30, { fill: YELLOW, op: 0.6, stroke: YELLOW, w: 1.4 }, 8));
+      t.push([230, 70, "ATP", { size: 11, weight: 700 }]);
+      // timeline
+      const x0 = 40, Wd = 520, tx = (sec) => x0 + (sec / 60) * Wd;
+      s += P(`M${x0} 170 L${x0 + Wd} 170`, { stroke: C.ink, w: 1.4 });
+      s += R(tx(0), 130, tx(G.atpSeconds) - tx(0), 30, { fill: YELLOW, op: 0.7, stroke: "none", w: 0 }) + R(tx(G.atpSeconds), 130, tx(G.pcrSeconds) - tx(G.atpSeconds), 30, { fill: PURPLE, op: 0.4, stroke: "none", w: 0 });
+      s += part("anaerobic respiration", this.parts["anaerobic respiration"], R(tx(G.pcrSeconds), 130, tx(60) - tx(G.pcrSeconds), 30, { fill: RED, op: 0.2, stroke: "none", w: 0 }));
+      for (const sec of [0, 10, 20, 30, 40, 50, 60]) t.push([tx(sec), 186, String(sec), { size: 9 }]);
+      t.push([x0 + Wd, 204, "time from the start of a sprint / s", { size: 9, fill: C.soft, anchor: "end" }], [tx(6), 120, "stored ATP, then PCr", { size: 9, fill: C.soft }]);
+      m.push(["anaerobic respiration", tx(35), 148, "T"], ["phosphocreatine", 85, 36, "T"], ["ATP", 230, 36, "T"]);
+      t.push([480, 70, "no oxygen needed", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ enzymes, temperature and pH
+T.enzymeLimitsAL = (() => {
+  const G = { optT: 37, optPH: 7.4 };
+  return {
+    w: 600, h: 220,
+    parts: {
+      "core temperature": "Kept near 37 °C: too cold and enzyme reactions slow; too hot and enzymes denature.",
+      "blood pH": "Kept near 7.4: a change alters the charges on amino acids, so active sites change shape.",
+    },
+    facts: { optima: () => G.optT === 37 && G.optPH === 7.4 },
+    draw() {
+      let s = panelsN(2, 200); const m = [], t = []; const [x1, x2] = colX(2);
+      const ax = (x) => axesG(x - 120, 180, 240, 130);
+      s += ax(x1) + ax(x2);
+      s += part("core temperature", this.parts["core temperature"], smoothG([[x1 - 120, 176], [x1 + 30, 60], [x1 + 66, 178]], RED) + P(`M${x1 + 30} 56 L${x1 + 30} 180`, { stroke: C.soft, w: 1, dash: "3 3" }));
+      s += part("blood pH", this.parts["blood pH"], smoothG([[x2 - 100, 178], [x2, 60], [x2 + 100, 178]], BLUE) + P(`M${x2} 56 L${x2} 180`, { stroke: C.soft, w: 1, dash: "3 3" }));
+      t.push([x1 + 30, 194, "37 °C", { size: 9.5, weight: 700 }], [x2, 194, "pH 7.4", { size: 9.5, weight: 700 }], [x1 - 116, 46, "enzyme activity", { size: 9, fill: C.soft, anchor: "start" }], [x2 - 116, 46, "enzyme activity", { size: 9, fill: C.soft, anchor: "start" }]);
+      m.push(["core temperature", x1, 30, "T"], ["blood pH", x2, 30, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ separate mechanisms for each direction
+T.separateMechanismsAL = (() => {
+  const G = { mechanisms: 2 };
+  return {
+    w: 600, h: 230,
+    parts: {
+      "warming mechanisms": "If core temperature falls: shivering, vasoconstriction of skin arterioles, hair erection.",
+      "cooling mechanisms": "If core temperature rises: sweating, vasodilation of skin arterioles, hairs lie flat.",
+      "set point": "Each mechanism switches off as temperature returns to about 37 °C, so neither overshoots.",
+    },
+    facts: { two: () => G.mechanisms === 2 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("set point", this.parts["set point"], R(250, 90, 100, 40, { fill: GREEN, op: 0.2, stroke: GREEN, w: 1.6 }, 10));
+      t.push([300, 115, "37 °C", { size: 12, weight: 700 }]);
+      let wm = personG(110, 140, { s: 1.6, fill: "#bfdbfe" }); for (const dx of [-26, 26]) wm += P(`M${110 + dx} 110 l-4 6 l4 6 l-4 6`, { stroke: BLUE, w: 1.4 });
+      s += part("warming mechanisms", this.parts["warming mechanisms"], wm) + AR(160, 110, 244, 110, BLUE, 2);
+      let cm = personG(490, 140, { s: 1.6, fill: "#fecaca" }); for (const [dx, dy] of [[-14, -40], [12, -30], [-6, -18]]) cm += P(`M${490 + dx} ${140 + dy} q-3 6 0 8 q3 -2 0 -8`, { fill: BLUE, op: 0.6, stroke: BLUE, w: 0.8 });
+      s += part("cooling mechanisms", this.parts["cooling mechanisms"], cm) + AR(440, 110, 356, 110, RED, 2);
+      m.push(["warming mechanisms", 110, 196, "T"], ["cooling mechanisms", 490, 196, "T"], ["set point", 300, 70, "T"]);
+      t.push([110, 212, "shiver, vasoconstrict", { size: 9, fill: C.soft }], [490, 212, "sweat, vasodilate", { size: 9, fill: C.soft }], [200, 98, "too cold", { size: 9, fill: BLUE }], [400, 98, "too hot", { size: 9, fill: RED }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ positive feedback in childbirth
+T.positiveFeedbackAL = (() => {
+  const G = { amplifies: true };
+  return {
+    w: 600, h: 230,
+    parts: {
+      "positive feedback": "A change causes more of the same change, so the effect grows until an outside event stops it.",
+      oxytocin: "A hormone from the posterior pituitary that makes the uterus contract more strongly.",
+      cervix: "Stretch receptors in the cervix detect the baby's head pressing on it.",
+    },
+    facts: { amplify: () => G.amplifies },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += P("M120 40 Q40 60 50 130 Q60 200 150 206 Q230 200 230 130 Q232 60 160 40 Z", { fill: PINKC, op: 0.35, stroke: FLESH, w: 2 });
+      s += E(140, 160, 34, 30, { fill: SKIN, stroke: C.ink, w: 1.2 }) + E(140, 100, 46, 36, { fill: SKIN, op: 0.6, stroke: C.ink, w: 1 });
+      s += part("cervix", this.parts.cervix, P("M110 204 Q140 216 170 204", { stroke: FLESH, w: 5 }));
+      // loop on the right
+      const box = (x, y, txt) => { t.push([x, y + 4, txt, { size: 9.5 }]); return R(x - 64, y - 14, 128, 28, { fill: C.panel, stroke: C.soft, w: 1 }, 8); };
+      s += box(400, 40, "head presses on cervix") + box(528, 116, "more oxytocin") + box(400, 192, "stronger contractions") + box(272, 116, "head pushes harder");
+      s += AR(466, 52, 520, 100, C.soft, 1.6) + AR(520, 132, 466, 180, C.soft, 1.6) + AR(334, 180, 280, 132, C.soft, 1.6) + AR(280, 100, 334, 52, C.soft, 1.6);
+      s += part("oxytocin", this.parts.oxytocin, E(560, 150, 4, 4, { fill: PURPLE, stroke: "none", w: 0 }) + E(570, 156, 4, 4, { fill: PURPLE, stroke: "none", w: 0 }));
+      s += part("positive feedback", this.parts["positive feedback"], E(400, 116, 30, 30, { fill: "none", stroke: RED, w: 2, dash: "4 3" }));
+      m.push(["cervix", 140, 226, "T"], ["oxytocin", 560, 172, "T"], ["positive feedback", 400, 120, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ what changes blood glucose
+T.glucoseFactorsAL = (() => {
+  const G = { mealRaises: true, exerciseLowers: true };
+  return {
+    w: 600, h: 230,
+    parts: {
+      "carbohydrate meal": "Digested to glucose, which is absorbed into the blood: concentration rises.",
+      exercise: "Muscles respire more glucose: concentration falls.",
+      "normal range": "Kept at about 4–6 mmol dm⁻³ by insulin and glucagon.",
+    },
+    facts: { both: () => G.mealRaises && G.exerciseLowers },
+    draw() {
+      let s = ""; const m = [], t = []; const x0 = 60, y0 = 190;
+      s += axesG(x0, y0, 500, 170);
+      s += part("normal range", this.parts["normal range"], R(x0 + 2, 100, 496, 40, { fill: GREEN, op: 0.12, stroke: "none", w: 0 }));
+      s += smoothG([[x0, 120], [x0 + 60, 120], [x0 + 120, 56], [x0 + 200, 112], [x0 + 260, 120], [x0 + 330, 160], [x0 + 400, 124], [x0 + 500, 120]], PURPLE);
+      s += part("carbohydrate meal", this.parts["carbohydrate meal"], E(x0 + 80, 40, 18, 8, { fill: WHITE, stroke: C.ink, w: 1.2 }) + E(x0 + 76, 36, 5, 3, { fill: YELLOW, stroke: "none", w: 0 }) + E(x0 + 86, 38, 5, 3, { fill: GREEN, stroke: "none", w: 0 }));
+      s += part("exercise", this.parts.exercise, personG(x0 + 330, 166, { s: 0.8 }) + P(`M${x0 + 318} 178 l-8 8 M${x0 + 342} 178 l8 8`, { stroke: C.ink, w: 1.4 }));
+      m.push(["carbohydrate meal", x0 + 150, 30, "T"], ["exercise", x0 + 330, 106 - 30, "T"], ["normal range", x0 + 460, 94, "T"]);
+      t.push([x0 + 6, 22, "blood glucose / mmol dm⁻³", { size: 9.5, fill: C.soft, anchor: "start" }], [x0 + 500, 210, "time →", { size: 9.5, fill: C.soft, anchor: "end" }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ liver: glycogenesis, glycogenolysis, gluconeogenesis
+T.liverGlucoseAL = (() => {
+  const G = { processes: 3 };
+  return {
+    w: 600, h: 240,
+    parts: {
+      glycogenesis: "Converting glucose to glycogen for storage; stimulated by insulin.",
+      glycogenolysis: "Hydrolysing glycogen back to glucose; stimulated by glucagon and adrenaline.",
+      gluconeogenesis: "Making new glucose from non-carbohydrates such as glycerol and amino acids; stimulated by glucagon.",
+    },
+    facts: { three: () => G.processes === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += P("M60 60 Q300 10 540 60 Q560 160 420 210 Q300 230 160 200 Q40 160 60 60 Z", { fill: "#b45309", op: 0.15, stroke: "#b45309", w: 2 });
+      t.push([300, 34, "a liver cell", { size: 10, fill: C.soft }]);
+      // glucose singles
+      s += hexG(130, 120, 9) + hexG(110, 140, 9) + hexG(150, 146, 9); t.push([130, 172, "glucose", { size: 9.5, weight: 700 }]);
+      // glycogen branched chain
+      let gly = ""; for (let i = 0; i < 6; i++) gly += hexG(390 + i * 14, 100, 7); for (let i = 0; i < 4; i++) gly += hexG(418 + i * 14, 124, 7); for (let i = 0; i < 3; i++) gly += hexG(432 + i * 14, 148, 7);
+      s += gly; t.push([440, 176, "glycogen", { size: 9.5, weight: 700 }]);
+      s += part("glycogenesis", this.parts.glycogenesis, AR(170, 104, 370, 96, BLUE, 2));
+      s += part("glycogenolysis", this.parts.glycogenolysis, AR(370, 128, 172, 136, RED, 2));
+      s += part("gluconeogenesis", this.parts.gluconeogenesis, AR(270, 196, 160, 160, ORANGE, 2));
+      t.push([300, 212, "glycerol, amino acids", { size: 9.5, fill: C.soft }]);
+      m.push(["glycogenesis", 270, 86, "T"], ["glycogenolysis", 270, 150, "T"], ["gluconeogenesis", 330, 190, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ how insulin acts on a target cell
+T.insulinActionAL = (() => {
+  const G = { channelsAdded: true };
+  return {
+    w: 600, h: 250,
+    parts: {
+      insulin: "Released from beta cells of the islets of Langerhans when blood glucose rises.",
+      "insulin receptor": "A receptor on the cell-surface membrane of liver and muscle cells that insulin binds to.",
+      "glucose channel proteins": "Stored in vesicles; insulin binding causes them to be added to the membrane, so more glucose enters by facilitated diffusion.",
+      glycogen: "Insulin also activates enzymes that convert glucose to glycogen.",
+    },
+    facts: { moreChannels: () => G.channelsAdded },
+    draw() {
+      let s = ""; const m = [], t = []; const y = 80;
+      s += memH(20, y, 560) + R(20, 90, 560, 150, { fill: FLESH, op: 0.05, stroke: "none", w: 0 });
+      s += part("insulin", this.parts.insulin, E(100, 50, 8, 8, { fill: BLUE, op: 0.6, stroke: C.ink, w: 1 }));
+      s += part("insulin receptor", this.parts["insulin receptor"], P(`M92 ${y - 4} L92 ${y - 18} L98 ${y - 12} L102 ${y - 12} L108 ${y - 18} L108 ${y - 4}`, { fill: PURPLE, op: 0.6, stroke: C.ink, w: 1 }) + R(92, y - 6, 16, 30, { fill: PURPLE, op: 0.4, stroke: C.ink, w: 1 }, 3));
+      let ch = chanG(260, y - 14, y + 14, GREEN, true) + chanG(340, y - 14, y + 14, GREEN, true);
+      for (const [x, yy] of [[230, 170], [290, 190], [360, 160]]) ch += E(x, yy, 16, 16, { fill: WHITE, stroke: C.ink, w: 1.2 }) + chanG(x, yy - 8, yy + 8, GREEN, true, 4);
+      s += part("glucose channel proteins", this.parts["glucose channel proteins"], ch) + AR(250, 150, 258, 102, C.soft, 1.4) + AR(350, 140, 342, 102, C.soft, 1.4);
+      for (const x of [244, 276, 324, 356]) s += hexG(x, 40, 6);
+      s += AR(260, 40, 260, 112, YELLOW, 1.6) + AR(340, 40, 340, 112, YELLOW, 1.6);
+      let gl = ""; for (let i = 0; i < 5; i++) gl += hexG(460 + i * 12, 170, 6); for (let i = 0; i < 3; i++) gl += hexG(472 + i * 12, 190, 6);
+      s += part("glycogen", this.parts.glycogen, gl) + AR(372, 130, 448, 164, C.soft, 1.4);
+      m.push(["insulin", 100, 26, "T"], ["insulin receptor", 100, 126, "T"], ["glucose channel proteins", 300, 230, "T"], ["glycogen", 490, 214, "T"]);
+      t.push([300, 22, "glucose", { size: 9.5, weight: 700 }], [410, 140, "enzymes activated", { size: 9, fill: C.soft }], [100, 156, "liver or muscle cell", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the second messenger model
+T.secondMessengerAL = (() => {
+  const G = { order: ["hormone", "receptor", "adenylate cyclase", "cAMP", "protein kinase", "glycogen to glucose"] };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "adrenaline or glucagon": "The first messenger: binds to a specific receptor on the outside of the liver cell; it never enters.",
+      "adenylate cyclase": "An enzyme activated when the hormone binds; it converts ATP into cyclic AMP.",
+      "cyclic AMP": "The second messenger (cAMP) inside the cell; it activates protein kinase.",
+      "protein kinase": "Activates, by phosphorylation, the enzymes that hydrolyse glycogen to glucose.",
+    },
+    facts: { cascade: () => G.order.indexOf("cAMP") < G.order.indexOf("protein kinase") },
+    draw() {
+      let s = ""; const m = [], t = []; const y = 70;
+      s += memH(20, y, 560);
+      s += part("adrenaline or glucagon", this.parts["adrenaline or glucagon"], tri(110, 30, 9, RED));
+      s += R(100, y - 12, 20, 34, { fill: PURPLE, op: 0.45, stroke: C.ink, w: 1 }, 4) + AR(110, 40, 110, 56, C.soft, 1.2);
+      s += part("adenylate cyclase", this.parts["adenylate cyclase"], R(170, y - 10, 46, 30, { fill: GREEN, op: 0.45, stroke: C.ink, w: 1 }, 8)) + AR(124, y + 14, 166, y + 14, C.soft, 1.4);
+      t.push([170, 136, "ATP", { size: 10, weight: 700 }]); s += AR(186, 140, 236, 160, C.soft, 1.4);
+      s += part("cyclic AMP", this.parts["cyclic AMP"], E(260, 166, 20, 12, { fill: YELLOW, op: 0.6, stroke: C.ink, w: 1 }));
+      t.push([260, 170, "cAMP", { size: 9.5, weight: 700 }]); s += AR(282, 166, 330, 166, C.soft, 1.4);
+      s += part("protein kinase", this.parts["protein kinase"], R(336, 150, 60, 32, { fill: ORANGE, op: 0.45, stroke: C.ink, w: 1 }, 8)) + AR(400, 166, 440, 166, C.soft, 1.4);
+      let gly = ""; for (let i = 0; i < 4; i++) gly += hexG(456 + i * 12, 150, 6); s += gly + AR(470, 164, 470, 196, C.soft, 1.4) + hexG(460, 210, 6) + hexG(480, 210, 6);
+      t.push([520, 154, "glycogen", { size: 9, fill: C.soft, anchor: "start" }], [500, 214, "glucose", { size: 9, fill: C.soft, anchor: "start" }]);
+      m.push(["adrenaline or glucagon", 210, 30, "T"], ["adenylate cyclase", 193, 110, "T"], ["cyclic AMP", 260, 196, "T"], ["protein kinase", 366, 200, "T"]);
+      t.push([300, 236, "hormone → receptor → adenylate cyclase → cAMP → protein kinase → glycogenolysis", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ type I and type II diabetes
+T.diabetesTypesAL = (() => {
+  const G = { typeIInsulin: 0, typeIIInsulin: 1 };
+  return {
+    w: 600, h: 230,
+    parts: {
+      "type I diabetes": "The immune system destroys the beta cells in the islets, so little or no insulin is made; treated with insulin injections.",
+      "type II diabetes": "Insulin is still made, but target cells respond less to it (often linked to obesity); controlled by diet, exercise and sometimes drugs or insulin.",
+      "beta cells": "Cells in the islets of Langerhans that secrete insulin.",
+    },
+    facts: { differ: () => G.typeIInsulin < G.typeIIInsulin },
+    draw() {
+      let s = panelsN(2, 210); const m = [], t = []; const [x1, x2] = colX(2);
+      let i1 = E(x1, 110, 56, 50, { fill: PINKC, op: 0.3, stroke: FLESH, w: 1.6 });
+      for (const [dx, dy] of [[-20, -16], [10, -20], [24, 8], [-6, 16], [-28, 10]]) i1 += E(x1 + dx, 110 + dy, 9, 9, { fill: C.soft, op: 0.3, stroke: C.soft, w: 1, dash: "2 2" }) + P(`M${x1 + dx - 5} ${110 + dy - 5} l10 10 M${x1 + dx + 5} ${110 + dy - 5} l-10 10`, { stroke: RED, w: 1.2 });
+      i1 += abY(x1 + 64, 70, 0.9, -30, BLUE) + abY(x1 + 70, 140, 0.9, -120, BLUE);
+      s += part("type I diabetes", this.parts["type I diabetes"], i1);
+      let i2 = E(x2 - 50, 110, 50, 46, { fill: PINKC, op: 0.3, stroke: FLESH, w: 1.6 }); let bc = "";
+      for (const [dx, dy] of [[-20, -16], [10, -20], [16, 10], [-6, 16], [-28, 10]]) bc += E(x2 - 50 + dx, 110 + dy, 9, 9, { fill: BLUE, op: 0.4, stroke: BLUE, w: 1 });
+      i2 += AR(x2 + 4, 110, x2 + 40, 110, C.soft, 1.4) + E(x2 + 46, 104, 4, 4, { fill: BLUE, stroke: "none", w: 0 }) + E(x2 + 80, 110, 30, 30, { fill: FLESH, op: 0.1, stroke: FLESH, w: 1.4 }) + P(`M${x2 + 56} 96 l-6 -4 M${x2 + 56} 124 l-6 4`, { stroke: PURPLE, w: 2 });
+      s += part("type II diabetes", this.parts["type II diabetes"], i2) + part("beta cells", this.parts["beta cells"], bc);
+      m.push(["type I diabetes", x1, 30, "T"], ["type II diabetes", x2, 30, "T"], ["beta cells", x2 - 50, 176, "T"]);
+      t.push([x1, 196, "beta cells destroyed: no insulin", { size: 9, fill: C.soft }], [x2, 196, "insulin made; target cells respond less", { size: 9, fill: C.soft }], [x2 + 80, 150, "target cell", { size: 8.5, fill: C.soft }], [x1, 176, "antibodies attack the islet", { size: 8.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ RP11: glucose dilution series and colorimeter
+T.glucoseColorimeterAL = (() => {
+  const G = { conc: [0, 2, 4, 6, 8, 10], abs: [0.02, 0.18, 0.36, 0.52, 0.68, 0.84], unknown: 0.44 };
+  return {
+    w: 600, h: 260,
+    parts: {
+      "dilution series": "Glucose solutions of known concentration, made by diluting a stock solution with distilled water.",
+      "Benedict's reagent": "Added to each tube and heated; more glucose gives more brick-red precipitate, so less blue remains.",
+      colorimeter: "Measures how much light of one colour passes through each filtered or centrifuged sample.",
+      "calibration curve": "A graph of the readings against known concentration; read off the unknown 'urine' sample's concentration.",
+    },
+    facts: { rising: () => G.abs.every((v, i, a) => !i || v > a[i - 1]) },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const cols = ["#3b82f6", "#22c55e", "#84cc16", "#eab308", "#f97316", "#b91c1c"];
+      let ds = ""; G.conc.forEach((c, i) => { const x = 36 + i * 34; ds += P(`M${x - 10} 40 L${x - 10} 110 Q${x - 10} 120 ${x} 120 Q${x + 10} 120 ${x + 10} 110 L${x + 10} 40`, { stroke: C.ink, w: 1.2 }) + R(x - 9, 70, 18, 46, { fill: cols[i], op: 0.55, stroke: "none", w: 0 }, 4); t.push([x, 136, String(c), { size: 9 }]); });
+      s += part("dilution series", this.parts["dilution series"], ds) + part("Benedict's reagent", this.parts["Benedict's reagent"], R(26, 64, 190, 4, { fill: BLUE, op: 0.6, stroke: "none", w: 0 }));
+      t.push([121, 150, "glucose / mmol dm⁻³", { size: 9, fill: C.soft }]);
+      s += part("colorimeter", this.parts.colorimeter, R(60, 172, 120, 56, { fill: "#e7e5e4", stroke: C.ink, w: 1.4 }, 8) + R(76, 186, 50, 22, { fill: "#bbf7d0", stroke: C.ink, w: 1 }, 3) + R(140, 182, 14, 36, { fill: WHITE, stroke: C.ink, w: 1 }, 3));
+      t.push([101, 201, "0.44", { size: 10, weight: 700 }]);
+      // calibration curve
+      const x0 = 280, y0 = 220, W = 290, H = 180, X = (c) => x0 + (c / 10) * W, Y = (a) => y0 - (a / 0.9) * H;
+      s += axesG(x0, y0, W, H);
+      let cc = lineG([[X(0), Y(0.02)], [X(10), Y(0.84)]], PURPLE); G.conc.forEach((c, i) => { cc += E(X(c), Y(G.abs[i]), 3.5, 3.5, { fill: PURPLE, stroke: PURPLE, w: 0 }); });
+      s += part("calibration curve", this.parts["calibration curve"], cc);
+      const cu = 5.1; s += P(`M${x0} ${Y(G.unknown)} L${X(cu)} ${Y(G.unknown)} L${X(cu)} ${y0}`, { stroke: RED, w: 1.4, dash: "4 3" });
+      for (const c of [0, 2, 4, 6, 8, 10]) t.push([X(c), y0 + 14, String(c), { size: 9 }]);
+      t.push([X(cu) + 4, y0 - 8, "≈ 5.1", { size: 9, fill: RED, anchor: "start", weight: 700 }], [x0 + W, y0 + 30, "glucose / mmol dm⁻³", { size: 9, fill: C.soft, anchor: "end" }], [x0 + 4, 30, "colorimeter reading", { size: 9, fill: C.soft, anchor: "start" }], [x0 + 12, Y(G.unknown) - 6, "unknown", { size: 9, fill: RED, anchor: "start" }]);
+      m.push(["dilution series", 121, 22, "T"], ["Benedict's reagent", 230, 60, "T"], ["colorimeter", 210, 220, "T"], ["calibration curve", 470, 50, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the nephron
+T.nephronAL = (() => {
+  const G = { order: ["Bowman's capsule", "proximal convoluted tubule", "loop of Henle", "distal convoluted tubule", "collecting duct"] };
+  return {
+    w: 600, h: 320,
+    parts: {
+      glomerulus: "A knot of capillaries; high hydrostatic pressure forces small molecules out into the capsule.",
+      "Bowman's capsule": "Cup round the glomerulus that collects the glomerular filtrate.",
+      "proximal convoluted tubule": "Reabsorbs all the glucose and most of the water and ions; its cells have microvilli and many mitochondria.",
+      "loop of Henle": "Dips into the medulla; maintains a gradient of sodium ions there.",
+      "distal convoluted tubule": "Reabsorbs more water, with permeability controlled by ADH.",
+      "collecting duct": "Passes through the salty medulla; reabsorbs water, controlled by ADH, before urine leaves.",
+      "afferent arteriole": "Brings blood to the glomerulus; wider than the efferent arteriole, raising the pressure.",
+    },
+    facts: { order: () => G.order.indexOf("loop of Henle") === 2 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(10, 10, 580, 120, { fill: "#fef3c7", op: 0.4, stroke: "none", w: 0 }) + R(10, 130, 580, 180, { fill: "#fde68a", op: 0.4, stroke: "none", w: 0 });
+      t.push([24, 28, "cortex", { size: 9.5, fill: C.soft, anchor: "start" }], [24, 300, "medulla", { size: 9.5, fill: C.soft, anchor: "start" }]);
+      const tube = (d, col = NERVE) => P(d, { stroke: C.ink, w: 9 }) + P(d, { stroke: col, w: 6 });
+      s += part("Bowman's capsule", this.parts["Bowman's capsule"], P("M96 46 A30 30 0 1 0 96 106", { stroke: C.ink, w: 3 }) + P("M96 46 A26 26 0 1 0 96 106", { fill: "#fde68a", op: 0.4, stroke: "none", w: 0 }));
+      let gl = ""; for (const [dx, dy] of [[-4, -8], [6, 4], [-8, 8], [4, -14], [-14, -2]]) gl += E(86 + dx, 76 + dy, 7, 6, { fill: RED, op: 0.5, stroke: RED, w: 1 });
+      s += part("glomerulus", this.parts.glomerulus, gl);
+      s += part("afferent arteriole", this.parts["afferent arteriole"], P("M30 30 L78 66", { stroke: RED, w: 7 })) + P("M30 120 L78 88", { stroke: RED, w: 4 });
+      s += part("proximal convoluted tubule", this.parts["proximal convoluted tubule"], tube("M100 50 Q140 20 170 50 Q200 80 230 50 Q260 20 280 60 L280 120"));
+      s += part("loop of Henle", this.parts["loop of Henle"], tube("M280 120 L280 270 Q300 296 320 270 L320 110"));
+      s += part("distal convoluted tubule", this.parts["distal convoluted tubule"], tube("M320 110 Q350 60 390 80 Q430 100 450 60 L490 60"));
+      s += part("collecting duct", this.parts["collecting duct"], tube("M490 20 L490 300", "#d6d3d1"));
+      t.push([46, 140, "efferent", { size: 8.5, fill: C.soft }]);
+      m.push(["glomerulus", 86, 76, "L"], ["Bowman's capsule", 70, 100, "L"], ["afferent arteriole", 40, 36, "L"], ["proximal convoluted tubule", 190, 20, "T"], ["loop of Henle", 300, 300, "T"], ["distal convoluted tubule", 400, 120, "T"], ["collecting duct", 490, 200, "R"]);
+      t.push([546, 290, "urine to ureter", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ ultrafiltration in the glomerulus
+T.ultrafiltrationAL = (() => {
+  const G = { filtered: ["water", "glucose", "urea", "ions"], kept: ["blood cells", "proteins"] };
+  return {
+    w: 600, h: 230,
+    parts: {
+      "capillary endothelium": "The glomerular capillary wall, with pores between its cells.",
+      "basement membrane": "A mesh of collagen and glycoproteins: the actual filter, stopping proteins and cells.",
+      podocytes: "Cells of the capsule wall with foot-like processes, leaving slits that the filtrate passes through.",
+      "glomerular filtrate": "Water, glucose, amino acids, urea and ions: small molecules forced out by high hydrostatic pressure.",
+    },
+    facts: { selective: () => G.kept.includes("proteins") },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(20, 20, 560, 70, { fill: RED, op: 0.08, stroke: "none", w: 0 });
+      s += rbc(80, 50, 10) + rbc(200, 56, 10) + E(320, 50, 10, 6, { fill: PURPLE, op: 0.4, stroke: PURPLE, w: 1 }) + E(450, 56, 10, 6, { fill: PURPLE, op: 0.4, stroke: PURPLE, w: 1 });
+      t.push([140, 36, "blood: high hydrostatic pressure", { size: 9, fill: C.soft }], [380, 36, "proteins stay", { size: 9, fill: C.soft }]);
+      let en = ""; for (let x = 20; x < 580; x += 60) en += R(x, 90, 50, 12, { fill: RED, op: 0.4, stroke: C.ink, w: 1 }, 4);
+      s += part("capillary endothelium", this.parts["capillary endothelium"], en);
+      s += part("basement membrane", this.parts["basement membrane"], R(20, 104, 560, 8, { fill: BLUE, op: 0.4, stroke: BLUE, w: 1 }));
+      let po = ""; for (let x = 30; x < 580; x += 30) po += R(x, 114, 18, 16, { fill: GREEN, op: 0.5, stroke: C.ink, w: 1 }, 5);
+      s += part("podocytes", this.parts.podocytes, po + R(20, 130, 560, 12, { fill: GREEN, op: 0.25, stroke: "none", w: 0 }));
+      let fl = ""; for (const [x, y] of [[100, 170], [160, 190], [240, 176], [320, 196], [400, 172], [470, 190]]) fl += E(x, y, 3, 3, { fill: BLUE, stroke: "none", w: 0 }); for (const x of [130, 290, 440]) fl += hexG(x, 190, 6);
+      for (const x of [76, 196, 356, 516]) s += AR(x, 70, x, 160, C.soft, 1.2);
+      s += part("glomerular filtrate", this.parts["glomerular filtrate"], fl);
+      m.push(["capillary endothelium", 560, 96, "R"], ["basement membrane", 560, 108, "R"], ["podocytes", 560, 122, "R"], ["glomerular filtrate", 300, 222, "T"]);
+      t.push([300, 158, "into Bowman's capsule", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the loop of Henle and the medulla gradient
+T.loopHenleAL = (() => {
+  const G = { ascendingPermeable: false, descendingPermeable: true };
+  return {
+    w: 600, h: 300,
+    parts: {
+      "ascending limb": "Actively transports Na⁺ (and Cl⁻) out into the medulla; impermeable to water.",
+      "descending limb": "Permeable to water, which leaves by osmosis into the salty medulla.",
+      "medulla": "Its water potential falls (more Na⁺) deeper down, so water can be drawn out of the collecting duct.",
+      "collecting duct": "Water leaves by osmosis down the water potential gradient, more when ADH has made it more permeable.",
+    },
+    facts: { asc: () => !G.ascendingPermeable && G.descendingPermeable },
+    draw() {
+      let s = ""; const m = [], t = [];
+      let md = ""; for (let i = 0; i < 6; i++) md += R(10, 40 + i * 40, 580, 40, { fill: YELLOW, op: 0.08 + i * 0.07, stroke: "none", w: 0 });
+      s += part("medulla", this.parts.medulla, md);
+      t.push([30, 56, "less salty", { size: 9, fill: C.soft, anchor: "start" }], [30, 270, "saltiest: lowest water potential", { size: 9, fill: C.soft, anchor: "start" }]);
+      s += part("descending limb", this.parts["descending limb"], P("M200 30 L200 250", { stroke: C.ink, w: 14 }) + P("M200 30 L200 250", { stroke: "#fef3c7", w: 10 }));
+      s += P("M200 250 Q220 286 260 250", { stroke: C.ink, w: 14 }) + P("M200 250 Q220 286 260 250", { stroke: "#fef3c7", w: 10 });
+      s += part("ascending limb", this.parts["ascending limb"], P("M260 250 L260 30", { stroke: C.ink, w: 16 }) + P("M260 250 L260 30", { stroke: "#fde68a", w: 10 }));
+      for (const y of [80, 140, 200]) { s += AR(190, y, 150, y, BLUE, 1.6); t.push([130, y + 4, "H₂O", { size: 9, fill: BLUE, weight: 700 }]); s += AR(270, y, 310, y, ORANGE, 1.6) + ionG(326, y, "Na⁺", ORANGE, t); }
+      s += part("collecting duct", this.parts["collecting duct"], P("M460 30 L460 280", { stroke: C.ink, w: 14 }) + P("M460 30 L460 280", { stroke: "#e7e5e4", w: 10 }));
+      for (const y of [100, 160, 220]) { s += AR(450, y, 410, y, BLUE, 1.6); t.push([396, y + 4, "H₂O", { size: 9, fill: BLUE, weight: 700 }]); }
+      m.push(["descending limb", 200, 20, "T"], ["ascending limb", 300, 20, "T"], ["collecting duct", 460, 20, "T"], ["medulla", 540, 150, "T"]);
+      t.push([230, 294, "permeable to water ↓   impermeable, pumps Na⁺ out ↑", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ ADH and osmoregulation
+T.adhAL = (() => {
+  const G = { lowWPmoreADH: true };
+  return {
+    w: 600, h: 268,
+    parts: {
+      osmoreceptors: "Cells in the hypothalamus that shrink when the blood's water potential falls.",
+      hypothalamus: "Makes ADH and detects the water potential of the blood.",
+      "posterior pituitary": "Stores ADH and releases it into the blood.",
+      ADH: "Antidiuretic hormone: travels in the blood to the kidney.",
+      aquaporins: "Water channel proteins; ADH causes more to be added to the membranes of the distal tubule and collecting duct, so more water is reabsorbed.",
+    },
+    facts: { lowWP: () => G.lowWPmoreADH },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += E(140, 100, 110, 80, { fill: PINKC, op: 0.3, stroke: FLESH, w: 1.6 });
+      s += part("hypothalamus", this.parts.hypothalamus, E(150, 140, 34, 18, { fill: PURPLE, op: 0.3, stroke: PURPLE, w: 1.4 }));
+      s += part("osmoreceptors", this.parts.osmoreceptors, E(140, 140, 5, 4, { fill: PURPLE, stroke: C.ink, w: 0.8 }) + E(158, 136, 5, 4, { fill: PURPLE, stroke: C.ink, w: 0.8 }));
+      s += P("M156 156 L160 180", { stroke: PURPLE, w: 4 }) + part("posterior pituitary", this.parts["posterior pituitary"], E(162, 192, 12, 10, { fill: ORANGE, op: 0.6, stroke: C.ink, w: 1.2 }));
+      s += P("M174 196 Q260 230 360 200", { stroke: RED, w: 8, so: 0.4 });
+      s += part("ADH", this.parts.ADH, [210, 250, 300].map((x, i) => E(x, 212 - i * 2, 4, 4, { fill: ORANGE, stroke: C.ink, w: 0.6 })).join(""));
+      // collecting duct wall cell
+      s += R(370, 40, 210, 200, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+      s += R(390, 60, 90, 160, { fill: FLESH, op: 0.12, stroke: FLESH, w: 1.4 }, 6);
+      t.push([435, 52, "duct wall cell", { size: 9, fill: C.soft }], [540, 52, "lumen", { size: 9, fill: C.soft }]);
+      let aq = ""; for (const y of [90, 130, 170]) aq += chanG(480, y - 8, y + 8, BLUE, true, 4);
+      for (const y of [110, 150]) aq += E(440, y, 10, 10, { fill: WHITE, stroke: C.ink, w: 1 });
+      s += part("aquaporins", this.parts.aquaporins, aq);
+      for (const y of [90, 130, 170]) s += AR(540, y, 500, y, BLUE, 1.4);
+      m.push(["hypothalamus", 150, 60, "T"], ["osmoreceptors", 60, 120, "T"], ["posterior pituitary", 60, 196, "T"], ["ADH", 260, 238, "T"], ["aquaporins", 475, 254, "T"]);
+      t.push([550, 110, "water", { size: 9, fill: BLUE }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ ECG at rest and during exercise
+T.ecgRateAL = (() => {
+  const G = { restBpm: 60, exerciseBpm: 120 };
+  return {
+    w: 600, h: 240,
+    parts: {
+      "P wave": "Electrical activity spreading over the atria from the SAN: atrial systole follows.",
+      "QRS complex": "The wave of excitation passing down the Purkyne tissue and over the ventricles: ventricular systole follows.",
+      "heart rate": "Beats per minute: 60 divided by the time for one beat in seconds.",
+    },
+    facts: { faster: () => G.exerciseBpm > G.restBpm },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const beat = (x, y, k) => `L${x} ${y} L${x + 6 * k} ${y - 8} L${x + 12 * k} ${y} L${x + 18 * k} ${y} L${x + 21 * k} ${y + 6} L${x + 25 * k} ${y - 46} L${x + 29 * k} ${y + 10} L${x + 32 * k} ${y} L${x + 44 * k} ${y} L${x + 52 * k} ${y - 12} L${x + 60 * k} ${y}`;
+      const trace = (y, per) => { let d = `M30 ${y}`; for (let x = 40; x + 70 < 580; x += per) d += beat(x, y, 1) + ` L${x + per} ${y}`; return d + ` L580 ${y}`; };
+      for (let x = 30; x <= 580; x += 22) s += P(`M${x} 30 L${x} 220`, { stroke: RED, w: 0.4, so: 0.25 });
+      s += P(trace(96, 132), { stroke: C.ink, w: 1.8 });
+      s += P(trace(190, 66), { stroke: C.ink, w: 1.8 });
+      s += part("P wave", this.parts["P wave"], E(46, 90, 8, 6, { fill: "none", stroke: BLUE, w: 1.6 }));
+      s += part("QRS complex", this.parts["QRS complex"], E(67, 78, 10, 26, { fill: "none", stroke: RED, w: 1.6 }));
+      s += part("heart rate", this.parts["heart rate"], P("M65 112 L197 112", { stroke: GREEN, w: 1.6 }) + P("M65 106 L65 118 M197 106 L197 118", { stroke: GREEN, w: 1.6 }));
+      t.push([30, 26, "at rest: one beat per second (60 beats min⁻¹)", { size: 9.5, anchor: "start", weight: 700 }], [30, 136, "during exercise: two beats per second (120 beats min⁻¹)", { size: 9.5, anchor: "start", weight: 700 }], [131, 126, "1.0 s", { size: 9, fill: GREEN }]);
+      m.push(["P wave", 46, 90, "L"], ["QRS complex", 67, 60, "L"], ["heart rate", 300, 120, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ measuring the resting potential
+T.microelectrodeAL = (() => {
+  const G = { reading: -70 };
+  return {
+    w: 600, h: 230,
+    parts: {
+      microelectrode: "A very fine glass electrode pushed into the axon to measure the potential inside.",
+      "reference electrode": "Sits in the fluid outside the axon.",
+      oscilloscope: "Displays the potential difference across the membrane against time.",
+    },
+    facts: { negative: () => G.reading < 0 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(30, 140, 300, 50, { fill: NERVE, op: 0.2, stroke: NERVE, w: 2 }, 25);
+      t.push([180, 170, "axon", { size: 10, fill: C.soft }]);
+      s += part("microelectrode", this.parts.microelectrode, P("M150 60 L176 156", { stroke: C.ink, w: 3 }) + P("M150 60 L176 156", { stroke: "#bae6fd", w: 1.5 }));
+      s += part("reference electrode", this.parts["reference electrode"], P("M250 60 L262 128", { stroke: C.ink, w: 3 }));
+      s += P("M150 60 Q150 30 380 50 M250 60 Q260 40 380 80", { stroke: C.soft, w: 1.4 });
+      s += part("oscilloscope", this.parts.oscilloscope, R(380, 30, 190, 150, { fill: "#e7e5e4", stroke: C.ink, w: 1.4 }, 10) + R(394, 44, 162, 106, { fill: "#052e16", stroke: C.ink, w: 1 }, 4));
+      s += P("M400 97 L550 97", { stroke: "#86efac", w: 0.8, dash: "3 3" }) + P("M400 128 L550 128", { stroke: "#4ade80", w: 2 });
+      t.push([374, 100, "0 mV", { size: 8.5, fill: C.soft, anchor: "end" }], [374, 131, "−70 mV", { size: 8.5, fill: C.soft, anchor: "end" }], [475, 168, "reading: −70 mV", { size: 9.5, weight: 700 }]);
+      m.push(["microelectrode", 150, 60, "L"], ["reference electrode", 230, 210, "T"], ["oscilloscope", 475, 200, "T"]);
+      t.push([100, 210, "inside negative", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
 export const ANATOMY = T;
 function anatomyDraw(spec, W, narrow) {
   const tpl = T[spec.template];

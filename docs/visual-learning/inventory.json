@@ -5,32 +5,64 @@
   "sitesServingCourses": 31,
   "courses": 34,
   "coursesWithPlan": 6,
-  "lessons": 10248,
-  "written": 10115,
+  "lessons": 10262,
+  "written": 10129,
   "assessed": 2920,
   "plannedVisual": 1484,
   "plannedDiagram": 1347,
   "plannedLab": 409,
   "excluded": 1436,
-  "notAssessed": 7195,
-  "withDiagram": 1485,
+  "notAssessed": 7209,
+  "withDiagram": 1486,
   "withLab": 870,
-  "withBoth": 306,
-  "withAny": 2049,
-  "plannedNotDelivered": 0,
-  "placements": 1832,
+  "withBoth": 305,
+  "withAny": 2051,
+  "plannedNotDelivered": 10,
+  "placements": 1879,
   "withInteractiveDiagram": 275,
   "withSimulation": 397,
   "withLabActivity": 232
  },
  "diagrams": {
-  "manifest": 1692,
-  "uniquePlaced": 1692,
-  "placements": 1832,
-  "reused": 124,
-  "byStatus": {"ai-reviewed":4,"approved":11,"validated":1677},
-  "placedByStatus": {"ai-reviewed":4,"approved":11,"validated":1677},
-  "failing": [],
+  "manifest": 1736,
+  "uniquePlaced": 1736,
+  "placements": 1879,
+  "reused": 127,
+  "byStatus": {"ai-reviewed":4,"approved":11,"failed":16,"validated":1705},
+  "placedByStatus": {"ai-reviewed":4,"approved":11,"failed":16,"validated":1705},
+  "failing": [
+   {"id":"bio-alpha-beta-glucose","course":"biology","lesson":"Monosaccharides","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-amino-acids","course":"biology","lesson":"Amino acids","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-cholesterol","course":"biology","lesson":"Steroids","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-condensation-maltose","course":"biology","lesson":"Disaccharides","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-fatty-acids","course":"biology","lesson":"Fatty acids","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-hexose-isomers","course":"biology","lesson":"Monosaccharides","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-nucleobases","course":"biology","lesson":"Nucleic acids","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-peptide-bond","course":"biology","lesson":"Peptide bonds","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-phospholipid","course":"biology","lesson":"Phospholipids","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-triglyceride-formation","course":"biology","lesson":"Triglycerides","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-cellulose-al","course":"biology","lesson":"Starch, glycogen and cellulose","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {"id":"bio-disaccharides-al","course":"biology","lesson":"Monosaccharides and disaccharides","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {
+    "id": "bio-hydrolysis-al",
+    "course": "biology",
+    "lesson": "Monomers, polymers, condensation and hydrolysis",
+    "failed": ["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]
+   },
+   {
+    "id": "bio-monomers-al",
+    "course": "biology",
+    "lesson": "Monomers, polymers, condensation and hydrolysis",
+    "failed": ["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]
+   },
+   {"id":"bio-starch-branch-al","course":"biology","lesson":"Starch, glycogen and cellulose","failed":["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]},
+   {
+    "id": "bio-sucrose-hydrolysis-al",
+    "course": "biology",
+    "lesson": "Biochemical tests for biological molecules",
+    "failed": ["chemistry renderer ran","wide layout legible in the 707px lesson column (at most 960px wide)"]
+   }
+  ],
   "unplaced": []
  },
  "problems": [
@@ -601,20 +633,20 @@
    "pages": ["scigradify/biology/index.html","scigradify/chemistry/index.html","scigradify/physics/index.html"],
    "courses": ["biology","chemistry","physics"],
    "totals": {
-    "lessons": 2295,
-    "written": 2245,
+    "lessons": 2309,
+    "written": 2259,
     "assessed": 1935,
     "plannedVisual": 953,
     "plannedDiagram": 852,
     "plannedLab": 322,
     "excluded": 982,
-    "notAssessed": 310,
-    "withDiagram": 989,
+    "notAssessed": 324,
+    "withDiagram": 990,
     "withLab": 346,
-    "withBoth": 246,
-    "withAny": 1089,
-    "plannedNotDelivered": 0,
-    "placements": 1332,
+    "withBoth": 245,
+    "withAny": 1091,
+    "plannedNotDelivered": 10,
+    "placements": 1379,
     "withInteractiveDiagram": 88,
     "withSimulation": 228,
     "withLabActivity": 43
@@ -1505,20 +1537,20 @@
    "plan": ["kit/diagrams/plans/biology.mjs"],
    "labs": 35,
    "totals": {
-    "lessons": 527,
-    "written": 527,
+    "lessons": 541,
+    "written": 541,
     "assessed": 391,
     "plannedVisual": 217,
     "plannedDiagram": 174,
     "plannedLab": 100,
     "excluded": 174,
-    "notAssessed": 136,
-    "withDiagram": 311,
+    "notAssessed": 150,
+    "withDiagram": 312,
     "withLab": 103,
-    "withBoth": 61,
-    "withAny": 353,
-    "plannedNotDelivered": 0,
-    "placements": 651,
+    "withBoth": 60,
+    "withAny": 355,
+    "plannedNotDelivered": 10,
+    "placements": 698,
     "withInteractiveDiagram": 34,
     "withSimulation": 61,
     "withLabActivity": 8
@@ -1821,11 +1853,11 @@
       "plannedLab": 12,
       "excluded": 5,
       "notAssessed": 0,
-      "withDiagram": 21,
+      "withDiagram": 11,
       "withLab": 11,
-      "withBoth": 7,
-      "withAny": 25,
-      "plannedNotDelivered": 0,
+      "withBoth": 6,
+      "withAny": 16,
+      "plannedNotDelivered": 10,
       "placements": 23,
       "withInteractiveDiagram": 6,
       "withSimulation": 5,
@@ -1841,34 +1873,76 @@
        "id": "u03-06",
        "title": "Monosaccharides",
        "written": true,
-       "diagrams": [{"id":"bio-hexose-isomers","status":"validated"},{"id":"bio-alpha-beta-glucose","status":"validated"}],
+       "diagrams": [{"id":"bio-hexose-isomers","status":"failed"},{"id":"bio-alpha-beta-glucose","status":"failed"}],
        "labs": [],
-       "plan": {"verdict":"diagram","diagrams":["bio-hexose-isomers","bio-alpha-beta-glucose"]}
+       "plan": {"verdict":"diagram","diagrams":["bio-hexose-isomers","bio-alpha-beta-glucose"],"notDelivered":["bio-hexose-isomers","bio-alpha-beta-glucose"]}
       },
       {
        "id": "u03-07",
        "title": "Disaccharides",
        "written": true,
-       "diagrams": [{"id":"bio-condensation-maltose","status":"validated"}],
+       "diagrams": [{"id":"bio-condensation-maltose","status":"failed"}],
        "labs": [],
-       "plan": {"verdict":"diagram","diagrams":["bio-condensation-maltose"]}
+       "plan": {"verdict":"diagram","diagrams":["bio-condensation-maltose"],"notDelivered":["bio-condensation-maltose"]}
       },
-      {"id":"u03-08","title":"Polysaccharides","written":true,"diagrams":[{"id":"bio-alpha-beta-glucose","status":"validated"}],"labs":[],"plan":{"verdict":"diagram","diagrams":["bio-alpha-beta-glucose"]}},
+      {
+       "id": "u03-08",
+       "title": "Polysaccharides",
+       "written": true,
+       "diagrams": [{"id":"bio-alpha-beta-glucose","status":"failed"}],
+       "labs": [],
+       "plan": {"verdict":"diagram","diagrams":["bio-alpha-beta-glucose"],"notDelivered":["bio-alpha-beta-glucose"]}
+      },
       {"id":"u03-09","title":"Lipids","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"none","reason":"an overview of the lipid classes: each is drawn in its own lesson"}},
-      {"id":"u03-10","title":"Fatty acids","written":true,"diagrams":[{"id":"bio-fatty-acids","status":"validated"}],"labs":[],"plan":{"verdict":"diagram","diagrams":["bio-fatty-acids"]}},
+      {
+       "id": "u03-10",
+       "title": "Fatty acids",
+       "written": true,
+       "diagrams": [{"id":"bio-fatty-acids","status":"failed"}],
+       "labs": [],
+       "plan": {"verdict":"diagram","diagrams":["bio-fatty-acids"],"notDelivered":["bio-fatty-acids"]}
+      },
       {
        "id": "u03-11",
        "title": "Triglycerides",
        "written": true,
-       "diagrams": [{"id":"bio-triglyceride-formation","status":"validated"}],
+       "diagrams": [{"id":"bio-triglyceride-formation","status":"failed"}],
        "labs": [],
-       "plan": {"verdict":"diagram","diagrams":["bio-triglyceride-formation"]}
+       "plan": {"verdict":"diagram","diagrams":["bio-triglyceride-formation"],"notDelivered":["bio-triglyceride-formation"]}
       },
-      {"id":"u03-12","title":"Phospholipids","written":true,"diagrams":[{"id":"bio-phospholipid","status":"validated"}],"labs":[],"plan":{"verdict":"diagram","diagrams":["bio-phospholipid"]}},
-      {"id":"u03-13","title":"Steroids","written":true,"diagrams":[{"id":"bio-cholesterol","status":"validated"}],"labs":[],"plan":{"verdict":"diagram","diagrams":["bio-cholesterol"]}},
+      {
+       "id": "u03-12",
+       "title": "Phospholipids",
+       "written": true,
+       "diagrams": [{"id":"bio-phospholipid","status":"failed"}],
+       "labs": [],
+       "plan": {"verdict":"diagram","diagrams":["bio-phospholipid"],"notDelivered":["bio-phospholipid"]}
+      },
+      {
+       "id": "u03-13",
+       "title": "Steroids",
+       "written": true,
+       "diagrams": [{"id":"bio-cholesterol","status":"failed"}],
+       "labs": [],
+       "plan": {"verdict":"diagram","diagrams":["bio-cholesterol"],"notDelivered":["bio-cholesterol"]}
+      },
       {"id":"u03-14","title":"Proteins","written":true,"diagrams":[{"id":"bio-protein-levels","status":"validated"}],"labs":[],"plan":{"verdict":"diagram","diagrams":["bio-protein-levels"]}},
-      {"id":"u03-15","title":"Amino acids","written":true,"diagrams":[{"id":"bio-amino-acids","status":"validated"}],"labs":[],"plan":{"verdict":"diagram","diagrams":["bio-amino-acids"]}},
-      {"id":"u03-16","title":"Peptide bonds","written":true,"diagrams":[{"id":"bio-peptide-bond","status":"validated"}],"labs":[],"plan":{"verdict":"diagram","diagrams":["bio-peptide-bond"]}},
+      {
+       "id": "u03-15",
+       "title": "Amino acids",
+       "written": true,
+       "diagrams": [{"id":"bio-amino-acids","status":"failed"}],
+       "labs": [],
+       "plan": {"verdict":"diagram","diagrams":["bio-amino-acids"],"notDelivered":["bio-amino-acids"]}
+      },
+      {
+       "id": "u03-16",
+       "title": "Peptide bonds",
+       "written": true,
+       "diagrams": [{"id":"bio-peptide-bond","status":"failed"}],
+       "labs": [],
+       "plan": {"verdict":"diagram","diagrams":["bio-peptide-bond"],"notDelivered":["bio-peptide-bond"]}
+      },
       {"id":"u03-17","title":"Protein primary structure","written":true,"diagrams":[],"labs":["protein-viewer"],"plan":{"verdict":"lab","labs":["protein-viewer"]}},
       {"id":"u03-18","title":"Protein secondary structure","written":true,"diagrams":[],"labs":["protein-viewer"],"plan":{"verdict":"lab","labs":["protein-viewer"]}},
       {"id":"u03-19","title":"Protein tertiary structure","written":true,"diagrams":[],"labs":["protein-viewer"],"plan":{"verdict":"lab","labs":["protein-viewer"]}},
@@ -1919,9 +1993,9 @@
        "id": "u03-28",
        "title": "Nucleic acids",
        "written": true,
-       "diagrams": [{"id":"bio-nucleobases","status":"validated"}],
+       "diagrams": [{"id":"bio-nucleobases","status":"failed"}],
        "labs": ["dna-helix"],
-       "plan": {"verdict":"diagram+lab","diagrams":["bio-nucleobases"],"labs":["dna-helix"]}
+       "plan": {"verdict":"diagram+lab","diagrams":["bio-nucleobases"],"labs":["dna-helix"],"notDelivered":["bio-nucleobases"]}
       },
       {
        "id": "u03-29",
@@ -3267,20 +3341,20 @@
      "title": "Biology lessons",
      "writtenUnit": true,
      "totals": {
-      "lessons": 136,
-      "written": 136,
+      "lessons": 150,
+      "written": 150,
       "assessed": 0,
       "plannedVisual": 0,
       "plannedDiagram": 0,
       "plannedLab": 0,
       "excluded": 0,
-      "notAssessed": 136,
-      "withDiagram": 136,
+      "notAssessed": 150,
+      "withDiagram": 147,
       "withLab": 3,
       "withBoth": 3,
-      "withAny": 136,
+      "withAny": 147,
       "plannedNotDelivered": 0,
-      "placements": 456,
+      "placements": 503,
       "withInteractiveDiagram": 3,
       "withSimulation": 0,
       "withLabActivity": 0
@@ -4281,7 +4355,7 @@
        "id": "u15-133",
        "title": "Monomers, polymers, condensation and hydrolysis",
        "written": true,
-       "diagrams": [{"id":"bio-monomers-al","status":"validated"},{"id":"bio-peptide-bond","status":"validated"},{"id":"bio-hydrolysis-al","status":"validated"}],
+       "diagrams": [{"id":"bio-monomers-al","status":"failed"},{"id":"bio-peptide-bond","status":"failed"},{"id":"bio-hydrolysis-al","status":"failed"}],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },
@@ -4289,7 +4363,7 @@
        "id": "u15-134",
        "title": "Monosaccharides and disaccharides",
        "written": true,
-       "diagrams": [{"id":"bio-hexose-isomers","status":"validated"},{"id":"bio-alpha-beta-glucose","status":"validated"},{"id":"bio-disaccharides-al","status":"validated"}],
+       "diagrams": [{"id":"bio-hexose-isomers","status":"failed"},{"id":"bio-alpha-beta-glucose","status":"failed"},{"id":"bio-disaccharides-al","status":"failed"}],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },
@@ -4297,7 +4371,7 @@
        "id": "u15-135",
        "title": "Starch, glycogen and cellulose",
        "written": true,
-       "diagrams": [{"id":"bio-alpha-beta-glucose","status":"validated"},{"id":"bio-starch-branch-al","status":"validated"},{"id":"bio-cellulose-al","status":"validated"}],
+       "diagrams": [{"id":"bio-alpha-beta-glucose","status":"failed"},{"id":"bio-starch-branch-al","status":"failed"},{"id":"bio-cellulose-al","status":"failed"}],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },
@@ -4305,7 +4379,7 @@
        "id": "u15-136",
        "title": "Biochemical tests for biological molecules",
        "written": true,
-       "diagrams": [{"id":"bio-gcse-food-tests","status":"validated"},{"id":"bio-gcse-benedicts-test","status":"validated"},{"id":"bio-sucrose-hydrolysis-al","status":"validated"}],
+       "diagrams": [{"id":"bio-gcse-food-tests","status":"validated"},{"id":"bio-gcse-benedicts-test","status":"validated"},{"id":"bio-sucrose-hydrolysis-al","status":"failed"}],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },
@@ -4561,6 +4635,123 @@
         {"id":"bio-mean-sd-al","status":"validated"},
         {"id":"bio-normal-distribution","status":"validated"}
        ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-137",
+       "title": "Plant growth factors, IAA and tropisms",
+       "written": true,
+       "diagrams": [{"id":"bio-phototropism-al","status":"validated"},{"id":"bio-gravitropism-al","status":"validated"},{"id":"bio-iaa-curve-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-138",
+       "title": "Taxes, kineses and simple reflexes",
+       "written": true,
+       "diagrams": [{"id":"bio-taxis-al","status":"validated"},{"id":"bio-gcse-reflex-arc","status":"validated"},{"id":"bio-kinesis-al","status":"validated"},{"id":"bio-choice-chamber-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-139",
+       "title": "The Pacinian corpuscle and generator potentials",
+       "written": true,
+       "diagrams": [{"id":"bio-pacinian-al","status":"validated"},{"id":"bio-stretch-channel-al","status":"validated"},{"id":"bio-generator-threshold-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-140",
+       "title": "Rods, cones and the human retina",
+       "written": true,
+       "diagrams": [{"id":"bio-retina-al","status":"validated"},{"id":"bio-rod-cone-acuity-al","status":"validated"},{"id":"bio-cone-pigments-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-141",
+       "title": "Myogenic heartbeat and control of heart rate",
+       "written": true,
+       "diagrams": [{"id":"bio-heart-conduction-al","status":"validated"},{"id":"bio-ecg-rate-al","status":"validated"},{"id":"bio-heart-rate-control-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-142",
+       "title": "Myelinated motor neurones and the resting potential",
+       "written": true,
+       "diagrams": [{"id":"bio-motor-neurone-al","status":"validated"},{"id":"bio-resting-potential-al","status":"validated"},{"id":"bio-microelectrode-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-143",
+       "title": "Action potentials and their conduction",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-action-potential","status":"validated"},
+        {"id":"bio-ap-channels-al","status":"validated"},
+        {"id":"bio-saltatory-al","status":"validated"},
+        {"id":"bio-refractory-speed-al","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-144",
+       "title": "Cholinergic synapses and the neuromuscular junction",
+       "written": true,
+       "diagrams": [{"id":"bio-synapse-al","status":"validated"},{"id":"bio-summation-al","status":"validated"},{"id":"bio-nmj-al","status":"validated"},{"id":"bio-synapse-drugs-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-145",
+       "title": "Skeletal muscle structure and fibre types",
+       "written": true,
+       "diagrams": [{"id":"bio-antagonistic-al","status":"validated"},{"id":"bio-muscle-structure-al","status":"validated"},{"id":"bio-sarcomere","status":"validated"},{"id":"bio-fibre-types-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-146",
+       "title": "The sliding filament model of contraction",
+       "written": true,
+       "diagrams": [{"id":"bio-sarcoplasmic-al","status":"validated"},{"id":"bio-cross-bridge-al","status":"validated"},{"id":"bio-phosphocreatine-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-147",
+       "title": "Homeostasis, negative and positive feedback",
+       "written": true,
+       "diagrams": [{"id":"bio-enzyme-limits-al","status":"validated"},{"id":"bio-separate-mechanisms-al","status":"validated"},{"id":"bio-positive-feedback-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-148",
+       "title": "Insulin, glucagon, adrenaline and the liver",
+       "written": true,
+       "diagrams": [{"id":"bio-liver-glucose-al","status":"validated"},{"id":"bio-insulin-action-al","status":"validated"},{"id":"bio-second-messenger-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-149",
+       "title": "Diabetes and measuring glucose concentration",
+       "written": true,
+       "diagrams": [{"id":"bio-glucose-factors-al","status":"validated"},{"id":"bio-diabetes-types-al","status":"validated"},{"id":"bio-glucose-colorimeter-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-150",
+       "title": "Osmoregulation and the nephron",
+       "written": true,
+       "diagrams": [{"id":"bio-nephron-al","status":"validated"},{"id":"bio-ultrafiltration-al","status":"validated"},{"id":"bio-loop-henle-al","status":"validated"},{"id":"bio-adh-al","status":"validated"}],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       }

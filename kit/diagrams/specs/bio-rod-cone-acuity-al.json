@@ -1,0 +1,26 @@
+{
+ "id": "bio-rod-cone-acuity-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Rods, cones and the human retina",
+ "title": "Summation and visual acuity",
+ "caption": "Because many rods feed one bipolar neurone, their small generator potentials add up (summation), so rods work in dim light; but two close points of light give one signal. Each cone has its own neurone, so cones give high visual acuity in bright light.",
+ "alt": "Two panels. Left: two points of light fall on rods that join one neurone, giving one impulse. Right: the same two points fall on cones with separate neurones, giving two impulses.",
+ "description": [
+  "Summation.",
+  "Visual acuity."
+ ],
+ "template": "rodConeAcuityAL",
+ "labels": [
+  "summation",
+  "visual acuity"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "conesResolve",
+   "text": "cones resolve two close points"
+  }
+ ]
+}

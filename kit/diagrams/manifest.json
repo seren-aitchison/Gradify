@@ -24887,7 +24887,13 @@
   ],
   "course": "biology",
   "lesson": "Action potentials",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Action potentials and their conduction"
+   }
+  ],
   "renderer": "graph",
   "status": "validated",
   "review": null,
@@ -24900,6 +24906,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Action potentials and their conduction",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -25189,7 +25200,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -25221,44 +25232,14 @@
     "ok": true
    },
    {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "α-glucose: contains [CX4;R]([OX2H1])[O;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "α-glucose: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "β-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "β-glucose: contains [CX4;R]([OX2H1])[O;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "β-glucose: atom 1 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "the two are diastereomers: same structure, stereoisomers but not mirror images",
-    "ok": true,
-    "detail": "[(0, 'S'), (1, 'S')] against [(0, 'S'), (1, 'R')]"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -25278,7 +25259,7 @@
   "lesson": "Amino acids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -25295,124 +25276,14 @@
     "ok": true
    },
    {
-    "name": "glycine: formula C2H5NO2",
-    "ok": true,
-    "detail": "RDKit: C2H5NO2"
-   },
-   {
-    "name": "glycine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "glycine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "alanine: formula C3H7NO2",
-    "ok": true,
-    "detail": "RDKit: C3H7NO2"
-   },
-   {
-    "name": "alanine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "alanine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "alanine: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "serine: formula C3H7NO3",
-    "ok": true,
-    "detail": "RDKit: C3H7NO3"
-   },
-   {
-    "name": "serine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "serine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "serine: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "aspartic acid: formula C4H7NO4",
-    "ok": true,
-    "detail": "RDKit: C4H7NO4"
-   },
-   {
-    "name": "aspartic acid: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "aspartic acid: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "aspartic acid: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "lysine: formula C6H14N2O2",
-    "ok": true,
-    "detail": "RDKit: C6H14N2O2"
-   },
-   {
-    "name": "lysine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "lysine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "lysine: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "cysteine: formula C3H7NO2S",
-    "ok": true,
-    "detail": "RDKit: C3H7NO2S"
-   },
-   {
-    "name": "cysteine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cysteine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cysteine: atom 1 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -25919,7 +25790,7 @@
   "lesson": "Steroids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -25936,34 +25807,14 @@
     "ok": true
    },
    {
-    "name": "cholesterol: formula C27H46O",
-    "ok": true,
-    "detail": "RDKit: C27H46O"
-   },
-   {
-    "name": "cholesterol: contains alcohol",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cholesterol: contains steroid nucleus",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cholesterol: 4 ring(s)",
-    "ok": true,
-    "detail": "found 4"
-   },
-   {
-    "name": "cholesterol: 8 chiral centre(s)",
-    "ok": true,
-    "detail": "found 8"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -26168,7 +26019,7 @@
   "lesson": "Disaccharides",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -26185,39 +26036,14 @@
     "ok": true
    },
    {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "maltose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "maltose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 12, 'H': 24, 'O': 12} → {'C': 12, 'H': 24, 'O': 12}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -26909,7 +26735,7 @@
   "lesson": "Fatty acids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -26926,64 +26752,14 @@
     "ok": true
    },
    {
-    "name": "stearic acid: formula C18H36O2",
-    "ok": true,
-    "detail": "RDKit: C18H36O2"
-   },
-   {
-    "name": "stearic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "stearic acid: has no alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "oleic acid: formula C18H34O2",
-    "ok": true,
-    "detail": "RDKit: C18H34O2"
-   },
-   {
-    "name": "oleic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "oleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "oleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "linoleic acid: formula C18H32O2",
-    "ok": true,
-    "detail": "RDKit: C18H32O2"
-   },
-   {
-    "name": "linoleic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "linoleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "linoleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -27605,7 +27381,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -27627,99 +27403,14 @@
     "ok": true
    },
    {
-    "name": "glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "glucose: contains aldehyde",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "glucose: atom 2 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "glucose: atom 3 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "glucose: atom 4 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "glucose: atom 5 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "galactose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "galactose: contains aldehyde",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "galactose: atom 2 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "galactose: atom 3 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "galactose: atom 4 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "galactose: atom 5 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "fructose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "fructose: contains ketone",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "fructose: atom 3 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "fructose: atom 4 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "fructose: atom 5 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "glucose, galactose, fructose: same formula, different compounds",
-    "ok": true,
-    "detail": "formulae ['C6H12O6']; 3 distinct structures"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -28905,7 +28596,7 @@
   "lesson": "Nucleic acids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -28922,109 +28613,14 @@
     "ok": true
    },
    {
-    "name": "adenine (A): formula C5H5N5",
-    "ok": true,
-    "detail": "RDKit: C5H5N5"
-   },
-   {
-    "name": "adenine (A): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "adenine (A): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "adenine (A): 2 ring(s)",
-    "ok": true,
-    "detail": "found 2"
-   },
-   {
-    "name": "guanine (G): formula C5H5N5O",
-    "ok": true,
-    "detail": "RDKit: C5H5N5O"
-   },
-   {
-    "name": "guanine (G): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "guanine (G): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "guanine (G): 2 ring(s)",
-    "ok": true,
-    "detail": "found 2"
-   },
-   {
-    "name": "cytosine (C): formula C4H5N3O",
-    "ok": true,
-    "detail": "RDKit: C4H5N3O"
-   },
-   {
-    "name": "cytosine (C): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cytosine (C): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cytosine (C): 1 ring(s)",
-    "ok": true,
-    "detail": "found 1"
-   },
-   {
-    "name": "thymine (T): formula C5H6N2O2",
-    "ok": true,
-    "detail": "RDKit: C5H6N2O2"
-   },
-   {
-    "name": "thymine (T): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "thymine (T): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "thymine (T): 1 ring(s)",
-    "ok": true,
-    "detail": "found 1"
-   },
-   {
-    "name": "uracil (U): formula C4H4N2O2",
-    "ok": true,
-    "detail": "RDKit: C4H4N2O2"
-   },
-   {
-    "name": "uracil (U): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "uracil (U): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "uracil (U): 1 ring(s)",
-    "ok": true,
-    "detail": "found 1"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -29272,7 +28868,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -29294,44 +28890,14 @@
     "ok": true
    },
    {
-    "name": "glycine: formula C2H5NO2",
-    "ok": true,
-    "detail": "RDKit: C2H5NO2"
-   },
-   {
-    "name": "alanine: formula C3H7NO2",
-    "ok": true,
-    "detail": "RDKit: C3H7NO2"
-   },
-   {
-    "name": "glycylalanine: formula C5H10N2O3",
-    "ok": true,
-    "detail": "RDKit: C5H10N2O3"
-   },
-   {
-    "name": "glycylalanine: contains peptide link",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "glycylalanine: contains peptide link",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 5, 'H': 12, 'N': 2, 'O': 4} → {'C': 5, 'H': 12, 'N': 2, 'O': 4}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -29348,7 +28914,7 @@
   "lesson": "Phospholipids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -29365,34 +28931,14 @@
     "ok": true
    },
    {
-    "name": "phosphatidylcholine: formula C42H82NO8P",
-    "ok": true,
-    "detail": "RDKit: C42H82NO8P"
-   },
-   {
-    "name": "phosphatidylcholine: contains ester",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "phosphatidylcholine: contains quaternary ammonium",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "phosphatidylcholine: contains [PX4](=O)([O-])(O)O",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "phosphatidylcholine: contains ester",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -29965,7 +29511,13 @@
   ],
   "course": "biology",
   "lesson": "Muscle contraction",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Skeletal muscle structure and fibre types"
+   }
+  ],
   "renderer": "sarcomere",
   "status": "validated",
   "review": null,
@@ -29978,6 +29530,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Skeletal muscle structure and fibre types",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -30917,7 +30474,7 @@
   "lesson": "Triglycerides",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -30934,54 +30491,14 @@
     "ok": true
    },
    {
-    "name": "glycerol: formula C3H8O3",
-    "ok": true,
-    "detail": "RDKit: C3H8O3"
-   },
-   {
-    "name": "glycerol: contains alcohol",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "3 × octanoic acid: formula C8H16O2",
-    "ok": true,
-    "detail": "RDKit: C8H16O2"
-   },
-   {
-    "name": "3 × octanoic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "triglyceride (tricaprylin): formula C27H50O6",
-    "ok": true,
-    "detail": "RDKit: C27H50O6"
-   },
-   {
-    "name": "triglyceride (tricaprylin): contains ester",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "triglyceride (tricaprylin): has no carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "3 × water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 27, 'H': 56, 'O': 9} → {'C': 27, 'H': 56, 'O': 9}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -91934,7 +91451,13 @@
   ],
   "course": "biology",
   "lesson": "The nervous system and reflexes",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Taxes, kineses and simple reflexes"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -91947,6 +91470,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Taxes, kineses and simple reflexes",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -103358,7 +102886,7 @@
   "lesson": "Starch, glycogen and cellulose",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -103375,19 +102903,14 @@
     "ok": true
    },
    {
-    "name": "cellulose chain: formula C18H32O16",
-    "ok": true,
-    "detail": "RDKit: C18H32O16"
-   },
-   {
-    "name": "cellulose chain: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -103405,7 +102928,7 @@
   "lesson": "Monosaccharides and disaccharides",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -103422,39 +102945,14 @@
     "ok": true
    },
    {
-    "name": "maltose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "maltose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "sucrose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "sucrose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "lactose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "lactose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -103471,7 +102969,7 @@
   "lesson": "Monomers, polymers, condensation and hydrolysis",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -103488,39 +102986,14 @@
     "ok": true
    },
    {
-    "name": "maltose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "maltose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 12, 'H': 24, 'O': 12} → {'C': 12, 'H': 24, 'O': 12}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -103537,7 +103010,7 @@
   "lesson": "Monomers, polymers, condensation and hydrolysis",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -103554,34 +103027,14 @@
     "ok": true
    },
    {
-    "name": "monosaccharide: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "amino acid: formula C2H5NO2",
-    "ok": true,
-    "detail": "RDKit: C2H5NO2"
-   },
-   {
-    "name": "amino acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "amino acid: contains primary amine",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "nucleotide: formula C10H14N5O6P",
-    "ok": true,
-    "detail": "RDKit: C10H14N5O6P"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -103598,7 +103051,7 @@
   "lesson": "Starch, glycogen and cellulose",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -103615,29 +103068,14 @@
     "ok": true
    },
    {
-    "name": "unbranched chain: formula C18H32O16",
-    "ok": true,
-    "detail": "RDKit: C18H32O16"
-   },
-   {
-    "name": "unbranched chain: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "branch point: formula C18H32O16",
-    "ok": true,
-    "detail": "RDKit: C18H32O16"
-   },
-   {
-    "name": "branch point: contains [CX4;R][OX2;!R][CH2X4;!R]",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -103654,7 +103092,7 @@
   "lesson": "Biochemical tests for biological molecules",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -103671,39 +103109,2949 @@
     "ok": true
    },
    {
-    "name": "sucrose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
-    "name": "sucrose: contains [CX4;R][OX2;!R][CX4;R]",
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+   }
+  ]
+ },
+ "bio-adh-al": {
+  "title": "ADH and water reabsorption",
+  "caption": "When blood water potential falls, osmoreceptors in the hypothalamus shrink. The posterior pituitary releases more ADH, which travels in the blood to the kidney. ADH makes more aquaporins go into the membranes of the collecting duct, so more water is reabsorbed.",
+  "alt": "A brain outline with the hypothalamus and osmoreceptors, a stalk to the posterior pituitary, a blood vessel carrying orange ADH dots to a collecting duct cell, where water channels let water in from the lumen.",
+  "description": [
+   "Hypothalamus.",
+   "Osmoreceptors.",
+   "Posterior pituitary.",
+   "ADH.",
+   "Aquaporins."
+  ],
+  "course": "biology",
+  "lesson": "Osmoregulation and the nephron",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Osmoregulation and the nephron"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"adhAL\" is known",
     "ok": true,
     "detail": ""
    },
    {
-    "name": "water: formula H2O",
+    "name": "every labelled part is drawn, and has a name and a function",
     "ok": true,
-    "detail": "RDKit: H2O"
+    "detail": "5 parts"
    },
    {
-    "name": "glucose: formula C6H12O6",
+    "name": "at least two parts are labelled",
     "ok": true,
-    "detail": "RDKit: C6H12O6"
+    "detail": ""
    },
    {
-    "name": "fructose: formula C6H12O6",
+    "name": "every label is named in the lesson",
     "ok": true,
-    "detail": "RDKit: C6H12O6"
+    "detail": ""
    },
    {
-    "name": "the equation balances (atoms on both sides)",
+    "name": "low water potential means more ADH",
     "ok": true,
-    "detail": "{'C': 12, 'H': 24, 'O': 12} → {'C': 12, 'H': 24, 'O': 12}"
+    "detail": "lowWP"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-antagonistic-al": {
+  "title": "Biceps and triceps as an antagonistic pair",
+  "caption": "Muscles can only pull. To bend the arm the biceps contracts and the triceps relaxes; to straighten it the triceps contracts and the biceps relaxes. They pull on bones, which cannot be squashed.",
+  "alt": "Two arm drawings. Flexed: a short fat biceps above the upper arm bone and a thin triceps below. Straight: a thin biceps and a fat triceps.",
+  "description": [
+   "Biceps.",
+   "Triceps.",
+   "Bones."
+  ],
+  "course": "biology",
+  "lesson": "Skeletal muscle structure and fibre types",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Skeletal muscle structure and fibre types"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"antagonisticAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "different muscles contract",
+    "ok": true,
+    "detail": "antagonistic"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-ap-channels-al": {
+  "title": "Ion channels during an action potential",
+  "caption": "At rest the voltage-gated channels are closed. In depolarisation, voltage-gated sodium channels open and Na⁺ floods in to about +40 mV. In repolarisation they close and voltage-gated potassium channels open, so K⁺ leaves. Too many leave, giving hyperpolarisation, before the resting potential returns.",
+  "alt": "Four panels of membrane: resting at −70 mV; sodium channels open with Na⁺ moving in at +40 mV; potassium channels open with K⁺ moving out, falling; potassium channels still open at −80 mV.",
+  "description": [
+   "Depolarisation.",
+   "Repolarisation.",
+   "Hyperpolarisation.",
+   "Voltage-gated sodium channels.",
+   "Voltage-gated potassium channels."
+  ],
+  "course": "biology",
+  "lesson": "Action potentials and their conduction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Action potentials and their conduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"apChannelsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four stages",
+    "ok": true,
+    "detail": "fourStages"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-choice-chamber-al": {
+  "title": "A choice chamber for woodlice",
+  "caption": "Woodlice are placed on the gauze in the centre of a choice chamber. A drying agent under one side makes it dry; water makes the other humid; black paper over half makes it dark. Count the woodlice in each quarter after a set time.",
+  "alt": "A round dish divided into four quarters under a gauze platform. Black paper covers two quarters; a drying agent sits under one side and water under the other. Most woodlice are in the damp, dark quarter.",
+  "description": [
+   "Choice chamber.",
+   "Drying agent.",
+   "Gauze.",
+   "Black paper."
+  ],
+  "course": "biology",
+  "lesson": "Taxes, kineses and simple reflexes",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Taxes, kineses and simple reflexes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"choiceChamberAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "most woodlice end in the damp, dark quarter",
+    "ok": true,
+    "detail": "dampDarkMost"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-cone-pigments-al": {
+  "title": "Absorption by rhodopsin and the three iodopsins",
+  "caption": "Rods contain rhodopsin, which is broken down even by dim light. Three types of cone each contain a different iodopsin, absorbing mainly blue, green or red light, which gives colour vision; iodopsin needs brighter light.",
+  "alt": "A graph of light absorbed against wavelength from 350 to 700 nm. A grey rhodopsin curve, and blue, green and red iodopsin curves peaking at different wavelengths.",
+  "description": [
+   "Rhodopsin.",
+   "Iodopsin."
+  ],
+  "course": "biology",
+  "lesson": "Rods, cones and the human retina",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Rods, cones and the human retina"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"conePigmentsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three cone types",
+    "ok": true,
+    "detail": "threeCones"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-cross-bridge-al": {
+  "title": "The cross-bridge cycle",
+  "caption": "In relaxed muscle tropomyosin covers the binding sites on actin. Calcium ions move it away, so a myosin head binds. The head pivots, pulling actin along (the power stroke) and releasing ADP. ATP then binds so the head detaches; hydrolysing it re-cocks the head.",
+  "alt": "Four panels of a pink bead chain of actin above a green myosin bar with a head. A blue strand covers the beads, then moves; the head binds, tilts with a red arrow, then lets go with a yellow ATP.",
+  "description": [
+   "Tropomyosin.",
+   "Calcium ions.",
+   "Myosin head.",
+   "ATP."
+  ],
+  "course": "biology",
+  "lesson": "The sliding filament model of contraction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The sliding filament model of contraction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"crossBridgeAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four steps",
+    "ok": true,
+    "detail": "four"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-diabetes-types-al": {
+  "title": "Type I and type II diabetes",
+  "caption": "In type I diabetes the body's immune system destroys the beta cells, so almost no insulin is made. In type II diabetes insulin is still made, but target cells respond to it less well.",
+  "alt": "Two panels. Left: an islet with crossed-out cells and antibodies round it. Right: an islet of healthy blue beta cells releasing insulin towards a target cell whose receptors respond weakly.",
+  "description": [
+   "Type I diabetes.",
+   "Type II diabetes.",
+   "Beta cells."
+  ],
+  "course": "biology",
+  "lesson": "Diabetes and measuring glucose concentration",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Diabetes and measuring glucose concentration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"diabetesTypesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "insulin is absent in type I but made in type II",
+    "ok": true,
+    "detail": "differ"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-ecg-rate-al": {
+  "title": "ECG traces at rest and during exercise",
+  "caption": "Each beat on an ECG shows a P wave (atria excited) then a QRS complex (ventricles excited). Heart rate is 60 divided by the time for one beat: 1.0 s per beat gives 60 beats per minute; 0.5 s gives 120.",
+  "alt": "Two traces on graph paper. The top one has a beat every second, with a marked 1.0 s gap. The bottom one has beats twice as often.",
+  "description": [
+   "P wave.",
+   "QRS complex.",
+   "Heart rate."
+  ],
+  "course": "biology",
+  "lesson": "Myogenic heartbeat and control of heart rate",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Myogenic heartbeat and control of heart rate"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"ecgRateAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the exercise trace is faster",
+    "ok": true,
+    "detail": "faster"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-enzyme-limits-al": {
+  "title": "Why core temperature and blood pH are kept steady",
+  "caption": "Enzyme activity peaks near a core temperature of 37 °C and a blood pH of about 7.4. Away from these the reaction rate falls; too hot, or the wrong pH, and active sites change shape.",
+  "alt": "Two graphs of enzyme activity. Activity against temperature rises to a peak at 37 °C then drops steeply; activity against pH makes a hill with its top at 7.4.",
+  "description": [
+   "Core temperature.",
+   "Blood pH."
+  ],
+  "course": "biology",
+  "lesson": "Homeostasis, negative and positive feedback",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Homeostasis, negative and positive feedback"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"enzymeLimitsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "peaks at 37 °C and pH 7.4",
+    "ok": true,
+    "detail": "optima"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-fibre-types-al": {
+  "title": "Slow and fast muscle fibres",
+  "caption": "Slow fibres are red with myoglobin, with many mitochondria and capillaries: they respire aerobically and resist fatigue. Fast fibres are paler, with few mitochondria and plenty of glycogen: they contract powerfully but tire quickly.",
+  "alt": "Two fibre cross-sections. A deep red one full of orange mitochondria with capillaries round it, and a pale pink one with few mitochondria and yellow glycogen hexagons.",
+  "description": [
+   "Slow fibres.",
+   "Fast fibres.",
+   "Myoglobin."
+  ],
+  "course": "biology",
+  "lesson": "Skeletal muscle structure and fibre types",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Skeletal muscle structure and fibre types"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"fibreTypesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "slow fibres have more mitochondria",
+    "ok": true,
+    "detail": "slowMoreMito"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-generator-threshold-al": {
+  "title": "Generator potentials and the threshold",
+  "caption": "A weak stimulus gives a small generator potential that stays below threshold, so no impulse. A stronger stimulus gives a larger generator potential that reaches threshold, and an action potential is produced.",
+  "alt": "A graph of membrane potential against time with a dashed threshold line. A small hump stays below it; a larger hump reaches it and a tall spike, the action potential, follows.",
+  "description": [
+   "Generator potential.",
+   "Threshold.",
+   "Action potential."
+  ],
+  "course": "biology",
+  "lesson": "The Pacinian corpuscle and generator potentials",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The Pacinian corpuscle and generator potentials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"generatorThresholdAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "only the larger potential fires",
+    "ok": true,
+    "detail": "strongerFires"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-glucose-colorimeter-al": {
+  "title": "Finding glucose concentration with a colorimeter",
+  "caption": "A dilution series of known glucose concentrations is heated with Benedict's reagent. A colorimeter reads each; plotting readings against concentration gives a calibration curve. The unknown sample's reading, 0.44, is read off as about 5.1 mmol dm⁻³.",
+  "alt": "Six tubes from blue to red labelled 0 to 10 mmol dm⁻³, a colorimeter reading 0.44, and a straight calibration graph with a dashed red line from 0.44 across and down to about 5.1.",
+  "description": [
+   "Dilution series.",
+   "Benedict's reagent.",
+   "Colorimeter.",
+   "Calibration curve."
+  ],
+  "course": "biology",
+  "lesson": "Diabetes and measuring glucose concentration",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Diabetes and measuring glucose concentration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"glucoseColorimeterAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "readings rise with concentration",
+    "ok": true,
+    "detail": "rising"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-glucose-factors-al": {
+  "title": "What raises and lowers blood glucose",
+  "caption": "After a carbohydrate meal, blood glucose rises above the normal range; insulin brings it back. During exercise, muscles use more glucose and it falls; glucagon brings it back.",
+  "alt": "A line graph of blood glucose over time with a green band for the normal range. The line rises after a plate of food, returns, then dips when a figure exercises, and returns again.",
+  "description": [
+   "Carbohydrate meal.",
+   "Exercise.",
+   "Normal range."
+  ],
+  "course": "biology",
+  "lesson": "Diabetes and measuring glucose concentration",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Diabetes and measuring glucose concentration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"glucoseFactorsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "meals raise it, exercise lowers it",
+    "ok": true,
+    "detail": "both"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gravitropism-al": {
+  "title": "IAA in a shoot and root lying on their side",
+  "caption": "In a seedling laid horizontally, IAA collects on the lower side of both shoot and root. In the shoot it speeds cell elongation, so the shoot curves upwards; in the root it slows elongation, so the root curves down.",
+  "alt": "A seedling lying flat. Dots of IAA gather along the lower side of the shoot, which bends up, and the lower side of the root, which bends down.",
+  "description": [
+   "Shoot.",
+   "Root.",
+   "IAA on the lower side."
+  ],
+  "course": "biology",
+  "lesson": "Plant growth factors, IAA and tropisms",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Plant growth factors, IAA and tropisms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"gravitropismAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "shoot and root respond in opposite directions",
+    "ok": true,
+    "detail": "opposite"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-heart-conduction-al": {
+  "title": "The heart's conducting system",
+  "caption": "The sinoatrial node sends a wave of excitation over the atria, which contract. A layer of non-conducting tissue holds it back; the atrioventricular node passes it on after a short delay, down the bundle of His to the Purkyne tissue, so the ventricles contract from the apex upwards.",
+  "alt": "A heart in section. A node in the right atrium wall, waves over both atria, a band of non-conducting tissue between atria and ventricles, a second node, fibres down the septum and branching up the ventricle walls.",
+  "description": [
+   "Sinoatrial node.",
+   "Atrioventricular node.",
+   "Bundle of His.",
+   "Purkyne tissue.",
+   "Non-conducting tissue."
+  ],
+  "course": "biology",
+  "lesson": "Myogenic heartbeat and control of heart rate",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Myogenic heartbeat and control of heart rate"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"heartConductionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "SAN, then AVN, then bundle of His",
+    "ok": true,
+    "detail": "order"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-heart-rate-control-al": {
+  "title": "Nervous control of heart rate",
+  "caption": "Chemoreceptors and pressure receptors in the aorta and carotid arteries send impulses to the medulla oblongata. It sends impulses down a sympathetic nerve to speed up the SAN, or down a parasympathetic nerve (the vagus) to slow it.",
+  "alt": "A head and neck outline with the brain's medulla oblongata, receptors in the carotid artery and aorta, and two nerves running to the SAN of the heart, one marked faster and one slower.",
+  "description": [
+   "Medulla oblongata.",
+   "Chemoreceptors.",
+   "Pressure receptors.",
+   "Sympathetic nerve.",
+   "Parasympathetic nerve."
+  ],
+  "course": "biology",
+  "lesson": "Myogenic heartbeat and control of heart rate",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Myogenic heartbeat and control of heart rate"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"heartRateControlAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two nerves with opposite effects",
+    "ok": true,
+    "detail": "antagonistic"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-iaa-curve-al": {
+  "title": "How IAA concentration affects root and shoot growth",
+  "caption": "Roots are far more sensitive to IAA than shoots. A concentration that strongly speeds shoot growth already causes inhibition of root growth.",
+  "alt": "Two curves against IAA concentration on a log scale. Root growth peaks at a very low concentration and falls below zero into inhibition; shoot growth peaks at a much higher concentration.",
+  "description": [
+   "Root growth.",
+   "Shoot growth.",
+   "Inhibition."
+  ],
+  "course": "biology",
+  "lesson": "Plant growth factors, IAA and tropisms",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Plant growth factors, IAA and tropisms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"iaaCurveAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "roots respond at lower concentrations",
+    "ok": true,
+    "detail": "rootLower"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-insulin-action-al": {
+  "title": "How insulin acts on a target cell",
+  "caption": "Insulin binds to an insulin receptor on a liver or muscle cell. Vesicles carrying glucose channel proteins fuse with the membrane, so more glucose diffuses in, and enzymes that make glycogen are activated.",
+  "alt": "A membrane with a purple receptor and a blue insulin ball on it. Vesicles holding green channels move up to the membrane; glucose hexagons pass through open channels and build up as glycogen.",
+  "description": [
+   "Insulin.",
+   "Insulin receptor.",
+   "Glucose channel proteins.",
+   "Glycogen."
+  ],
+  "course": "biology",
+  "lesson": "Insulin, glucagon, adrenaline and the liver",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Insulin, glucagon, adrenaline and the liver"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"insulinActionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "more channels in the membrane",
+    "ok": true,
+    "detail": "moreChannels"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-kinesis-al": {
+  "title": "Woodlice movement in dry and humid air",
+  "caption": "A kinesis is a non-directional response: the rate of movement or turning changes. In dry conditions woodlice move fast and turn often, so they tend to end up in humid conditions, where they slow down and stay.",
+  "alt": "Two paths of a woodlouse. In dry conditions the path is long and zigzags with many turns; in humid conditions it is short and straight.",
+  "description": [
+   "Dry conditions.",
+   "Humid conditions."
+  ],
+  "course": "biology",
+  "lesson": "Taxes, kineses and simple reflexes",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Taxes, kineses and simple reflexes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"kinesisAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "more turning in dry air",
+    "ok": true,
+    "detail": "moreTurningInDry"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-liver-glucose-al": {
+  "title": "Three ways the liver handles glucose",
+  "caption": "Glycogenesis turns glucose into glycogen; glycogenolysis breaks glycogen back into glucose; gluconeogenesis makes new glucose from glycerol and amino acids.",
+  "alt": "A liver cell outline. Single glucose hexagons on the left, a branched chain of glycogen on the right; a blue arrow from glucose to glycogen, a red arrow back, and an orange arrow from glycerol and amino acids to glucose.",
+  "description": [
+   "Glycogenesis.",
+   "Glycogenolysis.",
+   "Gluconeogenesis."
+  ],
+  "course": "biology",
+  "lesson": "Insulin, glucagon, adrenaline and the liver",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Insulin, glucagon, adrenaline and the liver"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"liverGlucoseAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three processes",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-loop-henle-al": {
+  "title": "The loop of Henle and the medulla",
+  "caption": "The ascending limb pumps sodium ions out into the medulla but lets no water out. The descending limb lets water out by osmosis. The medulla becomes saltier deeper down, so water leaves the collecting duct by osmosis too.",
+  "alt": "A hairpin tube in a background that gets more yellow lower down. Blue H₂O arrows leave the left limb; orange Na⁺ arrows leave the thicker right limb; blue H₂O arrows leave a straight collecting duct.",
+  "description": [
+   "Descending limb.",
+   "Ascending limb.",
+   "Collecting duct.",
+   "Medulla."
+  ],
+  "course": "biology",
+  "lesson": "Osmoregulation and the nephron",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Osmoregulation and the nephron"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"loopHenleAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "ascending limb impermeable to water",
+    "ok": true,
+    "detail": "asc"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-microelectrode-al": {
+  "title": "Measuring the resting potential",
+  "caption": "A microelectrode inside the axon and a reference electrode outside are connected to an oscilloscope. At rest it shows about −70 mV: the inside is negative relative to the outside.",
+  "alt": "A sausage-shaped axon with a fine glass electrode pushed into it and a second electrode in the fluid outside, both wired to an oscilloscope showing a flat line at −70 mV.",
+  "description": [
+   "Microelectrode.",
+   "Reference electrode.",
+   "Oscilloscope."
+  ],
+  "course": "biology",
+  "lesson": "Myelinated motor neurones and the resting potential",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Myelinated motor neurones and the resting potential"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"microelectrodeAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the reading is negative",
+    "ok": true,
+    "detail": "negative"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-motor-neurone-al": {
+  "title": "A myelinated motor neurone",
+  "caption": "A motor neurone has its cell body in the spinal cord with many dendrites; a long axon carries impulses to the muscle. Schwann cells wrap round the axon to form the myelin sheath, with gaps called nodes of Ranvier; the axon ends in axon terminals.",
+  "alt": "A cell body with branching dendrites, and a long axon wrapped in sausage-shaped Schwann cells with small gaps between them, ending in branched terminals on a muscle.",
+  "description": [
+   "Cell body.",
+   "Dendrites.",
+   "Axon.",
+   "Schwann cells.",
+   "Myelin sheath.",
+   "Nodes of Ranvier.",
+   "Axon terminals."
+  ],
+  "course": "biology",
+  "lesson": "Myelinated motor neurones and the resting potential",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Myelinated motor neurones and the resting potential"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"motorNeuroneAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "7 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the axon is myelinated",
+    "ok": true,
+    "detail": "myelinated"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-muscle-structure-al": {
+  "title": "From whole muscle to sarcomere",
+  "caption": "A muscle is made of bundles of muscle fibres. Each fibre is a long cell with many nuclei, packed with myofibrils. A myofibril is a chain of sarcomeres, each running from one Z-line to the next, with thin actin and thick myosin filaments.",
+  "alt": "Left to right: a muscle in cross-section, a long fibre with nuclei and mitochondria, a banded myofibril, and an enlarged sarcomere with pink and green filaments between two lines.",
+  "description": [
+   "Muscle.",
+   "Muscle fibre.",
+   "Myofibril.",
+   "Sarcomere."
+  ],
+  "course": "biology",
+  "lesson": "Skeletal muscle structure and fibre types",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Skeletal muscle structure and fibre types"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"muscleStructureAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a fibre has many nuclei",
+    "ok": true,
+    "detail": "multinucleate"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-nephron-al": {
+  "title": "The nephron",
+  "caption": "Blood arrives in the afferent arteriole and is filtered from the glomerulus into the Bowman's capsule. The filtrate passes along the proximal convoluted tubule, the loop of Henle, the distal convoluted tubule and the collecting duct.",
+  "alt": "A nephron across a pale cortex and darker medulla: a cup round a red knot of capillaries, a coiled tube, a long hairpin dipping into the medulla, a second coiled tube, and a straight grey duct running down.",
+  "description": [
+   "Glomerulus.",
+   "Bowman's capsule.",
+   "Afferent arteriole.",
+   "Proximal convoluted tubule.",
+   "Loop of Henle.",
+   "Distal convoluted tubule.",
+   "Collecting duct."
+  ],
+  "course": "biology",
+  "lesson": "Osmoregulation and the nephron",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Osmoregulation and the nephron"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"nephronAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "7 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the loop comes third",
+    "ok": true,
+    "detail": "order"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-nmj-al": {
+  "title": "A neuromuscular junction",
+  "caption": "At a neuromuscular junction a motor neurone releases acetylcholine onto the motor end plate of a muscle fibre. The end plate is folded, so it has many receptors; transmission is always excitatory.",
+  "alt": "An axon terminal with vesicles sitting on a long striped muscle fibre; the membrane beneath it is folded into a row of ridges.",
+  "description": [
+   "Motor neurone.",
+   "Motor end plate.",
+   "Muscle fibre."
+  ],
+  "course": "biology",
+  "lesson": "Cholinergic synapses and the neuromuscular junction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cholinergic synapses and the neuromuscular junction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"nmjAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "always excitatory",
+    "ok": true,
+    "detail": "excitatory"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-pacinian-al": {
+  "title": "Structure of a Pacinian corpuscle",
+  "caption": "A Pacinian corpuscle is a pressure receptor deep in the skin. The ending of a sensory neurone sits in the middle, wrapped in many layers (lamellae) of connective tissue separated by gel; a capillary supplies it and a myelin sheath covers the axon leaving it.",
+  "alt": "An oval corpuscle cut through, showing many onion-like rings of lamellae round a central sensory neurone ending, which leaves as an axon with a myelin sheath. A capillary runs alongside.",
+  "description": [
+   "Lamellae.",
+   "Sensory neurone ending.",
+   "Myelin sheath.",
+   "Capillary."
+  ],
+  "course": "biology",
+  "lesson": "The Pacinian corpuscle and generator potentials",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The Pacinian corpuscle and generator potentials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pacinianAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "many lamellae surround the ending",
+    "ok": true,
+    "detail": "layered"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-phosphocreatine-al": {
+  "title": "Phosphocreatine in a sprint",
+  "caption": "Muscle holds only a little ATP. Phosphocreatine passes its phosphate to ADP to remake ATP quickly without oxygen, for about ten seconds; after that, anaerobic respiration supplies more.",
+  "alt": "Top: PCr plus ADP gives ATP plus creatine. Below: a timeline of a sprint, with a short yellow block of stored ATP, a purple block of phosphocreatine to about 10 s, then a pink block of anaerobic respiration.",
+  "description": [
+   "Phosphocreatine.",
+   "ATP.",
+   "Anaerobic respiration."
+  ],
+  "course": "biology",
+  "lesson": "The sliding filament model of contraction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The sliding filament model of contraction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"phosphocreatineAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "PCr lasts longer than stored ATP",
+    "ok": true,
+    "detail": "pcrLonger"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-phototropism-al": {
+  "title": "IAA and a shoot bending towards light",
+  "caption": "Light from one side makes IAA move from the shoot tip to the shaded side. More IAA there causes more cell elongation on the shaded side, so the shoot bends towards the light.",
+  "alt": "A shoot lit from the right. Small dots of IAA collect on the left, shaded side below the tip, where the cells are drawn longer; the shoot curves towards the light.",
+  "description": [
+   "Shoot tip.",
+   "IAA.",
+   "Cell elongation."
+  ],
+  "course": "biology",
+  "lesson": "Plant growth factors, IAA and tropisms",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Plant growth factors, IAA and tropisms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"phototropismAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "IAA collects on the shaded side",
+    "ok": true,
+    "detail": "shaded"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-positive-feedback-al": {
+  "title": "Positive feedback in childbirth",
+  "caption": "When the baby's head presses on the cervix, more oxytocin is released, so the uterus contracts harder and the head presses harder still. In positive feedback the change grows until birth ends it.",
+  "alt": "A uterus with a baby's head on the cervix, beside a loop of four boxes: head presses on cervix, more oxytocin, stronger contractions, head pushes harder.",
+  "description": [
+   "Cervix.",
+   "Oxytocin.",
+   "Positive feedback."
+  ],
+  "course": "biology",
+  "lesson": "Homeostasis, negative and positive feedback",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Homeostasis, negative and positive feedback"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"positiveFeedbackAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the change is amplified",
+    "ok": true,
+    "detail": "amplify"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-refractory-speed-al": {
+  "title": "The refractory period and conduction speed",
+  "caption": "Behind an action potential the membrane is in its refractory period, so the impulse cannot travel backwards and impulses stay separate. Speed rises with axon diameter and with temperature, up to about 40 °C.",
+  "alt": "Left: an axon with an action potential moving right and a shaded refractory region behind it. Middle: a thin and a wide axon with the wide one's arrow longer. Right: a thermometer beside two speed arrows.",
+  "description": [
+   "Refractory period.",
+   "Axon diameter.",
+   "Temperature."
+  ],
+  "course": "biology",
+  "lesson": "Action potentials and their conduction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Action potentials and their conduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"refractorySpeedAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "impulses travel one way",
+    "ok": true,
+    "detail": "oneWay"
+   },
+   {
+    "name": "wider axons conduct faster",
+    "ok": true,
+    "detail": "wider"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-resting-potential-al": {
+  "title": "How the resting potential is set up",
+  "caption": "The sodium-potassium pump moves three sodium ions out for every two potassium ions in. Most sodium ion channels are closed, but many potassium ion channels are open, so potassium ions diffuse back out. The inside ends up about −70 mV: the resting potential.",
+  "alt": "A section of axon membrane. A pump carries three Na⁺ out and two K⁺ in; a K⁺ channel lets potassium leak out; a closed Na⁺ channel. Plus signs outside, minus signs inside.",
+  "description": [
+   "Sodium-potassium pump.",
+   "Potassium ion channels.",
+   "Sodium ion channels.",
+   "Resting potential."
+  ],
+  "course": "biology",
+  "lesson": "Myelinated motor neurones and the resting potential",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Myelinated motor neurones and the resting potential"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"restingPotentialAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three Na⁺ out for two K⁺ in",
+    "ok": true,
+    "detail": "moreNaOut"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-retina-al": {
+  "title": "Rod cells and cone cells in the retina",
+  "caption": "Light passes through the neurones to reach the rod cells and cone cells. Several rods share one bipolar neurone, but each cone has its own. Bipolar neurones connect, through other neurones, to the optic nerve.",
+  "alt": "A section of the retina. Light enters from the left through a layer of neurones. At the back, three rods join one bipolar neurone, while two cones each have their own; fibres lead off to the optic nerve.",
+  "description": [
+   "Rod cells.",
+   "Cone cells.",
+   "Bipolar neurones.",
+   "Optic nerve."
+  ],
+  "course": "biology",
+  "lesson": "Rods, cones and the human retina",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Rods, cones and the human retina"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"retinaAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "several rods share one bipolar neurone",
+    "ok": true,
+    "detail": "convergence"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-rod-cone-acuity-al": {
+  "title": "Summation and visual acuity",
+  "caption": "Because many rods feed one bipolar neurone, their small generator potentials add up (summation), so rods work in dim light; but two close points of light give one signal. Each cone has its own neurone, so cones give high visual acuity in bright light.",
+  "alt": "Two panels. Left: two points of light fall on rods that join one neurone, giving one impulse. Right: the same two points fall on cones with separate neurones, giving two impulses.",
+  "description": [
+   "Summation.",
+   "Visual acuity."
+  ],
+  "course": "biology",
+  "lesson": "Rods, cones and the human retina",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Rods, cones and the human retina"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"rodConeAcuityAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "cones resolve two close points",
+    "ok": true,
+    "detail": "conesResolve"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-saltatory-al": {
+  "title": "Conduction along non-myelinated and myelinated axons",
+  "caption": "In a non-myelinated axon, local currents depolarise the next stretch of membrane, so the action potential moves as a continuous wave. In a myelinated axon, depolarisation happens only at the nodes, so the impulse jumps from node to node: saltatory conduction, which is faster.",
+  "alt": "Two axons. The top, bare one has a continuous band of depolarisation with short local current loops. The bottom one has myelin with gaps, and long arcing arrows jumping from gap to gap.",
+  "description": [
+   "Non-myelinated axon.",
+   "Myelinated axon.",
+   "Local currents."
+  ],
+  "course": "biology",
+  "lesson": "Action potentials and their conduction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Action potentials and their conduction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"saltatoryAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the myelinated axon is faster",
+    "ok": true,
+    "detail": "faster"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-sarcoplasmic-al": {
+  "title": "T-tubules and the sarcoplasmic reticulum",
+  "caption": "Depolarisation spreads along the sarcolemma and down the T-tubules into the fibre. This makes the sarcoplasmic reticulum release calcium ions among the myofibrils, starting contraction.",
+  "alt": "A muscle fibre with two banded myofibrils. Three vertical T-tubules cross it; purple sacs of sarcoplasmic reticulum sit beside them, releasing Ca²⁺.",
+  "description": [
+   "T-tubules.",
+   "Sarcoplasmic reticulum.",
+   "Myofibrils."
+  ],
+  "course": "biology",
+  "lesson": "The sliding filament model of contraction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The sliding filament model of contraction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"sarcoplasmicAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the reticulum stores calcium",
+    "ok": true,
+    "detail": "store"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-second-messenger-al": {
+  "title": "The second messenger model",
+  "caption": "Adrenaline or glucagon binds to a receptor outside a liver cell. This activates adenylate cyclase, which turns ATP into cyclic AMP. Cyclic AMP activates protein kinase, which activates enzymes that break glycogen down to glucose.",
+  "alt": "A membrane with a red triangle hormone on a receptor. A green enzyme turns ATP into a yellow cAMP oval, which activates an orange protein kinase box, which turns a glycogen chain into glucose.",
+  "description": [
+   "Adrenaline or glucagon.",
+   "Adenylate cyclase.",
+   "Cyclic AMP.",
+   "Protein kinase."
+  ],
+  "course": "biology",
+  "lesson": "Insulin, glucagon, adrenaline and the liver",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Insulin, glucagon, adrenaline and the liver"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"secondMessengerAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "cAMP acts before protein kinase",
+    "ok": true,
+    "detail": "cascade"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-separate-mechanisms-al": {
+  "title": "Separate mechanisms for too hot and too cold",
+  "caption": "If core temperature falls, warming mechanisms such as shivering start; if it rises, cooling mechanisms such as sweating start. Having a separate mechanism for each direction gives tighter control round the set point.",
+  "alt": "A green box reading 37 °C in the middle. A shivering, pale-blue person on the left with a blue arrow labelled too cold; a pink, sweating person on the right with a red arrow labelled too hot.",
+  "description": [
+   "Warming mechanisms.",
+   "Cooling mechanisms.",
+   "Set point."
+  ],
+  "course": "biology",
+  "lesson": "Homeostasis, negative and positive feedback",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Homeostasis, negative and positive feedback"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"separateMechanismsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two mechanisms",
+    "ok": true,
+    "detail": "two"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-stretch-channel-al": {
+  "title": "Pressure opens stretch-mediated sodium channels",
+  "caption": "With no pressure the stretch-mediated sodium ion channels are too narrow for sodium ions. Pressure deforms the lamellae, the membrane stretches and the channels widen; sodium ions diffuse in, giving a generator potential.",
+  "alt": "Two panels of a membrane. Left: narrow channels, sodium ions outside. Right: a pressing arrow, widened channels and sodium ions moving in.",
+  "description": [
+   "Stretch-mediated sodium ion channels.",
+   "Sodium ions.",
+   "Generator potential."
+  ],
+  "course": "biology",
+  "lesson": "The Pacinian corpuscle and generator potentials",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The Pacinian corpuscle and generator potentials"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"stretchChannelAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "channels open under pressure",
+    "ok": true,
+    "detail": "opensUnderPressure"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-summation-al": {
+  "title": "Summation and inhibition at synapses",
+  "caption": "In spatial summation several presynaptic neurones release transmitter together onto one neurone. In temporal summation one neurone fires many times quickly. An inhibitory synapse lets chloride ions in, making the inside more negative so threshold is harder to reach.",
+  "alt": "Three panels. Three neurones meeting one cell body, each with an impulse; one neurone with three impulses in a row; one normal and one red inhibitory neurone, with Cl⁻ moving into the cell.",
+  "description": [
+   "Spatial summation.",
+   "Temporal summation.",
+   "Inhibitory synapse."
+  ],
+  "course": "biology",
+  "lesson": "Cholinergic synapses and the neuromuscular junction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cholinergic synapses and the neuromuscular junction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"summationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "more than one input",
+    "ok": true,
+    "detail": "summation"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-synapse-al": {
+  "title": "A cholinergic synapse",
+  "caption": "An action potential reaching the synaptic knob opens calcium ion channels; Ca²⁺ enters and synaptic vesicles fuse with the membrane, releasing acetylcholine. It diffuses across the synaptic cleft and binds to receptor proteins, opening sodium channels. Acetylcholinesterase then breaks it down; mitochondria supply ATP to remake it.",
+  "alt": "A rounded presynaptic knob above a narrow cleft. Inside, vesicles of transmitter and two mitochondria; green channels in the lower membrane with Ca²⁺ entering. Transmitter dots cross the cleft to receptor shapes on the postsynaptic membrane, with an enzyme nearby.",
+  "description": [
+   "Synaptic knob.",
+   "Synaptic vesicles.",
+   "Mitochondria.",
+   "Calcium ion channels.",
+   "Synaptic cleft.",
+   "Receptor proteins.",
+   "Acetylcholinesterase."
+  ],
+  "course": "biology",
+  "lesson": "Cholinergic synapses and the neuromuscular junction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cholinergic synapses and the neuromuscular junction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"synapseAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "7 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "vesicles only on one side, receptors on the other",
+    "ok": true,
+    "detail": "oneWay"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-synapse-drugs-al": {
+  "title": "Three ways a drug can act at a synapse",
+  "caption": "A drug with the same shape as the transmitter can bind and open receptors itself. A drug that blocks receptors stops the transmitter binding. A drug that inhibits the enzyme leaves transmitter in the cleft for longer.",
+  "alt": "Three panels of a postsynaptic membrane with receptors. Orange triangles fill all receptors (more impulses); red blocks sit in two receptors (fewer); a crossed-out enzyme with transmitter dots crowding the cleft (more).",
+  "description": [
+   "Mimics the neurotransmitter.",
+   "Blocks the receptors.",
+   "Inhibits the enzyme."
+  ],
+  "course": "biology",
+  "lesson": "Cholinergic synapses and the neuromuscular junction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cholinergic synapses and the neuromuscular junction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"synapseDrugsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three ways",
+    "ok": true,
+    "detail": "threeWays"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-taxis-al": {
+  "title": "Positive and negative phototaxis",
+  "caption": "A taxis is a directional response: the organism moves towards or away from the stimulus. Euglena show positive phototaxis; woodlice show negative phototaxis.",
+  "alt": "Two panels with a lamp on the left. Single-celled Euglena swim straight towards the lamp. Woodlice walk straight away from it.",
+  "description": [
+   "Positive phototaxis.",
+   "Negative phototaxis."
+  ],
+  "course": "biology",
+  "lesson": "Taxes, kineses and simple reflexes",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Taxes, kineses and simple reflexes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"taxisAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "movement is towards or away from the stimulus",
+    "ok": true,
+    "detail": "directional"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-ultrafiltration-al": {
+  "title": "Ultrafiltration into the Bowman's capsule",
+  "caption": "High hydrostatic pressure in the glomerulus forces small molecules through the capillary endothelium, the basement membrane and the gaps between podocytes. This glomerular filtrate holds water, glucose, urea and ions; blood cells and proteins stay behind.",
+  "alt": "Layers from top to bottom: blood with red cells and proteins, a row of endothelial cells with gaps, a thin blue basement membrane, a row of podocyte feet, then small dots and glucose hexagons in the filtrate below.",
+  "description": [
+   "Capillary endothelium.",
+   "Basement membrane.",
+   "Podocytes.",
+   "Glomerular filtrate."
+  ],
+  "course": "biology",
+  "lesson": "Osmoregulation and the nephron",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Osmoregulation and the nephron"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"ultrafiltrationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "proteins stay in the blood",
+    "ok": true,
+    "detail": "selective"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  }

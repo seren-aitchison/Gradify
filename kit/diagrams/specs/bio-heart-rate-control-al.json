@@ -1,0 +1,32 @@
+{
+ "id": "bio-heart-rate-control-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Myogenic heartbeat and control of heart rate",
+ "title": "Nervous control of heart rate",
+ "caption": "Chemoreceptors and pressure receptors in the aorta and carotid arteries send impulses to the medulla oblongata. It sends impulses down a sympathetic nerve to speed up the SAN, or down a parasympathetic nerve (the vagus) to slow it.",
+ "alt": "A head and neck outline with the brain's medulla oblongata, receptors in the carotid artery and aorta, and two nerves running to the SAN of the heart, one marked faster and one slower.",
+ "description": [
+  "Medulla oblongata.",
+  "Chemoreceptors.",
+  "Pressure receptors.",
+  "Sympathetic nerve.",
+  "Parasympathetic nerve."
+ ],
+ "template": "heartRateControlAL",
+ "labels": [
+  "medulla oblongata",
+  "chemoreceptors",
+  "pressure receptors",
+  "sympathetic nerve",
+  "parasympathetic nerve"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "antagonistic",
+   "text": "two nerves with opposite effects"
+  }
+ ]
+}

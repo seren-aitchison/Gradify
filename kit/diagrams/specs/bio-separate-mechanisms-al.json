@@ -1,0 +1,28 @@
+{
+ "id": "bio-separate-mechanisms-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Homeostasis, negative and positive feedback",
+ "title": "Separate mechanisms for too hot and too cold",
+ "caption": "If core temperature falls, warming mechanisms such as shivering start; if it rises, cooling mechanisms such as sweating start. Having a separate mechanism for each direction gives tighter control round the set point.",
+ "alt": "A green box reading 37 °C in the middle. A shivering, pale-blue person on the left with a blue arrow labelled too cold; a pink, sweating person on the right with a red arrow labelled too hot.",
+ "description": [
+  "Warming mechanisms.",
+  "Cooling mechanisms.",
+  "Set point."
+ ],
+ "template": "separateMechanismsAL",
+ "labels": [
+  "warming mechanisms",
+  "cooling mechanisms",
+  "set point"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "two",
+   "text": "two mechanisms"
+  }
+ ]
+}

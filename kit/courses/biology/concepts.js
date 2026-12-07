@@ -118,6 +118,7 @@ export const CONCEPTS = {
     "u15/Biological molecules": ["u15/Organisation"],   // AQA A level 3.1: builds on the GCSE food tests and digestive enzymes
     "u15/Cells": [CELLS],   // AQA A level 3.2
     "u15/Genetic information, variation and relationships between organisms": ["u15/Cells"],   // AQA A level 3.4
+    "u15/Organisms respond to changes in their internal and external environments": ["u15/Cells"],   // AQA A level 3.6
     "u15/Cell biology": [CELLS],
     "u15/Organisation": ["u15/Cell biology"],
     "u15/Infection and response": ["u15/Organisation"],

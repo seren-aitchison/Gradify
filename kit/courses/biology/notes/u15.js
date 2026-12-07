@@ -10074,4 +10074,948 @@ SUM: Fewer sequence differences mean a closer evolutionary relationship.
 SUM: Random samples, means and standard deviations describe variation within a species.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.7 "Investigating diversity" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: The Chimpanzee Sequencing and Analysis Consortium (2005) "Initial sequence of the chimpanzee genome and comparison with the human genome", Nature 437 | primary | 2005-09-01 | https://doi.org/10.1038/nature04072
+
+## Plant growth factors, IAA and tropisms
+TIER: AI-checked
+S: Plants cannot walk towards light or water, but they can grow towards them. This lesson explains why responding to the environment helps survival, and how a growth factor called IAA bends shoots and roots.
+LV: A level · AS and A level
+O: Explain why responding to changes in the environment improves survival
+O: Explain phototropism and gravitropism in terms of the movement of IAA
+O: Describe how different concentrations of IAA affect cell elongation in roots and shoots
+REQ: aqa-a-level-biology:3.6.1.1.a @1
+REQ: aqa-a-level-biology:3.6.1.1.b @2,3
+PRE: The fluid-mosaic model of membranes
+H: Why respond at all? @1
+HOOK: A cress seedling on a windowsill can bend towards the window within a single day.
+P: Conditions around an organism keep changing: light, temperature, water, food, predators. A **stimulus** is any change that an organism can detect. Organisms that **respond** to a stimulus, moving or growing towards what they need and away from danger, are more likely to **survive and reproduce**.
+P: Plants respond mainly by **growing**. A growth response towards or away from a directional stimulus is a **tropism**: towards is positive, away is negative.
+- **Phototropism**: a response to light. Shoots grow towards it.
+- **Gravitropism**: a response to gravity. Roots grow down, shoots grow up.
+M1@1: What is a tropism? | A plant growth response to a directional stimulus | A plant moving its whole body towards a stimulus | A random change in the rate of a plant's growth | A plant hormone made only in the root tip | Tropisms are growth responses whose direction is set by the direction of the stimulus.
+K: Responding to a **stimulus** improves the chance of **survival**. A **tropism** is a plant growth response to a directional stimulus.
+H: IAA and the direction of growth @2
+P: Plants have no nervous system. Instead they use **growth factors**, chemicals made in growing regions such as the **shoot tip** and root tip, which move to other tissues and change how they grow. The best known is **indoleacetic acid (IAA)**, an auxin.
+P: In a shoot, IAA stimulates **cell elongation**: the cells just behind the tip take up water and stretch. If one side elongates more than the other, the shoot bends.
+D: bio-phototropism-al
+P: **Phototropism in a shoot.** Light from one side makes IAA move to the shaded side of the shoot tip. That side now has more IAA, so its cells elongate more, and the shoot bends towards the light. Leaves then catch more light for photosynthesis.
+P: **Gravitropism.** In a seedling lying on its side, IAA collects on the lower side of both the **shoot** and the **root**. This is shown as **IAA on the lower side** in the diagram.
+- In the shoot, more IAA means more elongation on the lower side, so the shoot curves **upwards**.
+- In the root, more IAA **inhibits** elongation, so the upper side grows faster and the root curves **downwards**.
+D: bio-gravitropism-al
+!: "Light destroys IAA, so the lit side grows less." In the AQA model, IAA moves to the shaded side; the total amount stays much the same.
+M2@2: A shoot is lit from the left. Which explains why it bends to the left? | IAA moves to the right side, whose cells elongate more | IAA moves to the left side, whose cells elongate more | IAA is made faster on the left side, speeding its growth | Light kills the cells on the right side of the shoot | More IAA on the shaded right side causes more elongation there, so the shoot curves left, towards the light.
+K: **IAA** moves from the tip to the **shaded side** (phototropism) or the **lower side** (gravitropism). In shoots it speeds **cell elongation**.
+H: Same chemical, opposite effects @3
+P: Roots and shoots respond to IAA differently because roots are far more **sensitive** to it.
+D: bio-iaa-curve-al
+P: At very low concentrations IAA speeds **root growth**. At the higher concentrations that best speed **shoot growth**, IAA causes **inhibition** of root growth. So the same build-up of IAA on the lower side makes a shoot bend up and a root bend down.
+M3@3: In a horizontal root, IAA collects on the lower side. Why does the root bend downwards? | High IAA inhibits elongation, so the upper side grows faster | High IAA speeds elongation, so the lower side grows faster | IAA moves to the upper side, which then grows more slowly | Gravity pulls the tip of the root down directly | Root cells are inhibited by the concentration that collects; the upper side outgrows the lower side, curving the root down.
+SA3@3: Explain why IAA collecting on the lower side of a horizontal seedling makes the shoot grow up and the root grow down. | Root cells are more sensitive to IAA than shoot cells. In the shoot, the high concentration on the lower side speeds cell elongation, so the lower side grows more and the shoot curves upwards. In the root, the same concentration inhibits elongation, so the upper side grows more and the root curves downwards. | Roots are more sensitive to IAA than shoots ; In the shoot, IAA speeds elongation on the lower side so it curves up ; In the root, IAA inhibits elongation on the lower side so it curves down
+K: Roots are more sensitive to IAA. The same concentration **promotes** elongation in shoots but **inhibits** it in roots.
+EXAM3#biology-u15-137-e1@2: Explain how a shoot grows towards light coming from one side. | 3 | IAA is made in the shoot tip → it moves to the shaded side → the shaded side has more IAA, so its cells elongate more → the shoot bends towards the light. | IAA moves to the shaded side ; More cell elongation on the shaded side ; Shoot bends towards the light | Saying light destroys IAA ; Saying the cells divide faster on the lit side |  | Accept auxin for IAA.
+EXAM2#biology-u15-137-e2@1: Explain why responding to stimuli increases an organism's chance of survival. | 2 | Responding to a stimulus lets the organism move or grow towards favourable conditions such as light, water or food → and away from harmful ones such as predators, so it is more likely to survive and reproduce. | Towards favourable conditions such as light, water or food → more likely to survive ; Away from harmful ones such as predators → so it is more likely to survive and reproduce | Saying organisms choose to respond ; Not saying why this helps survival |  | Any two linked points.
+EV: established | Auxin (IAA) is transported laterally to the shaded side of shoots and the lower side of horizontal organs, where it alters cell elongation; roots are inhibited at concentrations that stimulate shoot growth.
+T: Stimulus | A change in the environment that an organism can detect
+T: Tropism | A plant growth response to a directional stimulus
+T: Phototropism | A growth response to the direction of light
+T: Gravitropism | A growth response to gravity
+T: IAA | Indoleacetic acid, a plant growth factor that affects cell elongation
+Q: Where is IAA made in a shoot? | In the growing region at the shoot tip.
+Q: Which side of a shoot lit from one side has more IAA? | The shaded side, away from the light.
+Q: What does IAA do to shoot cells? | It stimulates cell elongation, so the cells stretch more.
+Q: Why do roots and shoots respond differently to IAA? | Roots are more sensitive, so a concentration that speeds shoot growth inhibits root growth.
+SUM: Responding to stimuli helps organisms survive and reproduce.
+SUM: Plants respond with tropisms, growth responses to a directional stimulus.
+SUM: IAA moves to the shaded side of a shoot, which elongates more, so the shoot bends to light.
+SUM: In a horizontal seedling, IAA collects on the lower side of shoot and root.
+SUM: IAA speeds elongation in shoots but inhibits it in roots, so shoots grow up and roots grow down.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.1.1 "Survival and response" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
+
+## Taxes, kineses and simple reflexes
+TIER: AI-checked
+S: Simple animals can stay in good conditions without a brain doing much thinking. This lesson covers taxes and kineses, compares them with a simple reflex, and shows how to investigate them with a choice chamber.
+LV: A level · AS and A level
+O: Distinguish between a taxis and a kinesis
+O: Explain how a kinesis keeps an organism in favourable conditions
+O: Plan an investigation into animal movement using a choice chamber or a maze
+REQ: aqa-a-level-biology:3.6.1.1.c @1,2
+REQ: aqa-a-level-biology:3.6.1.1.RP10 @3
+PRE: Plant growth factors, IAA and tropisms
+H: Taxes: moving in a direction @1
+HOOK: Lift a log and the woodlice scatter, but within minutes they have tucked themselves into the dark again.
+P: A **taxis** is a **directional** movement of a whole organism in response to a stimulus. The organism moves **towards** it (positive) or **away** from it (negative).
+- Single-celled Euglena swim towards light: **positive phototaxis**. Light lets them photosynthesise.
+- Woodlice move away from light: **negative phototaxis**. Dark places are usually damp and hidden from predators.
+D: bio-taxis-al
+P: Animals also have **reflexes**: fast, automatic responses that do not involve the conscious brain. In a simple reflex arc a **stimulus** is detected by a **receptor**, which sends impulses along a **sensory neurone** to the **spinal cord**. There a **relay neurone** passes the impulse across a **synapse** to a **motor neurone**, which carries it to an **effector**, such as a muscle.
+D: bio-gcse-reflex-arc
+P: Reflexes protect the body from damage because they are so quick, often before you are aware of the danger.
+M1@1: Woodlice move directly away from a lamp. What kind of response is this? | Negative phototaxis | Positive phototaxis | A kinesis | Positive phototropism | Moving directly away from a light source is a directional response: a negative taxis to light.
+K: A **taxis** is a movement **towards or away from** a directional stimulus. A **reflex** is a rapid, automatic response through a reflex arc.
+H: Kineses: changing the rate @2
+P: Some stimuli, such as humidity, have no clear direction. A **kinesis** is a **non-directional** response: the organism changes its **speed** of movement or how often it **turns**.
+D: bio-kinesis-al
+P: Woodlice lose water quickly through their exoskeleton. In **dry conditions** they move faster and turn more often, so they soon leave. In **humid conditions** they slow down and turn less, so they tend to stay. Over time most of them end up in damp places, even though no individual moves towards the damp.
+!: "A kinesis means the animal heads for the best place." In a kinesis movement is random in direction; only its rate changes.
+M2@2: Why do woodlice in a kinesis tend to collect in humid areas? | They move and turn less there, so they stay longer | They sense water and walk straight towards it | They move faster in humid areas and so reach them sooner | They stop moving whenever they enter dry air | Slowing down and turning less in humid air means woodlice spend longer there; in dry air they keep moving on.
+K: A **kinesis** changes the **rate** of movement or turning, not its direction. It keeps woodlice in **humid** places.
+H: Investigating movement (required practical 10) @3
+P: A **choice chamber** is a dish divided into sections under a **gauze** platform that the animals walk on. You can set up different conditions in each section:
+- Put a **drying agent**, such as anhydrous calcium chloride, under one side and water under the other to vary humidity.
+- Cover half the lid with **black paper** to vary light.
+D: bio-choice-chamber-al
+P: Place a known number of woodlice in the centre, wait a fixed time such as ten minutes, then count how many are in each section. Repeat and use a statistical test, such as chi-squared, to see if the distribution differs from random. Handle animals gently, return them to their habitat, and keep the time short so they do not dry out.
+P: A **maze** works the same way: at each junction record whether the animal turns towards or away from the condition you are testing.
+M3@3: In a choice chamber, why is a drying agent placed under one side? | To make the air above that side dry | To remove carbon dioxide from that side | To keep that side warmer than the other | To stop the woodlice touching the water | A drying agent absorbs water vapour, so that section has low humidity compared with the side over water.
+SA3@3: Describe how you would use a choice chamber to find whether woodlice prefer humid or dry conditions. | Put a drying agent under one side and water under the other side of a choice chamber. Place ten woodlice on the gauze in the centre. After ten minutes count the woodlice on each side, and repeat several times keeping light and temperature the same. | Drying agent under one side and water under the other ; Count the woodlice on each side after a set time ; Repeat while keeping light and temperature the same
+NUM@3: In a choice chamber 20 woodlice end up 16 on the humid side and 4 on the dry side. What percentage chose the humid side? | 80 | 0 | % | Percentage on the humid side = 16 ÷ 20 × 100 = 80
+K: A **choice chamber** uses a **drying agent**, water and **black paper** to set up different conditions; count the animals in each part after a set time.
+EXAM3#biology-u15-138-e1@1,2: Explain the difference between a taxis and a kinesis. | 3 | A taxis is a directional response → the organism moves towards or away from the stimulus. A kinesis is a non-directional response → the organism changes its speed or rate of turning, which keeps it in favourable conditions. | Taxis is directional, towards or away from the stimulus ; Kinesis is non-directional ; Kinesis changes speed or rate of turning | Describing a tropism ; Saying a kinesis moves towards the stimulus |  | One mark for each point.
+EXAM2#biology-u15-138-e2@3: Suggest two variables that should be kept the same in a choice chamber investigation into the effect of light on woodlice. | 2 | Keep the humidity the same on both sides, and keep the temperature the same; also use the same number of woodlice and the same time. | Humidity the same ; Temperature the same | Light intensity ; Saying "the same conditions" without naming one |  | Accept number of woodlice or time left.
+EV: established | Woodlice show negative phototaxis and humidity-dependent orthokinesis and klinokinesis, which concentrate them in damp, dark microhabitats.
+T: Taxis | A directional movement towards or away from a stimulus
+T: Kinesis | A non-directional change in the rate of movement or turning
+T: Reflex | A rapid, automatic response to a stimulus through a reflex arc
+T: Choice chamber | A divided dish for testing which conditions an animal moves to
+Q: Is moving towards light a taxis or a kinesis? | A taxis, because it is a directional movement towards the stimulus.
+Q: What happens to woodlice movement in dry air? | They move faster and turn more often, so they soon leave the dry area.
+Q: Name the neurone that carries impulses into the spinal cord. | The sensory neurone carries impulses from the receptor to the spinal cord.
+Q: Why should woodlice be returned quickly after an investigation? | So they do not dry out and come to no harm; it is an ethical point.
+SUM: A taxis is a directional movement towards or away from a stimulus.
+SUM: A kinesis changes the rate of movement or turning, not its direction.
+SUM: Kineses keep woodlice in humid places, where they slow down.
+SUM: A reflex is a fast automatic response through a reflex arc.
+SUM: A choice chamber or maze can test how a variable affects animal movement.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.1.1 "Survival and response" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 45.7 "Behavioral Biology: Proximate and Ultimate Causes of Behavior" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior
+
+## The Pacinian corpuscle and generator potentials
+TIER: AI-checked
+S: A receptor turns a stimulus into a nerve signal. The Pacinian corpuscle, a pressure sensor deep in the skin, shows how this works: stretching its membrane opens sodium channels and sets up a generator potential.
+LV: A level · AS and A level
+O: Describe the structure of a Pacinian corpuscle
+O: Explain how pressure leads to a generator potential
+O: Explain why a receptor responds only to a specific stimulus and only above a threshold
+REQ: aqa-a-level-biology:3.6.1.2.b @1
+REQ: aqa-a-level-biology:3.6.1.2.c @2
+REQ: aqa-a-level-biology:3.6.1.2.a @2,3
+PRE: Taxes, kineses and simple reflexes
+H: Structure @1
+HOOK: You notice a firm press on your fingertip, but you stop noticing your clothes a moment after you put them on.
+P: A **Pacinian corpuscle** is a **pressure receptor** found deep in the skin, especially of the fingers and soles, and in joints. It is about 1 mm long.
+- In the centre is the **sensory neurone ending**, the tip of a sensory neurone.
+- Around it are many layers of connective tissue, the **lamellae**, separated by a viscous gel, like the layers of an onion.
+- A **capillary** supplies it with oxygen and glucose.
+- The axon that leaves it is wrapped in a **myelin sheath**.
+D: bio-pacinian-al
+M1@1: What surrounds the sensory neurone ending in a Pacinian corpuscle? | Many layers of connective tissue (lamellae) | A single thin layer of Schwann cells | A ring of smooth muscle fibres | A tight bundle of blood capillaries | The ending sits inside many onion-like lamellae, separated by gel.
+K: A Pacinian corpuscle is a **sensory neurone ending** wrapped in many **lamellae**.
+H: From pressure to generator potential @2
+P: The membrane of the neurone ending has special sodium channels called **stretch-mediated sodium ion channels**. They open only when the membrane is stretched.
+P: Sequence of events:
+- At rest the channels are too narrow for **sodium ions** to pass, so the membrane is at its resting potential.
+- Pressure deforms the lamellae, which press on the neurone ending and stretch its membrane.
+- The stretch-mediated sodium ion channels **widen**, and sodium ions diffuse **into** the neurone.
+- The inside becomes less negative: it is depolarised. This change is a **generator potential**.
+D: bio-stretch-channel-al
+P: Each type of receptor is a **transducer**: it converts the energy of one stimulus into an electrical change. The Pacinian corpuscle responds only to **mechanical pressure**, because only stretching opens its channels. Light or heat have no effect on it. This is why receptors are **specific**.
+!: "The generator potential is an action potential." A generator potential is a local, graded change; it only triggers an action potential if it is big enough.
+M2@2: What directly causes the generator potential in a Pacinian corpuscle? | Sodium ions diffusing in through stretched channels | Potassium ions diffusing out through stretched channels | Sodium ions being pumped out by active transport | Pressure pushing water into the neurone ending | Stretching widens the sodium channels, Na⁺ diffuses in and the membrane is depolarised.
+K: Pressure stretches the membrane, opening **stretch-mediated sodium ion channels**. **Sodium ions** diffuse in, creating a **generator potential**.
+H: Specific stimuli and the threshold @3
+P: A generator potential is **graded**: a gentle press opens a few channels and gives a small generator potential; a firm press opens more and gives a bigger one.
+D: bio-generator-threshold-al
+P: If the generator potential reaches the **threshold**, about −55 mV, an **action potential** is produced in the sensory neurone. Below threshold, nothing is sent. So the receptor reports only stimuli strong enough to matter.
+P: If pressure is kept up, the lamellae slowly reshape and the generator potential fades. This is why you stop feeling your clothes.
+M3@3: A light touch produces a generator potential but no action potential. Why? | The generator potential did not reach threshold | Too many sodium channels were opened at once | Touch is not the specific stimulus for this receptor | The myelin sheath blocked the generator potential | Only a generator potential that reaches threshold triggers an action potential.
+SA3@2: Describe how pressure on a Pacinian corpuscle leads to a generator potential. | Pressure deforms the lamellae, which press on and stretch the membrane of the sensory neurone ending. This opens stretch-mediated sodium ion channels. Sodium ions diffuse into the neurone, depolarising it and giving a generator potential. | Pressure deforms the lamellae and stretches the membrane ; Stretch-mediated sodium ion channels open ; Sodium ions diffuse in, depolarising it
+K: The bigger the stimulus, the bigger the **generator potential**. Only one that reaches **threshold** produces an **action potential**.
+EXAM3#biology-u15-139-e1@2: Explain how applying pressure to a Pacinian corpuscle leads to a generator potential. | 3 | Pressure deforms the lamellae → the membrane of the neurone ending stretches and stretch-mediated sodium ion channels open → sodium ions diffuse in, depolarising the membrane to give a generator potential. | Lamellae deformed, membrane stretched ; Stretch-mediated sodium ion channels open ; Sodium ions diffuse in, depolarising the membrane | Saying potassium ions move in ; Saying sodium ions are actively pumped in |  | Accept Na⁺ for sodium ions.
+EXAM2#biology-u15-139-e2@3: Explain why a Pacinian corpuscle does not respond to light. | 2 | Its channels open only when the membrane is stretched by pressure → light does not stretch the membrane, so no sodium ions enter and no generator potential forms. | Channels open only when the membrane is stretched ; Light does not stretch the membrane | Saying the corpuscle is too deep for light to reach ; No reference to channels |  | Receptors are specific to one type of stimulus.
+EV: established | Pacinian corpuscles are rapidly adapting mechanoreceptors whose layered capsule transmits pressure to stretch-sensitive cation channels in the nerve ending, producing a graded receptor potential.
+T: Receptor | A cell or organ that detects a specific stimulus
+T: Pacinian corpuscle | A pressure receptor in the skin made of lamellae round a neurone ending
+T: Generator potential | A graded depolarisation of a receptor caused by a stimulus
+T: Threshold | The level of depolarisation needed to trigger an action potential
+T: Transducer | Something that converts one form of energy into another
+Q: What stimulus does a Pacinian corpuscle detect? | Mechanical pressure, which deforms its lamellae and stretches the membrane.
+Q: Which ions enter to create the generator potential? | Sodium ions diffuse in through the stretched channels.
+Q: What decides whether an action potential is produced? | Whether the generator potential reaches the threshold value.
+Q: Why does a firmer press give a bigger generator potential? | It stretches the membrane more, opening more sodium channels.
+SUM: A Pacinian corpuscle is a neurone ending inside many lamellae.
+SUM: Pressure stretches the membrane and opens stretch-mediated sodium ion channels.
+SUM: Sodium ions diffuse in, giving a generator potential.
+SUM: Receptors respond only to their specific stimulus.
+SUM: An action potential follows only if the generator potential reaches threshold.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.1.2 "Receptors" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 36.2 "Somatosensation" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/36-2-somatosensation
+
+## Rods, cones and the human retina
+TIER: AI-checked
+S: Two kinds of light receptor share the job of seeing. Rods work in dim light; cones see colour and fine detail. This lesson explains these differences through their pigments and the way they connect to neurones.
+LV: A level · AS and A level
+O: Describe the arrangement of rod cells and cone cells in the retina
+O: Explain why rods are more sensitive to light but give lower visual acuity than cones
+O: Explain how cones allow colour vision
+REQ: aqa-a-level-biology:3.6.1.2.d @1,2,3
+PRE: The Pacinian corpuscle and generator potentials
+H: Cells of the retina @1
+HOOK: At night you can see shapes but not colours, and you see a faint star best by looking slightly to one side of it.
+P: The retina lines the back of the eye. It contains two types of light receptor:
+- **rod cells**, spread across most of the retina, especially at the edges;
+- **cone cells**, concentrated in the fovea, at the centre of vision.
+P: Rods and cones connect to **bipolar neurones**, which connect in turn to ganglion cells whose axons form the **optic nerve** to the brain. Light has to pass through these neurones to reach the receptors at the back.
+D: bio-retina-al
+M1@1: Where are cone cells most concentrated? | In the fovea, at the centre of the retina | Evenly across the whole retina | At the edges of the retina | Where the optic nerve leaves the eye | The fovea is packed with cones, which is why we see fine detail and colour best in the centre of vision.
+K: **Rod cells** are spread across the retina; **cone cells** are packed in the fovea. Both connect through **bipolar neurones** to the **optic nerve**.
+H: Sensitivity and acuity @2
+P: Rods contain the pigment **rhodopsin**. Light breaks it down, and this creates a generator potential. Rhodopsin is broken down even by **dim light**.
+P: Several rods connect to **one** bipolar neurone. The small generator potentials from each rod add together: **summation**. So even in dim light the combined effect can reach threshold and fire the neurone. This makes rods very **sensitive** to light.
+D: bio-rod-cone-acuity-al
+P: The cost is detail. If two points of light hit two rods on the same bipolar neurone, the brain gets one signal and cannot tell them apart. Rods give low **visual acuity**.
+P: Each cone usually has its **own** bipolar neurone. There is no summation, so cones need bright light, but two points of light on two cones send two separate signals. Cones give high visual acuity.
+!: "Rods see in black and white because they are weaker." Rods are actually more sensitive; they lack colour because all rods contain the same pigment.
+M2@2: Why do rods give lower visual acuity than cones? | Several rods share one bipolar neurone, so close points send one signal | Rods contain no pigment and so cannot detect fine detail | Rhodopsin needs bright light to break down | Each rod has its own bipolar neurone, so signals are separate | Convergence of many rods onto one neurone allows summation but merges signals from nearby points.
+K: Many rods share one neurone: **summation** gives high sensitivity but low **visual acuity**. Each cone has its own neurone: high acuity, lower sensitivity.
+H: Colour vision @3
+P: Cones contain **iodopsin**, which needs brighter light to break down than rhodopsin. There are **three types** of cone, each with a different iodopsin that absorbs mainly red, green or blue light.
+D: bio-cone-pigments-al
+P: Light of one wavelength stimulates the three types by different amounts. The brain compares them to perceive a colour: yellow light, for example, stimulates red and green cones about equally. Because all rods contain the same rhodopsin, they cannot distinguish wavelengths.
+M3@3: Why can we not see colours in very dim light? | Only rods are stimulated, and they all contain the same pigment | Only cones are stimulated, and iodopsin cannot detect colour | The optic nerve stops working in dim light | Dim light contains only one wavelength | In dim light iodopsin is not broken down; rhodopsin in every rod responds the same way to all wavelengths.
+SA3@2: Explain why rods let us see in dim light. | Rhodopsin in rods is broken down by low light intensity. Several rods are connected to one bipolar neurone. Their generator potentials combine by summation, so the threshold is reached and an action potential is sent even in dim light. | Rhodopsin broken down in dim light ; Several rods share one bipolar neurone ; Summation of generator potentials reaches threshold
+K: Cones contain **iodopsin**; three types absorbing red, green and blue light give **colour vision**.
+EXAM3#biology-u15-140-e1@2: Explain why cones give higher visual acuity than rods. | 3 | Each cone connects to its own bipolar neurone → so light falling on two nearby cones sends two separate impulses to the brain → in rods several share one neurone, so their signals merge. | Each cone connects to its own bipolar neurone ; Two nearby cones send two separate impulses ; Several rods share one neurone, so signals merge | Saying cones are more sensitive ; Saying cones contain rhodopsin |  | Accept "no convergence" for cones.
+EXAM2#biology-u15-140-e2@3: Explain how cones allow us to see colour. | 2 | There are three types of cone with different iodopsins → each absorbs a different range of wavelengths (red, green, blue), so the brain compares how much each is stimulated. | Three types of cone with different iodopsins ; Each absorbs a different range of wavelengths | Saying rods detect colour ; Saying one pigment detects all colours |  | Either point may be phrased in terms of red, green and blue.
+EV: established | Human rods contain rhodopsin and show high convergence onto bipolar cells; three cone classes with different opsins peak at short, medium and long wavelengths and are concentrated in the fovea.
+T: Rod cell | A light receptor in the retina that works in dim light
+T: Cone cell | A light receptor in the retina that detects colour and detail
+T: Rhodopsin | The light-sensitive pigment in rods
+T: Iodopsin | The light-sensitive pigment in cones; three types exist
+T: Visual acuity | The ability to tell apart two points close together
+T: Summation | Adding together of small generator potentials to reach threshold
+Q: Which pigment is in rod cells? | Rhodopsin, which is broken down by low light intensity.
+Q: How many types of cone are there in the human retina? | Three, absorbing mainly red, green or blue light.
+Q: Where do the axons of the optic nerve come from? | From ganglion cells that receive impulses from the bipolar neurones.
+Q: Why do cones need bright light? | Iodopsin needs high light intensity to break down, and there is no summation.
+SUM: Rods are spread across the retina; cones are packed in the fovea.
+SUM: Rhodopsin in rods breaks down in dim light, so rods are sensitive.
+SUM: Many rods share one bipolar neurone: summation, but low visual acuity.
+SUM: Each cone has its own neurone: high visual acuity in bright light.
+SUM: Three types of cone with different iodopsins give colour vision.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.1.2 "Receptors" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 36.5 "Vision" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/36-5-vision
+
+## Myogenic heartbeat and control of heart rate
+TIER: AI-checked
+S: The heart beats by itself, even when removed from the body. This lesson explains how its conducting tissues coordinate each beat and how the brain speeds it up or slows it down.
+LV: A level · AS and A level
+O: Explain what is meant by myogenic and describe how a wave of excitation spreads through the heart
+O: Describe where chemoreceptors and pressure receptors are found and what they detect
+O: Explain how the autonomic nervous system changes heart rate
+REQ: aqa-a-level-biology:3.6.1.3.a @1
+REQ: aqa-a-level-biology:3.6.1.3.b @2,3
+PRE: The Pacinian corpuscle and generator potentials
+H: A self-starting heart @1
+HOOK: Heart transplant patients have no nerves connecting brain to new heart, yet the heart still beats.
+P: Cardiac muscle is **myogenic**: it contracts and relaxes by itself, without impulses from nerves. Each beat starts in the heart itself.
+P: The sequence:
+- The **sinoatrial node (SAN)**, a patch of tissue in the wall of the right atrium, sends out regular waves of electrical excitation. It is the heart's pacemaker.
+- The wave spreads over both atria, so they contract (atrial systole).
+- A layer of **non-conducting tissue** between atria and ventricles stops the wave passing straight to the ventricles.
+- The wave reaches the **atrioventricular node (AVN)**, which passes it on after a short **delay**. This gives the atria time to empty before the ventricles contract.
+- The AVN sends the wave down the **bundle of His**, conducting fibres in the septum, to the apex of the heart.
+- The bundle branches into **Purkyne tissue** in the ventricle walls, so the ventricles contract **from the apex upwards**, squeezing blood up into the arteries.
+D: bio-heart-conduction-al
+P: An electrocardiogram (ECG) records these waves. The **P wave** shows excitation of the atria; the **QRS complex** shows excitation of the ventricles.
+D: bio-ecg-rate-al
+M1@1: Why does the AVN delay the wave of excitation? | So the atria empty before the ventricles contract | So the ventricles contract before the atria do | So the SAN can recharge before the next beat | So blood can flow back into the atria | The delay lets the atria empty into the ventricles first.
+NUM@1: On an ECG one beat takes 0.8 s. What is the heart rate in beats per minute? | 75 | 0 | beats min⁻¹ | Heart rate = 60 ÷ time for one beat = 60 ÷ 0.8 = 75
+K: The heart is **myogenic**. SAN → atria contract → **AVN** (delay) → **bundle of His** → **Purkyne tissue** → ventricles contract from the apex up.
+H: Receptors that monitor the blood @2
+P: Heart rate must change to match demand. Two kinds of receptor in the walls of the **aorta** and the **carotid arteries** keep track of the blood:
+- **Chemoreceptors** detect chemical changes, especially a rise in carbon dioxide concentration, which lowers blood pH (during exercise, for example).
+- **Pressure receptors** (baroreceptors) detect changes in blood pressure.
+P: Both send impulses to the **medulla oblongata**, the part of the brain that controls heart rate.
+M2@2: What do chemoreceptors in the carotid arteries detect during exercise? | A fall in blood pH caused by more carbon dioxide | A rise in blood pressure in the aorta | A fall in the temperature of the blood | A rise in the oxygen concentration of the blood | More respiration means more CO₂, which forms acid and lowers blood pH; chemoreceptors detect this.
+K: **Chemoreceptors** detect CO₂ (pH) and **pressure receptors** detect blood pressure; both are in the aorta and carotid arteries.
+H: Speeding up and slowing down @3
+P: The medulla oblongata sends impulses along the **autonomic nervous system** to the SAN, the effector:
+- The **sympathetic nerve** releases noradrenaline at the SAN: heart rate **increases**.
+- The **parasympathetic nerve** (the vagus nerve) releases acetylcholine at the SAN: heart rate **decreases**.
+D: bio-heart-rate-control-al
+P: Examples:
+- **Exercise**: CO₂ rises, pH falls → chemoreceptors → more impulses along the sympathetic nerve → faster heart rate, so CO₂ is removed faster.
+- **High blood pressure**: pressure receptors → more impulses along the parasympathetic nerve → slower heart rate, so pressure falls.
+- **Low blood pressure**: pressure receptors → more impulses along the sympathetic nerve → faster heart rate.
+M3@3: Blood pressure rises above normal. What happens next? | More impulses pass along the parasympathetic nerve, slowing the SAN | More impulses pass along the sympathetic nerve, speeding the SAN | The AVN stops passing on the wave of excitation | The chemoreceptors release adrenaline into the blood | Pressure receptors signal the medulla, which sends impulses along the parasympathetic (vagus) nerve to slow the heart.
+SA3@3: Describe how heart rate increases during exercise. | Respiration rises, so carbon dioxide concentration in the blood rises and pH falls. Chemoreceptors in the aorta and carotid arteries detect this and send impulses to the medulla oblongata. More impulses go along the sympathetic nerve to the SAN, which speeds up heart rate. | Carbon dioxide rises and pH falls ; Chemoreceptors send impulses to the medulla oblongata ; More impulses along the sympathetic nerve to the SAN
+K: The **sympathetic nerve** speeds up the SAN; the **parasympathetic nerve** slows it. Both run from the **medulla oblongata**.
+EXAM4#biology-u15-141-e1@1: Explain how the heart's conducting tissue makes the ventricles contract after the atria and from the apex upwards. | 4 | The SAN sends a wave of excitation over the atria → non-conducting tissue stops it passing directly to the ventricles → the AVN passes it on after a delay, so the atria empty first → the bundle of His carries it to the apex and Purkyne tissue spreads it up the ventricle walls, so contraction starts at the apex. | SAN sends a wave of excitation over the atria ; Non-conducting tissue stops it passing directly to the ventricles ; AVN passes it on after a delay ; Bundle of His and Purkyne tissue carry it from the apex up | Saying the SAN is in the left atrium ; Saying nerves from the brain start each beat |  | One mark per point, in a logical order.
+EXAM3#biology-u15-141-e2@3: Explain how a fall in blood pressure leads to an increase in heart rate. | 3 | Pressure receptors in the aorta and carotid arteries detect the fall → they send more impulses to the medulla oblongata → the medulla sends more impulses along the sympathetic nerve to the SAN, so heart rate increases. | Pressure receptors in the aorta and carotid arteries detect it ; More impulses to the medulla oblongata ; More impulses along the sympathetic nerve to the SAN | Saying chemoreceptors detect pressure ; Saying the vagus nerve speeds up the heart |  | Accept baroreceptors for pressure receptors.
+EV: established | Cardiac excitation originates in the sinoatrial node and passes via the atrioventricular node, bundle of His and Purkinje fibres; heart rate is adjusted by sympathetic and vagal input from cardiovascular centres in the medulla.
+T: Myogenic | Contracting without nervous stimulation
+T: Sinoatrial node | The heart's pacemaker, in the wall of the right atrium
+T: Atrioventricular node | Tissue that passes the wave of excitation to the ventricles after a delay
+T: Purkyne tissue | Conducting fibres that spread excitation through the ventricle walls
+T: Chemoreceptor | A receptor that detects chemical changes, such as pH
+T: Medulla oblongata | The part of the brain that controls heart rate
+Q: Where is the SAN? | In the wall of the right atrium.
+Q: What does the bundle of His do? | It carries the wave of excitation down the septum to the apex.
+Q: Which nerve slows the heart? | The parasympathetic nerve (the vagus nerve).
+Q: What does an ECG's QRS complex show? | The wave of excitation spreading over the ventricles.
+SUM: Cardiac muscle is myogenic; the SAN starts each beat.
+SUM: Non-conducting tissue and the AVN delay make the atria contract before the ventricles.
+SUM: The bundle of His and Purkyne tissue make the ventricles contract from the apex up.
+SUM: Chemoreceptors and pressure receptors in the aorta and carotid arteries signal the medulla oblongata.
+SUM: Sympathetic impulses speed the SAN; parasympathetic impulses slow it.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.1.3 "Control of heart rate" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 40.3 "Mammalian Heart and Blood Vessels" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels
+
+## Myelinated motor neurones and the resting potential
+TIER: AI-checked
+S: Before a neurone can send an impulse, it has to be charged up, like a battery. This lesson describes a myelinated motor neurone and explains how the resting potential across its membrane is set up and measured.
+LV: A level · AS and A level
+O: Describe the structure of a myelinated motor neurone
+O: Explain how the resting potential is established
+O: Describe how the resting potential is measured
+REQ: aqa-a-level-biology:3.6.2.1.a @1
+REQ: aqa-a-level-biology:3.6.2.1.b @2,3
+PRE: Taxes, kineses and simple reflexes
+H: A motor neurone @1
+HOOK: The axon of a motor neurone running from your spine to your big toe can be about a metre long, yet it is part of a single cell.
+P: A **motor neurone** carries impulses from the central nervous system to an effector such as a muscle.
+- The **cell body** contains the nucleus and lots of rough endoplasmic reticulum to make proteins, such as neurotransmitter enzymes.
+- Many short **dendrites** carry impulses from other neurones towards the cell body.
+- One long **axon** carries impulses away from the cell body.
+- **Schwann cells** wrap round the axon many times, forming a fatty **myelin sheath**, which insulates it.
+- Small gaps between neighbouring Schwann cells, where the axon is bare, are the **nodes of Ranvier**.
+- At the end, **axon terminals** pass impulses on to the muscle.
+D: bio-motor-neurone-al
+M1@1: What forms the myelin sheath of a motor neurone? | Schwann cells wrapped round the axon | Dendrites wrapped round the cell body | Nodes of Ranvier along the axon | Axon terminals folded over each other | Schwann cells wind their membranes many times round the axon to form the insulating myelin.
+K: A motor neurone has a **cell body**, **dendrites**, a long **axon**, **Schwann cells** forming a **myelin sheath** with **nodes of Ranvier**, and **axon terminals**.
+H: Setting up the resting potential @2
+P: When a neurone is not sending an impulse, the inside of its axon is **negative** compared with the outside, by about **−70 mV**. This is the **resting potential**, and the membrane is said to be **polarised**.
+P: Three things set it up:
+- **The sodium-potassium pump.** This carrier protein uses ATP to actively transport **3 Na⁺ out** for every **2 K⁺ in**. More positive charge leaves than enters.
+- **Different permeability.** At rest most **sodium ion channels** are closed, but many **potassium ion channels** are open. The membrane is far more permeable to K⁺ than to Na⁺.
+- **Diffusion of K⁺ out.** The pump builds up a high K⁺ concentration inside, so K⁺ diffuses out through the open channels, taking positive charge out. Na⁺ cannot easily diffuse back in.
+D: bio-resting-potential-al
+P: The result is an **electrochemical gradient**: more Na⁺ outside than in, more K⁺ inside than out, and an overall negative charge inside.
+!: "The pump alone makes the inside negative." Most of the negative charge comes from K⁺ diffusing out through open potassium channels.
+M2@2: Why does potassium diffuse out of the axon at rest? | K⁺ channels are open and K⁺ is more concentrated inside | The pump moves K⁺ out of the axon by active transport | Open sodium channels push K⁺ ions out of the axon | The inside of the axon is positive and repels K⁺ | The pump concentrates K⁺ inside; open potassium channels let it diffuse out down its concentration gradient.
+K: The **sodium-potassium pump** moves 3 Na⁺ out and 2 K⁺ in; open **potassium ion channels** let K⁺ diffuse out. The inside sits at about −70 mV: the **resting potential**.
+H: Measuring it @3
+P: The resting potential can be measured with two electrodes. A very fine **microelectrode** is pushed into the axon, and a **reference electrode** sits in the fluid outside. Both connect to an **oscilloscope**, which plots the potential difference against time.
+D: bio-microelectrode-al
+P: Giant axons of squid, about 1 mm wide, were used in the first experiments because they are large enough to push an electrode into.
+M3@3: An oscilloscope shows −70 mV across a resting axon membrane. What does the negative sign mean? | The inside of the axon is negative relative to the outside | The outside of the axon is negative relative to the inside | No ions are moving across the membrane | The axon is sending an action potential | The microelectrode inside reads 70 mV lower than the reference electrode outside.
+SA3@2: Explain how a resting potential is maintained across an axon membrane. | The sodium-potassium pump actively transports three sodium ions out for every two potassium ions in. The membrane is more permeable to potassium ions because more potassium ion channels are open. Potassium ions diffuse out, so the inside is negative compared with the outside. | Sodium-potassium pump moves three sodium out and two potassium in ; More permeable to potassium ions because channels are open ; Potassium ions diffuse out, so the inside is negative
+K: A **microelectrode** inside and a **reference electrode** outside, linked to an **oscilloscope**, measure the resting potential.
+EXAM3#biology-u15-142-e1@2: Explain how a resting potential is established in an axon. | 3 | The sodium-potassium pump actively transports three sodium ions out for every two potassium ions in → the membrane is more permeable to potassium ions, as more potassium channels are open → potassium ions diffuse out, so the inside becomes negative compared with the outside. | Sodium-potassium pump: three sodium out, two potassium in ; More permeable to potassium ions ; Potassium ions diffuse out, inside negative | Saying sodium ions diffuse out ; Saying the pump moves equal numbers of ions |  | Accept Na⁺ and K⁺ for the ion names; the K⁺ leak point is the key one.
+EXAM2#biology-u15-142-e2@1: Describe the role of Schwann cells in a motor neurone. | 2 | Schwann cells wrap round the axon to form the myelin sheath, which insulates the axon; the gaps between them are the nodes of Ranvier. | Wrap round the axon to form the myelin sheath ; Gaps between them are the nodes of Ranvier | Saying Schwann cells carry the impulse ; Saying they form the dendrites |  | Accept "insulate the axon" as part of the first point.
+EV: established | The neuronal resting potential (about −70 mV) results mainly from K⁺ leak through open channels down a gradient maintained by the Na⁺/K⁺-ATPase, which exchanges three Na⁺ for two K⁺.
+T: Resting potential | The potential difference across a resting axon membrane, about −70 mV
+T: Sodium-potassium pump | A carrier that actively moves 3 Na⁺ out and 2 K⁺ in per ATP
+T: Myelin sheath | Insulating layers of Schwann cell membrane round an axon
+T: Node of Ranvier | A short gap in the myelin sheath where the axon membrane is exposed
+T: Polarised | Having a potential difference across the membrane
+Q: Which part of a neurone contains the nucleus? | The cell body, which also has lots of rough endoplasmic reticulum.
+Q: How many sodium ions does the pump move out per two potassium ions in? | Three sodium ions are moved out for every two potassium ions moved in.
+Q: Why can sodium ions not diffuse back in easily at rest? | Most sodium ion channels are closed, so the membrane is not very permeable to them.
+Q: What instrument displays the resting potential? | An oscilloscope, connected to a microelectrode and a reference electrode.
+SUM: A motor neurone has a cell body, dendrites and a long myelinated axon.
+SUM: Schwann cells form the myelin sheath, with nodes of Ranvier between them.
+SUM: The sodium-potassium pump moves 3 Na⁺ out and 2 K⁺ in.
+SUM: Open potassium channels let K⁺ diffuse out, leaving the inside negative.
+SUM: The resting potential is about −70 mV, measured with microelectrodes and an oscilloscope.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.2.1 "Nerve impulses" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 35.2 "How Neurons Communicate" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate
+
+## Action potentials and their conduction
+TIER: AI-checked
+S: An action potential is a brief reversal of the charge across the membrane that travels along the axon. This lesson explains how it is produced, why it is all-or-nothing, how it travels, and what makes it faster.
+LV: A level · AS and A level
+O: Explain how changes in membrane permeability produce an action potential, and the all-or-nothing principle
+O: Describe how an action potential passes along non-myelinated and myelinated axons
+O: Explain the importance of the refractory period
+O: Describe the factors that affect the speed of conduction
+REQ: aqa-a-level-biology:3.6.2.1.c @1
+REQ: aqa-a-level-biology:3.6.2.1.d @2
+REQ: aqa-a-level-biology:3.6.2.1.e @3
+REQ: aqa-a-level-biology:3.6.2.1.f @4
+PRE: Myelinated motor neurones and the resting potential
+H: The action potential @1
+HOOK: The fastest nerve impulses in your body travel at about 120 m s⁻¹, faster than a racing car.
+P: When a stimulus is strong enough, the voltage across the membrane changes in a fixed pattern called an **action potential**. The changes are caused by **voltage-gated** channels, which open and close as the potential difference changes.
+D: bio-action-potential
+P: The stages:
+- **Stimulus**: some sodium channels open and Na⁺ diffuses in, so the inside becomes less negative.
+- **Depolarisation**: if the potential reaches the **threshold** (about −55 mV), many more **voltage-gated sodium channels** open. Na⁺ floods in and the inside reaches about **+40 mV**.
+- **Repolarisation**: the sodium channels close and **voltage-gated potassium channels** open. K⁺ diffuses out, so the inside becomes negative again.
+- **Hyperpolarisation**: the potassium channels are slow to close, so too much K⁺ leaves and the potential dips below −70 mV, to about −80 mV.
+- **Resting potential**: the channels close and the sodium-potassium pump restores −70 mV.
+D: bio-ap-channels-al
+P: **The all-or-nothing principle.** If a stimulus reaches threshold, an action potential always happens, and it is always the same size. If it does not reach threshold, there is no action potential. A stronger stimulus does not make bigger action potentials; it makes them **more frequent**.
+!: "A bigger stimulus gives a bigger action potential." Every action potential reaches the same peak; stimulus strength is coded by frequency.
+M1@1: What causes the depolarisation phase of an action potential? | Voltage-gated sodium channels open and Na⁺ diffuses in | Voltage-gated potassium channels open and K⁺ diffuses out | The sodium-potassium pump moves Na⁺ into the axon | Potassium channels close and K⁺ builds up inside | Na⁺ rushing in through voltage-gated channels makes the inside positive.
+K: **Depolarisation**: Na⁺ in. **Repolarisation**: K⁺ out. **Hyperpolarisation**: too much K⁺ out. Action potentials are **all-or-nothing**.
+H: How the impulse travels @2
+P: An action potential at one point triggers one in the next stretch of membrane. Some of the Na⁺ that has entered diffuses sideways along the inside of the axon. These **local currents** depolarise the neighbouring membrane to threshold, so a new action potential begins there. A nerve impulse is this wave of action potentials moving along.
+D: bio-saltatory-al
+P: In a **non-myelinated axon**, every bit of membrane in turn must depolarise, so the impulse moves as a continuous wave, quite slowly.
+P: In a **myelinated axon**, the myelin insulates the membrane, so depolarisation can only happen at the **nodes of Ranvier**. Local currents stretch from one node to the next, and the impulse jumps between them. This is **saltatory conduction**, and it is much faster.
+M2@2: Why is conduction faster along a myelinated axon? | Depolarisation occurs only at nodes, so impulses jump | Myelin itself carries the impulse instead of the membrane | Myelin makes each action potential much bigger | Sodium ions diffuse faster through the myelin | Myelin prevents depolarisation between nodes, so local currents jump node to node: saltatory conduction.
+K: **Local currents** depolarise the next stretch of membrane. In a **myelinated axon** the impulse jumps from node to node: **saltatory conduction**.
+H: The refractory period @3
+P: For a short time after an action potential, the membrane cannot fire again. This is the **refractory period**. The voltage-gated sodium channels are closed and cannot reopen straight away.
+D: bio-refractory-speed-al
+P: The refractory period matters because:
+- impulses travel in **one direction only**, as the membrane just behind an action potential cannot be depolarised;
+- action potentials stay **separate** from each other, so they are discrete impulses;
+- it sets a **maximum frequency** of impulses, and so limits how strong a signal the neurone can send.
+M3@3: Why can a nerve impulse not travel backwards along an axon? | The membrane behind it is in its refractory period | Myelin blocks the impulse from going back | Local currents only flow forwards | The sodium-potassium pump pushes it forwards | Behind the action potential the sodium channels cannot yet reopen, so that membrane cannot be depolarised.
+K: In the **refractory period** the sodium channels cannot reopen. It makes impulses one-way and separate, and limits their frequency.
+H: Speed of conduction @4
+P: Three factors affect how fast an impulse travels:
+- **Myelination**: saltatory conduction is much faster than continuous conduction.
+- **Axon diameter**: wider axons have less resistance to the flow of ions, so local currents travel further and impulses are faster.
+- **Temperature**: higher temperature speeds diffusion of ions and the reactions that make ATP for the pump, so impulses are faster, up to about 40 °C, above which proteins denature.
+NUM@4: An impulse travels 0.9 m along an axon in 0.015 s. What is its speed in m s⁻¹? | 60 | 0 | m s⁻¹ | Speed = distance ÷ time = 0.9 ÷ 0.015 = 60
+SA3@4: Describe three factors that increase the speed of conduction of a nerve impulse. | Myelination increases speed because depolarisation only happens at the nodes, so the impulse jumps between them. A larger axon diameter increases speed because there is less resistance to the flow of ions. A higher temperature increases speed because ions diffuse faster, up to about 40 °C. | Myelination, so the impulse jumps between nodes ; Larger axon diameter, less resistance to the flow of ions ; Higher temperature, ions diffuse faster
+K: Impulses are faster with **myelination**, larger **axon diameter** and higher **temperature** (up to about 40 °C).
+EXAM4#biology-u15-143-e1@1: Explain how an action potential is produced once the threshold is reached. | 4 | Voltage-gated sodium channels open → sodium ions diffuse in, so the inside reaches about +40 mV (depolarisation) → the sodium channels close and voltage-gated potassium channels open → potassium ions diffuse out, making the inside negative again (repolarisation), overshooting to hyperpolarisation. | Voltage-gated sodium channels open ; Sodium ions diffuse in, depolarisation ; Voltage-gated potassium channels open ; Potassium ions diffuse out, repolarisation | Saying the pump moves sodium in ; Saying potassium ions move in |  | One mark per point.
+EXAM3#biology-u15-143-e2@3: Explain the importance of the refractory period. | 3 | Sodium channels cannot reopen straight after an action potential → so impulses travel in one direction only → action potentials stay separate, and there is a maximum frequency of impulses. | Sodium channels cannot reopen straight away ; Impulses travel in one direction only ; Action potentials stay separate and frequency is limited | Saying it makes impulses faster ; Saying it makes action potentials bigger |  | Accept "discrete" for separate.
+EV: established | Action potentials result from sequential opening of voltage-gated Na⁺ and K⁺ channels; refractoriness from Na⁺ channel inactivation makes conduction unidirectional; myelin and larger diameter raise conduction velocity.
+T: Action potential | A rapid, all-or-nothing reversal of the potential across a membrane
+T: Depolarisation | The inside of the membrane becoming less negative or positive
+T: Repolarisation | The return of the inside of the membrane to a negative potential
+T: Refractory period | The time after an action potential when another cannot be produced
+T: Saltatory conduction | Conduction in which the impulse jumps from node to node
+T: All-or-nothing principle | Above threshold, action potentials are always the same size
+Q: What is the threshold value for an action potential? | About −55 mV; above it, an action potential always follows.
+Q: Which ions leave the axon during repolarisation? | Potassium ions, through voltage-gated potassium channels.
+Q: How does a stronger stimulus change the impulses sent? | It makes action potentials more frequent, not bigger.
+Q: Why does temperature above about 40 °C slow conduction? | Proteins such as channels and pumps begin to denature.
+SUM: Above threshold, voltage-gated sodium channels open and Na⁺ floods in: depolarisation.
+SUM: Potassium channels then open and K⁺ leaves: repolarisation, then hyperpolarisation.
+SUM: Action potentials are all-or-nothing; strength is coded by frequency.
+SUM: Local currents pass the impulse along; myelin makes it jump between nodes.
+SUM: The refractory period makes impulses one-way and separate; myelination, diameter and temperature affect speed.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.2.1 "Nerve impulses" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 35.2 "How Neurons Communicate" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate
+
+## Cholinergic synapses and the neuromuscular junction
+TIER: AI-checked
+S: Neurones do not touch each other: an impulse has to cross a tiny gap using a chemical. This lesson follows transmission across a cholinergic synapse, explains summation and inhibition, compares it with a neuromuscular junction, and predicts how drugs act.
+LV: A level · AS and A level
+O: Describe how a synapse and a neuromuscular junction are built
+O: Explain transmission across a cholinergic synapse, including why it is one-way, summation and inhibition
+O: Compare a cholinergic synapse with a neuromuscular junction
+O: Predict and explain the effects of drugs on a synapse
+REQ: aqa-a-level-biology:3.6.2.2.a @1,3
+REQ: aqa-a-level-biology:3.6.2.2.b @2
+REQ: aqa-a-level-biology:3.6.2.2.c @3
+REQ: aqa-a-level-biology:3.6.2.2.d @4
+PRE: Action potentials and their conduction
+H: Structure of a synapse @1
+HOOK: Nerve agents used as weapons kill by stopping one enzyme at synapses from working.
+P: A **synapse** is the junction between two neurones. A synapse that uses the neurotransmitter **acetylcholine** is a **cholinergic synapse**.
+- The presynaptic neurone ends in a swelling, the **synaptic knob**. It contains many **mitochondria** and **synaptic vesicles** filled with acetylcholine.
+- Its membrane has voltage-gated **calcium ion channels**.
+- The **synaptic cleft** is a gap about 20 nm wide.
+- The postsynaptic membrane has **receptor proteins** that acetylcholine binds to; these are linked to sodium ion channels.
+- The enzyme **acetylcholinesterase** sits in the cleft.
+D: bio-synapse-al
+M1@1: Where are synaptic vesicles found? | In the synaptic knob of the presynaptic neurone | On the postsynaptic membrane | In the synaptic cleft between neurones | Inside the dendrites of the postsynaptic cell | Vesicles of acetylcholine are stored in the presynaptic knob, ready for release.
+K: A **synaptic knob** holds **synaptic vesicles** and **mitochondria**; acetylcholine crosses the **synaptic cleft** to **receptor proteins**.
+H: Transmission across a cholinergic synapse @2
+P: The sequence:
+- An action potential arrives at the synaptic knob and opens the voltage-gated calcium ion channels. **Ca²⁺ diffuses in**.
+- Ca²⁺ makes the synaptic vesicles move to and **fuse with the presynaptic membrane**, releasing acetylcholine into the cleft by exocytosis.
+- Acetylcholine **diffuses** across the cleft and **binds to receptors** on the postsynaptic membrane.
+- This opens sodium ion channels; Na⁺ diffuses in and depolarises the postsynaptic membrane. If threshold is reached, an action potential starts.
+- **Acetylcholinesterase hydrolyses** acetylcholine into choline and ethanoic acid, which diffuse back to the knob and are recombined using ATP. This stops the receptors being stimulated continuously.
+P: **Why transmission is one-way.** Vesicles are only in the presynaptic knob, and receptors are only on the postsynaptic membrane.
+P: **Summation.** One impulse may release too little acetylcholine to reach threshold. Small effects can add up:
+- **Spatial summation**: several presynaptic neurones release acetylcholine at the same time onto one postsynaptic neurone.
+- **Temporal summation**: one presynaptic neurone fires many impulses in quick succession, so acetylcholine builds up.
+D: bio-summation-al
+P: **Inhibition.** At an **inhibitory synapse** the transmitter opens chloride ion channels (and potassium channels) on the postsynaptic membrane. Cl⁻ moves in and K⁺ moves out, so the membrane is **hyperpolarised**. It is now harder to reach threshold, so an action potential is less likely.
+!: "The impulse jumps across the synapse." The electrical impulse stops at the knob; a chemical crosses the cleft and starts a new impulse.
+M2@2: What triggers the vesicles to fuse with the presynaptic membrane? | Calcium ions diffusing into the synaptic knob | Sodium ions diffusing into the synaptic knob | Acetylcholine binding to the vesicles | Acetylcholinesterase breaking down the vesicles | An action potential opens calcium channels; the incoming Ca²⁺ causes vesicles to fuse and release acetylcholine.
+SA3@2: Describe how an impulse is passed across a cholinergic synapse. | An action potential at the synaptic knob opens calcium ion channels and calcium ions diffuse in. Vesicles fuse with the presynaptic membrane and release acetylcholine, which diffuses across the cleft. Acetylcholine binds to receptors on the postsynaptic membrane, sodium ions diffuse in and the membrane is depolarised. | Calcium ions diffuse into the synaptic knob ; Vesicles release acetylcholine, which diffuses across the cleft ; Acetylcholine binds to receptors and sodium ions diffuse in
+K: Ca²⁺ in → vesicles release acetylcholine → it binds to receptors → Na⁺ in. Transmission is **one-way**. **Spatial summation** and **temporal summation** help reach threshold; an **inhibitory synapse** hyperpolarises.
+H: The neuromuscular junction @3
+P: A **neuromuscular junction** is a synapse between a **motor neurone** and a **muscle fibre**. It works in the same way, with acetylcholine, but there are differences.
+D: bio-nmj-al
+- It links a neurone to a **muscle**, not to another neurone.
+- The postsynaptic membrane, the **motor end plate**, is **folded**, giving room for many more receptors.
+- It is **always excitatory**: every impulse that arrives makes the muscle fibre depolarise.
+- There is no summation; one neurone is enough.
+- Acetylcholinesterase is stored in the clefts of the folds.
+M3@3: Which is true of a neuromuscular junction but not a cholinergic synapse between neurones? | It is always excitatory | It releases acetylcholine | It uses acetylcholinesterase | It has calcium ion channels | Both use acetylcholine, acetylcholinesterase and Ca²⁺ channels, but only the neuromuscular junction is always excitatory.
+K: A **neuromuscular junction** joins a **motor neurone** to a **muscle fibre**; its folded **motor end plate** has many receptors and it is always excitatory.
+H: Drugs and synapses @4
+P: You may be given information about an unfamiliar drug and asked to predict its effect. Most drugs act in one of three ways:
+- A drug that **mimics the neurotransmitter** has a similar shape, binds to the receptors and opens the channels itself. More action potentials result.
+- A drug that **blocks the receptors** binds but does not open the channel, so the transmitter cannot bind. Fewer action potentials result.
+- A drug that **inhibits the enzyme** acetylcholinesterase leaves acetylcholine in the cleft for longer, so the receptors keep being stimulated. More action potentials result.
+D: bio-synapse-drugs-al
+P: You will not need to remember drug names, or the mode of action of each individual drug: apply these three ideas to the specific drug described in a question.
+P: Others may stop calcium channels opening (less transmitter released) or stop the transmitter being taken back up.
+M3@4: A drug binds to acetylcholine receptors without opening the sodium channels. What is its effect? | Fewer action potentials in the postsynaptic neurone | More action potentials in the postsynaptic neurone | More acetylcholine is released from the knob | Acetylcholine is broken down faster in the cleft | The drug blocks receptors so acetylcholine cannot bind and depolarise the membrane.
+K: Drugs can **mimic the neurotransmitter**, **block the receptors**, or **inhibit the enzyme**; work out whether more or fewer Na⁺ channels open.
+EXAM3#biology-u15-144-e1@2: Explain why transmission across a cholinergic synapse only happens in one direction. | 2 | The vesicles of acetylcholine are only in the presynaptic knob → and the receptors are only on the postsynaptic membrane, so acetylcholine can only be released from one side and detected on the other. | Vesicles only in the presynaptic knob → released from one side ; Receptors only on the postsynaptic membrane → detected on the other side | Saying the impulse cannot jump back ; Referring to the refractory period only |  | Both points needed for two marks.
+EXAM3#biology-u15-144-e2@4: Explain how a drug that inhibits acetylcholinesterase affects transmission at a synapse. | 3 | Acetylcholine is not broken down → so it stays bound to the receptors for longer → sodium channels keep opening, so more action potentials are produced in the postsynaptic neurone. | Acetylcholine not broken down ; Stays bound to receptors for longer ; More action potentials produced | Saying less acetylcholine is released ; Saying the drug blocks receptors |  | Accept "continuous depolarisation" for the last point.
+EV: established | Cholinergic transmission depends on Ca²⁺-triggered exocytosis of acetylcholine, ligand-gated cation channels and hydrolysis by acetylcholinesterase; end plates are folded and transmission there is normally always suprathreshold.
+T: Synapse | A junction between two neurones, or a neurone and an effector
+T: Neurotransmitter | A chemical released to carry a signal across a synapse
+T: Acetylcholinesterase | The enzyme that hydrolyses acetylcholine in the cleft
+T: Spatial summation | Several presynaptic neurones together reaching threshold
+T: Temporal summation | One presynaptic neurone firing rapidly to reach threshold
+T: Neuromuscular junction | A synapse between a motor neurone and a muscle fibre
+Q: Which ions enter the synaptic knob when an action potential arrives? | Calcium ions, through voltage-gated calcium ion channels.
+Q: What are the products of acetylcholine hydrolysis? | Choline and ethanoic acid, which are recycled to make more acetylcholine.
+Q: How does an inhibitory synapse make action potentials less likely? | Chloride ions enter and the membrane becomes hyperpolarised.
+Q: Why is the motor end plate folded? | Folding gives a larger area with more receptors for acetylcholine.
+SUM: Ca²⁺ entry makes vesicles release acetylcholine into the synaptic cleft.
+SUM: Acetylcholine binds to receptors, Na⁺ enters and the postsynaptic membrane depolarises.
+SUM: Transmission is one-way; summation and inhibition control whether threshold is reached.
+SUM: A neuromuscular junction is always excitatory and has a folded motor end plate.
+SUM: Drugs can mimic transmitters, block receptors or inhibit acetylcholinesterase.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.2.2 "Synaptic transmission" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 35.2 "How Neurons Communicate" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate
+
+## Skeletal muscle structure and fibre types
+TIER: AI-checked
+S: Skeletal muscles move bones by pulling on them. This lesson explains antagonistic pairs, looks at muscle from the whole organ down to the myofibril, and compares slow and fast muscle fibres.
+LV: A level · AS and A level
+O: Explain how muscles work in antagonistic pairs
+O: Describe the gross and microscopic structure of skeletal muscle and the ultrastructure of a myofibril
+O: Compare the structure, location and properties of slow and fast muscle fibres
+REQ: aqa-a-level-biology:3.6.3.a @1
+REQ: aqa-a-level-biology:3.6.3.b @2
+REQ: aqa-a-level-biology:3.6.3.f @3
+PRE: Cholinergic synapses and the neuromuscular junction
+H: Antagonistic pairs @1
+HOOK: A muscle can pull, but it can never push.
+P: Skeletal muscles are attached to **bones** by tendons. When a muscle contracts it shortens and pulls on the bone. It cannot push, so it needs another muscle to pull the bone back. Muscles that work in opposite directions are an **antagonistic pair**.
+P: At the elbow:
+- To bend (flex) the arm, the **biceps** contracts and the **triceps** relaxes.
+- To straighten (extend) it, the triceps contracts and the biceps relaxes.
+D: bio-antagonistic-al
+P: The skeleton is **incompressible**: the bones do not squash when a muscle pulls on them, so the force moves the bone at the joint, which acts as a pivot.
+M1@1: Why do skeletal muscles work in antagonistic pairs? | Muscles can only pull, so another is needed to pull back | Each muscle can only contract once before resting | One muscle pushes while the other pulls | Muscles need a partner to supply ATP | A muscle that has contracted can only be stretched again by its partner pulling the bone the other way.
+K: Muscles pull on an **incompressible** skeleton in **antagonistic pairs**, such as the **biceps** and **triceps**.
+H: From muscle to myofibril @2
+P: A skeletal **muscle** is made of bundles of **muscle fibres**.
+- Each **muscle fibre** is one very long cell formed when many cells fused, so it has **many nuclei**.
+- Its cell-surface membrane is the **sarcolemma**, which folds inwards as **T-tubules**.
+- Its cytoplasm, the **sarcoplasm**, contains many mitochondria and a network called the **sarcoplasmic reticulum**, which stores calcium ions.
+- It is packed with **myofibrils**, long cylinders made of protein filaments.
+D: bio-muscle-structure-al
+P: Myofibrils contain two kinds of protein filament:
+- **Actin**: thin filaments.
+- **Myosin**: thick filaments with heads that stick out.
+P: The filaments overlap in a repeating pattern. Each repeat, from one **Z-line** to the next, is a **sarcomere**. Under the electron microscope a myofibril shows:
+- **I-bands**: light bands of actin only;
+- **A-bands**: dark bands where myosin is, including overlap with actin;
+- **H-zone**: the middle of the A-band, myosin only;
+- **M-line**: the centre of the sarcomere, holding the myosin filaments together.
+D: bio-sarcomere
+M2@2: What is a sarcomere? | The part of a myofibril between two Z-lines | A single thick filament made of myosin | The membrane that surrounds a muscle fibre | A bundle of many muscle fibres together | The sarcomere is the repeating contractile unit of a myofibril, from Z-line to Z-line.
+K: Muscle → **muscle fibres** (many nuclei, sarcolemma, sarcoplasm) → **myofibrils** of actin and myosin → **sarcomeres** from Z-line to Z-line.
+H: Slow and fast fibres @3
+P: Skeletal muscles contain two main fibre types, in proportions that suit their job.
+- **Slow fibres** contract slowly but keep going for a long time. They respire **aerobically**, so they have many mitochondria, a rich supply of capillaries, and lots of **myoglobin**, a red protein that stores oxygen. They are common in muscles that work for a long time, such as the calf muscles and those in the back that keep you upright.
+- **Fast fibres** contract quickly and powerfully, but only for short periods. They rely on **anaerobic** respiration, so they have fewer mitochondria and capillaries, little myoglobin (so they look pale), and large stores of glycogen and phosphocreatine. They are common in muscles of the arms and legs used for sudden bursts.
+D: bio-fibre-types-al
+M3@3: Which feature is typical of slow fibres? | A high concentration of myoglobin | Large stores of phosphocreatine | Very few mitochondria per fibre | A poor supply of blood capillaries | Slow fibres respire aerobically and store oxygen in myoglobin, giving them their red colour.
+SA3@3: Describe how slow muscle fibres are adapted for aerobic respiration. | Slow fibres have many mitochondria, where aerobic respiration takes place. They have a good supply of blood capillaries to deliver oxygen. They have a lot of myoglobin, which stores oxygen. | Many mitochondria ; Many capillaries to supply oxygen ; Lots of myoglobin to store oxygen
+K: **Slow fibres**: aerobic, many mitochondria and capillaries, red with **myoglobin**, resist fatigue. **Fast fibres**: anaerobic, glycogen-rich, powerful but tire quickly.
+EXAM3#biology-u15-145-e1@3: Explain why slow muscle fibres can contract for long periods without tiring. | 3 | They have many mitochondria and capillaries, and plenty of myoglobin → so they get and store a lot of oxygen → they respire aerobically, making plenty of ATP without building up lactate. | Many mitochondria, capillaries and myoglobin ; Get and store a lot of oxygen ; Respire aerobically → plenty of ATP without lactate | Saying they respire anaerobically ; Saying they have more glycogen |  | Accept "less lactate build-up" for the final point.
+EXAM2#biology-u15-145-e2@1: Explain why the biceps and triceps are described as an antagonistic pair. | 2 | They pull the forearm in opposite directions → when one contracts the other relaxes, so the biceps flexes the arm and the triceps extends it. | Pull in opposite directions → one bends the arm, the other straightens it ; When one contracts the other relaxes | Saying one muscle pushes ; Saying both contract together |  | Both points needed for two marks.
+EV: established | Skeletal muscle fibres are multinucleate syncytia containing myofibrils of repeating sarcomeres; slow oxidative fibres are rich in mitochondria and myoglobin, while fast glycolytic fibres are glycogen-rich and fatigue quickly.
+T: Antagonistic pair | Two muscles that pull a bone in opposite directions
+T: Muscle fibre | A long multinucleate muscle cell
+T: Sarcolemma | The cell-surface membrane of a muscle fibre
+T: Myofibril | A long bundle of actin and myosin filaments in a muscle fibre
+T: Sarcomere | The repeating unit of a myofibril, between two Z-lines
+T: Myoglobin | A red protein that stores oxygen in muscle
+Q: Why does a muscle fibre have many nuclei? | It formed from many cells fusing together into one long cell.
+Q: Which filaments make up the I-band? | Thin actin filaments only, with no myosin.
+Q: Why are fast fibres pale? | They contain little myoglobin and have few capillaries.
+Q: Where are slow fibres common? | In muscles used for a long time, such as the calf and back muscles.
+SUM: Muscles pull on an incompressible skeleton in antagonistic pairs.
+SUM: A muscle fibre is a long multinucleate cell packed with myofibrils.
+SUM: Myofibrils are made of actin and myosin arranged in sarcomeres.
+SUM: Slow fibres are aerobic, red with myoglobin and resist fatigue.
+SUM: Fast fibres are anaerobic, glycogen-rich and powerful but tire quickly.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.3 "Skeletal muscles are stimulated to contract by nerves and act as effectors" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 38.4 "Muscle Contraction and Locomotion" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/38-4-muscle-contraction-and-locomotion
+
+## The sliding filament model of contraction
+TIER: AI-checked
+S: When a muscle contracts, its protein filaments do not shorten: they slide past each other. This lesson follows the cross-bridge cycle and explains the roles of calcium ions, tropomyosin, ATP and phosphocreatine.
+LV: A level · AS and A level
+O: Describe the sliding filament model and how the bands of a sarcomere change during contraction
+O: Explain the roles of calcium ions, tropomyosin and ATP in the cycle of actinomyosin bridge formation
+O: Explain the roles of ATP and phosphocreatine in providing energy for contraction
+REQ: aqa-a-level-biology:3.6.3.c @1,2
+REQ: aqa-a-level-biology:3.6.3.d @2
+REQ: aqa-a-level-biology:3.6.3.e @3
+PRE: Skeletal muscle structure and fibre types
+H: Sliding filaments @1
+HOOK: A sprinter's leg muscle can shorten by about a third in a fraction of a second, but no single protein in it gets shorter.
+P: In the **sliding filament model**, myosin heads pull the actin filaments towards the centre of each sarcomere. The filaments overlap more; they do not change length.
+P: When a sarcomere contracts:
+- the **I-band** gets shorter;
+- the **H-zone** gets shorter;
+- the Z-lines move closer, so the **sarcomere** shortens;
+- the **A-band** stays the same length, because myosin filaments do not shorten.
+M1@1: Which band of a sarcomere stays the same length during contraction? | The A-band | The I-band | The H-zone | The whole sarcomere | The A-band is the length of the myosin filaments, which do not change length.
+K: Actin slides over myosin. In contraction the **I-band**, **H-zone** and **sarcomere** shorten; the **A-band** does not.
+H: The cross-bridge cycle @2
+P: First the muscle fibre must be stimulated:
+- An action potential at the neuromuscular junction depolarises the sarcolemma.
+- Depolarisation spreads down the **T-tubules** deep into the fibre.
+- This makes the **sarcoplasmic reticulum** release **calcium ions** into the sarcoplasm round the **myofibrils**.
+D: bio-sarcoplasmic-al
+P: Then the **cross-bridge cycle** runs:
+- In a relaxed muscle, the protein **tropomyosin** lies over the myosin-binding sites on actin, so myosin cannot attach.
+- **Calcium ions** cause tropomyosin to move, uncovering the binding sites.
+- A **myosin head**, carrying ADP, binds to a site on actin, forming an **actinomyosin cross-bridge**.
+- The head pivots, pulling the actin filament along: the **power stroke**. ADP and phosphate are released.
+- **ATP** binds to the head, which makes it **detach** from actin.
+- Calcium ions activate the enzyme **ATPase** on the head, which hydrolyses the ATP. The energy released returns the head to its original position, ready to bind further along.
+D: bio-cross-bridge-al
+P: The cycle repeats many times a second while calcium ions are present. When stimulation stops, calcium ions are actively pumped back into the sarcoplasmic reticulum, tropomyosin covers the sites again, and the muscle relaxes.
+!: "ATP gives the energy for the power stroke directly when it binds." ATP binding detaches the head; hydrolysing ATP re-cocks it, and the stored energy drives the next stroke.
+M2@2: What is the role of calcium ions in muscle contraction? | They move tropomyosin so myosin heads can bind to actin | They supply the energy for the power stroke | They bind to myosin heads and make them detach | They break down ATP to ADP in the sarcoplasm | Ca²⁺ moves tropomyosin away from the binding sites on actin; it also activates ATPase.
+SA3@2: Describe the roles of calcium ions and ATP in muscle contraction. | Calcium ions released from the sarcoplasmic reticulum move tropomyosin away from the binding sites on actin, so myosin heads can bind. ATP binds to the myosin head, causing it to detach from actin. Hydrolysis of ATP by ATPase provides energy to return the myosin head to its original position. | Calcium ions move tropomyosin from the binding sites on actin ; ATP binding makes the myosin head detach ; Hydrolysis of ATP returns the myosin head to its original position
+K: **Calcium ions** move **tropomyosin**; the **myosin head** binds, pivots and pulls actin; **ATP** makes it detach, and ATP hydrolysis re-cocks it.
+H: Energy for contraction @3
+P: ATP is the only molecule that directly powers the cross-bridge cycle. Muscles store only enough for a couple of seconds of hard work, so ATP must be remade quickly.
+P: **Phosphocreatine** (PCr) is stored in muscle. It gives its phosphate to ADP to make ATP again:
+- phosphocreatine + ADP → creatine + ATP
+- This is very fast and needs no oxygen, but the store lasts only about ten seconds of maximum effort.
+- It is restored from ATP made by aerobic respiration when the muscle is resting.
+D: bio-phosphocreatine-al
+P: After that, **anaerobic respiration** and then aerobic respiration supply the ATP. Fast fibres hold large stores of phosphocreatine, which suits short, powerful bursts.
+M3@3: Why is phosphocreatine useful at the start of a sprint? | It regenerates ATP quickly without needing oxygen | It provides energy directly to the myosin heads | It releases calcium ions from the sarcoplasmic reticulum | It stores oxygen for aerobic respiration | PCr donates phosphate to ADP, rapidly remaking ATP anaerobically for the first few seconds.
+NUM@3: A sprinter's muscle has enough phosphocreatine for 8 s and stored ATP for 2 s. For how many seconds in total can these two sources supply ATP? | 10 | 0 | s | Total time = stored ATP time + phosphocreatine time = 2 + 8 = 10
+K: **Phosphocreatine** gives phosphate to ADP to remake **ATP** fast and without oxygen; then **anaerobic respiration** takes over.
+EXAM5#biology-u15-146-e1@2: Explain how the arrival of an action potential at a muscle fibre leads to contraction of a sarcomere. | 5 | Depolarisation spreads down the T-tubules → the sarcoplasmic reticulum releases calcium ions → calcium ions move tropomyosin away from the binding sites on actin → myosin heads bind to actin, forming cross-bridges, and pivot, pulling actin towards the centre (the power stroke) → ATP binds so the heads detach, and ATP hydrolysis returns them to bind again further along. | Depolarisation spreads down the T-tubules ; Sarcoplasmic reticulum releases calcium ions ; Calcium ions move tropomyosin from the binding sites ; Myosin heads bind to actin and pivot, pulling actin ; ATP binds so the heads detach, and ATP hydrolysis returns them | Saying actin or myosin filaments shorten ; Saying calcium binds to myosin |  | One mark per point; troponin is not required.
+EXAM2#biology-u15-146-e2@3: Explain the role of phosphocreatine in muscle contraction. | 2 | Phosphocreatine provides phosphate to ADP → regenerating ATP quickly without oxygen, so contraction can continue during intense exercise. | Provides phosphate to ADP → regenerates ATP ; Quickly, without oxygen | Saying phosphocreatine provides energy directly for contraction ; Saying it is made during exercise |  | Accept "phosphorylates ADP".
+EV: established | Skeletal muscle contraction follows the sliding filament and cross-bridge model, regulated by Ca²⁺ release from the sarcoplasmic reticulum and tropomyosin movement; phosphocreatine buffers ATP during the first seconds of intense work.
+T: Sliding filament model | Actin filaments slide over myosin filaments, shortening the sarcomere
+T: Tropomyosin | A protein that covers the myosin-binding sites on actin in relaxed muscle
+T: Cross-bridge | A temporary link formed when a myosin head binds to actin
+T: Power stroke | The pivoting of a myosin head that pulls actin along
+T: Sarcoplasmic reticulum | The network in a muscle fibre that stores calcium ions
+T: Phosphocreatine | A compound that donates phosphate to ADP to regenerate ATP
+Q: What happens to the H-zone during contraction? | It gets shorter, because actin filaments slide in towards the centre.
+Q: Where are calcium ions stored in a muscle fibre? | In the sarcoplasmic reticulum, which releases them when the fibre is depolarised.
+Q: What makes the myosin head detach from actin? | An ATP molecule binding to the myosin head.
+Q: What enzyme on the myosin head hydrolyses ATP? | ATPase, which is activated by calcium ions.
+SUM: Actin slides over myosin; the I-band, H-zone and sarcomere shorten.
+SUM: Depolarisation down the T-tubules makes the sarcoplasmic reticulum release Ca²⁺.
+SUM: Ca²⁺ moves tropomyosin so myosin heads can bind to actin and pull it.
+SUM: ATP binding detaches the head; ATP hydrolysis resets it.
+SUM: Phosphocreatine regenerates ATP quickly and anaerobically.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.3 "Skeletal muscles are stimulated to contract by nerves and act as effectors" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 38.4 "Muscle Contraction and Locomotion" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/38-4-muscle-contraction-and-locomotion
+
+## Homeostasis, negative and positive feedback
+TIER: AI-checked
+S: Your cells work best in steady conditions, so your body keeps its internal environment within narrow limits. This lesson explains why temperature, pH and blood glucose matter, and how negative and positive feedback work.
+LV: A level · AS and A level
+O: Define homeostasis and explain why core temperature and blood pH must be kept stable
+O: Explain why blood glucose concentration must be kept stable
+O: Explain how negative feedback works and why separate mechanisms give better control
+O: Interpret information about negative and positive feedback
+REQ: aqa-a-level-biology:3.6.4.1.a @1
+REQ: aqa-a-level-biology:3.6.4.1.b @1
+REQ: aqa-a-level-biology:3.6.4.1.c @2
+REQ: aqa-a-level-biology:3.6.4.1.d @3
+REQ: aqa-a-level-biology:3.6.4.1.e @3
+REQ: aqa-a-level-biology:3.6.4.1.f @4
+PRE: Myogenic heartbeat and control of heart rate
+H: Keeping conditions steady @1
+HOOK: Whether you are in a sauna at 80 °C or out in the snow, your core temperature stays within about a degree of 37 °C.
+P: **Homeostasis** is the maintenance of a stable internal environment by physiological control systems. Conditions such as temperature, pH, glucose concentration and water potential are kept within narrow limits around a set point, even when the outside world changes.
+P: **Core temperature** affects enzyme activity:
+- Too low: molecules have less kinetic energy, so fewer enzyme–substrate complexes form and reactions slow down.
+- Too high: hydrogen bonds in the enzyme break, the active site changes shape and the enzyme is **denatured**.
+P: **Blood pH** also affects enzymes. A change in H⁺ concentration alters the charges on amino acids in the active site, changing its shape so substrates no longer fit as well.
+D: bio-enzyme-limits-al
+M1@1: Why is a stable core temperature important? | Enzymes work best near 37 °C and denature if hotter | Enzymes can only work at exactly 37 °C | Blood glucose can only be made at 37 °C | Cells burst if the temperature changes at all | Enzymes have an optimum; lower temperatures slow reactions and higher ones denature enzymes.
+K: **Homeostasis** keeps the internal environment within limits. A stable **core temperature** and **blood pH** keep enzymes working near their optimum.
+H: Why blood glucose matters @2
+P: Blood glucose concentration must also be steady, for two reasons:
+- **Respiratory substrate.** Cells need a steady supply of glucose for respiration to make ATP. Brain cells especially depend on it. Too little glucose and cells cannot respire enough.
+- **Water potential.** Too much glucose lowers the water potential of the blood, so water leaves cells by osmosis and they shrink. Too little raises the water potential, so water enters cells.
+M2@2: Why can a very high blood glucose concentration damage cells? | It lowers the water potential of the blood, so cells lose water by osmosis | It raises the water potential of the blood, so cells burst | It stops enzymes in cells from binding glucose | It increases the rate of respiration in all cells | Extra solute lowers the blood's water potential, drawing water out of cells.
+K: Stable blood glucose gives cells a steady **respiratory substrate** and keeps the **water potential** of the blood steady.
+H: Negative feedback @3
+P: Most homeostatic control uses **negative feedback**: a change from the set point is detected by receptors, and effectors act to **reverse** the change and bring the level back.
+P: The body often has **separate mechanisms** for each direction. For core temperature:
+- If it falls, **warming mechanisms** start: shivering, vasoconstriction of skin arterioles and hair erection.
+- If it rises, **cooling mechanisms** start: sweating, vasodilation and hairs lying flat.
+D: bio-separate-mechanisms-al
+P: Having a separate mechanism for a rise and a fall gives more control than one mechanism that can only be switched off. Each can act actively and quickly, so the level stays closer to the **set point**.
+M3@3: Why do separate mechanisms for warming and cooling give better control? | Each change can be actively reversed | They stop the temperature from changing at all | They let the set point move to a new value | They mean that only one effector is needed | With two mechanisms the body can actively push the level back from either direction.
+K: **Negative feedback** reverses a change. Separate **warming mechanisms** and **cooling mechanisms** give tighter control round the **set point**.
+H: Positive feedback @4
+P: In **positive feedback**, a change makes the same change bigger. It does not keep things steady, so it is not homeostasis, but it is useful when a rapid, large change is needed.
+P: Example: childbirth. The baby's head presses on the **cervix**. Stretch receptors there signal the brain, and the posterior pituitary releases more **oxytocin**. Oxytocin makes the uterus contract harder, so the head presses harder on the cervix, and even more oxytocin is released. The loop ends when the baby is born.
+D: bio-positive-feedback-al
+P: Positive feedback can also be harmful. In hypothermia, a fall in body temperature slows enzymes and respiration, so less heat is made and the temperature falls further.
+!: "Positive feedback is good and negative feedback is bad." The words describe the direction of the response, not whether it helps.
+M3@4: When a nerve is stimulated, a few sodium channels open, which depolarises the membrane and opens more. What kind of feedback is this? | Positive feedback | Negative feedback | Homeostasis | Summation | The change causes more of the same change, so it is positive feedback.
+SA3@3: Describe how negative feedback controls a factor such as core temperature. | A change from the set point, such as a rise in core temperature, is detected by receptors. Effectors then act to reverse the change, such as sweating. The temperature returns towards the set point and the response is switched off. | A change from the set point is detected by receptors ; Effectors act to reverse the change ; The level returns towards the set point
+K: In **positive feedback** a change causes more of the same change, as with **oxytocin** in childbirth.
+EXAM3#biology-u15-147-e1@1: Explain why a large rise in core temperature reduces the rate of enzyme-controlled reactions. | 3 | Hydrogen bonds in the enzyme break → the active site changes shape → so fewer enzyme–substrate complexes form because the substrate no longer fits (the enzyme is denatured). | Hydrogen bonds in the enzyme break ; The active site changes shape ; Fewer enzyme–substrate complexes form | Saying the enzyme is killed ; Saying the substrate is denatured |  | Accept "denatured" for the second point if linked to the active site.
+EXAM2#biology-u15-147-e2@3: Explain the advantage of having separate negative feedback mechanisms for a rise and a fall in a factor. | 2 | Each departure can be actively corrected → giving a greater degree of control, so the factor stays closer to the set point. | Each departure can be actively corrected ; Greater control → factor stays closer to the set point | Saying it stops the factor ever changing ; Describing positive feedback |  | Accept "faster response" for the first point.
+EV: established | Mammalian homeostasis relies largely on negative feedback with antagonistic effector mechanisms; examples of positive feedback include oxytocin release during labour and voltage-gated Na⁺ channel opening.
+T: Homeostasis | Keeping the internal environment within restricted limits
+T: Negative feedback | A response that reverses a change and restores the original level
+T: Positive feedback | A response that increases a change further
+T: Set point | The level that a homeostatic system tries to maintain
+T: Denatured | Describes an enzyme whose active site has permanently changed shape
+Q: Why does a change in pH affect enzymes? | It alters the charges on amino acids in the active site, changing its shape.
+Q: Why must blood glucose not fall too low? | Cells need glucose as a respiratory substrate to make ATP.
+Q: Name one warming mechanism. | Shivering, vasoconstriction of skin arterioles or hair erection.
+Q: Which hormone is involved in positive feedback during childbirth? | Oxytocin, released from the posterior pituitary.
+SUM: Homeostasis keeps the internal environment within narrow limits.
+SUM: Stable temperature and pH keep enzymes near their optimum.
+SUM: Stable glucose supplies respiratory substrate and keeps blood water potential steady.
+SUM: Negative feedback reverses changes; separate mechanisms for each direction give tighter control.
+SUM: Positive feedback amplifies a change, as in childbirth.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.4.1 "Principles of homeostasis and negative feedback" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 33.3 "Homeostasis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/33-3-homeostasis
+
+## Insulin, glucagon, adrenaline and the liver
+TIER: AI-checked
+S: Blood glucose goes up after meals and down during exercise, but it is quickly brought back. This lesson explains how the liver stores and releases glucose, and how insulin, glucagon and adrenaline control it, including the second messenger model.
+LV: A level · AS and A level
+O: Describe the factors that influence blood glucose concentration
+O: Describe how the liver carries out glycogenesis, glycogenolysis and gluconeogenesis
+O: Explain how insulin, glucagon and adrenaline act on target cells
+O: Explain how adrenaline and glucagon act through a second messenger
+REQ: aqa-a-level-biology:3.6.4.2.a @1
+REQ: aqa-a-level-biology:3.6.4.2.b @2
+REQ: aqa-a-level-biology:3.6.4.2.c @3
+REQ: aqa-a-level-biology:3.6.4.2.d @3
+REQ: aqa-a-level-biology:3.6.4.2.e @3
+REQ: aqa-a-level-biology:3.6.4.2.f @4
+PRE: Homeostasis, negative and positive feedback
+H: What changes blood glucose @1
+HOOK: An adult has only about 4 g of glucose dissolved in the whole of their blood, about a teaspoonful.
+P: Blood glucose concentration is normally about 4–6 mmol dm⁻³. It changes because of:
+- **Diet**: eating carbohydrate. Digested to glucose, which is absorbed into the blood, so the concentration rises.
+- **Exercise**: muscles respire more glucose, so the concentration falls.
+- **Fasting**: no glucose is absorbed, but cells keep using it, so the concentration falls.
+M1@1: Which of these would lower blood glucose concentration? | Exercise | Eating a meal of pasta | Absorbing glucose from the gut | Breaking down glycogen | Exercise increases respiration in muscles, using glucose from the blood.
+K: Blood glucose is raised by eating carbohydrate and lowered by exercise and fasting.
+H: The liver @2
+P: The liver is the main store and supplier of glucose. Three processes happen in its cells:
+- **Glycogenesis**: glucose is converted into glycogen, which is stored. This lowers blood glucose.
+- **Glycogenolysis**: glycogen is hydrolysed back into glucose, which is released into the blood. This raises blood glucose.
+- **Gluconeogenesis**: new glucose is made from **non-carbohydrates**, such as glycerol (from lipids) and amino acids. This raises blood glucose when glycogen runs low.
+D: bio-liver-glucose-al
+!: "Glycogenesis and gluconeogenesis are the same thing." Glycogenesis makes glycogen; gluconeogenesis makes new glucose.
+M2@2: What is gluconeogenesis? | Making glucose from non-carbohydrates | Making glycogen from glucose molecules | Breaking down glycogen into glucose | Absorbing glucose from the small intestine | Gluconeogenesis means the making of new glucose from non-carbohydrate sources.
+MATCH@2: Match each process to what it does. | Glycogenesis = Glucose to glycogen ; Glycogenolysis = Glycogen to glucose ; Gluconeogenesis = Glycerol or amino acids to glucose | -genesis means making; -lysis means splitting; neo means new.
+K: **Glycogenesis**: glucose → glycogen. **Glycogenolysis**: glycogen → glucose. **Gluconeogenesis**: glycerol or amino acids → glucose.
+H: Insulin, glucagon and adrenaline @3
+P: The pancreas has groups of cells called the **islets of Langerhans**. Their **beta cells** make **insulin**; their **alpha cells** make **glucagon**.
+P: **Insulin** is released when blood glucose rises. It:
+- binds to an **insulin receptor** on the surface membrane of target cells, such as liver and muscle cells;
+- causes vesicles containing **glucose channel proteins** to fuse with the membrane, so more glucose enters the cells by facilitated diffusion;
+- activates enzymes that turn glucose into **glycogen** (glycogenesis).
+D: bio-insulin-action-al
+P: **Glucagon** is released when blood glucose falls. It binds to receptors on liver cells and activates enzymes for glycogenolysis and gluconeogenesis, so glucose is released into the blood.
+P: **Adrenaline** is released from the adrenal glands at times of stress or exercise. It binds to receptors on liver cells and activates enzymes for glycogenolysis, raising blood glucose ready for action.
+M3@3: How does insulin increase the uptake of glucose by a muscle cell? | It adds more glucose channel proteins to the membrane | It actively pumps glucose into the cell | It makes the membrane thinner | It converts glucose into glycogen in the blood | Insulin causes vesicles holding channel proteins to fuse with the membrane, so more glucose diffuses in.
+K: **Insulin** binds to receptors, adds **glucose channel proteins** to membranes and activates **glycogen** synthesis. **Glucagon** and **adrenaline** activate glycogenolysis; glucagon also activates gluconeogenesis.
+H: The second messenger model @4
+P: Glucagon and adrenaline do not enter their target cells. They act from outside through a chain of reactions inside the cell, the **second messenger model**:
+- **Adrenaline or glucagon**, the first messenger, binds to a specific receptor on the outside of a liver cell.
+- This changes the receptor's shape and activates the enzyme **adenylate cyclase**.
+- Adenylate cyclase converts ATP into **cyclic AMP** (cAMP), the second messenger.
+- Cyclic AMP activates **protein kinase**.
+- Protein kinase activates a cascade of enzymes that hydrolyse glycogen into glucose, which leaves the cell.
+D: bio-second-messenger-al
+P: Each step activates many molecules of the next, so one hormone molecule leads to many glucose molecules being released: the signal is **amplified**.
+M3@4: In the second messenger model, what does adenylate cyclase do? | It converts ATP into cyclic AMP | It hydrolyses glycogen into glucose | It binds glucagon at the membrane | It activates the insulin receptor | Adenylate cyclase makes the second messenger, cAMP, from ATP.
+SA3@4: Describe the second messenger model of glucagon action. | Glucagon binds to a receptor on the cell-surface membrane of a liver cell. This activates adenylate cyclase, which converts ATP into cyclic AMP. Cyclic AMP activates protein kinase, which activates enzymes that hydrolyse glycogen into glucose. | Glucagon binds to a receptor and activates adenylate cyclase ; Adenylate cyclase converts ATP into cyclic AMP ; Cyclic AMP activates protein kinase, leading to glycogenolysis
+K: Hormone → receptor → **adenylate cyclase** → **cyclic AMP** → **protein kinase** → glycogen broken down to glucose.
+EXAM4#biology-u15-148-e1@3: Explain how insulin lowers blood glucose concentration. | 4 | Insulin binds to receptors on the surface membranes of liver and muscle cells → vesicles containing glucose channel proteins fuse with the membrane → more glucose enters the cells by facilitated diffusion → insulin activates enzymes that convert glucose into glycogen (glycogenesis). | Insulin binds to receptors on liver and muscle cells ; Vesicles containing glucose channel proteins fuse with the membrane ; More glucose enters by facilitated diffusion ; Activates enzymes that convert glucose into glycogen | Saying insulin converts glucose to glycogen itself ; Saying insulin breaks down glucose |  | Accept glycogenesis for the last point.
+EXAM3#biology-u15-148-e2@4: Explain how adrenaline causes the release of glucose from liver cells. | 3 | Adrenaline binds to a receptor on the liver cell and activates adenylate cyclase → which converts ATP into cyclic AMP → cAMP activates protein kinase, which activates enzymes that hydrolyse glycogen into glucose. | Adrenaline binds and activates adenylate cyclase ; Adenylate cyclase converts ATP into cyclic AMP ; Protein kinase activates enzymes that hydrolyse glycogen into glucose | Saying adrenaline enters the cell ; Saying cAMP hydrolyses glycogen directly |  | Accept cAMP for cyclic AMP.
+EV: established | Insulin promotes GLUT4 translocation in muscle and adipose tissue and stimulates glycogen synthesis; glucagon and adrenaline act through Gs-coupled receptors, adenylate cyclase, cAMP and protein kinase A to stimulate glycogenolysis.
+T: Glycogenesis | The conversion of glucose into glycogen
+T: Glycogenolysis | The hydrolysis of glycogen into glucose
+T: Gluconeogenesis | Making glucose from non-carbohydrates such as glycerol and amino acids
+T: Insulin | A hormone from beta cells that lowers blood glucose
+T: Glucagon | A hormone from alpha cells that raises blood glucose
+T: Cyclic AMP | A second messenger made from ATP by adenylate cyclase
+Q: Which cells make insulin? | Beta cells in the islets of Langerhans of the pancreas.
+Q: Name two non-carbohydrates used in gluconeogenesis. | Glycerol and amino acids are both used to make new glucose.
+Q: Why does adrenaline raise blood glucose? | It activates glycogenolysis in the liver, giving glucose for respiration in a crisis.
+Q: Why is the second messenger model said to amplify the signal? | Each activated enzyme activates many of the next, so one hormone releases much glucose.
+SUM: Blood glucose rises after carbohydrate meals and falls with exercise or fasting.
+SUM: The liver carries out glycogenesis, glycogenolysis and gluconeogenesis.
+SUM: Insulin adds glucose channels to membranes and activates glycogenesis.
+SUM: Glucagon activates glycogenolysis and gluconeogenesis; adrenaline activates glycogenolysis.
+SUM: Glucagon and adrenaline act via adenylate cyclase, cAMP and protein kinase.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.4.2 "Control of blood glucose concentration" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 37.3 "Regulation of Body Processes" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/37-3-regulation-of-body-processes
+
+## Diabetes and measuring glucose concentration
+TIER: AI-checked
+S: When blood glucose control fails, the result is diabetes. This lesson compares the two types and how they are treated, weighs up who is responsible for rising type II diabetes, and shows how to find a glucose concentration with a colorimeter.
+LV: A level · AS and A level
+O: Describe the causes of type I and type II diabetes and how each is controlled
+O: Weigh up what health advisers and the food industry say about rising type II diabetes
+O: Use a dilution series and colorimetry to make a calibration curve and find an unknown glucose concentration
+REQ: aqa-a-level-biology:3.6.4.2.g @1
+REQ: aqa-a-level-biology:3.6.4.2.h @2
+REQ: aqa-a-level-biology:3.6.4.2.RP11 @3
+PRE: Insulin, glucagon, adrenaline and the liver
+H: Two types of diabetes @1
+HOOK: Before insulin injections were first used in 1922, children with type I diabetes usually survived only months after diagnosis.
+P: In **diabetes mellitus** the body cannot control blood glucose. After a **carbohydrate meal** it rises far above the **normal range**, and glucose may appear in the urine. Normally **exercise** lowers it and the liver tops it up, but in diabetes these swings are much larger.
+D: bio-glucose-factors-al
+P: **Type I diabetes**
+- Cause: the body's immune system attacks and destroys the **beta cells** in the islets of Langerhans, so little or no insulin is made. It usually starts in childhood.
+- Control: regular **insulin injections** (or an insulin pump), matched to food intake and exercise, with blood glucose checked often. Insulin is a protein, so it cannot be taken by mouth: it would be digested.
+P: **Type II diabetes**
+- Cause: insulin is still made, but receptors on target cells respond to it less, so cells take up less glucose. The beta cells may also make less insulin over time. It is strongly linked to **obesity**, low activity, a diet high in sugar, and age.
+- Control: a diet low in sugar and refined carbohydrate, losing weight and regular exercise. Drugs that make cells more responsive to insulin, or insulin injections, may be added.
+D: bio-diabetes-types-al
+M1@1: What is the main cause of type I diabetes? | The immune system destroys the beta cells | Target cells stop responding to insulin | Eating too much sugar over many years | The liver cannot store glycogen | Type I is an autoimmune disease in which insulin-producing beta cells are destroyed.
+K: **Type I diabetes**: beta cells destroyed, no insulin; treated with insulin injections. **Type II diabetes**: cells respond less to insulin; controlled by diet, exercise and sometimes drugs.
+H: Who is responsible? @2
+P: The number of people with type II diabetes has risen sharply, alongside rising obesity. Different groups take different positions:
+- **Health advisers** (such as doctors and government health agencies) recommend eating less sugar, salt and fat, more fruit, vegetables and whole grains, and regular exercise. They may call for clearer food labels, a sugar tax and limits on advertising to children.
+- **The food industry** points out that it has cut sugar in many products, uses traffic-light labels and sells low-sugar choices. It may argue that individuals choose what to eat and that inactivity is also to blame, and may resist taxes that raise prices or cut sales.
+P: When evaluating these positions, ask: who funded the evidence? Is the advice based on large, peer-reviewed studies? Does a sugar tax actually change what people buy? Is the organisation's financial interest affecting its view?
+M2@2: A food company funds a study showing that its drinks do not raise the risk of type II diabetes. Why should this be treated with caution? | The funder has a financial interest in the result | The study must have used too few people | Drinks cannot affect blood glucose | Food companies are not allowed to do research | A conflict of interest may bias how a study is designed, analysed or reported.
+K: Evaluate **health advisers** and the **food industry** by looking at their evidence and their interests.
+H: Measuring glucose concentration (required practical 11) @3
+P: You can estimate the glucose concentration of an unknown "urine" sample by comparing it with solutions of known concentration.
+- Make a **dilution series**: dilute a stock glucose solution with distilled water to give, for example, 0, 2, 4, 6, 8 and 10 mmol dm⁻³.
+- Add the same volume of **Benedict's reagent** to each and heat in a water bath for the same time. More glucose gives more brick-red precipitate and less blue copper(II) ions left in solution.
+- Filter or centrifuge to remove the precipitate, then use a **colorimeter** with a red filter to measure how much light passes through (or is absorbed by) the remaining blue solution.
+- Plot readings against known concentrations to draw a **calibration curve**.
+- Treat the unknown sample the same way and read its concentration off the curve.
+D: bio-glucose-colorimeter-al
+P: Zero the colorimeter with distilled water, and keep the volumes, temperature and heating time the same for every tube.
+M3@3: Why is a calibration curve needed in this practical? | To convert a colorimeter reading into a glucose concentration | To check that Benedict's reagent has been heated | To measure the volume of each solution | To make the dilution series more accurate | The curve links known concentrations to readings, so an unknown reading can be converted to a concentration.
+NUM@3: To make 10 cm³ of 4 mmol dm⁻³ glucose from a 10 mmol dm⁻³ stock, what volume of stock is needed in cm³? | 4 | 0 | cm³ | Volume of stock = final concentration ÷ stock concentration × final volume = 4 ÷ 10 × 10 = 4
+SA3@3: Describe how you would use a calibration curve to find the glucose concentration of an unknown solution. | Make a dilution series of glucose solutions of known concentration. Heat each with Benedict's reagent, remove the precipitate and measure each with a colorimeter. Plot readings against concentration to draw a calibration curve, then read off the concentration of the unknown from its reading. | Make a dilution series of known concentrations ; Heat with Benedict's reagent and measure with a colorimeter ; Plot a calibration curve and read off the unknown
+K: A **dilution series** heated with **Benedict's reagent** and read in a **colorimeter** gives a **calibration curve** to find an unknown concentration.
+EXAM3#biology-u15-149-e1@1: Explain why people with type I diabetes are treated with insulin injections but many people with type II diabetes are not. | 3 | In type I the beta cells are destroyed, so no insulin is made → insulin must be injected to replace it → in type II insulin is still made but cells respond less, so diet and exercise can control glucose. | In type I no insulin is made → insulin must be injected ; In type II insulin is still made but cells respond less ; Diet and exercise can control glucose in type II | Saying type II is caused by eating sugar alone ; Saying insulin can be taken as a tablet |  | One mark per point; the type I and type II contrast must be clear.
+EXAM2#biology-u15-149-e2@3: Suggest two variables that must be controlled when making a calibration curve for glucose with Benedict's reagent. | 2 | The volume of Benedict's reagent added to each tube, and the time and temperature of heating. | Volume of Benedict's reagent ; Time and temperature of heating | Glucose concentration ; Colour of the solution |  | Accept volume of glucose solution.
+EV: established | Type 1 diabetes results from autoimmune destruction of pancreatic beta cells; type 2 diabetes involves insulin resistance and is strongly associated with obesity; its prevalence has risen markedly worldwide.
+T: Type I diabetes | Diabetes caused by destruction of beta cells, so no insulin is made
+T: Type II diabetes | Diabetes in which target cells respond less to insulin
+T: Dilution series | Solutions of known concentration made by diluting a stock
+T: Calibration curve | A graph used to convert a measurement into a concentration
+T: Colorimeter | An instrument that measures how much light passes through a solution
+Q: Why can insulin not be taken by mouth? | It is a protein, so it would be digested by protease enzymes in the gut.
+Q: Which type of diabetes is linked to obesity? | Type II diabetes, in which cells become less responsive to insulin.
+Q: Why is the Benedict's precipitate removed before using the colorimeter? | So the reading measures only the blue solution left, not the suspended solid.
+Q: What does a higher glucose concentration do to the blue colour left? | It reduces it, because more copper(II) ions are precipitated.
+SUM: Type I diabetes: beta cells destroyed; treated with insulin injections.
+SUM: Type II diabetes: cells respond less to insulin; linked to obesity; controlled by diet and exercise.
+SUM: Health advisers and the food industry take different positions on rising type II diabetes.
+SUM: Judge claims by their evidence and by who funded it.
+SUM: A dilution series, Benedict's reagent and a colorimeter give a calibration curve for glucose.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.4.2 "Control of blood glucose concentration" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 37.3 "Regulation of Body Processes" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/37-3-regulation-of-body-processes
+
+## Osmoregulation and the nephron
+TIER: AI-checked
+S: Your kidneys filter about 180 litres of fluid a day but produce only about 1.5 litres of urine. This lesson follows the nephron from filtration to the collecting duct and explains how ADH controls the water potential of the blood.
+LV: A level · AS and A level
+O: Describe the structure of the nephron and how glomerular filtrate is formed
+O: Explain how glucose and water are reabsorbed in the proximal convoluted tubule
+O: Explain how the loop of Henle makes the medulla salty, and how water is reabsorbed later
+O: Explain how the hypothalamus, posterior pituitary and ADH control the water potential of the blood
+REQ: aqa-a-level-biology:3.6.4.3.c @1,2,3
+REQ: aqa-a-level-biology:3.6.4.3.a @4
+REQ: aqa-a-level-biology:3.6.4.3.b @4
+PRE: Homeostasis, negative and positive feedback
+H: The nephron and ultrafiltration @1
+HOOK: Each kidney contains about a million nephrons; laid end to end, they would stretch for kilometres.
+P: A **nephron** is a long tubule, the functional unit of the kidney. In order:
+- **Bowman's capsule**: a cup round a knot of capillaries, the **glomerulus**. Blood enters it through the wide **afferent arteriole** and leaves by the narrower efferent arteriole.
+- **Proximal convoluted tubule**: a coiled tube in the cortex.
+- **Loop of Henle**: a long hairpin that dips down into the medulla.
+- **Distal convoluted tubule**: a second coiled tube in the cortex.
+- **Collecting duct**: shared by many nephrons, it runs down through the medulla and carries urine to the ureter.
+D: bio-nephron-al
+P: **Ultrafiltration.** The afferent arteriole is wider than the efferent one, so **hydrostatic pressure** in the glomerulus is high. Water and small molecules are forced out of the blood, through three layers:
+- pores in the **capillary endothelium**;
+- the **basement membrane**, which acts as the filter;
+- gaps between the foot-like processes of the **podocytes**, cells in the capsule wall.
+P: The fluid in the capsule is the **glomerular filtrate**: water, glucose, amino acids, urea and mineral ions. Blood cells and large proteins are too big and stay in the blood.
+D: bio-ultrafiltration-al
+M1@1: Why is hydrostatic pressure high in the glomerulus? | The afferent arteriole is wider than the efferent one | The podocytes pump blood into the capsule | The basement membrane pulls water out of blood | The loop of Henle draws blood towards the glomerulus | Blood enters through a wider vessel than it leaves by, so pressure builds up in the glomerulus.
+K: High pressure in the **glomerulus** forces small molecules through the **capillary endothelium**, **basement membrane** and **podocytes** into the **Bowman's capsule**, forming **glomerular filtrate**.
+H: The proximal convoluted tubule @2
+P: All of the glucose and most of the water are taken back into the blood here. The process:
+- Sodium ions are actively transported out of the tubule cells into the blood, lowering the Na⁺ concentration inside the cells.
+- Na⁺ then diffuses from the filtrate into the cells through **co-transporter proteins**, carrying **glucose** (or amino acids) with it.
+- Glucose diffuses from the cells into the blood.
+- With solutes removed, **water** follows by **osmosis**.
+P: The cells of the proximal convoluted tubule are adapted for this: **microvilli** give a large surface area, and many **mitochondria** supply ATP for active transport.
+!: "Glucose is reabsorbed by simple diffusion." It enters the cells by co-transport with sodium ions, which depends on active transport of Na⁺ out.
+M2@2: Why do cells of the proximal convoluted tubule have many mitochondria? | To make ATP for the active transport of sodium ions | To make ATP to push water out by osmosis | To break down glucose before it is reabsorbed | To produce urea from amino acids | Active transport of Na⁺ out of the cells drives glucose co-transport, and that needs ATP.
+K: In the **proximal convoluted tubule** glucose is reabsorbed by **co-transport** with Na⁺, and water follows by osmosis.
+H: The loop of Henle and the collecting duct @3
+P: The loop of Henle builds up a high concentration of Na⁺ in the **medulla**:
+- The **ascending limb** actively transports Na⁺ (and Cl⁻) out into the medulla. Its wall is **impermeable to water**, so water cannot follow.
+- This lowers the water potential of the medulla.
+- The **descending limb** is permeable to water, so water leaves it by osmosis into the medulla and is carried away by capillaries.
+- The deeper into the medulla, the higher the Na⁺ concentration and the lower the water potential.
+D: bio-loop-henle-al
+P: The **distal convoluted tubule** and the **collecting duct** then reabsorb water. As the collecting duct runs down through the salty medulla, water moves out of it by osmosis, down the water potential gradient. How permeable these walls are to water is controlled by ADH.
+P: Animals in deserts, such as kangaroo rats, have very long loops of Henle, so they make a very low water potential in the medulla and produce very concentrated urine.
+M3@3: Why is the ascending limb of the loop of Henle impermeable to water? | So pumped-out Na⁺ is not followed by water | So water can leave by osmosis more quickly | So glucose can be reabsorbed there | So urine becomes more dilute | If water followed the Na⁺, the medulla would not become salty and could not draw water from the collecting duct.
+K: The **ascending limb** pumps Na⁺ out but is impermeable to water; the **descending limb** loses water. The salty **medulla** draws water out of the **collecting duct**.
+H: ADH and osmoregulation @4
+P: **Osmoregulation** means controlling the blood's water potential. It is done by negative feedback:
+- If the water potential of the blood **falls** (for example after sweating or eating salty food), **osmoreceptors** in the **hypothalamus** lose water by osmosis and shrink.
+- The hypothalamus makes more **ADH** (antidiuretic hormone), which passes to the **posterior pituitary** and is released into the blood.
+- ADH binds to receptors on cells of the distal convoluted tubule and collecting duct. Vesicles containing water channels, called **aquaporins**, fuse with the membrane, making it more permeable to water.
+- More water is reabsorbed into the blood by osmosis, so a small volume of concentrated urine is made and the blood's water potential rises back.
+P: If the water potential of the blood **rises** (after drinking a lot of water), less ADH is released, fewer aquaporins are in the membranes, less water is reabsorbed and a large volume of dilute urine is made.
+D: bio-adh-al
+M3@4: What happens when the water potential of the blood falls? | More ADH is released and more water is reabsorbed | Less ADH is released and more urine is made | Osmoreceptors swell and the pituitary stops releasing ADH | The loop of Henle stops pumping sodium ions | Low water potential is detected by osmoreceptors, more ADH is released and more water is reabsorbed.
+SA3@4: Describe how ADH reduces the volume of urine produced. | ADH binds to receptors on cells of the collecting duct and distal convoluted tubule. Vesicles containing aquaporins fuse with the membrane, so it becomes more permeable to water. More water is reabsorbed by osmosis into the blood, so less urine is made. | ADH binds to receptors on collecting duct cells ; Aquaporins added, so more permeable to water ; More water reabsorbed by osmosis, less urine
+K: Low blood water potential → **osmoreceptors** in the **hypothalamus** → more **ADH** from the **posterior pituitary** → more **aquaporins** → more water reabsorbed.
+EXAM3#biology-u15-150-e1@3: Explain how the loop of Henle allows water to be reabsorbed from the collecting duct. | 3 | The ascending limb actively transports sodium ions out into the medulla but is impermeable to water → this gives a low water potential in the medulla → water leaves the collecting duct by osmosis down the water potential gradient. | Ascending limb transports sodium ions out, impermeable to water ; Low water potential in the medulla ; Water leaves the collecting duct by osmosis | Saying water is actively transported ; Saying sodium ions move into the loop |  | Accept Na⁺ for sodium ions.
+EXAM4#biology-u15-150-e2@4: Explain how the body responds to a fall in the water potential of the blood. | 4 | Osmoreceptors in the hypothalamus detect the fall and shrink → more ADH is released from the posterior pituitary → ADH makes the collecting duct and distal convoluted tubule more permeable to water by adding aquaporins → more water is reabsorbed into the blood by osmosis, so less, more concentrated urine is made. | Osmoreceptors in the hypothalamus detect it ; More ADH released from the posterior pituitary ; Aquaporins added, more permeable to water ; More water reabsorbed by osmosis | Saying ADH is made by the kidney ; Saying ADH makes the loop of Henle pump water |  | One mark per point in a logical order.
+EV: established | Glomerular ultrafiltration depends on hydrostatic pressure across fenestrated endothelium, basement membrane and podocyte slits; the loop of Henle sets up a medullary osmotic gradient; ADH inserts aquaporin-2 into collecting duct membranes.
+T: Nephron | The functional unit of the kidney, a long tubule with its blood supply
+T: Ultrafiltration | Filtration under high pressure that separates small molecules from blood
+T: Glomerular filtrate | The fluid forced from the glomerulus into the Bowman's capsule
+T: Osmoregulation | Controlling the water potential of blood plasma
+T: ADH | Antidiuretic hormone, which increases water reabsorption in the kidney
+T: Aquaporin | A channel protein that lets water cross a membrane
+Q: Which layer acts as the filter in ultrafiltration? | The basement membrane, which stops large proteins and blood cells.
+Q: Where is all of the glucose in the filtrate reabsorbed? | In the proximal convoluted tubule, by co-transport with sodium ions.
+Q: Where is ADH released into the blood? | From the posterior pituitary gland.
+Q: Why do desert mammals have long loops of Henle? | They give a lower water potential in the medulla, so more water is reabsorbed.
+SUM: High pressure forces small molecules from the glomerulus into the Bowman's capsule.
+SUM: Glucose and most water are reabsorbed in the proximal convoluted tubule.
+SUM: The loop of Henle makes the medulla salty, with a low water potential.
+SUM: Water is reabsorbed from the distal tubule and collecting duct by osmosis.
+SUM: ADH from the posterior pituitary adds aquaporins, increasing water reabsorption.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.4.3 "Control of blood water potential" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 41.2 "The Kidneys and Osmoregulatory Organs" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/41-2-the-kidneys-and-osmoregulatory-organs
 `;

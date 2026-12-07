@@ -66,7 +66,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 
 
-498 of 527 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+498 of 541 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -239,50 +239,50 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.5.4.b | Nutrient cycles | content | 42 | Awaiting verification | likely gap | none (nearest –) |
 | 3.5.4.c | Nutrient cycles | content | 42 | Awaiting verification | likely gap | none (nearest –) |
 | 3.5.4.d | Nutrient cycles | content | 42 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.1.a | Survival and response | content | 43 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.1.b | Survival and response | content | 43 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.1.c | Survival and response | content | 43 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.1.RP10 | Survival and response | practical | 43 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.2.a | Receptors | content | 43 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.2.b | Receptors | content | 43 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.2.c | Receptors | content | 43 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.2.d | Receptors | content | 43 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.3.a | Control of heart rate | content | 44 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.3.b | Control of heart rate | content | 44 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.1.a | Nerve impulses | content | 44 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.1.b | Nerve impulses | content | 44 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.1.c | Nerve impulses | content | 44 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.1.d | Nerve impulses | content | 44 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.1.e | Nerve impulses | content | 44 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.1.f | Nerve impulses | content | 44 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.2.a | Synaptic transmission | content | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.2.b | Synaptic transmission | content | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.2.c | Synaptic transmission | content | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.2.d | Synaptic transmission | skill | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.3.a | Skeletal muscles are stimulated to contract by nerves and act as effectors | content | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.3.b | Skeletal muscles are stimulated to contract by nerves and act as effectors | content | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.3.c | Skeletal muscles are stimulated to contract by nerves and act as effectors | content | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.3.d | Skeletal muscles are stimulated to contract by nerves and act as effectors | content | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.3.e | Skeletal muscles are stimulated to contract by nerves and act as effectors | content | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.3.f | Skeletal muscles are stimulated to contract by nerves and act as effectors | content | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.1.a | Principles of homeostasis and negative feedback | content | 46 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.1.b | Principles of homeostasis and negative feedback | content | 46 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.1.c | Principles of homeostasis and negative feedback | content | 46 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.1.d | Principles of homeostasis and negative feedback | content | 46 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.1.e | Principles of homeostasis and negative feedback | content | 46 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.1.f | Principles of homeostasis and negative feedback | skill | 46 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.2.a | Control of blood glucose concentration | content | 47 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.2.b | Control of blood glucose concentration | content | 47 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.2.c | Control of blood glucose concentration | content | 47 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.2.d | Control of blood glucose concentration | content | 47 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.2.e | Control of blood glucose concentration | content | 47 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.2.f | Control of blood glucose concentration | content | 47 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.2.g | Control of blood glucose concentration | content | 47 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.2.h | Control of blood glucose concentration | skill | 47 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.2.RP11 | Control of blood glucose concentration | practical | 47 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.3.a | Control of blood water potential | content | 48 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.3.b | Control of blood water potential | content | 48 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.3.c | Control of blood water potential | content | 48 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.1.1.a | Survival and response | content | 43 | Awaiting verification | undefined | u15-137 |
+| 3.6.1.1.b | Survival and response | content | 43 | Awaiting verification | undefined | u15-137 |
+| 3.6.1.1.c | Survival and response | content | 43 | Awaiting verification | undefined | u15-138 |
+| 3.6.1.1.RP10 | Survival and response | practical | 43 | Awaiting verification | undefined | u15-138 |
+| 3.6.1.2.a | Receptors | content | 43 | Awaiting verification | undefined | u15-139 |
+| 3.6.1.2.b | Receptors | content | 43 | Awaiting verification | undefined | u15-139 |
+| 3.6.1.2.c | Receptors | content | 43 | Awaiting verification | undefined | u15-139 |
+| 3.6.1.2.d | Receptors | content | 43 | Awaiting verification | undefined | u15-140 |
+| 3.6.1.3.a | Control of heart rate | content | 44 | Awaiting verification | undefined | u15-141 |
+| 3.6.1.3.b | Control of heart rate | content | 44 | Awaiting verification | undefined | u15-141 |
+| 3.6.2.1.a | Nerve impulses | content | 44 | Awaiting verification | undefined | u15-142 |
+| 3.6.2.1.b | Nerve impulses | content | 44 | Awaiting verification | undefined | u15-142 |
+| 3.6.2.1.c | Nerve impulses | content | 44 | Awaiting verification | undefined | u15-143 |
+| 3.6.2.1.d | Nerve impulses | content | 44 | Awaiting verification | undefined | u15-143 |
+| 3.6.2.1.e | Nerve impulses | content | 44 | Awaiting verification | undefined | u15-143 |
+| 3.6.2.1.f | Nerve impulses | content | 44 | Awaiting verification | undefined | u15-143 |
+| 3.6.2.2.a | Synaptic transmission | content | 45 | Awaiting verification | undefined | u15-144 |
+| 3.6.2.2.b | Synaptic transmission | content | 45 | Awaiting verification | undefined | u15-144 |
+| 3.6.2.2.c | Synaptic transmission | content | 45 | Awaiting verification | undefined | u15-144 |
+| 3.6.2.2.d | Synaptic transmission | skill | 45 | Awaiting verification | undefined | u15-144 |
+| 3.6.3.a | Skeletal muscles are stimulated to contract by nerves and act as effectors | content | 45 | Awaiting verification | undefined | u15-145 |
+| 3.6.3.b | Skeletal muscles are stimulated to contract by nerves and act as effectors | content | 45 | Awaiting verification | undefined | u15-145 |
+| 3.6.3.c | Skeletal muscles are stimulated to contract by nerves and act as effectors | content | 45 | Awaiting verification | undefined | u15-146 |
+| 3.6.3.d | Skeletal muscles are stimulated to contract by nerves and act as effectors | content | 45 | Awaiting verification | undefined | u15-146 |
+| 3.6.3.e | Skeletal muscles are stimulated to contract by nerves and act as effectors | content | 45 | Awaiting verification | undefined | u15-146 |
+| 3.6.3.f | Skeletal muscles are stimulated to contract by nerves and act as effectors | content | 45 | Awaiting verification | undefined | u15-145 |
+| 3.6.4.1.a | Principles of homeostasis and negative feedback | content | 46 | Awaiting verification | undefined | u15-147 |
+| 3.6.4.1.b | Principles of homeostasis and negative feedback | content | 46 | Awaiting verification | undefined | u15-147 |
+| 3.6.4.1.c | Principles of homeostasis and negative feedback | content | 46 | Awaiting verification | undefined | u15-147 |
+| 3.6.4.1.d | Principles of homeostasis and negative feedback | content | 46 | Awaiting verification | undefined | u15-147 |
+| 3.6.4.1.e | Principles of homeostasis and negative feedback | content | 46 | Awaiting verification | undefined | u15-147 |
+| 3.6.4.1.f | Principles of homeostasis and negative feedback | skill | 46 | Awaiting verification | undefined | u15-147 |
+| 3.6.4.2.a | Control of blood glucose concentration | content | 47 | Awaiting verification | undefined | u15-148 |
+| 3.6.4.2.b | Control of blood glucose concentration | content | 47 | Awaiting verification | undefined | u15-148 |
+| 3.6.4.2.c | Control of blood glucose concentration | content | 47 | Awaiting verification | undefined | u15-148 |
+| 3.6.4.2.d | Control of blood glucose concentration | content | 47 | Awaiting verification | undefined | u15-148 |
+| 3.6.4.2.e | Control of blood glucose concentration | content | 47 | Awaiting verification | undefined | u15-148 |
+| 3.6.4.2.f | Control of blood glucose concentration | content | 47 | Awaiting verification | undefined | u15-148 |
+| 3.6.4.2.g | Control of blood glucose concentration | content | 47 | Awaiting verification | undefined | u15-149 |
+| 3.6.4.2.h | Control of blood glucose concentration | skill | 47 | Awaiting verification | undefined | u15-149 |
+| 3.6.4.2.RP11 | Control of blood glucose concentration | practical | 47 | Awaiting verification | undefined | u15-149 |
+| 3.6.4.3.a | Control of blood water potential | content | 48 | Awaiting verification | undefined | u15-150 |
+| 3.6.4.3.b | Control of blood water potential | content | 48 | Awaiting verification | undefined | u15-150 |
+| 3.6.4.3.c | Control of blood water potential | content | 48 | Awaiting verification | undefined | u15-150 |
 | 3.7.1.a | Inheritance | content | 49 | Awaiting verification | likely gap | none (nearest –) |
 | 3.7.1.b | Inheritance | content | 49 | Awaiting verification | likely gap | none (nearest –) |
 | 3.7.1.c | Inheritance | content | 49 | Awaiting verification | likely gap | none (nearest –) |

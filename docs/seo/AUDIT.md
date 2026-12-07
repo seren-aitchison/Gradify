@@ -6,12 +6,12 @@ This says what is **eligible** to be indexed. It is not evidence that Google has
 
 | | Pages |
 |---|---|
-| Published HTML pages | 2990 |
-| Indexable (not noindex, not blocked, not an app screen) | 2058 |
-| In the sitemap | 2058 |
-| Indexable with complete metadata (title, description, canonical, link preview, valid JSON-LD) | 2058 |
-| Indexable with structured data | 2031 |
-| Indexable and passing every error check | 2058 |
+| Published HTML pages | 3001 |
+| Indexable (not noindex, not blocked, not an app screen) | 2061 |
+| In the sitemap | 2061 |
+| Indexable with complete metadata (title, description, canonical, link preview, valid JSON-LD) | 2061 |
+| Indexable with structured data | 2034 |
+| Indexable and passing every error check | 2061 |
 | Errors | 0 |
 | Warnings | 1 |
 
@@ -19,7 +19,7 @@ This says what is **eligible** to be indexed. It is not evidence that Google has
 
 | Category | Published | Indexable |
 |---|---|---|
-| key term | 1674 | 860 |
+| key term | 1685 | 863 |
 | topic | 527 | 527 |
 | study plan | 209 | 205 |
 | private / app | 102 | 0 |
