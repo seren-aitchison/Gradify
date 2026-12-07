@@ -147,6 +147,20 @@ ul.check input { width: 20px; height: 20px; flex: none; margin-top: 3px; accent-
 .challenge { border-left: 3px solid #ffc002; padding-left: 10px; }
 .score .big, .drill .big { display: block; font-size: 34px; font-weight: 700; color: var(--fg); }
 .next-best { margin: 10px 0; }
+/* missed question → 10-sec card, "why it tricked me" tags, the rescue stack. Actions are 12px; tags are full pills. */
+.act { font: inherit; font-size: 14px; font-weight: 600; color: var(--fg); background: var(--inset); border: 1px solid var(--line-strong); border-radius: 12px; padding: 9px 14px; min-height: 40px; cursor: pointer; }
+.act-primary { color: #fff; background: #4641ff; border-color: #4641ff; }
+:root[data-theme="dark"] .act-primary { background: #5a56ff; border-color: #5a56ff; }
+.act:disabled { opacity: .6; cursor: default; }
+.act:focus-visible, .pill:focus-visible, .linkish:focus-visible { outline: 2px solid var(--accent, #4641ff); outline-offset: 2px; }
+.act-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 10px 0; }
+.pill { font: inherit; font-size: 13px; color: var(--fg); background: transparent; border: 1px solid var(--line-strong); border-radius: 9999px; padding: 4px 11px; cursor: pointer; }
+span.pill { cursor: default; display: inline-block; }
+.pill[aria-pressed="true"], .pill.on { color: #fff; background: #4641ff; border-color: #4641ff; }
+.trick { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 10px 0 0; }
+.trick > span { font-size: 13px; color: var(--faint); margin-right: 2px; }
+.linkish { font: inherit; font-size: inherit; color: var(--accent, #4641ff); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
+.trick-line { margin: 8px 0; }
 .drill { border: 1px solid var(--line-strong); border-radius: var(--radius); padding: 16px; background: var(--panel); }
 .drill-top { display: flex; justify-content: space-between; font: 600 18px var(--mono); color: var(--fg); }
 .drill-card { min-height: 130px; margin: 12px 0; padding: 18px; border-radius: 12px; background: var(--inset); color: var(--fg); font-size: 18px; outline: none; }

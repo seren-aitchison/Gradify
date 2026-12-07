@@ -72,3 +72,49 @@ export function resumeHtml(esc, here = "") {
     ${r.length ? `<p><b>Pick up where you left off:</b> ${r.map(a).join(" · ")}</p>` : ""}
   </div>`;
 }
+
+// ---------- missed questions as 10-second cards, and the rescue stack ----------
+// A missed quiz question becomes a card in one tap: the question, the right answer, why, the trap tag and a link back
+// to the lesson. Boxes step 1 → 3 → 7 → 16 → 35 days; a miss in the rescue drops the card back to box 0 (tomorrow).
+export const BOXES = [1, 3, 7, 16, 35];
+const addDays = (d, n) => dayKey(new Date(d.getTime() + n * DAY));
+/** pure: the card id for a question on a page, so saving twice keeps one card */
+export const cardId = (path, q) => `${path}#${String(q).replace(/<[^>]+>/g, "").toLowerCase().replace(/\W+/g, " ").trim().slice(0, 80)}`;
+export const missCards = () => get("gradify.misscards", {});
+export function saveMissCard(c, now = new Date()) {
+  const all = missCards(), id = cardId(c.path, c.q);
+  all[id] = { ...c, box: 0, at: dayKey(now), due: addDays(now, BOXES[0]), tag: c.tag || all[id]?.tag || null };
+  set("gradify.misscards", all); return id;
+}
+export const hasMissCard = (path, q) => !!missCards()[cardId(path, q)];
+export function tagMissCard(path, q, tag) { const all = missCards(), id = cardId(path, q); if (all[id]) { all[id].tag = tag; set("gradify.misscards", all); } }
+/** pure: a card's next state after a rescue answer */
+export function nextBox(card, got, now = new Date()) {
+  const box = got ? Math.min(BOXES.length - 1, (card.box ?? 0) + 1) : 0;
+  return { ...card, box, due: addDays(now, BOXES[box]), seen: dayKey(now) };
+}
+export function reviewMissCard(id, got, now = new Date()) { const all = missCards(); if (!all[id]) return; all[id] = nextBox(all[id], got, now); set("gradify.misscards", all); }
+export function dropMissCard(id) { const all = missCards(); delete all[id]; set("gradify.misscards", all); }
+/** pure: the rescue stack, cards due on or before today, longest overdue (biggest likely retention drop) first */
+export function rescueList(all, today = dayKey(), max = 12) {
+  return Object.entries(all).filter(([, c]) => c.due && c.due <= today).map(([id, c]) => ({ id, ...c }))
+    .sort((a, b) => (a.due < b.due ? -1 : a.due > b.due ? 1 : (a.box ?? 0) - (b.box ?? 0))).slice(0, max);
+}
+export const rescue = (max) => rescueList(missCards(), dayKey(), max);
+
+// ---------- "why it tricked me": one-tap tags that feed the mistake log (/tools/mistake-log/) ----------
+export const TRICKS = { misread: "Misread prompt", forgot: "Formula/rule slip", trap: "Trap option", detail: "Forgot detail" };
+const LOG_REASON = { misread: "misread", forgot: "forgot", trap: "trap", detail: "forgot" };
+export function logTrick(topic, tag, rule, now = Date.now()) {
+  const list = get("gradify.tool.mistakes", []);
+  list.push({ topic: String(topic).replace(/<[^>]+>/g, "").slice(0, 80), reason: LOG_REASON[tag] || "forgot", rule: String(rule).replace(/<[^>]+>/g, "").slice(0, 240), trick: tag, at: now });
+  set("gradify.tool.mistakes", list.slice(-500));
+}
+/** pure: the most common trick among tagged entries, or null when there are fewer than three */
+export function topTrick(entries) {
+  const by = {}; for (const e of entries) if (e.trick) by[e.trick] = (by[e.trick] || 0) + 1;
+  const [k, n] = Object.entries(by).sort((a, b) => b[1] - a[1])[0] || [];
+  const total = Object.values(by).reduce((s, x) => s + x, 0);
+  return total >= 3 ? { tag: k, label: TRICKS[k], share: Math.round((n / total) * 100), total } : null;
+}
+export const trickPattern = () => topTrick(get("gradify.tool.mistakes", []));

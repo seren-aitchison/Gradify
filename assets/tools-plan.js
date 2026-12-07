@@ -135,7 +135,7 @@ export function winterPlan(start, exam, restDays = 4) {
 }
 
 // ---------- mistake log ----------
-export const REASONS = { misread: "Misread the question", forgot: "Forgot a fact or formula", concept: "Didn't understand the idea", rushed: "Rushed or ran out of time", guessed: "Guessed" };
+export const REASONS = { misread: "Misread the question", forgot: "Forgot a fact or formula", concept: "Didn't understand the idea", rushed: "Rushed or ran out of time", guessed: "Guessed", trap: "Fell for a trap option" };
 export function mistakeBreakdown(entries) {
   const n = entries.length, by = {};
   for (const e of entries) by[e.reason] = (by[e.reason] || 0) + 1;
