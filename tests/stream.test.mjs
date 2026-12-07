@@ -163,3 +163,17 @@ test("craft: shelf titles put it on yours, with a study link on Study only; a se
   const now = Date.now(), to = now + 36e5, h = sessionHtml({ name: "Deep Work", from: now - 6e5, to, live: true }, { now, club: "study" });
   assert.ok(h.includes(`#focus=1&amp;club=study&amp;until=${to}`) || h.includes(`#focus=1&club=study&until=${to}`));
 });
+
+test("hand: your club title shows as on (tap again to take it off), search is its own target; friends on your topic say so", async () => {
+  const { shelfHtml } = await import("../kit/game/rivals.js");
+  const { liveHtml } = await import("../kit/game/stream.js");
+  const titles = [{ title: "Vectors", kind: "topic", readers: 4 }, { title: "Organic chemistry", kind: "topic", readers: 2 }];
+  const st = shelfHtml("study", { mine: { title: "vectors", kind: "topic", progress: 10 }, titles });
+  assert.match(st, /class="st-tchip on"><button type="button" class="st-tadd" data-shelfpick="Vectors"[^>]*aria-pressed="true"/);
+  assert.match(st, /data-shelfpick="Organic chemistry"[^>]*aria-pressed="false"/);
+  assert.match(st, /aria-label="Search Vectors in Gradify"/);
+  const at = new Date(Date.now() - 6e5).toISOString(), rows = [{ user_id: "b", display_name: "Ben", what: "Vectors ", started_at: at }, { user_id: "c", display_name: "Cy", what: "Poetry", started_at: at }];
+  const h = liveHtml(rows, { topics: new Set(["vectors"]) });
+  assert.equal((h.match(/st-same/g) || []).length, 1);
+  assert.doesNotMatch(liveHtml(rows), /st-same/);
+});

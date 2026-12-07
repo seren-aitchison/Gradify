@@ -348,6 +348,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       <div class="dt-postf"><div class="dt-pv"></div>
         <label><span>Add a line <small>optional · what others see</small></span><textarea name="cap" rows="2" maxlength="140" placeholder="How did it go?"></textarea><small class="dt-cc">0/140</small></label>
         <p class="dt-perr" aria-live="polite"></p>
+        ${(() => { const s = d === keyOf(now()) && clubFor(t) ? sessionAt([clubFor(t)], Date.now()) : null; return s ? `<p class="dt-pstamp">${icon("flame")}Counts toward the ${esc(s.name)} stamp</p>` : ""; })()}
         <button type="button" class="dt-btn" data-go>${icon("share")}Post</button>
         <small class="dt-pnote">${icon("lock")}Your notes stay on this device. Change who sees ${esc(t.name)} on its page.</small></div>`, (box, close) => {
       const cap = box.querySelector("[name=cap]"), row = () => postFor(t, d, { values: values(t), label, caption: cap.value, hue: hueOf(t, D.colours), lesson });
@@ -2143,8 +2144,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       const total = credited + (extra >= 5 ? extra : 0);
       // focus inside an open club session: a dot is in, and posting it now earns the club's shared stamp
       const sc = sessionClub && Date.now() <= sessionClub.until + 15 * 60000 ? sessionClub : null; sessionClub = null;
-      const day0 = keyOf(now()), canPost = sc && habit && total >= 5 && postable(habit, day0);
-      toast(total >= 5 ? `Focus: ${Math.round(total)} minutes${habit ? ` toward ${habit.name}` : ""}${canPost ? ". Post it inside the session for the shared stamp." : ""}` : "Focus ended", { key: "dt-focus", ...(canPost ? { action: { label: "Post", run: () => openPost(habit, day0) } } : {}) });
+      const day0 = keyOf(now()), canPost = sc && habit && total >= 5 && postable(habit, day0), open = canPost ? sessionAt([sc.club], Date.now()) : null;
+      toast(total >= 5 ? `Focus: ${Math.round(total)} minutes${habit ? ` toward ${habit.name}` : ""}${open ? `. Post now: it counts toward the ${open.name} stamp.` : canPost ? ". Post it while it's fresh." : ""}` : "Focus ended", { key: "dt-focus", ...(canPost ? { action: { label: "Post", run: () => openPost(habit, day0) } } : {}) });
       back?.focus?.();
     };
     const key = (e) => { if (e.key === "Escape" && !c.hidden) minimise(); };
@@ -2816,6 +2817,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     const q = new URLSearchParams(location.hash.slice(1)), until = Number(q.get("until")) || 0, club = (q.get("club") || "").replace(/[^a-z-]/g, "").slice(0, 24);
     history.replaceState(null, "", location.pathname + location.search); if (D.sample) return;
     sessionClub = club && until > Date.now() ? { club, until } : null;
+    // a way back to the club you came from, for this visit
+    if (club && !document.querySelector(".dt-backc")) { const a = document.createElement("a"); a.className = "dt-backc"; a.href = `/app.html#/community/stream?club=${encodeURIComponent(club)}`; a.innerHTML = `<span aria-hidden="true">←</span> Back to ${esc(CLUBS.find(([k]) => k === club)?.[1] || "the club")}`; el.before(a); }
     D.tab = "today"; save(); paint(); openFocus();
   };
   setTimeout(focusIn, 0); window.addEventListener("hashchange", focusIn);
