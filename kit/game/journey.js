@@ -150,7 +150,7 @@ export async function mountJourney(root, { embedded = false, store = null, dotsE
         practise: { label: "Answer questions", href: studied ? `${base}#/target/m5_fmixed_sstudied` : `${base}#/home` }, goal: { label: "Keep going", href: `${base}#/home` } }[id];
     } });
     // Your year in Gradify: the same events a day at a time, plus what the learner logs, with share cards (kit/game/dots-view.js)
-    mountDots(dotsEl || root.querySelector("#dots"), { events: s.events, courses });
+    mountDots(dotsEl || root.querySelector("#dots"), { events: s.events, courses, dock: !embedded });
     root.querySelector("[data-goal]")?.addEventListener("change", (e) => { game = { ...game, goal: Number(e.target.value) }; write(GAME_KEY, game); paint(); });
     root.querySelectorAll("[data-claim]").forEach((b) => b.addEventListener("click", () => { const q = Q.find((x) => x.key === b.dataset.claim); if (q) pay(q, q.title); }));
     paintChallenge(s);

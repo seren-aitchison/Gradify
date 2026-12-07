@@ -63,27 +63,43 @@ export const PALETTE = {
 export const DEFAULT_HUES = { learning: "cobalt", flashcards: "plum", questions: "amber", lessons: "emerald", hours: "indigo", mood: "amber", sleep: "teal",
   phonefree: "emerald", cry: "cobalt", mock: "coral", period: "rose", workout: "emerald", water: "teal" };
 export const SURFACES = {
+  // Clean: the site's own light look. White, hairline edges, Apple-quiet greys; the board's default in light mode
+  clean: { name: "Clean", bg: "#ffffff", card: "#ffffff", ink: "#1d1d1f", mute: "#6e6e73", line: "rgba(0,0,0,.08)", track: "#f1f1f4" },
   obsidian: { name: "Obsidian", dark: true, bg: "#08080c", card: "#111117", ink: "#f5f5f7", mute: "#9898a5", line: "rgba(255,255,255,.1)", track: "#1a1a23" },
-  paper: { name: "Paper", bg: "#f3f1ec", card: "#fffefb", ink: "#1d1b18", mute: "#6f6962", line: "rgba(29,27,24,.1)", track: "#efebe3" },
-  tinted: { name: "Tinted", tint: true, bg: "#f3f1ec", card: "#fffefb", ink: "#1d1b18", mute: "#66615b", line: "rgba(29,27,24,.1)", track: "#efebe3" },
+  paper: { name: "Paper", bg: "#f2efe8", card: "#fffdf9", ink: "#1b1915", mute: "#6b655d", line: "rgba(27,25,21,.1)", track: "#ece7dd" },
+  tinted: { name: "Tinted", tint: true, bg: "#f2efe8", card: "#fffdf9", ink: "#1b1915", mute: "#66615b", line: "rgba(27,25,21,.1)", track: "#ece7dd" },
+  mono: { name: "Monochrome", mono: true, bg: "#f3f3f1", card: "#ffffff", ink: "#141414", mute: "#686866", line: "rgba(0,0,0,.1)", track: "#ebebe8" },
+  ocean: { name: "Ocean", dark: true, bg: "#06121a", card: "#0c1c26", ink: "#eef6fa", mute: "#91a9b6", line: "rgba(180,220,255,.11)", track: "#13283a" },
+  forest: { name: "Forest", dark: true, bg: "#08110c", card: "#0f1c14", ink: "#eef5ef", mute: "#94a999", line: "rgba(190,240,200,.11)", track: "#172a1e" },
+  sunset: { name: "Sunset", bg: "#fbede2", card: "#fffaf5", ink: "#2a1a14", mute: "#7a5d52", line: "rgba(80,40,20,.11)", track: "#f4dfd1" },
+  lavender: { name: "Lavender", bg: "#f0edfa", card: "#fdfcff", ink: "#221d33", mute: "#6a6380", line: "rgba(40,30,80,.1)", track: "#e7e2f5" },
+  cherry: { name: "Cherry blossom", bg: "#fbeef1", card: "#fffbfb", ink: "#2c1a1f", mute: "#7e6169", line: "rgba(90,30,50,.1)", track: "#f5dfe4" },
+  midnight: { name: "Midnight", dark: true, bg: "#070814", card: "#0e1024", ink: "#eef0ff", mute: "#9b9ec3", line: "rgba(200,205,255,.11)", track: "#181b37" },
+  gold: { name: "Gold", dark: true, gold: true, bg: "#0c0a06", card: "#16130b", ink: "#fbf6e9", mute: "#aaa088", line: "rgba(255,230,170,.12)", track: "#25200f" },
 };
 export const DEFAULT_SURFACE = "obsidian";
+/** the board's own themes, in the order they're offered (Tinted is a card style, not a page) */
+export const BOARD_THEMES = ["clean", "obsidian", "paper", "mono", "ocean", "forest", "midnight", "gold", "sunset", "lavender", "cherry"];
 
 const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
 /** a colour t of the way from a to b (hex in, hex out) */
 export const mix = (a, b, t) => `#${rgb(a).map((x, i) => Math.round(x + (rgb(b)[i] - x) * t).toString(16).padStart(2, "0")).join("")}`;
-/** five tones of a colour, faintest first, for a dark or a light surface */
-export function rampFor(hex, dark = false) {
-  return dark ? [mix("#111117", hex, .3), mix("#111117", hex, .5), mix("#111117", hex, .72), hex, mix(hex, "#ffffff", .38)]
-    : [mix("#ffffff", hex, .22), mix("#ffffff", hex, .42), mix("#ffffff", hex, .66), hex, mix(hex, "#000000", .22)];
+/** five tones of a colour, faintest first, for a dark or a light surface: depths out of the card on a dark one, tints
+ *  that end in ink on a light one, so the dots read like ink on paper */
+export function rampFor(hex, dark = false, base = dark ? "#111117" : "#ffffff") {
+  return dark ? [mix(base, hex, .3), mix(base, hex, .5), mix(base, hex, .72), hex, mix(hex, "#ffffff", .38)]
+    : [mix(base, hex, .22), mix(base, hex, .42), mix(base, hex, .66), hex, mix(hex, "#000000", .22)];
 }
 /** the colour key a tracker uses: the learner's choice, else its own, else its default */
 export const hueOf = (tracker, chosen = {}) => (PALETTE[chosen[tracker.id]] ? chosen[tracker.id] : PALETTE[tracker.hue] ? tracker.hue : DEFAULT_HUES[tracker.id] || "indigo");
-/** everything needed to draw in a colour on a surface: the surface's colours, the ramp and the accent */
+/** everything needed to draw in a colour on a surface: the surface's colours, the ramp and the accent. Monochrome
+ *  draws every tracker in ink; Gold keeps each tracker's colour but warms it toward gold */
 export function themeFor(surface = DEFAULT_SURFACE, hue = "indigo") {
-  const s = SURFACES[surface] || SURFACES[DEFAULT_SURFACE], hex = (PALETTE[hue] || PALETTE.indigo).hex;
+  const s = SURFACES[surface] || SURFACES[DEFAULT_SURFACE];
+  let hex = (PALETTE[hue] || PALETTE.indigo).hex;
+  if (s.mono) hex = "#2a2a28"; else if (s.gold) hex = mix(hex, "#e8b04a", .45);
   const base = s.tint ? { ...s, bg: mix("#f6f4ef", hex, .16), bg2: mix("#f6f4ef", hex, .34), card: mix("#ffffff", hex, .05), track: mix("#ffffff", hex, .13), line: `${hex}22` } : s;
-  return { ...base, hue, hex, ramp: rampFor(hex, !!s.dark), accent: s.dark ? mix(hex, "#ffffff", .12) : hex };
+  return { ...base, surface, hue, hex, ramp: rampFor(hex, !!s.dark, s.dark ? s.card : "#ffffff"), accent: s.dark ? mix(hex, "#ffffff", .12) : hex };
 }
 // kept for the cards that aren't about one tracker (receipt, topics, grade)
 export const THEMES = Object.fromEntries(Object.keys(SURFACES).map((k) => [k, themeFor(k, "indigo")]));
@@ -449,16 +465,20 @@ export function comebacks(list = [], { now = Date.now(), frozen = [], gap = 2 } 
 }
 
 // ---------- the game: Dot XP and the player's level ----------
+/** the XP a post in someone's slipstream adds (the database decides which posts are) */
+/** a chain done whole (kit/game/kind.js): "after X, I do Y", both on one day */
+export const COMBO_XP = 10;
+export const SLIP_XP = 15;
 /** XP for the year from what's been done: 10 a counted check-in, 50 a perfect day, 25 a comeback, 100 a quest, 250 a
- *  trophy. { xp, level, into, need, pct, parts: { checkins, perfect, comebacks, quests, trophies } } */
-export function dotXP(list = [], events = [], { now = Date.now(), levels = {}, frozen = [] } = {}) {
+ *  trophy, 15 a slipstream. { xp, level, into, need, pct, parts: { checkins, perfect, comebacks, quests, trophies } } */
+export function dotXP(list = [], events = [], { now = Date.now(), levels = {}, frozen = [], slips = 0, combos = 0 } = {}) {
   const open = list.filter((x) => !x.tracker.sensitive), year = new Date(now).getFullYear(), today = dayKey(now);
   let checkins = 0, perfect = 0, quests = 0;
   for (let t = new Date(year, 0, 1, 12).getTime(); dayKey(t) <= today; t += DAY) { const c = checkIn(open, dayKey(t)); checkins += c.done; if (c.perfect) perfect++; }
   for (let o = 0; o > -54 && weekDays(now, o)[6] >= `${year}-01-01`; o--) quests += weekQuests(list, events, { now, offset: o }).done;
   const won = trophies(list, events, { now, levels, frozen }).filter((x) => x.got).length, back = comebacks(list, { now, frozen }).length;
-  const xp = checkins * 10 + perfect * 50 + back * 25 + quests * 100 + won * 250;
-  return { xp, ...playerLevel(xp), parts: { checkins, perfect, comebacks: back, quests, trophies: won } };
+  const xp = checkins * 10 + perfect * 50 + back * 25 + quests * 100 + won * 250 + slips * SLIP_XP + combos * COMBO_XP;
+  return { xp, ...playerLevel(xp), parts: { checkins, perfect, comebacks: back, quests, trophies: won, slips, combos } };
 }
 /** level n takes 100·n more XP than the one before (100, 200, 300…): { level, into, need, pct } */
 export function playerLevel(xp = 0) {

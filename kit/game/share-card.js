@@ -6,6 +6,8 @@
 //   drawMastery    a subject (or all of them): a ring for the share of lessons done, a bar per topic in turn colours
 //   drawReceipt / drawGrade, fitted to the format
 //   drawSticker    the last 30 days as dots on a see-through PNG, to lay over a photo
+//   drawWrapped    "My year in dots": the year, its number of days, four stats
+//   replayCanvas / recordReplay   the year filling in dot by dot, as a short video
 // One look across all of them: a quiet surface (Obsidian, Paper, or Tinted with the colour), one raised card,
 // hairlines, line icons (kit/core/icons.js), a small getgradify.com mark. `priv` (Hide numbers) leaves every number
 // off, so a period or mood grid can be shared without the figures. The numbers come from kit/game/dots.js.
@@ -443,4 +445,83 @@ export async function shareCanvas(c, { file = "gradify.png", title = "Gradify" }
   saveBlob(blob, file); return "saved";
 }
 export async function saveCanvas(c, file = "gradify.png") { const blob = await new Promise((r) => c.toBlob(r, "image/png")); if (blob) saveBlob(blob, file); return blob ? "saved" : "failed"; }
+/** share a video (or any file) where the device can, else save it */
+export async function shareBlob(blob, { file, title = "Gradify" } = {}) {
+  const f = new File([blob], file, { type: blob.type });
+  if (navigator.canShare?.({ files: [f] })) { try { await navigator.share({ files: [f], title }); return "shared"; } catch (e) { if (e?.name === "AbortError") return "cancelled"; } }
+  saveBlob(blob, file); return "saved";
+}
 function saveBlob(blob, file) { const a = document.createElement("a"), u = URL.createObjectURL(blob); a.href = u; a.download = file; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 4000); }
+
+// ---------- the story of a year: the wrapped card and the replay ----------
+// the story's own amber, deeper on a light surface so it reads like ink on paper
+export const storyRamp = (theme) => (theme.dark ? ["#4a3a1c", "#8a6a2a", "#c9952f", "#f5b84b"] : ["#f1dcae", "#e2b45a", "#c4851a", "#93600a"]);
+function yearDots(g, months, theme, { x, y, w, upto = Infinity, label = true, rowGap = 1.18 }) {
+  const ramp = storyRamp(theme), labelW = label ? 70 : 0, pitch = (w - labelW) / 31, r = pitch * .36;
+  let i = 0;
+  months.forEach((month, m) => {
+    const ry = y + m * pitch * rowGap;
+    if (label) text(g, MONTH_NAMES[m], x, ry + 9, { size: 24, weight: 600, colour: theme.mute });
+    for (const c of month) {
+      const cx = x + labelW + (c.day - .5) * pitch, cy = ry; i++;
+      g.beginPath(); g.arc(cx, cy, c.lvl && i <= upto ? r : r * .5, 0, Math.PI * 2);
+      g.fillStyle = c.future ? "transparent" : c.lvl && i <= upto ? ramp[c.lvl - 1] : theme.track; g.fill();
+      if (c.perfect && i <= upto) { g.strokeStyle = theme.dark ? "#ffd27a" : "#c4851a"; g.lineWidth = 3; g.beginPath(); g.arc(cx, cy, r + 4, 0, Math.PI * 2); g.stroke(); }
+    }
+  });
+  return 12 * pitch * rowGap;
+}
+/** "My year in dots": the year, the number of days, four stats and the shape it took */
+export function drawWrapped({ story, theme, year, rows = [], shape = "", format = "story", priv = false }) {
+  const H = FORMATS[format].h, [c, g] = canvas(H), L = 144, R = W - 144, isStory = format === "story";
+  surface(g, theme, H);
+  let y = isStory ? 230 : 190;
+  kicker(g, `My ${year} in dots`, L, y, theme); y += isStory ? 150 : 120;
+  if (!priv) { figure(g, fmt(story.stats.days), "days", L, y, { size: isStory ? 168 : 132, theme }); y += isStory ? 70 : 50; }
+  else y -= 40;
+  if (shape) { text(g, shape, L, y + 10, { size: 40, weight: 700, colour: storyRamp(theme)[3] }); y += 40; }
+  y += isStory ? 70 : 46;
+  y += yearDots(g, story.months, theme, { x: L, y, w: R - L, rowGap: isStory ? 1.75 : 1.18 }) + (isStory ? 40 : 18);
+  if (!priv && rows.length) {
+    hair(g, theme, L, R, y); y += isStory ? 80 : 64;
+    const colW = (R - L) / 2;
+    rows.slice(0, 4).forEach(([k, v], i) => {
+      const x = L + (i % 2) * colW, yy = y + Math.floor(i / 2) * (isStory ? 150 : 118);
+      text(g, k, x, yy, { size: 28, weight: 600, colour: theme.mute });
+      text(g, v, x, yy + (isStory ? 66 : 56), { size: isStory ? 58 : 48, weight: 800, colour: theme.ink, track: -1, max: colW - 30 });
+    });
+  }
+  mark(g, theme, H);
+  return c;
+}
+/** the replay: the year filling in dot by dot. frame(p) draws it p (0–1) of the way through */
+export function replayCanvas({ story, theme, year, format = "post" }) {
+  const H = FORMATS[format].h, [c, g] = canvas(H), L = 144, R = W - 144, cells = story.months.flat(), total = cells.filter((x) => !x.future).length;
+  const frame = (p) => {
+    const upto = Math.round(Math.min(1, p) * total);
+    let n = 0, i = 0; for (const x of cells) { i++; if (i > upto) break; if (x.lvl) n++; }
+    surface(g, theme, H);
+    kicker(g, `${year} in dots`, L, 200, theme);
+    figure(g, fmt(n), n === 1 ? "day" : "days", L, 330, { size: 120, theme });
+    yearDots(g, story.months, theme, { x: L, y: 430, w: R - L, upto });
+    mark(g, theme, H);
+  };
+  frame(0);
+  return { canvas: c, frame };
+}
+/** record the replay as a short video (4 seconds filling in, then a beat on the full year). null where the browser
+ *  can't record a canvas */
+export async function recordReplay(opts, { seconds = 4, hold = 1.2 } = {}) {
+  const types = ["video/mp4;codecs=avc1", "video/mp4", "video/webm;codecs=vp9", "video/webm"];
+  const type = typeof MediaRecorder !== "undefined" && types.find((t) => MediaRecorder.isTypeSupported?.(t));
+  const { canvas: c, frame } = replayCanvas(opts);
+  if (!type || !c.captureStream) return null;
+  const rec = new MediaRecorder(c.captureStream(30), { mimeType: type, videoBitsPerSecond: 4e6 }), parts = [];
+  rec.ondataavailable = (e) => e.data.size && parts.push(e.data);
+  const done = new Promise((ok) => { rec.onstop = ok; });
+  rec.start(250);
+  const t0 = performance.now();
+  await new Promise((ok) => { const tick = () => { const s = (performance.now() - t0) / 1000; frame(s / seconds); if (s < seconds + hold) requestAnimationFrame(tick); else ok(); }; tick(); });
+  rec.stop(); await done;
+  return { blob: new Blob(parts, { type: type.split(";")[0] }), ext: type.includes("mp4") ? "mp4" : "webm" };
+}

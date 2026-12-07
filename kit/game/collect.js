@@ -7,6 +7,7 @@
 //   ghost windows  race the last 7 or 30 days against any window of your own: last month, your best week, a range
 // Private trackers (Rate my day, Did I cry today?, Period) never count toward any of it.
 import { dayKey, DAY } from "./engine.js";
+import { LEVELS } from "./dots.js";
 import { lifeShape, shareable, clubFor } from "./stream.js";
 
 const on = (values, d) => (values.get(d) || 0) > 0;
@@ -59,8 +60,8 @@ export function comebacksOf(values, { now = Date.now(), gap = REST_AFTER } = {})
 }
 
 // ---------- trophies: how rare, and how close ----------
-const RARITY = { first: "common", streak7: "common", perfect: "common", allround: "rare", level5: "rare", quest: "rare", comeback: "comeback", hours100: "rare", lessons50: "rare", streak30: "epic", perfect7: "epic", level10: "epic", dots200: "epic" };
-export const RARITY_NAMES = { common: "Common", rare: "Rare", epic: "Epic", comeback: "Comeback" };
+const RARITY = { first: "common", streak7: "common", perfect: "common", allround: "rare", level5: "rare", quest: "rare", comeback: "comeback", hours100: "rare", lessons50: "rare", streak30: "epic", perfect7: "epic", level10: "legendary", dots200: "legendary" };
+export const RARITY_NAMES = { common: "Common", rare: "Rare", epic: "Epic", legendary: "Legendary", comeback: "Comeback" };
 export const rarityOf = (id) => RARITY[id] || "common";
 /** "1 more day" for a trophy that's close (two to go at most), else "" */
 export function closeLine(x) {
@@ -106,3 +107,71 @@ export function ghostWindow(values, pick = {}, { now = Date.now() } = {}) {
 }
 export const raceLine = (r, label) => (r.diff > 0 ? `${r.diff} dot${r.diff === 1 ? "" : "s"} ahead of ${label}` : r.diff < 0 ? `${-r.diff} dot${r.diff === -1 ? "" : "s"} behind ${label}` : `Level with ${label}`);
 
+
+// ---------- the days worth a sparkle ----------
+/** the days this year a habit reached Level 5 or higher (30 days and up: the early levels come too fast to mark),
+ *  and the 100th, 200th and 300th day in dots:
+ *  Map(day → ["Study hours reached Level 5", …]). list: [{ tracker, values }]; private trackers never count */
+export function milestoneDays(list, { year, now = Date.now(), dotDays = [] } = {}) {
+  year ??= new Date(now).getFullYear();
+  const out = new Map(), add = (d, line) => out.set(d, [...(out.get(d) || []), line]), today = dayKey(now);
+  for (const { tracker, values } of list) {
+    if (!shareable(tracker)) continue;
+    let n = 0;
+    for (let t = new Date(year, 0, 1, 12).getTime(); dayKey(t) <= today && new Date(t).getFullYear() === year; t += DAY) {
+      const d = dayKey(t); if (!on(values, d)) continue;
+      n++; const i = LEVELS.indexOf(n);
+      if (i >= 4) add(d, `${tracker.name} reached Level ${i + 1}`);
+    }
+  }
+  dotDays.forEach((d, i) => { if ([100, 200, 300].includes(i + 1)) add(d, `Your ${i + 1}th day in dots`); });
+  return out;
+}
+
+// ---------- bouncing back ----------
+/** how often an off day was followed by a dot within `within` days (1–2 by default): { offs, back, rate (0–1), last }
+ *  days: [{ d, on, future, shield }] in order. A shielded day isn't an off day. A run of off days still waiting to
+ *  be answered (today's included) doesn't count yet */
+export function bounceBack(days, { within = 2 } = {}) {
+  const past = days.filter((c) => !c.future);
+  let offs = 0, back = 0, last = null, seen = false;
+  for (let i = 0; i < past.length;) {
+    if (past[i].on || past[i].shield) { seen ||= past[i].on; i++; continue; }
+    let j = i; while (j < past.length && !past[j].on && !past[j].shield) j++;   // an off run: i … j-1
+    if (seen && j < past.length && past[j].on) { offs++; if (j - i <= within) { back++; last = past[j].d; } }
+    i = j;
+  }
+  return { offs, back, rate: offs ? back / offs : 0, last };
+}
+
+// ---------- habits that evolve ----------
+/** the dot style a habit has unlocked by its level: the shape its dots take on the board */
+export const DOT_STYLES = [["Seed", "soft square"], ["Sprout", "round"], ["Ringed", "a ring inside"], ["Gem", "a cut gem"], ["Star", "a glint"]];
+export const dotStyleOf = (level = 1) => { const at = [1, 3, 5, 8, 11]; let i = 0; while (i + 1 < at.length && level >= at[i + 1]) i++; return { tier: i + 1, name: DOT_STYLES[i][0], next: DOT_STYLES[i + 1]?.[0] || null, nextAt: at[i + 1] ?? null }; };
+
+// ---------- the week's lineup ----------
+/** a week's starters against their goals: rows { id, have, goal, done, days: [bool × 7] } and how many are met.
+ *  week: the seven day keys; valuesOf(id) → Map */
+export function lineupWeek({ core = [], goals = {} }, week, valuesOf) {
+  const rows = core.map((id) => {
+    const v = valuesOf(id); if (!v) return null;
+    const days = week.map((d) => on(v, d)), have = days.filter(Boolean).length, goal = Math.max(1, Math.min(7, goals[id] || 5));
+    return { id, have, goal, done: have >= goal, days };
+  }).filter(Boolean);
+  return { rows, met: rows.filter((r) => r.done).length };
+}
+
+// ---------- compare: two habits, two years or two months, laid over each other ----------
+/** over a list of day pairs [dA, dB] (the same day for two habits; the same date a year or a month apart):
+ *  { both, a, b, none, cells: [{ a, b }], overlap } where overlap is both / days with either (0 with none) */
+export function compareDays(pairs = [], aOn = () => false, bOn = () => false) {
+  let both = 0, a = 0, b = 0, none = 0;
+  const cells = pairs.map(([da, db]) => {
+    const x = !!(da && aOn(da)), y = !!(db && bOn(db));
+    if (x && y) both++; else if (x) a++; else if (y) b++; else none++;
+    return { a: x, b: y };
+  });
+  return { both, a, b, none, cells, overlap: both + a + b ? both / (both + a + b) : 0 };
+}
+/** a plain line for it: "Together on 42 days · Study alone 20 · Sleep alone 11" */
+export const compareLine = (r, an, bn) => r.both + r.a + r.b ? `Together on ${r.both} day${r.both === 1 ? "" : "s"} · ${an} alone ${r.a} · ${bn} alone ${r.b}` : "Nothing to lay over each other yet";
