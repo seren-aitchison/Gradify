@@ -1795,6 +1795,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Cognitive load: The demand a task places on working memory (https://getgradify.com/terms/cognitive-load/)
 - Cognitive reappraisal: Reinterpreting a situation to change its emotional impact (https://getgradify.com/terms/cognitive-reappraisal/)
 - Coherence length: The path difference over which a wave stays correlated with itself, lc ≈ λ2/Δλ. (https://getgradify.com/terms/coherence-length/)
+- Cohesion: Attraction between molecules of the same substance (https://getgradify.com/terms/cohesion/)
 - Cohort effect: Differences between groups caused by growing up in different eras (https://getgradify.com/terms/cohort-effect/)
 - Collectivism: Cultural emphasis on group goals, harmony and obligation (https://getgradify.com/terms/collectivism/)
 - Collusion: A request, usually from relatives, to keep information from the patient (https://getgradify.com/terms/collusion/)

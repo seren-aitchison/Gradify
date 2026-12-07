@@ -31,5 +31,12 @@
    "id": "oneAtp",
    "text": "one ATP per cycle"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "ATP: hydrolysis and resynthesis"
+  }
  ]
 }

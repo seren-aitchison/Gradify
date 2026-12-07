@@ -24972,6 +24972,11 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "Active transport, co-transport and transport rates"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Water and inorganic ions"
    }
   ],
   "renderer": "membrane",
@@ -24989,6 +24994,11 @@
    },
    {
     "name": "also placed in biology: Active transport, co-transport and transport rates",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: Water and inorganic ions",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
    },
@@ -25200,7 +25210,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
@@ -25232,14 +25242,44 @@
     "ok": true
    },
    {
-    "name": "chemistry renderer ran",
-    "ok": false,
-    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
+    "name": "α-glucose: formula C6H12O6",
+    "ok": true,
+    "detail": "RDKit: C6H12O6"
+   },
+   {
+    "name": "α-glucose: contains [CX4;R]([OX2H1])[O;R]",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "α-glucose: atom 1 is S",
+    "ok": true,
+    "detail": "RDKit CIP: S"
+   },
+   {
+    "name": "β-glucose: formula C6H12O6",
+    "ok": true,
+    "detail": "RDKit: C6H12O6"
+   },
+   {
+    "name": "β-glucose: contains [CX4;R]([OX2H1])[O;R]",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "β-glucose: atom 1 is R",
+    "ok": true,
+    "detail": "RDKit CIP: R"
+   },
+   {
+    "name": "the two are diastereomers: same structure, stereoisomers but not mirror images",
+    "ok": true,
+    "detail": "[(0, 'S'), (1, 'S')] against [(0, 'S'), (1, 'R')]"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": false,
-    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -25265,7 +25305,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
@@ -25287,14 +25327,124 @@
     "ok": true
    },
    {
-    "name": "chemistry renderer ran",
-    "ok": false,
-    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
+    "name": "glycine: formula C2H5NO2",
+    "ok": true,
+    "detail": "RDKit: C2H5NO2"
+   },
+   {
+    "name": "glycine: contains alpha-amino acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "glycine: contains alpha-amino acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "alanine: formula C3H7NO2",
+    "ok": true,
+    "detail": "RDKit: C3H7NO2"
+   },
+   {
+    "name": "alanine: contains alpha-amino acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "alanine: contains alpha-amino acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "alanine: atom 1 is S",
+    "ok": true,
+    "detail": "RDKit CIP: S"
+   },
+   {
+    "name": "serine: formula C3H7NO3",
+    "ok": true,
+    "detail": "RDKit: C3H7NO3"
+   },
+   {
+    "name": "serine: contains alpha-amino acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "serine: contains alpha-amino acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "serine: atom 1 is S",
+    "ok": true,
+    "detail": "RDKit CIP: S"
+   },
+   {
+    "name": "aspartic acid: formula C4H7NO4",
+    "ok": true,
+    "detail": "RDKit: C4H7NO4"
+   },
+   {
+    "name": "aspartic acid: contains alpha-amino acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "aspartic acid: contains alpha-amino acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "aspartic acid: atom 1 is S",
+    "ok": true,
+    "detail": "RDKit CIP: S"
+   },
+   {
+    "name": "lysine: formula C6H14N2O2",
+    "ok": true,
+    "detail": "RDKit: C6H14N2O2"
+   },
+   {
+    "name": "lysine: contains alpha-amino acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "lysine: contains alpha-amino acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "lysine: atom 1 is S",
+    "ok": true,
+    "detail": "RDKit CIP: S"
+   },
+   {
+    "name": "cysteine: formula C3H7NO2S",
+    "ok": true,
+    "detail": "RDKit: C3H7NO2S"
+   },
+   {
+    "name": "cysteine: contains alpha-amino acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "cysteine: contains alpha-amino acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "cysteine: atom 1 is R",
+    "ok": true,
+    "detail": "RDKit CIP: R"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": false,
-    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -25441,7 +25591,13 @@
   ],
   "course": "biology",
   "lesson": "ATP and biological energy",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "ATP: hydrolysis and resynthesis"
+   }
+  ],
   "renderer": "flow",
   "status": "validated",
   "review": null,
@@ -25454,6 +25610,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: ATP: hydrolysis and resynthesis",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -25801,7 +25962,7 @@
   "lesson": "Steroids",
   "also": [],
   "renderer": "structures",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
@@ -25818,14 +25979,34 @@
     "ok": true
    },
    {
-    "name": "chemistry renderer ran",
-    "ok": false,
-    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
+    "name": "cholesterol: formula C27H46O",
+    "ok": true,
+    "detail": "RDKit: C27H46O"
+   },
+   {
+    "name": "cholesterol: contains alcohol",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "cholesterol: contains steroid nucleus",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "cholesterol: 4 ring(s)",
+    "ok": true,
+    "detail": "found 4"
+   },
+   {
+    "name": "cholesterol: 8 chiral centre(s)",
+    "ok": true,
+    "detail": "found 8"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": false,
-    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -26030,7 +26211,7 @@
   "lesson": "Disaccharides",
   "also": [],
   "renderer": "structures",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
@@ -26047,14 +26228,39 @@
     "ok": true
    },
    {
-    "name": "chemistry renderer ran",
-    "ok": false,
-    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
+    "name": "α-glucose: formula C6H12O6",
+    "ok": true,
+    "detail": "RDKit: C6H12O6"
+   },
+   {
+    "name": "α-glucose: formula C6H12O6",
+    "ok": true,
+    "detail": "RDKit: C6H12O6"
+   },
+   {
+    "name": "maltose: formula C12H22O11",
+    "ok": true,
+    "detail": "RDKit: C12H22O11"
+   },
+   {
+    "name": "maltose: contains [CX4;R][OX2;!R][CX4;R]",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "water: formula H2O",
+    "ok": true,
+    "detail": "RDKit: H2O"
+   },
+   {
+    "name": "the equation balances (atoms on both sides)",
+    "ok": true,
+    "detail": "{'C': 12, 'H': 24, 'O': 12} → {'C': 12, 'H': 24, 'O': 12}"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": false,
-    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -26412,6 +26618,16 @@
     "course": "biology",
     "unit": "u04",
     "lesson": "DNA structure"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Structure of DNA and RNA"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Semi-conservative replication of DNA"
    }
   ],
   "renderer": "strand",
@@ -26431,6 +26647,16 @@
     "name": "also placed in biology: DNA structure",
     "ok": true,
     "detail": "kit/courses/biology/notes/u04.js"
+   },
+   {
+    "name": "also placed in biology: Structure of DNA and RNA",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: Semi-conservative replication of DNA",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -26795,7 +27021,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
@@ -26817,14 +27043,64 @@
     "ok": true
    },
    {
-    "name": "chemistry renderer ran",
-    "ok": false,
-    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
+    "name": "stearic acid: formula C18H36O2",
+    "ok": true,
+    "detail": "RDKit: C18H36O2"
+   },
+   {
+    "name": "stearic acid: contains carboxylic acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "stearic acid: has no alkene",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "oleic acid: formula C18H34O2",
+    "ok": true,
+    "detail": "RDKit: C18H34O2"
+   },
+   {
+    "name": "oleic acid: contains carboxylic acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "oleic acid: contains alkene",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "oleic acid: contains alkene",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "linoleic acid: formula C18H32O2",
+    "ok": true,
+    "detail": "RDKit: C18H32O2"
+   },
+   {
+    "name": "linoleic acid: contains carboxylic acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "linoleic acid: contains alkene",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "linoleic acid: contains alkene",
+    "ok": true,
+    "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": false,
-    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -27446,7 +27722,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
@@ -27468,14 +27744,99 @@
     "ok": true
    },
    {
-    "name": "chemistry renderer ran",
-    "ok": false,
-    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
+    "name": "glucose: formula C6H12O6",
+    "ok": true,
+    "detail": "RDKit: C6H12O6"
+   },
+   {
+    "name": "glucose: contains aldehyde",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "glucose: atom 2 is R",
+    "ok": true,
+    "detail": "RDKit CIP: R"
+   },
+   {
+    "name": "glucose: atom 3 is S",
+    "ok": true,
+    "detail": "RDKit CIP: S"
+   },
+   {
+    "name": "glucose: atom 4 is R",
+    "ok": true,
+    "detail": "RDKit CIP: R"
+   },
+   {
+    "name": "glucose: atom 5 is R",
+    "ok": true,
+    "detail": "RDKit CIP: R"
+   },
+   {
+    "name": "galactose: formula C6H12O6",
+    "ok": true,
+    "detail": "RDKit: C6H12O6"
+   },
+   {
+    "name": "galactose: contains aldehyde",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "galactose: atom 2 is R",
+    "ok": true,
+    "detail": "RDKit CIP: R"
+   },
+   {
+    "name": "galactose: atom 3 is S",
+    "ok": true,
+    "detail": "RDKit CIP: S"
+   },
+   {
+    "name": "galactose: atom 4 is S",
+    "ok": true,
+    "detail": "RDKit CIP: S"
+   },
+   {
+    "name": "galactose: atom 5 is R",
+    "ok": true,
+    "detail": "RDKit CIP: R"
+   },
+   {
+    "name": "fructose: formula C6H12O6",
+    "ok": true,
+    "detail": "RDKit: C6H12O6"
+   },
+   {
+    "name": "fructose: contains ketone",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "fructose: atom 3 is S",
+    "ok": true,
+    "detail": "RDKit CIP: S"
+   },
+   {
+    "name": "fructose: atom 4 is R",
+    "ok": true,
+    "detail": "RDKit CIP: R"
+   },
+   {
+    "name": "fructose: atom 5 is R",
+    "ok": true,
+    "detail": "RDKit CIP: R"
+   },
+   {
+    "name": "glucose, galactose, fructose: same formula, different compounds",
+    "ok": true,
+    "detail": "formulae ['C6H12O6']; 3 distinct structures"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": false,
-    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -27963,7 +28324,13 @@
   ],
   "course": "biology",
   "lesson": "DNA replication",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Semi-conservative replication of DNA"
+   }
+  ],
   "renderer": "density",
   "status": "validated",
   "review": null,
@@ -27976,6 +28343,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Semi-conservative replication of DNA",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -28683,7 +29055,7 @@
   "lesson": "Nucleic acids",
   "also": [],
   "renderer": "structures",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
@@ -28700,14 +29072,109 @@
     "ok": true
    },
    {
-    "name": "chemistry renderer ran",
-    "ok": false,
-    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
+    "name": "adenine (A): formula C5H5N5",
+    "ok": true,
+    "detail": "RDKit: C5H5N5"
+   },
+   {
+    "name": "adenine (A): contains purine ring system",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "adenine (A): contains purine ring system",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "adenine (A): 2 ring(s)",
+    "ok": true,
+    "detail": "found 2"
+   },
+   {
+    "name": "guanine (G): formula C5H5N5O",
+    "ok": true,
+    "detail": "RDKit: C5H5N5O"
+   },
+   {
+    "name": "guanine (G): contains purine ring system",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "guanine (G): contains purine ring system",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "guanine (G): 2 ring(s)",
+    "ok": true,
+    "detail": "found 2"
+   },
+   {
+    "name": "cytosine (C): formula C4H5N3O",
+    "ok": true,
+    "detail": "RDKit: C4H5N3O"
+   },
+   {
+    "name": "cytosine (C): contains pyrimidine ring",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "cytosine (C): contains pyrimidine ring",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "cytosine (C): 1 ring(s)",
+    "ok": true,
+    "detail": "found 1"
+   },
+   {
+    "name": "thymine (T): formula C5H6N2O2",
+    "ok": true,
+    "detail": "RDKit: C5H6N2O2"
+   },
+   {
+    "name": "thymine (T): contains pyrimidine ring",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "thymine (T): contains pyrimidine ring",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "thymine (T): 1 ring(s)",
+    "ok": true,
+    "detail": "found 1"
+   },
+   {
+    "name": "uracil (U): formula C4H4N2O2",
+    "ok": true,
+    "detail": "RDKit: C4H4N2O2"
+   },
+   {
+    "name": "uracil (U): contains pyrimidine ring",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "uracil (U): contains pyrimidine ring",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "uracil (U): 1 ring(s)",
+    "ok": true,
+    "detail": "found 1"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": false,
-    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -28960,7 +29427,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
@@ -28987,14 +29454,44 @@
     "ok": true
    },
    {
-    "name": "chemistry renderer ran",
-    "ok": false,
-    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
+    "name": "glycine: formula C2H5NO2",
+    "ok": true,
+    "detail": "RDKit: C2H5NO2"
+   },
+   {
+    "name": "alanine: formula C3H7NO2",
+    "ok": true,
+    "detail": "RDKit: C3H7NO2"
+   },
+   {
+    "name": "glycylalanine: formula C5H10N2O3",
+    "ok": true,
+    "detail": "RDKit: C5H10N2O3"
+   },
+   {
+    "name": "glycylalanine: contains peptide link",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "glycylalanine: contains peptide link",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "water: formula H2O",
+    "ok": true,
+    "detail": "RDKit: H2O"
+   },
+   {
+    "name": "the equation balances (atoms on both sides)",
+    "ok": true,
+    "detail": "{'C': 5, 'H': 12, 'N': 2, 'O': 4} → {'C': 5, 'H': 12, 'N': 2, 'O': 4}"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": false,
-    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -29011,7 +29508,7 @@
   "lesson": "Phospholipids",
   "also": [],
   "renderer": "structures",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
@@ -29028,14 +29525,34 @@
     "ok": true
    },
    {
-    "name": "chemistry renderer ran",
-    "ok": false,
-    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
+    "name": "phosphatidylcholine: formula C42H82NO8P",
+    "ok": true,
+    "detail": "RDKit: C42H82NO8P"
+   },
+   {
+    "name": "phosphatidylcholine: contains ester",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "phosphatidylcholine: contains quaternary ammonium",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "phosphatidylcholine: contains [PX4](=O)([O-])(O)O",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "phosphatidylcholine: contains ester",
+    "ok": true,
+    "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": false,
-    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -30577,7 +31094,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
@@ -30599,14 +31116,54 @@
     "ok": true
    },
    {
-    "name": "chemistry renderer ran",
-    "ok": false,
-    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
+    "name": "glycerol: formula C3H8O3",
+    "ok": true,
+    "detail": "RDKit: C3H8O3"
+   },
+   {
+    "name": "glycerol: contains alcohol",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "3 × octanoic acid: formula C8H16O2",
+    "ok": true,
+    "detail": "RDKit: C8H16O2"
+   },
+   {
+    "name": "3 × octanoic acid: contains carboxylic acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "triglyceride (tricaprylin): formula C27H50O6",
+    "ok": true,
+    "detail": "RDKit: C27H50O6"
+   },
+   {
+    "name": "triglyceride (tricaprylin): contains ester",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "triglyceride (tricaprylin): has no carboxylic acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "3 × water: formula H2O",
+    "ok": true,
+    "detail": "RDKit: H2O"
+   },
+   {
+    "name": "the equation balances (atoms on both sides)",
+    "ok": true,
+    "detail": "{'C': 27, 'H': 56, 'O': 9} → {'C': 27, 'H': 56, 'O': 9}"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": false,
-    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -43847,6 +44404,11 @@
     "course": "biology",
     "unit": "u03",
     "lesson": "Water and biological systems"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Water and inorganic ions"
    }
   ],
   "renderer": "hbond",
@@ -43866,6 +44428,11 @@
     "name": "also placed in biology: Water and biological systems",
     "ok": true,
     "detail": "kit/courses/biology/notes/u03.js"
+   },
+   {
+    "name": "also placed in biology: Water and inorganic ions",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -98418,7 +98985,13 @@
   ],
   "course": "biology",
   "lesson": "Active transport, co-transport and transport rates",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "ATP: hydrolysis and resynthesis"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -98431,6 +99004,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: ATP: hydrolysis and resynthesis",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -101132,7 +101710,13 @@
   ],
   "course": "biology",
   "lesson": "Genome, proteome, mRNA and tRNA",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Structure of DNA and RNA"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -101145,6 +101729,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Structure of DNA and RNA",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -103059,7 +103648,7 @@
   "lesson": "Starch, glycogen and cellulose",
   "also": [],
   "renderer": "structures",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
@@ -103076,14 +103665,19 @@
     "ok": true
    },
    {
-    "name": "chemistry renderer ran",
-    "ok": false,
-    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
+    "name": "cellulose chain: formula C18H32O16",
+    "ok": true,
+    "detail": "RDKit: C18H32O16"
+   },
+   {
+    "name": "cellulose chain: contains [CX4;R][OX2;!R][CX4;R]",
+    "ok": true,
+    "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": false,
-    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -103101,7 +103695,7 @@
   "lesson": "Monosaccharides and disaccharides",
   "also": [],
   "renderer": "structures",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
@@ -103118,14 +103712,39 @@
     "ok": true
    },
    {
-    "name": "chemistry renderer ran",
-    "ok": false,
-    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
+    "name": "maltose: formula C12H22O11",
+    "ok": true,
+    "detail": "RDKit: C12H22O11"
+   },
+   {
+    "name": "maltose: contains [CX4;R][OX2;!R][CX4;R]",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "sucrose: formula C12H22O11",
+    "ok": true,
+    "detail": "RDKit: C12H22O11"
+   },
+   {
+    "name": "sucrose: contains [CX4;R][OX2;!R][CX4;R]",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "lactose: formula C12H22O11",
+    "ok": true,
+    "detail": "RDKit: C12H22O11"
+   },
+   {
+    "name": "lactose: contains [CX4;R][OX2;!R][CX4;R]",
+    "ok": true,
+    "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": false,
-    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -103142,7 +103761,7 @@
   "lesson": "Monomers, polymers, condensation and hydrolysis",
   "also": [],
   "renderer": "structures",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
@@ -103159,14 +103778,39 @@
     "ok": true
    },
    {
-    "name": "chemistry renderer ran",
-    "ok": false,
-    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
+    "name": "maltose: formula C12H22O11",
+    "ok": true,
+    "detail": "RDKit: C12H22O11"
+   },
+   {
+    "name": "maltose: contains [CX4;R][OX2;!R][CX4;R]",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "water: formula H2O",
+    "ok": true,
+    "detail": "RDKit: H2O"
+   },
+   {
+    "name": "α-glucose: formula C6H12O6",
+    "ok": true,
+    "detail": "RDKit: C6H12O6"
+   },
+   {
+    "name": "α-glucose: formula C6H12O6",
+    "ok": true,
+    "detail": "RDKit: C6H12O6"
+   },
+   {
+    "name": "the equation balances (atoms on both sides)",
+    "ok": true,
+    "detail": "{'C': 12, 'H': 24, 'O': 12} → {'C': 12, 'H': 24, 'O': 12}"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": false,
-    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -103183,7 +103827,7 @@
   "lesson": "Monomers, polymers, condensation and hydrolysis",
   "also": [],
   "renderer": "structures",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
@@ -103200,14 +103844,34 @@
     "ok": true
    },
    {
-    "name": "chemistry renderer ran",
-    "ok": false,
-    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
+    "name": "monosaccharide: formula C6H12O6",
+    "ok": true,
+    "detail": "RDKit: C6H12O6"
+   },
+   {
+    "name": "amino acid: formula C2H5NO2",
+    "ok": true,
+    "detail": "RDKit: C2H5NO2"
+   },
+   {
+    "name": "amino acid: contains carboxylic acid",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "amino acid: contains primary amine",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "nucleotide: formula C10H14N5O6P",
+    "ok": true,
+    "detail": "RDKit: C10H14N5O6P"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": false,
-    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -103224,7 +103888,7 @@
   "lesson": "Starch, glycogen and cellulose",
   "also": [],
   "renderer": "structures",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
@@ -103241,14 +103905,29 @@
     "ok": true
    },
    {
-    "name": "chemistry renderer ran",
-    "ok": false,
-    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
+    "name": "unbranched chain: formula C18H32O16",
+    "ok": true,
+    "detail": "RDKit: C18H32O16"
+   },
+   {
+    "name": "unbranched chain: contains [CX4;R][OX2;!R][CX4;R]",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "branch point: formula C18H32O16",
+    "ok": true,
+    "detail": "RDKit: C18H32O16"
+   },
+   {
+    "name": "branch point: contains [CX4;R][OX2;!R][CH2X4;!R]",
+    "ok": true,
+    "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": false,
-    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -103265,7 +103944,7 @@
   "lesson": "Biochemical tests for biological molecules",
   "also": [],
   "renderer": "structures",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
@@ -103282,14 +103961,39 @@
     "ok": true
    },
    {
-    "name": "chemistry renderer ran",
-    "ok": false,
-    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
+    "name": "sucrose: formula C12H22O11",
+    "ok": true,
+    "detail": "RDKit: C12H22O11"
+   },
+   {
+    "name": "sucrose: contains [CX4;R][OX2;!R][CX4;R]",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "water: formula H2O",
+    "ok": true,
+    "detail": "RDKit: H2O"
+   },
+   {
+    "name": "glucose: formula C6H12O6",
+    "ok": true,
+    "detail": "RDKit: C6H12O6"
+   },
+   {
+    "name": "fructose: formula C6H12O6",
+    "ok": true,
+    "detail": "RDKit: C6H12O6"
+   },
+   {
+    "name": "the equation balances (atoms on both sides)",
+    "ok": true,
+    "detail": "{'C': 12, 'H': 24, 'O': 12} → {'C': 12, 'H': 24, 'O': 12}"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": false,
-    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -106317,7 +107021,7 @@
   "lesson": "Amino acids and protein structure",
   "also": [],
   "renderer": "structures",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
@@ -106334,14 +107038,34 @@
     "ok": true
    },
    {
-    "name": "chemistry renderer ran",
-    "ok": false,
-    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
+    "name": "cysteine: formula C3H7NO2S",
+    "ok": true,
+    "detail": "RDKit: C3H7NO2S"
+   },
+   {
+    "name": "cysteine: contains thiol",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "disulfide bridge: formula C6H12N2O4S2",
+    "ok": true,
+    "detail": "RDKit: C6H12N2O4S2"
+   },
+   {
+    "name": "disulfide bridge: contains disulfide",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "disulfide bridge: contains disulfide",
+    "ok": true,
+    "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": false,
-    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -106409,7 +107133,7 @@
   "lesson": "Triglycerides and phospholipids",
   "also": [],
   "renderer": "structures",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
@@ -106426,14 +107150,34 @@
     "ok": true
    },
    {
-    "name": "chemistry renderer ran",
-    "ok": false,
-    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
+    "name": "triglyceride: formula C27H50O6",
+    "ok": true,
+    "detail": "RDKit: C27H50O6"
+   },
+   {
+    "name": "triglyceride: contains ester",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "phospholipid: formula C21H42NO8P",
+    "ok": true,
+    "detail": "RDKit: C21H42NO8P"
+   },
+   {
+    "name": "phospholipid: contains ester",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "phospholipid: contains [PX4](=O)(O)(O)O",
+    "ok": true,
+    "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": false,
-    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  },
@@ -108810,6 +109554,366 @@
     "name": "the number differs",
     "ok": true,
     "detail": "differ"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-atp-al": {
+  "title": "ATP and ADP",
+  "caption": "ATP is a nucleotide derivative: adenine, ribose and three phosphate groups. Hydrolysis removes the end phosphate (shaded), giving ADP and an inorganic phosphate, Pi; condensation of ADP and Pi makes ATP again.",
+  "alt": "Structures of ATP, with three phosphate groups in a chain, and ADP, with two.",
+  "description": [
+   "ATP: adenine, ribose and three phosphate groups; the end phosphate is shaded.",
+   "ADP: adenine, ribose and two phosphate groups, left when ATP is hydrolysed.",
+   "The phosphate removed is released as inorganic phosphate, Pi."
+  ],
+  "course": "biology",
+  "lesson": "ATP: hydrolysis and resynthesis",
+  "also": [],
+  "renderer": "structures",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: ATP: hydrolysis and resynthesis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "ATP: formula C10H16N5O13P3",
+    "ok": true,
+    "detail": "RDKit: C10H16N5O13P3"
+   },
+   {
+    "name": "ATP: contains [PX4](=O)([OH])([OH])O",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "ADP: formula C10H15N5O10P2",
+    "ok": true,
+    "detail": "RDKit: C10H15N5O10P2"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-ion-roles-al": {
+  "title": "Roles of inorganic ions",
+  "caption": "Inorganic ions are dissolved in the cytoplasm and body fluids. Each has a specific role: hydrogen ions set the pH, iron ions are part of haemoglobin, sodium ions are co-transported with glucose and amino acids, and phosphate ions are part of DNA and ATP.",
+  "alt": "A picture of a cell containing ions at the top, linked to pictures of: hydrogen ions and pH; iron ions in haemoglobin; sodium ions in co-transport; phosphate ions in DNA and ATP.",
+  "description": [
+   "Inorganic ions: dissolved in cytoplasm and body fluids.",
+   "Hydrogen ions: the more there are, the lower the pH.",
+   "Iron ions: part of haemoglobin, which carries oxygen.",
+   "Sodium ions: co-transported with glucose and amino acids.",
+   "Phosphate ions: part of DNA and of ATP."
+  ],
+  "course": "biology",
+  "lesson": "Water and inorganic ions",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Water and inorganic ions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_ionRolesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every ion is linked to the top panel",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-nucleotides-al": {
+  "title": "A DNA nucleotide and an RNA nucleotide",
+  "caption": "Each nucleotide has a pentose sugar, a phosphate group and a nitrogen-containing base, here adenine. The sugar in DNA is deoxyribose, which has one fewer oxygen atom than ribose, the sugar in RNA: carbon 2 of the sugar carries –H in DNA but –OH in RNA.",
+  "alt": "Structures of two nucleotides with adenine: one with deoxyribose and one with ribose, each joined to a phosphate group.",
+  "description": [
+   "A DNA nucleotide: deoxyribose, a phosphate group and a base (adenine).",
+   "An RNA nucleotide: ribose, a phosphate group and a base (adenine).",
+   "The only difference in the sugar: ribose has an –OH group where deoxyribose has –H."
+  ],
+  "course": "biology",
+  "lesson": "Structure of DNA and RNA",
+  "also": [],
+  "renderer": "structures",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Structure of DNA and RNA"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "DNA nucleotide: formula C10H14N5O6P",
+    "ok": true,
+    "detail": "RDKit: C10H14N5O6P"
+   },
+   {
+    "name": "RNA nucleotide: formula C10H14N5O7P",
+    "ok": true,
+    "detail": "RDKit: C10H14N5O7P"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-phosphodiester-al": {
+  "title": "Two nucleotides joined by a phosphodiester bond",
+  "caption": "A condensation reaction joins the phosphate group of one nucleotide to the sugar of the next, forming a phosphodiester bond (shaded). Repeating this builds a polynucleotide, with a backbone of alternating sugar and phosphate and the bases sticking out to one side.",
+  "alt": "Structure of two DNA nucleotides, one with adenine and one with cytosine, joined through a phosphate group between their sugars.",
+  "description": [
+   "Two DNA nucleotides, with the bases adenine and cytosine.",
+   "The phosphate group of the cytosine nucleotide is bonded to the sugar of the adenine nucleotide: a phosphodiester bond (shaded).",
+   "Sugar and phosphate alternate along the backbone; the bases stick out from the sugars."
+  ],
+  "course": "biology",
+  "lesson": "Structure of DNA and RNA",
+  "also": [],
+  "renderer": "structures",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Structure of DNA and RNA"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "dinucleotide: formula C19H26N8O12P2",
+    "ok": true,
+    "detail": "RDKit: C19H26N8O12P2"
+   },
+   {
+    "name": "dinucleotide: contains [PX4](=O)(O)(OC)OC",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-replication-al": {
+  "title": "Semi-conservative replication of DNA",
+  "caption": "DNA helicase unwinds the double helix and breaks the hydrogen bonds between the bases, so the strands separate. Free DNA nucleotides pair with the exposed bases of each template strand, and DNA polymerase joins them by condensation. Each daughter molecule has one original strand and one new strand.",
+  "alt": "A double helix on the left opens at a purple enzyme into two blue template strands. Orange new strands, built by green enzymes, pair with each template; loose nucleotides float near the fork. On the right, each pair of one blue and one orange strand is bracketed as a daughter molecule.",
+  "description": [
+   "Original molecule: the double helix before it is copied.",
+   "DNA helicase: unwinds the helix and breaks the hydrogen bonds.",
+   "Template: each separated original strand.",
+   "Free DNA nucleotides: pair with the exposed complementary bases.",
+   "DNA polymerase: joins the nucleotides by condensation reactions.",
+   "Hydrogen bonds: form between each template base and its new partner.",
+   "Daughter DNA: each has one original strand and one new strand."
+  ],
+  "course": "biology",
+  "lesson": "Semi-conservative replication of DNA",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Semi-conservative replication of DNA"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"replicationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "7 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every new base pairs with its complementary template base (A–T, G–C)",
+    "ok": true,
+    "detail": "complementary"
+   },
+   {
+    "name": "each daughter molecule has one original and one new strand",
+    "ok": true,
+    "detail": "semiConservative"
+   },
+   {
+    "name": "each new strand has the same sequence as the strand it replaces",
+    "ok": true,
+    "detail": "sameSequence"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-water-properties-al": {
+  "title": "Properties of water",
+  "caption": "Water is polar, and hydrogen bonds form between its molecules. That gives it the properties that matter in cells: it takes part in hydrolysis and condensation, dissolves ions and polar molecules, has a high heat capacity and a large latent heat of vaporisation, and has strong cohesion.",
+  "alt": "A picture of water molecules joined by hydrogen bonds at the top, linked to pictures of: metabolite; solvent; high heat capacity; latent heat of vaporisation; cohesion.",
+  "description": [
+   "Water: polar molecules held together by hydrogen bonds.",
+   "Metabolite: used in hydrolysis and released in condensation.",
+   "Solvent: ions and polar molecules dissolve in it.",
+   "High heat capacity: its temperature changes slowly.",
+   "Latent heat of vaporisation: evaporation cools, as when sweat evaporates.",
+   "Cohesion: water is pulled up the xylem in columns."
+  ],
+  "course": "biology",
+  "lesson": "Water and inorganic ions",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Water and inorganic ions"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_waterPropertiesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every property is linked to water",
+    "ok": true,
+    "detail": "allLinked"
    },
    {
     "name": "the picture makes at least one checked claim",

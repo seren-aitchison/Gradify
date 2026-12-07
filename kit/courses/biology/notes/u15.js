@@ -8736,6 +8736,310 @@ SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, requi
 SRC: AQA, GCSE Biology Required practical handbook, version 5.2, "Amylase": sample results at pH 5 to 8 | guidance | 2018-11 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": temperature optima and denaturation | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
 
+## Structure of DNA and RNA
+TIER: AI-checked
+S: DNA stores the genetic information in every living cell, and RNA carries it to where proteins are made. This lesson builds both molecules up from nucleotides: what a nucleotide contains, how phosphodiester bonds join nucleotides into a strand, how two strands pair into the double helix, and why scientists once doubted that so simple a molecule could carry genes.
+LV: A level · AS and A level
+O: Describe the components of DNA and RNA nucleotides, and how phosphodiester bonds join them
+O: Describe the double helix, with its complementary base pairs held by hydrogen bonds, and compare it with RNA
+O: Explain the roles of DNA and RNA, and why DNA's simplicity made scientists doubt it was the genetic material
+REQ: aqa-a-level-biology:3.1.5.1.c @1,2
+REQ: aqa-a-level-biology:3.1.5.1.d @2
+REQ: aqa-a-level-biology:3.1.5.1.e @2
+REQ: aqa-a-level-biology:3.1.5.1.a @3
+REQ: aqa-a-level-biology:3.1.5.1.b @3
+REQ: aqa-a-level-biology:3.1.5.1.f @3
+PRE: Monomers, polymers, condensation and hydrolysis
+H: Nucleotides @1
+HOOK: Every instruction for building you is written in an alphabet of just four letters. The letters are bases, and each one sits on a small unit called a nucleotide.
+P: DNA (**deoxyribonucleic acid**) and RNA (**ribonucleic acid**) are **polymers**, and their monomers are **nucleotides**. Every nucleotide has three parts:
+- a **pentose**, a sugar with five carbon atoms;
+- a **phosphate group**;
+- a **nitrogen-containing organic base**.
+D: bio-nucleotides-al
+P: The two kinds of nucleotide differ in their sugar and in one base:
+- A **DNA nucleotide** has the sugar **deoxyribose**, a phosphate group, and a base that is **adenine (A)**, **cytosine (C)**, **guanine (G)** or **thymine (T)**.
+- An **RNA nucleotide** has the sugar **ribose**, a phosphate group, and a base that is adenine, cytosine, guanine or **uracil (U)**.
+P: Deoxyribose has one fewer oxygen atom than ribose: carbon 2 of the sugar carries –H in DNA but –OH in RNA. Adenine and guanine are **purines**, with two rings; cytosine, thymine and uracil are **pyrimidines**, with one ring.
+!: "DNA and RNA have the same four bases." DNA has thymine; RNA has uracil in its place. The other three bases are shared.
+M1@1: Which three components make up an RNA nucleotide? | Ribose, a phosphate group and a base | Deoxyribose, a phosphate group and a base | Ribose, a glycerol and a fatty acid | Glucose, a phosphate group and a base | An RNA nucleotide has the pentose ribose, a phosphate group and one of A, C, G or U.
+SA1@1: Give two differences between a DNA nucleotide and an RNA nucleotide. | A DNA nucleotide contains deoxyribose, but an RNA nucleotide contains ribose. A DNA nucleotide can contain thymine, but an RNA nucleotide contains uracil instead. | Deoxyribose rather than ribose ; Thymine rather than uracil
+K: A **nucleotide** = **pentose** + **phosphate group** + **base**. DNA: **deoxyribose** and A, C, G, **T**. RNA: **ribose** and A, C, G, **U**.
+H: Polynucleotides, the double helix and RNA @2
+P: Two nucleotides join in a **condensation reaction** between the phosphate group of one and the sugar of the next, forming a **phosphodiester bond**. Repeating this builds a **polynucleotide**: a chain with a backbone of alternating sugar and phosphate, and a base sticking out from each sugar.
+D: bio-phosphodiester-al
+P: A DNA molecule is a **double helix**: two polynucleotide chains twisted around each other, with the sugar-phosphate backbones on the outside and the bases inside. **Hydrogen bonds** hold the two strands together, and they form only between **complementary base pairs**, which are specific:
+- **adenine** always pairs with **thymine**, with two hydrogen bonds;
+- **guanine** always pairs with **cytosine**, with three hydrogen bonds.
+D: bio-dna-rna-pairing
+P: Each pair is a purine with a pyrimidine, so the helix has the same width all along. Because the pairing is specific, the sequence of one strand fixes the sequence of the other: if one strand reads AATTGGCC, its partner reads TTAACCGG. The two strands also run in opposite directions: they are **antiparallel**.
+P: An **RNA** molecule is usually a **single polynucleotide strand**, and it is **relatively short** compared with DNA: messenger RNA, for example, is a copy of just one gene.
+D: bio-dna-rna-al
+!: "The bases are joined by phosphodiester bonds." Phosphodiester bonds join the sugar and phosphate along each strand; the bases on opposite strands are held by hydrogen bonds.
+M2@2: Which bonds hold the two strands of a DNA double helix together? | Hydrogen bonds between complementary bases | Phosphodiester bonds between the bases | Peptide bonds between the two backbones | Glycosidic bonds between pairs of sugars | Phosphodiester bonds join nucleotides within a strand; hydrogen bonds between base pairs hold the two strands together.
+SA2@2: One DNA strand has the sequence ATGCCA. Give the sequence of its complementary strand, and explain how you worked it out. | TACGGT. Adenine pairs with thymine and guanine pairs with cytosine, so each base is replaced by its complementary base. | TACGGT ; Adenine pairs with thymine ; Guanine pairs with cytosine
+K: **Phosphodiester bonds**, made by **condensation**, join nucleotides into a **polynucleotide**. DNA is a **double helix** of two strands held by **hydrogen bonds** between **complementary base pairs**, A–T and G–C. RNA is a **relatively short**, single strand.
+H: What DNA and RNA do, and why DNA was doubted @3
+P: DNA and RNA both **carry information**. In every living cell:
+- **DNA holds the genetic information**: the sequence of its bases codes for the cell's proteins.
+- **RNA carries the genetic information from DNA to the ribosomes**, where proteins are made. Messenger RNA (mRNA) carries the copy of a gene.
+- **Ribosomes** are themselves made of **RNA and proteins**: ribosomal RNA (rRNA) is a major part of every ribosome.
+P: For a long time, many scientists doubted that DNA could be the genetic material. DNA is built from only **four** kinds of nucleotide, while proteins are built from **twenty** kinds of amino acid. Because of this **relative simplicity**, proteins seemed better able to carry the huge amount of information that genes must hold.
+P: Experiments changed their minds. In 1944 Avery, MacLeod and McCarty showed that DNA was the substance that transformed bacteria, but even then many still thought DNA too simple. In 1952 Hershey and Chase labelled viruses that infect bacteria: the label on their DNA entered the bacteria and the label on their protein did not, which was strong evidence that DNA is the genetic material.
+!: "Scientists have always known that DNA carries genes." For decades many thought proteins did, because DNA seemed too simple; experimental evidence was needed to show that DNA carries the code.
+M3@3: Why did many scientists once doubt that DNA carried the genetic code? | It is built from only four kinds of nucleotide | It is found only in the cytoplasm of cells | It contains no phosphate groups at all | It is a much longer molecule than proteins | With only four nucleotides, DNA seemed too simple compared with proteins, which have twenty amino acids.
+SA3@3: State what makes up a ribosome, and describe the role of RNA in protein synthesis. | Ribosomes are made of RNA and proteins. RNA carries the genetic information from DNA to the ribosomes, where proteins are made. | RNA and proteins ; Carries genetic information from DNA ; To the ribosomes
+K: **DNA holds** the genetic information; **RNA carries** it to the **ribosomes**, which are made of **RNA and proteins**. DNA's **relative simplicity**, four nucleotides against twenty amino acids, made many scientists **doubt** it carried the code.
+EXAM3#biology-u15-167-e1@1: Describe the structure of a DNA nucleotide. | 3 | A DNA nucleotide has a pentose sugar called deoxyribose. It has a phosphate group. It has a nitrogen-containing base: adenine, cytosine, guanine or thymine. | Deoxyribose ; Phosphate group ; Base: adenine, cytosine, guanine or thymine | Naming ribose ; Including uracil |  | One mark for each of the three components.
+EXAM3#biology-u15-167-e2@2: Describe how the structure of DNA is held together. | 4 | Within each strand, condensation reactions form phosphodiester bonds between nucleotides. The two polynucleotide strands are held together by hydrogen bonds. These form between complementary base pairs. Adenine pairs with thymine and guanine pairs with cytosine. | Phosphodiester bonds within each strand ; Hydrogen bonds hold the two strands together ; Between complementary base pairs ; Adenine pairs with thymine and guanine pairs with cytosine | Saying phosphodiester bonds join the bases ; Pairing adenine with uracil |  | Describe means give the features in turn. One mark for each.
+EXAM2#biology-u15-167-e3@3: Suggest why many scientists once thought proteins, not DNA, carried the genetic code. | 2 | DNA is built from only four kinds of nucleotide. Proteins are built from twenty kinds of amino acid, so they seemed able to carry more information. | Only four kinds of nucleotide ; Twenty kinds of amino acid in proteins | Saying DNA was not found in cells ; Saying DNA is too large |  | One mark for DNA's simplicity and one for the comparison with proteins.
+EV: established | DNA and RNA are made of nucleotides, each with a nitrogenous base, a pentose sugar and a phosphate group; DNA contains deoxyribose and A, T, G, C, RNA contains ribose and A, U, G, C; deoxyribose has H where ribose has OH at the 2′ carbon; purines have two rings and pyrimidines one; DNA is a double helix with sugar-phosphate backbones outside, held by hydrogen bonds between complementary bases, and antiparallel; RNA is usually single-stranded; mRNA carries the message; rRNA is a major constituent of ribosomes (OpenStax 3.5).
+EV: established | A–T pairs form two hydrogen bonds and G–C pairs three; base pairing is between a purine and a pyrimidine (OpenStax 14.2).
+EV: established | Even after Avery, MacLeod and McCarty (1944) showed DNA was the transforming principle, DNA was considered too simple a molecule to carry biological information; Hershey and Chase (1952) gave confirmatory evidence that DNA, not protein, is the genetic material (OpenStax 14.1).
+EV: established | Proteins are built from 20 common amino acids (OpenStax 3.4).
+T: Nucleotide | The monomer of DNA and RNA: a pentose, a phosphate group and a nitrogen-containing base
+T: Phosphodiester bond | The bond joining the phosphate of one nucleotide to the sugar of the next
+T: Polynucleotide | A chain of many nucleotides joined by phosphodiester bonds
+T: Double helix | Two polynucleotide strands twisted around each other, as in DNA
+T: Complementary base pairs | Bases that always pair: adenine with thymine (or uracil in RNA), guanine with cytosine
+Q: What are the three components of a nucleotide? | A pentose sugar, a phosphate group and a nitrogen-containing base.
+Q: Which sugar is in DNA, and which in RNA? | Deoxyribose in DNA, ribose in RNA.
+Q: Which base in DNA is replaced by uracil in RNA? | Thymine.
+Q: What bond joins nucleotides into a strand? | A phosphodiester bond, formed by condensation.
+Q: Which bases pair in DNA? | Adenine with thymine, and guanine with cytosine.
+Q: What are ribosomes made of? | RNA and proteins.
+SUM: A nucleotide is a pentose, a phosphate group and a base; DNA has deoxyribose and T, RNA has ribose and U.
+SUM: Condensation forms phosphodiester bonds, joining nucleotides into polynucleotides.
+SUM: DNA is a double helix held by hydrogen bonds between complementary base pairs; RNA is a relatively short, single strand.
+SUM: DNA holds genetic information and RNA carries it to the ribosomes; DNA's simplicity once made scientists doubt its role.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1.5.1 "Structure of DNA and RNA" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 3.5 "Nucleic Acids": nucleotide components; deoxyribose and ribose; bases of DNA and RNA; purines and pyrimidines; double helix; complementary pairing; RNA types; rRNA in ribosomes | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids
+SRC: OpenStax, Biology 2e, section 14.1 "Historical Basis of Modern Understanding": DNA thought too simple to carry information; Avery, MacLeod and McCarty; Hershey and Chase | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/14-1-historical-basis-of-modern-understanding
+SRC: OpenStax, Biology 2e, section 14.2 "DNA Structure and Sequencing": two hydrogen bonds in A–T and three in G–C | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing
+
+## Semi-conservative replication of DNA
+TIER: AI-checked
+S: Before a cell divides, it must copy all of its DNA so that each new cell gets an identical set. This lesson follows the copying step by step, with the jobs of DNA helicase and DNA polymerase, explains why it is called semi-conservative, and evaluates the experiment by Meselson and Stahl that confirmed Watson and Crick's model.
+LV: A level · AS and A level
+O: Describe semi-conservative replication, including the roles of DNA helicase and DNA polymerase
+O: Explain how semi-conservative replication gives genetic continuity between generations of cells
+O: Evaluate the evidence from Meselson and Stahl's experiment for the Watson–Crick model of replication
+REQ: aqa-a-level-biology:3.1.5.2.b @1
+REQ: aqa-a-level-biology:3.1.5.2.a @2
+REQ: aqa-a-level-biology:3.1.5.2.c @3
+PRE: Structure of DNA and RNA
+H: How DNA is copied @1
+HOOK: Every time one of your cells divides, each new cell needs its own complete, accurate copy of the DNA. Two enzymes do most of the copying.
+P: DNA replication copies a molecule of DNA. It happens in stages:
+- **DNA helicase** **unwinds the double helix** and **breaks the hydrogen bonds** between the complementary bases, so the two polynucleotide strands separate.
+- Each separated strand acts as a **template**, with its bases now exposed.
+- **Free DNA nucleotides** are **attracted to the exposed bases** and pair with them by **complementary base pairing**: A with T, and G with C. Hydrogen bonds form between each pair.
+- **DNA polymerase** joins adjacent nucleotides in **condensation reactions**, forming phosphodiester bonds, so each new strand becomes a continuous polynucleotide.
+D: bio-replication-al
+P: The result is two DNA molecules. Each one contains **one strand from the original molecule** and **one newly made strand**, and both have exactly the same base sequence as the original.
+!: "DNA helicase hydrolyses the hydrogen bonds." Helicase breaks hydrogen bonds; hydrolysis is the breaking of covalent bonds such as phosphodiester bonds by adding water.
+M1@1: What is the role of DNA polymerase in DNA replication? | Joining adjacent nucleotides by condensation | Breaking the hydrogen bonds between bases | Unwinding the DNA double helix | Pairing free nucleotides by hydrolysis | DNA polymerase joins nucleotides by condensation reactions; helicase unwinds the helix and breaks the hydrogen bonds.
+SA1@1: Describe the role of DNA helicase in DNA replication. | DNA helicase unwinds the double helix and breaks the hydrogen bonds between complementary bases, so the two strands separate. | Unwinds the double helix ; Breaks hydrogen bonds between bases ; Strands separate
+K: **Helicase** unwinds the helix and breaks **hydrogen bonds**; **free nucleotides** pair with exposed bases on each **template** strand; **DNA polymerase** joins them by **condensation**.
+H: Why it is semi-conservative @2
+P: The process is called **semi-conservative** because each new DNA molecule **conserves**, or keeps, **half** of the original: one old strand and one new strand.
+P: Because of complementary base pairing, each new strand is built to match its template exactly.
+D: bio-dna-rna-pairing
+P: The diagram shows the rule at work: whichever strand is the template, A on one strand means T on the other, and G means C. So the two daughter molecules are **identical** to each other and to the original. When the cell divides, each new cell receives one copy, so the genetic information passes unchanged from one generation of cells to the next: **genetic continuity**.
+!: "Semi-conservative means half of each molecule is new DNA and half is old, mixed along each strand." Each daughter molecule has one whole original strand and one whole new strand.
+M2@2: Why is DNA replication described as semi-conservative? | Each new molecule keeps one original strand | Half of the DNA in the cell is copied each time | Each new molecule is made of two new strands | Only one of the two original strands is copied | Each daughter molecule keeps, or conserves, one of the two original strands.
+SA2@2: Explain how semi-conservative replication ensures genetic continuity between generations of cells. | Each original strand is a template, and complementary base pairing means each new strand matches it exactly. So the two daughter molecules are identical, and each new cell gets the same genetic information. | Each strand acts as a template ; Complementary base pairing ; Daughter molecules are identical ; Each new cell gets the same genetic information
+K: **Semi-conservative**: each new molecule has **one original** and **one new** strand. Complementary pairing makes the copies **identical**, giving **genetic continuity**.
+H: Testing the model: Meselson and Stahl @3
+P: When Watson and Crick described the double helix in 1953, they pointed out that specific base pairing suggested a way DNA could be copied. Three models of replication were proposed:
+- **conservative**: the original molecule stays whole, and the copy is made of two new strands;
+- **semi-conservative**: each new molecule has one original and one new strand, as Watson and Crick's model predicts;
+- **dispersive**: old and new DNA are mixed in short sections along both strands.
+P: Meselson and Stahl grew the bacterium *E. coli* for many generations in a medium containing **heavy nitrogen, ¹⁵N**, which is built into the bases, so all its DNA was heavy. They then moved the bacteria to **light nitrogen, ¹⁴N**. After each generation they extracted the DNA and **centrifuged** it in a density gradient: heavier DNA forms a band lower in the tube.
+D: bio-meselson-stahl
+- After **one generation** in ¹⁴N, there was a **single band**, halfway between heavy and light: **hybrid** DNA. This ruled out conservative replication, which predicts one heavy band and one light band.
+- After **two generations**, there were **two bands**: one hybrid and one light. This ruled out dispersive replication, which predicts a single band.
+P: Only semi-conservative replication explains both results, so the experiment **supported the Watson–Crick model**. It was a strong test because each model made a different, clear prediction, and the results matched only one of them.
+!: "The result after one generation proved replication is semi-conservative." One hybrid band fits both the semi-conservative and dispersive models; the second generation was needed to rule out dispersive replication.
+M3@3: In Meselson and Stahl's experiment, which result ruled out conservative replication? | One hybrid band after one generation | Two bands after two generations | A heavy band before the transfer | A light band after the second generation | Conservative replication predicts one heavy and one light band after one generation, but only a single hybrid band was found.
+SA3@3: Explain why the result after two generations was needed to rule out the dispersive model. | After one generation, both models predict a single hybrid band. After two generations, the dispersive model predicts one band, but two bands were found, one hybrid and one light. | Both models predict one hybrid band after one generation ; Dispersive predicts one band after two generations ; Two bands were found: hybrid and light
+K: Bacteria grown in **¹⁵N** then moved to **¹⁴N**: one **hybrid** band after one generation, then **hybrid and light** bands after two. Only **semi-conservative** replication fits both, supporting **Watson and Crick**.
+EXAM3#biology-u15-168-e1@1: Describe the semi-conservative replication of DNA. | 5 | DNA helicase unwinds the double helix and breaks the hydrogen bonds between the bases. Both strands act as templates. Free DNA nucleotides are attracted to the exposed bases and pair by complementary base pairing. DNA polymerase joins adjacent nucleotides in condensation reactions. Each new molecule has one original strand and one new strand. | Helicase breaks the hydrogen bonds ; Both strands act as templates ; Free nucleotides pair by complementary base pairing ; DNA polymerase joins nucleotides by condensation ; One original strand and one new strand in each molecule | Saying helicase hydrolyses hydrogen bonds ; Saying RNA nucleotides are used |  | Describe means give the steps in order. One mark for each point.
+EXAM2#biology-u15-168-e2@2: Explain why the two DNA molecules made by replication have the same base sequence as the original. | 2 | Each original strand acts as a template. Complementary base pairing means each new strand matches the strand it replaces. | Each strand acts as a template ; Complementary base pairing | Saying both new strands are copied from one template ; Saying the bases are joined by DNA polymerase |  | One mark for the template and one for base pairing.
+EXAM3#biology-u15-168-e3@3: Evaluate how Meselson and Stahl's results support the semi-conservative model of DNA replication. | 3 | After one generation there was a single hybrid band, which ruled out conservative replication. After two generations there was a hybrid band and a light band, which ruled out dispersive replication. Only the semi-conservative model fits both results. | One hybrid band rules out conservative ; Hybrid and light bands rule out dispersive ; Only the semi-conservative model fits both | Saying one generation alone proves it ; Describing the method without the results |  | Evaluate means judge the evidence. One mark for each point.
+EV: established | Helicase unwinds DNA by breaking the hydrogen bonds between base pairs, separating the strands to act as templates; DNA polymerase adds nucleotides complementary to the template strand (OpenStax 14.4).
+EV: established | Watson and Crick (1953) noted that specific pairing suggested a copying mechanism; conservative, semi-conservative and dispersive models; Meselson and Stahl grew E. coli in ¹⁵N, moved it to ¹⁴N and centrifuged the DNA; one intermediate band after one generation, then intermediate and light bands after two, which only semi-conservative replication explains; daughter DNA copies have the same sequence and are divided equally into the daughter cells (OpenStax 14.3).
+EV: established | Mark points: helicase breaks hydrogen bonds, and "hydrolyse hydrogen bonds" is rejected; polymerase joins adjacent nucleotides by condensation reactions (AQA AS Biology 7401/1 mark scheme, June 2023).
+EV: established | Mark points: helicase unwinds DNA or breaks hydrogen bonds; both strands act as templates; free DNA nucleotides line up in complementary pairs (AQA AS Biology 7401/2 mark scheme, November 2021).
+T: DNA helicase | The enzyme that unwinds DNA and breaks the hydrogen bonds between its strands
+T: DNA polymerase | The enzyme that joins DNA nucleotides by condensation reactions
+T: Template strand | A strand of DNA whose exposed bases are copied by complementary pairing
+T: Semi-conservative replication | Copying in which each new DNA molecule has one original strand and one new strand
+T: Genetic continuity | Genetic information passing unchanged from one generation of cells to the next
+Q: Which enzyme breaks the hydrogen bonds between DNA strands? | DNA helicase.
+Q: Which enzyme joins DNA nucleotides together? | DNA polymerase.
+Q: What type of reaction joins the nucleotides? | Condensation.
+Q: What does each new DNA molecule contain? | One original strand and one new strand.
+Q: What did Meselson and Stahl find after one generation in ¹⁴N? | A single band of hybrid DNA.
+Q: What did they find after two generations? | Two bands: hybrid and light.
+SUM: Helicase unwinds DNA and breaks the hydrogen bonds; both strands act as templates.
+SUM: Free nucleotides pair with exposed bases; DNA polymerase joins them by condensation.
+SUM: Each new molecule has one original and one new strand, giving genetic continuity.
+SUM: Meselson and Stahl's hybrid band, then hybrid and light bands, supported the semi-conservative model.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1.5.2 "DNA replication" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 14.3 "Basics of DNA Replication": Watson and Crick's copying mechanism; three models; Meselson and Stahl's method and results | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication
+SRC: OpenStax, Biology 2e, section 14.4 "DNA Replication in Prokaryotes": helicase breaks hydrogen bonds; DNA polymerase adds complementary nucleotides | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/14-4-dna-replication-in-prokaryotes
+SRC: AQA, AS Biology 7401/1 mark scheme, June 2023: helicase breaks hydrogen bonds; polymerase joins adjacent nucleotides by condensation | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74011-MS-JUN23.PDF
+SRC: AQA, AS Biology 7401/2 mark scheme, November 2021, question 09: replication and Meselson and Stahl's results | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74012-MS-NOV21.PDF
+
+## ATP: hydrolysis and resynthesis
+TIER: AI-checked
+S: Every energy-requiring job in a cell, from muscle contraction to active transport, is paid for with ATP. This lesson shows what an ATP molecule is made of, how its hydrolysis releases energy that is coupled to other reactions, how its phosphate can make other molecules more reactive, and how it is made again from ADP.
+LV: A level · AS and A level
+O: Describe the structure of ATP as a nucleotide derivative
+O: Explain how the hydrolysis of ATP is coupled to energy-requiring reactions, and how its phosphate phosphorylates other compounds
+O: Describe how ATP is resynthesised from ADP and inorganic phosphate
+REQ: aqa-a-level-biology:3.1.6.a @1
+REQ: aqa-a-level-biology:3.1.6.b @2
+REQ: aqa-a-level-biology:3.1.6.c @3
+PRE: Structure of DNA and RNA
+H: The structure of ATP @1
+HOOK: ATP is often called the cell's energy currency. Just as money is exchanged for the things people need, ATP is spent to pay for almost every job a cell does.
+P: **ATP**, adenosine triphosphate, is a **nucleotide derivative**: it is built like an RNA nucleotide, but with extra phosphate groups. One molecule of ATP is formed from:
+- one molecule of the base **adenine**;
+- one molecule of the sugar **ribose**;
+- **three phosphate groups**, joined in a chain.
+D: bio-atp-al
+P: Adenine and ribose together make adenosine. Removing the end phosphate group gives **ADP**, adenosine diphosphate, which has two.
+!: "ATP contains deoxyribose, like DNA." ATP contains ribose, the sugar found in RNA nucleotides.
+M1@1: Which molecules make up one molecule of ATP? | Adenine, ribose and three phosphate groups | Adenine, deoxyribose and three phosphates | Adenine, ribose and two phosphate groups | Adenine, glucose and three phosphate groups | ATP is a nucleotide derivative: adenine, ribose and a chain of three phosphate groups.
+SA1@1: Explain why ATP is described as a nucleotide derivative. | It has the parts of a nucleotide, a base (adenine), a pentose (ribose) and phosphate, but with three phosphate groups instead of one. | Base adenine ; Pentose ribose ; Three phosphate groups instead of one
+K: **ATP** = **adenine** + **ribose** + **three phosphate groups**: a **nucleotide derivative**. ADP has two phosphate groups.
+H: Hydrolysis of ATP @2
+P: ATP is **hydrolysed** to **ADP** and an **inorganic phosphate**, written **Pi**. The reaction uses a molecule of water and is catalysed by the enzyme **ATP hydrolase**:
+P: ATP + H₂O → ADP + Pi
+D: bio-atp-cycle
+P: The products have much less energy than ATP and water, so the hydrolysis **releases energy**: about 30.5 kJ for each mole of ATP under standard conditions. The cell uses this energy in two linked ways:
+- **Coupling**: ATP hydrolysis is coupled to **energy-requiring reactions** in the cell, so that the energy released drives them. Examples include active transport, muscle contraction and building large molecules.
+- **Phosphorylation**: the **inorganic phosphate** released can be added to another compound. This **phosphorylates** it, often making it **more reactive**.
+P: Active transport shows both. A **carrier protein** in the membrane binds the substance it moves. ATP is hydrolysed to **ADP + Pi**, and the phosphate is transferred to the carrier, which changes shape and releases the substance on the other side, **against the concentration gradient**. The sodium-potassium pump works this way, moving sodium ions out of the cell and potassium ions in.
+D: bio-active-transport-al
+!: "ATP's energy is released when its phosphate bond simply snaps." Energy is released by the hydrolysis reaction as a whole, which uses water: the products, ADP and Pi, have less energy than ATP and water.
+M2@2: Which enzyme catalyses the hydrolysis of ATP to ADP and Pi? | ATP hydrolase | ATP synthase | DNA polymerase | DNA helicase | ATP hydrolase hydrolyses ATP; ATP synthase makes it.
+SA2@2: Explain how the hydrolysis of ATP is used in cells. | It releases energy, which is coupled to energy-requiring reactions such as active transport. The inorganic phosphate released can phosphorylate other compounds, making them more reactive. | Releases energy ; Coupled to energy-requiring reactions ; Phosphate phosphorylates other compounds ; Making them more reactive
+K: **ATP hydrolase** catalyses ATP + H₂O → **ADP + Pi**, releasing energy that is **coupled** to energy-requiring reactions. The **Pi** can **phosphorylate** other compounds, making them **more reactive**.
+H: Making ATP again @3
+P: ATP is **unstable**: unless it is used quickly, it breaks down to ADP and Pi on its own, and the energy is lost as heat. So cells keep **resynthesising** it from ADP, by the reverse reaction:
+P: ADP + Pi → ATP + H₂O
+P: This is a **condensation** reaction, because it releases a molecule of water. It needs an input of energy, and it is catalysed by the enzyme **ATP synthase**. The energy comes from:
+- **respiration**, in every cell;
+- **photosynthesis**, in plants and algae.
+!: "ATP synthase breaks ATP down to release energy." ATP synthase makes ATP from ADP and Pi; it is ATP hydrolase that hydrolyses ATP.
+M3@3: What type of reaction resynthesises ATP from ADP and Pi? | A condensation catalysed by ATP synthase | A hydrolysis catalysed by ATP synthase | A condensation catalysed by ATP hydrolase | A hydrolysis catalysed by ATP hydrolase | Joining ADP and Pi releases water, so it is a condensation; ATP synthase catalyses it.
+SA3@3: Describe how ATP is resynthesised in cells. | ADP and inorganic phosphate are joined in a condensation reaction, catalysed by ATP synthase, using energy from respiration or photosynthesis. | ADP and inorganic phosphate ; Condensation reaction ; ATP synthase ; Energy from respiration or photosynthesis
+K: ADP + Pi → ATP + H₂O: a **condensation** catalysed by **ATP synthase**, using energy from **respiration** or **photosynthesis**.
+EXAM2#biology-u15-169-e1@1: Describe the structure of an ATP molecule. | 3 | ATP contains the base adenine. It contains the sugar ribose. It has three phosphate groups. | Adenine ; Ribose ; Three phosphate groups | Naming deoxyribose ; Saying it has two phosphate groups |  | One mark for each component.
+EXAM3#biology-u15-169-e2@2: Describe how the hydrolysis of ATP provides energy for reactions in cells. | 4 | ATP hydrolase catalyses the hydrolysis of ATP to ADP and inorganic phosphate. This releases energy. The hydrolysis is coupled to energy-requiring reactions. The inorganic phosphate can phosphorylate other compounds, making them more reactive. | ATP hydrolase ; Hydrolysis to ADP and inorganic phosphate releases energy ; Coupled to energy-requiring reactions ; Phosphorylates other compounds, making them more reactive | Saying energy is made ; Saying breaking bonds releases energy |  | Describe means give the steps in order. One mark for each point.
+EXAM2#biology-u15-169-e3@3: Explain why cells must keep resynthesising ATP, and state the enzyme that catalyses this. | 2 | ATP is unstable, so unless it is used quickly it breaks down and its energy is lost as heat. ATP synthase catalyses its resynthesis. | ATP is unstable and breaks down if not used quickly ; ATP synthase | Naming ATP hydrolase ; Saying ATP is stored for later |  | One mark for the reason and one for the enzyme.
+EV: established | ATP is adenosine (adenine and ribose) bound to three phosphate groups; hydrolysis gives ADP and Pi and releases about 30.5 kJ per mole under standard conditions; regenerating ATP from ADP and Pi needs energy; ATP is highly unstable and, unless quickly used, breaks down to ADP and Pi with the energy lost as heat; energy coupling with the sodium-potassium pump, whose phosphorylation by ATP's phosphate triggers a change in shape (OpenStax 6.4).
+EV: established | ATP hydrolase catalyses the hydrolysis; the inorganic phosphate can phosphorylate other compounds, which often makes them more reactive; ATP synthase catalyses resynthesis by condensation during photosynthesis or respiration (AQA specification 3.1.6).
+T: ATP | Adenosine triphosphate: adenine, ribose and three phosphate groups
+T: ADP | Adenosine diphosphate: ATP with its end phosphate group removed
+T: ATP hydrolase | The enzyme that hydrolyses ATP to ADP and inorganic phosphate
+T: ATP synthase | The enzyme that makes ATP from ADP and inorganic phosphate by condensation
+T: Phosphorylation | Adding a phosphate group to a compound, which often makes it more reactive
+Q: What three parts make up ATP? | Adenine, ribose and three phosphate groups.
+Q: What are the products of ATP hydrolysis? | ADP and inorganic phosphate (Pi).
+Q: Which enzyme hydrolyses ATP? | ATP hydrolase.
+Q: What is phosphorylation? | Adding a phosphate group to a compound, which often makes it more reactive.
+Q: Which enzyme resynthesises ATP? | ATP synthase.
+Q: Which two processes supply the energy to make ATP? | Respiration and photosynthesis.
+SUM: ATP is a nucleotide derivative: adenine, ribose and three phosphate groups.
+SUM: ATP hydrolase hydrolyses ATP to ADP and Pi, releasing energy coupled to energy-requiring reactions.
+SUM: The released phosphate can phosphorylate other compounds, which often makes them more reactive.
+SUM: ATP synthase resynthesises ATP from ADP and Pi by condensation, during respiration or photosynthesis.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1.6 "ATP" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 6.4 "ATP: Adenosine Triphosphate": structure; hydrolysis to ADP and Pi and the energy released; regeneration; instability; energy coupling and phosphorylation of the sodium-potassium pump | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate
+
+## Water and inorganic ions
+TIER: AI-checked
+S: Most of a cell is water, and dissolved in it are ions such as hydrogen, sodium, iron and phosphate. This lesson explains how hydrogen bonding gives water the properties that living things depend on, and the specific job that each of four important inorganic ions does.
+LV: A level · AS and A level
+O: Explain how water acts as a metabolite and as a solvent
+O: Explain how water's heat capacity, latent heat of vaporisation and cohesion are important to organisms
+O: Describe the roles of hydrogen, iron, sodium and phosphate ions
+REQ: aqa-a-level-biology:3.1.7.a @1,2
+REQ: aqa-a-level-biology:3.1.8.a @3
+REQ: aqa-a-level-biology:3.1.8.b @3
+REQ: aqa-a-level-biology:3.1.8.c @3
+PRE: Monomers, polymers, condensation and hydrolysis
+H: Water as a metabolite and a solvent @1
+HOOK: When scientists search for life on other planets, they look for water first, because life as we know it can't exist without it. Its unusual properties come from one kind of weak bond.
+P: Water is a **major component of cells**. Its properties come from its structure. In a water molecule the oxygen atom pulls the shared electrons more strongly than the hydrogen atoms do, so the molecule is **polar**: slightly negative (δ−) at the oxygen and slightly positive (δ+) at the hydrogens. A δ+ hydrogen of one molecule is attracted to the δ− oxygen of another, forming a **hydrogen bond**.
+D: bio-water-hbond
+P: Water is important in two ways inside cells:
+- It is a **metabolite**: a substance used or made in **metabolic reactions**. Water is used to break bonds in every **hydrolysis** reaction, such as digesting starch, and is released in every **condensation** reaction, such as making a polypeptide.
+- It is a **solvent**. Because it is polar, ions and other polar molecules, such as glucose, **dissolve** in it. Many metabolic reactions happen in solution, and dissolved substances can be transported, for example in the blood.
+D: bio-water-properties-al
+!: "Water is just the background that reactions happen in." Water also takes part in reactions: it is used up in every hydrolysis and released in every condensation.
+M1@1: Why do ions and polar molecules dissolve in water? | Water molecules are polar | Water has a high heat capacity | Water molecules have no charge | Water is used in condensation | The slight charges on polar water molecules are attracted to ions and polar molecules, so they dissolve.
+SA1@1: Explain what is meant by water acting as a metabolite. | Water is used or made in metabolic reactions. It is used to break bonds in hydrolysis reactions and is released in condensation reactions. | Used or made in metabolic reactions ; Used in hydrolysis ; Released in condensation
+K: Water is **polar** and forms **hydrogen bonds**. It is a **metabolite**, used in **hydrolysis** and released in **condensation**, and a **solvent** in which reactions happen.
+H: Heat and cohesion @2
+P: Hydrogen bonds make water hard to heat and hard to evaporate:
+- **High heat capacity**: a lot of energy is needed to raise water's temperature, because of the hydrogen bonds between its molecules. So water's temperature changes slowly, **buffering** organisms, and the ponds and seas they live in, against sudden changes in temperature.
+- **Large latent heat of vaporisation**: evaporating water takes a lot of energy, so evaporation has a strong **cooling effect**. When sweat evaporates from your skin, it carries heat away, while only a little water is lost.
+P: **Cohesion** is the attraction between water molecules, caused by hydrogen bonding:
+- Cohesion holds water molecules together in **continuous columns** inside the xylem vessels of plants, the tube-like cells that carry water. As water evaporates from the leaves, the whole column is **pulled up** from the roots.
+- Where water meets air, cohesion produces **surface tension**, strong enough to hold up a needle placed gently on the surface.
+!: "Water has a high heat capacity, so it heats up quickly." A high heat capacity means it takes a lot of energy to warm water, so its temperature changes slowly.
+M2@2: Why does sweating cool the body? | Evaporating water takes a lot of heat | Water has a low heat capacity | Sweat contains dissolved ions | Cohesion holds sweat on the skin | Water's large latent heat of vaporisation means evaporation removes a lot of heat for little water lost.
+SA2@2: Explain how cohesion helps water move up a plant. | Hydrogen bonds between water molecules give cohesion, so the water forms continuous columns in the xylem. As water evaporates from the leaves, the whole column is pulled up. | Hydrogen bonds between water molecules ; Continuous columns in the xylem ; Column pulled up as water evaporates
+K: **High heat capacity** buffers temperature changes; **large latent heat of vaporisation** gives cooling by evaporation; **cohesion** holds **columns of water** in the **xylem** and produces **surface tension**.
+H: Inorganic ions @3
+P: **Inorganic ions** are found **dissolved** in the **cytoplasm** of cells and in **body fluids** such as blood and tissue fluid. Some are present at **high concentrations**, others at **very low concentrations**. Each kind of ion has a **specific role**, which depends on its **properties**, such as its charge.
+D: bio-ion-roles-al
+P: You need to recognise four of them in the topics where they appear:
+- **Hydrogen ions (H⁺)**: their concentration decides the **pH**. The more hydrogen ions there are, the **lower** the pH. pH affects the charges on the R groups of enzymes, and so their shape.
+- **Iron ions**: an iron ion sits in each **haem group** of **haemoglobin**, and it is the iron that binds oxygen. Haemoglobin has four haem groups, so it can carry four oxygen molecules.
+- **Sodium ions (Na⁺)**: in the small intestine, sodium ions are **co-transported** with **glucose** and with **amino acids** into the cells lining it, by a carrier protein that moves both together.
+- **Phosphate ions**: phosphate is a component of **DNA**, in its sugar-phosphate backbone, and of **ATP**, which has three phosphate groups.
+D: bio-active-transport-gut
+!: "All inorganic ions do the same job: they just carry charge." Each ion has its own specific role, which depends on its properties: iron binds oxygen in haemoglobin, while phosphate forms part of DNA.
+M3@3: Which ion is a component of both DNA and ATP? | Phosphate | Sodium | Iron | Hydrogen | Phosphate groups form DNA's sugar-phosphate backbone, and ATP has three of them.
+SA3@3: Describe the roles of iron ions and sodium ions in the body. | Iron ions are part of haemoglobin, where they bind oxygen. Sodium ions are co-transported with glucose and amino acids into the cells of the small intestine. | Iron in haemoglobin ; Iron binds oxygen ; Sodium co-transported with glucose and amino acids
+K: **Inorganic ions** occur in solution, each with a **specific role**: **H⁺** sets the **pH**, **iron** binds oxygen in **haemoglobin**, **Na⁺** is **co-transported** with glucose and amino acids, and **phosphate** is part of **DNA** and **ATP**.
+EXAM3#biology-u15-170-e1@1: Explain why water is important as a solvent in cells. | 3 | Water molecules are polar. So ions and polar molecules dissolve in water. Metabolic reactions happen in solution, and dissolved substances can be transported. | Water molecules are polar ; Ions and polar molecules dissolve ; Metabolic reactions happen in solution or substances can be transported | Saying water is non-polar ; Saying lipids dissolve in water |  | Explain means link each step. One mark for each.
+EXAM3#biology-u15-170-e2@2: Explain how two properties of water help mammals to keep their body temperature stable. | 4 | Water has a high heat capacity, so a lot of energy is needed to change its temperature, which buffers temperature changes. Water has a large latent heat of vaporisation, so evaporating sweat removes a lot of heat, giving a cooling effect. | High heat capacity ; Temperature changes slowly or buffers changes ; Large latent heat of vaporisation ; Evaporating sweat has a cooling effect | Saying water heats up quickly ; Naming cohesion as a temperature property |  | Two marks for each property and its effect.
+EXAM2#biology-u15-170-e3@3: Describe the roles of hydrogen ions and phosphate ions. | 2 | The concentration of hydrogen ions determines the pH. Phosphate ions are a component of DNA and of ATP. | Hydrogen ions determine the pH ; Phosphate is a component of DNA and ATP | Saying more hydrogen ions raise the pH ; Saying phosphate is in haemoglobin |  | One mark for each ion.
+EV: established | Water is polar, with hydrogen bonds between molecules; it has the highest specific heat capacity of any common liquid, caused by hydrogen bonding, and acts to keep body temperature even; a high heat of vaporisation, so evaporation of sweat cools; ions and polar molecules dissolve in it; cohesion from hydrogen bonding causes surface tension; the pH measures hydrogen ion concentration (OpenStax 2.2).
+EV: established | Cohesion of water molecules and adhesion to xylem walls hold water in the xylem; evaporation from the leaf creates tension that pulls water up from the roots: the cohesion–tension theory (OpenStax 30.5).
+EV: established | Each haemoglobin subunit surrounds a heme group that contains iron and binds one oxygen molecule, so each haemoglobin binds four; it is the iron that binds oxygen (OpenStax 39.4).
+EV: established | Energy stored in the Na⁺ gradient moves glucose and many amino acids into cells by co-transport, or secondary active transport (OpenStax 5.3).
+EV: established | Water is a metabolite in hydrolysis and condensation; inorganic ions occur in solution in cytoplasm and body fluids, at high or very low concentrations, each with a specific role depending on its properties; phosphate ions are components of DNA and ATP (AQA specification 3.1.7 and 3.1.8).
+T: Metabolite | A substance used or made in a metabolic reaction
+T: Solvent | A liquid in which other substances dissolve
+T: Heat capacity | The energy needed to raise the temperature of a substance
+T: Latent heat of vaporisation | The energy needed to turn a liquid into a gas
+T: Cohesion | The attraction between water molecules, caused by hydrogen bonding
+T: Inorganic ion | A charged particle, such as H⁺, Na⁺, an iron ion or phosphate, found in solution in organisms
+Q: What makes a water molecule polar? | Oxygen pulls the shared electrons more strongly, so it is slightly negative and the hydrogens slightly positive.
+Q: In which reactions is water used, and in which is it released? | Used in hydrolysis; released in condensation.
+Q: How does water's high heat capacity help organisms? | Its temperature changes slowly, buffering temperature changes.
+Q: What does cohesion allow in plants? | Continuous columns of water to be pulled up the xylem.
+Q: What do hydrogen ions determine? | The pH: more hydrogen ions mean a lower pH.
+Q: Which ion is part of haemoglobin? | Iron.
+Q: Which ion is co-transported with glucose? | Sodium.
+SUM: Water is polar and forms hydrogen bonds; it is a metabolite and a solvent.
+SUM: Its high heat capacity buffers temperature, and its large latent heat of vaporisation cools by evaporation.
+SUM: Cohesion supports columns of water in xylem and gives surface tension.
+SUM: H⁺ sets the pH; iron is in haemoglobin; Na⁺ is co-transported with glucose; phosphate is in DNA and ATP.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, sections 3.1.7 "Water" and 3.1.8 "Inorganic ions" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 2.2 "Water": polarity and hydrogen bonds; heat capacity; heat of vaporisation and sweating; solvent properties; cohesion and surface tension; pH and hydrogen ions | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/2-2-water
+SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": cohesion–tension theory | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
+SRC: OpenStax, Biology 2e, section 39.4 "Transport of Gases in Human Bodily Fluids": iron in the heme groups of haemoglobin binds oxygen | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-4-transport-of-gases-in-human-bodily-fluids
+SRC: OpenStax, Biology 2e, section 5.3 "Active Transport": co-transport of glucose and amino acids with sodium ions | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/5-3-active-transport
+
 ## Eukaryotic cell structure and organelles
 TIER: AI-checked
 S: Every animal, plant, fungus and protist is built from eukaryotic cells, each divided into membrane-bound compartments with separate jobs. This lesson goes organelle by organelle, then shows how cells specialise and are organised into tissues, organs and systems.

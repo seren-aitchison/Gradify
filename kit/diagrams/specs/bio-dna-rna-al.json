@@ -35,5 +35,12 @@
    "id": "rnaOne",
    "text": "RNA has one strand"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Structure of DNA and RNA"
+  }
  ]
 }

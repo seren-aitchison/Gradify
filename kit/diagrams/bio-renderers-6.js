@@ -686,5 +686,86 @@ const D = {
   keyNaturalSelection: ["steps", [["variation", "Mutations give new variants.", "beetlesVary", "from mutations"], ["best suited", "These are more likely to survive.", "beetlesSelected", "more likely to survive"], ["reproduce", "Their genes are passed on.", "beetlesBreed", "genes passed on"], ["evolution", "Over generations, the population changes.", "beetlesAfter", "the population changes"]]],
   keyEvolutionaryTree: ["hub", [["evolutionary trees", "How scientists think organisms are related.", "evoTree", "how organisms are related"], ["common ancestor", "Where two branches join.", "ancestor", "where branches join"], ["classification data", "For living organisms.", "classData", "living organisms"], ["fossils", "For extinct organisms.", "fossilIcon", "extinct organisms"]]],
 };
+// ------------------------------------------------------------------ AQA A level 3.1.5–3.1.8: water, inorganic ions (pictures)
+// a water molecule: a red oxygen with two white hydrogens 104.5° apart, turned by ang degrees (0: hydrogens below)
+const h2o = (x = 0, y = 0, ang = 0, k = 1) => { const a = (d) => ((ang + d) * Math.PI) / 180, hx = (d) => f1(9 * Math.sin(a(d))), hy = (d) => f1(9 * Math.cos(a(d)));
+  return G(x, y, E(+hx(-52.25), +hy(-52.25), 3.6, 3.6, { fill: WHITE, stroke: C.ink, w: 1 }) + E(+hx(52.25), +hy(52.25), 3.6, 3.6, { fill: WHITE, stroke: C.ink, w: 1 }) + E(0, 0, 6, 6, { fill: RED, op: 0.75, stroke: C.ink, w: 1.1 }), k); };
+const ion = (x, y, label, col = PURPLE, r = 8) => E(x, y, r, r, { fill: col, op: 0.3, stroke: col, w: 1.4 }) + TX(x, y + 0.5, label, r > 9 ? 8 : 6.5);
+const hexAt = (x, y, k = 1) => glucose(x, y, k);
+const membrane = (y1, y2, x1 = -54, x2 = 54) => R(x1, y1, x2 - x1, y2 - y1, { fill: YELLOW, op: 0.22, stroke: "none", w: 0 }) + L(x1, y1, x2, y1, "#a16207", 1.6) + L(x1, y2, x2, y2, "#a16207", 1.6);
+Object.assign(ICON, {
+  waterTop: () => h2o(-30, 2, 180) + h2o(0, -8, 120) + h2o(30, 4, 200) + P("M-24 -6 L-6 -10 M6 -4 L24 -2", { stroke: C.soft, w: 1.2, dash: "2 2" }) + TX(-44, -16, "δ+", 7, C.soft) + TX(-30, 18, "δ−", 7, C.soft),
+  metabolite: () => hexAt(-44, 0, 1) + hexAt(-30, 0, 1) + TX(-18, 0, "+", 10) + h2o(-6, 0, 180, 0.9) + AR(4, 0, 20, 0, C.ink, 1.6) + hexAt(32, -8, 1) + hexAt(46, 8, 1),
+  solvent: () => ion(0, 0, "Na⁺", PURPLE, 10) + ring(6, 24).map(([a, b]) => h2o(a, b, (Math.atan2(a, b) * 180) / Math.PI, 0.85)).join(""),
+  heatCapacity: () => sun(-30, -14, 0.8) + R(-50, 8, 60, 24, { fill: BLUE, op: 0.3, stroke: BLUE, w: 1.3 }, 3) + P("M-46 8 Q-38 4 -30 8 Q-22 12 -14 8 Q-6 4 2 8", { stroke: BLUE, w: 1.3 }) + thermometer(32, 0, 0.45, 1),
+  coolingSweat: () => person(-18, -2) + drop(4, -14, BLUE, 0.45) + drop(8, 2, BLUE, 0.45) + P("M20 -2 Q26 -10 20 -18 Q14 -26 20 -34 M32 4 Q38 -4 32 -12 Q26 -20 32 -28", { stroke: C.soft, w: 1.5 }) + TX(40, 18, "heat", 8, ORANGE),
+  cohesionColumn: () => P("M-12 -36 L-12 36 M12 -36 L12 36", { stroke: GREEN, w: 2 }) + [30, 15, 0, -15, -30].map((y, i) => h2o(i % 2 ? 3 : -3, y, i % 2 ? 150 : 210, 0.75)).join("") + P("M-2 22 L2 9 M2 7 L-2 -7 M-2 -9 L2 -22", { stroke: C.soft, w: 1, dash: "2 2" }) + AR(28, 26, 28, -26, BLUE, 1.8) + TX(46, 0, "pulled up", 7, C.soft),
+  ionsTop: () => cell(0, 0, 40, PINK, 0.12) + ion(-20, -10, "H⁺", RED) + ion(18, -14, "Na⁺", PURPLE) + ion(-4, 14, "Fe²⁺", ORANGE, 9) + ion(26, 10, "PO₄³⁻", BLUE, 10),
+  hIons: () => [RED, ORANGE, YELLOW, GREEN, BLUE, PURPLE].map((c, i) => R(-48 + i * 16, 8, 16, 14, { fill: c, op: 0.55, stroke: "none", w: 0 })).join("") + R(-48, 8, 96, 14, { stroke: C.ink, w: 1.2 }) + TX(-40, 30, "acid", 7, C.soft) + TX(40, 30, "alkali", 7, C.soft) + dots([[-42, -6], [-34, -14], [-26, -4], [-18, -16], [-38, -24], [-10, -6], [6, -14]], 2.6, RED) + TX(-30, -32, "more H⁺ = lower pH", 7, C.soft),
+  ironHaem: () => [[-14, -12], [14, -12], [-14, 12], [14, 12]].map(([a, b]) => E(a, b, 13, 11, { fill: RED, op: 0.3, stroke: RED, w: 1.3 }) + R(a - 3.5, b - 3.5, 7, 7, { fill: ORANGE, op: 0.9, stroke: C.ink, w: 0.8 })).join("") + o2(40, -12, 0.9) + TX(40, 4, "O₂", 7, C.soft) + TX(-42, 0, "Fe", 8, ORANGE),
+  naCotransport: () => membrane(-10, 10) + R(-12, -16, 24, 32, { fill: GREEN, op: 0.3, stroke: GREEN, w: 1.4 }, 6) + ion(-30, -26, "Na⁺", PURPLE, 7) + hexAt(-8, -26, 0.9) + AR(0, -20, 0, 24, C.ink, 1.6) + ion(14, 28, "Na⁺", PURPLE, 7) + hexAt(-12, 28, 0.9) + TX(40, -24, "outside", 7, C.soft) + TX(40, 28, "inside", 7, C.soft),
+  phosphateIon: () => G(-30, 0, E(0, 0, 7, 7, { fill: ORANGE, op: 0.6, stroke: C.ink, w: 1.1 }) + ring(4, 14, -45).map(([a, b]) => L(a * 0.5, b * 0.5, a * 0.8, b * 0.8, C.ink, 1.2) + E(a, b, 5, 5, { fill: RED, op: 0.6, stroke: C.ink, w: 1 })).join("") + TX(0, 0.5, "P", 7)) + AR(-10, 0, 6, 0, C.ink, 1.6) + helix(32, -14, 0.5) + TX(32, 0, "DNA", 7, C.soft) + TX(32, 18, "ATP", 9, ORANGE),
+});
+Object.assign(D, {
+  waterPropertiesAL: ["hub", [["water", "A polar molecule; hydrogen bonds form between molecules.", "waterTop", "polar; hydrogen bonds"], ["metabolite", "Used or made in hydrolysis and condensation reactions.", "metabolite", "in hydrolysis and condensation"], ["solvent", "Polar molecules and ions dissolve in it, so reactions happen in it.", "solvent", "ions and polar molecules dissolve"], ["high heat capacity", "Its temperature changes slowly, buffering organisms against change.", "heatCapacity", "temperature changes slowly"], ["latent heat of vaporisation", "Evaporating a little water takes a lot of heat, so sweat cools.", "coolingSweat", "evaporation cools"], ["cohesion", "Hydrogen bonds hold the molecules together, so water is pulled up the xylem; it also gives surface tension.", "cohesionColumn", "columns of water in xylem"]]],
+  ionRolesAL: ["hub", [["inorganic ions", "Dissolved in cytoplasm and body fluids, each with its own role.", "ionsTop", "in cytoplasm and body fluids"], ["hydrogen ions", "Their concentration sets the pH.", "hIons", "set the pH"], ["iron ions", "Part of haemoglobin; bind oxygen.", "ironHaem", "in haemoglobin"], ["sodium ions", "Co-transported with glucose and amino acids.", "naCotransport", "co-transport of glucose"], ["phosphate ions", "Part of DNA and of ATP.", "phosphateIon", "in DNA and ATP"]]],
+});
+
+// ------------------------------------------------------------------ AQA A level 3.1.5.2: semi-conservative replication of DNA
+T.replicationAL = (() => {
+  const BC = { A: GREEN, T: RED, G: BLUE, C: YELLOW }, PAIR = { A: "T", T: "A", G: "C", C: "G" };
+  const top = "TACGGATCCATGAGTCAGTTC", X0 = 262, STEP = 14, NEW0 = 8; // template bases; new strands start NEW0 bases in, behind the polymerase
+  const bottom = [...top].map((b) => PAIR[b]).join("");
+  const newTop = [...top].slice(NEW0).map((b) => PAIR[b]).join(""), newBottom = [...bottom].slice(NEW0).map((b) => PAIR[b]).join("");
+  const daughters = [["old", "new"], ["old", "new"]];
+  const YT = 56, YNT = 92, YNB = 168, YB = 204; // template strand, new strand (top); new strand, template strand (bottom)
+  const helixPair = (x, y, len, amp) => { let a = "", b = "", r = ""; const n = 80, tn = len / 60; for (let i = 0; i <= n; i++) { const u = i / n, xx = x + u * len, ph = u * tn * 2 * Math.PI, ya = y + amp * Math.sin(ph), yb = y - amp * Math.sin(ph); a += (i ? " L" : "M") + f1(xx) + " " + f1(ya); b += (i ? " L" : "M") + f1(xx) + " " + f1(yb); }
+    for (let xx = x + 5; xx < x + len; xx += 7) { const ph = ((xx - x) / len) * tn * 2 * Math.PI; r += `M${f1(xx)} ${f1(y + amp * Math.sin(ph))} L${f1(xx)} ${f1(y - amp * Math.sin(ph))} `; }
+    return P(r, { stroke: C.soft, w: 1 }) + P(a, { stroke: BLUE, w: 2.8 }) + P(b, { stroke: BLUE, w: 2.8, so: 0.75 }); };
+  const peg = (x, y, b) => R(x - 3.5, y, 7, 12, { fill: BC[b], op: 0.75, stroke: C.ink, w: 0.5 }, 1);
+  return {
+    w: 600, h: 262,
+    parts: {
+      "original molecule": "The original double helix, before it is copied.",
+      "DNA helicase": "The enzyme that unwinds the double helix and breaks the hydrogen bonds between the bases.",
+      "template": "Each separated original strand; its exposed bases are copied.",
+      "free DNA nucleotides": "Nucleotides that are attracted to the exposed bases and pair with their complementary base.",
+      "DNA polymerase": "The enzyme that joins adjacent nucleotides by condensation reactions, forming phosphodiester bonds.",
+      "hydrogen bonds": "Weak bonds between complementary bases, which hold the two strands together.",
+      "daughter DNA": "Two molecules, each with one original strand and one new strand.",
+    },
+    facts: {
+      complementary: () => [...newTop].every((b, i) => PAIR[top[NEW0 + i]] === b) && [...newBottom].every((b, i) => PAIR[bottom[NEW0 + i]] === b),
+      semiConservative: () => daughters.every((d) => d.includes("old") && d.includes("new")),
+      sameSequence: () => newTop === bottom.slice(NEW0) && newBottom === top.slice(NEW0),
+    },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const xEnd = X0 + (top.length - 1) * STEP, xs = X0 + NEW0 * STEP;
+      s += part("original molecule", this.parts["original molecule"], helixPair(16, 130, 180, 20));
+      let tp = P(`M196 130 Q212 ${YT + 4} ${X0 - 8} ${YT} L${xEnd + 8} ${YT} M196 130 Q212 ${YB - 4} ${X0 - 8} ${YB} L${xEnd + 8} ${YB}`, { stroke: BLUE, w: 2.8 });
+      [...top].forEach((b, i) => { tp += peg(X0 + i * STEP, YT, b); });
+      [...bottom].forEach((b, i) => { tp += peg(X0 + i * STEP, YB - 12, b); });
+      s += part("template", this.parts["template"], tp);
+      let nw = P(`M${xs - 8} ${YNT} L${xEnd + 8} ${YNT} M${xs - 8} ${YNB} L${xEnd + 8} ${YNB}`, { stroke: ORANGE, w: 2.8 });
+      [...newTop].forEach((b, i) => { nw += peg(xs + i * STEP, YNT - 12, b); });
+      [...newBottom].forEach((b, i) => { nw += peg(xs + i * STEP, YNB, b); });
+      s += nw;
+      let hb = ""; for (let i = 0; i < newTop.length; i++) { const x = xs + i * STEP; hb += `M${x} ${YT + 12.5} L${x} ${YNT - 12.5} M${x} ${YNB + 12.5} L${x} ${YB - 12.5} `; }
+      s += part("hydrogen bonds", this.parts["hydrogen bonds"], P(hb, { stroke: C.ink, w: 1, dash: "2 1.5" }));
+      s += part("DNA helicase", this.parts["DNA helicase"], E(208, 130, 13, 24, { fill: PURPLE, op: 0.3, stroke: PURPLE, w: 2 }));
+      s += L(184, 102, 199, 114, C.soft, 1.1);
+      s += part("DNA polymerase", this.parts["DNA polymerase"], E(xs - 4, YNT - 6, 18, 14, { fill: GREEN, op: 0.3, stroke: GREEN, w: 2 }) + E(xs - 4, YNB + 6, 18, 14, { fill: GREEN, op: 0.3, stroke: GREEN, w: 2 }));
+      let fn = ""; for (const [x, y, b] of [[252, 112, "A"], [280, 124, "G"], [308, 112, "C"], [262, 136, "T"], [300, 138, "T"]]) fn += E(x - 7, y, 3.2, 3.2, { fill: YELLOW, stroke: C.ink, w: 0.6 }) + L(x - 4, y, x, y, C.ink, 0.8) + R(x, y - 4, 8, 8, { fill: BC[b], op: 0.75, stroke: C.ink, w: 0.5 }, 1);
+      s += part("free DNA nucleotides", this.parts["free DNA nucleotides"], fn);
+      const bx = xEnd + 16, br = (y1, y2) => { const c = (y1 + y2) / 2; return `M${bx} ${y1} Q${bx + 6} ${y1} ${bx + 6} ${y1 + 10} L${bx + 6} ${c - 4} L${bx + 10} ${c} L${bx + 6} ${c + 4} L${bx + 6} ${y2 - 10} Q${bx + 6} ${y2} ${bx} ${y2} `; };
+      s += part("daughter DNA", this.parts["daughter DNA"], P(br(YT - 6, YNT + 6) + br(YNB - 6, YB + 6), { stroke: C.ink, w: 1.4 }));
+      s += P("M150 248 L178 248", { stroke: BLUE, w: 3 }) + P("M340 248 L368 248", { stroke: ORANGE, w: 3 });
+      t.push([184, 248, "original (template) strand", { size: 10.5, anchor: "start" }], [374, 248, "new strand", { size: 10.5, anchor: "start" }]);
+      m.push(["original molecule", 90, 172, "T"], ["DNA helicase", 150, 96, "T"], ["template", 420, 44, "T"], ["free DNA nucleotides", 284, 156, "T"], ["DNA polymerase", xs - 4, 130, "T"], ["hydrogen bonds", xEnd - 2 * STEP, YB - 18, "R"], ["daughter DNA", bx + 10, (YT + YNT) / 2, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
 for (const [name, [layout, panels]] of Object.entries(D)) T[`pic_${name}`] = picture(layout, panels);
 export const PICTURES = D;

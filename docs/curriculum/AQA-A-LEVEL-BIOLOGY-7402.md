@@ -66,7 +66,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 
 
-498 of 557 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+498 of 561 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -104,22 +104,22 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.1.4.2.c | Many proteins are enzymes | content | 16 | Awaiting verification | undefined | u15-154 |
 | 3.1.4.2.d | Many proteins are enzymes | skill | 16 | Awaiting verification | undefined | u15-153 |
 | 3.1.4.2.RP1 | Many proteins are enzymes | practical | 17 | Awaiting verification | undefined | u15-155 |
-| 3.1.5.1.a | Structure of DNA and RNA | content | 18 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.5.1.b | Structure of DNA and RNA | content | 18 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.5.1.c | Structure of DNA and RNA | content | 18 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.5.1.d | Structure of DNA and RNA | content | 18 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.5.1.e | Structure of DNA and RNA | content | 18 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.5.1.f | Structure of DNA and RNA | skill | 18 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.5.2.a | DNA replication | content | 19 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.5.2.b | DNA replication | content | 19 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.5.2.c | DNA replication | skill | 19 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.6.a | ATP | content | 19 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.6.b | ATP | content | 19 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.6.c | ATP | content | 19 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.7.a | Water | content | 20 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.8.a | Inorganic ions | content | 20 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.8.b | Inorganic ions | content | 20 | Awaiting verification | likely gap | none (nearest –) |
-| 3.1.8.c | Inorganic ions | skill | 20 | Awaiting verification | likely gap | none (nearest –) |
+| 3.1.5.1.a | Structure of DNA and RNA | content | 18 | Awaiting verification | undefined | u15-167 |
+| 3.1.5.1.b | Structure of DNA and RNA | content | 18 | Awaiting verification | undefined | u15-167 |
+| 3.1.5.1.c | Structure of DNA and RNA | content | 18 | Awaiting verification | undefined | u15-167 |
+| 3.1.5.1.d | Structure of DNA and RNA | content | 18 | Awaiting verification | undefined | u15-167 |
+| 3.1.5.1.e | Structure of DNA and RNA | content | 18 | Awaiting verification | undefined | u15-167 |
+| 3.1.5.1.f | Structure of DNA and RNA | skill | 18 | Awaiting verification | undefined | u15-167 |
+| 3.1.5.2.a | DNA replication | content | 19 | Awaiting verification | undefined | u15-168 |
+| 3.1.5.2.b | DNA replication | content | 19 | Awaiting verification | undefined | u15-168 |
+| 3.1.5.2.c | DNA replication | skill | 19 | Awaiting verification | undefined | u15-168 |
+| 3.1.6.a | ATP | content | 19 | Awaiting verification | undefined | u15-169 |
+| 3.1.6.b | ATP | content | 19 | Awaiting verification | undefined | u15-169 |
+| 3.1.6.c | ATP | content | 19 | Awaiting verification | undefined | u15-169 |
+| 3.1.7.a | Water | content | 20 | Awaiting verification | undefined | u15-170 |
+| 3.1.8.a | Inorganic ions | content | 20 | Awaiting verification | undefined | u15-170 |
+| 3.1.8.b | Inorganic ions | content | 20 | Awaiting verification | undefined | u15-170 |
+| 3.1.8.c | Inorganic ions | skill | 20 | Awaiting verification | undefined | u15-170 |
 | 3.2.1.1.a | Structure of eukaryotic cells | content | 21 | Awaiting verification | undefined | u15-105 |
 | 3.2.1.1.b | Structure of eukaryotic cells | content | 21 | Awaiting verification | undefined | u15-105 |
 | 3.2.1.1.c | Structure of eukaryotic cells | skill | 21 | Awaiting verification | undefined | u15-105 |
