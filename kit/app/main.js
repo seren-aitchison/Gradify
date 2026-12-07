@@ -2267,8 +2267,10 @@ async function renderCommunity(arg) {
 routes.community = renderCommunity;
 routes.history = () => renderHistory(view, { toast });
 // Search (kit/search/view.js): everything in Gradify and everything of the learner's, grouped, filtered and previewed
-routes.search = async () => (await import("../search/view.js")).renderSearch(view, { store: async () => store, app: location.pathname, site: SITE || null, toast,
+routes.search = async () => { await (await import("../search/view.js")).renderSearch(view, { store: async () => store, app: location.pathname, site: SITE || null, toast,
   screens: allScreens(SECTIONS, SETTINGS), actions: appActions() });
+  // came from a topic in the stream: one tap back to the club tab you were on
+  try { const b = JSON.parse(sessionStorage.getItem("gradify.back") || "null"); if (b && Date.now() - b.at < 18e5 && /^#\/community\/stream/.test(b.href) && !view.querySelector(".back-chip")) { const a = document.createElement("a"); a.className = "back-chip"; a.href = b.href; a.textContent = `← ${b.label}`; a.addEventListener("click", () => sessionStorage.removeItem("gradify.back")); view.prepend(a); } } catch { /* fine */ } };
 // Import flashcards (kit/app/import-view.js): preview, column matching, duplicates, progress, resume, confirmation
 routes.import = async () => (await import("./import-view.js")).renderImport(view, { store, toast, site: profile.site || SITE || "Gradify", subject: (await learningContext(profile, {}, { subjectName: subjectOf })).course?.name || "" });
 routes.collections = (arg, more) => renderCollections(view, arg, { toast, more, store: async () => store, restorePack });

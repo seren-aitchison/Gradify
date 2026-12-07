@@ -185,7 +185,7 @@ export function topicHref(what = "") {
 }
 
 /** the "Studying now" strip at the top of the stream: friends in a study session right now (rows from dot_live_now) */
-export function liveHtml(rows = [], { now = Date.now(), cheers = null, total = 0, folded = false } = {}) {
+export function liveHtml(rows = [], { now = Date.now(), cheers = null, total = 0, folded = false, topics = null } = {}) {
   const others = rows.filter((r) => !r.me), me = rows.find((r) => r.me);
   // everyone in a session right now (dot_live_session_count): a number only, and only from five up
   const all = total >= 5 ? `<span class="st-ltotal">${icon("globe")}${total.toLocaleString("en-GB")} studying on Gradify right now</span>` : "";
@@ -199,7 +199,7 @@ export function liveHtml(rows = [], { now = Date.now(), cheers = null, total = 0
   const tail = (r) => !cheers ? "" : r.me ? (ch(r).cheers ? `<span class="st-cheers">${icon("flame")}${ch(r).cheers} cheer${ch(r).cheers === 1 ? "" : "s"}</span>` : "")
     : `<button type="button" class="st-cheer" data-cheer="${esc(r.user_id)}" ${ch(r).cheered ? "disabled" : ""} aria-label="${esc(ch(r).cheered ? `You cheered ${r.display_name}` : `Cheer ${r.display_name} on`)}">${icon("flame")}<span>${ch(r).cheered ? "Cheered" : "Cheer"}</span></button>`;
   return `<section class="st-live" aria-label="Studying now"><span class="st-lhead"><i class="st-pulse" aria-hidden="true"></i><b>Studying now</b><small>${others.length ? `${others.length} friend${others.length === 1 ? "" : "s"}` : "Just you so far"}</small>${fold}</span>${all}
-    <ul>${[...(me ? [me] : []), ...others].map((r) => `<li${r.me ? ` class="me"` : ""}>${avatar(r.user_id, r.display_name)}<span><b>${r.me ? "You" : esc(r.display_name)}</b><small><i class="st-ldot" aria-hidden="true"></i>${r.what ? `${!r.me && topicHref(r.what) ? `<a class="st-topic" href="${esc(topicHref(r.what))}" title="${esc(`Study ${r.what} too`)}">${esc(r.what)}</a>` : esc(r.what)} · ` : ""}${mins(r)} min</small></span>${tail(r)}</li>`).join("")}</ul></section>`;
+    <ul>${[...(me ? [me] : []), ...others].map((r) => `<li${r.me ? ` class="me"` : ""}>${avatar(r.user_id, r.display_name)}<span><b>${r.me ? "You" : esc(r.display_name)}</b><small><i class="st-ldot" aria-hidden="true"></i>${r.what ? `${!r.me && topicHref(r.what) ? `<a class="st-topic" href="${esc(topicHref(r.what))}" title="${esc(`Study ${r.what} too`)}">${esc(r.what)}</a>` : esc(r.what)} · ` : ""}${mins(r)} min${!r.me && r.what && topics?.has(String(r.what).trim().toLowerCase()) ? `<span class="st-same">Same topic</span>` : ""}</small></span>${tail(r)}</li>`).join("")}</ul></section>`;
 }
 
 /** the slipstreams open to you: someone you follow posted in the last two hours; post the same habit to ride it */

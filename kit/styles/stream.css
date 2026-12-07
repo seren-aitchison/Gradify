@@ -320,9 +320,6 @@
 /* ---------- craft round: live dots, shelf chips, a live session's pulse ---------- */
 .st-ldot { display: inline-block; width: 6px; height: 6px; margin-right: 6px; border-radius: 50%; vertical-align: 1px; background: #1fae8c; box-shadow: 0 0 0 0 color-mix(in srgb, #1fae8c 50%, transparent); animation: st-ldot 2s ease-out infinite; }
 @keyframes st-ldot { 70% { box-shadow: 0 0 0 5px transparent; } }
-.st-tchip { display: inline-flex; align-items: center; gap: 2px; }
-.st-tchip .chip { display: inline-flex; align-items: center; gap: 6px; }
-.st-tchip .chip b { margin-left: 2px; font-weight: 600; font-size: 12px; padding: 1px 7px; border-radius: 99px; color: var(--g-sub); background: color-mix(in srgb, var(--c) 12%, transparent); }
 .st-tplus { font-style: normal; font-weight: 700; color: var(--ci, var(--c)); }
 .st-tsearch { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; color: var(--g-sub); }
 .st-tsearch:hover { color: var(--g-ink, inherit); background: color-mix(in srgb, var(--c) 10%, transparent); } .st-tsearch svg { width: 15px; height: 15px; }
@@ -331,6 +328,33 @@
 @keyframes st-sess { 50% { box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 22%, transparent); } }
 @media (prefers-reduced-motion: reduce) { .st-ldot, .st-live-s .st-open.live { animation: none; } }
 :root[data-theme="dark"] .st-mode button[aria-pressed="true"], :root[data-theme="dark"] .st-ctpill { background: color-mix(in srgb, var(--g-ink) 14%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--g-ink) 12%, transparent); }
-.st-tchip .chip { min-height: 36px; padding: 0 12px; border: 1px solid var(--line-strong); border-radius: 999px; color: var(--g-ink, inherit); background: var(--g-tile); cursor: pointer; font-family: inherit; font-size: 13.5px; font-weight: 600; }
-.st-tchip .chip:hover { border-color: color-mix(in srgb, var(--c) 50%, transparent); }
 .st-duo-c .st-duels + * { margin-top: 6px; }
+/* hand round: buttons are 12px squircles in the stream (chips and status pills stay round), so a button reads as one by shape */
+.st .btn { border-radius: 12px; }
+/* a club title: one pill, add on the left, search on the right behind a hairline, each its own 36px target */
+.st-tchip { display: inline-flex; align-items: stretch; gap: 0; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--g-tile); overflow: hidden; transition: border-color .15s, background-color .15s; }
+.st-tchip:hover { border-color: color-mix(in srgb, var(--c) 45%, var(--line-strong)); }
+.st-tadd { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 12px; border: 0; background: none; color: var(--g-ink, inherit); cursor: pointer; font-family: inherit; font-size: 13.5px; font-weight: 600; }
+.st-tadd b { font-weight: 600; font-size: 12px; padding: 1px 7px; border-radius: 99px; color: var(--g-sub); background: color-mix(in srgb, var(--c) 12%, transparent); }
+.st-tadd em { display: none; font-style: normal; }
+.st-tchip .st-tsearch { width: 38px; height: auto; min-height: 36px; border-radius: 0; border-left: 1px solid var(--line); }
+.st-tchip.on { border-color: color-mix(in srgb, var(--c) 55%, transparent); background: color-mix(in srgb, var(--c) 10%, var(--g-tile)); }
+.st-tchip.on .st-tplus { color: var(--c); } .st-tchip.on .st-tadd em { display: inline; }
+.st-tchip .st-tadd:focus-visible, .st-tchip .st-tsearch:focus-visible { outline: 2px solid var(--c); outline-offset: -3px; }
+/* "Same topic" on a friend's row */
+.st-same { display: inline-block; margin-left: 6px; padding: 0 7px; border-radius: 99px; font-size: 11px; font-weight: 600; line-height: 18px; color: #12775f; background: color-mix(in srgb, #1fae8c 14%, transparent); }
+:root[data-theme="dark"] .st-same { color: #6fe0c3; }
+/* duels and partners: one row until there's something in them, one pill when folded */
+.st-duo0 { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 12px 14px; }
+.st-duo0t { display: flex; align-items: center; gap: 10px; flex: 1 1 220px; min-width: 0; } .st-duo0t > svg { width: 18px; height: 18px; flex: none; color: var(--g-sub); }
+.st-duo0t span { display: grid; } .st-duo0t b { font-size: 14px; } .st-duo0t small { font-size: 12.5px; color: var(--g-sub); }
+.st-duo0b { display: flex; gap: 6px; }
+.st-duo-c { position: relative; } .st-duofx { position: absolute; top: 8px; right: 8px; }
+.st-duof { margin: 0 0 10px; background: color-mix(in srgb, var(--g-ink, #000) 5%, transparent); } .st-duof svg { width: 15px; height: 15px; color: var(--g-sub); }
+/* the filter line's Reset */
+.st-preset { min-height: 32px; padding: 0 10px; border: 0; border-radius: 12px; background: none; color: var(--c, inherit); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.st-preset:hover { background: color-mix(in srgb, var(--c) 10%, transparent); }
+@media (prefers-reduced-motion: reduce) { .st-tchip { transition: none; } }
+.st-tchip { max-width: 100%; } .st-tadd { white-space: nowrap; min-width: 0; } .st-tname { overflow: hidden; text-overflow: ellipsis; min-width: 0; } .st-tchip .st-tsearch { flex: none; }
+.st-duo0 { flex-wrap: nowrap; } .st-duo0t { flex: 1 1 0; } .st-duo0b { flex: none; }
+.st-bhead .st-preset { margin-left: auto; } .st-preset ~ .st-psum, .st-preset ~ .st-pseg { margin-left: 0; }
