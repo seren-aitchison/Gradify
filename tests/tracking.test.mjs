@@ -15,9 +15,10 @@ test("the tracking list: about 200 unique searches, each tagged and aimed at a p
     assert.ok(["existing", "planned", "not started", "on hold"].includes(q.page_status), q.query);
     if (!["not started"].includes(q.page_status)) assert.match(q.target, /^\/([a-z0-9-]+\/)*$/, q.query);
   }
-  // most of the list is the four locked workstreams; later ones are watch-only baselines
+  // most of the list is the four locked workstreams; later ones started as watch-only baselines and gain a page as
+  // their workstream ships (the owner unlocked 5 to 13 on 7 Dec 2026). The gate still measures 1 to 4 only.
   assert.ok(Q.filter((q) => LOCKED.includes(q.workstream)).length / Q.length > 0.8);
-  for (const q of Q.filter((x) => !LOCKED.includes(x.workstream) && x.workstream !== "brand")) assert.equal(q.page_status, "not started", q.query);
+  for (const q of Q.filter((x) => !LOCKED.includes(x.workstream) && x.workstream !== "brand")) assert.ok(["not started", "existing"].includes(q.page_status), q.query);
 });
 
 test("existing target pages exist in the site", async () => {

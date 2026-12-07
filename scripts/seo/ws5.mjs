@@ -5,6 +5,7 @@
 // Gradify's courses are its own curriculum (kit/curriculum/coverage.js): the hubs say so, and never claim a board.
 import { readFileSync } from "node:fs";
 import { faq, esc, ORG, longDate } from "./shell.mjs";
+import { SHEETS } from "./ws6.mjs";
 
 const CHECKED = "2026-12-07";
 const { meta: EXAM_META, exams: EXAMS } = JSON.parse(readFileSync(new URL("../../data/subjects/exams-2027.json", import.meta.url), "utf8"));
@@ -132,6 +133,7 @@ function hub(slug, s, lv) {
     <h2 id="revise">Revise ${esc(s.name.toLowerCase())} on Gradify</h2>
     <p>Free notes, key terms and flashcards for each topic. Gradify's ${esc(s.name.toLowerCase())} course is its own curriculum, not written to any one board's specification, so use your specification to check what you need and skip what you don't.</p>
     <ul class="link-list">${units.map(([t, u, ti]) => `<li><a href="/topics/${t}/${u}/">${esc(ti)}</a></li>`).join("")}</ul>
+    ${(SHEETS[`${L.dir}/${slug}`] || []).map(([h, t]) => `<p><b><a href="${h}">${esc(t)}</a></b></p>`).join("")}
     <p>Or <a href="/pdf-to-flashcards/">turn your own notes into flashcards</a>: free, no sign-up.</p>
     ${tools.length ? `<h2 id="tools">Free ${esc(s.name.toLowerCase())} tools</h2><ul class="link-list">${tools.map(([t, n]) => `<li><a href="/tools/${t}/">${esc(n)}</a></li>`).join("")}</ul>` : ""}
     ${f.html}
