@@ -2,7 +2,8 @@
 // trackers, dust stops at 38%, comebacks need a real gap, trophies know how close they are, ghosts race any window.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { archetype, restState, comebacksOf, rarityOf, closeLine, windowRace, bestWindow, ghostWindow, raceLine, REST_MAX } from "../kit/game/collect.js";
+import { archetype, restState, comebacksOf, rarityOf, closeLine, windowRace, bestWindow, ghostWindow, raceLine, REST_MAX, milestoneDays, bounceBack, dotStyleOf, lineupWeek } from "../kit/game/collect.js";
+import { themeFor, SURFACES, BOARD_THEMES, rampFor, PALETTE } from "../kit/game/dots.js";
 
 const NOW = new Date(2026, 11, 6, 12).getTime(), DAY = 864e5;
 const key = (t) => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
@@ -64,4 +65,43 @@ test("ghosts: best windows, a range of your own, a race day by day", () => {
   assert.equal(g.label, "Exam sprint");
   assert.match(ghostWindow(v, { kind: "range", from: ago(80), n: 30 }, { now: NOW }).label, / to /, "no name: the dates");
   assert.equal(ghostWindow(new Map(), { kind: "best30" }, { now: NOW }), null);
+});
+
+test("milestones: a habit's Level 5 and up, and the 100th day in dots; private trackers never sparkle", () => {
+  const year = 2026, first = new Date(year, 0, 1, 12).getTime(), run = (n) => new Map(Array.from({ length: n }, (_, i) => [key(first + i * DAY), 1]));
+  const m = milestoneDays([{ tracker: { id: "workout", name: "Workout" }, values: run(60) }, { tracker: { id: "mood", name: "Rate my day", sensitive: true }, values: run(60) }], { year, now: NOW, dotDays: Array.from({ length: 120 }, (_, i) => key(first + i * DAY)) });
+  assert.deepEqual(m.get(key(first + 29 * DAY)), ["Workout reached Level 5"], "the 30th day is Level 5");
+  assert.equal(m.get(key(first + 49 * DAY))[0], "Workout reached Level 6");
+  assert.equal(m.has(key(first + 6 * DAY)), false, "the early levels come too fast to mark");
+  assert.ok(m.get(key(first + 99 * DAY)).includes("Your 100th day in dots"));
+  assert.ok(![...m.values()].flat().some((x) => x.startsWith("Rate my day")), "private trackers never count");
+});
+
+test("bounce-back: off days answered within two days; shields aren't off days; a gap still open doesn't count yet", () => {
+  const D = (pattern) => [...pattern].map((c, i) => ({ d: `d${i}`, on: c === "x", shield: c === "s", future: false }));
+  assert.deepEqual(bounceBack(D("xx.x..x...x")), { offs: 3, back: 2, rate: 2 / 3, last: "d6" });
+  assert.equal(bounceBack(D("..xx")).offs, 0, "before the first dot isn't an off day");
+  assert.equal(bounceBack(D("xxs.x")).back, 1, "a shield then a day off: back the next day");
+  assert.equal(bounceBack(D("xx...")).offs, 0, "still away: not counted yet");
+});
+
+test("dot styles unlock with a habit's level", () => {
+  assert.deepEqual([1, 3, 5, 8, 11, 13].map((l) => dotStyleOf(l).tier), [1, 2, 3, 4, 5, 5]);
+  assert.equal(dotStyleOf(4).next, "Ringed"); assert.equal(dotStyleOf(4).nextAt, 5); assert.equal(dotStyleOf(12).next, null);
+});
+
+test("lineup: starters against their goal of days; a tracker that's gone drops out", () => {
+  const week = Array.from({ length: 7 }, (_, i) => `2026-12-0${i + 1}`);
+  const vals = { a: new Map([["2026-12-01", 1], ["2026-12-02", 1]]), b: new Map(week.map((d) => [d, 1])) };
+  const r = lineupWeek({ core: ["a", "b", "gone"], goals: { a: 2, b: 9 } }, week, (id) => vals[id]);
+  assert.equal(r.rows.length, 2); assert.deepEqual(r.rows.map((x) => [x.have, x.goal, x.done]), [[2, 2, true], [7, 7, true]]); assert.equal(r.met, 2);
+});
+
+test("rarity: the biggest trophies are Legendary", () => { assert.equal(rarityOf("dots200"), "legendary"); assert.equal(rarityOf("level10"), "legendary"); });
+
+test("themes: every board theme draws every colour; Monochrome is ink, Gold warms the colour", () => {
+  for (const k of BOARD_THEMES) { assert.ok(SURFACES[k], k); const th = themeFor(k, "teal"); assert.equal(th.ramp.length, 5); for (const c of th.ramp) assert.match(c, /^#[0-9a-f]{6}$/); }
+  assert.equal(themeFor("mono", "rose").hex, themeFor("mono", "teal").hex, "Monochrome draws everything in ink");
+  assert.notEqual(themeFor("gold", "teal").hex, themeFor("obsidian", "teal").hex);
+  assert.deepEqual(themeFor("obsidian", "teal").ramp, rampFor(PALETTE.teal.hex, true), "Obsidian's ramp is as it was");
 });

@@ -827,3 +827,145 @@ body:has(.dt-sheetbg) .gx-toasts { visibility: hidden; }
   content: ""; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%); }
 :is(.dt-board, .dt-sheet) .dt-btn { min-height: 44px; }
 .dt-drows li:has(button.dt-tick) { cursor: pointer; border-radius: 10px; }
+
+/* ---------- Story, six ways; chapters; the replay (kit/game/dots-view.js) ---------- */
+/* the story's own amber: luminous on the dark themes, ink-toned on the light ones so it reads like ink on paper */
+.dt-board, .dt-sheet { --st1: rgb(245 184 75 / 30%); --st2: rgb(245 184 75 / 55%); --st3: rgb(245 184 75 / 80%); --st4: #f5b84b; --st-halo: #ffc24d; }
+.dt-board:not([data-dark="1"]), .dt-sheet:not([data-dark="1"]) { --st1: #f1dcae; --st2: #e2b45a; --st3: #c4851a; --st4: #93600a; --st-halo: #c4851a; }
+.dt-board :is(.dt-srail, .dt-gdots, .dt-ramp, .dt-lgrid, .dt-crail, .dt-wkrow) i.l1, .dt-board .dt-scells .l1 { background: var(--st1) !important; }
+.dt-board :is(.dt-srail, .dt-gdots, .dt-ramp, .dt-lgrid, .dt-crail, .dt-wkrow) i.l2, .dt-board .dt-scells .l2 { background: var(--st2) !important; }
+.dt-board :is(.dt-srail, .dt-gdots, .dt-ramp, .dt-lgrid, .dt-crail, .dt-wkrow) i.l3, .dt-board .dt-scells .l3 { background: var(--st3) !important; }
+.dt-board :is(.dt-srail, .dt-gdots, .dt-ramp, .dt-lgrid, .dt-crail, .dt-wkrow) i.l4, .dt-board .dt-scells .l4 { background: var(--st4) !important; }
+.dt-board:not([data-dark="1"]) .dt-scells :is(.l2, .l3, .l4) { color: rgb(255 255 255); }
+.dt-board :is(.dt-srail, .dt-gdots, .dt-wkrow) i.pf, .dt-board .dt-scells .pf { box-shadow: 0 0 0 1.5px var(--st-halo), 0 0 7px color-mix(in srgb, var(--st-halo) 55%, transparent); }
+/* a chapter tints its days a little toward its colour, and a bookmark marks where it starts */
+.dt-board .dt-srail i.era:is(.l1, .l2, .l3, .l4) { background: color-mix(in srgb, var(--eh) 42%, var(--st3)) !important; }
+.dt-board .dt-srail i.era.l1 { background: color-mix(in srgb, var(--eh) 30%, var(--st1)) !important; }
+.dt-board .dt-srail i.era.miss { background: color-mix(in srgb, var(--eh) 30%, var(--dt-track)); }
+.dt-srail i.eras::before { content: ""; position: absolute; left: 50%; top: -7px; width: 2px; height: 5px; margin-left: -1px; border-radius: 1px; background: var(--eh); }
+.dt-board .dt-scells .era { box-shadow: inset 0 -3px 0 var(--eh); }
+/* missed: a small muted dot; still to come: an empty ring */
+.dt-srail i.miss, .dt-wkrow i.miss { transform: scale(.55); opacity: .9; }
+.dt-srail i.fut, .dt-wkrow i.fut, .dt-lgrid i.fut { background: none !important; box-shadow: inset 0 0 0 1px var(--dt-line); opacity: 1; }
+/* a milestone: a small four-point sparkle */
+.dt-srail i.ms::after, .dt-scells .ms::before { content: ""; position: absolute; right: -2px; top: -3px; width: 7px; height: 7px; background: var(--st-halo); clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); }
+.dt-scells .ms::before { right: 2px; top: 1px; width: 9px; height: 9px; }
+.dt-srail i.ms.nt::after { box-shadow: none; }
+.dt-legend2 .miss i { transform: scale(.55); } .dt-legend2 .ms i { background: var(--st-halo); clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); border-radius: 0; }
+.dt-slegend .miss i, .dt-slegend .ms i { border-radius: 50%; } .dt-slegend .ms i { border-radius: 0; }
+/* the views */
+.dt-stacts { display: flex; gap: 4px 14px; flex-wrap: wrap; justify-content: flex-end; }
+.dt-stacts .dt-link { padding: 6px 0; font-size: 14px; } .dt-stacts .ico { width: 15px; height: 15px; }
+.dt-board .dt-sviews { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.dt-board .dt-sviews button { padding: 7px 4px; }
+.dt-sview { display: grid; gap: 12px; }
+.dt-bounce { display: flex; align-items: center; gap: 8px; margin: -4px 0 0; font-size: 13px; color: var(--dt-mute); } .dt-bounce .ico { width: 16px; height: 16px; color: #1f9c7e; } .dt-bounce b { color: var(--dt-ink); }
+/* the replay: every dot pops in, in order, across four seconds */
+@keyframes dt-pop { 0% { transform: scale(0); opacity: 0; } 70% { transform: scale(1.35); opacity: 1; } 100% { transform: scale(1); } }
+.dt-sgrid.replay .dt-srail i:not(.fut) { animation: dt-pop .32s calc(var(--i) * 10ms) both cubic-bezier(.2, .9, .3, 1.4); }
+.dt-sgrid.replay .dt-srail i.miss { animation-name: dt-pop-miss; } @keyframes dt-pop-miss { from { transform: scale(0); } to { transform: scale(.55); } }
+/* Week up close */
+.dt-wk { display: grid; gap: 8px; }
+.dt-wkrow { display: grid; grid-template-columns: minmax(84px, 1.3fr) repeat(7, minmax(0, 1fr)); align-items: center; gap: 6px; }
+.dt-wkrow > i { justify-self: center; width: min(100%, 26px); aspect-ratio: 1; border-radius: 50%; background: var(--c, var(--dt-track)); cursor: pointer; position: relative; }
+.dt-wkrow > i.miss { background: var(--dt-track); } .dt-wkrow > i.fut { cursor: default; }
+.dt-wkrow.head span { display: grid; justify-items: center; font-size: 11px; color: var(--dt-mute); } .dt-wkrow.head b { font: 700 14px var(--sans); color: var(--dt-ink); } .dt-wkrow.head .now b { color: var(--dt-accent); }
+.dt-wkrow.all { padding-top: 8px; border-top: 1px solid var(--dt-line); }
+.dt-wkname { display: flex; align-items: center; gap: 6px; min-width: 0; font-size: 13px; color: var(--dt-ink); } .dt-wkname span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .dt-wkname .ico { width: 15px; height: 15px; color: var(--hue, var(--dt-mute)); }
+/* Lifetime: a block of weeks a year */
+.dt-lives { display: grid; gap: 16px; }
+.dt-life { display: grid; gap: 8px; }
+.dt-lifey { display: flex; align-items: baseline; gap: 10px; border: 0; padding: 0; background: none; color: var(--dt-ink); cursor: pointer; font: inherit; text-align: left; } .dt-lifey b { font: 800 18px var(--sans); } .dt-lifey small { color: var(--dt-mute); font-size: 13px; }
+.dt-lgrid { display: grid; grid-auto-flow: column; grid-template-rows: repeat(7, minmax(0, 1fr)); grid-auto-columns: minmax(0, 1fr); gap: 2px; }
+.dt-lgrid i { aspect-ratio: 1; border-radius: 30%; background: var(--dt-track); } .dt-lgrid i.x { visibility: hidden; } .dt-lgrid i.fut { box-shadow: none !important; opacity: .35; background: var(--dt-track) !important; }
+/* by club */
+.dt-clubs { display: grid; gap: 10px; }
+.dt-club { display: grid; grid-template-columns: minmax(96px, 1.2fr) minmax(0, 4fr) 32px; align-items: center; gap: 10px; } .dt-club > b { text-align: right; font: 700 14px var(--sans); }
+.dt-crail { display: grid; grid-template-columns: repeat(26, minmax(0, 1fr)); gap: 2px; } .dt-crail i { aspect-ratio: 1; border-radius: 30%; background: var(--dt-track); }
+/* chapters */
+.dt-eras { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 12px; border-top: 1px solid var(--dt-line); }
+.dt-eras .dt-kick { margin-right: 4px; }
+.dt-era { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; border: 0; border-radius: 999px; padding: 6px 12px; font: 600 13px var(--sans); color: var(--dt-ink); cursor: pointer;
+  background: color-mix(in srgb, var(--eh, var(--dt-ink)) 13%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--eh, var(--dt-ink)) 30%, transparent); }
+.dt-era i { width: 8px; height: 8px; border-radius: 2px; background: var(--eh); } .dt-era small { font-weight: 500; color: var(--dt-mute); }
+.dt-era.add { background: none; box-shadow: inset 0 0 0 1px var(--dt-line); color: var(--dt-mute); } .dt-era.add .ico { width: 14px; height: 14px; }
+.dt-era.sm { min-height: 0; padding: 3px 10px; font-size: 12px; justify-self: start; }
+.dt-erange { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+/* the Day sheet: a ring for how much of it was done, what it unlocked */
+.dt-dsum { display: flex; align-items: center; gap: 14px; }
+.dt-dsumt { display: grid; gap: 6px; min-width: 0; } .dt-dsumt > small { color: var(--dt-mute); font-size: 13px; }
+.dt-dring { flex: none; display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: radial-gradient(closest-side, var(--dt-card) 78%, transparent 80%), conic-gradient(var(--st4) calc(var(--p) * 1%), var(--dt-track) 0); }
+.dt-dring b { font: 800 18px var(--sans); color: var(--dt-ink); } .dt-dring small { font-size: 11px; color: var(--dt-mute); }
+.dt-dring.pf { box-shadow: 0 0 0 2px var(--dt-card), 0 0 0 3.5px var(--st-halo), 0 0 16px color-mix(in srgb, var(--st-halo) 45%, transparent); }
+.dt-unlock { list-style: none; margin: 0; padding: 10px 12px; display: grid; gap: 6px; border-radius: 14px; background: color-mix(in srgb, var(--st4) 10%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--st4) 25%, transparent); }
+.dt-unlock li { display: flex; align-items: center; gap: 8px; font: 600 14px var(--sans); color: var(--dt-ink); } .dt-unlock .ico { width: 16px; height: 16px; color: var(--st-halo); }
+/* habits that evolve: the dots take the shape a tracker's level has unlocked */
+.dt-w[data-tier="2"] .dt-mx i { border-radius: 50%; }
+.dt-w[data-tier="3"] .dt-mx i { border-radius: 50%; } .dt-w[data-tier="3"] .dt-mx i[style] { box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--dt-card) 55%, transparent); }
+.dt-w[data-tier="4"] .dt-mx i { border-radius: 26%; } .dt-w[data-tier="4"] .dt-mx i[style] { background: linear-gradient(135deg, color-mix(in srgb, var(--c) 52%, #fff) 0 24%, var(--c) 24% 76%, color-mix(in srgb, var(--c) 78%, #000) 76%); }
+.dt-w[data-tier="5"] .dt-mx i { border-radius: 50%; } .dt-w[data-tier="5"] .dt-mx i[style] { background: radial-gradient(circle at 32% 30%, color-mix(in srgb, var(--c) 30%, #fff) 0 18%, var(--c) 40%); }
+.dt-dstyle { display: flex; align-items: center; gap: 8px; } .dt-dstyle i { width: 12px; height: 12px; background: var(--c); border-radius: 28%; }
+.dt-dstyle[data-tier="2"] i, .dt-dstyle[data-tier="5"] i { border-radius: 50%; } .dt-dstyle[data-tier="3"] i { border-radius: 50%; box-shadow: inset 0 0 0 2.5px var(--dt-card); } .dt-dstyle[data-tier="4"] i { border-radius: 26%; background: linear-gradient(135deg, color-mix(in srgb, var(--c) 52%, #fff) 0 24%, var(--c) 24% 76%, color-mix(in srgb, var(--c) 78%, #000) 76%); }
+/* the week's lineup */
+.dt-lineup { display: grid; gap: 12px; }
+.dt-lineup ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.dt-lineup li { display: grid; grid-template-columns: 20px minmax(0, 1fr) auto; align-items: center; gap: 12px; } .dt-lineup li > .ico { color: var(--hue); }
+.dt-lineup li > span { display: grid; gap: 6px; } .dt-lineup li b { font: 600 15px var(--sans); }
+.dt-lineup em { font: 800 18px var(--sans); font-style: normal; } .dt-lineup em small { font-size: 12px; color: var(--dt-mute); font-weight: 600; }
+.dt-lineup li.done em { color: var(--acc); }
+.dt-lud { display: grid; grid-template-columns: repeat(7, 12px); gap: 4px; } .dt-lud i { width: 12px; height: 12px; border-radius: 50%; background: var(--dt-track); } .dt-lud i.on { background: var(--acc); } .dt-lud i.fut { background: none; box-shadow: inset 0 0 0 1px var(--dt-line); }
+.dt-lineup.empty { display: grid; grid-template-columns: 22px 1fr; gap: 12px; align-items: start; width: 100%; border: 0; text-align: left; cursor: pointer; font: inherit; color: var(--dt-ink); }
+.dt-lineup.empty .ico { color: var(--st-halo); } .dt-lineup.empty span { display: grid; gap: 4px; } .dt-lineup.empty small { color: var(--dt-mute); font-size: 14px; line-height: 1.45; }
+.dt-lupick li { grid-template-columns: minmax(0, 1fr) auto auto; }
+.dt-lugoal { display: inline-flex; align-items: center; gap: 2px; border-radius: 999px; background: color-mix(in srgb, var(--dt-ink) 6%, transparent); }
+.dt-lugoal button { width: 40px; height: 40px; border: 0; border-radius: 50%; background: none; font: 700 18px var(--sans); color: var(--dt-ink); cursor: pointer; } .dt-lugoal b { min-width: 16px; text-align: center; }
+/* themes */
+.dt-themes button { display: inline-flex; align-items: center; gap: 8px; }
+.dt-themes button i { width: 20px; height: 20px; flex: none; border-radius: 50%; background: radial-gradient(circle, var(--c, #f5b84b) 0 28%, var(--a) 31%); box-shadow: inset 0 0 0 1px rgb(127 127 127 / 35%); }
+.dt-tgrid2 { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 8px; }
+.dt-tgrid2 button { min-height: 44px; border: 0; border-radius: 12px; padding: 8px 12px; font: 600 14px var(--sans); color: var(--dt-ink); cursor: pointer; text-align: left; background: color-mix(in srgb, var(--dt-ink) 5%, transparent); }
+.dt-tgrid2 button[aria-checked="true"] { box-shadow: inset 0 0 0 2px var(--dt-accent); }
+/* My year in dots */
+.dt-wrap { display: grid; gap: 16px; }
+.dt-wrapbig { display: grid; gap: 2px; } .dt-wrapbig b { font: 800 64px/1 var(--sans); letter-spacing: -.03em; color: var(--st4); } .dt-wrapbig span { color: var(--dt-mute); font-size: 15px; } .dt-wrapbig em { font-style: normal; font-weight: 700; color: var(--dt-ink); }
+.dt-wrapstats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; margin: 0; padding: 14px 0; border-block: 1px solid var(--dt-line); }
+.dt-wrapstats dt { font-size: 12px; color: var(--dt-mute); } .dt-wrapstats dd { margin: 2px 0 0; font: 800 20px var(--sans); color: var(--dt-ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dt-wrapsec h4 { margin: 0 0 6px; font: 600 12px var(--sans); text-transform: uppercase; letter-spacing: .05em; color: var(--dt-mute); } .dt-wrapsec p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--dt-ink); }
+.dt-wrapsec ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; } .dt-wrapsec li { display: flex; align-items: center; gap: 8px; font-size: 14px; } .dt-wrapsec li i { width: 10px; height: 10px; border-radius: 3px; background: var(--eh); } .dt-wrapsec li small { color: var(--dt-mute); }
+.dt-wrapsheet { max-height: min(88vh, 780px); overflow: auto; }
+@media (prefers-reduced-motion: reduce) { .dt-sgrid.replay .dt-srail i { animation: none !important; } }
+
+/* ---------- the trophy cabinet: bevelled squircles, a rim for each rarity ---------- */
+.dt-tgrid li { --rim: #b7b2a8; --rim2: #e9e5dc; }
+.dt-tgrid li:has(.dt-rar.rare) { --rim: #7aa3dc; --rim2: #dce8f8; } .dt-tgrid li:has(.dt-rar.epic) { --rim: #a684d6; --rim2: #ebe0fa; }
+.dt-tgrid li:has(.dt-rar.legendary) { --rim: #d9a53a; --rim2: #fbecc2; } .dt-tgrid li:has(.dt-rar.comeback) { --rim: #4fb39a; --rim2: #d2f2e8; }
+.dt-board .dt-tb { position: relative; width: 58px; height: 58px; border-radius: 30%; color: var(--dt-mute); background: color-mix(in srgb, var(--dt-ink) 5%, var(--dt-card));
+  box-shadow: inset 0 0 0 1.5px var(--dt-line), inset 0 -3px 0 color-mix(in srgb, var(--dt-ink) 6%, transparent); }
+.dt-board .dt-tgrid li:not(.got) .dt-tb::before { content: ""; position: absolute; inset: -3px; border-radius: 32%; padding: 2.5px; background: conic-gradient(var(--rim) calc(var(--p) * 1%), transparent 0);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; opacity: .8; }
+.dt-board .dt-tgrid li.got .dt-tb { color: color-mix(in srgb, var(--rim) 55%, #1a1408); background: radial-gradient(120% 90% at 30% 20%, rgb(255 255 255 / 85%), transparent 45%), linear-gradient(160deg, var(--rim2), var(--rim) 120%);
+  box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--rim) 70%, #fff), inset 0 -4px 0 rgb(0 0 0 / 16%), inset 0 2px 0 rgb(255 255 255 / 70%), 0 8px 18px -8px color-mix(in srgb, var(--rim) 70%, transparent); }
+.dt-board .dt-tgrid li:has(.dt-rar.legendary).got .dt-tb::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(115deg, transparent 35%, rgb(255 255 255 / 65%) 50%, transparent 65%); background-size: 250% 100%; animation: dt-shine 3.2s linear infinite; }
+.dt-board .dt-tgrid li.got small { color: color-mix(in srgb, var(--rim) 80%, var(--dt-ink)); }
+.dt-rar.legendary { color: #a8740a; background: rgb(224 163 33 / 16%); }
+.dt-board[data-dark="1"] .dt-rar.legendary { color: #ffd27a; }
+@media (prefers-reduced-motion: reduce) { .dt-board .dt-tgrid li.got .dt-tb::after { animation: none; } }
+
+/* ---------- Editorial Paper: the light themes, given their own attention ---------- */
+.dt-board:not([data-dark="1"]) { box-shadow: inset 0 0 0 1px var(--dt-line), 0 1px 0 rgb(255 255 255 / 60%); }
+.dt-board:not([data-dark="1"]) .dt-card2 { box-shadow: 0 0 0 1px var(--dt-line), 0 1px 2px rgb(60 45 25 / 5%), 0 14px 32px -22px rgb(60 45 25 / 22%); }
+.dt-board:not([data-dark="1"]) .dt-w { background: linear-gradient(165deg, color-mix(in srgb, var(--hue) 10%, var(--dt-card)), var(--dt-card) 62%);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--hue) 18%, var(--dt-line)), 0 1px 2px rgb(60 45 25 / 5%), 0 14px 30px -22px color-mix(in srgb, var(--hue) 30%, rgb(60 45 25 / 30%)); }
+.dt-board:not([data-dark="1"]) .dt-mx i:not([style]) { background: color-mix(in srgb, var(--hue) 7%, var(--dt-track)); }
+.dt-board:not([data-dark="1"]) .dt-seg { background: color-mix(in srgb, var(--dt-ink) 5%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--dt-ink) 4%, transparent); }
+.dt-board:not([data-dark="1"]) .dt-seg button:is([aria-selected="true"], [aria-checked="true"]) { box-shadow: 0 1px 2px rgb(60 45 25 / 12%), 0 0 0 1px var(--dt-line); }
+.dt-board:not([data-dark="1"]) .dt-btn:not(.soft) { box-shadow: 0 1px 0 rgb(255 255 255 / 12%) inset, 0 6px 14px -8px rgb(29 27 24 / 55%); }
+.dt-board:not([data-dark="1"]) :is(.dt-today.perfect, .dt-quests.clear) { box-shadow: 0 0 0 1px rgb(214 160 50 / 45%), 0 1px 2px rgb(60 45 25 / 5%), 0 16px 34px -22px rgb(214 150 30 / 45%); }
+.dt-board:not([data-dark="1"]) .dt-sample { background: color-mix(in srgb, #e8960c 8%, var(--dt-card)); }
+.dt-board:not([data-dark="1"]) :is(.dt-tbar, .dt-xpb, .dt-qbar, .dt-lvtrack) { background: color-mix(in srgb, var(--dt-ink) 7%, transparent); }
+.dt-board:not([data-dark="1"]) :is(.dt-tbar i, .dt-xpb i, .dt-lvtrack i) { box-shadow: none; }
+.dt-board:not([data-dark="1"]) .dt-mreview { background: radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--dt-accent) 9%, transparent), transparent 60%), var(--dt-card); }
+.dt-board:not([data-dark="1"]) .dt-mrcal i.on { box-shadow: none; }
+.dt-board:not([data-dark="1"]) .dt-srail i.now, .dt-board:not([data-dark="1"]) .dt-scells .now { outline-color: color-mix(in srgb, var(--dt-ink) 70%, transparent); }
+.dt-board:not([data-dark="1"]) .dt-sthead h3, .dt-board:not([data-dark="1"]) .dt-top h2 { letter-spacing: -.028em; }
+.dt-sheet:not([data-dark="1"]) { box-shadow: 0 0 0 1px var(--dt-line), 0 30px 70px -24px rgb(60 45 25 / 35%); }
