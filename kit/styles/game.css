@@ -1807,3 +1807,20 @@ html.dt-peeking { -webkit-user-select: none; user-select: none; }
 @media (pointer: coarse) {
   .dt-btn.sm, .dt-link.sm, .dt-seg.sm > button, .dt-half, .dt-backc { min-height: 40px; }
 }
+/* the week in review: calm, one card; buttons are 12px squircles, the comeback tags full pills */
+.dt-wrev { display: grid; gap: 12px; padding: 16px; }
+.dt-wrhead { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.dt-wrdots { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; max-width: 360px; }
+.dt-wrdots span { display: grid; justify-items: center; gap: 4px; } .dt-wrdots small { font-size: 11.5px; color: var(--dt-mute); }
+.dt-wrdots i { width: 22px; height: 22px; border-radius: 50%; background: var(--dt-track); }
+.dt-wrdots i.l1 { background: var(--st1, color-mix(in srgb, var(--dt-accent) 30%, var(--dt-track))) !important; } .dt-wrdots i.l2 { background: var(--st2, color-mix(in srgb, var(--dt-accent) 55%, var(--dt-track))) !important; }
+.dt-wrdots i.l3 { background: var(--st3, color-mix(in srgb, var(--dt-accent) 80%, var(--dt-track))) !important; } .dt-wrdots i.l4 { background: var(--st4, var(--dt-accent)) !important; }
+.dt-wrdots i.rest { background: none !important; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--dt-ink) 22%, transparent); }
+.dt-wrdots i.cb { box-shadow: 0 0 0 2px color-mix(in srgb, #1fae8c 80%, transparent); }
+.dt-wrstats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0; }
+.dt-wrstats div { padding: 8px 10px; border-radius: 12px; background: color-mix(in srgb, var(--dt-ink) 4%, transparent); } .dt-wrstats dd { margin: 0; font-weight: 700; font-size: 17px; } .dt-wrstats dt { font-size: 12px; color: var(--dt-mute); }
+.dt-wrpills { display: flex; flex-wrap: wrap; gap: 8px; }
+.dt-wrpill { display: inline-flex; align-items: center; gap: 6px; min-height: 28px; padding: 0 11px; border-radius: 999px; font-size: 12.5px; font-weight: 600; color: color-mix(in srgb, #1fae8c 70%, var(--dt-ink)); background: color-mix(in srgb, #1fae8c 16%, transparent); }
+.dt-wrpill svg { width: 13px; height: 13px; } .dt-wrpill.more { color: var(--dt-mute); background: color-mix(in srgb, var(--dt-ink) 6%, transparent); }
+.dt-wrline { display: flex; gap: 8px; align-items: center; margin: 0; font-size: 14px; } .dt-wrline svg { width: 15px; height: 15px; flex: none; color: var(--dt-accent); }
+.dt-wract { display: flex; flex-wrap: wrap; gap: 8px; } .dt-wract .dt-btn { border-radius: 12px; min-height: 40px; display: inline-flex; align-items: center; gap: 6px; } .dt-wract svg { width: 15px; height: 15px; }
