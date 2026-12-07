@@ -116,3 +116,89 @@ test("carrying from a review leaves today's own tasks where they are", () => {
   const c = L.carryTasks(tasks, to, { before: today });
   assert.equal(c.moved, 1); assert.equal(c.tasks[1].day, today); assert.equal(c.tasks[0].day, to);
 });
+
+test("projects keep one physical next action and a line on what moved", () => {
+  assert.match(L.nextActionHint("Methods chapter"), /verb/);
+  assert.match(L.nextActionHint("Draft intro"), /size/);
+  assert.equal(L.nextActionHint("Draft 250 words on enzyme kinetics"), "");
+  let p = L.newProject("Dissertation", { now });
+  p = L.setNext(p, "  Draft 250 words  ");
+  assert.equal(p.next, "Draft 250 words");
+  p = L.markMovedNote(p, k(3), "Wrote the abstract"); p = L.markMovedNote(p, k(1), "");
+  assert.equal(L.movedNote(p, k(3)), "Wrote the abstract"); assert.equal(p.days[k(1)], 1);
+  assert.deepEqual(L.lastMoved(p, k(0)), { day: k(3), text: "Wrote the abstract" });
+  assert.equal(L.projectStrip(p, { now }).moved, 2);
+});
+
+test("the bottleneck weekday is found, and its rescue plans say the right day", () => {
+  const a = new Map(), b = new Map();
+  for (let i = 1; i <= 56; i++) { const t = now - i * DAY, d = L.dayKey(t); if (new Date(t).getDay() !== 4) { a.set(d, 1); b.set(d, 1); } else if (i % 2) b.set(d, 1); }
+  const hs = [{ id: "hours", name: "Study hours", values: a }, { id: "water", name: "Water", values: b }];
+  const w = L.weakDay(hs, { now });
+  assert.equal(w.dow, 4); assert.equal(w.name, "Thursday"); assert.equal(w.worst.id, "hours");
+  const plans = L.rescuePlans(w, hs);
+  assert.deepEqual(plans.map((p) => p.kind), ["minimum", "lighter", "prep"]);
+  const thu = T("2026-12-10", 9), wedEve = T("2026-12-09", 19);
+  assert.match(L.rescueToday(plans[0], { now: thu, names: { hours: "Study hours" } }).line, /15 minutes of Study hours/);
+  assert.equal(L.rescueToday(plans[0], { now: wedEve }), null);
+  assert.match(L.rescueToday(plans[2], { now: wedEve }).line, /Tomorrow's Thursday/);
+  assert.equal(L.weakDay([{ id: "x", name: "x", values: new Map() }], { now }), null);
+});
+
+test("a topic hub gathers notes, tasks, milestones and a strip", () => {
+  const entries = [{ day: k(2), text: "#exam prep", where: "note" }];
+  const tasks = [{ id: "t", text: "Book #exam room", day: k(5), done: false }, { id: "u", text: "Other", day: k(1) }];
+  let p = L.addMilestone(L.newProject("Revision", { now }), "Past paper for #exam"); p = L.setNext(p, "Print the #exam timetable");
+  const h = L.topicHub("#exam", { entries, tasks, projects: [p], now });
+  assert.equal(h.tasks.length, 1); assert.equal(h.milestones.length, 2); assert.equal(h.projects.length, 1); assert.equal(h.touched, 2);
+  const hv = L.topicHub("@workout", { entries: [], values: new Map([[k(0), 1], [k(1), 1]]), now });
+  assert.equal(hv.touched, 2);
+});
+
+test("a blueprint of your own: private trackers never travel, and a shared link round-trips", () => {
+  const D = { pinned: ["hours", "mood", "period", "c:1", "c:2", "learning"], custom: [{ id: "c:1", name: "Guitar", icon: "music", hue: "rose" }, { id: "c:2", name: "Secret", sensitive: true }],
+    goals: [{ id: "g", name: "Grade 5", metric: "days", target: 60, habits: ["c:1", "mood"], unit: "days" }], surface: "midnight" };
+  const bp = L.blueprintFrom(D, "My term", { now });
+  assert.deepEqual(bp.habits, ["hours", { name: "Guitar", icon: "music", hue: "rose" }]);
+  assert.deepEqual(bp.goal.habits, ["Guitar"]);
+  const back = L.decodeBlueprint(L.encodeBlueprint(bp));
+  assert.equal(back.name, "My term"); assert.deepEqual(back.habits, bp.habits); assert.equal(back.theme, "midnight");
+  assert.equal(L.decodeBlueprint("not-a-blueprint"), null);
+  const evil = L.encodeBlueprint({ name: "x", habits: ["mood", "cry", "<b>", { name: "ok", icon: "<script>" }] });
+  assert.deepEqual(L.decodeBlueprint(evil).habits, [{ name: "ok", icon: "check", hue: "indigo" }]);
+  const r = L.applyAnyBlueprint({ pinned: [], custom: [] }, back, { now });
+  assert.equal(r.D.pinned.length, 2); assert.equal(r.goal.habits.length, 1); assert.equal(r.goal.habits[0], r.D.custom[0].id);
+  assert.throws(() => L.blueprintFrom({ pinned: ["mood"] }, "x"), /Pin a habit/);
+});
+
+test("heavy days: busy minutes, and the gaps habits fit into", () => {
+  const ev = [{ start: 9 * 60, end: 11 * 60 }, { start: 10 * 60, end: 12 * 60 }, { start: 14 * 60, end: 16 * 60 + 30 }];
+  const l = L.dayLoad(ev, 5);
+  assert.equal(l.busy, 330); assert.equal(l.heavy, true);
+  assert.deepEqual(l.gaps.map((g) => [g.start, g.end, g.bucket]), [[480, 540, "morning"], [720, 840, "afternoon"], [990, 1320, "afternoon"]]);
+  assert.equal(L.dayLoad(ev, 3).heavy, false);
+});
+
+test("cue cards carry a pre-decided fallback", () => {
+  const c = L.cleanCue({ after: "coffee", fallback: "I'll just open the book for two minutes." });
+  assert.equal(L.skipLine(c), "If I'm tempted to skip, I'll just open the book for two minutes.");
+  assert.equal(L.skipLine({}), "");
+});
+
+test("a flashback needs a year of history and skips empty days", () => {
+  const v = new Map([["2025-12-07", 1]]);
+  const f = L.flashback("2026-12-07", { habits: [{ name: "Workout", values: v }], pages: { "2025-12-07": { win: "First 5k" } }, first: "2025-11-01" });
+  assert.deepEqual(f, { day: "2025-12-07", done: ["Workout"], win: "First 5k", note: "" });
+  assert.equal(L.flashback("2026-12-07", { habits: [{ name: "W", values: v }], first: "2026-01-01" }), null);
+  assert.equal(L.flashback("2026-12-08", { habits: [{ name: "W", values: v }], first: "2025-01-01" }), null);
+});
+
+test("quick syntax logs, wins and context in one line", () => {
+  const habits = [{ id: "hours", name: "Study hours", options: [[0.5], [1], [2], [3]] }, { id: "workout", name: "Workout", options: [[1]] }];
+  const a = L.quickParse("+2h study; win: finished draft; ctx: poor sleep, travel; +workout; +30m study; first: open the report", { habits });
+  assert.deepEqual(a.map((x) => x.kind), ["log", "win", "ctx", "ctx", "log", "log", "first"]);
+  assert.equal(a[0].amount, 2); assert.equal(a[0].id, "hours"); assert.equal(a[4].id, "workout"); assert.equal(a[5].amount, 0.5);
+  assert.equal(a[2].tag, "poorsleep"); assert.equal(a[3].tag, "travel");
+  assert.equal(L.snapValue([[0.5], [1], [2], [3]], 2.4), 2); assert.equal(L.snapValue([[2], [4]], 1), 2);
+  assert.deepEqual(L.quickParse("hello"), []);
+});

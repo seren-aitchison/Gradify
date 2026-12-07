@@ -123,7 +123,9 @@ export const linkRefs = (escaped) => escaped.replace(/(^|[\s(])([#@])([\p{L}\p{N
 export const mentionMatches = (name, m) => { const s = slug(name); return s === m || s.startsWith(`${m}-`) || s.replace(/-/g, "") === m.replace(/-/g, ""); };
 
 // ---------- cue cards (implementation intentions and identity votes) ----------
-export function cleanCue(c = {}) { return { after: clean(c.after, 50), where: clean(c.where, 40), identity: clean(c.identity, 50) }; }
+export function cleanCue(c = {}) { return { after: clean(c.after, 50), where: clean(c.where, 40), identity: clean(c.identity, 50), fallback: clean(c.fallback, 80) }; }
+/** the pre-decided fallback, written before willpower runs low */
+export const skipLine = (c) => (c?.fallback ? `If I'm tempted to skip, I'll ${c.fallback.replace(/^(i'?ll|i will)\s+/i, "").replace(/\.$/, "")}.` : "");
 export function cueLine(c, habit) {
   if (!c || (!c.after && !c.where)) return "";
   return `After ${c.after || "…"}, I will ${habit.toLowerCase()}${c.where ? ` in ${c.where}` : ""}.`;
@@ -318,3 +320,192 @@ export function parseDay(q, now = Date.now()) {
 }
 const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
 const valid = (y, m, d) => { const t = new Date(y, m - 1, d, 12); return t.getMonth() === m - 1 && t.getDate() === d ? dayKey(t.getTime()) : null; };
+
+// =====================================================================================================================
+// The next round: next actions, bottleneck rescue, topic hubs, blueprint remix and share, heavy days, skip plans,
+// flashbacks and quick syntax for the command bar. Still pure, still on the device.
+// =====================================================================================================================
+
+// ---------- projects: one next physical action, and a line on what moved ----------
+const VERBS = /^(draft|write|read|email|call|book|open|outline|list|sketch|record|code|fix|send|print|review|edit|plan|test|ship|post|make|build|find|ask|finish|start|run|practise|practice|revise|submit|check|tidy|clean|buy|draw|film|mix|design|set up|sort|go|meet|text|message|reply|annotate|summarise|summarize|learn|prepare|upload|download|update|add|cut|move)\b/i;
+/** a project's next action, kept short; and a nudge when it's vague ("Methods chapter") rather than physical */
+export const cleanNext = (s) => clean(s, 100);
+export function nextActionHint(text = "") {
+  const t = clean(text, 100); if (!t) return "What's the very next thing your hands do? A verb and a size.";
+  const words = t.split(" ").length;
+  if (!VERBS.test(t)) return `Make it physical: start with a verb, like "Draft 250 words on ${t.toLowerCase().replace(/^(the|a|an)\s+/, "")}".`;
+  if (words < 3) return "Give it a size or a place: 250 words, 20 minutes, page 4.";
+  return "";
+}
+export const setNext = (p, text) => ({ ...p, next: cleanNext(text) });
+/** "I moved it today", with a line on what moved: days[day] is 1 or that line */
+export const markMovedNote = (p, day, note = "") => { const n = clean(note, 100); return { ...p, days: { ...p.days, [day]: n || 1 } }; };
+export const movedNote = (p, day) => (typeof p.days?.[day] === "string" ? p.days[day] : "");
+/** the newest line on what moved before `day`, so the thread is never lost between sessions */
+export function lastMoved(p, before) {
+  const days = Object.keys(p.days || {}).filter((d) => d < before && typeof p.days[d] === "string").sort();
+  const d = days[days.length - 1]; return d ? { day: d, text: p.days[d] } : null;
+}
+
+// ---------- the bottleneck weekday, and a plan to rescue it ----------
+export const WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+/** the weekday habits slip most on over the last `weeks` weeks (habits: [{ id, name, values }], no private ones).
+ *  → null, or { dow, name, share, avg, gap, worst: { id, name, share } } when it's clearly behind the rest */
+export function weakDay(habits = [], { now = Date.now(), weeks = 8, gap = 0.15 } = {}) {
+  if (!habits.length) return null;
+  const by = Array.from({ length: 7 }, () => ({ n: 0, done: 0, per: new Map() }));
+  for (let i = 1; i <= weeks * 7; i++) {
+    const t = now - i * DAY, d = dayKey(t), w = by[new Date(t).getDay()];
+    for (const h of habits) { const on = (h.values.get(d) || 0) > 0; w.n++; if (on) w.done++; const p = w.per.get(h.id) || [0, 0]; p[0]++; if (on) p[1]++; w.per.set(h.id, p); }
+  }
+  const all = by.reduce((a, w) => a + w.done, 0) / Math.max(1, by.reduce((a, w) => a + w.n, 0));
+  if (all === 0) return null;
+  const shares = by.map((w) => (w.n ? w.done / w.n : 0)), dow = shares.indexOf(Math.min(...shares));
+  const rest = by.filter((_, i) => i !== dow), avg = rest.reduce((a, w) => a + w.done, 0) / Math.max(1, rest.reduce((a, w) => a + w.n, 0));
+  if (avg - shares[dow] < gap) return null;
+  const worst = habits.map((h) => { const [n, k] = by[dow].per.get(h.id) || [1, 0]; return { id: h.id, name: h.name, share: k / n }; }).sort((a, b) => a.share - b.share)[0];
+  return { dow, name: WEEKDAYS[dow], share: shares[dow], avg, gap: avg - shares[dow], worst };
+}
+/** three one-tap plans for the weak day: a 15-minute minimum, a lighter day, and setting it up the night before */
+export function rescuePlans(weak, habits = []) {
+  if (!weak) return [];
+  const best = habits.filter((h) => h.id !== weak.worst?.id).slice(0, 2).map((h) => h.name), w = weak.worst?.name || "your hardest habit";
+  return [
+    { kind: "minimum", dow: weak.dow, habit: weak.worst?.id || null, title: `A 15-minute ${weak.name}`, line: `On ${weak.name}s, 15 minutes of ${w} is a full dot. The minimum viable day.` },
+    { kind: "lighter", dow: weak.dow, keep: habits.filter((h) => h.id !== weak.worst?.id).slice(0, 2).map((h) => h.id), title: `A lighter ${weak.name}`, line: `${best.length ? best.join(" and ") : "Two habits"} are the whole job on ${weak.name}s. Anything else is a bonus.` },
+    { kind: "prep", dow: weak.dow, title: `Set ${weak.name} up the night before`, line: `On ${WEEKDAYS[(weak.dow + 6) % 7]} evenings, a nudge to write ${weak.name}'s first step.` },
+  ];
+}
+/** what the saved plan says today, if anything: → null or { kind, line } */
+export function rescueToday(plan, { now = Date.now(), names = {} } = {}) {
+  if (!plan) return null;
+  const d = new Date(now), dow = d.getDay(), day = WEEKDAYS[plan.dow];
+  if (plan.kind === "prep") return (dow + 1) % 7 === plan.dow && d.getHours() >= 17 ? { kind: "prep", line: `Tomorrow's ${day}, your hard day. Write its first step now and it starts itself.` } : null;
+  if (dow !== plan.dow) return null;
+  if (plan.kind === "minimum") return { kind: "minimum", line: `15 minutes of ${names[plan.habit] || "your hardest habit"} is a full dot today. That's the whole bar.` };
+  return { kind: "lighter", line: `${(plan.keep || []).map((id) => names[id]).filter(Boolean).join(" and ") || "Two habits"} and you're done today. The rest is a bonus.` };
+}
+
+// ---------- topic hubs: everything a #tag or @habit touched ----------
+/** entries from refIndex for this key, plus tasks and milestones that mention it, and a 12-week strip of the days
+ *  it came up (or, for an @habit, the days the habit was done). → { days: [{ d, on }], touched, entries, tasks, milestones } */
+export function topicHub(key, { entries = [], tasks = [], projects = [], values = null, now = Date.now(), n = 84 } = {}) {
+  const has = (text) => { const r = refsOf(text); return key.startsWith("#") ? r.tags.includes(key.slice(1)) : r.mentions.includes(key.slice(1)); };
+  const ts = tasks.filter((t) => has(t.text)).sort((a, b) => (a.day < b.day ? 1 : -1)).slice(0, 12);
+  const ms = projects.flatMap((p) => p.milestones.filter((m) => has(m.text)).map((m) => ({ ...m, project: p.name, pid: p.id })))
+    .concat(projects.filter((p) => has(p.next || "")).map((p) => ({ id: `next:${p.id}`, text: p.next, project: p.name, pid: p.id, next: true }))).slice(0, 12);
+  const projs = projects.filter((p) => has(p.name) || ms.some((m) => m.pid === p.id));
+  const mention = new Set([...entries.map((e) => e.day), ...ts.map((t) => t.day)]);
+  const days = Array.from({ length: n }, (_, i) => { const d = dayKey(now - (n - 1 - i) * DAY); return { d, on: values ? (values.get(d) || 0) > 0 : mention.has(d), m: mention.has(d) }; });
+  return { days, touched: days.filter((x) => x.on).length, entries, tasks: ts, milestones: ms, projects: projs };
+}
+
+// ---------- blueprints of your own, and shared ones ----------
+const BP_KEYS = ["name", "blurb", "habits", "goal", "quest", "theme"];
+/** your current setup as a blueprint: public habits only (custom ones by name), the first goal, this week's quest */
+export function blueprintFrom(D, name, { now = Date.now() } = {}) {
+  const n = clean(name, 40); if (!n) throw new Error("Name your blueprint first.");
+  const custom = new Map((D.custom || []).map((c) => [c.id, c]));
+  const habits = (D.pinned || []).filter((id) => !isSensitive(id) && !custom.get(id)?.sensitive).map((id) => {
+    if (TRACKERS[id]) return TRACKERS[id].kind === "auto" ? null : id;
+    const c = custom.get(id); return c ? { name: clean(c.name, 30), icon: c.icon || "check", hue: c.hue || "indigo" } : null;
+  }).filter(Boolean).slice(0, 8);
+  if (!habits.length) throw new Error("Pin a habit or two first: a blueprint is the habits it sets up.");
+  const g = (D.goals || []).find((x) => !x.archived);
+  const nameOf = (id) => (TRACKERS[id] ? id : custom.get(id)?.name || null);
+  const goal = g && g.metric !== "tasks" ? { name: clean(g.name, 60), metric: g.metric, target: g.target, unit: clean(g.unit, 16), habits: g.habits.filter((id) => !isSensitive(id)).map(nameOf).filter(Boolean) } : null;
+  const q = D.quest?.week === weekStart(now) ? clean(D.quest.text, 80) : "";
+  return { id: `my:${uid("b").slice(2)}`, name: n, blurb: `${habits.length} habit${habits.length === 1 ? "" : "s"}${goal ? `, aiming at ${goal.name}` : ""}.`, icon: "sparkles", colours: ["#4641ff", "#f055dd"], habits, goal, quest: q, theme: D.surface || "clean", mine: true };
+}
+/** a blueprint as a link-safe string, and back: strictly checked, private trackers dropped, nothing else carried */
+export function encodeBlueprint(bp) {
+  const o = {}; for (const k of BP_KEYS) if (bp[k] != null && bp[k] !== "") o[k] = bp[k];
+  const s = JSON.stringify(o);
+  return (typeof btoa === "function" ? btoa(unescape(encodeURIComponent(s))) : Buffer.from(s, "utf8").toString("base64")).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
+export function decodeBlueprint(code = "") {
+  try {
+    const b = String(code).replace(/-/g, "+").replace(/_/g, "/"); if (b.length > 4000) return null;
+    const s = typeof atob === "function" ? decodeURIComponent(escape(atob(b))) : Buffer.from(b, "base64").toString("utf8");
+    const o = JSON.parse(s); if (!o || typeof o !== "object") return null;
+    const name = clean(o.name, 40); if (!name) return null;
+    const habits = (Array.isArray(o.habits) ? o.habits : []).map((h) => {
+      if (typeof h === "string") return TRACKERS[h] && !TRACKERS[h].sensitive && TRACKERS[h].kind !== "auto" ? h : null;
+      if (h && typeof h === "object" && clean(h.name, 30)) return { name: clean(h.name, 30), icon: /^[a-z-]{2,20}$/.test(h.icon || "") ? h.icon : "check", hue: /^[a-z]{2,12}$/.test(h.hue || "") ? h.hue : "indigo" };
+      return null;
+    }).filter(Boolean).slice(0, 8);
+    if (!habits.length) return null;
+    const g = o.goal && typeof o.goal === "object" && ["days", "sum"].includes(o.goal.metric) && clean(o.goal.name, 60) && Number(o.goal.target) > 0
+      ? { name: clean(o.goal.name, 60), metric: o.goal.metric, target: Math.min(10000, Math.round(Number(o.goal.target))), unit: clean(o.goal.unit, 16), habits: (Array.isArray(o.goal.habits) ? o.goal.habits : []).map((x) => clean(x, 30)).filter((x) => x && !isSensitive(x)).slice(0, 6) } : null;
+    const theme = /^[a-z-]{2,20}$/.test(o.theme || "") ? o.theme : "clean";
+    return { id: "shared", name, blurb: clean(o.blurb, 120), icon: "sparkles", colours: ["#3c78d8", "#40d4b1"], habits, goal: g, quest: clean(o.quest, 80), theme, shared: true };
+  } catch { return null; }
+}
+/** apply a blueprint of your own or a shared one: goal habits are given as tracker ids or custom habit names */
+export function applyAnyBlueprint(D, bp, { now = Date.now() } = {}) {
+  const pinned = [...(D.pinned || [])], custom = [...(D.custom || [])], added = [];
+  bp.habits.forEach((h, i) => {
+    if (typeof h === "string") { if (!TRACKERS[h] || isSensitive(h)) return; if (!pinned.includes(h)) { pinned.push(h); added.push(TRACKERS[h].name); } return; }
+    const have = custom.find((c) => c.name.toLowerCase() === h.name.toLowerCase()), id = have?.id || `c:${(now + i).toString(36)}`;
+    if (!have) { custom.push({ id, name: h.name, icon: h.icon, hue: h.hue, mode: "yesno" }); added.push(h.name); }
+    if (!pinned.includes(id)) pinned.push(id);
+  });
+  let goals = D.goals || [], goal = null;
+  if (bp.goal) {
+    const ids = bp.goal.habits.map((h) => (TRACKERS[h] ? h : custom.find((c) => c.name.toLowerCase() === String(h).toLowerCase())?.id)).filter((x) => x && !isSensitive(x));
+    goal = newGoal({ ...bp.goal, habits: ids, horizon: "custom", due: dayKey(now + 90 * DAY), now });
+    if (!goals.some((g) => g.name === goal.name && g.due >= dayKey(now))) goals = [...goals, goal];
+  }
+  return { D: { ...D, pinned, custom, goals, quest: bp.quest ? { text: bp.quest, week: weekStart(now) } : D.quest, surface: bp.theme || D.surface, blueprint: bp.id }, added, goal };
+}
+
+// ---------- heavy days: calendar load, and the gaps habits still fit in ----------
+/** events: [{ start, end }] minutes in the day. → { busy, heavy, gaps: [{ start, end, bucket }] } */
+export function dayLoad(events = [], habits = 0, { from = 8 * 60, to = 22 * 60, min = 30, heavyMins = 240, heavyHabits = 5 } = {}) {
+  const ev = events.filter((e) => e.end > e.start).map((e) => [Math.max(from, e.start), Math.min(to, e.end)]).filter(([a, b]) => b > a).sort((a, b) => a[0] - b[0]);
+  const merged = []; for (const [a, b] of ev) { const l = merged[merged.length - 1]; if (l && a <= l[1]) l[1] = Math.max(l[1], b); else merged.push([a, b]); }
+  const busy = merged.reduce((s, [a, b]) => s + b - a, 0), gaps = []; let cur = from;
+  for (const [a, b] of merged) { if (a - cur >= min) gaps.push([cur, a]); cur = Math.max(cur, b); }
+  if (to - cur >= min) gaps.push([cur, to]);
+  const bucketOf = (m) => (m < 12 * 60 ? "morning" : m < 17 * 60 ? "afternoon" : "evening");
+  return { busy, heavy: busy >= heavyMins && habits >= heavyHabits, gaps: gaps.map(([start, end]) => ({ start, end, bucket: bucketOf(start) })) };
+}
+
+// ---------- flashback: this day last year ----------
+/** → null until there's a year of history, else { day, done: [names], win, note } (no private habits) */
+export function flashback(d, { habits = [], pages = {}, notes = {}, first = null } = {}) {
+  const t = new Date(`${d}T12:00:00`); t.setFullYear(t.getFullYear() - 1);
+  const ago = dayKey(t.getTime()); if (!first || first > ago) return null;
+  const done = habits.filter((h) => (h.values.get(ago) || 0) > 0).map((h) => h.name);
+  const win = pages[ago]?.win || "", note = notes[ago] || pages[ago]?.bullets?.[0] || "";
+  if (!done.length && !win && !note) return null;
+  return { day: ago, done, win, note };
+}
+
+// ---------- quick syntax for the command bar ----------
+/** "+2h study; win: finished draft; ctx: poor sleep" → actions. habits: [{ id, name, unit, options }]; tags: CONTEXT_TAGS */
+export function quickParse(q = "", { habits = [], tags = CONTEXT_TAGS } = {}) {
+  const out = [];
+  for (const raw of String(q).split(/\s*;\s*|\s*\n\s*/)) {
+    const s = raw.trim(); if (!s) continue;
+    let m = s.match(/^(win|first|next|note|task|todo)\s*:\s*(.+)$/i);
+    if (m) { const k = m[1].toLowerCase(); out.push({ kind: k === "next" ? "first" : k === "todo" ? "task" : k, text: clean(m[2], 140) }); continue; }
+    m = s.match(/^(ctx|context|tag)\s*:\s*(.+)$/i);
+    if (m) { for (const part of m[2].split(/\s*,\s*/)) { const p = part.toLowerCase().trim(); const t = tags.find(([k, l]) => k === p.replace(/\s+/g, "") || l.toLowerCase() === p || l.toLowerCase().startsWith(p)); if (t && p.length >= 3) out.push({ kind: "ctx", tag: t[0], label: t[1] }); } continue; }
+    m = s.match(/^\+\s*(\d+(?:\.\d+)?)?\s*(h|hr|hrs|hours?|m|min|mins|minutes?|x)?\s+(.+)$/i) || s.match(/^\+\s*([a-z].*)$/i);
+    if (m) {
+      const [amt, unit, name] = m.length === 4 ? [m[1], m[2], m[3]] : [null, null, m[1]];
+      const h = habits.map((x) => ({ x, s: fuzzy(name, x.name) })).filter((x) => x.s > 0).sort((a, b) => b.s - a.s)[0]?.x;
+      if (!h) continue;
+      let v = amt == null ? 1 : Number(amt); if (/^m/i.test(unit || "")) v = v / 60;
+      out.push({ kind: "log", id: h.id, name: h.name, amount: v });
+    }
+  }
+  return out;
+}
+/** snap an amount onto a habit's scale: the largest option at or under it, else the smallest */
+export function snapValue(options = [[1, "Yes"]], v) {
+  const vals = options.map(([x]) => x).sort((a, b) => a - b); let best = vals[0];
+  for (const x of vals) if (x <= v + 1e-9) best = x;
+  return best;
+}
