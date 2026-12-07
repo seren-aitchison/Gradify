@@ -6,6 +6,7 @@
 //   drawMastery    a subject (or all of them): a ring for the share of lessons done, a bar per topic in turn colours
 //   drawReceipt / drawGrade, fitted to the format
 //   drawSticker    the last 30 days as dots on a see-through PNG, to lay over a photo
+//   drawPostcard   one chapter or bookmarked day: its days as dots, three numbers and the win
 //   drawWrapped    "My year in dots": the year, its number of days, four stats
 //   replayCanvas / recordReplay   the year filling in dot by dot, as a short video
 // One look across all of them: a quiet surface (Obsidian, Paper, or Tinted with the colour), one raised card,
@@ -470,6 +471,38 @@ function yearDots(g, months, theme, { x, y, w, upto = Infinity, label = true, ro
     }
   });
   return 12 * pitch * rowGap;
+}
+/** a postcard of one chapter (a run of days) or one bookmarked day and the fortnight around it: a title, the days
+ *  as dots a week to a row, up to three stats and the top win. `priv` leaves the numbers off */
+export function drawPostcard({ card, theme, format = "story", priv = false }) {
+  const story = format === "story", H = FORMATS[format].h, [c, g] = canvas(H), L = 144, R = W - 144, ramp = storyRamp(theme);
+  surface(g, theme, H);
+  drawIcon(g, card.icon || "flag", L, 150, 38, theme.accent);
+  kicker(g, `Gradify · ${card.kind === "mark" ? "Bookmark" : "Chapter"}`, L + 56, 180, theme);
+  let y = story ? 360 : 300;
+  text(g, card.title, L, y, { size: story ? 96 : 84, weight: 800, colour: theme.ink, track: -3, max: R - L }); y += story ? 70 : 60;
+  text(g, card.range, L, y, { size: 34, weight: 500, colour: theme.mute, max: R - L }); y += story ? 110 : 80;
+  // the days, a week to a row
+  const cols = 7, rows = Math.ceil(card.days.length / cols), pitch = Math.min((R - L) / cols, (story ? 620 : 420) / Math.max(rows, 1)), r = pitch * .34;
+  card.days.forEach((d, i) => {
+    const cx = L + (i % cols + .5) * pitch, cy = y + Math.floor(i / cols) * pitch + pitch / 2;
+    g.beginPath(); g.arc(cx, cy, d.lvl ? r : r * .45, 0, Math.PI * 2); g.fillStyle = d.lvl ? ramp[Math.min(4, d.lvl) - 1] : theme.track; g.fill();
+    if (d.pf) { g.strokeStyle = theme.dark ? "#ffd27a" : "#c4851a"; g.lineWidth = 3; g.beginPath(); g.arc(cx, cy, r + 6, 0, Math.PI * 2); g.stroke(); }
+    if (d.mark) { g.strokeStyle = theme.ink; g.lineWidth = 4; g.beginPath(); g.arc(cx, cy, r + 12, 0, Math.PI * 2); g.stroke(); }
+  });
+  y += rows * pitch + (story ? 80 : 50);
+  if (!priv && card.stats?.length) {
+    hair(g, theme, L, R, y); y += story ? 110 : 90;
+    const cw = (R - L) / card.stats.length;
+    card.stats.forEach(([v, l], i) => { text(g, v, L + i * cw, y, { size: story ? 80 : 68, weight: 800, colour: theme.ink, track: -2, max: cw - 20 }); text(g, l, L + i * cw, y + 48, { size: 28, weight: 500, colour: theme.mute, max: cw - 20 }); });
+    y += story ? 130 : 100;
+  }
+  if (card.win && y < H - 330) {
+    kicker(g, card.kind === "mark" ? "The win" : "Top win", L, y, theme); y += 64;
+    text(g, `“${card.win}”`, L, y, { size: story ? 50 : 44, weight: 700, colour: theme.ink, max: R - L });
+  }
+  mark(g, theme, H);
+  return c;
 }
 /** "My year in dots": the year, the number of days, four stats and the shape it took */
 export function drawWrapped({ story, theme, year, rows = [], shape = "", format = "story", priv = false }) {

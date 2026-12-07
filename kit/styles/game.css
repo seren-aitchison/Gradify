@@ -1585,3 +1585,48 @@ body:has(.dt-dock.on) .dt-sheetbg { padding-bottom: env(safe-area-inset-bottom);
 .dt-marks { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; }
 .dt-mark { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border: 0; border-radius: 12px; cursor: pointer; font: 600 12.5px var(--sans); color: var(--dt-ink); background: color-mix(in srgb, var(--dt-ink) 5%, transparent); }
 .dt-mark .ico, .dt-mark svg { width: 13px; height: 13px; color: var(--dt-mute); } .dt-mark small { color: var(--dt-mute); font-weight: 500; }
+/* ---------- flow: tools row, backdating, energy suggestion, close-out, dock ring, capsules, stale tasks, keys ---------- */
+.dt-tools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding-top: 4px; }
+.dt-tool { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px; border: 0; border-radius: 12px; cursor: pointer; font: 500 13.5px var(--sans); color: var(--dt-mute); text-align: left; background: color-mix(in srgb, var(--dt-ink) 4%, transparent); }
+.dt-tool:hover { color: var(--dt-ink); background: color-mix(in srgb, var(--dt-ink) 7%, transparent); }
+.dt-tool .ico, .dt-tool svg { width: 15px; height: 15px; flex: none; } .dt-tool span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@container dots (min-width: 640px) { .dt-tools { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.dt-zenon .dt-tools, .dt-zenon .dt-keyhint { display: none; }
+.dt-keyhint { display: none; margin: 0; font-size: 12px; color: var(--dt-mute); }
+.dt-keyhint kbd { font: 600 11px var(--sans); padding: 1px 5px; border-radius: 5px; background: color-mix(in srgb, var(--dt-ink) 6%, transparent); box-shadow: inset 0 0 0 1px var(--dt-line); }
+@media (hover: hover) and (pointer: fine) { .dt-keyhint:not(:empty) { display: block; } }
+.dt-backdate, .dt-esug { display: flex; align-items: center; gap: 10px; margin: 0 0 10px; padding: 8px 8px 8px 12px; border-radius: 12px; font-size: 13.5px; }
+.dt-backdate { color: var(--dt-ink); background: color-mix(in srgb, var(--dt-accent) 7%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--dt-accent) 22%, transparent); }
+.dt-backdate > span, .dt-esug > span { flex: 1; min-width: 0; } .dt-backdate > .ico, .dt-backdate > svg, .dt-esug > .ico, .dt-esug > svg { width: 16px; height: 16px; flex: none; }
+.dt-backdate > .ico, .dt-backdate > svg { color: var(--dt-accent); } .dt-backdate .dt-link { min-height: 36px; white-space: nowrap; }
+.dt-esug { color: var(--dt-ink); background: color-mix(in srgb, #3c78d8 7%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #3c78d8 24%, transparent); }
+.dt-esug > .ico, .dt-esug > svg { color: #3c78d8; } .dt-esug .dt-link { min-height: 36px; color: var(--dt-mute); white-space: nowrap; }
+.dt-close { display: grid; gap: 12px; --ring: #1fae8c; }
+.dt-closed { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 15px; } .dt-closed > span { flex: 1; display: grid; gap: 2px; min-width: 0; } .dt-closed b { font-size: 12.5px; color: var(--dt-mute); font-weight: 600; }
+.dt-closed > .ico, .dt-closed > svg { width: 18px; height: 18px; color: #1fae8c; flex: none; }
+/* the + carries today's ring */
+.dt-dplus.ring::before { content: ""; position: absolute; inset: -5px; border-radius: 50%; background: conic-gradient(var(--dt-accent) calc(var(--p) * 1%), color-mix(in srgb, var(--dt-ink) 12%, transparent) 0); -webkit-mask: radial-gradient(circle, transparent 30.5px, #000 31px); mask: radial-gradient(circle, transparent 30.5px, #000 31px); }
+@media (max-width: 380px) { .dt-dplus.ring::before { -webkit-mask: radial-gradient(circle, transparent 27.5px, #000 28px); mask: radial-gradient(circle, transparent 27.5px, #000 28px); } }
+/* proof capsules: a dot that opens what moved it */
+.dt-pstrip button { aspect-ratio: 1; padding: 0; border: 0; border-radius: 50%; cursor: pointer; background: var(--c); }
+.dt-pstrip button:hover, .dt-pstrip button:focus-visible { box-shadow: 0 0 0 2px var(--dt-card, #fff), 0 0 0 3.5px var(--c); }
+.dt-pacts { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.dt-capsule { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.dt-capsule li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: 12px; font-size: 14.5px; background: color-mix(in srgb, var(--dt-ink) 4%, transparent); }
+.dt-capsule li .ico, .dt-capsule li svg { width: 16px; height: 16px; margin-top: 2px; color: var(--dt-mute); flex: none; }
+.dt-gproof { display: flex; align-items: center; gap: 3px; margin-top: 8px; }
+.dt-gproof i, .dt-gproof button { width: 9px; height: 9px; padding: 0; border: 0; border-radius: 50%; flex: none; background: var(--dt-track); }
+.dt-gproof button { cursor: pointer; background: color-mix(in srgb, var(--gc, var(--dt-accent)) 45%, transparent); position: relative; }
+.dt-gproof button::after { content: ""; position: absolute; inset: -9px -2px; }
+.dt-gproof button.v { background: #1fae8c; box-shadow: 0 0 0 1.5px color-mix(in srgb, #1fae8c 30%, transparent); }
+.dt-gproof small { margin-left: 6px; font-size: 12px; color: #178a6f; font-weight: 600; }
+.dt-board[data-dark="1"] .dt-gproof small { color: #4fd1b0; }
+/* still open from earlier */
+.dt-stale { display: grid; gap: 6px; margin: 4px 0 10px; padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb, var(--dt-ink) 3.5%, transparent); }
+.dt-stale ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.dt-stale li { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 4px 0; }
+.dt-stale li > span:first-child { flex: 1 1 160px; display: grid; gap: 1px; min-width: 0; font-size: 14.5px; } .dt-stale small { color: var(--dt-mute); font-size: 12.5px; }
+.dt-tacts { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 12px; } .dt-tacts .dt-link { min-height: 36px; color: var(--dt-mute); font-weight: 500; } .dt-tacts .dt-link:hover { color: var(--dt-ink); }
+.dt-stale form { flex: 1 1 100%; }
+.dt-esug, .dt-backdate { flex-wrap: wrap; } .dt-esug > span, .dt-backdate > span { flex: 1 1 210px; }
+.dt-gproof small { white-space: nowrap; }

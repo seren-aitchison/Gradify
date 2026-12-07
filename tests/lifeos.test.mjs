@@ -239,3 +239,18 @@ test("energy, handoffs and bookmarks", () => {
   assert.equal(L.cleanHandoff(" "), null);
   assert.deepEqual(L.cleanMark("exam"), { kind: "exam", label: "Exam" }); assert.equal(L.cleanMark("other"), null); assert.equal(L.cleanMark("nope"), null);
 });
+
+test("flow: energy suggestions, stale tasks, closing time, capsules, postcards", () => {
+  assert.equal(L.suggestEnergy({ tags: ["poorsleep"] }).mode, "low"); assert.match(L.suggestEnergy({ busy: 330 }).why, /5h 30m/);
+  assert.equal(L.suggestEnergy({ tags: ["travel"], busy: 120 }), null);
+  const today = k(0), tasks = [{ id: "a", text: "Old", day: k(4), done: false }, { id: "b", text: "New", day: k(1), done: false }, { id: "c", text: "Done", day: k(3), done: true }, { id: "d", text: "Ancient", day: k(30), done: false }];
+  const st = L.staleTasks(tasks, today); assert.deepEqual(st.map((t) => [t.id, t.age]), [["a", 4], ["b", 1]]);
+  const br = L.bringTask(tasks, "a", today, "Open the doc"); const a = br.find((t) => t.id === "a"); assert.equal(a.day, today); assert.equal(a.from, k(4)); assert.equal(a.text, "Open the doc");
+  assert.equal(L.staleTasks(br, today).length, 1); assert.equal(L.staleTasks(L.bringTask(br, "a", k(-1)), k(-1)).length, 1);
+  const pr = [{ id: "p1", name: "Diss", milestones: [], days: {} }], mv = L.taskToMilestone(pr, tasks, "a", "p1");
+  assert.equal(mv.projects[0].milestones[0].text, "Old"); assert.equal(mv.tasks.some((t) => t.id === "a"), false); assert.equal(L.taskToMilestone(pr, tasks, "zz", "p1"), null);
+  assert.equal(L.closingTime({ perfect: true }), true); assert.equal(L.closingTime({ energy: "low", done: 1 }), true); assert.equal(L.closingTime({ energy: "steady", done: 2 }), false);
+  const cap = L.capsuleOf({ project: { id: "p1", days: { [k(1)]: "Wrote the abstract" }, milestones: [{ text: "Lit review", doneDay: k(1) }] }, day: k(1), tasks: [{ text: "Email tutor", done: true, doneDay: k(1), project: "p1" }, { text: "Other", done: true, doneDay: k(1), project: "p2" }], sessions: [{ t: T(k(1), 10), m: 25 }], proofs: ["Study hours: 25 min focus"] });
+  assert.deepEqual(cap.items.map((x) => x[0]), ["pencil", "flag", "checklist", "clock", "check"]); assert.equal(L.capsuleOf({ day: k(2) }).empty, true);
+  const pc = L.postcardDays(k(3), k(0), (d) => (d === k(1) ? 3 : 0), { mark: k(2) }); assert.equal(pc.length, 4); assert.equal(pc[2].lvl, 3); assert.equal(pc[1].mark, true);
+});

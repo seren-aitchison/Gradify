@@ -550,3 +550,49 @@ export function cleanMark(kind, label = "") {
   const k = MARKS.find(([x]) => x === kind); if (!k) return null;
   const l = clean(label, 30) || (kind === "other" ? "" : k[1]); return l ? { kind, label: l } : null;
 }
+
+// ---------- flow: energy suggestions, stale tasks and their off-ramps, closing the day, proof capsules ----------
+/** a nudge toward a low-battery day: poor sleep or illness tagged today, or five hours or more booked; null otherwise */
+export function suggestEnergy({ tags = [], busy = 0 } = {}) {
+  const t = new Set(tags);
+  if (t.has("sick")) return { mode: "low", why: "you tagged today as ill" };
+  if (t.has("poorsleep")) return { mode: "low", why: "you slept badly" };
+  if (busy >= 300) return { mode: "low", why: `${Math.floor(busy / 60)}h${busy % 60 ? ` ${busy % 60}m` : ""} is booked` };
+  return null;
+}
+/** unfinished tasks from before today (the last fortnight), oldest first, with how many days they've waited */
+export function staleTasks(tasks = [], today, { within = 14 } = {}) {
+  const cut = dayKey(new Date(`${today}T12:00`).getTime() - within * DAY), at = (d) => new Date(`${d}T12:00`).getTime();
+  return tasks.filter((t) => !t.done && t.day < today && t.day >= cut)
+    .map((t) => ({ ...t, age: Math.round((at(today) - at(t.from || t.day)) / DAY) }))
+    .sort((a, b) => b.age - a.age);
+}
+/** bring an old task onto today, optionally as a smaller first step; remembers the day it was first meant for */
+export function bringTask(tasks = [], id, today, text = "") {
+  const s = clean(text, 80);
+  return tasks.map((t) => (t.id === id ? { ...t, day: today, from: t.from || t.day, ...(s ? { text: s } : {}) } : t));
+}
+/** a task that's really a stage of a project becomes one of its milestones */
+export function taskToMilestone(projects = [], tasks = [], id, pid) {
+  const t = tasks.find((x) => x.id === id), p = projects.find((x) => x.id === pid);
+  if (!t || !p) return null;
+  return { projects: projects.map((x) => (x.id === pid ? addMilestone(x, t.text) : x)), tasks: tasks.filter((x) => x.id !== id) };
+}
+/** a day is ready to close once everything's in, or on a low-battery day once one dot (any minimum) is down */
+export const closingTime = ({ perfect = false, done = 0, energy = "" } = {}) => perfect || (energy === "low" && done > 0);
+/** what moved a project on a day: the note, tasks linked to it, focus blocks on its habits, proofs on its goal's habits */
+export function capsuleOf({ project = null, day, tasks = [], sessions = [], proofs = [] } = {}) {
+  const note = project && typeof project.days?.[day] === "string" ? project.days[day] : "";
+  const ms = (project?.milestones || []).filter((m) => m.doneDay === day).map((m) => m.text);
+  const ts = tasks.filter((t) => t.done && t.doneDay === day && (!project || t.project === project.id)).map((t) => t.text);
+  const mins = sessions.filter((s) => dayKey(s.t) === day).reduce((a, s) => a + (s.m || 0), 0);
+  const items = [...(note ? [["pencil", note]] : []), ...ms.map((m) => ["flag", `Milestone: ${m}`]), ...ts.map((t) => ["checklist", t]), ...(mins ? [["clock", `${Math.round(mins)} min of focus`]] : []), ...proofs.map((p) => ["check", p])];
+  return { day, items, empty: !items.length };
+}
+/** the days of a chapter (or a fortnight around a bookmark), for a postcard: a level and flags per day */
+export function postcardDays(from, to, levelOn, { perfect = () => false, mark = null } = {}) {
+  const out = []; let t = new Date(`${from}T12:00`).getTime();
+  const end = new Date(`${to}T12:00`).getTime();
+  while (t <= end && out.length < 120) { const d = dayKey(t); out.push({ d, lvl: levelOn(d) || 0, pf: !!perfect(d), mark: d === mark }); t += DAY; }
+  return out;
+}
