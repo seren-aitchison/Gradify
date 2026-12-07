@@ -29,7 +29,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..")
 const DIR = path.join(root, "data/curriculum/workbook/boards"), STATE = path.join(DIR, "state.json");
 const args = process.argv.slice(2), cmd = args[0], opt = (k, d = null) => { const i = args.indexOf(`--${k}`); return i >= 0 ? args[i + 1] : d; }, flag = (k) => args.includes(`--${k}`);
 const today = () => new Date().toISOString().slice(0, 10);
-const load = () => JSON.parse(fs.readFileSync(STATE, "utf8"));
+const load = () => { if (!fs.existsSync(STATE)) { console.log("no state yet: run `match <Biology tab CSV>` first (docs/handover/OTHER-BOARDS.md)"); process.exit(1); } return JSON.parse(fs.readFileSync(STATE, "utf8")); };
 const save = (s) => { fs.mkdirSync(DIR, { recursive: true }); fs.writeFileSync(STATE, JSON.stringify(s)); };
 
 // ---------- the workbook tab (RFC 4180 CSV) ----------
