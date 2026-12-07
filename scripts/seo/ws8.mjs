@@ -12,7 +12,7 @@ const UPDATED = "2026-12-07";
 const DATA = JSON.parse(readFileSync(new URL("../../data/reference/elements.json", import.meta.url), "utf8"));
 export const ELEMENTS = DATA.elements;
 const article = (headline, description) => ({ "@type": "Article", headline, description, author: ORG, publisher: ORG, dateModified: UPDATED, inLanguage: "en-GB" });
-const selfTest = (cards) => `<h2 id="test">Test yourself</h2><p>Say the answer out loud, then open the card to check.</p>
+export const selfTest = (cards) => `<h2 id="test">Test yourself</h2><p>Say the answer out loud, then open the card to check.</p>
     <div class="selftest">${cards.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}</div>
     <p>Want these spaced out over the next few weeks? <a href="/pdf-to-flashcards/">Turn this page into flashcards</a>, free.</p>`;
 
