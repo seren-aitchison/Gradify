@@ -9544,6 +9544,758 @@ T.fingerprintsAL = (() => {
     },
   };
 })();
+// ================================================================== AQA A level 3.7 inheritance
+const pairG = (x, y, h, cA, cB, bandY = 0.12) => R(x - 12, y - h / 2, 8, h, { fill: BLUE, op: 0.6, stroke: C.ink, w: 1 }, 4) + R(x + 4, y - h / 2, 8, h, { fill: BLUE, op: 0.6, stroke: C.ink, w: 1 }, 4) + R(x - 12, y + h * bandY, 8, 12, { fill: cA, stroke: C.ink, w: 1 }) + R(x + 4, y + h * bandY, 8, 12, { fill: cB, stroke: C.ink, w: 1 });
+const peaG = (x, y, r, col, wrinkled) => {
+  if (!wrinkled) return E(x, y, r, r, { fill: col, op: 0.9, stroke: C.ink, w: 1.2 });
+  let d = ""; for (let i = 0; i <= 16; i++) { const a = (i * Math.PI) / 8, rr = r * (i % 2 ? 0.8 : 1); d += (i ? "L" : "M") + f1(x + rr * Math.cos(a)) + " " + f1(y + rr * Math.sin(a)) + " "; }
+  return P(d + "Z", { fill: col, op: 0.9, stroke: C.ink, w: 1.2 });
+};
+const PEAY = "#facc15", PEAG = "#65a30d";
+
+// ------------------------------------------------------------------ genotype + environment → phenotype
+T.genoPhenoAL = (() => {
+  const G = { homo: ["R", "R"], hetero: ["R", "r"] };
+  return {
+    w: 600, h: 250,
+    parts: {
+      homozygous: "Both chromosomes of the pair carry the same allele at the locus.",
+      heterozygous: "The two chromosomes carry different alleles at the locus.",
+      locus: "The fixed position of a gene on a chromosome.",
+      environment: "Light, temperature, nutrients and other conditions that affect how genes are expressed.",
+      phenotype: "The observable characteristics that result from the genotype interacting with the environment.",
+    },
+    facts: { heteroDiffers: () => G.hetero[0] !== G.hetero[1] && G.homo[0] === G.homo[1] },
+    draw() {
+      let s = panelsN(3, 214); const m = [], t = []; const X = colX(3);
+      s += part("homozygous", this.parts.homozygous, pairG(X[0] - 42, 120, 110, RED, RED));
+      s += part("heterozygous", this.parts.heterozygous, pairG(X[0] + 42, 120, 110, RED, YELLOW));
+      s += part("locus", this.parts.locus, P(`M${X[0] - 20} 199 L${X[0] - 30} 142`, { stroke: C.ink, w: 1.2 }) + P(`M${X[0] + 20} 199 L${X[0] + 30} 142`, { stroke: C.ink, w: 1.2 }));
+      t.push([X[0] - 42, 190, "RR", { size: 12, weight: 700 }], [X[0] + 42, 190, "Rr", { size: 12, weight: 700 }]);
+      s += sun(X[1] - 30, 70, 18) + P(`M${X[1] - 80} 170 L${X[1] + 80} 170 L${X[1] + 80} 200 L${X[1] - 80} 200 Z`, { fill: SOIL, op: 0.5, stroke: C.ink, w: 1 });
+      let rain = ""; for (const [dx, dy] of [[20, 80], [40, 100], [60, 80], [30, 120], [55, 125]]) rain += P(`M${X[1] + dx} ${dy} l-3 9`, { stroke: BLUE, w: 2 });
+      s += part("environment", this.parts.environment, rain + cloudG(X[1] + 40, 60, 0.9));
+      t.push([X[1], 150, "light, water, nutrients", { size: 9.5, fill: C.soft }]);
+      s += part("phenotype", this.parts.phenotype, flowerG(X[2] - 30, 190, 120, RED, 10) + flowerG(X[2] + 34, 190, 70, RED, 7));
+      t.push([X[2], 214, "flower colour and height", { size: 9.5, fill: C.soft }], [300, 242, "genotype + environment → phenotype", { size: 10.5, weight: 700 }]);
+      m.push(["homozygous", X[0] - 42, 40, "T"], ["heterozygous", X[0] + 42, 52, "T"], ["locus", X[0], 210, "T"], ["environment", X[1], 34, "T"], ["phenotype", X[2], 34, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ codominance: roan cattle
+T.codominanceAL = (() => {
+  const G = { calf: ["R", "W"] };
+  const roan = (x, y, s) => { let o = cowG(x, y, s, "#c08b73", false); const r = rng(7); for (let i = 0; i < 40; i++) o += E(x - 22 * s + r() * 46 * s, y - 10 * s + r() * 20 * s, 1.4, 1.4, { fill: i % 2 ? WHITEF : "#9a3412", stroke: "none", w: 0 }); return o; };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "red parent": "Homozygous CᴿCᴿ: only the allele for red hair is present.",
+      "white parent": "Homozygous CᵂCᵂ: only the allele for white hair is present.",
+      "roan calf": "Heterozygous CᴿCᵂ: both alleles are expressed, so red and white hairs are mixed.",
+    },
+    facts: { both: () => G.calf.length === 2 && G.calf[0] !== G.calf[1] },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("red parent", this.parts["red parent"], cowG(130, 80, 1.6, "#9a3412", false));
+      s += part("white parent", this.parts["white parent"], cowG(470, 80, 1.6, WHITEF, false));
+      t.push([300, 84, "×", { size: 26, weight: 700 }], [130, 136, "CᴿCᴿ", { size: 13, weight: 700 }], [470, 136, "CᵂCᵂ", { size: 13, weight: 700 }]);
+      s += AR(170, 140, 270, 160, C.soft, 1.6) + AR(430, 140, 330, 160, C.soft, 1.6);
+      s += part("roan calf", this.parts["roan calf"], roan(310, 180, 1.2));
+      t.push([310, 240, "CᴿCᵂ: both alleles expressed", { size: 11, weight: 700 }]);
+      m.push(["red parent", 130, 30, "T"], ["white parent", 470, 30, "T"], ["roan calf", 160, 196, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the four pea phenotypes in a dihybrid F2
+T.dihybridPeasAL = (() => {
+  const G = { n: [315, 108, 101, 32] };
+  return {
+    w: 600, h: 240,
+    parts: {
+      "round yellow": "Has at least one dominant allele of each gene (R_Y_): 9 in 16 expected.",
+      "round green": "Dominant round, homozygous recessive green (R_yy): 3 in 16.",
+      "wrinkled yellow": "Homozygous recessive wrinkled, dominant yellow (rrY_): 3 in 16.",
+      "wrinkled green": "Homozygous recessive for both genes (rryy): 1 in 16.",
+    },
+    facts: { ratio: () => { const k = G.n[3]; return G.n.every((v, i) => Math.abs(v / k - [9, 3, 3, 1][i]) < 1.5); } },
+    draw() {
+      let s = ""; const m = [], t = []; const X = [90, 230, 370, 510], kinds = [[PEAY, 0], [PEAG, 0], [PEAY, 1], [PEAG, 1]], names = Object.keys(this.parts);
+      s += P("M40 200 L560 200", { stroke: C.ink, w: 1.2 });
+      X.forEach((x, i) => {
+        const h = G.n[i] * 0.3;
+        s += R(x - 26, 200 - h, 52, h, { fill: kinds[i][0], op: 0.35, stroke: C.ink, w: 1 }, 3);
+        let peas = ""; for (let k = 0; k < [5, 3, 3, 1][i]; k++) peas += peaG(x - 24 + (k % 3) * 24 + (k > 2 ? 12 : 0), 54 - (k > 2 ? 22 : 0) + 18, 10, kinds[i][0], kinds[i][1]);
+        s += part(names[i], this.parts[names[i]], peas);
+        t.push([x, 194 - h, String(G.n[i]), { size: 11, weight: 700 }], [x, 216, ["9", "3", "3", "1"][i], { size: 12, weight: 700, fill: FLESH }]);
+      });
+      t.push([300, 234, "Mendel's F2 from RrYy × RrYy: close to 9 : 3 : 3 : 1", { size: 10, fill: C.soft }]);
+      X.forEach((x, i) => m.push([names[i], x, 24, "T"]));
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ independent assortment gives four gamete types
+T.gametesDihybridAL = (() => {
+  const G = { types: ["RY", "Ry", "rY", "ry"] };
+  const ch = (x, y, h, col, band) => R(x - 4, y - h / 2, 8, h, { fill: BLUE, op: 0.55, stroke: C.ink, w: 1 }, 4) + R(x - 4, y - 4, 8, 8, { fill: band, stroke: C.ink, w: 0.8 });
+  return {
+    w: 600, h: 240,
+    parts: {
+      "parent cell": "Diploid and heterozygous for both genes (RrYy), with the genes on different chromosomes.",
+      "independent assortment": "Each pair of homologous chromosomes lines up independently at the equator in meiosis I.",
+      gametes: "Four combinations of alleles in equal numbers: RY, Ry, rY and ry.",
+    },
+    facts: { four: () => new Set(G.types).size === 4 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      let pc = E(110, 130, 70, 70, { fill: FLESH, op: 0.08, stroke: FLESH, w: 1.8 });
+      pc += ch(84, 120, 70, BLUE, RED) + ch(100, 120, 70, BLUE, YELLOW) + ch(124, 140, 40, BLUE, GREEN) + ch(140, 140, 40, BLUE, PEAY);
+      s += part("parent cell", this.parts["parent cell"], pc);
+      t.push([92, 172, "R  r", { size: 10, weight: 700 }], [132, 174, "Y  y", { size: 10, weight: 700 }]);
+      s += part("independent assortment", this.parts["independent assortment"], AR(186, 130, 250, 130, C.ink, 2));
+      const cols = { R: RED, r: YELLOW, Y: GREEN, y: PEAY };
+      G.types.forEach((g, i) => {
+        const x = 300 + (i % 2) * 150, y = 78 + Math.floor(i / 2) * 104;
+        s += part("gametes", this.parts.gametes, E(x, y, 34, 34, { fill: FLESH, op: 0.08, stroke: FLESH, w: 1.5 }) + ch(x - 10, y, 40, BLUE, cols[g[0]]) + ch(x + 10, y + 4, 24, BLUE, cols[g[1]]));
+        t.push([x + 56, y + 4, g, { size: 14, weight: 700 }]);
+      });
+      t.push([110, 222, "RrYy", { size: 13, weight: 700 }], [218, 116, "meiosis", { size: 9.5, fill: C.soft }]);
+      m.push(["parent cell", 110, 40, "T"], ["independent assortment", 250, 232, "T"], ["gametes", 375, 24, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ X and Y chromosomes
+T.xyAL = (() => {
+  const G = { yHasGene: false };
+  return {
+    w: 600, h: 240,
+    parts: {
+      "X chromosome": "Large; carries many genes, including some for blood clotting and colour vision.",
+      "Y chromosome": "Much smaller; carries few genes, so most X-linked genes have no partner allele on it.",
+      "sex-linked gene": "A gene on the part of the X chromosome that has no matching region on the Y.",
+    },
+    facts: { noPartner: () => !G.yHasGene },
+    draw() {
+      let s = panelsN(2, 220); const m = [], t = []; const [x1, x2] = colX(2);
+      const X = (x, y, s2) => chromX(x, y, 70 * s2, BLUE);
+      s += part("X chromosome", this.parts["X chromosome"], R(x1 - 70, 50, 20, 150, { fill: PINKC, op: 0.7, stroke: C.ink, w: 1.2 }, 10) + R(x1 - 70, 80, 20, 12, { fill: RED, stroke: C.ink, w: 1 }));
+      s += part("Y chromosome", this.parts["Y chromosome"], R(x1 + 40, 130, 20, 70, { fill: BLUE, op: 0.5, stroke: C.ink, w: 1.2 }, 10));
+      s += part("sex-linked gene", this.parts["sex-linked gene"], R(x1 - 70, 80, 20, 12, { fill: RED, stroke: C.ink, w: 1.4 }));
+      s += P(`M${x1 - 46} 86 L${x1 + 36} 86`, { stroke: C.soft, w: 1, dash: "4 3" });
+      t.push([x1 + 50, 80, "no matching", { size: 9, fill: C.soft }], [x1 + 50, 92, "allele here", { size: 9, fill: C.soft }]);
+      s += personG(x2 - 70, 140, { female: true, s: 2, fill: PINKC }) + personG(x2 + 70, 140, { s: 2, fill: BLUE, op: 0.4 });
+      t.push([x2 - 70, 180, "female XX", { size: 11, weight: 700 }], [x2 - 70, 196, "two copies", { size: 9.5, fill: C.soft }], [x2 + 70, 180, "male XY", { size: 11, weight: 700 }], [x2 + 70, 196, "one copy", { size: 9.5, fill: C.soft }]);
+      m.push(["X chromosome", x1 - 60, 36, "T"], ["Y chromosome", x1 + 50, 116, "T"], ["sex-linked gene", x1 - 72, 86, "L"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a haemophilia family
+T.haemophiliaFamilyAL = (() => {
+  const G = { kids: ["XᴴXᴴ", "XᴴXʰ", "XᴴY", "XʰY"] };
+  return {
+    w: 600, h: 276,
+    parts: {
+      "carrier mother": "Heterozygous XᴴXʰ: her dominant allele makes enough clotting factor, but she can pass on Xʰ.",
+      "affected son": "XʰY: he inherited Xʰ from his mother and Y from his father, so he has no dominant allele.",
+    },
+    facts: { sonFromMother: () => G.kids[3].startsWith("Xʰ") },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("carrier mother", this.parts["carrier mother"], personG(220, 90, { female: true, s: 1.8, fill: PINKC }) + E(220, 50, 6, 6, { fill: RED, stroke: "none", w: 0 }));
+      s += personG(380, 90, { s: 1.8, fill: C.panel });
+      t.push([220, 126, "XᴴXʰ", { size: 12, weight: 700 }], [380, 126, "XᴴY", { size: 12, weight: 700 }], [300, 70, "×", { size: 22, weight: 700 }]);
+      s += P("M300 78 L300 140 M120 140 L480 140", { stroke: C.ink, w: 1.4 });
+      const X = [120, 240, 360, 480], fem = [true, true, false, false], fill = [C.panel, PINKC, C.panel, RED];
+      X.forEach((x, i) => {
+        s += P(`M${x} 140 L${x} 158`, { stroke: C.ink, w: 1.4 });
+        const p = personG(x, 214, { female: fem[i], s: 1.6, fill: fill[i], op: i === 3 ? 0.6 : 1 }) + (i === 1 ? E(x, 178, 5, 5, { fill: RED, stroke: "none", w: 0 }) : "");
+        s += i === 3 ? part("affected son", this.parts["affected son"], p) : p;
+        t.push([x, 248, G.kids[i], { size: 11.5, weight: 700 }], [x, 264, ["unaffected", "carrier", "unaffected", "haemophilia"][i], { size: 9.5, fill: i === 3 ? RED : C.soft }]);
+      });
+      m.push(["carrier mother", 140, 60, "T"], ["affected son", 548, 190, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ autosomal linkage
+T.linkedGenesAL = (() => {
+  const G = { parental: 0.42, recombinant: 0.08 };
+  const two = (x, y, h, cA, cB, col = BLUE) => R(x - 5, y - h / 2, 10, h, { fill: col, op: 0.55, stroke: C.ink, w: 1 }, 5) + R(x - 5, y - 26, 10, 8, { fill: cA, stroke: C.ink, w: 0.8 }) + R(x - 5, y - 8, 10, 8, { fill: cB, stroke: C.ink, w: 0.8 });
+  return {
+    w: 600, h: 250,
+    parts: {
+      "linked genes": "Two genes close together on the same autosome, so they tend to be inherited together.",
+      "crossing over": "Exchange between chromatids of a homologous pair in meiosis I; it can separate linked alleles.",
+      "parental gametes": "Keep the original combinations of alleles (AB and ab), so they are the most common.",
+      "recombinant gametes": "New combinations (Ab and aB) made only when crossing over happens between the loci; rarer.",
+    },
+    facts: { rarer: () => G.recombinant < G.parental },
+    draw() {
+      let s = panelsN(3, 230); const m = [], t = []; const X = colX(3);
+      s += part("linked genes", this.parts["linked genes"], two(X[0] - 16, 120, 110, RED, ORANGE) + two(X[0] + 16, 120, 110, PEAY, "#fde68a", FLESH));
+      t.push([X[0] - 34, 98, "A", { size: 10, weight: 700 }], [X[0] - 34, 116, "B", { size: 10, weight: 700 }], [X[0] + 34, 98, "a", { size: 10, weight: 700 }], [X[0] + 34, 116, "b", { size: 10, weight: 700 }]);
+      const cx = X[1], arm = (x1, y1, x2, y2, col) => P(`M${x1} ${y1} Q${cx} 120 ${x2} ${y2}`, { stroke: col, w: 8, so: 0.6 });
+      s += part("crossing over", this.parts["crossing over"], arm(cx - 50, 60, cx + 50, 180, BLUE) + arm(cx + 50, 60, cx - 50, 180, FLESH) + E(cx, 120, 7, 7, { fill: WHITE, stroke: C.ink, w: 1.2 }));
+      t.push([cx, 210, "chiasma between the loci", { size: 9.5, fill: C.soft }]);
+      const gam = (x, y, r, a, b, c1, c2) => E(x, y, r, r, { fill: FLESH, op: 0.08, stroke: FLESH, w: 1.3 }) + two(x, y + 10, 50, c1, c2, c1 === RED ? BLUE : FLESH);
+      s += part("parental gametes", this.parts["parental gametes"], gam(X[2] - 46, 76, 28, "A", "B", RED, ORANGE) + gam(X[2] + 46, 76, 28, "a", "b", PEAY, "#fde68a"));
+      s += part("recombinant gametes", this.parts["recombinant gametes"], gam(X[2] - 34, 184, 22, "A", "b", RED, "#fde68a") + gam(X[2] + 34, 184, 22, "a", "B", PEAY, ORANGE));
+      t.push([X[2] - 46, 120, "AB  many", { size: 9.5, weight: 700 }], [X[2] + 46, 120, "ab  many", { size: 9.5, weight: 700 }], [X[2], 228, "Ab and aB: few", { size: 9.5, weight: 700, fill: RED }]);
+      m.push(["linked genes", X[0], 36, "T"], ["crossing over", X[1], 36, "T"], ["parental gametes", X[2], 32, "T"], ["recombinant gametes", X[2], 146, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ epistasis in mouse coat colour
+T.epistasisAL = (() => {
+  const G = { aaAlbino: true };
+  return {
+    w: 600, h: 250,
+    parts: {
+      precursor: "A colourless substance that enzyme 1, coded for by gene A, converts to the next substance.",
+      pigment: "Made from the intermediate by enzyme 2, coded for by gene B: black (B_) or brown (bb).",
+      albino: "Genotype aa: no enzyme 1, so no pigment is made whatever the alleles of gene B. Gene A masks gene B.",
+    },
+    facts: { masks: () => G.aaAlbino },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("precursor", this.parts.precursor, R(30, 50, 110, 44, { fill: WHITE, stroke: C.ink, w: 1.4 }, 8));
+      s += R(245, 50, 110, 44, { fill: "#d6d3d1", stroke: C.ink, w: 1.4 }, 8);
+      s += part("pigment", this.parts.pigment, R(460, 50, 110, 44, { fill: "#57534e", op: 0.45, stroke: C.ink, w: 1.4 }, 8));
+      t.push([85, 77, "colourless", { size: 10.5 }], [300, 77, "intermediate", { size: 10.5 }], [515, 77, "black pigment", { size: 10.5, weight: 700 }]);
+      s += AR(144, 72, 240, 72, C.ink, 2) + AR(359, 72, 455, 72, C.ink, 2);
+      s += E(192, 52, 22, 13, { fill: GREEN, op: 0.4, stroke: C.ink, w: 1 }) + E(407, 52, 22, 13, { fill: PURPLE, op: 0.4, stroke: C.ink, w: 1 });
+      t.push([192, 30, "enzyme 1 (gene A)", { size: 9.5, weight: 700 }], [407, 30, "enzyme 2 (gene B)", { size: 9.5, weight: 700 }]);
+      s += mouseG(110, 190, "#78350f", 1.6) + mouseG(300, 190, "#a16207", 1.6);
+      s += part("albino", this.parts.albino, mouseG(490, 190, WHITEF, 1.6));
+      t.push([110, 236, "A_B_: black", { size: 11, weight: 700 }], [300, 236, "A_bb: brown", { size: 11, weight: 700 }], [490, 236, "aa _ _: white", { size: 11, weight: 700 }]);
+      m.push(["precursor", 85, 112, "T"], ["pigment", 515, 112, "T"], ["albino", 490, 150, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ chi-squared: observed against expected
+T.chiSquaredAL = (() => {
+  const G = { O: [315, 108, 101, 32], E: [313, 104, 104, 35] };
+  return {
+    w: 600, h: 250,
+    parts: {
+      observed: "The numbers actually counted in each phenotype class.",
+      expected: "The numbers predicted from the ratio: here total 556 × 9/16, 3/16, 3/16 and 1/16.",
+    },
+    facts: { close: () => G.O.reduce((a, o, i) => a + (o - G.E[i]) ** 2 / G.E[i], 0) < 7.82 },
+    draw() {
+      let s = ""; const m = [], t = []; const X = [110, 230, 350, 470], kinds = [[PEAY, 0], [PEAG, 0], [PEAY, 1], [PEAG, 1]];
+      s += P("M50 200 L540 200", { stroke: C.ink, w: 1.2 });
+      let ob = "", ex = "";
+      X.forEach((x, i) => {
+        ob += R(x - 30, 200 - G.O[i] * 0.42, 26, G.O[i] * 0.42, { fill: BLUE, op: 0.55, stroke: C.ink, w: 1 });
+        ex += R(x + 4, 200 - G.E[i] * 0.42, 26, G.E[i] * 0.42, { fill: WHITE, stroke: C.ink, w: 1.2, dash: "4 3" });
+        s += peaG(x, 218, 9, kinds[i][0], kinds[i][1]);
+        t.push([x - 17, 194 - G.O[i] * 0.42, String(G.O[i]), { size: 9.5, weight: 700 }], [x + 17, 194 - G.E[i] * 0.42, String(G.E[i]), { size: 9.5, fill: C.soft }]);
+      });
+      s += part("observed", this.parts.observed, ob) + part("expected", this.parts.expected, ex);
+      s += R(400, 50, 16, 12, { fill: BLUE, op: 0.55, stroke: C.ink, w: 1 }) + R(400, 78, 16, 12, { fill: WHITE, stroke: C.ink, w: 1.2, dash: "4 3" });
+      t.push([300, 244, "χ² = Σ (O − E)² ÷ E ≈ 0.5", { size: 11, weight: 700 }], [470, 130, "small differences:", { size: 9.5, fill: C.soft }], [470, 144, "a good fit", { size: 9.5, fill: C.soft }]);
+      m.push(["observed", 470, 60, "T"], ["expected", 470, 88, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ chi-squared: comparing with the critical value
+T.chiDecisionAL = (() => {
+  const G = { calc: 0.5, crit: 7.82 };
+  const xOf = (v) => 60 + v * 40;
+  return {
+    w: 600, h: 210,
+    parts: {
+      "critical value": "From the table at 3 degrees of freedom and probability 0.05: 7.82.",
+      "calculated value": "The χ² value worked out from the data.",
+    },
+    facts: { accept: () => G.calc < G.crit },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(xOf(0), 90, xOf(G.crit) - xOf(0), 40, { fill: GREEN, op: 0.15, stroke: "none", w: 0 }) + R(xOf(G.crit), 90, xOf(12) - xOf(G.crit), 40, { fill: RED, op: 0.15, stroke: "none", w: 0 });
+      s += P(`M${xOf(0)} 130 L${xOf(12)} 130`, { stroke: C.ink, w: 1.4 });
+      for (let v = 0; v <= 12; v += 2) { s += P(`M${xOf(v)} 130 L${xOf(v)} 136`, { stroke: C.ink, w: 1 }); t.push([xOf(v), 150, String(v), { size: 10 }]); }
+      s += part("critical value", this.parts["critical value"], P(`M${xOf(G.crit)} 80 L${xOf(G.crit)} 140`, { stroke: RED, w: 2.4, dash: "5 3" }));
+      s += part("calculated value", this.parts["calculated value"], AR(xOf(G.calc), 50, xOf(G.calc), 92, BLUE, 2.4));
+      t.push([xOf(3.5), 114, "accept the null hypothesis", { size: 10.5, weight: 700, fill: GREEN }], [xOf(10), 114, "reject it", { size: 10.5, weight: 700, fill: RED }],
+        [300, 172, "χ² value", { size: 10, fill: C.soft }], [300, 196, "smaller than the critical value: any difference is due to chance", { size: 10, fill: C.soft }]);
+      m.push(["critical value", xOf(G.crit), 66, "T"], ["calculated value", xOf(G.calc) + 4, 38, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ================================================================== AQA A level 3.7 populations, evolution and ecosystems
+const beadG = (x, y, col, r = 6) => E(x, y, r, r, { fill: col, op: 0.9, stroke: C.ink, w: 0.9 });
+const jarG = (x, y, w, h) => P(`M${x - w / 2} ${y - h} L${x - w / 2} ${y - 8} Q${x - w / 2} ${y} ${x - w / 2 + 8} ${y} L${x + w / 2 - 8} ${y} Q${x + w / 2} ${y} ${x + w / 2} ${y - 8} L${x + w / 2} ${y - h}`, { fill: BLUE, op: 0.06, stroke: C.ink, w: 1.4 });
+const crossG = (x, y, r = 9) => P(`M${x - r} ${y - r} L${x + r} ${y + r} M${x + r} ${y - r} L${x - r} ${y + r}`, { stroke: RED, w: 2.6 });
+const tickG = (x, y, r = 9) => P(`M${x - r} ${y} L${x - r / 3} ${y + r * 0.7} L${x + r} ${y - r * 0.7}`, { stroke: GREEN, w: 2.6 });
+const woodlouseG = (x, y, marked = false, s = 1) => { let o = E(x, y, 12 * s, 7 * s, { fill: "#a8a29e", stroke: C.ink, w: 1 }); for (let k = -2; k <= 2; k++) o += P(`M${f1(x + k * 4 * s)} ${f1(y - 6.5 * s)} L${f1(x + k * 4 * s)} ${f1(y + 6.5 * s)}`, { stroke: C.ink, w: 0.6 }); return o + (marked ? E(x, y, 2.8 * s, 2.8 * s, { fill: YELLOW, stroke: C.ink, w: 0.8 }) : ""); };
+const heatherG = (x, y, s = 1) => { let o = P(`M${x} ${y} L${x} ${y - 14 * s}`, { stroke: BROWN, w: 1.4 }); for (let k = 0; k < 6; k++) o += E(x + (k % 2 ? 4 : -4) * s, y - (4 + k * 3) * s, 2.4 * s, 2.4 * s, { fill: PURPLE, op: 0.7, stroke: "none", w: 0 }); return o; };
+const SNAILB = "#92400e", SNAILY = "#facc15";
+
+// ------------------------------------------------------------------ a population and its gene pool
+T.genePoolAL = (() => {
+  const G = { B: 12, b: 8 };
+  return {
+    w: 600, h: 240,
+    parts: {
+      population: "Snails of one species living in one place at one time that can interbreed.",
+      "gene pool": "All the alleles of all the genes in the population; here the two alleles of the shell colour gene.",
+      "allele frequency": "The proportion of the gene pool that is one allele: 12 of 20 alleles are B, so p = 0.6.",
+    },
+    facts: { sumOne: () => Math.abs(G.B / (G.B + G.b) + G.b / (G.B + G.b) - 1) < 1e-9 },
+    draw() {
+      let s = panelsN(2, 214); const m = [], t = []; const [x1, x2] = colX(2);
+      let pop = grassG(x1 - 130, 200, 260, 12); const r = rng(11);
+      const cols = [SNAILB, SNAILB, SNAILY, SNAILB, SNAILY, SNAILB, SNAILB, SNAILY, SNAILB, SNAILY];
+      cols.forEach((c, i) => { pop += snailG(x1 - 110 + (i % 5) * 54, 100 + Math.floor(i / 5) * 60 + r() * 10, c, 0.9); });
+      s += part("population", this.parts.population, pop);
+      s += part("gene pool", this.parts["gene pool"], E(x2, 120, 110, 70, { fill: BLUE, op: 0.06, stroke: BLUE, w: 1.6, dash: "6 4" }));
+      let beads = ""; const r2 = rng(5);
+      for (let i = 0; i < G.B + G.b; i++) { const a = (i * 2.4) % (2 * Math.PI), d = 20 + (i % 4) * 17 + r2() * 6; beads += beadG(x2 + d * 1.25 * Math.cos(a), 120 + d * 0.72 * Math.sin(a), i < G.B ? SNAILB : SNAILY); }
+      s += beads;
+      s += part("allele frequency", this.parts["allele frequency"], R(x2 - 90, 196, 180, 20, { fill: WHITE, stroke: C.soft, w: 1 }, 4));
+      t.push([x2, 210, `p (B) = ${G.B / 20}   q (b) = ${G.b / 20}`, { size: 11, weight: 700 }], [x1, 226, "brown B is dominant to yellow b", { size: 9.5, fill: C.soft }]);
+      m.push(["population", x1, 36, "T"], ["gene pool", x2, 36, "T"], ["allele frequency", x2, 236, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ conditions for the Hardy–Weinberg principle
+T.hwConditionsAL = (() => {
+  const G = { conditions: 5 };
+  return {
+    w: 600, h: 210,
+    parts: {
+      "large population": "So that chance (genetic drift) does not change the allele frequencies.",
+      "no mutation": "No new alleles are made.",
+      "no migration": "No alleles enter or leave the population.",
+      "random mating": "Every genotype is equally likely to breed with every other.",
+      "no selection": "No allele gives an advantage, so all genotypes survive and reproduce equally well.",
+    },
+    facts: { five: () => G.conditions === 5 },
+    draw() {
+      let s = panelsN(5, 190); const m = [], t = []; const X = colX(5), names = Object.keys(this.parts); const r = rng(3);
+      let lp = ""; for (let i = 0; i < 30; i++) lp += beadG(X[0] - 40 + r() * 80, 80 + r() * 80, i % 3 ? SNAILB : SNAILY, 4.5);
+      s += part(names[0], this.parts[names[0]], lp);
+      s += part(names[1], this.parts[names[1]], dsDNA(X[1] - 40, 110, 80) + R(X[1] - 6, 106, 10, 16, { fill: RED, op: 0.8, stroke: C.ink, w: 1 }) + crossG(X[1], 150));
+      s += part(names[2], this.parts[names[2]], P(`M${X[2]} 70 L${X[2]} 170`, { stroke: BROWN, w: 4 }) + AR(X[2] - 44, 100, X[2] + 40, 100, C.soft, 1.6) + AR(X[2] + 44, 140, X[2] - 40, 140, C.soft, 1.6) + crossG(X[2] + 26, 120));
+      s += part(names[3], this.parts[names[3]], snailG(X[3] - 22, 100, SNAILB, 0.8) + snailG(X[3] + 22, 100, SNAILY, 0.8) + snailG(X[3] - 22, 150, SNAILY, 0.8) + snailG(X[3] + 22, 150, SNAILB, 0.8) + P(`M${X[3] - 4} 100 L${X[3] + 4} 150 M${X[3] + 4} 100 L${X[3] - 4} 150`, { stroke: FLESH, w: 1.2, dash: "3 3" }));
+      s += part(names[4], this.parts[names[4]], birdG(X[4], 90, 0.9) + snailG(X[4] - 20, 150, SNAILB, 0.8) + snailG(X[4] + 20, 150, SNAILY, 0.8) + crossG(X[4], 112));
+      X.forEach((x, i) => m.push([names[i], x, i % 2 ? 48 : 30, "T"]));
+      t.push([300, 206, "if all five hold, allele frequencies stay the same each generation", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ sources of variation
+T.variationSourcesAL = (() => {
+  const G = { sources: 4 };
+  return {
+    w: 600, h: 250,
+    parts: {
+      mutation: "The original source of new alleles: a change in the base sequence of DNA.",
+      meiosis: "Crossing over and independent segregation make gametes with new combinations of alleles.",
+      "random fertilisation": "Any sperm can fuse with any egg, combining two sets of alleles at random.",
+      environment: "Conditions such as food, temperature and light alter how genes are expressed.",
+    },
+    facts: { four: () => G.sources === 4 },
+    draw() {
+      let s = ""; const m = [], t = []; const X = [90, 230, 370, 510], names = Object.keys(this.parts);
+      s += part(names[0], this.parts[names[0]], dsDNA(X[0] - 40, 70, 80) + R(X[0] - 6, 66, 10, 16, { fill: RED, op: 0.8, stroke: C.ink, w: 1 }));
+      let me = E(X[1], 74, 20, 20, { fill: FLESH, op: 0.1, stroke: FLESH, w: 1.4 }); for (const [dx, dy] of [[-30, -16], [30, -16], [-30, 16], [30, 16]]) me += E(X[1] + dx * 1.6, 74 + dy, 9, 9, { fill: FLESH, op: 0.1, stroke: FLESH, w: 1.2 });
+      s += part(names[1], this.parts[names[1]], me);
+      s += part(names[2], this.parts[names[2]], eggG(X[2] + 10, 74, 18) + spermG(X[2] - 34, 66, 0.8) + spermG(X[2] - 40, 86, 0.8));
+      s += part(names[3], this.parts[names[3]], sun(X[3] - 18, 72, 14) + cloudG(X[3] + 26, 76, 0.7));
+      X.forEach((x) => (s += AR(x, 104, 300 + (x - 300) * 0.3, 150, C.soft, 1.4)));
+      const cols = ["#fde68a", SNAILY, "#d97706", "#b45309", SNAILB, "#78350f"];
+      cols.forEach((c, i) => (s += snailG(150 + i * 60, 190, c, 0.6 + i * 0.08, i % 2 ? BROWN : null)));
+      t.push([300, 240, "a wide range of phenotypes in one population", { size: 10, weight: 700 }]);
+      X.forEach((x, i) => m.push([names[i], x, 34, "T"]));
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ three kinds of selection
+T.selectionTypesAL = (() => {
+  const G = { favoured: { stabilising: "middle", directional: "one extreme", disruptive: "both extremes" } };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "stabilising selection": "The average phenotype is favoured; extremes are selected against, e.g. human birth weight.",
+      "directional selection": "One extreme is favoured, e.g. dark peppered moths on soot-blackened trees.",
+      "disruptive selection": "Both extremes are favoured over the middle, e.g. small and large beaks where there are only small and large seeds.",
+    },
+    facts: { disruptive: () => G.favoured.disruptive === "both extremes" },
+    draw() {
+      let s = panelsN(3, 230); const m = [], t = []; const X = colX(3);
+      let a = ""; [[-60, 0.7], [0, 1], [60, 1.35]].forEach(([dx, k], i) => { a += babyG(X[0] + dx, 130, k); a += i === 1 ? tickG(X[0] + dx, 190) : crossG(X[0] + dx, 190); });
+      s += part("stabilising selection", this.parts["stabilising selection"], a);
+      t.push([X[0], 218, "average weight survives", { size: 9, fill: C.soft }]);
+      let b = R(X[1] - 18, 60, 36, 150, { fill: "#44403c", op: 0.8, stroke: C.ink, w: 1.2 }, 4) + mothG(X[1], 100, "#292524", 1.2) + mothG(X[1], 160, WHITEF, 1.2) + crossG(X[1] + 42, 160) + tickG(X[1] + 42, 100);
+      s += part("directional selection", this.parts["directional selection"], b + birdG(X[1] + 60, 70, 0.7));
+      t.push([X[1], 218, "dark moths hidden", { size: 9, fill: C.soft }]);
+      const head = (x, y, beak) => E(x, y, 13, 11, { fill: "#a16207", op: 0.7, stroke: C.ink, w: 1.1 }) + P(`M${x + 11} ${y - 4} L${x + 11 + beak} ${y + 1} L${x + 11} ${y + 6} Z`, { fill: YELLOW, stroke: C.ink, w: 1 }) + E(x + 3, y - 3, 1.8, 1.8, { fill: C.ink, stroke: "none", w: 0 });
+      let c = ""; [[-62, 7], [-6, 13], [44, 22]].forEach(([dx, bk], i) => { c += head(X[2] + dx, 120, bk); c += i === 1 ? crossG(X[2] + dx + 4, 160) : tickG(X[2] + dx + 4, 160); });
+      for (let k = 0; k < 5; k++) c += E(X[2] - 66 + k * 6, 196, 2, 2, { fill: BROWN, stroke: "none", w: 0 }) + E(X[2] + 36 + (k % 3) * 10, 194 + (k > 2 ? 8 : 0), 5, 4, { fill: BROWN, op: 0.8, stroke: C.ink, w: 0.8 });
+      s += part("disruptive selection", this.parts["disruptive selection"], c);
+      t.push([X[2], 218, "only small and large seeds", { size: 9, fill: C.soft }]);
+      m.push(["stabilising selection", X[0], 36, "T"], ["directional selection", X[1], 36, "T"], ["disruptive selection", X[2], 36, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ differential survival and reproduction
+T.differentialSurvivalAL = (() => {
+  const G = { pressures: ["predation", "disease", "competition"] };
+  return {
+    w: 600, h: 250,
+    parts: {
+      predation: "Predators catch the individuals that are easiest to find or catch.",
+      disease: "Pathogens kill individuals that lack resistance.",
+      competition: "Individuals compete for food, water, space and mates; the better adapted get more.",
+      "more offspring": "Survivors with advantageous alleles breed, so those alleles become more frequent in the next generation.",
+    },
+    facts: { three: () => G.pressures.length === 3 },
+    draw() {
+      let s = panelsN(4, 200); const m = [], t = []; const X = colX(4);
+      s += part("predation", this.parts.predation, foxG(X[0] - 30, 120, 1.1) + rabbitG(X[0] + 30, 130, 0.9, WHITEF));
+      s += part("disease", this.parts.disease, rabbitG(X[1], 140, 1, "#a8a29e") + bactG(X[1] - 30, 90, C.a4, 1.2, 0.6) + bactG(X[1] + 10, 80, C.a4, 1.2, 0.6) + bactG(X[1] + 34, 100, C.a4, 1.2, 0.6));
+      s += part("competition", this.parts.competition, rabbitG(X[2] - 34, 120, 0.9, "#a8a29e") + rabbitG(X[2] + 38, 120, 0.9, "#78716c") + grassG(X[2] - 20, 170, 40, 16));
+      let o = ""; for (let i = 0; i < 6; i++) o += rabbitG(X[3] - 40 + (i % 3) * 40, 100 + Math.floor(i / 3) * 50, i < 2 ? 0.9 : 0.6, "#78716c");
+      s += part("more offspring", this.parts["more offspring"], o);
+      t.push([X[0], 196, "pale ones seen", { size: 9, fill: C.soft }], [X[1], 196, "non-resistant die", { size: 9, fill: C.soft }], [X[2], 196, "food limited", { size: 9, fill: C.soft }], [X[3], 196, "alleles passed on", { size: 9, fill: C.soft }],
+        [300, 236, "differential survival and reproduction = natural selection", { size: 10.5, weight: 700 }]);
+      X.forEach((x, i) => m.push([Object.keys(this.parts)[i], x, 36, "T"]));
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ allopatric speciation
+T.allopatricAL = (() => {
+  const G = { interbreed: false };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "geographical barrier": "A river, mountain range or sea splits one population into two, stopping gene flow.",
+      "different selection pressures": "Each side has different conditions, so different alleles are favoured; mutations and drift add differences.",
+      "new species": "After many generations the gene pools differ so much that the two groups cannot produce fertile offspring together.",
+    },
+    facts: { noBreed: () => !G.interbreed },
+    draw() {
+      let s = panelsN(3, 214); const m = [], t = []; const X = colX(3);
+      for (let i = 0; i < 6; i++) s += beetleG(X[0] - 60 + (i % 3) * 60, 100 + Math.floor(i / 3) * 60, "#65a30d", 1);
+      t.push([X[0], 214, "one population", { size: 9.5, fill: C.soft }]);
+      s += part("geographical barrier", this.parts["geographical barrier"], P(`M${X[1] - 20} 40 Q${X[1] + 10} 100 ${X[1] - 10} 150 Q${X[1] - 30} 190 ${X[1]} 222`, { stroke: BLUE, w: 16, so: 0.45 }));
+      let d = ""; for (let i = 0; i < 3; i++) d += beetleG(X[1] - 64, 80 + i * 50, "#65a30d", 0.9) + beetleG(X[1] + 54, 80 + i * 50, "#4d7c0f", 0.9);
+      s += part("different selection pressures", this.parts["different selection pressures"], d + sun(X[1] + 70, 196, 9) + cloudG(X[1] - 64, 196, 0.6));
+      let n = ""; for (let i = 0; i < 3; i++) n += beetleG(X[2] - 54, 90 + i * 46, "#ca8a04", 1) + beetleG(X[2] + 54, 90 + i * 46, "#1e3a8a", 1);
+      s += part("new species", this.parts["new species"], n + crossG(X[2], 136, 11));
+      t.push([X[2], 214, "can no longer interbreed", { size: 9.5, fill: C.soft }]);
+      m.push(["geographical barrier", X[1] - 6, 36, "T"], ["different selection pressures", 300, 244, "T"], ["new species", X[2], 36, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ sympatric speciation
+T.sympatricAL = (() => {
+  const G = { geographicBarrier: false };
+  return {
+    w: 600, h: 240,
+    parts: {
+      "same area": "Both groups live in one place: no geographical barrier separates them.",
+      "different flowering times": "A mutation changes when some plants flower, so the two groups cannot cross-pollinate.",
+      "reproductive isolation": "Gene flow between the groups stops, so their gene pools diverge into separate species.",
+    },
+    facts: { noBarrier: () => !G.geographicBarrier },
+    draw() {
+      let s = R(10, 20, 580, 180, { fill: GREEN, op: 0.06, stroke: C.soft, w: 1 }, 10); const m = [], t = [];
+      let p = ""; for (let i = 0; i < 5; i++) p += flowerG(60 + i * 46, 180, 60 + (i % 2) * 14, FLESH, 6) + flowerG(340 + i * 46, 180, 60 + (i % 2) * 14, BLUE, 6);
+      s += part("same area", this.parts["same area"], p + grassG(20, 186, 560, 10));
+      s += part("different flowering times", this.parts["different flowering times"], R(120, 50, 90, 26, { fill: WHITE, stroke: C.ink, w: 1.2 }, 4) + R(400, 50, 90, 26, { fill: WHITE, stroke: C.ink, w: 1.2 }, 4));
+      t.push([165, 67, "flowers in May", { size: 10, weight: 700, fill: FLESH }], [445, 67, "flowers in July", { size: 10, weight: 700, fill: BLUE }]);
+      s += part("reproductive isolation", this.parts["reproductive isolation"], P("M240 110 L360 110", { stroke: C.ink, w: 1.6, dash: "5 4" }) + crossG(300, 110, 10));
+      t.push([300, 140, "no pollen transfer", { size: 9.5, fill: C.soft }]);
+      m.push(["same area", 300, 220, "T"], ["different flowering times", 300, 40, "T"], ["reproductive isolation", 300, 90, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ genetic drift in small and large populations
+T.driftAL = (() => {
+  const G = { big: [50, 49, 51], small: [5, 7, 10] };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "large population": "Chance gains and losses of alleles average out, so frequencies barely change.",
+      "small population": "Chance has a big effect: which few individuals happen to breed can change allele frequencies a lot.",
+      "allele lost": "By chance alone the yellow allele has disappeared, without any selection.",
+    },
+    facts: { smallChanges: () => Math.abs(G.small[2] - G.small[0]) > Math.abs(G.big[2] - G.big[0]) },
+    draw() {
+      let s = panelsN(2, 214); const m = [], t = []; const [x1, x2] = colX(2);
+      let big = ""; const r = rng(9);
+      G.big.forEach((n, g) => { big += jarG(x1 - 90 + g * 90, 190, 70, 110); for (let i = 0; i < 40; i++) big += beadG(x1 - 90 + g * 90 - 28 + r() * 56, 182 - r() * 96, i < Math.round(n * 0.4) ? SNAILB : SNAILY, 3.4); });
+      s += part("large population", this.parts["large population"], big);
+      let sm = "";
+      G.small.forEach((n, g) => { sm += jarG(x2 - 90 + g * 90, 190, 70, 110); for (let i = 0; i < 10; i++) sm += beadG(x2 - 90 + g * 90 - 16 + (i % 3) * 16, 176 - Math.floor(i / 3) * 16, i < n ? SNAILB : SNAILY, 6); });
+      s += part("small population", this.parts["small population"], sm);
+      s += part("allele lost", this.parts["allele lost"], R(x2 + 50, 66, 80, 128, { fill: "none", stroke: RED, w: 1.6, dash: "4 3" }, 6));
+      [x1, x2].forEach((x, k) => [0, 1, 2].forEach((g) => t.push([x - 90 + g * 90, 208, `generation ${g + 1}`, { size: 8.5, fill: C.soft }])));
+      t.push([x1, 56, "brown: 50% → 49% → 51%", { size: 10, weight: 700 }], [x2, 56, "brown: 50% → 70% → 100%", { size: 10, weight: 700 }]);
+      m.push(["large population", x1, 34, "T"], ["small population", x2, 34, "T"], ["allele lost", x2 + 90, 236, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ population, community, ecosystem
+T.ecosystemLevelsAL = (() => {
+  const G = { nested: ["population", "community", "ecosystem"] };
+  return {
+    w: 600, h: 240,
+    parts: {
+      population: "All the rabbits living in the meadow: one species.",
+      community: "The populations of all the different species living and interacting there.",
+      ecosystem: "The community together with the non-living parts of its environment.",
+      "abiotic factors": "Non-living conditions: light, temperature, water, soil and so on.",
+    },
+    facts: { nested: () => G.nested.length === 3 },
+    draw() {
+      let s = panelsN(3, 214); const m = [], t = []; const X = colX(3);
+      let a = grassG(X[0] - 80, 200, 160, 10); for (let i = 0; i < 4; i++) a += rabbitG(X[0] - 50 + (i % 2) * 70, 110 + Math.floor(i / 2) * 50, 0.9);
+      s += part("population", this.parts.population, a);
+      let b = grassG(X[1] - 80, 200, 160, 10) + rabbitG(X[1] - 50, 160, 0.8) + rabbitG(X[1] - 10, 176, 0.7) + foxG(X[1] + 30, 120, 0.9) + birdG(X[1] - 40, 80, 0.7) + flowerG(X[1] + 60, 196, 40, FLESH, 5) + beetleG(X[1] + 20, 184, "#65a30d", 0.6);
+      s += part("community", this.parts.community, b);
+      let c = grassG(X[2] - 80, 186, 160, 10) + rabbitG(X[2] - 40, 160, 0.7) + foxG(X[2] + 10, 150, 0.7) + flowerG(X[2] + 64, 182, 34, FLESH, 5);
+      s += part("ecosystem", this.parts.ecosystem, c);
+      s += part("abiotic factors", this.parts["abiotic factors"], sun(X[2] - 56, 74, 13) + cloudG(X[2] + 40, 70, 0.6) + R(X[2] - 86, 188, 172, 30, { fill: SOIL, op: 0.45, stroke: C.ink, w: 1 }) + P(`M${X[2] + 30} 86 l-3 8 M${X[2] + 46} 88 l-3 8`, { stroke: BLUE, w: 1.8 }));
+      t.push([X[2], 208, "soil, water, light", { size: 9, fill: C.ink }]);
+      m.push(["population", X[0], 36, "T"], ["community", X[1], 36, "T"], ["ecosystem", X[2], 36, "T"], ["abiotic factors", X[2], 112, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ niches: three birds in one tree
+T.nicheAL = (() => {
+  const G = { heights: [70, 140, 210] };
+  return {
+    w: 600, h: 260,
+    parts: {
+      "treetop feeder": "Feeds on insects among the outer leaves at the top of the tree.",
+      "mid-canopy feeder": "Feeds on insects on the inner branches in the middle of the tree.",
+      "ground feeder": "Feeds on seeds and insects in the leaf litter under the tree.",
+    },
+    facts: { different: () => new Set(G.heights).size === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(286, 120, 28, 120, { fill: SOIL, op: 0.8, stroke: C.ink, w: 1.2 }) + E(300, 100, 130, 82, { fill: GREEN, op: 0.3, stroke: C.ink, w: 1.2 }) + R(120, 236, 360, 10, { fill: BROWN, op: 0.35, stroke: "none", w: 0 });
+      s += part("treetop feeder", this.parts["treetop feeder"], titG(360, G.heights[0] - 30, 1.1));
+      s += part("mid-canopy feeder", this.parts["mid-canopy feeder"], titG(250, G.heights[1] - 30, 1.1));
+      s += part("ground feeder", this.parts["ground feeder"], titG(380, G.heights[2] + 16, 1.1) );
+      t.push([300, 256, "each species has its own niche, so they compete less", { size: 10, fill: C.soft }]);
+      m.push(["treetop feeder", 372, 40, "R"], ["mid-canopy feeder", 240, 110, "L"], ["ground feeder", 392, 226, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ carrying capacity
+T.carryingCapacityAL = (() => {
+  const K = 70;
+  const G = { K, levels: true };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "carrying capacity": "The largest population the ecosystem can support; numbers level off around it.",
+      "rapid growth": "Plenty of resources and few limiting factors, so the population grows quickly.",
+      "limiting factors": "Abiotic factors, competition, predation and disease slow growth as numbers rise.",
+    },
+    facts: { levels: () => G.levels },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += axesG(70, 210, 480, 180);
+      const pts = []; for (let i = 0; i <= 24; i++) { const x = i / 24, n = G.K / (1 + Math.exp(-10 * (x - 0.4))); pts.push([70 + x * 480, 210 - n * 2.2]); }
+      s += part("carrying capacity", this.parts["carrying capacity"], P(`M70 ${210 - G.K * 2.2} L550 ${210 - G.K * 2.2}`, { stroke: RED, w: 1.8, dash: "6 4" }));
+      s += part("rapid growth", this.parts["rapid growth"], lineG(pts.slice(5, 12), BLUE, 3.4));
+      s += lineG(pts.slice(0, 6), BLUE, 3.4) + lineG(pts.slice(11), BLUE, 3.4);
+      s += part("limiting factors", this.parts["limiting factors"], R(380, 112, 160, 50, { fill: WHITE, stroke: C.soft, w: 1 }, 6));
+      t.push([460, 132, "food, space, predators,", { size: 9.5 }], [460, 148, "disease, competition", { size: 9.5 }], [310, 236, "time", { size: 10, fill: C.soft }], [36, 120, "number", { size: 10, fill: C.soft }]);
+      s += rabbitG(110, 196, 0.5) + rabbitG(200, 180, 0.6) + rabbitG(232, 186, 0.6);
+      m.push(["carrying capacity", 120, 46, "T"], ["rapid growth", 370, 200, "T"], ["limiting factors", 460, 100, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ mark–release–recapture
+T.markRecaptureAL = (() => {
+  const G = { first: 20, second: 25, marked: 5 };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "first sample": "Woodlice are caught, counted (20) and marked with a small dot of non-toxic paint.",
+      release: "Marked animals are released and left to mix back into the population.",
+      "second sample": "Later a second sample is caught (25) and the marked ones counted.",
+      recaptured: "5 of the second sample carry a mark.",
+    },
+    facts: { n: () => (G.first * G.second) / G.marked === 100 },
+    draw() {
+      let s = panelsN(3, 200); const m = [], t = []; const X = colX(3); const r = rng(21);
+      let a = R(X[0] - 50, 70, 100, 110, { fill: SOIL, op: 0.15, stroke: C.ink, w: 1.2 }, 6);
+      for (let i = 0; i < 9; i++) a += woodlouseG(X[0] - 30 + (i % 3) * 30, 96 + Math.floor(i / 3) * 30, true, 0.9);
+      s += part("first sample", this.parts["first sample"], a);
+      let b = R(X[1] - 80, 60, 160, 130, { fill: SOIL, op: 0.12, stroke: "none", w: 0 }, 6);
+      for (let i = 0; i < 18; i++) b += woodlouseG(X[1] - 70 + r() * 140, 70 + r() * 110, i < 4, 0.8);
+      s += part("release", this.parts.release, b);
+      let c = R(X[2] - 50, 70, 100, 110, { fill: SOIL, op: 0.15, stroke: C.ink, w: 1.2 }, 6), rc = "";
+      for (let i = 0; i < 9; i++) { const w = woodlouseG(X[2] - 30 + (i % 3) * 30, 96 + Math.floor(i / 3) * 30, i === 1 || i === 6, 0.9); if (i === 1 || i === 6) rc += w; else c += w; }
+      s += part("second sample", this.parts["second sample"], c) + part("recaptured", this.parts.recaptured, rc);
+      t.push([X[0], 198, "20 marked", { size: 10, weight: 700 }], [X[1], 200, "mix for a day", { size: 9.5, fill: C.soft }], [X[2], 198, "25 caught, 5 marked", { size: 10, weight: 700 }],
+        [300, 236, "population = 20 × 25 ÷ 5 = 100", { size: 12, weight: 700 }]);
+      m.push(["first sample", X[0], 36, "T"], ["release", X[1], 36, "T"], ["second sample", X[2], 36, "T"], ["recaptured", X[2] + 60, 100, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ random quadrats on a grid
+T.randomQuadratAL = (() => {
+  const G = { pts: [[2, 7], [6, 3], [8, 8], [4, 5], [1, 2]] };
+  return {
+    w: 600, h: 260,
+    parts: {
+      "tape measures": "Laid along two edges of the area to make a grid.",
+      "random coordinates": "Numbers from a random number generator give each quadrat's position, so there is no bias.",
+      quadrat: "A square frame, here 0.25 m²; count individuals or estimate percentage cover inside it.",
+    },
+    facts: { random: () => G.pts.length === 5 },
+    draw() {
+      let s = ""; const m = [], t = []; const x0 = 140, y0 = 30, c = 20; const r = rng(4);
+      s += R(x0, y0, 200, 200, { fill: GREEN, op: 0.1, stroke: C.soft, w: 1 });
+      for (let i = 0; i < 26; i++) s += flowerG(x0 + 8 + r() * 184, y0 + 20 + r() * 176, 10, WHITEF, 3);
+      s += part("tape measures", this.parts["tape measures"], R(x0, y0 + 200, 200, 8, { fill: YELLOW, op: 0.8, stroke: C.ink, w: 1 }) + R(x0 - 8, y0, 8, 208, { fill: YELLOW, op: 0.8, stroke: C.ink, w: 1 }));
+      for (let i = 0; i <= 10; i += 2) t.push([x0 + i * c, y0 + 222, String(i), { size: 8.5 }], [x0 - 16, y0 + 200 - i * c, String(i), { size: 8.5 }]);
+      let q = ""; G.pts.forEach(([a, b]) => (q += R(x0 + a * c, y0 + 200 - (b + 1) * c, c, c, { fill: "none", stroke: RED, w: 2 })));
+      s += part("quadrat", this.parts.quadrat, q);
+      s += part("random coordinates", this.parts["random coordinates"], R(400, 60, 150, 120, { fill: WHITE, stroke: C.ink, w: 1.2 }, 6));
+      G.pts.forEach(([a, b], i) => t.push([475, 84 + i * 20, `(${a}, ${b})`, { size: 11, weight: 700 }]));
+      m.push(["tape measures", 240, 254, "T"], ["quadrat", x0 + 8 * c + 10, 20, "T"], ["random coordinates", 475, 50, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a belt transect from wood to field
+T.beltTransectAL = (() => {
+  const G = { light: [8, 15, 40, 70, 85] };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "tape measure": "Laid in a straight line across the change in conditions, from the wood into the open field.",
+      "belt transect": "Quadrats placed one after another along the tape, so the whole strip is sampled.",
+      "light meter": "Measures light intensity at each quadrat: the environmental factor being investigated.",
+    },
+    facts: { rises: () => G.light.every((v, i) => !i || v > G.light[i - 1]) },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += treeG(70, 170, 120, 46) + treeG(150, 170, 104, 40) + grassG(250, 172, 320, 12);
+      s += R(30, 170, 560, 6, { fill: SOIL, op: 0.4, stroke: "none", w: 0 });
+      s += part("tape measure", this.parts["tape measure"], R(60, 182, 500, 6, { fill: YELLOW, op: 0.9, stroke: C.ink, w: 1 }));
+      let q = ""; for (let i = 0; i < 10; i++) q += R(60 + i * 50, 188, 50, 26, { fill: "none", stroke: RED, w: 1.6 });
+      s += part("belt transect", this.parts["belt transect"], q);
+      s += part("light meter", this.parts["light meter"], R(430, 100, 36, 46, { fill: C.panel, stroke: C.ink, w: 1.3 }, 4) + R(436, 106, 24, 14, { fill: WHITE, stroke: C.ink, w: 1 }) + E(448, 134, 6, 6, { fill: YELLOW, stroke: C.ink, w: 1 }));
+      G.light.forEach((v, i) => t.push([85 + i * 100, 234, `${v}%`, { size: 9.5, weight: 700 }]));
+      t.push([300, 248, "light intensity at every other quadrat", { size: 9, fill: C.soft }], [110, 22, "wood: shade", { size: 10, weight: 700 }], [430, 22, "open field: full light", { size: 10, weight: 700 }]);
+      m.push(["tape measure", 572, 185, "R"], ["belt transect", 300, 150, "T"], ["light meter", 520, 120, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ primary succession
+T.successionAL = (() => {
+  const G = { soil: [0, 3, 8, 16, 26, 36] };
+  return {
+    w: 600, h: 260,
+    parts: {
+      "pioneer species": "Lichens and algae colonise bare rock: they tolerate harsh conditions and start breaking the rock down.",
+      soil: "Dead organisms and weathered rock build up into soil that gets deeper and holds more water and nutrients.",
+      "climax community": "A stable community, often woodland in the UK, that changes little over time.",
+    },
+    facts: { deeper: () => G.soil.every((v, i) => !i || v > G.soil[i - 1]) },
+    draw() {
+      let s = ""; const m = [], t = []; const X = [55, 150, 245, 340, 440, 540], base = 200;
+      s += R(10, base, 580, 52, { fill: "#a8a29e", op: 0.7, stroke: C.ink, w: 1 });
+      let soil = ""; X.forEach((x, i) => { if (G.soil[i]) soil += R(x - 48, base - G.soil[i], 96, G.soil[i], { fill: SOIL, op: 0.6, stroke: "none", w: 0 }); });
+      s += part("soil", this.parts.soil, soil) + AR(X[2], 162, X[2] + 40, 186, C.soft, 1.2);
+      let lich = ""; for (let k = 0; k < 6; k++) lich += E(X[1] - 30 + k * 12, base - 4, 6, 3, { fill: "#a3e635", op: 0.9, stroke: C.ink, w: 0.6 });
+      s += part("pioneer species", this.parts["pioneer species"], lich);
+      for (let k = 0; k < 6; k++) s += E(X[2] - 30 + k * 12, base - 10, 7, 5, { fill: GREEN, op: 0.7, stroke: C.ink, w: 0.6 });
+      s += grassG(X[3] - 40, base - 16, 80, 22) + flowerG(X[3] + 20, base - 16, 34, FLESH, 4);
+      s += E(X[4] - 20, base - 40, 26, 22, { fill: GREEN, op: 0.5, stroke: C.ink, w: 1 }) + E(X[4] + 22, base - 36, 22, 18, { fill: GREEN, op: 0.5, stroke: C.ink, w: 1 });
+      s += part("climax community", this.parts["climax community"], treeG(X[5] - 18, base - 36, 100, 30) + treeG(X[5] + 24, base - 36, 84, 26));
+      ["bare rock", "lichens", "mosses", "grasses", "shrubs", "trees"].forEach((n, i) => t.push([X[i], 232, n, { size: 10, weight: 700 }]));
+      s += AR(60, 22, 440, 22, C.soft, 1.6);
+      t.push([250, 40, "time: hundreds of years; biodiversity rises", { size: 9.5, fill: C.soft }]);
+      m.push(["pioneer species", X[1], 150, "T"], ["soil", X[2], 156, "T"], ["climax community", X[5] - 10, 48, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ conserving heathland by managing succession
+T.conservationAL = (() => {
+  const G = { managedStays: "heathland" };
+  return {
+    w: 600, h: 240,
+    parts: {
+      heathland: "An open habitat of heather and grasses that supports rare species such as sand lizards.",
+      grazing: "Sheep or ponies eat tree seedlings, so shrubs and trees cannot take over.",
+      "controlled burning": "Small areas are burned in rotation, removing woody growth and letting heather regrow.",
+    },
+    facts: { held: () => G.managedStays === "heathland" },
+    draw() {
+      let s = panelsN(2, 214); const m = [], t = []; const [x1, x2] = colX(2);
+      let h = ""; for (let i = 0; i < 16; i++) h += heatherG(x1 - 130 + i * 17, 196, 1.1);
+      s += part("heathland", this.parts.heathland, h);
+      s += part("grazing", this.parts.grazing, sheepG(x1 - 60, 150, 1.1) + sheepG(x1 + 10, 160, 1));
+      s += part("controlled burning", this.parts["controlled burning"], P(`M${x1 + 80} 196 q-10 -20 0 -36 q4 14 10 10 q-2 -14 8 -24 q8 20 4 50 Z`, { fill: ORANGE, op: 0.75, stroke: RED, w: 1.2 }));
+      t.push([x1, 220, "managed: stays heathland", { size: 10, weight: 700, fill: GREEN }]);
+      s += treeG(x2 - 70, 196, 140, 38) + treeG(x2 + 10, 196, 160, 42) + treeG(x2 + 80, 196, 120, 34);
+      for (let i = 0; i < 5; i++) s += heatherG(x2 - 120 + i * 60, 196, 0.8);
+      t.push([x2, 220, "unmanaged: succession to woodland", { size: 10, weight: 700, fill: RED }]);
+      m.push(["heathland", x1 - 80, 112, "T"], ["grazing", x1 - 30, 36, "T"], ["controlled burning", x1 + 90, 136, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
 export const ANATOMY = T;
 function anatomyDraw(spec, W, narrow) {
   const tpl = T[spec.template];

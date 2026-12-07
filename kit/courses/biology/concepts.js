@@ -119,6 +119,7 @@ export const CONCEPTS = {
     "u15/Cells": [CELLS],   // AQA A level 3.2
     "u15/Genetic information, variation and relationships between organisms": ["u15/Cells"],   // AQA A level 3.4
     "u15/Organisms respond to changes in their internal and external environments": ["u15/Cells"],   // AQA A level 3.6
+    "u15/Genetics, populations, evolution and ecosystems": ["u15/Genetic information, variation and relationships between organisms"],   // AQA A level 3.7
     "u15/The control of gene expression": ["u15/Cells"],   // AQA A level 3.8
     "u15/Cell biology": [CELLS],
     "u15/Organisation": ["u15/Cell biology"],

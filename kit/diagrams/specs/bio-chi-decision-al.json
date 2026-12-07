@@ -1,0 +1,26 @@
+{
+ "id": "bio-chi-decision-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The chi-squared test in genetics",
+ "title": "Comparing χ² with the critical value",
+ "caption": "At 3 degrees of freedom and a probability of 0.05 the critical value is 7.82. A calculated value of 0.5 is smaller, so the null hypothesis is accepted: the difference is due to chance.",
+ "alt": "A number line of χ² values from 0 to 12, green up to a red dashed critical value at 7.82 and red beyond it, with a blue arrow at 0.5 in the green 'accept the null hypothesis' zone.",
+ "description": [
+  "Critical value.",
+  "Calculated value."
+ ],
+ "template": "chiDecisionAL",
+ "labels": [
+  "critical value",
+  "calculated value"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "accept",
+   "text": "accept the null hypothesis"
+  }
+ ]
+}

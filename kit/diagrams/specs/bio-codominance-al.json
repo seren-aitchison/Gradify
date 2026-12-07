@@ -1,0 +1,28 @@
+{
+ "id": "bio-codominance-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genotype, phenotype and monohybrid inheritance",
+ "title": "Codominance in roan cattle",
+ "caption": "A red parent (CᴿCᴿ) crossed with a white parent (CᵂCᵂ) gives a roan calf (CᴿCᵂ). Both alleles are expressed, so the calf has a mix of red and white hairs.",
+ "alt": "A dark red cow and a white cow with a multiplication sign between them, and arrows to a pale reddish calf speckled with red and white hairs.",
+ "description": [
+  "Red parent.",
+  "White parent.",
+  "Roan calf."
+ ],
+ "template": "codominanceAL",
+ "labels": [
+  "red parent",
+  "white parent",
+  "roan calf"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "both",
+   "text": "both alleles are expressed"
+  }
+ ]
+}

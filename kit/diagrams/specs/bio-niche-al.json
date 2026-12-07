@@ -1,0 +1,28 @@
+{
+ "id": "bio-niche-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Ecosystems, niches and carrying capacity",
+ "title": "Three bird species with different niches",
+ "caption": "Three similar birds share one tree but feed in different places: the treetop feeder, the mid-canopy feeder and the ground feeder. Different niches reduce competition between them.",
+ "alt": "A tree with one small bird among the top leaves, one in the middle of the crown and one on the ground beneath it.",
+ "description": [
+  "Treetop feeder.",
+  "Mid-canopy feeder.",
+  "Ground feeder."
+ ],
+ "template": "nicheAL",
+ "labels": [
+  "treetop feeder",
+  "mid-canopy feeder",
+  "ground feeder"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "different",
+   "text": "different niches"
+  }
+ ]
+}

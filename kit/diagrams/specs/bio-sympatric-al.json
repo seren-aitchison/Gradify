@@ -1,0 +1,28 @@
+{
+ "id": "bio-sympatric-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Speciation and genetic drift",
+ "title": "Sympatric speciation",
+ "caption": "Two groups of plants in the same area flower at different times, so no pollen passes between them. This reproductive isolation lets their gene pools separate without a geographical barrier.",
+ "alt": "A single meadow with pink flowers on the left labelled flowers in May and blue flowers on the right labelled flowers in July, joined by a dashed line with a red cross and the words no pollen transfer.",
+ "description": [
+  "Same area.",
+  "Different flowering times.",
+  "Reproductive isolation."
+ ],
+ "template": "sympatricAL",
+ "labels": [
+  "same area",
+  "different flowering times",
+  "reproductive isolation"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "noBarrier",
+   "text": "without a geographical barrier"
+  }
+ ]
+}

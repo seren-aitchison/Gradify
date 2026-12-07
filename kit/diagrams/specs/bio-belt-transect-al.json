@@ -1,0 +1,28 @@
+{
+ "id": "bio-belt-transect-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Estimating population size and RP12",
+ "title": "A belt transect from a wood into a field",
+ "caption": "Quadrats placed end to end along a tape measure form a belt transect. A light meter records light intensity at intervals, which rises from 8% in the wood to 85% in the field.",
+ "alt": "Two trees on the left and grass on the right, a yellow tape measure along the ground with a row of red quadrats touching end to end, a light meter above, and light readings of 8, 15, 40, 70 and 85% below.",
+ "description": [
+  "Tape measure.",
+  "Belt transect.",
+  "Light meter."
+ ],
+ "template": "beltTransectAL",
+ "labels": [
+  "tape measure",
+  "belt transect",
+  "light meter"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "rises",
+   "text": "rises from 8% in the wood"
+  }
+ ]
+}

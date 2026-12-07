@@ -24766,7 +24766,13 @@
   ],
   "course": "biology",
   "lesson": "Codominance",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Genotype, phenotype and monohybrid inheritance"
+   }
+  ],
   "renderer": "cross",
   "status": "validated",
   "review": null,
@@ -24779,6 +24785,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Genotype, phenotype and monohybrid inheritance",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -25210,7 +25221,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -25242,44 +25253,14 @@
     "ok": true
    },
    {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "α-glucose: contains [CX4;R]([OX2H1])[O;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "α-glucose: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "β-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "β-glucose: contains [CX4;R]([OX2H1])[O;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "β-glucose: atom 1 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "the two are diastereomers: same structure, stereoisomers but not mirror images",
-    "ok": true,
-    "detail": "[(0, 'S'), (1, 'S')] against [(0, 'S'), (1, 'R')]"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -25305,7 +25286,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -25327,124 +25308,14 @@
     "ok": true
    },
    {
-    "name": "glycine: formula C2H5NO2",
-    "ok": true,
-    "detail": "RDKit: C2H5NO2"
-   },
-   {
-    "name": "glycine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "glycine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "alanine: formula C3H7NO2",
-    "ok": true,
-    "detail": "RDKit: C3H7NO2"
-   },
-   {
-    "name": "alanine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "alanine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "alanine: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "serine: formula C3H7NO3",
-    "ok": true,
-    "detail": "RDKit: C3H7NO3"
-   },
-   {
-    "name": "serine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "serine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "serine: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "aspartic acid: formula C4H7NO4",
-    "ok": true,
-    "detail": "RDKit: C4H7NO4"
-   },
-   {
-    "name": "aspartic acid: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "aspartic acid: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "aspartic acid: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "lysine: formula C6H14N2O2",
-    "ok": true,
-    "detail": "RDKit: C6H14N2O2"
-   },
-   {
-    "name": "lysine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "lysine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "lysine: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "cysteine: formula C3H7NO2S",
-    "ok": true,
-    "detail": "RDKit: C3H7NO2S"
-   },
-   {
-    "name": "cysteine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cysteine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cysteine: atom 1 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -25962,7 +25833,7 @@
   "lesson": "Steroids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -25979,34 +25850,14 @@
     "ok": true
    },
    {
-    "name": "cholesterol: formula C27H46O",
-    "ok": true,
-    "detail": "RDKit: C27H46O"
-   },
-   {
-    "name": "cholesterol: contains alcohol",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cholesterol: contains steroid nucleus",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cholesterol: 4 ring(s)",
-    "ok": true,
-    "detail": "found 4"
-   },
-   {
-    "name": "cholesterol: 8 chiral centre(s)",
-    "ok": true,
-    "detail": "found 8"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -26211,7 +26062,7 @@
   "lesson": "Disaccharides",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -26228,39 +26079,14 @@
     "ok": true
    },
    {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "maltose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "maltose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 12, 'H': 24, 'O': 12} → {'C': 12, 'H': 24, 'O': 12}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -26281,6 +26107,11 @@
     "course": "biology",
     "unit": "u04",
     "lesson": "Recombination"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Autosomal linkage and epistasis"
    }
   ],
   "renderer": "crossover",
@@ -26300,6 +26131,11 @@
     "name": "also placed in biology: Recombination",
     "ok": true,
     "detail": "kit/courses/biology/notes/u04.js"
+   },
+   {
+    "name": "also placed in biology: Autosomal linkage and epistasis",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -26468,7 +26304,13 @@
   ],
   "course": "biology",
   "lesson": "Dihybrid crosses",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Dihybrid crosses and independent assortment"
+   }
+  ],
   "renderer": "cross",
   "status": "validated",
   "review": null,
@@ -26481,6 +26323,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Dihybrid crosses and independent assortment",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -27021,7 +26868,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -27043,64 +26890,14 @@
     "ok": true
    },
    {
-    "name": "stearic acid: formula C18H36O2",
-    "ok": true,
-    "detail": "RDKit: C18H36O2"
-   },
-   {
-    "name": "stearic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "stearic acid: has no alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "oleic acid: formula C18H34O2",
-    "ok": true,
-    "detail": "RDKit: C18H34O2"
-   },
-   {
-    "name": "oleic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "oleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "oleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "linoleic acid: formula C18H32O2",
-    "ok": true,
-    "detail": "RDKit: C18H32O2"
-   },
-   {
-    "name": "linoleic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "linoleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "linoleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -27284,7 +27081,13 @@
   ],
   "course": "biology",
   "lesson": "Genetic drift",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Speciation and genetic drift"
+   }
+  ],
   "renderer": "drift",
   "status": "validated",
   "review": null,
@@ -27297,6 +27100,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Speciation and genetic drift",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -27577,6 +27385,11 @@
     "course": "biology",
     "unit": "u06",
     "lesson": "Population genetics"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Populations, gene pools and the Hardy–Weinberg principle"
    }
   ],
   "renderer": "graph",
@@ -27596,6 +27409,11 @@
     "name": "also placed in biology: Population genetics",
     "ok": true,
     "detail": "kit/courses/biology/notes/u06.js"
+   },
+   {
+    "name": "also placed in biology: Populations, gene pools and the Hardy–Weinberg principle",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -27722,7 +27540,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -27744,99 +27562,14 @@
     "ok": true
    },
    {
-    "name": "glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "glucose: contains aldehyde",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "glucose: atom 2 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "glucose: atom 3 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "glucose: atom 4 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "glucose: atom 5 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "galactose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "galactose: contains aldehyde",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "galactose: atom 2 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "galactose: atom 3 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "galactose: atom 4 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "galactose: atom 5 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "fructose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "fructose: contains ketone",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "fructose: atom 3 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "fructose: atom 4 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "fructose: atom 5 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "glucose, galactose, fructose: same formula, different compounds",
-    "ok": true,
-    "detail": "formulae ['C6H12O6']; 3 distinct structures"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -28593,7 +28326,13 @@
   ],
   "course": "biology",
   "lesson": "Monohybrid crosses",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Genotype, phenotype and monohybrid inheritance"
+   }
+  ],
   "renderer": "cross",
   "status": "validated",
   "review": null,
@@ -28606,6 +28345,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Genotype, phenotype and monohybrid inheritance",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -29055,7 +28799,7 @@
   "lesson": "Nucleic acids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -29072,109 +28816,14 @@
     "ok": true
    },
    {
-    "name": "adenine (A): formula C5H5N5",
-    "ok": true,
-    "detail": "RDKit: C5H5N5"
-   },
-   {
-    "name": "adenine (A): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "adenine (A): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "adenine (A): 2 ring(s)",
-    "ok": true,
-    "detail": "found 2"
-   },
-   {
-    "name": "guanine (G): formula C5H5N5O",
-    "ok": true,
-    "detail": "RDKit: C5H5N5O"
-   },
-   {
-    "name": "guanine (G): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "guanine (G): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "guanine (G): 2 ring(s)",
-    "ok": true,
-    "detail": "found 2"
-   },
-   {
-    "name": "cytosine (C): formula C4H5N3O",
-    "ok": true,
-    "detail": "RDKit: C4H5N3O"
-   },
-   {
-    "name": "cytosine (C): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cytosine (C): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cytosine (C): 1 ring(s)",
-    "ok": true,
-    "detail": "found 1"
-   },
-   {
-    "name": "thymine (T): formula C5H6N2O2",
-    "ok": true,
-    "detail": "RDKit: C5H6N2O2"
-   },
-   {
-    "name": "thymine (T): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "thymine (T): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "thymine (T): 1 ring(s)",
-    "ok": true,
-    "detail": "found 1"
-   },
-   {
-    "name": "uracil (U): formula C4H4N2O2",
-    "ok": true,
-    "detail": "RDKit: C4H4N2O2"
-   },
-   {
-    "name": "uracil (U): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "uracil (U): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "uracil (U): 1 ring(s)",
-    "ok": true,
-    "detail": "found 1"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -29352,7 +29001,13 @@
   ],
   "course": "biology",
   "lesson": "Pedigree analysis",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Sex linkage and X-linked disorders"
+   }
+  ],
   "renderer": "pedigree",
   "status": "validated",
   "review": null,
@@ -29365,6 +29020,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Sex linkage and X-linked disorders",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -29427,7 +29087,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -29454,44 +29114,14 @@
     "ok": true
    },
    {
-    "name": "glycine: formula C2H5NO2",
-    "ok": true,
-    "detail": "RDKit: C2H5NO2"
-   },
-   {
-    "name": "alanine: formula C3H7NO2",
-    "ok": true,
-    "detail": "RDKit: C3H7NO2"
-   },
-   {
-    "name": "glycylalanine: formula C5H10N2O3",
-    "ok": true,
-    "detail": "RDKit: C5H10N2O3"
-   },
-   {
-    "name": "glycylalanine: contains peptide link",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "glycylalanine: contains peptide link",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 5, 'H': 12, 'N': 2, 'O': 4} → {'C': 5, 'H': 12, 'N': 2, 'O': 4}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -29508,7 +29138,7 @@
   "lesson": "Phospholipids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -29525,34 +29155,14 @@
     "ok": true
    },
    {
-    "name": "phosphatidylcholine: formula C42H82NO8P",
-    "ok": true,
-    "detail": "RDKit: C42H82NO8P"
-   },
-   {
-    "name": "phosphatidylcholine: contains ester",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "phosphatidylcholine: contains quaternary ammonium",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "phosphatidylcholine: contains [PX4](=O)([O-])(O)O",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "phosphatidylcholine: contains ester",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -30540,7 +30150,13 @@
   ],
   "course": "biology",
   "lesson": "Natural selection",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Variation, natural selection and types of selection"
+   }
+  ],
   "renderer": "graph",
   "status": "validated",
   "review": null,
@@ -30553,6 +30169,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Variation, natural selection and types of selection",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -31094,7 +30715,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -31116,54 +30737,14 @@
     "ok": true
    },
    {
-    "name": "glycerol: formula C3H8O3",
-    "ok": true,
-    "detail": "RDKit: C3H8O3"
-   },
-   {
-    "name": "glycerol: contains alcohol",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "3 × octanoic acid: formula C8H16O2",
-    "ok": true,
-    "detail": "RDKit: C8H16O2"
-   },
-   {
-    "name": "3 × octanoic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "triglyceride (tricaprylin): formula C27H50O6",
-    "ok": true,
-    "detail": "RDKit: C27H50O6"
-   },
-   {
-    "name": "triglyceride (tricaprylin): contains ester",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "triglyceride (tricaprylin): has no carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "3 × water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 27, 'H': 56, 'O': 9} → {'C': 27, 'H': 56, 'O': 9}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -31414,7 +30995,13 @@
   ],
   "course": "biology",
   "lesson": "Sex-linked inheritance",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Sex linkage and X-linked disorders"
+   }
+  ],
   "renderer": "cross",
   "status": "validated",
   "review": null,
@@ -31427,6 +31014,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Sex linkage and X-linked disorders",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -95953,6 +95545,11 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "Abiotic and biotic factors"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Ecosystems, niches and carrying capacity"
    }
   ],
   "renderer": "anatomy",
@@ -95970,6 +95567,11 @@
    },
    {
     "name": "also placed in biology: Abiotic and biotic factors",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: Ecosystems, niches and carrying capacity",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
    },
@@ -101870,7 +101472,13 @@
   ],
   "course": "biology",
   "lesson": "Biodiversity and the index of diversity",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Succession and the conservation of habitats"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -101883,6 +101491,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Succession and the conservation of habitats",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -103648,7 +103261,7 @@
   "lesson": "Starch, glycogen and cellulose",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -103665,19 +103278,14 @@
     "ok": true
    },
    {
-    "name": "cellulose chain: formula C18H32O16",
-    "ok": true,
-    "detail": "RDKit: C18H32O16"
-   },
-   {
-    "name": "cellulose chain: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -103695,7 +103303,7 @@
   "lesson": "Monosaccharides and disaccharides",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -103712,39 +103320,14 @@
     "ok": true
    },
    {
-    "name": "maltose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "maltose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "sucrose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "sucrose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "lactose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "lactose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -103761,7 +103344,7 @@
   "lesson": "Monomers, polymers, condensation and hydrolysis",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -103778,39 +103361,14 @@
     "ok": true
    },
    {
-    "name": "maltose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "maltose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 12, 'H': 24, 'O': 12} → {'C': 12, 'H': 24, 'O': 12}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -103827,7 +103385,7 @@
   "lesson": "Monomers, polymers, condensation and hydrolysis",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -103844,34 +103402,14 @@
     "ok": true
    },
    {
-    "name": "monosaccharide: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "amino acid: formula C2H5NO2",
-    "ok": true,
-    "detail": "RDKit: C2H5NO2"
-   },
-   {
-    "name": "amino acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "amino acid: contains primary amine",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "nucleotide: formula C10H14N5O6P",
-    "ok": true,
-    "detail": "RDKit: C10H14N5O6P"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -103888,7 +103426,7 @@
   "lesson": "Starch, glycogen and cellulose",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -103905,29 +103443,14 @@
     "ok": true
    },
    {
-    "name": "unbranched chain: formula C18H32O16",
-    "ok": true,
-    "detail": "RDKit: C18H32O16"
-   },
-   {
-    "name": "unbranched chain: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "branch point: formula C18H32O16",
-    "ok": true,
-    "detail": "RDKit: C18H32O16"
-   },
-   {
-    "name": "branch point: contains [CX4;R][OX2;!R][CH2X4;!R]",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -103944,7 +103467,7 @@
   "lesson": "Biochemical tests for biological molecules",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -103961,39 +103484,14 @@
     "ok": true
    },
    {
-    "name": "sucrose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "sucrose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "fructose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 12, 'H': 24, 'O': 12} → {'C': 12, 'H': 24, 'O': 12}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -107021,7 +106519,7 @@
   "lesson": "Amino acids and protein structure",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -107038,34 +106536,14 @@
     "ok": true
    },
    {
-    "name": "cysteine: formula C3H7NO2S",
-    "ok": true,
-    "detail": "RDKit: C3H7NO2S"
-   },
-   {
-    "name": "cysteine: contains thiol",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "disulfide bridge: formula C6H12N2O4S2",
-    "ok": true,
-    "detail": "RDKit: C6H12N2O4S2"
-   },
-   {
-    "name": "disulfide bridge: contains disulfide",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "disulfide bridge: contains disulfide",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -107133,7 +106611,7 @@
   "lesson": "Triglycerides and phospholipids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -107150,34 +106628,14 @@
     "ok": true
    },
    {
-    "name": "triglyceride: formula C27H50O6",
-    "ok": true,
-    "detail": "RDKit: C27H50O6"
-   },
-   {
-    "name": "triglyceride: contains ester",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "phospholipid: formula C21H42NO8P",
-    "ok": true,
-    "detail": "RDKit: C21H42NO8P"
-   },
-   {
-    "name": "phospholipid: contains ester",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "phospholipid: contains [PX4](=O)(O)(O)O",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -109580,7 +109038,7 @@
   "lesson": "ATP: hydrolysis and resynthesis",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -109597,24 +109055,14 @@
     "ok": true
    },
    {
-    "name": "ATP: formula C10H16N5O13P3",
-    "ok": true,
-    "detail": "RDKit: C10H16N5O13P3"
-   },
-   {
-    "name": "ATP: contains [PX4](=O)([OH])([OH])O",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "ADP: formula C10H15N5O10P2",
-    "ok": true,
-    "detail": "RDKit: C10H15N5O10P2"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -109699,7 +109147,7 @@
   "lesson": "Structure of DNA and RNA",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -109716,19 +109164,14 @@
     "ok": true
    },
    {
-    "name": "DNA nucleotide: formula C10H14N5O6P",
-    "ok": true,
-    "detail": "RDKit: C10H14N5O6P"
-   },
-   {
-    "name": "RNA nucleotide: formula C10H14N5O7P",
-    "ok": true,
-    "detail": "RDKit: C10H14N5O7P"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -109745,7 +109188,7 @@
   "lesson": "Structure of DNA and RNA",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -109762,19 +109205,14 @@
     "ok": true
    },
    {
-    "name": "dinucleotide: formula C19H26N8O12P2",
-    "ok": true,
-    "detail": "RDKit: C19H26N8O12P2"
-   },
-   {
-    "name": "dinucleotide: contains [PX4](=O)(O)(OC)OC",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -109914,6 +109352,1740 @@
     "name": "every property is linked to water",
     "ok": true,
     "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-allopatric-al": {
+  "title": "Allopatric speciation",
+  "caption": "A geographical barrier such as a river splits a population. Different selection pressures on each side change the gene pools until the two groups become new species that cannot interbreed.",
+  "alt": "Three panels: six green beetles together; a blue river dividing beetles, with a cloud on one side and sun on the other; and yellow beetles and blue beetles separated by a red cross.",
+  "description": [
+   "Geographical barrier.",
+   "Different selection pressures.",
+   "New species."
+  ],
+  "course": "biology",
+  "lesson": "Speciation and genetic drift",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Speciation and genetic drift"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"allopatricAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "cannot interbreed",
+    "ok": true,
+    "detail": "noBreed"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-belt-transect-al": {
+  "title": "A belt transect from a wood into a field",
+  "caption": "Quadrats placed end to end along a tape measure form a belt transect. A light meter records light intensity at intervals, which rises from 8% in the wood to 85% in the field.",
+  "alt": "Two trees on the left and grass on the right, a yellow tape measure along the ground with a row of red quadrats touching end to end, a light meter above, and light readings of 8, 15, 40, 70 and 85% below.",
+  "description": [
+   "Tape measure.",
+   "Belt transect.",
+   "Light meter."
+  ],
+  "course": "biology",
+  "lesson": "Estimating population size and RP12",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Estimating population size and RP12"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"beltTransectAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "rises from 8% in the wood",
+    "ok": true,
+    "detail": "rises"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-carrying-capacity-al": {
+  "title": "Population growth and carrying capacity",
+  "caption": "With plenty of resources the population shows rapid growth. Limiting factors then slow it until numbers level off at the carrying capacity.",
+  "alt": "A graph of number against time: an S-shaped curve rising slowly, then steeply, then levelling off at a red dashed line, with small rabbits near the start and a box listing food, space, predators, disease and competition.",
+  "description": [
+   "Carrying capacity.",
+   "Rapid growth.",
+   "Limiting factors."
+  ],
+  "course": "biology",
+  "lesson": "Ecosystems, niches and carrying capacity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Ecosystems, niches and carrying capacity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"carryingCapacityAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "level off",
+    "ok": true,
+    "detail": "levels"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-chi-decision-al": {
+  "title": "Comparing χ² with the critical value",
+  "caption": "At 3 degrees of freedom and a probability of 0.05 the critical value is 7.82. A calculated value of 0.5 is smaller, so the null hypothesis is accepted: the difference is due to chance.",
+  "alt": "A number line of χ² values from 0 to 12, green up to a red dashed critical value at 7.82 and red beyond it, with a blue arrow at 0.5 in the green 'accept the null hypothesis' zone.",
+  "description": [
+   "Critical value.",
+   "Calculated value."
+  ],
+  "course": "biology",
+  "lesson": "The chi-squared test in genetics",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The chi-squared test in genetics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"chiDecisionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "accept the null hypothesis",
+    "ok": true,
+    "detail": "accept"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-chi-squared-al": {
+  "title": "Observed and expected numbers",
+  "caption": "For each phenotype the observed number (solid bar) is compared with the expected number (dashed bar). Here the differences are small, and χ² is about 0.5.",
+  "alt": "Four pairs of bars, solid observed and dashed expected, of 315 and 313, 108 and 104, 101 and 104, and 32 and 35, with a pea picture under each pair and the chi-squared formula below.",
+  "description": [
+   "Observed.",
+   "Expected."
+  ],
+  "course": "biology",
+  "lesson": "The chi-squared test in genetics",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The chi-squared test in genetics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"chiSquaredAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the differences are small",
+    "ok": true,
+    "detail": "close"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-codominance-al": {
+  "title": "Codominance in roan cattle",
+  "caption": "A red parent (CᴿCᴿ) crossed with a white parent (CᵂCᵂ) gives a roan calf (CᴿCᵂ). Both alleles are expressed, so the calf has a mix of red and white hairs.",
+  "alt": "A dark red cow and a white cow with a multiplication sign between them, and arrows to a pale reddish calf speckled with red and white hairs.",
+  "description": [
+   "Red parent.",
+   "White parent.",
+   "Roan calf."
+  ],
+  "course": "biology",
+  "lesson": "Genotype, phenotype and monohybrid inheritance",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genotype, phenotype and monohybrid inheritance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"codominanceAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "both alleles are expressed",
+    "ok": true,
+    "detail": "both"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-conservation-al": {
+  "title": "Managing succession to conserve heathland",
+  "caption": "Grazing by sheep and controlled burning stop trees taking over, so the heathland stays open. Left alone, succession turns it into woodland.",
+  "alt": "Two panels: heather with two sheep and a small fire, labelled managed: stays heathland; and tall trees with a few heather plants, labelled unmanaged: succession to woodland.",
+  "description": [
+   "Heathland.",
+   "Grazing.",
+   "Controlled burning."
+  ],
+  "course": "biology",
+  "lesson": "Succession and the conservation of habitats",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Succession and the conservation of habitats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"conservationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "stays open",
+    "ok": true,
+    "detail": "held"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-differential-survival-al": {
+  "title": "Differential survival and reproduction",
+  "caption": "Predation, disease and competition kill some individuals more than others. The survivors with advantageous alleles have more offspring, so those alleles become more frequent.",
+  "alt": "Four panels: a fox chasing a pale rabbit; a rabbit surrounded by bacteria; two rabbits facing a small patch of grass; and a group of dark rabbits with young.",
+  "description": [
+   "Predation.",
+   "Disease.",
+   "Competition.",
+   "More offspring."
+  ],
+  "course": "biology",
+  "lesson": "Variation, natural selection and types of selection",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Variation, natural selection and types of selection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"differentialSurvivalAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "predation, disease and competition",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-dihybrid-peas-al": {
+  "title": "The four phenotypes of a dihybrid cross",
+  "caption": "Mendel crossed RrYy plants and counted 315 round yellow, 108 round green, 101 wrinkled yellow and 32 wrinkled green peas: close to a 9 : 3 : 3 : 1 ratio.",
+  "alt": "Four bars with pea pictures above: round yellow peas over a tall bar of 315, round green over 108, wrinkled yellow over 101 and one wrinkled green pea over a short bar of 32, with 9, 3, 3, 1 underneath.",
+  "description": [
+   "Round yellow.",
+   "Round green.",
+   "Wrinkled yellow.",
+   "Wrinkled green."
+  ],
+  "course": "biology",
+  "lesson": "Dihybrid crosses and independent assortment",
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "The chi-squared test in genetics"
+   }
+  ],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Dihybrid crosses and independent assortment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "also placed in biology: The chi-squared test in genetics",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"dihybridPeasAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "9 : 3 : 3 : 1",
+    "ok": true,
+    "detail": "ratio"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-drift-al": {
+  "title": "Genetic drift in large and small populations",
+  "caption": "In a large population the brown allele stays near 50% by chance. In a small population chance alone takes it from 50% to 70% to 100%, so the yellow allele is lost.",
+  "alt": "Two panels of three jars. Large population: each jar holds many brown and yellow beads, about half brown. Small population: jars of ten beads with five, seven and then ten brown, the last jar outlined in red.",
+  "description": [
+   "Large population.",
+   "Small population.",
+   "Allele lost."
+  ],
+  "course": "biology",
+  "lesson": "Speciation and genetic drift",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Speciation and genetic drift"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"driftAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "chance alone",
+    "ok": true,
+    "detail": "smallChanges"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-ecosystem-levels-al": {
+  "title": "Population, community and ecosystem",
+  "caption": "A population is one species; a community is all the populations living together; an ecosystem is the community plus abiotic factors such as light, water and soil.",
+  "alt": "Three panels: four rabbits on grass; rabbits, a fox, a bird, a beetle and a flower; and the same kind of community with a sun, rain cloud and a band of soil.",
+  "description": [
+   "Population.",
+   "Community.",
+   "Ecosystem.",
+   "Abiotic factors."
+  ],
+  "course": "biology",
+  "lesson": "Ecosystems, niches and carrying capacity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Ecosystems, niches and carrying capacity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"ecosystemLevelsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "community plus abiotic factors",
+    "ok": true,
+    "detail": "nested"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-epistasis-al": {
+  "title": "Epistasis in mouse coat colour",
+  "caption": "Gene A codes for enzyme 1, which turns a colourless precursor into an intermediate; gene B codes for enzyme 2, which turns that into pigment. An aa mouse makes no enzyme 1, so it is albino whatever its alleles of gene B.",
+  "alt": "A pathway of three boxes, colourless, intermediate and black pigment, joined by arrows with enzyme 1 (gene A) and enzyme 2 (gene B); below, a black mouse (A_B_), a brown mouse (A_bb) and a white mouse (aa).",
+  "description": [
+   "Precursor.",
+   "Pigment.",
+   "Albino."
+  ],
+  "course": "biology",
+  "lesson": "Autosomal linkage and epistasis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Autosomal linkage and epistasis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"epistasisAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "gene A masks gene B",
+    "ok": true,
+    "detail": "masks"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gametes-dihybrid-al": {
+  "title": "Independent assortment gives four kinds of gamete",
+  "caption": "A parent cell that is RrYy, with the two genes on different chromosomes, makes four kinds of gamete in equal numbers: RY, Ry, rY and ry.",
+  "alt": "A large cell with a long and a short pair of chromosomes, each with coloured allele bands, and an arrow labelled meiosis to four small gametes, each with one long and one short chromosome, labelled RY, Ry, rY and ry.",
+  "description": [
+   "Parent cell.",
+   "Independent assortment.",
+   "Gametes."
+  ],
+  "course": "biology",
+  "lesson": "Dihybrid crosses and independent assortment",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Dihybrid crosses and independent assortment"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"gametesDihybridAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four kinds of gamete",
+    "ok": true,
+    "detail": "four"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gene-pool-al": {
+  "title": "A population and its gene pool",
+  "caption": "Ten snails make a population. Their twenty shell-colour alleles make the gene pool: 12 B and 8 b, so the allele frequencies are p = 0.6 and q = 0.4, which add up to 1.",
+  "alt": "Ten brown and yellow snails on grass, and beside them a dashed oval holding twelve brown and eight yellow beads, with p (B) = 0.6 and q (b) = 0.4 written beneath.",
+  "description": [
+   "Population.",
+   "Gene pool.",
+   "Allele frequency."
+  ],
+  "course": "biology",
+  "lesson": "Populations, gene pools and the Hardy–Weinberg principle",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Populations, gene pools and the Hardy–Weinberg principle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"genePoolAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "add up to 1",
+    "ok": true,
+    "detail": "sumOne"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-geno-pheno-al": {
+  "title": "Genotype and environment make the phenotype",
+  "caption": "A homozygous pair carries the same allele at a locus; a heterozygous pair carries different alleles. The phenotype depends on the genotype and on the environment.",
+  "alt": "Three panels: two chromosome pairs, one with matching red bands (RR) and one with red and yellow bands (Rr), with lines marking the locus; a sun, cloud, rain and soil; and two red-flowered plants of different heights.",
+  "description": [
+   "Homozygous.",
+   "Heterozygous.",
+   "Locus.",
+   "Environment.",
+   "Phenotype."
+  ],
+  "course": "biology",
+  "lesson": "Genotype, phenotype and monohybrid inheritance",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genotype, phenotype and monohybrid inheritance"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"genoPhenoAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "different alleles",
+    "ok": true,
+    "detail": "heteroDiffers"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-haemophilia-family-al": {
+  "title": "How haemophilia passes through a family",
+  "caption": "A carrier mother (XᴴXʰ) and an unaffected father (XᴴY) can have unaffected daughters, carrier daughters, unaffected sons and affected sons (XʰY). An affected son gets Xʰ from his mother.",
+  "alt": "A family tree of figures: a mother with a red dot (carrier) and a father, joined to four children: an unaffected daughter, a carrier daughter, an unaffected son and a red affected son, each with their genotype.",
+  "description": [
+   "Carrier mother.",
+   "Affected son."
+  ],
+  "course": "biology",
+  "lesson": "Sex linkage and X-linked disorders",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Sex linkage and X-linked disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"haemophiliaFamilyAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "from his mother",
+    "ok": true,
+    "detail": "sonFromMother"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-hw-conditions-al": {
+  "title": "When the Hardy–Weinberg principle applies",
+  "caption": "Allele frequencies stay the same from one generation to the next only with a large population, no mutation, no migration, random mating and no selection.",
+  "alt": "Five panels: many beads; a DNA strand with a red base crossed out; a barrier with arrows crossed out; four snails of two colours joined by dashed lines; and a bird above two snails crossed out.",
+  "description": [
+   "Large population.",
+   "No mutation.",
+   "No migration.",
+   "Random mating.",
+   "No selection."
+  ],
+  "course": "biology",
+  "lesson": "Populations, gene pools and the Hardy–Weinberg principle",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Populations, gene pools and the Hardy–Weinberg principle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"hwConditionsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "five conditions",
+    "ok": true,
+    "detail": "five"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-linked-genes-al": {
+  "title": "Linked genes and crossing over",
+  "caption": "Two linked genes sit close together on the same chromosome, so parental gametes (AB and ab) are common. Recombinant gametes (Ab and aB) form only if crossing over happens between the loci, so they are rarer.",
+  "alt": "Three panels: a chromosome pair with A and B bands on one and a and b on the other; two chromatids crossing in an X with a chiasma; two large gametes marked AB many and ab many, and two smaller ones marked Ab and aB few.",
+  "description": [
+   "Linked genes.",
+   "Crossing over.",
+   "Parental gametes.",
+   "Recombinant gametes."
+  ],
+  "course": "biology",
+  "lesson": "Autosomal linkage and epistasis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Autosomal linkage and epistasis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"linkedGenesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "recombinant gametes are rarer",
+    "ok": true,
+    "detail": "rarer"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mark-recapture-al": {
+  "title": "Mark–release–recapture",
+  "caption": "20 woodlice are caught and marked, released to mix, and later 25 are caught, of which 5 are marked. Population = 20 × 25 ÷ 5 = 100.",
+  "alt": "Three panels: a tray of woodlice each with a yellow dot; many woodlice scattered on soil, a few marked; and a tray of woodlice in which two carry yellow dots; the calculation is written underneath.",
+  "description": [
+   "First sample.",
+   "Release.",
+   "Second sample.",
+   "Recaptured."
+  ],
+  "course": "biology",
+  "lesson": "Estimating population size and RP12",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Estimating population size and RP12"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"markRecaptureAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "20 × 25 ÷ 5 = 100",
+    "ok": true,
+    "detail": "n"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-niche-al": {
+  "title": "Three bird species with different niches",
+  "caption": "Three similar birds share one tree but feed in different places: the treetop feeder, the mid-canopy feeder and the ground feeder. Different niches reduce competition between them.",
+  "alt": "A tree with one small bird among the top leaves, one in the middle of the crown and one on the ground beneath it.",
+  "description": [
+   "Treetop feeder.",
+   "Mid-canopy feeder.",
+   "Ground feeder."
+  ],
+  "course": "biology",
+  "lesson": "Ecosystems, niches and carrying capacity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Ecosystems, niches and carrying capacity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"nicheAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "different niches",
+    "ok": true,
+    "detail": "different"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-random-quadrat-al": {
+  "title": "Placing quadrats at random",
+  "caption": "Tape measures along two edges make a grid. Random coordinates, such as (2, 7) and (6, 3), place each quadrat so the sample is not biased.",
+  "alt": "A square field of daisies with yellow tape measures along the bottom and left, numbered 0 to 10, five red quadrat squares at different places, and a box listing five pairs of coordinates.",
+  "description": [
+   "Tape measures.",
+   "Random coordinates.",
+   "Quadrat."
+  ],
+  "course": "biology",
+  "lesson": "Estimating population size and RP12",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Estimating population size and RP12"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"randomQuadratAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "random coordinates",
+    "ok": true,
+    "detail": "random"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-selection-types-al": {
+  "title": "Stabilising, directional and disruptive selection",
+  "caption": "Stabilising selection favours the average, such as medium birth weight. Directional selection favours one extreme, such as dark peppered moths on sooty trees. Disruptive selection favours both extremes, such as small and large beaks.",
+  "alt": "Three panels: small, medium and large babies with only the medium one ticked; a dark tree trunk with a dark moth ticked and a pale moth crossed, and a bird above; three bird heads with small, medium and large beaks, the medium one crossed, above small and large seeds.",
+  "description": [
+   "Stabilising selection.",
+   "Directional selection.",
+   "Disruptive selection."
+  ],
+  "course": "biology",
+  "lesson": "Variation, natural selection and types of selection",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Variation, natural selection and types of selection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"selectionTypesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "both extremes",
+    "ok": true,
+    "detail": "disruptive"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-succession-al": {
+  "title": "Primary succession from bare rock",
+  "caption": "Pioneer species such as lichens colonise bare rock. As soil builds up, mosses, grasses, shrubs and finally trees take over, forming the climax community.",
+  "alt": "A strip of grey rock with stages from left to right: bare rock, lichens, mosses, grasses with a flower, shrubs and trees, with a brown layer of soil getting deeper towards the right and an arrow showing time.",
+  "description": [
+   "Pioneer species.",
+   "Soil.",
+   "Climax community."
+  ],
+  "course": "biology",
+  "lesson": "Succession and the conservation of habitats",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Succession and the conservation of habitats"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"successionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "gets deeper",
+    "ok": true,
+    "detail": "deeper"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-sympatric-al": {
+  "title": "Sympatric speciation",
+  "caption": "Two groups of plants in the same area flower at different times, so no pollen passes between them. This reproductive isolation lets their gene pools separate without a geographical barrier.",
+  "alt": "A single meadow with pink flowers on the left labelled flowers in May and blue flowers on the right labelled flowers in July, joined by a dashed line with a red cross and the words no pollen transfer.",
+  "description": [
+   "Same area.",
+   "Different flowering times.",
+   "Reproductive isolation."
+  ],
+  "course": "biology",
+  "lesson": "Speciation and genetic drift",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Speciation and genetic drift"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"sympatricAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "without a geographical barrier",
+    "ok": true,
+    "detail": "noBarrier"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-variation-sources-al": {
+  "title": "Where variation comes from",
+  "caption": "Mutation, meiosis and random fertilisation make genetic variation, and the environment adds more, so a population shows a wide range of phenotypes.",
+  "alt": "Four pictures across the top, a DNA strand with a changed base, a cell dividing into four, sperm reaching an egg and a sun with a cloud, with arrows converging on a row of snails of graded sizes and shell colours.",
+  "description": [
+   "Mutation.",
+   "Meiosis.",
+   "Random fertilisation.",
+   "Environment."
+  ],
+  "course": "biology",
+  "lesson": "Variation, natural selection and types of selection",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Variation, natural selection and types of selection"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"variationSourcesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four sources",
+    "ok": true,
+    "detail": "four"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-xy-al": {
+  "title": "The X and Y chromosomes",
+  "caption": "A sex-linked gene lies on the part of the X chromosome that has no matching part on the Y. Females (XX) have two copies of the gene; males (XY) have one.",
+  "alt": "A long pink X chromosome with a red band near the top and a short blue Y chromosome with a dashed line showing no matching allele; beside them a female figure labelled XX, two copies, and a male figure labelled XY, one copy.",
+  "description": [
+   "X chromosome.",
+   "Y chromosome.",
+   "Sex-linked gene."
+  ],
+  "course": "biology",
+  "lesson": "Sex linkage and X-linked disorders",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Sex linkage and X-linked disorders"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"xyAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "no matching allele on the Y",
+    "ok": true,
+    "detail": "noPartner"
    },
    {
     "name": "the picture makes at least one checked claim",

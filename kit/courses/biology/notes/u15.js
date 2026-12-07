@@ -11668,6 +11668,674 @@ SUM: ADH from the posterior pituitary adds aquaporins, increasing water reabsorp
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.4.3 "Control of blood water potential" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 41.2 "The Kidneys and Osmoregulatory Organs" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/41-2-the-kidneys-and-osmoregulatory-organs
 
+## Genotype, phenotype and monohybrid inheritance
+TIER: AI-checked
+S: Why do two plants with the same alleles sometimes look different, and why do some offspring look like neither parent? This lesson sets out the language of inheritance and uses genetic diagrams to predict the results of monohybrid crosses, including codominance and multiple alleles.
+LV: A level · AS and A level
+O: Define genotype and phenotype and explain how the environment affects phenotype
+O: Use the terms allele, locus, dominant, recessive, codominant, homozygous and heterozygous correctly
+O: Draw fully labelled genetic diagrams for monohybrid crosses, including codominance and multiple alleles
+REQ: aqa-a-level-biology:3.7.1.a @1
+REQ: aqa-a-level-biology:3.7.1.b @1,2,3
+PRE: Meiosis and genetic variation
+H: Genotype, phenotype and alleles @1
+HOOK: Hydrangeas with identical alleles flower blue in acid soil and pink in alkaline soil.
+P: The **genotype** is the set of alleles an organism has. The **phenotype** is its observable characteristics: what the genotype produces, affected by the **environment**. Plants with the same genotype can grow to different heights if one gets more light or nutrients.
+P: Key words:
+- A gene sits at a fixed position on a chromosome, its **locus**.
+- **Alleles** are different versions of a gene. A gene can have **many alleles** in a population, though a diploid organism carries only two.
+- **Homozygous**: both chromosomes of the pair carry the same allele (RR or rr).
+- **Heterozygous**: the two chromosomes carry different alleles (Rr).
+- A **dominant** allele is expressed whenever it is present; a **recessive** allele is expressed only when homozygous.
+D: bio-geno-pheno-al
+M1@1: Which statement describes the phenotype? | Its observable characteristics | The alleles of one gene it carries | A gene's position on a chromosome | The chromosomes in a gamete | Phenotype is what the genotype produces, as modified by conditions.
+MATCH@1: Match each term to its meaning. | Locus = Position of a gene on a chromosome ; Homozygous = Two identical alleles of a gene ; Heterozygous = Two different alleles of a gene ; Recessive = Expressed only when two copies are present | These terms appear in almost every genetics question.
+K: **Genotype** + **environment** → **phenotype**. A **heterozygous** organism has different alleles at a **locus**; a **homozygous** one has the same.
+H: Monohybrid crosses @2
+P: A **monohybrid cross** follows one gene. A fully labelled genetic diagram shows:
+- the parental phenotypes and genotypes;
+- the gametes each parent makes (one allele per gamete, by meiosis);
+- a Punnett square showing every possible fusion of gametes;
+- the offspring genotypes, phenotypes and ratio.
+P: Crossing two heterozygous tall pea plants (Tt × Tt) gives TT, Tt, Tt and tt: a **3 : 1** ratio of tall to dwarf. A test cross with a homozygous recessive plant shows whether a dominant-looking parent is TT or Tt.
+D: bio-monohybrid-cross
+M2@2: Two heterozygous plants are crossed. What proportion of the offspring is expected to be homozygous recessive? | 0.25 | 0.5 | 0.75 | 1.0 | The Punnett square gives TT, Tt, Tt and tt: one in four is tt.
+K: In a monohybrid cross of two heterozygotes, expect a **3 : 1** ratio of dominant to recessive phenotypes.
+H: Codominance and multiple alleles @3
+P: **Codominant** alleles are both expressed in a heterozygote. Both letters are written as superscripts on one gene symbol.
+- In shorthorn cattle, a **red parent** (CᴿCᴿ) crossed with a **white parent** (CᵂCᵂ) gives a **roan calf** (CᴿCᵂ), whose coat has both red and white hairs: both alleles are expressed.
+- Crossing two roan cattle gives a 1 : 2 : 1 ratio of red : roan : white.
+D: bio-codominance-al
+P: **Multiple alleles**: some genes have more than two alleles in the population. The ABO blood group gene has three: Iᴬ and Iᴮ are codominant, and both are dominant to Iᴼ. So there are six genotypes but four blood groups. A parent with group A (IᴬIᴼ) and one with group B (IᴮIᴼ) can have children of all four groups.
+D: bio-abo-cross
+M3@3: What is the genotype of a person with blood group O? | IᴼIᴼ | IᴬIᴼ | IᴮIᴼ | IᴬIᴮ | Iᴼ is recessive to both other alleles, so group O must be homozygous.
+SA3@3: Explain why crossing two roan cattle gives offspring in a ratio of 1 red : 2 roan : 1 white. | Each roan parent is heterozygous, CᴿCᵂ, so it makes Cᴿ and Cᵂ gametes in equal numbers. Random fertilisation gives CᴿCᴿ, CᴿCᵂ, CᴿCᵂ and CᵂCᵂ. The alleles are codominant, so the heterozygotes are roan, not red. | Each parent is heterozygous and makes two kinds of gamete ; Offspring genotypes CᴿCᴿ, CᴿCᵂ, CᴿCᵂ, CᵂCᵂ ; Codominance means the heterozygotes show both alleles, as roan
+K: **Codominant** alleles are both expressed. Genes with **multiple alleles**, like ABO, have more than two alleles in the population.
+EXAM4#biology-u15-171-e1@2: In pea plants, tall (T) is dominant to dwarf (t). A tall plant is crossed with a dwarf plant and half the offspring are dwarf. Use a genetic diagram to explain this. | 4 | The dwarf parent must be tt → half the offspring are dwarf, so the tall parent must have passed t to half of them, making it Tt → gametes T and t from the tall parent, t only from the dwarf parent → offspring Tt (tall) and tt (dwarf) in a 1 : 1 ratio. | Dwarf parent tt ; Tall parent Tt ; Gametes T and t, and t ; Offspring Tt tall and tt dwarf in 1 : 1 | Giving the tall parent as TT ; Leaving out the gametes |  | A fully labelled diagram is needed for all four marks.
+EXAM3#biology-u15-171-e2@3: Explain how a man with blood group A and a woman with blood group B can have a child with blood group O. | 3 | Group O is IᴼIᴼ, so the child received Iᴼ from each parent → so the man must be IᴬIᴼ and the woman IᴮIᴼ → each parent passes on Iᴼ in half of their gametes, so there is a 1 in 4 chance of a group O child. | Child is IᴼIᴼ ; Parents are IᴬIᴼ and IᴮIᴼ ; Each passes on Iᴼ, a 1 in 4 chance | Saying Iᴼ is dominant ; Saying blood group O cannot happen |  | Accept other correct allele symbols.
+EV: established | Mendel's monohybrid ratios, codominance (e.g. roan shorthorn cattle) and the three-allele ABO system are standard textbook genetics; phenotypic plasticity in response to the environment is well documented.
+T: Genotype | The alleles an organism carries
+T: Phenotype | The observable characteristics, produced by the genotype and environment
+T: Locus | The position of a gene on a chromosome
+T: Codominant | Describes alleles that are both expressed in a heterozygote
+T: Multiple alleles | More than two alleles of one gene in a population
+Q: What ratio do you expect from crossing two heterozygotes for a dominant/recessive gene? | 3 : 1 dominant to recessive phenotype.
+Q: What is a test cross? | Crossing an organism with a homozygous recessive one to find its genotype.
+Q: How many alleles of one gene can a diploid organism carry? | Two, one on each chromosome of the pair.
+Q: What ratio comes from crossing two heterozygotes with codominant alleles? | 1 : 2 : 1.
+SUM: The genotype is the alleles present; the phenotype also depends on the environment.
+SUM: Homozygous means the same alleles; heterozygous means different alleles at a locus.
+SUM: Genetic diagrams show parents, gametes, a Punnett square and offspring.
+SUM: Codominant alleles are both expressed, as in roan cattle.
+SUM: The ABO gene has three alleles: Iᴬ and Iᴮ are codominant, Iᴼ recessive.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.1 "Inheritance" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 12.2 "Characteristics and Traits" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits
+
+## Dihybrid crosses and independent assortment
+TIER: AI-checked
+S: What happens when you follow two genes at once? This lesson explains how independent assortment in meiosis gives four kinds of gamete, and how a dihybrid cross produces the famous 9 : 3 : 3 : 1 ratio.
+LV: A level · AS and A level
+O: Explain how independent assortment produces four types of gamete from a dihybrid
+O: Draw fully labelled genetic diagrams for dihybrid crosses
+O: Predict and explain the ratios 9 : 3 : 3 : 1 and 1 : 1 : 1 : 1
+REQ: aqa-a-level-biology:3.7.1.b @1,2,3
+PRE: Genotype, phenotype and monohybrid inheritance
+H: Four kinds of gamete @1
+HOOK: Mendel counted 556 peas from one dihybrid cross and found a ratio within 1% of 9 : 3 : 3 : 1.
+P: A **dihybrid cross** follows two genes, on different chromosomes. In peas, round seed (R) is dominant to wrinkled (r), and yellow (Y) is dominant to green (y).
+P: A **parent cell** that is RrYy makes **gametes** by meiosis. Because each homologous pair lines up independently in meiosis I (**independent assortment**), R is as likely to end up with Y as with y. So there are four kinds of gamete in equal numbers: **RY, Ry, rY and ry**.
+D: bio-gametes-dihybrid-al
+M1@1: How many kinds of gamete can an RrYy plant make if the genes are on different chromosomes? | 4 | 2 | 8 | 16 | Each gamete gets one allele of each gene: RY, Ry, rY or ry.
+K: **Independent assortment** lets an RrYy **parent cell** make four kinds of **gametes** in equal numbers.
+H: The 9 : 3 : 3 : 1 ratio @2
+P: Crossing two RrYy plants needs a 4 × 4 Punnett square: 16 combinations.
+D: bio-dihybrid-cross
+P: The offspring fall into four phenotypes:
+- **round yellow** (at least one R and one Y): 9 in 16;
+- **round green** (R_yy): 3 in 16;
+- **wrinkled yellow** (rrY_): 3 in 16;
+- **wrinkled green** (rryy): 1 in 16.
+D: bio-dihybrid-peas-al
+P: Mendel's real counts were 315 : 108 : 101 : 32, close to **9 : 3 : 3 : 1**. Real results rarely match a ratio exactly, because fertilisation is random.
+M2@2: In a cross of RrYy × RrYy, what fraction of offspring are expected to be wrinkled and green? | 1/16 | 3/16 | 9/16 | 1/4 | Only rryy is wrinkled green, and that is one square of the sixteen.
+K: RrYy × RrYy gives **9 : 3 : 3 : 1**; only one in sixteen is homozygous recessive for both genes.
+H: Test crosses and other ratios @3
+P: Crossing RrYy with rryy (a dihybrid test cross) gives four phenotypes in a **1 : 1 : 1 : 1** ratio, because the rryy parent only makes ry gametes.
+P: When a dihybrid cross gives a ratio far from what you expected, think about:
+- **autosomal linkage** (the genes are on the same chromosome);
+- **sex linkage** (one gene is on the X chromosome);
+- **epistasis** (one gene masks the other);
+- chance, which can be tested with the chi-squared test.
+M3@3: An RrYy plant is crossed with an rryy plant. What ratio of phenotypes is expected? | 1 : 1 : 1 : 1 | 9 : 3 : 3 : 1 | 3 : 1 | 1 : 2 : 1 | The test-cross parent gives only ry, so each of the four gametes from RrYy shows its own phenotype.
+SA3@3: Explain why an RrYy × rryy cross gives a 1 : 1 : 1 : 1 ratio of phenotypes. | The RrYy parent makes four kinds of gamete, RY, Ry, rY and ry, in equal numbers by independent assortment. The rryy parent makes only ry gametes. So the offspring are RrYy, Rryy, rrYy and rryy in equal numbers, each a different phenotype. | RrYy makes four gamete types in equal numbers ; rryy makes only ry gametes ; Offspring are four genotypes, each with a different phenotype, in equal numbers
+K: A dihybrid **test cross** gives **1 : 1 : 1 : 1**. Unexpected ratios suggest linkage, sex linkage or epistasis.
+EXAM4#biology-u15-172-e1@1,2: In fruit flies, grey body (G) is dominant to black (g) and long wings (L) are dominant to short (l). The genes are on different chromosomes. Two flies that are heterozygous for both genes are crossed. Use a genetic diagram to predict the ratio of phenotypes. | 4 | Parents are GgLl × GgLl → each makes four gametes: GL, Gl, gL and gl → a 4 × 4 Punnett square gives 16 combinations → 9 grey long : 3 grey short : 3 black long : 1 black short. | Parent genotypes GgLl ; Gametes GL, Gl, gL, gl ; Punnett square of 16 combinations ; Ratio 9 grey long : 3 grey short : 3 black long : 1 black short | Giving only two kinds of gamete ; Not naming the phenotypes in the ratio |  | Accept any correct method of showing the combinations.
+EXAM2#biology-u15-172-e2@1: Explain how independent assortment produces genetic variation in gametes. | 2 | Homologous pairs line up randomly at the equator in meiosis I → so the alleles of genes on different chromosomes end up in new combinations in different gametes. | Homologous pairs line up randomly in meiosis I ; Alleles of different genes combined in new ways in gametes | Confusing it with crossing over ; Saying it happens in mitosis |  | Accept "independent segregation".
+EV: established | Mendel's dihybrid pea crosses (1866) gave 315 : 108 : 101 : 32; independent assortment of genes on different chromosomes explains the 9 : 3 : 3 : 1 and 1 : 1 : 1 : 1 ratios.
+T: Dihybrid cross | A cross that follows two genes at once
+T: Independent assortment | Random alignment of homologous pairs in meiosis I, giving new combinations of alleles
+T: Test cross | A cross with an organism that is homozygous recessive
+T: 9 : 3 : 3 : 1 | The ratio from crossing two dihybrids with unlinked genes
+Q: How many squares does a Punnett square for RrYy × RrYy have? | 16.
+Q: What fraction of RrYy × RrYy offspring are round and yellow? | 9/16.
+Q: Why does rryy make only one kind of gamete? | It is homozygous for both genes, so every gamete is ry.
+Q: Name two reasons a dihybrid ratio might differ from 9 : 3 : 3 : 1. | Autosomal linkage, sex linkage, epistasis or chance.
+SUM: A dihybrid cross follows two genes.
+SUM: Independent assortment gives four gamete types in equal numbers from RrYy.
+SUM: RrYy × RrYy gives 9 : 3 : 3 : 1.
+SUM: RrYy × rryy gives 1 : 1 : 1 : 1.
+SUM: Ratios that differ suggest linkage, sex linkage, epistasis or chance.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.1 "Inheritance" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 12.3 "Laws of Inheritance" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance
+
+## Sex linkage and X-linked disorders
+TIER: AI-checked
+S: Why are colour blindness and haemophilia far more common in boys than girls? This lesson explains sex determination and sex linkage, and how to draw genetic diagrams with alleles on the X chromosome.
+LV: A level · AS and A level
+O: Explain how sex is determined in humans and why X-linked genes are inherited differently in males and females
+O: Draw genetic diagrams for crosses involving sex-linked genes
+O: Interpret family trees showing X-linked recessive inheritance
+REQ: aqa-a-level-biology:3.7.1.b @1,2,3
+PRE: Dihybrid crosses and independent assortment
+H: X and Y @1
+HOOK: About 1 in 12 men but only 1 in 200 women in the UK have red–green colour blindness.
+P: In humans, females are XX and males are XY. The **X chromosome** is large and carries many genes. The **Y chromosome** is small and carries few, mostly about being male.
+P: A **sex-linked gene** is one on the part of the X that has no matching section on the Y. So:
+- females have two copies of the gene and can be heterozygous;
+- males have only one copy, so whatever allele is on their X is expressed, even a recessive one.
+D: bio-xy-al
+P: Sex-linked alleles are written as superscripts on X, for example Xᴴ (normal clotting) and Xʰ (haemophilia). The Y has no allele: write just Y.
+M1@1: Why are males more likely than females to have an X-linked recessive disorder? | Males have one X, so a single recessive allele is expressed | Males have two X chromosomes | The Y chromosome carries a dominant allele | Recessive alleles are only found on Y chromosomes | There is no matching allele on the Y to mask the recessive one.
+K: A **sex-linked gene** is on the **X chromosome** with no partner on the **Y chromosome**, so males show any allele they inherit on their X.
+H: Crosses with sex-linked genes @2
+P: Haemophilia is caused by a recessive allele Xʰ, so blood clots slowly.
+- A **carrier mother** (XᴴXʰ) and an unaffected father (XᴴY) make gametes Xᴴ, Xʰ and Xᴴ, Y.
+- Their children: XᴴXᴴ (unaffected daughter), XᴴXʰ (carrier daughter), XᴴY (unaffected son), XʰY (**affected son**).
+- So each son has a 1 in 2 chance of haemophilia; no daughter is affected.
+D: bio-xlinked-cross
+D: bio-haemophilia-family-al
+P: Notice that an affected son always gets the Xʰ from his mother, because his father gives him Y.
+M2@2: A carrier mother and unaffected father have a son. What is the probability that he has haemophilia? | 0.5 | 0.25 | 0.75 | 1.0 | The son gets Y from his father and one of the mother's two X chromosomes, so 1 in 2.
+K: A **carrier mother** passes Xʰ to half her sons; an **affected son** always gets Xʰ from his mother.
+H: Family trees @3
+P: In a family tree (pedigree), squares are males, circles are females, and shaded symbols are affected. Signs of X-linked recessive inheritance:
+- many more males than females are affected;
+- affected males usually have unaffected parents (the mother is a carrier);
+- an affected father never passes the condition to his sons, but all his daughters are carriers.
+D: bio-pedigree-xlinked
+M3@3: An affected father and a homozygous unaffected mother have children. Which is correct? | All daughters are carriers | Half of the sons are affected | All of the children are affected | All of the sons are carriers | Daughters always get his Xʰ, but sons always get his Y chromosome instead.
+SA3@3: Explain why a man with haemophilia cannot pass the condition to his son. | The allele for haemophilia is on the X chromosome. A father gives his son his Y chromosome, not his X. So the son receives his X chromosome, and any haemophilia allele, only from his mother. | Allele is on the X chromosome ; Father gives Y to his son ; Son's X comes from his mother
+K: Pedigrees for X-linked recessive conditions show mostly affected males, carried through unaffected mothers.
+EXAM4#biology-u15-173-e1@2: Red–green colour blindness is caused by a recessive allele on the X chromosome. A colour-blind woman has children with a man with normal vision. Use a genetic diagram to show the expected phenotypes of their children. | 4 | The woman is XᵇXᵇ and the man XᴮY → her gametes are all Xᵇ; his are Xᴮ and Y → daughters XᴮXᵇ, sons XᵇY → all daughters have normal vision but are carriers; all sons are colour blind. | Parents XᵇXᵇ and XᴮY ; Gametes Xᵇ, and Xᴮ and Y ; Offspring XᴮXᵇ and XᵇY ; Daughters normal vision (carriers), sons colour blind | Writing an allele on the Y chromosome ; Treating the gene as autosomal |  | Accept other suitable symbols if defined.
+EXAM2#biology-u15-173-e2@1: Explain why females can be carriers of an X-linked recessive allele but males cannot. | 2 | Females have two X chromosomes, so they can have one dominant and one recessive allele → males have one X and no matching allele on the Y, so any recessive allele is expressed. | Females have two X chromosomes so can be heterozygous ; Males have one X, so a recessive allele is always expressed | Saying males have two X chromosomes ; Saying the Y carries the dominant allele |  | Accept "hemizygous" for males.
+EV: established | Haemophilia A and red–green colour blindness are X-linked recessive conditions; their higher frequency in males and pattern in pedigrees, such as those of Queen Victoria's descendants, are well documented.
+T: Sex-linked gene | A gene on the X chromosome with no matching locus on the Y
+T: Carrier | A heterozygous person who has a recessive allele but does not show it
+T: Haemophilia | An X-linked recessive disorder in which blood clots slowly
+T: Pedigree | A family tree showing how a characteristic is inherited
+Q: What are the sex chromosomes of a human male? | X and Y.
+Q: How is the genotype of a carrier female for haemophilia written? | XᴴXʰ.
+Q: Why is no allele written on the Y? | The Y chromosome has no locus for the gene.
+Q: From which parent does a boy inherit his X chromosome? | His mother.
+SUM: Females are XX and males XY.
+SUM: Sex-linked genes are on the X with no partner on the Y.
+SUM: Males express any allele on their single X, so X-linked recessive conditions are commoner in males.
+SUM: A carrier mother passes the allele to half her sons and daughters.
+SUM: Fathers never pass X-linked alleles to sons.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.1 "Inheritance" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 13.1 "Chromosomal Theory and Genetic Linkage" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage
+
+## Autosomal linkage and epistasis
+TIER: AI-checked
+S: Sometimes a dihybrid cross gives a ratio nowhere near 9 : 3 : 3 : 1. This lesson explains two common reasons: genes that are linked on the same autosome, and epistasis, where one gene masks another.
+LV: A level · AS and A level
+O: Explain how autosomal linkage changes the outcome of a dihybrid cross
+O: Explain why recombinant offspring appear when crossing over separates linked alleles
+O: Explain epistasis and interpret crosses that involve it
+REQ: aqa-a-level-biology:3.7.1.b @1,2,3
+PRE: Dihybrid crosses and independent assortment
+H: Linked genes @1
+HOOK: Fruit fly genes for body colour and wing shape are so close that most offspring look just like their grandparents.
+P: **Autosomal linkage**: two genes on the same autosome (a chromosome that is not a sex chromosome) are **linked genes**. They do not assort independently, because they are on one chromosome and tend to be inherited together.
+P: If a parent is AaBb with A and B on one chromosome and a and b on its partner:
+- most gametes are **parental gametes**, AB or ab, keeping the original combinations;
+- **crossing over** between the two loci in meiosis I can swap alleles between chromatids, giving **recombinant gametes**, Ab or aB;
+- recombinant gametes are rarer, and the closer the loci, the rarer they are.
+D: bio-linked-genes-al
+D: bio-crossover-linkage
+P: So in a cross, most offspring have the parental phenotypes and few have new combinations, instead of 9 : 3 : 3 : 1 or 1 : 1 : 1 : 1.
+M1@1: Why do linked genes not give a 1 : 1 : 1 : 1 ratio in a test cross? | Few recombinant gametes form | They are on different chromosomes | Their alleles are always dominant | They are only on the X chromosome | Recombinants need crossing over between the loci, which is rare for close genes.
+NUM@2: A test cross involving two linked genes gives 400 offspring, 40 of which have recombinant phenotypes. What percentage of the offspring are recombinant? | 10 | 0 | % | Percentage = 40 ÷ 400 × 100 = 10%
+K: **Linked genes** are inherited together; **recombinant gametes** need **crossing over**, so they are rarer than **parental gametes**.
+H: Epistasis @3
+P: **Epistasis** happens when the alleles of one gene affect, often by masking, the expression of another gene. Often the two genes code for enzymes in the same pathway.
+P: Mouse coat colour:
+- gene A codes for enzyme 1, which converts a colourless **precursor** to an intermediate;
+- gene B codes for enzyme 2, which converts the intermediate to black **pigment** (B_) or brown pigment (bb);
+- a mouse that is aa makes no enzyme 1, so no pigment forms at all: it is **albino**, whatever its alleles of gene B.
+D: bio-epistasis-al
+P: Crossing AaBb × AaBb therefore gives 9 black : 3 brown : 4 albino, not 9 : 3 : 3 : 1. The aa mice (4 in 16) are white regardless of gene B. This is recessive epistasis; with dominant epistasis a ratio such as 12 : 3 : 1 is typical.
+M2@3: Why are aaBB and aabb mice both albino? | No enzyme 1, so no pigment forms | Gene B is on the Y chromosome | The B allele is recessive here | Both genotypes carry the same alleles | Gene A acts first, so without its enzyme gene B has nothing to act on.
+SA3@3: Explain how the genotype aaBb gives an albino mouse. | Gene A codes for the enzyme that converts the colourless precursor to an intermediate. An aa mouse makes no working enzyme 1. So no intermediate is made and gene B's enzyme cannot make pigment, so the mouse is white. | Gene A codes for the first enzyme ; aa mouse has no working enzyme 1 ; No intermediate, so no pigment whatever the alleles of gene B
+K: In **epistasis** one gene masks another. aa mice are **albino** because there is no enzyme to start making **pigment**.
+EXAM3#biology-u15-174-e1@2: Explain why a small number of the offspring of a dihybrid cross involving two linked genes show new combinations of characteristics. | 3 | The genes are on the same chromosome, so they are usually inherited together → crossing over between the two loci in meiosis I swaps alleles between chromatids → this produces a few recombinant gametes with new combinations of alleles. | Genes on the same chromosome, inherited together ; Crossing over between the loci in meiosis ; Produces a few recombinant gametes | Saying independent assortment causes the recombinants ; Saying the genes are on different chromosomes |  | Accept "chiasma" for crossing over.
+EXAM3#biology-u15-174-e2@3: Explain why crossing two AaBb mice gave 9 black : 3 brown : 4 albino offspring. | 3 | aa mice make no enzyme 1, so they cannot make pigment and are albino → four in sixteen of the offspring are aa (aaB_ and aabb) → mice with A_ make pigment: B_ gives black (9) and bb gives brown (3). | aa make no enzyme 1, so no pigment and albino ; Four in sixteen offspring are aa ; A_B_ black (9) and A_bb brown (3) | Saying the genes are on one chromosome ; Saying the albino allele is dominant |  | Accept a correct Punnett square with explanation.
+EV: established | Autosomal linkage and recombination frequency were described by Morgan and Sturtevant in Drosophila; recessive epistasis giving 9 : 3 : 4 in mouse coat colour (albino locus) is a standard example.
+T: Autosomal linkage | When two genes are on the same autosome and tend to be inherited together
+T: Recombinant | A new combination of alleles produced by crossing over
+T: Epistasis | When the alleles of one gene affect the expression of another gene
+T: Albino | Lacking pigment, such as a white mouse with no melanin
+Q: What is an autosome? | Any chromosome that is not a sex chromosome.
+Q: What makes recombinant gametes when genes are linked? | Crossing over between the two loci.
+Q: What ratio do you get from AaBb × AaBb with recessive epistasis? | 9 : 3 : 4.
+Q: Why do close loci give fewer recombinants? | Crossing over is less likely to happen between them.
+SUM: Linked genes on the same autosome tend to be inherited together.
+SUM: Crossing over between linked loci gives a few recombinant gametes.
+SUM: Linkage gives mostly parental phenotypes, not 9 : 3 : 3 : 1.
+SUM: In epistasis one gene masks the effect of another.
+SUM: Recessive epistasis in mice gives 9 black : 3 brown : 4 albino.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.1 "Inheritance" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 12.3 "Laws of Inheritance" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance
+
+## The chi-squared test in genetics
+TIER: AI-checked
+S: Real counts never match a ratio exactly. Is the difference just chance, or is something else going on? The chi-squared test answers that question. This lesson shows how to state a null hypothesis, calculate χ², and use the table to decide.
+LV: A level · AS and A level
+O: State a null hypothesis for a genetic cross and calculate expected numbers
+O: Calculate the chi-squared value from observed and expected numbers
+O: Use degrees of freedom and the critical value to accept or reject the null hypothesis
+REQ: aqa-a-level-biology:3.7.1.c @1,2,3
+PRE: Dihybrid crosses and independent assortment
+H: Observed and expected @1
+HOOK: Statisticians have argued that Mendel's pea counts fit his ratios almost too well.
+P: The **chi-squared (χ²) test** compares **observed** numbers with **expected** numbers to see if they fit. Use it when the data are counts in categories, such as phenotypes.
+P: Start with a **null hypothesis**: there is no significant difference between the observed and expected numbers; any difference is due to chance.
+P: Mendel's dihybrid cross gave four classes of pea: round yellow, round green, wrinkled yellow and wrinkled green. Expected numbers come from the ratio. For 556 peas and a 9 : 3 : 3 : 1 ratio: 556 × 9/16 = 313, 556 × 3/16 = 104, 104 and 556 × 1/16 = 35.
+D: bio-dihybrid-peas-al
+M1@1: What is the null hypothesis in a chi-squared test of a genetic cross? | There is no significant difference | The observed numbers are wrong | The two genes are on one chromosome | The expected ratio is always 9 : 3 : 3 : 1 | It assumes any difference is due to chance.
+NUM@1: In a cross of 240 offspring, a 3 : 1 ratio is expected. How many offspring are expected to show the recessive phenotype? | 60 | 0 | offspring | Expected = 240 × 1/4 = 60
+K: The **null hypothesis** says any difference between **observed** and **expected** numbers is due to chance.
+H: Calculating χ² @2
+P: The formula is χ² = Σ (O − E)² ÷ E. For each category, subtract E from O, square it, divide by E, then add up all the categories.
+D: bio-chi-squared-al
+P: For Mendel's peas: (315 − 313)² ÷ 313 = 0.01; (108 − 104)² ÷ 104 = 0.15; (101 − 104)² ÷ 104 = 0.09; (32 − 35)² ÷ 35 = 0.26. So χ² = 0.51, about 0.5.
+M2@2: Why is the difference (O − E) squared in the χ² formula? | So differences do not cancel out | So the answer is always below 1 | Because the ratio has four parts | To turn counts into percentages | Squaring makes every contribution positive.
+NUM@2: Observed 90 and expected 100 for one category. What is (O − E)² ÷ E for that category? | 1 | 0 |  | (90 − 100)² ÷ 100 = 100 ÷ 100 = 1
+K: χ² = Σ (O − E)² ÷ E, summed over all categories.
+H: Making the decision @3
+P: **Degrees of freedom** = number of categories − 1. With four phenotypes there are 3.
+P: Look up the **critical value** in the χ² table at 3 degrees of freedom and a probability of 0.05 (5%): it is 7.82.
+- If the **calculated value** is less than the critical value, the probability that the difference is due to chance is more than 5%: **accept the null hypothesis**.
+- If it is greater, the difference is significant: reject the null hypothesis. Something other than chance, such as linkage, is affecting the results.
+D: bio-chi-decision-al
+P: Mendel's χ² of 0.5 is far below 7.82, so the differences are small and due to chance: the data fit 9 : 3 : 3 : 1.
+M3@3: A χ² value of 9.2 is calculated for a cross with four phenotypes. The critical value at p = 0.05 is 7.82. What should you conclude? | Reject the null hypothesis | Accept the null hypothesis | The cross must be a monohybrid one | There are 4 degrees of freedom | 9.2 exceeds 7.82, so chance is unlikely to explain the difference.
+SA3@3: Explain how to use the critical value to decide whether observed results fit an expected ratio. | Work out the degrees of freedom as the number of categories minus one. Find the critical value in the table at p = 0.05. If χ² is less than the critical value, accept the null hypothesis: the difference is due to chance and the results fit. | Degrees of freedom = categories − 1 ; Find the critical value at p = 0.05 ; χ² less than critical value → accept the null hypothesis, a good fit
+K: Compare the **calculated value** with the **critical value** at p = 0.05 and categories − 1 degrees of freedom.
+EXAM4#biology-u15-175-e1@2,3: A cross expected to give a 1 : 1 ratio produced 62 tall and 38 dwarf plants. Use the chi-squared test to decide whether the results fit the expected ratio. The critical value for 1 degree of freedom at p = 0.05 is 3.84. | 4 | Expected numbers are 50 and 50 → χ² = (62 − 50)² ÷ 50 + (38 − 50)² ÷ 50 = 2.88 + 2.88 = 5.76 → 5.76 is greater than 3.84 → so reject the null hypothesis: the difference is significant and not due to chance. | Expected 50 and 50 ; χ² = 5.76 ; Compared with 3.84 ; Reject the null hypothesis, a significant difference | Using percentages instead of counts ; Saying a large χ² means a good fit |  | Allow the method mark if the arithmetic is wrong.
+EXAM2#biology-u15-175-e2@3: Explain what is meant by a probability of 0.05 in a chi-squared test. | 2 | There is a 5% probability that a difference this large would arise by chance alone → if the probability is lower than this, the difference is taken as significant. | 5% probability the difference is due to chance ; Below this the difference is significant | Saying it means 5% of offspring ; Saying 0.05 is the χ² value |  | Accept "1 in 20" in place of 5%.
+EV: established | The chi-squared goodness-of-fit test (Pearson, 1900) is used to compare observed and expected genetic ratios; the critical value for 3 degrees of freedom at p = 0.05 is 7.815.
+T: Chi-squared test | A test that compares observed and expected counts in categories
+T: Null hypothesis | The statement that there is no significant difference, so any difference is due to chance
+T: Degrees of freedom | The number of categories minus one
+T: Critical value | The value from the table that χ² is compared with at a chosen probability
+Q: What kind of data is the χ² test used for? | Counts in categories, such as numbers of each phenotype.
+Q: How many degrees of freedom are there for a 3 : 1 ratio? | 1.
+Q: What does a χ² value below the critical value tell you? | Accept the null hypothesis: the difference is due to chance.
+Q: Which probability level do biologists normally use? | 0.05 (5%).
+SUM: The χ² test compares observed with expected numbers.
+SUM: The null hypothesis says any difference is due to chance.
+SUM: χ² = Σ (O − E)² ÷ E.
+SUM: Degrees of freedom are categories minus one.
+SUM: If χ² is below the critical value at p = 0.05, accept the null hypothesis.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.1 "Inheritance" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Introductory Statistics 2e, section 11.2 "Goodness-of-Fit Test" | secondary | 2026-12-07 | https://openstax.org/books/introductory-statistics-2e/pages/11-2-goodness-of-fit-test
+
+## Populations, gene pools and the Hardy–Weinberg principle
+TIER: AI-checked
+S: How common is the allele for cystic fibrosis in the UK? You can work it out just from how many babies are born with the condition. This lesson explains populations, gene pools and the Hardy–Weinberg principle, and how to use its equations.
+LV: A level · AS and A level
+O: Explain what a population, gene pool and allele frequency are
+O: State the Hardy–Weinberg principle and the conditions under which it applies
+O: Use the Hardy–Weinberg equations to calculate allele, genotype and phenotype frequencies
+REQ: aqa-a-level-biology:3.7.2.a @1
+REQ: aqa-a-level-biology:3.7.2.b @1,2,3
+PRE: Genotype, phenotype and monohybrid inheritance
+H: Populations and gene pools @1
+HOOK: About 1 in 2500 babies in the UK is born with cystic fibrosis, which means roughly 1 in 25 people is a carrier.
+P: A species is made of one or more **populations**. A **population** is all the organisms of one species living in one area at the same time, able to breed with each other.
+P: The **gene pool** is every allele of every gene in a population. The **allele frequency** is how common one allele is, as a proportion of all the alleles of that gene in the gene pool.
+D: bio-gene-pool-al
+P: In the snails above, 12 of the 20 alleles are B, so the frequency of B is 0.6 and of b is 0.4. The frequencies of the alleles of a gene always add up to 1.
+M1@1: A gene pool contains 70 copies of allele A and 30 copies of allele a. What is the frequency of a? | 0.3 | 0.7 | 0.03 | 30 | Frequency of a = 30 ÷ (70 + 30) = 0.3, so the frequency of A is 0.7.
+K: A **population** shares a **gene pool**; **allele frequency** is the proportion of the gene pool that is one allele.
+H: The Hardy–Weinberg principle @2
+P: The **Hardy–Weinberg principle** is a mathematical model. It predicts that allele frequencies stay the same in every generation, as long as these conditions apply:
+- a **large population**, so chance has little effect;
+- **no mutation**;
+- **no migration** in or out;
+- **random mating**;
+- **no selection**: all genotypes survive and breed equally well.
+D: bio-hw-conditions-al
+P: Real populations rarely meet all of these, so if allele frequencies do change over generations, the model shows that something such as selection is acting.
+M2@2: Which condition is needed for the Hardy–Weinberg principle to apply? | Mating is random | The population is small | One allele gives a survival advantage | New alleles arise by mutation | Non-random mating, selection, mutation or small size would change frequencies.
+K: Hardy–Weinberg: allele frequencies stay constant with a **large population**, **no mutation**, **no migration**, **random mating** and **no selection**.
+H: The Hardy–Weinberg equations @3
+P: For a gene with two alleles, let p = frequency of the dominant allele and q = frequency of the recessive allele.
+- **p + q = 1** (allele frequencies).
+- **p² + 2pq + q² = 1** (genotype frequencies): p² is homozygous dominant, 2pq heterozygous and q² homozygous recessive.
+D: bio-hardy-weinberg
+P: Method: the homozygous recessive phenotype is the only one you can identify by looking, so start from q².
+- Cystic fibrosis: q² = 1/2500 = 0.0004, so q = 0.02.
+- p = 1 − 0.02 = 0.98.
+- Carriers: 2pq = 2 × 0.98 × 0.02 = 0.039, about 1 in 25.
+M3@3: In a population, 16% of people show a recessive phenotype. What is the frequency of the recessive allele? | 0.4 | 0.16 | 0.84 | 0.6 | The recessive phenotype is q², so q² = 0.16 and q = √0.16 = 0.4.
+NUM@3: In a population the recessive allele has a frequency of 0.3. What percentage of the population are expected to be heterozygous? | 42 | 0.5 | % | p = 0.7; 2pq = 2 × 0.7 × 0.3 = 0.42 = 42%
+SA3@3: Explain why you start from the homozygous recessive phenotype in Hardy–Weinberg calculations. | The homozygous recessive phenotype can only be produced by one genotype, so its frequency equals q². People with the dominant phenotype could be homozygous or heterozygous, so their frequency does not give p directly. Square-rooting q² gives q, then p = 1 − q. | Recessive phenotype has only one genotype, so its frequency is q² ; Dominant phenotype could be homozygous or heterozygous ; q = √q², then p = 1 − q
+K: **p + q = 1** and **p² + 2pq + q² = 1**. Start from q², the recessive phenotype.
+EXAM4#biology-u15-176-e1@3: In a population of 10 000 people, 9 have a recessive condition. Use the Hardy–Weinberg equations to calculate the number of people expected to be carriers. Show your working. | 4 | q² = 9 ÷ 10 000 = 0.0009 → q = 0.03 → p = 1 − 0.03 = 0.97 → carriers 2pq = 2 × 0.97 × 0.03 = 0.0582, so about 582 people. | q² = 0.0009 ; q = 0.03 and p = 0.97 ; 2pq = 0.0582 ; About 582 carriers | Using q = 0.0009 without square-rooting ; Giving the answer as a frequency only |  | Accept 580–585.
+EXAM2#biology-u15-176-e2@2: Give two conditions needed for allele frequencies in a population to stay the same from one generation to the next. | 2 | A large population, with no mutation and no migration → random mating and no selection. | A large population, no mutation or no migration ; Random mating or no selection | Saying "a small population" ; Saying "natural selection" |  | Any two of the five conditions.
+EV: established | The Hardy–Weinberg principle (1908) models allele and genotype frequencies under ideal conditions; UK cystic fibrosis incidence of about 1 in 2500 births corresponds to a carrier frequency near 1 in 25.
+T: Population | All the organisms of one species in one area at one time that can interbreed
+T: Gene pool | All the alleles of all the genes in a population
+T: Allele frequency | The proportion of all the alleles of a gene that are one particular allele
+T: Hardy–Weinberg principle | A model predicting that allele frequencies stay constant if certain conditions are met
+Q: What does q² stand for? | The frequency of the homozygous recessive genotype.
+Q: What does 2pq stand for? | The frequency of heterozygotes (carriers).
+Q: If p = 0.8, what is q? | 0.2.
+Q: Why must the population be large for Hardy–Weinberg to apply? | So chance (genetic drift) does not change the allele frequencies.
+SUM: A population is a group of one species that can interbreed.
+SUM: The gene pool is all the alleles in a population.
+SUM: Hardy–Weinberg predicts constant allele frequencies under five conditions.
+SUM: p + q = 1 and p² + 2pq + q² = 1.
+SUM: Start calculations from q², the recessive phenotype.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.2 "Populations" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 19.1 "Population Evolution" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/19-1-population-evolution
+
+## Variation, natural selection and types of selection
+TIER: AI-checked
+S: Why does a population vary so much, and how does natural selection change it over time? This lesson traces variation back to its sources, explains differential survival and reproduction, and compares stabilising, directional and disruptive selection.
+LV: A level · AS and A level
+O: Explain why individuals in a population show a wide range of phenotypes
+O: Explain how differential survival and reproduction change allele frequencies in a gene pool
+O: Compare how stabilising, directional and disruptive selection change a population
+REQ: aqa-a-level-biology:3.7.3.a @1
+REQ: aqa-a-level-biology:3.7.3.b @2,3
+REQ: aqa-a-level-biology:3.7.3.e @1,2
+PRE: Populations, gene pools and the Hardy–Weinberg principle
+H: Where variation comes from @1
+HOOK: In grove snails, shell colour and banding vary so much that two snails a metre apart can look nothing alike.
+P: Individuals in a population can show a **wide range of phenotypes**, because of both genetic and environmental factors.
+- **Mutation** is the original source of genetic variation: it creates new alleles.
+- **Meiosis** shuffles existing alleles: crossing over and independent segregation make gametes that are all genetically different.
+- **Random fertilisation**: any male gamete can fuse with any female gamete, giving new combinations.
+- The **environment**, such as food, light and temperature, changes how genes are expressed.
+D: bio-variation-sources-al
+M1@1: What is the original source of new alleles? | Mutation | Meiosis | Random fertilisation | The environment | Meiosis and fertilisation only reshuffle alleles that already exist.
+K: **Mutation** makes new alleles; **meiosis** and **random fertilisation** reshuffle them; the **environment** adds more variation.
+H: Natural selection @2
+P: Populations produce more offspring than can survive. **Predation**, **disease** and **competition** for food, water, space and mates mean some individuals survive and breed while others do not: differential survival and reproduction. This is **natural selection**.
+D: bio-differential-survival-al
+P: Individuals whose phenotype gives them a selective advantage are more likely to survive and have **more offspring**. They pass on the advantageous alleles, so over generations those alleles become more frequent in the gene pool, and others become less frequent.
+P: **Evolution** means allele frequencies in a population changing over time.
+M2@2: How does natural selection change a gene pool? | Advantageous alleles become more frequent | It creates new alleles when needed | It keeps allele frequencies the same | It removes all variation at once | Individuals with useful alleles breed more and pass them on.
+SA3@2: Explain how predation by birds could increase the frequency of a dark-shell allele in a snail population living on dark soil. | Dark snails are better camouflaged on dark soil, so birds eat fewer of them. More dark snails survive and reproduce, passing on the dark-shell allele. Over generations the frequency of the dark-shell allele in the gene pool increases. | Dark snails better camouflaged, so fewer eaten ; More survive and reproduce, passing on the allele ; Allele frequency increases over generations
+K: **Predation**, **disease** and **competition** cause differential survival; survivors have **more offspring**, so allele frequencies change: evolution.
+H: Three kinds of selection @3
+P: Selection can act on a range of phenotypes in three ways:
+- **Stabilising selection** favours the average and acts against both extremes. The mean stays the same and the range narrows, as in human birth weight. It happens when conditions stay the same.
+- **Directional selection** favours one extreme. The mean shifts towards it, as when dark peppered moths were favoured on soot-blackened trees, or antibiotic resistance spreads. It happens when conditions change.
+- **Disruptive selection** favours both extremes over the average. The population can split into two groups, as with birds with small and large beaks where only small and large seeds are available. It can lead to new species.
+D: bio-selection-types-al
+D: bio-selection-disruptive
+M3@3: Which type of selection favours both extremes of a range? | Disruptive | Stabilising | Directional | Artificial | Disruptive selection acts against the average phenotype and can split a population in two.
+MATCH@3: Match each kind of selection to its effect on the distribution. | Stabilising = Mean stays the same and the range narrows ; Directional = Mean moves towards one extreme ; Disruptive = Two peaks form at the extremes | Sketching the before and after curves helps.
+K: **Stabilising selection** favours the mean, **directional selection** one extreme, **disruptive selection** both extremes.
+EXAM4#biology-u15-177-e1@2: Explain how natural selection can lead to an increase in the frequency of an allele for antibiotic resistance in a population of bacteria. | 4 | A mutation produces an allele for resistance → when the antibiotic is used, bacteria without the allele are killed → resistant bacteria survive and reproduce, passing on the allele → so its frequency increases over generations. | Mutation produces the resistance allele ; Non-resistant bacteria killed by the antibiotic ; Resistant bacteria survive and reproduce, passing on the allele ; Frequency increases over generations | Saying the antibiotic causes the mutation ; Saying bacteria become resistant to survive |  | One mark per point.
+EXAM3#biology-u15-177-e2@3: Compare stabilising and disruptive selection. | 3 | Stabilising selection favours the average phenotype, while disruptive selection favours both extremes → stabilising keeps the mean and narrows the range → disruptive can split the population into two groups and may lead to speciation. | Stabilising favours the average, disruptive favours both extremes ; Stabilising narrows the range around the mean ; Disruptive can split the population and may lead to speciation | Describing only one type ; Confusing disruptive with directional |  | Comparative points are needed for full marks.
+EV: established | Natural selection acting through differential survival and reproduction is supported by many field studies, including peppered moths (Biston betularia), Galápagos finch beaks and the evolution of antibiotic resistance.
+T: Natural selection | Differential survival and reproduction of individuals with advantageous phenotypes
+T: Evolution | Change over time in how common alleles are in a population
+T: Stabilising selection | Selection that favours the average phenotype
+T: Directional selection | Selection that favours one extreme phenotype
+T: Disruptive selection | Selection that favours both extreme phenotypes
+Q: Name three factors that cause differential survival. | Predation, disease and competition.
+Q: Which type of selection happens when the environment does not change? | Stabilising selection.
+Q: Which type of selection causes the mean to shift? | Directional selection.
+Q: How do meiosis and fertilisation add to variation? | They produce new combinations of existing alleles.
+SUM: Variation comes from mutation, meiosis, random fertilisation and the environment.
+SUM: Predation, disease and competition cause differential survival and reproduction.
+SUM: Individuals with advantageous alleles have more offspring, changing allele frequencies.
+SUM: Evolution is a change in allele frequencies.
+SUM: Selection can be stabilising, directional or disruptive.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.3 "Evolution may lead to speciation" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 19.3 "Adaptive Evolution" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution
+
+## Speciation and genetic drift
+TIER: AI-checked
+S: How does one species become two? This lesson explains how reproductive isolation lets gene pools drift apart, compares allopatric and sympatric speciation, and shows why chance matters most in small populations.
+LV: A level · AS and A level
+O: Explain how reproductive isolation and natural selection can produce a new species
+O: Compare allopatric and sympatric speciation
+O: Explain why chance changes in allele frequency matter most in small populations, and how evolution produces diversity
+REQ: aqa-a-level-biology:3.7.3.b @1
+REQ: aqa-a-level-biology:3.7.3.c @2
+REQ: aqa-a-level-biology:3.7.3.d @3
+REQ: aqa-a-level-biology:3.7.3.e @1,3
+PRE: Variation, natural selection and types of selection
+H: How new species form @1
+HOOK: Cichlid fish in Lake Victoria split into hundreds of species in about 15 000 years.
+P: A species is a group of organisms that can breed together to produce fertile offspring. **Speciation** is the formation of new species from an existing one.
+P: It needs two things:
+- **Reproductive isolation**: two populations stop interbreeding, so alleles no longer flow between their gene pools.
+- **Different changes in each gene pool**: different mutations arise, different selection pressures favour different alleles, and genetic drift acts by chance.
+P: Over many generations the gene pools become so different that members of the two populations could no longer breed to produce fertile offspring. They are now separate species.
+M1@1: Why must two populations be reproductively isolated for speciation to happen? | So no alleles pass between them | So they share one gene pool | So mutations stop happening | So selection cannot act on them | Without isolation, interbreeding mixes the gene pools again.
+K: **Speciation** needs **reproductive isolation** plus different changes in allele frequencies, until fertile offspring cannot be produced.
+H: Allopatric and sympatric speciation @2
+P: **Allopatric speciation** happens when a **geographical barrier**, such as a river, mountain range or sea, separates two populations. Each side faces **different selection pressures**, and mutations and drift differ too, so the gene pools diverge until they form **new species**.
+D: bio-allopatric-al
+P: **Sympatric speciation** happens in the **same area**, with no geographical barrier. Reproductive isolation comes from something else:
+- a mutation that changes **different flowering times** or breeding seasons;
+- changes in courtship behaviour or body shape that prevent mating;
+- polyploidy in plants, where a whole extra set of chromosomes stops crossing with the parent species.
+D: bio-sympatric-al
+M2@2: What is the key difference between allopatric and sympatric speciation? | Whether a geographical barrier exists | Whether natural selection is involved | Whether any mutations happen | Whether new species can interbreed | Sympatric speciation happens without geographical separation.
+MATCH@2: Match each cause of isolation to its type of speciation. | River dividing a population = Allopatric ; Plants flowering in different months = Sympatric ; Population on a new island = Allopatric | Ask: are the populations physically separated?
+K: **Allopatric**: a **geographical barrier**. **Sympatric**: the **same area**, isolated by **reproductive isolation** such as **different flowering times**.
+H: Genetic drift and diversity @3
+P: **Genetic drift** is a change in allele frequencies due to chance: which individuals happen to survive and breed, regardless of their alleles.
+- In a **large population**, chance gains and losses average out, so drift has little effect.
+- In a **small population**, chance can change allele frequencies quickly. An allele can even be fixed or lost by chance alone (**allele lost**).
+D: bio-drift-al
+D: bio-genetic-drift
+P: So drift matters most in small populations, such as those that colonise islands or survive a disaster. Over millions of years, repeated speciation by selection, isolation and drift has produced the great diversity of species alive today.
+M3@3: Why does genetic drift have a bigger effect in small populations? | Chance events affect a larger share of the gene pool | Small populations have more mutations | Selection is stronger in small populations | Small populations are always isolated | With few individuals, who happens to breed changes frequencies a lot.
+SA3@3: Explain why genetic drift has a big effect only in a small population. | Genetic drift is a change in allele frequency caused by chance. In a large population, chance changes in which individuals breed average out. In a small population each individual is a large share of the gene pool, so chance can change allele frequencies a lot, even losing an allele. | Drift is a change in allele frequency by chance ; Chance effects average out in large populations ; In small populations chance can change frequencies a lot or lose an allele
+K: **Genetic drift** is change by chance; it matters in a **small population**, where an allele can be lost.
+EXAM4#biology-u15-178-e1@1,2: A population of insects was split by a new river. After many generations, insects from the two sides could no longer interbreed. Explain how this happened. | 4 | The river is a geographical barrier, so there was no gene flow between the populations → different mutations arose on each side → different selection pressures favoured different alleles, changing allele frequencies → over many generations the gene pools became so different that the insects could not produce fertile offspring. | Geographical barrier, no gene flow ; Different mutations on each side ; Different selection pressures change allele frequencies ; Gene pools so different they cannot produce fertile offspring | Saying the insects chose not to breed ; Saying one generation was enough |  | Accept "allopatric speciation" with explanation.
+EXAM2#biology-u15-178-e2@3: Explain how genetic drift differs from natural selection. | 2 | Genetic drift changes allele frequencies by chance → natural selection changes them because some alleles give an advantage in survival and reproduction. | Drift is due to chance ; Selection is due to an advantage in survival or reproduction | Saying drift needs an advantage ; Saying selection is random |  | One mark for each correct point.
+EV: established | Allopatric speciation is the best-supported mode; sympatric speciation by polyploidy is common in plants, and genetic drift is strongest in small or founding populations, as described in population genetics theory.
+T: Speciation | The formation of new species from existing ones
+T: Reproductive isolation | When two populations can no longer exchange alleles by breeding
+T: Allopatric speciation | Speciation after a geographical barrier separates populations
+T: Sympatric speciation | Speciation within one area, without a geographical barrier
+T: Genetic drift | A change in allele frequencies due to chance
+Q: Give an example of a geographical barrier. | A river, mountain range or sea.
+Q: Give one cause of reproductive isolation in sympatric speciation. | Different flowering times, different courtship behaviour, or polyploidy.
+Q: What is the test that two organisms are different species? | They cannot breed to produce fertile offspring.
+Q: In which kind of population is genetic drift most important? | A small population.
+SUM: Speciation needs reproductive isolation and diverging gene pools.
+SUM: Allopatric speciation follows a geographical barrier.
+SUM: Sympatric speciation happens in the same area, e.g. by different flowering times.
+SUM: Genetic drift changes allele frequencies by chance.
+SUM: Drift matters most in small populations.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.3 "Evolution may lead to speciation" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 18.2 "Formation of New Species" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species
+
+## Ecosystems, niches and carrying capacity
+TIER: AI-checked
+S: What stops a population growing for ever? This lesson defines communities and ecosystems, explains niches, and shows how abiotic factors, competition and predation set the size of a population around the carrying capacity.
+LV: A level · AS and A level
+O: Define population, community and ecosystem
+O: Explain what a niche is and why each species occupies its own niche
+O: Explain how abiotic factors, competition and predation affect population size and carrying capacity
+REQ: aqa-a-level-biology:3.7.4.a @1
+REQ: aqa-a-level-biology:3.7.4.b @2
+REQ: aqa-a-level-biology:3.7.4.c @3
+PRE: Populations, gene pools and the Hardy–Weinberg principle
+H: Populations, communities and ecosystems @1
+HOOK: A single oak tree can support over 2000 species, from fungi to birds.
+P: Levels of ecological organisation:
+- A **population** is all the individuals of one species in an area.
+- A **community** is all the populations of different species living and interacting in that area.
+- An **ecosystem** is a community plus the non-living (**abiotic factors**) parts of its environment, such as light, temperature, water and soil.
+D: bio-ecosystem-levels-al
+P: Ecosystems can be any size, from a pond or a rotting log to a whole forest or ocean.
+M1@1: Which describes an ecosystem? | A community and its abiotic environment | All the individuals of one species | All the species in an area | The place where an organism lives | An ecosystem includes non-living factors as well as the community.
+K: **Population** → **community** → **ecosystem** (community plus **abiotic factors**).
+H: Habitats and niches @2
+P: A **habitat** is the place where an organism lives. A **niche** is the role of a species in its ecosystem: how it uses resources and interacts with other organisms and with abiotic conditions, such as what it eats, when it feeds and where it nests.
+P: Each species has adaptations to its abiotic and biotic conditions, and so has its own niche. If two species tried to occupy exactly the same niche, one would out-compete the other.
+P: Five species of warbler share spruce trees in New England by feeding in different parts of them. In the same way, a **treetop feeder**, a **mid-canopy feeder** and a **ground feeder** can share one tree.
+D: bio-niche-al
+M2@2: Why can two species not occupy exactly the same niche in a habitat for long? | One will out-compete the other | They would interbreed | They would have the same habitat | Their populations would grow faster | Identical needs mean intense competition until one is excluded.
+K: A **niche** is a species' role; each species occupies its own, like the **treetop feeder** and **ground feeder**.
+H: Carrying capacity @3
+P: The **carrying capacity** is the maximum population size an ecosystem can support over time. A population usually shows:
+- a slow start, then **rapid growth** while resources are plentiful;
+- slowing growth as **limiting factors** take effect;
+- numbers that level off and fluctuate around the carrying capacity.
+D: bio-carrying-capacity-al
+P: Population size is affected by:
+- **abiotic factors**, such as temperature, light, pH and water; for example, a cold spring can reduce the number of insects that survive;
+- **intraspecific competition**: individuals of the same species compete for the same resources; as numbers rise, competition increases and growth slows;
+- **interspecific competition**: different species compete for a shared resource, so one may reduce the other's population;
+- **predation**: as prey increase, predators have more food and increase; they then eat more prey, which fall, so predators fall too, giving cycles.
+D: bio-gcse-predator-prey
+M3@3: What is intraspecific competition? | Competition between members of the same species | Competition between different species | A predator hunting its prey | Competition for light only | Intra means within: individuals of one species compete for the same resources.
+SA3@3: Explain why predator and prey numbers rise and fall in cycles. | When prey numbers rise, there is more food for the predators, so more predators survive and breed. The larger number of predators eats more prey, so prey numbers fall. With less food, predator numbers then fall, and the cycle repeats. | More prey means more food, so predators increase ; More predators eat more prey, so prey decrease ; Less food so predators decrease, and the cycle repeats
+K: Populations level off at the **carrying capacity**, set by abiotic factors, intra- and interspecific competition and predation.
+EXAM3#biology-u15-179-e1@3: Explain why a population of rabbits stops growing even though no new predators arrive. | 3 | As numbers rise, there is more intraspecific competition for food and space → fewer rabbits survive and breed → so the population levels off at the carrying capacity of the ecosystem. | More intraspecific competition for food and space ; Fewer survive and breed ; Population levels off at the carrying capacity | Saying the rabbits decide to stop breeding ; Describing only predation |  | Accept disease spreading more easily at high density.
+EXAM2#biology-u15-179-e2@2: Explain the difference between a habitat and a niche. | 2 | A habitat is the place where an organism lives → a niche is its role in the ecosystem, including how it uses resources and interacts with other organisms. | Habitat is the place where it lives ; Niche is its role, including resources used and interactions | Saying they mean the same ; Saying a niche is a smaller habitat |  | One mark for each correct point.
+EV: established | Logistic population growth towards a carrying capacity, competitive exclusion, MacArthur's (1958) warbler resource partitioning and predator–prey cycles (e.g. lynx and snowshoe hare) are central results in ecology.
+T: Community | All the populations of different species in an area
+T: Ecosystem | A community and the abiotic parts of its environment
+T: Niche | The role of a species in its ecosystem
+T: Carrying capacity | The maximum population size an ecosystem can support
+T: Intraspecific competition | Competition between individuals of the same species
+T: Interspecific competition | Competition between individuals of different species
+Q: Give two abiotic factors. | Any two from: light, temperature, water, pH, soil nutrients.
+Q: What is interspecific competition? | Competition between different species for the same resource.
+Q: What happens to a population at its carrying capacity? | It levels off and fluctuates around that size.
+Q: Why do predator numbers lag behind prey numbers? | Predators take time to breed after food becomes plentiful.
+SUM: A community is many populations; an ecosystem adds abiotic factors.
+SUM: A niche is a species' role, and each species has its own.
+SUM: The carrying capacity is the largest population an ecosystem can support.
+SUM: Abiotic factors, competition and predation limit population size.
+SUM: Predator and prey populations rise and fall in cycles.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.4 "Populations in ecosystems" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 45.3 "Environmental Limits to Population Growth" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/45-3-environmental-limits-to-population-growth
+
+## Estimating population size and RP12
+TIER: AI-checked
+S: You can't count every daisy in a field or every woodlouse in a wood, so ecologists sample. This lesson covers quadrats, belt transects and mark–release–recapture, and Required Practical 12 on how an environmental factor affects where a species is found.
+LV: A level · AS and A level
+O: Describe how to use random quadrats and belt transects to sample slow-moving or non-motile organisms
+O: Use the mark–release–recapture method to estimate population size and state its assumptions
+O: Plan an investigation into the effect of an environmental factor on the distribution of a species
+REQ: aqa-a-level-biology:3.7.4.d @1,2
+REQ: aqa-a-level-biology:3.7.4.g @2
+REQ: aqa-a-level-biology:3.7.4.RP12 @1,3
+PRE: Ecosystems, niches and carrying capacity
+H: Quadrats @1
+HOOK: In 1919 the ecologist Arthur Tansley urged careful sampling of plant communities; the square quadrat is still the standard tool.
+P: Plants and slow-moving animals are sampled with a **quadrat**, a square frame often 0.5 m × 0.5 m (0.25 m²). In each quadrat you can count individuals (to find density), estimate percentage cover, or record presence.
+P: **Random sampling** gives an unbiased estimate across a whole area:
+- Lay two **tape measures** at right angles along two edges to make a grid.
+- Use a random number generator to give **random coordinates**.
+- Place a quadrat at each pair of coordinates and record the species.
+- Use many quadrats and find the mean per quadrat, then scale up: mean per quadrat ÷ quadrat area × total area.
+D: bio-random-quadrat-al
+NUM@1: The mean number of daisies in a 0.25 m² quadrat is 6. Estimate the number of daisies in a field of 2000 m². | 48000 | 0 | daisies | Density = 6 ÷ 0.25 = 24 per m²; 24 × 2000 = 48 000
+M1@1: Why are quadrats placed at random coordinates? | To avoid bias in where samples are taken | To make sure every quadrat has the species | To sample along a gradient | To find the biggest plants | Random placement means the sample represents the whole area fairly.
+K: Place each **quadrat** at **random coordinates** on a grid made by **tape measures**, then scale up the mean.
+H: Mark–release–recapture @2
+P: Animals that move around (motile organisms) are counted with **mark–release–recapture**:
+- Catch a **first sample**, count it and mark each animal harmlessly, such as with a dot of non-toxic paint.
+- **Release** them to mix back into the population.
+- Later, catch a **second sample** and count how many are marked (**recaptured**).
+- Population size = number in first sample × number in second sample ÷ number recaptured (marked) in the second sample.
+D: bio-mark-recapture-al
+P: Assumptions of the method:
+- marked animals mix fully back into the population;
+- the mark does not affect survival, for example by making animals easier for predators to see, and does not rub off;
+- there are no births, deaths, immigration or emigration between samples;
+- all individuals are equally likely to be caught.
+M2@2: Which is an assumption of the mark–release–recapture method? | The marks do not affect survival | Marked animals stay in one place | All animals are caught in the first sample | The population grows between samples | If the mark made animals more visible to predators, fewer would be recaptured.
+NUM@2: 30 snails are marked and released. Later 40 are caught, of which 8 are marked. Estimate the population size. | 150 | 0 | snails | Population = 30 × 40 ÷ 8 = 150
+K: Population = **first sample** × **second sample** ÷ **recaptured**, assuming full mixing and no change in the population.
+H: RP12: an environmental factor and distribution @3
+P: Required Practical 12 investigates how a named environmental factor affects the distribution of a species. A **belt transect** is used where conditions change across an area, such as from woodland into an open field:
+- Lay a **tape measure** in a straight line across the change.
+- Place quadrats next to each other all along the line (a belt transect), or at regular intervals (an interrupted belt transect).
+- In each quadrat record the species, for example percentage cover of bluebells, and measure the factor with a meter: a **light meter** for light intensity, or probes for soil moisture or pH.
+D: bio-belt-transect-al
+P: Plan the investigation carefully:
+- Repeat the transect in other places to make results reliable.
+- Take abiotic readings at the same time of day and in similar weather.
+- Plot a kite diagram, or a scatter graph of abundance against the factor.
+- Use a correlation test (such as Spearman's rank) to see whether the relationship is significant. A correlation does not prove the factor causes the pattern.
+- Take care: wash hands after handling soil, and minimise damage to the habitat.
+M3@3: When should a belt transect be used instead of random quadrats? | When conditions change across the area | When the area is uniform | When counting fast-moving animals | When the species is very common | A transect follows the gradient so changes in distribution can be linked to the factor.
+SA3@3: Describe how you would investigate the effect of light intensity on the distribution of bluebells from a wood into a field. | Lay a tape measure as a belt transect from the wood into the field. Place quadrats along it and estimate the percentage cover of bluebells in each. Measure light intensity at each quadrat with a light meter, and repeat the transect in other places. | Tape measure laid as a belt transect from the wood to the field ; Percentage cover of bluebells recorded in quadrats along it ; Light intensity measured with a light meter at each quadrat, transect repeated
+K: A **belt transect** along a **tape measure**, with a **light meter** or probe at each quadrat, links distribution to a factor.
+EXAM4#biology-u15-180-e1@2: Describe how to use mark–release–recapture to estimate the size of a population of beetles, and give one assumption of the method. | 4 | Catch a sample of beetles, count and mark them in a way that does not harm them → release them and leave time for them to mix back into the population → catch a second sample and count the marked and total beetles → population = first × second ÷ marked; this assumes no births, deaths or migration between samples. | Catch, count and mark a first sample harmlessly ; Release and allow time to mix ; Second sample counted, with marked ones ; Calculation, with one valid assumption | Marking in a way that harms the beetles ; Leaving no time for mixing |  | Accept any valid assumption for the final mark.
+EXAM3#biology-u15-180-e2@3: Explain why a correlation between light intensity and bluebell cover does not show that light causes the change in distribution. | 3 | Other factors may change along the transect too, such as soil moisture or temperature → any of these could be the cause → so only a controlled experiment, changing light alone, could show cause. | Other factors also change along the transect ; Any of these could cause the change ; Only a controlled experiment could show cause | Saying correlation always proves cause ; Saying the data must be wrong |  | Accept named other abiotic factors.
+EV: established | Quadrat sampling, belt transects and the Lincoln–Petersen mark–release–recapture estimate are standard ecological methods; the estimate relies on mixing, unchanged catchability and a closed population.
+T: Quadrat | A square frame for sampling plants or slow-moving animals
+T: Belt transect | A line of quadrats placed next to each other across an area
+T: Mark–release–recapture | A method for estimating the size of a population of moving animals
+T: Percentage cover | The percentage of a quadrat's area covered by one species
+Q: What can you record in a quadrat? | Number of individuals, percentage cover, or presence.
+Q: Write the formula for mark–release–recapture. | Population = first sample × second sample ÷ number marked in the second sample.
+Q: Why should the mark not make animals easier to see? | Predators might eat more of them, so fewer are recaptured and the estimate is too high.
+Q: Which test can show if two variables are significantly correlated? | Spearman's rank correlation test.
+SUM: Random quadrats sample an area without bias.
+SUM: Scale up mean quadrat counts to the whole area.
+SUM: Mark–release–recapture estimates populations of moving animals.
+SUM: Its assumptions include full mixing, harmless marks and a closed population.
+SUM: In RP12 a belt transect links distribution to a measured factor.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.4 "Populations in ecosystems" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 45.1 "Population Demography" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/45-1-population-demography
+
+## Succession and the conservation of habitats
+TIER: AI-checked
+S: Bare rock can become oak woodland, given a few hundred years. This lesson explains how succession changes an ecosystem, why each stage paves the way for the next, and how conservationists manage succession to protect habitats.
+LV: A level · AS and A level
+O: Explain why ecosystems are dynamic and describe primary succession from pioneer species to climax community
+O: Explain how organisms change the abiotic environment and biodiversity at each stage
+O: Explain how conservation manages succession, and evaluate conflicts between human needs and conservation
+REQ: aqa-a-level-biology:3.7.4.e @1
+REQ: aqa-a-level-biology:3.7.4.f @1,2,3
+REQ: aqa-a-level-biology:3.7.4.g @3
+PRE: Ecosystems, niches and carrying capacity
+H: Primary succession @1
+HOOK: After Surtsey erupted out of the sea off Iceland in 1963, mosses and lichens arrived within a few years and birds nested within twenty.
+P: Ecosystems are dynamic: they change over time. **Succession** is the change in the communities of an area over time.
+P: **Primary succession** starts on land with no soil, such as bare rock, a new volcanic island or sand dunes:
+- **Pioneer species**, such as lichens and algae, colonise first. They can survive harsh conditions: no soil, little water and few nutrients.
+- They weather the rock, and when they die and decompose they add organic matter, starting a thin **soil**.
+- Mosses can then grow, then grasses and small flowering plants, then shrubs, then trees. Each stage makes the **soil** deeper and richer.
+- The final stable community is the **climax community**, in the UK often woodland.
+D: bio-succession-al
+M1@1: What are pioneer species? | The first organisms to colonise bare ground | The species in the climax community | Animals that eat the first plants | Plants that need deep soil | Pioneers tolerate harsh conditions such as no soil and little water.
+K: **Primary succession** runs from **pioneer species** on bare rock to a **climax community**, as **soil** builds up.
+H: How each stage changes the environment @2
+P: At each stage, the organisms change the abiotic conditions:
+- more soil, holding more water and nutrients;
+- more shelter and shade, and less extreme temperatures.
+P: These changes make the environment less hostile and more suitable for new species with different adaptations. The new species often out-compete the earlier ones, which may now find the conditions less suitable (for example, tall plants shade out low mosses).
+P: As succession goes on, biodiversity usually increases, the community becomes more complex, and biomass rises, until the climax community is reached.
+M2@2: Why do pioneer species usually disappear later in succession? | Later species out-compete them | Climax species eat them | They stop reproducing in soil | Their rock dissolves away | Later species shade or crowd them out in the conditions they helped create.
+SA3@2: Explain how pioneer species allow other species to colonise an area. | Pioneer species break down the rock and add organic matter when they die and decompose. This forms soil that can hold water and nutrients. The less hostile conditions allow other species, such as mosses, to grow. | Break down rock and add organic matter when they die ; Forms soil holding water and nutrients ; Less hostile conditions let other species grow
+K: Each stage makes conditions less hostile for new species and less suitable for the old ones; biodiversity rises.
+H: Conservation and succession @3
+P: Many valuable habitats, such as heathland, moorland and meadows, are not climax communities. Left alone, succession would turn them into woodland and their special species would be lost.
+P: Conservation often manages succession to stop it at a chosen stage:
+- **grazing** by sheep, cattle or ponies eats tree seedlings;
+- **controlled burning** of small patches removes woody plants and lets heather regrow;
+- mowing, coppicing and scrub clearance do the same job.
+D: bio-conservation-al
+P: Conservation has to be balanced against human needs for food, timber, housing and jobs. For example:
+- the Lake District and Snowdonia are protected but also farmed and visited by millions;
+- sustainably managed forests are replanted as trees are felled;
+- fishing quotas and net sizes protect fish stocks while allowing fishing;
+- on farmland, pesticides and hedgerow removal raise yields but cut biodiversity, so conservation schemes pay farmers to keep hedges and field margins.
+D: bio-farming-conservation-al
+P: When you evaluate evidence on conservation, look at sample sizes, who collected the data, whether other factors could explain the trends, and whether there is conflicting evidence.
+M3@3: Why is heathland grazed by sheep? | To stop trees taking over | To add nutrients for trees | To speed up succession | To reduce the heather | Grazing removes tree seedlings and holds succession at the heathland stage.
+SA3@3: Explain why conserving heathland often involves managing succession. | Heathland is not a climax community, so without management succession would continue. Shrubs and then trees would grow and turn it into woodland. Grazing or controlled burning removes woody plants, keeping the open heathland and its species. | Heathland is not the climax community, so succession would continue ; Shrubs and trees would take over to form woodland ; Grazing or controlled burning removes woody plants and keeps the heathland
+K: **Heathland** is kept by **grazing** and **controlled burning**; conservation must be balanced with human needs.
+EXAM4#biology-u15-181-e1@1,2: Describe and explain how primary succession changes bare rock into woodland. | 4 | Pioneer species such as lichens colonise the bare rock → they weather it and, when they die and decompose, they form a thin soil → this makes conditions less hostile, so mosses, grasses and then shrubs can grow, each adding to the soil → eventually trees form a stable climax community. | Pioneer species colonise bare rock ; Weathering and decomposition form soil ; Less hostile conditions let new species grow, adding to the soil ; Trees form a climax community | Saying trees colonise first ; Saying soil is already present |  | Accept named pioneer species.
+EXAM3#biology-u15-181-e2@3: Suggest why managing a nature reserve can cause conflict with local people. | 3 | Protecting the habitat may limit farming, building or other land use that local people rely on → restrictions on access or activities can reduce jobs or income → but tourism to the reserve can bring money, so a balance is needed. | Limits on farming, building or land use ; Loss of jobs or income ; Tourism brings income, so a balance is needed | Saying conservation has no costs ; Saying people are never affected |  | Accept other valid social or economic points.
+EV: established | Primary succession on new volcanic islands such as Surtsey, and the management of lowland heathland by grazing and burning, are well documented; deflected succession is a standard conservation tool.
+T: Succession | The change in the communities of an area over time
+T: Pioneer species | The first species to colonise bare ground
+T: Climax community | The final stable community reached by succession
+T: Conservation | Protecting and managing habitats and species
+Q: Give one feature of a pioneer species. | It tolerates harsh conditions, such as no soil and little water.
+Q: How do pioneer species start soil? | By weathering rock and adding organic matter when they decompose.
+Q: What happens to biodiversity during succession? | It usually increases.
+Q: Name two ways of managing succession on heathland. | Grazing and controlled burning.
+SUM: Ecosystems change over time through succession.
+SUM: Pioneer species colonise bare rock and start soil.
+SUM: Each stage changes conditions so new species can take over.
+SUM: Biodiversity rises until the climax community is reached.
+SUM: Conservation often manages succession, balanced with human needs.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.4 "Populations in ecosystems" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 45.6 "Community Ecology" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/45-6-community-ecology
+
 ## Gene mutations and their effects on polypeptides
 TIER: AI-checked
 S: A single changed base can be harmless, or it can wreck a protein. This lesson covers the kinds of gene mutation, what causes them, and how to predict a mutation's effect on the polypeptide it codes for.

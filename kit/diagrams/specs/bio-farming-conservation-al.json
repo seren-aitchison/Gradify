@@ -24,5 +24,12 @@
    "id": "conservationMore",
    "text": "the conserved farm supports more species"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Succession and the conservation of habitats"
+  }
  ]
 }
