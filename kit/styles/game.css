@@ -1794,3 +1794,16 @@ html.dt-peeking { -webkit-user-select: none; user-select: none; }
 /* pick back up after quiet days */
 .dt-pickup { display: flex; gap: 10px; align-items: center; padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb, currentColor 5%, transparent); }
 .dt-pickup > svg { width: 18px; height: 18px; flex: none; opacity: .7; } .dt-pickup > span { display: grid; flex: 1; min-width: 0; } .dt-pickup b { font-size: 14px; } .dt-pickup small { font-size: 12.5px; opacity: .75; }
+/* shading by effort: rest days are a quiet full-size ring (never a shrunken "missed" dot); a day you came back gets a soft green halo */
+.dt-srail i.rest { background: none; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--dt-ink) 22%, transparent); }
+.dt-srail i.cb { box-shadow: 0 0 0 1.5px color-mix(in srgb, #1fae8c 75%, transparent); }
+.dt-legend2 .rest i { background: none; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--dt-ink) 30%, transparent); border-radius: 50%; } .dt-legend2 .cb i { box-shadow: 0 0 0 1.5px #1fae8c; border-radius: 50%; }
+.dt-shade { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 8px; font-size: 12.5px; } .dt-shade > span { opacity: .7; } .dt-shade small { flex-basis: 100%; opacity: .7; }
+/* one-tap repeat: the last focus block, the last caption */
+.dt-repeat { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 44px; padding: 0 14px; border: 1px solid color-mix(in srgb, currentColor 14%, transparent); border-radius: 12px; background: color-mix(in srgb, currentColor 4%, transparent); color: inherit; font: inherit; font-size: 14px; text-align: left; cursor: pointer; }
+.dt-repeat:hover { background: color-mix(in srgb, currentColor 8%, transparent); } .dt-repeat svg { width: 16px; height: 16px; flex: none; opacity: .75; }
+.dt-repeat span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .dt-repeat.sm { min-height: 40px; font-size: 13px; }
+/* reach: on touch screens, small controls get at least a 40px target */
+@media (pointer: coarse) {
+  .dt-btn.sm, .dt-link.sm, .dt-seg.sm > button, .dt-half, .dt-backc { min-height: 40px; }
+}

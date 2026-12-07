@@ -188,3 +188,13 @@ test("hand 2: the stream keeps taps made offline, carries a topic into search an
   const main = fs.readFileSync(new URL("../kit/app/main.js", import.meta.url), "utf8");
   assert.match(main, /back-chip/);
 });
+
+test("reach: effort shading with rest days, one-tap repeats, the board filter remembered", async () => {
+  const fs = await import("node:fs");
+  const dv = fs.readFileSync(new URL("../kit/game/dots-view.js", import.meta.url), "utf8");
+  assert.match(dv, /data-shade="effort"/); assert.match(dv, /" rest"/); assert.match(dv, /data-frep/); assert.match(dv, /data-samecap/); assert.match(dv, /D\.flast = /);
+  const st = fs.readFileSync(new URL("../kit/app/stream.js", import.meta.url), "utf8");
+  assert.match(st, /gradify\.stream\.verified/);
+  const css = fs.readFileSync(new URL("../kit/styles/stream.css", import.meta.url), "utf8");
+  assert.match(css, /@media \(pointer: coarse\)/);
+});
