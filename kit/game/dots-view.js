@@ -1145,7 +1145,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   // ---------- Life OS: goals, projects, reviews, insights, tags, blueprints and the vault (kit/game/lifeos.js) ----------
   // Built from the dots already logged, so there's nothing to keep up: no databases, no formulas. On this device only.
   const LGLASS = { goals: ["#4641ff", "#3c78d8"], projects: ["#8b3dff", "#f055dd"], reviews: ["#1fae8c", "#40d4b1"], insights: ["#ff8a00", "#ffc002"], tags: ["#3c78d8", "#40d4b1"], blueprints: ["#4641ff", "#f055dd"], vault: ["#6b6b78", "#a9a9b2"], tasks: ["#3c78d8", "#4641ff"], page: ["#ff8a00", "#f055dd"] };
-  const glassHead = (k, ic, title, sub = "", act = "") => `<div class="dt-lhead"><span class="dt-gl">${glassSymbol(ICONS[ic] || ICONS.sparkles, { size: 40, seed: k, colours: LGLASS[k] })}</span><div><h3>${esc(title)}</h3>${sub ? `<small>${esc(sub)}</small>` : ""}</div>${act}</div>`;
+  const glassHead = (k, ic, title, sub = "", act = "") => `<div class="dt-lhead" data-k="${k}"><span class="dt-gl">${glassSymbol(ICONS[ic] || ICONS.sparkles, { size: 40, seed: k, colours: LGLASS[k] })}</span><div><h3>${esc(title)}</h3>${sub ? `<small>${esc(sub)}</small>` : ""}</div>${act}</div>`;
   const vOf = (id) => { const t = byId(id); return t ? values(t) : null; };
   const goalsNow = () => (D.sample ? [] : (D.goals || []).filter((g) => !g.archived));
   function goalCard(g) {
