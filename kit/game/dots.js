@@ -63,6 +63,8 @@ export const PALETTE = {
 export const DEFAULT_HUES = { learning: "cobalt", flashcards: "plum", questions: "amber", lessons: "emerald", hours: "indigo", mood: "amber", sleep: "teal",
   phonefree: "emerald", cry: "cobalt", mock: "coral", period: "rose", workout: "emerald", water: "teal" };
 export const SURFACES = {
+  // Clean: the site's own light look. White, hairline edges, Apple-quiet greys; the board's default in light mode
+  clean: { name: "Clean", bg: "#ffffff", card: "#ffffff", ink: "#1d1d1f", mute: "#6e6e73", line: "rgba(0,0,0,.08)", track: "#f1f1f4" },
   obsidian: { name: "Obsidian", dark: true, bg: "#08080c", card: "#111117", ink: "#f5f5f7", mute: "#9898a5", line: "rgba(255,255,255,.1)", track: "#1a1a23" },
   paper: { name: "Paper", bg: "#f2efe8", card: "#fffdf9", ink: "#1b1915", mute: "#6b655d", line: "rgba(27,25,21,.1)", track: "#ece7dd" },
   tinted: { name: "Tinted", tint: true, bg: "#f2efe8", card: "#fffdf9", ink: "#1b1915", mute: "#66615b", line: "rgba(27,25,21,.1)", track: "#ece7dd" },
@@ -77,7 +79,7 @@ export const SURFACES = {
 };
 export const DEFAULT_SURFACE = "obsidian";
 /** the board's own themes, in the order they're offered (Tinted is a card style, not a page) */
-export const BOARD_THEMES = ["obsidian", "paper", "mono", "ocean", "forest", "midnight", "gold", "sunset", "lavender", "cherry"];
+export const BOARD_THEMES = ["clean", "obsidian", "paper", "mono", "ocean", "forest", "midnight", "gold", "sunset", "lavender", "cherry"];
 
 const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
 /** a colour t of the way from a to b (hex in, hex out) */
@@ -464,17 +466,19 @@ export function comebacks(list = [], { now = Date.now(), frozen = [], gap = 2 } 
 
 // ---------- the game: Dot XP and the player's level ----------
 /** the XP a post in someone's slipstream adds (the database decides which posts are) */
+/** a chain done whole (kit/game/kind.js): "after X, I do Y", both on one day */
+export const COMBO_XP = 10;
 export const SLIP_XP = 15;
 /** XP for the year from what's been done: 10 a counted check-in, 50 a perfect day, 25 a comeback, 100 a quest, 250 a
  *  trophy, 15 a slipstream. { xp, level, into, need, pct, parts: { checkins, perfect, comebacks, quests, trophies } } */
-export function dotXP(list = [], events = [], { now = Date.now(), levels = {}, frozen = [], slips = 0 } = {}) {
+export function dotXP(list = [], events = [], { now = Date.now(), levels = {}, frozen = [], slips = 0, combos = 0 } = {}) {
   const open = list.filter((x) => !x.tracker.sensitive), year = new Date(now).getFullYear(), today = dayKey(now);
   let checkins = 0, perfect = 0, quests = 0;
   for (let t = new Date(year, 0, 1, 12).getTime(); dayKey(t) <= today; t += DAY) { const c = checkIn(open, dayKey(t)); checkins += c.done; if (c.perfect) perfect++; }
   for (let o = 0; o > -54 && weekDays(now, o)[6] >= `${year}-01-01`; o--) quests += weekQuests(list, events, { now, offset: o }).done;
   const won = trophies(list, events, { now, levels, frozen }).filter((x) => x.got).length, back = comebacks(list, { now, frozen }).length;
-  const xp = checkins * 10 + perfect * 50 + back * 25 + quests * 100 + won * 250 + slips * SLIP_XP;
-  return { xp, ...playerLevel(xp), parts: { checkins, perfect, comebacks: back, quests, trophies: won, slips } };
+  const xp = checkins * 10 + perfect * 50 + back * 25 + quests * 100 + won * 250 + slips * SLIP_XP + combos * COMBO_XP;
+  return { xp, ...playerLevel(xp), parts: { checkins, perfect, comebacks: back, quests, trophies: won, slips, combos } };
 }
 /** level n takes 100·n more XP than the one before (100, 200, 300…): { level, into, need, pct } */
 export function playerLevel(xp = 0) {
