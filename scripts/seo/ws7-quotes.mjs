@@ -1,0 +1,78 @@
+// Quotations for the set-text pages (scripts/seo/ws7.mjs). Each: [quote, who/where, theme ids, what it shows].
+// Every quote must appear word for word in data/texts/<text>.txt (punctuation and spelling of apostrophes aside):
+// tests/ws7.test.mjs checks. Analysis is Gradify's own.
+
+export const TEXTS = {
+  macbeth: {
+    name: "Macbeth", author: "William Shakespeare", file: "macbeth", year: "about 1606", kind: "play",
+    themes: { ambition: "Ambition", guilt: "Guilt and conscience", appearance: "Appearance and reality", supernatural: "The supernatural", kingship: "Kingship and tyranny", masculinity: "Masculinity and power" },
+    quotes: [
+      ["Fair is foul, and foul is fair", "The witches, Act 1 Scene 1", ["appearance", "supernatural"], "A paradox (chiasmus) that sets up a world where nothing is what it seems. The rhyming chant marks the witches as unnatural."],
+      ["So foul and fair a day I have not seen", "Macbeth, Act 1 Scene 3", ["appearance", "supernatural"], "Macbeth's first words echo the witches before he has met them: a hint he is already linked to them."],
+      ["Stars, hide your fires; Let not light see my black and deep desires", "Macbeth, Act 1 Scene 4", ["ambition", "appearance"], "Light and dark imagery: Macbeth wants his ambition hidden, even from himself. The rhyming couplet makes it sound like a spell."],
+      ["It is too full o’ th’ milk of human kindness", "Lady Macbeth, about Macbeth, Act 1 Scene 5", ["masculinity", "ambition"], "She sees kindness as weakness. Milk links kindness with nurture and femininity, which she then rejects."],
+      ["Come, you spirits That tend on mortal thoughts, unsex me here", "Lady Macbeth, Act 1 Scene 5", ["supernatural", "masculinity", "ambition"], "She calls on evil spirits to strip away her femininity, so she can be cruel. The imperative shows her will."],
+      ["look like the innocent flower, But be the serpent under’t", "Lady Macbeth to Macbeth, Act 1 Scene 5", ["appearance"], "The serpent recalls the devil in Eden: evil hidden behind innocence. A clear statement of the play's deception theme."],
+      ["I have no spur To prick the sides of my intent, but only Vaulting ambition, which o’erleaps itself And falls on th’ other", "Macbeth, Act 1 Scene 7", ["ambition"], "Ambition is a horse rider who jumps too far and falls: Macbeth predicts his own downfall but goes on anyway."],
+      ["When you durst do it, then you were a man", "Lady Macbeth to Macbeth, Act 1 Scene 7", ["masculinity"], "She defines manhood as daring to kill, and uses it to shame him into the murder."],
+      ["Is this a dagger which I see before me", "Macbeth, Act 2 Scene 1", ["supernatural", "guilt"], "A hallucination or a supernatural sign: Shakespeare leaves it open. Either way, his mind is already guilty."],
+      ["Will all great Neptune’s ocean wash this blood Clean from my hand?", "Macbeth, Act 2 Scene 2", ["guilt"], "Hyperbole: not even the sea could clean his hands. Blood becomes the symbol of guilt for the rest of the play."],
+      ["A little water clears us of this deed", "Lady Macbeth, Act 2 Scene 2", ["guilt"], "Her dismissive confidence is dramatic irony: by Act 5 she can't wash the imagined blood away."],
+      ["O, full of scorpions is my mind, dear wife!", "Macbeth, Act 3 Scene 2", ["guilt", "kingship"], "Scorpions suggest constant, poisonous torment. He has the crown but no peace."],
+      ["I am in blood Stepp’d in so far that, should I wade no more, Returning were as tedious as go o’er", "Macbeth, Act 3 Scene 4", ["guilt", "kingship"], "He is halfway across a river of blood: going back is as hard as going on, so he chooses more killing."],
+      ["Out, damned spot! out, I say!", "Lady Macbeth, sleepwalking, Act 5 Scene 1", ["guilt"], "The woman who said a little water would clear them now can't stop washing. Her prose shows a broken mind."],
+      ["Tomorrow, and tomorrow, and tomorrow", "Macbeth, Act 5 Scene 5", ["kingship", "ambition"], "On hearing his wife has died, Macbeth sees life as meaningless repetition: what his ambition has left him."],
+      ["Life’s but a walking shadow; a poor player, That struts and frets his hour upon the stage", "Macbeth, Act 5 Scene 5", ["kingship", "appearance"], "Life as a bad actor's brief performance: a metatheatrical image from a man who has lost everything."],
+      ["this dead butcher and his fiend-like queen", "Malcolm, Act 5 Scene 8 (Scene 9 in some editions)", ["kingship"], "How the restored order remembers them. 'Butcher' strips Macbeth of any nobility."],
+      ["What, can the devil speak true?", "Banquo, Act 1 Scene 3", ["supernatural", "appearance"], "Banquo is wary from the start; his caution is a foil to Macbeth's eagerness."],
+    ],
+  },
+  "a-christmas-carol": {
+    name: "A Christmas Carol", author: "Charles Dickens", file: "a-christmas-carol", year: "1843", kind: "novella",
+    themes: { redemption: "Redemption and change", poverty: "Poverty and social responsibility", greed: "Greed and isolation", family: "Family and Christmas", time: "Time and mortality" },
+    quotes: [
+      ["Oh! But he was a tight-fisted hand at the grind-stone, Scrooge!", "Narrator, Stave 1", ["greed"], "Dickens's narrator speaks directly to us, and the exclamations show his disgust at Scrooge's meanness."],
+      ["a squeezing, wrenching, grasping, scraping, clutching, covetous, old sinner!", "Narrator, Stave 1", ["greed"], "A list of harsh verbs: Scrooge's greed is physical and grasping. 'Sinner' sets up a story of redemption."],
+      ["solitary as an oyster", "Narrator, Stave 1", ["greed"], "A simile for Scrooge's isolation: hard and closed on the outside, with the hint that something valuable may be inside."],
+      ["they had better do it, and decrease the surplus population", "Scrooge, Stave 1", ["poverty"], "Scrooge repeats the cold economic thinking of the time (Malthus). The Ghost of Christmas Present later throws the words back at him."],
+      ["Are there no prisons?", "Scrooge, Stave 1", ["poverty"], "His answer to charity collectors: the poor should go to prisons and workhouses. It is repeated back to him in Stave 3."],
+      ["I wear the chain I forged in life", "Marley's Ghost, Stave 1", ["greed", "redemption"], "Marley's chain is made of his own greedy choices: a warning that Scrooge is making his own, heavier one."],
+      ["Mankind was my business", "Marley's Ghost, Stave 1", ["poverty", "redemption"], "Marley's regret states Dickens's message: our real business is caring for others."],
+      ["This boy is Ignorance. This girl is Want.", "Ghost of Christmas Present, Stave 3", ["poverty"], "Two starving children as symbols of what society neglects. Dickens wants readers, like Scrooge, to feel responsible."],
+      ["God bless Us, Every One!", "Tiny Tim, Stave 3", ["family"], "Tiny Tim's blessing includes everyone, even Scrooge: the generous spirit Scrooge lacks."],
+      ["I will honour Christmas in my heart, and try to keep it all the year.", "Scrooge, Stave 4", ["redemption"], "His promise is to change for good, not just for one day: the turning point of the novella."],
+      ["I am as light as a feather, I am as happy as an angel, I am as merry as a schoolboy.", "Scrooge, Stave 5", ["redemption"], "A list of similes and repeated structure show how complete his change is, the opposite of the cold man of Stave 1."],
+      ["He became as good a friend, as good a master, and as good a man, as the good old city knew", "Narrator, Stave 5", ["redemption", "poverty"], "Repetition of 'good' sums up his redemption in every role: friend, employer and man."],
+    ],
+  },
+  "jekyll-and-hyde": {
+    name: "The Strange Case of Dr Jekyll and Mr Hyde", short: "Jekyll and Hyde", author: "Robert Louis Stevenson", file: "jekyll-and-hyde", year: "1886", kind: "novella",
+    themes: { duality: "Duality of human nature", reputation: "Reputation and secrecy", science: "Science and the supernatural", violence: "Violence and evil" },
+    quotes: [
+      ["I incline to Cain’s heresy", "Utterson, Chapter 1", ["reputation"], "Utterson won't judge others ('Am I my brother's keeper?'): the gentlemanly silence that lets Hyde go unchecked."],
+      ["like some damned Juggernaut", "Enfield, describing Hyde, Chapter 1", ["violence"], "Hyde trampling a child is unstoppable and inhuman: a juggernaut crushes whatever is in its way."],
+      ["Mr. Hyde was pale and dwarfish, he gave an impression of deformity without any nameable malformation", "Narrator, Chapter 2", ["duality", "violence"], "Hyde's evil is felt, not seen: people can't say why he disgusts them. 'Dwarfish' suggests something less developed."],
+      ["If he be Mr. Hyde,” he had thought, “I shall be Mr. Seek.", "Utterson, Chapter 2", ["reputation"], "A pun (hide and seek) that sets Utterson up as the detective of the mystery."],
+      ["with ape-like fury", "The maid's account of Carew's murder, Chapter 4", ["violence", "science"], "Hyde as an ape: a backward step in evolution, playing on Victorian fears after Darwin."],
+      ["man is not truly one, but truly two", "Henry Jekyll's statement, Chapter 10", ["duality"], "The novella's central idea, in Jekyll's own words: every person contains opposing selves."],
+      ["I learned to recognise the thorough and primitive duality of man", "Henry Jekyll's statement, Chapter 10", ["duality", "science"], "'Primitive' suggests the duality is part of our nature, not something science created."],
+      ["I was slowly losing hold of my original and better self", "Henry Jekyll's statement, Chapter 10", ["duality"], "Hyde is taking over: the evil side grows stronger the more it is fed."],
+    ],
+  },
+  "romeo-and-juliet": {
+    name: "Romeo and Juliet", author: "William Shakespeare", file: "romeo-and-juliet", year: "about 1595", kind: "play",
+    themes: { love: "Love", conflict: "Conflict and violence", fate: "Fate", family: "Family and duty", youth: "Youth and age" },
+    quotes: [
+      ["A pair of star-cross’d lovers take their life", "Chorus, Prologue", ["fate", "love"], "The Prologue tells us the ending: the lovers are doomed by the stars. The tension comes from watching it happen."],
+      ["O brawling love, O loving hate", "Romeo, Act 1 Scene 1", ["love", "conflict"], "Oxymorons show Romeo's confused, clichéd feelings for Rosaline before he meets Juliet."],
+      ["Did my heart love till now? Forswear it, sight! For I ne’er saw true beauty till this night.", "Romeo, Act 1 Scene 5", ["love", "youth"], "He forgets Rosaline instantly: is this true love or impulsive youth? The rhyming couplet makes it sound sincere."],
+      ["My only love sprung from my only hate!", "Juliet, Act 1 Scene 5", ["love", "conflict", "family"], "Love and hate together in one line: Juliet sees at once the conflict their families create."],
+      ["But soft, what light through yonder window breaks? It is the east, and Juliet is the sun.", "Romeo, Act 2 Scene 2", ["love"], "A metaphor making Juliet the centre of his world, the source of light and life."],
+      ["Wherefore art thou Romeo?", "Juliet, Act 2 Scene 2", ["family", "love"], "'Wherefore' means why: why is he a Montague? Names and families are what stand between them."],
+      ["These violent delights have violent ends", "Friar Lawrence, Act 2 Scene 6", ["love", "fate"], "A warning that intense passion burns out quickly: foreshadowing the tragedy."],
+      ["A plague o’ both your houses", "Mercutio, Act 3 Scene 1", ["conflict", "family"], "Repeated as he dies, Mercutio's curse blames both families: the feud kills the innocent."],
+      ["O, I am fortune’s fool!", "Romeo, Act 3 Scene 1", ["fate"], "After killing Tybalt, Romeo sees himself as a plaything of fate, not responsible for his actions."],
+      ["For never was a story of more woe Than this of Juliet and her Romeo.", "Prince, Act 5 Scene 3", ["fate", "love", "conflict"], "The final couplet closes the play, and the feud ends only through the children's deaths."],
+    ],
+  },
+};
