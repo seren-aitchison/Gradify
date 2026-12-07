@@ -167,12 +167,12 @@ q165,gradify app,both,brand,brand,/,existing
 q166,gradify flashcards,both,brand,brand,/,existing
 q167,getgradify,both,brand,brand,/,existing
 q168,gradify ai,both,brand,brand,/,existing
-q169,gcse biology,UK,5,head,watch only: subject hubs,not started
-q170,gcse chemistry,UK,5,head,watch only: subject hubs,not started
-q171,a level biology,UK,5,head,watch only: subject hubs,not started
-q172,gcse biology past papers,UK,5,long,watch only: subject hubs,not started
-q173,gcse physics equation sheet,UK,6,long,watch only: formula sheets,not started
-q174,a level maths formula booklet,UK,6,long,watch only: formula sheets,not started
+q169,gcse biology,UK,5,head,/gcse/biology/,existing
+q170,gcse chemistry,UK,5,head,/gcse/chemistry/,existing
+q171,a level biology,UK,5,head,/a-level/biology/,existing
+q172,gcse biology past papers,UK,5,long,/gcse/biology/,existing
+q173,gcse physics equation sheet,UK,6,long,/gcse/physics/equations/,existing
+q174,a level maths formula booklet,UK,6,long,/a-level/maths/formulae/,existing
 q175,macbeth quotes,UK,7,head,watch only: set texts,not started
 q176,ozymandias analysis,UK,7,mid,watch only: set texts,not started
 q177,a christmas carol quotes,UK,7,long,watch only: set texts,not started
