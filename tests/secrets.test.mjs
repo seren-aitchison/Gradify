@@ -65,10 +65,16 @@ test("server functions act as the signed-in learner, never with the service role
       const body = src.slice(src.indexOf("Deno.serve"));
       assert.ok(body.indexOf("x-cron-secret") > -1 && body.indexOf("x-cron-secret") < body.indexOf("createClient"), `${f} must check x-cron-secret before connecting`);
       const tables = [...src.matchAll(/\.from\("(\w+)"\)/g)].map((m) => m[1]);
-      for (const t of tables) assert.ok(["push_subscriptions", "cards", "plan_blocks", "activity"].includes(t), `${f} reads ${t}, which notifications don't need`);
+      // plus the dots board's two notifications: a partner's ripple (and the sender's display name) and the learner's own brief
+      for (const t of tables) assert.ok(["push_subscriptions", "cards", "plan_blocks", "activity", "dot_pings", "dot_briefs", "community_profiles"].includes(t), `${f} reads ${t}, which notifications don't need`);
+      assert.match(src, /from\("community_profiles"\)\.select\("user_id, display_name"\)/, `${f} reads only a sender's display name from community_profiles`);
       // the one function it may call: plus_allowed_for(), a read-only check that the learner's plan includes reminders
       assert.doesNotMatch(src.replace(/\.rpc\("plus_allowed_for", \{ uid: userId \}\)/g, ""), /\.insert\(|\.upsert\(|\.rpc\(/, `${f} must not add rows or call functions`);
-      for (const m of src.matchAll(/\.from\("(\w+)"\)\.(update|delete)\(/g)) assert.equal(m[1], "push_subscriptions", `${f} may only change push_subscriptions`);
+      for (const m of src.matchAll(/\.from\("(\w+)"\)\.(update|delete)\(([^)]*)\)/g)) {
+        // what was sent: the subscriptions' record, a ripple's pushed flag, a brief's sent day; nothing else
+        const ok = m[1] === "push_subscriptions" || (m[2] === "update" && ((m[1] === "dot_pings" && m[3].trim() === "{ pushed: true }") || (m[1] === "dot_briefs" && m[3].trim() === "{ sent_day: day }")));
+        assert.ok(ok, `${f} may only change push_subscriptions and what-was-sent markers (${m[1]})`);
+      }
     }
     // youtube-notes runs signed out: the service role is only for its rate limit, one call to youtube_take (which
     // records a keyed hash of the caller and nothing else); it reads and writes no table
