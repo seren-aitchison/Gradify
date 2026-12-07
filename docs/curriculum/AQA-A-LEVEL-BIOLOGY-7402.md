@@ -66,7 +66,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 
 
-498 of 546 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+498 of 557 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -301,38 +301,38 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.7.4.f | Populations in ecosystems | content | 52 | Awaiting verification | likely gap | none (nearest –) |
 | 3.7.4.g | Populations in ecosystems | skill | 52 | Awaiting verification | likely gap | none (nearest –) |
 | 3.7.4.RP12 | Populations in ecosystems | practical | 53 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.1.a | Alteration of the sequence of bases in DNA can alter the structure of proteins | content | 53 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.1.b | Alteration of the sequence of bases in DNA can alter the structure of proteins | content | 53 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.1.c | Alteration of the sequence of bases in DNA can alter the structure of proteins | skill | 53 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.1.a | Most of a cell’s DNA is not translated | content | 54 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.1.b | Most of a cell’s DNA is not translated | content | 54 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.1.c | Most of a cell’s DNA is not translated | content | 54 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.1.d | Most of a cell’s DNA is not translated | content | 54 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.1.e | Most of a cell’s DNA is not translated | skill | 54 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.2.a | Regulation of transcription and translation | content | 55 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.2.b | Regulation of transcription and translation | content | 55 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.2.c | Regulation of transcription and translation | content | 55 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.2.d | Regulation of transcription and translation | content | 55 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.2.e | Regulation of transcription and translation | content | 55 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.2.f | Regulation of transcription and translation | skill | 55 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.3.a | Gene expression and cancer | content | 55 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.3.b | Gene expression and cancer | content | 55 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.3.c | Gene expression and cancer | skill | 55 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.3.a | Using genome projects | content | 56 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.3.b | Using genome projects | content | 56 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.3.c | Using genome projects | content | 56 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.3.d | Using genome projects | content | 56 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.1.a | Recombinant DNA technology | content | 57 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.1.b | Recombinant DNA technology | content | 57 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.1.c | Recombinant DNA technology | content | 57 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.1.d | Recombinant DNA technology | content | 57 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.1.e | Recombinant DNA technology | content | 57 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.1.f | Recombinant DNA technology | skill | 57 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.2.a | Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions | content | 58 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.2.b | Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions | content | 58 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.2.c | Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions | content | 58 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.2.d | Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions | skill | 58 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.3.a | Genetic fingerprinting | content | 58 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.3.b | Genetic fingerprinting | content | 58 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.3.c | Genetic fingerprinting | content | 58 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.3.d | Genetic fingerprinting | skill | 58 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.1.a | Alteration of the sequence of bases in DNA can alter the structure of proteins | content | 53 | Awaiting verification | undefined | u15-156 |
+| 3.8.1.b | Alteration of the sequence of bases in DNA can alter the structure of proteins | content | 53 | Awaiting verification | undefined | u15-156 |
+| 3.8.1.c | Alteration of the sequence of bases in DNA can alter the structure of proteins | skill | 53 | Awaiting verification | undefined | u15-156 |
+| 3.8.2.1.a | Most of a cell’s DNA is not translated | content | 54 | Awaiting verification | undefined | u15-157 |
+| 3.8.2.1.b | Most of a cell’s DNA is not translated | content | 54 | Awaiting verification | undefined | u15-157 |
+| 3.8.2.1.c | Most of a cell’s DNA is not translated | content | 54 | Awaiting verification | undefined | u15-157 |
+| 3.8.2.1.d | Most of a cell’s DNA is not translated | content | 54 | Awaiting verification | undefined | u15-157 |
+| 3.8.2.1.e | Most of a cell’s DNA is not translated | skill | 54 | Awaiting verification | undefined | u15-157 |
+| 3.8.2.2.a | Regulation of transcription and translation | content | 55 | Awaiting verification | undefined | u15-158 |
+| 3.8.2.2.b | Regulation of transcription and translation | content | 55 | Awaiting verification | undefined | u15-159 |
+| 3.8.2.2.c | Regulation of transcription and translation | content | 55 | Awaiting verification | undefined | u15-159 |
+| 3.8.2.2.d | Regulation of transcription and translation | content | 55 | Awaiting verification | undefined | u15-159 |
+| 3.8.2.2.e | Regulation of transcription and translation | content | 55 | Awaiting verification | undefined | u15-158 |
+| 3.8.2.2.f | Regulation of transcription and translation | skill | 55 | Awaiting verification | undefined | u15-158 |
+| 3.8.2.3.a | Gene expression and cancer | content | 55 | Awaiting verification | undefined | u15-160 |
+| 3.8.2.3.b | Gene expression and cancer | content | 55 | Awaiting verification | undefined | u15-160 |
+| 3.8.2.3.c | Gene expression and cancer | skill | 55 | Awaiting verification | undefined | u15-160 |
+| 3.8.3.a | Using genome projects | content | 56 | Awaiting verification | undefined | u15-161 |
+| 3.8.3.b | Using genome projects | content | 56 | Awaiting verification | undefined | u15-161 |
+| 3.8.3.c | Using genome projects | content | 56 | Awaiting verification | undefined | u15-161 |
+| 3.8.3.d | Using genome projects | content | 56 | Awaiting verification | undefined | u15-161 |
+| 3.8.4.1.a | Recombinant DNA technology | content | 57 | Awaiting verification | undefined | u15-162 |
+| 3.8.4.1.b | Recombinant DNA technology | content | 57 | Awaiting verification | undefined | u15-162 |
+| 3.8.4.1.c | Recombinant DNA technology | content | 57 | Awaiting verification | undefined | u15-163 |
+| 3.8.4.1.d | Recombinant DNA technology | content | 57 | Awaiting verification | undefined | u15-163 |
+| 3.8.4.1.e | Recombinant DNA technology | content | 57 | Awaiting verification | undefined | u15-163 |
+| 3.8.4.1.f | Recombinant DNA technology | skill | 57 | Awaiting verification | undefined | u15-164 |
+| 3.8.4.2.a | Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions | content | 58 | Awaiting verification | undefined | u15-165 |
+| 3.8.4.2.b | Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions | content | 58 | Awaiting verification | undefined | u15-165 |
+| 3.8.4.2.c | Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions | content | 58 | Awaiting verification | undefined | u15-165 |
+| 3.8.4.2.d | Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions | skill | 58 | Awaiting verification | undefined | u15-165 |
+| 3.8.4.3.a | Genetic fingerprinting | content | 58 | Awaiting verification | undefined | u15-166 |
+| 3.8.4.3.b | Genetic fingerprinting | content | 58 | Awaiting verification | undefined | u15-166 |
+| 3.8.4.3.c | Genetic fingerprinting | content | 58 | Awaiting verification | undefined | u15-166 |
+| 3.8.4.3.d | Genetic fingerprinting | skill | 58 | Awaiting verification | undefined | u15-166 |

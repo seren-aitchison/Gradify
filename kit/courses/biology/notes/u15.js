@@ -11363,4 +11363,727 @@ SUM: Water is reabsorbed from the distal tubule and collecting duct by osmosis.
 SUM: ADH from the posterior pituitary adds aquaporins, increasing water reabsorption.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.4.3 "Control of blood water potential" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 41.2 "The Kidneys and Osmoregulatory Organs" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/41-2-the-kidneys-and-osmoregulatory-organs
+
+## Gene mutations and their effects on polypeptides
+TIER: AI-checked
+S: A single changed base can be harmless, or it can wreck a protein. This lesson covers the kinds of gene mutation, what causes them, and how to predict a mutation's effect on the polypeptide it codes for.
+LV: A level · AS and A level
+O: Describe the types of gene mutation and when they arise
+O: Explain how mutagenic agents increase the mutation rate
+O: Predict how a particular gene mutation will affect the polypeptide it codes for
+REQ: aqa-a-level-biology:3.8.1.a @1
+REQ: aqa-a-level-biology:3.8.1.b @2,3
+REQ: aqa-a-level-biology:3.8.1.c @3
+PRE: Gene mutations and non-disjunction
+H: Kinds of gene mutation @1
+HOOK: Sickle cell anaemia comes from one changed base out of the roughly 3 billion in each set of human chromosomes.
+P: A **gene mutation** is a change to the base sequence of DNA. Most arise as mistakes when DNA is copied during **DNA replication**, before a cell divides. There are six kinds:
+- **Addition**: one or more extra bases are inserted.
+- **Deletion**: one or more bases are lost.
+- **Substitution**: one base is replaced by a different base.
+- **Inversion**: a group of bases breaks off and is put back the other way round.
+- **Duplication**: one or more bases are repeated.
+- **Translocation**: a group of bases moves from one place to another, often onto a different chromosome.
+D: bio-mutation-kinds-al
+M1@1: The sequence TACGGA becomes TAGCGA. What kind of mutation is this? | Inversion | Substitution | Duplication | Deletion | The two bases CG have been reversed to GC: a section has been turned round.
+K: Gene mutations (**addition**, **deletion**, **substitution**, **inversion**, **duplication**, **translocation**) mostly arise during DNA replication.
+H: Mutagens @2
+P: Mutations happen **spontaneously**, at a low rate, simply because DNA polymerase occasionally makes an error. **Mutagenic agents** (mutagens) raise the mutation rate:
+- **Ultraviolet light** can make neighbouring thymine bases bond together, distorting the DNA.
+- **Ionising radiation**, such as X-rays and gamma rays, can break DNA strands.
+- **Chemical mutagens**, such as some chemicals in tobacco smoke, can change bases or add groups to them, so the wrong base pairs during replication.
+D: bio-mutagens-al
+P: The result is **damaged DNA**. Cells can repair much of the damage, but some is copied into new cells as a permanent mutation.
+M2@2: What effect do mutagenic agents have? | They increase the rate of mutation | They are the only cause of mutation | They always cause cancer | They repair damaged DNA | Mutations also happen spontaneously; mutagens make them more frequent.
+K: Mutations are **spontaneous**, but mutagens such as **ultraviolet light**, **ionising radiation** and **chemical mutagens** raise the rate.
+H: Effects on the polypeptide @3
+P: The effect of a mutation depends on what it does to the triplets downstream.
+- **A substitution** changes only one triplet. Because the genetic code is **degenerate**, the new triplet may still code for the same amino acid: a **silent** mutation with no effect. Otherwise it changes one amino acid, or creates a stop triplet that ends the polypeptide early.
+- **An addition or deletion** (of a number of bases that is not a multiple of three) shifts the reading of **every triplet after it**. This is a **frameshift**, and it usually changes many amino acids.
+D: bio-mutation-frameshift
+P: A change in the amino acid sequence (primary structure) can change the hydrogen, ionic and disulfide bonds that hold the **tertiary structure**. For an enzyme, this can alter the active site, so the substrate no longer fits.
+D: bio-mutation-effect-al
+P: In the diagram, the **normal enzyme** has an active site that fits its **substrate**. After a mutation it has an **altered active site**, and fewer enzyme–substrate complexes form.
+!: "Every mutation changes the protein." Silent mutations, and mutations in non-coding DNA, often have no effect.
+M3@3: Why does a deletion of one base usually have a bigger effect than a substitution? | It causes a frameshift, changing every triplet after it | It always creates a stop triplet at once | It removes a whole amino acid only | It changes the DNA of every cell in the body | A deletion shifts the reading frame, so all downstream triplets and amino acids may change.
+SA3@3: Explain why a substitution mutation may have no effect on the polypeptide. | The genetic code is degenerate, so most amino acids are coded for by more than one triplet. A substitution changes only one triplet. The new triplet may code for the same amino acid, so the primary structure of the polypeptide is unchanged. | The genetic code is degenerate ; A substitution changes only one triplet ; The new triplet may code for the same amino acid
+K: A **substitution** affects one triplet and may be silent; an addition or deletion causes a **frameshift**. Changed amino acids can change the **tertiary structure**.
+EXAM4#biology-u15-156-e1@3: Explain how a deletion mutation in a gene can result in a non-functional enzyme. | 4 | The deletion causes a frameshift → so every triplet after it is changed and many amino acids change → this changes the primary structure, so the hydrogen, ionic and disulfide bonds in the tertiary structure change → the active site changes shape, so the substrate no longer fits. | Frameshift changes every triplet after it ; Primary structure (amino acid sequence) changes ; Bonds in the tertiary structure change ; Active site changes shape, so the substrate no longer fits | Saying the enzyme is denatured ; Saying only one amino acid changes |  | Accept "enzyme–substrate complexes cannot form" for the last point.
+EXAM2#biology-u15-156-e2@2: Explain why exposure to ultraviolet light increases the risk of mutation. | 2 | Ultraviolet light is a mutagenic agent → it damages DNA, for example by joining neighbouring thymine bases, so errors are more likely when the DNA is copied. | Ultraviolet light is a mutagen → it damages DNA ; Errors more likely when the DNA is copied | Saying UV changes the genes of every cell ; Saying UV causes cancer, with no mention of DNA |  | Accept a description of thymine dimers.
+EV: established | Gene mutations arise from replication errors and DNA damage by UV, ionising radiation and chemical mutagens; frameshifts generally have larger effects than substitutions because of the degenerate triplet code.
+T: Gene mutation | A change in the base sequence of DNA
+T: Mutagenic agent | Something that increases the rate of mutation, such as UV light
+T: Frameshift | A shift in the reading of every triplet after an addition or deletion
+T: Inversion | A mutation in which a section of bases is reversed
+T: Translocation | A mutation in which a section of bases moves to another place
+Q: When do most gene mutations arise? | During DNA replication, before a cell divides.
+Q: Name a chemical mutagen source. | Tobacco smoke contains chemicals that change DNA bases.
+Q: Why might a substitution have no effect? | The code is degenerate, so the new triplet may code for the same amino acid.
+Q: Why does a frameshift usually change many amino acids? | It changes the reading of every triplet after the mutation.
+SUM: The six kinds of gene mutation are addition, deletion, substitution, inversion, duplication and translocation.
+SUM: They happen spontaneously, mostly in DNA replication.
+SUM: Mutagens such as UV, ionising radiation and some chemicals raise the mutation rate.
+SUM: Substitutions change one triplet and may be silent because the code is degenerate.
+SUM: Additions and deletions cause frameshifts, often changing the tertiary structure.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.1 "Alteration of the sequence of bases in DNA can alter the structure of proteins" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 14.6 "DNA Repair" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/14-6-dna-repair
+
+## Totipotent, pluripotent and induced stem cells
+TIER: AI-checked
+S: Every cell in your body came from one fertilised egg. This lesson explains how stem cells differ in what they can become, how cells specialise, and how stem cells can be used to treat disease.
+LV: A level · AS and A level
+O: Describe totipotent, pluripotent, multipotent and unipotent cells and where they are found
+O: Explain how cells become specialised by expressing only some of their genes
+O: Describe how induced pluripotent stem cells are made
+O: Evaluate the use of stem cells to treat human disorders
+REQ: aqa-a-level-biology:3.8.2.1.a @1
+REQ: aqa-a-level-biology:3.8.2.1.c @1
+REQ: aqa-a-level-biology:3.8.2.1.b @2
+REQ: aqa-a-level-biology:3.8.2.1.d @1,3
+REQ: aqa-a-level-biology:3.8.2.1.e @4
+PRE: Gene mutations and their effects on polypeptides
+H: Levels of potency @1
+HOOK: A newt can regrow a lost leg; humans can only replace some cell types.
+P: A **stem cell** is an unspecialised cell that can divide again and again and can differentiate into other cell types. Stem cells differ in how many types they can become (their potency):
+- **Totipotent** cells can become **any** cell, including placenta. They exist only for a short time: the zygote and the cells of the first few divisions of a mammal embryo.
+- **Pluripotent** cells, in the inner cell mass of an early embryo, can become almost any body cell. They can divide in unlimited numbers.
+- **Multipotent** cells, in adults, can form a limited range of related cells. Bone marrow cells, for example, form the different blood cells.
+- **Unipotent** cells can form only one type of cell. In the heart, unipotent cells divide to form **cardiomyocytes**, heart muscle cells.
+D: bio-potency-al
+M1@1: Where are totipotent cells found in mammals? | In the very early embryo, for a short time | In the bone marrow of adults | In the inner cell mass and the heart | In all body cells throughout life | Totipotency is lost after the first few divisions of the embryo.
+K: **Totipotent** (any cell, early embryo only) → **pluripotent** (embryo) → **multipotent** and **unipotent** (adults).
+H: How cells specialise @2
+P: All the body cells of an organism contain the same genes. As a totipotent cell develops, it transcribes and translates only **part** of its DNA. Different **genes switched on** in different cells produce different proteins, which give each cell its structure and job. The other **genes switched off** are still there but not expressed.
+D: bio-selective-genes-al
+P: In a **specialised cell** such as a muscle cell, genes for actin and myosin are switched on; in a red blood cell precursor, genes for haemoglobin are switched on instead.
+M2@2: All body cells contain the same genes. Why are a muscle cell and a nerve cell different? | They transcribe and translate different genes | They contain different chromosomes | Nerve cells have lost the muscle genes | Muscle cells have extra copies of every gene | Cells specialise because only some of their genes are expressed.
+K: Cells specialise because they express (transcribe and translate) only **some** of their genes.
+H: Induced pluripotent stem cells @3
+P: **Induced pluripotent stem cells (iPS cells)** are made from an **adult body cell**, such as a skin cell. The cell is given particular **transcription factors**, proteins that switch on genes that are normally active only in embryonic cells. The **iPS cell** behaves like a pluripotent embryonic cell and can divide and differentiate into many cell types.
+D: bio-ips-al
+P: Because iPS cells can come from the patient's own cells, tissues made from them should not be rejected, and no embryo is destroyed.
+M3@3: How are induced pluripotent stem cells made? | Adult cells are given transcription factors that switch on embryonic genes | Embryos are cloned from adult skin cells | Bone marrow cells are fused with eggs | Adult cells are treated with growth hormone until they divide | Specific transcription factors reprogram an adult somatic cell so it becomes pluripotent.
+K: **iPS cells** are made by giving an **adult body cell** suitable **transcription factors**.
+H: Using stem cells in medicine @4
+P: Stem cells can replace damaged or faulty cells. An established treatment is the **bone marrow** transplant: stem cells from a matched **donor** are given to a **patient**, for example one with leukaemia, and they make healthy blood cells.
+D: bio-marrow-transplant-al
+P: Others are being researched, such as making nerve cells for Parkinson's disease, insulin-making cells for type I diabetes, and retina cells for some forms of blindness.
+P: When evaluating stem cell treatments, weigh up:
+- **Benefits**: they can treat conditions with no other cure, and improve quality of life.
+- **Risks**: cells may be rejected unless matched; cells could keep dividing and form tumours; viruses could be passed on.
+- **Ethics**: using embryonic stem cells destroys an embryo. Some people believe an embryo has a right to life. iPS cells and adult stem cells avoid this, but iPS cells are less well understood.
+- **Practical issues**: cost, and finding matched donors.
+SA3@4: Evaluate the use of induced pluripotent stem cells rather than embryonic stem cells to treat disease. | iPS cells can be made from the patient's own cells, so there is less risk of rejection. No embryo is destroyed, so there are fewer ethical objections. However, iPS cells may not behave exactly like embryonic cells and could form tumours, so more research is needed. | Patient's own cells, so less risk of rejection ; No embryo destroyed, fewer ethical objections ; May not behave like embryonic cells or could form tumours
+K: Stem cells can treat disease, e.g. **bone marrow** transplants. Weigh benefits against rejection, tumour risk, cost and the ethics of using embryos.
+EXAM3#biology-u15-157-e1@2: Explain how a totipotent cell can give rise to cells with different functions. | 3 | During development only part of the DNA is transcribed and translated → different genes are expressed in different cells → so different proteins are made, which give each cell its specialised structure and function. | Only part of the DNA is transcribed and translated ; Different genes are expressed in different cells ; Different proteins → specialised structure and function | Saying cells lose genes they do not use ; Saying cells contain different DNA |  | Accept "switched on" for expressed.
+EXAM3#biology-u15-157-e2@4: Give one advantage and two disadvantages of using embryonic stem cells to treat disease. | 3 | Advantage: they are pluripotent, so can form almost any cell type. Disadvantages: an embryo is destroyed, which some people object to; and there is a rejection or tumour risk, as the cells may be attacked by the patient's immune system or keep dividing. | Pluripotent, so form almost any cell type ; An embryo is destroyed ; Rejection or tumour risk | Saying they are unipotent ; Saying the patient's own embryo is used |  | One mark for each point.
+EV: established | Mammalian totipotency is limited to the zygote and early blastomeres; pluripotent cells derive from the inner cell mass; somatic cells can be reprogrammed to iPS cells with transcription factors such as Oct4, Sox2, Klf4 and c-Myc.
+T: Stem cell | An unspecialised cell that can divide and differentiate
+T: Totipotent | Able to become any cell type, including placenta
+T: Pluripotent | Able to become almost any type of body cell
+T: Multipotent | Able to become a limited range of related cells
+T: Unipotent | Able to become only one type of cell
+T: iPS cell | An induced pluripotent stem cell made from an adult body cell
+Q: Name the cells that unipotent heart cells form. | Cardiomyocytes, which are heart muscle cells.
+Q: Where are pluripotent cells found? | In the inner cell mass of an early embryo.
+Q: Why are iPS cells less likely to be rejected? | They can be made from the patient's own body cells.
+Q: Give one risk of stem cell treatment. | The cells could keep dividing and form a tumour.
+SUM: Totipotent cells, in the very early embryo, can become any cell.
+SUM: Pluripotent embryonic cells can become almost any body cell.
+SUM: Adult multipotent and unipotent cells form a limited range of cells.
+SUM: Cells specialise by expressing only some of their genes.
+SUM: iPS cells are made from adult cells using transcription factors; stem cell use needs careful evaluation.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.2.1 "Most of a cell's DNA is not translated" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: NIH, Stem Cell Information, "Stem Cell Basics" | secondary | 2026-12-07 | https://stemcells.nih.gov/info/basics/stc-basics
+
+## Transcription factors, RNA interference and phenotype
+TIER: AI-checked
+S: Having a gene is not enough: the cell must switch it on, and it can block it even after transcription. This lesson covers transcription factors, the hormone oestrogen, RNA interference, and how to separate the effects of genes and environment.
+LV: A level · AS and A level
+O: Explain how transcription factors stimulate or inhibit transcription, using oestrogen as an example
+O: Explain how RNA interference stops translation of mRNA
+O: Interpret data on gene expression and on the influence of genes and environment on phenotype
+REQ: aqa-a-level-biology:3.8.2.2.a @1
+REQ: aqa-a-level-biology:3.8.2.2.e @2
+REQ: aqa-a-level-biology:3.8.2.2.f @3
+PRE: Totipotent, pluripotent and induced stem cells
+H: Transcription factors @1
+HOOK: Oestrogen can switch on hundreds of genes in a breast cell, yet it never touches the DNA directly.
+P: In eukaryotes, a gene is only transcribed when **transcription factors** bind to its **promoter**, a region of DNA just before the gene. Transcription factors are proteins made in the cytoplasm that move into the nucleus. Some **stimulate** transcription by helping **RNA polymerase** bind; others **inhibit** it by blocking the promoter.
+P: **Oestrogen** shows how a hormone can switch on a gene:
+- Oestrogen is a steroid hormone, so it is lipid-soluble and diffuses through the cell-surface membrane.
+- In the cytoplasm it binds to a receptor site on a transcription factor. This changes the shape of the transcription factor.
+- The change releases an **inhibitor molecule** that was attached to the transcription factor.
+- The transcription factor enters the nucleus through a nuclear pore and binds to the promoter of the target gene.
+- RNA polymerase can now bind, and the gene is transcribed into mRNA.
+D: bio-oestrogen-tf-al
+M1@1: How does oestrogen stimulate transcription of a target gene? | It frees a transcription factor to bind the promoter | It binds directly to the DNA of the target gene | It binds to a receptor on the outside of the cell | It acts as an RNA polymerase | Oestrogen binds a transcription factor, freeing it from an inhibitor so it can enter the nucleus and bind the promoter.
+K: **Transcription factors** bind the **promoter** to switch transcription on or off. **Oestrogen** frees a transcription factor from its **inhibitor molecule**.
+H: RNA interference @2
+P: Gene expression can also be stopped after transcription. In **RNA interference (RNAi)**, which happens in eukaryotes and some prokaryotes:
+- A short double-stranded RNA, **siRNA** (small interfering RNA), binds to a protein complex. One of its strands is removed.
+- The remaining single strand pairs with a **target mRNA** whose bases are complementary.
+- The protein complex cuts the mRNA. With the **mRNA cut into fragments**, it cannot be translated, so the polypeptide is not made.
+D: bio-rnai-al
+P: A similar molecule, microRNA, can bind to an mRNA and simply block ribosomes. Scientists use RNAi to switch off genes in research, and it is being developed as a treatment.
+M2@2: How does siRNA stop a polypeptide from being made? | It pairs with a complementary mRNA, which is then cut up | It binds to the promoter and stops transcription | It removes introns from the pre-mRNA | It destroys the ribosomes in the cytoplasm | The siRNA strand guides the protein complex to the matching mRNA, which is cut, preventing translation.
+K: In **RNA interference**, **siRNA** pairs with **target mRNA**, which is cut up, so it is not translated.
+H: Genes, environment and phenotype @3
+P: A phenotype is the result of both genotype and environment. You may need to interpret data that separates their effects. A common source is **twin studies**:
+- **Identical twins** come from one zygote, so they have the same alleles. Differences between them must be due to the environment.
+- **Non-identical twins** share about half their alleles, but usually grow up in a similar environment.
+P: **Concordance** is the percentage of twin pairs in which both twins have a trait. If concordance is much higher in identical twins than in non-identical twins, genes have a strong influence. If they are similar, the environment matters more.
+D: bio-twins-al
+P: Studies of identical twins raised apart are especially useful, because they share genes but not their environment. Be careful: samples are often small, and twins raised apart may still have had similar environments.
+M3@3: In a study, identical twins show 90% concordance for a trait and non-identical twins show 45%. What does this suggest? | Genes have a strong influence on the trait | The trait is caused only by the environment | The trait is not inherited at all | Non-identical twins share all their alleles | Concordance roughly doubles with twice the shared alleles, pointing to a strong genetic influence.
+SA3@3: Explain how twin studies can show the relative influence of genes and environment on a trait. | Identical twins have the same alleles, while non-identical twins share about half. Both kinds usually share a similar environment. If identical twins are much more often alike for the trait than non-identical twins, genes have a strong influence. | Identical twins have the same alleles ; Non-identical twins share about half, with a similar environment ; Higher concordance in identical twins shows a strong genetic influence
+K: Compare **identical twins** with **non-identical twins**; a big difference in **concordance** shows a strong genetic effect.
+EXAM4#biology-u15-158-e1@1: Explain how oestrogen initiates transcription of a target gene. | 4 | Oestrogen is lipid-soluble and diffuses through the cell-surface membrane → it binds to a receptor site on a transcription factor, changing its shape → this releases an inhibitor molecule → the transcription factor enters the nucleus and binds to the promoter, so RNA polymerase can bind and transcribe the gene. | Diffuses through the cell-surface membrane ; Binds to a transcription factor, changing its shape ; Inhibitor molecule released ; Transcription factor binds the promoter so RNA polymerase can transcribe | Saying oestrogen binds to DNA ; Saying oestrogen binds to a receptor on the membrane surface |  | One mark per point.
+EXAM2#biology-u15-158-e2@2: Explain why siRNA can be used to reduce the production of one specific protein. | 2 | The siRNA strand has a base sequence complementary to only one mRNA → so only that mRNA is cut up and not translated, while other proteins are still made. | Base sequence complementary to only one mRNA ; Only that mRNA is cut up → not translated | Saying siRNA blocks transcription ; Saying it destroys the gene |  | Accept "specific base pairing" for the first point.
+EV: established | Steroid hormones such as oestrogen act via intracellular receptors that function as ligand-activated transcription factors; RNA interference silences genes post-transcriptionally through siRNA-guided cleavage of complementary mRNA.
+T: Transcription factor | A protein that binds to a promoter to stimulate or inhibit transcription
+T: Promoter | A DNA region before a gene where transcription factors and RNA polymerase bind
+T: Oestrogen | A steroid hormone that activates certain transcription factors
+T: RNA interference | Blocking translation of an mRNA using small interfering RNA
+T: siRNA | A short RNA that guides the cutting of complementary mRNA
+T: Concordance | The percentage of twin pairs that both show a trait
+Q: Why can oestrogen pass through the cell-surface membrane? | It is a lipid-soluble steroid, so it diffuses through the phospholipid bilayer.
+Q: Where are transcription factors made? | In the cytoplasm, from where they move into the nucleus.
+Q: What happens to mRNA in RNA interference? | It is cut into fragments, so it cannot be translated.
+Q: Why are identical twins useful in genetic studies? | They have the same alleles, so differences between them come from the environment.
+SUM: Transcription factors bind promoters to switch transcription on or off.
+SUM: Oestrogen frees a transcription factor from an inhibitor, so it can bind the promoter.
+SUM: In RNA interference, siRNA guides the cutting of a complementary mRNA.
+SUM: Phenotype depends on both genes and environment.
+SUM: Twin studies compare concordance in identical and non-identical twins.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.2.2 "Regulation of transcription and translation" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 16.4 "Eukaryotic Transcriptional Gene Regulation" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/16-4-eukaryotic-transcriptional-gene-regulation
+
+## Epigenetic control of gene expression
+TIER: AI-checked
+S: Identical twins have the same DNA, but by old age the patterns of genes they have switched on can differ widely. This lesson explains epigenetics: how chemical tags on DNA and histones turn genes off and on, and why this matters for cancer.
+LV: A level · AS and A level
+O: Explain what is meant by epigenetics
+O: Explain how increased DNA methylation and decreased histone acetylation inhibit transcription
+O: Explain how epigenetics helps explain how cancers develop and how they could be treated
+REQ: aqa-a-level-biology:3.8.2.2.b @1
+REQ: aqa-a-level-biology:3.8.2.2.c @1,2
+REQ: aqa-a-level-biology:3.8.2.2.d @3
+PRE: Transcription factors, RNA interference and phenotype
+H: What is epigenetics? @1
+HOOK: Mice with the same genes can be yellow and obese or brown and lean, depending on what their mothers ate in pregnancy.
+P: **Epigenetics** is the study of changes in how genes work that can be **passed on** to daughter cells (and sometimes to offspring) **without any change in the base sequence** of the DNA.
+P: Epigenetic changes are chemical tags on DNA and on the histone proteins that DNA is wrapped round. Together these tags are called the **epigenome**. They can be changed by the **environment**: diet, stress, smoking, toxins and age. Changes that **inhibit transcription** work in two ways:
+- **increased methylation** of the DNA;
+- **decreased acetylation** of the histones.
+M1@1: Which describes an epigenetic change? | A heritable change in gene function, same bases | A change in the base sequence of a gene | The loss of a whole chromosome during meiosis | A change in the number of genes in a cell | Epigenetic changes alter whether genes are expressed, not the DNA sequence itself.
+K: **Epigenetics**: heritable changes in gene function without a change in base sequence, often caused by the environment.
+H: Methylation and acetylation @2
+P: **DNA methylation.** Methyl groups (–CH₃) can be added to cytosine bases, especially in the promoter of a gene.
+- **Methyl groups** on the **promoter** stop **transcription factors** binding.
+- They also attract proteins that make the chromatin more tightly packed.
+- So more methylation means the gene is **switched off**.
+D: bio-methylation-al
+P: **Histone acetylation.** DNA is wrapped round histones. Acetyl groups can be added to the histones.
+- **Acetylated histones** bind DNA loosely. The chromatin is open, so transcription factors and **RNA polymerase** can reach the gene.
+- When acetyl groups are removed (by an enzyme, histone deacetylase), the **deacetylated histones** bind DNA tightly. The chromatin condenses and the gene is not transcribed.
+D: bio-acetylation-al
+!: "More acetylation silences genes." It is the reverse: decreased acetylation, like increased methylation, switches genes off.
+M2@2: How does decreased acetylation of histones affect a gene? | Chromatin condenses, blocking transcription | Chromatin opens, so the gene is transcribed more | The base sequence of the gene is changed | Methyl groups are removed from the DNA | Without acetyl groups histones hold DNA tightly, blocking transcription.
+SA3@2: Describe two ways in which epigenetic changes can stop a gene being transcribed. | Increased methylation of the DNA adds methyl groups to the promoter, which stops transcription factors binding. Decreased acetylation of the histones makes them bind DNA more tightly, so the chromatin condenses. Transcription factors and RNA polymerase then cannot reach the gene. | Increased methylation stops transcription factors binding to the promoter ; Decreased acetylation makes histones bind DNA tightly ; Transcription factors and RNA polymerase cannot reach the gene
+K: More **methyl groups** on DNA and fewer acetyl groups on histones (**deacetylated histones**) both switch genes **off**.
+H: Epigenetics and disease @3
+P: Abnormal epigenetic changes can cause disease. In many **cancers**:
+- A **tumour suppressor gene** has **increased methylation**, so it is switched off and cannot slow cell division.
+- Genes that promote division (oncogenes) may lose methylation and be switched on too much.
+D: bio-epigenetic-therapy-al
+P: Unlike a mutation, an epigenetic change can be **reversed**. This opens up treatments:
+- A **demethylating drug** stops methylation, so silenced tumour suppressor genes can be expressed again.
+- Histone deacetylase inhibitors keep histones acetylated, so silenced genes are transcribed.
+P: These drugs must be targeted at cancer cells, because changing the epigenome of normal cells could switch on harmful genes. Epigenetic markers can also be used in **diagnosis**, to detect cancers early.
+M3@3: Why could a drug that stops DNA methylation help treat some cancers? | It can switch silenced tumour suppressor genes back on | It changes the base sequence of oncogenes | It stops all genes in the cell being transcribed | It adds methyl groups to tumour suppressor genes | Removing methylation from a tumour suppressor gene's promoter lets it be transcribed again.
+K: Increased methylation can silence a **tumour suppressor gene** in cancer. A **demethylating drug** can switch it back on.
+EXAM3#biology-u15-159-e1@2: Explain how increased methylation of a tumour suppressor gene can lead to a tumour. | 3 | Methyl groups are added to the promoter of the tumour suppressor gene → so transcription factors cannot bind and the gene is not transcribed → the protein that slows cell division is not made, so cells divide uncontrollably. | Methyl groups added to the promoter ; Transcription factors cannot bind → gene not transcribed ; Protein that slows division not made → uncontrolled division | Saying methylation changes the base sequence ; Saying methylation activates the gene |  | Accept "gene switched off" for not transcribed.
+EXAM2#biology-u15-159-e2@1: Explain why epigenetic changes are not mutations. | 2 | Epigenetic changes add or remove chemical groups such as methyl or acetyl groups → but the base sequence of the DNA stays the same, so the genetic code itself is unchanged. | Add or remove chemical groups such as methyl or acetyl groups ; Base sequence unchanged → genetic code itself is the same | Saying epigenetic changes are not inherited ; Saying they only affect proteins |  | Both points are needed; the unchanged base sequence is the key idea.
+EV: established | DNA methylation at CpG-rich promoters and histone deacetylation are associated with transcriptional silencing; promoter hypermethylation of tumour suppressor genes is common in cancer, and DNA methyltransferase and HDAC inhibitors are licensed for some cancers.
+T: Epigenetics | Heritable changes in gene function without a change in base sequence
+T: Methylation | Adding methyl groups to DNA, which tends to silence genes
+T: Acetylation | Adding acetyl groups to histones, which loosens chromatin
+T: Histone | A protein that DNA is wound round in eukaryotes
+T: Epigenome | All the chemical tags on the DNA and histones of a cell
+Q: Which DNA base is methylated in epigenetic control? | Cytosine, especially in the promoter of a gene.
+Q: What does decreased acetylation do to chromatin? | It makes it condense, so genes are less likely to be transcribed.
+Q: Name one environmental factor that can change the epigenome. | Diet, stress, smoking or exposure to toxins.
+Q: Why can epigenetic cancer treatments work when mutation treatments cannot? | Epigenetic changes can be reversed, while mutations cannot.
+SUM: Epigenetics is heritable change in gene function without a change in base sequence.
+SUM: The environment can alter the epigenome.
+SUM: Increased DNA methylation stops transcription factors binding.
+SUM: Decreased histone acetylation condenses chromatin and silences genes.
+SUM: Abnormal methylation contributes to cancer, and drugs can reverse it.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.2.2 "Regulation of transcription and translation" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 16.3 "Eukaryotic Epigenetic Gene Regulation" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/16-3-eukaryotic-epigenetic-gene-regulation
+
+## Tumours, oncogenes and tumour suppressor genes
+TIER: AI-checked
+S: Cancer starts when cells lose control of their own division. This lesson compares benign and malignant tumours, explains the genes involved, and looks at the evidence linking cancer to genes and the environment.
+LV: A level · AS and A level
+O: Compare benign and malignant tumours
+O: Explain the roles of oncogenes, tumour suppressor genes, abnormal methylation and oestrogen in tumour development
+O: Evaluate evidence on genetic and environmental factors in cancer, and how knowing about these genes can help prevention and treatment
+REQ: aqa-a-level-biology:3.8.2.3.a @1
+REQ: aqa-a-level-biology:3.8.2.3.b @2
+REQ: aqa-a-level-biology:3.8.2.3.c @3
+PRE: Epigenetic control of gene expression
+H: Benign and malignant tumours @1
+HOOK: About one in two people in the UK will be diagnosed with some form of cancer during their lifetime.
+P: A **tumour** is a mass of cells formed by uncontrolled cell division. There are two kinds.
+- A **benign tumour** grows slowly. Its cells look fairly normal (well differentiated) and stick together, and it is often surrounded by a **capsule**. It does not spread, so it can usually be removed by surgery. It can still be harmful if it presses on an organ.
+- A **malignant tumour** grows fast. Its cells look abnormal, with large nuclei, and are less specialised. It has no capsule and invades nearby tissue. Cells can break off and travel in the blood or lymph to form secondary tumours: **metastasis**. Malignant tumours are cancers and are much harder to treat.
+D: bio-tumour-types-al
+M1@1: Which is a feature of a malignant tumour but not a benign one? | Cells spread to form secondary tumours | Cells are surrounded by a capsule | Cells divide by mitosis | Cells look like normal tissue | Only malignant tumours invade other tissues and metastasise.
+K: **Benign tumours** are slow, contained and enclosed in a **capsule**. **Malignant tumours** are fast, invasive and spread by **metastasis**.
+H: Genes that control division @2
+P: Two kinds of gene normally keep cell division in check.
+- A **proto-oncogene** codes for a protein, such as a receptor, that stimulates division when a growth factor binds. If it mutates into an **oncogene**, the protein may be permanently active, so the cell divides even without growth factor.
+- A **tumour suppressor gene** codes for a protein that slows division, repairs DNA or triggers cell death (apoptosis). If it mutates so the protein no longer works, there is nothing to stop faulty cells dividing.
+D: bio-oncogene-al
+P: **Abnormal methylation** can have the same effect without a mutation:
+- **hypermethylation** (too much) of a tumour suppressor gene silences it;
+- **hypomethylation** (too little) of an oncogene can switch it on.
+P: **Oestrogen** is linked to some breast cancers. After the menopause, **fat tissue** in the breast makes oestrogen. Oestrogen acts as a transcription factor activator in **breast cells**, switching on genes that make them divide. If a cell already carries a mutation, extra division can lead to a tumour, and tumour cells may make more oestrogen too.
+D: bio-breast-oestrogen-al
+M2@2: How can a mutation in a proto-oncogene lead to a tumour? | Its protein becomes permanently active | Its protein is no longer made, so cell division slows down | It increases methylation of tumour suppressor genes | It stops the cell from making oestrogen | An oncogene's product stimulates division even without a growth factor.
+SA3@2: Describe the difference between how oncogenes and mutated tumour suppressor genes cause tumours. | An oncogene is a mutated proto-oncogene whose protein is permanently active, so it stimulates cell division all the time. A mutated tumour suppressor gene no longer makes a working protein that slows division. Both lead to uncontrolled cell division. | Oncogene protein is permanently active, stimulating division ; Mutated tumour suppressor gene does not make a protein that slows division ; Both lead to uncontrolled cell division
+K: An **oncogene** over-stimulates division; a faulty **tumour suppressor gene** stops braking it. Abnormal methylation and **oestrogen** can also drive tumours.
+H: Evidence and prevention @3
+P: You may need to evaluate data linking cancer to genetic or environmental factors. For example, smoking is strongly **correlated** with lung cancer, and inheriting a faulty BRCA1 tumour suppressor allele raises the risk of breast cancer. When judging such evidence:
+- A correlation does not prove a cause; look for a plausible mechanism, such as a known mutagen.
+- Check the sample size, whether other variables were controlled, and whether results have been repeated.
+- Most cancers involve several mutations, and both genes and environment.
+P: Knowing which genes are involved helps:
+- **Prevention**: people with a high-risk allele can be screened more often or choose preventive surgery.
+- **Treatment**: drugs can block the product of a specific oncogene, or block oestrogen receptors in oestrogen-sensitive breast cancers.
+- **Cure**: gene therapy could one day replace a faulty tumour suppressor gene.
+M3@3: Data show that people who smoke have higher rates of lung cancer. Why does this not prove smoking causes cancer on its own? | A correlation alone does not show cause | The data must have used too few people | Lung cancer is only caused by inherited genes | Smoking only affects the heart | A correlation could be caused by other factors; a mechanism or controlled evidence is needed.
+K: Evaluate correlations carefully. Knowing about oncogenes and tumour suppressor genes helps screening, targeted drugs and possible gene therapy.
+EXAM3#biology-u15-160-e1@1: Give three differences between benign and malignant tumours. | 3 | Benign tumours grow slowly but malignant tumours grow fast; benign tumour cells are enclosed in a capsule but malignant ones are not; malignant tumours spread (metastasise) to other tissues but benign ones do not. | Benign grow slowly, malignant grow fast ; Benign have a capsule, malignant do not ; Malignant spread to other tissues, benign do not | Saying benign tumours are not made of cells ; Saying benign tumours are always harmless |  | Accept differences in cell appearance or ease of removal.
+EXAM3#biology-u15-160-e2@2: Explain how high oestrogen concentration can contribute to the development of some breast cancers. | 3 | Oestrogen binds to a receptor and activates a transcription factor in breast cells → genes that stimulate cell division are transcribed → so the cells divide more often, increasing the chance of uncontrolled division if a mutation is present. | Oestrogen activates a transcription factor in breast cells ; Genes that stimulate cell division are transcribed ; Cells divide more often → greater chance of a tumour | Saying oestrogen causes mutations directly ; Saying oestrogen is made by the breast cancer only |  | Accept references to fat tissue producing oestrogen.
+EV: established | Cancers result from accumulated mutations and epigenetic changes that activate oncogenes and inactivate tumour suppressor genes; oestrogen signalling drives proliferation in oestrogen-receptor-positive breast cancers.
+T: Tumour | A mass of cells formed by uncontrolled division
+T: Benign tumour | A slow-growing tumour that does not spread
+T: Malignant tumour | A fast-growing, invasive tumour that can spread; a cancer
+T: Metastasis | The spread of cancer cells to form secondary tumours
+T: Oncogene | A mutated proto-oncogene that over-stimulates cell division
+T: Tumour suppressor gene | A gene whose protein slows cell division or triggers apoptosis
+Q: What surrounds many benign tumours? | A capsule of connective tissue, which keeps them in one place.
+Q: What is a proto-oncogene? | A normal gene whose protein stimulates cell division when growth factor binds.
+Q: How does hypermethylation affect a tumour suppressor gene? | It silences the gene, so its protein is not made.
+Q: How can understanding oncogenes help treat cancer? | Drugs can be designed to block the specific oncogene's protein.
+SUM: Benign tumours are slow, contained and do not spread.
+SUM: Malignant tumours are fast, invasive and spread by metastasis.
+SUM: Oncogenes over-stimulate division; faulty tumour suppressor genes fail to slow it.
+SUM: Abnormal methylation and high oestrogen can also drive tumours.
+SUM: Evaluate cancer evidence carefully and use gene knowledge for prevention and treatment.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.2.3 "Gene expression and cancer" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 16.7 "Cancer and Gene Regulation" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation
+
+## Genome projects, genomes and proteomes
+TIER: AI-checked
+S: The Human Genome Project took 13 years to read one human genome; today a machine can do it in a day. This lesson covers what genome projects tell us, why that is easier for bacteria than for humans, and how sequencing has changed.
+LV: A level · AS and A level
+O: Describe what sequencing projects have achieved
+O: Explain how knowing the genome of a simple organism lets its proteome be worked out, and how this helps vaccine development
+O: Explain why the genome of a complex organism cannot easily be translated into its proteome
+O: Describe how sequencing methods have become automated
+REQ: aqa-a-level-biology:3.8.3.a @1
+REQ: aqa-a-level-biology:3.8.3.b @2
+REQ: aqa-a-level-biology:3.8.3.c @3
+REQ: aqa-a-level-biology:3.8.3.d @4
+PRE: Epigenetic control of gene expression
+H: Sequencing projects @1
+HOOK: The first human genome cost about 3 billion US dollars to sequence; today a genome can be read for a few hundred.
+P: A **genome** is all the DNA in an organism. **Sequencing** means working out the order of its bases. The Human Genome Project, finished in 2003, read the 3 billion base pairs of the human genome. Since then, genomes have been read for thousands of organisms: bacteria, viruses, crops, farm animals and many more.
+P: The **proteome** is the full set of proteins that an organism's genome can code for.
+M1@1: What is a genome? | All of the DNA of an organism | All the proteins a cell can make | The genes on one chromosome | The mRNA in a cell | The genome is an organism's complete DNA; the proteome is its proteins.
+K: Sequencing projects have read the **genomes** of many organisms, including humans.
+H: Simple organisms: from genome to proteome @2
+P: Bacteria have little non-coding DNA, no introns and few regulatory genes. So once their genome is sequenced, scientists can work out the amino acid sequences of almost all their proteins: the **proteome**.
+P: This has many uses. For example, in **vaccine** development:
+- Sequence the **genome** of a pathogen.
+- Predict its proteins, and pick out a **surface antigen** that the immune system could recognise.
+- Make that antigen and use it in a vaccine, without having to grow the pathogen.
+D: bio-genome-vaccine-al
+P: This "reverse vaccinology" was used to make a vaccine against meningitis B bacteria. Genome sequencing also lets scientists track how pathogens mutate.
+M2@2: Why is it easier to work out the proteome of a bacterium from its genome? | They have little non-coding DNA | Bacteria have more genes than humans | Bacterial DNA is double-stranded | Bacteria have no ribosomes | With few non-coding sections or regulatory genes, the genome maps almost directly to the proteins.
+K: In simple organisms the genome gives the **proteome**, which helps find a **surface antigen** for a **vaccine**.
+H: Complex organisms @3
+P: In humans and other complex organisms, knowing the genome does not easily tell you the proteome:
+- Most of the DNA is **non-coding DNA**, such as repeats between genes.
+- Genes contain **introns** that are removed, as well as **exons** that code for amino acids, and the same gene can be spliced in different ways to make different proteins.
+- **Regulatory genes** control which other genes are switched on, in which cells, and when.
+D: bio-complex-genome-al
+M3@3: Why can the human proteome not be read straight from the human genome? | Non-coding DNA and regulatory genes | Human DNA uses a different genetic code | Human genes contain no exons | Human cells do not translate mRNA | Non-coding DNA, introns and regulatory genes all break the simple link from genome to proteins.
+SA3@3: Explain why knowing the genome of a complex organism does not easily tell you its proteome. | Much of the DNA is non-coding, such as repeats between genes. Genes contain introns, and exons can be spliced in different ways to make different proteins. Regulatory genes control which genes are expressed in each cell. | Much DNA is non-coding ; Introns, and exons spliced in different ways ; Regulatory genes control which genes are expressed
+K: **Non-coding DNA**, **introns** and **regulatory genes** make the human proteome hard to predict.
+H: Faster sequencing @4
+P: Early sequencing was slow and done by hand, reading a few hundred bases at a time. Methods are continually improved:
+- Bases are labelled with **fluorescent bases** of four colours, read by a laser.
+- An **automated sequencer** runs many samples at once through fine capillaries, and a computer produces a **sequence trace**.
+- Newer methods read millions of fragments in parallel, and computers assemble them into the genome.
+D: bio-sequencer-al
+P: As a result, sequencing has become faster and much cheaper, so whole genomes can now be read for individual patients.
+K: Sequencing is now **automated**: fluorescent labels, lasers and computers read huge numbers of bases quickly and cheaply.
+EXAM3#biology-u15-161-e1@2: Explain how sequencing the genome of a pathogenic bacterium could help in developing a vaccine. | 3 | The genome can be used to work out the proteome → so proteins on the bacterium's surface can be identified as possible antigens → the antigen can be made and used in a vaccine to stimulate an immune response. | Genome used to work out the proteome ; Surface proteins identified as possible antigens ; Antigen used in a vaccine → immune response | Saying the vaccine contains the genome ; Saying the bacterium is grown to find antigens |  | Accept "protein sequences" for proteome.
+EXAM2#biology-u15-161-e2@4: Suggest why the cost of sequencing a genome has fallen. | 2 | Sequencing has become automated → so many fragments are read at once, quickly, by machines with computers assembling the sequence, which reduces labour and time. | Sequencing is automated → many fragments read at once ; Computers assemble the sequence, reducing time and labour | Saying genomes have become smaller ; Saying fewer bases need to be read |  | Accept "faster methods" for the second point.
+EV: established | The Human Genome Project (completed 2003) produced a reference human sequence; bacterial genomes are gene-dense with little non-coding DNA, enabling reverse vaccinology such as the 4CMenB meningococcal B vaccine.
+T: Genome | All the DNA of an organism
+T: Proteome | The full range of proteins an organism's genome can code for
+T: Regulatory gene | A gene whose product controls the expression of other genes
+T: Sequencing | Working out the order of bases in DNA
+T: Reverse vaccinology | Using a pathogen's genome to find antigens for a vaccine
+Q: Why was the Human Genome Project slow? | Early sequencing was done largely by hand, a few hundred bases at a time.
+Q: What does an automated sequencer use to tell bases apart? | A different coloured fluorescent label on each base, read by a laser.
+Q: Give one use of knowing a pathogen's proteome. | Identifying surface antigens to use in a vaccine.
+Q: What do regulatory genes do? | They control which other genes are expressed, and when.
+SUM: Genome projects have sequenced many organisms, including humans.
+SUM: In simple organisms the genome reveals the proteome.
+SUM: This can identify antigens for vaccines.
+SUM: Non-coding DNA, introns and regulatory genes make complex proteomes hard to predict.
+SUM: Sequencing is now automated, fast and cheap.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.3 "Using genome projects" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: National Human Genome Research Institute, "The Human Genome Project" | secondary | 2026-12-07 | https://www.genome.gov/human-genome-project
+
+## Producing DNA fragments for gene technology
+TIER: AI-checked
+S: To give an organism a new gene, you first need a copy of that gene on its own. This lesson explains why a gene still works in another species, and the three ways to get a gene fragment: from mRNA, with restriction enzymes, or by building it.
+LV: A level · AS and A level
+O: Explain what recombinant DNA technology is and why transferred genes can be expressed in another species
+O: Describe how reverse transcriptase is used to make cDNA from mRNA
+O: Describe how restriction enzymes cut out a gene and how a gene machine makes one
+REQ: aqa-a-level-biology:3.8.4.1.a @1
+REQ: aqa-a-level-biology:3.8.4.1.b @2,3
+PRE: Genome projects, genomes and proteomes
+H: Recombinant DNA @1
+HOOK: Since 1982, most insulin used by people with diabetes has been made by bacteria carrying a human gene.
+P: **Recombinant DNA technology** means moving fragments of DNA from one organism, or one species, to another. The organism that receives the DNA is **transgenic**.
+P: A **human gene** placed in a bacterium still works. This is because:
+- the **genetic code is universal**: the same triplets code for the same amino acids in all organisms;
+- **transcription and translation** work in the same basic way in all organisms.
+P: So the **transgenic bacterium** reads the gene and makes the **human protein**, such as insulin.
+D: bio-transgenic-al
+M1@1: Why can a bacterium make a human protein from a human gene? | The genetic code is universal | Bacteria have the same genome as humans | Bacteria have introns like humans | Human genes contain bacterial promoters | The same triplets code for the same amino acids, so the bacterium translates the gene correctly.
+K: Recombinant DNA moves genes between organisms. It works because the **genetic code** and protein synthesis are **universal**.
+H: Making cDNA from mRNA @2
+P: Cells that make a lot of a protein contain a lot of its **mRNA**: beta cells in the pancreas, for example, are full of insulin mRNA. Scientists can use this mRNA as a template:
+- Extract mRNA from the cells.
+- Add **reverse transcriptase**, an enzyme from retroviruses. It uses free DNA nucleotides to make a single strand of DNA complementary to the mRNA: **complementary DNA (cDNA)**.
+- Remove the mRNA, then use **DNA polymerase** to make the second DNA strand.
+D: bio-reverse-transcriptase-al
+P: A big advantage: mRNA has already had its introns removed, so cDNA contains only the coding sequence and can be translated by a bacterium, which cannot remove introns.
+M2@2: Why is cDNA made from mRNA suitable for putting into bacteria? | It contains no introns | It contains its own promoter | It is single-stranded | It is made of RNA nucleotides | Bacteria cannot splice out introns; cDNA from mature mRNA has none.
+K: **Reverse transcriptase** turns **mRNA** into **cDNA**; **DNA polymerase** makes it double-stranded. cDNA has no introns.
+H: Restriction enzymes and gene machines @3
+P: **Restriction enzymes** (restriction endonucleases) cut DNA at a specific base sequence, the **recognition site**. Each enzyme's active site fits only one sequence. Many recognition sites are **palindromic**: they read the same on both strands in the 5′ to 3′ direction, as GAATTC does.
+- Some enzymes cut straight across, leaving blunt ends.
+- Others cut each strand at a different place, leaving short single-stranded tails called **sticky ends**. These can pair with any complementary sticky end, which is useful for joining DNA.
+P: To cut out a gene, choose a **restriction enzyme** whose recognition sites lie on either side of it.
+D: bio-sticky-ends-al
+P: A **gene machine** builds a gene from scratch:
+- Work out the base sequence needed from the **protein sequence** (and add any changes wanted).
+- A computer-controlled machine makes short single strands, **oligonucleotides**, one base at a time.
+- The oligonucleotides are joined and checked, and PCR makes the strand double.
+D: bio-gene-machine-al
+P: Gene machines are fast and accurate, and the genes have no introns. Any sequence can be made, including genes that do not exist in nature.
+M3@3: What are sticky ends? | Short single-stranded tails left by a staggered cut | The recognition sites of restriction enzymes | Lengths of DNA joined by DNA ligase | The ends of a gene made in a gene machine | A staggered cut leaves unpaired bases that can pair with a complementary end.
+SA3@3: Describe how a restriction enzyme produces a DNA fragment with sticky ends. | The restriction enzyme has an active site complementary to a specific recognition site in the DNA. It cuts each strand of the DNA at the recognition site, by hydrolysis. The cuts are staggered, leaving short single-stranded sticky ends. | Active site complementary to a specific recognition site ; Cuts each strand of the DNA at that site ; Staggered cuts leave single-stranded sticky ends
+K: **Restriction enzymes** cut at a **recognition site**, often leaving **sticky ends**. A **gene machine** builds a gene from **oligonucleotides**.
+EXAM4#biology-u15-162-e1@2: Describe how reverse transcriptase can be used to make a copy of a human gene for insertion into bacteria. | 4 | mRNA for the protein is extracted from cells that make a lot of it → reverse transcriptase uses free nucleotides to make a single strand of cDNA complementary to the mRNA → the mRNA is removed → DNA polymerase makes the second strand, giving double-stranded DNA with no introns. | mRNA extracted from cells that make the protein ; Reverse transcriptase makes complementary cDNA ; mRNA removed ; DNA polymerase makes the second strand | Saying reverse transcriptase makes mRNA from DNA ; Saying the gene is cut from mRNA by restriction enzymes |  | One mark per point.
+EXAM2#biology-u15-162-e2@3: Explain why many different restriction enzymes are needed in gene technology. | 2 | Each restriction enzyme has an active site with a specific shape → that only fits one recognition sequence, so different enzymes are needed to cut DNA at different sequences. | Active site of a specific shape ; Fits only one recognition sequence → different enzymes cut at different sites | Saying enzymes cut randomly ; Saying all enzymes recognise GAATTC |  | Accept "complementary" for fits.
+EV: established | Reverse transcriptase produces intron-free cDNA from mature mRNA; type II restriction endonucleases cleave at specific, often palindromic, sites to give blunt or sticky ends; recombinant human insulin from E. coli was approved in 1982.
+T: Recombinant DNA | DNA combined from two different organisms
+T: Transgenic | Describes an organism carrying DNA from another species
+T: Reverse transcriptase | An enzyme that makes DNA from an RNA template
+T: cDNA | Complementary DNA made from mRNA by reverse transcriptase
+T: Restriction enzyme | An enzyme that cuts DNA at a specific recognition site
+T: Sticky ends | Single-stranded tails left by a staggered cut in DNA
+Q: Where does reverse transcriptase come from? | Retroviruses, such as HIV, which use it to copy their RNA into DNA.
+Q: What does palindromic mean for a recognition site? | The sequence reads the same on both strands in the 5′ to 3′ direction.
+Q: Give one advantage of a gene machine. | Any sequence can be made quickly and accurately, with no introns.
+Q: Why does a gene from a cDNA copy lack introns? | It is copied from mRNA, which has had its introns removed.
+SUM: Recombinant DNA technology moves genes between organisms.
+SUM: It works because the genetic code, transcription and translation are universal.
+SUM: Reverse transcriptase makes intron-free cDNA from mRNA.
+SUM: Restriction enzymes cut at recognition sites, often leaving sticky ends.
+SUM: Gene machines build genes from short oligonucleotides.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.4.1 "Recombinant DNA technology" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
+
+## Amplifying DNA by PCR and in host cells
+TIER: AI-checked
+S: One copy of a gene is not much use: you need millions. This lesson covers the two ways to amplify DNA: PCR in a tube, and cloning the gene inside living host cells.
+LV: A level · AS and A level
+O: Explain the principles of the polymerase chain reaction
+O: Describe how a gene is inserted into a vector, including promoter and terminator regions
+O: Describe how host cells are transformed and how marker genes identify them
+REQ: aqa-a-level-biology:3.8.4.1.c @1,2
+REQ: aqa-a-level-biology:3.8.4.1.d @1
+REQ: aqa-a-level-biology:3.8.4.1.e @2,3
+PRE: Producing DNA fragments for gene technology
+H: The polymerase chain reaction @1
+HOOK: Starting from a single molecule, PCR can make over a billion copies of a gene in an afternoon.
+P: DNA fragments can be amplified (copied many times) **in vitro**, in a tube, or **in vivo**, inside living cells.
+P: The **polymerase chain reaction (PCR)** is the in vitro method. The tube contains the DNA, free DNA nucleotides, **primers** (short single strands complementary to the start of the target sequence on each strand) and **Taq polymerase**, a DNA polymerase from a bacterium that lives in hot springs, so it is not denatured at high temperature. A machine called a thermocycler changes the temperature:
+- **95 °C**: hydrogen bonds between the strands break. This is **denaturation**.
+- **55 °C**: the primers anneal (bind) to their complementary bases on each strand. Primers give the polymerase a starting point and stop the strands rejoining.
+- **72 °C**: Taq polymerase adds nucleotides to each primer, copying the strand. 72 °C is its optimum.
+D: bio-pcr-al
+P: One cycle doubles the DNA. After n cycles, one molecule has become 2ⁿ. Thirty cycles take a few hours.
+M1@1: Why is Taq polymerase used in PCR? | It is not denatured at high temperatures | It works fastest at around 55 °C | It cuts DNA at specific base sequences | It joins the primers to each other | Taq comes from a thermophilic bacterium, so it survives repeated heating to 95 °C.
+NUM@1: How many copies of a DNA molecule are made from one molecule after 10 cycles of PCR? | 1024 | 0 | copies | Copies = 2 to the power of the number of cycles = 2^10 = 1024
+K: **PCR**: 95 °C **denaturation**, 55 °C **primers** anneal, 72 °C **Taq polymerase** extends. The DNA doubles each cycle.
+H: Putting the gene into a vector @2
+P: The in vivo method copies the gene inside host cells, usually bacteria. First the gene must be prepared and placed into a **vector**, which carries it into the cell.
+- A **promoter** is added before the gene so that RNA polymerase and transcription factors can bind and start transcription.
+- A **terminator** is added after the gene so that transcription stops at the right place.
+- A **plasmid**, a small circle of bacterial DNA, is used as the vector. It is cut with the **same restriction enzyme** as the gene, so it has complementary sticky ends.
+- The gene and plasmid are mixed; their sticky ends pair, and **DNA ligase** joins the sugar-phosphate backbones. The result is a recombinant plasmid.
+D: bio-vector-insert-al
+P: Viruses (bacteriophages) can also be used as vectors, injecting the DNA into bacteria.
+M2@2: Why are the plasmid and the gene cut with the same restriction enzyme? | So they have complementary sticky ends | So the plasmid is broken down | So DNA ligase is not needed at all | So the gene gains its own promoter | The same enzyme leaves matching sticky ends that can be joined.
+K: Add a **promoter** and **terminator**; cut gene and **plasmid** with the same enzyme; join with **DNA ligase**.
+H: Transformation and marker genes @3
+P: **Transformation** is getting the recombinant plasmid into the host cells:
+- Bacteria and plasmids are mixed in ice-cold **calcium ions** (calcium chloride solution), which makes the cell membranes more permeable.
+- A brief **heat shock**, to about 42 °C, helps the plasmids pass in.
+- Only a small fraction become **transformed bacteria**.
+D: bio-transformation-al
+P: A **marker gene** is put into the plasmid as well, so the transformed cells can be found:
+- A gene for **antibiotic resistance**: grow the bacteria on agar containing that antibiotic; only transformed cells survive.
+- A gene for a **fluorescent protein**: transformed colonies glow under UV light as **fluorescent colonies**.
+- A gene for an enzyme that makes a coloured product from a substrate in the agar.
+D: bio-marker-gene-al
+P: The transformed bacteria are then cultured: each time they divide, the plasmid is copied, so the gene is amplified and the protein made.
+M3@3: What is the purpose of a marker gene? | To identify cells that have taken up the plasmid | To start transcription of the target gene | To cut the plasmid at the correct site | To make the bacteria divide faster | Only transformed cells express the marker, so they can be selected.
+SA3@3: Describe how bacteria that have taken up a recombinant plasmid can be identified using an antibiotic resistance marker gene. | The plasmid carries a gene for resistance to an antibiotic as well as the target gene. The bacteria are grown on agar containing that antibiotic. Only bacteria that took up the plasmid survive and form colonies. | The plasmid carries an antibiotic resistance gene ; Grow the bacteria on agar with the antibiotic ; Only transformed bacteria survive and form colonies
+K: **Calcium ions** and **heat shock** transform bacteria; a **marker gene** (antibiotic resistance or fluorescence) finds them.
+EXAM4#biology-u15-163-e1@1: Explain how the polymerase chain reaction produces many copies of a DNA fragment. | 4 | Heating to 95 °C breaks hydrogen bonds, separating the strands → cooling to about 55 °C lets primers anneal to each strand → at 72 °C Taq polymerase adds complementary nucleotides from the primers, copying each strand → the cycle is repeated, doubling the DNA each time. | 95 °C breaks hydrogen bonds, separating the strands ; Primers anneal at about 55 °C ; Taq polymerase adds nucleotides at 72 °C ; Cycle repeated, doubling the DNA | Saying DNA ligase joins nucleotides ; Saying primers are made of protein |  | Accept DNA polymerase for Taq polymerase.
+EXAM3#biology-u15-163-e2@2: Explain why a promoter and a terminator are added to a gene before it is inserted into a plasmid. | 3 | The promoter allows RNA polymerase (and transcription factors) to bind → so transcription of the gene starts → the terminator makes transcription stop at the end of the gene. | Promoter allows RNA polymerase to bind ; So transcription of the gene starts ; Terminator stops transcription at the end of the gene | Saying the promoter starts translation ; Saying the terminator cuts the DNA |  | One mark for each point made.
+EV: established | PCR uses thermal cycling with a thermostable polymerase to amplify DNA exponentially; cloning in bacteria uses plasmid vectors with promoters, restriction–ligation and selection by antibiotic resistance or reporter genes such as GFP.
+T: PCR | The polymerase chain reaction, an in vitro method for copying DNA
+T: Primer | A short single strand of DNA where DNA polymerase starts copying
+T: Vector | Something that carries DNA into a host cell, such as a plasmid
+T: DNA ligase | An enzyme that joins the sugar-phosphate backbones of DNA fragments
+T: Transformation | The uptake of a plasmid or other DNA by a host cell
+T: Marker gene | A gene used to identify cells that have been transformed
+Q: What happens at 55 °C in PCR? | Primers anneal to the complementary bases at the start of the target sequence.
+Q: What do the primers do in PCR? | Give DNA polymerase a starting point and stop the strands rejoining.
+Q: What does DNA ligase join? | The sugar-phosphate backbones of the gene and the plasmid.
+Q: Why are bacteria heat-shocked in transformation? | It helps the plasmids pass through the cell membranes.
+SUM: DNA can be amplified in vitro by PCR or in vivo in host cells.
+SUM: PCR cycles through 95, 55 and 72 °C, doubling the DNA each time.
+SUM: Promoter and terminator regions are added to the gene.
+SUM: Restriction enzymes and ligase put the gene into a plasmid vector.
+SUM: Calcium ions and heat shock transform bacteria; marker genes identify them.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.4.1 "Recombinant DNA technology" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
+
+## Recombinant DNA technology, its uses and gene therapy
+TIER: AI-checked
+S: Gene technology can feed people, make medicines and perhaps cure inherited disease, but it also raises hard questions. This lesson looks at its uses in farming, industry and medicine, the arguments for and against, and gene therapy.
+LV: A level · AS and A level
+O: Interpret information about uses of recombinant DNA technology in agriculture, industry and medicine
+O: Evaluate the ethical, financial and social issues, balancing humanitarian benefits against opposition
+O: Explain how recombinant DNA technology is used in gene therapy
+REQ: aqa-a-level-biology:3.8.4.1.f @1,2,3
+PRE: Amplifying DNA by PCR and in host cells
+H: Uses @1
+HOOK: Golden Rice, engineered to make beta-carotene, was approved for growing in the Philippines in 2021, twenty years after it was first made.
+P: Recombinant DNA technology has many uses.
+- **Agriculture**: a **pest-resistant crop** makes a protein toxic to insect pests, so less insecticide is sprayed and yields rise. Other crops resist herbicides, drought or disease, or are more nutritious.
+- **Industry**: GM microorganisms make enzymes for food, washing powders and biofuels, more cheaply and in larger amounts.
+- **Medicine**: **GM bacteria** grown in a **fermenter** make human **insulin**, growth hormone and clotting factors; GM animals and plants can make vaccines and antibodies.
+D: bio-fermenter-al
+P: One humanitarian example is Golden Rice. Ordinary **white rice** has no beta-carotene. **Genes** from maize and a soil bacterium were added so that **golden rice** makes beta-carotene, which the body turns into vitamin A. Vitamin A deficiency causes blindness and death in children in some poorer countries.
+D: bio-gcse-golden-rice
+M1@1: Why is insulin from GM bacteria better than insulin from pigs? | It is identical to human insulin and can be made in large amounts | It is cheaper because bacteria do not need nutrients | It never needs to be purified | It can be taken as a tablet instead of injected | GM insulin has the human sequence, so fewer reactions, and fermenters give a reliable supply.
+K: GM organisms are used in **agriculture**, **industry** and **medicine**, e.g. a **pest-resistant crop**, enzymes, and **insulin** from a **fermenter**.
+H: Weighing it up @2
+P: You may need to evaluate issues about the use and ownership of GM technology.
+P: **Ethical issues**
+- Is it right to change the genes of organisms? Some people object on religious or moral grounds.
+- Animal welfare: GM animals may suffer.
+- Should the technology be used to "enhance" people rather than treat disease?
+P: **Environmental concerns**, often raised by **environmentalists**
+- **Pollen** from a GM crop could carry the gene to a **wild relative**, making "superweeds".
+- Insects that are not pests could be harmed, reducing biodiversity.
+- Large single-crop farms reduce biodiversity.
+D: bio-gm-crop-al
+P: **Financial and social issues**, often raised by **anti-globalisation activists**
+- A few large companies own patents on GM seeds and charge for them; farmers in poorer countries may not afford them, or may be forbidden from saving seed.
+- Small farmers may be pushed out by large businesses.
+P: **Humanitarian benefits** on the other side
+- Higher yields and more nutritious crops could reduce hunger and disease.
+- Drought-resistant crops can grow where food is scarce.
+- Cheap medicines and vaccines save lives.
+P: A balanced answer gives both sides and reaches a supported conclusion.
+M2@2: Which is a concern about GM crops raised by environmentalists? | Pollen could transfer the new gene to wild plants | The crops make less food | The crops cannot be grown in poorer countries | The crops cannot be eaten | Gene flow into wild relatives could create herbicide-resistant weeds.
+SA3@2: Evaluate the use of a pest-resistant GM crop. | For: the crop is protected from insect pests, so yields rise and less insecticide is sprayed. Against: pollen could transfer the gene to wild relatives, and non-pest insects could be harmed. Patents may make the seed too expensive for poor farmers. | Higher yields and less insecticide ; Gene could transfer to wild relatives or harm other insects ; Patents may make the seed too expensive for poor farmers
+K: Balance **humanitarian** benefits against ethical, environmental, financial and social concerns.
+H: Gene therapy @3
+P: **Gene therapy** uses recombinant DNA to treat a genetic disorder.
+- If the disorder is caused by a **recessive** allele, a **healthy allele** is added to the cells.
+- If it is caused by a **dominant** allele, DNA is added to silence the faulty allele, for example by RNA interference.
+P: The allele is carried into cells by a **virus vector** (a harmless virus) or by liposomes (small spheres of lipid).
+D: bio-gene-therapy-al
+P: There are two types:
+- **Somatic** gene therapy changes **somatic cells**, body cells such as the airway cells of someone with cystic fibrosis. The change is not passed on, and treatment may need repeating because cells are replaced.
+- **Germ line** gene therapy changes eggs, sperm or embryos. Every cell of the person would carry the change, and it would be inherited. It is illegal in humans in most countries, for ethical reasons.
+P: Problems include: an immune response against the vector; the allele inserting in the wrong place and causing cancer; and short-lived effects.
+M3@3: Why must somatic gene therapy often be repeated? | The altered cells die and are replaced by unaltered cells | The new allele is passed on to the next generation | The new allele changes back to the faulty allele | The virus vector keeps multiplying in the body | Only the treated cells carry the allele; when they are replaced, the effect is lost.
+K: **Gene therapy** adds a **healthy allele** with a **virus vector**. **Somatic cells** are treated; **germ line** therapy is not allowed in humans.
+EXAM3#biology-u15-164-e1@3: Explain the difference between somatic and germ line gene therapy. | 3 | Somatic gene therapy alters body cells → so the change is not inherited and may need repeating → germ line therapy alters eggs, sperm or embryos, so every cell carries it and it would be inherited. | Somatic alters body cells → change not inherited ; Somatic may need repeating ; Germ line alters eggs, sperm or embryos → inherited | Saying somatic therapy alters gametes ; Saying germ line therapy is widely used |  | One mark for each point made.
+EXAM3#biology-u15-164-e2@2: Suggest why some people oppose the growing of GM crops in poorer countries. | 3 | Seeds are patented by large companies and may be too expensive → farmers may not be allowed to save seed for next year, increasing dependence → small farmers could be pushed out, and pollen could spread genes to wild relatives. | Patented seeds may be too expensive ; Farmers not allowed to save seed → more dependence ; Small farmers pushed out, or genes spread to wild relatives | Saying GM crops cannot grow there ; Saying GM food is always poisonous |  | Accept other valid financial, social or environmental points.
+EV: established | Recombinant insulin, GM crops such as Bt maize and Golden Rice, and somatic gene therapies (e.g. for some inherited immunodeficiencies) are in use; germ line editing of humans is prohibited in many jurisdictions.
+T: Gene therapy | Treating a genetic disorder by altering a patient's alleles
+T: Virus vector | A harmless virus used to carry DNA into cells
+T: Somatic gene therapy | Gene therapy on body cells, not inherited
+T: Germ line gene therapy | Gene therapy on gametes or embryos, which would be inherited
+T: Fermenter | A vessel for growing microorganisms on a large scale
+Q: Why was Golden Rice made? | To provide beta-carotene, which the body turns into vitamin A, preventing deficiency.
+Q: Give one use of GM microorganisms in industry. | Making enzymes for washing powders, food or biofuels.
+Q: What concern do anti-globalisation activists raise? | Large companies own patents on GM seeds, so poor farmers become dependent on them.
+Q: How can gene therapy treat a disorder caused by a dominant allele? | By adding DNA that silences the faulty allele, for example by RNA interference.
+SUM: GM organisms are used in farming, industry and medicine.
+SUM: Benefits include higher yields, cheaper enzymes and human insulin.
+SUM: Concerns include gene spread, harm to wildlife, patents and ethics.
+SUM: Gene therapy adds healthy alleles or silences faulty ones, using vectors.
+SUM: Somatic therapy is not inherited; germ line therapy is not allowed in humans.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.4.1 "Recombinant DNA technology" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
+
+## DNA probes, screening and genetic counselling
+TIER: AI-checked
+S: A short labelled strand of DNA can find one allele among billions of bases. This lesson explains how DNA probes work, how they are used to screen people, and how the results are used in genetic counselling and personalised medicine.
+LV: A level · AS and A level
+O: Describe how labelled DNA probes and DNA hybridisation locate specific alleles
+O: Describe how probes are used to screen for heritable conditions, drug responses and health risks
+O: Explain the use of screening results in genetic counselling and personalised medicine, and evaluate screening
+REQ: aqa-a-level-biology:3.8.4.2.a @1
+REQ: aqa-a-level-biology:3.8.4.2.b @2
+REQ: aqa-a-level-biology:3.8.4.2.c @3
+REQ: aqa-a-level-biology:3.8.4.2.d @3
+PRE: Amplifying DNA by PCR and in host cells
+H: DNA probes @1
+HOOK: Some cancer drugs work only in patients whose tumours carry a particular allele, so a DNA test comes before the prescription.
+P: A **DNA probe** is a short single strand of DNA whose base sequence is complementary to part of the allele being looked for. It carries a **fluorescent label** (or a radioactive one) so it can be seen.
+P: How it is used:
+- Sequence the allele of interest, then make a probe complementary to part of it.
+- Amplify the patient's DNA by PCR and heat it to separate the strands.
+- Add the probe. If the allele is present, the probe binds by complementary base pairing: **hybridisation**.
+- Wash off unbound probe. If the label glows (or shows up on X-ray film), the allele is present.
+D: bio-probe-al
+M1@1: Why must a DNA probe be single-stranded? | So its bases can pair with the target | So it can be cut by restriction enzymes | So it can be translated into a protein | So it glows under ultraviolet light | Only unpaired bases can hybridise with the complementary sequence in the sample.
+K: A **DNA probe** with a **fluorescent label** finds an allele by **hybridisation**, complementary base pairing.
+H: Screening @2
+P: Probes can screen people for:
+- **heritable conditions**, such as the cystic fibrosis allele, or the BRCA1 allele that raises the risk of breast cancer;
+- **drug responses**, such as alleles that make someone break a drug down unusually fast or slowly;
+- **health risks**, such as alleles linked to heart disease.
+P: Many probes can be tested at once on a **DNA microarray**, a glass slide with thousands of different probes fixed in a grid. The **patient's DNA** is cut up, labelled and washed over the slide; **glowing spots** show which probes it has bound to.
+D: bio-microarray-al
+M2@2: What does a glowing spot on a DNA microarray show? | The patient's DNA matches that probe | The probe has been broken down | The patient does not carry that allele | The patient's DNA has been translated | A spot glows where labelled patient DNA has hybridised to a complementary probe.
+K: Probes screen for heritable conditions, drug responses and health risks; a **DNA microarray** tests many at once.
+H: Using the results @3
+P: **Genetic counselling.** A genetic counsellor explains screening results to people and helps them decide what to do. For example, if both partners are **carriers** of a recessive allele, they have a **1 in 4** (**chance of an affected child**) for each pregnancy. The counsellor explains the condition, the risks, treatments and options, such as embryo testing, and supports the couple without telling them what to choose.
+D: bio-counselling-al
+P: **Personalised medicine.** Knowing a patient's genotype helps doctors choose drugs and doses that will work best and cause fewest side effects. Patients with different alleles can have a different **drug response**: one may need a lower dose, another a different drug.
+D: bio-personalised-al
+P: When **evaluating screening**, consider:
+- **Benefits**: early treatment or preventive measures; informed choices about having children; better-targeted drugs, saving money and avoiding side effects.
+- **Problems**: anxiety from a result showing increased risk, with no treatment available; false positives or negatives; who has access to the data, such as insurers or employers; screening may lead to decisions such as ending a pregnancy, which some oppose; cost.
+M3@3: Two parents are both carriers of a recessive allele for a condition. What is the chance their child will have it? | 0.25 | 0.5 | 0.75 | 1.0 | Each parent passes the recessive allele with probability 0.5, so 0.5 × 0.5 = 0.25.
+SA3@3: Describe how personalised medicine uses information from DNA screening. | Screening shows which alleles a patient has that affect how they respond to a drug. The doctor uses this to choose the drug that will work best for that genotype. The dose can be adjusted to reduce side effects. | Shows alleles that affect drug response ; Choose the drug that works best for the genotype ; Adjust the dose to reduce side effects
+K: **Genetic counselling** explains risks and options; **personalised medicine** matches drugs to genotype. Screening has benefits and problems.
+EXAM4#biology-u15-165-e1@1: Describe how a DNA probe can be used to find out whether a person carries a particular allele. | 4 | A probe is made that is complementary to part of the allele and given a fluorescent label → the person's DNA is amplified by PCR and separated into single strands → the probe is added and binds (hybridises) if the complementary sequence is present → unbound probe is washed off and fluorescence shows the allele is present. | Probe complementary to the allele, with a label ; DNA amplified and made single-stranded ; Probe hybridises if the allele is present ; Wash off unbound probe, fluorescence shows it is present | Saying the probe is double-stranded ; Saying the probe binds to the protein |  | Accept radioactive label with X-ray film.
+EXAM3#biology-u15-165-e2@3: Evaluate screening people for an allele linked to a high risk of breast cancer. | 3 | For: people with the allele can have more frequent checks or preventive surgery, so cancers are found early. Against: a positive result can cause anxiety, and the result could be used unfairly by insurers or employers. Not everyone with the allele develops cancer. | More checks or preventive surgery → early detection ; Anxiety, or unfair use by insurers or employers ; Not everyone with the allele develops cancer | Saying screening prevents the allele ; Saying screening cures cancer |  | Award marks for points on both sides.
+EV: established | Labelled oligonucleotide probes and microarrays detect specific alleles by hybridisation; pharmacogenomic testing (e.g. for CYP2C19 or TPMT variants) guides drug choice and dose; genetic counselling is non-directive.
+T: DNA probe | A short labelled single strand of DNA that binds a specific sequence
+T: Hybridisation | The binding of two complementary single strands of nucleic acid
+T: DNA microarray | A slide holding many different probes, for testing many alleles at once
+T: Genetic counselling | Advice and support for people about genetic test results and risks
+T: Personalised medicine | Medical treatment chosen to suit a patient's genotype
+Q: Why is the patient's DNA heated before adding a probe? | To separate the strands, so the probe can bind to a single strand.
+Q: What makes a DNA probe visible? | A fluorescent or radioactive label attached to it.
+Q: Give one problem with genetic screening. | It can cause anxiety, or the results could be misused by insurers.
+Q: What does a genetic counsellor do? | Explains results, risks and options, without telling people what to choose.
+SUM: DNA probes are short labelled single strands complementary to an allele.
+SUM: They find alleles by hybridisation.
+SUM: Probes screen for heritable conditions, drug responses and health risks.
+SUM: Genetic counselling explains risks; personalised medicine matches treatment to genotype.
+SUM: Screening has benefits and ethical and practical problems.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.4.2 "Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 17.4 "Applying Genomics" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/17-4-applying-genomics
+
+## Genetic fingerprinting and gel electrophoresis
+TIER: AI-checked
+S: Except for identical twins, no two people have the same pattern of repeated DNA. This lesson explains VNTRs, how gel electrophoresis turns them into a genetic fingerprint, and how fingerprints are used in forensics, medicine and breeding.
+LV: A level · AS and A level
+O: Explain what VNTRs are and why two people are very unlikely to share them
+O: Describe how a genetic fingerprint is made, including PCR and gel electrophoresis
+O: Interpret gel electrophoresis results and explain uses of genetic fingerprinting
+REQ: aqa-a-level-biology:3.8.4.3.a @1
+REQ: aqa-a-level-biology:3.8.4.3.b @2,3
+REQ: aqa-a-level-biology:3.8.4.3.c @3
+REQ: aqa-a-level-biology:3.8.4.3.d @2,3
+PRE: DNA probes, screening and genetic counselling
+H: VNTRs @1
+HOOK: The first criminal case solved by genetic fingerprinting, in Leicestershire in 1987, also cleared an innocent suspect.
+P: Much non-coding DNA is made of **variable number tandem repeats (VNTRs)**: short base sequences, such as GATA, repeated over and over, end to end.
+P: At each locus the **number of repeats** varies between people. Because there are many such loci, the chance of two people (other than identical twins) having the same VNTRs at all of them is very low. Close relatives share more VNTRs than unrelated people, because they inherit them.
+D: bio-vntr-al
+M1@1: Why are VNTRs useful for identifying people? | The number of repeats differs between people at many loci | They code for proteins that differ between people | They are only found in the nucleus of blood cells | They are the same in all members of a family | Repeat numbers vary so much that the overall pattern is almost unique.
+K: **VNTRs** are repeated sequences whose **number of repeats** differs between people, so the pattern is almost unique.
+H: Making a genetic fingerprint @2
+P: The steps:
+- **Extract** DNA from a sample, such as blood, hair or saliva. Amplify it by **PCR**, using primers for the VNTR regions.
+- **Cut** the DNA with restriction enzymes that cut either side of the VNTRs, or use the PCR products directly. Each person gives a different set of fragment lengths.
+- **Separate** the fragments by **gel electrophoresis**. Samples are put into **wells** at one end of an **agarose gel** and a voltage is applied. DNA is negatively charged, so it moves away from the **negative electrode** towards the **positive electrode**. Small fragments move faster through the gel, so they travel further.
+- **Label** the fragments with a fluorescent or radioactive probe that binds the VNTRs, so they show up as bands.
+D: bio-gel-tank-al
+P: The pattern of bands is the **genetic fingerprint**. Comparing a band's position with fragments of known size lets its length be estimated.
+D: bio-gel-calibration
+M2@2: In gel electrophoresis, why do DNA fragments move towards the positive electrode? | DNA is negatively charged because of its phosphate groups | DNA is positively charged because of its bases | Small fragments are pulled by the gel | The bases are attracted to the agarose | Phosphate groups give DNA a negative charge, so it is attracted to the anode.
+SA3@2: Describe how gel electrophoresis separates DNA fragments. | DNA samples are placed in wells at the negative electrode end of an agarose gel and a current is applied. DNA is negatively charged, so the fragments move towards the positive electrode. Smaller fragments move faster through the gel and travel further. | Samples in wells at the negative end of the gel ; Negatively charged DNA moves towards the positive electrode ; Smaller fragments travel further
+K: Fragments are amplified by PCR and separated by **gel electrophoresis**: DNA moves from the **wells** towards the **positive electrode**, small fragments furthest.
+H: Reading and using fingerprints @3
+P: To compare samples, look across the lanes for bands at the same distance.
+- **Forensic science**: DNA from a **crime scene** is compared with **suspects**. A suspect whose bands all match is very likely the source; a non-matching suspect is excluded.
+- **Paternity test**: every band in a child's fingerprint must match a band in either the mother's or the father's lane. A man with none of the remaining bands cannot be the father.
+D: bio-fingerprints-al
+P: Other uses:
+- **Medical diagnosis**: some VNTR patterns are linked to disease, for example the number of repeats in Huntington's disease. Fingerprints can also check whether a bone marrow transplant has taken.
+- **Animal and plant breeding**: to prove pedigree, avoid inbreeding by choosing unrelated parents, and measure **genetic variability** within a population of a rare species.
+P: Matches are stated as probabilities. Contamination of samples, or the database used, can affect how reliable a match is.
+M3@3: In a paternity test, which shows that a man is not the father? | The child has bands that match neither the mother nor the man | The child has bands that match the mother | The child has the same number of bands as the man | The man's bands are fainter than the child's | Every child band must come from one parent; unexplained bands rule out that man.
+NUM@3: A 500 base-pair fragment moves 32 mm and a 1000 base-pair fragment moves 26 mm. Assuming distance changes evenly between them, how far would a 750 base-pair fragment move in mm? | 29 | 0.5 | mm | Distance = 32 − (32 − 26) × 250 ÷ 500 = 32 − 3 = 29
+K: Matching bands identify people in forensics and parentage. Fingerprinting is also used in diagnosis and to manage breeding and genetic variability.
+EXAM4#biology-u15-166-e1@2: Describe how a genetic fingerprint is produced from a sample of blood. | 4 | DNA is extracted and amplified by PCR → it is cut into fragments with restriction enzymes near the VNTRs → the fragments are separated by gel electrophoresis, with smaller ones travelling further → a labelled probe is added so the bands can be seen. | DNA extracted and amplified by PCR ; Cut with restriction enzymes near the VNTRs ; Separated by gel electrophoresis ; Labelled probe makes the bands visible | Saying the DNA is translated ; Saying larger fragments travel further |  | Accept "fluorescent label" for probe.
+EXAM2#biology-u15-166-e2@3: Explain why genetic fingerprinting is used in breeding programmes for rare animals. | 2 | It shows how closely related animals are → so unrelated animals can be chosen to breed, which avoids inbreeding and keeps genetic variability in the population. | Shows how closely related animals are ; Unrelated animals chosen → avoids inbreeding, keeps genetic variability | Saying it changes the animals' genes ; Saying it identifies their species only |  | Accept "maintains genetic diversity".
+EV: established | VNTR (minisatellite and microsatellite/STR) profiling, introduced by Alec Jeffreys in 1984–85, separates PCR-amplified fragments by electrophoresis; random match probabilities across many loci are extremely small for unrelated people.
+T: VNTR | A variable number tandem repeat: a short sequence repeated end to end
+T: Genetic fingerprint | The pattern of DNA fragments from a person's VNTRs
+T: Gel electrophoresis | Separating DNA fragments by size using an electric current through a gel
+T: Agarose gel | A gel used as a mesh to separate DNA fragments
+T: Paternity test | A comparison of DNA fingerprints to show who a child's father is
+Q: Why does DNA move through a gel when a current is applied? | It is negatively charged, so it is attracted to the positive electrode.
+Q: Which fragments travel furthest in a gel? | The smallest fragments, which move through the gel most easily.
+Q: Why do relatives have more similar fingerprints than strangers? | They inherit VNTRs from shared ancestors.
+Q: Give one use of fingerprinting in medicine. | Diagnosing conditions such as Huntington's disease, or checking a bone marrow transplant.
+SUM: VNTRs are repeated sequences whose numbers differ between people.
+SUM: DNA is amplified by PCR, cut and separated by gel electrophoresis.
+SUM: Smaller fragments move further towards the positive electrode.
+SUM: Matching bands identify people in forensics and parentage cases.
+SUM: Fingerprinting is also used in diagnosis and animal and plant breeding.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.4.3 "Genetic fingerprinting" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
 `;

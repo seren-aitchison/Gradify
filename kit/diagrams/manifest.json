@@ -25200,7 +25200,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -25232,44 +25232,14 @@
     "ok": true
    },
    {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "α-glucose: contains [CX4;R]([OX2H1])[O;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "α-glucose: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "β-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "β-glucose: contains [CX4;R]([OX2H1])[O;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "β-glucose: atom 1 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "the two are diastereomers: same structure, stereoisomers but not mirror images",
-    "ok": true,
-    "detail": "[(0, 'S'), (1, 'S')] against [(0, 'S'), (1, 'R')]"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -25295,7 +25265,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -25317,124 +25287,14 @@
     "ok": true
    },
    {
-    "name": "glycine: formula C2H5NO2",
-    "ok": true,
-    "detail": "RDKit: C2H5NO2"
-   },
-   {
-    "name": "glycine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "glycine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "alanine: formula C3H7NO2",
-    "ok": true,
-    "detail": "RDKit: C3H7NO2"
-   },
-   {
-    "name": "alanine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "alanine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "alanine: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "serine: formula C3H7NO3",
-    "ok": true,
-    "detail": "RDKit: C3H7NO3"
-   },
-   {
-    "name": "serine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "serine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "serine: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "aspartic acid: formula C4H7NO4",
-    "ok": true,
-    "detail": "RDKit: C4H7NO4"
-   },
-   {
-    "name": "aspartic acid: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "aspartic acid: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "aspartic acid: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "lysine: formula C6H14N2O2",
-    "ok": true,
-    "detail": "RDKit: C6H14N2O2"
-   },
-   {
-    "name": "lysine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "lysine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "lysine: atom 1 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "cysteine: formula C3H7NO2S",
-    "ok": true,
-    "detail": "RDKit: C3H7NO2S"
-   },
-   {
-    "name": "cysteine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cysteine: contains alpha-amino acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cysteine: atom 1 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -25941,7 +25801,7 @@
   "lesson": "Steroids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -25958,34 +25818,14 @@
     "ok": true
    },
    {
-    "name": "cholesterol: formula C27H46O",
-    "ok": true,
-    "detail": "RDKit: C27H46O"
-   },
-   {
-    "name": "cholesterol: contains alcohol",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cholesterol: contains steroid nucleus",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cholesterol: 4 ring(s)",
-    "ok": true,
-    "detail": "found 4"
-   },
-   {
-    "name": "cholesterol: 8 chiral centre(s)",
-    "ok": true,
-    "detail": "found 8"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -26190,7 +26030,7 @@
   "lesson": "Disaccharides",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -26207,39 +26047,14 @@
     "ok": true
    },
    {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "maltose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "maltose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 12, 'H': 24, 'O': 12} → {'C': 12, 'H': 24, 'O': 12}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -26980,7 +26795,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -27002,64 +26817,14 @@
     "ok": true
    },
    {
-    "name": "stearic acid: formula C18H36O2",
-    "ok": true,
-    "detail": "RDKit: C18H36O2"
-   },
-   {
-    "name": "stearic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "stearic acid: has no alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "oleic acid: formula C18H34O2",
-    "ok": true,
-    "detail": "RDKit: C18H34O2"
-   },
-   {
-    "name": "oleic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "oleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "oleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "linoleic acid: formula C18H32O2",
-    "ok": true,
-    "detail": "RDKit: C18H32O2"
-   },
-   {
-    "name": "linoleic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "linoleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "linoleic acid: contains alkene",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -27681,7 +27446,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -27703,99 +27468,14 @@
     "ok": true
    },
    {
-    "name": "glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "glucose: contains aldehyde",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "glucose: atom 2 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "glucose: atom 3 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "glucose: atom 4 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "glucose: atom 5 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "galactose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "galactose: contains aldehyde",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "galactose: atom 2 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "galactose: atom 3 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "galactose: atom 4 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "galactose: atom 5 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "fructose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "fructose: contains ketone",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "fructose: atom 3 is S",
-    "ok": true,
-    "detail": "RDKit CIP: S"
-   },
-   {
-    "name": "fructose: atom 4 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "fructose: atom 5 is R",
-    "ok": true,
-    "detail": "RDKit CIP: R"
-   },
-   {
-    "name": "glucose, galactose, fructose: same formula, different compounds",
-    "ok": true,
-    "detail": "formulae ['C6H12O6']; 3 distinct structures"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -28655,7 +28335,13 @@
   ],
   "course": "biology",
   "lesson": "Types of mutation",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Gene mutations and their effects on polypeptides"
+   }
+  ],
   "renderer": "strand",
   "status": "validated",
   "review": null,
@@ -28668,6 +28354,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Gene mutations and their effects on polypeptides",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -28992,7 +28683,7 @@
   "lesson": "Nucleic acids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -29009,109 +28700,14 @@
     "ok": true
    },
    {
-    "name": "adenine (A): formula C5H5N5",
-    "ok": true,
-    "detail": "RDKit: C5H5N5"
-   },
-   {
-    "name": "adenine (A): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "adenine (A): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "adenine (A): 2 ring(s)",
-    "ok": true,
-    "detail": "found 2"
-   },
-   {
-    "name": "guanine (G): formula C5H5N5O",
-    "ok": true,
-    "detail": "RDKit: C5H5N5O"
-   },
-   {
-    "name": "guanine (G): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "guanine (G): contains purine ring system",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "guanine (G): 2 ring(s)",
-    "ok": true,
-    "detail": "found 2"
-   },
-   {
-    "name": "cytosine (C): formula C4H5N3O",
-    "ok": true,
-    "detail": "RDKit: C4H5N3O"
-   },
-   {
-    "name": "cytosine (C): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cytosine (C): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "cytosine (C): 1 ring(s)",
-    "ok": true,
-    "detail": "found 1"
-   },
-   {
-    "name": "thymine (T): formula C5H6N2O2",
-    "ok": true,
-    "detail": "RDKit: C5H6N2O2"
-   },
-   {
-    "name": "thymine (T): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "thymine (T): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "thymine (T): 1 ring(s)",
-    "ok": true,
-    "detail": "found 1"
-   },
-   {
-    "name": "uracil (U): formula C4H4N2O2",
-    "ok": true,
-    "detail": "RDKit: C4H4N2O2"
-   },
-   {
-    "name": "uracil (U): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "uracil (U): contains pyrimidine ring",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "uracil (U): 1 ring(s)",
-    "ok": true,
-    "detail": "found 1"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -29364,7 +28960,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -29391,44 +28987,14 @@
     "ok": true
    },
    {
-    "name": "glycine: formula C2H5NO2",
-    "ok": true,
-    "detail": "RDKit: C2H5NO2"
-   },
-   {
-    "name": "alanine: formula C3H7NO2",
-    "ok": true,
-    "detail": "RDKit: C3H7NO2"
-   },
-   {
-    "name": "glycylalanine: formula C5H10N2O3",
-    "ok": true,
-    "detail": "RDKit: C5H10N2O3"
-   },
-   {
-    "name": "glycylalanine: contains peptide link",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "glycylalanine: contains peptide link",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 5, 'H': 12, 'N': 2, 'O': 4} → {'C': 5, 'H': 12, 'N': 2, 'O': 4}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -29445,7 +29011,7 @@
   "lesson": "Phospholipids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -29462,34 +29028,14 @@
     "ok": true
    },
    {
-    "name": "phosphatidylcholine: formula C42H82NO8P",
-    "ok": true,
-    "detail": "RDKit: C42H82NO8P"
-   },
-   {
-    "name": "phosphatidylcholine: contains ester",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "phosphatidylcholine: contains quaternary ammonium",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "phosphatidylcholine: contains [PX4](=O)([O-])(O)O",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "phosphatidylcholine: contains ester",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -31031,7 +30577,7 @@
    }
   ],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -31053,54 +30599,14 @@
     "ok": true
    },
    {
-    "name": "glycerol: formula C3H8O3",
-    "ok": true,
-    "detail": "RDKit: C3H8O3"
-   },
-   {
-    "name": "glycerol: contains alcohol",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "3 × octanoic acid: formula C8H16O2",
-    "ok": true,
-    "detail": "RDKit: C8H16O2"
-   },
-   {
-    "name": "3 × octanoic acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "triglyceride (tricaprylin): formula C27H50O6",
-    "ok": true,
-    "detail": "RDKit: C27H50O6"
-   },
-   {
-    "name": "triglyceride (tricaprylin): contains ester",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "triglyceride (tricaprylin): has no carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "3 × water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 27, 'H': 56, 'O': 9} → {'C': 27, 'H': 56, 'O': 9}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -42279,6 +41785,11 @@
     "course": "biology",
     "unit": "u14",
     "lesson": "Gel electrophoresis"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Genetic fingerprinting and gel electrophoresis"
    }
   ],
   "renderer": "graph",
@@ -42298,6 +41809,11 @@
     "name": "also placed in biology: Gel electrophoresis",
     "ok": true,
     "detail": "kit/courses/biology/notes/u14.js"
+   },
+   {
+    "name": "also placed in biology: Genetic fingerprinting and gel electrophoresis",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -96888,7 +96404,13 @@
   ],
   "course": "biology",
   "lesson": "Biotechnology and food",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Recombinant DNA technology, its uses and gene therapy"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -96901,6 +96423,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Recombinant DNA technology, its uses and gene therapy",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -102563,7 +102090,13 @@
   ],
   "course": "biology",
   "lesson": "Gene mutations and non-disjunction",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Gene mutations and their effects on polypeptides"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -102576,6 +102109,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Gene mutations and their effects on polypeptides",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -103521,7 +103059,7 @@
   "lesson": "Starch, glycogen and cellulose",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -103538,19 +103076,14 @@
     "ok": true
    },
    {
-    "name": "cellulose chain: formula C18H32O16",
-    "ok": true,
-    "detail": "RDKit: C18H32O16"
-   },
-   {
-    "name": "cellulose chain: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -103568,7 +103101,7 @@
   "lesson": "Monosaccharides and disaccharides",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -103585,39 +103118,14 @@
     "ok": true
    },
    {
-    "name": "maltose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "maltose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "sucrose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "sucrose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "lactose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "lactose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -103634,7 +103142,7 @@
   "lesson": "Monomers, polymers, condensation and hydrolysis",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -103651,39 +103159,14 @@
     "ok": true
    },
    {
-    "name": "maltose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "maltose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "α-glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 12, 'H': 24, 'O': 12} → {'C': 12, 'H': 24, 'O': 12}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -103700,7 +103183,7 @@
   "lesson": "Monomers, polymers, condensation and hydrolysis",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -103717,34 +103200,14 @@
     "ok": true
    },
    {
-    "name": "monosaccharide: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "amino acid: formula C2H5NO2",
-    "ok": true,
-    "detail": "RDKit: C2H5NO2"
-   },
-   {
-    "name": "amino acid: contains carboxylic acid",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "amino acid: contains primary amine",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "nucleotide: formula C10H14N5O6P",
-    "ok": true,
-    "detail": "RDKit: C10H14N5O6P"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -103761,7 +103224,7 @@
   "lesson": "Starch, glycogen and cellulose",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -103778,29 +103241,14 @@
     "ok": true
    },
    {
-    "name": "unbranched chain: formula C18H32O16",
-    "ok": true,
-    "detail": "RDKit: C18H32O16"
-   },
-   {
-    "name": "unbranched chain: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "branch point: formula C18H32O16",
-    "ok": true,
-    "detail": "RDKit: C18H32O16"
-   },
-   {
-    "name": "branch point: contains [CX4;R][OX2;!R][CH2X4;!R]",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -103817,7 +103265,7 @@
   "lesson": "Biochemical tests for biological molecules",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -103834,39 +103282,14 @@
     "ok": true
    },
    {
-    "name": "sucrose: formula C12H22O11",
-    "ok": true,
-    "detail": "RDKit: C12H22O11"
-   },
-   {
-    "name": "sucrose: contains [CX4;R][OX2;!R][CX4;R]",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "water: formula H2O",
-    "ok": true,
-    "detail": "RDKit: H2O"
-   },
-   {
-    "name": "glucose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "fructose: formula C6H12O6",
-    "ok": true,
-    "detail": "RDKit: C6H12O6"
-   },
-   {
-    "name": "the equation balances (atoms on both sides)",
-    "ok": true,
-    "detail": "{'C': 12, 'H': 24, 'O': 12} → {'C': 12, 'H': 24, 'O': 12}"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -106894,7 +106317,7 @@
   "lesson": "Amino acids and protein structure",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -106911,34 +106334,14 @@
     "ok": true
    },
    {
-    "name": "cysteine: formula C3H7NO2S",
-    "ok": true,
-    "detail": "RDKit: C3H7NO2S"
-   },
-   {
-    "name": "cysteine: contains thiol",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "disulfide bridge: formula C6H12N2O4S2",
-    "ok": true,
-    "detail": "RDKit: C6H12N2O4S2"
-   },
-   {
-    "name": "disulfide bridge: contains disulfide",
-    "ok": true,
-    "detail": ""
-   },
-   {
-    "name": "disulfide bridge: contains disulfide",
-    "ok": true,
-    "detail": ""
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
-    "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
    }
   ]
  },
@@ -107006,7 +106409,7 @@
   "lesson": "Triglycerides and phospholipids",
   "also": [],
   "renderer": "structures",
-  "status": "validated",
+  "status": "failed",
   "review": null,
   "checks": [
    {
@@ -107023,34 +106426,2400 @@
     "ok": true
    },
    {
-    "name": "triglyceride: formula C27H50O6",
-    "ok": true,
-    "detail": "RDKit: C27H50O6"
+    "name": "chemistry renderer ran",
+    "ok": false,
+    "detail": "Traceback (most recent call last):\n  File \"/home/user/Gradify/scripts/diagrams/chem_more.py\", line 18, in <module>\n    from rdkit import Chem, RDLogger\nModuleNotFoundError: No module named 'rdkit'\n"
    },
    {
-    "name": "triglyceride: contains ester",
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": false,
+    "detail": "0px wide, shown at Infinity% (labels Infinitypx)"
+   }
+  ]
+ },
+ "bio-acetylation-al": {
+  "title": "Histone acetylation and chromatin",
+  "caption": "Acetylated histones hold DNA loosely, so RNA polymerase can reach the genes. Deacetylated histones pack DNA tightly into condensed chromatin, and the genes are not transcribed.",
+  "alt": "Two panels. Left: orange histone beads spaced out along a blue DNA thread, each with a green acetyl dot, and a green RNA polymerase below. Right: the beads packed tightly in a cluster.",
+  "description": [
+   "Acetylated histones.",
+   "Deacetylated histones.",
+   "RNA polymerase."
+  ],
+  "course": "biology",
+  "lesson": "Epigenetic control of gene expression",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Epigenetic control of gene expression"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"acetylationAL\" is known",
     "ok": true,
     "detail": ""
    },
    {
-    "name": "phospholipid: formula C21H42NO8P",
+    "name": "every labelled part is drawn, and has a name and a function",
     "ok": true,
-    "detail": "RDKit: C21H42NO8P"
+    "detail": "3 parts"
    },
    {
-    "name": "phospholipid: contains ester",
+    "name": "at least two parts are labelled",
     "ok": true,
     "detail": ""
    },
    {
-    "name": "phospholipid: contains [PX4](=O)(O)(O)O",
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "acetylation loosens chromatin",
+    "ok": true,
+    "detail": "loose"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
     "ok": true,
     "detail": ""
    },
    {
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
-    "detail": "680px wide, shown at 104% (labels 15.6px)"
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-breast-oestrogen-al": {
+  "title": "Oestrogen and breast cancer",
+  "caption": "After the menopause, fat tissue in the breast makes oestrogen. Oestrogen switches on genes for division in breast cells, so more fat and more oestrogen can raise the risk of a tumour.",
+  "alt": "Yellow fat cells on the left, red oestrogen triangles in the middle, and pink breast cells with purple nuclei on the right.",
+  "description": [
+   "Fat tissue.",
+   "Oestrogen.",
+   "Breast cells."
+  ],
+  "course": "biology",
+  "lesson": "Tumours, oncogenes and tumour suppressor genes",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Tumours, oncogenes and tumour suppressor genes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"breastOestrogenAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "more oestrogen means more division",
+    "ok": true,
+    "detail": "more"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-complex-genome-al": {
+  "title": "Why a complex genome is hard to translate into a proteome",
+  "caption": "Much eukaryotic DNA is non-coding, genes contain introns as well as exons, and regulatory genes switch other genes on and off. So the genome does not show directly which proteins are made.",
+  "alt": "A long blue DNA line with a purple regulatory gene, grey blocks of non-coding repeats, and a gene made of green exons separated by orange introns; a dashed arrow runs from the regulatory gene to the gene.",
+  "description": [
+   "Regulatory gene.",
+   "Exons.",
+   "Introns.",
+   "Non-coding DNA."
+  ],
+  "course": "biology",
+  "lesson": "Genome projects, genomes and proteomes",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genome projects, genomes and proteomes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"complexGenomeAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "little of it codes",
+    "ok": true,
+    "detail": "fewCoding"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-counselling-al": {
+  "title": "Genetic counselling",
+  "caption": "Screening shows that both partners are carriers (Ff). Genetic counselling explains that each child has a 1 in 4 chance of being ff, an affected child, and sets out the options.",
+  "alt": "Two figures labelled Ff, a counsellor at a desk, and four babies labelled FF, Ff, Ff and ff, with the ff baby circled in red.",
+  "description": [
+   "Carriers.",
+   "Genetic counselling.",
+   "Chance of an affected child."
+  ],
+  "course": "biology",
+  "lesson": "DNA probes, screening and genetic counselling",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: DNA probes, screening and genetic counselling"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"counsellingAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "a 1 in 4 chance",
+    "ok": true,
+    "detail": "quarter"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-epigenetic-therapy-al": {
+  "title": "Epigenetics and cancer treatment",
+  "caption": "A tumour suppressor gene that is switched on controls division. Increased methylation silences it, so cells divide uncontrollably. A demethylating drug removes this block and the gene is switched back on.",
+  "alt": "Three panels with a DNA helix: a green gene making mRNA; the same gene greyed out under red CH₃ tags; a capsule beside the green gene making mRNA again.",
+  "description": [
+   "Tumour suppressor gene.",
+   "Increased methylation.",
+   "Demethylating drug."
+  ],
+  "course": "biology",
+  "lesson": "Epigenetic control of gene expression",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Epigenetic control of gene expression"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"epigeneticTherapyAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the change can be reversed",
+    "ok": true,
+    "detail": "reversible"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-fermenter-al": {
+  "title": "Making insulin in a fermenter",
+  "caption": "GM bacteria with the human insulin gene grow in a fermenter kept at the best conditions. The insulin they make is extracted and purified.",
+  "alt": "A large steel vessel with a stirrer and thermometer, full of green bacteria in yellow broth, and a pipe leading to a small bottle.",
+  "description": [
+   "Fermenter.",
+   "GM bacteria.",
+   "Insulin."
+  ],
+  "course": "biology",
+  "lesson": "Recombinant DNA technology, its uses and gene therapy",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Recombinant DNA technology, its uses and gene therapy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"fermenterAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the product is insulin",
+    "ok": true,
+    "detail": "insulin"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-fingerprints-al": {
+  "title": "Reading genetic fingerprints",
+  "caption": "The crime scene sample's bands match suspect S2 exactly. In a paternity test, every band in the child's fingerprint appears in either the mother's or the father's lane.",
+  "alt": "Two panels of gel lanes. Left: red bands for the scene and blue bands for three suspects, S2 matching. Right: purple mother, green child and orange father lanes.",
+  "description": [
+   "Crime scene.",
+   "Suspects.",
+   "Paternity test."
+  ],
+  "course": "biology",
+  "lesson": "Genetic fingerprinting and gel electrophoresis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genetic fingerprinting and gel electrophoresis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"fingerprintsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the child's bands come from the parents",
+    "ok": true,
+    "detail": "inherit"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gel-tank-al": {
+  "title": "A gel electrophoresis tank",
+  "caption": "DNA samples go into wells at the negative electrode end of an agarose gel. DNA is negatively charged, so it moves towards the positive electrode; smaller fragments move further.",
+  "alt": "A tank of pale blue buffer holding a gel with four wells on the left, blue bands spread along each lane, a black negative electrode on the left and a red positive one on the right.",
+  "description": [
+   "Wells.",
+   "Agarose gel.",
+   "Negative electrode.",
+   "Positive electrode."
+  ],
+  "course": "biology",
+  "lesson": "Genetic fingerprinting and gel electrophoresis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genetic fingerprinting and gel electrophoresis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"gelTankAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "DNA moves to the positive electrode",
+    "ok": true,
+    "detail": "toPos"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gene-machine-al": {
+  "title": "Making a gene in a gene machine",
+  "caption": "From a protein's amino acid sequence, scientists design the base sequence. A gene machine builds short oligonucleotides, which are joined into the complete gene.",
+  "alt": "A row of purple amino acid beads, an arrow to a grey machine with a screen and three tubes, then short blue strands joined into a long double strand.",
+  "description": [
+   "Protein sequence.",
+   "Gene machine.",
+   "Oligonucleotides."
+  ],
+  "course": "biology",
+  "lesson": "Producing DNA fragments for gene technology",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Producing DNA fragments for gene technology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"geneMachineAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three steps",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gene-therapy-al": {
+  "title": "Gene therapy",
+  "caption": "A virus vector carries a healthy allele into the patient's somatic cells, such as airway cells in cystic fibrosis. Changing the germ line (eggs, sperm or embryos) would be inherited and is not allowed in humans.",
+  "alt": "A purple hexagonal virus with a green gene inside, an arrow to four pink cells each with a green gene in the nucleus, and a crossed-out egg and sperm.",
+  "description": [
+   "Virus vector.",
+   "Healthy allele.",
+   "Somatic cells.",
+   "Germ line."
+  ],
+  "course": "biology",
+  "lesson": "Recombinant DNA technology, its uses and gene therapy",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Recombinant DNA technology, its uses and gene therapy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"geneTherapyAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "somatic therapy only",
+    "ok": true,
+    "detail": "somatic"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-genome-vaccine-al": {
+  "title": "From a genome to a vaccine",
+  "caption": "Sequencing a pathogen's genome lets scientists predict its proteins. A surface antigen found this way can be used to make a vaccine.",
+  "alt": "A green bacterium with a blue DNA loop, an arrow to the bacterium covered in grey and red surface proteins, and an arrow to a syringe.",
+  "description": [
+   "Genome.",
+   "Surface antigen.",
+   "Vaccine."
+  ],
+  "course": "biology",
+  "lesson": "Genome projects, genomes and proteomes",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genome projects, genomes and proteomes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"genomeVaccineAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three steps",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-gm-crop-al": {
+  "title": "A GM crop and a concern about it",
+  "caption": "A pest-resistant crop makes its own insecticide, so a pest dies and less spraying is needed. Pollen from it could carry the gene into a wild relative nearby.",
+  "alt": "A row of maize plants with a crossed-out insect, a trail of yellow pollen grains, and purple wild flowers on the right.",
+  "description": [
+   "Pest-resistant crop.",
+   "Wild relative.",
+   "Pollen."
+  ],
+  "course": "biology",
+  "lesson": "Recombinant DNA technology, its uses and gene therapy",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Recombinant DNA technology, its uses and gene therapy"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"gmCropAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the gene could spread",
+    "ok": true,
+    "detail": "spread"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-ips-al": {
+  "title": "Making induced pluripotent stem cells",
+  "caption": "An adult body cell, such as a skin cell, is given transcription factors that switch on genes linked to pluripotency. It becomes an iPS cell, which can divide and form many cell types.",
+  "alt": "A pink skin cell, orange triangles of transcription factors, an arrow to a round purple iPS cell, and three arrows to a nerve cell, a heart muscle cell and a blood cell.",
+  "description": [
+   "Adult body cell.",
+   "Transcription factors.",
+   "IPS cell."
+  ],
+  "course": "biology",
+  "lesson": "Totipotent, pluripotent and induced stem cells",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Totipotent, pluripotent and induced stem cells"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"ipsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "iPS cells come from adult cells",
+    "ok": true,
+    "detail": "adult"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-marker-gene-al": {
+  "title": "Marker genes find the transformed cells",
+  "caption": "A marker gene goes into the plasmid alongside the target gene. With antibiotic resistance, only transformed bacteria grow on antibiotic agar; with a fluorescent protein gene, fluorescent colonies glow under UV.",
+  "alt": "A plasmid with a green target gene and a cyan marker gene; a yellow agar plate with three white colonies; a dark plate with three bright green colonies among grey ones.",
+  "description": [
+   "Marker gene.",
+   "Antibiotic resistance.",
+   "Fluorescent colonies."
+  ],
+  "course": "biology",
+  "lesson": "Amplifying DNA by PCR and in host cells",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Amplifying DNA by PCR and in host cells"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"markerGeneAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "some colonies are transformed",
+    "ok": true,
+    "detail": "some"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-marrow-transplant-al": {
+  "title": "A bone marrow transplant",
+  "caption": "Stem cells in bone marrow from a matched donor are given to a patient, such as one with leukaemia, whose own marrow has been destroyed. They settle and make healthy blood cells.",
+  "alt": "A blue figure (donor), a bone with red marrow containing purple stem cells, and a pink figure (patient) with red blood cells beside them.",
+  "description": [
+   "Donor.",
+   "Bone marrow.",
+   "Patient."
+  ],
+  "course": "biology",
+  "lesson": "Totipotent, pluripotent and induced stem cells",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Totipotent, pluripotent and induced stem cells"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"marrowTransplantAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the donor is matched",
+    "ok": true,
+    "detail": "matched"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-methylation-al": {
+  "title": "DNA methylation silences a gene",
+  "caption": "When the promoter is unmethylated, transcription factors and RNA polymerase bind and the gene is transcribed. Extra methyl groups on the promoter stop transcription factors binding, so the gene is silenced.",
+  "alt": "Two panels with a DNA helix and a yellow promoter. Left: a blue transcription factor and green RNA polymerase on the DNA making orange mRNA. Right: red CH₃ tags on the promoter and the transcription factor kept off with a red cross.",
+  "description": [
+   "Methyl groups.",
+   "Promoter.",
+   "Transcription factors."
+  ],
+  "course": "biology",
+  "lesson": "Epigenetic control of gene expression",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Epigenetic control of gene expression"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"methylationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "methylation silences",
+    "ok": true,
+    "detail": "silenced"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-microarray-al": {
+  "title": "A DNA microarray",
+  "caption": "A DNA microarray holds many probes in a grid. The patient's DNA is labelled and washed over it; glowing spots show which alleles they carry.",
+  "alt": "A tube of orange DNA fragments, an arrow to a pale blue slide with a grid of sixteen spots, three glowing green, and a results box.",
+  "description": [
+   "DNA microarray.",
+   "Patient's DNA.",
+   "Glowing spots."
+  ],
+  "course": "biology",
+  "lesson": "DNA probes, screening and genetic counselling",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: DNA probes, screening and genetic counselling"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"microarrayAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "some spots glow",
+    "ok": true,
+    "detail": "some"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mutation-effect-al": {
+  "title": "A mutation changes an enzyme's active site",
+  "caption": "If a mutation changes an amino acid, the bonds holding the tertiary structure can change, so the active site changes shape. The substrate no longer fits and fewer enzyme–substrate complexes form.",
+  "alt": "Two panels. Left: a blue enzyme with a square notch holding an orange substrate block. Right: the notch is twisted, a red dot marks the changed amino acid, and the substrate hovers above, unable to fit.",
+  "description": [
+   "Normal enzyme.",
+   "Altered active site.",
+   "Substrate."
+  ],
+  "course": "biology",
+  "lesson": "Gene mutations and their effects on polypeptides",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Gene mutations and their effects on polypeptides"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"mutationEffectAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the substrate no longer fits",
+    "ok": true,
+    "detail": "noFit"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mutation-kinds-al": {
+  "title": "Six kinds of gene mutation",
+  "caption": "Starting from TACGGA: an addition inserts a base; a deletion removes one; a substitution swaps one; an inversion reverses a section; a duplication repeats a section; a translocation moves a section to another place.",
+  "alt": "An original row of six coloured base tiles, then six altered rows, each named, with the changed tiles outlined in red; the translocated section is shown as a purple block arriving from elsewhere.",
+  "description": [
+   "Addition.",
+   "Deletion.",
+   "Substitution.",
+   "Inversion.",
+   "Duplication.",
+   "Translocation."
+  ],
+  "course": "biology",
+  "lesson": "Gene mutations and their effects on polypeptides",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Gene mutations and their effects on polypeptides"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"mutationKindsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "six kinds",
+    "ok": true,
+    "detail": "six"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-oestrogen-tf-al": {
+  "title": "Oestrogen switches on a gene",
+  "caption": "Oestrogen diffuses into the cell and binds to a transcription factor in the cytoplasm. An inhibitor molecule is released, the transcription factor enters the nucleus and binds to the promoter, and RNA polymerase transcribes the gene.",
+  "alt": "A cell with a dashed nucleus. Red triangles of oestrogen enter; one sits on a blue receptor shape as a grey inhibitor drifts away; the blue shape sits on a yellow promoter on DNA in the nucleus, beside a green RNA polymerase producing an orange mRNA.",
+  "description": [
+   "Oestrogen.",
+   "Transcription factor.",
+   "Inhibitor molecule.",
+   "Promoter.",
+   "RNA polymerase."
+  ],
+  "course": "biology",
+  "lesson": "Transcription factors, RNA interference and phenotype",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Transcription factors, RNA interference and phenotype"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"oestrogenTFAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "five steps",
+    "ok": true,
+    "detail": "five"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-oncogene-al": {
+  "title": "Oncogenes and tumour suppressor genes",
+  "caption": "A proto-oncogene's receptor protein only stimulates division when a growth factor binds. A mutated oncogene makes a receptor that is permanently on. A mutated tumour suppressor gene makes no working protein, so nothing slows division.",
+  "alt": "Three panels. A blue receptor in a membrane with a green growth factor on top; a red receptor with a red arrow and no growth factor; grey crossed-out protein circles.",
+  "description": [
+   "Proto-oncogene.",
+   "Oncogene.",
+   "Tumour suppressor gene."
+  ],
+  "course": "biology",
+  "lesson": "Tumours, oncogenes and tumour suppressor genes",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Tumours, oncogenes and tumour suppressor genes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"oncogeneAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "both kinds of mutation lead to tumours",
+    "ok": true,
+    "detail": "both"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-pcr-al": {
+  "title": "The three temperatures of PCR",
+  "caption": "At 95 °C the strands separate (denaturation). At about 55 °C primers anneal. At 72 °C Taq polymerase copies each strand from the primers. Each cycle doubles the DNA.",
+  "alt": "Three panels each with a thermometer: two blue strands pulled apart at 95 °C; red primers on the strands at 55 °C; green new strands growing from the primers with green enzymes at 72 °C.",
+  "description": [
+   "Denaturation.",
+   "Primers.",
+   "Taq polymerase."
+  ],
+  "course": "biology",
+  "lesson": "Amplifying DNA by PCR and in host cells",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Amplifying DNA by PCR and in host cells"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pcrAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "95, then 55, then 72 °C",
+    "ok": true,
+    "detail": "hotFirst"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-personalised-al": {
+  "title": "Personalised medicine",
+  "caption": "Two patients with different alleles can have a different drug response. Personalised medicine chooses the drug and dose to suit the patient's genotype.",
+  "alt": "Two panels with a figure and three base tiles. Left: AGT and two blue pills. Right: AAT, with the changed base outlined, and one green pill.",
+  "description": [
+   "Drug response.",
+   "Personalised medicine."
+  ],
+  "course": "biology",
+  "lesson": "DNA probes, screening and genetic counselling",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: DNA probes, screening and genetic counselling"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"personalisedAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "doses differ",
+    "ok": true,
+    "detail": "differ"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-potency-al": {
+  "title": "Four levels of stem cell potency",
+  "caption": "Totipotent cells of the early embryo can form any cell. Pluripotent cells of the inner cell mass can form almost any body cell. Multipotent cells in bone marrow form a few blood cell types. Unipotent cells form one type, such as cardiomyocytes.",
+  "alt": "Four panels: four cells of an early embryo; a hollow ball with an inner cluster of purple cells; a bone section with a cell giving rise to three blood cells; a single cell becoming a striped heart muscle cell.",
+  "description": [
+   "Totipotent.",
+   "Pluripotent.",
+   "Multipotent.",
+   "Unipotent."
+  ],
+  "course": "biology",
+  "lesson": "Totipotent, pluripotent and induced stem cells",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Totipotent, pluripotent and induced stem cells"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"potencyAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "pluripotent is second",
+    "ok": true,
+    "detail": "order"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-probe-al": {
+  "title": "A labelled DNA probe finds an allele",
+  "caption": "A DNA probe is a short single strand with a fluorescent label. If the patient's DNA contains the complementary sequence, hybridisation occurs and the probe stays and glows; otherwise it washes off.",
+  "alt": "Two panels with a row of patient base tiles. Left: a short probe of four tiles with a green glowing dot paired to the matching bases. Right: one patient base differs, and the probe drifts away.",
+  "description": [
+   "DNA probe.",
+   "Fluorescent label.",
+   "Hybridisation."
+  ],
+  "course": "biology",
+  "lesson": "DNA probes, screening and genetic counselling",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: DNA probes, screening and genetic counselling"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"probeAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the probe is complementary",
+    "ok": true,
+    "detail": "comp"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-reverse-transcriptase-al": {
+  "title": "Making cDNA from mRNA",
+  "caption": "mRNA is taken from cells making the protein. Reverse transcriptase makes a single strand of cDNA complementary to it; DNA polymerase then makes the second strand.",
+  "alt": "Three panels: a cell with an orange mRNA; an orange mRNA strand being copied into a blue strand by a purple enzyme, with the finished blue strand below; a blue double strand with a green enzyme.",
+  "description": [
+   "MRNA.",
+   "Reverse transcriptase.",
+   "CDNA.",
+   "DNA polymerase."
+  ],
+  "course": "biology",
+  "lesson": "Producing DNA fragments for gene technology",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Producing DNA fragments for gene technology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"reverseTranscriptaseAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "cDNA is third",
+    "ok": true,
+    "detail": "order"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-rnai-al": {
+  "title": "RNA interference",
+  "caption": "Short double-stranded siRNA binds to a protein; one strand is kept. It pairs with the complementary target mRNA, and the protein cuts the mRNA into fragments, so no translation occurs.",
+  "alt": "Three panels: a short purple double strand above a grey protein; a coloured mRNA strand with the purple strand paired below it; the mRNA in two orange pieces with a red cut mark, and a crossed-out ribosome.",
+  "description": [
+   "SiRNA.",
+   "Target mRNA.",
+   "MRNA cut into fragments."
+  ],
+  "course": "biology",
+  "lesson": "Transcription factors, RNA interference and phenotype",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Transcription factors, RNA interference and phenotype"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"rnaiAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "translation is blocked",
+    "ok": true,
+    "detail": "blocks"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-selective-genes-al": {
+  "title": "Specialised cells use only some of their genes",
+  "caption": "Every body cell carries the same genes, but in a specialised cell only some are switched on. Their proteins give the cell its structure: in a muscle cell, the genes for actin and myosin.",
+  "alt": "A chromosome-like bar with six gene blocks: two green (switched on) and four grey (switched off). Arrows lead from the green ones to a striped muscle cell.",
+  "description": [
+   "Genes switched on.",
+   "Genes switched off.",
+   "Specialised cell."
+  ],
+  "course": "biology",
+  "lesson": "Totipotent, pluripotent and induced stem cells",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Totipotent, pluripotent and induced stem cells"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"selectiveGenesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "only some genes are on",
+    "ok": true,
+    "detail": "some"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-sequencer-al": {
+  "title": "Automated DNA sequencing",
+  "caption": "An automated sequencer separates DNA fragments in fine capillaries and a laser reads fluorescent bases, each a different colour. A computer turns the colour peaks into a sequence trace.",
+  "alt": "A grey machine with blue capillaries and a row of coloured dots, beside a screen of coloured peaks with the letters G A T T A C A G C T under them.",
+  "description": [
+   "Automated sequencer.",
+   "Fluorescent bases.",
+   "Sequence trace."
+  ],
+  "course": "biology",
+  "lesson": "Genome projects, genomes and proteomes",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genome projects, genomes and proteomes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"sequencerAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "sequencing is automated",
+    "ok": true,
+    "detail": "auto"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-sticky-ends-al": {
+  "title": "A restriction enzyme leaves sticky ends",
+  "caption": "A restriction enzyme recognises the palindromic recognition site GAATTC and cuts each strand at a different point. The staggered cut leaves single-stranded sticky ends.",
+  "alt": "Two rows of coloured base tiles with GAATTC outlined in red and a stepped red cut line, a pair of scissors, then the two cut pieces with their single-stranded AATT tails outlined in green.",
+  "description": [
+   "Recognition site.",
+   "Restriction enzyme.",
+   "Sticky ends."
+  ],
+  "course": "biology",
+  "lesson": "Producing DNA fragments for gene technology",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Producing DNA fragments for gene technology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"stickyEndsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the site is palindromic",
+    "ok": true,
+    "detail": "palindrome"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-transformation-al": {
+  "title": "Transforming bacteria",
+  "caption": "Bacteria and plasmids are mixed in ice-cold calcium ions, then given a heat shock at about 42 °C. Only a few become transformed bacteria carrying the plasmid.",
+  "alt": "Three panels: a cold tube with purple ions, a bacterium and a plasmid; a warm tube beside a thermometer at 42 °C; six bacteria, two with a red plasmid inside.",
+  "description": [
+   "Calcium ions.",
+   "Heat shock.",
+   "Transformed bacteria."
+  ],
+  "course": "biology",
+  "lesson": "Amplifying DNA by PCR and in host cells",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Amplifying DNA by PCR and in host cells"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"transformationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "only a few take it up",
+    "ok": true,
+    "detail": "few"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-transgenic-al": {
+  "title": "A human gene in a bacterium",
+  "caption": "A human gene is put into a bacterium, making it a transgenic bacterium. Because the genetic code is universal, the bacterium transcribes and translates the gene and makes the human protein, such as insulin.",
+  "alt": "A pink figure, a DNA fragment with a green gene, a green bacterium with its own DNA and a plasmid carrying the gene, and blue protein balls.",
+  "description": [
+   "Human gene.",
+   "Transgenic bacterium.",
+   "Human protein."
+  ],
+  "course": "biology",
+  "lesson": "Producing DNA fragments for gene technology",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Producing DNA fragments for gene technology"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"transgenicAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the code is universal",
+    "ok": true,
+    "detail": "universal"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-tumour-types-al": {
+  "title": "Benign and malignant tumours",
+  "caption": "A benign tumour grows slowly, its cells look fairly normal and a capsule keeps it in one place. A malignant tumour grows fast, its cells look abnormal and invade nearby tissue, and cells break off into the blood: metastasis.",
+  "alt": "Left: a neat cluster of similar cells inside a thick black ring. Right: an untidy mass of different-sized cells with dark nuclei next to a red blood vessel, with a cell travelling inside it.",
+  "description": [
+   "Benign tumour.",
+   "Capsule.",
+   "Malignant tumour.",
+   "Metastasis."
+  ],
+  "course": "biology",
+  "lesson": "Tumours, oncogenes and tumour suppressor genes",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Tumours, oncogenes and tumour suppressor genes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"tumourTypesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "only malignant tumours spread",
+    "ok": true,
+    "detail": "onlyMalignantSpreads"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-twins-al": {
+  "title": "Twin studies",
+  "caption": "Identical twins share all their alleles; non-identical twins share about half. If identical twins agree on a trait much more often, the trait has a strong genetic influence; differences between identical twins come from the environment.",
+  "alt": "Two blue identical figures and two different non-identical figures, beside a bar chart: 90% concordance for identical twins and 45% for non-identical twins.",
+  "description": [
+   "Identical twins.",
+   "Non-identical twins.",
+   "Concordance."
+  ],
+  "course": "biology",
+  "lesson": "Transcription factors, RNA interference and phenotype",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Transcription factors, RNA interference and phenotype"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"twinsAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "identical twins agree more",
+    "ok": true,
+    "detail": "gap"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-vector-insert-al": {
+  "title": "Putting a gene into a plasmid",
+  "caption": "A promoter and a terminator are added either side of the gene. The plasmid is cut with the same restriction enzyme, and DNA ligase joins the gene into it, making a recombinant plasmid.",
+  "alt": "A DNA fragment with a yellow promoter, green gene and red terminator, and an arrow to a blue plasmid ring with the green gene set into it and purple ligase at each join.",
+  "description": [
+   "Promoter.",
+   "Terminator.",
+   "Plasmid.",
+   "DNA ligase."
+  ],
+  "course": "biology",
+  "lesson": "Amplifying DNA by PCR and in host cells",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Amplifying DNA by PCR and in host cells"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"vectorInsertAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the same enzyme cuts both",
+    "ok": true,
+    "detail": "same"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-vntr-al": {
+  "title": "Variable number tandem repeats",
+  "caption": "VNTRs are short sequences repeated end to end. Two people have different numbers of repeats at the same place, so the fragments cut from either side are different lengths.",
+  "alt": "Two figures, each beside a blue DNA line: the first with three orange repeat blocks, the second with six, and red cut marks either side.",
+  "description": [
+   "VNTRs.",
+   "Number of repeats."
+  ],
+  "course": "biology",
+  "lesson": "Genetic fingerprinting and gel electrophoresis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Genetic fingerprinting and gel electrophoresis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"vntrAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "2 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the number differs",
+    "ok": true,
+    "detail": "differ"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  }

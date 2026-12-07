@@ -1,0 +1,28 @@
+{
+ "id": "bio-sequencer-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genome projects, genomes and proteomes",
+ "title": "Automated DNA sequencing",
+ "caption": "An automated sequencer separates DNA fragments in fine capillaries and a laser reads fluorescent bases, each a different colour. A computer turns the colour peaks into a sequence trace.",
+ "alt": "A grey machine with blue capillaries and a row of coloured dots, beside a screen of coloured peaks with the letters G A T T A C A G C T under them.",
+ "description": [
+  "Automated sequencer.",
+  "Fluorescent bases.",
+  "Sequence trace."
+ ],
+ "template": "sequencerAL",
+ "labels": [
+  "automated sequencer",
+  "fluorescent bases",
+  "sequence trace"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "auto",
+   "text": "sequencing is automated"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "bio-reverse-transcriptase-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Producing DNA fragments for gene technology",
+ "title": "Making cDNA from mRNA",
+ "caption": "mRNA is taken from cells making the protein. Reverse transcriptase makes a single strand of cDNA complementary to it; DNA polymerase then makes the second strand.",
+ "alt": "Three panels: a cell with an orange mRNA; an orange mRNA strand being copied into a blue strand by a purple enzyme, with the finished blue strand below; a blue double strand with a green enzyme.",
+ "description": [
+  "MRNA.",
+  "Reverse transcriptase.",
+  "CDNA.",
+  "DNA polymerase."
+ ],
+ "template": "reverseTranscriptaseAL",
+ "labels": [
+  "mRNA",
+  "reverse transcriptase",
+  "cDNA",
+  "DNA polymerase"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "order",
+   "text": "cDNA is third"
+  }
+ ]
+}

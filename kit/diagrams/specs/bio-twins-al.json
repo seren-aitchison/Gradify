@@ -1,0 +1,28 @@
+{
+ "id": "bio-twins-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Transcription factors, RNA interference and phenotype",
+ "title": "Twin studies",
+ "caption": "Identical twins share all their alleles; non-identical twins share about half. If identical twins agree on a trait much more often, the trait has a strong genetic influence; differences between identical twins come from the environment.",
+ "alt": "Two blue identical figures and two different non-identical figures, beside a bar chart: 90% concordance for identical twins and 45% for non-identical twins.",
+ "description": [
+  "Identical twins.",
+  "Non-identical twins.",
+  "Concordance."
+ ],
+ "template": "twinsAL",
+ "labels": [
+  "identical twins",
+  "non-identical twins",
+  "concordance"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "gap",
+   "text": "identical twins agree more"
+  }
+ ]
+}

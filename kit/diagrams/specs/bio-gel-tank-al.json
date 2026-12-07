@@ -1,0 +1,30 @@
+{
+ "id": "bio-gel-tank-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genetic fingerprinting and gel electrophoresis",
+ "title": "A gel electrophoresis tank",
+ "caption": "DNA samples go into wells at the negative electrode end of an agarose gel. DNA is negatively charged, so it moves towards the positive electrode; smaller fragments move further.",
+ "alt": "A tank of pale blue buffer holding a gel with four wells on the left, blue bands spread along each lane, a black negative electrode on the left and a red positive one on the right.",
+ "description": [
+  "Wells.",
+  "Agarose gel.",
+  "Negative electrode.",
+  "Positive electrode."
+ ],
+ "template": "gelTankAL",
+ "labels": [
+  "wells",
+  "agarose gel",
+  "negative electrode",
+  "positive electrode"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "toPos",
+   "text": "DNA moves to the positive electrode"
+  }
+ ]
+}

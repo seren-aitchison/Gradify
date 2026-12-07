@@ -3166,6 +3166,61 @@
      "id": "u15-150",
      "title": "Osmoregulation and the nephron",
      "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-156",
+     "title": "Gene mutations and their effects on polypeptides",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-157",
+     "title": "Totipotent, pluripotent and induced stem cells",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-158",
+     "title": "Transcription factors, RNA interference and phenotype",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-159",
+     "title": "Epigenetic control of gene expression",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-160",
+     "title": "Tumours, oncogenes and tumour suppressor genes",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-161",
+     "title": "Genome projects, genomes and proteomes",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-162",
+     "title": "Producing DNA fragments for gene technology",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-163",
+     "title": "Amplifying DNA by PCR and in host cells",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-164",
+     "title": "Recombinant DNA technology, its uses and gene therapy",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-165",
+     "title": "DNA probes, screening and genetic counselling",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-166",
+     "title": "Genetic fingerprinting and gel electrophoresis",
+     "module": "The control of gene expression"
     }
    ]
   }

@@ -1,0 +1,28 @@
+{
+ "id": "bio-rnai-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Transcription factors, RNA interference and phenotype",
+ "title": "RNA interference",
+ "caption": "Short double-stranded siRNA binds to a protein; one strand is kept. It pairs with the complementary target mRNA, and the protein cuts the mRNA into fragments, so no translation occurs.",
+ "alt": "Three panels: a short purple double strand above a grey protein; a coloured mRNA strand with the purple strand paired below it; the mRNA in two orange pieces with a red cut mark, and a crossed-out ribosome.",
+ "description": [
+  "SiRNA.",
+  "Target mRNA.",
+  "MRNA cut into fragments."
+ ],
+ "template": "rnaiAL",
+ "labels": [
+  "siRNA",
+  "target mRNA",
+  "mRNA cut into fragments"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "blocks",
+   "text": "translation is blocked"
+  }
+ ]
+}

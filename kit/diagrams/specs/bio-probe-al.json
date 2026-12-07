@@ -1,0 +1,28 @@
+{
+ "id": "bio-probe-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "DNA probes, screening and genetic counselling",
+ "title": "A labelled DNA probe finds an allele",
+ "caption": "A DNA probe is a short single strand with a fluorescent label. If the patient's DNA contains the complementary sequence, hybridisation occurs and the probe stays and glows; otherwise it washes off.",
+ "alt": "Two panels with a row of patient base tiles. Left: a short probe of four tiles with a green glowing dot paired to the matching bases. Right: one patient base differs, and the probe drifts away.",
+ "description": [
+  "DNA probe.",
+  "Fluorescent label.",
+  "Hybridisation."
+ ],
+ "template": "probeAL",
+ "labels": [
+  "DNA probe",
+  "fluorescent label",
+  "hybridisation"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "comp",
+   "text": "the probe is complementary"
+  }
+ ]
+}
