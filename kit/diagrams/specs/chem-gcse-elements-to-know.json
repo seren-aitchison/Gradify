@@ -1,0 +1,32 @@
+{
+ "id": "chem-gcse-elements-to-know",
+ "renderer": "table",
+ "course": "chemistry",
+ "unit": "u21",
+ "lesson": "Atoms, elements and compounds",
+ "title": "The elements to know by name and symbol",
+ "caption": "The periodic table up to element 56, barium. Highlighted: elements 1 to 20, plus the rest of Group 1 (the column on the far left) and Group 7 (the column next to the noble gases on the right). These are the names and symbols to learn without looking.",
+ "alt": "Periodic table up to barium. Hydrogen to calcium are highlighted in one colour, the Group 1 metals lithium to caesium in a second and the Group 7 elements fluorine to iodine in a third.",
+ "description": [
+  "Elements 1 to 20, hydrogen to calcium, are highlighted.",
+  "Group 1, the left-hand column: lithium, sodium, potassium, rubidium and caesium.",
+  "Group 7, second column from the right: fluorine, chlorine, bromine and iodine."
+ ],
+ "dim": true,
+ "groups": false,
+ "fLabels": false,
+ "maxZ": 56,
+ "highlight": {
+  "H": "a1", "He": "a1", "Be": "a1", "B": "a1", "C": "a1", "N": "a1", "O": "a1", "Ne": "a1",
+  "Mg": "a1", "Al": "a1", "Si": "a1", "P": "a1", "S": "a1", "Ar": "a1", "Ca": "a1",
+  "Li": "a3", "Na": "a3", "K": "a3", "Rb": "a3", "Cs": "a3",
+  "F": "a4", "Cl": "a4", "Br": "a4", "I": "a4"
+ },
+ "claims": [
+  { "type": "group", "symbol": "Li", "group": 1, "period": 2 },
+  { "type": "group", "symbol": "Cs", "group": 1, "period": 6 },
+  { "type": "group", "symbol": "F", "group": 17, "period": 2 },
+  { "type": "group", "symbol": "I", "group": 17, "period": 5 },
+  { "type": "group", "symbol": "Ca", "group": 2, "period": 4 }
+ ]
+}

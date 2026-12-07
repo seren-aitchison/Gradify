@@ -15,8 +15,8 @@ physics, maths and the other tabs the same way. One script: `scripts/curriculum/
 
 ## Setup (once per container)
 
-1. `node scripts/curriculum/boards.mjs fetch <sheet id> --tabs all`: all 54 tabs in about 15s. The user gives the
-   id in chat.
+1. `node scripts/curriculum/boards.mjs fetch <sheet id> --tabs all`: all 54 tabs (it downloads with curl, as Node's
+   fetch can't use the container's proxy). The user gives the id in chat.
 2. AQA's text, which `check` needs. Node's fetch can't resolve this host, so use curl, then import:
    ```bash
    for x in gcse-biology:biology/specifications/AQA-8461-SP-2016 a-level-biology:biology/specifications/AQA-7401-7402-SP-2015; do curl -sS -o data/curriculum/sources/aqa-${x%%:*}.pdf https://filestore.aqa.org.uk/resources/${x#*:}.PDF; node scripts/curriculum/engine.mjs import aqa-${x%%:*}; done
@@ -25,7 +25,8 @@ physics, maths and the other tabs the same way. One script: `scripts/curriculum/
 3. Batch API: `ANTHROPIC_API_KEY` set as an environment variable in the environment's settings by the user (it
    can't be a network secret). Without it, use subagents.
 
-The "Gradify" environment allows docs.google.com, filestore.aqa.org.uk and api.anthropic.com. Every command takes
+The "Gradify" environment allows docs.google.com, filestore.aqa.org.uk and api.anthropic.com; "Gradify (curriculum
+sources)" allows docs.google.com and the boards' sites but not api.anthropic.com. Every command takes
 `--subject` (default `biology`); each subject has its own state, so run subjects in parallel sessions.
 
 ## The loop
@@ -79,7 +80,22 @@ only its summary, then push. The table below is what it runs, for running a step
   new lines.
 - Nothing has been asked or written yet.
 
+## Fixed before the first API run (2026-12-07)
+
+- `write-send` sent a `round` field in each batch request (a request is `custom_id` and `params` only) and never saved
+  the round, so the 4-round cap never counted. `send` wrote stray round files.
+- `packets` deleted old drafts but kept `.shipped` markers, so after a re-plan a new packet with a shipped number was
+  skipped. Each generation now moves whole to `packets-done/<time>/`.
+- `plan` skips points already written for (`written`), until `match`/`ask` judge them against the new text.
+- Two packets patching one lesson: `ship` checks packets in order, each on top of the earlier clean ones, so both
+  patches land (publish keeps one text per title). Each packet records the objective count it showed
+  (`write-NN.base.json`), and `check` shifts the writer's `@n` past objectives added since. A new title used by two
+  packets is refused the second time.
+
 ## Other subjects and countries
+
+- **Chemistry** has an exam course only since u21 (`docs/handover/CHEMISTRY.md`): write the AQA lessons first, then run
+  this loop. `match` uses each subject's published unit (biology u15, chemistry u21) unless `--units` says otherwise.
 
 - Same loop with `--subject <s>` and that tab's CSV.
 - Physics lessons still lack sources (`SRC:`): add them while extending.

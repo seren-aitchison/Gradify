@@ -1,0 +1,49 @@
+# Handover: GCSE and A level Chemistry, to the biology standard
+
+Goal: a chemistry exam course as complete as biology's (188 lessons in `kit/courses/biology/notes/u15.js`), written to
+the same standard, so every board's chemistry specification can then be covered by the other-boards loop
+(`docs/handover/OTHER-BOARDS.md`).
+
+## Where it stands (2026-12-07)
+
+- Chemistry had no exam course. Its own `u15` is a university unit (analytical chemistry), and the 19 shorter GCSE
+  chemistry lessons in `kit/courses/gcse/notes/u05.js` belong to the general GCSE course.
+- Its exam unit is now **u21, "GCSE Chemistry"** (`kit/courses/chemistry/published.js`, `notes/u21.js`). It was made by
+  `ship-lessons.mjs publish`, which now creates a subject's published unit on its first publish (the first number after
+  the course's own units) and wires it into `syllabus.js`, `ids.js`, `qa.js` and `course.js` (`installHooks`).
+- Written: AQA GCSE 4.1.1.1 (u21-01 Atoms, elements and compounds) and 4.1.1.2 (u21-02 Mixtures and how to separate
+  them). **Next: 4.1.1.3** (the development of the model of the atom), then on through 4.1 to 4.10 in order.
+- AQA A level Chemistry (7404/7405) is not registered in `kit/curriculum/uk.js` yet; register it (as
+  `aqa-a-level-biology` is) before writing A level lessons, so `REQ:` lines can name its statements.
+
+## Writing a lesson
+
+1. The specification text, once per container (git-ignored, as biology's):
+   ```bash
+   curl -sS -o data/curriculum/sources/aqa-gcse-chemistry.pdf https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF && node scripts/curriculum/engine.mjs import aqa-gcse-chemistry
+   ```
+2. Read the statements of the next subsection (`data/curriculum/specs/aqa-gcse-chemistry.json`), and one biology GCSE
+   lesson as the model: same line kinds and order, three objectives or so, a `REQ:` line per statement with the
+   objective it serves, a HOOK, worked examples (`X:` with `>` steps), misconceptions (`!:`), every question type
+   (M, MS, SA, NUM), a K: after each section, three EXAM questions with as many mark points as marks, EV, terms,
+   eight cards, six SUM lines and two SRC lines (the AQA section and OpenStax Chemistry 2e).
+3. Diagrams: at least three per lesson. Reuse the chemistry library (`kit/diagrams/specs/chem-*.json`; check the
+   caption fits GCSE: some are university level and use groups 1–18). A new GCSE diagram is a spec named
+   `chem-gcse-*.json` for an existing renderer (`kit/diagrams/BUILDERS.md`); `node scripts/diagrams/build.mjs chem-gcse-`
+   builds them, and the rebuild step does it on every publish.
+4. Check, then publish and rebuild:
+   ```bash
+   node scripts/content/ship-lessons.mjs check <draft.txt> --subject chemistry
+   ```
+   ```bash
+   node scripts/content/ship-lessons.mjs publish <draft.txt> --subject chemistry && node scripts/content/ship-lessons.mjs rebuild --subject chemistry
+   ```
+   `check` runs every gate: the 8-word copy check against AQA, the statement's terms present, recomputed working in
+   every calculation (NUM explanations need `a × b = c`), answer options of similar length, the lesson standard and the
+   exam mark schemes. Then commit and run `bash scripts/content/clean-test.sh`.
+
+## After AQA
+
+When the AQA GCSE lessons are in (and A level, once registered), run the other-boards loop for chemistry:
+`node scripts/curriculum/boards.mjs auto --subject chemistry`. `match` takes the subject's published unit (u21) by
+default, so chemistry's university units are never offered to the school boards.

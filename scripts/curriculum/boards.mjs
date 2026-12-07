@@ -132,8 +132,10 @@ async function match() {
     idea.members.push({ spec: spec.id, ref: r["Ref"] || `row ${n + 2}`, section: r["Section"] || "", title: r["Section title"] || "" });
     ideas.set(k, idea);
   }
-  // school boards are taught from the exam course (u15: AQA GCSE and A level), not the SciGradify university units
-  const units = String(opt("units", "u15")).split(",");
+  // school boards are taught from the subject's exam course (its published unit: biology u15, chemistry u21), not the
+  // SciGradify university units (chemistry's own u15 is university analytical chemistry)
+  const pub = await import(`../../kit/courses/${subject}/published.js`).then((m) => m.PUBLISHED.id).catch(() => null);
+  const units = String(opt("units", pub || "u15")).split(",");
   const lessons = (await lessonsOf([subject])).filter((x) => x.L?.objectives?.length && units.includes(x.u.id));
   const list = [...ideas.values()].map((x, i) => ({ id: `I${String(i + 1).padStart(5, "0")}`, ...x }));
   const res = propose(list.map((x) => ({ ref: x.id, text: x.text, section: `${x.members[0].spec} ${x.members[0].section}`, title: x.members[0].title })), lessons, { context: (s) => s.title || "" });
@@ -243,8 +245,7 @@ async function send() {
   const model = opt("model", "claude-opus-5-5"), files = fs.readdirSync(DIR).filter((f) => /^ask-\d+\.req\.txt$/.test(f) && !fs.existsSync(path.join(DIR, f.replace(".req.", ".out."))));
   if (!files.length) return console.log("nothing to send: every ask file has an answer");
   const requests = files.map((f) => ({ custom_id: f.replace(".req.txt", ""), params: { model, max_tokens: 32000, output_config: { effort: "medium" }, messages: [{ role: "user", content: fs.readFileSync(path.join(DIR, f), "utf8") }] } }));
-  const b = await (await client()).messages.batches.create({ requests: requests.map(({ round, ...r }) => r) });
-  for (const r of requests) fs.writeFileSync(wf(r.custom_id.replace("write-", ""), "round"), String(r.round));
+  const b = await (await client()).messages.batches.create({ requests });
   fs.writeFileSync(BATCH, JSON.stringify({ id: b.id, model, files }, null, 2));
   console.log(`batch ${b.id}: ${files.length} requests on ${model}. Then: node scripts/curriculum/boards.mjs collect`);
 }
@@ -267,7 +268,8 @@ async function collect() {
 // serves every board that needs it.
 const PRIORITY = { pearson: 3, ocr: 3, cambridge: 3, eduqas: 2, wjec: 2, ccea: 2, sqa: 2, ib: 1 };
 function plan() {
-  const s = load(), work = s.ideas.filter((x) => x.verdict && /[PN]/.test(x.verdict.v)), groups = new Map(), loose = [];
+  // a point already written for (ship marks it) waits for match/ask to judge it against the new text: never planned twice
+  const s = load(), work = s.ideas.filter((x) => x.verdict && /[PN]/.test(x.verdict.v) && !x.written), groups = new Map(), loose = [];
   for (const x of work) {
     // only a point the model said a lesson partly teaches extends that lesson; a not-taught point joins a new topic (a
     // shared word or two put ECG traces in a fossils lesson)
@@ -384,8 +386,10 @@ function packets() {
     cur.push(nu[i]); pts += nu[i].items.length;
     if (pts >= 20 || cur.length >= per.NEW || i === nu.length - 1) { out.push(cur); cur = []; pts = 0; }
   }
-  // new packets: every earlier draft, fix note and round count goes, except what was shipped
-  for (const f of fs.readdirSync(DIR).filter((f) => /^write-\d+\.(md|ids\.json|draft\.txt|full\.txt|problems\.txt|round)$/.test(f))) fs.rmSync(path.join(DIR, f));
+  // new packets: the last generation's files (drafts, fix notes, rounds, shipped markers) move to an archive. Shipped points
+  // are marked in state; a marker left behind would make the new packet with that number look shipped and be skipped
+  const prevGen = fs.readdirSync(DIR).filter((f) => /^write-\d+\./.test(f)), arch = path.join(DIR, "packets-done", new Date().toISOString().replace(/[:.]/g, "-"));
+  if (prevGen.length) { fs.mkdirSync(arch, { recursive: true }); for (const f of prevGen) fs.renameSync(path.join(DIR, f), path.join(arch, f)); }
   let chars = 0;
   out.forEach((gs, i) => {
     const n = String(i + 1).padStart(2, "0"); if (only && !only.split(",").includes(n)) return;
@@ -403,25 +407,30 @@ function packets() {
     const text = parts.join("\n"); chars += text.length;
     fs.writeFileSync(path.join(DIR, `write-${n}.md`), text + "\n");
     fs.writeFileSync(path.join(DIR, `write-${n}.ids.json`), JSON.stringify(gs.flatMap((g) => g.items.map((x) => x.id))));
+    const shown = [...new Set(gs.flatMap((g) => [g.kind === "EXTEND" ? g.target : g.nearest]).filter(Boolean))];
+    fs.writeFileSync(path.join(DIR, `write-${n}.base.json`), JSON.stringify(Object.fromEntries(shown.map((id) => [id, (block(s, id) || "").split("\n").filter((x) => /^O:/.test(x)).length]))));
   });
   console.log(`${plan.length} groups → ${out.length} packets, ${Math.round(chars / 4 / 1000)}k tokens to read in all (${path.relative(root, DIR)}/write-NN.md)`);
   console.log(`writer prompt: "Read ${path.relative(root, DIR)}/write-NN.md in one call and follow it exactly."  Then: boards.mjs ship`);
 }
 
 /** a draft (patches and whole lessons) → whole lessons, each patch merged into the lesson's current source */
-function assemble(s, draftText) {
-  const out = [], problems = [];
+function assemble(s, draftText, carry = new Map(), base = {}) {
+  const out = new Map(), problems = [], put = (title, text) => out.set(title.toLowerCase(), text);
   for (const chunk of draftText.split(/\n(?=\+\+\+ |## )/).map((c) => c.trim()).filter(Boolean)) {
     if (chunk.startsWith("## ")) {
       const t = chunk.split("\n")[0].slice(3).trim(), used = Object.entries(s.lessons).find(([, l]) => l.t.toLowerCase() === t.toLowerCase());
       if (used) problems.push(`"${t}" is already lesson ${used[0]}'s title: publishing would replace it. Choose a new title, or patch ${used[0]}`);
-      out.push(chunk); continue;
+      put(t, chunk); continue;
     }
-    const id = chunk.match(/^\+\+\+\s*(\S+)/)?.[1], base = id && block(s, id);
-    if (!base) { problems.push(`patch "${chunk.split("\n")[0]}": no such lesson`); continue; }
-    const L = base.split("\n"), last = (re) => L.reduce((m, x, i) => (re.test(x) ? i : m), -1);
+    const id = chunk.match(/^\+\+\+\s*(\S+)/)?.[1], cur = id && (carry.get(id) ?? block(s, id));
+    if (!cur) { problems.push(`patch "${chunk.split("\n")[0]}": no such lesson`); continue; }
+    const L = cur.split("\n"), last = (re) => L.reduce((m, x, i) => (re.test(x) ? i : m), -1);
     const nObj = L.filter((x) => /^O:/.test(x)).length, nExam = Math.max(0, ...L.map((x) => +(x.match(/#[\w-]+-e(\d+)/)?.[1] || 0)));
-    const lines = chunk.split("\n").slice(1).map((x) => x.replace(/#NEW-e(\d+)/, (_, k) => `#${s.subject}-${id}-e${nExam + +k}`));
+    // the writer numbered new objectives from the outline it was shown; objectives added since (another packet, an earlier
+    // ship) shift its @n references by as many
+    const saw = base[id] ?? nObj, shift = Math.max(0, nObj - saw), renum = (x) => (shift && !x.startsWith("@@ ") ? x.replace(/@(\d+(?:,\d+)*)/g, (_, r) => `@${r.split(",").map((k) => (+k > saw ? +k + shift : +k)).join(",")}`) : x);
+    const lines = chunk.split("\n").slice(1).map((x) => renum(x.replace(/#NEW-e(\d+)/, (_, k) => `#${s.subject}-${id}-e${nExam + +k}`)));
     let section = [], after = null;
     const flush = () => {
       if (!section.length) return;
@@ -439,26 +448,27 @@ function assemble(s, draftText) {
     }
     flush();
     if (L.filter((x) => /^O:/.test(x)).length !== nObj + lines.filter((x) => /^O:/.test(x)).length) problems.push(`${id}: objectives lost`);
-    out.push(L.join("\n"));
+    carry.set(id, L.join("\n")); put(L[0].slice(3).trim(), L.join("\n"));
   }
-  return { text: out.join("\n\n"), problems };
+  return { text: [...out.values()].join("\n\n"), lessons: [...out.values()], problems };
 }
 
 // ---------- check: a writer's draft passes the lesson gates and copies no board's wording ----------
 // ship-lessons.mjs only compares with AQA's text (REQ lines); the boards' bullets are private, so that copy check runs
 // here, on the writer's new text against the full text of every point in the packet.
-async function checkDraft(n = String(args[1] || "").padStart(2, "0"), quiet = false) {
+async function checkDraft(n = String(args[1] || "").padStart(2, "0"), quiet = false, carry = new Map()) {
   const draft = path.join(DIR, `write-${n}.draft.txt`), full = path.join(DIR, `write-${n}.full.txt`), ids = path.join(DIR, `write-${n}.ids.json`);
   if (!fs.existsSync(draft)) throw new Error(`no draft ${path.relative(root, draft)}`);
   const { check } = await import("../content/ship-lessons.mjs"), { longestSharedRun } = await import("../knowledge/lib.mjs");
-  const s = load(), text = fs.readFileSync(draft, "utf8"), a = assemble(s, text), problems = [...a.problems];
+  const baseF = path.join(DIR, `write-${n}.base.json`), local = new Map(carry);
+  const s = load(), text = fs.readFileSync(draft, "utf8"), a = assemble(s, text, local, fs.existsSync(baseF) ? JSON.parse(fs.readFileSync(baseF, "utf8")) : {}), problems = [...a.problems];
   fs.writeFileSync(full, a.text + "\n");
   problems.push(...(await check(a.text)).problems);
   const want = new Set(fs.existsSync(ids) ? JSON.parse(fs.readFileSync(ids, "utf8")) : []);
   for (const x of s.ideas.filter((i) => want.has(i.id))) { const run = longestSharedRun(text, x.text); if (run.words >= 8) problems.push(`copies ${run.words} words of a board ("${run.run}"): reword it`); }
   if (!quiet) console.log(problems.length ? `${problems.map((p) => `✗ ${p}`).join("\n")}\npacket ${n}: fix the above` : `packet ${n}: clean`);
   if (problems.length) process.exitCode = 1;
-  return { ok: !problems.length, full: a.text, problems };
+  return { ok: !problems.length, full: a.text, lessons: a.lessons, carry: local, problems };
 }
 
 // ---------- write-send / write-collect: the writers through the Batch API (half price, no agent overhead) ----------
@@ -478,7 +488,9 @@ async function writeSend() {
   }
   if (left.length) console.log(`after 4 rounds, give these to a subagent (agent packets: packets --only ${left.join(",")}): ${left.join(", ")}`);
   if (!requests.length) return console.log("nothing to send");
-  const b = await (await client()).messages.batches.create({ requests });
+  // a batch request is custom_id and params only: the round is kept on disk, so the 4-round cap counts
+  const b = await (await client()).messages.batches.create({ requests: requests.map(({ round, ...r }) => r) });
+  for (const r of requests) fs.writeFileSync(wf(r.custom_id.replace("write-", ""), "round"), String(r.round));
   fs.writeFileSync(WBATCH, JSON.stringify({ id: b.id, model }, null, 2));
   console.log(`batch ${b.id}: ${requests.length} packets on ${model}. Then: boards.mjs write-collect`);
 }
@@ -543,12 +555,20 @@ async function ship() {
   unitSrc.clear();
   const ns = (opt("only") ? opt("only").split(",") : fs.readdirSync(DIR).map((f) => f.match(/^write-(\d+)\.draft\.txt$/)?.[1]).filter(Boolean))
     .filter((n) => !fs.existsSync(path.join(DIR, `write-${n}.shipped`)));
-  const good = [];
-  for (const n of ns) { const r = await checkDraft(n, true); (r.ok ? good : []).push([n, r.full]); if (!r.ok) console.log(`packet ${n}: not clean, skipped (boards.mjs check ${n})`); }
+  // packets are checked in order, each on top of the lessons the earlier clean ones patched, so two packets extending one
+  // lesson both land (publish keeps one text per title: the last). A new title two packets both use is refused the second time
+  const good = [], final = new Map(), newTitles = new Set(Object.values(load().lessons).map((l) => l.t.toLowerCase()));
+  let carry = new Map();
+  for (const n of ns) {
+    const r = await checkDraft(n, true, carry), fresh = r.ok ? r.lessons.map((t) => t.split("\n")[0].slice(3).trim().toLowerCase()).filter((t) => !newTitles.has(t)) : [];
+    const twice = fresh.filter((t) => final.has(t));
+    if (!r.ok || twice.length) { console.log(`packet ${n}: not clean, skipped (${twice.length ? `another packet already writes "${twice[0]}"` : `boards.mjs check ${n}`})`); continue; }
+    carry = r.carry; for (const t of r.lessons) final.set(t.split("\n")[0].slice(3).trim().toLowerCase(), t); good.push([n, r.full]);
+  }
   if (!good.length) return console.log("nothing to ship");
   process.exitCode = 0;
   const { publish, rebuild } = await import("../content/ship-lessons.mjs");
-  const r = await publish(good.map(([, t]) => t).join("\n\n"));
+  const r = await publish([...final.values()].join("\n\n"));
   console.log(`published ${r.done.length}: ${r.done.join("; ")}`);
   rebuild();
   // the per-course lesson count the content test pins
@@ -571,13 +591,15 @@ async function ship() {
 async function fetchSheet() {
   const id = args[1] && !args[1].startsWith("--") ? args[1] : process.env.GRADIFY_SHEET; if (!id) throw new Error("usage: boards.mjs fetch <sheet id> [--tabs Biology,Sources]");
   const want = opt("tabs", "Biology,Sources"), dir = path.join(root, "data/curriculum/workbook/sheet"); fs.mkdirSync(dir, { recursive: true });
-  const html = await (await fetch(`https://docs.google.com/spreadsheets/d/${id}/htmlview`)).text();
+  // curl, not Node's fetch: Node doesn't use the cloud container's HTTPS proxy, so its lookups fail there
+  const { execFileSync } = await import("node:child_process"), get = (u) => execFileSync("curl", ["-sSfL", u], { encoding: "utf8", maxBuffer: 256e6 });
+  const html = get(`https://docs.google.com/spreadsheets/d/${id}/htmlview`);
   const gid = new Map([...html.matchAll(/\{name: "([^"]*)"[^}]*?gid: "(\d+)"/g)].map((m) => [m[1], m[2]]));
   // "all" for workbook.mjs, which rebuilds the whole public catalogue from every subject tab
   const tabs = want === "all" ? [...gid.keys()] : want.split(",");
   for (const t of tabs) {
     const g = gid.get(t) || [...gid].find(([k]) => k.startsWith(t))?.[1]; if (!g) { console.log(`no tab "${t}" (tabs: ${[...gid.keys()].join(", ")})`); continue; }
-    const csv = await (await fetch(`https://docs.google.com/spreadsheets/d/${id}/gviz/tq?tqx=out:csv&gid=${g}`)).text();
+    const csv = get(`https://docs.google.com/spreadsheets/d/${id}/gviz/tq?tqx=out:csv&gid=${g}`);
     const f = path.join(dir, `${t.replace(/[ /,]/g, "_")}.csv`); fs.writeFileSync(f, csv); console.log(`${t}: ${Math.round(csv.length / 1024)} KB → ${path.relative(root, f)}`);
   }
 }

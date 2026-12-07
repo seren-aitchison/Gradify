@@ -113068,5 +113068,71 @@
     "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
+ },
+ "chem-gcse-elements-to-know": {
+  "title": "The elements to know by name and symbol",
+  "caption": "The periodic table up to element 56, barium. Highlighted: elements 1 to 20, plus the rest of Group 1 (the column on the far left) and Group 7 (the column next to the noble gases on the right). These are the names and symbols to learn without looking.",
+  "alt": "Periodic table up to barium. Hydrogen to calcium are highlighted in one colour, the Group 1 metals lithium to caesium in a second and the Group 7 elements fluorine to iodine in a third.",
+  "description": [
+   "Elements 1 to 20, hydrogen to calcium, are highlighted.",
+   "Group 1, the left-hand column: lithium, sodium, potassium, rubidium and caesium.",
+   "Group 7, second column from the right: fluorine, chlorine, bromine and iodine."
+  ],
+  "course": "chemistry",
+  "lesson": "Atoms, elements and compounds",
+  "also": [],
+  "renderer": "table",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/chemistry/notes/u21.js: Atoms, elements and compounds"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every element sits in its period and group (computed from Z)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "Li is in group 1, period 2",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "Cs is in group 1, period 6",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "F is in group 17, period 2",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "I is in group 17, period 5",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "Ca is in group 2, period 4",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

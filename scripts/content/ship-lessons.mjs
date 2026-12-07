@@ -19,7 +19,7 @@ import { runGates } from "./gates.mjs";
 import { longestSharedRun } from "../knowledge/lib.mjs";
 import { fp, today } from "./lib.mjs";
 import { splitUnit } from "./shorthand.mjs";
-import { placeOf, linkLessons, unitTitle } from "./publish.mjs";
+import { placeOf, linkLessons, unitTitle, installHooks, nextUnitNumber, publishedJs, BLURB } from "./publish.mjs";
 import { parseNotes } from "../../kit/course/notes.js";
 import { examScore, usesKeyWords, COMMANDS } from "../../kit/assess/types.js";
 import { lessonProblems } from "../lesson-standard.mjs";
@@ -59,6 +59,9 @@ const ixIdsOf = async () => ixCache ||= existsSync(rel(`kit/courses/${subject}/i
 export async function check(draftText) {
   const lessons = splitUnit(draftText), problems = [], reqCache = new Map();
   for (const l of lessons) {
+    // a new lesson's exam ids (#NEW-e1) are given at publishing, and the notes parser skips EXAM lines without a real id,
+    // so a stand-in id is put in for checking: without it no exam question in a new lesson was ever checked
+    l.text = l.text.replace(/#NEW-e(\d+)/g, `#${subject}-u00-00-e$1`);
     const fws = [...new Set([...l.text.matchAll(/^REQ:\s*([a-z0-9-]+):/gm)].map((m) => m[1]))];
     const reqs = fws.flatMap((fw) => reqCache.get(fw) || (reqCache.set(fw, specStatements(fw)), reqCache.get(fw)));
     const g = await runGates(l.text.split("\n").filter((x) => !/^\s*TIER:/.test(x)).join("\n"), { reqs });
@@ -75,6 +78,13 @@ export async function check(draftText) {
 
 const pubFile = () => rel(`kit/courses/${subject}/published.js`);
 async function readPublished() {
+  // a subject's first published lessons: its exam unit is the first number after the course's own units, as the content
+  // engine's publish makes it (scripts/content/publish.mjs); publish wires it into the course files (installHooks)
+  if (!existsSync(pubFile())) {
+    const n = nextUnitNumber(subject), id = `u${String(n).padStart(2, "0")}`;
+    writeFileSync(pubFile(), publishedJs({ n, id, title: "", syllabus: "", ids: {}, lessons: {}, blurb: BLURB, track: { name: "", units: [n], from: "#64748b", to: "#0ea5a4" }, qa: { standard: 3, reviewed: null, sources: null, signoff: null } }));
+    writeFileSync(rel(`kit/courses/${subject}/notes/${id}.js`), "export default `\n`;\n");
+  }
   const src = readFileSync(pubFile(), "utf8");
   return { src, P: JSON.parse(src.match(/export const PUBLISHED = (\{[\s\S]*\});\s*$/m)[1]) };
 }
@@ -84,7 +94,7 @@ export async function publish(draftText) {
   const mod = await import(`${pathToFileURL(notes.pathname).href}?t=${Date.now()}`);
   const existing = splitUnit(mod.default), byKey = new Map(Object.entries(P.ids).map(([id, t]) => [titleKey(t), id]));
   const texts = new Map(existing.map((l) => [byKey.get(titleKey(l.title)), l.text]));
-  let next = Math.max(...Object.keys(P.ids).map((id) => Number(id.slice(4)))) + 1;
+  let next = Math.max(0, ...Object.keys(P.ids).map((id) => Number(id.slice(4)))) + 1;
   const linked = [], done = [];
   for (const l of splitUnit(draftText)) {
     const text = l.text.split("\n").filter((x, i) => i === 0 || !/^\s*TIER:/.test(x));
@@ -110,8 +120,8 @@ export async function publish(draftText) {
   const head = readFileSync(notes, "utf8").split("export default `")[0];
   writeFileSync(notes, `${head}export default \`\n${body}\n\`;\n`);
   writeFileSync(pubFile(), src.replace(/export const PUBLISHED = \{[\s\S]*\};\s*$/m, `export const PUBLISHED = ${JSON.stringify(P, null, 1)};\n`));
-  const links = await linkLessons(linked);
-  return { done, links };
+  const hooks = installHooks(subject), links = await linkLessons(linked);
+  return { done, links, hooks };
 }
 
 // every derived file, in dependency order (each step reads what the steps before it wrote)
@@ -119,7 +129,7 @@ export const REBUILD = [
   // first: the course copies the report, search, preview-image and SEO steps read (run later, they counted the old lessons)
   "node scripts/sync-kit.mjs",
   "node scripts/ix-manifest.mjs",
-  `node scripts/diagrams/build.mjs ${subject === "biology" ? "bio-gcse-" : ""}`,   // all specs need rdkit (chemistry); a subset merges into the manifest
+  `node scripts/diagrams/build.mjs ${{ biology: "bio-gcse-", chemistry: "chem-gcse-" }[subject] || ""}`,   // all specs need rdkit (chemistry); a subset merges into the manifest
   `node scripts/curriculum/engine.mjs refresh aqa-gcse-${subject}`,
   `node scripts/curriculum/engine.mjs report ${subject}`,
   "node scripts/visual/inventory.mjs",
@@ -130,6 +140,7 @@ export const REBUILD = [
   "git add -A -N",   // new pages (terms/<new>/) must be tracked, or seo-audit (git ls-files) leaves them out of the inventory
   "node scripts/seo-audit.mjs",
   "node scripts/sync-kit.mjs",   // again, for anything the steps above wrote
+  "node scripts/preload-modules.mjs",   // a course that gains a unit (its first publish) imports published.js: its pages preload it
   "node scripts/build-api.mjs",
 ];
 export function rebuild() {

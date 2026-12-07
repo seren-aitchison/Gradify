@@ -58,9 +58,9 @@
    "status": "live",
    "accent": "#6aa84f",
    "page": "/scigradify/chemistry/",
-   "units": 20,
-   "lessons": 460,
-   "lessonsWritten": 410,
+   "units": 21,
+   "lessons": 462,
+   "lessonsWritten": 412,
    "syllabus": "/kit/api/v1/courses/chemistry.json"
   },
   {

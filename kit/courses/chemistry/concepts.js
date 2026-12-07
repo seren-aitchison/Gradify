@@ -144,5 +144,7 @@ export const CONCEPTS = {
     "u20/Docking and screening": [CFF, IMF],
     "u20/Cheminformatics and machine learning": [REP, DBV],
     "u20/Data and reproducibility": [DBV],
+    // School 21: GCSE Chemistry (lessons written at GCSE level, reached through qualification tracks)
+    "u21/Atomic structure and the periodic table": [MAT],
   },
 };

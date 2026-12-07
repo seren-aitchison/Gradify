@@ -87,6 +87,14 @@
    ],
    "from": "#facc15",
    "to": "#ea580c"
+  },
+  {
+   "name": "GCSE Chemistry",
+   "units": [
+    21
+   ],
+   "from": "#64748b",
+   "to": "#0ea5a4"
   }
  ],
  "paths": [
@@ -323,6 +331,19 @@
    "format": "science"
   },
   {
+   "id": "stage-9",
+   "title": "GCSE Chemistry",
+   "sub": "Mixed questions from every written school in this stage.",
+   "units": [
+    21
+   ],
+   "path": null,
+   "count": 20,
+   "minutes": 30,
+   "pass": 0.7,
+   "format": "science"
+  },
+  {
    "id": "whole",
    "title": "Whole course",
    "sub": "Forty mixed questions from every written school.",
@@ -346,7 +367,8 @@
     17,
     18,
     19,
-    20
+    20,
+    21
    ],
    "path": null,
    "count": 40,
@@ -2813,6 +2835,24 @@
      "id": "u20-25",
      "title": "Reproducible computational chemistry",
      "module": "Data and reproducibility"
+    }
+   ]
+  },
+  {
+   "id": "u21",
+   "n": 21,
+   "title": "GCSE Chemistry",
+   "written": true,
+   "lessons": [
+    {
+     "id": "u21-01",
+     "title": "Atoms, elements and compounds",
+     "module": "Atomic structure and the periodic table"
+    },
+    {
+     "id": "u21-02",
+     "title": "Mixtures and how to separate them",
+     "module": "Atomic structure and the periodic table"
     }
    ]
   }
