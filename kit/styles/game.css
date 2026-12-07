@@ -1729,3 +1729,55 @@ html.dt-peeking { -webkit-user-select: none; user-select: none; }
 .dt-ldeck .dt-btn.dt-lfin { background: #1fae8c; color: #fff; }
 .dt-ststats.dt-tiles dt { font-size: 10.5px; white-space: normal; line-height: 1.25; overflow: visible; }
 .dt-stacknav .dt-chev { margin-left: 6px; font-style: normal; font-size: 18px; }
+
+/* ---------- ease round: one-line keys, a Tools pill, calendar finds, trim, edit pills, consistency, wave ticks, friction ---------- */
+.dt-keyhint:not(:empty) { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.dt-board .dt-sthead h3 { white-space: nowrap; }
+.dt-sthead > div:first-child { min-width: 0; flex: 0 1 auto; } .dt-sthead .dt-stacts { flex-wrap: wrap; justify-content: flex-end; }
+.dt-tool.dt-tmore { color: var(--dt-ink); }
+.dt-tdrawer { display: contents; } .dt-tdrawer[hidden] { display: none; }
+.dt-amb.on { box-shadow: 0 0 0 2px #fff inset, 0 0 0 3px color-mix(in srgb, var(--dt-accent) 55%, transparent), 0 10px 28px -6px color-mix(in srgb, var(--dt-accent) 55%, transparent); transform: translateY(-2px); transition: transform .2s ease, box-shadow .2s ease; }
+.dt-finds, .dt-trimq { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 0 0 10px; padding: 10px 10px 10px 12px; border-radius: 12px; font-size: 13.5px; color: var(--dt-ink); }
+.dt-finds { background: color-mix(in srgb, #1fae8c 8%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #1fae8c 26%, transparent); }
+.dt-finds > span:first-of-type { flex: 1 1 200px; display: grid; gap: 2px; } .dt-finds small { color: var(--dt-mute); font-size: 12px; }
+.dt-trimq { background: color-mix(in srgb, #3c78d8 6%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, #3c78d8 20%, transparent); }
+.dt-trimq > span { flex: 1 1 180px; }
+.dt-finds .ico, .dt-finds > svg, .dt-trimq > svg { width: 16px; height: 16px; flex: none; }
+.dt-checks li.dt-aside { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; font-size: 13px; color: var(--dt-mute); background: color-mix(in srgb, var(--dt-ink) 3%, transparent); box-shadow: none; }
+.dt-checks li.dt-aside > span { flex: 1; display: grid; gap: 1px; } .dt-checks li.dt-aside small { font-size: 11.5px; }
+.dt-checks li.dt-aside svg { width: 14px; height: 14px; display: inline; vertical-align: -2px; margin-right: 6px; }
+.dt-editp { margin: 4px 6px 0 0; padding: 3px 10px; border: 0; border-radius: 999px; cursor: pointer; font: 600 11.5px var(--sans); color: var(--acc, var(--dt-accent)); background: color-mix(in srgb, var(--acc, var(--dt-accent)) 10%, transparent); }
+.dt-editp:hover { background: color-mix(in srgb, var(--acc, var(--dt-accent)) 16%, transparent); }
+.dt-checks li[data-trow] { cursor: pointer; }
+.dt-tfoc { flex: none; display: grid; place-items: center; width: 32px; height: 32px; border: 0; border-radius: 10px; cursor: pointer; color: var(--dt-accent); background: color-mix(in srgb, var(--dt-accent) 9%, transparent); }
+.dt-tfoc svg { width: 15px; height: 15px; }
+.dt-tmovel { margin: 4px 0 0; }
+.dt-ftask { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; padding: 8px 12px; border-radius: 12px; font-size: 13.5px; background: color-mix(in srgb, var(--dt-accent) 7%, transparent); }
+.dt-ftask svg { width: 15px; height: 15px; flex: none; }
+.dt-consist { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; margin: 10px 0 4px; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, var(--dt-ink) 3%, transparent); }
+.dt-consist > span:first-child { display: grid; } .dt-consist b { font: 800 20px/1 var(--sans); color: var(--dt-ink); letter-spacing: -.02em; } .dt-consist small { font-size: 11px; color: var(--dt-mute); white-space: nowrap; }
+.dt-cbar { position: relative; height: 8px; border-radius: 99px; background: var(--dt-track); }
+.dt-cbar i { position: absolute; inset: 0 auto 0 0; border-radius: inherit; background: linear-gradient(90deg, var(--dt-accent2, var(--dt-accent)), var(--dt-accent)); }
+.dt-cbar em { position: absolute; top: -3px; bottom: -3px; width: 2px; margin-left: -1px; border-radius: 2px; background: var(--dt-ink); opacity: .45; }
+.dt-consist > em { font: 700 12px var(--sans); font-style: normal; } .dt-consist > em.up { color: #1a9a6c; } .dt-consist > em.dn { color: #d0563c; }
+.dt-fvol { position: relative; }
+.dt-wticks { position: relative; height: 14px; margin: 2px 6px 0; font-size: 10.5px; color: var(--dt-mute); }
+.dt-wticks span { position: absolute; top: 0; transform: translateX(-50%); white-space: nowrap; } .dt-wticks span:last-child { transform: translateX(-100%); } .dt-wticks span:first-child { transform: none; }
+.dt-wpick { display: flex; position: relative; margin: -112px 0 0; height: 96px; }
+.dt-wpick button { flex: 1; border: 0; padding: 0; background: transparent; cursor: pointer; border-radius: 4px; }
+.dt-wpick button:hover, .dt-wpick button[aria-pressed="true"] { background: linear-gradient(180deg, transparent, color-mix(in srgb, var(--dt-accent) 14%, transparent)); box-shadow: inset 1px 0 0 color-mix(in srgb, var(--dt-accent) 40%, transparent); }
+.dt-wread { margin-top: 18px; } .dt-wread b { color: var(--dt-ink); font-weight: 600; }
+.dt-frl { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.dt-frl li { display: flex; gap: 10px; align-items: flex-start; font-size: 13.5px; line-height: 1.4; color: var(--dt-ink); }
+.dt-frl li > svg { width: 16px; height: 16px; flex: none; margin-top: 2px; color: var(--dt-mute); }
+.dt-frbars { display: flex; gap: 10px; align-items: flex-end; height: 64px; margin-top: 8px; }
+.dt-frbars > span { display: grid; justify-items: center; align-content: end; gap: 4px; height: 100%; width: 56px; }
+.dt-frbars i { width: 26px; border-radius: 6px 6px 3px 3px; background: linear-gradient(180deg, var(--dt-accent), color-mix(in srgb, var(--dt-accent) 55%, transparent)); }
+.dt-frbars small { font-size: 10.5px; color: var(--dt-mute); white-space: nowrap; }
+.dt-checks .dt-editp { justify-self: start; width: max-content; }
+.dt-tools { grid-template-columns: repeat(auto-fit, minmax(104px, 1fr)); }
+.dt-wbox { position: relative; }
+.dt-wbox .dt-wpick { position: absolute; inset: 0; margin: 0; height: auto; }
+.dt-wread { margin-top: 8px; }
+.dt-tlist li:has(.dt-tfoc) { grid-template-columns: 20px minmax(0, 1fr) auto auto; gap: 8px 10px; }
+.dt-frbars > span { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }

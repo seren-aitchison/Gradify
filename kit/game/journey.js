@@ -167,7 +167,7 @@ export async function mountJourney(root, { embedded = false, store = null, dotsE
   const badge = (a) => `<span class="gj-badge ${a.tier} ${a.done ? "on" : ""}">${ic(a.icon)}</span>`;
   function groups(A) {
     const by = new Map(); for (const a of A) (by.get(a.group) || by.set(a.group, []).get(a.group)).push(a);
-    return [...by].map(([g, list]) => `<h3>${esc(g)}</h3><ul class="gj-achs">${list.map((a) => `<li class="${a.done ? "on" : ""}" title="${esc(a.d)}">${badge(a)}<b>${esc(a.name)}</b><span class="gj-sub">${esc(a.d)}</span>${a.done ? `<span class="gj-sub">Unlocked${a.xp ? ` · +${a.xp} XP` : ""}</span>` : `<div class="gj-bar"><i style="width:${(100 * a.n) / a.of}%"></i></div><span class="gj-sub">${fmt(a.n)} / ${fmt(a.of)}</span>`}</li>`).join("")}</ul>`).join("");
+    return [...by].map(([g, list]) => `<h3>${esc(g)}</h3><ul class="gj-achs">${list.map((a) => `<li class="${a.done ? "on" : ""}" title="${esc(a.d)}">${badge(a)}<b>${esc(a.name)}</b><span class="gj-sub">${esc(a.d)}</span>${a.done ? `<span class="gj-sub">Unlocked${a.xp ? ` · +${a.xp} XP` : ""}</span>` : `<div class="gj-bar"><i style="width:${(100 * a.n) / a.of}%"></i></div><span class="gj-sub">${a.of === 1 ? "Not yet: one to go" : a.n ? `${fmt(a.n)} of ${fmt(a.of)}` : `Not started · ${fmt(a.of)} to go`}</span>`}</li>`).join("")}</ul>`).join("");
   }
   function calendar(cal, rest) {
     const today = new Date(); today.setHours(0, 0, 0, 0);
