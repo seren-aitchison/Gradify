@@ -63,6 +63,8 @@ export const PALETTE = {
 export const DEFAULT_HUES = { learning: "cobalt", flashcards: "plum", questions: "amber", lessons: "emerald", hours: "indigo", mood: "amber", sleep: "teal",
   phonefree: "emerald", cry: "cobalt", mock: "coral", period: "rose", workout: "emerald", water: "teal" };
 export const SURFACES = {
+  // Clean: the site's own light look. White, hairline edges, Apple-quiet greys; the board's default in light mode
+  clean: { name: "Clean", bg: "#ffffff", card: "#ffffff", ink: "#1d1d1f", mute: "#6e6e73", line: "rgba(0,0,0,.08)", track: "#f1f1f4" },
   obsidian: { name: "Obsidian", dark: true, bg: "#08080c", card: "#111117", ink: "#f5f5f7", mute: "#9898a5", line: "rgba(255,255,255,.1)", track: "#1a1a23" },
   paper: { name: "Paper", bg: "#f2efe8", card: "#fffdf9", ink: "#1b1915", mute: "#6b655d", line: "rgba(27,25,21,.1)", track: "#ece7dd" },
   tinted: { name: "Tinted", tint: true, bg: "#f2efe8", card: "#fffdf9", ink: "#1b1915", mute: "#66615b", line: "rgba(27,25,21,.1)", track: "#ece7dd" },
@@ -77,7 +79,7 @@ export const SURFACES = {
 };
 export const DEFAULT_SURFACE = "obsidian";
 /** the board's own themes, in the order they're offered (Tinted is a card style, not a page) */
-export const BOARD_THEMES = ["obsidian", "paper", "mono", "ocean", "forest", "midnight", "gold", "sunset", "lavender", "cherry"];
+export const BOARD_THEMES = ["clean", "obsidian", "paper", "mono", "ocean", "forest", "midnight", "gold", "sunset", "lavender", "cherry"];
 
 const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
 /** a colour t of the way from a to b (hex in, hex out) */

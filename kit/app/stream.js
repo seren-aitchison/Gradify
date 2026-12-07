@@ -1,4 +1,4 @@
-// The dots stream (app.html#/community/stream): check-ins people chose to share, with kudos, profiles and hobby clubs.
+// The dots stream (app.html#/community/stream): check-ins people chose to share, with props, profiles and hobby clubs.
 // Data and rules: supabase/migrations/20261206120000_dots_social.sql. Cards and profiles: kit/game/stream.js.
 // Posting happens on the dots board, where the habits are (kit/game/dots-view.js); this is where you read and cheer.
 import { icon } from "../core/icons.js";
@@ -135,7 +135,7 @@ export async function renderStream(C) {
       if (p) { p.kudoed = !on; p.kudos = Number(p.kudos) + (on ? -1 : 1); }
       const n = (p?.kudos ?? Number(k.querySelector("b")?.textContent || 0) + (on ? -1 : 1));
       k.setAttribute("aria-pressed", String(!on)); k.classList.toggle("pop", !on);
-      k.innerHTML = `${icon("flame")}<span>${on ? "Give kudos" : "Kudos given"}</span>${n > 0 ? `<b>${n}</b>` : ""}`;
+      k.innerHTML = `${icon("flame")}<span>${on ? "Give props" : "Props given"}</span>${n > 0 ? `<b>${n}</b>` : ""}`;
       if (!on) navigator.vibrate?.(12);
       return;
     }

@@ -21,7 +21,8 @@ import { TRACKERS, PALETTE, SURFACES, BOARD_THEMES, DEFAULT_SURFACE, DEFAULT_STA
 import { readFeed, onDots } from "./dots-bridge.js";
 import { toast as uiToast } from "../ui/feedback.js";
 import { esc } from "../core/text.js";
-import { icon } from "../core/icons.js";
+import { icon, ICONS } from "../core/icons.js";
+import { glassSymbol } from "../core/glass-icons.js";
 import { archetype, restState, comebacksOf, rarityOf, RARITY_NAMES, closeLine, windowRace, ghostWindow, raceLine, milestoneDays, bounceBack, dotStyleOf, lineupWeek } from "./collect.js";
 import { shareable, AUDIENCES, postFor, cardHtml, streamCss, clubFor, CLUBS, levelTitle, ghostPace, ghostLine, lifeShape } from "./stream.js";
 
@@ -42,7 +43,10 @@ const toast = (m, o = {}) => uiToast(m, { ...o, key: "dt" });
 export function mountDots(el, { events = [], courses = [], now = () => Date.now(), dock = false } = {}) {
   if (!el) return;
   let D = { surface: DEFAULT_SURFACE, tab: "today", zoom: null, colours: {}, pinned: DEFAULT_STACK, custom: [], logs: {}, grade: { current: 62, weight: 40, target: 70, subject: "" }, week: 0, share: {}, ...read(KEY) };
-  if (!SURFACES[D.surface]) D.surface = DEFAULT_SURFACE;
+  // the board follows the site's light or dark mode ("auto": Clean or Obsidian) until a theme is picked. Once, boards
+  // saved before Clean existed move to auto: they only ever had Obsidian because it was the default.
+  if (!D.look2) { D.surface = "auto"; D.look2 = 1; }
+  if (D.surface !== "auto" && !SURFACES[D.surface]) D.surface = "auto";
   if (D.tab === "year") D.tab = D.zoom ? "story" : "today";   // the one Year tab became Today and Story
   if (!TABS.some(([k]) => k === D.tab)) D.tab = "today";
   let year = new Date(now()).getFullYear(), course = 0, busy = false, feed = readFeed(), checkDay = null, month = null, pick = null, memo = {};
@@ -63,7 +67,9 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   }
   const byId = (id) => trackers().find((t) => t.id === id) || null;
   const values = (t) => (D.sample && (t.kind === "habit" || t.custom) ? new Map() : dayValues(t, evsNow(), t.kind === "habit" ? { [t.id]: t.checks } : logsNow(), t.kind === "habit" ? {} : feedNow()));
-  const pageSurface = () => (D.surface === "tinted" ? "paper" : D.surface);
+  const siteDark = () => { try { return window.gradifyTheme?.resolved() === "dark" || document.documentElement.dataset.theme === "dark"; } catch { return false; } };
+  const surfaceNow = () => (D.surface === "auto" ? (siteDark() ? "obsidian" : "clean") : D.surface);
+  const pageSurface = () => (surfaceNow() === "tinted" ? "paper" : surfaceNow());
   const themeOf = (t, surface = pageSurface()) => themeFor(surface, hueOf(t, D.colours));
   const full = (t) => { const grid = yearGrid(values(t), t, { year, now: now() }); return { tracker: t, grid, stats: yearStats(grid), months: monthStats(grid) }; };
   const yearSpan = () => ({ from: new Date(year, 0, 1).getTime(), to: new Date(year + 1, 0, 1).getTime() });
@@ -151,7 +157,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   function shareHtml(t) {
     if (D.sample || soc.state === "loading" || soc.state === "down") return "";
     if (!shareable(t)) return `<article class="dt-card2 dt-sharec">${icon("lock")}<p><b>Always just you.</b> ${esc(t.name)} is private: it can't be shared or posted, and never counts on a board.</p></article>`;
-    if (soc.state === "off") return `<article class="dt-card2 dt-sharec">${icon("people")}<p><b>Do it with friends.</b> Sign in to post your ${esc(t.name.toLowerCase())} check-ins to friends or a club, and collect kudos. <a href="/app.html#/account">Sign in</a></p></article>`;
+    if (soc.state === "off") return `<article class="dt-card2 dt-sharec">${icon("people")}<p><b>Do it with friends.</b> Sign in to post your ${esc(t.name.toLowerCase())} check-ins to friends or a club, and collect props. <a href="/app.html#/account">Sign in</a></p></article>`;
     if (soc.state === "noprofile") return `<article class="dt-card2 dt-sharec">${icon("people")}<p><b>Do it with friends.</b> Make a community profile (a first name or nickname) to share this habit. <a href="/app.html#/community/profile">Make one</a></p></article>`;
     const a = audOf(t), d = keyOf(now()), done = posted.has(`${t.id}:${d}`);
     return `<article class="dt-card2 dt-sharec on"><div class="dt-shtop"><div><b>Who sees ${esc(t.name)}</b><small>${a === "friends" ? "Friends: people you follow who follow you back." : a === "community" ? "Everyone in the Gradify community." : "Just you. Nothing about it leaves this device."}</small></div>
@@ -486,6 +492,13 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       <ul>${rows.map(([ic, k, n, per]) => `<li>${icon(ic)}<span>${k}<small>${per} XP each</small></span><b>${fmt(n)}</b><em>+${fmt(n * per)}</em></li>`).join("")}</ul>
       <p>${icon("shield")}<span><b>Streak shields: ${sh.n} of ${MAX_FREEZES}.</b> Clear all three weekly quests to earn one. If you miss a day, a shield covers it and your streak lives on.</span></p></div>`, (box, close) => {}, { label: "How XP works" });
   }
+  // a trophy as one of the site's glass icons: a tile in its rarity's colours behind frosted glass, a white symbol.
+  // Locked ones are grey glass with a lock, and a ring for how close they are.
+  const GLASS = { common: ["#3c78d8", "#40d4b1"], rare: ["#4641ff", "#3c78d8"], epic: ["#8b3dff", "#f055dd"], legendary: ["#ff8a00", "#ffc002"], comeback: ["#1fae8c", "#40d4b1"], locked: ["#a9a9b2", "#d4d4da"] };
+  function trophyGlass(x) {
+    const k = x.got ? rarityOf(x.id) : "locked";
+    return glassSymbol(ICONS[x.got ? x.icon : "lock"] || ICONS.trophy, { size: 58, seed: x.id, colours: GLASS[k] || GLASS.common });
+  }
   function trophiesHtml() {
     const list = trophiesNow(), got = list.filter((x) => x.got).length;
     const next = list.filter((x) => !x.got).sort((a, b) => b.have / b.goal - a.have / a.goal)[0];
@@ -493,7 +506,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       <div class="dt-qhead"><div><h3>Trophies</h3><small>${got} of ${list.length} won this year</small></div><span class="dt-tcount">${icon("trophy")}<b>${got}</b></span></div>
       ${[["Earned", list.filter((x) => x.got)], ["Next up", list.filter((x) => !x.got).sort((a, b) => b.have / b.goal - a.have / a.goal)]].filter(([, l]) => l.length).map(([h, l]) => `<h4 class="dt-tgh">${h}<small>${l.length}</small></h4>
       <ul class="dt-tgrid">${l.map((x) => `<li class="${x.got ? "got" : ""}${fresh.has(x.id) ? " new" : ""}" style="--p:${Math.round((x.have / x.goal) * 100)}" title="${esc(`${x.name}: ${x.desc}${x.got ? "" : ` (${fmt(x.have)} of ${x.goal})`}`)}">
-        <span class="dt-tb">${icon(x.got ? x.icon : "lock")}</span><b>${esc(x.name)}</b><em class="dt-rar ${rarityOf(x.id)}">${RARITY_NAMES[rarityOf(x.id)]}</em><small class="${closeLine(x) ? "close" : ""}">${fresh.has(x.id) ? "New!" : x.got ? "Won" : closeLine(x) || `${fmt(x.have)}/${x.goal}`}</small></li>`).join("")}</ul>`).join("")}
+        <span class="dt-tb">${trophyGlass(x)}</span><b>${esc(x.name)}</b><em class="dt-rar ${rarityOf(x.id)}">${RARITY_NAMES[rarityOf(x.id)]}</em><small class="${closeLine(x) ? "close" : ""}">${fresh.has(x.id) ? "New!" : x.got ? "Won" : closeLine(x) || `${fmt(x.have)}/${x.goal}`}</small></li>`).join("")}</ul>`).join("")}
       ${next ? `<p class="dt-next">Next up: <b>${esc(next.name)}</b>, ${esc(next.desc.charAt(0).toLowerCase() + next.desc.slice(1))} · <b>${fmt(next.goal - next.have)}</b> to go</p>` : `<p class="dt-next">Every trophy won this year.</p>`}</article>`;
   }
   // what's newly won since last time: trophies, quests, a cleared week (never in the sample, and silently the first time)
@@ -952,7 +965,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
         box.innerHTML = `<header class="dt-sh"><b>Trackers</b>${closeX}</header>
           <ul class="dt-mlist">${trackers().map((t) => `<li style="${tint(t)}"><button type="button" class="dt-mrow" data-open="${esc(t.id)}">${icon(t.icon || "check")}<span>${esc(t.name)}</span><small>${t.kind === "auto" ? "Automatic" : t.kind === "habit" ? "Habit" : t.custom ? "Yours" : "You log it"}</small></button>
             <input type="checkbox" role="switch" data-pin="${esc(t.id)}" ${D.pinned.includes(t.id) ? "checked" : ""} aria-label="${esc(`Show ${t.name} on the overview`)}"></li>`).join("")}</ul>
-          <div class="dt-field"><span>Theme</span><div class="dt-themes dt-tgrid2" role="radiogroup" aria-label="Theme">${BOARD_THEMES.map((k) => `<button type="button" role="radio" aria-checked="${pageSurface() === k}" data-mtheme="${k}"><i style="--a:${SURFACES[k].bg};--b:${SURFACES[k].card};--c:${SURFACES[k].ink}"></i>${SURFACES[k].name}</button>`).join("")}</div></div>
+          <div class="dt-field"><span>Theme</span><div class="dt-themes dt-tgrid2" role="radiogroup" aria-label="Theme"><button type="button" role="radio" aria-checked="${D.surface === "auto"}" data-mtheme="auto"><i class="auto" style="--a:#ffffff;--b:#08080c;--c:#1d1d1f"></i>Match the site</button>${BOARD_THEMES.map((k) => `<button type="button" role="radio" aria-checked="${D.surface === k}" data-mtheme="${k}"><i style="--a:${SURFACES[k].bg};--b:${SURFACES[k].card};--c:${SURFACES[k].ink}"></i>${SURFACES[k].name}</button>`).join("")}</div></div>
           <button type="button" class="dt-btn soft" data-new>${icon("sparkles")}New tracker</button>
           <button type="button" class="dt-link" data-sample-toggle>${D.sample ? "Clear the sample year" : "Preview a sample year"}</button>`;
         box.querySelectorAll("[data-pin]").forEach((c) => c.addEventListener("change", () => { const id = c.dataset.pin; D.pinned = c.checked ? [...D.pinned.filter((x) => x !== id), id] : D.pinned.filter((x) => x !== id); save(); paint(); }));
@@ -999,7 +1012,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   }
   const shareTracker = () => (D.zoom && byId(D.zoom)) || pinned().map(full).sort((a, b) => b.stats.dots - a.stats.dots)[0]?.tracker || TRACKERS.hours;
   async function cardFor(layout, { format, priv }) {
-    const S = await import("./share-card.js"), surf = D.surface;
+    const S = await import("./share-card.js"), surf = surfaceNow();
     await document.fonts?.ready?.catch?.(() => {});
     if (layout === "tracker") {
       const t = shareTracker(), th = themeOf(t, surf), others = pinned().filter((x) => x.id !== t.id).map((x) => ({ ...full(x), theme: themeOf(x, surf) }));
@@ -1059,7 +1072,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
             <div class="dt-chips" role="radiogroup" aria-label="Layout">${L.map((x) => `<button type="button" role="radio" aria-checked="${x.k === layout}" data-layout="${x.k}">${x.l}</button>`).join("")}</div>
             <div class="dt-controls">
               ${layout === "sticker" ? `<p class="dt-sthint">See-through PNG: lay it over a photo or a story.</p>` : ""}<div class="dt-seg sm" role="radiogroup" aria-label="Format" ${layout === "sticker" ? "hidden" : ""}>${Object.entries(S.FORMATS).map(([k, f]) => `<button type="button" role="radio" aria-checked="${k === format}" data-format="${k}">${f.name} ${k === "story" ? "9:16" : "4:5"}</button>`).join("")}</div>
-              <div class="dt-chips dt-themes" role="radiogroup" aria-label="Background">${["obsidian", "paper", "tinted", ...BOARD_THEMES.slice(2)].map((k) => `<button type="button" role="radio" aria-checked="${k === D.surface}" data-surface="${k}"><i style="--a:${SURFACES[k].bg};--c:${SURFACES[k].ink}"></i>${SURFACES[k].name}</button>`).join("")}</div>
+              <div class="dt-chips dt-themes" role="radiogroup" aria-label="Background">${["clean", "obsidian", "paper", "tinted", ...BOARD_THEMES.slice(3)].map((k) => `<button type="button" role="radio" aria-checked="${k === surfaceNow()}" data-surface="${k}"><i style="--a:${SURFACES[k].bg};--c:${SURFACES[k].ink}"></i>${SURFACES[k].name}</button>`).join("")}</div>
               ${layout === "sticker" ? `<div class="dt-seg sm" role="radiogroup" aria-label="Sticker style">${[["grid", "Grid"], ["constellation", "Constellation"]].map(([k, n]) => `<button type="button" role="radio" aria-checked="${(D.share?.sticker === "constellation" ? "constellation" : "grid") === k}" data-sstyle="${k}">${n}</button>`).join("")}</div>
               <label class="dt-switch"><span>Hide stats</span><input type="checkbox" role="switch" data-priv ${p ? "checked" : ""}></label>` : ""}
               ${["receipt", "grade", "sticker"].includes(layout) ? "" : `<label class="dt-switch"><span>Hide numbers</span><input type="checkbox" role="switch" data-priv ${p ? "checked" : ""}></label>`}</div>
@@ -1183,6 +1196,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   }
   mountDock();
   paint();
+  // the site's sun/moon switch: a board on "Match the site" follows it
+  document.addEventListener("gradify:theme", () => { if (el.isConnected && D.surface === "auto") paint(); });
   // signed in: who sees each habit, and keep a shared story up to date (once a day)
   if (signedIn()) import("./dots-social.js").then(({ createSocial }) => {
     soc = createSocial({ onChange: () => { if (el.isConnected) paint(); } });

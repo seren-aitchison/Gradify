@@ -95,8 +95,8 @@ export function cardHtml(p, { now = Date.now() } = {}) {
       <span class="st-run"><b>${run}</b>/${days.length} days</span>
       <div class="st-strip" role="img" aria-label="${esc(`${run} of the last ${days.length} days`)}">${days.map((x) => `<i class="${x.on ? "on" : ""}${x.d === p.day ? " now" : ""}" title="${esc(new Date(`${x.d}T12:00`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }))}"></i>`).join("")}</div></div>
     ${p.caption ? `<p class="st-cap">${esc(p.caption)}</p>` : ""}
-    <footer>${p.mine ? `<span class="st-kn">${Number(p.kudos) ? `${icon("flame")}${Number(p.kudos)} kudos` : "No kudos yet"}</span><button type="button" class="st-more" data-del="${esc(p.id)}">Delete</button>`
-      : `<button type="button" class="st-kudos" data-kudos="${esc(p.id)}" aria-pressed="${!!p.kudoed}">${icon("flame")}<span>${p.kudoed ? "Kudos given" : "Give kudos"}</span>${Number(p.kudos) ? `<b>${Number(p.kudos)}</b>` : ""}</button>
+    <footer>${p.mine ? `<span class="st-kn">${Number(p.kudos) ? `${icon("flame")}${Number(p.kudos)} props` : "No props yet"}</span><button type="button" class="st-more" data-del="${esc(p.id)}">Delete</button>`
+      : `<button type="button" class="st-kudos" data-kudos="${esc(p.id)}" aria-pressed="${!!p.kudoed}">${icon("flame")}<span>${p.kudoed ? "Props given" : "Give props"}</span>${Number(p.kudos) ? `<b>${Number(p.kudos)}</b>` : ""}</button>
         <button type="button" class="st-track" data-track="${esc(p.tracker)}" data-th="${esc(p.habit)}" data-ti="${esc(p.icon || "check")}" data-tc="${esc(p.hue || "")}" title="${esc(`Add ${p.habit} to your own dots`)}">${icon("sparkles")}<span>Track this</span></button>
         <button type="button" class="st-more" data-report="${esc(p.id)}">Report</button><button type="button" class="st-more" data-block="${esc(p.user_id)}">Block</button>`}</footer></article>`;
 }
