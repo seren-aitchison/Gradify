@@ -5190,6 +5190,810 @@ T.cancerDrugsAL = (() => {
     },
   };
 })();
+// ================================================================== AQA A level 3.2 Cells (part 2: membranes, immunity)
+// a strip of phospholipid bilayer: heads at y and y + 30, tails between; from x for len px
+const bilayerH = (x, y, len, { gap = 8, r = 3.2, col = ORANGE } = {}) => {
+  let o = "";
+  for (let i = 0; i * gap <= len; i++) { const cx = x + i * gap; o += E(cx, y, r, r, { fill: col, op: 0.8, stroke: C.ink, w: 0.6 }) + E(cx, y + 30, r, r, { fill: col, op: 0.8, stroke: C.ink, w: 0.6 }) + P(`M${cx - 1.2} ${y + 3} L${cx - 1.2} ${y + 13} M${cx + 1.2} ${y + 3} L${cx + 1.2} ${y + 13} M${cx - 1.2} ${y + 17} L${cx - 1.2} ${y + 27} M${cx + 1.2} ${y + 17} L${cx + 1.2} ${y + 27}`, { stroke: "#94a3b8", w: 0.9 }); }
+  return o;
+};
+// an antibody Y at x, y (the stem's foot), size s, rotated rot degrees; tips are the binding sites
+const abY = (x, y, s = 1, rot = 0, col = BLUE) => `<g transform="rotate(${rot} ${f1(x)} ${f1(y)})">` + P(`M${f1(x)} ${f1(y)} L${f1(x)} ${f1(y - 12 * s)} L${f1(x - 9 * s)} ${f1(y - 22 * s)} M${f1(x)} ${f1(y - 12 * s)} L${f1(x + 9 * s)} ${f1(y - 22 * s)}`, { stroke: col, w: 2.6 * Math.min(1.4, s) }) + `</g>`;
+// a lymphocyte: a round cell with a large nucleus
+const lymph = (x, y, r, col) => E(x, y, r, r, { fill: col, op: 0.18, stroke: col, w: 1.8 }) + E(x, y, r * 0.68, r * 0.68, { fill: col, op: 0.45, stroke: col, w: 1 });
+const tri = (x, y, s, col, rot = 0) => `<g transform="rotate(${rot} ${f1(x)} ${f1(y)})">` + P(`M${f1(x - s)} ${f1(y + s * 0.8)} L${f1(x)} ${f1(y - s * 0.8)} L${f1(x + s)} ${f1(y + s * 0.8)} Z`, { fill: col, op: 0.85, stroke: C.ink, w: 0.6 }) + `</g>`;
+const hexV = (cx, cy, rr, col = BLUE) => P(`M${Array.from({ length: 6 }, (_, i) => `${f1(cx + rr * Math.cos((i * Math.PI) / 3))} ${f1(cy + rr * Math.sin((i * Math.PI) / 3))}`).join(" L")} Z`, { fill: col, op: 0.4, stroke: col, w: 1.4 });
+
+// ------------------------------------------------------------------ every membrane has the same structure
+T.membranesAL = (() => {
+  const G = { same: true };
+  return {
+    w: 600, h: 260,
+    parts: {
+      "cell-surface membrane": "The membrane around the whole cell: a phospholipid bilayer with proteins.",
+      "membranes around organelles": "The nucleus, mitochondria, ER, Golgi apparatus and vesicles are bounded by membranes of the same kind.",
+      "phospholipid bilayer": "Seen close up, each membrane is two layers of phospholipids with proteins in them.",
+    },
+    facts: { sameStructure: () => G.same },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("cell-surface membrane", this.parts["cell-surface membrane"], E(170, 130, 150, 112, { fill: FLESH, op: 0.06, stroke: FLESH, w: 2.4 }) + E(170, 130, 145, 107, { stroke: FLESH, w: 1 }));
+      let org = E(140, 130, 44, 38, { fill: PURPLE, op: 0.12, stroke: PURPLE, w: 2 }) + E(140, 130, 40, 34, { stroke: PURPLE, w: 1 });
+      org += E(240, 80, 34, 16, { fill: ORANGE, op: 0.18, stroke: ORANGE, w: 2 }) + E(240, 80, 30, 12, { stroke: ORANGE, w: 1 });
+      for (let k = 0; k < 4; k++) org += P(`M${200 + k * 3} ${170 + k * 10} Q236 ${160 + k * 10} ${272 - k * 3} ${170 + k * 10}`, { stroke: BLUE, w: 3 });
+      for (const [vx, vy] of [[284, 150], [290, 186], [96, 200]]) org += E(vx, vy, 7, 7, { fill: BLUE, op: 0.2, stroke: BLUE, w: 1.6 });
+      s += part("membranes around organelles", this.parts["membranes around organelles"], org);
+      // zoom: the same bilayer from two places
+      s += R(360, 20, 230, 100, { fill: C.panel, stroke: C.soft, w: 1 }, 8) + R(360, 140, 230, 100, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+      s += P("M318 110 L360 50 M266 82 L360 178", { stroke: C.soft, w: 1, dash: "3 3" });
+      const bl = bilayerH(372, 56, 206) + bilayerH(372, 176, 206);
+      s += part("phospholipid bilayer", this.parts["phospholipid bilayer"], bl + R(440, 52, 18, 38, { fill: PURPLE, op: 0.5, stroke: PURPLE, w: 1.2 }, 6) + R(520, 172, 18, 38, { fill: PURPLE, op: 0.5, stroke: PURPLE, w: 1.2 }, 6));
+      t.push([475, 112, "cell-surface membrane, close up", { size: 9.5, fill: C.soft }], [475, 232, "mitochondrion membrane, close up", { size: 9.5, fill: C.soft }]);
+      m.push(["cell-surface membrane", 60, 60, "L"], ["membranes around organelles", 140, 98, "L"], ["phospholipid bilayer", 580, 70, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ phospholipids, fluidity and cholesterol
+T.fluidityAL = (() => {
+  const G = { cholesterolRestricts: true };
+  return {
+    w: 600, h: 260,
+    parts: {
+      "hydrophilic head": "The phosphate head is attracted to water, so it faces the watery fluid on either side.",
+      "hydrophobic tails": "The two fatty acid tails repel water, so they point inwards, forming the core of the bilayer.",
+      glycoprotein: "A protein with a carbohydrate chain attached: acts as a receptor or antigen, and in cell recognition.",
+      glycolipid: "A lipid with a carbohydrate chain attached: also used in cell recognition.",
+      "phospholipids move": "The phospholipids and many proteins drift sideways: the membrane is fluid.",
+      cholesterol: "Sits between the phospholipid tails and restricts their movement, making the membrane less fluid and more stable.",
+    },
+    facts: { restricts: () => G.cholesterolRestricts },
+    draw() {
+      let s = panelsN(3, 240); const m = [], t = [], X = colX(3);
+      // one phospholipid, large
+      const a = X[0];
+      s += part("hydrophilic head", this.parts["hydrophilic head"], E(a, 80, 22, 22, { fill: ORANGE, op: 0.7, stroke: C.ink, w: 1.4 }));
+      s += part("hydrophobic tails", this.parts["hydrophobic tails"], P(`M${a - 8} 102 q-6 16 0 32 t0 32 t0 30 M${a + 8} 102 q6 16 0 32 t0 32 t0 30`, { stroke: "#64748b", w: 3.4 }));
+      t.push([a, 86, "P", { size: 12, weight: 700 }]);
+      // bilayer with glycoprotein, glycolipid and sideways movement
+      const b = X[1];
+      s += bilayerH(b - 84, 110, 168) + R(b - 30, 104, 22, 42, { fill: PURPLE, op: 0.5, stroke: PURPLE, w: 1.2 }, 8);
+      s += part("glycoprotein", this.parts.glycoprotein, P(`M${b - 19} 104 L${b - 19} 84 L${b - 27} 74 M${b - 19} 84 L${b - 11} 72`, { stroke: GREEN, w: 2.2 }) + [[b - 27, 72], [b - 11, 70], [b - 19, 84]].map(([x, y]) => E(x, y, 3.5, 3.5, { fill: GREEN, stroke: GREEN, w: 0.6 })).join(""));
+      s += part("glycolipid", this.parts.glycolipid, P(`M${b + 36} 106 L${b + 36} 88 L${b + 30} 78`, { stroke: GREEN, w: 2.2 }) + E(b + 36, 88, 3.5, 3.5, { fill: GREEN, stroke: GREEN, w: 0.6 }) + E(b + 30, 76, 3.5, 3.5, { fill: GREEN, stroke: GREEN, w: 0.6 }) + E(b + 36, 110, 3.6, 3.6, { fill: GREEN, op: 0.8, stroke: C.ink, w: 0.8 }));
+      s += part("phospholipids move", this.parts["phospholipids move"], AR(b + 20, 170, b + 64, 170, C.ink, 1.6) + AR(b - 40, 170, b - 76, 170, C.ink, 1.6));
+      t.push([b, 226, "a fluid mosaic", { size: 9.5, fill: C.soft }]);
+      // cholesterol among the tails
+      const c = X[2];
+      s += bilayerH(c - 84, 110, 168);
+      let ch = ""; for (const dx of [-60, -28, 4, 36, 68]) ch += R(c + dx - 3, 114, 6, 13, { fill: YELLOW, op: 0.9, stroke: C.ink, w: 0.6 }, 2) + R(c + dx + 1, 127, 6, 13, { fill: YELLOW, op: 0.9, stroke: C.ink, w: 0.6 }, 2);
+      s += part("cholesterol", this.parts.cholesterol, ch);
+      t.push([c, 180, "fewer, smaller movements", { size: 9.5 }], [c, 226, "cholesterol in an animal membrane", { size: 9.5, fill: C.soft }]);
+      m.push(["hydrophilic head", a, 34, "T"], ["hydrophobic tails", a, 222, "T"], ["glycoprotein", b - 40, 40, "T"], ["glycolipid", b + 44, 58, "T"], ["phospholipids move", b, 196, "T"], ["cholesterol", c, 34, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ simple diffusion through the bilayer
+T.simpleDiffusionAL = (() => {
+  const PASS = { oxygen: true, "carbon dioxide": true, glucose: false, ions: false };
+  return {
+    w: 600, h: 256,
+    parts: {
+      "hydrophobic core": "The fatty acid tails form a core that charged and polar molecules can't easily cross.",
+      oxygen: "Small and non-polar: diffuses straight through the bilayer.",
+      "carbon dioxide": "Small and non-polar: diffuses straight through.",
+      glucose: "Large and polar: can't cross the bilayer by simple diffusion.",
+      ions: "Charged, so repelled by the hydrophobic core.",
+    },
+    facts: { smallPass: () => PASS.oxygen && PASS["carbon dioxide"], polarBlocked: () => !PASS.glucose && !PASS.ions },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(6, 10, 588, 90, { fill: BLUE, op: 0.06, stroke: "none", w: 0 }) + R(6, 160, 588, 80, { fill: FLESH, op: 0.05, stroke: "none", w: 0 });
+      s += bilayerH(12, 110, 576);
+      s += part("hydrophobic core", this.parts["hydrophobic core"], R(10, 116, 580, 18, { fill: "#94a3b8", op: 0.12, stroke: "none", w: 0 }));
+      const o2 = (x, y) => E(x - 4, y, 5, 5, { fill: RED, op: 0.7, stroke: C.ink, w: 0.6 }) + E(x + 4, y, 5, 5, { fill: RED, op: 0.7, stroke: C.ink, w: 0.6 });
+      const co2 = (x, y) => E(x, y, 5, 5, { fill: "#334155", op: 0.8, stroke: C.ink, w: 0.6 }) + E(x - 9, y, 4.5, 4.5, { fill: RED, op: 0.7, stroke: C.ink, w: 0.6 }) + E(x + 9, y, 4.5, 4.5, { fill: RED, op: 0.7, stroke: C.ink, w: 0.6 });
+      s += part("oxygen", this.parts.oxygen, o2(90, 50) + o2(120, 76) + o2(70, 84) + AR(100, 90, 100, 196, RED, 2) + o2(120, 210));
+      s += part("carbon dioxide", this.parts["carbon dioxide"], co2(230, 200) + co2(262, 218) + AR(244, 186, 244, 64, "#334155", 2) + co2(250, 44));
+      const glu = (x, y) => P(`M${x - 10} ${y} L${x - 5} ${y - 8} L${x + 5} ${y - 8} L${x + 10} ${y} L${x + 5} ${y + 8} L${x - 5} ${y + 8} Z`, { fill: YELLOW, op: 0.7, stroke: C.ink, w: 1 });
+      s += part("glucose", this.parts.glucose, glu(380, 50) + glu(410, 76) + P("M384 62 L392 96 L404 70", { stroke: C.soft, w: 1.6 }) + P("M386 92 l10 10 M396 92 l-10 10", { stroke: RED, w: 2 }));
+      const ion = (x, y, c) => E(x, y, 6, 6, { fill: PURPLE, op: 0.5, stroke: PURPLE, w: 1 }) + `<text x="${x}" y="${y + 3.5}" font-size="9" text-anchor="middle" fill="${C.ink}">${c}</text>`;
+      s += part("ions", this.parts.ions, ion(510, 50, "+") + ion(540, 76, "−") + ion(500, 80, "+") + P("M514 62 L522 96 L534 70", { stroke: C.soft, w: 1.6 }) + P("M516 92 l10 10 M526 92 l-10 10", { stroke: RED, w: 2 }));
+      t.push([300, 246, "small, non-polar molecules pass; large, polar or charged ones don't", { size: 10 }], [575, 230, "inside the cell", { size: 9.5, anchor: "end", fill: C.soft }]);
+      m.push(["oxygen", 70, 84, "L"], ["carbon dioxide", 262, 218, "R"], ["glucose", 380, 50, "T"], ["ions", 540, 76, "R"], ["hydrophobic core", 40, 125, "L"]);
+      return { s, m: m.map((q) => (q[0] === "glucose" ? ["glucose", 395, 26, "T"] : q[0] === "ions" ? ["ions", 525, 26, "T"] : q)), t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ RP3: a calibration curve for water potential
+T.calibrationAL = (() => {
+  const DATA = [[0, 20], [0.2, 6], [0.4, -6], [0.6, -15], [0.8, -22], [1.0, -26]];
+  const zero = () => { for (let i = 1; i < DATA.length; i++) { const [x0, y0] = DATA[i - 1], [x1, y1] = DATA[i]; if (y0 >= 0 && y1 < 0) return x0 + ((x1 - x0) * y0) / (y0 - y1); } return null; };
+  return {
+    w: 600, h: 260,
+    parts: {
+      "dilution series": "Sucrose solutions from 0 to 1.0 mol dm⁻³, made by diluting a 1.0 mol dm⁻³ stock with distilled water.",
+      "potato cylinders": "Same size, blotted and weighed before and after 24 hours in each solution.",
+      "calibration curve": "Percentage change in mass plotted against concentration.",
+      "no change in mass": "Where the curve crosses zero, the tissue's water potential equals the solution's: here 0.3 mol dm⁻³.",
+    },
+    facts: { crossesAt: () => Math.abs(zero() - 0.3) < 0.001 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      let tubes = "";
+      DATA.forEach(([c], i) => { const x = 30 + i * 40; tubes += P(`M${x - 12} 60 L${x - 12} 160 Q${x} 172 ${x + 12} 160 L${x + 12} 60`, { fill: BLUE, op: 0.05 + c * 0.35, stroke: C.ink, w: 1.3 }); t.push([x, 186, c.toFixed(1), { size: 9.5 }]); });
+      s += part("dilution series", this.parts["dilution series"], tubes);
+      let cyl = ""; DATA.forEach((_, i) => { const x = 30 + i * 40; cyl += R(x - 5, 120, 10, 30, { fill: "#fde68a", stroke: C.ink, w: 1 }, 3); });
+      s += part("potato cylinders", this.parts["potato cylinders"], cyl);
+      t.push([130, 204, "sucrose / mol dm⁻³", { size: 9.5, fill: C.soft }]);
+      // graph
+      const X = (c) => 320 + c * 250, Y = (p) => 130 - p * 3.6;
+      s += P(`M${X(0)} 30 L${X(0)} 230 M${X(0)} ${Y(0)} L${X(1.0) + 10} ${Y(0)}`, { stroke: C.ink, w: 1.4 });
+      [0, 0.5, 1.0].forEach((c) => t.push([X(c), Y(0) + 16, c.toFixed(1), { size: 9.5 }]));
+      [20, -20].forEach((p) => t.push([X(0) - 6, Y(p) + 3, `${p > 0 ? "+" : ""}${p}`, { size: 9.5, anchor: "end" }]));
+      s += part("calibration curve", this.parts["calibration curve"], P("M" + DATA.map(([c, p]) => `${f1(X(c))} ${f1(Y(p))}`).join(" L"), { stroke: BLUE, w: 2.4 }) + DATA.map(([c, p]) => E(X(c), Y(p), 3.5, 3.5, { fill: BLUE, stroke: BLUE, w: 1 })).join(""));
+      s += part("no change in mass", this.parts["no change in mass"], E(X(zero()), Y(0), 6, 6, { fill: "none", stroke: RED, w: 2 }) + P(`M${X(zero())} ${Y(0)} L${X(zero())} 236`, { stroke: RED, w: 1.2, dash: "4 3" }));
+      t.push([X(zero()) + 6, 250, "0.3 mol dm⁻³", { size: 10, anchor: "start", fill: RED }], [X(0) - 8, 24, "% change in mass", { size: 9.5, anchor: "start", fill: C.soft }], [X(1.0) - 10, Y(0) - 8, "sucrose / mol dm⁻³", { size: 9.5, anchor: "end", fill: C.soft }]);
+      m.push(["dilution series", 130, 40, "T"], ["potato cylinders", 30, 135, "L"], ["calibration curve", X(0.8), Y(-22), "R"], ["no change in mass", X(zero()), Y(0), "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ RP4: temperature and membrane permeability (beetroot)
+T.permeabilityAL = (() => {
+  const DATA = [[20, 0.05], [30, 0.07], [40, 0.12], [50, 0.35], [60, 0.85], [70, 1.2]];
+  return {
+    w: 600, h: 250,
+    parts: {
+      beetroot: "Equal-sized beetroot cubes, rinsed to remove pigment from cut cells; their red pigment (betalain) is held in the vacuole.",
+      "water bath": "Each tube of distilled water is kept at a different temperature for the same time.",
+      colorimeter: "Measures how much light the coloured water absorbs: more pigment leaked, higher absorbance.",
+      absorbance: "Rises steeply above about 40 °C as membrane proteins denature and the phospholipids become more fluid.",
+    },
+    facts: { rises: () => DATA[5][1] > 10 * DATA[0][1] },
+    draw() {
+      let s = ""; const m = [], t = [];
+      let wb = R(14, 80, 260, 90, { fill: BLUE, op: 0.1, stroke: C.ink, w: 1.4 }, 6);
+      let cubes = "";
+      DATA.slice(0, 5).forEach(([temp, a], i) => { const x = 44 + i * 50; wb += P(`M${x - 10} 50 L${x - 10} 150 Q${x} 160 ${x + 10} 150 L${x + 10} 50`, { fill: RED, op: Math.min(0.9, 0.05 + a * 0.7), stroke: C.ink, w: 1.2 }); cubes += R(x - 5, 132, 10, 10, { fill: "#9f1239", stroke: C.ink, w: 0.8 }, 1); t.push([x, 184, `${temp} °C`, { size: 9.5 }]); });
+      s += part("water bath", this.parts["water bath"], wb);
+      s += part("beetroot", this.parts.beetroot, cubes);
+      s += AR(280, 110, 316, 110, C.ink, 1.8);
+      s += part("colorimeter", this.parts.colorimeter, R(320, 84, 70, 54, { fill: "#cbd5e1", stroke: C.ink, w: 1.4 }, 6) + R(346, 70, 18, 30, { fill: RED, op: 0.4, stroke: C.ink, w: 1 }, 2) + R(332, 116, 46, 14, { fill: WHITE, stroke: C.ink, w: 1 }, 2));
+      t.push([355, 127, "0.85", { size: 9.5 }]);
+      const X = (c) => 430 + (c - 20) * 3.1, Y = (a) => 210 - a * 140;
+      s += P(`M${X(20)} 30 L${X(20)} 210 L${X(70) + 6} 210`, { stroke: C.ink, w: 1.4 });
+      s += part("absorbance", this.parts.absorbance, P("M" + DATA.map(([c, a]) => `${f1(X(c))} ${f1(Y(a))}`).join(" L"), { stroke: RED, w: 2.4 }) + DATA.map(([c, a]) => E(X(c), Y(a), 3, 3, { fill: RED, stroke: RED, w: 1 })).join(""));
+      [20, 45, 70].forEach((c) => t.push([X(c), 224, String(c), { size: 9.5 }]));
+      t.push([X(45), 240, "temperature / °C", { size: 9.5, fill: C.soft }], [X(20) + 4, 26, "absorbance", { size: 9.5, anchor: "start", fill: C.soft }]);
+      m.push(["water bath", 144, 196, "B"], ["beetroot", 44, 137, "L"], ["colorimeter", 355, 62, "T"], ["absorbance", X(60), Y(0.85), "R"]);
+      return { s, m: m.map((q) => (q[3] === "B" ? [q[0], 20, 150, "L"] : q)), t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ active transport by a carrier protein
+T.activeTransportAL = (() => {
+  const G = { against: true, atpPerCycle: 1 };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "carrier protein": "Spans the membrane; a specific molecule or ion binds to it on one side.",
+      ATP: "Hydrolysed to ADP and phosphate, releasing energy that changes the shape of the carrier protein.",
+      "ADP + Pi": "The products of ATP hydrolysis; the phosphate attached to the carrier changes its shape.",
+      "against the concentration gradient": "The ion is released on the side where it is already more concentrated.",
+    },
+    facts: { against: () => G.against, oneAtp: () => G.atpPerCycle === 1 },
+    draw() {
+      let s = panelsN(3, 238); const m = [], t = [], X = colX(3);
+      const mem = (x) => bilayerH(x - 88, 104, 40) + bilayerH(x + 48, 104, 40);
+      const carrier = (x, open) => P(open === "out" ? `M${x - 34} 96 L${x - 10} 96 L${x - 6} 120 L${x - 34} 146 Z M${x + 34} 96 L${x + 10} 96 L${x + 6} 120 L${x + 34} 146 Z` : `M${x - 34} 96 L${x - 6} 120 L${x - 10} 144 L${x - 34} 144 Z M${x + 34} 96 L${x + 6} 120 L${x + 10} 144 L${x + 34} 144 Z`, { fill: PURPLE, op: 0.45, stroke: PURPLE, w: 1.6 });
+      const ion = (x, y) => E(x, y, 5, 5, { fill: GREEN, op: 0.8, stroke: C.ink, w: 0.8 });
+      const fewMany = (x) => [ion(x - 60, 70), ion(x + 56, 64), ion(x - 30, 180), ion(x - 60, 192), ion(x + 30, 178), ion(x + 62, 196), ion(x + 6, 200), ion(x - 10, 186)].join("");
+      // 1 ion binds from the low side (outside, top)
+      s += mem(X[0]) + part("carrier protein", this.parts["carrier protein"], carrier(X[0], "out")) + ion(X[0], 108) + fewMany(X[0]);
+      t.push([X[0], 236, "1 binds on the low side", { size: 9.5 }]);
+      // 2 ATP hydrolysed, carrier changes shape
+      s += mem(X[1]) + carrier(X[1], "in") + ion(X[1], 132) + fewMany(X[1]);
+      s += part("ATP", this.parts.ATP, R(X[1] + 30, 150, 34, 16, { fill: YELLOW, op: 0.6, stroke: C.ink, w: 1 }, 4));
+      t.push([X[1], 236, "2 ATP hydrolysed: shape changes", { size: 9.5 }]);
+      // 3 released on the high side; ADP + Pi
+      s += mem(X[2]) + carrier(X[2], "out") + ion(X[2] + 2, 166) + fewMany(X[2]);
+      s += part("ADP + Pi", this.parts["ADP + Pi"], R(X[2] + 30, 154, 44, 16, { fill: "#e5e7eb", stroke: C.ink, w: 1 }, 4));
+      t.push([X[2], 236, "3 released on the high side", { size: 9.5 }]);
+      s += part("against the concentration gradient", this.parts["against the concentration gradient"], AR(X[2] - 70, 60, X[2] - 70, 196, RED, 2.4));
+      t.push([X[0] - 84, 30, "outside: low concentration", { size: 9.5, anchor: "start", fill: C.soft }], [X[2] + 84, 30, "inside: high concentration", { size: 9.5, anchor: "end", fill: C.soft }]);
+      m.push(["carrier protein", X[0], 216, "T"], ["ATP", X[1] + 47, 162, "T"], ["ADP + Pi", X[2] + 52, 166, "T"], ["against the concentration gradient", 300, 22, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ what speeds up transport across a membrane
+T.transportRateAL = (() => {
+  const G = { proteinsFew: 2, proteinsMany: 6 };
+  return {
+    w: 600, h: 240,
+    parts: {
+      "surface area": "Folds such as microvilli give more membrane, so more molecules cross at once.",
+      "channel and carrier proteins": "More of them in the membrane means faster facilitated diffusion and active transport.",
+      "concentration gradient": "A steeper difference in concentration (or water potential) gives faster diffusion or osmosis.",
+    },
+    facts: { moreProteins: () => G.proteinsMany > G.proteinsFew },
+    draw() {
+      let s = panelsN(3, 220); const m = [], t = [], X = colX(3);
+      // microvilli versus flat
+      const a = X[0];
+      s += P(`M${a - 80} 140 L${a - 30} 140`, { stroke: FLESH, w: 3 });
+      let mv = `M${a - 14} 140`; for (let i = 0; i < 6; i++) mv += ` L${a - 14 + i * 14} 70 L${a - 7 + i * 14} 70 L${a - 7 + i * 14} 140 L${a + i * 14} 140`;
+      s += part("surface area", this.parts["surface area"], P(mv, { stroke: FLESH, w: 3 }));
+      t.push([a - 55, 160, "flat", { size: 9.5 }], [a + 28, 160, "microvilli", { size: 9.5 }]);
+      // few versus many proteins
+      const b = X[1];
+      s += bilayerH(b - 84, 80, 168) + bilayerH(b - 84, 150, 168);
+      let pr = ""; for (let i = 0; i < G.proteinsMany; i++) pr += R(b - 80 + i * 28, 145, 12, 40, { fill: PURPLE, op: 0.55, stroke: PURPLE, w: 1 }, 4);
+      pr += R(b - 50, 75, 12, 40, { fill: PURPLE, op: 0.55, stroke: PURPLE, w: 1 }, 4) + R(b + 30, 75, 12, 40, { fill: PURPLE, op: 0.55, stroke: PURPLE, w: 1 }, 4);
+      s += part("channel and carrier proteins", this.parts["channel and carrier proteins"], pr);
+      t.push([b, 70, "few: slower", { size: 9.5 }], [b, 202, "many: faster", { size: 9.5 }]);
+      // steep versus shallow gradient
+      const c = X[2]; let g = "";
+      const dots = (x, y, n, w, h, seed) => { const r = rng(seed); let o = ""; for (let i = 0; i < n; i++) o += E(x + r() * w, y + r() * h, 2.6, 2.6, { fill: BLUE, op: 0.8, stroke: "none", w: 0 }); return o; };
+      g += R(c - 80, 50, 70, 60, { fill: WHITE, stroke: C.ink, w: 1 }) + R(c + 10, 50, 70, 60, { fill: WHITE, stroke: C.ink, w: 1 }) + dots(c - 76, 54, 30, 62, 52, 3) + dots(c + 14, 54, 3, 62, 52, 5);
+      g += R(c - 80, 130, 70, 60, { fill: WHITE, stroke: C.ink, w: 1 }) + R(c + 10, 130, 70, 60, { fill: WHITE, stroke: C.ink, w: 1 }) + dots(c - 76, 134, 14, 62, 52, 9) + dots(c + 14, 134, 10, 62, 52, 11);
+      g += AR(c - 14, 80, c + 14, 80, C.ink, 2.6) + AR(c - 10, 160, c + 10, 160, C.soft, 1.2);
+      s += part("concentration gradient", this.parts["concentration gradient"], g);
+      t.push([c, 124, "steep: fast", { size: 9.5 }], [c, 204, "shallow: slow", { size: 9.5 }]);
+      m.push(["surface area", a, 34, "T"], ["channel and carrier proteins", b, 34, "T"], ["concentration gradient", c, 34, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ surface molecules that identify cells
+T.cellIdAL = (() => {
+  const KINDS = ["pathogens", "cells from other individuals", "abnormal body cells", "toxins"];
+  return {
+    w: 600, h: 262,
+    parts: {
+      "body cell": "Your own cells carry self antigens, which the immune system normally ignores.",
+      pathogens: "Bacteria, viruses and fungi carry non-self antigens.",
+      "cells from other individuals": "Cells from another person of the same species, such as a transplant, carry different antigens.",
+      "abnormal body cells": "Cancer cells and virus-infected cells carry changed or foreign antigens.",
+      toxins: "Poisonous molecules, such as those released by bacteria, are themselves antigens.",
+    },
+    facts: { four: () => KINDS.length === 4 },
+    draw() {
+      let s = panelsN(5, 210); const m = [], t = [], X = colX(5), cy = 120;
+      const ag = (x, y, n, r, shape, col) => { let o = ""; for (let i = 0; i < n; i++) { const a = (i / n) * Math.PI * 2, px = x + r * Math.cos(a), py = y + r * Math.sin(a); o += shape === "tri" ? tri(px, py, 4.5, col, (a * 180) / Math.PI + 90) : shape === "sq" ? R(px - 4, py - 4, 8, 8, { fill: col, op: 0.85, stroke: C.ink, w: 0.6 }) : E(px, py, 4.5, 4.5, { fill: col, op: 0.85, stroke: C.ink, w: 0.6 }); } return o; };
+      s += part("body cell", this.parts["body cell"], E(X[0], cy, 34, 34, { fill: FLESH, op: 0.12, stroke: FLESH, w: 1.6 }) + ag(X[0], cy, 10, 34, "circ", GREEN));
+      s += part("pathogens", this.parts.pathogens, E(X[1], cy, 32, 18, { fill: C.a4, op: 0.2, stroke: C.a4, w: 1.6 }) + ag(X[1], cy, 9, 26, "tri", RED));
+      s += part("cells from other individuals", this.parts["cells from other individuals"], E(X[2], cy, 34, 34, { fill: FLESH, op: 0.12, stroke: FLESH, w: 1.6 }) + ag(X[2], cy, 10, 34, "sq", ORANGE));
+      s += part("abnormal body cells", this.parts["abnormal body cells"], P(`M${X[3] - 34} ${cy} Q${X[3] - 30} ${cy - 38} ${X[3]} ${cy - 32} Q${X[3] + 40} ${cy - 30} ${X[3] + 32} ${cy + 6} Q${X[3] + 30} ${cy + 36} ${X[3] - 4} ${cy + 32} Q${X[3] - 38} ${cy + 30} ${X[3] - 34} ${cy} Z`, { fill: FLESH, op: 0.15, stroke: FLESH, w: 1.6 }) + ag(X[3], cy, 10, 33, "circ", PURPLE));
+      let tx = ""; for (const [dx, dy] of [[-20, -16], [14, -22], [-6, 10], [22, 16], [-24, 26]]) tx += P(`M${X[4] + dx - 6} ${cy + dy} l4 -6 l4 6 l4 -6`, { stroke: PURPLE, w: 2.4 });
+      s += part("toxins", this.parts.toxins, tx);
+      t.push([X[0], 196, "self: ignored", { size: 9.5, fill: GREEN }], [X[1], 196, "non-self", { size: 9.5, fill: RED }], [X[2], 196, "non-self", { size: 9.5, fill: RED }], [X[3], 196, "non-self", { size: 9.5, fill: RED }], [X[4], 196, "non-self", { size: 9.5, fill: RED }]);
+      m.push(["body cell", X[0], 40, "T"], ["pathogens", X[1], 40, "T"], ["cells from other individuals", X[2], 56, "B"], ["abnormal body cells", X[3], 56, "B"], ["toxins", X[4], 40, "T"]);
+      return { s, m: m.map((q) => (q[0] === "cells from other individuals" ? [q[0], q[1], 236, "T"] : q[0] === "abnormal body cells" ? [q[0], q[1], 254, "T"] : q)), t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ antigen variability
+T.antigenVariabilityAL = (() => {
+  const G = { fitsOld: true, fitsNew: false };
+  return {
+    w: 600, h: 230,
+    parts: {
+      antigen: "A molecule, usually a protein, on a pathogen's surface that triggers an immune response.",
+      "memory cells": "From the first infection or vaccine: they make antibodies complementary to the old antigen.",
+      "new strain": "A mutation changes the antigen's shape; the old antibodies no longer fit.",
+      "new vaccine": "Each year a vaccine is made against the strains expected to circulate.",
+    },
+    facts: { oldFits: () => G.fitsOld, newMisses: () => !G.fitsNew },
+    draw() {
+      let s = panelsN(3, 210); const m = [], t = [], X = colX(3);
+      const virus = (x, y, shape, col) => { let o = hexV(x, y, 22, BLUE); for (let i = 0; i < 6; i++) { const a = (i / 6) * Math.PI * 2 + 0.5, px = x + 28 * Math.cos(a), py = y + 28 * Math.sin(a); o += shape === "tri" ? tri(px, py, 5, col, (a * 180) / Math.PI + 90) : E(px, py, 5, 5, { fill: col, op: 0.85, stroke: C.ink, w: 0.6 }); } return o; };
+      const a = X[0];
+      s += virus(a, 80, "tri", RED);
+      s += part("antigen", this.parts.antigen, tri(a + 28 * Math.cos(0.5 + Math.PI / 3), 80 + 28 * Math.sin(0.5 + Math.PI / 3), 5, RED, 0));
+      s += part("memory cells", this.parts["memory cells"], lymph(a, 168, 22, BLUE) + abY(a - 34, 150, 1, -30, BLUE) + abY(a + 34, 150, 1, 30, BLUE));
+      t.push([a, 204, "antibodies fit: immune", { size: 9.5 }]);
+      const b = X[1];
+      s += part("new strain", this.parts["new strain"], virus(b, 80, "circ", ORANGE));
+      s += lymph(b, 168, 22, BLUE) + abY(b - 34, 150, 1, -30, BLUE) + abY(b + 34, 150, 1, 30, BLUE) + P(`M${b - 10} 112 l20 20 M${b + 10} 112 l-20 20`, { stroke: RED, w: 3 });
+      t.push([b, 204, "no fit: ill again", { size: 9.5 }]);
+      const c = X[2];
+      s += part("new vaccine", this.parts["new vaccine"], R(c - 50, 104, 70, 16, { fill: WHITE, stroke: C.ink, w: 1.2 }, 3) + R(c - 34, 107, 34, 10, { fill: ORANGE, op: 0.4, stroke: "none", w: 0 }) + P(`M${c + 20} 112 L${c + 48} 112 M${c - 50} 112 L${c - 60} 112`, { stroke: C.ink, w: 2 }) + abY(c - 20, 176, 1, 0, ORANGE) + abY(c + 14, 176, 1, 0, ORANGE));
+      t.push([c, 204, "flu vaccine changes yearly", { size: 9.5 }]);
+      s += AR(X[0] + 58, 80, X[1] - 58, 80, C.soft, 1.4) + AR(X[1] + 58, 80, X[2] - 58, 80, C.soft, 1.4);
+      t.push([(X[0] + X[1]) / 2, 70, "mutation", { size: 9.5, fill: C.soft }]);
+      m.push(["antigen", a, 36, "T"], ["memory cells", a - 20, 176, "L"], ["new strain", b, 36, "T"], ["new vaccine", c, 36, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ phagocytosis
+T.phagocytosisAL = (() => {
+  const STEPS = 5;
+  return {
+    w: 600, h: 244,
+    parts: {
+      phagocyte: "A white blood cell (such as a neutrophil or macrophage) attracted to the pathogen by chemicals it releases.",
+      phagosome: "The vesicle formed when the phagocyte's membrane engulfs the pathogen.",
+      lysosome: "Fuses with the phagosome and releases its enzymes into it.",
+      lysozymes: "Hydrolytic enzymes that break down the pathogen's cell wall and other molecules.",
+      "antigen-presenting cell": "The phagocyte displays the pathogen's antigens on its own surface, to activate T cells.",
+    },
+    facts: { five: () => STEPS === 5 },
+    draw() {
+      let s = panelsN(5, 210); const m = [], t = [], X = colX(5), cy = 116;
+      const bug = (x, y, s2 = 1) => E(x, y, 13 * s2, 7 * s2, { fill: C.a4, op: 0.45, stroke: C.a4, w: 1.2 }) + tri(x - 8 * s2, y - 8 * s2, 3 * s2, RED) + tri(x + 6 * s2, y - 8 * s2, 3 * s2, RED);
+      const phag = (x, d) => P(d, { fill: FLESH, op: 0.15, stroke: FLESH, w: 1.8 }) + E(x - 18, cy + 22, 12, 8, { fill: PURPLE, op: 0.35, stroke: PURPLE, w: 1 });
+      // 1 attracted, binds
+      s += part("phagocyte", this.parts.phagocyte, phag(X[0], `M${X[0] - 40} ${cy} Q${X[0] - 40} ${cy + 46} ${X[0]} ${cy + 46} Q${X[0] + 40} ${cy + 46} ${X[0] + 40} ${cy} Q${X[0] + 40} ${cy - 20} ${X[0]} ${cy - 20} Q${X[0] - 40} ${cy - 20} ${X[0] - 40} ${cy} Z`));
+      s += bug(X[0] + 4, cy - 34);
+      t.push([X[0], 196, "1 attracted; binds", { size: 9.5 }]);
+      // 2 engulfs
+      s += phag(X[1], `M${X[1] - 40} ${cy} Q${X[1] - 40} ${cy + 46} ${X[1]} ${cy + 46} Q${X[1] + 40} ${cy + 46} ${X[1] + 40} ${cy} L${X[1] + 30} ${cy - 50} Q${X[1] + 22} ${cy - 30} ${X[1] + 16} ${cy - 14} L${X[1] - 16} ${cy - 14} Q${X[1] - 22} ${cy - 30} ${X[1] - 30} ${cy - 50} Z`) + bug(X[1], cy - 26);
+      t.push([X[1], 196, "2 engulfs", { size: 9.5 }]);
+      // 3 phagosome; lysosome approaches
+      const blob = (x) => `M${x - 40} ${cy} Q${x - 40} ${cy + 46} ${x} ${cy + 46} Q${x + 40} ${cy + 46} ${x + 40} ${cy} Q${x + 40} ${cy - 34} ${x} ${cy - 34} Q${x - 40} ${cy - 34} ${x - 40} ${cy} Z`;
+      s += phag(X[2], blob(X[2]));
+      s += part("phagosome", this.parts.phagosome, E(X[2] + 4, cy - 6, 20, 14, { fill: WHITE, op: 0.6, stroke: FLESH, w: 1.4 }) + bug(X[2] + 4, cy - 4, 0.9));
+      s += part("lysosome", this.parts.lysosome, E(X[2] + 20, cy + 24, 9, 9, { fill: PINKC, op: 0.7, stroke: FLESH, w: 1.2 }));
+      t.push([X[2], 196, "3 phagosome; lysosome", { size: 9.5 }]);
+      // 4 lysozymes digest
+      s += phag(X[3], blob(X[3])) + E(X[3] + 4, cy - 6, 22, 16, { fill: PINKC, op: 0.4, stroke: FLESH, w: 1.4 });
+      let lz = ""; for (const [dx, dy] of [[-10, -12], [12, -12], [-12, 4], [14, 2], [2, 8]]) lz += P(`M${X[3] + 4 + dx - 3} ${cy - 6 + dy} l3 -3 l3 3`, { stroke: FLESH, w: 1.6 });
+      s += part("lysozymes", this.parts.lysozymes, lz + P(`M${X[3] - 2} ${cy - 8} l4 2 M${X[3] + 6} ${cy - 2} l3 -2`, { stroke: C.a4, w: 2 }));
+      t.push([X[3], 196, "4 hydrolysed", { size: 9.5 }]);
+      // 5 presents antigens
+      s += part("antigen-presenting cell", this.parts["antigen-presenting cell"], phag(X[4], blob(X[4])) + tri(X[4] - 20, cy - 34, 4, RED) + tri(X[4] + 18, cy - 32, 4, RED) + tri(X[4] + 40, cy - 2, 4, RED, 90));
+      t.push([X[4], 196, "5 antigens shown", { size: 9.5 }]);
+      m.push(["phagocyte", X[0], 36, "T"], ["phagosome", X[2] + 4, cy - 6, "B"], ["lysosome", X[2] + 20, cy + 24, "B"], ["lysozymes", X[3], 36, "T"], ["antigen-presenting cell", X[4], 52, "B"]);
+      return { s, m: m.map((q) => (q[3] === "B" ? (q[0] === "antigen-presenting cell" ? [q[0], X[4] - 40, 236, "T"] : q[0] === "phagosome" ? [q[0], X[2], 36, "T"] : [q[0], X[2], 178, "T"]) : q)), t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the cellular response: T cells
+T.cellularResponseAL = (() => {
+  const G = { activates: ["cytotoxic T cells", "B cells", "phagocytes"] };
+  return {
+    w: 600, h: 270,
+    parts: {
+      "antigen-presenting cell": "A phagocyte (or infected body cell) displaying foreign antigens on its surface.",
+      "helper T cell": "Its receptor is complementary to the presented antigen, so it binds and is activated.",
+      clones: "The activated helper T cell divides by mitosis into many identical helper T cells.",
+      "cytotoxic T cells": "Stimulated to kill infected body cells, by releasing perforin, which makes holes in their membranes.",
+      "B cells": "Stimulated to divide and produce antibodies (the humoral response).",
+      phagocytes: "Stimulated to engulf more pathogens.",
+    },
+    facts: { three: () => G.activates.length === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      // APC with antigens, T cell receptor docking
+      s += part("antigen-presenting cell", this.parts["antigen-presenting cell"], P("M30 130 Q30 70 80 66 Q130 70 132 110 Q136 150 96 176 Q50 190 30 130 Z", { fill: FLESH, op: 0.15, stroke: FLESH, w: 1.8 }) + E(72, 130, 16, 12, { fill: PURPLE, op: 0.3, stroke: PURPLE, w: 1 }) + tri(132, 110, 5, RED, 90) + tri(118, 78, 5, RED, 50));
+      s += part("helper T cell", this.parts["helper T cell"], lymph(172, 112, 26, GREEN) + P("M146 112 L138 112 M138 106 L138 118", { stroke: GREEN, w: 2.4 }));
+      s += AR(200, 112, 236, 112, C.ink, 1.8);
+      let cl = ""; for (const [x, y] of [[262, 70], [262, 112], [262, 154], [298, 90], [298, 134]]) cl += lymph(x, y, 15, GREEN);
+      s += part("clones", this.parts.clones, cl);
+      t.push([280, 186, "mitosis", { size: 9.5, fill: C.soft }]);
+      // three targets
+      s += AR(316, 80, 380, 52, GREEN, 1.6) + AR(318, 112, 380, 130, GREEN, 1.6) + AR(316, 144, 380, 208, GREEN, 1.6);
+      s += part("cytotoxic T cells", this.parts["cytotoxic T cells"], lymph(404, 50, 16, RED) + E(456, 50, 20, 20, { fill: FLESH, op: 0.12, stroke: FLESH, w: 1.4, dash: "4 3" }) + hexV(456, 50, 6) + AR(420, 50, 434, 50, RED, 1.4));
+      s += part("B cells", this.parts["B cells"], lymph(404, 130, 16, BLUE) + abY(440, 132, 0.9, 60, BLUE) + abY(450, 116, 0.9, 80, BLUE));
+      s += part("phagocytes", this.parts.phagocytes, P("M386 210 Q386 190 404 190 Q424 190 424 210 Q424 228 404 230 Q386 228 386 210 Z", { fill: FLESH, op: 0.15, stroke: FLESH, w: 1.6 }) + E(436, 206, 9, 5, { fill: C.a4, op: 0.45, stroke: C.a4, w: 1 }));
+      t.push([500, 54, "kill infected cells", { size: 9.5, anchor: "start" }], [480, 134, "make antibodies", { size: 9.5, anchor: "start" }], [450, 214, "engulf pathogens", { size: 9.5, anchor: "start" }], [86, 206, "receptor binds the antigen", { size: 9.5 }]);
+      m.push(["antigen-presenting cell", 80, 40, "T"], ["helper T cell", 172, 70, "T"], ["clones", 280, 40, "T"], ["cytotoxic T cells", 404, 22, "T"], ["B cells", 404, 102, "T"], ["phagocytes", 404, 182, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the humoral response: clonal selection
+T.humoralResponseAL = (() => {
+  const G = { selected: 1, of: 4 };
+  return {
+    w: 600, h: 270,
+    parts: {
+      "B cells": "Each B cell carries antibody receptors of one shape; millions of different B cells exist before any infection.",
+      "clonal selection": "Only the B cell whose antibody is complementary to the antigen binds it and, with a helper T cell's signal, is selected.",
+      "plasma cells": "Clones of the selected B cell that secrete large amounts of one antibody (monoclonal antibodies).",
+      antibodies: "Proteins that bind specifically to the antigen.",
+      "memory cells": "Clones that stay in the blood for years, ready for a faster secondary response.",
+    },
+    facts: { oneSelected: () => G.selected === 1 && G.of > 1 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      // four B cells with different receptors; antigen fits one
+      const rec = (x, y, shape) => shape === "tri" ? P(`M${x} ${y - 16} l0 -8 m-5 0 l5 -6 l5 6`, { stroke: BLUE, w: 1.8 }) : shape === "sq" ? P(`M${x} ${y - 16} l0 -8 m-5 0 l0 -6 m10 0 l0 6`, { stroke: BLUE, w: 1.8 }) : P(`M${x} ${y - 16} l0 -8 m-5 -3 q5 8 10 0`, { stroke: BLUE, w: 1.8 });
+      let bs = "";
+      [["sq", 40, 70], ["tri", 40, 130], ["circ", 40, 190], ["sq2", 90, 220]].forEach(([sh, x, y]) => (bs += lymph(x, y, 16, BLUE) + rec(x, y, sh === "sq2" ? "circ" : sh)));
+      s += part("B cells", this.parts["B cells"], bs);
+      s += part("clonal selection", this.parts["clonal selection"], E(40, 130, 22, 22, { fill: "none", stroke: GREEN, w: 2.4 }) + tri(40, 98, 6, RED, 180) + E(40, 86, 9, 5, { fill: C.a4, op: 0.4, stroke: C.a4, w: 1 }) + lymph(96, 116, 12, GREEN) + AR(84, 120, 62, 126, GREEN, 1.4));
+      t.push([96, 98, "helper T", { size: 9.5, fill: GREEN }]);
+      s += AR(64, 140, 140, 140, C.ink, 2) + AR(160, 140, 196, 140, C.ink, 2);
+      let cl = ""; for (const [x, y] of [[160, 110], [160, 140], [160, 170], [178, 125], [178, 155]]) cl += lymph(x, y, 10, BLUE);
+      s += cl;
+      t.push([170, 198, "mitosis: a clone", { size: 9.5, fill: C.soft }]);
+      // plasma cells: big with ER, pumping antibodies
+      let pl = ""; for (const [x, y] of [[250, 80], [310, 100]]) { pl += E(x, y, 26, 22, { fill: BLUE, op: 0.12, stroke: BLUE, w: 1.6 }) + E(x - 10, y + 4, 8, 7, { fill: BLUE, op: 0.45, stroke: BLUE, w: 1 }); for (let k = 0; k < 3; k++) pl += P(`M${x + 2} ${y - 8 + k * 6} l14 0`, { stroke: BLUE, w: 1.6 }); }
+      s += part("plasma cells", this.parts["plasma cells"], pl + AR(200, 128, 226, 96, C.ink, 1.6));
+      let ab = ""; for (const [x, y, r] of [[360, 60, 20], [390, 90, -30], [420, 56, 40], [376, 124, 10], [440, 110, -10], [470, 70, 70], [500, 120, 0]]) ab += abY(x, y, 1, r, BLUE);
+      s += part("antibodies", this.parts.antibodies, ab + AR(338, 92, 356, 84, C.soft, 1.4));
+      s += part("memory cells", this.parts["memory cells"], lymph(270, 200, 14, PURPLE) + lymph(310, 214, 14, PURPLE) + AR(200, 152, 252, 192, C.ink, 1.6));
+      t.push([300, 248, "years later: a fast secondary response", { size: 9.5 }]);
+      m.push(["B cells", 40, 40, "T"], ["clonal selection", 40, 130, "L"], ["plasma cells", 280, 46, "T"], ["antibodies", 430, 30, "T"], ["memory cells", 310, 214, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ antibody structure
+T.antibodyAL = (() => {
+  const G = { chains: 4, sites: 2 };
+  return {
+    w: 420, h: 300,
+    parts: {
+      "heavy chain": "One of two long polypeptide chains.",
+      "light chain": "One of two short polypeptide chains.",
+      "disulfide bridges": "Covalent bonds that hold the chains together.",
+      "variable region": "Different in each antibody: its amino acid sequence gives the binding site its specific shape.",
+      "constant region": "The same in all antibodies of a class; binds to receptors on cells such as phagocytes.",
+      "antigen-binding site": "Complementary to one antigen: two per antibody.",
+      antigen: "Binds to form an antigen-antibody complex.",
+    },
+    facts: { fourChains: () => G.chains === 4, twoSites: () => G.sites === 2 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const arm = (dir, col, offset, len) => P(`M${210 + dir * offset} 280 L${210 + dir * offset} 160 L${210 + dir * (offset + len * 0.7)} ${160 - len}`, { stroke: col, w: 11, join: "round" });
+      s += part("heavy chain", this.parts["heavy chain"], arm(-1, BLUE, 8, 110) + arm(1, BLUE, 8, 110));
+      s += part("light chain", this.parts["light chain"], P(`M${210 - 26} 150 L${210 - 26 - 70} 72`, { stroke: "#93c5fd", w: 10 }) + P(`M${210 + 26} 150 L${210 + 26 + 70} 72`, { stroke: "#93c5fd", w: 10 }));
+      s += part("variable region", this.parts["variable region"], P(`M${210 - 66} 104 L${210 - 96} 72 M${210 + 66} 104 L${210 + 96} 72 M${210 - 52} 106 L${210 - 85} 56 M${210 + 52} 106 L${210 + 85} 56`, { stroke: ORANGE, w: 10, so: 0.75 }));
+      s += part("constant region", this.parts["constant region"], R(194, 180, 32, 100, { fill: "none", stroke: C.soft, w: 1, }, 6));
+      s += part("disulfide bridges", this.parts["disulfide bridges"], P("M202 190 L218 190 M202 200 L218 200 M190 130 L176 140 M230 130 L244 140", { stroke: YELLOW, w: 3 }));
+      s += part("antigen-binding site", this.parts["antigen-binding site"], E(210 - 92, 54, 10, 10, { fill: "none", stroke: C.ink, w: 1.4, dash: "3 2" }) + E(210 + 92, 54, 10, 10, { fill: "none", stroke: C.ink, w: 1.4, dash: "3 2" }));
+      s += part("antigen", this.parts.antigen, tri(210 + 92, 36, 9, RED, 180) + E(210 + 92, 18, 24, 12, { fill: C.a4, op: 0.35, stroke: C.a4, w: 1.2 }));
+      m.push(["antigen", 302, 18, "R"], ["antigen-binding site", 118, 54, "L"], ["variable region", 144, 84, "L"], ["light chain", 138, 116, "L"], ["heavy chain", 202, 240, "L"], ["disulfide bridges", 218, 195, "R"], ["constant region", 226, 260, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ agglutination and phagocytosis of the complex
+T.agglutinationAL = (() => {
+  const G = { sitesPerAntibody: 2 };
+  return {
+    w: 600, h: 220,
+    parts: {
+      "antigen-antibody complex": "An antibody binds to complementary antigens on the bacterium.",
+      agglutination: "Each antibody has two binding sites, so it links two bacteria: they clump together.",
+      phagocyte: "Engulfs the whole clump at once, so the bacteria are destroyed faster.",
+    },
+    facts: { twoSites: () => G.sitesPerAntibody === 2 },
+    draw() {
+      let s = panelsN(3, 200); const m = [], t = [], X = colX(3);
+      const bug = (x, y) => E(x, y, 16, 9, { fill: C.a4, op: 0.4, stroke: C.a4, w: 1.4 }) + tri(x - 8, y - 10, 3.5, RED) + tri(x + 8, y + 10, 3.5, RED, 180);
+      s += part("antigen-antibody complex", this.parts["antigen-antibody complex"], bug(X[0], 110) + abY(X[0] - 8, 82, 1, 180, BLUE));
+      t.push([X[0], 190, "antibody binds an antigen", { size: 9.5 }]);
+      let cl = ""; const pts = [[-40, -30], [10, -40], [-20, 20], [36, 0], [0, 50]];
+      for (const [dx, dy] of pts) cl += bug(X[1] + dx, 100 + dy);
+      for (const [x1, y1, rot] of [[-16, -32, 100], [12, -6, 150], [12, 32, 40], [-30, 0, 30]]) cl += abY(X[1] + x1, 100 + y1, 0.9, rot, BLUE);
+      s += part("agglutination", this.parts.agglutination, cl);
+      t.push([X[1], 190, "bacteria clumped", { size: 9.5 }]);
+      let ph = P(`M${X[2] - 60} 110 Q${X[2] - 60} 50 ${X[2]} 46 Q${X[2] + 60} 50 ${X[2] + 60} 110 Q${X[2] + 60} 166 ${X[2]} 168 Q${X[2] - 60} 166 ${X[2] - 60} 110 Z`, { fill: FLESH, op: 0.12, stroke: FLESH, w: 1.8 });
+      ph += E(X[2], 100, 34, 28, { fill: WHITE, op: 0.6, stroke: FLESH, w: 1.2 });
+      for (const [dx, dy] of [[-14, -8], [12, -12], [0, 12]]) ph += E(X[2] + dx, 100 + dy, 10, 6, { fill: C.a4, op: 0.4, stroke: C.a4, w: 1 });
+      s += part("phagocyte", this.parts.phagocyte, ph);
+      t.push([X[2], 190, "the clump is engulfed", { size: 9.5 }]);
+      s += AR(X[0] + 62, 110, X[1] - 66, 110, C.soft, 1.4) + AR(X[1] + 66, 110, X[2] - 66, 110, C.soft, 1.4);
+      m.push(["antigen-antibody complex", X[0], 34, "T"], ["agglutination", X[1], 34, "T"], ["phagocyte", X[2], 34, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ how a vaccine protects
+T.vaccineAL = (() => {
+  const G = { primaryDays: 10, secondaryDays: 3 };
+  return {
+    w: 600, h: 230,
+    parts: {
+      vaccine: "Contains antigens: dead or weakened pathogens, or isolated antigen molecules or their mRNA.",
+      "primary response": "B and T cells are activated; plasma cells make antibodies, and memory cells are made.",
+      "memory cells": "Persist after the vaccine: the person is now immune.",
+      "secondary response": "On real infection, memory cells divide quickly into plasma cells, so antibodies destroy the pathogen before symptoms appear.",
+    },
+    facts: { faster: () => G.secondaryDays < G.primaryDays },
+    draw() {
+      let s = panelsN(4, 210); const m = [], t = [], X = colX(4);
+      const a = X[0];
+      s += part("vaccine", this.parts.vaccine, R(a - 50, 100, 70, 18, { fill: WHITE, stroke: C.ink, w: 1.2 }, 3) + R(a - 34, 103, 34, 12, { fill: RED, op: 0.3, stroke: "none", w: 0 }) + P(`M${a + 20} 109 L${a + 50} 109 M${a - 50} 109 L${a - 60} 109 M${a - 50} 100 L${a - 50} 118`, { stroke: C.ink, w: 2 }) + tri(a - 24, 150, 6, RED) + tri(a, 160, 6, RED) + tri(a + 20, 148, 6, RED));
+      t.push([a, 196, "antigens injected", { size: 9.5 }]);
+      const b = X[1];
+      s += part("primary response", this.parts["primary response"], lymph(b - 30, 100, 14, BLUE) + lymph(b + 10, 90, 14, GREEN) + abY(b - 30, 150, 1, 0, BLUE) + abY(b - 4, 156, 1, 0, BLUE) + abY(b + 24, 148, 1, 0, BLUE));
+      t.push([b, 196, "slow: about 10 days", { size: 9.5 }]);
+      const c = X[2];
+      let mc = ""; for (const [dx, dy] of [[-24, 90], [10, 110], [-6, 146], [26, 150]]) mc += lymph(c + dx, dy, 13, PURPLE);
+      s += part("memory cells", this.parts["memory cells"], mc);
+      t.push([c, 196, "stay for years", { size: 9.5 }]);
+      const d = X[3];
+      let sr = hexV(d - 34, 76, 9, RED) + hexV(d + 30, 70, 9, RED); for (const [dx, dy, r] of [[-30, 120, 0], [-10, 110, 20], [10, 124, -20], [30, 112, 10], [-20, 150, 0], [20, 152, 30]]) sr += abY(d + dx, dy, 1, r, BLUE);
+      s += part("secondary response", this.parts["secondary response"], sr + P(`M${d - 42} 68 l16 16 M${d - 26} 68 l-16 16`, { stroke: RED, w: 2 }));
+      t.push([d, 196, "fast: about 3 days", { size: 9.5 }]);
+      for (let i = 0; i < 3; i++) s += AR(X[i] + 62, 60, X[i + 1] - 62, 60, C.soft, 1.4);
+      t.push([(X[2] + X[3]) / 2, 50, "infection", { size: 9.5, fill: C.soft }]);
+      m.push(["vaccine", a, 36, "T"], ["primary response", b, 36, "T"], ["memory cells", c, 36, "T"], ["secondary response", d, 36, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ active and passive immunity
+T.activePassiveAL = (() => {
+  const ACTIVE = [[0, 0], [10, 0.2], [20, 1], [40, 0.7], [80, 0.6], [100, 0.6]], PASSIVE = [[0, 0], [2, 1], [20, 0.6], [40, 0.3], [80, 0.05], [100, 0]];
+  return {
+    w: 600, h: 260,
+    parts: {
+      "active immunity": "Your own B cells make antibodies after exposure to an antigen, by infection or a vaccine; memory cells give long-term protection.",
+      "passive immunity": "Antibodies are received from outside, across the placenta, in breast milk or by injection; protection is immediate but short.",
+      "memory cells": "Made only in active immunity.",
+      "antibodies from another source": "Broken down over weeks, and no memory cells are made.",
+    },
+    facts: { activeLasts: () => ACTIVE[5][1] > PASSIVE[5][1], passiveFaster: () => PASSIVE[1][0] < ACTIVE[2][0] },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(6, 10, 290, 240, { fill: C.panel, stroke: C.soft, w: 1 }, 8) + R(304, 10, 290, 240, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+      // active: syringe + B cell + memory cells
+      s += part("active immunity", this.parts["active immunity"], R(30, 60, 60, 14, { fill: WHITE, stroke: C.ink, w: 1.1 }, 3) + P("M90 67 L112 67", { stroke: C.ink, w: 2 }) + lymph(140, 66, 14, BLUE) + abY(170, 74, 1, 30, BLUE));
+      s += part("memory cells", this.parts["memory cells"], lymph(216, 58, 11, PURPLE) + lymph(244, 74, 11, PURPLE));
+      // passive: mother and baby, antibodies arrow
+      s += part("passive immunity", this.parts["passive immunity"], personG(350, 76, { female: true, fill: FLESH, op: 0.3 }) + personG(400, 86, { fill: FLESH, op: 0.3, s: 0.55 }));
+      s += part("antibodies from another source", this.parts["antibodies from another source"], abY(460, 76, 1, 0, BLUE) + abY(480, 72, 1, 20, BLUE) + abY(500, 80, 1, -20, BLUE) + AR(372, 50, 452, 50, BLUE, 1.4));
+      t.push([150, 100, "vaccine or infection", { size: 9.5 }], [450, 100, "placenta, milk or injection", { size: 9.5 }]);
+      const graph = (x0, data, col) => { const X = (d) => x0 + 20 + d * 2.4, Y = (v) => 226 - v * 90; return P(`M${x0 + 20} 120 L${x0 + 20} 226 L${x0 + 270} 226`, { stroke: C.ink, w: 1.2 }) + P("M" + data.map(([d, v]) => `${f1(X(d))} ${f1(Y(v))}`).join(" L"), { stroke: col, w: 2.4 }); };
+      s += graph(6, ACTIVE, BLUE) + graph(304, PASSIVE, ORANGE);
+      t.push([150, 244, "days → : slow start, long-lasting", { size: 9.5, fill: C.soft }], [450, 244, "days → : immediate, short-lived", { size: 9.5, fill: C.soft }], [30, 128, "antibody level", { size: 9, anchor: "start", fill: C.soft }], [328, 128, "antibody level", { size: 9, anchor: "start", fill: C.soft }]);
+      m.push(["active immunity", 100, 32, "T"], ["memory cells", 236, 32, "T"], ["passive immunity", 380, 32, "T"], ["antibodies from another source", 500, 50, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ HIV particle
+T.hivStructureAL = (() => {
+  const G = { rnaStrands: 2 };
+  return {
+    w: 420, h: 300,
+    parts: {
+      "lipid envelope": "Taken from the membrane of the last host cell.",
+      "attachment protein": "Binds to the CD4 receptor on a helper T cell.",
+      matrix: "A layer of protein inside the envelope.",
+      capsid: "A cone-shaped protein coat around the RNA.",
+      RNA: "Two single strands: the genetic material.",
+      "reverse transcriptase": "An enzyme that makes DNA from the viral RNA.",
+    },
+    facts: { twoRna: () => G.rnaStrands === 2 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const cx = 210, cy = 150, r = 100;
+      s += part("lipid envelope", this.parts["lipid envelope"], E(cx, cy, r, r, { fill: "#fde68a", op: 0.3, stroke: "#ca8a04", w: 5 }));
+      s += part("matrix", this.parts.matrix, E(cx, cy, r - 10, r - 10, { fill: "none", stroke: "#a3a3a3", w: 6, so: 0.7 }));
+      let ap = ""; for (let i = 0; i < 9; i++) { const a = (i / 9) * Math.PI * 2 + 0.2, x1 = cx + (r + 2) * Math.cos(a), y1 = cy + (r + 2) * Math.sin(a), x2 = cx + (r + 18) * Math.cos(a), y2 = cy + (r + 18) * Math.sin(a); ap += P(`M${f1(x1)} ${f1(y1)} L${f1(x2)} ${f1(y2)}`, { stroke: GREEN, w: 3 }) + E(x2, y2, 7, 7, { fill: GREEN, op: 0.7, stroke: GREEN, w: 1 }); }
+      s += part("attachment protein", this.parts["attachment protein"], ap);
+      s += part("capsid", this.parts.capsid, P(`M${cx - 26} ${cy - 50} L${cx + 26} ${cy - 50} L${cx + 50} ${cy + 52} L${cx - 50} ${cy + 52} Z`, { fill: BLUE, op: 0.15, stroke: BLUE, w: 2.4 }));
+      s += part("RNA", this.parts.RNA, P(`M${cx - 20} ${cy - 34} q8 12 0 24 t0 24 t0 24 t0 24 M${cx + 4} ${cy - 34} q8 12 0 24 t0 24 t0 24 t0 24`, { stroke: FLESH, w: 2.4 }));
+      s += part("reverse transcriptase", this.parts["reverse transcriptase"], E(cx + 26, cy + 4, 7, 7, { fill: PURPLE, op: 0.8, stroke: C.ink, w: 1 }) + E(cx + 30, cy + 30, 7, 7, { fill: PURPLE, op: 0.8, stroke: C.ink, w: 1 }));
+      t.push([cx, 296, "about 120 nm across", { size: 9.5, fill: C.soft }]);
+      const a0 = 0.2 + (2 * Math.PI * 1) / 9;
+      m.push(["attachment protein", cx + (r + 18) * Math.cos(0.2), cy + (r + 18) * Math.sin(0.2), "R"], ["lipid envelope", cx + r * Math.cos(-0.7), cy + r * Math.sin(-0.7), "R"], ["matrix", cx - (r - 10), cy + 10, "L"], ["capsid", cx - 40, cy + 30, "L"], ["RNA", cx - 16, cy - 20, "L"], ["reverse transcriptase", cx + 30, cy + 30, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ HIV replicates in a helper T cell
+T.hivReplicationAL = (() => {
+  const ORDER = ["binds CD4", "RNA enters", "DNA made", "DNA inserted", "proteins made", "new particles bud"];
+  return {
+    w: 600, h: 280,
+    parts: {
+      "CD4 receptor": "HIV's attachment protein binds to this receptor on a helper T cell.",
+      "reverse transcriptase": "Makes a DNA copy of the viral RNA inside the cell.",
+      "viral DNA": "Inserted into the helper T cell's own DNA in the nucleus; mRNA is transcribed from it.",
+      "helper T cell": "Its ribosomes make viral proteins, which are assembled into new particles.",
+      "new HIV particles": "Bud from the cell membrane, taking some of it as their envelope.",
+    },
+    facts: { rtBeforeInsert: () => ORDER.indexOf("DNA made") < ORDER.indexOf("DNA inserted") },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("helper T cell", this.parts["helper T cell"], E(300, 160, 270, 108, { fill: GREEN, op: 0.06, stroke: GREEN, w: 2.4 }));
+      const nuc = E(360, 176, 80, 54, { fill: PURPLE, op: 0.1, stroke: PURPLE, w: 1.8 });
+      s += nuc + P("M300 176 q10 -10 20 0 t20 0 t20 0 t20 0 t20 0 t20 0", { stroke: PURPLE, w: 2.4 });
+      // 1 attach at top left
+      const hv = (x, y, r = 14) => E(x, y, r, r, { fill: "#fde68a", op: 0.4, stroke: "#ca8a04", w: 2 }) + P(`M${x - 4} ${y - 6} l8 0 l4 12 l-16 0 Z`, { fill: BLUE, op: 0.2, stroke: BLUE, w: 1 });
+      s += hv(70, 34) + P("M74 52 L76 62", { stroke: GREEN, w: 3 });
+      s += part("CD4 receptor", this.parts["CD4 receptor"], P("M80 62 L80 54 M74 54 L86 54", { stroke: RED, w: 2.6 }));
+      // 2 RNA + RT released
+      s += P("M110 110 q6 -8 12 0 t12 0 M110 120 q6 -8 12 0 t12 0", { stroke: FLESH, w: 2 });
+      s += part("reverse transcriptase", this.parts["reverse transcriptase"], E(146, 112, 6, 6, { fill: PURPLE, op: 0.8, stroke: C.ink, w: 1 }));
+      // 3 DNA made
+      s += AR(160, 120, 186, 140, C.soft, 1.4) + P("M190 150 q6 -8 12 0 t12 0 t12 0 M190 158 q6 -8 12 0 t12 0 t12 0", { stroke: BLUE, w: 2.2 });
+      // 4 inserted
+      s += part("viral DNA", this.parts["viral DNA"], P("M340 176 q10 -10 20 0 t20 0", { stroke: BLUE, w: 3.6 }) + AR(232, 158, 300, 170, C.soft, 1.4));
+      // 5 mRNA out, ribosomes, proteins
+      s += P("M420 140 q6 -6 12 0 t12 0", { stroke: FLESH, w: 2 }) + AR(440, 140, 470, 110, C.soft, 1.4) + E(480, 100, 5, 4, { fill: C.ink, stroke: C.ink, w: 0.4 }) + E(492, 96, 5, 4, { fill: C.ink, stroke: C.ink, w: 0.4 });
+      // 6 budding
+      s += part("new HIV particles", this.parts["new HIV particles"], hv(520, 70, 12) + hv(552, 104, 12) + P("M506 82 Q514 74 520 82", { stroke: GREEN, w: 2 }));
+      const num = (x, y, n) => E(x, y, 9, 9, { fill: WHITE, stroke: C.ink, w: 1.2 }) + `<text x="${x}" y="${y + 4}" font-size="11" font-weight="700" text-anchor="middle">${n}</text>`;
+      s += num(40, 64, 1) + num(104, 100, 2) + num(204, 134, 3) + num(300, 140, 4) + num(426, 120, 5) + num(578, 70, 6);
+      t.push([300, 248, "1 binds · 2 RNA and enzyme enter · 3 DNA copy made · 4 inserted into the host DNA · 5 viral proteins made · 6 new particles bud off", { size: 9.5, fill: C.soft }]);
+      m.push(["CD4 receptor", 80, 58, "L"], ["reverse transcriptase", 146, 112, "L"], ["viral DNA", 360, 176, "R"], ["helper T cell", 40, 200, "L"], ["new HIV particles", 552, 104, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ HIV infection to AIDS
+T.aidsCourseAL = (() => {
+  const TH = [[0, 1000], [0.3, 600], [1, 800], [4, 500], [8, 250], [10, 120]];
+  return {
+    w: 600, h: 250,
+    parts: {
+      "helper T cells": "Fall over years as HIV kills them; below about 200 per mm³ of blood, AIDS is diagnosed.",
+      HIV: "Peaks soon after infection, falls, then rises again as the immune system fails.",
+      "opportunistic infections": "Infections a healthy immune system would control, such as tuberculosis and pneumonia, cause the symptoms of AIDS.",
+    },
+    facts: { falls: () => TH[5][1] < 200 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const X = (y) => 70 + y * 46, Y = (v) => 220 - v * 0.18;
+      s += P(`M${X(0)} 20 L${X(0)} 220 L${X(10) + 10} 220`, { stroke: C.ink, w: 1.4 });
+      [0, 2, 4, 6, 8, 10].forEach((y) => t.push([X(y), 236, String(y), { size: 9.5 }]));
+      t.push([X(5), 250, "years after infection", { size: 9.5, fill: C.soft }], [X(0) + 6, 16, "helper T cells per mm³", { size: 9.5, anchor: "start", fill: GREEN }]);
+      [0, 500, 1000].forEach((v) => t.push([X(0) - 6, Y(v) + 3, String(v), { size: 9.5, anchor: "end" }]));
+      s += part("helper T cells", this.parts["helper T cells"], P("M" + TH.map(([y, v]) => `${f1(X(y))} ${f1(Y(v))}`).join(" L"), { stroke: GREEN, w: 2.6 }));
+      s += P(`M${X(0)} ${Y(200)} L${X(10)} ${Y(200)}`, { stroke: RED, w: 1, dash: "4 3" });
+      t.push([X(10), Y(200) - 6, "200: AIDS", { size: 9.5, anchor: "end", fill: RED }]);
+      s += part("HIV", this.parts.HIV, P(`M${X(0)} ${Y(50)} L${X(0.3)} ${Y(800)} L${X(1)} ${Y(150)} L${X(6)} ${Y(250)} L${X(10)} ${Y(900)}`, { stroke: RED, w: 2, dash: "6 3" }));
+      let oi = ""; for (const [y, v] of [[8.6, 420], [9.2, 520], [9.7, 380]]) oi += E(X(y), Y(v), 7, 4, { fill: C.a4, op: 0.5, stroke: C.a4, w: 1 });
+      s += part("opportunistic infections", this.parts["opportunistic infections"], oi);
+      m.push(["helper T cells", X(7), Y(330), "R"], ["HIV", X(0.3), Y(800), "R"], ["opportunistic infections", X(9.2), Y(520), "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ why antibiotics don't work on viruses
+T.antibioticVirusAL = (() => {
+  const G = { virusHasWall: false };
+  return {
+    w: 600, h: 230,
+    parts: {
+      "murein cell wall": "Penicillin stops bacteria making cross-links in their murein wall.",
+      "bacterium bursts": "The weakened wall can't resist water entering by osmosis, so the cell bursts (lysis).",
+      "virus inside host cell": "Viruses have no murein wall, no 70S ribosomes and no metabolism of their own.",
+      "nothing to target": "The antibiotic has no target: the virus is copied by the host cell's own machinery.",
+    },
+    facts: { noWall: () => G.virusHasWall === false },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(6, 10, 290, 210, { fill: C.panel, stroke: C.soft, w: 1 }, 8) + R(304, 10, 290, 210, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+      s += part("murein cell wall", this.parts["murein cell wall"], E(90, 110, 52, 28, { fill: "none", stroke: C.a4, w: 5 }) + E(90, 110, 46, 23, { fill: C.a4, op: 0.15, stroke: C.a4, w: 1 }));
+      for (const [x, y] of [[40, 60], [130, 64], [150, 150]]) s += P(`M${x - 6} ${y - 6} l12 0 l-6 10 Z`, { fill: ORANGE, op: 0.9, stroke: C.ink, w: 0.6 });
+      t.push([90, 186, "antibiotic weakens the wall", { size: 9.5 }]);
+      s += AR(150, 110, 176, 110, C.ink, 1.6);
+      s += part("bacterium bursts", this.parts["bacterium bursts"], P("M190 110 Q196 80 230 84 M246 88 Q280 96 276 120 M270 132 Q250 142 224 140 M206 134 Q190 128 190 116", { stroke: C.a4, w: 4 }) + AR(232, 110, 250, 96, BLUE, 1.2) + AR(232, 112, 212, 98, BLUE, 1.2));
+      t.push([232, 186, "lysis", { size: 9.5 }]);
+      s += part("virus inside host cell", this.parts["virus inside host cell"], P("M324 200 L324 70 Q440 40 576 70 L576 200 Z", { fill: FLESH, op: 0.1, stroke: FLESH, w: 2 }) + hexV(400, 120, 10) + hexV(450, 150, 10) + hexV(510, 110, 10) + E(480, 170, 30, 18, { fill: PURPLE, op: 0.15, stroke: PURPLE, w: 1.2 }));
+      s += part("nothing to target", this.parts["nothing to target"], P("M340 40 l12 0 l-6 10 Z", { fill: ORANGE, op: 0.9, stroke: C.ink, w: 0.6 }) + P("M360 44 Q380 52 388 76", { stroke: C.soft, w: 1.2, dash: "3 3" }) + P("M382 70 l10 10 M392 70 l-10 10", { stroke: RED, w: 2 }));
+      t.push([450, 214, "copied by the host's own ribosomes", { size: 9.5 }]);
+      m.push(["murein cell wall", 90, 34, "T"], ["bacterium bursts", 232, 40, "T"], ["virus inside host cell", 470, 30, "T"], ["nothing to target", 346, 46, "L"]);
+      return { s, m: m.map((q) => (q[0] === "nothing to target" ? [q[0], 400, 60, "T"] : q)), t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a monoclonal antibody carrying a drug
+T.mabDrugAL = (() => {
+  const G = { bindsCancer: true, bindsNormal: false };
+  return {
+    w: 600, h: 240,
+    parts: {
+      "monoclonal antibody": "Identical antibodies, all complementary to one antigen.",
+      "therapeutic drug": "Attached to the antibody's constant region, so it travels with it.",
+      "cancer cell": "Has an antigen on its surface that normal cells lack: the antibody binds and the drug acts here.",
+      "normal cell": "Lacks that antigen, so the antibody doesn't bind: fewer side effects.",
+    },
+    facts: { targeted: () => G.bindsCancer && !G.bindsNormal },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("monoclonal antibody", this.parts["monoclonal antibody"], abY(120, 120, 2, 0, BLUE));
+      s += part("therapeutic drug", this.parts["therapeutic drug"], E(120, 136, 12, 12, { fill: RED, op: 0.75, stroke: C.ink, w: 1 }) + P("M114 132 l12 8 M126 132 l-12 8", { stroke: WHITE, w: 1.6 }));
+      t.push([120, 170, "antibody + drug", { size: 9.5 }]);
+      s += AR(160, 90, 238, 90, C.soft, 1.6) + AR(160, 120, 360, 170, C.soft, 1.4);
+      // cancer cell with triangle antigens; antibody bound
+      s += part("cancer cell", this.parts["cancer cell"], P("M260 110 Q250 40 330 40 Q410 46 400 110 Q404 170 330 168 Q256 166 260 110 Z", { fill: ORANGE, op: 0.15, stroke: ORANGE, w: 1.8 }) + tri(286, 56, 6, RED, -30) + tri(380, 60, 6, RED, 30) + tri(330, 42, 6, RED, 0));
+      s += abY(330, 6, 1.6, 180, BLUE) + E(330, 4, 8, 8, { fill: RED, op: 0.75, stroke: C.ink, w: 1 });
+      t.push([330, 196, "binds: drug delivered", { size: 9.5, fill: GREEN }]);
+      s += part("normal cell", this.parts["normal cell"], E(500, 170, 60, 44, { fill: FLESH, op: 0.12, stroke: FLESH, w: 1.8 }) + E(456, 136, 5, 5, { fill: GREEN, op: 0.8, stroke: C.ink, w: 0.6 }) + E(500, 126, 5, 5, { fill: GREEN, op: 0.8, stroke: C.ink, w: 0.6 }) + E(544, 136, 5, 5, { fill: GREEN, op: 0.8, stroke: C.ink, w: 0.6 }));
+      s += abY(470, 96, 1.2, 160, BLUE) + P("M462 92 l12 12 M474 92 l-12 12", { stroke: RED, w: 2 });
+      t.push([500, 232, "no matching antigen: no binding", { size: 9.5 }]);
+      m.push(["monoclonal antibody", 104, 92, "L"], ["therapeutic drug", 120, 136, "L"], ["cancer cell", 400, 110, "R"], ["normal cell", 560, 170, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a pregnancy test: monoclonal antibodies in diagnosis
+T.pregnancyTestAL = (() => {
+  const G = { lines: { pregnant: 2, notPregnant: 1 } };
+  return {
+    w: 600, h: 220,
+    parts: {
+      hCG: "A hormone in the urine of a pregnant woman.",
+      "mobile antibodies": "Free to move, carrying coloured beads; complementary to hCG, so they bind it.",
+      "test line": "Immobilised antibodies trap the hCG–antibody complex: a coloured line means pregnant.",
+      "control line": "Immobilised antibodies trap any free mobile antibody: a line here shows the test worked.",
+    },
+    facts: { twoLines: () => G.lines.pregnant === 2 && G.lines.notPregnant === 1 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += R(20, 70, 560, 70, { fill: WHITE, stroke: C.ink, w: 1.6 }, 30) + R(20, 70, 110, 70, { fill: "#fef9c3", stroke: C.ink, w: 1.2 }, 30);
+      t.push([75, 160, "urine sample", { size: 9.5 }]);
+      s += part("hCG", this.parts.hCG, [[50, 96], [76, 112], [96, 92], [60, 124]].map(([x, y]) => tri(x, y, 5, RED)).join(""));
+      let mob = ""; for (const [x, y] of [[180, 92], [200, 116], [224, 96], [244, 120]]) mob += abY(x, y, 0.9, 0, BLUE) + E(x, y + 2, 3.5, 3.5, { fill: PURPLE, stroke: PURPLE, w: 0.6 });
+      s += part("mobile antibodies", this.parts["mobile antibodies"], mob);
+      s += AR(270, 105, 320, 105, C.soft, 1.6);
+      s += part("test line", this.parts["test line"], R(360, 72, 14, 66, { fill: PURPLE, op: 0.7, stroke: "none", w: 0 }));
+      s += part("control line", this.parts["control line"], R(450, 72, 14, 66, { fill: PURPLE, op: 0.7, stroke: "none", w: 0 }));
+      t.push([367, 160, "hCG + antibody trapped", { size: 9.5 }], [470, 180, "free antibody trapped", { size: 9.5 }], [300, 210, "2 lines: pregnant · 1 line: not pregnant", { size: 9.5, fill: C.soft }]);
+      m.push(["hCG", 75, 36, "T"], ["mobile antibodies", 212, 36, "T"], ["test line", 367, 206, "B"], ["control line", 457, 206, "B"]);
+      return { s, m: m.map((q) => (q[3] === "B" ? [q[0], q[0] === "test line" ? 367 : 457, 56, "T"] : q)), t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ an indirect ELISA in one well
+T.elisaAL = (() => {
+  const G = { washes: 2, colourMeansPresent: true };
+  return {
+    w: 600, h: 240,
+    parts: {
+      antigen: "The antigen is fixed to the bottom of the well.",
+      "primary antibody": "The patient's sample is added; any antibody complementary to the antigen binds.",
+      wash: "Rinsing removes everything that hasn't bound, so a colour can only come from bound antibody.",
+      "enzyme-linked antibody": "A second antibody, with an enzyme attached, binds to the first antibody.",
+      "colour change": "A substrate is added; the enzyme turns it coloured. More colour, more of the patient's antibody.",
+    },
+    facts: { washes: () => G.washes === 2, colour: () => G.colourMeansPresent },
+    draw() {
+      let s = panelsN(4, 220); const m = [], t = [], X = colX(4);
+      const well = (x, fill = "none", op = 0) => P(`M${x - 40} 70 L${x - 40} 170 Q${x} 196 ${x + 40} 170 L${x + 40} 70`, { fill, op, stroke: C.ink, w: 1.8 });
+      const ags = (x) => [-24, -8, 8, 24].map((dx) => tri(x + dx, 172, 6, RED)).join("");
+      s += well(X[0]) + part("antigen", this.parts.antigen, ags(X[0]));
+      t.push([X[0], 216, "antigen in the well", { size: 9.5 }]);
+      s += well(X[1]) + ags(X[1]);
+      s += part("primary antibody", this.parts["primary antibody"], abY(X[1] - 8, 148, 1, 180, BLUE) + abY(X[1] + 24, 148, 1, 180, BLUE));
+      s += part("wash", this.parts.wash, P(`M${X[1] + 34} 50 Q${X[1] + 20} 70 ${X[1] + 24} 90`, { stroke: BLUE, w: 1.6 }) + R(X[1] + 30, 34, 20, 16, { fill: WHITE, stroke: C.ink, w: 1 }, 2));
+      t.push([X[1], 216, "patient's antibody; wash", { size: 9.5 }]);
+      s += well(X[2]) + ags(X[2]) + abY(X[2] - 8, 148, 1, 180, BLUE) + abY(X[2] + 24, 148, 1, 180, BLUE);
+      s += part("enzyme-linked antibody", this.parts["enzyme-linked antibody"], abY(X[2] - 8, 118, 1, 180, GREEN) + E(X[2] - 8, 112, 6, 6, { fill: ORANGE, op: 0.9, stroke: C.ink, w: 0.8 }) + abY(X[2] + 24, 118, 1, 180, GREEN) + E(X[2] + 24, 112, 6, 6, { fill: ORANGE, op: 0.9, stroke: C.ink, w: 0.8 }));
+      t.push([X[2], 216, "second antibody + enzyme; wash", { size: 9.5 }]);
+      s += part("colour change", this.parts["colour change"], well(X[3], PURPLE, 0.35)) + ags(X[3]) + abY(X[3] - 8, 148, 1, 180, BLUE) + abY(X[3] + 24, 148, 1, 180, BLUE) + abY(X[3] - 8, 118, 1, 180, GREEN) + abY(X[3] + 24, 118, 1, 180, GREEN);
+      t.push([X[3], 216, "substrate → coloured", { size: 9.5 }]);
+      for (let i = 0; i < 3; i++) s += AR(X[i] + 48, 110, X[i + 1] - 48, 110, C.soft, 1.4);
+      m.push(["antigen", X[0], 36, "T"], ["primary antibody", X[1], 30, "T"], ["wash", X[1] + 40, 42, "R"], ["enzyme-linked antibody", X[2], 30, "T"], ["colour change", X[3], 36, "T"]);
+      return { s, m: m.map((q) => (q[0] === "wash" ? ["wash", X[1] - 30, 56, "T"] : q)), t };
+    },
+  };
+})();
 export const ANATOMY = T;
 function anatomyDraw(spec, W, narrow) {
   const tpl = T[spec.template];

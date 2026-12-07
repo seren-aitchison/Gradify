@@ -324,6 +324,350 @@
      "published": true
     }
    ]
+  },
+  "3.2.3.a": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "c81999086207ad2e",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-110",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.3.b": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "699f864abe3e6036",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-110",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.3.RP3": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "cc9ffa0807f64c71",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-111",
+     "coverage": "full",
+     "objectives": [
+      2,
+      3
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.3.RP4": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "6a82addf13009f37",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-111",
+     "coverage": "full",
+     "objectives": [
+      3
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.3.c": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "5171394a039f8143",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-112",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.3.d": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "d93dd75247fb3649",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-112",
+     "coverage": "full",
+     "objectives": [
+      3
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.3.e": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "100dc559fbb42b00",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-112",
+     "coverage": "full",
+     "objectives": [
+      3
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.4.a": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "b3da9a0857d66140",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-113",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.4.b": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "d0bad9b72f5ffc5d",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-113",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.4.c": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "dfcaa5ee90d76864",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-113",
+     "coverage": "full",
+     "objectives": [
+      3
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.4.d": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "9a334e50b4d6f45b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-114",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.4.e": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "78116618c2afefc5",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-114",
+     "coverage": "full",
+     "objectives": [
+      2,
+      3
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.4.f": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "d5d9df3596ad1e2a",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-115",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.4.g": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "8e9e7dff4ace1c7b",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-115",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.4.h": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "9a6d11abbdfca79f",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-116",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.4.i": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "4a5317a8bad0ad14",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-116",
+     "coverage": "full",
+     "objectives": [
+      2,
+      3
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.4.j": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "b71b4537b0ab3bd6",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-117",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.4.l": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "d362c145f4b3ad8f",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-117",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.4.k": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "3800bdbb7b840373",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-117",
+     "coverage": "full",
+     "objectives": [
+      3
+     ],
+     "published": true
+    }
+   ]
+  },
+  "3.2.4.m": {
+   "status": "ai-confirmed",
+   "candidates": [],
+   "hash": "cf0e48f1a77b8bfb",
+   "by": "claude-code (agent mode)",
+   "on": "2026-12-07",
+   "lessons": [
+    {
+     "id": "u15-117",
+     "coverage": "full",
+     "objectives": [
+      3
+     ],
+     "published": true
+    }
+   ]
   }
  }
 }

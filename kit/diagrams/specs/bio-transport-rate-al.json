@@ -1,0 +1,28 @@
+{
+ "id": "bio-transport-rate-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Active transport, co-transport and transport rates",
+ "title": "What speeds up transport across a membrane",
+ "caption": "Microvilli give a larger surface area; more channel and carrier proteins carry more molecules; a steeper concentration gradient gives faster diffusion.",
+ "alt": "Three panels: a flat pink line beside a comb-like line of microvilli; a bilayer with two proteins above another bilayer with six proteins; two pairs of boxes, one with many dots beside an empty box and a thick arrow, one with similar numbers of dots and a thin arrow.",
+ "description": [
+  "Surface area.",
+  "Channel and carrier proteins.",
+  "Concentration gradient."
+ ],
+ "template": "transportRateAL",
+ "labels": [
+  "surface area",
+  "channel and carrier proteins",
+  "concentration gradient"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "moreProteins",
+   "text": "more proteins in the lower membrane"
+  }
+ ]
+}

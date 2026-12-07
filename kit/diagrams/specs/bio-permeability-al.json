@@ -1,0 +1,30 @@
+{
+ "id": "bio-permeability-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Diffusion, osmosis and water potential",
+ "title": "Required practical 4: temperature and membrane permeability",
+ "caption": "Beetroot cubes in a water bath at 20–60 °C release more red pigment at higher temperatures; a colorimeter shows absorbance rising steeply above about 40 °C.",
+ "alt": "Five tubes of water in a water bath, each holding a dark red beetroot cube, the water redder from 20 °C to 60 °C. An arrow leads to a colorimeter, then a graph of absorbance against temperature rising slowly, then steeply above 40 °C.",
+ "description": [
+  "Beetroot.",
+  "Water bath.",
+  "Colorimeter.",
+  "Absorbance."
+ ],
+ "template": "permeabilityAL",
+ "labels": [
+  "beetroot",
+  "water bath",
+  "colorimeter",
+  "absorbance"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "rises",
+   "text": "absorbance rises with temperature"
+  }
+ ]
+}

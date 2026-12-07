@@ -1,0 +1,30 @@
+{
+ "id": "bio-antibiotic-virus-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "HIV, AIDS and antibiotics",
+ "title": "Why antibiotics don't work on viruses",
+ "caption": "An antibiotic weakens a bacterium's murein cell wall and the bacterium bursts. A virus inside a host cell has no wall or ribosomes of its own, so the antibiotic has nothing to target.",
+ "alt": "Left: a teal bacterium with a thick wall and orange antibiotic triangles, an arrow to a burst, broken wall. Right: a pink host cell holding blue hexagonal viruses, with an antibiotic outside and a red cross.",
+ "description": [
+  "Murein cell wall.",
+  "Bacterium bursts.",
+  "Virus inside host cell.",
+  "Nothing to target."
+ ],
+ "template": "antibioticVirusAL",
+ "labels": [
+  "murein cell wall",
+  "bacterium bursts",
+  "virus inside host cell",
+  "nothing to target"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "noWall",
+   "text": "viruses have no cell wall"
+  }
+ ]
+}

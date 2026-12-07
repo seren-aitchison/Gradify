@@ -8259,4 +8259,563 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 10.4 "Cancer and the Cell Cycle" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle
 SRC: OpenStax, Biology 2e, section 10.5 "Prokaryotic Cell Division" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/10-5-prokaryotic-cell-division
 SRC: OpenStax, Biology 2e, section 21.2 "Virus Infections and Hosts" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts
+
+## The fluid-mosaic model of membranes
+TIER: AI-checked
+S: A membrane only about 7 nm thick decides what enters and leaves every cell, and walls off each organelle inside it. This lesson describes the structure all membranes share, the fluid-mosaic model, and the job of each kind of molecule in it.
+LV: A level · AS and A level
+O: Explain why all cell membranes, including those around organelles, share the same basic structure
+O: Describe the arrangement and movement of phospholipids, proteins, glycoproteins, glycolipids and cholesterol in the fluid-mosaic model
+REQ: aqa-a-level-biology:3.2.3.a @1
+REQ: aqa-a-level-biology:3.2.3.b @2
+PRE: Eukaryotic cell structure and organelles
+H: One structure, many membranes @1
+HOOK: If you could spread out all the membranes in one liver cell, the internal ones would cover far more area than the cell-surface membrane: the ER alone has about 30 times more.
+P: The **cell-surface membrane** surrounds the cell. In eukaryotic cells, membranes also surround the organelles: the nucleus, mitochondria, chloroplasts, ER, Golgi apparatus, lysosomes and vesicles. Seen close up with an electron microscope, the **membranes around organelles** and the cell-surface membrane share the **same basic structure**: a **phospholipid bilayer** with proteins in it.
+D: bio-membranes-al
+P: Membranes are **partially permeable**: they control which substances cross. Around organelles they also keep different reactions apart, so each compartment can have its own enzymes and conditions.
+M1@1: Which statement about the membranes of a eukaryotic cell is correct? | The organelle membranes and the cell-surface membrane share a structure | Only the cell-surface membrane contains phospholipids | Organelle membranes contain no proteins | Each organelle's membrane has a completely different structure | All are a phospholipid bilayer with proteins, though the kinds of protein differ.
+K: The **cell-surface membrane** and the **membranes around organelles** all have the same basic structure: a **phospholipid bilayer** with proteins.
+H: The fluid-mosaic model @2
+P: **Phospholipids.** Each phospholipid has a **hydrophilic head** (a phosphate group), attracted to water, and two **hydrophobic tails** (fatty acids), which repel water. In water they arrange themselves into a **bilayer**: heads face the watery fluid inside and outside the cell, tails point inwards. The hydrophobic core stops water-soluble substances, such as ions and glucose, from crossing easily.
+D: bio-fluidity-al
+P: **Proteins** are scattered through the bilayer like tiles in a **mosaic**:
+- **intrinsic** (integral) proteins span the bilayer, such as **channel proteins** and **carrier proteins**, which transport substances;
+- **extrinsic** (peripheral) proteins sit on one surface, some acting as enzymes or receptors.
+P: **Glycoproteins** are proteins with a carbohydrate chain attached; **glycolipids** are lipids with a carbohydrate chain attached. Both face outwards. They act as **receptors** (for hormones, for example), as **antigens** that identify the cell, and help cells stick together.
+P: **Cholesterol** is a lipid found between the phospholipid tails in animal cell membranes. It binds to the tails and **restricts their movement**, making the membrane less fluid and more stable, and less permeable to water and ions.
+D: bio-fluid-mosaic
+P: **Why "fluid"?** The phospholipids are not fixed: they constantly move sideways within their layer, and many proteins drift too. **Why "mosaic"?** The proteins are scattered in the bilayer in a pattern, like a mosaic. Hence the **fluid-mosaic model**.
+!: "Cholesterol makes membranes more fluid." In the membrane it binds to phospholipid tails and restricts their movement, making it less fluid and more rigid.
+M2@2: Why do phospholipids form a bilayer in water? | Their hydrophilic heads face water and hydrophobic tails face inwards | Their hydrophobic heads face water and hydrophilic tails face inwards | Proteins pull them into two layers | Cholesterol joins them tail to tail | The heads are attracted to water on both sides; the tails avoid water by pointing into the middle.
+M2@2: What is the role of cholesterol in a cell-surface membrane? | It restricts the movement of the phospholipids | It carries glucose across the membrane | It acts as a receptor for hormones | It makes the membrane fully permeable | Cholesterol binds to the fatty acid tails, so the phospholipids move less and the membrane is more stable.
+MATCH3@2: Match each component of the membrane to its role. | Glycoprotein = Receptor or antigen for cell recognition ; Channel protein = Lets ions pass through the membrane ; Cholesterol = Restricts movement of phospholipids ; Phospholipid tails = Hydrophobic core that blocks ions | Each component of the mosaic has a distinct job, from recognition to transport and stability.
+M3@2: Why is the model of membrane structure described as fluid? | The phospholipids and many proteins move sideways | The membrane is made of liquid water | The membrane has no fixed thickness | Proteins move from one side of the bilayer to the other constantly | Molecules in each layer drift past each other, so the membrane behaves like a fluid; the proteins form a mosaic.
+SA3@2: Explain why ions cannot diffuse directly through the phospholipid bilayer. | The middle of the bilayer is made of the hydrophobic fatty acid tails of the phospholipids. Ions are charged, so they are repelled by this hydrophobic core and cannot pass through it. They cross only through channel or carrier proteins. | The core of the bilayer is hydrophobic ; Ions are charged ; So they are repelled and need channel or carrier proteins
+K: **Fluid-mosaic model**: a **phospholipid bilayer** (hydrophilic heads out, hydrophobic tails in) whose molecules **move**, with **proteins** scattered like a mosaic, **glycoproteins** and **glycolipids** facing out, and **cholesterol** restricting movement.
+EXAM4#biology-u15-110-e1@2: Describe the fluid-mosaic model of membrane structure. | 4 | A bilayer of phospholipids, with hydrophilic heads facing outwards and hydrophobic tails facing inwards. Proteins are scattered through the bilayer like a mosaic; some span it. Glycoproteins and glycolipids face outwards. The phospholipids move sideways, so it is fluid. | Phospholipid bilayer ; Heads outwards and tails inwards ; Proteins scattered or spanning the bilayer ; Phospholipids move, so it is fluid | Saying the tails are hydrophilic ; Saying proteins are only on the surface ; Saying the membrane is made of cellulose |  | Credit cholesterol restricting movement as an alternative to the third point.
+EXAM2#biology-u15-110-e2@2: Explain the role of cholesterol in cell-surface membranes. | 2 | Cholesterol binds to the fatty acid tails of the phospholipids. → So it restricts their movement, making the membrane less fluid and more stable. | Binds to the phospholipid tails ; → So it restricts movement, making the membrane less fluid or more stable | Saying cholesterol increases fluidity ; Saying cholesterol transports substances ; No link to movement |  | The second mark needs the effect on movement or fluidity.
+EV: established | The fluid-mosaic model (Singer and Nicolson, 1972) describes membranes as a lipid bilayer in which proteins are embedded and free to diffuse laterally.
+EV: established | Cholesterol interacts with phospholipid fatty acid chains, restricting their movement and reducing membrane permeability to small water-soluble molecules.
+T: Phospholipid bilayer | Two layers of phospholipids with heads outwards and tails inwards
+T: Hydrophilic | Attracted to water
+T: Hydrophobic | Repelled by water
+T: Glycoprotein | A protein with a carbohydrate chain attached
+T: Glycolipid | A lipid with a carbohydrate chain attached
+T: Cholesterol | A lipid that restricts the movement of phospholipids in animal membranes
+Q: Which membranes in a eukaryotic cell share the same basic structure? | The cell-surface membrane and the membranes around all the organelles.
+Q: Which part of a phospholipid is hydrophobic? | The two fatty acid tails, which point into the middle of the bilayer.
+Q: What do glycoproteins do? | They act as receptors and antigens and help cells recognise and stick to each other.
+Q: Why is the membrane called a mosaic? | Proteins are scattered through the bilayer like tiles in a mosaic.
+Q: What does cholesterol do in a membrane? | It restricts the movement of the phospholipids, making the membrane more stable.
+SUM: All cell membranes share the same basic structure.
+SUM: Phospholipids form a bilayer: hydrophilic heads out, hydrophobic tails in.
+SUM: Proteins are scattered like a mosaic; the molecules move, so it is fluid.
+SUM: Glycoproteins and glycolipids face outwards, for recognition.
+SUM: Cholesterol restricts the movement of phospholipids.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.3 "Transport across cell membranes" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: Singer S.J. and Nicolson G.L., "The fluid mosaic model of the structure of cell membranes", Science 175, 720–731 | primary | 1972-02-18 | https://doi.org/10.1126/science.175.4023.720
+SRC: OpenStax, Biology 2e, section 5.1 "Components and Structure" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/5-1-components-and-structure
+
+## Diffusion, osmosis and water potential
+TIER: AI-checked
+S: Most substances cross membranes without the cell spending any energy, simply because their particles move at random. This lesson covers simple diffusion, facilitated diffusion and osmosis, and two required practicals: finding the water potential of a plant tissue, and testing membrane permeability.
+LV: A level · AS and A level
+O: Explain simple and facilitated diffusion, including the roles of channel and carrier proteins
+O: Explain osmosis in terms of water potential
+O: Use a dilution series and calibration curve to find water potential, and investigate membrane permeability
+REQ: aqa-a-level-biology:3.2.3.RP3 @2,3
+REQ: aqa-a-level-biology:3.2.3.RP4 @3
+PRE: The fluid-mosaic model of membranes
+H: Simple and facilitated diffusion @1
+HOOK: Oxygen crosses the membrane of a red blood cell in less than a thousandth of a second, entirely by diffusion.
+P: **Diffusion** is the net movement of particles from a region of higher concentration to a region of lower concentration, down a concentration gradient. It is **passive**: it uses the particles' own kinetic energy, not ATP.
+P: **Simple diffusion** happens directly through the phospholipid bilayer. Only **small, non-polar** molecules, such as **oxygen** and **carbon dioxide**, can pass easily, because they dissolve in the **hydrophobic core**. Large molecules such as **glucose**, and charged particles such as **ions**, are blocked.
+D: bio-simple-diffusion-al
+P: **Facilitated diffusion** lets those substances cross, still passively and down their gradient, through proteins:
+- **Channel proteins** are water-filled pores lined with hydrophilic groups. Each is specific to one ion (some can open and close).
+- **Carrier proteins** bind a specific molecule, such as glucose; the protein changes shape and releases it on the other side.
+D: bio-facilitated-diffusion
+!: "Facilitated diffusion uses energy because it uses proteins." It is passive: molecules still move down their concentration gradient, using no ATP.
+M1@1: Which molecule can cross a membrane by simple diffusion? | Oxygen | Glucose | Sodium ions | Amino acids | Oxygen is small and non-polar, so it passes through the hydrophobic core; the others need proteins.
+M2@1: How does a carrier protein move glucose by facilitated diffusion? | Glucose binds and the protein changes shape | Glucose flows through a permanently open pore | ATP is hydrolysed to push the glucose | Glucose dissolves in the phospholipid tails | The carrier binds the specific molecule and changes shape, releasing it on the side with the lower concentration.
+K: **Simple diffusion**: small, non-polar molecules through the bilayer. **Facilitated diffusion**: ions and polar molecules through **channel** or **carrier proteins**. Both are **passive**, down a concentration gradient.
+H: Osmosis and water potential @2
+P: **Water potential** (symbol ψ, psi) is the tendency of water to move out of a solution. It is measured in kilopascals (kPa). **Pure water** has the highest possible water potential, **0 kPa**. Dissolving a solute lowers the water potential, so all solutions have a **negative** water potential: the more concentrated, the more negative.
+P: **Osmosis** is the net movement of water molecules across a partially permeable membrane from a region of **higher water potential** to a region of **lower (more negative) water potential**.
+D: bio-osmosis-cells
+- In a solution with a **higher** water potential than the cell, water enters: an animal cell may burst; a plant cell becomes **turgid** (its wall stops it bursting).
+- In a solution with the **same** water potential, there is no net movement.
+- In a solution with a **lower** water potential, water leaves: an animal cell shrinks; a plant cell becomes **plasmolysed** as the membrane pulls away from the wall.
+M2@2: A cell with a water potential of −400 kPa is placed in a solution of −700 kPa. What happens? | Water leaves the cell by osmosis | Water enters the cell by osmosis | There is no movement of water | Solute enters the cell by osmosis | Water moves from the higher (less negative) water potential, −400 kPa, to the lower, −700 kPa: out of the cell.
+M3@2: Why does a red blood cell burst in pure water but a plant cell does not? | The plant cell wall resists the pressure of water entering | Pure water has a lower water potential than plant cells | Red blood cells have no partially permeable membrane | Water cannot enter plant cells by osmosis | Water enters both cells by osmosis, but the plant cell's wall pushes back, so it becomes turgid instead of bursting.
+K: **Water potential**: pure water = **0 kPa**; solutes make it **negative**. **Osmosis**: water moves from **higher** to **lower** water potential across a partially permeable membrane.
+H: Required practicals: water potential and permeability @3
+P: **Required practical 3: a calibration curve.** You can find the water potential of a plant tissue, such as potato, by finding the solution that makes it neither gain nor lose water.
+D: bio-calibration-al
+X: Finding the water potential of potato
+> Make a **dilution series** of sucrose: for example, mix 1.0 mol dm⁻³ sucrose with distilled water to make 0.0, 0.2, 0.4, 0.6, 0.8 and 1.0 mol dm⁻³ (2 cm³ of stock + 8 cm³ water gives 0.2 mol dm⁻³).
+> Cut equal **potato cylinders** with a cork borer, blot them dry and weigh each.
+> Leave one in each solution for the same time (for example 24 hours) at the same temperature.
+> Blot and reweigh. Calculate the percentage change in mass.
+> Plot a **calibration curve** of percentage change in mass against concentration.
+> Where the curve crosses **no change in mass**, the tissue's water potential equals that of the solution: here 0.3 mol dm⁻³. Look up the water potential of that sucrose concentration in a table.
+NUM2@3: A potato cylinder's mass changed from 2.50 g to 2.20 g. Calculate the percentage change in mass. | -12 | 0.2 | % | change = (2.20 − 2.50) ÷ 2.50 × 100 = -12
+M2@3: Why is the percentage change in mass calculated, not the change in mass? | The cylinders may start with different masses | Percentages are always more precise | It removes the need for blotting | It makes the water potential positive | Percentage change allows a fair comparison between cylinders whose starting masses differ.
+P: **Required practical 4: membrane permeability.** Beetroot cells hold a red pigment in their vacuoles. If membranes are damaged, the pigment leaks out. A named variable, such as temperature or ethanol concentration, can be investigated.
+D: bio-permeability-al
+X: The effect of temperature on permeability
+> Cut equal-sized cubes of **beetroot** and rinse them to remove pigment from cut cells.
+> Put each in the same volume of distilled water in a **water bath** at a different temperature for the same time.
+> Remove the cubes and measure the colour of each solution with a **colorimeter**, using a blue-green filter.
+> Higher **absorbance** means more pigment has leaked, so the membranes were more permeable.
+P: Above about 40 °C absorbance rises steeply: membrane **proteins denature**, leaving gaps, and the phospholipids move more as the membrane becomes more fluid. Ethanol has a similar effect, because it dissolves lipids.
+M3@3: Why does more pigment leak from beetroot at 70 °C than at 30 °C? | Membrane proteins denature, making the membrane more permeable | Pigment molecules become smaller at high temperature | The cell wall dissolves, releasing the vacuole | Cholesterol leaves the membrane as it melts | High temperature denatures membrane proteins and increases phospholipid movement, so the pigment escapes.
+SA3@3: Suggest why the beetroot cubes are rinsed before being placed in the water baths. | Cutting the cubes breaks open the cells on the surface, which release pigment. Rinsing removes this pigment, so any colour in the water must have leaked through intact membranes during the experiment, making the results valid. | Cutting releases pigment from damaged cells ; Rinsing removes it ; So colour only comes from leakage during the experiment
+K: **RP3**: dilution series → potato cylinders → % change in mass → **calibration curve**; zero change gives the tissue's water potential. **RP4**: beetroot pigment leakage, measured with a **colorimeter**, shows **permeability**.
+EXAM4#biology-u15-111-e1@3: Describe how a student could use a dilution series of sucrose to find the water potential of potato tissue. | 4 | Make a dilution series of sucrose solutions of different concentrations. Put equal-sized, weighed potato cylinders in each for the same time. Reweigh them and calculate the percentage change in mass. → Plot a calibration curve and find the concentration where there is no change in mass. | Make a dilution series of sucrose ; Weigh potato cylinders before and after ; Calculate the percentage change in mass ; → Read off where there is no change in mass from the calibration curve | Saying the water potential is where mass is highest ; No control of time or temperature ; Using different-sized cylinders without percentages |  | Credit "look up the water potential of that concentration" as part of the last point.
+EXAM3#biology-u15-111-e2@2: Explain why water moves into a root hair cell from the soil. | 3 | The soil water has a higher water potential than the cytoplasm of the root hair cell, which contains dissolved solutes. Water moves by osmosis across the partially permeable membrane. → So it moves down the water potential gradient, from higher to lower water potential. | Soil water has a higher water potential ; Osmosis across a partially permeable membrane ; → So water moves from higher to lower water potential | Saying water moves from a high to low concentration of water without water potential ; Saying it is active transport ; Saying solutes move in by osmosis |  | Water potential must be used for full marks.
+EV: established | Small non-polar molecules such as O2 and CO2 cross lipid bilayers by simple diffusion, whereas ions and polar molecules require channel or carrier proteins.
+EV: established | Heat and organic solvents increase membrane permeability, as shown by betalain leakage from beetroot tissue measured by colorimetry.
+T: Simple diffusion | Net movement of particles down a concentration gradient directly through the bilayer
+T: Facilitated diffusion | Passive movement of particles down a concentration gradient through channel or carrier proteins
+T: Water potential | The tendency of water to move out of a solution, in kPa; pure water is 0
+T: Osmosis | Net movement of water from higher to lower water potential across a partially permeable membrane
+T: Calibration curve | A graph of known values used to read off an unknown one
+Q: What is the water potential of pure water? | 0 kPa, the highest possible value.
+Q: Which molecules cross by simple diffusion? | Small, non-polar molecules such as oxygen and carbon dioxide.
+Q: How do channel proteins work? | They form water-filled pores that let specific ions pass through.
+Q: What happens to a plant cell in a solution of lower water potential? | Water leaves by osmosis and the cell becomes plasmolysed.
+Q: How do you find the water potential of potato tissue from a calibration curve? | Find the concentration where the percentage change in mass is zero.
+Q: Why does absorbance rise when beetroot is heated? | Membrane proteins denature, so more pigment leaks out.
+SUM: Simple diffusion: small, non-polar molecules cross the bilayer directly.
+SUM: Facilitated diffusion uses channel and carrier proteins; it is passive.
+SUM: Osmosis moves water from higher to lower water potential.
+SUM: A dilution series and calibration curve give the water potential of a tissue.
+SUM: Beetroot pigment leakage shows how membrane permeability changes.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.3, required practicals 3 and 4 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
+SRC: Royal Society of Biology, "Practical Biology: Investigating the effect of temperature on plant cell membranes" | guidance | 2026-12-07 | https://www.rsb.org.uk/education/teaching-resources
+
+## Active transport, co-transport and transport rates
+TIER: AI-checked
+S: Your gut lining absorbs almost all the glucose you eat, even when there is more glucose inside its cells than in the gut. This lesson covers active transport and co-transport, and how cells are adapted to move substances quickly across their membranes.
+LV: A level · AS and A level
+O: Compare simple diffusion, facilitated diffusion, osmosis, active transport and co-transport
+O: Explain active transport, including the roles of carrier proteins and ATP hydrolysis, and co-transport in the ileum
+O: Explain how surface area, the number of channel and carrier proteins and gradients affect the rate of transport
+REQ: aqa-a-level-biology:3.2.3.c @1,2
+REQ: aqa-a-level-biology:3.2.3.d @3
+REQ: aqa-a-level-biology:3.2.3.e @3
+PRE: Diffusion, osmosis and water potential
+H: Five ways across a membrane @1
+HOOK: Around a fifth to a quarter of the ATP a resting person makes is spent by one protein, the sodium–potassium pump, moving ions against their gradients.
+P: Substances cross membranes in five ways. The first three are **passive**; the last two need energy from **ATP**.
+- **Simple diffusion**: small, non-polar molecules through the bilayer, down a concentration gradient. Limited by the **hydrophobic** core, which blocks ions and polar molecules.
+- **Facilitated diffusion**: through **channel proteins** or **carrier proteins**, down a concentration gradient.
+- **Osmosis**: water, from higher to lower **water potential**, across a partially permeable membrane.
+- **Active transport**: through **carrier proteins**, **against** a concentration gradient, using ATP.
+- **Co-transport**: one substance moves down its gradient, carrying another against its gradient on the same carrier.
+M1@1: Which process moves substances against a concentration gradient? | Active transport | Facilitated diffusion | Osmosis | Simple diffusion | Only active transport moves substances from lower to higher concentration, using carrier proteins and ATP.
+MATCH2@1: Match each process to its description. | Simple diffusion = Through the bilayer, down a gradient ; Facilitated diffusion = Through proteins, down a gradient, no ATP ; Osmosis = Water from higher to lower water potential ; Active transport = Carrier proteins against a gradient, using ATP | Only active transport (and co-transport) need energy from ATP; the others are passive.
+K: **Passive**: simple diffusion, facilitated diffusion, osmosis. **Active**: active transport and co-transport (energy from **ATP**).
+H: Active transport and co-transport @2
+P: **Active transport** moves molecules or ions **against a concentration gradient**, from lower to higher concentration. It uses **carrier proteins** and energy from the **hydrolysis of ATP**.
+D: bio-active-transport-al
+X: Active transport
+> The molecule or ion binds to a specific site on the **carrier protein** on the side where its concentration is low.
+> **ATP** binds to the carrier and is hydrolysed into **ADP + Pi** (inorganic phosphate), releasing energy.
+> The carrier changes shape and releases the ion on the other side, **against the concentration gradient**.
+> The phosphate is released and the carrier returns to its original shape.
+P: **Co-transport in the ileum.** Glucose is absorbed from the ileum even when its concentration in the epithelial cell is higher than in the gut:
+D: bio-active-transport-gut
+X: Absorbing glucose by co-transport
+> **Sodium–potassium pumps** in the membrane facing the blood actively transport **sodium ions** out of the epithelial cell, using ATP (3 Na⁺ out, 2 K⁺ in).
+> This keeps the sodium ion concentration inside the cell **lower** than in the ileum lumen.
+> Sodium ions diffuse into the cell, down their concentration gradient, through a **co-transporter protein**; each carries a **glucose** molecule with it, against glucose's gradient.
+> Glucose then moves out of the cell into the blood by **facilitated diffusion**.
+P: The co-transporter itself uses no ATP: the energy comes indirectly, from the ATP used to set up the sodium gradient.
+!: "Glucose is actively transported into the ileum cell using ATP at the co-transporter." The co-transporter uses the sodium gradient; ATP is used by the sodium–potassium pump on the other side of the cell.
+M2@2: What provides the energy for active transport? | Hydrolysis of ATP | Kinetic energy of the molecules | A water potential gradient | Synthesis of ATP from ADP | Hydrolysis of ATP to ADP and phosphate releases energy that changes the shape of the carrier protein.
+M2@2: In the ileum, why must sodium ions be pumped out of the epithelial cell into the blood? | To keep sodium low inside the cell | To provide glucose with energy directly | To lower the water potential of the blood | To allow sodium to bind to amino acids | A low sodium concentration inside the cell lets sodium diffuse in from the lumen, carrying glucose with it.
+M3@2: A respiratory inhibitor is added to ileum cells. Why does glucose absorption fall? | Less ATP, so the sodium gradient is not maintained | Glucose can no longer diffuse into the blood | The co-transporter is denatured by the inhibitor | Sodium ions can no longer cross by osmosis | Without ATP the sodium–potassium pump stops, so there is no sodium gradient to drive co-transport.
+K: **Active transport**: **carrier proteins**, **against** the gradient, energy from **ATP hydrolysis**. **Co-transport** in the ileum: the Na⁺/K⁺ pump keeps Na⁺ low in the cell; **sodium ions** diffuse in with **glucose**; glucose leaves by facilitated diffusion.
+H: Adaptations for rapid transport @3
+P: The rate of transport across a membrane depends on:
+D: bio-transport-rate-al
+- **Surface area**: more membrane allows more molecules to cross at once. Ileum epithelial cells have **microvilli**; the inner mitochondrial membrane is folded into cristae.
+- **The number of channel and carrier proteins**: more of them means faster facilitated diffusion and active transport. Once all are in use, adding more substance doesn't speed things up.
+- **The concentration gradient** (or water potential gradient for osmosis): a steeper difference means faster diffusion or osmosis. The ileum keeps its glucose gradient steep because the blood flowing past carries glucose away.
+P: Cells specialised for rapid transport, like ileum epithelial cells, combine these: microvilli for **surface area**, many **carrier proteins** and **channel proteins**, and many **mitochondria** to supply the ATP for active transport.
+M3@3: The rate of facilitated diffusion of glucose levels off as glucose concentration rises. Why? | All the carrier proteins are in use | The glucose gradient becomes steeper | The membrane becomes impermeable to glucose | Glucose starts to need ATP to cross | When every carrier protein is occupied, the number of carriers limits the rate.
+SA3@3: Explain how the epithelial cells of the ileum are adapted for rapid absorption of glucose. | They have microvilli, which give a large surface area. Their membranes contain many co-transporter and carrier proteins, so more glucose can be carried at once. They contain many mitochondria, which provide ATP for the sodium–potassium pumps that keep the sodium gradient. | Microvilli give a large surface area ; Many carrier or co-transporter proteins ; Many mitochondria for ATP for active transport
+K: Faster transport with a larger **surface area**, more **channel and carrier proteins**, and a steeper **concentration gradient** or water potential gradient.
+EXAM5#biology-u15-112-e1@2: Describe how glucose is absorbed from the lumen of the ileum into the blood. | 5 | Sodium ions are actively transported out of the epithelial cell into the blood by the sodium–potassium pump, using ATP. This keeps the sodium concentration in the cell lower than in the lumen. Sodium ions diffuse into the cell through a co-transporter protein, carrying glucose with them. Glucose moves into the blood by facilitated diffusion. → So glucose is absorbed even against its concentration gradient. | Sodium ions actively transported out into the blood ; Sodium concentration in the cell kept lower than in the lumen ; Sodium ions diffuse in through a co-transporter ; Carrying glucose with them ; Glucose moves into the blood by facilitated diffusion | Saying glucose is actively pumped by ATP at the co-transporter ; Saying sodium moves by osmosis ; Mixing up the lumen and the blood |  | One mark for each step in the correct place.
+EXAM3#biology-u15-112-e2@1: Compare active transport with facilitated diffusion. | 3 | Both use carrier proteins, which are specific. Active transport moves substances against a concentration gradient, but facilitated diffusion moves them down a gradient. Active transport uses ATP; facilitated diffusion is passive. | Both use carrier proteins ; Active against, facilitated down a gradient ; Active uses ATP, facilitated is passive | Saying facilitated diffusion uses ATP ; Saying active transport uses channel proteins only ; Describing only one process |  | Each mark needs a direct comparison.
+EV: established | In intestinal epithelium, SGLT1 couples Na+ entry down its gradient to glucose uptake; the gradient is maintained by basolateral Na+/K+-ATPase, and glucose exits via GLUT2.
+EV: established | The Na+/K+-ATPase hydrolyses one ATP to export three Na+ and import two K+, and accounts for a large fraction of cellular ATP use.
+T: Active transport | Movement against a concentration gradient using carrier proteins and ATP
+T: Co-transport | Movement of one substance down its gradient carrying another against its gradient
+T: ATP hydrolysis | Breaking ATP into ADP and phosphate, releasing energy
+T: Sodium–potassium pump | A carrier that actively moves sodium out of and potassium into a cell
+T: Microvilli | Folds of the cell-surface membrane that increase surface area
+Q: Which processes need ATP? | Active transport, and co-transport indirectly through the sodium gradient.
+Q: What does ATP hydrolysis do in active transport? | It releases energy that changes the shape of the carrier protein.
+Q: How is the sodium gradient in ileum cells maintained? | Sodium–potassium pumps actively transport sodium out into the blood.
+Q: How does glucose leave the ileum cell? | By facilitated diffusion into the blood.
+Q: Give three factors affecting the rate of transport across membranes. | Surface area, the number of channel or carrier proteins, and the concentration gradient.
+SUM: Simple diffusion, facilitated diffusion and osmosis are passive.
+SUM: Active transport uses carrier proteins and ATP hydrolysis to move substances against a gradient.
+SUM: In the ileum, sodium ions diffuse in through co-transporters, carrying glucose.
+SUM: The sodium gradient is kept up by the sodium–potassium pump.
+SUM: Larger surface area, more transport proteins and steeper gradients speed transport.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.3 "Transport across cell membranes" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 5.3 "Active Transport" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/5-3-active-transport
+SRC: Wright E.M. et al., "Biology of human sodium glucose transporters", Physiological Reviews 91, 733–794 | primary | 2011-04-01 | https://doi.org/10.1152/physrev.00055.2009
+
+## Antigens and phagocytosis
+TIER: AI-checked
+S: Your immune system must attack a bacterium yet ignore your own cells, so it has to tell the two apart. This lesson explains how surface molecules identify cells, what antigens are and why changing antigens cause trouble, and how phagocytes destroy pathogens.
+LV: A level · AS and A level
+O: Explain how molecules on cell surfaces allow the immune system to identify pathogens, foreign cells, abnormal cells and toxins
+O: Define antigen and explain how antigen variability affects disease and its prevention
+O: Describe phagocytosis and the destruction of pathogens by lysozymes
+REQ: aqa-a-level-biology:3.2.4.a @1
+REQ: aqa-a-level-biology:3.2.4.b @2
+REQ: aqa-a-level-biology:3.2.4.c @3
+PRE: The fluid-mosaic model of membranes
+H: Telling self from non-self @1
+HOOK: Organ transplants were almost impossible until doctors learned to match the surface proteins of donor and patient, and even then patients need drugs to stop rejection.
+P: Each kind of cell carries its own **marker molecules on its surface**, mostly **proteins** (often glycoproteins). Proteins are ideal because their huge variety of shapes, set by their amino acid sequence, can make each type unique.
+P: Your immune system learns to ignore the molecules on your own **body cell**s (**self**). It responds to **non-self** molecules, which allow it to identify:
+D: bio-cell-id-al
+- **pathogens**, such as bacteria, viruses and fungi;
+- **cells from other individuals** of the same species, as in a transplant or a mismatched blood transfusion;
+- **abnormal body cells**, such as cancer cells or cells infected by a virus, which display changed or viral proteins;
+- **toxins**, poisonous molecules released by some bacteria.
+M1@1: Why are proteins well suited to identifying cells? | Their varied sequences give many shapes | They are the only molecules in membranes | They are found only on pathogens | They are made of identical repeating units | The huge variety of protein shapes means each cell type can carry unique markers.
+K: Specific **surface molecules**, mainly **proteins**, let the immune system identify **pathogens**, **cells from other individuals**, **abnormal body cells** and **toxins**.
+H: Antigens and antigen variability @2
+P: An **antigen** is a foreign molecule, usually a protein, that **triggers an immune response**, leading to the production of antibodies.
+P: **Antigen variability.** Some pathogens, such as the influenza virus, mutate often. A mutation in the gene for a surface protein changes the **antigen**'s shape. The **memory cells** and antibodies from a previous infection or vaccine are no longer complementary to it, so the person is not immune and can catch the disease again.
+D: bio-antigen-variability-al
+P: This affects disease prevention too: a vaccine against one **new strain** may not protect against the next. Flu vaccines are remade each year to match the strains expected, as a **new vaccine**. Antigen variability is also one reason there is no vaccine yet for HIV, and why we can catch colds many times.
+M2@2: Why can a person catch influenza more than once? | Its antigens change by mutation | Memory cells for influenza last only a few days | Influenza viruses have no antigens | Antibodies against influenza are never produced | Mutation changes the antigen's shape, so existing antibodies and memory cells are not complementary.
+M2@2: What is an antigen? | A foreign molecule that triggers an immune response | A protein made by B cells that binds pathogens | A white blood cell that engulfs pathogens | An enzyme in lysosomes that digests bacteria | Antigens, usually proteins on a pathogen's surface, trigger the immune response and the making of antibodies.
+K: **Antigen**: a foreign molecule that **triggers an immune response**. **Antigen variability**: mutations change antigens, so memory cells don't recognise them; vaccines must be updated.
+H: Phagocytosis @3
+P: **Phagocytes**, such as neutrophils and macrophages, are white blood cells that ingest and destroy pathogens. This is a **non-specific** defence: phagocytes engulf many kinds of pathogen.
+D: bio-phagocytosis-al
+X: Phagocytosis
+> Chemicals released by the pathogen, or by damaged cells, attract the **phagocyte**, which binds to the pathogen's surface molecules.
+> The phagocyte's membrane extends around the pathogen and engulfs it, enclosing it in a vesicle called a **phagosome**.
+> A **lysosome** fuses with the phagosome and releases its enzymes into it.
+> **Lysozymes** and other hydrolytic enzymes hydrolyse the pathogen; for bacteria, lysozymes break down the cell wall.
+> The soluble products are absorbed by the phagocyte. Some of the pathogen's antigens are displayed on the phagocyte's surface: it becomes an **antigen-presenting cell**, which activates T cells.
+SEQ2@3: Put the steps of phagocytosis in order. | Phagocyte is attracted and binds to the pathogen ; Pathogen is engulfed into a phagosome ; Lysosome fuses with the phagosome ; Lysozymes hydrolyse the pathogen ; Antigens are presented on the phagocyte's surface | Engulfing, fusion with a lysosome and digestion by lysozymes are followed by antigen presentation.
+M3@3: What is the role of lysozymes in phagocytosis? | They hydrolyse the pathogen inside the phagosome | They attract the phagocyte to the pathogen | They form the membrane of the phagosome | They present antigens to T cells | Lysozymes from the lysosome are hydrolytic enzymes that break down the pathogen, for example its cell wall.
+SA3@3: Explain why phagocytes contain many lysosomes. | Phagocytes engulf many pathogens into phagosomes. Each pathogen must be digested, so many lysosomes are needed to fuse with the phagosomes and release lysozymes, which hydrolyse the pathogens. | Phagocytes engulf many pathogens ; Lysosomes fuse with phagosomes ; Release lysozymes to hydrolyse the pathogens
+K: **Phagocytosis**: bind → engulf into a **phagosome** → **lysosome** fuses → **lysozymes** hydrolyse the pathogen → antigens presented (an **antigen-presenting cell**).
+EXAM4#biology-u15-113-e1@3: Describe how a phagocyte destroys a bacterium. | 4 | The phagocyte is attracted to the bacterium and binds to it. It engulfs the bacterium into a phagosome. A lysosome fuses with the phagosome. Lysozymes hydrolyse the bacterium, including its cell wall. | Attracted to and binds to the bacterium ; Engulfs it into a phagosome ; Lysosome fuses with the phagosome ; Lysozymes hydrolyse the bacterium | Saying lysosomes digest the phagocyte ; Saying antibodies digest the bacterium ; Missing the phagosome |  | Credit "hydrolytic enzymes" for lysozymes.
+EXAM3#biology-u15-113-e2@2: Explain why antigen variability makes it difficult to develop a long-lasting vaccine against some viruses. | 3 | Mutations in the virus change the shape of its antigens. Memory cells made after vaccination are specific to the old antigen. → So they no longer recognise the new antigen, and the vaccine stops protecting. | Mutations change the antigen's shape ; Memory cells or antibodies are specific to the old antigen ; → So they no longer recognise or bind the new antigen | Saying the virus becomes resistant to the vaccine ; Saying antibodies mutate ; No reference to shape or specificity |  | The last mark needs the link to recognition.
+EV: established | Cell-surface proteins such as the major histocompatibility complex distinguish self from non-self and underlie transplant rejection.
+EV: established | Influenza haemagglutinin accumulates mutations (antigenic drift), so seasonal vaccines are updated each year to match circulating strains.
+T: Antigen | A foreign molecule that triggers an immune response
+T: Pathogen | A microorganism that causes disease
+T: Phagocyte | A white blood cell that engulfs and digests pathogens
+T: Phagosome | A vesicle containing an engulfed pathogen
+T: Lysozyme | A hydrolytic enzyme from lysosomes that breaks down pathogens
+T: Antigen variability | Changes in a pathogen's antigens caused by mutation
+Q: What four things can the immune system identify by their surface molecules? | Pathogens, cells from other individuals, abnormal body cells and toxins.
+Q: What is an antigen? | A foreign molecule, usually a protein, that triggers an immune response.
+Q: Why must flu vaccines be updated each year? | The virus's antigens change by mutation, so old memory cells don't recognise them.
+Q: What is a phagosome? | The vesicle formed when a phagocyte engulfs a pathogen.
+Q: What do lysozymes do? | They hydrolyse the engulfed pathogen inside the phagosome.
+SUM: Surface proteins identify cells as self or non-self.
+SUM: The immune system identifies pathogens, foreign cells, abnormal cells and toxins.
+SUM: An antigen is a foreign molecule that triggers an immune response.
+SUM: Antigen variability lets pathogens escape memory cells and vaccines.
+SUM: Phagocytes engulf pathogens; lysozymes from lysosomes hydrolyse them.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.4 "Cell recognition and the immune system" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 42.1 "Innate Immune Response" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/42-1-innate-immune-response
+SRC: World Health Organization, "Influenza (seasonal)" fact sheet | guidance | 2026-12-07 | https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)
+
+## T cells, B cells and antibodies
+TIER: AI-checked
+S: Phagocytes are only the first line: the specific immune response targets each new antigen precisely and remembers it for years. This lesson follows the cellular response of T cells and the humoral response of B cells, and the antibodies they make.
+LV: A level · AS and A level
+O: Describe the cellular response, including antigen-presenting cells and the roles of helper T cells
+O: Describe the humoral response, including clonal selection, plasma cells and memory cells, and primary and secondary responses
+O: Describe antibody structure and how antigen-antibody complexes lead to the destruction of the antigen
+REQ: aqa-a-level-biology:3.2.4.d @1
+REQ: aqa-a-level-biology:3.2.4.e @2,3
+PRE: Antigens and phagocytosis
+H: The cellular response: T lymphocytes @1
+HOOK: Each of your T and B lymphocytes carries receptors of just one shape, and you have millions of different ones, made before you ever meet the antigens they fit.
+P: **Lymphocytes** are white blood cells that respond to specific antigens. **T lymphocytes** (T cells) mature in the thymus and respond to antigens displayed on cells: the **cellular response**.
+D: bio-cellular-response-al
+X: The cellular response
+> A phagocyte that has engulfed a pathogen, or a body cell infected by a virus, displays the pathogen's antigens on its surface: it is an **antigen-presenting cell**.
+> A **helper T cell** (T_H cell) with a **receptor** complementary to that antigen binds to it and is activated.
+> The activated helper T cell divides by mitosis to form **clones**.
+> The cloned helper T cells release chemical signals that stimulate **cytotoxic T cells** (T_C cells) to kill infected cells, **B cells** to divide and secrete antibodies, and **phagocytes** to engulf pathogens.
+P: **Cytotoxic T cells** kill infected body cells by releasing a protein called **perforin**, which makes holes in the cell-surface membrane so the cell dies. This stops viruses from being replicated inside them.
+M1@1: What is an antigen-presenting cell? | A cell displaying foreign antigens on its surface | A B cell that has made antibodies | A T cell with a receptor for an antigen | A red blood cell carrying an antigen | Phagocytes and infected cells display the antigens of pathogens, which helper T cells can then bind.
+M2@1: What do activated helper T cells stimulate? | Cytotoxic T cells, B cells and phagocytes | Only red blood cells and platelets | The production of new antigens | The release of lysozymes into the blood | Helper T cells coordinate the response by stimulating cytotoxic T cells, B cells and phagocytes.
+K: **Cellular response**: an **antigen-presenting cell** displays antigen → a complementary **helper T cell** binds and divides into **clones** → it stimulates **cytotoxic T cells**, **B cells** and **phagocytes**.
+H: The humoral response: B lymphocytes @2
+P: **B lymphocytes** (B cells) mature in the bone marrow. Each has antibody molecules on its surface, of one shape. The response involving antibodies in body fluids is the **humoral response**.
+D: bio-humoral-response-al
+X: Clonal selection
+> An antigen binds to the one kind of **B cell** whose antibody receptors are **complementary** to it. The B cell takes in and presents the antigen.
+> A helper T cell that recognises the same antigen binds and activates it: this is **clonal selection**.
+> The selected B cell divides by mitosis to form a clone of identical cells.
+> Most become **plasma cells**, which secrete large amounts of one antibody. Because all come from one B cell, these are **monoclonal antibodies**.
+> Some become **memory cells**, which stay in the blood for years.
+P: **Primary and secondary responses.** On the first exposure (the **primary response**), it takes days to find and clone the right B cells, so few antibodies are made at first and you may feel ill. On a second exposure, **memory cells** divide rapidly into plasma cells: the **secondary response** is faster and makes far more antibody, so the pathogen is destroyed before symptoms appear. You are **immune**.
+D: bio-immune-response
+M2@2: Why is the secondary immune response faster than the primary response? | Memory cells quickly divide into plasma cells | Plasma cells from the first infection are still present | Helper T cells are no longer needed | Antigens are smaller the second time | Memory cells complementary to the antigen remain, so the right plasma cells are made rapidly.
+M2@2: What is clonal selection? | Selecting the B cell that fits the antigen | Production of antigens by a pathogen | Destruction of infected cells by perforin | Division of a phagocyte into two cells | Only the B cell complementary to the antigen is selected and divides into a clone.
+K: **Humoral response**: the complementary **B cell** is activated (**clonal selection**) → clone → **plasma cells** secrete **antibodies**; **memory cells** give a faster, larger **secondary response**.
+H: Antibodies @3
+P: An **antibody** is a protein, made by plasma cells, with a specific **binding site** that is complementary to one antigen.
+D: bio-antibody-al
+- It has **four polypeptide chains**: two long **heavy chains** and two short **light chains**, so it has quaternary structure.
+- The chains are held together by **disulfide bridges**.
+- The **variable region** at the tip of each arm has a different amino acid sequence in each type of antibody, giving the **antigen-binding site** its specific shape. Each antibody has two.
+- The **constant region** is the same in all antibodies of a type and binds to receptors on cells such as phagocytes.
+P: When an antibody binds its **antigen**, they form an **antigen-antibody complex**. This leads to the destruction of the antigen:
+D: bio-agglutination-al
+- **Agglutination**: each antibody has two binding sites, so it can bind two bacteria at once, clumping many together.
+- The clumps are then engulfed by a **phagocyte**, which destroys many bacteria at once. Antibodies bound to a bacterium also act as markers that make **phagocytosis** easier.
+M2@3: Why does each antibody bind to only one antigen? | Its variable region gives a specific binding site shape | Its constant region is different in every antibody | It has only one binding site | Antigens are all the same shape | The amino acid sequence of the variable region gives a binding site complementary to one antigen.
+M3@3: How does agglutination help destroy bacteria? | Clumped bacteria are engulfed together by phagocytes | Antibodies hydrolyse the bacterial cell wall | Clumped bacteria release their toxins | Agglutination makes bacteria divide more slowly | Antibodies with two binding sites link bacteria into clumps, which phagocytes engulf many at a time.
+SA3@3: Describe the structure of an antibody. | An antibody has four polypeptide chains, two heavy chains and two light chains, held together by disulfide bridges. Each arm has a variable region forming an antigen-binding site complementary to one antigen. The rest is a constant region, the same in all antibodies. | Four polypeptide chains: two heavy and two light ; Disulfide bridges ; Variable region forms a specific antigen-binding site
+K: **Antibody**: four chains (two **heavy**, two **light**), **disulfide bridges**, **variable region** with two **antigen-binding sites**, **constant region**. Antigen-antibody complexes cause **agglutination**, then **phagocytosis**.
+EXAM5#biology-u15-114-e1@2: Describe the role of B cells in the humoral response to a pathogen. | 5 | An antigen binds to the B cell with a complementary antibody receptor. A helper T cell activates this B cell: clonal selection. The B cell divides by mitosis into a clone. Most become plasma cells, which secrete antibodies against the antigen. Some become memory cells, giving a faster secondary response. | Antigen binds to a B cell with a complementary receptor ; Activated by a helper T cell ; Divides by mitosis to form a clone ; Plasma cells secrete antibodies ; Memory cells formed | Saying B cells engulf pathogens ; Saying plasma cells kill infected cells ; Saying B cells produce antigens |  | Credit "clonal selection" for either of the first two points.
+EXAM3#biology-u15-114-e2@1: Explain the role of helper T cells in the immune response. | 3 | A helper T cell with a complementary receptor binds to an antigen on an antigen-presenting cell. It divides to form clones. → These stimulate cytotoxic T cells, B cells and phagocytes. | Binds to an antigen on an antigen-presenting cell ; Divides to form clones ; → Stimulates cytotoxic T cells, B cells and phagocytes | Saying helper T cells make antibodies ; Saying helper T cells kill infected cells ; Naming only one cell type stimulated |  | The last mark needs at least two of the three cell types.
+EV: established | Clonal selection theory (Burnet, 1957) holds that antigen selects pre-existing lymphocytes with complementary receptors, which proliferate into effector and memory cells.
+EV: established | IgG antibodies consist of two heavy and two light chains linked by disulfide bonds, with two antigen-binding sites formed by the variable regions.
+T: Antibody | A protein made by plasma cells with binding sites complementary to one antigen
+T: Helper T cell | A T lymphocyte that binds antigen on an antigen-presenting cell and stimulates other cells
+T: Cytotoxic T cell | A T lymphocyte that kills infected body cells using perforin
+T: Clonal selection | Activation of the B cell whose antibody receptor is complementary to an antigen
+T: Plasma cell | A cell cloned from a B cell that secretes antibodies
+T: Memory cell | A long-lived lymphocyte that allows a fast secondary response
+Q: What is the cellular response? | The response of T lymphocytes to antigens presented on cells.
+Q: What do cytotoxic T cells do? | They kill infected body cells by releasing perforin, which makes holes in their membranes.
+Q: What do plasma cells do? | They secrete large amounts of one type of antibody.
+Q: Why is the secondary response faster? | Memory cells quickly divide into plasma cells that make the antibody.
+Q: How many antigen-binding sites does an antibody have? | Two, one at the tip of each arm in the variable region.
+Q: What is agglutination? | Clumping of bacteria by antibodies that each bind two bacteria.
+SUM: Antigen-presenting cells activate complementary helper T cells, which clone.
+SUM: Helper T cells stimulate cytotoxic T cells, B cells and phagocytes.
+SUM: Clonal selection: the complementary B cell clones into plasma and memory cells.
+SUM: Antibodies have two heavy and two light chains; the variable region binds the antigen.
+SUM: Antigen-antibody complexes cause agglutination and phagocytosis.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.4 "Cell recognition and the immune system" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 42.2 "Adaptive Immune Response" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response
+SRC: OpenStax, Biology 2e, section 42.3 "Antibodies" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/42-3-antibodies
+
+## Vaccines and active and passive immunity
+TIER: AI-checked
+S: Vaccines have wiped out smallpox and pushed polio to the brink of extinction, by giving the immune system a safe rehearsal. This lesson explains how vaccines protect individuals and whole populations, and how active and passive immunity differ.
+LV: A level · AS and A level
+O: Explain how vaccines protect individuals and populations, including herd immunity
+O: Compare active and passive immunity
+REQ: aqa-a-level-biology:3.2.4.f @1
+REQ: aqa-a-level-biology:3.2.4.g @2
+PRE: T cells, B cells and antibodies
+H: How vaccines protect @1
+HOOK: Smallpox killed an estimated 300 million people in the 20th century alone. After a global vaccination campaign, the last natural case was in 1977.
+P: A **vaccine** contains **antigens** from a pathogen, as dead or weakened (attenuated) pathogens, isolated antigens, or instructions (mRNA) for the body to make them. It is usually injected, sometimes given by mouth or nasal spray.
+D: bio-vaccine-al
+P: The vaccine causes a **primary response**: helper T cells and B cells are activated, and plasma cells make antibodies. Crucially, **memory cells** are made. If the real pathogen later infects the person, the memory cells produce a rapid **secondary response**, making antibodies so fast that the pathogen is destroyed before symptoms develop. The person is **immune**.
+P: **Protecting populations: herd immunity.** If a **large proportion** of a population is vaccinated, the pathogen can find **few people** to infect, so it **can't spread far**. Even people who can't be vaccinated, such as newborn babies or people with weak immune systems, are protected. This is **herd immunity**. For measles, about 95% of people must be immune.
+D: bio-gcse-herd-immunity
+M1@1: What does a vaccine contain? | Antigens from a pathogen | Antibodies from a donor | Antibiotics | White blood cells | A vaccine contains antigens, as dead or weakened pathogens, isolated antigens or mRNA, to trigger a primary response.
+M2@1: Why does a vaccinated person not develop symptoms when infected? | Memory cells produce a rapid secondary response | The vaccine kills the pathogen as it enters | Antibodies from the vaccine last for life | The pathogen cannot enter a vaccinated body | Memory cells quickly divide into plasma cells, destroying the pathogen before it causes disease.
+M3@1: How does herd immunity protect people who are not vaccinated? | The pathogen finds too few hosts to spread | Their own memory cells are stimulated by others | Antibodies pass to them from vaccinated people | The pathogen mutates into a harmless form | With most people immune, the pathogen can't pass from person to person, so it rarely reaches the unvaccinated.
+K: A **vaccine** gives **antigens** safely → primary response → **memory cells** → rapid **secondary response** on infection. Vaccinating a **large proportion** of people gives **herd immunity**.
+H: Active and passive immunity @2
+P: **Active immunity** is when your own immune system makes antibodies after exposure to an antigen. It can be **natural** (after an infection) or **artificial** (after a vaccine).
+P: **Passive immunity** is when you receive antibodies made by another person or animal: **naturally**, across the placenta or in breast milk; or **artificially**, by an injection of antibodies, such as antivenom or tetanus antibodies.
+D: bio-active-passive-al
+- **Active immunity** needs exposure to the antigen; it takes time to develop; **memory cells** are made, so protection is **long-term**.
+- **Passive immunity** needs no exposure to the antigen; protection is **immediate**; no memory cells are made, and the **antibodies from another source** are broken down, so protection is **short-term**.
+M2@2: A baby receives antibodies in breast milk. What type of immunity is this? | Natural passive immunity | Natural active immunity | Artificial active immunity | Artificial passive immunity | The antibodies come from the mother, not the baby's own B cells, and arrive naturally, so this is natural passive immunity.
+M3@2: Why is passive immunity short-lived? | No memory cells are made and the antibodies break down | The antibodies are made too slowly | Passive immunity produces too many memory cells | The antigen is not recognised by the antibodies | Received antibodies are broken down over weeks, and with no memory cells there is nothing to replace them.
+SA3@2: Explain why an injection of antibodies is used to treat a person bitten by a venomous snake, rather than a vaccine. | The venom acts quickly. A vaccine would cause a primary response, which takes days to make antibodies. An injection of antibodies gives passive immunity, which neutralises the venom immediately. | Venom acts quickly ; A vaccine needs time for a primary response ; Injected antibodies work immediately
+K: **Active**: your own antibodies, **memory cells**, slow to develop, **long-term**. **Passive**: antibodies from outside, **immediate**, no memory cells, **short-term**.
+EXAM3#biology-u15-115-e1@1: Explain how vaccination of a large proportion of a population can protect people who have not been vaccinated. | 3 | Vaccinated people have memory cells and are immune, so they are unlikely to be infected or to pass the pathogen on. The pathogen therefore finds few people to infect. → So it cannot spread, and unvaccinated people are unlikely to come into contact with it: herd immunity. | Vaccinated people are immune or have memory cells ; Few people can be infected or pass it on ; → So the pathogen cannot spread to unvaccinated people (herd immunity) | Saying antibodies pass from vaccinated to unvaccinated people ; Saying vaccination kills all the pathogens ; No idea of reduced spread |  | Credit "herd immunity" only with an explanation.
+EXAM4#biology-u15-115-e2@2: Compare active and passive immunity. | 4 | In active immunity the person's own immune system makes antibodies after exposure to an antigen; in passive immunity antibodies are received from another source. Active immunity produces memory cells; passive does not. Active is long-term, but passive is short-term. Passive immunity is immediate, but active takes time to develop. | Own antibodies versus antibodies received ; Memory cells only in active ; Active long-term, passive short-term ; Passive immediate, active takes time | Saying passive immunity makes memory cells ; Saying vaccines give passive immunity ; Describing only one type |  | Each mark needs a comparison.
+EV: established | Smallpox was certified eradicated by the WHO in 1980 after a global vaccination programme; the last naturally occurring case was in 1977.
+EV: established | The herd immunity threshold depends on transmissibility; for measles about 95% population immunity is needed to interrupt transmission.
+T: Vaccine | A preparation of antigens that causes a primary response and memory cells
+T: Herd immunity | Protection of unvaccinated people when most of a population is immune
+T: Active immunity | Immunity in which the body makes its own antibodies and memory cells
+T: Passive immunity | Immunity from antibodies received from another source
+T: Attenuated | Weakened, so it cannot cause disease
+Q: What does a vaccine contain? | Antigens: dead or weakened pathogens, isolated antigens, or instructions to make them.
+Q: Why does vaccination give long-term protection? | It produces memory cells, which cause a rapid secondary response.
+Q: What is herd immunity? | Protection of the unvaccinated because so many people are immune that the pathogen can't spread.
+Q: Give an example of natural passive immunity. | Antibodies passed from mother to baby across the placenta or in breast milk.
+Q: Why does passive immunity not last? | No memory cells are made and the antibodies are broken down.
+SUM: Vaccines give antigens safely, causing a primary response and memory cells.
+SUM: On infection, memory cells give a rapid secondary response.
+SUM: Vaccinating most of a population gives herd immunity.
+SUM: Active immunity: own antibodies and memory cells, long-term.
+SUM: Passive immunity: received antibodies, immediate but short-term.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.4 "Cell recognition and the immune system" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: World Health Organization, "Smallpox" | guidance | 2026-12-07 | https://www.who.int/health-topics/smallpox
+SRC: UK Health Security Agency, "Immunisation against infectious disease (the Green Book)", chapter 1 | guidance | 2026-12-07 | https://www.gov.uk/government/collections/immunisation-against-infectious-disease-the-green-book
+
+## HIV, AIDS and antibiotics
+TIER: AI-checked
+S: HIV infects the very cells that coordinate the immune response, so over years the body loses its ability to fight anything. This lesson describes the structure of HIV, how it replicates in helper T cells, how it leads to AIDS, and why antibiotics can't treat it.
+LV: A level · AS and A level
+O: Describe HIV's structure and how it replicates inside helper T cells
+O: Explain how HIV causes the symptoms of AIDS
+O: Explain why antibiotics are ineffective against viruses
+REQ: aqa-a-level-biology:3.2.4.h @1
+REQ: aqa-a-level-biology:3.2.4.i @2,3
+PRE: T cells, B cells and antibodies
+H: The structure of HIV @1
+HOOK: About 40 million people worldwide live with HIV. With modern drugs, someone diagnosed early can expect a near-normal lifespan.
+P: The **human immunodeficiency virus** (HIV) is a **retrovirus**: its genetic material is RNA, which it copies into DNA inside the host.
+D: bio-hiv-structure-al
+- **RNA**: two single strands, the genetic material.
+- **Reverse transcriptase**: an enzyme, carried in the particle, that makes DNA from the RNA.
+- **Capsid**: a protein coat around the RNA and enzymes.
+- **Matrix**: a layer of protein between the capsid and the envelope.
+- **Lipid envelope**: taken from the membrane of the host cell the virus last left.
+- **Attachment protein**: in the envelope; binds to the **CD4** receptor on helper T cells.
+H: How HIV replicates @1
+D: bio-hiv-replication-al
+X: HIV replication in a helper T cell
+> The attachment protein binds to a **CD4 receptor** on a **helper T cell**.
+> The lipid envelope fuses with the cell-surface membrane; the capsid enters and releases the RNA and **reverse transcriptase**.
+> Reverse transcriptase makes a complementary strand of **viral DNA** from the RNA, which is then made double-stranded.
+> The viral DNA moves into the nucleus and is inserted into the helper T cell's DNA.
+> The viral DNA is transcribed into mRNA, and the cell's ribosomes make viral proteins.
+> **New HIV particles** are assembled and bud from the cell, taking some of its membrane as their envelope.
+P: The viral DNA can stay inactive in the cell's DNA for years, which is why HIV can't be cured: drugs control it, but can't remove it.
+M1@1: Which enzyme lets HIV make DNA from its RNA? | Reverse transcriptase | DNA polymerase | RNA polymerase | Restriction endonuclease | Reverse transcriptase, carried inside the HIV particle, makes DNA using the viral RNA as a template.
+M2@1: Which cells does HIV infect and destroy? | Helper T cells | Red blood cells | Plasma cells | Cytotoxic T cells | HIV's attachment protein binds the CD4 receptor found on helper T cells.
+SEQ3@1: Put the stages of HIV replication in order. | Attachment protein binds a CD4 receptor ; RNA and reverse transcriptase enter the cell ; Reverse transcriptase makes viral DNA ; Viral DNA is inserted into the host DNA ; Viral proteins are made and new particles bud off | HIV enters, copies its RNA into DNA, inserts it into the host DNA and uses the cell to build new particles.
+K: HIV: **RNA**, **reverse transcriptase**, **capsid**, **matrix**, **lipid envelope**, **attachment protein**. It binds **CD4** on **helper T cells**, makes **viral DNA**, inserts it into the host DNA, and **new HIV particles** bud off.
+H: From HIV to AIDS @2
+P: HIV replicates in and kills **helper T cells**. At first the immune system controls the virus, but over years, without treatment, the number of **helper T cells** falls.
+D: bio-aids-course-al
+P: Without enough helper T cells, cytotoxic T cells and B cells are not stimulated: the specific immune response fails. When the count falls below about 200 per mm³ of blood, the person has **acquired immune deficiency syndrome** (AIDS).
+P: The **symptoms of AIDS** are not caused by HIV directly. They are caused by **opportunistic infections**, such as tuberculosis, pneumonia and some cancers, which a healthy immune system would control. These infections eventually kill the person.
+M2@2: Why do people with AIDS die of infections that are not normally serious? | Too few helper T cells to activate a response | HIV makes other pathogens more dangerous | HIV destroys all phagocytes in the body | Antibodies attack the body's own cells | With few helper T cells, the specific immune response can't be activated, so opportunistic infections take hold.
+K: HIV kills **helper T cells**; as their number falls, B and cytotoxic T cells aren't stimulated. **AIDS** symptoms come from **opportunistic infections**.
+H: Why antibiotics don't work on viruses @3
+P: **Antibiotics** kill bacteria, or stop them growing, by targeting structures and processes that bacteria have but our cells don't. For example, penicillin stops bacteria making the cross-links of their **murein cell wall**, so the wall is weak; water enters by osmosis and the **bacterium bursts**. Other antibiotics target 70S ribosomes or bacterial enzymes.
+D: bio-antibiotic-virus-al
+P: Viruses have none of these targets: no murein cell wall, no 70S ribosomes and no metabolic enzymes of their own. A **virus inside host cell**s is copied by the host's own ribosomes and enzymes, so the antibiotic has **nothing to target**. Antiviral drugs exist, but they work differently: for HIV, some inhibit reverse transcriptase.
+M3@3: Why is penicillin ineffective against HIV? | HIV has no cell wall for penicillin to act on | HIV is too large for penicillin to reach | HIV is resistant to all antibiotics by mutation | Penicillin is broken down by reverse transcriptase | Penicillin targets murein cell wall synthesis; viruses have no cell wall and use host machinery.
+SA3@3: Explain why antibiotics are effective against bacteria but not against viruses. | Antibiotics target structures or processes found in bacteria, such as murein cell wall synthesis or 70S ribosomes. Viruses have no cell wall, no ribosomes and no metabolism of their own. They are replicated inside host cells by the host's own enzymes, so there is nothing for the antibiotic to act on. | Antibiotics target bacterial structures such as the cell wall or ribosomes ; Viruses lack these ; Viruses are copied by host machinery inside cells
+K: **Antibiotics** target bacterial features (**murein cell wall**, 70S ribosomes, enzymes). Viruses lack them and are copied by the host cell, so antibiotics have **nothing to target**.
+EXAM5#biology-u15-116-e1@1: Describe how HIV is replicated after it infects a helper T cell. | 5 | The attachment protein binds to a CD4 receptor on the helper T cell. The RNA and reverse transcriptase enter the cell. Reverse transcriptase makes DNA from the viral RNA. This viral DNA is inserted into the helper T cell's DNA. The DNA is transcribed and viral proteins are made, and new HIV particles are assembled and released. | Attachment protein binds to a CD4 receptor ; RNA and reverse transcriptase enter ; Reverse transcriptase makes DNA from RNA ; Viral DNA inserted into the host DNA ; Viral proteins made and new particles released | Saying HIV divides by binary fission ; Saying the T cell makes RNA from DNA first ; Missing reverse transcriptase |  | Credit "DNA copy of the RNA" for the third point.
+EXAM3#biology-u15-116-e2@2: Explain how infection with HIV leads to the symptoms of AIDS. | 3 | HIV infects and destroys helper T cells. With fewer helper T cells, B cells and cytotoxic T cells are not stimulated, so the immune system cannot respond to pathogens. → So opportunistic infections develop, which cause the symptoms. | HIV destroys helper T cells ; B cells and cytotoxic T cells are not stimulated ; → So opportunistic infections cause the symptoms | Saying HIV causes the symptoms directly ; Saying HIV destroys all white blood cells ; Saying HIV makes antibodies ineffective |  | The last mark needs the link to opportunistic infections.
+EV: established | HIV-1 binds CD4 via its envelope glycoprotein gp120; reverse transcriptase copies the RNA genome into DNA, which integrase inserts into the host genome.
+EV: established | AIDS is defined by a CD4+ T-cell count below 200 cells per µL or an AIDS-defining opportunistic illness.
+T: HIV | Human immunodeficiency virus, a retrovirus that infects helper T cells
+T: Reverse transcriptase | An enzyme that makes DNA from an RNA template
+T: AIDS | Acquired immune deficiency syndrome, when the immune system has failed
+T: Opportunistic infection | An infection that takes hold because the immune system is weakened
+T: Antibiotic | A drug that kills or stops the growth of bacteria
+Q: What is HIV's genetic material? | RNA, two single strands.
+Q: Which receptor does HIV bind to? | CD4, on helper T cells.
+Q: What does reverse transcriptase do? | It makes DNA from the viral RNA.
+Q: What causes the symptoms of AIDS? | Opportunistic infections that the weakened immune system cannot fight.
+Q: Why don't antibiotics kill viruses? | Viruses have no cell wall, ribosomes or metabolism for the antibiotic to target.
+SUM: HIV has RNA, reverse transcriptase, a capsid, matrix, lipid envelope and attachment proteins.
+SUM: It binds CD4 on helper T cells and makes DNA from its RNA using reverse transcriptase.
+SUM: Viral DNA is inserted into the host DNA and new particles bud off.
+SUM: Falling helper T cell numbers allow opportunistic infections: the symptoms of AIDS.
+SUM: Antibiotics target bacterial structures that viruses don't have.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.4 "Cell recognition and the immune system" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: UNAIDS, "Global HIV and AIDS statistics: fact sheet" | guidance | 2026-12-07 | https://www.unaids.org/en/resources/fact-sheet
+SRC: OpenStax, Biology 2e, section 42.4 "Disruptions in the Immune System" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/42-4-disruptions-in-the-immune-system
+
+## Monoclonal antibodies and the ELISA test
+TIER: AI-checked
+S: Because an antibody binds only one antigen, identical antibodies can be used to find one molecule among millions, or carry a drug to one type of cell. This lesson covers medical uses of monoclonal antibodies, the ELISA test, and the ethics of vaccines and monoclonal antibodies.
+LV: A level · AS and A level
+O: Explain how monoclonal antibodies are used to target medication to specific cells and in medical diagnosis
+O: Explain how antibodies are used in the ELISA test
+O: Discuss ethical issues and evaluate evidence on vaccines and monoclonal antibodies
+REQ: aqa-a-level-biology:3.2.4.j @1
+REQ: aqa-a-level-biology:3.2.4.l @2
+REQ: aqa-a-level-biology:3.2.4.k @3
+REQ: aqa-a-level-biology:3.2.4.m @3
+PRE: T cells, B cells and antibodies
+H: Using monoclonal antibodies @1
+HOOK: Over 100 monoclonal antibody medicines are now licensed, for cancers, arthritis, migraine and infections, and they are among the best-selling drugs in the world.
+P: **Monoclonal antibodies** are identical antibodies made by a clone of one plasma cell, so they all bind the same antigen. (You don't need to know how they are produced.)
+P: **Targeting medication.** A **therapeutic drug**, such as a cytotoxic drug or a radioactive substance, is attached to a **monoclonal antibody** that is complementary to an antigen found only on one type of cell, such as an antigen on a **cancer cell**. The antibody carries the drug to those cells and binds to them, so the drug acts there. A **normal cell** lacks the antigen, so it is not affected: lower doses can be used and there are fewer side effects.
+D: bio-mab-drug-al
+P: **Medical diagnosis.** Monoclonal antibodies detect specific molecules. In a **pregnancy test**, they detect the hormone **hCG** in urine:
+D: bio-pregnancy-test-al
+- **Mobile antibodies** attached to coloured beads bind any hCG in the urine.
+- The urine carries them along the strip to the **test line**, where immobilised antibodies bind the hCG–antibody complex: a coloured line appears if hCG is present.
+- At the **control line**, immobilised antibodies bind the mobile antibodies themselves, showing the test has worked.
+P: Similar tests detect prostate cancer markers, HIV, and the drug levels in blood.
+M1@1: Why do drugs attached to monoclonal antibodies cause fewer side effects? | They bind only to cells with the complementary antigen | They are given in much larger doses | They are broken down before reaching normal cells | They act only on cells in the blood | The antibody binds only cells carrying its specific antigen, so healthy cells receive little of the drug.
+M2@1: In a pregnancy test, why does a line appear at the control line whether or not the woman is pregnant? | It traps any free mobile antibody | Antibodies there bind to hCG only | The control line is coloured before use | Urine changes the colour of the strip | Immobilised antibodies at the control line bind the free mobile antibodies, showing they flowed along the strip.
+K: **Monoclonal antibodies** bind one antigen: they carry **drugs** to cells with that antigen, such as cancer cells, and detect molecules in **diagnosis**, such as hCG in pregnancy tests.
+H: The ELISA test @2
+P: **ELISA** (enzyme-linked immunosorbent assay) uses antibodies to detect, and measure the amount of, an antigen or an antibody in a sample. An **indirect ELISA** tests whether a patient has antibodies to a pathogen, such as HIV:
+D: bio-elisa-al
+X: An indirect ELISA
+> The **antigen** from the pathogen is fixed to the bottom of a well.
+> The patient's blood plasma is added. If it contains antibodies to the antigen, these bind as the **primary antibody**.
+> The well is **wash**ed to remove unbound antibodies.
+> A second, **enzyme-linked antibody** is added; it binds to the primary antibody.
+> The well is washed again, removing any unbound enzyme-linked antibody.
+> A substrate is added. If the enzyme is present it causes a **colour change**: the patient has the antibody. The more intense the colour, the more antibody there was.
+P: The washing steps are essential: without them, unbound enzyme-linked antibody would change the colour even when no primary antibody had bound, giving a false positive. A control well without the patient's sample shows the colour comes only from bound antibody.
+M2@2: Why is the well washed after the enzyme-linked antibody is added? | To remove unbound enzyme so it can't cause a false positive | To remove the antigen from the well | To denature the enzyme before the substrate is added | To add more of the patient's antibodies | Only enzyme bound through the patient's antibody should remain, so any colour shows that antibody was present.
+SEQ2@2: Put the steps of an indirect ELISA in order. | Antigen is fixed to the well ; Patient's sample is added and washed off ; Enzyme-linked antibody is added and washed off ; Substrate is added ; Colour change is observed | Each layer binds the one below; washing removes anything unbound, so the colour shows the patient's antibody.
+M3@2: An ELISA well shows an intense colour. What does this show? | A large amount of the patient's antibody bound | The antigen was not fixed to the well | The enzyme-linked antibody was not washed out | No antibody was present in the sample | More bound primary antibody means more bound enzyme, so more substrate is converted and the colour is stronger.
+K: **ELISA**: **antigen** fixed in a well → patient's **primary antibody** binds → **wash** → **enzyme-linked antibody** binds → wash → substrate gives a **colour change** if the antibody is present.
+H: Ethics and evidence @3
+P: **Ethical issues with vaccines:**
+- Testing vaccines involves animal testing, and trials in humans carry some risk.
+- Rare side effects occur. Should vaccination be compulsory, when it protects others through herd immunity but carries some risk to the individual?
+- In a pandemic, who gets a limited supply of vaccine first?
+P: **Ethical issues with monoclonal antibodies:**
+- Making them has involved mice: animals are used to produce the antibody-making cells.
+- They are expensive: should health services fund them when the money could treat more people another way?
+- Trials have gone wrong: in 2006, six volunteers in a London trial of the antibody TGN1412 became critically ill.
+P: **Evaluating evidence.** When judging a claim about a vaccine or antibody, ask: How big was the trial? Was there a control group given a placebo? Was it double-blind? Was it peer-reviewed and repeated? Who funded it? A famous 1998 paper linked the MMR vaccine to autism; it studied only 12 children, had no control group, and was later shown to be fraudulent and retracted. Large studies of millions of children have found no link.
+M3@3: Which feature most weakens a study claiming a vaccine causes a disease? | It had only 12 children and no control group | It was published in a scientific journal | It was repeated by other scientists | It used millions of participants | A tiny sample and no control group mean any link could be due to chance or other factors.
+SA3@3: Discuss one ethical issue raised by making vaccination compulsory. | Compulsory vaccination protects the population through herd immunity, including people who can't be vaccinated. But it removes individual choice, and vaccines carry a small risk of side effects to the person vaccinated. A balance must be struck between public benefit and personal freedom. | Benefit: herd immunity protects others ; Cost: removes individual choice or carries a risk to the individual ; A balanced judgement
+K: Ethics: **animal use**, **risk to volunteers**, side effects, **compulsion** versus choice, **cost**. Evaluate evidence by sample size, controls, blinding, peer review and repeats.
+EXAM4#biology-u15-117-e1@2: Describe how an ELISA test could show whether a person has antibodies against HIV. | 4 | HIV antigen is fixed to a well. The person's blood plasma is added; any antibodies against HIV bind to the antigen. The well is washed, then an enzyme-linked antibody that binds to the first antibody is added. → After washing again, a substrate is added: a colour change shows the person has the antibodies. | HIV antigen fixed to the well ; Patient's antibodies bind to the antigen ; Enzyme-linked antibody added that binds the first antibody ; Washing between steps ; → Substrate gives a colour change if the antibodies are present | Saying the enzyme binds to the antigen directly ; No washing ; Saying colour shows the person has no HIV |  | Any four points; the last needs the link between colour and antibody.
+EXAM3#biology-u15-117-e2@1: Explain how a monoclonal antibody can be used to deliver a drug to cancer cells only. | 3 | The drug is attached to a monoclonal antibody. The antibody's binding site is complementary to an antigen found only on the cancer cells. → So the antibody binds only to cancer cells, and the drug acts on them, not on normal cells. | Drug attached to the antibody ; Antibody complementary to an antigen on cancer cells only ; → So the drug is delivered only to cancer cells | Saying the antibody kills the cancer cell by itself ; Saying normal cells have the antigen ; Saying the drug is the antigen |  | The last mark needs the idea of binding specifically.
+EV: established | Antibody–drug conjugates, such as trastuzumab emtansine, deliver cytotoxic agents to cells expressing a target antigen such as HER2.
+EV: established | The 1998 Wakefield paper linking MMR vaccine and autism was retracted in 2010; large population studies have found no association.
+T: Monoclonal antibodies | Identical antibodies from a clone of one plasma cell, binding one antigen
+T: ELISA | Enzyme-linked immunosorbent assay: a test using antibodies and an enzyme to detect a molecule
+T: hCG | A hormone in the urine of pregnant women, detected by pregnancy tests
+T: False positive | A result showing a substance is present when it is not
+T: Double-blind trial | A trial in which neither patients nor researchers know who receives the treatment
+Q: How are monoclonal antibodies used to target drugs? | The drug is attached to an antibody complementary to an antigen on the target cells.
+Q: What do the mobile antibodies in a pregnancy test bind to? | The hormone hCG in the urine.
+Q: Why are wells washed in an ELISA? | To remove unbound antibodies so they can't give a false positive.
+Q: What causes the colour change in an ELISA? | The enzyme on the second antibody converts a colourless substrate into a coloured product.
+Q: Give two ethical issues with monoclonal antibodies. | The use of animals to make them, and the risks to volunteers in clinical trials.
+SUM: Monoclonal antibodies bind one specific antigen.
+SUM: They target drugs to cells carrying that antigen, such as cancer cells.
+SUM: They are used in diagnosis, such as pregnancy tests detecting hCG.
+SUM: In ELISA, an enzyme-linked antibody produces a colour if the target is present.
+SUM: Vaccines and monoclonal antibodies raise ethical issues; evidence must be evaluated carefully.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.4 "Cell recognition and the immune system" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 42.3 "Antibodies" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/42-3-antibodies
+SRC: The Editors of The Lancet, "Retraction: Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children", The Lancet 375, 445 | primary | 2010-02-06 | https://doi.org/10.1016/S0140-6736(10)60175-4
+SRC: Suntharalingam G. et al., "Cytokine storm in a phase 1 trial of the anti-CD28 monoclonal antibody TGN1412", New England Journal of Medicine 355, 1018–1028 | primary | 2006-09-07 | https://doi.org/10.1056/NEJMoa063842
 `;

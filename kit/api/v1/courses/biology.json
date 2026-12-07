@@ -2936,6 +2936,46 @@
      "id": "u15-109",
      "title": "Cancer, binary fission and virus replication",
      "module": "Cells"
+    },
+    {
+     "id": "u15-110",
+     "title": "The fluid-mosaic model of membranes",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-111",
+     "title": "Diffusion, osmosis and water potential",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-112",
+     "title": "Active transport, co-transport and transport rates",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-113",
+     "title": "Antigens and phagocytosis",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-114",
+     "title": "T cells, B cells and antibodies",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-115",
+     "title": "Vaccines and active and passive immunity",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-116",
+     "title": "HIV, AIDS and antibiotics",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-117",
+     "title": "Monoclonal antibodies and the ELISA test",
+     "module": "Cells"
     }
    ]
   }

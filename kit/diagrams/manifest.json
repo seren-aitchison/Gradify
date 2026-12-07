@@ -24956,7 +24956,13 @@
   ],
   "course": "biology",
   "lesson": "Active transport",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Active transport, co-transport and transport rates"
+   }
+  ],
   "renderer": "membrane",
   "status": "validated",
   "review": null,
@@ -24969,6 +24975,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Active transport, co-transport and transport rates",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -26593,7 +26604,13 @@
   ],
   "course": "biology",
   "lesson": "Facilitated diffusion",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Diffusion, osmosis and water potential"
+   }
+  ],
   "renderer": "membrane",
   "status": "validated",
   "review": null,
@@ -26606,6 +26623,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Diffusion, osmosis and water potential",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -27356,6 +27378,11 @@
     "course": "biology",
     "unit": "u10",
     "lesson": "Immune memory"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "T cells, B cells and antibodies"
    }
   ],
   "renderer": "graph",
@@ -27375,6 +27402,11 @@
     "name": "also placed in biology: Immune memory",
     "ok": true,
     "detail": "kit/courses/biology/notes/u10.js"
+   },
+   {
+    "name": "also placed in biology: T cells, B cells and antibodies",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -28542,7 +28574,13 @@
   ],
   "course": "biology",
   "lesson": "Osmosis",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Diffusion, osmosis and water potential"
+   }
+  ],
   "renderer": "tonicity",
   "status": "validated",
   "review": null,
@@ -28555,6 +28593,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Diffusion, osmosis and water potential",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -41413,7 +41456,13 @@
   ],
   "course": "biology",
   "lesson": "Membrane structure",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "The fluid-mosaic model of membranes"
+   }
+  ],
   "renderer": "bilayer",
   "status": "validated",
   "review": null,
@@ -41426,6 +41475,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: The fluid-mosaic model of membranes",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -84986,7 +85040,13 @@
   ],
   "course": "biology",
   "lesson": "Vaccination",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Vaccines and active and passive immunity"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -84999,6 +85059,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Vaccines and active and passive immunity",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -97910,6 +97975,1588 @@
     "name": "many new particles are made",
     "ok": true,
     "detail": "many"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-active-passive-al": {
+  "title": "Active and passive immunity",
+  "caption": "Active: a vaccine or infection stimulates the person's own B cells, making antibodies and memory cells, slow to start but long-lasting. Passive: antibodies from a mother or an injection give immediate but short-lived protection.",
+  "alt": "Left panel: a syringe, a B cell, an antibody and two memory cells above a graph whose line rises slowly and stays high. Right panel: a mother and baby with antibodies passing between them above a graph whose line jumps up at once then falls to zero.",
+  "description": [
+   "Active immunity.",
+   "Memory cells.",
+   "Passive immunity.",
+   "Antibodies from another source."
+  ],
+  "course": "biology",
+  "lesson": "Vaccines and active and passive immunity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Vaccines and active and passive immunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"activePassiveAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "active immunity lasts longer",
+    "ok": true,
+    "detail": "activeLasts"
+   },
+   {
+    "name": "passive immunity is immediate",
+    "ok": true,
+    "detail": "passiveFaster"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-active-transport-al": {
+  "title": "Active transport by a carrier protein",
+  "caption": "An ion binds to a carrier protein on the side where it is scarce; ATP is hydrolysed to ADP + Pi, changing the carrier's shape; the ion is released on the side where it is more concentrated.",
+  "alt": "Three panels of a membrane with a purple two-part carrier protein. Green ions are few above and many below. First the carrier opens upwards with an ion in it; next an ATP box beside it as it closes upwards and opens downwards; then the ion is released below beside an ADP + Pi box. A red arrow points down, against the gradient.",
+  "description": [
+   "Carrier protein.",
+   "ATP.",
+   "ADP + Pi.",
+   "Against the concentration gradient."
+  ],
+  "course": "biology",
+  "lesson": "Active transport, co-transport and transport rates",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Active transport, co-transport and transport rates"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"activeTransportAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the ion moves against its gradient",
+    "ok": true,
+    "detail": "against"
+   },
+   {
+    "name": "one ATP per cycle",
+    "ok": true,
+    "detail": "oneAtp"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-agglutination-al": {
+  "title": "Agglutination",
+  "caption": "An antibody binds an antigen on a bacterium. Because each antibody has two binding sites, antibodies link bacteria into clumps, which a phagocyte engulfs together.",
+  "alt": "Three panels: one teal bacterium with an antibody bound; five bacteria clumped together by several antibodies; a pink phagocyte with a clump of bacteria inside it.",
+  "description": [
+   "Antigen-antibody complex.",
+   "Agglutination.",
+   "Phagocyte."
+  ],
+  "course": "biology",
+  "lesson": "T cells, B cells and antibodies",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: T cells, B cells and antibodies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"agglutinationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two binding sites per antibody",
+    "ok": true,
+    "detail": "twoSites"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-aids-course-al": {
+  "title": "From HIV infection to AIDS",
+  "caption": "Without treatment, helper T cells fall over about ten years while HIV levels rise again; below 200 per mm³, AIDS is diagnosed and opportunistic infections appear.",
+  "alt": "A graph over ten years: a green line of helper T cells falling from 1000 to about 120 per mm³, crossing a red dashed line at 200 marked AIDS; a red dashed line of HIV peaking early, dipping, then rising; small teal blobs for opportunistic infections near the end.",
+  "description": [
+   "Helper T cells.",
+   "HIV.",
+   "Opportunistic infections."
+  ],
+  "course": "biology",
+  "lesson": "HIV, AIDS and antibiotics",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: HIV, AIDS and antibiotics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"aidsCourseAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "helper T cells fall below 200",
+    "ok": true,
+    "detail": "falls"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-antibiotic-virus-al": {
+  "title": "Why antibiotics don't work on viruses",
+  "caption": "An antibiotic weakens a bacterium's murein cell wall and the bacterium bursts. A virus inside a host cell has no wall or ribosomes of its own, so the antibiotic has nothing to target.",
+  "alt": "Left: a teal bacterium with a thick wall and orange antibiotic triangles, an arrow to a burst, broken wall. Right: a pink host cell holding blue hexagonal viruses, with an antibiotic outside and a red cross.",
+  "description": [
+   "Murein cell wall.",
+   "Bacterium bursts.",
+   "Virus inside host cell.",
+   "Nothing to target."
+  ],
+  "course": "biology",
+  "lesson": "HIV, AIDS and antibiotics",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: HIV, AIDS and antibiotics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"antibioticVirusAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "viruses have no cell wall",
+    "ok": true,
+    "detail": "noWall"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-antibody-al": {
+  "title": "The structure of an antibody",
+  "caption": "An antibody has two heavy chains and two light chains, held by disulfide bridges. The variable regions at the tips form two antigen-binding sites; the constant region forms the stem.",
+  "alt": "A large Y: two long dark blue heavy chains forming the stem and arms, two shorter pale blue light chains along the outside of the arms, orange variable regions at the tips, yellow disulfide bridges, a dashed circle marking a binding site, and a red antigen on a teal particle fitting the right tip.",
+  "description": [
+   "Heavy chain.",
+   "Light chain.",
+   "Disulfide bridges.",
+   "Variable region.",
+   "Constant region.",
+   "Antigen-binding site.",
+   "Antigen."
+  ],
+  "course": "biology",
+  "lesson": "T cells, B cells and antibodies",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: T cells, B cells and antibodies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"antibodyAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "7 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four polypeptide chains",
+    "ok": true,
+    "detail": "fourChains"
+   },
+   {
+    "name": "two binding sites",
+    "ok": true,
+    "detail": "twoSites"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-antigen-variability-al": {
+  "title": "Antigen variability",
+  "caption": "Memory cells and antibodies fit a virus's red triangular antigens. After a mutation, a new strain has round orange antigens that they don't fit, so the person is ill again; a new vaccine is needed.",
+  "alt": "Three panels. A blue hexagonal virus with red triangles above a memory cell with blue antibodies. The virus with orange circles instead, above the same memory cell, with a red cross. A syringe of orange vaccine above orange antibodies.",
+  "description": [
+   "Antigen.",
+   "Memory cells.",
+   "New strain.",
+   "New vaccine."
+  ],
+  "course": "biology",
+  "lesson": "Antigens and phagocytosis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Antigens and phagocytosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"antigenVariabilityAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the old antigen fits",
+    "ok": true,
+    "detail": "oldFits"
+   },
+   {
+    "name": "the new antigen doesn't fit",
+    "ok": true,
+    "detail": "newMisses"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-calibration-al": {
+  "title": "Required practical 3: a calibration curve",
+  "caption": "Potato cylinders in sucrose from 0 to 1.0 mol dm⁻³ gain mass in dilute solutions and lose it in concentrated ones. The curve crosses no change in mass at 0.3 mol dm⁻³, so the tissue has the water potential of that solution.",
+  "alt": "Left: six test tubes with increasingly blue sucrose solutions labelled 0.0 to 1.0, each holding a yellow potato cylinder. Right: a graph of percentage change in mass falling from +20 to −26 as concentration rises, crossing zero at 0.3, marked with a red circle and dashed line.",
+  "description": [
+   "Dilution series.",
+   "Potato cylinders.",
+   "Calibration curve.",
+   "No change in mass."
+  ],
+  "course": "biology",
+  "lesson": "Diffusion, osmosis and water potential",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Diffusion, osmosis and water potential"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"calibrationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the curve crosses zero at 0.3 mol dm⁻³",
+    "ok": true,
+    "detail": "crossesAt"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-cell-id-al": {
+  "title": "Surface molecules that identify cells",
+  "caption": "Body cells carry self molecules that the immune system ignores. Pathogens, cells from other individuals, abnormal body cells and toxins carry non-self molecules.",
+  "alt": "Five panels: a pink body cell ringed with green circles marked self; a teal bacterium with red triangles; a pink cell with orange squares; a lumpy cell with purple circles; scattered purple zigzag toxin molecules. All but the first are marked non-self.",
+  "description": [
+   "Body cell.",
+   "Pathogens.",
+   "Cells from other individuals.",
+   "Abnormal body cells.",
+   "Toxins."
+  ],
+  "course": "biology",
+  "lesson": "Antigens and phagocytosis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Antigens and phagocytosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"cellIdAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "four kinds of non-self",
+    "ok": true,
+    "detail": "four"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-cellular-response-al": {
+  "title": "The cellular response",
+  "caption": "An antigen-presenting cell displays antigens; a helper T cell with a complementary receptor binds, divides into clones, and stimulates cytotoxic T cells to kill infected cells, B cells to make antibodies, and phagocytes to engulf pathogens.",
+  "alt": "A pink antigen-presenting cell with red triangles; a green helper T cell docked to one; an arrow to five green clone cells; green arrows to a red cytotoxic T cell beside a dashed infected cell, a blue B cell with antibodies, and a pink phagocyte beside a bacterium.",
+  "description": [
+   "Antigen-presenting cell.",
+   "Helper T cell.",
+   "Clones.",
+   "Cytotoxic T cells.",
+   "B cells.",
+   "Phagocytes."
+  ],
+  "course": "biology",
+  "lesson": "T cells, B cells and antibodies",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: T cells, B cells and antibodies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"cellularResponseAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "three cell types stimulated",
+    "ok": true,
+    "detail": "three"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-elisa-al": {
+  "title": "An indirect ELISA",
+  "caption": "Antigen is fixed in a well; the patient's antibody binds it; after washing, an enzyme-linked antibody binds; after washing again, the substrate turns coloured if the patient had the antibody.",
+  "alt": "Four U-shaped wells: red antigen triangles on the bottom; blue antibodies bound to them, with a wash bottle; green antibodies with orange enzyme balls bound on top; the same well filled with purple colour.",
+  "description": [
+   "Antigen.",
+   "Primary antibody.",
+   "Wash.",
+   "Enzyme-linked antibody.",
+   "Colour change."
+  ],
+  "course": "biology",
+  "lesson": "Monoclonal antibodies and the ELISA test",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Monoclonal antibodies and the ELISA test"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"elisaAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two washes",
+    "ok": true,
+    "detail": "washes"
+   },
+   {
+    "name": "colour means the antibody is present",
+    "ok": true,
+    "detail": "colour"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-fluidity-al": {
+  "title": "Phospholipids, glycoproteins and cholesterol",
+  "caption": "A phospholipid has a hydrophilic head and two hydrophobic tails. In the bilayer, glycoproteins and glycolipids face outwards and the phospholipids move sideways. Cholesterol between the tails restricts their movement.",
+  "alt": "Three panels: one large phospholipid with an orange P head and two wavy grey tails; a bilayer with a purple protein carrying a green branched carbohydrate chain, a lipid with a green chain, and arrows pointing left and right below; a bilayer with yellow cholesterol rods tucked between the tails.",
+  "description": [
+   "Hydrophilic head.",
+   "Hydrophobic tails.",
+   "Glycoprotein.",
+   "Glycolipid.",
+   "Phospholipids move.",
+   "Cholesterol."
+  ],
+  "course": "biology",
+  "lesson": "The fluid-mosaic model of membranes",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The fluid-mosaic model of membranes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"fluidityAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "cholesterol restricts movement",
+    "ok": true,
+    "detail": "restricts"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-hiv-replication-al": {
+  "title": "HIV replicates in a helper T cell",
+  "caption": "1 HIV binds a CD4 receptor; 2 its RNA and reverse transcriptase enter; 3 a DNA copy is made; 4 the viral DNA is inserted into the host DNA; 5 viral proteins are made; 6 new particles bud off.",
+  "alt": "A large oval green helper T cell with a purple nucleus. Numbered steps around it: a virus docking at a red receptor at the top left; pink RNA strands and a purple enzyme inside; blue DNA; a thick blue section inserted into the nucleus's DNA; mRNA and ribosomes; two new viruses budding off at the top right.",
+  "description": [
+   "CD4 receptor.",
+   "Reverse transcriptase.",
+   "Viral DNA.",
+   "Helper T cell.",
+   "New HIV particles."
+  ],
+  "course": "biology",
+  "lesson": "HIV, AIDS and antibiotics",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: HIV, AIDS and antibiotics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"hivReplicationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "DNA is made before it is inserted",
+    "ok": true,
+    "detail": "rtBeforeInsert"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-hiv-structure-al": {
+  "title": "The structure of HIV",
+  "caption": "HIV: two strands of RNA and reverse transcriptase inside a cone-shaped capsid, surrounded by a protein matrix and a lipid envelope studded with attachment proteins.",
+  "alt": "A round particle with a thick yellow-brown outer envelope, a grey inner matrix ring, green knob-shaped attachment proteins on stalks, and a blue cone-shaped capsid holding two pink wavy RNA strands and two purple enzyme dots.",
+  "description": [
+   "Lipid envelope.",
+   "Attachment protein.",
+   "Matrix.",
+   "Capsid.",
+   "RNA.",
+   "Reverse transcriptase."
+  ],
+  "course": "biology",
+  "lesson": "HIV, AIDS and antibiotics",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: HIV, AIDS and antibiotics"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"hivStructureAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two RNA strands",
+    "ok": true,
+    "detail": "twoRna"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-humoral-response-al": {
+  "title": "The humoral response: clonal selection",
+  "caption": "Of many B cells, only the one with a complementary receptor binds the antigen and, signalled by a helper T cell, divides into a clone of plasma cells, which secrete antibodies, and memory cells.",
+  "alt": "A column of blue B cells with differently shaped receptors; one is circled in green with a red antigen bound and a small green helper T cell beside it. Arrows lead to a cluster of clone cells, then to two large plasma cells releasing many blue Y-shaped antibodies, and to two purple memory cells below.",
+  "description": [
+   "B cells.",
+   "Clonal selection.",
+   "Plasma cells.",
+   "Antibodies.",
+   "Memory cells."
+  ],
+  "course": "biology",
+  "lesson": "T cells, B cells and antibodies",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: T cells, B cells and antibodies"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"humoralResponseAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "one B cell of several is selected",
+    "ok": true,
+    "detail": "oneSelected"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mab-drug-al": {
+  "title": "Targeting a drug with a monoclonal antibody",
+  "caption": "A drug attached to a monoclonal antibody binds only to the cancer cell carrying the complementary antigen; normal cells lack it and aren't affected.",
+  "alt": "A blue Y-shaped antibody with a red drug ball at its stem. Arrows lead to an orange cancer cell with red triangular antigens, where an antibody with its drug is bound, and to a pink normal cell with green surface molecules, where an antibody is crossed out.",
+  "description": [
+   "Monoclonal antibody.",
+   "Therapeutic drug.",
+   "Cancer cell.",
+   "Normal cell."
+  ],
+  "course": "biology",
+  "lesson": "Monoclonal antibodies and the ELISA test",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Monoclonal antibodies and the ELISA test"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"mabDrugAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the antibody binds only the cancer cell",
+    "ok": true,
+    "detail": "targeted"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-membranes-al": {
+  "title": "Every membrane has the same structure",
+  "caption": "The cell-surface membrane and the membranes around the nucleus, mitochondria, Golgi apparatus and vesicles all have the same basic structure: a phospholipid bilayer with proteins.",
+  "alt": "An animal cell with a double-lined nucleus, a mitochondrion, a Golgi stack and vesicles. Dashed lines lead to two close-up boxes, from the cell-surface membrane and from the mitochondrion, each showing an identical phospholipid bilayer with a purple protein.",
+  "description": [
+   "Cell-surface membrane.",
+   "Membranes around organelles.",
+   "Phospholipid bilayer."
+  ],
+  "course": "biology",
+  "lesson": "The fluid-mosaic model of membranes",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The fluid-mosaic model of membranes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"membranesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the membranes share one structure",
+    "ok": true,
+    "detail": "sameStructure"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-permeability-al": {
+  "title": "Required practical 4: temperature and membrane permeability",
+  "caption": "Beetroot cubes in a water bath at 20–60 °C release more red pigment at higher temperatures; a colorimeter shows absorbance rising steeply above about 40 °C.",
+  "alt": "Five tubes of water in a water bath, each holding a dark red beetroot cube, the water redder from 20 °C to 60 °C. An arrow leads to a colorimeter, then a graph of absorbance against temperature rising slowly, then steeply above 40 °C.",
+  "description": [
+   "Beetroot.",
+   "Water bath.",
+   "Colorimeter.",
+   "Absorbance."
+  ],
+  "course": "biology",
+  "lesson": "Diffusion, osmosis and water potential",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Diffusion, osmosis and water potential"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"permeabilityAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "absorbance rises with temperature",
+    "ok": true,
+    "detail": "rises"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-phagocytosis-al": {
+  "title": "Phagocytosis",
+  "caption": "A phagocyte binds a bacterium, engulfs it into a phagosome, a lysosome fuses with it, lysozymes hydrolyse the bacterium, and its antigens are presented on the phagocyte's surface.",
+  "alt": "Five panels of a pink phagocyte with a purple nucleus: a teal bacterium with red antigens above it; the cell's arms reaching round the bacterium; the bacterium inside a vesicle with a pink lysosome nearby; the vesicle pink with enzyme marks and broken bacterial pieces; red antigen triangles on the cell's surface.",
+  "description": [
+   "Phagocyte.",
+   "Phagosome.",
+   "Lysosome.",
+   "Lysozymes.",
+   "Antigen-presenting cell."
+  ],
+  "course": "biology",
+  "lesson": "Antigens and phagocytosis",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Antigens and phagocytosis"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"phagocytosisAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "five steps",
+    "ok": true,
+    "detail": "five"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-pregnancy-test-al": {
+  "title": "A pregnancy test",
+  "caption": "hCG in urine binds mobile antibodies carrying coloured beads; at the test line, immobilised antibodies trap hCG with its antibody; at the control line, they trap free antibody.",
+  "alt": "A long test strip. At the left a yellow sample pad with red hCG triangles; then blue antibodies with purple beads; then a purple test line and a purple control line further along.",
+  "description": [
+   "HCG.",
+   "Mobile antibodies.",
+   "Test line.",
+   "Control line."
+  ],
+  "course": "biology",
+  "lesson": "Monoclonal antibodies and the ELISA test",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Monoclonal antibodies and the ELISA test"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pregnancyTestAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "two lines mean pregnant",
+    "ok": true,
+    "detail": "twoLines"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-simple-diffusion-al": {
+  "title": "Simple diffusion through the bilayer",
+  "caption": "Small, non-polar oxygen and carbon dioxide diffuse straight through the hydrophobic core; large, polar glucose and charged ions cannot.",
+  "alt": "A horizontal phospholipid bilayer. Red oxygen pairs cross downwards with an arrow and carbon dioxide molecules cross upwards; a yellow hexagonal glucose and purple charged ions bounce off the top surface, marked with red crosses.",
+  "description": [
+   "Oxygen.",
+   "Carbon dioxide.",
+   "Glucose.",
+   "Ions.",
+   "Hydrophobic core."
+  ],
+  "course": "biology",
+  "lesson": "Diffusion, osmosis and water potential",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Diffusion, osmosis and water potential"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"simpleDiffusionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "small non-polar molecules pass",
+    "ok": true,
+    "detail": "smallPass"
+   },
+   {
+    "name": "polar and charged particles are blocked",
+    "ok": true,
+    "detail": "polarBlocked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-transport-rate-al": {
+  "title": "What speeds up transport across a membrane",
+  "caption": "Microvilli give a larger surface area; more channel and carrier proteins carry more molecules; a steeper concentration gradient gives faster diffusion.",
+  "alt": "Three panels: a flat pink line beside a comb-like line of microvilli; a bilayer with two proteins above another bilayer with six proteins; two pairs of boxes, one with many dots beside an empty box and a thick arrow, one with similar numbers of dots and a thin arrow.",
+  "description": [
+   "Surface area.",
+   "Channel and carrier proteins.",
+   "Concentration gradient."
+  ],
+  "course": "biology",
+  "lesson": "Active transport, co-transport and transport rates",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Active transport, co-transport and transport rates"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"transportRateAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "more proteins in the lower membrane",
+    "ok": true,
+    "detail": "moreProteins"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-vaccine-al": {
+  "title": "How a vaccine protects",
+  "caption": "A vaccine injects antigens; a slow primary response makes antibodies and memory cells; memory cells stay for years; on infection, a fast secondary response destroys the pathogen.",
+  "alt": "Four panels: a syringe and red antigen triangles; a blue B cell, a green T cell and blue antibodies; four purple memory cells; red virus particles, one crossed out, among many antibodies.",
+  "description": [
+   "Vaccine.",
+   "Primary response.",
+   "Memory cells.",
+   "Secondary response."
+  ],
+  "course": "biology",
+  "lesson": "Vaccines and active and passive immunity",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Vaccines and active and passive immunity"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"vaccineAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the secondary response is faster",
+    "ok": true,
+    "detail": "faster"
    },
    {
     "name": "the picture makes at least one checked claim",

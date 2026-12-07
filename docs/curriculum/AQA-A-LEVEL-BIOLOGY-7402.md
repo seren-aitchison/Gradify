@@ -66,7 +66,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 
 
-495 of 500 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+495 of 508 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -139,26 +139,26 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.2.2.h | All cells arise from other cells | content | 23 | Awaiting verification | undefined | u15-109 |
 | 3.2.2.RP2 | All cells arise from other cells | practical | 23 | Awaiting verification | undefined | u15-108 |
 | 3.2.2.i | All cells arise from other cells | skill | 23 | Awaiting verification | undefined | u15-108 |
-| 3.2.3.a | Transport across cell membranes | content | 24 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.3.b | Transport across cell membranes | content | 24 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.3.c | Transport across cell membranes | content | 24 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.3.d | Transport across cell membranes | content | 24 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.3.e | Transport across cell membranes | skill | 24 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.3.RP3 | Transport across cell membranes | practical | 24 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.3.RP4 | Transport across cell membranes | practical | 24 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.4.a | Cell recognition and the immune system | content | 25 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.4.b | Cell recognition and the immune system | content | 25 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.4.c | Cell recognition and the immune system | content | 25 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.4.d | Cell recognition and the immune system | content | 25 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.4.e | Cell recognition and the immune system | content | 25 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.4.f | Cell recognition and the immune system | content | 25 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.4.g | Cell recognition and the immune system | content | 25 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.4.h | Cell recognition and the immune system | content | 26 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.4.i | Cell recognition and the immune system | content | 26 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.4.j | Cell recognition and the immune system | content | 26 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.4.k | Cell recognition and the immune system | content | 26 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.4.l | Cell recognition and the immune system | content | 26 | Awaiting verification | likely gap | none (nearest –) |
-| 3.2.4.m | Cell recognition and the immune system | skill | 26 | Awaiting verification | likely gap | none (nearest –) |
+| 3.2.3.a | Transport across cell membranes | content | 24 | Awaiting verification | undefined | u15-110 |
+| 3.2.3.b | Transport across cell membranes | content | 24 | Awaiting verification | undefined | u15-110 |
+| 3.2.3.c | Transport across cell membranes | content | 24 | Awaiting verification | undefined | u15-112 |
+| 3.2.3.d | Transport across cell membranes | content | 24 | Awaiting verification | undefined | u15-112 |
+| 3.2.3.e | Transport across cell membranes | skill | 24 | Awaiting verification | undefined | u15-112 |
+| 3.2.3.RP3 | Transport across cell membranes | practical | 24 | Awaiting verification | undefined | u15-111 |
+| 3.2.3.RP4 | Transport across cell membranes | practical | 24 | Awaiting verification | undefined | u15-111 |
+| 3.2.4.a | Cell recognition and the immune system | content | 25 | Awaiting verification | undefined | u15-113 |
+| 3.2.4.b | Cell recognition and the immune system | content | 25 | Awaiting verification | undefined | u15-113 |
+| 3.2.4.c | Cell recognition and the immune system | content | 25 | Awaiting verification | undefined | u15-113 |
+| 3.2.4.d | Cell recognition and the immune system | content | 25 | Awaiting verification | undefined | u15-114 |
+| 3.2.4.e | Cell recognition and the immune system | content | 25 | Awaiting verification | undefined | u15-114 |
+| 3.2.4.f | Cell recognition and the immune system | content | 25 | Awaiting verification | undefined | u15-115 |
+| 3.2.4.g | Cell recognition and the immune system | content | 25 | Awaiting verification | undefined | u15-115 |
+| 3.2.4.h | Cell recognition and the immune system | content | 26 | Awaiting verification | undefined | u15-116 |
+| 3.2.4.i | Cell recognition and the immune system | content | 26 | Awaiting verification | undefined | u15-116 |
+| 3.2.4.j | Cell recognition and the immune system | content | 26 | Awaiting verification | undefined | u15-117 |
+| 3.2.4.k | Cell recognition and the immune system | content | 26 | Awaiting verification | undefined | u15-117 |
+| 3.2.4.l | Cell recognition and the immune system | content | 26 | Awaiting verification | undefined | u15-117 |
+| 3.2.4.m | Cell recognition and the immune system | skill | 26 | Awaiting verification | undefined | u15-117 |
 | 3.3.1.a | Surface area to volume ratio | content | 27 | Awaiting verification | likely gap | none (nearest –) |
 | 3.3.1.b | Surface area to volume ratio | content | 27 | Awaiting verification | likely gap | none (nearest –) |
 | 3.3.1.c | Surface area to volume ratio | skill | 27 | Awaiting verification | likely gap | none (nearest –) |

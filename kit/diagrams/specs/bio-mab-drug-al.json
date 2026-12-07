@@ -1,0 +1,30 @@
+{
+ "id": "bio-mab-drug-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Monoclonal antibodies and the ELISA test",
+ "title": "Targeting a drug with a monoclonal antibody",
+ "caption": "A drug attached to a monoclonal antibody binds only to the cancer cell carrying the complementary antigen; normal cells lack it and aren't affected.",
+ "alt": "A blue Y-shaped antibody with a red drug ball at its stem. Arrows lead to an orange cancer cell with red triangular antigens, where an antibody with its drug is bound, and to a pink normal cell with green surface molecules, where an antibody is crossed out.",
+ "description": [
+  "Monoclonal antibody.",
+  "Therapeutic drug.",
+  "Cancer cell.",
+  "Normal cell."
+ ],
+ "template": "mabDrugAL",
+ "labels": [
+  "monoclonal antibody",
+  "therapeutic drug",
+  "cancer cell",
+  "normal cell"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "targeted",
+   "text": "the antibody binds only the cancer cell"
+  }
+ ]
+}
