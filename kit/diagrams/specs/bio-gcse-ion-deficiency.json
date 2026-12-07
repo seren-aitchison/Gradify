@@ -1,51 +1,27 @@
 {
  "id": "bio-gcse-ion-deficiency",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Detecting and identifying plant diseases",
  "title": "Ion deficiencies in plants",
  "caption": "Not every problem is caused by a pathogen. A shortage of nitrate ions means a plant can't make enough protein, so its growth is stunted. A shortage of magnesium ions, which plants need for photosynthesis, makes the leaves turn yellow (chlorosis).",
- "alt": "A box labelled ion deficiency linked to two boxes: nitrate deficiency (less protein; stunted growth); magnesium deficiency (chlorosis, yellow leaves).",
+ "alt": "A picture of deficiency (not a pathogen) at the top, linked to pictures of: nitrate deficiency (stunted growth); magnesium deficiency (chlorosis: yellow leaves).",
  "description": [
   "Nitrate deficiency: nitrate is needed to make proteins, so growth is stunted.",
   "Magnesium deficiency: magnesium is needed for photosynthesis, and without enough the leaves turn yellow (chlorosis)."
  ],
- "layout": "grid",
- "nodes": [
-  {
-   "id": "m",
-   "label": "ion deficiency",
-   "sub": "not a pathogen",
-   "tone": "a4",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "a",
-   "label": "nitrate deficiency",
-   "sub": "less protein: stunted growth",
-   "tone": "a1",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "b",
-   "label": "magnesium deficiency",
-   "sub": "chlorosis: yellow leaves",
-   "tone": "a2",
-   "col": 2,
-   "row": 1
-  }
+ "template": "pic_ionDeficiency",
+ "labels": [
+  "deficiency",
+  "nitrate deficiency",
+  "magnesium deficiency"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "m",
-   "to": "a"
-  },
-  {
-   "from": "m",
-   "to": "b"
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
   }
  ]
 }

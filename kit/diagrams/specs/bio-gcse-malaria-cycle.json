@@ -1,61 +1,30 @@
 {
  "id": "bio-gcse-malaria-cycle",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Fungal and protist diseases",
  "title": "How malaria spreads",
  "caption": "Malaria is caused by a protist. A mosquito that bites an infected person takes in the protist, which develops inside the mosquito. When the mosquito bites someone else, the protist passes into their blood and they become ill.",
- "alt": "Four boxes in a cycle: a mosquito bites an infected person; the protist develops inside the mosquito; the mosquito bites another person; the protist infects them and causes fever; then back to the start.",
+ "alt": "Picture panels round a loop of arrows: mosquito bites (an infected person); then inside the mosquito (the protist develops); then bites another person (the protist is passed on); then malaria (recurrent fever); then back to the start.",
  "description": [
   "A mosquito bites a person who has malaria and takes in the protist with their blood.",
   "The protist develops inside the mosquito.",
   "The mosquito bites another person, passing the protist into their blood.",
   "The person develops malaria, with recurring fevers, and can be bitten again."
  ],
- "layout": "cycle",
- "nodes": [
-  {
-   "id": "a",
-   "label": "mosquito bites",
-   "sub": "an infected person",
-   "tone": "a1"
-  },
-  {
-   "id": "b",
-   "label": "inside the mosquito",
-   "sub": "the protist develops",
-   "tone": "a2"
-  },
-  {
-   "id": "c",
-   "label": "another bite",
-   "sub": "the protist is passed on",
-   "tone": "a4"
-  },
-  {
-   "id": "d",
-   "label": "malaria",
-   "sub": "recurrent fever; can be fatal",
-   "tone": "a3"
-  }
+ "template": "pic_malariaCycle",
+ "labels": [
+  "mosquito bites",
+  "inside the mosquito",
+  "bites another person",
+  "malaria"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "a",
-   "to": "b"
-  },
-  {
-   "from": "b",
-   "to": "c"
-  },
-  {
-   "from": "c",
-   "to": "d"
-  },
-  {
-   "from": "d",
-   "to": "a"
+   "type": "fact",
+   "id": "closesLoop",
+   "text": "the last step leads back to the first"
   }
  ]
 }

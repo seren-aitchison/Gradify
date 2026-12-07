@@ -1,64 +1,29 @@
 {
  "id": "bio-gcse-disease-spread",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Communicable diseases",
  "title": "How pathogens spread",
  "caption": "Pathogens pass from one organism to another by direct contact, in water, or through the air. Some are carried by a vector, such as a mosquito.",
- "alt": "A box labelled how pathogens spread linked to three boxes: direct contact (touching, sexual contact, plant to plant); water (dirty water, rain splash); air (droplets from coughs and sneezes, spores on the wind).",
+ "alt": "A picture of how pathogens spread (from one host to the next) at the top, linked to pictures of: direct contact (touch, sex, plant to plant); water (dirty water, rain splash); air (droplets, spores on the wind).",
  "description": [
   "Direct contact: touching an infected person or surface, sexual contact, or infected plants touching healthy ones.",
   "Water: drinking or washing in contaminated water, or spores splashed by rain.",
   "Air: droplets from coughs and sneezes, or fungal spores carried by the wind."
  ],
- "layout": "grid",
- "nodes": [
-  {
-   "id": "m",
-   "label": "how pathogens spread",
-   "sub": "from one host to the next",
-   "tone": "a4",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "a",
-   "label": "direct contact",
-   "sub": "touch, sex, plant to plant",
-   "tone": "a1",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "b",
-   "label": "water",
-   "sub": "dirty water, rain splash",
-   "tone": "a2",
-   "col": 1,
-   "row": 1
-  },
-  {
-   "id": "c",
-   "label": "air",
-   "sub": "droplets, spores on the wind",
-   "tone": "a4",
-   "col": 2,
-   "row": 1
-  }
+ "template": "pic_diseaseSpread",
+ "labels": [
+  "how pathogens spread",
+  "direct contact",
+  "water",
+  "air"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "m",
-   "to": "a"
-  },
-  {
-   "from": "m",
-   "to": "b"
-  },
-  {
-   "from": "m",
-   "to": "c"
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
   }
  ]
 }

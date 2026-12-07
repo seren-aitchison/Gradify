@@ -1,12 +1,12 @@
 {
  "id": "bio-gcse-ivf-steps",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Treating infertility",
  "title": "In vitro fertilisation (IVF)",
  "caption": "In IVF, eggs are fertilised outside the body, in a laboratory, and one or two embryos are placed in the mother's uterus.",
- "alt": "Five numbered steps: FSH and LH make several eggs mature; eggs collected; fertilised by sperm in the laboratory; embryos develop; one or two embryos inserted into the uterus.",
+ "alt": "Numbered picture panels joined by arrows: 1, FSH and LH (several eggs mature); 2, eggs collected (from the mother); 3, fertilised (in the laboratory); 4, embryos develop (tiny balls of cells); 5, inserted (one or two embryos).",
  "description": [
   "The mother is given FSH and LH so that several eggs mature.",
   "The eggs are collected from the mother.",
@@ -14,65 +14,19 @@
   "The fertilised eggs develop into embryos.",
   "Once each is a small ball of cells, one or two embryos are placed in the mother's uterus."
  ],
- "layout": "grid",
- "nodes": [
-  {
-   "id": "a",
-   "label": "FSH and LH",
-   "sub": "several eggs mature",
-   "tone": "a4",
-   "col": 0,
-   "row": 0
-  },
-  {
-   "id": "b",
-   "label": "eggs collected",
-   "sub": "from the mother",
-   "tone": "a1",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "c",
-   "label": "fertilised",
-   "sub": "by sperm, in the laboratory",
-   "tone": "a2",
-   "col": 2,
-   "row": 0
-  },
-  {
-   "id": "d",
-   "label": "embryos develop",
-   "sub": "tiny balls of cells",
-   "tone": "a5",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "e",
-   "label": "inserted",
-   "sub": "one or two embryos",
-   "tone": "a3",
-   "col": 1,
-   "row": 1
-  }
+ "template": "pic_ivfSteps",
+ "labels": [
+  "FSH and LH",
+  "eggs collected",
+  "fertilised",
+  "embryos develop",
+  "inserted"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "a",
-   "to": "b"
-  },
-  {
-   "from": "b",
-   "to": "c"
-  },
-  {
-   "from": "c",
-   "to": "d"
-  },
-  {
-   "from": "d",
-   "to": "e"
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
   }
  ]
 }

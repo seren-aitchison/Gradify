@@ -1,51 +1,27 @@
 {
  "id": "bio-gcse-malaria-control",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Fungal and protist diseases",
  "title": "Controlling malaria",
  "caption": "Malaria is controlled by stopping the vector, the mosquito, from breeding, and by using mosquito nets so people aren't bitten.",
- "alt": "A box labelled controlling malaria linked to two boxes: stop mosquitoes breeding; mosquito nets to avoid bites.",
+ "alt": "A picture of controlling malaria (target the vector) at the top, linked to pictures of: stop mosquitoes breeding (of the mosquito); mosquito nets (avoid being bitten).",
  "description": [
   "Stop mosquitoes, the vectors, from breeding.",
   "Sleep under mosquito nets so you aren't bitten."
  ],
- "layout": "grid",
- "nodes": [
-  {
-   "id": "m",
-   "label": "controlling malaria",
-   "sub": "target the vector",
-   "tone": "a4",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "a",
-   "label": "stop breeding",
-   "sub": "the mosquito is the vector",
-   "tone": "a1",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "b",
-   "label": "mosquito nets",
-   "sub": "avoid being bitten",
-   "tone": "a2",
-   "col": 2,
-   "row": 1
-  }
+ "template": "pic_malariaControl",
+ "labels": [
+  "controlling malaria",
+  "stop mosquitoes breeding",
+  "mosquito nets"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "m",
-   "to": "a"
-  },
-  {
-   "from": "m",
-   "to": "b"
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
   }
  ]
 }

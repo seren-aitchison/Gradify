@@ -1,64 +1,29 @@
 {
  "id": "bio-gcse-gibberellin-uses",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Using plant hormones",
  "title": "Uses of gibberellins",
  "caption": "Growers use gibberellins to end seed dormancy, to promote flowering, and to make fruit bigger.",
- "alt": "A box labelled gibberellins linked to three boxes: end seed dormancy; promote flowering; bigger fruit.",
+ "alt": "A picture of gibberellins at the top, linked to pictures of: end seed dormancy (seeds germinate); promote flowering; bigger fruit (e.g. grapes).",
  "description": [
   "End seed dormancy: seeds germinate when they otherwise wouldn't.",
   "Promote flowering.",
   "Increase fruit size: grapes are routinely treated to make bigger fruit."
  ],
- "layout": "grid",
- "nodes": [
-  {
-   "id": "m",
-   "label": "gibberellins",
-   "sub": "",
-   "tone": "a4",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "a",
-   "label": "end seed dormancy",
-   "sub": "seeds germinate",
-   "tone": "a1",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "b",
-   "label": "promote flowering",
-   "sub": "",
-   "tone": "a2",
-   "col": 1,
-   "row": 1
-  },
-  {
-   "id": "c",
-   "label": "bigger fruit",
-   "sub": "e.g. grapes",
-   "tone": "a4",
-   "col": 2,
-   "row": 1
-  }
+ "template": "pic_gibberellinUses",
+ "labels": [
+  "gibberellins",
+  "end seed dormancy",
+  "promote flowering",
+  "bigger fruit"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "m",
-   "to": "a"
-  },
-  {
-   "from": "m",
-   "to": "b"
-  },
-  {
-   "from": "m",
-   "to": "c"
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
   }
  ]
 }

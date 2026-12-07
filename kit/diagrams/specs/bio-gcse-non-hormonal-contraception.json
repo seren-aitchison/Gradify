@@ -1,77 +1,31 @@
 {
  "id": "bio-gcse-non-hormonal-contraception",
- "renderer": "flow",
+ "renderer": "anatomy",
  "course": "biology",
  "unit": "u15",
  "lesson": "Contraception",
  "title": "Non-hormonal contraception",
  "caption": "Non-hormonal methods stop sperm reaching an egg, kill sperm, or stop an embryo implanting.",
- "alt": "A box labelled non-hormonal methods linked to four boxes: barrier methods (condom, diaphragm); intrauterine device; spermicide; sterilisation.",
+ "alt": "A picture of non-hormonal methods at the top, linked to pictures of: barrier methods (condom, diaphragm); intrauterine device (stops implantation); spermicide (kills sperm); sterilisation (permanent).",
  "description": [
   "Barrier methods such as condoms and diaphragms stop sperm reaching the egg.",
   "An intrauterine device (IUD) in the uterus stops an embryo implanting; some types release a hormone.",
   "Spermicides kill or disable sperm.",
   "Surgical sterilisation of a man or a woman is permanent."
  ],
- "layout": "grid",
- "nodes": [
-  {
-   "id": "m",
-   "label": "non-hormonal methods",
-   "sub": "",
-   "tone": "a4",
-   "col": 1,
-   "row": 0
-  },
-  {
-   "id": "a",
-   "label": "barrier methods",
-   "sub": "condom, diaphragm",
-   "tone": "a1",
-   "col": 0,
-   "row": 1
-  },
-  {
-   "id": "b",
-   "label": "intrauterine device",
-   "sub": "stops implantation",
-   "tone": "a2",
-   "col": 1,
-   "row": 1
-  },
-  {
-   "id": "c",
-   "label": "spermicide",
-   "sub": "kills sperm",
-   "tone": "a4",
-   "col": 2,
-   "row": 1
-  },
-  {
-   "id": "d",
-   "label": "sterilisation",
-   "sub": "surgery; permanent",
-   "tone": "a3",
-   "col": 3,
-   "row": 1
-  }
+ "template": "pic_nonHormonalContraception",
+ "labels": [
+  "non-hormonal methods",
+  "barrier methods",
+  "intrauterine device",
+  "spermicide",
+  "sterilisation"
  ],
- "edges": [
+ "claims": [
   {
-   "from": "m",
-   "to": "a"
-  },
-  {
-   "from": "m",
-   "to": "b"
-  },
-  {
-   "from": "m",
-   "to": "c"
-  },
-  {
-   "from": "m",
-   "to": "d"
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
   }
  ]
 }
