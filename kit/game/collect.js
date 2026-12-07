@@ -160,3 +160,18 @@ export function lineupWeek({ core = [], goals = {} }, week, valuesOf) {
   }).filter(Boolean);
   return { rows, met: rows.filter((r) => r.done).length };
 }
+
+// ---------- compare: two habits, two years or two months, laid over each other ----------
+/** over a list of day pairs [dA, dB] (the same day for two habits; the same date a year or a month apart):
+ *  { both, a, b, none, cells: [{ a, b }], overlap } where overlap is both / days with either (0 with none) */
+export function compareDays(pairs = [], aOn = () => false, bOn = () => false) {
+  let both = 0, a = 0, b = 0, none = 0;
+  const cells = pairs.map(([da, db]) => {
+    const x = !!(da && aOn(da)), y = !!(db && bOn(db));
+    if (x && y) both++; else if (x) a++; else if (y) b++; else none++;
+    return { a: x, b: y };
+  });
+  return { both, a, b, none, cells, overlap: both + a + b ? both / (both + a + b) : 0 };
+}
+/** a plain line for it: "Together on 42 days · Study alone 20 · Sleep alone 11" */
+export const compareLine = (r, an, bn) => r.both + r.a + r.b ? `Together on ${r.both} day${r.both === 1 ? "" : "s"} · ${an} alone ${r.a} · ${bn} alone ${r.b}` : "Nothing to lay over each other yet";

@@ -102,3 +102,33 @@ test("studying now: you first, friends after, names escaped, nothing when no one
   assert.ok(h.indexOf("You") < h.indexOf("&lt;Ben&gt;"), "you first");
   assert.ok(h.includes("Vectors · 12 min"));
 });
+
+test("club blocks: six-week seasons and four-week mosaics from the year's first Monday", async () => {
+  const { blockOf, seasonHtml, mosaicOf, emblemArt } = await import("../kit/game/stream.js");
+  const s = blockOf(new Date(2026, 11, 7, 12).getTime(), 6);
+  assert.equal(s.mondays.length, 6); assert.ok(s.mondays.includes("2026-12-07")); assert.equal(s.mondays.indexOf("2026-12-07") + 1, s.week);
+  assert.equal(blockOf(new Date(2026, 0, 1, 12).getTime(), 6).index, 1);
+  const weeks = [{ week: "2026-12-07", days: 30, members: 5 }, { week: "2026-11-30", days: 25, members: 6 }];
+  assert.match(seasonHtml(weeks, { now: new Date(2026, 11, 7, 12).getTime() }), /Season \d+/);
+  const m = mosaicOf(weeks, { now: new Date(2026, 11, 7, 12).getTime(), club: "study" });
+  assert.equal(m.tiles.length, 100); assert.equal(m.target, 120); assert.equal(m.tiles.filter((t) => t.shown).length, m.shown);
+  assert.ok(m.shown > 0 && m.shown <= 100);
+  for (const n of ["snowflake", "heart", "leaf", "sun", "star", "wave", "mountain", "book", "flame", "apple", "pumpkin", "moon", "tree"]) { const a = emblemArt(n); assert.equal(a.length, 100); const on = [...a].filter((c) => c === "#").length; assert.ok(on > 12 && on < 85, `${n}: ${on}`); }
+});
+
+test("the Pacer: its days so far this week, slotted into the board after anyone level with it", async () => {
+  const { pacerDays, withPacer } = await import("../kit/game/stream.js");
+  const wed = new Date(2026, 11, 9, 12).getTime(), sun = new Date(2026, 11, 13, 12).getTime();
+  assert.equal(pacerDays(5, wed), 2); assert.equal(pacerDays(5, sun), 5); assert.equal(pacerDays(7, wed), 3);
+  const b = withPacer([{ id: 1, days_week: 3 }, { id: 2, days_week: 2 }, { id: 3, days_week: 1 }], 5, wed);
+  assert.deepEqual(b.map((r) => r.pacer ? "P" : r.id), [1, 2, "P", 3]);
+  assert.equal(withPacer([{ id: 1, days_week: 3 }], 0, wed).length, 1, "no pacer");
+});
+
+test("hybrid titles: both sides kept up; the closest one next", async () => {
+  const { hybridBadges } = await import("../kit/game/stream.js");
+  const r = hybridBadges({ study: 12, fitness: 9, coding: 3 });
+  assert.deepEqual(r.got.map((x) => x.name), ["Scholar-Athlete"]);
+  assert.equal(r.next.name, "Builder-Scholar"); assert.equal(r.next.need, 5);
+  assert.deepEqual(hybridBadges({}).got, []); assert.equal(hybridBadges({}).next, null);
+});

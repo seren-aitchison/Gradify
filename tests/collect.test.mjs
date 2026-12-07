@@ -105,3 +105,12 @@ test("themes: every board theme draws every colour; Monochrome is ink, Gold warm
   assert.notEqual(themeFor("gold", "teal").hex, themeFor("obsidian", "teal").hex);
   assert.deepEqual(themeFor("obsidian", "teal").ramp, rampFor(PALETTE.teal.hex, true), "Obsidian's ramp is as it was");
 });
+
+test("compare: days together, apart and neither, and how much they overlap", async () => {
+  const { compareDays, compareLine } = await import("../kit/game/collect.js");
+  const A = new Set(["1", "2", "3"]), B = new Set(["2", "3", "4"]);
+  const r = compareDays([["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"], ["5", "5"], [null, "4"]], (d) => A.has(d), (d) => B.has(d));
+  assert.deepEqual([r.both, r.a, r.b, r.none], [2, 1, 2, 1]); assert.equal(r.overlap, 2 / 5); assert.deepEqual(r.cells[0], { a: true, b: false });
+  assert.equal(compareLine(r, "Study", "Sleep"), "Together on 2 days · Study alone 1 · Sleep alone 2");
+  assert.equal(compareLine(compareDays([["9", "9"]], () => false, () => false), "a", "b"), "Nothing to lay over each other yet");
+});

@@ -1,10 +1,10 @@
-// The dots stream (app.html#/community/stream): check-ins people chose to share, with kudos, profiles and hobby clubs.
+// The dots stream (app.html#/community/stream): check-ins people chose to share, with props, profiles and hobby clubs.
 // Data and rules: supabase/migrations/20261206120000_dots_social.sql. Cards and profiles: kit/game/stream.js.
 // Posting happens on the dots board, where the habits are (kit/game/dots-view.js); this is where you read and cheer.
 import { icon } from "../core/icons.js";
 import { esc } from "../core/text.js";
 import { confirmDestructive, openDrawer } from "../ui/overlay.js";
-import { cardHtml, profileHtml, CLUBS, avatar, streamCss, adoptHabit, liveHtml, slipHtml, spotlightHtml, stampsHtml } from "../game/stream.js";
+import { cardHtml, profileHtml, CLUBS, avatar, streamCss, adoptHabit, liveHtml, slipHtml, spotlightHtml, stampsHtml, seasonHtml, mosaicHtml, withPacer, PACES } from "../game/stream.js";
 import { TRACKERS } from "../game/dots.js";
 // a card-shaped placeholder while the stream loads (no spinner, no layout jump)
 const skel = (n = 3) => `<div class="st-skels" aria-busy="true" aria-label="Loading">${Array.from({ length: n }, () => `<div class="st-card st-skel"><i class="a"></i><i class="l w60"></i><i class="l w40"></i><i class="b"></i></div>`).join("")}</div>`;
@@ -24,7 +24,7 @@ export async function renderStream(C) {
   const blocked = new Set(read(BLOCKED, []));
   C.body.innerHTML = `<div class="st">
     <div class="st-top"><nav class="seg-chips st-scope" aria-label="Whose dots">
-      <button type="button" class="chip" data-scope="following">${icon("people")}Following</button><button type="button" class="chip" data-scope="community">${icon("globe")}Community</button>
+      <button type="button" class="chip" data-scope="following">${icon("people")}Following</button><button type="button" class="chip" data-scope="community">${icon("globe")}Community</button><button type="button" class="chip" data-scope="clubs">${icon("award")}Clubs</button>
       ${CLUBS.map(([k, n, ic]) => `<button type="button" class="chip" data-scope="club:${k}">${icon(ic)}${esc(n)}</button>`).join("")}</nav>
       <a class="st-post" href="/journey.html#dots">${icon("sparkles")}<span>Post a dot</span></a></div>
     <div class="st-livebox"></div>
@@ -63,12 +63,23 @@ export async function renderStream(C) {
     ? `<div class="st-empty">${icon("people")}<b>Nothing from friends yet</b><p>Follow friends with their friend code on <a href="#/community/friends">Friends</a>, or see <button type="button" class="linkish" data-scope="community">the whole community</button>. Or share your first dot:</p>${firstDot}<a class="btn btn-light lg btn-sm" href="/journey.html#dots"><span>Share your first dot</span></a></div>`
     : `<div class="st-empty">${icon("sparkles")}<b>Be the first dot here</b><p>Every habit starts as just you. Share one and it shows up here:</p>${firstDot}<a class="btn btn-light lg btn-sm" href="/journey.html#dots"><span>Share your first dot</span></a></div>`;
   const draw = () => {
+    if (scope === "clubs") { C.body.querySelectorAll("[data-scope]").forEach((b) => b.closest(".st-scope") && b.setAttribute("aria-pressed", String(b.dataset.scope === scope))); return; }
     const shown = rows.filter((p) => !blocked.has(p.user_id));
     list.innerHTML = shown.length ? shown.map((p) => cardHtml(p)).join("") : empty();
     moreB.hidden = !more;
     C.body.querySelectorAll("[data-scope]").forEach((b) => b.closest(".st-scope") && b.setAttribute("aria-pressed", String(b.dataset.scope === scope)));
   };
+  // every club as a stacked deck of cards, like a wallet: the ones you're in on top; a tap opens one
+  async function clubDeck() {
+    const { data } = await C.db.from("dot_club_members").select("club");
+    const mine = new Set((data || []).map((r) => r.club)), order = [...CLUBS].sort((a, b) => mine.has(b[0]) - mine.has(a[0]));
+    list.innerHTML = `<div class="st-deck" role="list">${order.map(([k, n, ic], i) => `<button type="button" role="listitem" class="st-dcard${mine.has(k) ? " in" : ""}" data-scope="club:${k}" style="--k:${i};--c:${["#5b55f0", "#9a4dcc", "#1f9d68", "#2f7cf6", "#f0643f", "#12a2a8"][i % 6]}">
+      <span class="st-hab">${icon(ic)}</span><span class="st-dtext"><b>${esc(n)}</b><small>${mine.has(k) ? "You're in" : "Join to show on its weekly board"}</small></span>${icon("route")}</button>`).join("")}</div>
+      <p class="sub st-rules">${icon("award")}Clubs count days, not hours, and reset every Monday, so the top is always within reach.</p>`;
+    moreB.hidden = true;
+  }
   async function load(older = false) {
+    if (scope === "clubs") return clubDeck();
     const before = older && rows.length ? rows.at(-1).created_at : null;
     const { data, error } = await C.db.rpc("dot_feed", { p_scope: scope, p_before: before });
     if (error) { list.innerHTML = /dot_feed|schema cache|42883/.test(`${error.code} ${error.message}`) ? `<p class="sub">The dots stream is being switched on. Try again in a few minutes.</p>` : `<p class="sub">${esc(error.message)}</p>`; return; }
@@ -80,20 +91,23 @@ export async function renderStream(C) {
       draw();
     });
   }
+  // the Pacer: a steady rabbit on the weekly board (3, 5 or 7 days a week, or none), chosen on this device
+  const PACE = "gradify.stream.pacer";
+  const pacerPace = () => { const v = read(PACE); return typeof v === "number" && (v === 0 || PACES.includes(v)) ? v : 5; };
   async function clubHead() {
     if (!scope.startsWith("club:")) { club.innerHTML = ""; return; }
     const slug = scope.slice(5), [, name, ic] = CLUBS.find(([k]) => k === slug) || [];
     const [{ data: mine }, { data: board }, spot, weeks] = await Promise.all([C.db.from("dot_club_members").select("club").eq("club", slug), C.db.rpc("dot_club_board", { p_club: slug, p_verified: verified }),
       C.db.rpc("dot_club_spotlight", { p_club: slug }), C.db.rpc("dot_club_weeks", { p_club: slug })]);
-    const joined = (mine || []).length > 0, top = (board || []).filter((r) => r.days_week || r.days_90 || r.me).slice(0, 10);
+    const joined = (mine || []).length > 0, pace = pacerPace(), top = withPacer((board || []).filter((r) => r.days_week || r.days_90 || r.me).slice(0, 10), pace);
     // the 90-day pillars: the three most consistent members over the last 90 days
     const pillars = [...(board || [])].filter((r) => r.days_90 > 0).sort((a, b) => b.days_90 - a.days_90).slice(0, 3);
     club.innerHTML = `<article class="st-clubc"><header><span class="st-hab">${icon(ic)}</span><div><h3>${esc(name)}</h3><small>${joined ? "You're in" : "Days, not hours"} · ${(board || []).length} on the board · resets every Monday</small></div>
       <button type="button" class="btn ${joined ? "btn-ghost" : "btn-light"} lg btn-sm" data-join="${joined ? "leave" : "join"}"><span>${joined ? "Leave" : "Join the club"}</span></button></header>
-      ${weeks.error ? "" : stampsHtml(weeks.data || [])}${spot.error ? "" : spotlightHtml(spot.data || [])}
+      ${weeks.error ? "" : `${seasonHtml(weeks.data || [])}${stampsHtml(weeks.data || [])}${mosaicHtml(weeks.data || [], { club: slug })}`}${spot.error ? "" : spotlightHtml(spot.data || [])}
       ${pillars.length ? `<div class="st-pillars"><h4>${icon("award")}90-day pillars</h4><ol>${pillars.map((r, i) => `<li>${avatar(r.user_id, r.display_name)}<span><b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><small>${i === 0 ? "Pillar · " : ""}${r.days_90} of 90 days</small></span></li>`).join("")}</ol></div>` : ""}
-      <div class="st-bhead"><h4>This week</h4><div class="seg-chips st-vseg" role="group" aria-label="Which days count"><button type="button" class="chip" data-verified="0" aria-pressed="${!verified}">All days</button><button type="button" class="chip" data-verified="1" aria-pressed="${verified}">${icon("check")}Verified only</button></div></div>
-      ${top.length ? `<ol class="st-board">${top.map((r, i) => `<li class="${r.me ? "me" : ""}"><span class="st-rank">${i + 1}</span>${avatar(r.user_id, r.display_name)}<b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>`).join("")}</ol>`
+      <div class="st-bhead"><h4>This week</h4><div class="seg-chips st-pseg" role="group" aria-label="The Pacer's pace">${[...PACES, 0].map((p) => `<button type="button" class="chip" data-pace="${p}" aria-pressed="${p === pace}">${p ? `${p}/wk` : "No pacer"}</button>`).join("")}</div><div class="seg-chips st-vseg" role="group" aria-label="Which days count"><button type="button" class="chip" data-verified="0" aria-pressed="${!verified}">All days</button><button type="button" class="chip" data-verified="1" aria-pressed="${verified}">${icon("check")}Verified only</button></div></div>
+      ${top.length ? `<ol class="st-board">${top.map((r, i) => r.pacer ? `<li class="st-pacer"><span class="st-rank">${icon("route")}</span><span class="st-pav" aria-hidden="true">${icon("flame")}</span><b>Pacer<small>${r.pace} days a week, steady</small></b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>` : `<li class="${r.me ? "me" : ""}"><span class="st-rank">${i + 1 - top.slice(0, i).filter((x) => x.pacer).length}</span>${avatar(r.user_id, r.display_name)}<b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>`).join("")}</ol>`
         : `<p class="sub">${verified ? "No verified days this week yet. A post is verified when Gradify activity, like a lesson or a review, backs it up." : joined ? "No one has posted to this club this week. Post a check-in and you're top." : "Join to show on this week's board. It counts days, not hours, so everyone can be on top."}</p>`}</article>`;
   }
   const go = (s) => { scope = s; write(SCOPE, s); rows = []; list.innerHTML = skel(); draw(); load(); clubHead(); };
@@ -124,7 +138,7 @@ export async function renderStream(C) {
       if (p) { p.kudoed = !on; p.kudos = Number(p.kudos) + (on ? -1 : 1); }
       const n = (p?.kudos ?? Number(k.querySelector("b")?.textContent || 0) + (on ? -1 : 1));
       k.setAttribute("aria-pressed", String(!on)); k.classList.toggle("pop", !on);
-      k.innerHTML = `${icon("flame")}<span>${on ? "Give kudos" : "Kudos given"}</span>${n > 0 ? `<b>${n}</b>` : ""}`;
+      k.innerHTML = `${icon("flame")}<span>${on ? "Give props" : "Props given"}</span>${n > 0 ? `<b>${n}</b>` : ""}`;
       if (!on) navigator.vibrate?.(12);
       return;
     }
@@ -171,6 +185,7 @@ export async function renderStream(C) {
       return;
     }
     const v = e.target.closest("[data-verified]"); if (v) { verified = v.dataset.verified === "1"; clubHead(); return; }
+    const pc = e.target.closest("[data-pace]"); if (pc) { write(PACE, Number(pc.dataset.pace)); clubHead(); return; }
     if (e.target.closest("[data-starter-x]")) { write(STARTER, true); drawStarter(); return; }
     const st = e.target.closest("[data-starter]");
     if (st) {
