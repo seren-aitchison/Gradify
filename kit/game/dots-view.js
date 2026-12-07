@@ -17,7 +17,7 @@
 //
 //   mountDots(el, { events, courses, now })
 import { TRACKERS, PALETTE, SURFACES, BOARD_THEMES, DEFAULT_SURFACE, DEFAULT_STACK, CUSTOM_ICONS, MONTH_NAMES, WEEKDAYS, SOURCE_NAMES, ROW_HUES, dayValues, levelOf, colourOf, summaryLine, headline, caption, milestone,
-  customTracker, hueOf, themeFor, NOT_DONE, yearGrid, yearStats, monthStats, monthGrid, weekdayPattern, checkIn, weeksGrid, yearsWith, setLog, sourceOf, weekReceipt, gradeNeeded, courseMastery, topCourse, restoreLog, sampleYear, weekPair, compareWeeks, reviewMonth, monthReview, checkInStreak, trackerLevel, LEVELS, weekQuests, trophies, useFreezes, dotXP, MAX_FREEZES, comebacks, yearInDots, weekDays } from "./dots.js";
+  customTracker, hueOf, themeFor, NOT_DONE, yearGrid, yearStats, monthStats, monthGrid, weekdayPattern, checkIn, weeksGrid, yearsWith, setLog, sourceOf, weekReceipt, gradeNeeded, courseMastery, topCourse, restoreLog, sampleYear, weekPair, compareWeeks, reviewMonth, monthReview, checkInStreak, trackerLevel, LEVELS, weekQuests, trophies, useFreezes, dotXP, MAX_FREEZES, comebacks, yearInDots, weekDays, SLIP_XP } from "./dots.js";
 import { readFeed, onDots } from "./dots-bridge.js";
 import { toast } from "../ui/feedback.js";
 import { esc } from "../core/text.js";
@@ -164,8 +164,11 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       box.querySelector("[data-go]").addEventListener("click", async (e) => {
         const b = e.currentTarget; b.disabled = true;
         try {
-          const r = await soc.post(row()); posted.add(`${t.id}:${d}`); close(); paint();
-          toast(`Posted to ${a === "friends" ? "friends" : "the community"}${r?.verified ? " · Verified by your Gradify activity" : ""}`, { key: "dt-post", action: { label: "See the stream", run: () => { location.href = "/app.html#/community/stream"; } } });
+          const xp0 = xpNow().level, r = await soc.post(row()); posted.add(`${t.id}:${d}`);
+          if (r?.slip_name) { D.slips = { ...(D.slips || {}), [d]: (Number(D.slips?.[d]) || 0) + 1 }; save(); }
+          close(); paint();
+          if (r?.slip_name && xpNow().level > xp0) celebrate(el.querySelector(".dt-player"));
+          toast(`Posted to ${a === "friends" ? "friends" : "the community"}${r?.slip_name ? ` · In ${r.slip_name}'s slipstream, +${SLIP_XP} XP` : ""}${r?.verified ? " · Verified by your Gradify activity" : ""}`, { key: "dt-post", action: { label: "See the stream", run: () => { location.href = "/app.html#/community/stream"; } } });
         } catch (err) {
           b.disabled = false;
           const m = `${err?.code || ""} ${err?.message || err}`;
@@ -312,7 +315,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   const levelsNow = () => Object.fromEntries(pinned().map((t) => [t.id, levelOf2(t)?.level || 0]));
   const questsNow = () => once("q", () => weekQuests(listNow(), evsNow(), { now: now() }));
   const trophiesNow = () => once("t", () => trophies(listNow(), evsNow(), { now: now(), levels: levelsNow(), frozen: shields().used }));
-  const xpNow = () => once("x", () => dotXP(listNow(), evsNow(), { now: now(), levels: levelsNow(), frozen: shields().used }));
+  const slipsNow = () => (D.sample ? 0 : Object.entries(D.slips || {}).filter(([d]) => d.startsWith(String(new Date(now()).getFullYear()))).reduce((n, [, v]) => n + (Number(v) || 0), 0));
+  const xpNow = () => once("x", () => dotXP(listNow(), evsNow(), { now: now(), levels: levelsNow(), frozen: shields().used, slips: slipsNow() }));
   const backNow = () => once("b", () => new Set(comebacks(listNow(), { now: now(), frozen: shields().used })));
   const shields = () => (D.sample ? { n: 0, used: [] } : { n: D.freeze?.n || 0, used: D.freeze?.used || [] });
   const stars = (n, of) => `<span class="dt-stars" role="img" aria-label="${n} of ${of} done">${Array.from({ length: of }, (_, i) => `<i class="${i < n ? "on" : ""}">${icon("star")}</i>`).join("")}</span>`;
@@ -459,7 +463,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   }
   function openXP() {
     const x = xpNow(), sh = shields();
-    const rows = [["check", "Check-ins", x.parts.checkins, 10], ["sparkles", "Perfect days", x.parts.perfect, 50], ["route", "Comebacks", x.parts.comebacks, 25], ["star", "Quests done", x.parts.quests, 100], ["trophy", "Trophies", x.parts.trophies, 250]];
+    const rows = [["check", "Check-ins", x.parts.checkins, 10], ["sparkles", "Perfect days", x.parts.perfect, 50], ["route", "Comebacks", x.parts.comebacks, 25], ["star", "Quests done", x.parts.quests, 100], ["trophy", "Trophies", x.parts.trophies, 250], ...(x.parts.slips ? [["people", "Slipstreams", x.parts.slips, SLIP_XP]] : [])];
     sheet(`<header class="dt-sh">${icon("trophy")}<b>Level ${x.level}</b>${closeX}</header>
       <div class="dt-xpsheet"><div class="dt-xpbig"><b>${fmt(x.xp)}</b><span>XP this year · ${fmt(x.need)} to Level ${x.level + 1}</span></div>
       <ul>${rows.map(([ic, k, n, per]) => `<li>${icon(ic)}<span>${k}<small>${per} XP each</small></span><b>${fmt(n)}</b><em>+${fmt(n * per)}</em></li>`).join("")}</ul>

@@ -90,7 +90,7 @@ export function cardHtml(p, { now = Date.now() } = {}) {
   const days = stripDays(Number(p.strip) || 1, p.day), run = stripCount(Number(p.strip) || 1), c = hex(p.hue);
   return `<article class="st-card" data-post="${esc(p.id)}" style="--c:${c}">
     <header>${avatar(p.user_id, p.name)}<div><button type="button" class="st-who" data-profile="${esc(p.user_id)}">${esc(p.mine ? "You" : p.name)}</button>
-      <small>${esc(dayWord(p.day, now))}${p.verified ? ` · <span class="st-ver" title="Backed up by Gradify activity that day">${icon("check")}Verified</span>` : ""}</small></div></header>
+      <small>${esc(dayWord(p.day, now))}${p.verified ? ` · <span class="st-ver" title="Backed up by Gradify activity that day">${icon("check")}Verified</span>` : ""}${p.slip_name ? ` · <span class="st-slipb" title="Posted within two hours of someone they follow">${icon("people")}In ${esc(p.slip_name)}'s slipstream</span>` : ""}</small></div></header>
     <div class="st-body"><span class="st-hab">${icon(p.icon || "check")}</span><div><b>${esc(p.habit)}</b>${p.label ? `<span class="st-val">${esc(p.label)}</span>` : ""}</div>
       <span class="st-run"><b>${run}</b>/${days.length} days</span>
       <div class="st-strip" role="img" aria-label="${esc(`${run} of the last ${days.length} days`)}">${days.map((x) => `<i class="${x.on ? "on" : ""}${x.d === p.day ? " now" : ""}" title="${esc(new Date(`${x.d}T12:00`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }))}"></i>`).join("")}</div></div>
@@ -166,10 +166,44 @@ export function lifeShape(list, { now = Date.now(), days = 90 } = {}) {
 }
 
 /** the "Studying now" strip at the top of the stream: friends in a study session right now (rows from dot_live_now) */
-export function liveHtml(rows = [], { now = Date.now() } = {}) {
+export function liveHtml(rows = [], { now = Date.now(), cheers = null } = {}) {
   const others = rows.filter((r) => !r.me), me = rows.find((r) => r.me);
   if (!others.length && !me) return "";
   const mins = (r) => Math.max(1, Math.round((now - new Date(r.started_at).getTime()) / 60000));
+  // cheers (the third migration): a button on each friend's row, a count on your own; nothing until it's there
+  const ch = (r) => cheers?.get(r.user_id) || { cheers: 0, cheered: false };
+  const tail = (r) => !cheers ? "" : r.me ? (ch(r).cheers ? `<span class="st-cheers">${icon("flame")}${ch(r).cheers} cheer${ch(r).cheers === 1 ? "" : "s"}</span>` : "")
+    : `<button type="button" class="st-cheer" data-cheer="${esc(r.user_id)}" ${ch(r).cheered ? "disabled" : ""} aria-label="${esc(ch(r).cheered ? `You cheered ${r.display_name}` : `Cheer ${r.display_name} on`)}">${icon("flame")}<span>${ch(r).cheered ? "Cheered" : "Cheer"}</span></button>`;
   return `<section class="st-live" aria-label="Studying now"><span class="st-lhead"><i class="st-pulse" aria-hidden="true"></i><b>Studying now</b><small>${others.length ? `${others.length} friend${others.length === 1 ? "" : "s"}` : "Just you so far"}</small></span>
-    <ul>${[...(me ? [me] : []), ...others].map((r) => `<li${r.me ? ` class="me"` : ""}>${avatar(r.user_id, r.display_name)}<span><b>${r.me ? "You" : esc(r.display_name)}</b><small>${r.what ? `${esc(r.what)} · ` : ""}${mins(r)} min</small></span></li>`).join("")}</ul></section>`;
+    <ul>${[...(me ? [me] : []), ...others].map((r) => `<li${r.me ? ` class="me"` : ""}>${avatar(r.user_id, r.display_name)}<span><b>${r.me ? "You" : esc(r.display_name)}</b><small>${r.what ? `${esc(r.what)} · ` : ""}${mins(r)} min</small></span>${tail(r)}</li>`).join("")}</ul></section>`;
+}
+
+/** the slipstreams open to you: someone you follow posted in the last two hours; post the same habit to ride it */
+export function slipHtml(rows = [], { now = Date.now() } = {}) {
+  if (!rows.length) return "";
+  const r = rows[0], ago = Math.max(1, Math.round((now - new Date(r.created_at).getTime()) / 60000)), left = Math.max(1, Math.round((new Date(r.closes_at).getTime() - now) / 60000));
+  const more = rows.length - 1, leftWord = left >= 60 ? `${Math.floor(left / 60)}h ${String(left % 60).padStart(2, "0")}m` : `${left} min`;
+  return `<a class="st-slip" href="/journey.html#dots" style="--c:${hex(r.hue)}"><span class="st-hab">${icon(r.icon || "check")}</span>
+    <span><b>${esc(r.name)} logged ${esc(r.habit.toLowerCase())} ${ago} min ago</b><small>Post yours in the next ${leftWord} to ride their slipstream: +${SLIP_XP_SHOWN} XP${more ? ` · ${more} more open` : ""}</small></span>${icon("route")}</a>`;
+}
+const SLIP_XP_SHOWN = 15;   // kit/game/dots.js SLIP_XP
+
+/** a club's quiet comeback spotlight: who's back after a week or more away */
+export function spotlightHtml(rows = []) {
+  if (!rows.length) return "";
+  return `<div class="st-spot"><h4>${icon("route")}Welcome back</h4><ul>${rows.map((r) => `<li>${avatar(r.user_id, r.display_name)}<span><b>${esc(r.me ? "You" : r.display_name)}</b><small>back after ${r.away} days away</small></span></li>`).join("")}</ul></div>`;
+}
+
+/** the stamps a club earns together: its days this week across members, against the next milestone */
+export const STAMPS = [25, 50, 100, 250, 500];
+export function stampsHtml(weeks = [], { now = Date.now() } = {}) {
+  const t = new Date(now); t.setHours(12, 0, 0, 0); t.setDate(t.getDate() - ((t.getDay() + 6) % 7));
+  const thisWeek = dayKey(t.getTime()), cur = weeks.find((w) => String(w.week).slice(0, 10) === thisWeek) || { days: 0, members: 0 };
+  const got = STAMPS.filter((s) => cur.days >= s), next = STAMPS.find((s) => cur.days < s), prev = got.at(-1) || 0;
+  const past = weeks.filter((w) => String(w.week).slice(0, 10) !== thisWeek).map((w) => STAMPS.filter((s) => w.days >= s).at(-1)).filter(Boolean);
+  const pct = next ? Math.round(((cur.days - prev) / (next - prev)) * 100) : 100;
+  return `<div class="st-stamps"><div class="st-sthd"><h4>${icon("award")}Together this week</h4><small>${cur.days} day${cur.days === 1 ? "" : "s"} from ${cur.members} member${cur.members === 1 ? "" : "s"}</small></div>
+    <div class="st-meter" role="progressbar" aria-label="${esc(next ? `${cur.days} of ${next} days to the next stamp` : "Every stamp this week")}" aria-valuemin="${prev}" aria-valuemax="${next || prev}" aria-valuenow="${cur.days}"><i style="width:${pct}%"></i></div>
+    <ol class="st-stampr">${STAMPS.map((s) => `<li class="${cur.days >= s ? "on" : s === next ? "next" : ""}" title="${s} days together"><b>${s}</b></li>`).join("")}</ol>
+    <small class="sub">${next ? `${next - cur.days} more day${next - cur.days === 1 ? "" : "s"} together for the ${next} stamp.` : "Every stamp this week. What a club."}${past.length ? ` Stamps in the last ${past.length === 1 ? "week" : `${past.length} weeks`}: ${past.join(", ")}.` : ""}</small></div>`;
 }

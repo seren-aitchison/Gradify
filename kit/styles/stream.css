@@ -160,3 +160,31 @@
 .st :is(.st-scope .chip, .st-starters .chip, .st-who, .st-kudos, .st-track, .st-more) { position: relative; }
 .st :is(.st-scope .chip, .st-starters .chip, .st-who, .st-kudos, .st-track, .st-more, .st-x)::after { content: ""; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%); }
 .st-scope { padding-block: 3px; } .st-more { min-height: 44px; }
+
+/* ---------- together, part three: slipstreams, cheers, the club's comebacks and stamps ---------- */
+.st-slip { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 14px; text-decoration: none; color: var(--g-ink);
+  background: linear-gradient(100deg, color-mix(in srgb, var(--c) 14%, transparent), color-mix(in srgb, var(--c) 4%, transparent)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 28%, transparent); }
+.st-slip > span:nth-child(2) { display: grid; gap: 2px; min-width: 0; } .st-slip b { font-size: 14px; } .st-slip small { font-size: 13px; color: var(--g-sub); }
+.st-slip > svg { width: 18px; height: 18px; color: var(--ci); }
+.st-slipb { display: inline-flex; align-items: center; gap: 3px; color: var(--ci); font-weight: 600; } .st-slipb svg { width: 12px; height: 12px; }
+.st-live li { align-items: center; }
+.st-cheer { position: relative; display: inline-flex; align-items: center; gap: 4px; margin-left: 4px; border: 0; border-radius: 999px; padding: 5px 10px; font: 650 12px var(--sans, inherit); cursor: pointer;
+  color: light-dark(#8a4a00, #ffc27a); background: color-mix(in srgb, #ff9d3d 16%, transparent); }
+.st-cheer::after { content: ""; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%); }
+.st-cheer svg, .st-cheers svg { width: 13px; height: 13px; } .st-cheer:disabled { cursor: default; opacity: .7; }
+.st-cheer.pop { animation: st-pop .4s cubic-bezier(.2, 1.6, .4, 1); }
+@keyframes st-pop { 50% { transform: scale(1.15); } }
+.st-cheers { display: inline-flex; align-items: center; gap: 4px; margin-left: 4px; white-space: nowrap; font-size: 12px; font-weight: 650; color: light-dark(#8a4a00, #ffc27a); }
+.st-spot { display: grid; gap: 8px; padding: 12px 14px; border-radius: 10px; background: color-mix(in srgb, #1fae8c 8%, transparent); }
+.st-spot h4, .st-stamps h4 { display: flex; align-items: center; gap: 6px; margin: 0; font-size: 13px; color: var(--g-sub); } .st-spot h4 svg, .st-stamps h4 svg { width: 14px; height: 14px; }
+.st-spot ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.st-spot li { display: flex; align-items: center; gap: 8px; } .st-spot li > span:last-child { display: grid; } .st-spot b { font-size: 14px; } .st-spot small { font-size: 12px; color: var(--g-sub); }
+.st-stamps { display: grid; gap: 10px; padding: 12px 14px; border-radius: 10px; background: color-mix(in srgb, var(--c, #5b55f0) 7%, transparent); }
+.st-sthd { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; } .st-sthd small { font-size: 13px; color: var(--g-sub); }
+.st-meter { height: 8px; border-radius: 4px; background: var(--off); overflow: hidden; } .st-meter i { display: block; height: 100%; border-radius: 4px; background: linear-gradient(90deg, color-mix(in srgb, var(--ci) 55%, transparent), var(--ci)); }
+.st-stampr { list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; }
+.st-stampr li { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 30%; font-size: 12px; color: var(--g-sub); box-shadow: inset 0 0 0 1.5px var(--off); }
+.st-stampr li.next { box-shadow: inset 0 0 0 1.5px var(--ci); color: var(--g-ink); }
+.st-stampr li.on { color: light-dark(#5a3a00, #1d1300); background: linear-gradient(160deg, #fbecc2, #d9a53a); box-shadow: inset 0 -3px 0 rgb(0 0 0 / 14%), inset 0 2px 0 rgb(255 255 255 / 60%); }
+.st-stamps .sub { font-size: 13px; }
+@media (prefers-reduced-motion: reduce) { .st-cheer.pop { animation: none; } }

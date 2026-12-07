@@ -4,7 +4,7 @@
 import { icon } from "../core/icons.js";
 import { esc } from "../core/text.js";
 import { confirmDestructive, openDrawer } from "../ui/overlay.js";
-import { cardHtml, profileHtml, CLUBS, avatar, streamCss, adoptHabit, liveHtml } from "../game/stream.js";
+import { cardHtml, profileHtml, CLUBS, avatar, streamCss, adoptHabit, liveHtml, slipHtml, spotlightHtml, stampsHtml } from "../game/stream.js";
 import { TRACKERS } from "../game/dots.js";
 // a card-shaped placeholder while the stream loads (no spinner, no layout jump)
 const skel = (n = 3) => `<div class="st-skels" aria-busy="true" aria-label="Loading">${Array.from({ length: n }, () => `<div class="st-card st-skel"><i class="a"></i><i class="l w60"></i><i class="l w40"></i><i class="b"></i></div>`).join("")}</div>`;
@@ -28,6 +28,7 @@ export async function renderStream(C) {
       ${CLUBS.map(([k, n, ic]) => `<button type="button" class="chip" data-scope="club:${k}">${icon(ic)}${esc(n)}</button>`).join("")}</nav>
       <a class="st-post" href="/journey.html#dots">${icon("sparkles")}<span>Post a dot</span></a></div>
     <div class="st-livebox"></div>
+    <div class="st-slipbox"></div>
     <div class="st-starter"></div>
     <div class="st-club"></div>
     <div class="st-list" aria-live="polite">${skel()}</div>
@@ -37,8 +38,16 @@ export async function renderStream(C) {
   // friends in a study session right now (kit/game/live.js); quietly nothing if the table isn't there yet
   const liveBox = C.body.querySelector(".st-livebox"), drawLive = async () => {
     if (!liveBox.isConnected) return clearInterval(liveTick);
-    const { data, error } = await C.db.rpc("dot_live_now"); liveBox.innerHTML = error ? "" : liveHtml(data || []);
+    const [{ data, error }, ch] = await Promise.all([C.db.rpc("dot_live_now"), C.db.rpc("dot_live_cheers_now")]);
+    const cheers = ch.error ? null : new Map((ch.data || []).map((r) => [r.user_id, r]));
+    liveBox.innerHTML = error ? "" : liveHtml(data || [], { cheers });
   };
+  // slipstreams open to you right now (the third migration): quietly nothing until it's there
+  const slipBox = C.body.querySelector(".st-slipbox"), drawSlip = async () => {
+    if (!slipBox.isConnected) return;
+    const { data, error } = await C.db.rpc("dot_slipstreams"); slipBox.innerHTML = error ? "" : slipHtml(data || []);
+  };
+  setInterval(() => slipBox.isConnected && drawSlip(), 120000); drawSlip();
   const liveTick = setInterval(drawLive, 60000); drawLive();
   // until someone shares a habit, a card at the top shares one in a tap (dismissible, and gone once they share)
   const drawStarter = () => {
@@ -64,16 +73,24 @@ export async function renderStream(C) {
     const { data, error } = await C.db.rpc("dot_feed", { p_scope: scope, p_before: before });
     if (error) { list.innerHTML = /dot_feed|schema cache|42883/.test(`${error.code} ${error.message}`) ? `<p class="sub">The dots stream is being switched on. Try again in a few minutes.</p>` : `<p class="sub">${esc(error.message)}</p>`; return; }
     rows = older ? [...rows, ...data] : data; more = data.length === 30; draw();
+    // whose slipstream each post rode in (the third migration; nothing before it)
+    if (data.length) C.db.rpc("dot_post_extras", { p_ids: data.map((r) => Number(r.id)) }).then(({ data: ex, error: e2 }) => {
+      if (e2 || !ex?.length) return; const by = new Map(ex.map((x) => [Number(x.id), x.slip_name]));
+      for (const r of rows) if (by.has(Number(r.id))) r.slip_name = by.get(Number(r.id));
+      draw();
+    });
   }
   async function clubHead() {
     if (!scope.startsWith("club:")) { club.innerHTML = ""; return; }
     const slug = scope.slice(5), [, name, ic] = CLUBS.find(([k]) => k === slug) || [];
-    const [{ data: mine }, { data: board }] = await Promise.all([C.db.from("dot_club_members").select("club").eq("club", slug), C.db.rpc("dot_club_board", { p_club: slug, p_verified: verified })]);
+    const [{ data: mine }, { data: board }, spot, weeks] = await Promise.all([C.db.from("dot_club_members").select("club").eq("club", slug), C.db.rpc("dot_club_board", { p_club: slug, p_verified: verified }),
+      C.db.rpc("dot_club_spotlight", { p_club: slug }), C.db.rpc("dot_club_weeks", { p_club: slug })]);
     const joined = (mine || []).length > 0, top = (board || []).filter((r) => r.days_week || r.days_90 || r.me).slice(0, 10);
     // the 90-day pillars: the three most consistent members over the last 90 days
     const pillars = [...(board || [])].filter((r) => r.days_90 > 0).sort((a, b) => b.days_90 - a.days_90).slice(0, 3);
     club.innerHTML = `<article class="st-clubc"><header><span class="st-hab">${icon(ic)}</span><div><h3>${esc(name)}</h3><small>${joined ? "You're in" : "Days, not hours"} · ${(board || []).length} on the board · resets every Monday</small></div>
       <button type="button" class="btn ${joined ? "btn-ghost" : "btn-light"} lg btn-sm" data-join="${joined ? "leave" : "join"}"><span>${joined ? "Leave" : "Join the club"}</span></button></header>
+      ${weeks.error ? "" : stampsHtml(weeks.data || [])}${spot.error ? "" : spotlightHtml(spot.data || [])}
       ${pillars.length ? `<div class="st-pillars"><h4>${icon("award")}90-day pillars</h4><ol>${pillars.map((r, i) => `<li>${avatar(r.user_id, r.display_name)}<span><b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><small>${i === 0 ? "Pillar · " : ""}${r.days_90} of 90 days</small></span></li>`).join("")}</ol></div>` : ""}
       <div class="st-bhead"><h4>This week</h4><div class="seg-chips st-vseg" role="group" aria-label="Which days count"><button type="button" class="chip" data-verified="0" aria-pressed="${!verified}">All days</button><button type="button" class="chip" data-verified="1" aria-pressed="${verified}">${icon("check")}Verified only</button></div></div>
       ${top.length ? `<ol class="st-board">${top.map((r, i) => `<li class="${r.me ? "me" : ""}"><span class="st-rank">${i + 1}</span>${avatar(r.user_id, r.display_name)}<b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>`).join("")}</ol>`
@@ -143,6 +160,16 @@ export async function renderStream(C) {
 
   C.body.addEventListener("click", (e) => {
     const s = e.target.closest("[data-scope]"); if (s) { go(s.dataset.scope); return; }
+    const ch = e.target.closest("[data-cheer]");
+    if (ch) {
+      (async () => {
+        ch.disabled = true;
+        const { error } = await C.db.from("dot_live_cheers").insert({ to_user: ch.dataset.cheer });
+        if (error) { say(/54000|ten minutes/.test(`${error.code} ${error.message}`) ? "You cheered them a moment ago." : error.message); drawLive(); return; }
+        navigator.vibrate?.(12); ch.classList.add("pop"); ch.innerHTML = `${icon("flame")}<span>Cheered</span>`; say("Cheer sent. They'll see it on their session.");
+      })();
+      return;
+    }
     const v = e.target.closest("[data-verified]"); if (v) { verified = v.dataset.verified === "1"; clubHead(); return; }
     if (e.target.closest("[data-starter-x]")) { write(STARTER, true); drawStarter(); return; }
     const st = e.target.closest("[data-starter]");

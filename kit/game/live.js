@@ -30,3 +30,9 @@ export async function endLive() {
   const c = await client(); if (!c) return;
   try { const { data: { session } = {} } = await c.auth.getSession(); if (session) await c.from("dot_live").delete().eq("user_id", session.user.id); } catch { /* fine */ }
 }
+/** the cheers friends have sent this session (the third migration): a number, or 0 if none or not there yet */
+export async function myCheers() {
+  if (!liveOn()) return 0;
+  const c = await client(); if (!c) return 0;
+  try { const { data, error } = await c.rpc("dot_live_cheers_now"); if (error) return 0; const { data: { session } = {} } = await c.auth.getSession(); return (data || []).find((r) => r.user_id === session?.user.id)?.cheers || 0; } catch { return 0; }
+}
