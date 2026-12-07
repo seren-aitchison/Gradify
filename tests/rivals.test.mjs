@@ -44,7 +44,8 @@ test("the shelf is only for reading and study, and shows peers on the same title
   assert.equal(shelfHtml("fitness"), "");
   const h = shelfHtml("reading", { mine: { title: "Dune", progress: 40 }, peers: [{ display_name: "Ann", progress: 70, me: false }, { display_name: "Me", progress: 40, me: true }] });
   assert.match(h, /Dune/); assert.match(h, /Ann/); assert.match(h, /width:70%/); assert.doesNotMatch(h, />Me</);
-  assert.match(shelfHtml("study"), /Put something on the shelf/);
+  assert.match(shelfHtml("study"), /What are you studying right now\?/); assert.match(shelfHtml("reading"), /What are you reading right now\?/);
+  assert.doesNotMatch(h, /search\?q=Dune/, "a book on the reading shelf isn't a study topic");
 });
 
 test("ripples open in the evening, only to mutual partners", () => {

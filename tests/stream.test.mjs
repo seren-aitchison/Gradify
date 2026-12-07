@@ -100,7 +100,16 @@ test("studying now: you first, friends after, names escaped, nothing when no one
   const h = liveHtml([{ user_id: "b", display_name: "<Ben>", what: "Vectors", started_at: at }, { user_id: "a", display_name: "Ann", what: "", started_at: at, me: true }], { now });
   assert.ok(h.includes("1 friend") && h.includes("&lt;Ben&gt;") && !h.includes("<Ben>"));
   assert.ok(h.indexOf("You") < h.indexOf("&lt;Ben&gt;"), "you first");
-  assert.ok(h.includes("Vectors · 12 min"));
+  assert.ok(h.includes('<a class="st-topic" href="#/search?q=Vectors"') && h.includes("Vectors</a> · 12 min"), "a friend's topic links into search");
+});
+
+test("studying now: the everyone count shows from five up, as a number only", async () => {
+  const { liveHtml } = await import("../kit/game/stream.js");
+  assert.equal(liveHtml([], { total: 4 }), "");
+  assert.match(liveHtml([], { total: 1234 }), /1,234 studying on Gradify right now/);
+  const at = new Date().toISOString();
+  assert.ok(!liveHtml([{ user_id: "a", display_name: "Ann", started_at: at, me: true }], { total: 3 }).includes("studying on Gradify"));
+  assert.ok(liveHtml([{ user_id: "a", display_name: "Ann", started_at: at, me: true }], { total: 12 }).includes("12 studying on Gradify"));
 });
 
 test("club blocks: six-week seasons and four-week mosaics from the year's first Monday", async () => {
@@ -131,4 +140,51 @@ test("hybrid titles: both sides kept up; the closest one next", async () => {
   assert.deepEqual(r.got.map((x) => x.name), ["Scholar-Athlete"]);
   assert.equal(r.next.name, "Builder-Scholar"); assert.equal(r.next.need, 5);
   assert.deepEqual(hybridBadges({}).got, []); assert.equal(hybridBadges({}).next, null);
+});
+
+test("stream flow: topic links into search, haptics stay quiet without a device", async () => {
+  const { topicHref, haptic, HAPTICS } = await import("../kit/game/stream.js");
+  assert.equal(topicHref("Vectors"), "#/search?q=Vectors");
+  assert.equal(topicHref("  Organic   chemistry "), "#/search?q=Organic%20chemistry");
+  assert.equal(topicHref("x"), ""); assert.equal(topicHref(""), "");
+  assert.equal(haptic("light"), false); assert.deepEqual(HAPTICS.success, [10, 40, 14]);
+  const { shelfHtml, sessionHtml } = await import("../kit/game/rivals.js");
+  assert.match(shelfHtml("study", {}), /What are you studying right now\?/);
+  assert.match(shelfHtml("study", { mine: { title: "Vectors", progress: 40 } }), /href="#\/search\?q=Vectors"/);
+  const now = Date.now(), live = sessionHtml({ name: "Deep Work", from: now - 6e5, to: now + 36e5, live: true }, { now });
+  assert.match(live, /journey\.html#focus=1/); assert.doesNotMatch(sessionHtml({ name: "Deep Work", from: now - 6e5, to: now + 36e5, live: true }, { now, me: true }), /focus=1/);
+});
+
+test("craft: shelf titles put it on yours, with a study link on Study only; a session's Focus carries its club", async () => {
+  const { shelfHtml, sessionHtml } = await import("../kit/game/rivals.js");
+  const st = shelfHtml("study", { titles: [{ title: "Vectors", kind: "topic", readers: 3 }] });
+  assert.match(st, /data-shelfpick="Vectors"/); assert.match(st, /3 on it/); assert.match(st, /class="st-tsearch" href="#\/search\?q=Vectors"/);
+  assert.doesNotMatch(shelfHtml("reading", { titles: [{ title: "Dune", kind: "book", readers: 2 }] }), /st-tsearch/);
+  const now = Date.now(), to = now + 36e5, h = sessionHtml({ name: "Deep Work", from: now - 6e5, to, live: true }, { now, club: "study" });
+  assert.ok(h.includes(`#focus=1&amp;club=study&amp;until=${to}`) || h.includes(`#focus=1&club=study&until=${to}`));
+});
+
+test("hand: your club title shows as on (tap again to take it off), search is its own target; friends on your topic say so", async () => {
+  const { shelfHtml } = await import("../kit/game/rivals.js");
+  const { liveHtml } = await import("../kit/game/stream.js");
+  const titles = [{ title: "Vectors", kind: "topic", readers: 4 }, { title: "Organic chemistry", kind: "topic", readers: 2 }];
+  const st = shelfHtml("study", { mine: { title: "vectors", kind: "topic", progress: 10 }, titles });
+  assert.match(st, /class="st-tchip on"><button type="button" class="st-tadd" data-shelfpick="Vectors"[^>]*aria-pressed="true"/);
+  assert.match(st, /data-shelfpick="Organic chemistry"[^>]*aria-pressed="false"/);
+  assert.match(st, /aria-label="Search Vectors in Gradify"/);
+  const at = new Date(Date.now() - 6e5).toISOString(), rows = [{ user_id: "b", display_name: "Ben", what: "Vectors ", started_at: at }, { user_id: "c", display_name: "Cy", what: "Poetry", started_at: at }];
+  const h = liveHtml(rows, { topics: new Set(["vectors"]) });
+  assert.equal((h.match(/st-same/g) || []).length, 1);
+  assert.doesNotMatch(liveHtml(rows), /st-same/);
+});
+
+test("hand 2: the stream keeps taps made offline, carries a topic into search and Focus, and has an exam-crunch board", async () => {
+  const fs = await import("node:fs");
+  const src = fs.readFileSync(new URL("../kit/app/stream.js", import.meta.url), "utf8");
+  assert.match(src, /gradify\.stream\.queue/); assert.match(src, /addEventListener\("online"/);
+  assert.match(src, /gradify\.back/); assert.match(src, /gradify\.topic/); assert.match(src, /data-crunch/);
+  const dv = fs.readFileSync(new URL("../kit/game/dots-view.js", import.meta.url), "utf8");
+  assert.match(dv, /Done for today\./); assert.match(dv, /Pick back up/); assert.match(dv, /gradify\.topic/);
+  const main = fs.readFileSync(new URL("../kit/app/main.js", import.meta.url), "utf8");
+  assert.match(main, /back-chip/);
 });

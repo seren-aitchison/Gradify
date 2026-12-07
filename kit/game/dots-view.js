@@ -31,7 +31,7 @@ import { sealCapsule, capsuleState, capsuleDays, capsuleSuggestions, opensIn, CA
 import { rhythmOf, rhythmLine, rhythmSvg, hourName, newSkill, dueSkills, checkSkill, skillLine, SKILL_STEPS, runwayOf, dailyMin, resetDue, weekOf, topThree, isMorning, briefOf } from "./rhythm.js";
 import { TRAINS, trainState, clock, hoursFor, chime, LAYERS, mixer, mixOf, bindSwipes, bindLoupe, bindPeek } from "./tactile.js";
 import { sessionAt } from "./rivals.js";
-import { focusSeries, areaPath, insightDays, dayPulse } from "./lifeos.js";
+import { focusSeries, areaPath, insightDays, dayPulse, rollingConsistency, calendarFinds, focusFriction } from "./lifeos.js";
 import { suggestEnergy, staleTasks, bringTask, taskToMilestone, closingTime, capsuleOf, postcardDays } from "./lifeos.js";
 import { newGoal, goalProgress, goalVelocity, goalRing, newTask, tasksOn, canAddTask, toggleTask, carryTasks, pruneTasks, MAX_TASKS, BUCKETS, bucketNow, bucketed, cleanPage, pageEmpty, PAGE_LIMITS, refIndex, linkRefs, mentionMatches, cleanCue, cueLine, voteLine, IDENTITY_IDEAS, CONTEXT_TAGS, leadInsights, BLUEPRINTS, applyBlueprint, weekStart, newProject, addMilestone, toggleMilestone, markMoved, projectStrip, reviewOf, reviewTitle, reviewsDue, vaultMarkdown, icsOf, icsBlocks, clockOf, fuzzy, parseDay, nextActionHint, setNext, markMovedNote, movedNote, lastMoved, weakDay, rescuePlans, rescueToday, WEEKDAYS as DAY_NAMES, topicHub, blueprintFrom, encodeBlueprint, decodeBlueprint, applyAnyBlueprint, dayLoad, flashback, skipLine, quickParse, snapValue, proofOf, PROOF_XP, ENERGY, energyToday, energyOrder, cleanHandoff, handoffDue, MARKS, cleanMark } from "./lifeos.js";
 import { shareable, AUDIENCES, postFor, cardHtml, streamCss, clubFor, CLUBS, levelTitle, ghostPace, ghostLine, lifeShape } from "./stream.js";
@@ -142,7 +142,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   // Today: only what there is to do now, and a glimpse of the story it adds to
   // one contextual card at a time above the habits, the most urgent first; the rest wait behind "n more", and any of
   // them can be put away for the day. Focus mode keeps only the habits and today's three.
-  let liveF = null, gridHi = null, fvol = 7, ctxMore = false, handAsk = null, focusProj = null, smallFor = null, projFor = null, pcKey = null;
+  let lastFocus = null, sessionClub = null, liveF = null, gridHi = null, fvol = 7, toolsOpen = false, focusTask = null, waveAt = null, ctxMore = false, handAsk = null, focusProj = null, smallFor = null, projFor = null, pcKey = null;
   function bannersNow() {
     const day = keyOf(now()), hid = D.ctxHide?.day === day ? new Set(D.ctxHide.keys) : new Set();
     const cal = D.sample ? [] : (D.cal || []).filter((e) => e.day === day);
@@ -178,14 +178,23 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   }
   const fmtMins = (m) => (m >= 60 ? `${Math.floor(m / 60)}h${m % 60 ? ` ${m % 60}m` : ""}` : `${m} min`);
   // focus volume on Story: a smooth wave of minutes a day, 7, 14 or 30 days, against the period before
+  // the last thirty days, against the thirty before: the share of habits in on each day, averaged
+  function consistHtml() {
+    if (D.sample || D.cleanGrid) return "";
+    const list = listNow(), pz = pausedNow(), r = rollingConsistency((d) => { if (pz.has(d)) return null; const c = checkIn(list, d); return c.total ? c.done / c.total : null; }, { now: now() });
+    if (!r) return "";
+    return `<div class="dt-consist" role="img" aria-label="${esc(`Consistency over the last 30 days: ${r.pct}%${r.delta == null ? "" : r.delta === 0 ? ", level with the 30 before" : `, ${r.delta > 0 ? "up" : "down"} ${Math.abs(r.delta)} points on the 30 before`}`)}"><span><b>${r.pct}%</b><small>30-day consistency</small></span><span class="dt-cbar"><i style="width:${r.pct}%"></i>${r.prev != null ? `<em style="left:${r.prev}%" title="The 30 days before"></em>` : ""}</span>${r.delta != null ? `<em class="${r.delta > 0 ? "up" : r.delta < 0 ? "dn" : ""}">${r.delta ? `${r.delta > 0 ? "↑" : "↓"} ${Math.abs(r.delta)} pts` : "Level"}</em>` : ""}</div>`;
+  }
   function focusVolHtml() {
     if (D.sample) return "";
     const f = focusSeries(D.sessions || [], { days: fvol, now: now() }); if (!f.total && !f.prev) return "";
     const a = areaPath(f.pts.map((p) => p.m), 320, 90);
+    const wpick = `<div class="dt-wpick" role="group" aria-label="Days">${f.pts.map((p, i) => `<button type="button" data-wave="${i}" aria-pressed="${waveAt === i}" aria-label="${esc(`${longDate(p.d)}: ${p.m ? fmtMins(p.m) : "no focus"}`)}"></button>`).join("")}</div>`;
     return `<article class="dt-card2 dt-fvol"><div class="dt-fvhead"><div><span class="dt-kick">Focus volume</span><b>${fmtMins(f.total)}</b>${f.delta != null ? `<em class="${f.delta >= 0 ? "up" : "dn"}">${f.delta >= 0 ? "↑" : "↓"} ${Math.abs(f.delta)}%</em>` : ""}</div>
       <div class="dt-seg sm" role="radiogroup" aria-label="Period">${[7, 14, 30].map((n) => `<button type="button" role="radio" aria-checked="${n === fvol}" data-fvol="${n}">${n} days</button>`).join("")}</div></div>
-      <svg class="dt-wave" viewBox="0 0 320 90" preserveAspectRatio="none" role="img" aria-label="${esc(`${fmtMins(f.total)} of focus in the last ${fvol} days${f.delta != null ? `, ${f.delta >= 0 ? "up" : "down"} ${Math.abs(f.delta)}% on the ${fvol} before` : ""}`)}"><defs><linearGradient id="dt-wg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--dt-accent)" stop-opacity=".28"/><stop offset="1" stop-color="var(--dt-accent)" stop-opacity="0"/></linearGradient></defs><path d="${a.fill}" fill="url(#dt-wg)"/><path d="${a.line}" class="l"/></svg>
-      <p class="dt-fvfoot"><span>${esc(new Date(`${f.pts[0].d}T12:00`).toLocaleDateString("en-GB", { day: "numeric", month: "short" }))}</span><span>Today</span></p></article>`;
+      <div class="dt-wbox"><svg class="dt-wave" viewBox="0 0 320 90" preserveAspectRatio="none" role="img" aria-label="${esc(`${fmtMins(f.total)} of focus in the last ${fvol} days${f.delta != null ? `, ${f.delta >= 0 ? "up" : "down"} ${Math.abs(f.delta)}% on the ${fvol} before` : ""}`)}"><defs><linearGradient id="dt-wg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--dt-accent)" stop-opacity=".28"/><stop offset="1" stop-color="var(--dt-accent)" stop-opacity="0"/></linearGradient></defs><path d="${a.fill}" fill="url(#dt-wg)"/><path d="${a.line}" class="l"/></svg>${wpick}</div>
+      <div class="dt-wticks" aria-hidden="true">${f.pts.map((p, i) => { const step = fvol <= 7 ? 1 : fvol <= 14 ? 2 : 5, last = i === f.pts.length - 1; return (fvol - 1 - i) % step === 0 || last ? `<span style="left:${(100 * i) / Math.max(1, f.pts.length - 1)}%">${last ? "Today" : esc(fvol <= 7 ? new Date(`${p.d}T12:00`).toLocaleDateString("en-GB", { weekday: "narrow" }) : String(new Date(`${p.d}T12:00`).getDate()))}</span>` : ""; }).join("")}</div>
+      <p class="dt-fvfoot dt-wread" aria-live="polite">${waveAt != null && f.pts[waveAt] ? `<b>${esc(longDate(f.pts[waveAt].d))}</b><span>${f.pts[waveAt].m ? fmtMins(f.pts[waveAt].m) : "No focus"}</span>` : `<span>Tap a day to read it</span><span>${fmtMins(Math.round(f.total / Math.max(1, fvol)))} a day</span>`}</p></article>`;
   }
   // run my stack: the habits still open, one at a time, with a Next button and a rising chime
   function openStack() {
@@ -339,9 +348,12 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       <div class="dt-postf"><div class="dt-pv"></div>
         <label><span>Add a line <small>optional · what others see</small></span><textarea name="cap" rows="2" maxlength="140" placeholder="How did it go?"></textarea><small class="dt-cc">0/140</small></label>
         <p class="dt-perr" aria-live="polite"></p>
+        ${(() => { const s = d === keyOf(now()) && clubFor(t) ? sessionAt([clubFor(t)], Date.now()) : null; return s ? `<p class="dt-pstamp">${icon("flame")}Counts toward the ${esc(s.name)} stamp</p>` : ""; })()}
         <button type="button" class="dt-btn" data-go>${icon("share")}Post</button>
         <small class="dt-pnote">${icon("lock")}Your notes stay on this device. Change who sees ${esc(t.name)} on its page.</small></div>`, (box, close) => {
-      const cap = box.querySelector("[name=cap]"), row = () => postFor(t, d, { values: values(t), label, caption: cap.value, hue: hueOf(t, D.colours), lesson });
+      const cap = box.querySelector("[name=cap]");
+      if (lastFocus && lastFocus.hid === t.id && Date.now() - lastFocus.at < 2 * 36e5 && d === keyOf(now()) && !cap.value) cap.value = `${lastFocus.topic ? `${lastFocus.topic} · ` : ""}${lastFocus.min} min focus`.slice(0, 140);
+      const row = () => postFor(t, d, { values: values(t), label, caption: cap.value, hue: hueOf(t, D.colours), lesson });
       const pv = () => { box.querySelector(".dt-pv").innerHTML = cardHtml({ ...row(), id: "preview", user_id: soc.me.user_id, name: soc.me.display_name, mine: true, kudos: 0, verified: false }, { now: now() }); box.querySelector(".dt-cc").textContent = `${cap.value.length}/140`; };
       cap.addEventListener("input", pv); pv(); cap.focus();
       box.querySelector("[data-go]").addEventListener("click", async (e) => {
@@ -405,6 +417,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       <div class="dt-hero"><span class="dt-flank"><span class="dt-well big" style="--hue:#ff8a00">${icon("flame")}</span><b>${fmt(st.best)}</b><small>Best streak</small></span>
         <span class="dt-herobig"><b>${fmt(run.run)}</b><small>Day streak</small></span>
         <span class="dt-flank"><span class="dt-well big" style="--hue:#3c78d8">${icon("shield")}</span><b>${sh.n}</b><small>Shield${sh.n === 1 ? "" : "s"}</small></span></div>
+      ${consistHtml()}
       <dl class="dt-ststats dt-tiles">${stats.map(([k, v]) => `<div><dd>${v}</dd><dt>${k}</dt></div>`).join("")}</dl>
       ${gridHi ? `<p class="dt-hibar">${icon("bulb")}<span>On the grid: ${esc(gridHi.line)} <small>Outlined: the days after. Filled: the ones it got done.</small></span><button type="button" class="dt-link sm" data-hiclear>Clear</button></p>` : ""}
       ${bb.offs >= 2 ? `<p class="dt-bounce">${icon("route")}<span>${bb.back === bb.offs ? `After every day off this year, you were back within two days <b>(${bb.offs} of ${bb.offs})</b>.` : `After a day off, you were back within two days <b>${bb.back} of ${bb.offs}</b> times (${Math.round(bb.rate * 100)}%).`}</span></p>` : ""}
@@ -1108,6 +1121,40 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     return b.on ? `<article class="dt-card2 dt-burn"><span class="dt-burni">${icon("leaf")}</span><div><h3>${b.days} days at full tilt</h3><p>Everything at its top, every day. That's a lot to carry. A rest day keeps your streak and gives the next fortnight something to stand on.</p>
       <div class="dt-burnb"><button type="button" class="dt-btn" data-restday>${icon("moon")}Take a rest dot today</button><button type="button" class="dt-btn soft" data-burnquiet>I'm good</button></div></div></article>` : "";
   }
+  // the usual amount for a habit with values: what you logged most in the last fortnight, else its first step
+  function usualOf(t) {
+    const n = new Map(), v = values(t);
+    for (let i = 1; i <= 14; i++) { const x = v.get(keyOf(now() - i * DAY)) || 0; if (x > 0) n.set(x, (n.get(x) || 0) + 1); }
+    const top = [...n].sort((a, b) => b[1] - a[1])[0]?.[0];
+    return t.options.some(([x]) => x === top) ? top : Math.min(...t.options.map(([x]) => x));
+  }
+  // calendar events that already did a habit: one tap logs them, or a switch logs them as they end
+  const findsNow = (day) => once(`finds${day}`, () => {
+    if (D.sample || day !== keyOf(now())) return [];
+    const cal = (D.cal || []).filter((e) => e.day === day).map((e) => { const b = new Date(`${day}T00:00`).getTime(); return { title: e.title, start: b + e.start * 60000, end: b + e.end * 60000 }; });
+    const hs = pinned().filter((t) => t.kind === "logged" && !t.sensitive).map((t) => ({ id: t.id, name: t.name, unit: t.unit, options: t.options, done: (values(t).get(day) || 0) > 0 }));
+    const seen = new Set(D.afSeen?.[day] || []);
+    return calendarFinds(hs, cal, { now: now() }).filter((f) => !seen.has(f.id));
+  });
+  function autoLogFinds() {
+    if (!D.autoLog || D.sample) return;
+    const day = keyOf(now()), fs = findsNow(day); if (!fs.length) return;
+    D.afSeen = { [day]: [...(D.afSeen?.[day] || []), ...fs.map((f) => f.id)] }; save();
+    for (const f of fs) { const t = byId(f.id); if (t) logDay(t, day, f.value, { quiet: true }); }
+    toast(`From your calendar: ${fs.map((f) => f.name).join(", ")}.`, { key: "dt-af" });
+  }
+  function findsHtml(day) {
+    const fs = D.autoLog ? [] : findsNow(day); if (!fs.length) return "";
+    return `<div class="dt-finds">${icon("calendar")}<span><b>On your calendar today</b><small>${esc(fs.map((f) => `${f.titles[0]} → ${f.name}`).join(" · "))}</small></span><span class="dt-tacts">${fs.length > 1 ? `<button type="button" class="dt-btn sm" data-afall>Log all ${fs.length}</button>` : `<button type="button" class="dt-btn sm" data-afone="${esc(fs[0].id)}">Log ${esc(fs[0].name)}</button>`}<button type="button" class="dt-link sm" data-afno>Not these</button></span></div>`;
+  }
+  // an overloaded day: five or more still open late on, or on a heavy or low day; keep three in view
+  function trimOffer(c, day, energy) {
+    if (D.trim?.[day]?.length) return "";
+    const open = c.items.filter((x) => !x.done && x.tracker.kind === "logged"), hr = new Date(now()).getHours();
+    const busy = (D.cal || []).filter((e) => e.day === day).reduce((a, e) => a + (e.end - e.start), 0);
+    if (open.length < 5 || !(hr >= 15 || energy === "low" || busy >= 240)) return "";
+    return `<p class="dt-trimq">${icon("leaf")}<span>${open.length} still open. Pick the three that matter most?</span><button type="button" class="dt-chip2 sm" data-trim>Trim to 3 today</button></p>`;
+  }
   function todayHtml() {
     const list = pinned().map((t) => ({ tracker: t, values: values(t) })), days = Array.from({ length: 7 }, (_, i) => keyOf(now() - (6 - i) * DAY));
     if (!list.length) return "";
@@ -1142,23 +1189,33 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       const wkp = t.weekly ? weeklyPace(values(t), day, t.weekly.n, keyOf(now())) : null;
       const wkl = wkp ? (wkp.met ? `${wkp.done} of ${wkp.n} this week: done for the week` : `${wkp.done} of ${wkp.n} this week${!done && weeklyRest(values(t), day, t.weekly.n, keyOf(now())) ? ", on pace" : ""}`) : "";
       const note = [anchor ? `After ${anchor.name}` : cue1, isFloor(t, day) && done ? `Floor: ${floorOf(D.floors, t.id) || "the small version"}` : "", wkl, sub].filter(Boolean).join(" · ");
-      return `<li class="${anchor ? "chained" : ""}${cue ? " cue" : ""}" style="${tint(t)}" data-trow="${esc(t.id)}">${anchor ? `<span class="dt-link2" aria-hidden="true">${icon("chain")}</span>` : ""}${icon(t.icon || "check")}<span><b>${esc(t.name)}${done ? proofBadge(proofFor(t, day)) : ""}</b>${note ? `<small>${esc(note.charAt(0).toUpperCase() + note.slice(1))}</small>` : ""}${fl ? `<button type="button" class="dt-floorb${energy === "low" ? " low" : ""}" data-floor="${esc(t.id)}" aria-label="${esc(`${energy === "low" ? "Minimum" : "Rough day?"} Log the floor version of ${t.name}: ${fl}`)}">${energy === "low" ? "Minimum:" : "Rough day?"} <b>${esc(fl)}</b></button>` : ""}</span>${ctl2}</li>${chips}`;
+      return `<li class="${anchor ? "chained" : ""}${cue ? " cue" : ""}" style="${tint(t)}" data-trow="${esc(t.id)}">${anchor ? `<span class="dt-link2" aria-hidden="true">${icon("chain")}</span>` : ""}${icon(t.icon || "check")}<span><b>${esc(t.name)}${done ? proofBadge(proofFor(t, day)) : ""}</b>${note ? `<small>${esc(note.charAt(0).toUpperCase() + note.slice(1))}</small>` : ""}${t.kind === "logged" && !yesno && !twice && !D.sample ? `<button type="button" class="dt-editp" data-pick="${esc(t.id)}" aria-label="${esc(`Pick a value for ${what}`)}">${done ? "Edit" : "Pick"}</button>` : ""}${fl ? `<button type="button" class="dt-floorb${energy === "low" ? " low" : ""}" data-floor="${esc(t.id)}" aria-label="${esc(`${energy === "low" ? "Minimum" : "Rough day?"} Log the floor version of ${t.name}: ${fl}`)}">${energy === "low" ? "Minimum:" : "Rough day?"} <b>${esc(fl)}</b></button>` : ""}</span>${ctl2}</li>${chips}`;
     };
     const hr = new Date(now()).getHours(), tod = hr < 5 || hr >= 21 ? "night" : hr < 10 ? "dawn" : hr < 17 ? "day" : "dusk";
-    return `<article class="dt-card2 dt-today${c.perfect ? " perfect" : ""}" data-tod="${isToday ? tod : "day"}">
+    // done for today: everything ticked, so the board goes quiet (no nudges, offers or hints, just the dots)
+    const calm = isToday && !D.sample && c.perfect && c.total > 0;
+    // back after three or more quiet days: no backlog, one easy thing, and that's the whole day
+    const quiet = (() => { for (let k = 1; k <= 30; k++) { const d0 = keyOf(now() - k * DAY); if (list.some((x) => (x.values.get(d0) || 0) > 0)) return k - 1; } return 30; })();
+    const pickup = isToday && !D.sample && !pz && c.done === 0 && quiet >= 3 && c.total > 0;
+    const easy = pickup ? (c.items.find((x) => !x.done && x.tracker.kind === "logged" && !x.tracker.sensitive && x.tracker.options.length === 1) || c.items.find((x) => !x.done && x.tracker.kind === "logged" && !x.tracker.sensitive))?.tracker : null;
+    const quietRow = calm ? `<p class="dt-calmline">${icon("check")}<span><b>Done for today.</b> Nothing else needs you.</span></p>`
+      : pickup ? `<div class="dt-pickup">${icon("leaf")}<span><b>Pick back up</b><small>${quiet >= 30 ? "It's been a while" : `${quiet} quiet days`}: nothing to catch up on. One dot is a whole day.</small></span>${easy ? `<button type="button" class="dt-btn sm" ${easy.options.length === 1 ? `data-toggle="${esc(easy.id)}"` : `data-log="${esc(easy.id)}"`}>${esc(easy.name)}</button>` : ""}</div>` : "";
+    return `<article class="dt-card2 dt-today${c.perfect ? " perfect" : ""}${calm ? " calm" : ""}" data-tod="${isToday ? tod : "day"}">
       <div class="dt-thead"><h3><button type="button" class="dt-dayopen" data-dayview="${day}" aria-label="${esc(`Open ${isToday ? "today" : longDate(day)}`)}">${isToday ? "Today" : longDate(day)}${icon("calendar")}</button></h3><div class="dt-thr">${isToday && !D.sample ? `<button type="button" class="dt-zen" data-zen aria-pressed="${!!D.zen}" title="Focus mode: only today's habits">${icon(D.zen ? "sparkles" : "moon")}<span>${D.zen ? "Show all" : "Focus"}</span></button>` : ""}${D.zen ? "" : `${streak}${shield}`}${c.perfect ? `<span class="dt-pday">${icon("sparkles")}Perfect day</span>` : `<span class="dt-count"><b>${c.done}</b> of ${c.total}</span>`}</div></div>
       <div class="dt-tbar" role="progressbar" aria-label="Checked in" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><i style="width:${pct}%"></i></div>
       ${pzk ? `<p class="dt-pzline">${icon(pzk.icon)}<span><b>${esc(pzk.name)}</b>: ${isToday ? "today is" : "this day is"} set aside. No dot needed, and your streak is safe. Anything you log still counts.</span><button type="button" class="dt-link" data-unpause="${day}">End it</button></p>` : ""}
-      ${left ? `<p class="dt-left">${esc(left)}</p>` : ""}${isToday && !pz ? rescueHtml() : ""}
+      ${quietRow}${left && !pickup && !calm ? `<p class="dt-left">${esc(left)}</p>` : ""}${isToday && !pz && !calm && !pickup ? rescueHtml() : ""}
       ${!isToday ? `<p class="dt-backdate">${icon("calendar")}<span>Filling in <b>${esc(longDate(day))}</b>: tap a habit to log it on that day</span><button type="button" class="dt-link sm" data-cday="${days[6]}">Back to today</button></p>` : ""}
-      ${isToday && !D.sample && !energy ? energySugHtml(day) : ""}
+      ${isToday && !D.sample && !energy && !calm ? energySugHtml(day) : ""}
       ${isToday && !D.sample ? `<div class="dt-energy" role="radiogroup" aria-label="Energy today"><span>Energy</span>${ENERGY.map(([k, l, ic]) => `<button type="button" role="radio" aria-checked="${energy === k}" data-energy="${k}" title="${esc(l)}">${icon(ic)}<span>${esc(l.replace(" battery", ""))}</span></button>`).join("")}</div>` : ""}
+      ${isToday && !calm && !pickup ? findsHtml(day) : ""}${isToday && !D.sample && !calm && !pickup ? trimOffer(c, day, energy) : ""}
       <div class="dt-cdays" role="radiogroup" aria-label="Day" data-peek>${days.map(pill).join("")}</div>
-      <ul class="dt-checks">${(() => { const ord = energyOrder(chainOrder(c.items, chains), energy, (x) => !!floorOf(D.floors, x.tracker.id)), later = new Set(isToday ? D.later?.[day] || [] : []), now1 = ord.filter((x) => !later.has(x.tracker.id) || x.done), eve = ord.filter((x) => later.has(x.tracker.id) && !x.done);
-        return `${Object.keys(D.buckets || {}).length && !D.sample ? bucketRows(now1, row) : now1.map(row).join("")}${eve.length ? `<li class="dt-eve" aria-hidden="true">${icon("moon")}This evening</li>${eve.map((x) => row(x).replace('<li class="', '<li class="later ')).join("")}` : ""}`; })()}</ul>
+      <ul class="dt-checks">${(() => { const ord = energyOrder(chainOrder(c.items, chains), energy, (x) => !!floorOf(D.floors, x.tracker.id)), later = new Set(isToday ? D.later?.[day] || [] : []), trim = new Set(isToday ? D.trim?.[day] || [] : []), now1 = ord.filter((x) => (!later.has(x.tracker.id) && !trim.has(x.tracker.id)) || x.done), eve = ord.filter((x) => later.has(x.tracker.id) && !trim.has(x.tracker.id) && !x.done), aside = ord.filter((x) => trim.has(x.tracker.id) && !x.done);
+        return `${Object.keys(D.buckets || {}).length && !D.sample ? bucketRows(now1, row) : now1.map(row).join("")}${eve.length ? `<li class="dt-eve" aria-hidden="true">${icon("moon")}This evening</li>${eve.map((x) => row(x).replace('<li class="', '<li class="later ')).join("")}` : ""}${aside.length ? `<li class="dt-aside">${icon("leaf")}<span>Set aside today · ${aside.length}<small>They still count if you get to them</small></span><button type="button" class="dt-link sm" data-untrim>Bring back</button></li>` : ""}`; })()}</ul>
       <p class="dt-swipehint">Swipe a habit right to log it, a little right for its minimum; left for this evening, further left to focus on it.</p>
-      <p class="dt-keyhint">${isToday && !D.sample ? "Keys: <kbd>1</kbd>–<kbd>9</kbd> tick a habit, <kbd>F</kbd> focus, <kbd>N</kbd> a note, <kbd>Ctrl K</kbd> everything else" : ""}</p>
-      <div class="dt-tools" role="group" aria-label="Tools">${isToday && !D.sample && c.items.filter((x) => !x.done && x.tracker.kind === "logged").length >= 2 ? `<button type="button" class="dt-tool stack" data-stack>${icon("route")}<span>Run my stack</span></button>` : ""}<button type="button" class="dt-tool" data-focus>${icon("clock")}<span>Focus</span></button><button type="button" class="dt-tool" data-lifehappens>${icon("moon")}<span>Pause days</span></button>${D.deadline?.day ? "" : `<button type="button" class="dt-tool" data-deadline>${icon("flag")}<span>Exam countdown</span></button>`}<button type="button" class="dt-tool" data-skills>${icon("sparkles")}<span>Skill check-in</span></button></div></article>${isToday ? burnoutHtml() : ""}`;
+      <p class="dt-keyhint">${isToday && !D.sample ? `<kbd>1</kbd>–<kbd>9</kbd> tick · <kbd>F</kbd> focus · <kbd>N</kbd> note · <kbd>${/Mac|iPhone|iPad/.test(navigator.platform || "") ? "⌘" : "Ctrl"} K</kbd> anything` : ""}</p>
+      <div class="dt-tools" role="group" aria-label="Tools">${isToday && !D.sample && c.items.filter((x) => !x.done && x.tracker.kind === "logged").length >= 2 ? `<button type="button" class="dt-tool stack" data-stack>${icon("route")}<span>Run my stack</span></button>` : ""}<button type="button" class="dt-tool" data-focus>${icon("clock")}<span>Focus</span></button><button type="button" class="dt-tool dt-tmore" data-tmore aria-expanded="${toolsOpen}" aria-controls="dt-tmore">${icon(toolsOpen ? "x" : "grid")}<span>${toolsOpen ? "Fewer" : "Tools"}</span></button>
+        <div class="dt-tdrawer" id="dt-tmore" ${toolsOpen ? "" : "hidden"}><button type="button" class="dt-tool" data-lifehappens>${icon("moon")}<span>Pause days</span></button>${D.deadline?.day ? "" : `<button type="button" class="dt-tool" data-deadline>${icon("flag")}<span>Exam countdown</span></button>`}<button type="button" class="dt-tool" data-skills>${icon("sparkles")}<span>Skill check-in</span></button></div></div></article>${isToday ? burnoutHtml() : ""}`;
   }
 
   // ---------- Year: one tracker, zoomed in ----------
@@ -1292,7 +1349,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
 
   // ---------- Life OS: goals, projects, reviews, insights, tags, blueprints and the vault (kit/game/lifeos.js) ----------
   // Built from the dots already logged, so there's nothing to keep up: no databases, no formulas. On this device only.
-  const LGLASS = { goals: ["#4641ff", "#3c78d8"], projects: ["#8b3dff", "#f055dd"], reviews: ["#1fae8c", "#40d4b1"], insights: ["#ff8a00", "#ffc002"], tags: ["#3c78d8", "#40d4b1"], blueprints: ["#4641ff", "#f055dd"], vault: ["#6b6b78", "#a9a9b2"], tasks: ["#3c78d8", "#4641ff"], page: ["#ff8a00", "#f055dd"] };
+  const LGLASS = { goals: ["#4641ff", "#3c78d8"], friction: ["#e0556b", "#ff8a00"], projects: ["#8b3dff", "#f055dd"], reviews: ["#1fae8c", "#40d4b1"], insights: ["#ff8a00", "#ffc002"], tags: ["#3c78d8", "#40d4b1"], blueprints: ["#4641ff", "#f055dd"], vault: ["#6b6b78", "#a9a9b2"], tasks: ["#3c78d8", "#4641ff"], page: ["#ff8a00", "#f055dd"] };
   const glassHead = (k, ic, title, sub = "", act = "") => `<div class="dt-lhead" data-k="${k}"><span class="dt-gl">${glassSymbol(ICONS[ic] || ICONS.sparkles, { size: 40, seed: k, colours: LGLASS[k] })}</span><div><h3>${esc(title)}</h3>${sub ? `<small>${esc(sub)}</small>` : ""}</div>${act}</div>`;
   const vOf = (id) => { const t = byId(id); return t ? values(t) : null; };
   const goalsNow = () => (D.sample ? [] : (D.goals || []).filter((g) => !g.archived));
@@ -1332,9 +1389,19 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       ${ctxDays < 7 ? "" : `<article class="dt-card2 dt-lcard">${glassHead("insights", "bulb", "What leads to what", "Private context on your days, and what follows. Never shared.", `<button type="button" class="dt-link" data-ctxtoday>${icon("pencil")}Tag today</button>`)}
         ${ins.length ? `<ul class="dt-ins">${ins.map((x) => `<li><span class="dt-insbar" aria-hidden="true"><i style="width:${Math.round(x.without * 100)}%"></i><i class="w" style="width:${Math.round(x.with * 100)}%"></i></span><span>${esc(x.line)}<button type="button" class="dt-link sm" data-ingrid="${esc(x.lead)}|${esc(x.habit)}">${icon("grid")}Show on grid</button></span></li>`).join("")}</ul>`
           : `<p class="dt-note">A few more tagged days and this finds what lifts your habits the next day, and what knocks them.</p>`}</article>`}
+      ${frictionHtml()}
       ${ctxDays >= 7 ? "" : `<button type="button" class="dt-addctx" data-ctxtoday>${icon("sparkles")}Add context or a note to today</button>`}
       <button type="button" class="dt-card2 dt-libcard" data-library><span class="dt-gl">${glassSymbol(ICONS.layers, { size: 40, seed: "library", colours: LGLASS.blueprints })}</span><span><b>Library</b><small>Tags, past write-ups, blueprints and your vault</small></span><i class="dt-chev" aria-hidden="true">›</i></button>
       <p class="dt-note">${icon("lock")}Kept on this device. Press ${/Mac|iPhone|iPad/.test(navigator.platform || "") ? "⌘" : "Ctrl"} K anywhere on the board to log, jump or jot.</p></div>`;
+  }
+  // where the week and the focus blocks slip: the weekday that drops off, and the block lengths that get finished
+  function frictionHtml() {
+    const wk = weakNow(), fr = focusFriction(D.sessions || [], { now: now() });
+    if (!wk && !fr) return "";
+    const WD = ["Sundays", "Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays"];
+    return `<article class="dt-card2 dt-lcard dt-friction">${glassHead("friction", "route", "Where it slips", "From the last eight weeks. Only you see this.")}
+      <ul class="dt-frl">${wk ? `<li>${icon("calendar")}<span><b>${esc(WD[wk.dow] || "One weekday")}</b> ${esc(`drop to ${Math.round(wk.share * 100)}% against ${Math.round(wk.avg * 100)}% on other days${wk.worst?.name ? `; ${wk.worst.name} slips most` : ""}.`)}</span></li>` : ""}
+      ${fr ? `<li>${icon("clock")}<span>${esc(fr.line)}<span class="dt-frbars">${fr.rows.map((r) => `<span><i style="height:${Math.max(4, Math.round(r.rate * 0.44))}px"></i><small>${r.pl}m · ${r.rate}%</small></span>`).join("")}</span></span></li>` : ""}</ul></article>`;
   }
   const insightsNow = () => once("ins", () => {
     if (D.sample) return [];
@@ -1638,12 +1705,13 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   function tasksHtml() {
     if (D.sample || !hasOwnData()) return "";
     const day = checkDay || keyOf(now()), isToday = day === keyOf(now()), ts = tasksOn(D.tasks || [], day), cal = (D.cal || []).filter((e) => e.day === day);
-    const goals = goalsNow();
+    const goals = goalsNow(), fm = (id) => (D.sessions || []).filter((x) => x.k === id).reduce((a, x) => a + (x.m || 0), 0), undone = ts.filter((t) => !t.done).length;
     if (!ts.length && !cal.length && !isToday) return "";
     return `<article class="dt-card2 dt-tasks">${glassHead("tasks", "checklist", isToday ? "Top three today" : `Top three, ${longDate(day)}`, ts.length ? `${ts.filter((t) => t.done).length} of ${ts.length} done` : "One-off things, beside the habits")}
       ${cal.length ? `<ul class="dt-cal1">${cal.map((e) => `<li><b>${esc(clockOf(e.start))}</b><span>${esc(e.title)}</span><small>${esc(clockOf(e.end))}</small></li>`).join("")}</ul>` : ""}
       ${ts.length ? `<ul class="dt-tlist">${ts.map((t) => { const g = goals.find((x) => x.id === t.goal), p = (D.projects || []).find((x) => x.id === t.project);
-        return `<li class="${t.done ? "done" : ""}"><button type="button" class="dt-tick ${t.done ? "on" : ""}" role="checkbox" aria-checked="${t.done}" data-task="${esc(t.id)}" aria-label="${esc(t.text)}"></button><span><span class="dt-tt">${linkRefs(esc(t.text))}</span>${g || p ? `<small>${g ? `${icon("star")}${esc(g.name)}` : ""}${p ? `${icon("forge")}${esc(p.name)}` : ""}</small>` : ""}</span><button type="button" class="dt-x2" data-taskdel="${esc(t.id)}" aria-label="${esc(`Remove ${t.text}`)}">${icon("x")}</button></li>`; }).join("")}</ul>` : ""}
+        return `<li class="${t.done ? "done" : ""}"><button type="button" class="dt-tick ${t.done ? "on" : ""}" role="checkbox" aria-checked="${t.done}" data-task="${esc(t.id)}" aria-label="${esc(t.text)}"></button><span><span class="dt-tt">${linkRefs(esc(t.text))}</span>${g || p || fm(t.id) ? `<small>${g ? `${icon("star")}${esc(g.name)}` : ""}${p ? `${icon("forge")}${esc(p.name)}` : ""}${fm(t.id) ? `${icon("clock")}${fmtMins(fm(t.id))} focused` : ""}</small>` : ""}</span>${isToday && !t.done ? `<button type="button" class="dt-tfoc" data-tfocus="${esc(t.id)}" aria-label="${esc(`Focus on ${t.text}`)}" title="Focus on this">${icon("clock")}</button>` : ""}<button type="button" class="dt-x2" data-taskdel="${esc(t.id)}" aria-label="${esc(`Remove ${t.text}`)}">${icon("x")}</button></li>`; }).join("")}</ul>` : ""}
+      ${isToday && undone && new Date(now()).getHours() >= 17 ? `<p class="dt-tmovel"><button type="button" class="dt-link sm" data-tmove>${icon("route")}Move ${undone === 1 ? "it" : `the ${undone} left`} to tomorrow</button></p>` : ""}
       ${isToday ? staleHtml(day) : ""}
       ${ts.length < MAX_TASKS ? `<form class="dt-inline" data-taskadd="${day}"><input name="t" maxlength="80" placeholder="${ts.length ? "Another one" : "Submit lab report, book dentist…"}" autocomplete="off" aria-label="A task for ${esc(longDate(day))}">
         ${goals.length || (D.projects || []).some((p) => !p.archived) ? `<select name="link" aria-label="Moves a goal or project"><option value="">No link</option>${goals.map((g) => `<option value="g:${esc(g.id)}">${esc(g.name)}</option>`).join("")}${(D.projects || []).filter((p) => !p.archived).map((p) => `<option value="p:${esc(p.id)}">${esc(p.name)}</option>`).join("")}</select>` : ""}
@@ -1747,6 +1815,12 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     add("Start a focus timer", "clock", () => openFocus()); add("New goal", "star", () => openGoal()); add("New project", "forge", () => openProject());
     add("Open today's page", "pencil", () => openDay(day)); add("Open the Library", "layers", () => openLibrary()); for (const [k, l] of [["compact", "Compact"], ["balanced", "Balanced"], ["spacious", "Spacious"]]) add(`Density: ${l}`, "grid", () => { D.density = k; save(); paint(); }); add(D.zen ? "Leave focus mode" : "Focus mode: just today's habits", "moon", () => { D.zen = !D.zen; D.tab = "today"; save(); paint(); }); add("Export the vault (Markdown)", "upload", () => exportVault("md"));
     for (const p of (D.projects || []).filter((x) => !x.archived)) add(`Project: ${p.name}`, "forge", () => openProject(p.id));
+    for (const g of goalsNow()) add(`Goal: ${g.name}`, "star", () => openGoal(g.id));
+    for (const e of D.eras || []) add(`Chapter: ${e.name}`, "layers", () => openEra(e.id));
+    for (const [d, m] of Object.entries(D.marks || {})) add(`Bookmark: ${m.label} (${longDate(d)})`, "flag", () => openDay(d));
+    for (const t of pinned().filter((x) => x.kind !== "auto")) add(`${t.name} settings`, "pencil", () => openSettings(t.id), "reminder, icon, floor");
+    add("Manage habits and settings", "grid", () => openManage()); add("Pause days", "moon", () => openPause()); add("Exam countdown", "flag", () => openDeadline()); add("Skill check-in", "sparkles", () => openSkills()); add("Run my stack", "route", () => openStack());
+    add("Export vault: Markdown", "upload", () => exportVault("md")); add("Export vault: JSON backup", "upload", () => exportVault("json")); add("Export to calendar (.ics)", "calendar", () => exportVault("ics"));
     for (const t of pinned()) add(`See ${t.name}'s year`, t.icon || "check", () => { D.zoom = t.id; D.tab = "story"; save(); paint(); });
     for (const k of refIndex({ pages: D.pages || {}, notes: D.notes || {}, pins: D.pins || {} }).keys()) add(`Open ${k}`, k.startsWith("#") ? "link" : "people", () => openRef(k));
     const qa = quickParse(q, { habits: pinned().filter((x) => x.kind === "logged") });
@@ -1875,6 +1949,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
 
   function paint() {
     memo = {};
+    if (D.autoLog && !D.sample) autoLogFinds();
     const th = themeFor(pageSurface(), "indigo"), zt = D.zoom && byId(D.zoom);
     if (D.zoom && !zt) D.zoom = null;
     el.style.cssText = `--dt-bg:${th.bg};--dt-card:${th.card};--dt-ink:${th.ink};--dt-mute:${th.mute};--dt-line:${th.line};--dt-track:${th.track};--dt-accent:${th.accent};--dt-accent2:${th.ramp[1]}`;
@@ -2002,11 +2077,13 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   function openFocus() {
     if (D.sample) return sampleNotice();
     const logged = pinned().filter((t) => t.kind === "logged" && !t.sensitive);
+    const task = focusTask; focusTask = null;
+    let topic = (() => { try { const v = JSON.parse(localStorage.getItem("gradify.topic") || "null"); return v && Date.now() - v.at < 3 * 36e5 ? String(v.what) : ""; } catch { return ""; } })();
     let mode = D.fmode || "solo", mins = D.fmins || 25, train = D.ftrain || "50/10", hid = logged.some((t) => t.id === D.fhabit) ? D.fhabit : (logged.find((t) => t.id === "hours") || logged[0])?.id || "";
     sheet("", (box, close) => {
       const draw = () => {
         const st = trainState(train, Date.now()), bell = new Date(st.bell).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
-        box.innerHTML = `<header class="dt-sh">${icon("clock")}<b>Focus</b>${closeX}</header>
+        box.innerHTML = `<header class="dt-sh">${icon("clock")}<b>Focus</b>${closeX}</header>${task ? `<p class="dt-ftask">${icon("checklist")}<span>On <b>${esc(task.text)}</b></span></p>` : ""}${topic ? `<p class="dt-ftask">${icon("book")}<span>Topic <b>${esc(topic)}</b></span><button type="button" class="dt-link sm" data-ftopicx aria-label="Not this topic">Clear</button></p>` : ""}
           <div class="dt-seg sm" role="radiogroup" aria-label="How"><button type="button" role="radio" aria-checked="${mode === "solo"}" data-fm="solo">On my own</button><button type="button" role="radio" aria-checked="${mode === "train"}" data-fm="train">${icon("train")}Study train</button></div>
           ${mode === "solo" ? `<div class="dt-seg sm" role="radiogroup" aria-label="Minutes">${[10, 25, 50].map((m) => `<button type="button" role="radio" aria-checked="${m === mins}" data-fmins="${m}">${m} min</button>`).join("")}</div>`
             : `<div class="dt-seg sm" role="radiogroup" aria-label="Train">${Object.entries(TRAINS).map(([k, v]) => `<button type="button" role="radio" aria-checked="${k === train}" data-ftrain="${k}">${v.name}</button>`).join("")}</div>
@@ -2019,15 +2096,16 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
         box.querySelectorAll("[data-amb]").forEach((b) => b.addEventListener("click", () => { const r = box.querySelector(`[data-mix="${b.dataset.amb}"]`); r.value = Number(r.value) > 0 ? "0" : "60"; r.dispatchEvent(new Event("input")); const on = Number(r.value) > 0; b.closest(".dt-amb").classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); b.innerHTML = icon(on ? "pause" : "play"); }));
         for (const [k, f] of Object.entries(pickers)) box.querySelectorAll(`[data-${k}]`).forEach((b) => b.addEventListener("click", () => { f(b.dataset[k]); draw(); box.querySelector(`[data-${k}="${b.dataset[k]}"]`)?.focus(); }));
         box.querySelector("[data-fhabit]")?.addEventListener("change", (e) => { hid = e.target.value; });
-        box.querySelector("[data-fgo]").addEventListener("click", () => { D.fmode = mode; D.fmins = mins; D.ftrain = train; D.fhabit = hid; save(); close(); curtain({ mode, mins, train, habit: byId(hid) }); });
+        box.querySelector("[data-ftopicx]")?.addEventListener("click", () => { topic = ""; try { localStorage.removeItem("gradify.topic"); } catch { /* fine */ } draw(); });
+        box.querySelector("[data-fgo]").addEventListener("click", () => { D.fmode = mode; D.fmins = mins; D.ftrain = train; D.fhabit = hid; save(); close(); curtain({ mode, mins, train, habit: byId(hid), task, topic }); });
       };
       draw();
     }, { label: "Focus" });
   }
   // credit focus minutes to a habit for today: Study hours counts them up; a yes/no habit is done; a scale gets its first step
-  function creditFocus(t, minutes) {
+  function creditFocus(t, minutes, { pl = 0, ok = false, k = null } = {}) {
     if (!t || minutes < 5) return;
-    D.sessions = [...(D.sessions || []).slice(-300), { t: now() - minutes * 60000, m: Math.round(minutes), h: t.id, ...(focusProj ? { p: focusProj } : {}) }];
+    D.sessions = [...(D.sessions || []).slice(-300), { t: now() - minutes * 60000, m: Math.round(minutes), h: t.id, ...(focusProj ? { p: focusProj } : {}), ...(pl ? { pl } : {}), ...(ok ? { ok: 1 } : {}), ...(k ? { k } : {}) }];
     if (focusProj) { const day0 = keyOf(now()); D.projects = (D.projects || []).map((x) => (x.id === focusProj && !x.days?.[day0] ? markMoved(x, day0, true) : x)); focusProj = null; }
     handAsk = { from: `${t.name}, ${Math.round(minutes)} minutes` };
     const day = keyOf(now()); D.focusMin = { [day]: { ...(D.focusMin?.[day] || {}), [t.id]: (D.focusMin?.[day]?.[t.id] || 0) + Math.round(minutes) } };
@@ -2052,7 +2130,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     }));
   }
   // the focus curtain: everything else folds away to one glowing dot, a ring counting down and, if you like, a sound
-  function curtain({ mode, mins, train, habit }) {
+  function curtain({ mode, mins, train, habit, task = null, topic = "" }) {
     const c = document.createElement("div"), hex = habit ? themeOf(habit, "obsidian").hex : "#7c77ff", R = 96, L = 2 * Math.PI * R;
     c.className = "dt-curtain"; c.setAttribute("role", "dialog"); c.setAttribute("aria-modal", "true"); c.setAttribute("aria-label", "Focus");
     c.innerHTML = `<div class="dt-cin" style="--h:${hex}"><svg class="dt-cring" viewBox="0 0 220 220" aria-hidden="true"><circle cx="110" cy="110" r="${R}" class="tr"/><circle cx="110" cy="110" r="${R}" class="pr" stroke-dasharray="${L}" stroke-dashoffset="0"/></svg>
@@ -2063,18 +2141,25 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     let end0 = t0 + mins * 60000, pausedAt = 0, cancelled = false;
     let snd = mixer(mixOf(D)), lock = null, credited = 0, lastPhase = null, timer = 0, done = false;
     navigator.wakeLock?.request("screen").then((l) => { lock = l; }).catch(() => {});
-    if (mode === "train") import("./live.js").then((L) => L.goLive({ what: `On the ${TRAINS[train].name}`, minutes: Math.ceil(trainState(train).left / 60000) })).catch(() => {});
+    if (mode === "train") import("./live.js").then((L) => L.goLive({ what: topic || `On the ${TRAINS[train].name}`, minutes: Math.ceil(trainState(train).left / 60000) })).catch(() => {});
+    else if (topic) import("./live.js").then((L) => L.goLive({ what: topic, minutes: mins })).catch(() => {});
     const close = () => {
       liveF = null; if (c.hidden) paint();
       clearInterval(timer); snd.stop(); lock?.release?.().catch(() => {}); c.remove(); document.documentElement.classList.remove("dt-curtained"); document.removeEventListener("keydown", key);
-      if (mode === "train") import("./live.js").then((L) => L.endLive()).catch(() => {});
+      if (mode === "train" || topic) import("./live.js").then((L) => L.endLive()).catch(() => {});
       // the minutes since the last bell (or the start) count too, from five up
       const tail = mode === "solo" ? (done ? 0 : (Date.now() - t0) / 60000) : (lastPhase === "focus" ? (TRAINS[train].focus * 60000 - trainState(train).left) / 60000 : 0);
       const extra = cancelled ? 0 : mode === "train" ? Math.min(tail, (Date.now() - t0) / 60000) : Math.max(0, tail - (pausedMs + (pausedAt ? Date.now() - pausedAt : 0)) / 60000);
       if (cancelled) { toast("Focus cancelled. Nothing logged.", { key: "dt-focus" }); back?.focus?.(); return; }
-      if (extra >= 5) creditFocus(habit, extra);
+      if (extra >= 5) creditFocus(habit, extra, { pl: mode === "solo" ? mins : 0, k: task?.id });
+      // a solo block given up on early still says something about which lengths stick
+      else if (mode === "solo" && !done && extra >= 1) D.sessions = [...(D.sessions || []).slice(-300), { t: now() - extra * 60000, m: Math.round(extra), pl: mins, ...(task ? { k: task.id } : {}) }];
       const total = credited + (extra >= 5 ? extra : 0);
-      toast(total >= 5 ? `Focus: ${Math.round(total)} minutes${habit ? ` toward ${habit.name}` : ""}` : "Focus ended", { key: "dt-focus" });
+      // focus inside an open club session: a dot is in, and posting it now earns the club's shared stamp
+      const sc = sessionClub && Date.now() <= sessionClub.until + 15 * 60000 ? sessionClub : null; sessionClub = null;
+      const day0 = keyOf(now()), canPost = sc && habit && total >= 5 && postable(habit, day0), open = canPost ? sessionAt([sc.club], Date.now()) : null;
+      if (habit && total >= 5) lastFocus = { hid: habit.id, topic, min: Math.round(total), at: Date.now() };
+      toast(total >= 5 ? `Focus: ${Math.round(total)} minutes${topic ? ` on ${topic}` : ""}${habit ? ` toward ${habit.name}` : ""}${open ? `. Post now: it counts toward the ${open.name} stamp.` : canPost ? ". Post it while it's fresh." : ""}` : "Focus ended", { key: "dt-focus", ...(canPost ? { action: { label: "Post", run: () => openPost(habit, day0) } } : {}) });
       back?.focus?.();
     };
     const key = (e) => { if (e.key === "Escape" && !c.hidden) minimise(); };
@@ -2092,8 +2177,8 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     wireMix(c, snd);
     const tick = () => {
       let left, total, label;
-      if (mode === "solo") { left = end0 - (pausedAt || Date.now()); total = mins * 60000; label = habit ? `${habit.name} · ${mins} minutes` : `${mins} minutes`;
-        if (left <= 0 && !done) { done = true; credited += mins; creditFocus(habit, mins); chime(4); $(".dt-cstatus").textContent = "Done. That's a dot."; $(".dt-cend").textContent = "Close"; }
+      if (mode === "solo") { left = end0 - (pausedAt || Date.now()); total = mins * 60000; label = task ? `${task.text} · ${mins} minutes` : habit ? `${habit.name} · ${mins} minutes` : `${mins} minutes`;
+        if (left <= 0 && !done) { done = true; credited += mins; creditFocus(habit, mins, { pl: mins, ok: true, k: task?.id }); chime(4); $(".dt-cstatus").textContent = "Done. That's a dot."; $(".dt-cend").textContent = "Close"; }
       } else {
         const st = trainState(train, Date.now()); left = st.left; total = (st.phase === "focus" ? TRAINS[train].focus : TRAINS[train].rest) * 60000;
         label = `${TRAINS[train].name} · ${st.phase === "focus" ? "focus" : "break"} until ${new Date(st.bell).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })}`;
@@ -2354,6 +2439,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
           <ul class="dt-mlist">${trackers().map((t) => `<li style="${tint(t)}"><button type="button" class="dt-mrow" data-open="${esc(t.id)}">${icon(t.icon || "check")}<span>${esc(t.name)}</span><small>${t.kind === "auto" ? "Automatic" : t.kind === "habit" ? "Habit" : t.custom ? "Yours" : "You log it"}</small></button>
             <input type="checkbox" role="switch" data-pin="${esc(t.id)}" ${D.pinned.includes(t.id) ? "checked" : ""} aria-label="${esc(`Show ${t.name} on the overview`)}"></li>`).join("")}</ul>
           <div class="dt-field"><span>Theme</span><div class="dt-themes dt-tgrid2" role="radiogroup" aria-label="Theme"><button type="button" role="radio" aria-checked="${D.surface === "auto"}" data-mtheme="auto"><i class="auto" style="--a:#ffffff;--b:#08080c;--c:#1d1d1f"></i>Match the site</button>${BOARD_THEMES.map((k) => `<button type="button" role="radio" aria-checked="${D.surface === k}" data-mtheme="${k}"><i style="--a:${SURFACES[k].bg};--b:${SURFACES[k].card};--c:${SURFACES[k].ink}"></i>${SURFACES[k].name}</button>`).join("")}</div></div>
+          <label class="dt-switch"><span>Log calendar matches for me <small>when an imported event like "Gym" or "Revision" ends, its habit gets its dot. Private trackers are never touched.</small></span><input type="checkbox" role="switch" data-autolog ${D.autoLog ? "checked" : ""}></label>
           <label class="dt-switch"><span>Clean grid <small>just the dots: no numbers, XP or streaks</small></span><input type="checkbox" role="switch" data-cleangrid ${D.cleanGrid ? "checked" : ""}></label>
           <div class="dt-field"><span>Density <small>compact for scanning, spacious for calm evenings</small></span><div class="dt-seg sm" role="radiogroup" aria-label="Density">${[["compact", "Compact"], ["balanced", "Balanced"], ["spacious", "Spacious"]].map(([k, l]) => `<button type="button" role="radio" aria-checked="${(D.density || "balanced") === k}" data-density="${k}">${l}</button>`).join("")}</div></div>
           <div class="dt-field"><span>My day ends at <small>for late nights: logs before then count for the day before</small></span><div class="dt-seg sm" role="radiogroup" aria-label="My day ends at">${[[0, "Midnight"], [2, "2am"], [3, "3am"], [4, "4am"]].map(([n, l]) => `<button type="button" role="radio" aria-checked="${(Number(D.dayEnds) || 0) === n}" data-dayends="${n}">${l}</button>`).join("")}</div></div>
@@ -2364,6 +2450,7 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
         box.querySelectorAll("[data-pin]").forEach((c) => c.addEventListener("change", () => { const id = c.dataset.pin; D.pinned = c.checked ? [...D.pinned.filter((x) => x !== id), id] : D.pinned.filter((x) => x !== id); save(); paint(); }));
         box.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", () => { close(); openSettings(b.dataset.open); }));
         box.querySelector("[data-new]").addEventListener("click", () => { close(); openNew(); });
+        box.querySelector("[data-autolog]")?.addEventListener("change", (e) => { D.autoLog = e.target.checked; save(); paint(); toast(D.autoLog ? "Calendar matches log themselves." : "Calendar matches will ask first.", { key: "dt-af" }); });
         box.querySelector("[data-cleangrid]")?.addEventListener("change", (e) => { D.cleanGrid = e.target.checked; save(); paint(); toast(D.cleanGrid ? "Clean grid: just the dots." : "Numbers are back.", { key: "dt-clean" }); });
         box.querySelectorAll("[data-density]").forEach((b) => b.addEventListener("click", () => { D.density = b.dataset.density; save(); paint(); draw(); box.querySelector(`[data-density="${b.dataset.density}"]`)?.focus(); }));
         box.querySelectorAll("[data-dayends]").forEach((b) => b.addEventListener("click", () => { D.dayEnds = Number(b.dataset.dayends); save(); paint(); draw(); box.querySelector(`[data-dayends="${b.dataset.dayends}"]`)?.focus(); }));
@@ -2542,6 +2629,15 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
   el.addEventListener("click", (e) => {
     const dv = e.target.closest("[data-dayview]");
     if (dv && el.contains(dv)) return openDay(dv.dataset.dayview);
+    // a tap on a row with values logs the usual amount (the Pick/Edit pill and the tick open the picker)
+    const rw = !e.target.closest("button, a, input") && e.target.closest(".dt-checks li[data-trow]");
+    if (rw && el.contains(rw) && !D.sample && !rw.querySelector(".dt-half")) {
+      const t = byId(rw.dataset.trow), day = checkDay || keyOf(now());
+      if (t && t.kind === "logged" && t.options.length > 1 && !((values(t).get(day) || 0) > 0)) {
+        const v = usualOf(t); logDay(t, day, v, { quiet: true }); chime(1);
+        return toast(`${t.name}: ${valueLabel(t, v)}. Edit to change it.`, { key: "dt-usual", undo: () => logDay(t, day, 0, { quiet: true }) });
+      }
+    }
     // a tap anywhere on a check-in row works its tick
     const b = e.target.closest("button") || e.target.closest(".dt-checks li")?.querySelector("button.dt-tick"); if (!b || !el.contains(b)) return;
     const ds = b.dataset;
@@ -2601,12 +2697,24 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     else if ("handok" in ds) { D.handoff = null; save(); paint(); }
     else if ("handno" in ds) { handAsk = null; paint(); }
     else if ("stack" in ds) openStack();
+    else if ("tmore" in ds) { toolsOpen = !toolsOpen; paint(); el.querySelector("[data-tmore]")?.focus(); }
+    else if ("trim" in ds) { const day = keyOf(now()), c = checkIn(listNow(), day), en = energyToday(D.energy, day), open = energyOrder(chainOrder(c.items, anchors()), en, (x) => !!floorOf(D.floors, x.tracker.id)).filter((x) => !x.done && x.tracker.kind === "logged");
+      D.trim = { [day]: open.slice(3).map((x) => x.tracker.id) }; save(); paint(); toast(`Three in view. ${open.length - 3} set aside, no harm done.`, { key: "dt-trim", undo: () => { D.trim = null; save(); paint(); } }); }
+    else if ("untrim" in ds) { D.trim = null; save(); paint(); }
+    else if (ds.afone || "afall" in ds) { const day = keyOf(now()), fs = findsNow(day).filter((f) => !ds.afone || f.id === ds.afone); for (const f of fs) { const t = byId(f.id); if (t) logDay(t, day, f.value, { quiet: true }); }
+      D.afSeen = { [day]: [...(D.afSeen?.[day] || []), ...fs.map((f) => f.id)] }; save(); paint(); chime(2); toast(`Logged ${fs.map((f) => f.name).join(", ")} from your calendar.`, { key: "dt-af" }); }
+    else if ("afno" in ds) { const day = keyOf(now()); D.afSeen = { [day]: [...(D.afSeen?.[day] || []), ...findsNow(day).map((f) => f.id)] }; save(); paint(); }
+    else if (ds.tfocus) { const t = (D.tasks || []).find((x) => x.id === ds.tfocus); if (t) { focusTask = t; focusProj = t.project || null; const g = goalsNow().find((x) => x.id === t.goal), h = (g?.habits || []).map(byId).find((x) => x && x.kind === "logged" && !x.sensitive); if (h) { D.fhabit = h.id; save(); } openFocus(); } }
+    else if ("tmove" in ds) { const day = keyOf(now()), tm = keyOf(now() + DAY), room = MAX_TASKS - tasksOn(D.tasks || [], tm).length, mv = tasksOn(D.tasks || [], day).filter((t) => !t.done).slice(0, Math.max(0, room)).map((t) => t.id);
+      if (!mv.length) return toast("Tomorrow's three are full already.", { key: "dt-task" });
+      const before = D.tasks; D.tasks = (D.tasks || []).map((t) => (mv.includes(t.id) ? { ...t, day: tm } : t)); save(); paint(); toast(`${mv.length} moved to tomorrow.`, { key: "dt-task", undo: () => { D.tasks = before; save(); paint(); } }); }
     else if ("lexpand" in ds) liveF?.expand();
     else if ("lcancel" in ds) liveF?.cancel();
     else if ("lpause" in ds) liveF?.pause();
     else if ("llap" in ds) liveF?.lap();
     else if ("lfinish" in ds) liveF?.finish();
-    else if (ds.fvol) { fvol = Number(ds.fvol) || 7; paint(); el.querySelector(`[data-fvol="${fvol}"]`)?.focus(); }
+    else if (ds.wave) { const i = Number(ds.wave); waveAt = waveAt === i ? null : i; paint(); el.querySelector(`[data-wave="${i}"]`)?.focus({ preventScroll: true }); }
+    else if (ds.fvol) { fvol = Number(ds.fvol) || 7; waveAt = null; paint(); el.querySelector(`[data-fvol="${fvol}"]`)?.focus(); }
     else if (ds.ingrid) { const [lead, habit] = ds.ingrid.split("|"), x = insightsNow().find((y) => y.lead === lead && y.habit === habit); if (x) { gridHi = { lead, habit, line: x.line }; D.tab = "story"; D.sview = "year"; save(); paint(); el.querySelector(".dt-sview")?.scrollIntoView({ block: "center" }); el.querySelector("[data-hiclear]")?.focus({ preventScroll: true }); } }
     else if ("hiclear" in ds) { gridHi = null; paint(); }
     else if ("wallet" in ds) { D.walletOpen = !D.walletOpen; save(); paint(); el.querySelector("[data-wallet]")?.focus(); }
@@ -2717,6 +2825,17 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
     else openLog(t.id);
   };
   setTimeout(tapIn, 0); window.addEventListener("hashchange", tapIn);
+  // #focus=1 (an open club session on Stream): straight into the focus sheet, then the address is tidied
+  const focusIn = () => {
+    if (!/(?:^#|&)focus=1\b/.test(location.hash)) return;
+    const q = new URLSearchParams(location.hash.slice(1)), until = Number(q.get("until")) || 0, club = (q.get("club") || "").replace(/[^a-z-]/g, "").slice(0, 24);
+    history.replaceState(null, "", location.pathname + location.search); if (D.sample) return;
+    sessionClub = club && until > Date.now() ? { club, until } : null;
+    // a way back to the club you came from, for this visit
+    if (club && !document.querySelector(".dt-backc")) { const a = document.createElement("a"); a.className = "dt-backc"; a.href = `/app.html#/community/stream?club=${encodeURIComponent(club)}`; a.innerHTML = `<span aria-hidden="true">←</span> Back to ${esc(CLUBS.find(([k]) => k === club)?.[1] || "the club")}`; el.before(a); }
+    D.tab = "today"; save(); paint(); openFocus();
+  };
+  setTimeout(focusIn, 0); window.addEventListener("hashchange", focusIn);
   const bpIn = () => {
     const m = /(?:^#|&)bp=([A-Za-z0-9_-]+)/.exec(location.hash); if (!m) return;
     history.replaceState(null, "", location.pathname + location.search);

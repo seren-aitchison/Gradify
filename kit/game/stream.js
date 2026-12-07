@@ -165,17 +165,41 @@ export function lifeShape(list, { now = Date.now(), days = 90 } = {}) {
   return CLUBS.map(([slug, name, ic]) => ({ slug, name, icon: ic, days: by[slug].size, share: by[slug].size / days }));
 }
 
+/** a haptic tick for what was meant, where the device has one and sounds and haptics are on (the dots board's switch);
+ *  nothing under reduced motion. selection: a tab or a toggle; light: a cheer, a fold; success: a stamp, the shelf;
+ *  error: an action that didn't take */
+export const HAPTICS = { selection: 8, light: 12, success: [10, 40, 14], error: [25, 30, 25] };
+export function haptic(kind = "selection") {
+  try {
+    if (typeof navigator === "undefined" || !navigator.vibrate) return false;
+    if (globalThis.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return false;
+    if (JSON.parse(globalThis.localStorage?.getItem("gradify.dots") || "{}")?.sound === false) return false;
+    return navigator.vibrate(HAPTICS[kind] || HAPTICS.selection);
+  } catch { return false; }
+}
+/** a topic someone's on (a session plan, a shelf title) as a link into Gradify's search: lessons, questions,
+ *  flashcards and notes on it. Plain words only; nothing for a blank or a one-letter topic */
+export function topicHref(what = "") {
+  const q = String(what || "").replace(/\s+/g, " ").trim().slice(0, 60);
+  return q.length >= 2 ? `#/search?q=${encodeURIComponent(q)}` : "";
+}
+
 /** the "Studying now" strip at the top of the stream: friends in a study session right now (rows from dot_live_now) */
-export function liveHtml(rows = [], { now = Date.now(), cheers = null } = {}) {
+export function liveHtml(rows = [], { now = Date.now(), cheers = null, total = 0, folded = false, topics = null } = {}) {
   const others = rows.filter((r) => !r.me), me = rows.find((r) => r.me);
-  if (!others.length && !me) return "";
+  // everyone in a session right now (dot_live_session_count): a number only, and only from five up
+  const all = total >= 5 ? `<span class="st-ltotal">${icon("globe")}${total.toLocaleString("en-GB")} studying on Gradify right now</span>` : "";
+  if (!others.length && !me) return all ? `<section class="st-live st-live0" aria-label="Studying now"><span class="st-lhead"><i class="st-pulse" aria-hidden="true"></i><b>Studying now</b></span>${all}</section>` : "";
+  // folded: one pill, the friends and the everyone count, a tap to open
+  const fold = `<button type="button" class="st-lfold" data-livefold aria-expanded="${!folded}" aria-label="${folded ? "Show who's studying" : "Fold Studying now"}"><i class="st-chev${folded ? "" : " up"}" aria-hidden="true"></i></button>`;
+  if (folded) return `<section class="st-live st-livef" aria-label="Studying now"><button type="button" class="st-lpill" data-livefold aria-expanded="false"><i class="st-pulse" aria-hidden="true"></i><b>Studying now</b><small>${others.length ? `${others.length} friend${others.length === 1 ? "" : "s"}` : "Just you"}${total >= 5 ? ` · ${total.toLocaleString("en-GB")} on Gradify` : ""}</small></button></section>`;
   const mins = (r) => Math.max(1, Math.round((now - new Date(r.started_at).getTime()) / 60000));
   // cheers (the third migration): a button on each friend's row, a count on your own; nothing until it's there
   const ch = (r) => cheers?.get(r.user_id) || { cheers: 0, cheered: false };
   const tail = (r) => !cheers ? "" : r.me ? (ch(r).cheers ? `<span class="st-cheers">${icon("flame")}${ch(r).cheers} cheer${ch(r).cheers === 1 ? "" : "s"}</span>` : "")
     : `<button type="button" class="st-cheer" data-cheer="${esc(r.user_id)}" ${ch(r).cheered ? "disabled" : ""} aria-label="${esc(ch(r).cheered ? `You cheered ${r.display_name}` : `Cheer ${r.display_name} on`)}">${icon("flame")}<span>${ch(r).cheered ? "Cheered" : "Cheer"}</span></button>`;
-  return `<section class="st-live" aria-label="Studying now"><span class="st-lhead"><i class="st-pulse" aria-hidden="true"></i><b>Studying now</b><small>${others.length ? `${others.length} friend${others.length === 1 ? "" : "s"}` : "Just you so far"}</small></span>
-    <ul>${[...(me ? [me] : []), ...others].map((r) => `<li${r.me ? ` class="me"` : ""}>${avatar(r.user_id, r.display_name)}<span><b>${r.me ? "You" : esc(r.display_name)}</b><small>${r.what ? `${esc(r.what)} · ` : ""}${mins(r)} min</small></span>${tail(r)}</li>`).join("")}</ul></section>`;
+  return `<section class="st-live" aria-label="Studying now"><span class="st-lhead"><i class="st-pulse" aria-hidden="true"></i><b>Studying now</b><small>${others.length ? `${others.length} friend${others.length === 1 ? "" : "s"}` : "Just you so far"}</small>${fold}</span>${all}
+    <ul>${[...(me ? [me] : []), ...others].map((r) => `<li${r.me ? ` class="me"` : ""}>${avatar(r.user_id, r.display_name)}<span><b>${r.me ? "You" : esc(r.display_name)}</b><small><i class="st-ldot" aria-hidden="true"></i>${r.what ? `${!r.me && topicHref(r.what) ? `<a class="st-topic" href="${esc(topicHref(r.what))}" title="${esc(`Study ${r.what} too`)}">${esc(r.what)}</a>` : esc(r.what)} · ` : ""}${mins(r)} min${!r.me && r.what && topics?.has(String(r.what).trim().toLowerCase()) ? `<span class="st-same">Same topic</span>` : ""}</small></span>${tail(r)}</li>`).join("")}</ul></section>`;
 }
 
 /** the slipstreams open to you: someone you follow posted in the last two hours; post the same habit to ride it */

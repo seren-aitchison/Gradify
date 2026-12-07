@@ -266,3 +266,20 @@ test("overview: focus volume, area paths, insight days, the day's pulse", () => 
   assert.match(L.dayPulse({ hour: 8, done: 0, total: 3, left: ["Study hours"], streak: 12 }), /keeps your 12-day streak\. Start with study hours/);
   assert.match(L.dayPulse({ hour: 20, done: 1, total: 3, todayIn: true }), /2 left/); assert.match(L.dayPulse({ perfect: true, total: 3, done: 3 }), /All 3 in/); assert.equal(L.dayPulse({ total: 0 }), "");
 });
+
+test("ease round: rolling consistency, calendar finds, focus friction", () => {
+  const share = (d) => (d >= k(30) ? 0.8 : d >= k(60) ? 0.5 : null);
+  assert.deepEqual(L.rollingConsistency(share, { now }), { pct: 80, prev: 50, delta: 30 });
+  assert.equal(L.rollingConsistency(() => null, { now }), null);
+  assert.deepEqual(L.rollingConsistency((d) => (d >= k(30) ? 1 : null), { now }), { pct: 100, prev: null, delta: null });
+  const at = (h) => now - 10 * 3600e3 + h * 3600e3;
+  const ev = [{ title: "Gym with Sam", start: at(0), end: at(1) }, { title: "Revision: maths", start: at(2), end: at(4.2) }, { title: "Gymnastics later", start: now + 3600e3, end: now + 7200e3 }];
+  const hs = [{ id: "workout", name: "Workout", options: [[1, "Done"]] }, { id: "hours", name: "Study hours", unit: "hour", options: [[1, "1h"], [2, "2h"], [3, "3h"]] }, { id: "cry", name: "Cry", sensitive: true, options: [[1, "y"]] }, { id: "water", name: "Water", options: [[1, "1"]] }];
+  const f = L.calendarFinds(hs, ev, { now });
+  assert.deepEqual(f.map((x) => [x.id, x.value]), [["workout", 1], ["hours", 2]]);
+  assert.equal(L.calendarFinds([{ ...hs[0], done: true }], ev, { now }).length, 0);
+  const ss = [...Array(4)].map((_, i) => ({ t: now - i * DAY, m: 25, pl: 25, ok: true })).concat([...Array(4)].map((_, i) => ({ t: now - i * DAY, m: i ? 20 : 50, pl: 50 })));
+  const fr = L.focusFriction(ss, { now });
+  assert.deepEqual(fr.rows.map((r) => [r.pl, r.rate]), [[25, 100], [50, 25]]); assert.match(fr.line, /Try two 25s/);
+  assert.equal(L.focusFriction([{ t: now, m: 25 }], { now }), null);
+});
