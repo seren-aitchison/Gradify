@@ -19,7 +19,7 @@ The statement text is AQA's copyright and isn't in this repository. Rebuild it l
 
 ## What was extracted
 
-264 statements from 53 numbered sections of the subject content (4.1 to 4.7): 218 content statements, 34 "students should be able to" statements and 12 required practicals. 0 are Higher Tier only and 0 are in GCSE Biology only (not Combined Science: Trilogy). 6 carry AQA's limits ("Limited to …", "… is not required"), kept with the statement they limit.
+264 statements from 53 numbered sections of the subject content (4.1 to 4.7): 217 content statements, 35 "students should be able to" statements and 12 required practicals. 0 are Higher Tier only and 0 are in GCSE Biology only (not Combined Science: Trilogy). 5 carry AQA's limits ("Limited to …", "… is not required"), kept with the statement they limit.
 
 Each content paragraph in a section is one statement. A ref is AQA's section number plus a letter Gradify assigns in document order (`4.1.1.2.c` is the third statement in AQA section 4.1.1.2); required practicals keep AQA's numbers (`4.1.1.2.RP1`). Cite AQA by section number. Not mapped: 4.8 Key ideas (themes running through the content) and the working scientifically, maths and practical skills sections, which are assessed through the content.
 
@@ -46,9 +46,9 @@ Gradify's Biology course is a first-year university course (levels "Year 1 · Fo
 | 3.3 Organisms exchange substances with their environment | 19 | 0 | 0 | 0 | 0 |
 | 3.4 Genetic information, variation and relationships between organisms | 37 | 0 | 0 | 0 | 0 |
 | 3.5 Energy transfers in and between organisms (A-level only) | 24 | 0 | 0 | 0 | 0 |
-| 3.6 Organisms respond to changes in their internal and external environments (A-level only) | 44 | 0 | 0 | 0 | 0 |
+| 3.6 Organisms respond to changes in their internal and external environments | 44 | 0 | 0 | 0 | 0 |
 | 3.7 Genetics, populations, evolution and ecosystems (A- level only) | 18 | 0 | 0 | 0 | 0 |
-| 3.8 The control of gene expression (A-level only) | 35 | 0 | 0 | 0 | 0 |
+| 3.8 The control of gene expression | 35 | 0 | 0 | 0 | 0 |
 
 ### Likely gaps (0)
 
@@ -133,7 +133,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.2.2.b | All cells arise from other cells | content | 23 | Awaiting verification | undefined | u15-108 |
 | 3.2.2.c | All cells arise from other cells | content | 23 | Awaiting verification | undefined | u15-108 |
 | 3.2.2.d | All cells arise from other cells | content | 23 | Awaiting verification | undefined | u15-108 |
-| 3.2.2.e | All cells arise from other cells | content | 23 | Awaiting verification | undefined | u15-108 |
+| 3.2.2.e | All cells arise from other cells | skill | 23 | Awaiting verification | undefined | u15-108 |
 | 3.2.2.f | All cells arise from other cells | content | 23 | Awaiting verification | undefined | u15-109 |
 | 3.2.2.g | All cells arise from other cells | content | 23 | Awaiting verification | undefined | u15-109 |
 | 3.2.2.h | All cells arise from other cells | content | 23 | Awaiting verification | undefined | u15-109 |
@@ -215,124 +215,124 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.4.7.b | Investigating diversity | skill | 37 | Awaiting verification | likely gap | none (nearest –) |
 | 3.4.7.c | Investigating diversity | content | 37 | Awaiting verification | likely gap | none (nearest –) |
 | 3.4.7.d | Investigating diversity | content | 37 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.1.a | Photosynthesis (A-level only) | content | 38 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.1.b | Photosynthesis (A-level only) | content | 38 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.1.c | Photosynthesis (A-level only) | content | 38 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.1.d | Photosynthesis (A-level only) | skill | 38 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.1.RP7 | Photosynthesis (A-level only) | practical | 39 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.1.RP8 | Photosynthesis (A-level only) | practical | 39 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.2.a | Respiration (A-level only) | content | 40 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.2.b | Respiration (A-level only) | content | 40 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.2.c | Respiration (A-level only) | content | 40 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.2.d | Respiration (A-level only) | content | 40 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.2.e | Respiration (A-level only) | content | 40 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.2.f | Respiration (A-level only) | content | 40 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.2.RP9 | Respiration (A-level only) | practical | 40 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.3.a | Energy and ecosystems (A-level only) | content | 41 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.3.b | Energy and ecosystems (A-level only) | content | 41 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.3.c | Energy and ecosystems (A-level only) | content | 41 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.3.d | Energy and ecosystems (A-level only) | content | 41 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.3.e | Energy and ecosystems (A-level only) | content | 41 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.3.f | Energy and ecosystems (A-level only) | content | 41 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.3.g | Energy and ecosystems (A-level only) | skill | 41 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.4.a | Nutrient cycles (A-level only) | content | 42 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.4.b | Nutrient cycles (A-level only) | content | 42 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.4.c | Nutrient cycles (A-level only) | content | 42 | Awaiting verification | likely gap | none (nearest –) |
-| 3.5.4.d | Nutrient cycles (A-level only) | content | 42 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.1.a | Survival and response (A-level only) | content | 43 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.1.b | Survival and response (A-level only) | content | 43 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.1.c | Survival and response (A-level only) | content | 43 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.1.RP10 | Survival and response (A-level only) | practical | 43 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.2.a | Receptors (A-level only) | content | 43 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.2.b | Receptors (A-level only) | content | 43 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.2.c | Receptors (A-level only) | content | 43 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.2.d | Receptors (A-level only) | content | 43 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.3.a | Control of heart rate (A-level only) | content | 44 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.1.3.b | Control of heart rate (A-level only) | content | 44 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.1.a | Nerve impulses (A-level only) | content | 44 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.1.b | Nerve impulses (A-level only) | content | 44 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.1.c | Nerve impulses (A-level only) | content | 44 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.1.d | Nerve impulses (A-level only) | content | 44 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.1.e | Nerve impulses (A-level only) | content | 44 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.1.f | Nerve impulses (A-level only) | content | 44 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.2.a | Synaptic transmission (A-level only) | content | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.2.b | Synaptic transmission (A-level only) | content | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.2.c | Synaptic transmission (A-level only) | content | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.2.2.d | Synaptic transmission (A-level only) | skill | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.3.a | Skeletal muscles are stimulated to contract by nerves and act as effectors (A-level only) | content | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.3.b | Skeletal muscles are stimulated to contract by nerves and act as effectors (A-level only) | content | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.3.c | Skeletal muscles are stimulated to contract by nerves and act as effectors (A-level only) | content | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.3.d | Skeletal muscles are stimulated to contract by nerves and act as effectors (A-level only) | content | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.3.e | Skeletal muscles are stimulated to contract by nerves and act as effectors (A-level only) | content | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.3.f | Skeletal muscles are stimulated to contract by nerves and act as effectors (A-level only) | content | 45 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.1.a | Principles of homeostasis and negative feedback (A-level only) | content | 46 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.1.b | Principles of homeostasis and negative feedback (A-level only) | content | 46 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.1.c | Principles of homeostasis and negative feedback (A-level only) | content | 46 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.1.d | Principles of homeostasis and negative feedback (A-level only) | content | 46 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.1.e | Principles of homeostasis and negative feedback (A-level only) | content | 46 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.1.f | Principles of homeostasis and negative feedback (A-level only) | skill | 46 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.2.a | Control of blood glucose concentration (A-level only) | content | 47 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.2.b | Control of blood glucose concentration (A-level only) | content | 47 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.2.c | Control of blood glucose concentration (A-level only) | content | 47 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.2.d | Control of blood glucose concentration (A-level only) | content | 47 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.2.e | Control of blood glucose concentration (A-level only) | content | 47 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.2.f | Control of blood glucose concentration (A-level only) | content | 47 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.2.g | Control of blood glucose concentration (A-level only) | content | 47 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.2.h | Control of blood glucose concentration (A-level only) | skill | 47 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.2.RP11 | Control of blood glucose concentration (A-level only) | practical | 47 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.3.a | Control of blood water potential (A-level only) | content | 48 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.3.b | Control of blood water potential (A-level only) | content | 48 | Awaiting verification | likely gap | none (nearest –) |
-| 3.6.4.3.c | Control of blood water potential (A-level only) | content | 48 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.1.a | Inheritance (A-level only) | content | 49 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.1.b | Inheritance (A-level only) | content | 49 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.1.c | Inheritance (A-level only) | content | 49 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.2.a | Populations (A-level only) | content | 50 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.2.b | Populations (A-level only) | content | 50 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.3.a | Evolution may lead to speciation (A-level only) | content | 51 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.3.b | Evolution may lead to speciation (A-level only) | content | 51 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.3.c | Evolution may lead to speciation (A-level only) | content | 51 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.3.d | Evolution may lead to speciation (A-level only) | content | 51 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.3.e | Evolution may lead to speciation (A-level only) | skill | 51 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.4.a | Populations in ecosystems (A-level only) | content | 52 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.4.b | Populations in ecosystems (A-level only) | content | 52 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.4.c | Populations in ecosystems (A-level only) | content | 52 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.4.d | Populations in ecosystems (A-level only) | content | 52 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.4.e | Populations in ecosystems (A-level only) | content | 52 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.4.f | Populations in ecosystems (A-level only) | content | 52 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.4.g | Populations in ecosystems (A-level only) | skill | 52 | Awaiting verification | likely gap | none (nearest –) |
-| 3.7.4.RP12 | Populations in ecosystems (A-level only) | practical | 53 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.1.a | Alteration of the sequence of bases in DNA can alter the structure of proteins (A-level only) | content | 53 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.1.b | Alteration of the sequence of bases in DNA can alter the structure of proteins (A-level only) | content | 53 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.1.c | Alteration of the sequence of bases in DNA can alter the structure of proteins (A-level only) | skill | 53 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.1.a | Most of a cell’s DNA is not translated (A-level only) | content | 54 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.1.b | Most of a cell’s DNA is not translated (A-level only) | content | 54 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.1.c | Most of a cell’s DNA is not translated (A-level only) | content | 54 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.1.d | Most of a cell’s DNA is not translated (A-level only) | content | 54 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.1.e | Most of a cell’s DNA is not translated (A-level only) | skill | 54 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.2.a | Regulation of transcription and translation (A-level only) | content | 55 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.2.b | Regulation of transcription and translation (A-level only) | content | 55 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.2.c | Regulation of transcription and translation (A-level only) | content | 55 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.2.d | Regulation of transcription and translation (A-level only) | content | 55 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.2.e | Regulation of transcription and translation (A-level only) | content | 55 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.2.f | Regulation of transcription and translation (A-level only) | skill | 55 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.3.a | Gene expression and cancer (A-level only) | content | 55 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.3.b | Gene expression and cancer (A-level only) | content | 55 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.2.3.c | Gene expression and cancer (A-level only) | skill | 55 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.3.a | Using genome projects (A-level only) | content | 56 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.3.b | Using genome projects (A-level only) | content | 56 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.3.c | Using genome projects (A-level only) | content | 56 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.3.d | Using genome projects (A-level only) | content | 56 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.1.a | Recombinant DNA technology (A-level only) | content | 57 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.1.b | Recombinant DNA technology (A-level only) | content | 57 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.1.c | Recombinant DNA technology (A-level only) | content | 57 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.1.d | Recombinant DNA technology (A-level only) | content | 57 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.1.e | Recombinant DNA technology (A-level only) | content | 57 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.1.f | Recombinant DNA technology (A-level only) | skill | 57 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.2.a | Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions (A-level only) | content | 58 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.2.b | Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions (A-level only) | content | 58 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.2.c | Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions (A-level only) | content | 58 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.2.d | Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions (A-level only) | skill | 58 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.3.a | Genetic fingerprinting (A-level only) | content | 58 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.3.b | Genetic fingerprinting (A-level only) | content | 58 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.3.c | Genetic fingerprinting (A-level only) | content | 58 | Awaiting verification | likely gap | none (nearest –) |
-| 3.8.4.3.d | Genetic fingerprinting (A-level only) | skill | 58 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.1.a | Photosynthesis | content | 38 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.1.b | Photosynthesis | content | 38 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.1.c | Photosynthesis | content | 38 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.1.d | Photosynthesis | skill | 38 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.1.RP7 | Photosynthesis | practical | 39 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.1.RP8 | Photosynthesis | practical | 39 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.2.a | Respiration | content | 40 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.2.b | Respiration | content | 40 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.2.c | Respiration | content | 40 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.2.d | Respiration | content | 40 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.2.e | Respiration | content | 40 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.2.f | Respiration | content | 40 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.2.RP9 | Respiration | practical | 40 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.3.a | Energy and ecosystems | content | 41 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.3.b | Energy and ecosystems | content | 41 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.3.c | Energy and ecosystems | content | 41 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.3.d | Energy and ecosystems | content | 41 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.3.e | Energy and ecosystems | content | 41 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.3.f | Energy and ecosystems | content | 41 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.3.g | Energy and ecosystems | skill | 41 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.4.a | Nutrient cycles | content | 42 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.4.b | Nutrient cycles | content | 42 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.4.c | Nutrient cycles | content | 42 | Awaiting verification | likely gap | none (nearest –) |
+| 3.5.4.d | Nutrient cycles | content | 42 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.1.1.a | Survival and response | content | 43 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.1.1.b | Survival and response | content | 43 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.1.1.c | Survival and response | content | 43 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.1.1.RP10 | Survival and response | practical | 43 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.1.2.a | Receptors | content | 43 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.1.2.b | Receptors | content | 43 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.1.2.c | Receptors | content | 43 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.1.2.d | Receptors | content | 43 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.1.3.a | Control of heart rate | content | 44 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.1.3.b | Control of heart rate | content | 44 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.2.1.a | Nerve impulses | content | 44 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.2.1.b | Nerve impulses | content | 44 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.2.1.c | Nerve impulses | content | 44 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.2.1.d | Nerve impulses | content | 44 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.2.1.e | Nerve impulses | content | 44 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.2.1.f | Nerve impulses | content | 44 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.2.2.a | Synaptic transmission | content | 45 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.2.2.b | Synaptic transmission | content | 45 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.2.2.c | Synaptic transmission | content | 45 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.2.2.d | Synaptic transmission | skill | 45 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.3.a | Skeletal muscles are stimulated to contract by nerves and act as effectors | content | 45 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.3.b | Skeletal muscles are stimulated to contract by nerves and act as effectors | content | 45 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.3.c | Skeletal muscles are stimulated to contract by nerves and act as effectors | content | 45 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.3.d | Skeletal muscles are stimulated to contract by nerves and act as effectors | content | 45 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.3.e | Skeletal muscles are stimulated to contract by nerves and act as effectors | content | 45 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.3.f | Skeletal muscles are stimulated to contract by nerves and act as effectors | content | 45 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.4.1.a | Principles of homeostasis and negative feedback | content | 46 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.4.1.b | Principles of homeostasis and negative feedback | content | 46 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.4.1.c | Principles of homeostasis and negative feedback | content | 46 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.4.1.d | Principles of homeostasis and negative feedback | content | 46 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.4.1.e | Principles of homeostasis and negative feedback | content | 46 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.4.1.f | Principles of homeostasis and negative feedback | skill | 46 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.4.2.a | Control of blood glucose concentration | content | 47 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.4.2.b | Control of blood glucose concentration | content | 47 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.4.2.c | Control of blood glucose concentration | content | 47 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.4.2.d | Control of blood glucose concentration | content | 47 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.4.2.e | Control of blood glucose concentration | content | 47 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.4.2.f | Control of blood glucose concentration | content | 47 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.4.2.g | Control of blood glucose concentration | content | 47 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.4.2.h | Control of blood glucose concentration | skill | 47 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.4.2.RP11 | Control of blood glucose concentration | practical | 47 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.4.3.a | Control of blood water potential | content | 48 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.4.3.b | Control of blood water potential | content | 48 | Awaiting verification | likely gap | none (nearest –) |
+| 3.6.4.3.c | Control of blood water potential | content | 48 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.1.a | Inheritance | content | 49 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.1.b | Inheritance | content | 49 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.1.c | Inheritance | content | 49 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.2.a | Populations | content | 50 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.2.b | Populations | content | 50 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.3.a | Evolution may lead to speciation | content | 51 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.3.b | Evolution may lead to speciation | content | 51 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.3.c | Evolution may lead to speciation | content | 51 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.3.d | Evolution may lead to speciation | content | 51 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.3.e | Evolution may lead to speciation | skill | 51 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.4.a | Populations in ecosystems | content | 52 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.4.b | Populations in ecosystems | content | 52 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.4.c | Populations in ecosystems | content | 52 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.4.d | Populations in ecosystems | content | 52 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.4.e | Populations in ecosystems | content | 52 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.4.f | Populations in ecosystems | content | 52 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.4.g | Populations in ecosystems | skill | 52 | Awaiting verification | likely gap | none (nearest –) |
+| 3.7.4.RP12 | Populations in ecosystems | practical | 53 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.1.a | Alteration of the sequence of bases in DNA can alter the structure of proteins | content | 53 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.1.b | Alteration of the sequence of bases in DNA can alter the structure of proteins | content | 53 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.1.c | Alteration of the sequence of bases in DNA can alter the structure of proteins | skill | 53 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.2.1.a | Most of a cell’s DNA is not translated | content | 54 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.2.1.b | Most of a cell’s DNA is not translated | content | 54 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.2.1.c | Most of a cell’s DNA is not translated | content | 54 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.2.1.d | Most of a cell’s DNA is not translated | content | 54 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.2.1.e | Most of a cell’s DNA is not translated | skill | 54 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.2.2.a | Regulation of transcription and translation | content | 55 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.2.2.b | Regulation of transcription and translation | content | 55 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.2.2.c | Regulation of transcription and translation | content | 55 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.2.2.d | Regulation of transcription and translation | content | 55 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.2.2.e | Regulation of transcription and translation | content | 55 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.2.2.f | Regulation of transcription and translation | skill | 55 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.2.3.a | Gene expression and cancer | content | 55 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.2.3.b | Gene expression and cancer | content | 55 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.2.3.c | Gene expression and cancer | skill | 55 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.3.a | Using genome projects | content | 56 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.3.b | Using genome projects | content | 56 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.3.c | Using genome projects | content | 56 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.3.d | Using genome projects | content | 56 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.4.1.a | Recombinant DNA technology | content | 57 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.4.1.b | Recombinant DNA technology | content | 57 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.4.1.c | Recombinant DNA technology | content | 57 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.4.1.d | Recombinant DNA technology | content | 57 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.4.1.e | Recombinant DNA technology | content | 57 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.4.1.f | Recombinant DNA technology | skill | 57 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.4.2.a | Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions | content | 58 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.4.2.b | Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions | content | 58 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.4.2.c | Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions | content | 58 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.4.2.d | Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions | skill | 58 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.4.3.a | Genetic fingerprinting | content | 58 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.4.3.b | Genetic fingerprinting | content | 58 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.4.3.c | Genetic fingerprinting | content | 58 | Awaiting verification | likely gap | none (nearest –) |
+| 3.8.4.3.d | Genetic fingerprinting | skill | 58 | Awaiting verification | likely gap | none (nearest –) |
