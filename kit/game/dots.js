@@ -336,10 +336,30 @@ export function weekdayPattern(grid) {
 export function checkIn(list = [], d) {
   // a private tracker (period, mood, did I cry) is listed but never counts toward the day: nobody should feel a day was
   // less than perfect because they didn't have a period or didn't rate it
-  const items = list.map(({ tracker, values }) => { const v = values.get(d) || 0; return { tracker, v, lvl: levelOf(tracker, v), done: v > 0, counts: !tracker.sensitive }; });
+  // a flexible habit ("3 days a week") rests on a day it isn't done as long as the week can still reach its target
+  const items = list.map(({ tracker, values }) => { const v = values.get(d) || 0, rest = v <= 0 && !!tracker.weekly && weeklyRest(values, d, tracker.weekly.n, tracker.weekly.today);
+    return { tracker, v, lvl: levelOf(tracker, v), done: v > 0, rest, counts: !tracker.sensitive && !rest }; });
   const counted = items.filter((x) => x.counts), done = counted.filter((x) => x.done).length;
   return { d, items, done, total: counted.length, pct: counted.length ? done / counted.length : 0, perfect: counted.length > 0 && done === counted.length,
     left: counted.filter((x) => !x.done).map((x) => x.tracker) };
+}
+
+/** the Monday-to-Sunday week a day falls in, as day keys */
+export function weekOfDay(d) {
+  const t = new Date(`${d}T12:00:00`), back = (t.getDay() + 6) % 7;
+  return Array.from({ length: 7 }, (_, i) => dayKey(new Date(t.getFullYear(), t.getMonth(), t.getDate() - back + i, 12).getTime()));
+}
+/** a flexible habit's week: { done, n, met, left (days still to come, today included) } */
+export function weeklyPace(values, d, n, today = d) {
+  const wk = weekOfDay(d), done = wk.filter((x) => (values.get(x) || 0) > 0).length;
+  return { done, n, met: done >= n, left: wk.filter((x) => x >= today).length };
+}
+/** is a not-done day a planned rest for an "n days a week" habit? Yes once the week has its n, or while the days still
+ *  to come (after this one, from today on) can make up the rest; a week that ran out short counts its gaps as misses */
+export function weeklyRest(values, d, n, today = d) {
+  const wk = weekOfDay(d), done = wk.filter((x) => (values.get(x) || 0) > 0).length;
+  if (done >= n) return true;
+  return wk.filter((x) => x > d && x >= today).length >= n - done;
 }
 
 // ---------- the game: streaks and levels ----------

@@ -1444,8 +1444,6 @@ html.dt-louping, html.dt-louping body { -webkit-user-select: none; user-select: 
 .dt-inline { padding: 2px; margin: -2px; } .dt-inline .dt-btn { flex: none; }
 .dt-kbtn kbd { white-space: nowrap; }
 @media (max-width: 520px) { .dt-kbtn { padding: 10px; } .dt-kbtn kbd { display: none; } }
-/* room under the board so the floating dock never sits on the last card when scrolled to the end */
-body:has(.dt-dock) .dt-board { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
 /* ---------- Life OS, the next round: next actions, rescue plans, topic hubs, your blueprints, heavy days, skip plans, flashbacks ---------- */
 .dt-pnext { display: flex; align-items: center; gap: 6px; font-style: normal; font-size: 13px; font-weight: 600; color: var(--dt-ink); min-width: 0; }
 .dt-pnext .ico, .dt-pnext svg { width: 14px; height: 14px; color: var(--c); flex: none; } .dt-pnext.none { color: var(--dt-mute); font-weight: 500; }
@@ -1483,3 +1481,32 @@ body:has(.dt-dock) .dt-board { padding-bottom: calc(96px + env(safe-area-inset-b
   background: color-mix(in srgb, #f055dd 6%, var(--dt-card)); box-shadow: inset 0 0 0 1px color-mix(in srgb, #f055dd 22%, transparent); }
 .dt-flash > svg { flex: none; } .dt-flash > span { display: grid; gap: 2px; min-width: 0; } .dt-flash b { font-size: 14px; } .dt-flash small { color: var(--dt-mute); font-size: 13px; }
 .dt-flash em { display: flex; align-items: center; gap: 5px; font-style: normal; font-size: 13px; } .dt-flash em .ico, .dt-flash em svg { width: 13px; height: 13px; }
+/* ---------- calmer by default: one card at a time, focus mode, the Library, the quick sheet, speaking, the 60-second start ---------- */
+body:has(.dt-dock) .dt-board { padding-bottom: calc(104px + env(safe-area-inset-bottom)); }
+.dt-ban { display: grid; gap: 12px; }
+.dt-ban1 { display: grid; gap: 6px; }
+.dt-ban1 > :first-child { margin: 0; }
+.dt-banbar { display: flex; justify-content: flex-end; gap: 14px; padding: 0 4px; }
+.dt-link.sm { font-size: 12.5px; }
+.dt-heavycard { padding: 0; overflow: hidden; } .dt-heavycard .dt-heavy { border-radius: 12px; }
+.dt-first1.dt-card2 { padding: 14px 16px; }
+.dt-zen { display: inline-flex; align-items: center; gap: 5px; height: 30px; padding: 0 10px; border: 0; border-radius: 12px; cursor: pointer; font: 600 12.5px var(--sans); color: var(--dt-mute);
+  background: color-mix(in srgb, var(--dt-ink) 6%, transparent); }
+.dt-zen .ico, .dt-zen svg { width: 14px; height: 14px; } .dt-zen[aria-pressed="true"] { color: var(--dt-accent); background: color-mix(in srgb, var(--dt-accent) 12%, transparent); }
+.dt-zenon .dt-tfoot, .dt-zenon .dt-swipehint, .dt-zenon .dt-pday, .dt-zenon .dt-burn, .dt-zenon .dt-left, .dt-zenon .dt-rescue { display: none; }
+.dt-zenon .dt-today { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--dt-accent) 30%, transparent); }
+.dt-libcard { display: flex; align-items: center; gap: 12px; width: 100%; border: 0; text-align: left; cursor: pointer; font: inherit; color: var(--dt-ink); }
+.dt-libcard > span:nth-child(2) { flex: 1; display: grid; gap: 2px; } .dt-libcard small { color: var(--dt-mute); font-size: 13px; }
+.dt-chev { font-style: normal; font-size: 22px; color: var(--dt-mute); line-height: 1; }
+.dt-addctx { display: inline-flex; align-items: center; gap: 6px; justify-self: start; padding: 6px 2px; border: 0; background: none; cursor: pointer; font: 600 13px var(--sans); color: var(--dt-mute); }
+.dt-addctx .ico, .dt-addctx svg { width: 14px; height: 14px; } .dt-addctx:hover { color: var(--dt-accent); }
+.dt-lib { gap: 14px; } .dt-lib > .dt-note:last-child:empty { display: none; }
+.dt-qsmart { display: grid; gap: 6px; margin-top: 12px; } .dt-qprev { color: var(--dt-mute); font-size: 12.5px; padding: 0 4px; min-height: 1.3em; }
+.dt-mic { display: inline-grid; place-items: center; width: 36px; height: 36px; flex: none; border: 0; border-radius: 12px; cursor: pointer; color: var(--dt-mute); background: color-mix(in srgb, var(--dt-ink) 6%, transparent); }
+.dt-mic .ico, .dt-mic svg { width: 17px; height: 17px; } .dt-mic.on { color: #fff; background: #e5484d; }
+.dt-microw { display: flex; gap: 8px; align-items: center; } .dt-microw input { flex: 1; min-width: 0; }
+.dt-onb { display: grid; gap: 8px; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--dt-line); } .dt-onb > span { font-size: 13px; color: var(--dt-mute); font-weight: 600; }
+.dt-onbps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.dt-onbp { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border: 0; border-radius: 12px; cursor: pointer; text-align: left; font: 600 13px var(--sans); color: var(--dt-ink); background: var(--dt-card); box-shadow: inset 0 0 0 1px var(--dt-line); }
+.dt-onbp:hover { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--dt-accent) 45%, transparent); }
+.dt-onstep { margin: 0 0 10px; font-size: 14px; color: var(--dt-mute); } .dt-onstep b { display: block; color: var(--dt-accent); font-size: 12px; margin-bottom: 2px; }

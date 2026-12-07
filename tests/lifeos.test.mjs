@@ -202,3 +202,19 @@ test("quick syntax logs, wins and context in one line", () => {
   assert.equal(L.snapValue([[0.5], [1], [2], [3]], 2.4), 2); assert.equal(L.snapValue([[2], [4]], 1), 2);
   assert.deepEqual(L.quickParse("hello"), []);
 });
+
+test("flexible weekly habits rest on pace and miss only when the week runs out", async () => {
+  const { checkIn, weeklyRest, weeklyPace, weekOfDay } = await import("../kit/game/dots.js");
+  const wk = weekOfDay("2026-12-09");   // Wed → Mon 7 … Sun 13
+  assert.equal(wk[0], "2026-12-07"); assert.equal(wk[6], "2026-12-13");
+  const v = new Map([["2026-12-07", 1]]);
+  // 3× a week, one done by Monday; Tuesday with five days left is a rest
+  assert.equal(weeklyRest(v, "2026-12-08", 3, "2026-12-08"), true);
+  // looking back from the next week: the week ended with 1 of 3, so its gaps are misses
+  assert.equal(weeklyRest(v, "2026-12-12", 3, "2026-12-15"), false);
+  assert.equal(weeklyRest(new Map([["2026-12-07", 1], ["2026-12-08", 1], ["2026-12-09", 1]]), "2026-12-12", 3, "2026-12-15"), true);
+  assert.deepEqual(weeklyPace(v, "2026-12-08", 3, "2026-12-08"), { done: 1, n: 3, met: false, left: 6 });
+  const t = { id: "workout", name: "Workout", options: [[1]], levels: [{ min: 1 }], weekly: { n: 3, today: "2026-12-08" } };
+  const c = checkIn([{ tracker: t, values: v }, { tracker: { id: "water", name: "Water", options: [[1]], levels: [{ min: 1 }] }, values: new Map([["2026-12-08", 1]]) }], "2026-12-08");
+  assert.equal(c.total, 1); assert.equal(c.perfect, true); assert.equal(c.items[0].rest, true);
+});
