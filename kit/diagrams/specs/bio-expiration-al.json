@@ -1,0 +1,30 @@
+{
+ "id": "bio-expiration-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Ventilation of the lungs",
+ "title": "Breathing out",
+ "caption": "The diaphragm relaxes and domes upwards; the external intercostal muscles relax and, in forced breathing, the internal intercostal muscles contract, moving the ribcage down and in. The volume of the thoracic cavity decreases, the pressure rises above atmospheric, and air flows out.",
+ "alt": "Four numbered panels: a domed diaphragm under the ribs; the ribs moving down and in; a box growing smaller; lungs with an arrow of air going out.",
+ "description": [
+  "The diaphragm relaxes and domes upwards.",
+  "The internal intercostal muscles contract (the external ones relax), moving the ribcage down and in.",
+  "The volume of the thoracic cavity decreases and the pressure rises.",
+  "Air flows out of the lungs, down the pressure gradient."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_expirationAL",
+ "labels": [
+  "diaphragm relaxes",
+  "internal intercostal muscles contract",
+  "volume decreases",
+  "air flows out"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

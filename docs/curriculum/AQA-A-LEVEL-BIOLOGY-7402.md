@@ -66,7 +66,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 
 
-498 of 572 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+498 of 579 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -159,15 +159,15 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.2.4.k | Cell recognition and the immune system | content | 26 | Awaiting verification | undefined | u15-117 |
 | 3.2.4.l | Cell recognition and the immune system | content | 26 | Awaiting verification | undefined | u15-117 |
 | 3.2.4.m | Cell recognition and the immune system | skill | 26 | Awaiting verification | undefined | u15-117 |
-| 3.3.1.a | Surface area to volume ratio | content | 27 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.1.b | Surface area to volume ratio | content | 27 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.1.c | Surface area to volume ratio | skill | 27 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.2.a | Gas exchange | content | 28 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.2.b | Gas exchange | content | 28 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.2.c | Gas exchange | content | 28 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.2.d | Gas exchange | content | 28 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.2.e | Gas exchange | content | 28 | Awaiting verification | likely gap | none (nearest –) |
-| 3.3.2.f | Gas exchange | skill | 28 | Awaiting verification | likely gap | none (nearest –) |
+| 3.3.1.a | Surface area to volume ratio | content | 27 | Awaiting verification | undefined | u15-182 |
+| 3.3.1.b | Surface area to volume ratio | content | 27 | Awaiting verification | undefined | u15-182 |
+| 3.3.1.c | Surface area to volume ratio | skill | 27 | Awaiting verification | undefined | u15-182 |
+| 3.3.2.a | Gas exchange | content | 28 | Awaiting verification | undefined | u15-183, u15-184, u15-185 |
+| 3.3.2.b | Gas exchange | content | 28 | Awaiting verification | undefined | u15-183, u15-185 |
+| 3.3.2.c | Gas exchange | content | 28 | Awaiting verification | undefined | u15-186 |
+| 3.3.2.d | Gas exchange | content | 28 | Awaiting verification | undefined | u15-186 |
+| 3.3.2.e | Gas exchange | content | 28 | Awaiting verification | undefined | u15-187 |
+| 3.3.2.f | Gas exchange | skill | 28 | Awaiting verification | undefined | u15-188 |
 | 3.3.3.a | Digestion and absorption | content | 29 | Awaiting verification | likely gap | none (nearest –) |
 | 3.3.3.b | Digestion and absorption | content | 29 | Awaiting verification | likely gap | none (nearest –) |
 | 3.3.3.c | Digestion and absorption | content | 29 | Awaiting verification | likely gap | none (nearest –) |

@@ -9980,6 +9980,515 @@ SRC: OpenStax, Biology 2e, section 42.3 "Antibodies" | secondary | 2026-12-07 | 
 SRC: The Editors of The Lancet, "Retraction: Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children", The Lancet 375, 445 | primary | 2010-02-06 | https://doi.org/10.1016/S0140-6736(10)60175-4
 SRC: Suntharalingam G. et al., "Cytokine storm in a phase 1 trial of the anti-CD28 monoclonal antibody TGN1412", New England Journal of Medicine 355, 1018–1028 | primary | 2006-09-07 | https://doi.org/10.1056/NEJMoa063842
 
+## Surface area to volume ratio and exchange
+TIER: AI-checked
+S: Every organism has to take in substances such as oxygen and get rid of wastes such as carbon dioxide across its surface. This lesson shows how the surface area to volume ratio falls as size increases, how larger organisms are adapted to exchange enough anyway, and how the ratio is linked to metabolic rate.
+LV: A level · AS and A level
+O: Calculate surface area to volume ratios and explain how the ratio changes with size
+O: Explain how a flattened shape, specialised exchange surfaces and mass transport help larger organisms exchange substances
+O: Explain why small mammals, with a high SA:V ratio, have a high metabolic rate
+REQ: aqa-a-level-biology:3.3.1.a @1
+REQ: aqa-a-level-biology:3.3.1.b @2
+REQ: aqa-a-level-biology:3.3.1.c @3
+PRE: Diffusion, osmosis and water potential
+H: Size and the ratio @1
+HOOK: An amoeba gets all its oxygen by diffusion across its surface. A whale is millions of times bigger, but diffusion across its skin couldn't come close to supplying it. The difference comes down to one ratio.
+P: An organism exchanges substances with its environment across its **surface**: it takes in oxygen and nutrients, and gives out carbon dioxide and other wastes. How much it **needs** depends on its **volume**, because every cell inside uses oxygen and makes waste. So what matters is the **surface area to volume ratio** (SA:V): how much surface there is for each unit of volume.
+P: To compare sizes, model an organism as a cube with sides of length L:
+- the **surface area** is 6 faces × L² = 6L²;
+- the **volume** is L³;
+- so the **SA:V ratio** is 6L² ÷ L³ = 6 ÷ L.
+D: bio-gcse-surface-volume
+P: A 1 cm cube has 6 cm² of surface and 1 cm³ of volume, a ratio of 6 : 1. A 2 cm cube has 24 cm² and 8 cm³, a ratio of 3 : 1. As the cube gets bigger, its volume grows faster than its surface area, so the **ratio falls**. The same is true of real organisms and of structures such as cells.
+D: bio-surface-area-volume
+!: "A bigger organism has a smaller surface area." A bigger organism has a larger surface area, but a smaller surface area for each unit of its volume: its ratio is lower.
+M1@1: A cube has sides of 3 cm. What is its surface area to volume ratio? | 2 : 1 | 3 : 1 | 6 : 1 | 1 : 2 | The surface area is 6 × 3² = 54 cm² and the volume is 3³ = 27 cm³, so the ratio is 54 ÷ 27 = 2 : 1.
+SA1@1: Explain why the surface area to volume ratio of an organism falls as it gets larger. | As the organism gets larger, its volume increases faster than its surface area, so there is less surface area for each unit of volume. | Volume increases faster than surface area ; Less surface area for each unit of volume
+K: **SA:V ratio** = surface area ÷ volume. For a cube it is 6 ÷ L, so it **falls** as size **increases**, because volume grows faster than surface area.
+H: How larger organisms cope @2
+P: A small organism with a large ratio can exchange enough by **diffusion across its body surface**, and no cell is far from that surface. As the ratio falls, the surface can no longer supply the volume, and the distance from the surface to the cells in the middle becomes too long for diffusion to be fast enough. Larger organisms have adaptations that make exchange easier:
+- a **flattened shape**: a flatworm is thin and flat, so no cell is far from the surface and its ratio stays high;
+- **specialised exchange surfaces**, such as **lungs** and **gills**, which have a very large surface area packed into a small volume;
+- **mass transport** systems, such as a **heart** pumping blood through **blood vessels**, which carry substances between the exchange surfaces and every cell.
+D: bio-large-organisms-al
+!: "Large organisms have exchange surfaces because they need more oxygen in total." The key problem is the lower SA:V ratio and the longer diffusion distance, so the body surface alone can no longer supply all the cells.
+M2@2: How does a flattened shape help a flatworm exchange gases? | No cell is far from the surface | It gives a lower surface area to volume ratio | It lets the blood carry oxygen faster | It adds lungs to the body surface | A thin, flat body keeps every cell close to the surface and keeps the SA:V ratio high.
+SA2@2: Suggest why larger animals need a mass transport system. | Their surface area to volume ratio is lower and the diffusion distance to the cells in the middle is too long, so blood is pumped to carry substances between the exchange surfaces and every cell. | Lower surface area to volume ratio ; Diffusion distance too long ; Carries substances between exchange surfaces and cells
+K: Larger organisms have a **flattened shape**, **specialised exchange surfaces** such as lungs and gills, or **mass transport** systems, because diffusion across the body surface is not enough.
+H: The ratio and metabolic rate @3
+P: Animals that keep a constant body temperature, such as mammals, lose heat across their surface. A small mammal has a **high SA:V ratio**, so it **loses heat faster** for its size. To replace the lost heat it needs a **higher metabolic rate**: it must respire more quickly for each gram of body mass. So a mouse has a much higher metabolic rate per gram than an elephant.
+P: A higher metabolic rate means more oxygen is used, and more carbon dioxide is made, for each unit of volume. So small mammals need a fast supply of oxygen and food, which they get by breathing and eating often for their size.
+!: "Small mammals have a higher metabolic rate because they have less volume to keep warm." It is their higher SA:V ratio that makes them lose heat faster, so they must respire faster to replace it.
+M3@3: Why does a mouse have a higher metabolic rate per gram than an elephant? | Its high SA:V ratio loses heat faster | Its low SA:V ratio keeps in heat | Its body has a smaller surface area | It needs to make less carbon dioxide | A high SA:V ratio means heat is lost quickly, so more respiration is needed to replace it.
+SA3@3: Explain why small mammals have a higher metabolic rate than large mammals. | Small mammals have a higher surface area to volume ratio, so they lose heat faster for their size. They need a higher metabolic rate, respiring faster, to replace the heat. | Higher surface area to volume ratio ; Lose heat faster ; Respire faster to replace the heat
+K: A **high SA:V ratio** means **faster heat loss**, so small mammals need a **higher metabolic rate** per gram than large ones.
+EXAM2#biology-u15-182-e1@1: Calculate the surface area to volume ratio of a cube with sides of 4 cm. | 2 | The surface area is 6 × 4² = 96 cm². The volume is 4³ = 64 cm³. So the ratio is 96 ÷ 64 = 1.5 : 1. | Surface area 96 and volume 64 ; Ratio 1.5 : 1 | Using 4 faces for the surface area ; Giving the ratio as volume ÷ surface area |  | One mark for both values and one for the ratio.
+EXAM3#biology-u15-182-e2@2: Explain how large animals are adapted to exchange substances with their environment. | 3 | Large animals have a low surface area to volume ratio, so diffusion across the body surface is not enough. They have specialised exchange surfaces, such as lungs, with a large surface area. They have a mass transport system, such as blood pumped by the heart, to carry substances to and from every cell. | Low surface area to volume ratio ; Specialised exchange surfaces with a large surface area ; Mass transport system carries substances to and from cells | Saying large animals have a smaller surface area ; Saying diffusion is faster in large animals |  | Explain means give reasons. One mark for each point.
+EXAM2#biology-u15-182-e3@3: Explain why a shrew, a very small mammal, has a higher metabolic rate per gram than a horse. | 2 | The shrew has a higher surface area to volume ratio, so it loses heat faster. It must respire faster to replace the heat. | Higher surface area to volume ratio so loses heat faster ; Respires faster to replace the heat | Saying the shrew has a larger surface area ; Saying the shrew makes less heat |  | One mark for each point.
+EV: established | Very small or flat organisms rely on diffusion across the body surface, because each cell is close to it; larger organisms evolved gills, lungs and circulatory systems to carry gases to and from every cell (OpenStax 39.1).
+EV: established | For a sphere the surface area to volume ratio is 3/r, so it falls as size increases; smaller animals lose heat faster and have a higher metabolic rate per gram; a mouse has a much higher mass-specific metabolic rate than an elephant (OpenStax 33.1).
+EV: established | As the ratio falls, larger organisms show adaptations of body shape and develop systems that make exchange easier (AQA specification 3.3.1).
+T: Surface area to volume ratio | The surface area of an organism or structure divided by its volume
+T: Specialised exchange surface | An organ or structure with a large surface area for exchanging substances, such as lungs or gills
+T: Mass transport | The bulk movement of substances, such as blood pumped by the heart, between exchange surfaces and cells
+T: Metabolic rate | The rate at which an organism uses energy, measured by how fast it respires
+Q: What is the SA:V ratio of a cube with sides of length L? | 6 ÷ L.
+Q: What happens to the SA:V ratio as an organism gets bigger? | It falls.
+Q: Give three adaptations that help larger organisms exchange substances. | A flattened shape, specialised exchange surfaces and mass transport.
+Q: Why do small mammals lose heat quickly? | They have a high SA:V ratio.
+Q: Which has the higher metabolic rate per gram: a mouse or an elephant? | A mouse.
+SUM: The SA:V ratio falls as size increases, because volume grows faster than surface area.
+SUM: Small organisms exchange enough by diffusion across their surface; large ones cannot.
+SUM: Larger organisms have flattened shapes, specialised exchange surfaces and mass transport systems.
+SUM: Small mammals have a high SA:V ratio, lose heat fast and need a high metabolic rate.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.1 "Surface area to volume ratio" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 33.1 "Animal Form and Function": surface area to volume ratio, heat loss and metabolic rate | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/33-1-animal-form-and-function
+SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange": diffusion in small and flat organisms; gills, lungs and circulatory systems in larger ones | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange
+
+## Gas exchange in single-celled organisms and insects
+TIER: AI-checked
+S: A single cell can exchange gases straight across its membrane, but an insect is far too big for that, and it lives on land, where it risks drying out. This lesson explains how a single-celled organism exchanges gases, how an insect's tracheal system takes air right to its cells, and how insects balance gas exchange against water loss.
+LV: A level · AS and A level
+O: Explain how a single-celled organism exchanges gases by diffusion through its membrane
+O: Describe how the tracheal system of an insect is adapted for gas exchange
+O: Explain how insects limit water loss while still exchanging gases
+REQ: aqa-a-level-biology:3.3.2.a.1 @1
+REQ: aqa-a-level-biology:3.3.2.a.2 @2
+REQ: aqa-a-level-biology:3.3.2.b.1 @3
+PRE: Surface area to volume ratio and exchange
+H: Single-celled organisms @1
+HOOK: An amoeba has no lungs, no gills and no blood, yet it never runs short of oxygen. Its secret is being tiny.
+P: A single-celled organism, such as an amoeba, exchanges gases by **diffusion across its body surface**: its **cell-surface membrane**. This works because:
+- it has a **large surface area to volume ratio**, so there is plenty of membrane for its volume;
+- the **diffusion distance is short**, because no part of the cytoplasm is far from the membrane.
+P: Oxygen is used up inside the cell in respiration, so its concentration inside stays lower than outside, and oxygen keeps diffusing in. Carbon dioxide is made inside, so it keeps diffusing out.
+D: bio-simple-diffusion-al
+P: **Oxygen** and **carbon dioxide** are small, non-polar molecules, so they pass straight through the **hydrophobic core** of the phospholipid bilayer by simple diffusion. Polar molecules such as **glucose**, and charged **ions**, can't cross the core this way and need proteins in the membrane.
+!: "Single-celled organisms need special transport proteins to take in oxygen." Oxygen and carbon dioxide diffuse straight through the phospholipid bilayer.
+M1@1: Why can a single-celled organism get enough oxygen by diffusion alone? | It has a large SA:V ratio and a short diffusion distance | It has a small SA:V ratio and a long diffusion distance | It pumps oxygen in by active transport | Its cytoplasm contains a tracheal system | A large SA:V ratio and a short distance to every part of the cell make diffusion fast enough.
+SA1@1: Explain why oxygen keeps diffusing into a single-celled organism. | Oxygen is used in respiration, so its concentration inside the cell stays lower than outside. Oxygen diffuses down its concentration gradient across the cell-surface membrane. | Oxygen used in respiration ; Concentration inside stays lower ; Diffuses down its concentration gradient
+K: A single cell exchanges gases by **diffusion** across its **cell-surface membrane**, thanks to a **large SA:V ratio** and a **short diffusion distance**.
+H: The insect tracheal system @2
+P: An insect is too large to rely on its body surface, and its tough outer **cuticle**, containing chitin, lets little through. Instead, air reaches its cells through a network of tubes, the **tracheal system**:
+- Air enters through openings called **spiracles**, along the sides of the thorax and abdomen.
+- From each spiracle, air passes into a **trachea**, a tube made of chitin.
+- The **tracheae** branch into many tiny **tracheoles**, which reach the **muscle cells** and other tissues.
+D: bio-tracheal-system-al
+P: Oxygen **diffuses** along the tubes down its concentration gradient, because cells use it in respiration; carbon dioxide diffuses the other way. The tracheoles are adapted for fast exchange:
+- they are **highly branched**, giving a **large surface area**;
+- their walls are **thin**, giving a **short diffusion distance**;
+- they **enter tissues**, reaching close to or into the cells, so oxygen diffuses **directly** into them.
+P: The blood of an insect plays no direct part in carrying oxygen. Some insects also **ventilate** the system, pumping air through the tracheae with body movements.
+!: "Insects carry oxygen to their cells in their blood." In insects, air travels through the tracheal system right to the cells, and the blood plays no direct part.
+M2@2: How are tracheoles adapted for gas exchange? | They are highly branched with thin walls | They are wide tubes held open by chitin | They are covered by an impermeable cuticle | They carry oxygen in the insect's blood | Many branches give a large surface area, and thin walls give a short diffusion distance.
+SA2@2: Describe how oxygen reaches the muscle cells of an insect. | Air enters through the spiracles, passes along the tracheae into the tracheoles, and oxygen diffuses down a concentration gradient from the tracheoles into the muscle cells. | Enters through spiracles ; Along tracheae and tracheoles ; Diffuses down a concentration gradient into the cells
+K: Air enters through **spiracles**, then passes along **tracheae** into **tracheoles**, which are **highly branched**, **thin-walled** and **enter tissues**, so oxygen diffuses straight into the cells.
+H: Gas exchange versus water loss @3
+P: Insects on land face a **compromise**. Any surface that lets gases in and out easily also lets water vapour out, and an insect has a high SA:V ratio, so it could dry out fast. Insects are adapted to limit water loss:
+- an **impermeable cuticle** covers the body, so little water is lost across the surface;
+- the **spiracles close**: they have valves that can shut them, so water vapour can only escape when they open for gas exchange;
+- **hairs around spiracles** also reduce the water lost from them.
+D: bio-insect-water-al
+P: The compromise shows when an insect is active. It needs more oxygen, so its spiracles open more often, and it loses more water.
+!: "An insect's spiracles stay open all the time so it gets enough oxygen." Spiracles close whenever less oxygen is needed, to limit water loss, and open when the insect needs more.
+M3@3: Why do insects close their spiracles when less oxygen is needed? | To reduce water loss | To stop the tracheoles from branching | To let more oxygen reach the cells | To raise the pressure in the tracheae | Water vapour escapes through open spiracles, so closing them when less oxygen is needed saves water.
+SA3@3: Explain how two features of an insect reduce water loss. | Its impermeable cuticle means little water is lost across the body surface. Its spiracles can close, so water vapour is lost only when they open for gas exchange. | Impermeable cuticle ; Little water lost across the body surface ; Spiracles can close ; Water vapour lost only when spiracles open
+K: Insects limit water loss with an **impermeable cuticle**, spiracles that **close**, and **hairs around spiracles**; the **compromise** is that open spiracles let water out.
+EXAM3#biology-u15-183-e1@1: Explain how a single-celled organism is adapted for gas exchange. | 2 | It has a large surface area to volume ratio, so there is plenty of membrane for diffusion. It has a short diffusion distance, so gases diffuse quickly to every part of the cell. | Large surface area to volume ratio ; Short diffusion distance | Saying it has a small surface area to volume ratio ; Saying oxygen is actively transported |  | Explain means give reasons. One mark for each point.
+EXAM3#biology-u15-183-e2@2: Describe and explain how the tracheal system of an insect is adapted for efficient gas exchange. | 4 | Air enters through spiracles and passes along tracheae into tracheoles. The tracheoles are highly branched, so they have a large surface area. Their walls are thin, so the diffusion distance is short. They enter the tissues, so oxygen diffuses directly into the cells. | Spiracles, tracheae and tracheoles ; Highly branched so large surface area ; Thin walls so short diffusion distance ; Enter tissues so oxygen diffuses directly into cells | Saying the blood carries the oxygen ; Confusing tracheae with tracheoles |  | One mark for the structures and one for each adaptation with its reason.
+EXAM3#biology-u15-183-e3@3: Explain the compromise between efficient gas exchange and limiting water loss in insects. | 3 | Spiracles must open to let oxygen in for gas exchange. Water vapour is lost through open spiracles. So the spiracles close when less oxygen is needed, and hairs around spiracles reduce water loss. | Spiracles open for gas exchange ; Water vapour lost through open spiracles ; Spiracles close when less oxygen is needed | Saying insects lose water through their cuticle freely ; Saying spiracles never close |  | Explain means give reasons. One mark for each point.
+EV: established | Very small organisms exchange gases by diffusion across the body surface; the insect tracheal system is a network of tubes, made of chitin, that carries oxygen to the entire body; air enters and leaves through spiracles on the thorax and abdomen; blood plays no direct role in oxygen transport; some insects ventilate the system with body movements (OpenStax 39.1).
+EV: established | Oxygen and carbon dioxide are small non-polar molecules that diffuse through the hydrophobic interior of the membrane; polar molecules and ions need membrane proteins (OpenStax 5.2).
+EV: established | Mark points: spiracles, tracheae and tracheoles; highly branched tracheoles give a large surface area; thin tracheole walls give a short diffusion distance; tracheoles enter cells; impermeable cuticle or chitin reduces water loss; spiracles close or have valves; hairs around spiracles reduce water loss (AQA AS Biology 7401/2 mark scheme, June 2022, question 09.1).
+EV: established | Mark points: thin tracheole walls; tracheoles enter or supply tissues and muscle fibres, so diffusion is direct into the cells; highly branched tracheoles (AQA A-level Biology 7402/1 mark scheme, June 2023, question 02.2).
+T: Spiracle | An opening on the side of an insect's body that lets air into the tracheal system
+T: Trachea (insect) | A tube, made of chitin, that carries air from a spiracle into the body
+T: Tracheole | A tiny, thin-walled branch of a trachea that reaches the cells
+T: Cuticle | The tough, impermeable outer covering of an insect that limits water loss
+Q: How does a single-celled organism exchange gases? | By diffusion across its cell-surface membrane.
+Q: Through which openings does air enter an insect? | Spiracles.
+Q: Name the tubes of the insect tracheal system, from largest to smallest. | Tracheae, then tracheoles.
+Q: Give two adaptations of tracheoles for gas exchange. | Highly branched (large surface area) and thin walls (short diffusion distance).
+Q: Give three ways insects limit water loss. | An impermeable cuticle, spiracles that close and hairs around the spiracles.
+SUM: A single-celled organism exchanges gases by diffusion across its membrane, thanks to a large SA:V ratio.
+SUM: In insects, air passes from spiracles along tracheae into tracheoles, which reach the cells.
+SUM: Tracheoles are highly branched, thin-walled and enter tissues, so diffusion is fast and direct.
+SUM: Insects limit water loss with an impermeable cuticle, closing spiracles and hairs, but open spiracles still lose water.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.2 "Gas exchange" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange": diffusion in small organisms; the insect tracheal system and spiracles | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange
+SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport": simple diffusion of oxygen and carbon dioxide through the bilayer | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
+SRC: AQA, AS Biology 7401/2 mark scheme, June 2022, question 09.1: insect gas exchange and water loss | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74012-MS-JUN22.PDF
+SRC: AQA, A-level Biology 7402/1 mark scheme, June 2023, question 02.2: tracheoles | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74021-MS-JUN23.PDF
+
+## Gas exchange in fish
+TIER: AI-checked
+S: A fish has to take its oxygen from water, where oxygen is dissolved and much scarcer than in air. This lesson describes how its gills, made of filaments and lamellae, give a huge surface for exchange, and explains how the counter-current principle lets a fish take far more of the oxygen than it could otherwise.
+LV: A level · AS and A level
+O: Describe the structure of fish gills, including gill filaments and gill lamellae
+O: Explain how the counter-current principle keeps a diffusion gradient along the whole lamella
+O: Compare counter-current and parallel flow using graphs of oxygen saturation
+REQ: aqa-a-level-biology:3.3.2.a.3 @1,2,3
+PRE: Surface area to volume ratio and exchange
+H: The structure of the gills @1
+HOOK: Air is about 21% oxygen, but in water oxygen is only dissolved, at a far lower concentration. Their gills are built to squeeze out as much oxygen as possible.
+P: A fish is too large to exchange enough gases across its body surface. Instead it has **gills**: specialised exchange surfaces that water flows over. Each gill is built in layers:
+- Each gill is made of many thin plates called **gill filaments**, stacked side by side.
+- Each filament is covered in many tiny folds called **gill lamellae**.
+- The lamellae contain a dense network of **capillaries**, and are covered by a **thin** layer of cells.
+D: bio-gills-al
+P: As the **water flow** passes between the lamellae, dissolved oxygen **diffuses** from the water into the blood in the capillaries, and carbon dioxide diffuses out. The gills are adapted for fast diffusion:
+- the many filaments and lamellae give a **large surface area**;
+- the thin lamellae give a **short diffusion distance** between water and blood;
+- the **blood flow** through the capillaries carries oxygen away, keeping a steep concentration gradient.
+!: "Gill filaments are the surface where gases are exchanged." Most exchange happens across the lamellae, the thin folds on each filament, which contain the capillaries.
+M1@1: Which feature of gills gives them a large surface area? | Many filaments, each with many lamellae | A thick layer of cells over each lamella | Blood flowing in the same direction as water | Water flowing slowly over the gills | Many filaments, each covered in many lamellae, give a very large surface for diffusion.
+SA1@1: Describe how gill lamellae are adapted for gas exchange. | There are many lamellae, giving a large surface area. They are thin, giving a short diffusion distance. They contain many capillaries, and blood flow keeps a steep concentration gradient. | Many lamellae give a large surface area ; Thin so short diffusion distance ; Many capillaries ; Blood flow keeps a concentration gradient
+K: Gills are made of **filaments** covered in **lamellae**. Many lamellae give a **large surface area**; thin walls give a **short diffusion distance**; **capillaries** carry oxygen away.
+H: The counter-current principle @2
+P: In the lamellae, **blood flows in the opposite direction to the water**. This is the **counter-current principle**. Follow the water as it crosses a lamella:
+- Water enters with a **high** oxygen concentration. Where it enters, it meets blood that is about to **leave** the lamella, which has already picked up a lot of oxygen, but still **less** than the water.
+- As the water moves along, it loses oxygen, but it keeps meeting blood that has picked up even **less**, because that blood has only just entered.
+- So at **every point** along the lamella, the water has a **higher oxygen concentration** than the blood next to it.
+D: bio-countercurrent-al
+P: The graph shows the two curves running side by side. The gap between them is the **concentration gradient**, and it is **maintained along the whole length** of the lamella. So oxygen diffuses into the blood all the way along, and the blood leaves with a high oxygen saturation, close to that of the water entering.
+!: "In counter-current flow, the blood ends up with more oxygen than the water." The blood can never reach a higher concentration than the water it meets; it only gets close to that of the water entering.
+M2@2: Why does counter-current flow make gas exchange in gills efficient? | A diffusion gradient is kept along the whole lamella | Blood and water reach the same concentration quickly | Water flows faster than blood over the lamellae | The blood takes more oxygen than the water holds | Because the flows are opposite, the water always has more oxygen than the blood it meets.
+SA2@2: Explain the counter-current principle in fish gills. | Blood and water flow in opposite directions across the lamellae. So the water always has a higher oxygen concentration than the blood next to it, and a diffusion gradient is maintained along the whole lamella. | Blood and water flow in opposite directions ; Water always has a higher oxygen concentration than the blood ; Diffusion gradient maintained along the whole lamella
+K: **Counter-current principle**: **blood** and **water** flow in **opposite directions**, so a **diffusion gradient is maintained along the whole lamella**.
+H: Counter-current versus parallel flow @3
+P: To see why the direction matters, imagine the blood flowed the **same way** as the water: **parallel flow**.
+D: bio-parallel-flow-al
+P: At the start, water with a high oxygen concentration meets blood with very little, so oxygen diffuses quickly. But as the water loses oxygen and the blood gains it, the two concentrations get closer. Part-way along, they become **equal**, at about half-saturated. There is **no gradient left**, so diffusion **stops**, and the rest of the lamella is wasted.
+P: Comparing the two graphs:
+- In **parallel flow**, the blood can reach only about **50%** saturation.
+- In **counter-current flow**, the gradient never disappears, so the blood leaves with a far higher saturation.
+P: So counter-current flow lets a fish take much more of the scarce dissolved oxygen out of the water.
+!: "In parallel flow, no oxygen diffuses into the blood." Oxygen diffuses quickly at first; diffusion stops only when the concentrations in the water and blood become equal.
+M3@3: In parallel flow, why does diffusion of oxygen stop part-way along the lamella? | The water and blood reach the same concentration | The blood flows in the opposite direction | The lamellae become thicker along the gill | The water runs out of all its oxygen | Once the concentrations are equal there is no gradient, so net diffusion stops.
+SA3@3: Use the graphs to explain why counter-current flow loads the blood with more oxygen than parallel flow would. | In parallel flow the water and blood reach the same concentration, about 50%, and diffusion stops. In counter-current flow a gradient is maintained along the whole lamella, so the blood keeps taking up oxygen and leaves with a higher saturation. | Parallel flow reaches the same concentration ; Diffusion stops at about 50% ; Counter-current maintains a gradient along the whole lamella ; Blood leaves with a higher saturation
+K: In **parallel flow**, water and blood **equalise** at about **50%** and diffusion stops. **Counter-current flow** keeps a gradient all the way, so the blood gains **more oxygen**.
+EXAM3#biology-u15-184-e1@1: Describe how the structure of fish gills is adapted for efficient gas exchange. | 3 | Each gill has many filaments covered in many lamellae, which give a large surface area. The lamellae are thin, so the diffusion distance is short. Each lamella has many capillaries, so blood carries oxygen away and maintains a concentration gradient. | Many filaments and lamellae give a large surface area ; Thin lamellae give a short diffusion distance ; Many capillaries maintain a concentration gradient | Saying exchange happens across the scales ; Saying lamellae are thick |  | Describe means give the features. One mark for each feature with its effect.
+EXAM2#biology-u15-184-e2@2: Explain how the counter-current principle allows efficient gas exchange in fish gills. | 2 | Blood and water flow in opposite directions. So a diffusion gradient is maintained along the whole length of the lamella. | Blood and water flow in opposite directions ; Diffusion gradient maintained along the lamella | Saying the gradient is greatest at one end only ; Saying blood and water flow the same way |  | One mark for each point.
+EXAM3#biology-u15-184-e3@3: Suggest why a fish whose gill lamellae have become thicker would take up oxygen more slowly. | 2 | Thicker lamellae give a longer diffusion distance between the water and the blood. So oxygen diffuses into the blood more slowly. | Longer diffusion distance ; Slower diffusion of oxygen into the blood | Saying the surface area falls ; Saying counter-current flow stops |  | Suggest means apply what you know to a new situation. One mark for each point.
+EV: established | Gills are thin tissue filaments, highly branched and folded, which give a large surface area; dissolved oxygen in the water diffuses across the gills into the blood via the capillaries in the lamellae (OpenStax 39.1).
+EV: established | Mark points: blood and water flow in opposite directions; a diffusion or concentration gradient is maintained along the length of the lamella or filament (AQA A-level Biology 7402/1 mark scheme, November 2021, question 02.4).
+EV: established | Mark points: a wider or thicker filament or lamella gives a longer diffusion pathway, so gas exchange is slower (AQA A-level Biology 7402/1 mark scheme, June 2022, question 08.3).
+EV: established | Air is roughly 21 percent oxygen (OpenStax 39.1). In counter-current exchange, the flow of air is opposite to blood flow, and gas exchange is much more efficient (OpenStax 39.3, birds). The 50% level in the parallel-flow graph is illustrative.
+T: Gill filament | One of the many thin plates that make up a fish gill
+T: Gill lamella | One of the many thin folds on a gill filament, containing capillaries, where most gas exchange happens
+T: Counter-current principle | Blood and water flowing in opposite directions, so a diffusion gradient is kept along the whole exchange surface
+T: Parallel flow | Blood and water flowing the same way, so their concentrations soon become equal
+Q: What covers each gill filament? | Many gill lamellae.
+Q: In which direction does blood flow relative to water in the lamellae? | In the opposite direction.
+Q: What does the counter-current principle maintain along the lamella? | A diffusion (concentration) gradient.
+Q: In parallel flow, at what saturation would water and blood level off? | About 50%.
+Q: Why do thin lamellae help gas exchange? | They give a short diffusion distance.
+SUM: Gills are made of filaments covered in lamellae, giving a large surface area.
+SUM: Thin lamellae with many capillaries give a short diffusion distance and a steep gradient.
+SUM: In counter-current flow, blood and water flow in opposite directions, keeping a gradient along the whole lamella.
+SUM: In parallel flow the concentrations would equalise at about 50% and diffusion would stop.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.2 "Gas exchange" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange": gills, filaments, lamellae and capillaries; oxygen in air | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange
+SRC: OpenStax, Biology 2e, section 39.3 "Breathing": counter-current exchange in birds | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-3-breathing
+SRC: AQA, A-level Biology 7402/1 mark scheme, November 2021, question 02.4: counter-current principle | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74021-MS-NOV21.PDF
+SRC: AQA, A-level Biology 7402/1 mark scheme, June 2022, question 08.3: thicker lamellae and diffusion distance | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74021-MS-JUN22.PDF
+
+## Gas exchange in leaves and xerophytes
+TIER: AI-checked
+S: A leaf has no lungs and no pump, yet it exchanges carbon dioxide and oxygen with the air all day. This lesson explains how the mesophyll and stomata of a dicotyledonous leaf are adapted for gas exchange, and how xerophytes, plants of dry places, balance gas exchange against losing water.
+LV: A level · AS and A level
+O: Describe how gases move between the air and the mesophyll cells of a dicotyledonous leaf
+O: Explain how the mesophyll and stomata are adapted for efficient gas exchange
+O: Explain how xerophytes are adapted to limit water loss, and the compromise this involves
+REQ: aqa-a-level-biology:3.3.2.a.4 @1,2
+REQ: aqa-a-level-biology:3.3.2.b.2 @3
+PRE: Gas exchange in single-celled organisms and insects
+H: The route into a leaf @1
+HOOK: Almost all the water a plant loses escapes through pores too small to see. Those same pores let in the carbon dioxide the plant is built from.
+P: Leaves exchange gases by **diffusion**. Carbon dioxide diffuses in for **photosynthesis**, and oxygen diffuses in for **respiration**; when photosynthesis is fast, the oxygen it makes diffuses out. There is no ventilation and no transport of gases in the blood: the gases move through the leaf itself.
+D: bio-gcse-leaf-section
+P: The diagram shows the layers of a dicotyledonous leaf, from top to bottom:
+- a **waxy cuticle** and the **upper epidermis**, which let little gas or water through;
+- the **palisade mesophyll**, tall cells packed with chloroplasts;
+- the **spongy mesophyll**, loosely packed cells with large **air spaces** between them;
+- a vein containing **xylem**, which brings water, and **phloem**, which carries sugars away;
+- the **lower epidermis**, with many pores called **stomata**.
+P: Air diffuses in through a **stoma**, into the air spaces, and then into the mesophyll cells. Each stoma is a pore between two **guard cells**, which can open or close it.
+D: bio-gcse-stomata
+!: "Plants only take in carbon dioxide and only give out oxygen." Plant cells respire all the time, so they also take in oxygen; whether a leaf takes in or gives out more oxygen depends on how fast it is photosynthesising.
+M1@1: Through which structures do gases enter a dicotyledonous leaf? | Stomata | Xylem vessels | Palisade cells | Phloem tubes | Gases diffuse in through stomata, mostly in the lower epidermis, then through the air spaces.
+SA1@1: Describe the route taken by carbon dioxide from the air to a palisade mesophyll cell. | Carbon dioxide diffuses through an open stoma, through the air spaces in the spongy mesophyll, and into the palisade mesophyll cell. | Through an open stoma ; Through the air spaces ; Into the palisade mesophyll cell
+K: Gases **diffuse** in through **stomata**, through the **air spaces** of the **spongy mesophyll**, and into the **mesophyll** cells.
+H: How the leaf is adapted @2
+P: The leaf is adapted for fast diffusion of gases:
+- **Many stomata**, so no mesophyll cell is far from a stoma, and the diffusion distance is short.
+- **Air spaces** in the spongy mesophyll, so gases can diffuse through the air inside the leaf to every mesophyll cell.
+- The mesophyll cells have a **large surface area** in contact with the air spaces.
+P: **Guard cells** control the stomata. They can **open** the stomata when the plant needs carbon dioxide for photosynthesis, and **close** them, for example on a hot, dry day, to save water.
+!: "Stomata are holes that stay open all the time." Guard cells open and close each stoma in response to conditions such as light and water supply.
+M2@2: Why does a leaf have many stomata? | So no mesophyll cell is far from a stoma | So the leaf can transport gases in its xylem | So water vapour stays inside the leaf | So the cuticle can absorb carbon dioxide | With many stomata, the diffusion distance from the air to any mesophyll cell is short.
+SA2@2: Explain how the spongy mesophyll is adapted for gas exchange. | It has large air spaces between the cells, so gases diffuse quickly through the air. The cells have a large surface area in contact with the air spaces. | Large air spaces ; Gases diffuse quickly through the air ; Large surface area of cells in contact with the air
+K: **Many stomata**, **air spaces** and a **large surface area** of **mesophyll** give fast diffusion; **guard cells** open and close the stomata.
+H: Xerophytes and the compromise @3
+P: Plants face a **compromise**. Stomata must open to let carbon dioxide in, but when they are open, **water vapour** diffuses out, which is **transpiration**. So a plant must balance efficient photosynthesis against water loss.
+P: **Xerophytes** are plants adapted to live where water is scarce, such as deserts. Their adaptations reduce water loss:
+- a **thick waxy cuticle**, which cuts water loss across the leaf surface;
+- **sunken stomata**, set in pits below the leaf surface, out of the air flowing over the leaf;
+- **hairs** on the leaf surface, which block air flow across it, so less water vapour is carried away;
+- leaves reduced to **spines**, as in cacti, which lowers the SA:V ratio and so reduces water loss.
+D: bio-xerophyte-al
+P: The cost is slower gas exchange. A smaller leaf surface, such as spines, also means less surface for carbon dioxide to enter, so the plant can photosynthesise less.
+!: "Xerophytes close their stomata permanently to save water." They still need carbon dioxide for photosynthesis, so their stomata must open; their other features reduce the water lost when they do.
+M3@3: Why does a cactus with spines lose less water than a plant with broad leaves? | Spines lower the SA:V ratio | Spines have more stomata | Spines have a thinner cuticle | Spines raise the SA:V ratio | Leaves reduced to spines have a lower SA:V ratio, so less water is lost.
+SA3@3: Explain the compromise a plant makes between gas exchange and water loss. | Stomata must open to let carbon dioxide in for photosynthesis. But when stomata are open, water vapour diffuses out by transpiration. So the plant must balance photosynthesis against water loss. | Stomata open to let carbon dioxide in ; Water vapour diffuses out when stomata are open ; Balance photosynthesis against water loss
+K: Open stomata let in **carbon dioxide** but also let out **water vapour**. **Xerophytes** have a **thick waxy cuticle**, **sunken stomata**, **hairs** and **spines** to cut water loss.
+EXAM3#biology-u15-185-e1@1: Describe how carbon dioxide reaches the chloroplasts in a palisade mesophyll cell. | 3 | Carbon dioxide diffuses through open stomata. It diffuses through the air spaces in the spongy mesophyll. It diffuses into the mesophyll cell and to the chloroplasts. | Through open stomata ; Through the air spaces ; Into the mesophyll cell by diffusion | Saying carbon dioxide travels in the xylem ; Saying it enters through the cuticle |  | Describe means give the steps in order. One mark for each step.
+EXAM3#biology-u15-185-e2@2: Explain how a dicotyledonous leaf is adapted for efficient gas exchange. | 3 | There are many stomata, so the diffusion distance to each cell is short. The spongy mesophyll has air spaces, so gases can diffuse to every cell. The mesophyll cells have a large surface area in contact with the air. | Many stomata give a short diffusion distance ; Air spaces let gases diffuse to every cell ; Large surface area of mesophyll cells | Saying gases are carried in the phloem ; Saying the cuticle is where gases enter |  | Explain means give reasons. One mark for each feature with its reason.
+EXAM3#biology-u15-185-e3@3: Explain how two adaptations of xerophytes reduce water loss. | 4 | A thick waxy cuticle reduces water loss across the leaf surface. Hairs block air flow across the leaf surface, so less water vapour is carried away. | Thick waxy cuticle ; Reduces water loss across the surface ; Hairs block air flow across the leaf ; Less water vapour carried away | Saying xerophytes have no stomata ; Saying hairs make the leaf waterproof |  | Two marks for each adaptation and its effect.
+EV: established | Below the epidermis of dicot leaves is the mesophyll: tightly packed palisade cells and spongy cells with air spaces between them that allow gas exchange through the stomata; two guard cells surround each stoma; the waxy cuticle reduces water loss; trichomes can reduce transpiration by blocking air flow across the leaf surface (OpenStax 30.4).
+EV: established | Stomata must open to let carbon dioxide and oxygen diffuse in for photosynthesis and respiration, but water vapour is then lost; guard cells open and close in response to light, leaf water status and carbon dioxide; xerophytes have a thicker waxy cuticle, trichomes and sunken stomata; prickly pear leaves are modified into spines, which lowers the surface-to-volume ratio and reduces water loss (OpenStax 30.5).
+EV: established | Gas exchange happens through stomata, usually on the underside of the leaf; on a hot, dry day guard cells close the stomata to conserve water, so plants must balance efficient photosynthesis and water loss (OpenStax 8.1).
+T: Stoma | A pore in the leaf epidermis, between two guard cells, through which gases diffuse
+T: Guard cells | A pair of cells that open and close a stoma
+T: Spongy mesophyll | Loosely packed leaf cells with large air spaces between them
+T: Transpiration | The loss of water vapour from a plant, mainly through its stomata
+T: Xerophyte | A plant adapted to live where water is scarce
+Q: Through which openings do gases enter a leaf? | Stomata.
+Q: What controls whether a stoma is open? | The guard cells.
+Q: Why do air spaces help gas exchange? | Gases can diffuse through them to every mesophyll cell.
+Q: Why must stomata open even though water is lost? | To let carbon dioxide in for photosynthesis.
+Q: Give four adaptations of xerophytes. | A thick waxy cuticle, sunken stomata, hairs and leaves reduced to spines.
+SUM: Gases diffuse through stomata and air spaces into the mesophyll cells.
+SUM: Many stomata, air spaces and a large mesophyll surface give fast diffusion.
+SUM: Open stomata let in carbon dioxide but let out water vapour: a compromise.
+SUM: Xerophytes have a thick waxy cuticle, sunken stomata, hairs and spines to cut water loss.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.2 "Gas exchange" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 30.4 "Leaves": mesophyll, air spaces, stomata, guard cells, cuticle and trichomes | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/30-4-leaves
+SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": stomata and water loss; xerophyte adaptations | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
+SRC: OpenStax, Biology 2e, section 8.1 "Overview of Photosynthesis": stomata and the balance between photosynthesis and water loss | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
+
+## The human gas exchange system
+TIER: AI-checked
+S: Every breath you take travels down a branching tree of tubes to millions of tiny air sacs. This lesson follows the route from the trachea to the alveoli, and explains the features of the alveolar epithelium that make it such an efficient surface for gas exchange.
+LV: A level · AS and A level
+O: Describe the route air takes through the trachea, bronchi and bronchioles to the alveoli of the lungs
+O: Explain how the alveolar epithelium is adapted for efficient gas exchange
+O: Explain how steep diffusion gradients are maintained between the alveoli and the blood
+REQ: aqa-a-level-biology:3.3.2.c @1
+REQ: aqa-a-level-biology:3.3.2.d @2,3
+PRE: Surface area to volume ratio and exchange
+H: From trachea to alveoli @1
+HOOK: Each of your lungs holds about 300 million alveoli. Packed together, they give the lungs a spongy feel, and a huge surface for oxygen to cross.
+P: Humans are large, active mammals that need a lot of oxygen. Their gas exchange system is inside the body, in the chest. Air travels along a branching system of tubes:
+- Air enters through the **nose** and mouth, passes through the **pharynx** (throat) and the **larynx** (voice box), and enters the **trachea**.
+- The **trachea** divides into two **bronchi**, one going to each of the two **lungs**.
+- Each bronchus divides again and again into smaller and smaller **bronchioles**.
+- The bronchioles end in tiny air sacs called **alveoli**, where gas exchange happens.
+D: bio-airway
+P: The trachea and bronchi are supported by incomplete rings of **cartilage**, which keep them open when the pressure inside falls. In the bronchioles the cartilage is replaced by **elastic fibres**, and smooth muscle in their walls can contract to make them narrower. The airways are lined with cells that make **mucus**, which traps particles, and with **cilia**, which sweep the mucus upwards.
+D: bio-gcse-airways
+!: "The bronchioles are supported by rings of cartilage, like the trachea." Cartilage supports the trachea and bronchi; in the bronchioles it is replaced by elastic fibres.
+M1@1: Which list gives the route of air into the lungs in the right order? | Trachea, bronchi, bronchioles, alveoli | Bronchi, trachea, bronchioles, alveoli | Trachea, bronchioles, bronchi, alveoli | Alveoli, bronchioles, bronchi, trachea | The trachea divides into bronchi, which branch into bronchioles ending in alveoli.
+SA1@1: Describe the role of cartilage in the trachea. | The rings of cartilage support the trachea and keep it open, so it does not collapse when the pressure inside falls. | Supports the trachea ; Keeps it open ; Does not collapse when the pressure falls
+K: **Trachea** → two **bronchi** → many **bronchioles** → **alveoli**, inside the two **lungs**. **Cartilage** keeps the trachea and bronchi open.
+H: The alveolar epithelium @2
+P: Each **alveolus** is surrounded by a network of capillaries. Oxygen diffuses from the air in the alveolus into the blood, and carbon dioxide diffuses the other way. To reach the blood, oxygen crosses two layers of cells:
+- the **alveolar epithelium**, the single layer of thin, flattened cells forming the wall of the alveolus;
+- the **capillary endothelium**, the single layer of flattened cells forming the wall of the capillary.
+P: Once in the blood, oxygen enters a **red blood cell** and binds to haemoglobin.
+D: bio-alveolus-al
+P: The alveolar epithelium has the essential features of an efficient exchange surface:
+- **Thin**: the alveolar epithelium and capillary endothelium are each **one cell thick**, with flattened cells, so the **diffusion distance is short**.
+- **Large surface area**: there are millions of alveoli, so the total surface is very large.
+- **Moist**: the surface is lined with a thin layer of fluid, in which gases dissolve before they diffuse across.
+- **Good blood supply**: each alveolus is surrounded by many **capillaries**.
+!: "Oxygen crosses one membrane to get into the blood." It crosses two cells: the alveolar epithelium and the capillary endothelium, each one cell thick.
+M2@2: Why is the short diffusion distance across the alveolar wall important? | It makes the diffusion of gases faster | It slows the rate of ventilation | It stops carbon dioxide from leaving | It increases the volume of each alveolus | The shorter the distance, the faster gases diffuse between the air and the blood.
+SA2@2: Explain how the alveolar epithelium is adapted for efficient gas exchange. | The epithelium is one cell thick, with flattened cells, so the diffusion distance is short. There are many alveoli, giving a large surface area. | One cell thick ; Flattened cells ; Short diffusion distance ; Large surface area from many alveoli
+K: The **alveolar epithelium** is **one cell thick** and made of **flattened cells**, giving a **short diffusion distance**; millions of **alveoli** give a **large surface area**.
+H: Keeping the gradients steep @3
+P: Gases diffuse fastest when the **concentration gradient** is steep. Oxygen diffuses from the alveoli into the blood because its concentration is higher in the alveoli, and carbon dioxide diffuses out because its concentration is higher in the blood. Two things keep these gradients steep:
+- **Ventilation**: breathing keeps replacing the air in the alveoli, bringing in air high in oxygen and removing air high in carbon dioxide.
+- **Blood flow**: the circulation keeps carrying oxygenated blood away from the alveoli and bringing deoxygenated blood, high in carbon dioxide, to them.
+P: If air stays in the lungs instead of being breathed out, more carbon dioxide remains in the alveoli. The gradient between the blood and the alveoli is then reduced, so less carbon dioxide leaves the blood.
+!: "Ventilation is the same as gas exchange." Ventilation moves air in and out of the lungs; gas exchange is the diffusion of gases between the alveoli and the blood.
+M3@3: How does blood flow help maintain the oxygen gradient at the alveoli? | It carries oxygenated blood away | It replaces the air in the alveoli | It makes the epithelium thinner | It adds oxygen to the alveolar air | Blood flow removes oxygenated blood and brings deoxygenated blood, keeping oxygen low on the blood side.
+SA3@3: Explain how ventilation and blood flow maintain a diffusion gradient for oxygen at the alveoli. | Ventilation brings in air high in oxygen, keeping the oxygen concentration high in the alveoli. Blood flow carries oxygenated blood away, keeping the oxygen concentration low in the blood. | Ventilation brings in air high in oxygen ; Oxygen concentration high in the alveoli ; Blood flow carries oxygenated blood away ; Oxygen concentration low in the blood
+K: **Ventilation** keeps oxygen high in the alveoli; **blood flow** keeps it low in the blood, maintaining a **steep diffusion gradient**.
+EXAM3#biology-u15-186-e1@1: Describe the pathway taken by air from the trachea to the alveoli. | 3 | Air passes along the trachea, which divides into two bronchi. Each bronchus branches into many bronchioles. The bronchioles end in alveoli. | Trachea divides into two bronchi ; Bronchi branch into bronchioles ; Bronchioles end in alveoli | Putting the bronchioles before the bronchi ; Saying air enters the alveoli through capillaries |  | Describe means give the steps in order. One mark for each step.
+EXAM3#biology-u15-186-e2@2: Explain how the structure of the alveolar epithelium is adapted for efficient gas exchange. | 3 | The epithelium is one cell thick, with flattened cells, so the diffusion distance is short. There are many alveoli, so the surface area is large. Each alveolus is surrounded by many capillaries. | One cell thick with flattened cells so short diffusion distance ; Many alveoli give a large surface area ; Surrounded by many capillaries | Saying the cell walls are one cell thick ; Saying the alveoli have thick walls for strength |  | Explain means give reasons. One mark for each feature with its reason.
+EXAM3#biology-u15-186-e3@3: Explain why a person who cannot breathe out fully has less carbon dioxide leaving their blood. | 2 | More carbon dioxide remains in the alveoli. So the diffusion gradient between the blood and the alveoli is reduced, and less carbon dioxide diffuses out of the blood. | More carbon dioxide remains in the alveoli ; Reduced diffusion gradient so less carbon dioxide diffuses out | Saying less oxygen enters the alveoli only ; Saying carbon dioxide is actively transported |  | Explain means give reasons. One mark for each point.
+EV: established | Air passes through the nasal cavity, pharynx and larynx to the trachea, which divides into two primary bronchi; bronchi branch into smaller and smaller bronchioles ending in alveoli; the trachea and bronchi have incomplete rings of cartilage that keep the passage open, replaced by elastic fibres at the bronchioles; smooth muscle in the bronchi and bronchioles can contract; goblet cells make mucus and cilia move it; alveoli are thin-walled, typically one cell thick, in direct contact with capillaries one cell thick; about 300 million alveoli per lung give a large surface area and a sponge-like consistency (OpenStax 39.1).
+EV: established | Oxygen and carbon dioxide each diffuse down their own pressure gradients: oxygen from the alveoli into the capillaries, where it binds to haemoglobin, and carbon dioxide from the capillaries into the alveoli (OpenStax 39.2).
+EV: established | Mark points: more carbon dioxide remains in the lung, so the diffusion gradient between blood and alveoli is reduced and less carbon dioxide moves out of the blood (AQA AS Biology 7401/2 mark scheme, November 2021).
+EV: established | The respiratory surface must be kept moist so that gases can dissolve and diffuse across the cell membranes (OpenStax 39.1); the alveoli have an air–water interface, lined with surfactant (OpenStax 39.3).
+T: Trachea | The windpipe: the tube carrying air from the larynx to the bronchi
+T: Bronchus | One of the two tubes, branching from the trachea, that carry air into each lung
+T: Bronchiole | A small airway, branching from a bronchus, that ends in alveoli
+T: Alveolus | A tiny air sac in the lungs where gas exchange happens
+T: Alveolar epithelium | The single layer of thin, flattened cells forming the wall of an alveolus
+Q: Into what does the trachea divide? | Two bronchi.
+Q: What do the bronchioles end in? | Alveoli.
+Q: What keeps the trachea open? | Rings of cartilage.
+Q: How thick is the alveolar epithelium? | One cell thick.
+Q: Which two cell layers does oxygen cross to reach the blood? | The alveolar epithelium and the capillary endothelium.
+Q: What two processes keep the diffusion gradients steep? | Ventilation and blood flow.
+SUM: Air passes along the trachea, bronchi and bronchioles to the alveoli in the lungs.
+SUM: Cartilage keeps the trachea and bronchi open; mucus and cilia clean the airways.
+SUM: The alveolar epithelium is one cell thick with flattened cells, and millions of alveoli give a large surface area.
+SUM: Ventilation and blood flow keep the diffusion gradients steep.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.2 "Gas exchange" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange": the human respiratory tract and alveoli | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange
+SRC: OpenStax, Biology 2e, section 39.2 "Gas Exchange across Respiratory Surfaces": diffusion down pressure gradients | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-2-gas-exchange-across-respiratory-surfaces
+SRC: OpenStax, Biology 2e, section 39.3 "Breathing": the air–water interface of the alveoli | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-3-breathing
+SRC: AQA, AS Biology 7401/2 mark scheme, November 2021: carbon dioxide gradient at the alveoli | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74012-MS-NOV21.PDF
+
+## Ventilation of the lungs
+TIER: AI-checked
+S: You never have to suck air in: muscles change the size of your chest, and air flows in or out on its own. This lesson explains how the diaphragm and the intercostal muscles change the volume and pressure in the thoracic cavity, and how ventilation keeps gas exchange in the alveoli going.
+LV: A level · AS and A level
+O: Describe how the diaphragm and external intercostal muscles bring about breathing in
+O: Explain the antagonistic action of the external and internal intercostal muscles in breathing out
+O: Explain how changes of volume and pressure in the thoracic cavity move air, and why ventilation is needed for gas exchange
+REQ: aqa-a-level-biology:3.3.2.e @1,2,3
+PRE: The human gas exchange system
+H: Breathing in @1
+HOOK: Your lungs have no muscles to pull air in. Instead, your chest acts like a pump that changes shape, and air rushes in to fill the extra space.
+P: The lungs sit in the **thoracic cavity**, the chest, protected by the **ribcage** and the **intercostal muscles** between the ribs. Below them is the **diaphragm**, a sheet of muscle. **Ventilation**, or breathing, moves air in and out of the lungs. Breathing in, or **inspiration**, happens in four steps:
+- The **diaphragm contracts** and **flattens**, moving down.
+- The **external intercostal muscles contract**, pulling the ribcage **up and out**.
+- The **volume increases** in the thoracic cavity, so the **pressure falls** below atmospheric pressure.
+- **Air flows in** down the pressure gradient, from the higher pressure outside into the lungs.
+D: bio-inspiration-al
+P: Air flows into the lungs along the **trachea**, **bronchi** and each **bronchiole** to the **alveoli**, where oxygen diffuses into the blood of each **capillary**.
+D: bio-gcse-airways
+!: "Air flows into the lungs, which makes the chest expand." It is the other way round: the chest expands first, lowering the pressure, and then air flows in.
+M1@1: What happens to the external intercostal muscles during breathing in? | They contract, moving the ribcage up and out | They relax, moving the ribcage down and in | They contract, moving the ribcage down and in | They relax, letting the diaphragm flatten | The external intercostals contract to pull the ribs up and out, increasing the volume.
+SA1@1: Describe how the diaphragm brings about breathing in. | The diaphragm contracts and flattens, which increases the volume of the thoracic cavity. The pressure falls below atmospheric pressure, so air flows into the lungs. | Diaphragm contracts and flattens ; Volume of the thoracic cavity increases ; Pressure falls below atmospheric ; Air flows in
+K: Breathing in: **diaphragm contracts** and flattens, **external intercostals contract**, ribs move **up and out**; **volume increases**, **pressure falls**, air flows **in**.
+H: Breathing out @2
+P: Breathing out, or **expiration**, reverses these changes:
+- The **diaphragm relaxes** and **moves up**, returning to its domed shape.
+- The external intercostal muscles relax, and the **internal intercostal muscles contract**, pulling the ribcage **down and in**.
+- The **volume decreases** in the thoracic cavity, so the **pressure rises** above atmospheric pressure.
+- **Air flows out** down the pressure gradient.
+D: bio-expiration-al
+P: The external and internal intercostal muscles are **antagonistic**: they pull the ribs in opposite directions, so when one set contracts, the other relaxes. A muscle can only pull when it contracts, never push, so it needs an antagonist to move the ribs back. In quiet breathing out, the **elastic recoil** of the stretched lungs also helps push air out.
+!: "The diaphragm contracts to push air out of the lungs." In breathing out, the diaphragm relaxes and moves up; it is the decrease in volume that raises the pressure.
+M2@2: What do the internal intercostal muscles do during breathing out? | Contract, pulling the ribs down and in | Relax, pulling the ribs down and in | Contract, pulling the ribs up and out | Relax, letting the diaphragm flatten | They contract, antagonistic to the external intercostals, to move the ribcage down and in.
+SA2@2: Explain what is meant by the antagonistic action of the intercostal muscles. | The external and internal intercostal muscles pull the ribs in opposite directions. When one set contracts, the other relaxes, because a muscle can only pull. | Pull the ribs in opposite directions ; When one contracts the other relaxes ; A muscle can only pull
+K: Breathing out: **diaphragm relaxes** and moves up, **internal intercostals contract** and ribs move **down and in**; **volume decreases**, **pressure rises**, air flows **out**. The intercostals are **antagonistic**.
+H: Pressure, volume and gas exchange @3
+P: The key idea is that **volume and pressure change in opposite directions**: when the volume of the thoracic cavity increases, the pressure inside falls, and when the volume decreases, the pressure rises. Air always flows from **higher pressure** to **lower pressure**.
+D: bio-lung-pressure-al
+P: The graph shows the pressure in the lungs during one breath. During **breathing in**, it is below atmospheric pressure, so air flows in. During **breathing out**, it is above atmospheric pressure, so air flows out. When the two pressures are equal, no air flows.
+P: Ventilation matters for **gas exchange**. Each breath replaces some of the air in the alveoli with fresh air, keeping the **oxygen concentration high** and the **carbon dioxide concentration low** in the alveoli. This keeps the **diffusion gradients** steep between the alveoli and the blood.
+!: "The pressure in the lungs rises during breathing in, because air is entering." The pressure falls first, below atmospheric, and that is what makes air enter.
+M3@3: Why does air flow out of the lungs during breathing out? | Lung pressure rises above atmospheric | Lung pressure falls below atmospheric | Lung volume increases above normal | The alveoli actively pump air out | Smaller volume raises the pressure above atmospheric, so air flows out down the pressure gradient.
+SA3@3: Explain why ventilation is needed for efficient gas exchange in the lungs. | Ventilation replaces the air in the alveoli with fresh air. This keeps the oxygen concentration high and the carbon dioxide concentration low in the alveoli, maintaining steep diffusion gradients. | Replaces the air in the alveoli ; Oxygen concentration high ; Carbon dioxide concentration low ; Maintains steep diffusion gradients
+K: **Volume up, pressure down**: air flows **in**. **Volume down, pressure up**: air flows **out**. Ventilation keeps the **diffusion gradients** steep.
+EXAM3#biology-u15-187-e1@1: Describe how breathing in takes place. | 4 | The diaphragm contracts and flattens. The external intercostal muscles contract and the ribcage moves up and out. The volume of the thoracic cavity increases and the pressure falls below atmospheric. Air flows into the lungs down a pressure gradient. | Diaphragm contracts and flattens ; External intercostal muscles contract and ribcage moves up and out ; Volume increases and pressure falls ; Air flows in down a pressure gradient | Saying the lungs expand to suck air in ; Saying the internal intercostals contract |  | Describe means give the steps in order. One mark for each step.
+EXAM3#biology-u15-187-e2@2: Describe how breathing out takes place. | 3 | The diaphragm relaxes and moves up. The internal intercostal muscles contract and the ribcage moves down and in. The volume of the thoracic cavity decreases, so the pressure rises above atmospheric and air flows out. | Diaphragm relaxes and moves up ; Internal intercostal muscles contract and ribcage moves down and in ; Volume decreases and pressure rises | Saying the diaphragm contracts ; Saying the pressure falls |  | Describe means give the steps in order. One mark for each step.
+EXAM2#biology-u15-187-e3@3: Explain how ventilation maintains a diffusion gradient for oxygen at the alveoli. | 2 | Ventilation brings fresh air into the alveoli. So the oxygen concentration in the alveoli stays higher than in the blood. | Brings fresh air into the alveoli ; Oxygen concentration in the alveoli stays higher than in the blood | Saying ventilation is diffusion ; Saying ventilation pumps oxygen into the blood |  | One mark for each point.
+EV: established | Mark points for breathing in: diaphragm contracts and flattens; external intercostal muscles contract and the ribcage is pulled up and out; volume increases and pressure decreases in the thoracic cavity to below atmospheric. Breathing out: diaphragm relaxes and moves up; external intercostal muscles relax and the ribcage moves down and in, or internal intercostal muscles contract; volume decreases and pressure increases to above atmospheric (AQA AS Biology 7401/2 mark scheme, June 2022, question 09.2).
+EV: established | The lungs sit in the thoracic cavity, surrounded by the rib cage and intercostal muscles, with the diaphragm below; during inhalation, contraction of the diaphragm and intercostal muscles increases the volume and decreases the pressure, so air rushes in; on exhalation the elastic lungs recoil, the intercostal muscles and diaphragm relax, the pressure rises relative to the environment and air rushes out (OpenStax 39.3).
+EV: established | The pressure values in the lung pressure graph are illustrative.
+T: Ventilation | Breathing: moving air in and out of the lungs
+T: Diaphragm | The sheet of muscle below the lungs that contracts and flattens during breathing in
+T: External intercostal muscles | Muscles between the ribs that contract to pull the ribcage up and out
+T: Internal intercostal muscles | Muscles between the ribs that contract to pull the ribcage down and in
+T: Antagonistic muscles | A pair of muscles that pull in opposite directions, so one relaxes as the other contracts
+Q: What does the diaphragm do during breathing in? | It contracts and flattens.
+Q: Which intercostal muscles contract during breathing in? | The external intercostal muscles.
+Q: What happens to the pressure in the thoracic cavity when its volume increases? | It falls.
+Q: Which intercostal muscles contract during breathing out? | The internal intercostal muscles.
+Q: Why are the intercostal muscles described as antagonistic? | They pull the ribs in opposite directions.
+SUM: Breathing in: the diaphragm and external intercostals contract, so volume rises and pressure falls.
+SUM: Breathing out: the diaphragm relaxes and the internal intercostals contract, so volume falls and pressure rises.
+SUM: Air flows from higher to lower pressure; the intercostal muscles work antagonistically.
+SUM: Ventilation keeps the diffusion gradients at the alveoli steep.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.2 "Gas exchange" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 39.3 "Breathing": the diaphragm, intercostal muscles, volume and pressure | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-3-breathing
+SRC: AQA, AS Biology 7401/2 mark scheme, June 2022, question 09.2: breathing in and out | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74012-MS-JUN22.PDF
+
+## Lung disease and risk factors
+TIER: AI-checked
+S: Lung diseases make breathing harder or gas exchange slower, and some are far more common in people exposed to smoke or polluted air. This lesson explains how fibrosis, emphysema and asthma affect the lungs, how to interpret data on risk factors, and how to tell a correlation from a cause when evidence is used to make laws.
+LV: A level · AS and A level
+O: Interpret information about how fibrosis, emphysema and asthma affect gas exchange and ventilation
+O: Analyse data linking smoking, pollution and other risk factors to how common lung disease is
+O: Distinguish correlation from causation, and evaluate how data can lead to laws restricting risk factors
+REQ: aqa-a-level-biology:3.3.2.f.1 @1
+REQ: aqa-a-level-biology:3.3.2.f.2 @2
+REQ: aqa-a-level-biology:3.3.2.f.3 @2
+REQ: aqa-a-level-biology:3.3.2.f.4 @3
+REQ: aqa-a-level-biology:3.3.2.f.5 @3
+PRE: Ventilation of the lungs
+H: How lung diseases affect the lungs @1
+HOOK: Doctors can tell a lot from a single, hard breath out. How much air you can force out in one second, compared with the total, helps show which kind of lung disease you have.
+P: Healthy gas exchange needs a large, thin surface and good ventilation. In each **alveolus**, oxygen crosses the **alveolar epithelium** and the **capillary endothelium**, then enters a **red blood cell**. Lung diseases reduce **gas exchange**, **ventilation**, or both.
+D: bio-alveolus-al
+P: Three examples show different effects:
+- **Fibrosis**: the lung tissue becomes **stiff**, so the lungs can't stretch as easily. Less air can be breathed in, so ventilation is reduced, and the total volume that can be forced out is lower than normal.
+- **Emphysema**, which mostly arises from **smoking**: the walls of the alveoli are **destroyed**, so the **surface area** for gas exchange falls. Elastic fibres are lost, so the lungs **recoil** less, and air is trapped in the lungs after breathing out.
+- **Asthma**: environmental triggers cause **inflammation** of the airways, which **narrow**. Air moves in and out more slowly, so less fresh air reaches the alveoli.
+D: bio-lung-disease-al
+P: Breathing tests measure **FEV1**, the volume of air forced out in the first second, and **FVC**, the total volume that can be forced out. In diseases that **obstruct** the airways, such as asthma, air comes out slowly, so **FEV1 ÷ FVC is low**. In fibrosis, FVC is low but the airways are open, so the ratio stays high.
+!: "In emphysema, the lungs become stiff." In emphysema the alveolar walls are destroyed and the lungs lose elastic recoil; it is fibrosis that makes the lungs stiff.
+M1@1: Why does emphysema reduce the rate of gas exchange? | Alveolar walls are destroyed, so less surface area | The airways narrow because they are inflamed | The lung tissue becomes stiff and cannot stretch | The alveolar walls become thinner and more numerous | With the alveolar walls destroyed, there is less surface area for diffusion.
+SA1@1: Explain why a person with asthma has a lower FEV1 than a healthy person. | In asthma the airways are inflamed and narrow. So air is forced out more slowly, and less air comes out in the first second. | Airways inflamed and narrow ; Air forced out more slowly ; Less air out in the first second
+K: **Fibrosis**: stiff lungs, less ventilation. **Emphysema**: alveolar walls **destroyed**, less **surface area**, air trapped. **Asthma**: inflamed, **narrow airways**. **FEV1 ÷ FVC** is low in obstructive diseases.
+H: Risk factors and data @2
+P: A **risk factor** is anything that increases the chance of getting a disease. Risk factors for lung disease include **smoking** and breathing **polluted air**, such as air with many particles in it. Substances in cigarette smoke **damage or paralyse the cilia** and make the lungs produce more mucus, so particles are not removed from the airways. Data on risk factors usually give the **incidence** of a disease: the number of new cases in a population over a set time, often per 1000 or per 100 000 people, so that groups of different sizes can be compared.
+D: bio-gcse-smoking-scatter
+P: When you analyse data like this:
+- Describe the **trend**: here, as cigarettes smoked per day increase, lung cancer cases per 1000 people increase.
+- Quote **values** from the graph, with units, to support the trend.
+- Check whether a **rate** has been used, so groups of different sizes can be compared.
+- Look at how the data were collected: the **sample size**, whether other **variables** were controlled, and whether a **statistical test** shows the difference is significant.
+!: "A risk factor means you will get the disease." It only increases the chance; many people with a risk factor never get the disease, and some people without it do.
+M2@2: Why is the incidence of lung disease often given per 100 000 people? | To compare groups of different sizes | To show that smoking causes the disease | To make the numbers look larger | To remove the need for a statistical test | A rate per 100 000 lets populations of different sizes be compared fairly.
+SA2@2: Explain how substances in cigarette smoke increase the risk of lung infections. | They damage or paralyse the cilia, and the lungs make more mucus. So particles and microorganisms trapped in mucus are not removed from the airways. | Damage or paralyse the cilia ; Lungs make more mucus ; Particles not removed from the airways
+K: A **risk factor** increases the chance of disease. Analyse **incidence** data by describing the **trend**, quoting **values**, and checking **sample size**, **controls** and **statistics**.
+H: Correlation, cause and the law @3
+P: A **correlation** means two variables change together. The smoking graph shows a strong **positive correlation**. But a correlation alone does not prove that one variable **causes** the other:
+- another variable, linked to both, might be the real cause;
+- the link might be due to chance, especially in a small sample.
+P: To show a **causal relationship**, scientists need more evidence, such as experiments where other variables are controlled, or a known **mechanism**: for smoking, substances in the smoke are known to damage the cilia, and emphysema mostly arises from smoking. When the evidence for a cause is strong, governments may pass **laws** that restrict the sources of a risk factor, such as limiting where people may smoke or how much of a pollutant may be released.
+P: To **evaluate** how data led to a restriction, ask: were the data from **people**, or from a model or animals? Do the conditions match real life, for example, people at rest versus exercising? Did the study include different **ages, sexes and health** conditions, such as people with asthma? Was a **statistical test** used?
+!: "A strong correlation proves that smoking causes lung disease." A correlation alone never proves a cause; the evidence for smoking also includes how substances in smoke damage the airways.
+M3@3: Which would most strengthen the claim that a pollutant causes a lung disease? | A known way it damages the lungs | A strong positive correlation in one small town | A larger number of people with the disease | Data collected over a single year only | A mechanism, alongside the correlation, links cause and effect; correlation alone could be due to another variable.
+SA3@3: Explain why a correlation between a pollutant and lung disease does not prove that the pollutant causes the disease. | Another variable linked to both could be the real cause. The correlation could also be due to chance. | Another variable could be the cause ; Could be due to chance
+K: **Correlation** is not **causation**: another variable or chance may explain it. Evidence of a **mechanism** or controlled experiments can show a **cause** and support **laws** restricting risk factors.
+EXAM3#biology-u15-188-e1@1: Explain why a person with emphysema feels short of breath, even at rest. | 3 | The walls of the alveoli are destroyed, so there is less surface area for gas exchange. Less oxygen diffuses into the blood. Loss of elastic recoil means air is trapped in the lungs, so less fresh air enters. | Alveolar walls destroyed so less surface area ; Less oxygen diffuses into the blood ; Loss of elastic recoil traps air in the lungs | Saying the alveoli become thicker ; Saying the airways are inflamed |  | Explain means give reasons. One mark for each point.
+EXAM2#biology-u15-188-e2@2: Describe the trend shown by a graph of cigarettes smoked per day against lung cancer cases per 1000 people, where the points rise from 0.1 at 0 cigarettes to 3.0 at 40 cigarettes. | 2 | As the number of cigarettes smoked per day increases, the number of lung cancer cases per 1000 people increases. It rises from 0.1 cases per 1000 people at 0 cigarettes to 3.0 cases per 1000 people at 40 cigarettes a day. | As cigarettes increase, lung cancer cases increase ; Quotes 0.1 and 3.0 cases per 1000 people | Saying smoking causes lung cancer ; Quoting values without units |  | Describe means give the pattern. One mark for the trend and one for the values.
+EXAM3#biology-u15-188-e3@3: Evaluate the use of a computer model, based on adults at rest, to set a legal limit of a gas pollutant for all people. | 3 | The model may not be accurate, because it did not use people. It only covers people at rest, and the effects of exercise are unknown. People vary in age, size and health, such as people with asthma, so the limit may not protect everyone. | Model may not be accurate or did not use people ; Only at rest, effects of exercise unknown ; People vary in age, size or health | Saying the model proves the limit is safe ; Giving only one side |  | Evaluate means judge the evidence. One mark for each point.
+EV: established | Pulmonary diseases reduce gas exchange through lower compliance or higher resistance; fibrosis is a restrictive disease in which the lung tissue cannot bend and FVC is reduced; in emphysema, which mostly arises from smoking, the walls of the alveoli are destroyed, decreasing the surface area for gas exchange, elastic recoil falls with the loss of elastic fibres and more air is trapped; asthma is inflammation triggered by environmental factors, which obstructs the airways; the FEV1/FVC ratio is lower in obstructive disease than in restrictive disease (OpenStax 39.3).
+EV: established | FEV1 is how much air can be forced out in one second; FVC is the total that can be forcibly exhaled; the FEV1/FVC ratio is used to diagnose asthma, emphysema and fibrosis: high in fibrosis, low in asthma (OpenStax 39.2).
+EV: established | Tar and other substances in cigarette smoke destroy or paralyse the cilia; smoking causes the lungs to produce more mucus, which damaged cilia cannot move, making smokers more susceptible to respiratory ailments; mucus and cilia remove particles from the air (OpenStax 39.1).
+EV: established | Mark points for evaluating a model used to set a limit for an air pollutant: the model may not be accurate or did not use people; only at rest, so effects of exercise unknown; people vary in size, age, ethnicity or sex; no statistical test; unknown effects on people with respiratory disease (AQA A-level Biology 7402/1 mark scheme, June 2023, question 07.2).
+EV: established | The smoking graph uses made-up example data. No specific statute is named in this lesson, so no unverified legal claims are made.
+T: Risk factor | Anything that increases the chance of getting a disease
+T: Incidence | The number of new cases of a disease in a population over a set time
+T: Correlation | A relationship in which two variables change together
+T: Causal relationship | A relationship in which a change in one variable produces a change in the other
+T: FEV1 | Forced expiratory volume in one second: the volume of air forced out in the first second
+Q: Which lung disease destroys the alveolar walls? | Emphysema.
+Q: Which lung disease makes the lung tissue stiff? | Fibrosis.
+Q: What happens to the airways in asthma? | They are inflamed and narrow.
+Q: Is FEV1 ÷ FVC high or low in asthma? | Low.
+Q: How do substances in cigarette smoke affect the cilia? | They damage or paralyse them.
+Q: Why doesn't a correlation prove a cause? | Another variable or chance could explain it.
+SUM: Fibrosis stiffens the lungs; emphysema destroys alveolar walls; asthma narrows the airways.
+SUM: FEV1 ÷ FVC is low in obstructive diseases such as asthma.
+SUM: Risk factors such as smoking and pollution increase the incidence of lung disease.
+SUM: A correlation is not a cause; a mechanism or controlled experiments are needed to show causation.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.2 "Gas exchange" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 39.3 "Breathing": restrictive and obstructive diseases; fibrosis, emphysema and asthma; FEV1/FVC | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-3-breathing
+SRC: OpenStax, Biology 2e, section 39.2 "Gas Exchange across Respiratory Surfaces": FEV1, FVC and diagnosis | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-2-gas-exchange-across-respiratory-surfaces
+SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange": the effects of cigarette smoke on cilia and mucus | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange
+SRC: AQA, A-level Biology 7402/1 mark scheme, June 2023, question 07.2: evaluating a model used to set a pollutant limit | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74021-MS-JUN23.PDF
+
 ## DNA in prokaryotes, eukaryotes and organelles
 TIER: AI-checked
 S: Every cell stores its genes in DNA, but the way that DNA is arranged differs between bacteria, the nucleus of a eukaryotic cell, and the mitochondria and chloroplasts inside it. This lesson compares the three.
