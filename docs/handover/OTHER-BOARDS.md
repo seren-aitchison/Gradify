@@ -11,57 +11,60 @@ physics, maths and the other tabs the same way. One script: `scripts/curriculum/
 - New text is in Gradify's own words: `check` refuses 8 words copied from AQA or any board.
 - Reuse existing diagrams (`D:` lines). School boards are taught from **u15** only (u01–u14 are university).
 - Another session also publishes: `ship` merges `origin/main` first. Never force-push.
-- Don't read `state.json`, ask, packet or draft files into the main context: subagents read them.
+- Don't read `state.json`, ask, packet or draft files into the main context. Models read them; scripts check them.
 
 ## Setup (once per container)
 
 1. `node scripts/curriculum/boards.mjs fetch <sheet id> --tabs all`: all 54 tabs in about 15s. The user gives the
-   id in chat (docs.google.com is allowed in the "Gradify" environment).
-2. `node scripts/curriculum/engine.mjs fetch aqa-gcse-biology && node scripts/curriculum/engine.mjs import aqa-gcse-biology`:
-   AQA's text, which `check` needs. Needs host `filestore.aqa.org.uk`, which "Gradify" doesn't allow (the user
-   declined it on 2026-12-07): use an environment that does, or ask once.
-3. For the Batch API: `ANTHROPIC_API_KEY` as an environment variable in the environment's settings (it can't be a
-   network secret). Otherwise use subagents.
+   id in chat.
+2. AQA's text, which `check` needs. Node's fetch can't resolve this host, so use curl, then import:
+   ```bash
+   for x in gcse-biology:biology/specifications/AQA-8461-SP-2016 a-level-biology:biology/specifications/AQA-7401-7402-SP-2015; do curl -sS -o data/curriculum/sources/aqa-${x%%:*}.pdf https://filestore.aqa.org.uk/resources/${x#*:}.PDF; node scripts/curriculum/engine.mjs import aqa-${x%%:*}; done
+   ```
+   Other subjects: their URLs are in `kit/curriculum/uk.js` (`document.url`).
+3. Batch API: `ANTHROPIC_API_KEY` set as an environment variable in the environment's settings by the user (it
+   can't be a network secret). Without it, use subagents.
 
-Every command takes `--subject` (default `biology`); each subject has its own state, so run subjects in parallel
-sessions.
+The "Gradify" environment allows docs.google.com, filestore.aqa.org.uk and api.anthropic.com. Every command takes
+`--subject` (default `biology`); each subject has its own state, so run subjects in parallel sessions.
 
 ## The loop
 
 | # | Command | Model | Notes |
 |---|---|---|---|
 | 1 | `match data/curriculum/workbook/sheet/Biology.csv` | none, 3s | merges ideas across boards, settles strong matches and exam admin; keeps earlier answers |
-| 2 | `ask` | Opus | 9 files, about 22k tokens each; only what the matcher couldn't settle |
+| 2 | `ask`, then `send` and `collect` | Opus, Batch API | 9 files, about 22k tokens each; only what the matcher couldn't settle |
 | 3 | `apply` | none | reads `ask-NN.out.txt`; lists bad lines; safe to re-run |
-| 4 | `plan`, then `packets` | none | EXTEND a lesson or write a NEW one, ranked by boards × points × priority |
-| 5 | one writer per packet | Opus | each writes a draft and runs `check NN` until clean |
-| 6 | `ship` | none | merge main, publish every clean draft, rebuild once, update the content test's lesson count |
-| 7 | `npm test`, `scripts/content/clean-test.sh`, commit, push, merge to main | none | |
-| 8 | `match`, `ask`, `apply` again | Opus | only points next to newly written lessons (a few hundred) |
+| 4 | `plan`, then `packets --api` | none | EXTEND a lesson (10 groups a packet) or NEW lessons (3 a packet), ranked by boards × points × priority |
+| 5 | `write-send`, then `write-collect` (repeat until 0 to fix) | Opus, Batch API | collect checks every draft; send resends only refused drafts with their problems (4 rounds at most) |
+| 6 | `ship` | none | merges main, publishes every clean draft, rebuilds once, updates the lesson count, commits, runs `clean-test.sh` and prints only failures |
+| 7 | push, merge to main | none | |
+| 8 | `match`, `ask`, `send`, `collect`, `apply` again | Opus | only points next to newly written lessons (a few hundred) |
 | 9 | `catalogue`, then `node scripts/curriculum/workbook.mjs data/curriculum/workbook/sheet` | none | each board's page lists Gradify's lessons in its order (`catalogue` refuses while points are open, unless `--partial`) |
 
-**Step 2:** run `send` then `collect` for the Batch API (half price; re-run `send` to resend only unanswered files).
-Without the API, run 9 Opus subagents at once, each with:
+**Without the Batch API** (subagents cost about double: each one loads its own context and tools):
+- **Step 2:** run 9 Opus subagents at once, each with this prompt:
+  > Read /home/user/Gradify/data/curriculum/workbook/boards/biology/ask-NN.req.txt in one call (allow_large: true)
+  > and follow its instructions exactly. Write your answer lines to the same path with .out.txt in place of .req.txt,
+  > in one Write call. Read no other file. Reply only "done N lines".
+- **Step 5:** run `packets` without `--api`, then up to 10 Opus subagents at once, each with this prompt:
+  > Read /home/user/Gradify/data/curriculum/workbook/boards/biology/write-NN.md in one call and follow it exactly.
 
-> Read /home/user/Gradify/data/curriculum/workbook/boards/biology/ask-NN.req.txt in one call (allow_large: true) and
-> follow its instructions exactly. Write your answer lines to the same path with .out.txt in place of .req.txt, in
-> one Write call. Read no other file. Reply only "done N lines".
+  Each subagent writes a draft, runs `check NN` itself and fixes what it reports. Packets the Batch API couldn't get
+  clean in 4 rounds go the same way.
 
-**Step 5:** run up to 10 Opus subagents at once, each with:
-
-> Read /home/user/Gradify/data/curriculum/workbook/boards/biology/write-NN.md in one call and follow it exactly.
-
-Packets are small by design:
-- **EXTEND:** the writer sees only the lesson's outline and writes a patch of the new lines. `check` merges it into
-  the current lesson, numbers objectives and exam ids, and runs the full gates.
+**How the packets stay small without losing quality:**
+- **EXTEND:** the writer sees only the lesson's outline plus one sample section showing the format, and writes a patch
+  of new lines only. `check` merges the patch into the current lesson, numbers new objectives and exam ids, then runs
+  the full gates on the whole lesson (the 8-word copy check against AQA and every board, lesson standard, exam
+  marking).
 - **NEW:** the writer gets one full template lesson and writes the whole lesson. Exam ids are written `#NEW-eN`, and
   publishing gives them real ids.
-- Writers never publish, so they can't clash.
 
 ## Biology numbers (2026-12-07)
 
-- 7,544 bullets in 29 specs become 4,625 points: 1,083 already taught, 121 exam admin, 3,347 to ask.
-- **Ask:** about 196k tokens in and 40k out.
+- 7,544 bullets in 29 specs become 4,625 points: 1,083 already taught, 121 exam admin, **3,347 to ask**.
+- **Ask:** about 196k tokens in and 40k out (Opus at $4/$20 per million tokens, half that on the Batch API).
 - **Write:** about 0.6k tokens read per EXTEND group, against 4.7k when whole lessons were retyped. Output is only the
   new lines.
 - Nothing has been asked or written yet.

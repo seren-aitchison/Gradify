@@ -14,6 +14,8 @@
 //        (needs ANTHROPIC_API_KEY), or answer them with subagents instead (docs/handover/OTHER-BOARDS.md)
 //   node scripts/curriculum/boards.mjs packets [--per 8] [--only 01,02]   one self-contained file per writer: the brief, the
 //        points, an outline of each lesson to extend (writers add a patch of new lines only), a template for new lessons
+//   node scripts/curriculum/boards.mjs packets --api, then write-send / write-collect   the writers through the Batch API:
+//        each round checks every reply and resends only the refused drafts with their problems (at most 4 rounds)
 //   node scripts/curriculum/boards.mjs check <NN>        merge a writer's patches, then the lesson gates and no 8 words from any board
 //   node scripts/curriculum/boards.mjs ship [--only 01]  every clean, unshipped draft on the latest main: one publish, one rebuild
 //   node scripts/curriculum/boards.mjs lesson <id>        one lesson's source, to extend it without reading its unit
@@ -232,7 +234,8 @@ async function send() {
   const model = opt("model", "claude-opus-5-5"), files = fs.readdirSync(DIR).filter((f) => /^ask-\d+\.req\.txt$/.test(f) && !fs.existsSync(path.join(DIR, f.replace(".req.", ".out."))));
   if (!files.length) return console.log("nothing to send: every ask file has an answer");
   const requests = files.map((f) => ({ custom_id: f.replace(".req.txt", ""), params: { model, max_tokens: 32000, output_config: { effort: "medium" }, messages: [{ role: "user", content: fs.readFileSync(path.join(DIR, f), "utf8") }] } }));
-  const b = await (await client()).messages.batches.create({ requests });
+  const b = await (await client()).messages.batches.create({ requests: requests.map(({ round, ...r }) => r) });
+  for (const r of requests) fs.writeFileSync(wf(r.custom_id.replace("write-", ""), "round"), String(r.round));
   fs.writeFileSync(BATCH, JSON.stringify({ id: b.id, model, files }, null, 2));
   console.log(`batch ${b.id}: ${files.length} requests on ${model}. Then: node scripts/curriculum/boards.mjs collect`);
 }
@@ -334,7 +337,7 @@ function sample(s, id) {
   const L = block(s, id).split("\n"), h = L.findIndex((x) => /^H:/.test(x)), end = L.findIndex((x, i) => i > h && (/^H:/.test(x) || TAIL.test(x)));
   return [...L.slice(h, end), ...["EXAM", "T", "Q", "SUM", "SRC"].map((k) => L.find((x) => new RegExp(`^${k}\\d*[:#@]`).test(x))).filter(Boolean)].join("\n");
 }
-const BRIEF = (n, draft) => `Gradify writer packet ${n}. The "board" text is the exam boards' copyright, for reference only: write in Gradify's
+const BRIEF = (n, draft, api = false) => `Gradify writer packet ${n}. The "board" text is the exam boards' copyright, for reference only: write in Gradify's
 own words, never 8 words in a row from it (the checker refuses it). Match the level and voice of the lessons shown.
 
 1. EXTEND groups: write ONLY the new lines, as a patch headed "+++ <lesson id>". Usually one new section: an
@@ -346,21 +349,23 @@ own words, never 8 words in a row from it (the checker refuses it). Match the le
    sections, terms, cards, summary, sources, and three EXAM questions with mark points). REQ: lines from the nearest
    lesson's list that fit best.
 3. Exam ids: EXAM<marks>#NEW-e1, #NEW-e2, … (real ids are given on publishing). Diagrams: reuse a D: line shown here.
-4. One Write call: all patches and lessons, one after another, to ${draft}
+${api ? `4. Reply with the draft only: every patch and lesson, one after another, and nothing else (no preamble, no code fence).
+   A checker runs the lesson gates on it and sends back anything to fix.` : `4. One Write call: all patches and lessons, one after another, to ${draft}
 5. Run: node scripts/curriculum/boards.mjs check ${n} --subject ${SUBJECT}
    Fix what it reports with Edit and re-run, at most 4 rounds. Reply with one line: "packet ${n}: clean" or what is left.
-Read no other file. Do not publish.`;
+Read no other file. Do not publish.`}`;
 
 function packets() {
-  const s = load(), per = Number(opt("per", 8)), only = opt("only");
+  const s = load(), only = opt("only"), per = { EXTEND: Number(opt("per", 10)), NEW: Number(opt("per-new", 3)) };
   const plan = JSON.parse(fs.readFileSync(path.join(DIR, "plan.json"), "utf8")), out = [];
   // NEW groups together and EXTEND groups together, so a packet needs at most one full template lesson
-  for (const kind of ["EXTEND", "NEW"]) { const gs = plan.filter((g) => g.kind === kind); for (let i = 0; i < gs.length; i += per) out.push(gs.slice(i, i + per)); }
-  for (const f of fs.readdirSync(DIR).filter((f) => /^write-\d+\.(md|ids\.json)$/.test(f))) fs.rmSync(path.join(DIR, f));
+  for (const kind of ["EXTEND", "NEW"]) { const gs = plan.filter((g) => g.kind === kind); for (let i = 0; i < gs.length; i += per[kind]) out.push(gs.slice(i, i + per[kind])); }
+  // new packets: every earlier draft, fix note and round count goes, except what was shipped
+  for (const f of fs.readdirSync(DIR).filter((f) => /^write-\d+\.(md|ids\.json|draft\.txt|full\.txt|problems\.txt|round)$/.test(f))) fs.rmSync(path.join(DIR, f));
   let chars = 0;
   out.forEach((gs, i) => {
     const n = String(i + 1).padStart(2, "0"); if (only && !only.split(",").includes(n)) return;
-    const parts = [BRIEF(n, path.join(DIR, `write-${n}.draft.txt`))];
+    const parts = [BRIEF(n, path.join(DIR, `write-${n}.draft.txt`), flag("api"))];
     const tpl = gs.find((g) => g.kind === "NEW" && g.nearest)?.nearest || (gs[0].kind === "NEW" ? Object.keys(s.lessons).find((id) => block(s, id)) : null);
     if (tpl) parts.push(`\n=== TEMPLATE lesson (the format to follow): ${tpl}\n${block(s, tpl)}`);
     else parts.push(`\n=== FORMAT: a section and closing lines from ${gs[0].target} (copy the syntax, not the content)\n${sample(s, gs[0].target)}`);
@@ -424,12 +429,51 @@ async function checkDraft(n = String(args[1] || "").padStart(2, "0"), quiet = fa
   for (const x of s.ideas.filter((i) => want.has(i.id))) { const run = longestSharedRun(text, x.text); if (run.words >= 8) problems.push(`copies ${run.words} words of a board ("${run.run}"): reword it`); }
   if (!quiet) console.log(problems.length ? `${problems.map((p) => `✗ ${p}`).join("\n")}\npacket ${n}: fix the above` : `packet ${n}: clean`);
   if (problems.length) process.exitCode = 1;
-  return { ok: !problems.length, full: a.text };
+  return { ok: !problems.length, full: a.text, problems };
+}
+
+// ---------- write-send / write-collect: the writers through the Batch API (half price, no agent overhead) ----------
+// Packets made with `packets --api`. Round 1 sends each packet; each later round sends only the drafts the checker refused,
+// with the packet, the draft and the problems, for a whole corrected draft. After 4 rounds a packet is left to a subagent.
+const WBATCH = path.join(DIR, "batch-write.json"), wf = (n, ext) => path.join(DIR, `write-${n}.${ext}`);
+async function writeSend() {
+  const model = opt("model", "claude-opus-5-5"), requests = [], left = [];
+  for (const n of fs.readdirSync(DIR).map((f) => f.match(/^write-(\d+)\.md$/)?.[1]).filter(Boolean)) {
+    if (fs.existsSync(wf(n, "shipped")) || (fs.existsSync(wf(n, "draft.txt")) && !fs.existsSync(wf(n, "problems.txt")))) continue;
+    const round = fs.existsSync(wf(n, "round")) ? +fs.readFileSync(wf(n, "round"), "utf8") : 0;
+    if (round >= 4) { left.push(n); continue; }
+    const content = [{ type: "text", text: fs.readFileSync(wf(n, "md"), "utf8") }];
+    if (round) content.push({ type: "text", text: `${fs.existsSync(wf(n, "draft.txt")) ? `Your draft:\n${fs.readFileSync(wf(n, "draft.txt"), "utf8")}\n\n` : ""}The checker reported:\n${fs.readFileSync(wf(n, "problems.txt"), "utf8")}\nReply with the whole corrected draft only.` });
+    requests.push({ custom_id: `write-${n}`, params: { model, max_tokens: 64000, output_config: { effort: "high" }, messages: [{ role: "user", content }] } });
+    requests.at(-1).round = round + 1;
+  }
+  if (left.length) console.log(`after 4 rounds, give these to a subagent (agent packets: packets --only ${left.join(",")}): ${left.join(", ")}`);
+  if (!requests.length) return console.log("nothing to send");
+  const b = await (await client()).messages.batches.create({ requests });
+  fs.writeFileSync(WBATCH, JSON.stringify({ id: b.id, model }, null, 2));
+  console.log(`batch ${b.id}: ${requests.length} packets on ${model}. Then: boards.mjs write-collect`);
+}
+async function writeCollect() {
+  const st = JSON.parse(fs.readFileSync(WBATCH, "utf8")), c = await client();
+  let b; while ((b = await c.messages.batches.retrieve(st.id)).processing_status !== "ended") await new Promise((r) => setTimeout(r, 60_000));
+  const clean = [], fix = [];
+  for await (const r of await c.messages.batches.results(st.id)) {
+    const n = r.custom_id.replace("write-", ""), msg = r.result.type === "succeeded" ? r.result.message : null;
+    if (!msg || msg.stop_reason !== "end_turn") { fs.writeFileSync(wf(n, "problems.txt"), `the reply was cut off (${msg?.stop_reason || r.result.type}): reply with a complete draft`); fix.push(n); continue; }
+    fs.writeFileSync(wf(n, "draft.txt"), msg.content.filter((x) => x.type === "text").map((x) => x.text).join("").replace(/^```\w*\n|\n```\s*$/g, "").trim() + "\n");
+  }
+  for (const n of fs.readdirSync(DIR).map((f) => f.match(/^write-(\d+)\.draft\.txt$/)?.[1]).filter((n) => n && !fs.existsSync(wf(n, "shipped")))) {
+    if (fix.includes(n)) continue;
+    const r = await checkDraft(n, true);
+    if (r.ok) { clean.push(n); fs.rmSync(wf(n, "problems.txt"), { force: true }); } else { fix.push(n); fs.writeFileSync(wf(n, "problems.txt"), r.problems.join("\n")); }
+  }
+  process.exitCode = 0;
+  console.log(`clean: ${clean.length} · to fix: ${fix.length}${fix.length ? " → write-send again (only those go)" : " → ship"}`);
 }
 
 // ---------- ship: every clean draft, on the latest main, in one publish and one rebuild ----------
 async function ship() {
-  const { execSync } = await import("node:child_process"), sh = (c) => execSync(c, { cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+  const { execSync } = await import("node:child_process"), sh = (c) => execSync(c, { cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], maxBuffer: 256e6 });
   sh("git fetch -q origin main"); sh("git merge -q --no-edit origin/main");   // fails loudly on a conflict: resolve, then ship again
   unitSrc.clear();
   const ns = (opt("only") ? opt("only").split(",") : fs.readdirSync(DIR).map((f) => f.match(/^write-(\d+)\.draft\.txt$/)?.[1]).filter(Boolean))
@@ -447,7 +491,10 @@ async function ship() {
   const t = fs.readFileSync(tf, "utf8"), re = /assert\.equal\(m\.rows\[0\]\.lessons, \d+\); assert\.equal\(m\.lessons\.length, \d+\)/;
   if (SUBJECT === "biology" && re.test(t)) fs.writeFileSync(tf, t.replace(re, `assert.equal(m.rows[0].lessons, ${m.rows[0].lessons}); assert.equal(m.lessons.length, ${m.lessons.length})`));
   for (const [n] of good) fs.writeFileSync(path.join(DIR, `write-${n}.shipped`), new Date().toISOString());
-  console.log("next: npm test && scripts/content/clean-test.sh, then commit, push and merge to main");
+  // commit, then test the commit the way CI does (clean-test.sh runs the whole suite too); print only what failed
+  sh("git add -A"); sh(`git commit -q -m "Other boards (${SUBJECT}): ${r.done.length} lessons from packets ${good.map(([n]) => n).join(", ")}"`);
+  try { sh("bash scripts/content/clean-test.sh"); console.log("✓ clean-test (CI checks) passed → push, then merge to main"); }
+  catch (e) { process.exitCode = 1; console.log(`✗ clean-test failed (the commit stays, fix and amend):\n${`${e.stdout || ""}${e.stderr || ""}`.split("\n").filter((l) => /^not ok|✗|Error|fail/i.test(l)).slice(0, 30).join("\n")}`); }
 }
 
 // ---------- fetch: the workbook's tabs straight from the sheet (private: saved outside git) ----------
@@ -505,6 +552,6 @@ function status() {
   for (const sp of s.specs) console.log(`    ${String(sp.id).padEnd(54)} ${String(sp.bullets).padStart(5)} bullets  (${sp.board}: ${sp.name})`);
 }
 
-const CMDS = { fetch: fetchSheet, check: () => checkDraft(), ship, match, ask, send, collect, apply, plan, packets, lesson, catalogue, status };
-if (!CMDS[cmd]) { console.error("usage: boards.mjs fetch <sheet id> | match <tab.csv> | ask | send | collect | apply | plan | packets [--per 8] | check <NN> | ship | lesson <id> | catalogue | status   [--subject biology]"); process.exit(1); }
+const CMDS = { fetch: fetchSheet, check: () => checkDraft(), ship, "write-send": writeSend, "write-collect": writeCollect, match, ask, send, collect, apply, plan, packets, lesson, catalogue, status };
+if (!CMDS[cmd]) { console.error("usage: boards.mjs fetch <sheet id> | match <tab.csv> | ask | send | collect | apply | plan | packets [--per 8] | write-send | write-collect | check <NN> | ship | lesson <id> | catalogue | status   [--subject biology]"); process.exit(1); }
 await CMDS[cmd]();

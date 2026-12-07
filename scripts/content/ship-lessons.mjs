@@ -51,6 +51,11 @@ export function examProblems(text, at) {
   return p;
 }
 
+// the course's registered interactives, so a lesson's IX: line is checked against them (without, every IX: line failed)
+let ixCache = null;
+const ixIdsOf = async () => ixCache ||= existsSync(rel(`kit/courses/${subject}/interactives.js`))
+  ? new Set((await import(rel(`kit/courses/${subject}/interactives.js`).href)).INTERACTIVES.map((x) => x.id)) : new Set();
+
 export async function check(draftText) {
   const lessons = splitUnit(draftText), problems = [], reqCache = new Map();
   for (const l of lessons) {
@@ -63,7 +68,7 @@ export async function check(draftText) {
     for (const m of l.text.matchAll(/^REQ:\s*(\S+)/gm)) { const r = reqs.find((x) => x.id === m[1]), run = r && longestSharedRun(l.text, r.text);
       if (run?.words >= 8) problems.push(`${l.title}: ${m[1]} shares ${run.words} words: "${run.run}"`); }
     const L = parseNotes(l.text)[0];
-    problems.push(...lessonProblems(L, l.title), ...examProblems(l.text, l.title));
+    problems.push(...lessonProblems(L, l.title, { ixIds: await ixIdsOf() }), ...examProblems(l.text, l.title));
   }
   return { lessons: lessons.map((l) => l.title), problems };
 }
