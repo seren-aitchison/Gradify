@@ -2991,6 +2991,66 @@
      "id": "u15-117",
      "title": "Monoclonal antibodies and the ELISA test",
      "module": "Cells"
+    },
+    {
+     "id": "u15-121",
+     "title": "DNA in prokaryotes, eukaryotes and organelles",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-122",
+     "title": "Genes, loci and the triplet code",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-123",
+     "title": "Genome, proteome, mRNA and tRNA",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-124",
+     "title": "Transcription and splicing of pre-mRNA",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-125",
+     "title": "Translation at the ribosome",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-126",
+     "title": "Gene mutations and non-disjunction",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-127",
+     "title": "Meiosis and genetic variation",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-128",
+     "title": "Genetic diversity and natural selection",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-129",
+     "title": "Directional and stabilising selection",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-130",
+     "title": "Species, courtship and phylogenetic classification",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-131",
+     "title": "Biodiversity and the index of diversity",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-132",
+     "title": "Investigating genetic diversity",
+     "module": "Genetic information, variation and relationships between organisms"
     }
    ]
   }

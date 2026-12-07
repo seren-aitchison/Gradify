@@ -66,7 +66,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 
 
-498 of 511 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+498 of 523 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -178,43 +178,43 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.3.4.1.RP5 | Mass transport in animals | practical | 30 | Awaiting verification | likely gap | none (nearest –) |
 | 3.3.4.2.a | Mass transport in plants | content | 31 | Awaiting verification | likely gap | none (nearest –) |
 | 3.3.4.2.b | Mass transport in plants | skill | 31 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.1.a | DNA, genes and chromosomes | content | 32 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.1.b | DNA, genes and chromosomes | content | 32 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.1.c | DNA, genes and chromosomes | content | 32 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.1.d | DNA, genes and chromosomes | content | 32 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.1.e | DNA, genes and chromosomes | content | 32 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.1.f | DNA, genes and chromosomes | content | 32 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.1.g | DNA, genes and chromosomes | content | 32 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.2.a | DNA and protein synthesis | content | 33 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.2.b | DNA and protein synthesis | content | 33 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.2.c | DNA and protein synthesis | content | 33 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.2.d | DNA and protein synthesis | content | 33 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.2.e | DNA and protein synthesis | skill | 33 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.3.a | Genetic diversity can arise as a result of mutation or during meiosis | content | 34 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.3.b | Genetic diversity can arise as a result of mutation or during meiosis | content | 34 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.3.c | Genetic diversity can arise as a result of mutation or during meiosis | content | 34 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.3.d | Genetic diversity can arise as a result of mutation or during meiosis | skill | 34 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.4.a | Genetic diversity and adaptation | content | 35 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.4.b | Genetic diversity and adaptation | content | 35 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.4.c | Genetic diversity and adaptation | content | 35 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.4.d | Genetic diversity and adaptation | content | 35 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.4.e | Genetic diversity and adaptation | content | 35 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.4.f | Genetic diversity and adaptation | skill | 35 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.4.RP6 | Genetic diversity and adaptation | practical | 35 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.5.a | Species and taxonomy | content | 36 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.5.b | Species and taxonomy | content | 36 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.5.c | Species and taxonomy | content | 36 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.5.d | Species and taxonomy | content | 36 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.5.e | Species and taxonomy | content | 36 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.5.f | Species and taxonomy | skill | 36 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.6.a | Biodiversity within a community | content | 36 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.6.b | Biodiversity within a community | content | 36 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.6.c | Biodiversity within a community | content | 36 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.6.d | Biodiversity within a community | content | 36 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.7.a | Investigating diversity | content | 37 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.7.b | Investigating diversity | skill | 37 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.7.c | Investigating diversity | content | 37 | Awaiting verification | likely gap | none (nearest –) |
-| 3.4.7.d | Investigating diversity | content | 37 | Awaiting verification | likely gap | none (nearest –) |
+| 3.4.1.a | DNA, genes and chromosomes | content | 32 | Awaiting verification | undefined | u15-121 |
+| 3.4.1.b | DNA, genes and chromosomes | content | 32 | Awaiting verification | undefined | u15-121 |
+| 3.4.1.c | DNA, genes and chromosomes | content | 32 | Awaiting verification | undefined | u15-121 |
+| 3.4.1.d | DNA, genes and chromosomes | content | 32 | Awaiting verification | undefined | u15-122 |
+| 3.4.1.e | DNA, genes and chromosomes | content | 32 | Awaiting verification | undefined | u15-122 |
+| 3.4.1.f | DNA, genes and chromosomes | content | 32 | Awaiting verification | undefined | u15-122 |
+| 3.4.1.g | DNA, genes and chromosomes | content | 32 | Awaiting verification | undefined | u15-122 |
+| 3.4.2.a | DNA and protein synthesis | content | 33 | Awaiting verification | undefined | u15-123 |
+| 3.4.2.b | DNA and protein synthesis | content | 33 | Awaiting verification | undefined | u15-123 |
+| 3.4.2.c | DNA and protein synthesis | content | 33 | Awaiting verification | undefined | u15-124 |
+| 3.4.2.d | DNA and protein synthesis | content | 33 | Awaiting verification | undefined | u15-125 |
+| 3.4.2.e | DNA and protein synthesis | skill | 33 | Awaiting verification | undefined | u15-125 |
+| 3.4.3.a | Genetic diversity can arise as a result of mutation or during meiosis | content | 34 | Awaiting verification | undefined | u15-126 |
+| 3.4.3.b | Genetic diversity can arise as a result of mutation or during meiosis | content | 34 | Awaiting verification | undefined | u15-126 |
+| 3.4.3.c | Genetic diversity can arise as a result of mutation or during meiosis | content | 34 | Awaiting verification | undefined | u15-127 |
+| 3.4.3.d | Genetic diversity can arise as a result of mutation or during meiosis | skill | 34 | Awaiting verification | undefined | u15-127 |
+| 3.4.4.a | Genetic diversity and adaptation | content | 35 | Awaiting verification | undefined | u15-128 |
+| 3.4.4.b | Genetic diversity and adaptation | content | 35 | Awaiting verification | undefined | u15-128 |
+| 3.4.4.c | Genetic diversity and adaptation | content | 35 | Awaiting verification | undefined | u15-128 |
+| 3.4.4.d | Genetic diversity and adaptation | content | 35 | Awaiting verification | undefined | u15-129 |
+| 3.4.4.e | Genetic diversity and adaptation | content | 35 | Awaiting verification | undefined | u15-128 |
+| 3.4.4.f | Genetic diversity and adaptation | skill | 35 | Awaiting verification | undefined | u15-128 |
+| 3.4.4.RP6 | Genetic diversity and adaptation | practical | 35 | Awaiting verification | undefined | u15-129 |
+| 3.4.5.a | Species and taxonomy | content | 36 | Awaiting verification | undefined | u15-130 |
+| 3.4.5.b | Species and taxonomy | content | 36 | Awaiting verification | undefined | u15-130 |
+| 3.4.5.c | Species and taxonomy | content | 36 | Awaiting verification | undefined | u15-130 |
+| 3.4.5.d | Species and taxonomy | content | 36 | Awaiting verification | undefined | u15-130 |
+| 3.4.5.e | Species and taxonomy | content | 36 | Awaiting verification | undefined | u15-130 |
+| 3.4.5.f | Species and taxonomy | skill | 36 | Awaiting verification | undefined | u15-130 |
+| 3.4.6.a | Biodiversity within a community | content | 36 | Awaiting verification | undefined | u15-131 |
+| 3.4.6.b | Biodiversity within a community | content | 36 | Awaiting verification | undefined | u15-131 |
+| 3.4.6.c | Biodiversity within a community | content | 36 | Awaiting verification | undefined | u15-131 |
+| 3.4.6.d | Biodiversity within a community | content | 36 | Awaiting verification | undefined | u15-131 |
+| 3.4.7.a | Investigating diversity | content | 37 | Awaiting verification | undefined | u15-132 |
+| 3.4.7.b | Investigating diversity | skill | 37 | Awaiting verification | undefined | u15-132 |
+| 3.4.7.c | Investigating diversity | content | 37 | Awaiting verification | undefined | u15-132 |
+| 3.4.7.d | Investigating diversity | content | 37 | Awaiting verification | undefined | u15-132 |
 | 3.5.1.a | Photosynthesis | content | 38 | Awaiting verification | likely gap | none (nearest –) |
 | 3.5.1.b | Photosynthesis | content | 38 | Awaiting verification | likely gap | none (nearest –) |
 | 3.5.1.c | Photosynthesis | content | 38 | Awaiting verification | likely gap | none (nearest –) |

@@ -1,0 +1,30 @@
+{
+ "id": "bio-mutagens-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Gene mutations and non-disjunction",
+ "title": "Mutagenic agents",
+ "caption": "Ultraviolet light, ionising radiation such as X-rays, and chemical mutagens such as those in tobacco smoke all damage DNA, raising the rate of mutation.",
+ "alt": "A long double helix with three red dashed circles of damage. Above, a yellow sun with purple zigzag rays, a grey X-ray tube with dashed blue beams, and a green flask of chemical with drips.",
+ "description": [
+  "Ultraviolet light.",
+  "Ionising radiation.",
+  "Chemical mutagens.",
+  "Damaged DNA."
+ ],
+ "template": "mutagensAL",
+ "labels": [
+  "ultraviolet light",
+  "ionising radiation",
+  "chemical mutagens",
+  "damaged DNA"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "threeKinds",
+   "text": "three kinds of mutagen are shown"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": "bio-translation-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Translation at the ribosome",
+ "title": "Translation at a ribosome",
+ "caption": "A ribosome on the mRNA holds two tRNAs. Each anticodon pairs with a codon; a peptide bond joins Gly to Pro, and the polypeptide grows. A used tRNA leaves and a new one arrives carrying Lys. ATP supplies the energy.",
+ "alt": "An orange mRNA strand with coloured bases and letters. A grey two-part ribosome sits on it, holding a purple and a blue clover-leaf tRNA whose base tiles pair with the codons below. Purple beads Met and Gly are joined; a red dashed line joins Gly to Pro. A grey tRNA leaves on the left; an orange tRNA carrying Lys arrives on the right. A box lists six steps.",
+ "description": [
+  "Ribosome.",
+  "TRNA.",
+  "Anticodon.",
+  "Codon.",
+  "Peptide bond.",
+  "Polypeptide."
+ ],
+ "template": "translationAL",
+ "labels": [
+  "ribosome",
+  "tRNA",
+  "anticodon",
+  "codon",
+  "peptide bond",
+  "polypeptide"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "twoTRNAs",
+   "text": "the ribosome holds two tRNAs at once"
+  }
+ ]
+}

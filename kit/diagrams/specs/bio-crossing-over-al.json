@@ -1,0 +1,28 @@
+{
+ "id": "bio-crossing-over-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Meiosis and genetic variation",
+ "title": "Crossing over",
+ "caption": "In meiosis I the homologous chromosomes pair as a bivalent. Chromatids cross at a chiasma, break and rejoin, exchanging lengths of DNA. Two of the four chromatids are now recombinant, with new combinations of alleles.",
+ "alt": "Left: two blue and two pink rods side by side. Middle: one blue and one pink rod crossing in an X with a red circle at the crossing. Right: four rods, the outer two plain blue and pink, the inner two half blue and half pink, labelled AB, Ab, aB and ab.",
+ "description": [
+  "Bivalent.",
+  "Chiasma.",
+  "Recombinant chromatids."
+ ],
+ "template": "crossingOverAL",
+ "labels": [
+  "bivalent",
+  "chiasma",
+  "recombinant chromatids"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "twoRecombinant",
+   "text": "two of the four chromatids are recombinant"
+  }
+ ]
+}

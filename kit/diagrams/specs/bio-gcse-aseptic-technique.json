@@ -37,5 +37,12 @@
    "id": "schoolTemp",
    "text": "school cultures are incubated at 25 °C"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Directional and stabilising selection"
+  }
  ]
 }

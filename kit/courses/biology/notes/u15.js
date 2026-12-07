@@ -9044,4 +9044,748 @@ SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section
 SRC: OpenStax, Biology 2e, section 42.3 "Antibodies" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/42-3-antibodies
 SRC: The Editors of The Lancet, "Retraction: Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children", The Lancet 375, 445 | primary | 2010-02-06 | https://doi.org/10.1016/S0140-6736(10)60175-4
 SRC: Suntharalingam G. et al., "Cytokine storm in a phase 1 trial of the anti-CD28 monoclonal antibody TGN1412", New England Journal of Medicine 355, 1018–1028 | primary | 2006-09-07 | https://doi.org/10.1056/NEJMoa063842
+
+## DNA in prokaryotes, eukaryotes and organelles
+TIER: AI-checked
+S: Every cell stores its genes in DNA, but the way that DNA is arranged differs between bacteria, the nucleus of a eukaryotic cell, and the mitochondria and chloroplasts inside it. This lesson compares the three.
+LV: A level · AS and A level
+O: Describe how DNA is arranged in prokaryotic cells
+O: Describe how DNA and histones form chromosomes in the nucleus of eukaryotic cells
+O: Compare the DNA of mitochondria and chloroplasts with prokaryotic DNA
+REQ: aqa-a-level-biology:3.4.1.a @1
+REQ: aqa-a-level-biology:3.4.1.b @2
+REQ: aqa-a-level-biology:3.4.1.c @3
+PRE: Prokaryotic cells and virus particles
+H: DNA in prokaryotic cells @1
+HOOK: The DNA in one of your cells would stretch about 2 metres if it were unwound, yet it fits inside a nucleus a few micrometres across. A bacterium's DNA is a thousand times shorter and needs no such packing.
+P: In a **prokaryotic cell** such as a bacterium, the DNA molecules are **short** and **circular**. The main DNA is a single loop, **circular DNA** lying free in the cytoplasm in a region called the **nucleoid**. It is **not associated with proteins**: there are no histones.
+P: Many bacteria also carry one or more **plasmids**: even smaller loops of DNA, often with genes such as those for antibiotic resistance.
+D: bio-dna-types-al
+P: The picture of a whole bacterium shows where the DNA sits among the other structures: the **capsule**, **cell wall** and **plasma membrane** on the outside; the **cytoplasm** with its **70S ribosomes**; the **nucleoid** and a **plasmid**; and the **pili** and a **flagellum**.
+D: bio-prokaryotic-cell
+M1@1: Which describes the main DNA of a bacterium? | One short circular molecule, not bound to histones | Several long linear molecules bound to histones | One long linear molecule inside a nucleus | Short circular loops inside mitochondria | Bacterial DNA is a short circular molecule, free in the cytoplasm and not associated with proteins.
+K: Prokaryotic DNA is **short**, **circular** and **not associated with proteins** (no histones). Plasmids are extra small loops.
+H: DNA in the eukaryotic nucleus @2
+P: In the **nucleus** of a eukaryotic cell the DNA molecules are **very long** and **linear**: each is a single unbroken double helix with two ends. This **linear DNA** is **associated with proteins called histones**.
+P: The **DNA double helix** wraps round groups of **histones**, like thread on bobbins. The string of DNA and histones then coils into a **coiled fibre**, which loops and folds further. Before a cell divides, the whole structure condenses into a visible **chromosome**.
+D: bio-dna-packing-al
+P: So a **chromosome** is **one DNA molecule together with its histones**. A human body cell has 46 chromosomes, so 46 DNA molecules. Packing lets about 2 m of DNA fit into the nucleus and helps control which genes can be read.
+!: "A chromosome is made of many DNA molecules." Each chromosome contains just one, very long, DNA molecule (two identical ones, as sister chromatids, once it has been copied).
+M2@2: What is a chromosome made of? | One long DNA molecule wound round histone proteins | Many short circular DNA molecules joined together | One DNA molecule with no proteins attached | Histone proteins with RNA wound round them | Each chromosome is a single linear DNA molecule associated with histones.
+MS2@2: Which statements describe DNA in the nucleus of a eukaryotic cell? | The molecules are linear ; The molecules are very long ; The DNA is associated with histones | The molecules are circular ; The DNA is free in the cytoplasm | Nuclear DNA is long, linear and wound round histones; circular DNA free in the cytoplasm describes prokaryotes.
+K: Nuclear DNA is **very long**, **linear** and wound round **histones**; one DNA molecule plus its histones is a **chromosome**.
+H: DNA in mitochondria and chloroplasts @3
+P: **Mitochondria** and **chloroplasts** contain their **own DNA**, separate from the nucleus. **Mitochondrial DNA** and **chloroplast DNA** are like prokaryotic DNA: **short** and **circular**, with **no proteins** bound to it.
+P: They also have 70S ribosomes, like bacteria. These similarities are evidence that both organelles came from prokaryotes that were taken into an ancestral eukaryotic cell long ago (the endosymbiotic theory).
+M3@3: Which observation best supports the idea that mitochondria came from prokaryotes? | Their DNA is short, circular and free of histones | They have a double membrane and many cristae | They are found in nearly all eukaryotic cells | They release energy from glucose in respiration | Organelle DNA matches prokaryotic DNA in being short, circular and not bound to protein.
+SA3@3: Compare the DNA in the nucleus of a eukaryotic cell with the DNA in its mitochondria. | Both are DNA made of nucleotides that code for proteins. Nuclear DNA is very long and linear, while mitochondrial DNA is short and circular. Nuclear DNA is wound round histones to form chromosomes, while mitochondrial DNA is not associated with proteins. | Both carry genes made of DNA nucleotides ; Nuclear DNA is long and linear, mitochondrial DNA short and circular ; Nuclear DNA is bound to histones, mitochondrial DNA is not
+K: **Mitochondrial** and **chloroplast DNA** is **short** and **circular**, with **no histones**, like prokaryotic DNA.
+EXAM3#biology-u15-121-e1@1: Describe how the DNA of a prokaryotic cell differs from the DNA in the nucleus of a eukaryotic cell. | 3 | Prokaryotic DNA is short, while nuclear DNA is very long. Prokaryotic DNA is circular, while nuclear DNA is linear. Prokaryotic DNA is not associated with proteins, while nuclear DNA is wound round histones. | Short v very long ; Circular v linear ; Not associated with proteins v associated with histones | Saying prokaryotes have no DNA ; Saying eukaryotic DNA is circular ; Saying prokaryotic DNA is in a nucleus |  | Each point must give both sides of the comparison.
+EXAM2#biology-u15-121-e2@2: Define the term chromosome. | 2 | A chromosome is one DNA molecule, associated with histones that it is wound round. | One DNA molecule ; Associated with histones | Saying a chromosome is a gene ; Saying a chromosome is a protein |  | Accept "proteins" for histones.
+EV: established | Bacterial chromosomes are typically single circular DNA molecules in the nucleoid without nucleosomes; eukaryotic nuclear DNA is linear and packaged with histones into nucleosomes and chromatin.
+EV: established | Mitochondria and chloroplasts carry small circular genomes without histones and 70S-type ribosomes, consistent with their endosymbiotic origin.
+T: Histones | Proteins that eukaryotic nuclear DNA is wound round
+T: Chromosome | One DNA molecule together with its associated proteins
+T: Nucleoid | The region of a prokaryotic cell's cytoplasm where its DNA lies
+T: Plasmid | A small extra loop of DNA in a prokaryotic cell
+T: Endosymbiotic theory | The idea that mitochondria and chloroplasts came from prokaryotes taken into another cell
+Q: How is prokaryotic DNA arranged? | As short circular molecules, free in the cytoplasm and not bound to proteins.
+Q: What are histones? | Proteins that the DNA in a eukaryotic nucleus is wound round.
+Q: How many DNA molecules are in one unreplicated chromosome? | One very long, linear DNA molecule.
+Q: Where else in a eukaryotic cell is DNA found? | In mitochondria and, in plants and algae, in chloroplasts.
+Q: How is DNA in mitochondria like prokaryotic DNA? | It is short and circular, with no histones bound to it.
+SUM: Prokaryotic DNA is short and circular, with no histones; plasmids are extra loops.
+SUM: Nuclear DNA in eukaryotes is very long and linear and wound round histones.
+SUM: One DNA molecule with its histones forms a chromosome.
+SUM: Mitochondria and chloroplasts have their own short, circular DNA without histones.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.1 "DNA, genes and chromosomes" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 14.3 "Basics of DNA Replication" and 14.2 "DNA Structure and Sequencing" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing
+
+## Genes, loci and the triplet code
+TIER: AI-checked
+S: A gene is a stretch of DNA with a job to do: it holds the code for a polypeptide or for an RNA molecule. This lesson defines genes and loci, explains how three bases code for one amino acid, and shows that much of our DNA codes for nothing at all.
+LV: A level · AS and A level
+O: Define a gene and a locus
+O: Describe the triplet code and explain what universal, non-overlapping and degenerate mean
+O: Describe exons, introns and non-coding repeats in eukaryotic DNA
+REQ: aqa-a-level-biology:3.4.1.d @1
+REQ: aqa-a-level-biology:3.4.1.e @1
+REQ: aqa-a-level-biology:3.4.1.f @2
+REQ: aqa-a-level-biology:3.4.1.g @3
+PRE: DNA in prokaryotes, eukaryotes and organelles
+H: Genes and loci @1
+HOOK: Human cells contain about 20 000 genes that code for proteins, but those genes make up only about 1–2% of the DNA.
+P: A **gene** is a **sequence of DNA bases** that codes for either:
+- a **polypeptide**, by setting its **amino acid sequence**; or
+- a **functional RNA**, an RNA molecule that does a job without being translated, such as **ribosomal RNA (rRNA)** or **tRNA**.
+P: Each gene sits in a **fixed position**, called its **locus** (plural loci), on one particular DNA molecule. Each **chromosome** of a homologous pair has the same genes at the same loci, though it may carry a different version (allele) of each.
+D: bio-gene-locus-al
+M1@1: What is a locus? | The fixed position of a gene on a DNA molecule | A version of a gene with a different base sequence | The point where two chromatids are joined | A sequence of three bases coding for an amino acid | A locus is the place on a particular chromosome where a given gene is always found.
+K: A **gene** codes for a **polypeptide** or a **functional RNA** (rRNA, tRNA). It occupies a fixed **locus** on a DNA molecule.
+H: The triplet code @2
+P: A sequence of **three DNA bases**, a **triplet**, codes for one specific amino acid. With four bases there are 4 × 4 × 4 = 64 possible triplets for only 20 amino acids. Three special triplets act as stop signals.
+P: The genetic code has three important features:
+- It is **non-overlapping**: each base is read as part of **only one triplet**, so the code is read three bases at a time from a fixed starting point.
+- It is **degenerate**: most amino acids are coded for by **more than one triplet**. Glycine, for example, has four.
+- It is **universal**: the **same triplet codes for the same amino acid in all organisms**, from bacteria to plants to people.
+D: bio-triplet-code-al
+P: The code being universal is why a human gene put into a bacterium makes the human protein. Being degenerate means some changes to a base make no difference to the protein, as you will see with mutations.
+!: "Degenerate means the code is damaged." Here degenerate means several triplets code for the same amino acid.
+M2@2: What does it mean to say the genetic code is degenerate? | Most amino acids are coded for by more than one triplet | Each triplet codes for more than one amino acid | Each base is read as part of only one triplet | The same triplet codes for the same amino acid everywhere | Degenerate means the code has redundancy: several triplets can code for one amino acid.
+NUM@2: How many different triplets can be made from the four DNA bases? | 64 | 0 |  | Each of the three positions can hold any of the 4 bases: 4 × 4 × 4 = 64
+MATCH@2: Match each feature of the genetic code to its meaning. | Universal = The same triplet means the same amino acid in all organisms ; Non-overlapping = Each base belongs to only one triplet ; Degenerate = Several triplets code for one amino acid | These three features describe how the triplet code is read and shared.
+K: A **triplet** of DNA bases codes for one amino acid. The code is **universal**, **non-overlapping** and **degenerate**.
+H: Coding and non-coding DNA @3
+P: In eukaryotes **most of the DNA in the nucleus never codes for a polypeptide**. Between genes there are **non-coding repeats**: short base sequences repeated many times over.
+P: Even inside a gene, only some sections code for amino acids. These coding sections are **exons**. Between them lie one or more non-coding sections called **introns**. When the gene is copied, the introns are cut out of the copy before it is used to make a polypeptide.
+D: bio-intron-exon-al
+P: Prokaryotic genes have no introns, so nearly all prokaryotic DNA codes for something.
+M3@3: A eukaryotic gene is 3000 bases long but its polypeptide has only 400 amino acids. What is the best explanation? | Much of the gene is introns that do not code for amino acids | The genetic code is degenerate, so some bases are skipped | Each amino acid is coded for by about seven bases | The code overlaps, so fewer triplets are needed | 400 amino acids need 1200 coding bases (plus a stop triplet); the rest of the gene is mostly non-coding introns.
+SA3@3: Describe how the base sequence of a eukaryotic gene is organised. | The gene is a sequence of DNA bases at a fixed locus. It contains exons, which are sections whose triplets code for amino acids, separated by introns, which are non-coding sections. Between this gene and the next there are non-coding multiple repeats. | Exons code for amino acids ; Introns are non-coding and separate the exons ; Non-coding repeats lie between genes
+K: **Exons** code for amino acids; **introns** within a gene do not. Much eukaryotic DNA is **non-coding**, including **repeats between genes**.
+EXAM3#biology-u15-122-e1@2: Explain what is meant by the genetic code being universal, non-overlapping and degenerate. | 3 | Universal: the same triplet codes for the same amino acid in all organisms. Non-overlapping: each base is part of only one triplet. Degenerate: most amino acids have more than one triplet coding for them. | Universal: same triplet, same amino acid in all organisms ; Non-overlapping: each base in only one triplet ; Degenerate: more than one triplet for most amino acids | Saying degenerate means each triplet codes for several amino acids ; Saying universal means all organisms have the same genes |  | One mark for each term correctly explained.
+EXAM2#biology-u15-122-e2@1: Define the term gene. | 2 | A gene is a sequence of DNA bases that codes for a polypeptide or for a functional RNA. | Sequence of DNA bases ; Codes for a polypeptide or a functional RNA | Saying a gene is a chromosome ; Saying a gene is a protein |  | Accept "a section of DNA" for base sequence.
+EV: established | The genetic code uses 64 codons for 20 amino acids and stop signals; it is read in non-overlapping triplets, is degenerate, and is nearly universal across life.
+EV: established | Eukaryotic protein-coding genes are split into exons and introns, and only a small percentage of the human genome codes for protein; repetitive sequences make up a large share.
+T: Gene | A base sequence of DNA coding for a polypeptide or a functional RNA
+T: Locus | The fixed position of a gene on a DNA molecule
+T: Triplet | Three DNA bases that code for one amino acid
+T: Degenerate | Describes a code in which several triplets code for the same amino acid
+T: Exon | A section of a gene that codes for amino acids
+T: Intron | A non-coding section within a gene
+Q: Name two kinds of functional RNA coded for by genes. | Ribosomal RNA (rRNA) and transfer RNA (tRNA).
+Q: What does non-overlapping mean for the genetic code? | Each base is read as part of only one triplet.
+Q: What does universal mean for the genetic code? | The same triplet codes for the same amino acid in all organisms.
+Q: Where are non-coding multiple repeats found? | In the DNA between genes in eukaryotes.
+Q: What separates the exons of a gene? | Non-coding sections called introns.
+SUM: A gene is a DNA base sequence coding for a polypeptide or a functional RNA.
+SUM: Each gene has a fixed locus on a particular DNA molecule.
+SUM: Three bases, a triplet, code for one amino acid.
+SUM: The code is universal, non-overlapping and degenerate.
+SUM: Eukaryotic genes contain exons and introns, and much DNA between genes is non-coding.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.1 "DNA, genes and chromosomes" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 15.1 "The Genetic Code" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code
+
+## Genome, proteome, mRNA and tRNA
+TIER: AI-checked
+S: To use a gene, a cell first copies it into RNA. This lesson defines the genome and proteome, compares RNA with DNA, and describes the two RNA molecules at the heart of protein synthesis: messenger RNA and transfer RNA.
+LV: A level · AS and A level
+O: Define genome and proteome
+O: Compare the structure of DNA and RNA
+O: Describe the structure of mRNA and tRNA molecules
+REQ: aqa-a-level-biology:3.4.2.a @1
+REQ: aqa-a-level-biology:3.4.2.b @2,3
+PRE: Genes, loci and the triplet code
+H: Genome and proteome @1
+HOOK: A liver cell and a skin cell from the same person have the same genome, but they make very different sets of proteins.
+P: The **genome** is **all of the genes** a cell contains. Nearly every cell in an organism has the same genome.
+P: The **proteome** is **every protein** that the cell **can make**: its enzymes, carrier and channel proteins, antibodies, hormones and structural proteins. The proteome is larger than the number of genes, because one gene can give rise to more than one protein.
+D: bio-genome-proteome-al
+M1@1: What is the proteome of a cell? | The full range of proteins the cell is able to produce | Every gene found in the cell's nucleus | All the mRNA molecules in the cytoplasm | The sequence of amino acids in one protein | The proteome is all the proteins a cell can make; the genome is all its genes.
+K: **Genome**: every **gene** a cell has. **Proteome**: the full range of **proteins** the cell can make.
+H: RNA compared with DNA @2
+P: RNA is a polynucleotide like DNA, but it differs in three ways:
+- Its sugar is **ribose**, not **deoxyribose**.
+- It has the base **uracil** (U) in place of **thymine** (T); U pairs with A.
+- It is usually **single-stranded RNA** and much shorter, whereas DNA is long **double-stranded DNA**.
+D: bio-dna-rna-al
+M2@2: Which is found in RNA but not in DNA? | Uracil and ribose | Thymine and deoxyribose | Adenine and phosphate | Guanine and cytosine | RNA nucleotides contain ribose and can carry uracil; DNA has deoxyribose and thymine.
+K: RNA has **ribose** and **uracil**; it is **single-stranded** and shorter than DNA.
+H: mRNA and tRNA @3
+P: **Messenger RNA (mRNA)** is a **long single strand** copied from one gene. Its bases are exposed and unpaired, and it has **no hydrogen bonds** holding it into a shape. Each group of three bases on mRNA is a **codon**, which codes for one amino acid. mRNA carries the copy of the gene from the nucleus to the ribosomes.
+P: **Transfer RNA (tRNA)** is a **small single strand folded into a clover-leaf shape**, held by **hydrogen bonds** between paired bases in parts of the molecule. It has:
+- an **anticodon**: three unpaired bases at one end, complementary to one codon on mRNA;
+- an **amino acid binding site** at the other end, where one specific amino acid attaches.
+D: bio-mrna-trna-al
+!: "Each tRNA can carry any amino acid." Each tRNA carries only the amino acid matching its anticodon.
+M3@3: How does the structure of tRNA differ from that of mRNA? | tRNA is folded and held by hydrogen bonds; mRNA is not | tRNA contains thymine, but mRNA contains uracil | tRNA is double-stranded, but mRNA is single-stranded | tRNA is much longer than mRNA and contains codons | Both are single strands, but tRNA folds back on itself into a clover-leaf held by base pairing.
+SEQ@3: Put the parts of a tRNA molecule in order, from the end that binds the amino acid. | Amino acid binding site ; Stem held by base pairing ; Folded loops ; Anticodon | The amino acid attaches at one end; the anticodon is at the opposite loop.
+SA3@3: Compare the structures of mRNA and tRNA. | Both are single polynucleotide strands made of RNA nucleotides with ribose and uracil. mRNA is a long, straight strand with no hydrogen bonds, carrying codons. tRNA is short and folded into a clover-leaf held by hydrogen bonds, with an anticodon and an amino acid binding site. | Both single strands with ribose and uracil ; mRNA long and unfolded, with codons ; tRNA folded by hydrogen bonds, with an anticodon and amino acid binding site
+K: **mRNA**: long single strand, read in **codons**. **tRNA**: folded **clover-leaf** held by hydrogen bonds, with an **anticodon** and an **amino acid binding site**.
+EXAM3#biology-u15-123-e1@2: Give three differences between the structure of DNA and the structure of mRNA. | 3 | DNA contains deoxyribose while mRNA contains ribose. DNA has thymine while mRNA has uracil. DNA is double-stranded while mRNA is single-stranded. DNA is much longer. | Deoxyribose v ribose ; Thymine v uracil ; Double-stranded v single-stranded ; DNA longer | Saying mRNA has no phosphate ; Saying DNA contains uracil |  | Any three; both sides of the comparison needed for each mark.
+EXAM2#biology-u15-123-e2@3: Describe the structure of a tRNA molecule. | 2 | A single strand of RNA folded into a clover-leaf shape held by hydrogen bonds, with an anticodon of three bases at one end and an amino acid binding site at the other. | Folded single strand held by hydrogen bonds ; Anticodon and amino acid binding site | Saying tRNA is double-stranded ; Saying tRNA carries codons |  | Accept "clover-leaf" for the folded shape.
+EV: established | RNA differs from DNA in having ribose and uracil and being typically single-stranded; mRNA carries codons and tRNA has an anticodon loop and a 3' acceptor end for its amino acid.
+T: Genome | All of the genes that a cell contains
+T: Proteome | The full range of proteins a cell can produce
+T: Codon | Three bases on mRNA that code for one amino acid
+T: Anticodon | Three tRNA bases complementary to a codon
+T: Uracil | The RNA base that replaces thymine and pairs with adenine
+Q: What sugar is found in RNA? | Ribose, rather than the deoxyribose of DNA.
+Q: Which base does uracil pair with? | Adenine, as thymine does in DNA.
+Q: What holds a tRNA molecule in its clover-leaf shape? | Hydrogen bonds between paired bases in parts of the strand.
+Q: What is found at the opposite end of tRNA from the anticodon? | The amino acid binding site.
+Q: Why can a cell's proteome be larger than its number of genes? | One gene can give rise to more than one protein.
+SUM: The genome is all of a cell's genes; the proteome is all the proteins it can make.
+SUM: RNA has ribose and uracil and is usually single-stranded.
+SUM: mRNA is a long single strand carrying codons from a gene.
+SUM: tRNA is folded into a clover-leaf with an anticodon and an amino acid binding site.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.2 "DNA and protein synthesis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 15.4 "RNA Processing in Eukaryotes" and 15.5 "Ribosomes and Protein Synthesis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis
+
+## Transcription and splicing of pre-mRNA
+TIER: AI-checked
+S: Transcription copies one gene's base sequence into mRNA. This lesson follows RNA polymerase along a gene, and shows why eukaryotic cells must then splice the copy before it can be used.
+LV: A level · AS and A level
+O: Describe transcription, including the role of RNA polymerase
+O: Explain how pre-mRNA is spliced to form mRNA in eukaryotes
+O: Compare transcription in prokaryotes and eukaryotes
+REQ: aqa-a-level-biology:3.4.2.c @1,2,3
+PRE: Genome, proteome, mRNA and tRNA
+H: Making mRNA @1
+HOOK: RNA polymerase in your cells adds roughly 20–50 nucleotides per second, so copying a long human gene can take hours.
+P: **Transcription** is the **production of mRNA from DNA**. It happens in the nucleus of eukaryotic cells and in the cytoplasm of prokaryotes.
+- The **hydrogen bonds** between the two DNA strands break along the gene, and the double helix unwinds, exposing the bases.
+- One strand, the **template strand**, is used for the copy.
+- Free **RNA nucleotides** pair with the exposed bases by complementary base pairing: C with G, G with C, U with A, and A with T.
+- **RNA polymerase** moves along the template strand and joins the RNA nucleotides with **phosphodiester bonds**, forming the **mRNA strand**.
+- Behind the enzyme the DNA re-forms its hydrogen bonds and winds up again. When RNA polymerase reaches a stop signal, it detaches and the mRNA is released.
+D: bio-transcription-al
+!: "Thymine pairs with uracil in transcription." Uracil in RNA pairs with adenine on the DNA template; thymine on the template pairs with adenine in RNA.
+M1@1: What is the role of RNA polymerase in transcription? | It joins RNA nucleotides to form mRNA | It breaks peptide bonds between amino acids | It joins amino acids to form a polypeptide | It carries amino acids to the ribosome | RNA polymerase forms phosphodiester bonds between RNA nucleotides paired with the template strand.
+SEQ@1: Put the events of transcription in order. | Hydrogen bonds between DNA strands break ; RNA nucleotides pair with the template strand ; RNA polymerase joins the nucleotides ; The mRNA leaves the DNA | The DNA opens first, then nucleotides pair and are joined, and the finished strand is released.
+K: **Transcription**: DNA unwinds, **RNA nucleotides** pair with the **template strand**, and **RNA polymerase** joins them into **mRNA**.
+H: Splicing in eukaryotes @2
+P: In eukaryotes, transcription produces **pre-mRNA**, a full copy of the gene including both its exons and its introns.
+P: The pre-mRNA is then **spliced**: the **introns removed**, and the **exons joined** to make mature **mRNA**. Only mature mRNA leaves the nucleus.
+D: bio-splicing-al
+M2@2: Why is pre-mRNA spliced in eukaryotic cells? | To remove the introns so only exons are translated | To add introns between the exons of the gene | To join the mRNA to a tRNA molecule | To turn uracil bases into thymine bases | Splicing cuts out the non-coding introns and joins the coding exons.
+K: In eukaryotes transcription gives **pre-mRNA**; **splicing** removes the **introns** and joins the **exons** to form **mRNA**.
+H: Prokaryotes and eukaryotes @3
+P: In a **prokaryotic cell**, transcription **results directly in mRNA**. Prokaryotic genes have no introns, so no splicing is needed, and because there is no nucleus, ribosomes can start translating the mRNA while it is still being made.
+P: In a eukaryotic cell the pre-mRNA is spliced in the nucleus, and the mRNA then leaves through a **nuclear pore** to the ribosomes in the cytoplasm.
+D: bio-prok-euk-gene-al
+M3@3: A bacterial gene and a human gene code for polypeptides of the same length. Which statement is most likely to be correct? | The human pre-mRNA is longer than its mature mRNA | The bacterial gene contains more introns | The bacterial mRNA must leave through a nuclear pore | The human mRNA is shorter than the bacterial mRNA | The human gene has introns, so its pre-mRNA is longer than the spliced mRNA.
+SA3@3: Describe how mRNA is produced from a gene in a eukaryotic cell. | Hydrogen bonds between the DNA strands break and the helix unwinds. RNA nucleotides pair with the exposed bases of the template strand. RNA polymerase joins them to form pre-mRNA. The pre-mRNA is spliced: introns are removed and exons joined to make mRNA. | DNA unwinds as hydrogen bonds break ; Complementary RNA nucleotides joined by RNA polymerase ; Pre-mRNA spliced to remove introns
+K: Prokaryotes: transcription gives **mRNA directly**. Eukaryotes: **pre-mRNA** is **spliced**, then mRNA leaves through a **nuclear pore**.
+EXAM5#biology-u15-124-e1@1: Describe how mRNA is formed by transcription in a eukaryotic cell. | 5 | Hydrogen bonds between the DNA strands break, so the DNA unwinds. One strand acts as the template. Free RNA nucleotides pair with complementary bases on the template, with uracil pairing with adenine. RNA polymerase joins the nucleotides with phosphodiester bonds, forming pre-mRNA. Splicing removes the introns from pre-mRNA to give mRNA. | Hydrogen bonds break and DNA unwinds ; One strand acts as the template ; Free RNA nucleotides pair by complementary base pairing ; RNA polymerase joins nucleotides ; Splicing removes introns from pre-mRNA | Saying DNA polymerase joins the nucleotides ; Saying both strands are copied ; Saying thymine is used in mRNA |  | Credit uracil pairing with adenine as an example of complementary pairing.
+EXAM2#biology-u15-124-e2@3: Explain why prokaryotic mRNA does not need to be spliced. | 2 | Prokaryotic genes do not contain introns → so transcription produces mRNA directly, containing only coding sequences. | Prokaryotic genes have no introns ; → transcription produces mRNA directly | Saying prokaryotes have no mRNA ; Saying splicing happens in the cytoplasm |  | The second mark needs the link to transcription giving mRNA directly.
+EV: established | RNA polymerase synthesises RNA 5' to 3' using one DNA strand as template; eukaryotic primary transcripts (pre-mRNA) are spliced to remove introns before export from the nucleus.
+T: Transcription | The production of mRNA from a DNA template
+T: RNA polymerase | The enzyme that joins RNA nucleotides during transcription
+T: Template strand | The DNA strand that is copied in transcription
+T: Pre-mRNA | The first RNA copy of a eukaryotic gene, still containing introns
+T: Splicing | Removing introns from pre-mRNA and joining the exons
+Q: Which bond does RNA polymerase form? | Phosphodiester bonds between RNA nucleotides.
+Q: Which RNA base pairs with adenine on the template strand? | Uracil.
+Q: What is removed from pre-mRNA during splicing? | The introns, the non-coding sections of the gene.
+Q: Why can prokaryotic ribosomes translate mRNA while it is being made? | There is no nucleus separating the DNA from the ribosomes.
+Q: How does mRNA leave the nucleus? | Through a nuclear pore in the nuclear envelope.
+SUM: Transcription makes mRNA from the template strand of a gene.
+SUM: RNA polymerase joins RNA nucleotides paired with the exposed DNA bases.
+SUM: In prokaryotes, transcription produces mRNA directly.
+SUM: In eukaryotes, pre-mRNA is spliced: introns are removed and exons joined.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.2 "DNA and protein synthesis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 15.3 "Eukaryotic Transcription" and 15.4 "RNA Processing in Eukaryotes" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes
+
+## Translation at the ribosome
+TIER: AI-checked
+S: Translation turns the codons on mRNA into a chain of amino acids. This lesson follows ribosomes and tRNA through translation, shows where ATP is needed, and uses the genetic code to work out amino acid sequences from data.
+LV: A level · AS and A level
+O: Describe translation, including the roles of ribosomes, tRNA and ATP
+O: Use a table of the genetic code to relate base sequences to amino acid sequences
+O: Interpret data from experiments on the role of nucleic acids
+REQ: aqa-a-level-biology:3.4.2.d @1
+REQ: aqa-a-level-biology:3.4.2.e @2,3
+PRE: Transcription and splicing of pre-mRNA
+H: Translation @1
+HOOK: A ribosome adds a few amino acids every second, and one mRNA can be read by many ribosomes at once.
+P: **Translation** is the **production of a polypeptide** from the **sequence of codons** on mRNA. It happens at **ribosomes** in the cytoplasm or on the rough ER.
+- A **ribosome** attaches to the mRNA at a start codon.
+- A **tRNA** with the complementary **anticodon** pairs with the first **codon**, bringing its specific amino acid. A second tRNA pairs with the next codon. The ribosome holds two tRNAs at a time.
+- A **peptide bond** forms between the two amino acids by a condensation reaction, using energy from **ATP**.
+- The ribosome moves along one codon. The first tRNA leaves and can collect another amino acid; a new tRNA arrives at the next codon.
+- This repeats, so the **polypeptide** grows, until the ribosome reaches a **stop codon**. The polypeptide is then released.
+D: bio-translation-al
+P: **ATP** is needed twice: to attach each **amino acid** to its tRNA, and to provide the energy for forming peptide bonds as the **ribosome** works.
+D: bio-atp-translation-al
+M1@1: What is the role of tRNA in translation? | It carries a specific amino acid to the ribosome | It joins RNA nucleotides into a strand | It carries the copy of the gene out of the nucleus | It forms the large subunit of the ribosome | Each tRNA brings one specific amino acid, and its anticodon pairs with the matching codon.
+MS2@1: Which are needed for translation to take place? | Ribosomes ; tRNA ; ATP ; mRNA | RNA polymerase ; DNA helicase | Translation needs mRNA, ribosomes, tRNA carrying amino acids and ATP; RNA polymerase works in transcription.
+K: In **translation**, **tRNA** anticodons pair with mRNA **codons** at a **ribosome**; **peptide bonds** join the amino acids; **ATP** supplies the energy.
+H: Using the genetic code @2
+P: You won't need to remember which codons code for which amino acids, but you should be able to use a table like this one. Read the first base on the left, the second along the top and the third within the box.
+D: bio-genetic-code
+P: To get from DNA to amino acids, first write the mRNA codons, which are **complementary** to the template strand (with U for A), then look each one up. For example, the template triplet TAC gives the codon AUG, which codes for methionine (Met), the start codon.
+X: Work out the amino acid sequence coded for by the DNA template strand TAC CCA AAA. > Write the mRNA codons: complementary to TAC CCA AAA is AUG GGU UUU. > Look them up: AUG is Met, GGU is Gly, UUU is Phe. > The sequence is Met–Gly–Phe.
+M2@2: The mRNA codons for a short peptide are AUG UGG UUU. Using a table where AUG is Met, UGG is Trp and UUU is Phe, what is the DNA template sequence? | TAC ACC AAA | AUG UGG UUU | ATG TGG TTT | UAC ACC AAA | The template strand is complementary to the mRNA, with T opposite A: TAC ACC AAA.
+NUM@2: A polypeptide has 150 amino acids. What is the minimum number of mRNA bases needed to code for it, including one stop codon? | 453 | 0 |  | 150 amino acids plus a stop codon is 151 codons of 3 bases: (150 + 1) × 3 = 453
+K: mRNA codons are **complementary** to the DNA template; use the table of the code to convert codons to amino acids.
+H: Experiments on the code @3
+P: The first codon was cracked in 1961 using a **cell-free extract** from bacteria: ground-up cells with their DNA removed, but still containing ribosomes, tRNA, enzymes and ATP. Scientists added a **synthetic mRNA** made only of uracil (poly-U) and **radioactive amino acids**, labelling one kind of amino acid at a time.
+P: Only one polypeptide was made: a chain of phenylalanine. So UUU must code for phenylalanine. Poly-C gave a chain of proline and poly-A a chain of lysine.
+D: bio-poly-u-al
+M3@3: In the poly-U experiment, why was the DNA removed from the cell-free extract? | So no mRNA was made other than the synthetic mRNA | So the ribosomes could not attach to any mRNA | So no ATP was available for peptide bond formation | So the amino acids could not join to tRNA | Removing DNA stops the bacteria's own mRNA being made, so any polypeptide formed came from the synthetic mRNA.
+SA3@3: Explain how the poly-U experiment showed that UUU codes for phenylalanine. | Synthetic mRNA made only of uracil was added to a cell-free extract containing ribosomes, tRNA and ATP but no DNA. The only polypeptide formed contained only phenylalanine, shown by the radioactive label. The only codon in poly-U is UUU, so UUU must code for phenylalanine. | Poly-U mRNA added to an extract with no DNA ; Only phenylalanine was built into the polypeptide ; Poly-U contains only the codon UUU, so UUU codes for phenylalanine
+K: Adding **synthetic mRNA** to a **cell-free extract** showed which amino acid each repeated codon codes for.
+EXAM5#biology-u15-125-e1@1: Describe how a polypeptide is formed by translation of mRNA. | 5 | A ribosome attaches to the mRNA. tRNA molecules bring specific amino acids. The anticodon on each tRNA pairs with a complementary codon on the mRNA. A peptide bond forms between adjacent amino acids, using ATP. The ribosome moves along the mRNA until it reaches a stop codon. | Ribosome attaches to mRNA ; tRNA brings specific amino acid ; Anticodon pairs with complementary codon ; Peptide bond forms using ATP ; Ribosome moves along to a stop codon | Saying tRNA carries codons ; Saying RNA polymerase joins amino acids ; Saying translation happens in the nucleus |  | Credit "condensation reaction" for forming the peptide bond.
+EXAM3#biology-u15-125-e2@3: Explain why a cell-free extract containing ribosomes, tRNA and ATP made a polypeptide of only proline when poly-C mRNA was added. | 3 | The only codon present in poly-C is CCC → so only tRNA with the anticodon GGG could pair with it → so only proline was added to the chain, meaning CCC codes for proline. | The only codon present is CCC ; → only one tRNA anticodon can pair ; → CCC codes for proline | Saying the extract only contained proline ; Saying DNA in the extract coded for proline |  | The answer must link the single codon to the single amino acid.
+EV: established | Ribosomes catalyse peptide bond formation between amino acids delivered by aminoacyl-tRNAs matched to codons; aminoacyl-tRNA synthetases use ATP to charge tRNAs.
+EV: established | Nirenberg and Matthaei (1961) showed with a cell-free E. coli system that poly-U directs the synthesis of polyphenylalanine.
+T: Translation | The production of a polypeptide from the codons on mRNA
+T: Ribosome | The organelle of rRNA and protein where translation takes place
+T: Peptide bond | The bond joining two amino acids, formed by condensation
+T: Stop codon | A codon that ends translation
+T: Cell-free extract | Contents of broken cells, with ribosomes, tRNA and enzymes, used to study translation
+Q: How many tRNA molecules does a ribosome hold at once? | Two, each paired with a neighbouring codon.
+Q: Give two uses of ATP in translation. | Attaching amino acids to tRNA and forming peptide bonds.
+Q: What ends translation? | The ribosome reaching a stop codon on the mRNA.
+Q: How is an mRNA codon related to the DNA template triplet? | It is complementary to it, with uracil opposite adenine.
+Q: What did the poly-U experiment show? | That the codon UUU codes for phenylalanine.
+SUM: Translation joins amino acids in the order set by mRNA codons.
+SUM: tRNA anticodons pair with codons; ribosomes hold two tRNAs at once.
+SUM: ATP is used to attach amino acids to tRNA and to form peptide bonds.
+SUM: A table of the code converts mRNA codons to amino acids.
+SUM: Synthetic mRNA in a cell-free extract revealed the first codons.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.2 "DNA and protein synthesis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: Nirenberg, M. W. and Matthaei, J. H. (1961) "The dependence of cell-free protein synthesis in E. coli upon naturally occurring or synthetic polyribonucleotides", PNAS 47(10) | primary | 1961-10-15 | https://doi.org/10.1073/pnas.47.10.1588
+SRC: OpenStax, Biology 2e, section 15.5 "Ribosomes and Protein Synthesis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis
+
+## Gene mutations and non-disjunction
+TIER: AI-checked
+S: DNA is copied with remarkable accuracy, but not perfectly. This lesson looks at changes to the base sequence of a gene, what raises their rate, and what happens when whole chromosomes are shared out wrongly in meiosis.
+LV: A level · AS and A level
+O: Describe base substitution and base deletion, and explain their effects on the polypeptide
+O: Explain why some substitutions do not change the amino acid sequence
+O: Describe how chromosome non-disjunction changes the number of chromosomes
+REQ: aqa-a-level-biology:3.4.3.a @1,2
+REQ: aqa-a-level-biology:3.4.3.b @3
+PRE: Translation at the ribosome
+H: Gene mutations @1
+HOOK: DNA polymerase makes roughly one uncorrected mistake in every billion bases copied, which still means a few new mutations every time a human cell divides.
+P: A **gene mutation** is a **change in the base sequence** of DNA. Mutations can **arise spontaneously during DNA replication**, when the wrong base is put in or one is missed. Two kinds are:
+- **Substitution**: one base is replaced by a different base. This changes **one triplet** only.
+- **Deletion**: one base is lost. Every triplet from that point on is read differently, a **frame shift**, so many amino acids after the mutation may change.
+D: bio-gene-mutation-al
+P: The **original DNA** in the picture codes for Met–Pro–Gly–Lys. Comparing each mutated row with it shows how much of the polypeptide changes.
+P: Because the **genetic code is degenerate**, **not every substitution changes the amino acid**. If the new triplet codes for the same amino acid, the polypeptide is unchanged. If it codes for a different amino acid, the primary structure changes, which may change the protein's tertiary structure and its function.
+!: "Every mutation changes the protein." Some substitutions are silent because the code is degenerate, and mutations in non-coding DNA may have no effect.
+M1@1: Why does a base deletion usually have a bigger effect than a base substitution? | It changes every triplet after the mutation | It removes a whole amino acid from the protein | It always produces a stop triplet at once | It changes the sugar in the DNA backbone | Losing one base shifts the reading frame, so all later triplets are read differently.
+M2@1: A substitution changes the triplet CCA to CCG, and both code for glycine. What is the effect on the polypeptide? | None, because the code is degenerate | One amino acid is replaced by another | All later amino acids change | The polypeptide ends early at this point | Both triplets code for the same amino acid, so the primary structure is unchanged.
+K: **Substitution** changes one triplet and may have **no effect** because the code is **degenerate**. **Deletion** causes a **frame shift**.
+H: Mutagenic agents @2
+P: **Mutagenic agents**, or mutagens, **increase the rate of gene mutation**. Examples include:
+- **ultraviolet light**, which can make neighbouring bases bond to each other;
+- **ionising radiation** such as X-rays and gamma rays, which can break DNA strands;
+- **chemical mutagens**, such as some chemicals in tobacco smoke, which change bases or slip between them.
+D: bio-mutagens-al
+P: The **damaged DNA** is then more likely to be copied wrongly at the next replication.
+M3@2: Workers exposed to X-rays wear lead aprons. What is the best explanation for this? | X-rays are mutagens, so shielding lowers the rate of mutation | X-rays cause frame shifts, so shielding prevents all deletions | X-rays only affect DNA in gametes, which the apron covers | X-rays make the code degenerate, which shielding reverses | Ionising radiation raises the mutation rate; shielding reduces the dose reaching the body's DNA.
+K: **Mutagens** such as **UV light**, **ionising radiation** and some **chemicals** raise the rate of gene mutation.
+H: Non-disjunction @3
+P: Mutations can also change the **number of chromosomes**. In **chromosome non-disjunction**, a pair of homologous chromosomes (or the two chromatids of one chromosome) **fails to separate** during meiosis, so both go to the same pole.
+P: Some gametes then have an **extra chromosome** (n + 1) and others a **missing chromosome** (n − 1). If an n + 1 gamete is fertilised by a normal one, the zygote has three copies of that chromosome. **Down syndrome** is caused in this way by three copies of chromosome 21.
+D: bio-non-disjunction-al
+P: Non-disjunction happens spontaneously. It is one reason why the daughter cells of meiosis are genetically different from each other, though normally that comes from the shuffling you will meet in the next lesson.
+SA3@3: Explain how non-disjunction can result in a child with 47 chromosomes. | During meiosis in a parent, one pair of homologous chromosomes fails to separate, so both go into the same cell. That gamete has 24 chromosomes instead of 23. When it is fertilised by a normal gamete with 23, the zygote has 47 chromosomes. | A pair of chromosomes fails to separate in meiosis ; A gamete gets 24 chromosomes ; Fertilised by a normal gamete with 23 gives 47
+K: **Non-disjunction**: chromosomes **fail to separate** in meiosis, giving gametes with an **extra** or a **missing** chromosome.
+EXAM3#biology-u15-126-e1@1: Explain why a base substitution may not change the structure of a protein. | 3 | The genetic code is degenerate → so the new triplet may code for the same amino acid → so the primary structure, and therefore the tertiary structure, is unchanged. | The genetic code is degenerate ; → new triplet may code for the same amino acid ; → primary structure is unchanged | Saying substitutions never change proteins ; Saying the code is non-overlapping explains this |  | Credit an explanation that the mutation may be in an intron.
+EXAM2#biology-u15-126-e2@3: Describe how non-disjunction leads to gametes with an abnormal number of chromosomes. | 2 | During meiosis a pair of homologous chromosomes or sister chromatids fails to separate, so one gamete has an extra chromosome and another has one missing. | Chromosomes fail to separate in meiosis ; One gamete gains a chromosome, another lacks one | Saying non-disjunction happens in mitosis to make gametes ; Saying a gene is lost |  | Accept "both go to the same pole" for failing to separate.
+EV: established | Base substitutions may be silent because of code redundancy; insertions and deletions not in multiples of three cause frameshifts.
+EV: established | Mutagens such as UV light, ionising radiation and chemical agents increase mutation rates; non-disjunction in meiosis produces aneuploid gametes, as in trisomy 21.
+T: Gene mutation | A change in the base sequence of DNA
+T: Substitution | A mutation in which one base is replaced by another
+T: Deletion | A mutation in which a base is lost
+T: Frame shift | The change in how triplets are read after a base is deleted or added
+T: Mutagen | An agent that increases the rate of mutation
+T: Non-disjunction | Failure of chromosomes or chromatids to separate in meiosis
+Q: When do gene mutations arise spontaneously? | During DNA replication, when a base is copied wrongly.
+Q: Name three kinds of mutagenic agent. | Ultraviolet light, ionising radiation and chemical mutagens.
+Q: Why can a substitution have no effect on the polypeptide? | The new triplet may code for the same amino acid because the code is degenerate.
+Q: What is a frame shift? | A change in how every later triplet is read after a base is lost.
+Q: What is the cause of Down syndrome? | Non-disjunction giving three copies of chromosome 21.
+SUM: Gene mutations change the base sequence, often during DNA replication.
+SUM: Substitutions change one triplet and may be silent because the code is degenerate.
+SUM: Deletions shift the reading frame, changing later triplets.
+SUM: Mutagens such as UV, ionising radiation and some chemicals raise the mutation rate.
+SUM: Non-disjunction in meiosis gives gametes with too many or too few chromosomes.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.3 "Genetic diversity can arise as a result of mutation or during meiosis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 14.6 "DNA Repair" and 13.2 "Chromosomal Basis of Inherited Disorders" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders
+
+## Meiosis and genetic variation
+TIER: AI-checked
+S: Meiosis makes gametes with half the chromosome number, and it makes every one of them different. This lesson follows the two divisions of meiosis and explains the three sources of variation: independent segregation, crossing over and random fertilisation.
+LV: A level · AS and A level
+O: Describe how meiosis produces four haploid daughter cells from one diploid cell
+O: Explain how independent segregation and crossing over produce genetically different daughter cells
+O: Explain how random fertilisation adds further variation, and compare the outcomes of mitosis and meiosis
+REQ: aqa-a-level-biology:3.4.3.c @1,2
+REQ: aqa-a-level-biology:3.4.3.d @3
+PRE: Gene mutations and non-disjunction
+H: Two divisions @1
+HOOK: A human sperm cell carries 23 chromosomes, and the chance that two sperm from the same man carry exactly the same set is far smaller than one in eight million.
+P: **Meiosis** is the cell division that makes gametes. Before it starts, the DNA is copied, so each chromosome is two chromatids. Then there are **two nuclear divisions**:
+- In **meiosis I** the chromosomes pair up as **homologous pairs** (one from each parent, with the same genes at the same loci). The pairs line up on the equator and the members of each pair are pulled to opposite poles. This **halves the chromosome number**.
+- In **meiosis II** the **chromatids** of each chromosome are separated.
+P: The result is usually **four haploid daughter cells** (n) from **one diploid parent cell** (2n), and they are **genetically different** from each other and from the parent.
+D: bio-meiosis-al
+P: You met the same idea at GCSE: one body cell, two divisions, four different gametes, each with half the **chromosomes**.
+D: bio-gcse-meiosis
+M1@1: How many cells are produced when one diploid cell divides by meiosis? | Four haploid cells | Two diploid cells | Two haploid cells | Four diploid cells | Two nuclear divisions give four cells, each with half the chromosome number.
+K: Meiosis: **two nuclear divisions** turn **one diploid** cell into **four haploid** daughter cells. **Meiosis I** separates homologous pairs; **meiosis II** separates chromatids.
+H: Independent segregation and crossing over @2
+P: **Independent segregation**: in meiosis I, each homologous pair lines up on the equator **independently of every other pair**. Which member of a pair goes to which pole is down to chance. In **arrangement 1** in the picture both maternal chromosomes face the same pole; in **arrangement 2** they face opposite poles. Each arrangement gives different gametes.
+D: bio-independent-seg-al
+P: With n pairs of chromosomes there are 2ⁿ possible combinations in the gametes: 2²³, over 8 million, in humans.
+P: **Crossing over**: when homologous chromosomes pair up as a **bivalent**, a chromatid of one can cross a chromatid of the other. The point where they cross is a **chiasma** (plural chiasmata). The chromatids break and rejoin, swapping lengths of DNA, so alleles are exchanged. The result is **recombinant chromatids** with new combinations of alleles.
+D: bio-crossing-over-al
+!: "Crossing over happens in meiosis II." It happens between homologous chromosomes, which are only paired in meiosis I.
+M2@2: How does crossing over increase genetic variation? | It makes new combinations of alleles on chromatids | It doubles the number of chromosomes in each gamete | It produces new alleles by changing the base sequence | It separates sister chromatids in meiosis II | Exchanging lengths of DNA between homologous chromatids reshuffles the alleles they carry.
+NUM@2: An organism has a diploid number of 8. How many different combinations of chromosomes can its gametes have by independent segregation alone? | 16 | 0 |  | 8 chromosomes form 4 homologous pairs, so the number of combinations = 2^4 = 16
+K: **Independent segregation** of homologous pairs and **crossing over** at **chiasmata** make the daughter cells genetically different.
+H: Fertilisation and comparing divisions @3
+P: **Random fertilisation**: any **sperm** can fertilise any **egg**. With millions of different gametes from each parent, the combination in each **zygote** is down to chance, so variation within the species increases further.
+D: bio-random-fertilisation-al
+P: **Mitosis and meiosis** have different outcomes:
+- **Mitosis**: one division, two daughter cells, **diploid**, **genetically identical** to the parent. Used for growth and repair.
+- **Meiosis**: two divisions, four daughter cells, **haploid**, **genetically different**. Used to make gametes.
+P: You may be asked to complete diagrams of the chromosomes after meiosis I and meiosis II. After meiosis I each cell has one chromosome from each pair, each still two chromatids. After meiosis II each cell has one chromatid from each.
+P: In an unfamiliar life cycle, look for where the chromosome number halves: that is where meiosis happens. In some fungi and algae, for example, the zygote is the only diploid cell and divides by meiosis at once.
+M3@3: In the life cycle of a moss, a diploid plant makes spores with half the chromosome number, and each spore grows into a haploid plant that makes gametes by mitosis. Where does meiosis occur? | In the diploid plant, to form spores | In the haploid plant, to form gametes | At fertilisation, when gametes fuse | In the spores as they grow into plants | Meiosis is where the chromosome number halves: the diploid plant producing haploid spores.
+MS2@3: Which are features of meiosis but not of mitosis? | Homologous chromosomes pair up ; Two nuclear divisions ; Daughter cells are haploid | Daughter cells are genetically identical ; One nuclear division | Pairing, two divisions and haploid cells belong to meiosis; identical cells from one division are mitosis.
+SA3@3: Explain three ways in which sexual reproduction produces genetic variation among offspring. | Independent segregation: homologous pairs line up randomly in meiosis I, so gametes get different combinations of maternal and paternal chromosomes. Crossing over: chromatids of homologous chromosomes exchange sections at chiasmata, making new combinations of alleles. Random fertilisation: any gamete can fuse with any other. | Homologous chromosomes segregate independently ; Chromatids of homologous chromosomes cross over ; Random fertilisation of gametes
+K: **Random fertilisation** adds more variation. **Mitosis** gives two identical diploid cells; **meiosis** gives four different haploid cells.
+EXAM4#biology-u15-127-e1@2: Explain how meiosis produces genetically different daughter cells. | 4 | Homologous chromosomes pair up and line up randomly → so independent segregation gives different combinations of maternal and paternal chromosomes. Crossing over at chiasmata exchanges sections of chromatids → so new combinations of alleles form. | Homologous chromosomes pair up and line up randomly ; → independent segregation gives different combinations of chromosomes ; Crossing over at chiasmata exchanges sections of chromatids ; → new combinations of alleles | Saying crossing over happens between sister chromatids ; Saying meiosis creates new alleles |  | Two marks for each process explained.
+EXAM3#biology-u15-127-e2@3: Compare the outcomes of mitosis and meiosis. | 3 | Mitosis gives two cells while meiosis gives four. Mitosis gives diploid cells while meiosis gives haploid cells. Mitosis gives genetically identical cells while meiosis gives genetically different cells. | Two v four cells ; Diploid v haploid ; Identical v genetically different | Saying meiosis makes diploid gametes ; Saying mitosis makes gametes in animals |  | Each mark needs both sides of the comparison.
+EV: established | Meiosis consists of two divisions; independent assortment of homologues in meiosis I and crossing over at chiasmata during prophase I generate genetically distinct haploid products, and random fertilisation multiplies the combinations.
+T: Meiosis | Cell division producing four genetically different haploid cells
+T: Homologous chromosomes | A pair of chromosomes with the same genes at the same loci, one from each parent
+T: Independent segregation | Random separation of each homologous pair in meiosis I
+T: Chiasma | A point where chromatids of homologous chromosomes cross over
+T: Haploid | Having one set of chromosomes (n)
+Q: What separates in meiosis I? | Homologous chromosomes, so the chromosome number halves.
+Q: What separates in meiosis II? | The sister chromatids of each chromosome.
+Q: How many combinations of chromosomes can human gametes have by independent segregation? | 2²³, which is more than 8 million.
+Q: What is exchanged at a chiasma? | Lengths of chromatid, carrying alleles, between homologous chromosomes.
+Q: How does random fertilisation increase variation? | Any of the many different sperm can fuse with any of the many different eggs.
+SUM: Meiosis has two divisions and gives four haploid cells from one diploid cell.
+SUM: Meiosis I separates homologous pairs; meiosis II separates chromatids.
+SUM: Independent segregation and crossing over make the gametes different.
+SUM: Random fertilisation increases variation further.
+SUM: Mitosis gives identical diploid cells; meiosis gives varied haploid ones.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.3 "Genetic diversity can arise as a result of mutation or during meiosis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 11.1 "The Process of Meiosis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis
+
+## Genetic diversity and natural selection
+TIER: AI-checked
+S: Natural selection can only work on differences that are inherited. This lesson defines genetic diversity, explains how a new allele can spread through a population, and describes the three kinds of adaptation that result.
+LV: A level · AS and A level
+O: Define genetic diversity and explain why it is needed for natural selection
+O: Explain how natural selection increases the frequency of an advantageous allele
+O: Describe anatomical, physiological and behavioural adaptations
+REQ: aqa-a-level-biology:3.4.4.a @1
+REQ: aqa-a-level-biology:3.4.4.b @1
+REQ: aqa-a-level-biology:3.4.4.c @2
+REQ: aqa-a-level-biology:3.4.4.e @3
+REQ: aqa-a-level-biology:3.4.4.f @2,3
+PRE: Meiosis and genetic variation
+H: Genetic diversity @1
+HOOK: Cheetahs are so alike genetically that skin grafts between unrelated cheetahs are not rejected, a sign of very low genetic diversity.
+P: **Genetic diversity** is **how many different alleles** of each gene exist in a population. A population with many alleles of its genes shows **high genetic diversity**; a small or isolated one with few alleles shows **low genetic diversity**.
+D: bio-genetic-diversity-al
+P: Genetic diversity is what **natural selection** works on. If every individual had the same alleles, none would have an advantage, and nothing could be selected. A population with low genetic diversity is less able to adapt if its environment changes.
+M1@1: What is genetic diversity? | How many different alleles a population has | The number of different species in a habitat | The number of genes on each chromosome | The number of individuals in a population | Genetic diversity counts the alleles present in a population, not the species or the individuals.
+K: **Genetic diversity**: the number of **different alleles** in a population. It is a factor that **enables natural selection**.
+H: Natural selection @2
+P: **Natural selection** changes the allele frequencies of a population over time:
+- **Random mutation** can produce a **new allele** of a gene.
+- Most mutations are **harmful** or neutral; but in a particular environment the new allele may give its possessor an advantage, such as better camouflage.
+- Individuals with the advantage are more likely to survive and breed: they have greater **reproductive success**.
+- They pass the advantageous allele to their offspring.
+- Over **many generations**, the **allele frequency** rises in the population.
+D: bio-natural-selection-al
+P: In the beetle example the **mutation** gives a dark allele. **Predation** by birds removes more pale beetles on dark soil, so dark beetles leave more offspring and the dark allele becomes common.
+!: "Organisms change because they need to." Individuals do not change; the proportions of alleles in the population change because some individuals reproduce more than others.
+M2@2: In a population of rabbits, a new allele gives thicker fur. Winters become colder. Which statement best describes what happens? | Rabbits with the allele survive and breed more, so the allele becomes more common | Rabbits grow thicker fur in response to the cold, then pass it on | The allele is produced more often by mutation when it is cold | All rabbits gain the allele within one generation | Selection acts through differences in survival and reproduction, raising the allele's frequency over many generations.
+SEQ@2: Put the stages of natural selection in order. | A mutation produces a new allele ; The allele gives an advantage in that environment ; Individuals with it have greater reproductive success ; The allele is passed to offspring ; The allele frequency increases over many generations | Selection starts with variation from mutation and ends with a change in allele frequency.
+K: A new allele from **mutation** that gives an advantage leads to greater **reproductive success**, so its **frequency** rises over **many generations**.
+H: Adaptations @3
+P: Over time, natural selection produces species **better adapted** to where they live. Adaptations are of three kinds:
+- **Anatomical**: structural features, such as the spines and thick, water-storing stem of a cactus, or the large ears of a desert fox.
+- **Physiological**: processes inside the body, such as a desert rat's kidney producing very concentrated urine.
+- **Behavioural**: what the organism does, such as woodlice moving towards damp, dark places, or birds migrating.
+D: bio-adaptations-al
+P: Selection and adaptation together drive **evolution**: over long periods they produce new species, and so they contribute to the **diversity of living organisms**.
+M3@3: Some desert mammals sleep in burrows during the day and feed at night. What type of adaptation is this? | Behavioural | Anatomical | Physiological | Directional | Choosing when to be active is something the animal does, so it is a behavioural adaptation.
+SA3@3: Use an example to explain how natural selection could produce an anatomical adaptation in a population. | In a population of foxes in a hot desert, a mutation produces an allele for larger ears. Larger ears lose more heat, so foxes with the allele survive and reproduce more. They pass on the allele, and over many generations its frequency rises until most foxes have large ears. | A mutation produces a new allele ; The allele gives an advantage, so more survive and reproduce ; Passed on, frequency rises over many generations
+K: Adaptations may be **anatomical**, **physiological** or **behavioural**. Adaptation and selection drive **evolution** and the **diversity** of life.
+EXAM4#biology-u15-128-e1@2: Explain how a new allele could become common in a population by natural selection. | 4 | A random mutation produces the new allele. In that environment the allele gives an advantage → so individuals with it have greater reproductive success. They pass the allele to their offspring → so over many generations the frequency of the allele increases. | Random mutation produces the allele ; → advantage gives greater reproductive success ; Allele passed to offspring ; → frequency increases over many generations | Saying organisms mutate because they need to ; Saying individuals change during their lifetime |  | Credit "survive and breed" for reproductive success.
+EXAM2#biology-u15-128-e2@1: Explain why a population with low genetic diversity may not survive a change in its environment. | 2 | It has few different alleles → so it is less likely that any individual has an allele that gives an advantage in the new conditions, and natural selection cannot occur. | Few different alleles ; → less likely to have an advantageous allele for selection | Saying all individuals are the same species ; Saying the population mutates too slowly |  | The second mark needs the link to selection.
+EV: established | Natural selection changes allele frequencies when heritable variation affects survival and reproduction; new alleles originate by mutation and most are neutral or deleterious.
+EV: established | Low genetic diversity, as in cheetahs, reduces the capacity of populations to respond to environmental change.
+T: Genetic diversity | How many different alleles of each gene a population has
+T: Natural selection | Differential survival and reproduction that changes allele frequencies over generations
+T: Reproductive success | The number of offspring an individual leaves
+T: Allele frequency | How common an allele is in a population
+T: Adaptation | A feature that suits an organism to its environment
+Q: Why is genetic diversity needed for natural selection? | Selection can act only if individuals carry different alleles.
+Q: Where do new alleles come from? | Random mutations in the DNA.
+Q: Give an example of a physiological adaptation. | A desert rat's kidney producing very concentrated urine.
+Q: Give an example of a behavioural adaptation. | Woodlice moving towards damp, dark places.
+Q: What changes in a population during natural selection? | The frequencies of alleles, over many generations.
+SUM: Genetic diversity is the number of different alleles in a population.
+SUM: Natural selection needs genetic diversity to act on.
+SUM: An advantageous new allele raises reproductive success and becomes more common.
+SUM: Adaptations can be anatomical, physiological or behavioural.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.4 "Genetic diversity and adaptation" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 19.3 "Adaptive Evolution" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution
+
+## Directional and stabilising selection
+TIER: AI-checked
+S: Selection can push a population's characteristics one way, or hold them steady at the middle. This lesson uses antibiotic resistance and human birth weight to show the two patterns, and describes the required practical on antimicrobial substances.
+LV: A level · AS and A level
+O: Explain directional selection, using antibiotic resistance in bacteria as an example
+O: Explain stabilising selection, using human birth weight as an example
+O: Use aseptic technique to test how antimicrobial substances affect the growth of bacteria
+REQ: aqa-a-level-biology:3.4.4.d @1,2
+REQ: aqa-a-level-biology:3.4.4.RP6 @3
+PRE: Genetic diversity and natural selection
+H: Directional selection @1
+HOOK: Within a few years of penicillin coming into wide use in the 1940s, hospitals were already reporting resistant strains of Staphylococcus.
+P: In **directional selection**, individuals with an **extreme** of a characteristic are favoured, so the mean of the population **shifts in one direction** over generations.
+D: bio-selection-directional
+P: **Antibiotic resistance** in bacteria is an example:
+- In a bacterial population, a random mutation gives one **resistant bacterium** an allele that lets it survive an **antibiotic**.
+- When the antibiotic is used, the non-resistant bacteria die. The resistant ones survive.
+- They divide by binary fission and pass the allele on, so the population becomes a **resistant population**.
+D: bio-antibiotic-resistance-al
+M1@1: Why does antibiotic resistance spread through a bacterial population? | Resistant bacteria survive the antibiotic and pass on the allele | Bacteria become resistant after being exposed to the antibiotic | The antibiotic causes the mutation that gives resistance | Resistant bacteria kill the non-resistant ones | The antibiotic is the selection pressure; resistant survivors reproduce and their allele becomes common.
+K: **Directional selection** favours one extreme; **antibiotic resistance** spreads because resistant bacteria survive and reproduce.
+H: Stabilising selection @2
+P: In **stabilising selection**, individuals **near the mean** are favoured and **both extremes** are selected against. The mean stays the same and the **spread narrows**.
+D: bio-selection-stabilising
+P: **Human birth weight** is the classic example. Babies of **low birth weight** lose heat quickly and have higher mortality; babies of **high birth weight** have more difficult births. Babies with a **birth weight** near the middle, about 3–3.5 kg, survive best.
+D: bio-birth-weight-al
+M2@2: In the data on human birth weight, mortality is lowest at about 3.5 kg. What type of selection does this show? | Stabilising selection, because both extremes are selected against | Directional selection, because heavier babies are favoured | Directional selection, because lighter babies are favoured | Stabilising selection, because the mean birth weight rises | Higher mortality at both ends keeps the mean steady and narrows the range.
+MATCH@2: Match each type of selection to its effect on a population. | Directional selection = The mean shifts towards one extreme ; Stabilising selection = The mean stays the same and the range narrows ; Selection pressure = A factor in the environment that affects survival | Directional selection moves the mean; stabilising selection holds it and removes the extremes.
+K: **Stabilising selection** favours the **mean**; **birth weight** is an example, with higher mortality at both extremes.
+H: Required practical 6: antimicrobial substances @3
+P: You can test how well antimicrobial substances (antibiotics, antiseptics or disinfectants) stop bacteria growing using **aseptic techniques**, which keep unwanted microorganisms out of the culture and keep the culture from escaping.
+D: bio-gcse-aseptic-technique
+P: Method:
+- Wipe the bench with disinfectant and work near a lit **Bunsen burner**, whose updraught carries microorganisms away.
+- Flame the neck of the culture bottle. Use a sterile pipette and spreader to make a **bacterial lawn** over the **agar plate**; sterilise an **inoculating loop** by flaming it if you transfer a culture with it.
+- With sterile forceps, place **antimicrobial disc**s soaked in different concentrations on the agar, including a disc soaked in sterile water as a **control**.
+- Lift the **lid** only a little and replace it quickly. Tape it at a few points, not all the way round, and incubate upside down at 25 °C.
+- After incubation, measure the diameter of the clear **zone of inhibition** round each disc with a **ruler**, or calculate its area from πr².
+D: bio-rp6-al
+P: Wider clear zones mean the substance is more effective at that concentration. Discard the plates safely: you should never open a plate where **colonies** have grown.
+M3@3: A student found no clear zone round the disc soaked in sterile water. Why was this disc included? | To show that the paper and water alone do not stop growth | To show that the bacteria were spread evenly | To show that the plate was not contaminated | To provide a zone to measure other discs against | The control shows that any clear zone is caused by the antimicrobial substance, not by the disc or the water.
+NUM@3: A zone of inhibition has a diameter of 18 mm. Calculate its area to the nearest whole mm², using π = 3.14. | 254 | 1 | mm² | Radius = 18 ÷ 2 = 9 mm. Area = πr² = 3.14 × 9 × 9 = 254 mm².
+SA3@3: Describe how aseptic technique is used when setting up an antimicrobial disc test. | Disinfect the bench and work near a lit Bunsen burner. Sterilise forceps and the spreader before use. Flame the neck of the culture bottle. Open the lid as little as possible and close it quickly. Tape the lid at a few points and incubate at 25 °C. | Disinfect the bench and work near a Bunsen burner ; Sterilise equipment and flame the bottle neck ; Open the lid only slightly and tape it at a few points
+K: In **RP6**, aseptic technique keeps cultures pure; a wider **zone of inhibition** means a more effective antimicrobial.
+EXAM3#biology-u15-129-e1@1: Explain how directional selection can lead to a population of bacteria resistant to an antibiotic. | 3 | A mutation gives some bacteria an allele for resistance. The antibiotic kills the non-resistant bacteria → so resistant bacteria survive and reproduce → so the allele for resistance is passed on and becomes more frequent. | A mutation gives an allele for resistance ; → resistant bacteria survive and reproduce ; → allele passed on and becomes more frequent | Saying the antibiotic causes the mutation ; Saying bacteria become immune |  | Do not credit "immune" for resistant.
+EXAM2#biology-u15-129-e2@3: Suggest why the lid of an agar plate is taped at a few points only and not sealed all the way round. | 2 | Sealing it would stop oxygen getting in → so anaerobic bacteria, which may include pathogens, could grow. | Sealing stops oxygen entering ; → anaerobic bacteria, possibly pathogens, could grow | Saying taping stops the plate breaking ; Saying it keeps the bacteria warm |  | The second mark needs the link to anaerobic growth.
+EV: established | Directional selection shifts the mean phenotype; stabilising selection, seen in human birth weight data, removes extremes. Antibiotic use selects for pre-existing resistant mutants.
+EV: established | Disc diffusion assays on bacterial lawns compare antimicrobial effectiveness by the size of inhibition zones; aseptic technique prevents contamination.
+T: Directional selection | Selection favouring one extreme, so the mean shifts
+T: Stabilising selection | Selection favouring the mean and acting against both extremes
+T: Antibiotic resistance | The ability of a bacterium to survive an antibiotic
+T: Aseptic technique | Methods that prevent contamination of cultures and of the surroundings
+T: Zone of inhibition | A clear area round an antimicrobial where bacteria have not grown
+Q: What is the selection pressure in the evolution of antibiotic resistance? | The antibiotic, which kills the non-resistant bacteria.
+Q: Why do babies of very low birth weight have higher mortality? | They lose heat quickly and are more vulnerable.
+Q: What happens to the range of a characteristic in stabilising selection? | It narrows as both extremes are selected against.
+Q: Why are plates incubated at 25 °C in school? | To reduce the chance of growing pathogens that thrive at body temperature.
+Q: How is the effectiveness of an antimicrobial measured on an agar plate? | By the diameter or area of its clear zone of inhibition.
+SUM: Directional selection shifts the mean towards one extreme.
+SUM: Antibiotic resistance spreads because resistant bacteria survive and reproduce.
+SUM: Stabilising selection keeps the mean and narrows the range, as with birth weight.
+SUM: RP6 uses aseptic technique and measures zones of inhibition round antimicrobial discs.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.4 "Genetic diversity and adaptation" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: Karn, M. N. and Penrose, L. S. (1951) "Birth weight and gestation time in relation to maternal age, parity and infant survival", Annals of Eugenics 16 | primary | 1951-01-01 | https://doi.org/10.1111/j.1469-1809.1951.tb02488.x
+SRC: OpenStax, Microbiology, section 14.5 "Testing the Effectiveness of Antimicrobials" | secondary | 2026-12-07 | https://openstax.org/books/microbiology/pages/14-5-testing-the-effectiveness-of-antimicrobials
+
+## Species, courtship and phylogenetic classification
+TIER: AI-checked
+S: Biologists sort living things into groups that reflect their evolutionary history. This lesson defines a species, explains the role of courtship, and describes the hierarchy of taxa, binomial names and the evidence used to work out relationships.
+LV: A level · AS and A level
+O: Define a species and explain the role of courtship behaviour
+O: Describe phylogenetic classification and the hierarchy of taxa from domain to species
+O: Explain how immunology and genome sequencing clarify evolutionary relationships
+REQ: aqa-a-level-biology:3.4.5.a @1
+REQ: aqa-a-level-biology:3.4.5.b @2
+REQ: aqa-a-level-biology:3.4.5.c @2
+REQ: aqa-a-level-biology:3.4.5.d @2
+REQ: aqa-a-level-biology:3.4.5.e @2
+REQ: aqa-a-level-biology:3.4.5.f @3
+PRE: Genetic diversity and natural selection
+H: Species and courtship @1
+HOOK: Lions and tigers can produce cubs together in zoos, but male "ligers" are sterile, so lions and tigers remain separate species.
+P: Organisms are members of the **same species** when they can **interbreed to produce fertile offspring**.
+P: Before mating, many animals perform **courtship behaviour**. It is needed for successful mating because it:
+- lets individuals **recognise members of their own species**, so they do not waste energy mating with another species whose offspring would be infertile or not survive;
+- shows that a partner is sexually mature and ready to mate;
+- synchronises mating, so eggs and sperm are released at the same time;
+- helps choose a strong, healthy mate.
+P: Courtship is often a fixed sequence of signals that only members of one species respond to correctly. In sticklebacks, the male's **courtship display** of red belly and zigzag dance triggers a head-up response from a female of his own species, and he leads her to his **nest**. This is **species recognition**.
+D: bio-courtship-al
+M1@1: Why is courtship behaviour important for successful mating? | It lets animals recognise a mate of their own species | It lets animals mate with a range of different species | It produces new alleles in the gametes | It makes the offspring genetically identical | Species-specific signals make sure that mating is with a member of the same species, so offspring are fertile.
+K: A **species** can interbreed to give **fertile offspring**. **Courtship** allows **species recognition** and is needed before successful mating.
+H: Phylogenetic classification @2
+P: A **phylogenetic classification** groups species according to their **evolutionary origins and relationships**. It is a **hierarchy**: small groups sit inside larger groups, and **no group overlaps** another. Each group is a **taxon** (plural taxa).
+D: bio-phylo-tree-al
+P: A phylogenetic tree shows **present-day species** at its tips. Each branch point is a **common ancestor**; the more recently two species share a common ancestor, the more closely related they are.
+P: One hierarchy has eight levels. Starting with the largest, they are **domain**, **kingdom**, **phylum**, **class**, **order**, **family**, **genus**, **species**.
+D: bio-taxa-hierarchy-al
+P: Every species has a universal scientific name, a **binomial**: its **genus** name, with a capital letter, then its **species** name, all in italics. Humans are *Homo sapiens*; the lion is *Panthera leo* and the tiger *Panthera tigris*, so they share a genus.
+P: You don't need to recall different classification systems such as the three-domain and five-kingdom systems; just the eight taxa above.
+!: "Organisms in the same family are the same species." The family is a large group; only organisms in the same species can interbreed to give fertile offspring.
+M2@2: Which list shows the taxa in order from largest to smallest? | Kingdom, phylum, class, order, family | Kingdom, class, phylum, family, order | Phylum, kingdom, order, class, family | Kingdom, phylum, order, class, family | The full hierarchy runs domain, kingdom, phylum, class, order, family, genus, species.
+SEQ@2: Put these taxa in order from largest to smallest. | Domain ; Kingdom ; Phylum ; Class ; Order ; Family ; Genus ; Species | Each taxon contains all the smaller taxa below it, with no overlap.
+K: **Phylogenetic classification** reflects evolutionary relationships in a **hierarchy** of non-overlapping **taxa**, running from **domain** and **kingdom** down through phylum, class, order and family to **genus** and **species**. A **binomial** names the genus and species.
+H: Evidence for relationships @3
+P: Classifying by appearance can mislead, because unrelated organisms can look alike. Two kinds of molecular evidence help to clarify evolutionary relationships:
+- **Immunology**: a protein such as serum albumin from one species is injected into a rabbit, which makes **anti-human antibodies** (or antibodies against whichever species was used). These are mixed with serum from other species. The more similar a species' proteins, the more the antibodies bind and the more **precipitate** forms, so the closer the relationship.
+- **Genome sequencing**: comparing the base sequences of whole genomes or particular genes. The fewer the differences, the more recently the species shared a common ancestor.
+D: bio-immunology-compare-al
+M3@3: Anti-human antibodies gave 64% precipitate with chimpanzee serum and 8% with dog serum. What can you conclude? | Chimpanzees are more closely related to humans than dogs are | Dogs are more closely related to humans than chimpanzees are | Chimpanzees and dogs are equally related to humans | Chimpanzee serum contains more antibodies than dog serum | More precipitate means more similar proteins, so a more recent common ancestor.
+SA3@3: Explain how genome sequencing can show how closely related two species are. | The base sequences of the two genomes are compared. The more similar they are, the fewer mutations have built up since they split. So fewer differences mean the species shared a common ancestor more recently and are more closely related. | Compare base sequences of the genomes ; Fewer differences mean fewer mutations since they diverged ; So a more recent common ancestor and a closer relationship
+K: **Immunology** (antibody precipitate) and **genome sequencing** (base sequence differences) help clarify evolutionary relationships.
+EXAM3#biology-u15-130-e1@2: Explain what is meant by a phylogenetic classification system. | 3 | It arranges species into groups based on their evolutionary relationships. It is a hierarchy, with smaller groups within larger groups → so there is no overlap between groups. | Groups based on evolutionary relationships ; A hierarchy of smaller groups within larger groups ; → no overlap between groups | Saying it is based only on appearance ; Saying groups can overlap |  | Accept "evolutionary history" for relationships.
+EXAM3#biology-u15-130-e2@3: Explain how comparing proteins with antibodies can show how closely related two species are. | 3 | Antibodies made against the proteins of one species are mixed with serum from another species. If the proteins are similar, more antibodies bind → so more precipitate forms, so the species are more closely related. | Antibodies against one species' proteins mixed with another's serum ; → more antibodies bind similar proteins ; → more precipitate forms, so more closely related | Saying antibodies are made against DNA ; Saying less precipitate means more closely related |  | The answer must link amount of precipitate to relatedness.
+EV: established | The biological species concept defines species by the ability to interbreed and produce fertile offspring; courtship signals act as prezygotic isolating mechanisms.
+EV: established | Serum precipitin tests and DNA sequence comparisons have been used to estimate relatedness among species, including humans and other primates.
+T: Species | A group of organisms that can interbreed to produce fertile offspring
+T: Courtship behaviour | A sequence of signals before mating that allows species recognition
+T: Taxon | A group in a classification hierarchy
+T: Binomial | The two-part scientific name of a species: genus then species
+T: Phylogeny | The evolutionary history and relationships of species
+Q: Why are a lion and a tiger different species? | Their hybrid offspring are not fertile.
+Q: What does a phylogenetic classification group species by? | Their evolutionary origins and relationships.
+Q: What is the binomial name of humans? | Homo sapiens: genus Homo, species sapiens.
+Q: Which taxon comes between class and family? | Order.
+Q: What does more precipitate show in an immunological test? | The proteins are more similar, so the species are more closely related.
+SUM: A species can interbreed to produce fertile offspring.
+SUM: Courtship allows species recognition and is needed for successful mating.
+SUM: Phylogenetic classification is a non-overlapping hierarchy based on evolutionary relationships.
+SUM: The eight taxa run from domain down through kingdom, phylum, class, order, family and genus to species.
+SUM: Immunology and genome sequencing help clarify relationships.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.5 "Species and taxonomy" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 20.1 "Organizing Life on Earth" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth
+
+## Biodiversity and the index of diversity
+TIER: AI-checked
+S: Biodiversity is not just how many species live somewhere, but how evenly the individuals are shared among them. This lesson defines species richness and the index of diversity, shows how to calculate the index, and looks at how farming affects biodiversity.
+LV: A level · AS and A level
+O: Describe biodiversity at scales from a local habitat to the Earth
+O: Distinguish species richness from an index of diversity, and calculate the index
+O: Explain how farming reduces biodiversity and how conservation can balance it
+REQ: aqa-a-level-biology:3.4.6.a @1
+REQ: aqa-a-level-biology:3.4.6.b @2
+REQ: aqa-a-level-biology:3.4.6.c @2
+REQ: aqa-a-level-biology:3.4.6.d @3
+PRE: Species, courtship and phylogenetic classification
+H: Scales of biodiversity @1
+HOOK: About 2 million species have been named, but estimates of the true number range up to 10 million or more.
+P: **Biodiversity** is the variety of living organisms. It can be measured at any scale: in a **local habitat** such as a pond, in a whole **ecosystem** such as a woodland, or for the whole **Earth**.
+D: bio-habitat-scale-al
+M1@1: Over which areas can biodiversity be measured? | Any area, from a pond to the Earth | Only whole ecosystems such as forests | Only single habitats such as a pond | Only within one species | Biodiversity applies at every scale, from a small habitat to the planet.
+K: **Biodiversity** can be measured from a **local habitat** to the whole **Earth**.
+H: Species richness and the index of diversity @2
+P: **Species richness** is **how many different species** a community contains. It ignores how many individuals there are of each.
+P: An **index of diversity** (d) takes both into account: it relates the number of species to the number of individuals in each. A community where individuals are spread evenly among species scores higher than one dominated by a single species.
+P: The formula is:
+- d = N(N − 1) ÷ Σn(n − 1)
+- where N is the total number of organisms of all species, n is the number of organisms of each species, and Σ means "the sum of".
+D: bio-diversity-index-al
+X: Calculate d for meadow B, which has 26, 2 and 2 plants of three species. > N = 26 + 2 + 2 = 30, so N(N − 1) = 30 × 29 = 870. > For each species, 26 × 25 = 650, 2 × 1 = 2 and 2 × 1 = 2, so Σn(n − 1) = 650 + 2 + 2 = 654. > d = 870 ÷ 654 = 1.33.
+P: Meadow A has the same species richness (three species, 30 plants) but 10 of each, giving d = 870 ÷ 270 = 3.22: a higher index, because the individuals are spread evenly.
+M2@2: Two communities each contain five species. Community X has a higher index of diversity than community Y. What does this show? | Individuals in X are spread more evenly | X contains more species than Y | X contains more individuals in total than Y | Y has a higher species richness than X | With equal species richness, a higher index means individuals are shared more evenly between species.
+NUM@2: A pond has 20 snails, 10 water beetles and 5 leeches. Calculate the index of diversity, d, to two decimal places. | 2.43 | 0.01 |  | N = 35, so N(N − 1) = 35 × 34 = 1190. Σn(n − 1) = 380 + 90 + 20 = 490. d = 1190 ÷ 490 = 2.43
+K: **Species richness** counts species. The **index of diversity** d = N(N − 1) ÷ Σn(n − 1) also accounts for how many individuals each species has.
+H: Farming and conservation @3
+P: Farming techniques **reduce biodiversity**:
+- **hedgerow removal** to make fields larger for machinery destroys habitats and food sources;
+- **monoculture**, growing a single crop over a large area, supports few species;
+- **pesticides** and herbicides kill non-target insects and wild plants, removing food for other animals;
+- filling in ponds and draining wetlands removes whole habitats.
+D: bio-farming-conservation-al
+P: Farmers need to produce food efficiently, so there has to be a **balance between conservation and farming**. **Conservation** measures include keeping and replanting **hedgerows**, leaving wildflower **field margins** round crops, keeping ponds, rotating crops and using fewer pesticides. In the UK, agri-environment schemes pay farmers to do this.
+D: bio-gcse-hedgerow-farm
+!: "Conservation means stopping farming." It means managing farmland so that food is produced while habitats and species are kept.
+M3@3: A farmer leaves a wide strip of wildflowers round each field. How is this likely to affect biodiversity? | It increases it by providing habitats and food for insects | It decreases it by competing with the crop | It has no effect because the crop is a monoculture | It increases it only by adding more crop plants | Field margins provide nectar, shelter and food, supporting more species.
+SA3@3: Explain how removing hedgerows reduces biodiversity on farmland. | Hedgerows provide habitats, nesting sites and food for many species of birds, insects and small mammals. They also act as corridors between areas. Removing them destroys these habitats and food sources, so fewer species can live on the farm. | Hedgerows are habitats and food sources ; They link habitats as corridors ; Removing them means fewer species can survive
+K: Farming reduces biodiversity through **hedgerow removal**, **monoculture** and **pesticides**; **conservation** schemes balance food production with habitats.
+EXAM2#biology-u15-131-e1@2: Explain why an index of diversity is more useful than species richness when comparing two communities. | 2 | Species richness counts only the number of species. The index of diversity also takes into account the number of individuals of each species → so it shows whether a community is dominated by a few species. | Index includes the number of individuals of each species ; → shows whether a few species dominate | Saying species richness counts individuals ; Saying the index ignores rare species |  | The second mark needs the link to dominance or evenness.
+EXAM2#biology-u15-131-e2@2: Calculate the index of diversity for a sample containing 4 woodlice, 4 beetles and 2 spiders. Give your answer to two decimal places. | 2 | Using the formula with N = 10, N(N − 1) = 90 and Σn(n − 1) = 26 (12 + 12 + 2). d = 90 ÷ 26 = 3.46 | Using the formula with N = 10 ; d = 3.46 | Using N × N instead of N(N − 1) ; Adding the n values instead of n(n − 1) |  | Allow 3.5 for one mark if working is shown.
+EV: established | Simpson-type diversity indices combine species richness and evenness; the AQA form d = N(N − 1)/Σn(n − 1) increases with both.
+EV: established | Agricultural intensification, including hedgerow loss, monoculture and pesticide use, is associated with declines in farmland biodiversity; agri-environment schemes aim to offset this.
+T: Biodiversity | The variety of living organisms in an area
+T: Species richness | How many different species a community contains
+T: Index of diversity | A measure relating the number of species to the number of individuals of each
+T: Monoculture | Growing a single crop over a large area
+T: Agri-environment scheme | A scheme that pays farmers to manage land to benefit wildlife
+Q: What does N stand for in the index of diversity formula? | The total number of organisms of all species.
+Q: What does n stand for in the index of diversity formula? | The number of organisms of each species.
+Q: Why does a community dominated by one species have a low index? | Most individuals belong to one species, so it is not evenly spread.
+Q: Give two farming practices that reduce biodiversity. | Removing hedgerows and spraying pesticides.
+Q: Give two conservation measures on farmland. | Keeping hedgerows and leaving wildflower field margins.
+SUM: Biodiversity can be measured from a local habitat to the whole Earth.
+SUM: Species richness counts species; the index of diversity also counts individuals per species.
+SUM: d = N(N − 1) ÷ Σn(n − 1).
+SUM: Farming reduces biodiversity; conservation measures balance food production and wildlife.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.6 "Biodiversity within a community" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 47.1 "The Biodiversity Crisis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/47-1-the-biodiversity-crisis
+
+## Investigating genetic diversity
+TIER: AI-checked
+S: How do you measure how genetically varied a population is, or how related two species are? This lesson compares characteristics and sequences, shows how gene technology changed the methods, and uses random samples, means and standard deviations.
+LV: A level · AS and A level
+O: Describe ways of measuring genetic diversity within and between species
+O: Interpret DNA and amino acid sequence data to suggest relationships
+O: Interpret means and standard deviations from random samples
+REQ: aqa-a-level-biology:3.4.7.a @1
+REQ: aqa-a-level-biology:3.4.7.b @1,2
+REQ: aqa-a-level-biology:3.4.7.c @2
+REQ: aqa-a-level-biology:3.4.7.d @3
+PRE: Biodiversity and the index of diversity
+H: What to compare @1
+HOOK: Humans and chimpanzees differ in only about 1–2% of their DNA bases where the sequences can be aligned.
+P: Genetic diversity, **within** a species or **between** species, can be investigated by comparing:
+- the **frequency** of characteristics that can be measured or seen (**observable characteristics**), such as beak length or flower colour;
+- the order of bases in their **DNA** (its **base sequence**);
+- the order of bases in the **mRNA** made from that DNA;
+- the **amino acid sequence** of the proteins these code for.
+P: Before gene technology, scientists had to **infer** DNA differences from **observable characteristics**. But characteristics are often affected by the environment and by many genes, and similar features can evolve separately. Now **DNA sequencing** reads base sequences **directly**, which is quicker and more precise.
+D: bio-diversity-methods-al
+M1@1: Why is comparing DNA base sequences more reliable than comparing observable characteristics? | Characteristics can be affected by the environment | DNA sequences change much faster than characteristics | Observable characteristics cannot be measured | All species have identical characteristics | Features can vary because of the environment or similar lifestyles, whereas base sequences are read directly.
+K: Diversity can be measured from **characteristics**, **DNA**, **mRNA** or **amino acid sequences**. Gene technology has replaced **inferring** DNA differences with **direct sequencing**.
+H: Interpreting sequence data @2
+P: When the **base sequence** of the same gene, or the **amino acid sequence** of the same protein, is lined up from several organisms, count the **differences**. The **fewer the differences**, the more recently they shared a **common ancestor**, so the more **closely related** they are.
+D: bio-sequence-compare-al
+P: Amino acid comparisons are less sensitive than DNA ones: because the code is degenerate, some base differences don't change the amino acid.
+P: You won't be tested on how the gene technologies themselves work, only on interpreting the data they produce.
+M2@2: The sequences of one gene differ by 2 bases between species P and Q, 9 bases between P and R, and 10 between Q and R. Which conclusion is best supported? | P and Q share the most recent common ancestor | R is more closely related to Q than to P | P and R share the most recent common ancestor | All three species are equally closely related | The fewest differences, between P and Q, indicate the most recent common ancestor.
+K: **Fewer sequence differences** mean a **more recent common ancestor** and a **closer relationship**.
+H: Sampling, mean and standard deviation @3
+P: In quantitative investigations of variation within a species:
+- collect data from a **random sample**, for example by choosing coordinates with random numbers, so that the sample is not biased by choice;
+- calculate the **mean** of the measurements;
+- calculate the **standard deviation**, which shows how spread out the values are about the mean.
+D: bio-mean-sd-al
+P: In a **normal distribution**, about 68% of values lie within one standard deviation of the mean and about 95% within two. A larger standard deviation means more variation.
+D: bio-normal-distribution
+P: When comparing two samples, look at both the means and the standard deviations. If the means ± one standard deviation overlap a lot, the difference between the means may not be significant. You won't have to calculate a standard deviation in the exam, but you must interpret it.
+M3@3: Two samples of limpet shells have means of 32 mm ± 2 mm and 32 mm ± 6 mm (± standard deviation). What can you conclude? | The second sample shows more variation in shell length | The second sample has longer shells on average | The first sample was not randomly collected | The two samples have different mean shell lengths | Equal means but a larger standard deviation shows a wider spread of values.
+SA3@3: Describe how you would investigate variation in leaf length in a population of one species of tree. | Take a random sample of leaves, for example by using random numbers to choose branches or coordinates. Measure the length of each leaf with a ruler. Calculate the mean length and the standard deviation to describe the spread. | Collect a random sample ; Measure each leaf ; Calculate the mean and the standard deviation
+K: Use a **random sample**, find the **mean** and use the **standard deviation** to describe the spread.
+EXAM2#biology-u15-132-e1@3: Explain why a random sample should be used when investigating variation in a population. | 2 | Choosing individuals by eye could favour some kinds → so a random sample avoids bias and is more likely to be representative of the population. | Choosing by eye could favour some kinds ; → random sample avoids bias and is representative | Saying a random sample means a larger sample ; Saying it makes the results identical |  | Credit "unbiased" for avoids bias.
+EXAM3#biology-u15-132-e2@1: Explain how gene technology has changed the way genetic diversity is investigated. | 3 | Genetic diversity used to be inferred from observable characteristics. Gene technology allows DNA base sequences to be read directly → so differences in DNA are measured rather than inferred, which is more precise. | Previously inferred from observable characteristics ; DNA base sequences can now be read directly ; → differences measured rather than inferred | Saying gene technology creates genetic diversity ; Saying characteristics are no longer studied at all |  | The third mark needs the link between direct reading and measuring.
+EV: established | Molecular comparisons of DNA and protein sequences quantify divergence between taxa; the human-chimpanzee single-nucleotide divergence is about 1.2% in aligned sequence.
+EV: established | For normally distributed data, about 68% of values lie within one standard deviation of the mean and about 95% within two.
+T: Random sample | A sample chosen so that every individual has an equal chance of being included
+T: Mean | The sum of the values divided by the number of values
+T: Standard deviation | A measure of the spread of values about the mean
+T: Base sequence | The order of bases in a DNA or RNA molecule
+T: Normal distribution | A symmetrical, bell-shaped distribution of values about the mean
+Q: Name four things that can be compared to investigate genetic diversity. | Observable characteristics, DNA base sequences, mRNA base sequences and amino acid sequences.
+Q: Why are amino acid sequences less sensitive than DNA sequences for comparing species? | Some base changes do not change the amino acid because the code is degenerate.
+Q: What does a large standard deviation show? | The values are widely spread about the mean.
+Q: What percentage of values lies within one standard deviation of the mean? | About 68% in a normal distribution.
+Q: Why might observable characteristics give a misleading picture of relationships? | They can be affected by the environment and by many genes.
+SUM: Genetic diversity can be compared through characteristics, DNA, mRNA and amino acid sequences.
+SUM: Gene technology lets DNA be sequenced directly instead of inferred from features.
+SUM: Fewer sequence differences mean a closer evolutionary relationship.
+SUM: Random samples, means and standard deviations describe variation within a species.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.7 "Investigating diversity" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: The Chimpanzee Sequencing and Analysis Consortium (2005) "Initial sequence of the chimpanzee genome and comparison with the human genome", Nature 437 | primary | 2005-09-01 | https://doi.org/10.1038/nature04072
 `;

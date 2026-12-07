@@ -1,0 +1,28 @@
+{
+ "id": "bio-birth-weight-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Directional and stabilising selection",
+ "title": "Human birth weight and stabilising selection",
+ "caption": "Bars show how many babies are born at each weight; the red line shows mortality, highest for very low and very high birth weights and lowest near 3.0–3.5 kg, so selection favours the middle.",
+ "alt": "A bar chart of birth weight from 1.5 to 4.5 kg with the tallest bars in the middle. A red line of mortality falls steeply from the left, is lowest in the middle and rises again at the right. A small baby is drawn at the left and a large baby at the right.",
+ "description": [
+  "Low birth weight.",
+  "High birth weight.",
+  "Birth weight."
+ ],
+ "template": "birthWeightAL",
+ "labels": [
+  "low birth weight",
+  "high birth weight",
+  "birth weight"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "middleBest",
+   "text": "mortality is lowest in the middle"
+  }
+ ]
+}

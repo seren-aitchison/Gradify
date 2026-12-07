@@ -1,0 +1,26 @@
+{
+ "id": "bio-genome-proteome-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genome, proteome, mRNA and tRNA",
+ "title": "Genome and proteome",
+ "caption": "The genome is the complete set of genes in the cell's nucleus. The proteome is the full range of proteins the cell can make from them: enzymes, carriers, channel proteins, antibodies and hormones.",
+ "alt": "A large pink cell. In its purple nucleus, six banded chromosomes each with a yellow gene band. An arrow leads to the cytoplasm, which holds many protein shapes: blobs, Y-shaped antibodies, a pair of channel proteins and small hormone beads.",
+ "description": [
+  "Genome.",
+  "Proteome."
+ ],
+ "template": "genomeProteomeAL",
+ "labels": [
+  "genome",
+  "proteome"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "proteinsFromGenes",
+   "text": "the cell makes many kinds of protein"
+  }
+ ]
+}

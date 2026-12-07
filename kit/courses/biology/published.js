@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "Biology lessons",
- "syllabus": "15. Biology lessons\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Key ideas: molecules, cells and organ systems\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n> Bioenergetics\n* Key ideas: energy and the cycling of matter\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Light intensity and photosynthesis\n> Homeostasis and response\n* Measuring reaction time\n* Seedlings, light and gravity\n* Homeostasis\n* The nervous system and reflexes\n* The brain\n* The eye\n* Defects of the eye\n* Controlling body temperature\n* The endocrine system\n* Controlling blood glucose\n* Diabetes\n* Water balance and the kidneys\n* ADH, urea and kidney failure\n* Hormones in human reproduction\n* Hormone interactions in the menstrual cycle\n* Contraception\n* Treating infertility\n* Adrenaline and thyroxine\n* Plant hormones\n* Using plant hormones\n> Inheritance, variation and evolution\n* Key ideas: genes, environment and evolution\n* Sexual and asexual reproduction\n* Meiosis\n* DNA and the genome\n* Protein synthesis and mutations\n* Genetic inheritance\n* Inherited disorders and sex determination\n* Variation\n* Evolution by natural selection\n* Selective breeding\n* Genetic engineering\n* Cloning\n* Darwin and the theory of evolution\n* Wallace and speciation\n* Understanding genetics\n* Fossils and the evidence for evolution\n* Extinction\n* Antibiotic-resistant bacteria\n* Classification and the Linnaean system\n* New models of classification\n> Ecology\n* Trophic levels\n* Pyramids of biomass\n* Food security\n* Farming and fisheries\n* Biotechnology and food\n* Sampling with quadrats and transects\n* Temperature and the decay of milk\n* Ecosystems and interdependence\n* Abiotic and biotic factors\n* Adaptations\n* Food chains and predator–prey cycles\n* The carbon and water cycles\n* Decomposition\n* Environmental change and distribution\n* Biodiversity and pollution\n* Land use and deforestation\n* Global warming\n* Maintaining biodiversity\n> Cells\n* Eukaryotic cell structure and organelles\n* Prokaryotic cells and virus particles\n* Microscopes, magnification and cell fractionation\n* The cell cycle and mitosis\n* Cancer, binary fission and virus replication\n* The fluid-mosaic model of membranes\n* Diffusion, osmosis and water potential\n* Active transport, co-transport and transport rates\n* Antigens and phagocytosis\n* T cells, B cells and antibodies\n* Vaccines and active and passive immunity\n* HIV, AIDS and antibiotics\n* Monoclonal antibodies and the ELISA test",
+ "syllabus": "15. Biology lessons\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Key ideas: molecules, cells and organ systems\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n> Bioenergetics\n* Key ideas: energy and the cycling of matter\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Light intensity and photosynthesis\n> Homeostasis and response\n* Measuring reaction time\n* Seedlings, light and gravity\n* Homeostasis\n* The nervous system and reflexes\n* The brain\n* The eye\n* Defects of the eye\n* Controlling body temperature\n* The endocrine system\n* Controlling blood glucose\n* Diabetes\n* Water balance and the kidneys\n* ADH, urea and kidney failure\n* Hormones in human reproduction\n* Hormone interactions in the menstrual cycle\n* Contraception\n* Treating infertility\n* Adrenaline and thyroxine\n* Plant hormones\n* Using plant hormones\n> Inheritance, variation and evolution\n* Key ideas: genes, environment and evolution\n* Sexual and asexual reproduction\n* Meiosis\n* DNA and the genome\n* Protein synthesis and mutations\n* Genetic inheritance\n* Inherited disorders and sex determination\n* Variation\n* Evolution by natural selection\n* Selective breeding\n* Genetic engineering\n* Cloning\n* Darwin and the theory of evolution\n* Wallace and speciation\n* Understanding genetics\n* Fossils and the evidence for evolution\n* Extinction\n* Antibiotic-resistant bacteria\n* Classification and the Linnaean system\n* New models of classification\n> Ecology\n* Trophic levels\n* Pyramids of biomass\n* Food security\n* Farming and fisheries\n* Biotechnology and food\n* Sampling with quadrats and transects\n* Temperature and the decay of milk\n* Ecosystems and interdependence\n* Abiotic and biotic factors\n* Adaptations\n* Food chains and predator–prey cycles\n* The carbon and water cycles\n* Decomposition\n* Environmental change and distribution\n* Biodiversity and pollution\n* Land use and deforestation\n* Global warming\n* Maintaining biodiversity\n> Cells\n* Eukaryotic cell structure and organelles\n* Prokaryotic cells and virus particles\n* Microscopes, magnification and cell fractionation\n* The cell cycle and mitosis\n* Cancer, binary fission and virus replication\n* The fluid-mosaic model of membranes\n* Diffusion, osmosis and water potential\n* Active transport, co-transport and transport rates\n* Antigens and phagocytosis\n* T cells, B cells and antibodies\n* Vaccines and active and passive immunity\n* HIV, AIDS and antibiotics\n* Monoclonal antibodies and the ELISA test\n> Genetic information, variation and relationships between organisms\n* DNA in prokaryotes, eukaryotes and organelles\n* Genes, loci and the triplet code\n* Genome, proteome, mRNA and tRNA\n* Transcription and splicing of pre-mRNA\n* Translation at the ribosome\n* Gene mutations and non-disjunction\n* Meiosis and genetic variation\n* Genetic diversity and natural selection\n* Directional and stabilising selection\n* Species, courtship and phylogenetic classification\n* Biodiversity and the index of diversity\n* Investigating genetic diversity",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -125,7 +125,19 @@ export const PUBLISHED = {
   "u15-117": "Monoclonal antibodies and the ELISA test",
   "u15-118": "Key ideas: molecules, cells and organ systems",
   "u15-119": "Key ideas: energy and the cycling of matter",
-  "u15-120": "Key ideas: genes, environment and evolution"
+  "u15-120": "Key ideas: genes, environment and evolution",
+  "u15-121": "DNA in prokaryotes, eukaryotes and organelles",
+  "u15-122": "Genes, loci and the triplet code",
+  "u15-123": "Genome, proteome, mRNA and tRNA",
+  "u15-124": "Transcription and splicing of pre-mRNA",
+  "u15-125": "Translation at the ribosome",
+  "u15-126": "Gene mutations and non-disjunction",
+  "u15-127": "Meiosis and genetic variation",
+  "u15-128": "Genetic diversity and natural selection",
+  "u15-129": "Directional and stabilising selection",
+  "u15-130": "Species, courtship and phylogenetic classification",
+  "u15-131": "Biodiversity and the index of diversity",
+  "u15-132": "Investigating genetic diversity"
  },
  "lessons": {
   "u15-01": {
@@ -1741,6 +1753,151 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.6.2.2.c",
     "aqa-gcse-biology:4.6.2.2.b",
     "aqa-gcse-biology:4.6.4.g"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-121": {
+   "topic": "biology/dna-in-prokaryotes-eukaryotes-and-organelles",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "b287803bee6d39a9",
+   "reqs": [
+    "aqa-a-level-biology:3.4.1.a",
+    "aqa-a-level-biology:3.4.1.b",
+    "aqa-a-level-biology:3.4.1.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-122": {
+   "topic": "biology/genes-loci-and-the-triplet-code",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "3e2f06d499f77d07",
+   "reqs": [
+    "aqa-a-level-biology:3.4.1.d",
+    "aqa-a-level-biology:3.4.1.e",
+    "aqa-a-level-biology:3.4.1.f",
+    "aqa-a-level-biology:3.4.1.g"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-123": {
+   "topic": "biology/genome-proteome-mrna-and-trna",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "7ab2a4f049b1bb93",
+   "reqs": [
+    "aqa-a-level-biology:3.4.2.a",
+    "aqa-a-level-biology:3.4.2.b"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-124": {
+   "topic": "biology/transcription-and-splicing-of-pre-mrna",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "619ef2bd4d9c4fca",
+   "reqs": [
+    "aqa-a-level-biology:3.4.2.c"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-125": {
+   "topic": "biology/translation-at-the-ribosome",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "15e188763f22407f",
+   "reqs": [
+    "aqa-a-level-biology:3.4.2.d",
+    "aqa-a-level-biology:3.4.2.e"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-126": {
+   "topic": "biology/gene-mutations-and-non-disjunction",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "aec4446547a63c56",
+   "reqs": [
+    "aqa-a-level-biology:3.4.3.a",
+    "aqa-a-level-biology:3.4.3.b"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-127": {
+   "topic": "biology/meiosis-and-genetic-variation",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "a6aceb0effc253c3",
+   "reqs": [
+    "aqa-a-level-biology:3.4.3.c",
+    "aqa-a-level-biology:3.4.3.d"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-128": {
+   "topic": "biology/genetic-diversity-and-natural-selection",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "a4cdd9bef4e8a4d6",
+   "reqs": [
+    "aqa-a-level-biology:3.4.4.a",
+    "aqa-a-level-biology:3.4.4.b",
+    "aqa-a-level-biology:3.4.4.c",
+    "aqa-a-level-biology:3.4.4.e",
+    "aqa-a-level-biology:3.4.4.f"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-129": {
+   "topic": "biology/directional-and-stabilising-selection",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "96e118503998544c",
+   "reqs": [
+    "aqa-a-level-biology:3.4.4.d",
+    "aqa-a-level-biology:3.4.4.RP6"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-130": {
+   "topic": "biology/species-courtship-and-phylogenetic-classification",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "9dd76805a9f39064",
+   "reqs": [
+    "aqa-a-level-biology:3.4.5.a",
+    "aqa-a-level-biology:3.4.5.b",
+    "aqa-a-level-biology:3.4.5.c",
+    "aqa-a-level-biology:3.4.5.d",
+    "aqa-a-level-biology:3.4.5.e",
+    "aqa-a-level-biology:3.4.5.f"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-131": {
+   "topic": "biology/biodiversity-and-the-index-of-diversity",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "e14b672bf3a20281",
+   "reqs": [
+    "aqa-a-level-biology:3.4.6.a",
+    "aqa-a-level-biology:3.4.6.b",
+    "aqa-a-level-biology:3.4.6.c",
+    "aqa-a-level-biology:3.4.6.d"
+   ],
+   "publishedOn": "2026-12-07"
+  },
+  "u15-132": {
+   "topic": "biology/investigating-genetic-diversity",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "66fc0632a084e49a",
+   "reqs": [
+    "aqa-a-level-biology:3.4.7.a",
+    "aqa-a-level-biology:3.4.7.b",
+    "aqa-a-level-biology:3.4.7.c",
+    "aqa-a-level-biology:3.4.7.d"
    ],
    "publishedOn": "2026-12-07"
   }

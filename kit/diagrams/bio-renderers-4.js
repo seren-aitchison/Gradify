@@ -5994,6 +5994,1230 @@ T.elisaAL = (() => {
     },
   };
 })();
+// ================================================================== AQA A level 3.4 Genetic information (part 1: DNA, genes, protein synthesis, mutation)
+const BASEC = { A: GREEN, T: RED, U: ORANGE, G: BLUE, C: YELLOW };
+// a double helix lying along x from x to x + len, centred on y
+const helixH = (x, y, len, { amp = 9, c1 = BLUE, c2 = FLESH, turns = null, rungs = true, w = 2.6 } = {}) => {
+  const tn = turns ?? len / 56, n = Math.max(10, Math.round(len / 2.5)); let a = "", b = "", r = "";
+  for (let i = 0; i <= n; i++) { const u = i / n, xx = x + u * len, ph = u * tn * 2 * Math.PI; a += (i ? " L" : "M") + f1(xx) + " " + f1(y + amp * Math.sin(ph)); b += (i ? " L" : "M") + f1(xx) + " " + f1(y - amp * Math.sin(ph)); }
+  if (rungs) for (let xx = x + 4; xx < x + len; xx += 6) { const ph = ((xx - x) / len) * tn * 2 * Math.PI; r += `M${f1(xx)} ${f1(y + amp * Math.sin(ph))} L${f1(xx)} ${f1(y - amp * Math.sin(ph))} `; }
+  return (r ? P(r, { stroke: C.soft, w: 1 }) : "") + P(a, { stroke: c1, w }) + P(b, { stroke: c2, w });
+};
+// a closed loop of DNA (a wobbly ellipse)
+const loopDNA = (cx, cy, rx, ry, col = BLUE, wob = 2.2, k = 16, w = 2) => { let d = ""; for (let i = 0; i <= 160; i++) { const a = (i / 160) * 2 * Math.PI, q = 1 + (wob / rx) * Math.sin(a * k); d += (i ? " L" : "M") + f1(cx + rx * q * Math.cos(a)) + " " + f1(cy + ry * q * Math.sin(a)); } return P(d + " Z", { stroke: col, w }); };
+// a single strand with base pegs (mRNA) from x along to x + 18 * bases.length; pegs point up (dir -1) or down (1); letters pushed to t
+const strand = (x, y, bases, t, { dir = -1, col = ORANGE, step = 18, letters = true, size = 10 } = {}) => {
+  let o = P(`M${f1(x - 6)} ${f1(y)} L${f1(x + bases.length * step - step + 6)} ${f1(y)}`, { stroke: col, w: 3 });
+  [...bases].forEach((b, i) => { const xx = x + i * step; o += R(xx - 4, dir < 0 ? y - 16 : y, 8, 16, { fill: BASEC[b] || C.soft, op: 0.75, stroke: C.ink, w: 0.6 }, 2); if (letters) t.push([xx, dir < 0 ? y - 20 : y + 28, b, { size, weight: 700 }]); });
+  return o;
+};
+// a row of base tiles with letters
+const tiles = (x, y, bases, t, { step = 17, size = 10.5, hi = {} } = {}) => { let o = ""; [...bases].forEach((b, i) => { const xx = x + i * step; o += R(xx - 7.5, y - 9, 15, 18, { fill: BASEC[b] || C.soft, op: 0.28, stroke: hi[i] ? RED : BASEC[b] || C.soft, w: hi[i] ? 2.4 : 1.2 }, 3); t.push([xx, y + 4, b, { size, weight: 700 }]); }); return o; };
+// an amino acid bead with its name
+const aaB = (x, y, name, t, col = PURPLE, r = 11, fill = 0.25) => { t.push([x, y + 3.5, name, { size: 8.5, weight: 700 }]); return E(x, y, r, r, { fill: col, op: fill, stroke: col, w: 1.5 }); };
+// a tRNA cloverleaf: (x, y) is the amino acid binding site at the top; the anticodon loop is about 66 * s below
+const trnaG = (x, y, col = PURPLE, s = 1) => {
+  const k = (v) => f1(v); let o = "";
+  o += P(`M${k(x - 4 * s)} ${k(y)} L${k(x - 4 * s)} ${k(y + 22 * s)} M${k(x + 4 * s)} ${k(y + 5 * s)} L${k(x + 4 * s)} ${k(y + 22 * s)}`, { stroke: col, w: 2.6 });
+  for (let yy = y + 8 * s; yy < y + 22 * s; yy += 4 * s) o += P(`M${k(x - 4 * s)} ${k(yy)} L${k(x + 4 * s)} ${k(yy)}`, { stroke: C.soft, w: 0.8 });
+  o += R(x - 9 * s, y + 22 * s, 18 * s, 16 * s, { fill: col, op: 0.2, stroke: col, w: 2 }, 4 * s);
+  o += E(x - 22 * s, y + 30 * s, 13 * s, 8 * s, { fill: col, op: 0.14, stroke: col, w: 2 }) + E(x + 22 * s, y + 30 * s, 13 * s, 8 * s, { fill: col, op: 0.14, stroke: col, w: 2 });
+  o += P(`M${k(x - 4 * s)} ${k(y + 38 * s)} L${k(x - 4 * s)} ${k(y + 52 * s)} M${k(x + 4 * s)} ${k(y + 38 * s)} L${k(x + 4 * s)} ${k(y + 52 * s)}`, { stroke: col, w: 2.6 });
+  o += E(x, y + 60 * s, 12 * s, 9 * s, { fill: col, op: 0.14, stroke: col, w: 2 });
+  return o;
+};
+// a ribosome sitting on an mRNA strand along y, centred on x
+const riboG = (x, y, s = 1) => E(x, y - 26 * s, 50 * s, 26 * s, { fill: "#a8a29e", op: 0.45, stroke: C.ink, w: 1.4 }) + E(x, y + 13 * s, 42 * s, 12 * s, { fill: "#a8a29e", op: 0.6, stroke: C.ink, w: 1.4 });
+// a long chromosome drawn as a banded rod with a centromere pinch at (x, y + cy)
+const rodG = (x, y, h, col, { cy = 0.4, bands = [], w = 12, hi = null } = {}) => {
+  const c = y + h * cy; let o = P(`M${f1(x - w / 2)} ${f1(y + w / 2)} Q${f1(x - w / 2)} ${f1(y)} ${f1(x)} ${f1(y)} Q${f1(x + w / 2)} ${f1(y)} ${f1(x + w / 2)} ${f1(y + w / 2)} L${f1(x + w / 2)} ${f1(c - 4)} L${f1(x + w / 4)} ${f1(c)} L${f1(x + w / 2)} ${f1(c + 4)} L${f1(x + w / 2)} ${f1(y + h - w / 2)} Q${f1(x + w / 2)} ${f1(y + h)} ${f1(x)} ${f1(y + h)} Q${f1(x - w / 2)} ${f1(y + h)} ${f1(x - w / 2)} ${f1(y + h - w / 2)} L${f1(x - w / 2)} ${f1(c + 4)} L${f1(x - w / 4)} ${f1(c)} L${f1(x - w / 2)} ${f1(c - 4)} Z`, { fill: col, op: 0.35, stroke: col, w: 1.6 });
+  for (const b of bands) o += R(x - w / 2 + 1, y + h * b - 2, w - 2, 4, { fill: col, op: 0.85, stroke: "none", w: 0 });
+  if (hi != null) o += R(x - w / 2 - 2, y + h * hi - 4, w + 4, 8, { fill: YELLOW, op: 0.9, stroke: C.ink, w: 1.2 }, 2);
+  return o;
+};
+const GREYB = "#a8a29e";
+
+// ------------------------------------------------------------------ DNA in prokaryotes, the eukaryotic nucleus and organelles
+T.dnaTypesAL = (() => {
+  const G = { prok: { circular: true, histones: false }, euk: { circular: false, histones: true }, org: { circular: true, histones: false } };
+  return {
+    w: 600, h: 260,
+    parts: {
+      "circular DNA": "A bacterium's DNA: one short loop, free in the cytoplasm, with no histones; plasmids are smaller loops.",
+      "linear DNA": "Nuclear DNA in a eukaryote: very long, linear molecules, one per chromosome.",
+      histones: "Proteins that the nuclear DNA of eukaryotes wraps around; DNA plus its histones forms a chromosome.",
+      "mitochondrial DNA": "A short circular loop of DNA inside a mitochondrion, not associated with protein, like prokaryotic DNA.",
+      "chloroplast DNA": "A short circular loop of DNA inside a chloroplast, not associated with protein.",
+    },
+    facts: { prokCircular: () => G.prok.circular && !G.prok.histones, eukLinear: () => !G.euk.circular && G.euk.histones, organelleLikeProk: () => G.org.circular === G.prok.circular && G.org.histones === G.prok.histones },
+    draw() {
+      let s = panelsN(3, 240); const m = [], t = []; const [x1, x2, x3] = colX(3);
+      // bacterium with a circular chromosome and plasmids
+      s += P(`M${x1 - 74} 92 Q${x1 - 74} 50 ${x1 - 40} 50 L${x1 + 40} 50 Q${x1 + 74} 50 ${x1 + 74} 92 L${x1 + 74} 128 Q${x1 + 74} 170 ${x1 + 40} 170 L${x1 - 40} 170 Q${x1 - 74} 170 ${x1 - 74} 128 Z`, { fill: GREEN, op: 0.08, stroke: GREEN, w: 2.2 });
+      s += part("circular DNA", this.parts["circular DNA"], loopDNA(x1 - 8, 110, 42, 34, BLUE) + loopDNA(x1 + 52, 72, 9, 9, BLUE, 1, 8, 1.6) + loopDNA(x1 + 52, 148, 8, 8, BLUE, 1, 8, 1.6));
+      for (let i = 0; i < 12; i++) s += ribo(x1 - 60 + (i * 37) % 120, 60 + (i * 53) % 104);
+      m.push(["circular DNA", x1 - 8, 206, "T"]); t.push([x1, 32, "prokaryotic cell", { size: 11, weight: 700 }], [x1, 222, "short, circular, no histones", { size: 9.5, fill: C.soft }], [x1 + 52, 92, "plasmid", { size: 8.5, fill: C.soft }]);
+      // eukaryotic nucleus with linear chromosomes and a zoom of DNA round histones
+      s += E(x2 - 30, 110, 52, 48, { fill: PURPLE, op: 0.1, stroke: PURPLE, w: 2 });
+      s += part("linear DNA", this.parts["linear DNA"], P(`M${x2 - 66} 92 q12 -16 22 0 t22 0 t18 4 M${x2 - 62} 120 q10 12 22 0 t22 0 t24 -6 M${x2 - 50} 140 q10 -10 20 0 t20 4`, { stroke: BLUE, w: 2 }));
+      s += P(`M${x2 - 6} 100 L${x2 + 26} 78 M${x2 - 6} 124 L${x2 + 26} 150`, { stroke: C.soft, w: 1, dash: "3 3" });
+      s += E(x2 + 52, 114, 36, 38, { fill: WHITE, stroke: C.soft, w: 1.2 });
+      let hs = ""; for (const [hx, hy] of [[x2 + 36, 96], [x2 + 62, 104], [x2 + 42, 128], [x2 + 68, 134]]) hs += E(hx, hy, 9, 8, { fill: ORANGE, op: 0.55, stroke: ORANGE, w: 1.2 });
+      s += part("histones", this.parts.histones, hs) + P(`M${x2 + 20} 90 Q${x2 + 36} 82 ${x2 + 44} 98 Q${x2 + 50} 110 ${x2 + 60} 96 Q${x2 + 74} 92 ${x2 + 70} 110 Q${x2 + 60} 120 ${x2 + 46} 120 Q${x2 + 32} 128 ${x2 + 46} 138 Q${x2 + 60} 146 ${x2 + 68} 128 Q${x2 + 80} 124 ${x2 + 84} 140`, { stroke: BLUE, w: 1.8 });
+      m.push(["linear DNA", x2 - 30, 182, "T"], ["histones", x2 + 52, 166, "T"]); t.push([x2, 32, "eukaryotic nucleus", { size: 11, weight: 700 }], [x2, 222, "long, linear, wound round histones", { size: 9.5, fill: C.soft }]);
+      // mitochondrion and chloroplast each with a small loop
+      s += E(x3, 82, 66, 26, { fill: ORANGE, op: 0.15, stroke: ORANGE, w: 2 }) + E(x3, 82, 60, 20, { fill: "none", stroke: ORANGE, w: 1.2 });
+      s += part("mitochondrial DNA", this.parts["mitochondrial DNA"], loopDNA(x3 + 24, 82, 11, 8, BLUE, 1, 9, 1.6));
+      s += E(x3, 160, 70, 30, { fill: GREEN, op: 0.12, stroke: GREEN, w: 2 }) + E(x3, 160, 64, 24, { fill: "none", stroke: GREEN, w: 1.2 });
+      for (const gx of [x3 - 40, x3 - 18]) for (let k = 0; k < 3; k++) s += R(gx - 8, 152 + k * 6 - 6, 16, 5, { fill: GREEN, op: 0.6, stroke: GREEN, w: 0.5 }, 2);
+      s += part("chloroplast DNA", this.parts["chloroplast DNA"], loopDNA(x3 + 28, 160, 12, 9, BLUE, 1, 9, 1.6));
+      m.push(["mitochondrial DNA", x3 - 22, 82, "T"], ["chloroplast DNA", x3, 204, "T"]); t.push([x3, 32, "mitochondrion and chloroplast", { size: 11, weight: 700 }], [x3, 222, "short, circular, no histones", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ how nuclear DNA packs into a chromosome
+T.dnaPackingAL = (() => {
+  const G = { wrapsRound: "histones" };
+  return {
+    w: 600, h: 200,
+    parts: {
+      "DNA double helix": "Two polynucleotide strands about 2 nm across; the DNA in one human cell is about 2 m long.",
+      histones: "Proteins that DNA winds around, like thread on bobbins, so a very long molecule fits in the nucleus.",
+      "coiled fibre": "The DNA-histone string coils and loops further.",
+      chromosome: "One DNA molecule and its histones, condensed most tightly before division; here two sister chromatids.",
+    },
+    facts: { wrapsHistones: () => G.wrapsRound === "histones" },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("DNA double helix", this.parts["DNA double helix"], helixH(16, 96, 110, { amp: 10 }));
+      s += AR(132, 96, 156, 96, C.soft, 1.8);
+      let st = P("M164 96 Q178 70 192 96 Q206 122 220 96 Q234 70 248 96 Q262 122 276 96", { stroke: BLUE, w: 1.8 }); let hs = "";
+      for (const hx of [178, 206, 234, 262]) hs += E(hx, 96, 10, 10, { fill: ORANGE, op: 0.6, stroke: ORANGE, w: 1.2 });
+      s += part("histones", this.parts.histones, hs) + st;
+      s += AR(284, 96, 306, 96, C.soft, 1.8);
+      let cf = ""; for (let i = 0; i < 9; i++) cf += E(328 + i * 9, 96 + (i % 2 ? 8 : -8), 9, 9, { fill: ORANGE, op: 0.4, stroke: BLUE, w: 1.4 });
+      s += part("coiled fibre", this.parts["coiled fibre"], cf + P("M318 76 Q360 56 412 76 M318 116 Q360 136 412 116", { stroke: C.soft, w: 1, dash: "3 3" }));
+      s += AR(420, 96, 442, 96, C.soft, 1.8);
+      s += part("chromosome", this.parts.chromosome, chromX(510, 96, 52, PURPLE) + chromX(532, 96, 52, PURPLE));
+      m.push(["DNA double helix", 70, 140, "T"], ["histones", 220, 140, "T"], ["coiled fibre", 364, 150, "T"], ["chromosome", 520, 172, "T"]);
+      t.push([70, 158, "2 nm wide", { size: 9.5, fill: C.soft }], [220, 158, "DNA wound round histones", { size: 9.5, fill: C.soft }], [364, 168, "loops and coils", { size: 9.5, fill: C.soft }], [520, 190, "condensed before division", { size: 9.5, fill: C.soft }]);
+      t.push([300, 24, "packing about 2 m of DNA into a nucleus about 6 µm across", { size: 10.5, weight: 700 }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a gene at its locus on a pair of chromosomes
+T.geneLocusAL = (() => {
+  const G = { locusA: 0.62, locusB: 0.62 };
+  return {
+    w: 600, h: 260,
+    parts: {
+      chromosome: "One long DNA molecule with its histones, carrying hundreds or thousands of genes.",
+      locus: "The fixed position a gene occupies on a particular DNA molecule: the same place on both chromosomes of a pair.",
+      gene: "A base sequence of DNA coding for a polypeptide's amino acid sequence or for a functional RNA such as tRNA or rRNA.",
+      "functional RNA": "RNA that is not translated, such as tRNA and ribosomal RNA (rRNA), coded for by its own gene.",
+    },
+    facts: { sameLocus: () => G.locusA === G.locusB },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("chromosome", this.parts.chromosome, rodG(60, 30, 200, BLUE, { bands: [0.15, 0.28, 0.5, 0.78, 0.88] }) + rodG(96, 30, 200, FLESH, { bands: [0.15, 0.28, 0.5, 0.78, 0.88] }));
+      s += part("locus", this.parts.locus, R(48, 30 + 200 * G.locusA - 5, 60, 10, { fill: YELLOW, op: 0.9, stroke: C.ink, w: 1.2 }, 2));
+      m.push(["chromosome", 78, 248, "T"], ["locus", 136, 30 + 200 * G.locusA + 4, "T"]);
+      s += P(`M108 ${30 + 200 * G.locusA - 5} L196 46 M108 ${30 + 200 * G.locusA + 5} L196 226`, { stroke: C.soft, w: 1, dash: "3 3" });
+      s += R(196, 46, 396, 180, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+      s += helixH(206, 86, 120, { amp: 8, c1: C.soft, c2: C.soft });
+      s += part("gene", this.parts.gene, helixH(326, 86, 140, { amp: 8, c1: BLUE, c2: FLESH }));
+      s += helixH(466, 86, 116, { amp: 8, c1: C.soft, c2: C.soft });
+      s += P("M326 104 L326 112 L466 112 L466 104", { stroke: C.ink, w: 1.2 });
+      m.push(["gene", 396, 128, "T"]); t.push([396, 66, "one gene: a stretch of the DNA", { size: 9.5, fill: C.soft }]);
+      // two products: a polypeptide or a functional RNA
+      s += AR(360, 140, 300, 168, C.soft, 1.6) + AR(432, 140, 492, 168, C.soft, 1.6);
+      for (let i = 0; i < 7; i++) s += E(232 + i * 16, 190 + (i % 2) * 6, 7, 7, { fill: PURPLE, op: 0.35, stroke: PURPLE, w: 1.2 });
+      t.push([284, 216, "polypeptide (amino acid sequence)", { size: 9.5 }]);
+      s += part("functional RNA", this.parts["functional RNA"], trnaG(500, 162, ORANGE, 0.62));
+      m.push(["functional RNA", 552, 186, "T"]); t.push([552, 202, "tRNA, rRNA", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ exons, introns and repeats in eukaryotic DNA
+T.intronExonAL = (() => {
+  const G = { exons: 3, introns: 2 };
+  return {
+    w: 600, h: 200,
+    parts: {
+      "non-coding repeats": "Short base sequences repeated many times between genes; they do not code for polypeptides.",
+      exon: "A part of a gene whose bases code for amino acids.",
+      intron: "A non-coding stretch inside a gene, separating exons; removed from pre-mRNA by splicing.",
+    },
+    facts: { intronsBetweenExons: () => G.introns === G.exons - 1 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      // the strand of DNA as a thick bar
+      s += R(10, 80, 580, 22, { fill: C.panel, stroke: C.soft, w: 1.2 }, 4);
+      let rp = ""; for (let i = 0; i < 6; i++) rp += R(16 + i * 18, 83, 14, 16, { fill: GREYB, op: 0.5, stroke: GREYB, w: 0.8 }, 2) + R(480 + i * 17, 83, 13, 16, { fill: GREYB, op: 0.5, stroke: GREYB, w: 0.8 }, 2);
+      s += part("non-coding repeats", this.parts["non-coding repeats"], rp);
+      t.push([66, 72, "CACACA… repeated", { size: 9, fill: C.soft }], [528, 72, "CACACA… repeated", { size: 9, fill: C.soft }]);
+      const X = [[134, 192], [246, 314], [380, 466]]; let ex = "", it = "";
+      for (const [a, b] of X) ex += R(a, 80, b - a, 22, { fill: BLUE, op: 0.55, stroke: BLUE, w: 1.6 }, 3);
+      for (const [a, b] of [[192, 246], [314, 380]]) { it += R(a, 84, b - a, 14, { fill: FLESH, op: 0.12, stroke: FLESH, w: 1.2 }, 2); for (let x = a + 4; x < b - 4; x += 8) it += P(`M${x} 88 l4 6`, { stroke: FLESH, w: 1 }); }
+      s += part("exon", this.parts.exon, ex) + part("intron", this.parts.intron, it);
+      s += P("M134 62 L134 54 L466 54 L466 62", { stroke: C.ink, w: 1.2 }); t.push([300, 46, "one gene", { size: 10.5, weight: 700 }]);
+      m.push(["exon", 163, 126, "T"], ["intron", 219, 126, "T"], ["exon", 280, 126, "T"], ["intron", 347, 126, "T"], ["exon", 423, 126, "T"], ["non-coding repeats", 66, 126, "T"], ["non-coding repeats", 528, 126, "T"]);
+      t.push([300, 160, "exons code for amino acids; introns and the repeats between genes do not", { size: 10, fill: C.soft }]);
+      t.push([300, 180, "most nuclear DNA in eukaryotes is non-coding", { size: 10, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the triplet code: non-overlapping, degenerate, universal
+T.tripletCodeAL = (() => {
+  const G = { readFrame: 3, overlap: 0, glyTriplets: 4 };
+  return {
+    w: 600, h: 300,
+    parts: {
+      triplet: "Three DNA bases that code for one specific amino acid.",
+      "non-overlapping": "Each base belongs to only one triplet: the code is read three bases at a time from a fixed start.",
+      degenerate: "Most amino acids have more than one triplet: here four different triplets all code for glycine.",
+      universal: "The same triplet codes for the same amino acid in all organisms, from bacteria to plants to people.",
+    },
+    facts: { nonOverlap: () => G.overlap === 0 && G.readFrame === 3, degenerate: () => G.glyTriplets > 1 },
+    draw() {
+      let s = R(6, 10, 588, 132, { fill: C.panel, stroke: C.soft, w: 1 }, 8); const m = [], t = [];
+      const seq = "TACCCGAAATGG"; s += tiles(40, 42, seq, t);
+      let br = ""; for (let k = 0; k < 4; k++) br += P(`M${f1(32 + k * 51)} 56 L${f1(32 + k * 51)} 62 L${f1(82 + k * 51)} 62 L${f1(82 + k * 51)} 56`, { stroke: C.ink, w: 1.4 });
+      s += part("triplet", this.parts.triplet, R(31.5, 31, 50, 22, { fill: "none", stroke: RED, w: 2 }, 4)) + part("non-overlapping", this.parts["non-overlapping"], br);
+      ["Met", "Gly", "Phe", "Thr"].forEach((a, k) => { s += AR(57 + k * 51, 66, 57 + k * 51, 84, C.soft, 1.4) + aaB(57 + k * 51, 98, a, t); if (k) s += P(`M${f1(46 + k * 51 - 51 + 22)} 98 L${f1(46 + k * 51)} 98`, { stroke: PURPLE, w: 2 }); });
+      m.push(["triplet", 57, 22, "T"], ["non-overlapping", 120, 128, "T"]);
+      // degenerate: four triplets, one amino acid
+      const DG = ["CCA", "CCG", "CCT", "CCC"]; let dg = "";
+      DG.slice(0, G.glyTriplets).forEach((tr, k) => { s += tiles(286 + k * 70, 42, tr, t, { step: 15, size: 9.5 }); dg += AR(301 + k * 70, 56, 420 + (k - 1.5) * 10, 86, C.soft, 1.2); });
+      s += part("degenerate", this.parts.degenerate, dg) + aaB(420, 98, "Gly", t);
+      m.push(["degenerate", 500, 100, "T"]); t.push([420, 128, "four triplets, one amino acid (template strand)", { size: 9.5, fill: C.soft }]);
+      // universal: the same triplet read the same way in three organisms
+      s += R(6, 150, 588, 140, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+      let un = ""; const OX = [110, 300, 490];
+      un += E(OX[0], 200, 30, 16, { fill: GREEN, op: 0.15, stroke: GREEN, w: 1.8 }) + loopDNA(OX[0], 200, 16, 8, BLUE, 1, 8, 1.4);
+      un += plantG(OX[1], 226, 56);
+      un += personG(OX[2], 210, { s: 1.4 });
+      s += part("universal", this.parts.universal, un);
+      for (const x of OX) { s += tiles(x - 15, 252, "TAC", t, { step: 15, size: 9.5 }) + AR(x + 16, 252, x + 34, 252, C.soft, 1.4) + aaB(x + 50, 252, "Met", t); }
+      t.push([110, 172, "bacterium", { size: 10 }], [300, 164, "plant", { size: 10 }], [490, 164, "human", { size: 10 }]);
+      m.push(["universal", 300, 282, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ mRNA and tRNA molecules
+T.mrnaTrnaAL = (() => {
+  const G = { codonLen: 3, anticodonLen: 3 };
+  return {
+    w: 600, h: 260,
+    parts: {
+      mRNA: "Messenger RNA: a long single strand of RNA nucleotides, copied from a gene, carrying codons to the ribosome.",
+      codon: "Three bases on mRNA that code for one amino acid.",
+      tRNA: "Transfer RNA: a single strand folded into a clover-leaf, held by hydrogen bonds between paired bases.",
+      anticodon: "Three bases on a tRNA, complementary to one codon on the mRNA.",
+      "amino acid binding site": "The end of the tRNA where one specific amino acid attaches.",
+    },
+    facts: { anticodonMatchesCodon: () => G.codonLen === G.anticodonLen },
+    draw() {
+      let s = R(6, 10, 340, 240, { fill: C.panel, stroke: C.soft, w: 1 }, 8) + R(352, 10, 242, 240, { fill: C.panel, stroke: C.soft, w: 1 }, 8); const m = [], t = [];
+      const seq = "AUGGCUAAGUUC"; s += part("mRNA", this.parts.mRNA, strand(36, 120, seq, t));
+      let cd = ""; for (let k = 0; k < 4; k++) cd += P(`M${30 + k * 54} 130 L${30 + k * 54} 136 L${78 + k * 54} 136 L${78 + k * 54} 130`, { stroke: C.ink, w: 1.4 });
+      s += part("codon", this.parts.codon, cd);
+      m.push(["mRNA", 176, 70, "T"], ["codon", 54, 154, "T"]);
+      t.push([176, 186, "single strand, bases exposed", { size: 9.5, fill: C.soft }], [176, 202, "ribose and uracil, no hydrogen bonds", { size: 9.5, fill: C.soft }], [176, 218, "one codon = three bases", { size: 9.5, fill: C.soft }]);
+      // tRNA
+      s += part("tRNA", this.parts.tRNA, trnaG(470, 70, PURPLE, 1.6));
+      s += part("amino acid binding site", this.parts["amino acid binding site"], E(476, 62, 7, 7, { fill: GREEN, op: 0.7, stroke: C.ink, w: 1 }));
+      s += part("anticodon", this.parts.anticodon, tiles(455, 192, "UAC", t, { step: 15, size: 9.5 }));
+      m.push(["tRNA", 400, 138, "T"], ["amino acid binding site", 500, 46, "T"], ["anticodon", 470, 222, "T"]);
+      t.push([470, 240, "pairs with codon AUG", { size: 9.5, fill: C.soft }], [540, 120, "base pairs", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ genome and proteome of one cell
+T.genomeProteomeAL = (() => {
+  const G = { genes: 6, proteins: 9 };
+  return {
+    w: 600, h: 240,
+    parts: {
+      genome: "The complete set of genes in a cell: the same in almost every cell of one organism.",
+      proteome: "The full range of proteins the cell is able to produce: enzymes, channel proteins, antibodies, hormones and more.",
+    },
+    facts: { proteinsFromGenes: () => G.proteins >= G.genes },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += E(300, 124, 286, 108, { fill: FLESH, op: 0.06, stroke: FLESH, w: 2 });
+      s += E(150, 124, 92, 70, { fill: PURPLE, op: 0.1, stroke: PURPLE, w: 2 });
+      let gn = ""; const cols = [BLUE, FLESH];
+      for (let i = 0; i < G.genes; i++) { const x = 94 + i * 22; gn += rodG(x, 80, 80, cols[i % 2], { bands: [0.2, 0.55, 0.8], w: 10, hi: [0.3, 0.7, 0.45, 0.25, 0.6, 0.4][i] }); }
+      s += part("genome", this.parts.genome, gn);
+      m.push(["genome", 150, 186, "T"]); t.push([150, 72, "nucleus: all the genes", { size: 9.5, fill: C.soft }]);
+      s += AR(250, 124, 302, 124, C.soft, 2);
+      let pr = "";
+      const blob = (x, y, col, r = 14) => P(`M${x - r} ${y} Q${x - r} ${y - r} ${x} ${y - r} Q${x + r * 1.2} ${y - r * 0.8} ${x + r * 0.6} ${y} Q${x + r} ${y + r} ${x} ${y + r * 0.8} Q${x - r * 1.1} ${y + r} ${x - r} ${y} Z`, { fill: col, op: 0.4, stroke: col, w: 1.4 });
+      pr += blob(340, 84, GREEN) + blob(390, 160, ORANGE) + blob(470, 92, BLUE, 12);
+      pr += abY(430, 140, 1.2, 0, BLUE) + abY(520, 176, 1, 20, BLUE);
+      pr += R(500, 60, 14, 34, { fill: PURPLE, op: 0.35, stroke: PURPLE, w: 1.4 }, 4) + R(516, 60, 14, 34, { fill: PURPLE, op: 0.35, stroke: PURPLE, w: 1.4 }, 4);
+      pr += E(350, 190, 8, 8, { fill: RED, op: 0.4, stroke: RED, w: 1.2 }) + E(366, 196, 6, 6, { fill: RED, op: 0.4, stroke: RED, w: 1.2 }) + blob(548, 126, GREEN, 10);
+      s += part("proteome", this.parts.proteome, pr);
+      t.push([340, 112, "enzyme", { size: 9 }], [430, 156, "antibody", { size: 9 }], [515, 106, "channel", { size: 9 }], [358, 214, "hormone", { size: 9 }], [470, 116, "carrier", { size: 9 }]);
+      m.push(["proteome", 450, 44, "T"]); t.push([450, 214, "all the proteins the cell can make", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ transcription
+T.transcriptionAL = (() => {
+  const G = { pairs: { A: "U", T: "A", C: "G", G: "C" } };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "template strand": "The DNA strand that is read; RNA nucleotides pair with its exposed bases.",
+      "RNA polymerase": "The enzyme that moves along the template strand, joining RNA nucleotides with phosphodiester bonds.",
+      "RNA nucleotides": "Free nucleotides with ribose and the bases A, U, C or G, which pair with the exposed DNA bases.",
+      "mRNA strand": "The growing copy of the gene, which peels away from the DNA as it is made.",
+      "hydrogen bonds": "Bonds between DNA bases that break as a gene unwinds and re-form behind the enzyme.",
+    },
+    facts: { uracilForAdenine: () => G.pairs.A === "U" },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += helixH(10, 110, 140, { amp: 12 }) + helixH(450, 110, 140, { amp: 12 });
+      // open bubble: coding strand above, template strand below
+      s += P("M150 110 Q190 50 240 50 L360 50 Q410 50 450 110", { stroke: FLESH, w: 2.6 });
+      const tmpl = "TACGGCTTAGCA"; let tp = P("M150 110 Q190 150 240 150 L360 150 Q410 150 450 110", { stroke: BLUE, w: 2.6 });
+      [...tmpl].forEach((b, i) => { const x = 236 + i * 11; if (x < 368) tp += R(x - 3.5, 138, 7, 12, { fill: BASEC[b], op: 0.75, stroke: C.ink, w: 0.5 }, 1); });
+      s += part("template strand", this.parts["template strand"], tp);
+      for (let x = 238; x < 366; x += 11) s += R(x - 3.5, 50, 7, 12, { fill: GREYB, op: 0.6, stroke: C.ink, w: 0.5 }, 1);
+      // mRNA paired with the template behind the enzyme, then peeling away up-left
+      let mr = P("M330 126 L236 126 Q200 126 190 160 Q180 200 140 214", { stroke: ORANGE, w: 3 });
+      for (const [x, b] of [[238, "A"], [249, "U"], [260, "G"], [271, "C"], [282, "C"], [293, "G"], [304, "A"], [315, "A"]]) mr += R(x - 3.5, 126, 7, 12, { fill: BASEC[b], op: 0.75, stroke: C.ink, w: 0.5 }, 1);
+      s += part("mRNA strand", this.parts["mRNA strand"], mr);
+      s += part("RNA polymerase", this.parts["RNA polymerase"], E(340, 116, 40, 34, { fill: GREEN, op: 0.25, stroke: GREEN, w: 2 }));
+      s += AR(370, 196, 410, 196, GREEN, 2); t.push([390, 214, "enzyme moves along", { size: 9, fill: C.soft }]);
+      let nu = ""; for (const [x, y, b] of [[396, 170, "U"], [420, 186, "A"], [372, 176, "C"], [430, 160, "G"], [404, 222, "U"]]) nu += E(x - 6, y, 3, 3, { fill: YELLOW, stroke: C.ink, w: 0.6 }) + P(`M${x - 3} ${y} L${x} ${y}`, { stroke: C.ink, w: 0.8 }) + R(x, y - 4, 7, 8, { fill: BASEC[b], op: 0.75, stroke: C.ink, w: 0.5 }, 1);
+      s += part("RNA nucleotides", this.parts["RNA nucleotides"], nu);
+      s += part("hydrogen bonds", this.parts["hydrogen bonds"], P("M156 104 L156 116 M164 98 L164 122 M436 98 L436 122 M444 104 L444 116", { stroke: C.soft, w: 1, dash: "2 2" }));
+      m.push(["template strand", 300, 172, "T"], ["RNA polymerase", 340, 82, "T"], ["mRNA strand", 112, 200, "T"], ["RNA nucleotides", 500, 186, "T"], ["hydrogen bonds", 110, 80, "T"]);
+      t.push([300, 40, "coding strand", { size: 9, fill: C.soft }], [80, 140, "DNA", { size: 10, fill: C.soft }], [520, 140, "DNA", { size: 10, fill: C.soft }], [300, 240, "A on DNA pairs with U in RNA", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ splicing pre-mRNA
+T.splicingAL = (() => {
+  const G = { exonsBefore: 3, exonsAfter: 3, intronsAfter: 0 };
+  return {
+    w: 600, h: 230,
+    parts: {
+      "pre-mRNA": "The first copy of a eukaryotic gene, containing both exons and introns.",
+      "introns removed": "Introns loop out and are cut away by splicing.",
+      "exons joined": "The exons are joined end to end to make mature mRNA.",
+    },
+    facts: { allExonsKept: () => G.exonsAfter === G.exonsBefore, noIntronsLeft: () => G.intronsAfter === 0 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const ex = (x, w, y, c) => R(x, y, w, 18, { fill: c, op: 0.6, stroke: c, w: 1.4 }, 3), cols = [BLUE, GREEN, PURPLE];
+      let pre = ex(70, 90, 40, cols[0]) + ex(230, 80, 40, cols[1]) + ex(390, 120, 40, cols[2]);
+      for (const [a, b] of [[160, 230], [310, 390]]) pre += P(`M${a} 49 L${b} 49`, { stroke: FLESH, w: 5, so: 0.5 });
+      s += part("pre-mRNA", this.parts["pre-mRNA"], pre); m.push(["pre-mRNA", 36, 30, "T"]);
+      t.push([195, 34, "intron", { size: 9, fill: FLESH }], [350, 34, "intron", { size: 9, fill: FLESH }], [115, 74, "exon 1", { size: 9 }], [270, 74, "exon 2", { size: 9 }], [450, 74, "exon 3", { size: 9 }]);
+      s += AR(300, 84, 300, 104, C.soft, 1.8);
+      // middle: introns loop out
+      let lp = ex(100, 90, 120, cols[0]) + ex(206, 80, 120, cols[1]) + ex(302, 120, 120, cols[2]);
+      lp += P("M190 129 Q172 170 198 176 Q222 170 206 129 M286 129 Q268 170 294 176 Q318 170 302 129", { stroke: FLESH, w: 3, so: 0.7 });
+      s += part("introns removed", this.parts["introns removed"], lp);
+      t.push([246, 194, "introns loop out and are cut away", { size: 9.5, fill: C.soft }]);
+      m.push(["introns removed", 520, 150, "T"]);
+      s += AR(430, 150, 470, 150, C.soft, 1.8);
+      // final mRNA in the right-hand box
+      let fin = ex(476, 30, 200, cols[0]) + ex(506, 27, 200, cols[1]) + ex(533, 40, 200, cols[2]);
+      s += part("exons joined", this.parts["exons joined"], fin);
+      m.push(["exons joined", 526, 186, "T"]); t.push([526, 232, "mature mRNA", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ prokaryotic vs eukaryotic transcription
+T.prokEukGeneAL = (() => {
+  const G = { prokSplice: false, eukSplice: true };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "prokaryotic cell": "No nucleus and no introns: mRNA is made directly from DNA and ribosomes can start on it at once.",
+      splicing: "In a eukaryotic nucleus the pre-mRNA has its introns removed to give mRNA.",
+      "nuclear pore": "The gap in the nuclear envelope through which mRNA leaves for the ribosomes.",
+    },
+    facts: { onlyEukSplice: () => !G.prokSplice && G.eukSplice },
+    draw() {
+      let s = panelsN(2, 230); const m = [], t = []; const [x1, x2] = colX(2);
+      let pk = P(`M${x1 - 120} 80 Q${x1 - 120} 46 ${x1 - 80} 46 L${x1 + 80} 46 Q${x1 + 120} 46 ${x1 + 120} 80 L${x1 + 120} 170 Q${x1 + 120} 204 ${x1 + 80} 204 L${x1 - 80} 204 Q${x1 - 120} 204 ${x1 - 120} 170 Z`, { fill: GREEN, op: 0.08, stroke: GREEN, w: 2 });
+      pk += helixH(x1 - 100, 90, 200, { amp: 7 });
+      pk += P(`M${x1 - 70} 104 Q${x1 - 40} 140 ${x1 + 10} 150 L${x1 + 100} 150`, { stroke: ORANGE, w: 3 });
+      for (const rx of [x1 + 20, x1 + 62]) pk += E(rx, 142, 14, 9, { fill: GREYB, op: 0.6, stroke: C.ink, w: 1 }) + E(rx, 156, 11, 5, { fill: GREYB, op: 0.8, stroke: C.ink, w: 1 });
+      s += part("prokaryotic cell", this.parts["prokaryotic cell"], pk);
+      m.push(["prokaryotic cell", x1, 28, "T"]); t.push([x1, 184, "mRNA straight from DNA; ribosomes join at once", { size: 9, fill: C.soft }]);
+      // eukaryotic: nucleus with pre-mRNA being spliced, mRNA leaving through a pore
+      s += E(x2 - 50, 120, 82, 70, { fill: PURPLE, op: 0.08, stroke: PURPLE, w: 2 }) + E(x2 - 50, 120, 77, 65, { fill: "none", stroke: PURPLE, w: 1.2 });
+      s += helixH(x2 - 116, 86, 110, { amp: 6 });
+      let sp = R(x2 - 112, 120, 20, 10, { fill: BLUE, op: 0.6, stroke: BLUE, w: 1 }, 2) + P(`M${x2 - 92} 125 Q${x2 - 82} 146 ${x2 - 72} 125`, { stroke: FLESH, w: 3 }) + R(x2 - 72, 120, 20, 10, { fill: GREEN, op: 0.6, stroke: GREEN, w: 1 }, 2) + AR(x2 - 48, 125, x2 - 30, 125, C.soft, 1.4) + R(x2 - 26, 120, 18, 10, { fill: BLUE, op: 0.6, stroke: BLUE, w: 1 }, 2) + R(x2 - 8, 120, 18, 10, { fill: GREEN, op: 0.6, stroke: GREEN, w: 1 }, 2);
+      s += part("splicing", this.parts.splicing, sp);
+      s += part("nuclear pore", this.parts["nuclear pore"], R(x2 + 22, 136, 12, 20, { fill: WHITE, stroke: WHITE, w: 0 }) + P(`M${x2 + 22} 136 L${x2 + 34} 136 M${x2 + 22} 156 L${x2 + 34} 156`, { stroke: PURPLE, w: 2 }));
+      s += P(`M${x2 + 10} 130 Q${x2 + 22} 144 ${x2 + 40} 146 L${x2 + 110} 166`, { stroke: ORANGE, w: 3 }) + E(x2 + 92, 152, 14, 9, { fill: GREYB, op: 0.6, stroke: C.ink, w: 1 }) + E(x2 + 92, 166, 11, 5, { fill: GREYB, op: 0.8, stroke: C.ink, w: 1 });
+      m.push(["splicing", x2 - 60, 160, "T"], ["nuclear pore", x2 + 70, 120, "T"]);
+      t.push([x2, 28, "eukaryotic cell", { size: 11, weight: 700 }], [x2 - 60, 70, "transcription gives pre-mRNA", { size: 9, fill: C.soft }], [x2 + 92, 190, "ribosome", { size: 9, fill: C.soft }], [x2, 214, "pre-mRNA spliced, then mRNA leaves the nucleus", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ translation at a ribosome
+T.translationAL = (() => {
+  const G = { tRNAsHeld: 2, codonLen: 3 };
+  return {
+    w: 600, h: 270,
+    parts: {
+      ribosome: "Made of rRNA and protein; moves along the mRNA, holding two tRNA molecules at a time.",
+      tRNA: "Brings one specific amino acid; its anticodon pairs with the matching codon.",
+      anticodon: "Three tRNA bases complementary to the codon, held by hydrogen bonds.",
+      codon: "Three mRNA bases coding for one amino acid.",
+      "peptide bond": "Formed between neighbouring amino acids by a condensation reaction, using energy from ATP.",
+      polypeptide: "The growing chain of amino acids, in the order set by the codons.",
+    },
+    facts: { twoTRNAs: () => G.tRNAsHeld === 2 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const seq = "AUGGGUCCAAAGU"; s += strand(40, 196, seq, t, { dir: -1, step: 24, letters: false });
+      [...seq].forEach((b, i) => t.push([40 + i * 24, 222, b, { size: 9.5, weight: 700 }]));
+      let cd = P(`M${40 + 6 * 24 - 8} 230 L${40 + 6 * 24 - 8} 236 L${40 + 8 * 24 + 8} 236 L${40 + 8 * 24 + 8} 230`, { stroke: C.ink, w: 1.4 });
+      s += part("codon", this.parts.codon, cd);
+      s += part("ribosome", this.parts.ribosome, riboG(172, 186, 1.55));
+      // two tRNAs in the ribosome (P site Gly over GGU, A site Pro over CCA)
+      s += part("tRNA", this.parts.tRNA, trnaG(136, 92, PURPLE, 0.95) + trnaG(208, 92, BLUE, 0.95));
+      s += part("anticodon", this.parts.anticodon, tiles(121, 165, "CCA", t, { step: 15, size: 9 }) + tiles(193, 165, "GGU", t, { step: 15, size: 9 }));
+      // amino acids: chain on the left tRNA, new one on the right
+      s += aaB(86, 46, "Met", t) + aaB(132, 80, "Gly", t) + aaB(204, 80, "Pro", t);
+      s += part("peptide bond", this.parts["peptide bond"], P("M143 80 L193 80", { stroke: RED, w: 3, dash: "4 3" }));
+      s += part("polypeptide", this.parts.polypeptide, P("M95 54 L124 72", { stroke: PURPLE, w: 2.4 }));
+      // a used tRNA leaving and a charged one arriving
+      s += trnaG(40, 92, GREYB, 0.75) + AR(48, 160, 24, 176, C.soft, 1.2);
+      s += trnaG(290, 70, ORANGE, 0.75) + aaB(286, 60, "Lys", t, ORANGE) + AR(272, 120, 240, 132, C.soft, 1.4);
+      m.push(["ribosome", 300, 244, "T"], ["tRNA", 340, 150, "T"], ["anticodon", 258, 170, "T"], ["codon", 208, 254, "T"], ["peptide bond", 168, 30, "T"], ["polypeptide", 66, 22, "T"]);
+      // right-hand key with ATP role
+      s += R(380, 30, 210, 190, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+      t.push([485, 52, "what happens", { size: 10.5, weight: 700 }], [394, 74, "1 ribosome attaches to the mRNA", { size: 9, anchor: "start" }], [394, 94, "2 tRNA anticodons pair with codons", { size: 9, anchor: "start" }], [394, 114, "3 peptide bond joins amino acids", { size: 9, anchor: "start" }], [394, 134, "4 ribosome moves one codon on", { size: 9, anchor: "start" }], [394, 154, "5 old tRNA leaves, to collect", { size: 9, anchor: "start" }], [406, 168, "another amino acid", { size: 9, anchor: "start" }], [394, 188, "6 stops at a stop codon", { size: 9, anchor: "start" }], [394, 208, "ATP supplies the energy", { size: 9, anchor: "start", fill: RED }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ ATP in translation
+T.atpTranslationAL = (() => {
+  const G = { atpUses: 2 };
+  return {
+    w: 600, h: 200,
+    parts: {
+      ATP: "Hydrolysed to ADP and phosphate, releasing energy for attaching amino acids to tRNA and for forming peptide bonds.",
+      "amino acid": "One of 20 kinds; each attaches to a tRNA with the matching anticodon.",
+      ribosome: "Where peptide bonds form; the ribosome moves along the mRNA one codon at a time.",
+    },
+    facts: { twoUses: () => G.atpUses === 2 },
+    draw() {
+      let s = panelsN(2, 180); const m = [], t = []; const [x1, x2] = colX(2);
+      const atp = (x, y) => R(x - 20, y - 10, 40, 20, { fill: YELLOW, op: 0.5, stroke: YELLOW, w: 1.4 }, 8);
+      // panel 1: tRNA + amino acid + ATP -> charged tRNA
+      s += trnaG(x1 - 100, 60, PURPLE, 0.7) + part("amino acid", this.parts["amino acid"], aaB(x1 - 50, 64, "Ser", t, GREEN));
+      s += part("ATP", this.parts.ATP, atp(x1 - 54, 118) + atp(x2 + 30, 150)); t.push([x1 - 54, 122, "ATP", { size: 9.5, weight: 700 }], [x2 + 30, 154, "ATP", { size: 9.5, weight: 700 }]);
+      s += AR(x1 - 26, 96, x1 + 30, 96, C.soft, 1.8) + trnaG(x1 + 70, 64, PURPLE, 0.7) + aaB(x1 + 70, 52, "Ser", t, GREEN);
+      t.push([x1 + 4, 84, "ADP + Pi", { size: 9, fill: C.soft }], [x1, 30, "1 charging a tRNA", { size: 10.5, weight: 700 }], [x1, 172, "an amino acid attaches to its tRNA", { size: 9, fill: C.soft }]);
+      // panel 2: ribosome forming a peptide bond
+      s += strand(x2 - 100, 132, "GCUAGCUUC", t, { dir: -1, step: 20, letters: false });
+      s += part("ribosome", this.parts.ribosome, riboG(x2 - 20, 124, 1.2));
+      s += aaB(x2 - 52, 68, "Ala", t) + aaB(x2 + 6, 68, "Ser", t, GREEN) + P(`M${x2 - 41} 68 L${x2 - 5} 68`, { stroke: RED, w: 3, dash: "4 3" });
+      t.push([x2, 30, "2 forming a peptide bond", { size: 10.5, weight: 700 }], [x2, 172, "peptide bond formed with energy from ATP", { size: 9, fill: C.soft }]);
+      m.push(["amino acid", x1 - 50, 42, "T"], ["ATP", x1 - 54, 146, "T"], ["ribosome", x2 - 20, 108, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ cracking the code with synthetic mRNA
+T.polyUAL = (() => {
+  const G = { tubes: [["UUUUUU…", "Phe"], ["CCCCCC…", "Pro"], ["AAAAAA…", "Lys"]] };
+  return {
+    w: 600, h: 230,
+    parts: {
+      "cell-free extract": "Ground-up bacteria with the DNA removed: ribosomes, tRNA, enzymes and ATP, but no mRNA of its own.",
+      "synthetic mRNA": "An artificial mRNA with one repeated base, such as poly-U (UUUUUU…).",
+      "radioactive amino acids": "All 20 amino acids, one of them labelled; the label shows which one is built into the polypeptide.",
+    },
+    facts: { polyUPhe: () => G.tubes[0][1] === "Phe" },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const tube = (x, y, col) => P(`M${x - 18} ${y} L${x - 18} ${y + 110} Q${x - 18} ${y + 128} ${x} ${y + 128} Q${x + 18} ${y + 128} ${x + 18} ${y + 110} L${x + 18} ${y}`, { stroke: C.ink, w: 1.6 }) + P(`M${x - 16} ${y + 50} L${x - 16} ${y + 110} Q${x - 16} ${y + 126} ${x} ${y + 126} Q${x + 16} ${y + 126} ${x + 16} ${y + 110} L${x + 16} ${y + 50} Z`, { fill: col, op: 0.25, stroke: "none", w: 0 });
+      let ex = ""; G.tubes.forEach(([mr, aa], i) => { const x = 110 + i * 120; ex += tube(x, 50, YELLOW); for (let k = 0; k < 5; k++) ex += E(x - 8 + (k * 7) % 16, 120 + (k * 11) % 40, 4, 3, { fill: GREYB, op: 0.8, stroke: C.ink, w: 0.6 }); t.push([x, 40, mr, { size: 10, weight: 700, fill: ORANGE }], [x + 56, 120, "→", { size: 14 }], [x + 56, 150, aa + " only", { size: 9.5, weight: 700, fill: PURPLE }]); });
+      s += part("cell-free extract", this.parts["cell-free extract"], ex);
+      let sm = ""; G.tubes.forEach((_, i) => { const x = 110 + i * 120; sm += P(`M${x - 10} 76 q5 -6 10 0 t10 0`, { stroke: ORANGE, w: 2.4 }); });
+      s += part("synthetic mRNA", this.parts["synthetic mRNA"], sm);
+      let ra = ""; G.tubes.forEach((_, i) => { const x = 110 + i * 120; ra += E(x + 6, 98, 4, 4, { fill: GREEN, op: 0.8, stroke: C.ink, w: 0.6 }) + E(x - 6, 104, 4, 4, { fill: RED, op: 0.8, stroke: C.ink, w: 0.6 }); });
+      s += part("radioactive amino acids", this.parts["radioactive amino acids"], ra);
+      for (let i = 0; i < 3; i++) { const x = 166 + i * 120; for (let k = 0; k < 4; k++) s += E(x - 12 + k * 8, 132, 4, 4, { fill: PURPLE, op: 0.5, stroke: PURPLE, w: 1 }); }
+      m.push(["cell-free extract", 230, 198, "T"], ["synthetic mRNA", 500, 70, "T"], ["radioactive amino acids", 500, 100, "T"]);
+      t.push([230, 216, "ribosomes, tRNA, enzymes, ATP; no DNA", { size: 9.5, fill: C.soft }], [500, 140, "so UUU codes for Phe", { size: 9.5, fill: C.soft }], [500, 156, "CCC for Pro, AAA for Lys", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ gene mutations: substitution and deletion
+T.geneMutationAL = (() => {
+  const G = { silentChanges: 0, missenseChanges: 1 };
+  return {
+    w: 600, h: 300,
+    parts: {
+      "original DNA": "The template strand before the mutation, read in triplets.",
+      substitution: "One base replaced by another; changes at most one triplet, and may change no amino acid at all.",
+      deletion: "One base lost; every triplet after it is read differently (a frame shift).",
+    },
+    facts: { silentPossible: () => G.silentChanges === 0, missenseOne: () => G.missenseChanges === 1 },
+    draw() {
+      let s = ""; const m = [], t = []; const x0 = 150;
+      const row = (y, seq, aas, hi = {}, col = PURPLE) => { let o = tiles(x0, y, seq, t, { step: 16, size: 9.5, hi }); aas.forEach((a, k) => { o += aaB(x0 + 16 + k * 48, y + 26, a, t, col, 10); if (k) o += P(`M${x0 + 26 + (k - 1) * 48} ${y + 26} L${x0 + 6 + k * 48} ${y + 26}`, { stroke: col, w: 2 }); }); return o; };
+      s += part("original DNA", this.parts["original DNA"], row(30, "TACGGTCCATTC", ["Met", "Pro", "Gly", "Lys"]));
+      s += part("substitution", this.parts.substitution, row(100, "TACGGACCATTC", ["Met", "Pro", "Gly", "Lys"], { 5: 1 }) + row(170, "TACGGTCAATTC", ["Met", "Pro", "Val", "Lys"], { 7: 1 }));
+      s += part("deletion", this.parts.deletion, row(240, "TACGTCCATTC", ["Met", "Gln", "Val", "?"], {}, RED));
+      m.push(["original DNA", 66, 40, "T"], ["substitution", 66, 118, "T"], ["substitution", 66, 188, "T"], ["deletion", 66, 258, "T"]);
+      t.push([66, 134, "silent: same amino acid", { size: 9, fill: C.soft }], [66, 204, "one amino acid changes", { size: 9, fill: C.soft }], [66, 274, "frame shift", { size: 9, fill: C.soft }]);
+      t.push([520, 56, "the code is degenerate,", { size: 9.5, fill: C.soft }], [520, 70, "so GGT and GGA", { size: 9.5, fill: C.soft }], [520, 84, "both mean Pro", { size: 9.5, fill: C.soft }], [520, 266, "every later triplet", { size: 9.5, fill: C.soft }], [520, 280, "is read differently", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ mutagenic agents
+T.mutagensAL = (() => {
+  const G = { agents: 3 };
+  return {
+    w: 600, h: 220,
+    parts: {
+      "ultraviolet light": "UV in sunlight joins neighbouring thymine bases, distorting the DNA.",
+      "ionising radiation": "X-rays and gamma rays break DNA strands.",
+      "chemical mutagens": "Chemicals in tobacco smoke and some others alter bases or slip between them, causing copying errors.",
+      "damaged DNA": "Damage raises the rate at which mutations arise during DNA replication.",
+    },
+    facts: { threeKinds: () => G.agents === 3 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("damaged DNA", this.parts["damaged DNA"], helixH(90, 160, 420, { amp: 14 }) + E(180, 160, 12, 18, { fill: RED, op: 0.25, stroke: RED, w: 1.6, dash: "3 2" }) + E(300, 160, 12, 18, { fill: RED, op: 0.25, stroke: RED, w: 1.6, dash: "3 2" }) + E(420, 160, 12, 18, { fill: RED, op: 0.25, stroke: RED, w: 1.6, dash: "3 2" }));
+      s += part("ultraviolet light", this.parts["ultraviolet light"], sun(120, 50, 20) + P("M138 72 l12 20 l-6 2 l14 22 M154 64 l12 20 l-6 2 l14 22", { stroke: PURPLE, w: 2 }));
+      let xr = R(262, 28, 76, 34, { fill: GREYB, op: 0.5, stroke: C.ink, w: 1.4 }, 6) + R(286, 62, 28, 10, { fill: C.ink, op: 0.7, stroke: C.ink, w: 1 });
+      for (const dx of [-12, 0, 12]) xr += P(`M${300 + dx} 76 L${300 + dx * 1.4} 136`, { stroke: BLUE, w: 1.8, dash: "6 3" });
+      s += part("ionising radiation", this.parts["ionising radiation"], xr);
+      let ch = P("M440 30 L440 60 L424 104 Q422 116 434 116 L470 116 Q482 116 480 104 L464 60 L464 30 Z", { fill: GREEN, op: 0.2, stroke: C.ink, w: 1.4 }) + R(436, 22, 32, 10, { fill: C.ink, op: 0.6, stroke: C.ink, w: 1 }, 2);
+      for (const [x, y] of [[440, 96], [452, 104], [462, 92]]) ch += E(x, y, 3, 3, { fill: GREEN, stroke: C.ink, w: 0.6 });
+      ch += P("M452 120 L432 138 M460 120 L440 140", { stroke: GREEN, w: 1.6, dash: "3 3" });
+      s += part("chemical mutagens", this.parts["chemical mutagens"], ch);
+      m.push(["ultraviolet light", 70, 112, "T"], ["ionising radiation", 300, 20, "T"], ["chemical mutagens", 534, 70, "T"], ["damaged DNA", 300, 204, "T"]);
+      t.push([534, 86, "e.g. in tobacco smoke", { size: 9, fill: C.soft }], [300, 98, "X-rays", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ non-disjunction in meiosis
+T.nonDisjunctionAL = (() => {
+  const G = { gametes: [3, 3, 1, 1], normal: 2 };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "non-disjunction": "A homologous pair (or a pair of chromatids) fails to separate, so both go to the same pole.",
+      "extra chromosome": "A gamete with one chromosome too many; fertilised by a normal gamete it gives three copies, such as trisomy 21.",
+      "missing chromosome": "A gamete lacking one chromosome of the set.",
+    },
+    facts: { unequal: () => G.gametes.some((n) => n > G.normal) && G.gametes.some((n) => n < G.normal) },
+    draw() {
+      let s = ""; const m = [], t = [];
+      // parent cell 2n = 4 at metaphase I
+      s += cellG(70, 120, 44, PURPLE) + chromX(58, 104, 14, BLUE) + chromX(76, 104, 14, FLESH) + chromX(58, 140, 9, BLUE) + chromX(76, 140, 9, FLESH);
+      t.push([70, 184, "2n = 4", { size: 9.5, fill: C.soft }]);
+      s += AR(118, 104, 156, 76, C.soft, 1.6) + AR(118, 136, 156, 164, C.soft, 1.6);
+      // after meiosis I: the large pair failed to separate
+      let nd = cellG(196, 66, 34, PURPLE) + chromX(184, 60, 14, BLUE) + chromX(202, 60, 14, FLESH) + chromX(194, 84, 9, BLUE);
+      s += part("non-disjunction", this.parts["non-disjunction"], nd);
+      s += cellG(196, 176, 34, PURPLE) + chromX(196, 176, 9, FLESH);
+      t.push([196, 120, "both of the pair", { size: 9, fill: RED }], [196, 132, "went one way", { size: 9, fill: RED }]);
+      // after meiosis II: four gametes
+      let ex = ""; for (const y of [36, 100]) ex += cellG(300, y, 24, PURPLE) + chromV(292, y - 6, 9, BLUE) + chromV(304, y - 6, 9, FLESH, -1) + chromV(298, y + 10, 6, BLUE);
+      s += AR(232, 58, 270, 40, C.soft, 1.4) + AR(232, 74, 270, 96, C.soft, 1.4) + AR(232, 170, 270, 150, C.soft, 1.4) + AR(232, 186, 270, 210, C.soft, 1.4);
+      s += part("extra chromosome", this.parts["extra chromosome"], ex);
+      let mi = ""; for (const y of [156, 214]) mi += cellG(300, y, 24, PURPLE) + chromV(300, y, 6, FLESH);
+      s += part("missing chromosome", this.parts["missing chromosome"], mi);
+      t.push([360, 40, "n + 1", { size: 10, weight: 700 }], [360, 104, "n + 1", { size: 10, weight: 700 }], [360, 160, "n − 1", { size: 10, weight: 700 }], [360, 218, "n − 1", { size: 10, weight: 700 }]);
+      // fertilisation of an n+1 gamete
+      s += R(398, 40, 196, 180, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+      s += cellG(440, 90, 22, PURPLE) + chromV(434, 84, 8, BLUE) + chromV(446, 84, 8, FLESH, -1) + chromV(440, 98, 5, BLUE);
+      t.push([496, 96, "+", { size: 16 }]);
+      s += cellG(550, 90, 22, PURPLE) + chromV(546, 86, 8, BLUE) + chromV(554, 96, 5, FLESH, -1);
+      s += AR(496, 116, 496, 140, C.soft, 1.4) + cellG(496, 176, 32, PURPLE);
+      for (const dx of [-14, 0, 14]) s += chromV(496 + dx, 168, 8, dx ? BLUE : FLESH);
+      s += chromV(488, 190, 5, BLUE) + chromV(504, 190, 5, FLESH, -1);
+      t.push([496, 58, "fertilisation", { size: 10, weight: 700 }], [496, 214, "three copies of one chromosome", { size: 9, fill: C.soft }]);
+      m.push(["non-disjunction", 196, 16, "T"], ["extra chromosome", 430, 22, "T"], ["missing chromosome", 300, 246, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ================================================================== AQA A level 3.4 Genetic information (part 2: meiosis, selection, classification, diversity)
+const beetleG = (x, y, col, s = 1) => { let o = ""; for (const d of [-1, 1]) for (const k of [-6, 0, 6]) o += P(`M${f1(x + d * 6 * s)} ${f1(y + k * s)} l${f1(d * 8 * s)} ${f1((k / 2 - 2) * s)}`, { stroke: C.ink, w: 1 }); return o + E(x, y - 12 * s, 5 * s, 4 * s, { fill: C.ink, op: 0.8, stroke: C.ink, w: 0.8 }) + E(x, y + 2 * s, 8 * s, 12 * s, { fill: col, op: 0.9, stroke: C.ink, w: 1.1 }) + P(`M${f1(x)} ${f1(y - 9 * s)} L${f1(x)} ${f1(y + 13 * s)}`, { stroke: C.ink, w: 0.8 }); };
+const snailG = (x, y, col, s = 1, band = null) => { let o = P(`M${f1(x - 18 * s)} ${f1(y + 8 * s)} L${f1(x + 16 * s)} ${f1(y + 8 * s)} Q${f1(x + 24 * s)} ${f1(y + 8 * s)} ${f1(x + 22 * s)} ${f1(y)} L${f1(x + 26 * s)} ${f1(y - 8 * s)} M${f1(x + 22 * s)} ${f1(y)} L${f1(x + 20 * s)} ${f1(y - 9 * s)}`, { fill: "#e7d3b0", stroke: C.ink, w: 1 }); o += E(x, y - 2 * s, 13 * s, 11 * s, { fill: col, op: 0.8, stroke: C.ink, w: 1.1 }); if (band) o += P(`M${f1(x - 12 * s)} ${f1(y - 2 * s)} Q${f1(x)} ${f1(y - 14 * s)} ${f1(x + 12 * s)} ${f1(y - 2 * s)}`, { stroke: band, w: 2.4 * s }); return o + P(`M${f1(x)} ${f1(y - 2 * s)} m-6 0 a6 6 0 1 1 6 6 a3 3 0 1 1 -3 -3`, { stroke: C.ink, w: 0.8 }); };
+const plateG = (x, y, r) => E(x, y, r + 4, r + 4, { fill: WHITE, stroke: C.ink, w: 1.6 }) + E(x, y, r, r, { fill: "#fde68a", op: 0.5, stroke: C.soft, w: 1 });
+const babyG = (x, y, s = 1) => E(x, y - 14 * s, 9 * s, 9 * s, { fill: "#fcd9b6", stroke: C.ink, w: 1.2 }) + P(`M${f1(x - 12 * s)} ${f1(y - 4 * s)} Q${f1(x)} ${f1(y - 8 * s)} ${f1(x + 12 * s)} ${f1(y - 4 * s)} L${f1(x + 10 * s)} ${f1(y + 14 * s)} Q${f1(x)} ${f1(y + 18 * s)} ${f1(x - 10 * s)} ${f1(y + 14 * s)} Z`, { fill: "#bfdbfe", stroke: C.ink, w: 1.2 });
+
+// ------------------------------------------------------------------ meiosis: two divisions, four haploid cells
+T.meiosisAL = (() => {
+  const G = { parent: 4, afterI: 2, afterII: 2, cells: 4 };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "homologous pair": "Two chromosomes with the same genes at the same loci, one from each parent; they pair up in meiosis I.",
+      "meiosis I": "The first division separates the homologous chromosomes, halving the chromosome number.",
+      "meiosis II": "The second division separates the sister chromatids.",
+      "haploid daughter cells": "Four cells, each with one chromosome from each pair (n), all genetically different.",
+    },
+    facts: { halves: () => G.afterI === G.parent / 2, four: () => G.cells === 4 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += cellG(60, 120, 44, PURPLE);
+      s += part("homologous pair", this.parts["homologous pair"], chromX(48, 104, 15, BLUE) + chromX(66, 104, 15, FLESH));
+      s += chromX(50, 142, 9, BLUE) + chromX(68, 142, 9, FLESH);
+      t.push([60, 184, "2n = 4, DNA copied", { size: 9.5, fill: C.soft }]);
+      s += AR(108, 120, 140, 120, C.soft, 1.8);
+      // metaphase I: pairs side by side on the equator
+      s += cellG(186, 120, 42, PURPLE) + P("M186 80 L186 160", { stroke: C.soft, w: 1, dash: "3 3" });
+      s += chromX(176, 100, 14, BLUE) + chromX(196, 100, 14, FLESH) + chromX(176, 140, 9, FLESH) + chromX(196, 140, 9, BLUE);
+      t.push([186, 180, "pairs line up", { size: 9.5, fill: C.soft }]);
+      let m1 = AR(230, 104, 268, 72, C.soft, 1.6) + AR(230, 136, 268, 168, C.soft, 1.6);
+      s += part("meiosis I", this.parts["meiosis I"], m1);
+      for (const [y, a, b] of [[60, BLUE, FLESH], [180, FLESH, BLUE]]) s += cellG(300, y, 32, PURPLE) + chromX(292, y - 8, 13, a) + chromX(308, y + 10, 8, b);
+      t.push([300, 104, "n = 2", { size: 9.5, fill: C.soft }], [300, 224, "n = 2", { size: 9.5, fill: C.soft }]);
+      let m2 = ""; for (const y of [60, 180]) m2 += AR(336, y - 6, 380, y - 30, C.soft, 1.4) + AR(336, y + 6, 380, y + 30, C.soft, 1.4);
+      s += part("meiosis II", this.parts["meiosis II"], m2);
+      let hd = ""; const YS = [26, 92, 150, 216];
+      YS.forEach((y, i) => { const [a, b] = i < 2 ? [BLUE, FLESH] : [FLESH, BLUE]; hd += cellG(410, y, 22, PURPLE) + chromV(404, y - 4, 9, a) + chromV(416, y + 6, 6, b, -1); });
+      s += part("haploid daughter cells", this.parts["haploid daughter cells"], hd);
+      m.push(["homologous pair", 60, 46, "T"], ["meiosis I", 236, 32, "T"], ["meiosis II", 366, 122, "T"], ["haploid daughter cells", 516, 112, "T"]);
+      t.push([516, 130, "n = 2, four cells,", { size: 9.5, fill: C.soft }], [516, 144, "two nuclear divisions", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ independent segregation
+T.independentSegAL = (() => {
+  const G = { pairs: 2 };
+  return {
+    w: 600, h: 260,
+    parts: {
+      "independent segregation": "Each homologous pair lines up on the equator independently of the others, so either member can go to either pole.",
+      "arrangement 1": "Both maternal chromosomes on one side: gametes get all-maternal or all-paternal sets.",
+      "arrangement 2": "One maternal, one paternal on each side: gametes get mixed sets.",
+    },
+    facts: { combos: () => 2 ** G.pairs === 4 },
+    draw() {
+      let s = panelsN(2, 200); const m = [], t = []; const [x1, x2] = colX(2);
+      const arr = (x, top, bot, name) => { let o = cellG(x - 60, 110, 46, PURPLE) + P(`M${x - 60} 66 L${x - 60} 154`, { stroke: C.soft, w: 1, dash: "3 3" }) + chromX(x - 72, 90, 14, top[0]) + chromX(x - 48, 90, 14, top[1]) + chromX(x - 72, 132, 9, bot[0]) + chromX(x - 48, 132, 9, bot[1]); return part(name, this.parts[name], o); };
+      s += arr(x1, [BLUE, FLESH], [BLUE, FLESH], "arrangement 1") + arr(x2, [BLUE, FLESH], [FLESH, BLUE], "arrangement 2");
+      for (const [x, A, B] of [[x1, [BLUE, BLUE], [FLESH, FLESH]], [x2, [BLUE, FLESH], [FLESH, BLUE]]]) {
+        s += AR(x - 8, 96, x + 22, 76, C.soft, 1.4) + AR(x - 8, 124, x + 22, 144, C.soft, 1.4);
+        s += cellG(x + 60, 66, 24, PURPLE) + chromV(x + 54, 60, 10, A[0]) + chromV(x + 68, 72, 6, A[1], -1);
+        s += cellG(x + 60, 154, 24, PURPLE) + chromV(x + 54, 148, 10, B[0]) + chromV(x + 68, 160, 6, B[1], -1);
+      }
+      m.push(["arrangement 1", x1, 26, "T"], ["arrangement 2", x2, 26, "T"]);
+      m.push(["independent segregation", 300, 230, "T"]);
+      t.push([300, 248, "2 pairs give 2² = 4 kinds of gamete; 23 pairs in humans give 2²³ (over 8 million)", { size: 9.5, fill: C.soft }]);
+      t.push([x1, 196, "blue = maternal, pink = paternal", { size: 9, fill: C.soft }], [x2, 196, "each pair lines up by chance", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ crossing over at a chiasma
+T.crossingOverAL = (() => {
+  const G = { recombinant: 2, total: 4 };
+  return {
+    w: 600, h: 220,
+    parts: {
+      bivalent: "A homologous pair lying side by side in meiosis I, four chromatids in all.",
+      chiasma: "A point where chromatids of the two homologous chromosomes cross, break and rejoin.",
+      "recombinant chromatids": "Chromatids carrying a new combination of alleles, part maternal and part paternal.",
+    },
+    facts: { twoRecombinant: () => G.recombinant === 2 && G.total === 4 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const ch = (x, y, h, col) => R(x - 4, y, 8, h, { fill: col, op: 0.75, stroke: C.ink, w: 0.8 }, 4);
+      s += part("bivalent", this.parts.bivalent, ch(60, 40, 140, BLUE) + ch(72, 40, 140, BLUE) + ch(96, 40, 140, FLESH) + ch(108, 40, 140, FLESH) + E(66, 90, 3, 3, { fill: C.ink, stroke: C.ink, w: 0 }) + E(102, 90, 3, 3, { fill: C.ink, stroke: C.ink, w: 0 }));
+      t.push([66, 196, "A", { size: 10, weight: 700, fill: BLUE }], [102, 196, "a", { size: 10, weight: 700, fill: FLESH }]);
+      s += AR(130, 110, 170, 110, C.soft, 1.8);
+      // chiasma: inner chromatids cross
+      let cx = ch(200, 40, 140, BLUE) + ch(260, 40, 140, FLESH);
+      cx += P("M212 40 L212 120 Q212 136 230 140 Q248 144 248 160 L248 180", { stroke: BLUE, w: 8, so: 0.75 }) + P("M248 40 L248 120 Q248 136 230 140 Q212 144 212 160 L212 180", { stroke: FLESH, w: 8, so: 0.75 });
+      s += part("chiasma", this.parts.chiasma, cx + E(230, 140, 9, 9, { fill: "none", stroke: RED, w: 2 }));
+      s += AR(290, 110, 330, 110, C.soft, 1.8);
+      // after: four chromatids, two recombinant
+      let rc = ch(360, 40, 140, BLUE);
+      rc += R(380, 40, 8, 100, { fill: BLUE, op: 0.75, stroke: C.ink, w: 0.8 }, 4) + R(380, 140, 8, 40, { fill: FLESH, op: 0.75, stroke: C.ink, w: 0.8 }, 4);
+      rc += R(400, 40, 8, 100, { fill: FLESH, op: 0.75, stroke: C.ink, w: 0.8 }, 4) + R(400, 140, 8, 40, { fill: BLUE, op: 0.75, stroke: C.ink, w: 0.8 }, 4);
+      rc += ch(424, 40, 140, FLESH);
+      s += part("recombinant chromatids", this.parts["recombinant chromatids"], rc);
+      t.push([364, 196, "AB", { size: 9.5, weight: 700 }], [384, 196, "Ab", { size: 9.5, weight: 700, fill: RED }], [404, 196, "aB", { size: 9.5, weight: 700, fill: RED }], [428, 196, "ab", { size: 9.5, weight: 700 }]);
+      m.push(["bivalent", 84, 24, "T"], ["chiasma", 230, 24, "T"], ["recombinant chromatids", 394, 24, "T"]);
+      t.push([520, 90, "alleles on one", { size: 9.5, fill: C.soft }], [520, 104, "chromosome are", { size: 9.5, fill: C.soft }], [520, 118, "reshuffled; each", { size: 9.5, fill: C.soft }], [520, 132, "gamete gets one", { size: 9.5, fill: C.soft }], [520, 146, "chromatid", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ random fertilisation
+T.randomFertilisationAL = (() => {
+  const G = { sperm: 4, eggs: 4 };
+  return {
+    w: 600, h: 260,
+    parts: {
+      sperm: "Male gametes: each genetically different because of independent segregation and crossing over.",
+      eggs: "Female gametes: also each genetically different.",
+      zygote: "Any sperm may fertilise any egg, so the zygote's combination of chromosomes is down to chance.",
+    },
+    facts: { combinations: () => G.sperm * G.eggs === 16 },
+    draw() {
+      let s = ""; const m = [], t = []; const cols = [[BLUE, BLUE], [BLUE, FLESH], [FLESH, BLUE], [FLESH, FLESH]], C2 = [[GREEN, GREEN], [GREEN, ORANGE], [ORANGE, GREEN], [ORANGE, ORANGE]];
+      let sp = ""; cols.forEach(([a, b], i) => { const x = 210 + i * 80; sp += spermG(x - 12, 30, 1.2) + P(`M${x - 18} 26 L${x - 18} 34 M${x - 10} 26 L${x - 10} 34`, { stroke: a, w: 0 }) + E(x - 16, 30, 2, 2, { fill: a, stroke: a, w: 0 }) + E(x - 9, 30, 2, 2, { fill: b, stroke: b, w: 0 }); });
+      s += part("sperm", this.parts.sperm, sp);
+      let eg = ""; C2.forEach(([a, b], i) => { const y = 90 + i * 44; eg += eggG(120, y, 15) + E(116, y, 2.4, 2.4, { fill: a, stroke: a, w: 0 }) + E(124, y, 2.4, 2.4, { fill: b, stroke: b, w: 0 }); });
+      s += part("eggs", this.parts.eggs, eg);
+      let zg = "";
+      C2.forEach(([c, d], r) => cols.forEach(([a, b], k) => { const x = 210 + k * 80, y = 90 + r * 44; zg += E(x, y, 18, 16, { fill: PURPLE, op: 0.08, stroke: PURPLE, w: 1.2 }); [a, b, c, d].forEach((q, j) => { zg += R(x - 11 + j * 6, y - 6, 4, 12, { fill: q, op: 0.85, stroke: "none", w: 0 }, 2); }); }));
+      s += part("zygote", this.parts.zygote, zg);
+      m.push(["sperm", 70, 30, "T"], ["eggs", 50, 156, "T"], ["zygote", 330, 252, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ genetic diversity in two populations
+T.geneticDiversityAL = (() => {
+  const G = { big: 6, small: 1 };
+  return {
+    w: 600, h: 220,
+    parts: {
+      "high genetic diversity": "A large population with many different alleles of its genes: here many shell colours and banding patterns.",
+      "low genetic diversity": "A small or isolated population with few alleles: the snails all look alike.",
+    },
+    facts: { moreAlleles: () => G.big > G.small },
+    draw() {
+      let s = panelsN(2, 200); const m = [], t = []; const [x1, x2] = colX(2);
+      const COLS = ["#fde047", "#f9a8d4", "#a16207", "#fdba74", "#fef3c7", "#92400e"], BANDS = [null, C.ink, null, "#7c2d12", C.ink, null];
+      let hi = ""; const r = rng(7);
+      for (let i = 0; i < 12; i++) { const x = x1 - 120 + (i % 4) * 78 + r() * 14, y = 60 + Math.floor(i / 4) * 44 + r() * 8; hi += snailG(x, y, COLS[i % G.big], 0.9, BANDS[(i * 5) % 6]); }
+      s += part("high genetic diversity", this.parts["high genetic diversity"], hi);
+      let lo = ""; for (let i = 0; i < 6; i++) { const x = x2 - 90 + (i % 3) * 86, y = 76 + Math.floor(i / 3) * 52; lo += snailG(x, y, COLS[0], 0.9); }
+      s += part("low genetic diversity", this.parts["low genetic diversity"], lo);
+      m.push(["high genetic diversity", x1, 30, "T"], ["low genetic diversity", x2, 30, "T"]);
+      t.push([x1, 196, "many alleles of the shell genes", { size: 9.5, fill: C.soft }], [x2, 196, "few alleles: less to select from", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ natural selection over generations
+T.naturalSelectionAL = (() => {
+  const G = { darkByGen: [1, 2, 4, 7], total: 8 };
+  return {
+    w: 600, h: 250,
+    parts: {
+      mutation: "A random mutation gives a new allele: one beetle is dark.",
+      predation: "On dark soil, birds spot and eat more of the pale beetles.",
+      "reproductive success": "Dark beetles survive longer and breed more, passing the allele to their offspring.",
+      "allele frequency": "Over many generations the new allele becomes more common in the population.",
+    },
+    facts: { rises: () => G.darkByGen.every((v, i, a) => !i || v > a[i - 1]) },
+    draw() {
+      let s = panelsN(4, 210); const m = [], t = []; const X = colX(4), PALE = "#fde68a", DARK = "#44403c";
+      const names = ["mutation", "predation", "reproductive success", "allele frequency"];
+      X.forEach((x, g) => {
+        s += R(x - 66, 120, 132, 88, { fill: SOIL, op: 0.35, stroke: "none", w: 0 }, 6);
+        let o = ""; for (let i = 0; i < G.total; i++) { const bx = x - 50 + (i % 4) * 33, by = 142 + Math.floor(i / 4) * 40; o += beetleG(bx, by, i < G.darkByGen[g] ? DARK : PALE, 0.9); }
+        if (g === 1) o += birdG(x + 30, 70, 0.9) + P(`M${x + 30} 76 L${x + 34} 118`, { stroke: C.soft, w: 1, dash: "3 3" });
+        if (g === 2) o += E(x - 34, 92, 4, 4, { fill: DARK, stroke: C.ink, w: 0.6 }) + E(x - 24, 92, 4, 4, { fill: DARK, stroke: C.ink, w: 0.6 }) + E(x - 14, 92, 4, 4, { fill: DARK, stroke: C.ink, w: 0.6 }) + E(x + 20, 92, 4, 4, { fill: PALE, stroke: C.ink, w: 0.6 });
+        s += part(names[g], this.parts[names[g]], o);
+        t.push([x, 30, "generation " + (g === 3 ? "many" : g + 1), { size: 9.5, fill: C.soft }], [x, 116, `${G.darkByGen[g]} of ${G.total} dark`, { size: 9.5, fill: C.soft }]);
+        if (g < 3) s += AR(x + 62, 60, x + 86, 60, C.soft, 1.6);
+      });
+      t.push([X[2], 104, "eggs", { size: 8.5, fill: C.soft }]);
+      m.push(["mutation", X[0], 60, "T"], ["predation", X[1] - 24, 60, "T"], ["reproductive success", X[2], 60, "T"], ["allele frequency", X[3], 60, "T"]);
+      t.push([X[0], 76, "new allele", { size: 9, fill: C.soft }], [X[3], 76, "dark allele common", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ three kinds of adaptation
+T.adaptationsAL = (() => {
+  const G = { kinds: 3 };
+  return {
+    w: 600, h: 230,
+    parts: {
+      anatomical: "Structural features: a fennec fox's large ears radiate heat; a cactus has spines for leaves and a thick, water-storing stem.",
+      physiological: "Processes inside the body: the kidney of a desert rat makes very concentrated urine, saving water.",
+      behavioural: "What an organism does: woodlice move away from dry, light places towards damp, dark ones.",
+    },
+    facts: { three: () => G.kinds === 3 },
+    draw() {
+      let s = panelsN(3, 210); const m = [], t = []; const [x1, x2, x3] = colX(3);
+      // anatomical: cactus with spines
+      let an = R(x1 - 12, 60, 24, 110, { fill: GREEN, op: 0.5, stroke: C.ink, w: 1.4 }, 12) + R(x1 - 46, 96, 18, 40, { fill: GREEN, op: 0.5, stroke: C.ink, w: 1.2 }, 9) + P(`M${x1 - 28} 128 L${x1 - 12} 128`, { stroke: C.ink, w: 1.2 }) + R(x1 + 28, 84, 18, 46, { fill: GREEN, op: 0.5, stroke: C.ink, w: 1.2 }, 9) + P(`M${x1 + 28} 122 L${x1 + 12} 122`, { stroke: C.ink, w: 1.2 });
+      for (let y = 70; y < 166; y += 12) an += P(`M${x1 - 12} ${y} l-6 -3 M${x1 + 12} ${y + 6} l6 -3`, { stroke: C.ink, w: 1 });
+      an += R(x1 - 80, 170, 160, 10, { fill: "#fde68a", op: 0.8, stroke: "none", w: 0 });
+      s += part("anatomical", this.parts.anatomical, an);
+      // physiological: kidney making concentrated urine
+      let ph = P(`M${x2 - 30} 70 Q${x2 - 60} 70 ${x2 - 60} 110 Q${x2 - 60} 160 ${x2 - 20} 160 Q${x2} 160 ${x2} 140 Q${x2 - 14} 116 ${x2} 92 Q${x2} 70 ${x2 - 30} 70 Z`, { fill: "#b45309", op: 0.45, stroke: C.ink, w: 1.4 });
+      ph += P(`M${x2 - 2} 116 L${x2 + 30} 116 L${x2 + 30} 150`, { stroke: YELLOW, w: 4 }) + P(`M${x2 + 20} 150 L${x2 + 20} 176 Q${x2 + 30} 186 ${x2 + 40} 176 L${x2 + 40} 150 Z`, { fill: "#ca8a04", op: 0.8, stroke: C.ink, w: 1.2 });
+      s += part("physiological", this.parts.physiological, ph);
+      t.push([x2 + 54, 166, "a few drops", { size: 9, fill: C.soft, anchor: "start" }], [x2 + 54, 178, "of strong urine", { size: 9, fill: C.soft, anchor: "start" }]);
+      // behavioural: woodlice move to a damp, dark side
+      let bh = R(x3 - 80, 70, 160, 100, { fill: WHITE, stroke: C.ink, w: 1.4 }, 6) + R(x3, 70, 80, 100, { fill: "#57534e", op: 0.3, stroke: "none", w: 0 });
+      for (const [x, y] of [[x3 + 20, 96], [x3 + 44, 120], [x3 + 30, 146], [x3 + 60, 100], [x3 + 58, 148], [x3 - 40, 130]]) bh += E(x, y, 9, 5, { fill: "#78716c", stroke: C.ink, w: 1 }) + P(`M${x - 5} ${y - 5} L${x - 5} ${y + 5} M${x} ${y - 5} L${x} ${y + 5} M${x + 5} ${y - 5} L${x + 5} ${y + 5}`, { stroke: C.ink, w: 0.6 });
+      bh += AR(x3 - 30, 130, x3 - 4, 120, C.soft, 1.4);
+      s += part("behavioural", this.parts.behavioural, bh);
+      t.push([x3 - 40, 86, "dry, light", { size: 9, fill: C.soft }], [x3 + 40, 86, "damp, dark", { size: 9, fill: C.soft }]);
+      m.push(["anatomical", x1, 30, "T"], ["physiological", x2, 30, "T"], ["behavioural", x3, 30, "T"]);
+      t.push([x1, 200, "cactus: spines, thick stem", { size: 9.5, fill: C.soft }], [x2, 200, "desert rat's kidney", { size: 9.5, fill: C.soft }], [x3, 200, "woodlice choose damp places", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ antibiotic resistance: directional selection
+T.antibioticResistanceAL = (() => {
+  const G = { resistantBefore: 1, resistantAfter: 10, total: 10 };
+  return {
+    w: 600, h: 210,
+    parts: {
+      "resistant bacterium": "Has an allele, arising by mutation, that lets it survive the antibiotic.",
+      antibiotic: "Kills the non-resistant bacteria: a selection pressure.",
+      "resistant population": "The survivors divide and pass on the allele, so the whole population becomes resistant.",
+    },
+    facts: { shiftsOneWay: () => G.resistantAfter > G.resistantBefore },
+    draw() {
+      let s = panelsN(3, 190); const m = [], t = []; const X = colX(3);
+      const dish = (x) => plateG(x, 110, 62);
+      const pos = Array.from({ length: G.total }, (_, i) => [((i * 37) % 80) - 40, ((i * 53) % 70) - 35]);
+      let a = dish(X[0]), rb = "";
+      pos.forEach(([dx, dy], i) => { if (i < G.resistantBefore) rb += bactG(X[0] + dx, 110 + dy, RED, 1.1, 0.7); else a += bactG(X[0] + dx, 110 + dy, GREEN, 1.1, 0.5); });
+      s += a + part("resistant bacterium", this.parts["resistant bacterium"], rb);
+      let ab = dish(X[1]); pos.forEach(([dx, dy], i) => { ab += i < G.resistantBefore ? bactG(X[1] + dx, 110 + dy, RED, 1.1, 0.7) : P(`M${X[1] + dx - 6} ${110 + dy - 4} l12 8 M${X[1] + dx + 6} ${110 + dy - 4} l-12 8`, { stroke: GREEN, w: 1.4 }); });
+      ab += P(`M${X[1] + 40} 30 L${X[1] + 40} 54 M${X[1] + 32} 30 L${X[1] + 48} 30`, { stroke: BLUE, w: 3 }) + E(X[1] + 40, 60, 3, 4, { fill: BLUE, stroke: BLUE, w: 0 });
+      s += part("antibiotic", this.parts.antibiotic, ab);
+      let rp = dish(X[2]); pos.forEach(([dx, dy]) => { rp += bactG(X[2] + dx, 110 + dy, RED, 1.1, 0.7) + bactG(X[2] + dx + 10, 110 + dy + 10, RED, 1, 0.7); });
+      s += part("resistant population", this.parts["resistant population"], rp);
+      s += AR(X[0] + 70, 110, X[1] - 70, 110, C.soft, 1.6) + AR(X[1] + 70, 110, X[2] - 70, 110, C.soft, 1.6);
+      m.push(["resistant bacterium", X[0], 30, "T"], ["antibiotic", X[1] - 20, 30, "T"], ["resistant population", X[2], 30, "T"]);
+      t.push([X[0], 192, "1 in 10 resistant", { size: 9.5, fill: C.soft }], [X[1], 192, "only the resistant one survives", { size: 9.5, fill: C.soft }], [X[2], 192, "all resistant", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ human birth weight: stabilising selection
+T.birthWeightAL = (() => {
+  const G = { mortality: [16, 6, 2.5, 1.6, 1.8, 3.5], best: 3.5 };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "low birth weight": "Very small babies lose heat fast and are more likely to die.",
+      "high birth weight": "Very large babies have more difficult births, which can harm baby and mother.",
+      "birth weight": "Most babies are near the middle, where survival is highest: selection against both extremes keeps the mean steady.",
+    },
+    facts: { middleBest: () => G.mortality.indexOf(Math.min(...G.mortality)) === 3 },
+    draw() {
+      let s = ""; const m = [], t = []; const x0 = 70, y0 = 200, W = 70;
+      s += P(`M${x0} 30 L${x0} ${y0} L${x0 + 6 * W + 20} ${y0}`, { stroke: C.ink, w: 1.4 });
+      const ys = (v) => y0 - (v / 16) * 150;
+      let bars = ""; [6, 22, 55, 70, 38, 10].forEach((n, i) => { bars += R(x0 + 6 + i * W, y0 - n * 2, W - 12, n * 2, { fill: BLUE, op: 0.25, stroke: BLUE, w: 1 }, 2); });
+      s += part("birth weight", this.parts["birth weight"], bars);
+      let line = ""; G.mortality.forEach((v, i) => { line += (i ? " L" : "M") + f1(x0 + W / 2 + i * W) + " " + f1(ys(v)); });
+      s += P(line, { stroke: RED, w: 2.4 });
+      G.mortality.forEach((v, i) => { s += E(x0 + W / 2 + i * W, ys(v), 3.5, 3.5, { fill: RED, stroke: RED, w: 0 }); });
+      ["1.5", "2.0", "2.5", "3.0", "3.5", "4.0", "4.5"].forEach((v, i) => t.push([x0 + i * W, y0 + 14, v, { size: 9 }]));
+      t.push([x0 + 3 * W, y0 + 32, "birth weight / kg", { size: 9.5, fill: C.soft }], [x0 + 6, 24, "number of babies (bars); % mortality (red line)", { size: 9.5, fill: C.soft, anchor: "start" }]);
+      s += part("low birth weight", this.parts["low birth weight"], babyG(x0 + 40, 90, 0.7));
+      s += part("high birth weight", this.parts["high birth weight"], babyG(x0 + 6 * W - 20, 110, 1.15));
+      m.push(["low birth weight", x0 + 96, 70, "T"], ["high birth weight", x0 + 6 * W - 40, 60, "T"], ["birth weight", x0 + 3 * W, 50, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ RP6: antimicrobial discs on a bacterial lawn
+T.rp6AL = (() => {
+  const G = { conc: [0, 1, 2, 4], zone: [0, 10, 16, 22] };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "bacterial lawn": "Bacteria spread evenly over the agar with a sterile spreader, so growth covers the whole plate.",
+      "antimicrobial disc": "A filter-paper disc soaked in the substance, placed with sterile forceps; one disc with water as a control.",
+      "zone of inhibition": "A clear ring where the substance stopped growth: the wider the zone, the more effective the substance.",
+      ruler: "Measure the diameter of each clear zone, or calculate its area from πr².",
+    },
+    facts: { zoneGrows: () => G.zone.every((z, i, a) => !i || z > a[i - 1]), controlNone: () => G.zone[0] === 0 },
+    draw() {
+      let s = ""; const m = [], t = []; const cx = 160, cy = 130;
+      s += E(cx, cy, 104, 104, { fill: WHITE, stroke: C.ink, w: 1.8 });
+      s += part("bacterial lawn", this.parts["bacterial lawn"], lawnR(cx, cy, 98));
+      const pos = [[cx - 46, cy - 46], [cx + 46, cy - 46], [cx - 46, cy + 46], [cx + 46, cy + 46]];
+      let zn = "", dc = ""; pos.forEach(([x, y], i) => { if (G.zone[i]) zn += E(x, y, 8 + G.zone[i], 8 + G.zone[i], { fill: WHITE, op: 0.9, stroke: C.soft, w: 1, dash: "3 2" }); dc += discR(x, y, 8); t.push([x, y + 3, String(G.conc[i]), { size: 8.5, weight: 700 }]); });
+      s += part("zone of inhibition", this.parts["zone of inhibition"], zn) + part("antimicrobial disc", this.parts["antimicrobial disc"], dc);
+      s += part("ruler", this.parts.ruler, rulerR(cx + 16, cy + 112, 92));
+      // a method strip on the right
+      s += R(300, 20, 290, 214, { fill: C.panel, stroke: C.soft, w: 1 }, 8);
+      t.push([445, 42, "aseptic method", { size: 10.5, weight: 700 }]);
+      const steps = ["work near a lit Bunsen burner", "sterilise forceps and spreader in ethanol, flame", "lift the lid only a little; work quickly", "spread the culture to make a lawn", "add discs: 0 (water control), 1, 2 and 4%", "tape the lid at a few points; incubate at 25 °C", "measure the clear zones"];
+      steps.forEach((st, i) => t.push([314, 66 + i * 24, `${i + 1} ${st}`, { size: 9, anchor: "start" }]));
+      m.push(["bacterial lawn", 70, 22, "T"], ["antimicrobial disc", 228, 22, "T"], ["zone of inhibition", 160, 136, "T"], ["ruler", 110, 250 - 4, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ courtship behaviour (stickleback)
+T.courtshipAL = (() => {
+  const G = { steps: 4 };
+  return {
+    w: 600, h: 220,
+    parts: {
+      "courtship display": "A male stickleback's red belly and zigzag dance: a fixed sequence only his own species responds to.",
+      "species recognition": "The female responds only to the signals of her own species, so mating with another species is avoided.",
+      nest: "The male leads the female to his nest, where she lays eggs that he fertilises.",
+    },
+    facts: { sequence: () => G.steps === 4 },
+    draw() {
+      let s = R(6, 10, 588, 200, { fill: "#bae6fd", op: 0.3, stroke: C.soft, w: 1 }, 8); const m = [], t = [];
+      s += R(6, 176, 588, 34, { fill: SOIL, op: 0.25, stroke: "none", w: 0 }, 0);
+      let cd = fishG(120, 100, "#94a3b8", null, 1.3) + E(122, 108, 14, 6, { fill: RED, op: 0.85, stroke: "none", w: 0 }) + P("M150 112 l20 -16 l20 16 l20 -16 l20 16", { stroke: RED, w: 1.6, dash: "4 3" });
+      s += part("courtship display", this.parts["courtship display"], cd);
+      let sr = fishG(320, 90, "#94a3b8", null, 1.1) + E(320, 96, 12, 9, { fill: "#cbd5e1", op: 0.8, stroke: "none", w: 0 }) + P("M306 76 l-8 -10", { stroke: C.soft, w: 1.6 });
+      s += part("species recognition", this.parts["species recognition"], sr);
+      t.push([320, 128, "swollen with eggs, she", { size: 9, fill: C.soft }], [320, 140, "heads up: right signal", { size: 9, fill: C.soft }]);
+      let ns = E(480, 170, 46, 16, { fill: GREEN, op: 0.5, stroke: C.ink, w: 1.2 }) + E(458, 168, 8, 6, { fill: "#57534e", stroke: C.ink, w: 1 });
+      for (let x = 440; x < 520; x += 8) ns += P(`M${x} 160 q4 -12 8 -2`, { stroke: GREEN, w: 1.2 });
+      s += part("nest", this.parts.nest, ns) + fishG(540, 130, "#94a3b8", null, 0.9) + AR(510, 136, 476, 156, C.soft, 1.4);
+      s += AR(220, 92, 280, 92, C.soft, 1.6) + AR(370, 100, 430, 130, C.soft, 1.6);
+      m.push(["courtship display", 140, 40, "T"], ["species recognition", 320, 40, "T"], ["nest", 480, 40, "T"]);
+      t.push([140, 58, "red belly, zigzag dance", { size: 9, fill: C.soft }], [480, 58, "eggs laid, then fertilised", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ the taxonomic hierarchy as nested groups (the lion)
+T.taxaHierarchyAL = (() => {
+  const L = ["domain", "kingdom", "phylum", "class", "order", "family", "genus", "species"];
+  const N = ["Eukarya", "Animalia", "Chordata", "Mammalia", "Carnivora", "Felidae", "Panthera", "Panthera leo"];
+  const G = { levels: L.length, overlap: false };
+  return {
+    w: 600, h: 300,
+    parts: Object.fromEntries(L.map((l, i) => [l, `${N[i]}: ${["the largest taxon; all organisms with nucleated cells", "all animals", "animals with a notochord", "mammals: hair, milk", "carnivores", "the cats", "the big cats", "the lion: can interbreed and produce fertile offspring"][i]}.`])),
+    facts: { eight: () => G.levels === 8, nested: () => !G.overlap },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const cols = [C.soft, GREEN, BLUE, PURPLE, ORANGE, FLESH, RED, YELLOW];
+      L.forEach((l, i) => { const x = 8 + i * 22, y = 8 + i * 20, w = 584 - i * 44 - (i ? 0 : 0), h = 284 - i * 32; s += part(l, this.parts[l], R(x, y, w, h, { fill: cols[i], op: 0.07, stroke: cols[i], w: 1.6 }, 10)); m.push([l, x + 40, y + 14, "T"]); t.push([x + w - 8, y + 14, N[i], { size: 9, fill: C.soft, anchor: "end", weight: i > 5 ? 700 : 400 }]); });
+      // a few members drawn at each level, outside the inner boxes
+      s += E(30, 270, 12, 7, { fill: GREEN, op: 0.4, stroke: GREEN, w: 1 }) + leafG(560, 270, 24, 12) + fishG(60, 240, BLUE, null, 0.6) + birdG(540, 240, 0.6) + mouseG(90, 220, "#a8a29e", 0.6);
+      s += dogG(510, 214, 0.55) + lionG(300, 184, 0.5) + lionG(410, 214, 0.4, false, "#d6a86a", true);
+      t.push([300, 204, "lion", { size: 8.5, fill: C.soft }], [372, 218, "tiger", { size: 8.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ a phylogenetic tree
+T.phyloTreeAL = (() => {
+  const G = { tips: 5 };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "common ancestor": "Each branch point is a shared ancestor; species branching apart more recently are more closely related.",
+      "present-day species": "The tips of the tree: living species, grouped by how recently they shared an ancestor.",
+    },
+    facts: { fiveTips: () => G.tips === 5 },
+    draw() {
+      let s = ""; const m = [], t = [];
+      const TX = [80, 200, 320, 440, 540], ty = 60;
+      let tr = P(`M300 230 L300 200 M300 200 L130 200 L130 ${ty + 50} M300 200 L460 200 L460 150 M460 150 L410 150 L410 120 M460 150 L540 150 L540 ${ty + 50} M410 120 L320 120 L320 ${ty + 50} M410 120 L440 120 L440 ${ty + 50} M130 170 L80 170 L80 ${ty + 50} M130 170 L200 170 L200 ${ty + 50} M130 200 L130 170`, { stroke: GREEN, w: 3 });
+      s += tr;
+      let ca = ""; for (const [x, y] of [[300, 200], [130, 170], [460, 150], [410, 120]]) ca += E(x, y, 5, 5, { fill: RED, stroke: C.ink, w: 1 });
+      s += part("common ancestor", this.parts["common ancestor"], ca);
+      let tips = fishG(80, ty + 14, BLUE, null, 0.9) + E(200, 76, 16, 10, { fill: GREEN, op: 0.5, stroke: C.ink, w: 1.2 }) + E(192, 66, 4, 4, { fill: GREEN, stroke: C.ink, w: 1 }) + E(208, 66, 4, 4, { fill: GREEN, stroke: C.ink, w: 1 }) + P("M186 82 l-8 6 l-4 -2 M214 82 l8 6 l4 -2", { stroke: C.ink, w: 1.2 }) + mouseG(320, ty + 18, "#a8a29e", 0.8) + personG(440, ty + 26, { s: 0.8 }) + birdG(540, ty + 14, 0.8);
+      s += part("present-day species", this.parts["present-day species"], tips);
+      ["shark", "frog", "mouse", "human", "pigeon"].forEach((n, i) => t.push([TX[i], ty - 18, n, { size: 9.5 }]));
+      m.push(["common ancestor", 220, 222, "T"], ["present-day species", 300, 16, "T"]);
+      t.push([520, 240, "time →  older at the bottom", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ immunological comparison of blood proteins
+T.immunologyCompareAL = (() => {
+  const G = { precipitate: [100, 64, 8] };
+  return {
+    w: 600, h: 230,
+    parts: {
+      "anti-human antibodies": "Made by injecting human serum proteins into a rabbit; they bind human proteins specifically.",
+      precipitate: "Antibodies bound to antigens clump and settle: the more alike the other species' proteins, the more precipitate.",
+    },
+    facts: { closerMore: () => G.precipitate[0] > G.precipitate[1] && G.precipitate[1] > G.precipitate[2] },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += rabbitG(70, 110, 1.6) + P("M40 70 L60 90", { stroke: C.ink, w: 2 }) + R(28, 56, 8, 22, { fill: WHITE, stroke: C.ink, w: 1.2 }, 2);
+      t.push([70, 150, "rabbit makes", { size: 9, fill: C.soft }], [70, 162, "antibodies", { size: 9, fill: C.soft }]);
+      let ab = ""; for (let i = 0; i < 5; i++) ab += abY(150 + i * 14, 120 + (i % 2) * 10, 0.8, (i * 30) % 90 - 30, BLUE);
+      s += part("anti-human antibodies", this.parts["anti-human antibodies"], ab) + AR(120, 110, 140, 110, C.soft, 1.4) + AR(230, 110, 262, 110, C.soft, 1.4);
+      const N = ["human", "chimpanzee", "dog"]; let pr = "";
+      N.forEach((n, i) => { const x = 320 + i * 100; s += P(`M${x - 16} 50 L${x - 16} 170 Q${x - 16} 186 ${x} 186 Q${x + 16} 186 ${x + 16} 170 L${x + 16} 50`, { stroke: C.ink, w: 1.6 }) + R(x - 14, 80, 28, 100, { fill: YELLOW, op: 0.15, stroke: "none", w: 0 }); const h = G.precipitate[i] * 0.3; pr += P(`M${x - 14} ${184 - h} L${x + 14} ${184 - h} L${x + 14} 172 Q${x + 14} 184 ${x} 184 Q${x - 14} 184 ${x - 14} 172 Z`, { fill: C.ink, op: 0.55, stroke: "none", w: 0 }); t.push([x, 40, n + " serum", { size: 9.5 }], [x, 204, `${G.precipitate[i]}%`, { size: 10, weight: 700 }]); });
+      s += part("precipitate", this.parts.precipitate, pr);
+      m.push(["anti-human antibodies", 180, 70, "T"], ["precipitate", 520, 120, "T"]);
+      t.push([420, 222, "more precipitate → more similar proteins → closer relative", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ biodiversity at different scales
+T.habitatScaleAL = (() => {
+  const G = { scales: 3 };
+  return {
+    w: 600, h: 210,
+    parts: {
+      "local habitat": "A small area such as a pond or a rotting log, with its own community of species.",
+      ecosystem: "A larger area such as a woodland, made of many habitats.",
+      Earth: "Biodiversity can be measured for the whole planet: every species in every habitat.",
+    },
+    facts: { three: () => G.scales === 3 },
+    draw() {
+      let s = panelsN(3, 190); const m = [], t = []; const [x1, x2, x3] = colX(3);
+      let lh = E(x1, 120, 70, 30, { fill: BLUE, op: 0.3, stroke: BLUE, w: 1.6 }) + fishG(x1 - 20, 124, ORANGE, null, 0.5) + P(`M${x1 + 30} 118 q4 -40 0 -60 M${x1 + 40} 120 q4 -30 -4 -50`, { stroke: GREEN, w: 2 }) + E(x1 + 10, 104, 10, 4, { fill: GREEN, op: 0.6, stroke: GREEN, w: 1 });
+      s += part("local habitat", this.parts["local habitat"], lh);
+      let ec = ""; for (const [dx, h] of [[-50, 90], [-10, 110], [36, 96]]) ec += treeG(x2 + dx, 170, h, 30); ec += rabbitG(x2 + 60, 164, 0.6) + birdG(x2 + 40, 60, 0.5) + flowerG(x2 - 70, 170, 24);
+      s += part("ecosystem", this.parts.ecosystem, ec);
+      let ea = E(x3, 104, 62, 62, { fill: BLUE, op: 0.35, stroke: BLUE, w: 1.8 }) + P(`M${x3 - 40} 70 q20 -14 36 4 q10 20 -10 30 q-20 4 -26 -34 Z M${x3 + 8} 110 q30 -10 40 16 q-6 30 -28 26 q-20 -16 -12 -42 Z`, { fill: GREEN, op: 0.6, stroke: GREEN, w: 1 });
+      s += part("Earth", this.parts.Earth, ea);
+      s += AR(x1 + 80, 100, x2 - 80, 100, C.soft, 1.4) + AR(x2 + 80, 100, x3 - 70, 100, C.soft, 1.4);
+      m.push(["local habitat", x1, 30, "T"], ["ecosystem", x2, 30, "T"], ["Earth", x3, 30, "T"]);
+      t.push([x1, 186, "a pond", { size: 9.5, fill: C.soft }], [x2, 186, "a woodland", { size: 9.5, fill: C.soft }], [x3, 186, "the whole planet", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ species richness vs index of diversity
+T.diversityIndexAL = (() => {
+  const A = [10, 10, 10], B = [26, 2, 2], d = (ns) => { const N = ns.reduce((a, b) => a + b, 0); return (N * (N - 1)) / ns.reduce((a, n) => a + n * (n - 1), 0); };
+  const G = { A, B, dA: d(A), dB: d(B) };
+  return {
+    w: 600, h: 260,
+    parts: {
+      "species richness": "The number of different species: three in each meadow.",
+      "index of diversity": "Takes account of how many individuals each species has: the even meadow scores higher.",
+    },
+    facts: { sameRichness: () => G.A.length === G.B.length, evenHigher: () => G.dA > G.dB },
+    draw() {
+      let s = panelsN(2, 200); const m = [], t = []; const [x1, x2] = colX(2);
+      const plant = (k, x, y) => k === 0 ? flowerG(x, y, 18, FLESH, 4) : k === 1 ? flowerG(x, y, 16, YELLOW, 4) : P(`M${x} ${y} l0 -16 M${x} ${y - 8} l-6 -6 M${x} ${y - 10} l6 -6`, { stroke: GREEN, w: 2 });
+      const meadow = (x, ns, seed) => { let o = R(x - 130, 40, 260, 140, { fill: GREEN, op: 0.1, stroke: GREEN, w: 1.2 }, 4); const r = rng(seed); ns.forEach((n, k) => { for (let i = 0; i < n; i++) o += plant(k, x - 120 + r() * 240, 62 + r() * 112); }); return o; };
+      s += part("species richness", this.parts["species richness"], meadow(x1, A, 11) + meadow(x2, B, 5));
+      t.push([x1, 28, "meadow A: 10 + 10 + 10 = 30", { size: 10, weight: 700 }], [x2, 28, "meadow B: 26 + 2 + 2 = 30", { size: 10, weight: 700 }]);
+      s += part("index of diversity", this.parts["index of diversity"], R(x1 - 70, 186, 140, 20, { fill: WHITE, stroke: GREEN, w: 1.4 }, 6) + R(x2 - 70, 186, 140, 20, { fill: WHITE, stroke: RED, w: 1.4 }, 6));
+      t.push([x1, 200, `d = 870 ÷ 270 = ${G.dA.toFixed(2)}`, { size: 9.5, weight: 700 }], [x2, 200, `d = 870 ÷ 654 = ${G.dB.toFixed(2)}`, { size: 9.5, weight: 700 }]);
+      m.push(["species richness", 300, 226, "T"], ["index of diversity", 300, 248, "T"]);
+      t.push([120, 226, "3 species in each", { size: 9, fill: C.soft }], [480, 226, "d = N(N − 1) ÷ Σn(n − 1)", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ farming vs conservation
+T.farmingConservationAL = (() => {
+  const G = { farmSpecies: 2, consSpecies: 6 };
+  return {
+    w: 600, h: 230,
+    parts: {
+      "pesticides": "Kill insects and weeds besides the pests, removing food for birds and other animals.",
+      "hedgerow removal": "Makes bigger fields for machinery but destroys habitat and corridors.",
+      "conservation": "Agri-environment schemes pay farmers to keep hedgerows, leave wildflower margins, keep ponds and rotate crops.",
+    },
+    facts: { conservationMore: () => G.consSpecies > G.farmSpecies },
+    draw() {
+      let s = panelsN(2, 210); const m = [], t = []; const [x1, x2] = colX(2);
+      s += R(x1 - 130, 80, 260, 110, { fill: YELLOW, op: 0.25, stroke: "none", w: 0 });
+      for (let x = x1 - 120; x < x1 + 130; x += 12) s += P(`M${x} 186 l0 -20`, { stroke: "#ca8a04", w: 1.4 });
+      let ps = R(x1 - 112, 120, 46, 26, { fill: RED, op: 0.6, stroke: C.ink, w: 1.2 }, 4) + E(x1 - 104, 150, 8, 8, { fill: C.ink, op: 0.7, stroke: C.ink, w: 1 }) + E(x1 - 70, 150, 8, 8, { fill: C.ink, op: 0.7, stroke: C.ink, w: 1 }) + P(`M${x1 - 66} 124 L${x1 + 20} 124`, { stroke: C.ink, w: 2 });
+      for (let x = x1 - 60; x < x1 + 20; x += 10) ps += P(`M${x} 126 l-4 18 M${x} 126 l4 18`, { stroke: BLUE, w: 1, dash: "2 2" });
+      s += part("pesticides", this.parts.pesticides, ps);
+      let hr = ""; for (const x of [x1 + 60, x1 + 84, x1 + 108]) hr += E(x, 176, 9, 5, { fill: SOIL, op: 0.7, stroke: C.ink, w: 1 });
+      s += part("hedgerow removal", this.parts["hedgerow removal"], hr);
+      t.push([x1 + 84, 160, "stumps", { size: 8.5, fill: C.soft }]);
+      // conservation side
+      let cs = R(x2 - 130, 80, 260, 110, { fill: YELLOW, op: 0.15, stroke: "none", w: 0 }) + R(x2 - 130, 80, 260, 14, { fill: GREEN, op: 0.6, stroke: C.ink, w: 1 }, 6) + R(x2 + 110, 80, 14, 110, { fill: GREEN, op: 0.6, stroke: C.ink, w: 1 }, 6);
+      for (let x = x2 - 120; x < x2 + 100; x += 24) cs += flowerG(x, 120, 16, [FLESH, YELLOW, PURPLE][(x / 24) % 3 | 0], 4);
+      cs += E(x2 + 40, 160, 34, 14, { fill: BLUE, op: 0.4, stroke: BLUE, w: 1.2 }) + beeG(x2 - 60, 100, 0.8) + birdG(x2 + 70, 60, 0.6) + mothG(x2 - 20, 104, ORANGE, 0.5);
+      s += part("conservation", this.parts.conservation, cs);
+      m.push(["pesticides", x1 - 40, 30, "T"], ["hedgerow removal", x1 + 70, 30, "T"], ["conservation", x2, 30, "T"]);
+      t.push([x1, 50, "intensive farming: monoculture", { size: 9.5, fill: C.soft }], [x2, 50, "hedges, margins, ponds kept", { size: 9.5, fill: C.soft }], [x2 + 40, 180, "pond", { size: 8.5, fill: C.soft }], [x2 - 60, 140, "wildflower margin", { size: 8.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ comparing base and amino acid sequences
+T.sequenceCompareAL = (() => {
+  const REF = "ATGGCTTAC", SP = [["human", "ATGGCTTAC"], ["chimpanzee", "ATGGCTTAT"], ["gorilla", "ATGGCCTAT"], ["mouse", "ATGACCTGT"]];
+  const diff = (a) => [...a].filter((c, i) => c !== REF[i]).length;
+  const G = { diffs: SP.map(([, q]) => diff(q)) };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "base sequence": "The same stretch of DNA from each species, lined up; differing bases are outlined in red.",
+      "amino acid sequence": "The sequence of amino acids in the protein; fewer differences mean a more recent common ancestor.",
+      differences: "Counting the differences gives the order of relationship: chimpanzee closest to human, then gorilla, then mouse.",
+    },
+    facts: { ordered: () => G.diffs.every((v, i, a) => !i || v >= a[i - 1]) },
+    draw() {
+      let s = ""; const m = [], t = [];
+      let bs = ""; SP.forEach(([n, q], r) => { const y = 54 + r * 36; t.push([112, y + 4, n, { size: 10, anchor: "end" }]); const hi = {}; [...q].forEach((c, i) => { if (c !== REF[i]) hi[i] = 1; }); bs += tiles(132, y, q, t, { step: 19, size: 10, hi }); });
+      s += part("base sequence", this.parts["base sequence"], bs);
+      let df = ""; G.diffs.forEach((v, r) => { const y = 54 + r * 36; df += R(310, y - 9, 30, 18, { fill: v ? RED : GREEN, op: 0.15, stroke: v ? RED : GREEN, w: 1.2 }, 4); t.push([325, y + 4, String(v), { size: 10, weight: 700 }]); });
+      s += part("differences", this.parts.differences, df);
+      t.push([325, 36, "differences", { size: 9, fill: C.soft }]);
+      // a small tree from the counts
+      s += P("M380 54 L420 54 L420 72 L380 90 M420 72 L450 72 L450 108 L380 126 M450 108 L480 108 L480 140 L380 162", { stroke: GREEN, w: 2.4 });
+      // amino acid row
+      let aa = ""; [["human", ["Met", "Ala", "Tyr"]], ["mouse", ["Met", "Thr", "Cys"]]].forEach(([n, q], r) => { const y = 206 + r * 28; t.push([112, y + 4, n, { size: 10, anchor: "end" }]); q.forEach((a, k) => { aa += aaB(150 + k * 36, y, a, t, r && k ? RED : PURPLE, 12); }); });
+      s += part("amino acid sequence", this.parts["amino acid sequence"], aa);
+      m.push(["base sequence", 210, 22, "T"], ["amino acid sequence", 330, 212, "T"], ["differences", 520, 100, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ old and new ways to measure genetic diversity
+T.diversityMethodsAL = (() => {
+  const G = { direct: true };
+  return {
+    w: 600, h: 220,
+    parts: {
+      "observable characteristics": "The old way: measure features such as beak length or count a characteristic's frequency, and infer the DNA differences behind them.",
+      "DNA sequencing": "Gene technology now reads the base sequences directly, so genetic diversity is measured, not inferred.",
+    },
+    facts: { nowDirect: () => G.direct },
+    draw() {
+      let s = panelsN(2, 200); const m = [], t = []; const [x1, x2] = colX(2);
+      let ob = ""; [[x1 - 80, 12], [x1, 18], [x1 + 80, 24]].forEach(([x, b]) => { ob += E(x, 110, 22, 18, { fill: ORANGE, op: 0.3, stroke: C.ink, w: 1.2 }) + E(x - 8, 104, 2.5, 2.5, { fill: C.ink, stroke: C.ink, w: 0 }) + P(`M${x - 20} 108 L${x - 20 - b} 112 L${x - 20} 116 Z`, { fill: YELLOW, stroke: C.ink, w: 1 }); });
+      ob += rulerR(x1 - 120, 150, 240);
+      s += part("observable characteristics", this.parts["observable characteristics"], ob);
+      let sq = R(x2 - 120, 60, 110, 120, { fill: WHITE, stroke: C.ink, w: 1.4 }, 4);
+      for (let lane = 0; lane < 4; lane++) for (let k = 0; k < 5; k++) sq += R(x2 - 112 + lane * 26, 70 + ((lane * 37 + k * 23) % 100), 18, 4, { fill: [GREEN, BLUE, YELLOW, RED][lane], op: 0.8, stroke: "none", w: 0 });
+      sq += R(x2 + 10, 70, 110, 80, { fill: C.panel, stroke: C.soft, w: 1 }, 4);
+      for (let i = 0; i < 18; i++) sq += P(`M${x2 + 16 + i * 6} 130 q1.5 ${-10 - ((i * 13) % 30)} 3 0`, { stroke: [GREEN, BLUE, YELLOW, RED][i % 4], w: 1.4 });
+      s += part("DNA sequencing", this.parts["DNA sequencing"], sq);
+      t.push([x2 + 65, 166, "ATGGCTTAC…", { size: 10, weight: 700 }]);
+      m.push(["observable characteristics", x1, 30, "T"], ["DNA sequencing", x2, 30, "T"]);
+      t.push([x1, 50, "then: infer from features", { size: 9.5, fill: C.soft }], [x2, 50, "now: read the DNA directly", { size: 9.5, fill: C.soft }], [x1, 186, "beak lengths measured", { size: 9.5, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ random sampling, mean and standard deviation
+T.meanSdAL = (() => {
+  const A = [42, 45, 47, 48, 50, 52, 53, 55, 58], B = [30, 36, 41, 46, 50, 54, 59, 64, 70];
+  const mean = (v) => v.reduce((a, b) => a + b, 0) / v.length, sd = (v) => { const mu = mean(v); return Math.sqrt(v.reduce((a, b) => a + (b - mu) ** 2, 0) / (v.length - 1)); };
+  const G = { mA: mean(A), mB: mean(B), sA: sd(A), sB: sd(B) };
+  return {
+    w: 600, h: 250,
+    parts: {
+      "random sample": "Leaves picked at random-number coordinates, not chosen by eye, so the sample is not biased.",
+      mean: "The sum of the measurements divided by how many: here both samples have a mean of 50 mm.",
+      "standard deviation": "Shows the spread about the mean: about 68% of values lie within one standard deviation of it.",
+    },
+    facts: { sameMean: () => Math.abs(G.mA - G.mB) < 0.01, bWider: () => G.sB > G.sA },
+    draw() {
+      let s = ""; const m = [], t = [];
+      // random sampling grid with a tree
+      s += R(10, 30, 180, 180, { fill: GREEN, op: 0.06, stroke: C.soft, w: 1 }, 4);
+      for (let i = 1; i < 6; i++) s += P(`M${10 + i * 30} 30 L${10 + i * 30} 210 M10 ${30 + i * 30} L190 ${30 + i * 30}`, { stroke: C.soft, w: 0.6, dash: "2 3" });
+      let rs = ""; for (const [gx, gy] of [[1, 4], [4, 1], [3, 3], [5, 5], [2, 2], [0, 5]]) rs += leafG(25 + gx * 30, 45 + gy * 30, 22, 10);
+      s += part("random sample", this.parts["random sample"], rs);
+      t.push([100, 226, "coordinates from random numbers", { size: 9, fill: C.soft }]);
+      // dot plots with mean and SD bars
+      const x0 = 240, sc = (v) => x0 + (v - 25) * 6.6;
+      s += P(`M${x0} 200 L${sc(75)} 200`, { stroke: C.ink, w: 1.2 }); for (let v = 30; v <= 70; v += 10) t.push([sc(v), 214, String(v), { size: 9 }]);
+      t.push([sc(50), 232, "leaf length / mm", { size: 9.5, fill: C.soft }]);
+      let mn = "", sdv = "";
+      [[A, 80, "sample A", G.sA], [B, 150, "sample B", G.sB]].forEach(([v, y, n, sdx]) => { v.forEach((q) => { s += E(sc(q), y, 4, 4, { fill: BLUE, op: 0.5, stroke: BLUE, w: 1 }); }); mn += P(`M${sc(50)} ${y - 20} L${sc(50)} ${y + 20}`, { stroke: RED, w: 2.4 }); sdv += P(`M${sc(50 - sdx)} ${y + 28} L${sc(50 + sdx)} ${y + 28} M${sc(50 - sdx)} ${y + 22} l0 12 M${sc(50 + sdx)} ${y + 22} l0 12`, { stroke: PURPLE, w: 2 }); t.push([x0 - 8, y - 12, n, { size: 9.5, anchor: "start", weight: 700 }], [sc(50 + sdx) + 6, y + 32, `± ${sdx.toFixed(1)}`, { size: 9, anchor: "start", fill: PURPLE }]); });
+      s += part("mean", this.parts.mean, mn) + part("standard deviation", this.parts["standard deviation"], sdv);
+      m.push(["random sample", 100, 18, "T"], ["mean", sc(50), 46, "T"], ["standard deviation", 520, 120, "T"]);
+      return { s, m, t };
+    },
+  };
+})();
+
+// ------------------------------------------------------------------ DNA and RNA nucleotides and strands
+T.dnaRnaAL = (() => {
+  const G = { dnaStrands: 2, rnaStrands: 1 };
+  const nuc = (x, y, sugarCol, base, baseCol) => E(x - 22, y, 8, 8, { fill: YELLOW, op: 0.7, stroke: C.ink, w: 1.2 }) + P(`M${x - 14} ${y} L${x - 8} ${y}`, { stroke: C.ink, w: 1.4 }) + P(`M${x} ${y - 12} L${x + 11} ${y - 4} L${x + 7} ${y + 10} L${x - 7} ${y + 10} L${x - 11} ${y - 4} Z`, { fill: sugarCol, op: 0.45, stroke: C.ink, w: 1.2 }) + P(`M${x + 9} ${y + 2} L${x + 20} ${y + 2}`, { stroke: C.ink, w: 1.4 }) + R(x + 20, y - 8, 22, 20, { fill: baseCol, op: 0.5, stroke: C.ink, w: 1.2 }, 3);
+  return {
+    w: 600, h: 250,
+    parts: {
+      deoxyribose: "The pentose sugar in DNA nucleotides.",
+      ribose: "The pentose sugar in RNA nucleotides.",
+      thymine: "A base found in DNA only; it pairs with adenine.",
+      uracil: "Replaces thymine in RNA; it pairs with adenine.",
+      "double-stranded DNA": "Two long polynucleotide strands held by hydrogen bonds between paired bases.",
+      "single-stranded RNA": "One strand, much shorter than DNA: mRNA stays unfolded; tRNA folds back on itself.",
+    },
+    facts: { dnaTwo: () => G.dnaStrands === 2, rnaOne: () => G.rnaStrands === 1 },
+    draw() {
+      let s = panelsN(2, 230); const m = [], t = []; const [x1, x2] = colX(2);
+      s += part("deoxyribose", this.parts.deoxyribose, nuc(x1 - 30, 70, BLUE, "T", RED));
+      s += part("thymine", this.parts.thymine, R(x1 - 10, 62, 22, 20, { fill: RED, op: 0.5, stroke: C.ink, w: 1.2 }, 3));
+      s += part("ribose", this.parts.ribose, nuc(x2 - 30, 70, ORANGE, "U", ORANGE));
+      s += part("uracil", this.parts.uracil, R(x2 - 10, 62, 22, 20, { fill: ORANGE, op: 0.5, stroke: C.ink, w: 1.2 }, 3));
+      t.push([x1 + 1, 76, "T", { size: 10, weight: 700 }], [x2 + 1, 76, "U", { size: 10, weight: 700 }], [x1 - 52, 74, "P", { size: 9, weight: 700 }], [x2 - 52, 74, "P", { size: 9, weight: 700 }]);
+      s += part("double-stranded DNA", this.parts["double-stranded DNA"], helixH(x1 - 120, 170, 240, { amp: 16 }));
+      let rn = P(`M${x2 - 120} 170 L${x2 + 120} 170`, { stroke: ORANGE, w: 3 }); for (let x = x2 - 114; x < x2 + 120; x += 14) rn += R(x - 3, 154, 6, 16, { fill: [GREEN, ORANGE, BLUE, YELLOW][((x - x2 + 114) / 14) % 4], op: 0.75, stroke: C.ink, w: 0.5 }, 1);
+      s += part("single-stranded RNA", this.parts["single-stranded RNA"], rn);
+      m.push(["deoxyribose", x1 - 30, 104, "T"], ["thymine", x1 + 60, 72, "T"], ["ribose", x2 - 30, 104, "T"], ["uracil", x2 + 60, 72, "T"], ["double-stranded DNA", x1, 212, "T"], ["single-stranded RNA", x2, 212, "T"]);
+      t.push([x1, 30, "DNA", { size: 12, weight: 700 }], [x2, 30, "RNA", { size: 12, weight: 700 }], [x1, 228, "very long; bases A, T, C, G", { size: 9, fill: C.soft }], [x2, 228, "shorter; bases A, U, C, G", { size: 9, fill: C.soft }]);
+      return { s, m, t };
+    },
+  };
+})();
+
 export const ANATOMY = T;
 function anatomyDraw(spec, W, narrow) {
   const tpl = T[spec.template];

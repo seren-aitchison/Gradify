@@ -109,5 +109,12 @@
    "tol": 0.002,
    "name": "the population is the same size: area 1"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Directional and stabilising selection"
+  }
  ]
 }
