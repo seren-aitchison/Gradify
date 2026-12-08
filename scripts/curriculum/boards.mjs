@@ -434,9 +434,13 @@ function fixSources(text) {
     const specs = [...new Set([...L.matchAll(/^REQ:\s*([^:\s]+):/gm)].map((m) => m[1]))].filter((x) => SRCS[x]);
     return L.replace(/^SRC: ([^|\n]+?) \| standard(?: \|[^\n]*)?$/gm, (line, cite) => {
       if (/^AQA\b/.test(cite)) return line;
-      const low = cite.toLowerCase(), codes = (id) => id.match(/[a-z]?\d{3,4}/g) || [];
-      const pick = specs.find((x) => codes(x).some((c) => low.includes(c))) ||
-        (([...m]) => m.length === 1 ? m[0] : null)(specs.filter((x) => low.startsWith(SRCS[x].board.split(/[\s/]/)[0].toLowerCase())));
+      const low = cite.toLowerCase(), codes = (id) => id.match(/\d[a-z]{2}\d|[a-z]?\d{3,4}/g) || [];
+      // by the code in the citation; else, among the board's documents the lesson links to, the one whose name it shares
+      // most words with ("Salters Nuffield", "Advanced Subsidiary")
+      const words = (t) => new Set(t.toLowerCase().match(/[a-z0-9]{3,}/g) || []), cw = words(cite);
+      const share = (x) => [...words(SRCS[x].cite)].filter((w) => cw.has(w)).length - (/\bas\b|subsidiary/i.test(SRCS[x].cite) !== /\bas\b|subsidiary/i.test(cite) ? 2 : 0);
+      const board = specs.filter((x) => low.startsWith(SRCS[x].board.split(/[\s/]/)[0].toLowerCase())).sort((a, b) => share(b) - share(a));
+      const pick = specs.find((x) => codes(x).some((c) => low.includes(c))) || board[0];
       return pick ? `SRC: ${cite} | standard | ${SRCS[pick].date} | ${SRCS[pick].url}` : line;
     });
   }).join("\n");
@@ -478,6 +482,7 @@ function assemble(s, draftText) {
     out.push(L.join("\n"));
   }
   const text = fixSources(out.join("\n\n")).replace(/^LV:.*$/gm, levelLine);
+  for (const m of text.matchAll(/^SRC: (?!AQA\b)([^|\n]+) \| standard(?! \| \d{4}-\d\d-\d\d \| https:)/gm)) problems.push(`"SRC: ${m[1].slice(0, 60)}…": no board document matches it; name the board and the specification as its REQ: lines do`);
   for (const m of text.matchAll(/^LV:\s*(.*)$/gm)) if (!/^(GCSE|A level|Level 3)\b/.test(m[1])) problems.push(`"LV: ${m[1]}": write GCSE · …, A level · … or Level 3 · <course>`);
   return { text, problems };
 }
@@ -676,7 +681,8 @@ function boardSpecs(file = args[1]) {
     const spec = specIdOf(r, SUBJECT), text = (r["Specification bullet"] || "").trim(); if (!spec || !text) continue;
     const sec = slug(r["Section"]), k = `${spec}|${sec}`, ref = `${sec}.${n.set(k, (n.get(k) || 0) + 1).get(k)}`;
     (bySpec.get(spec) || bySpec.set(spec, []).get(spec)).push({ ref, section: r["Section"] || "", title: "", text, kind: (r["Kind"] || "content").toLowerCase() });
-    sids[`${spec}|${r["Section"] || ""}|${r["Ref"] || `row ${i + 2}`}`] = `${spec}:${ref}`;
+    // a bullet longer than a few sentences is a table or page scraped whole: no lesson can be checked against it, so it is no REQ id
+    if (text.length <= 600) sids[`${spec}|${r["Section"] || ""}|${r["Ref"] || `row ${i + 2}`}`] = `${spec}:${ref}`;
     // the document a source line cites: its real name, version and link from the sheet, read on the sheet's date
     if (!srcs[spec] && r["Source document"]) srcs[spec] = { board: r["Exam board / body"], cite: `${r["Exam board / body"]}, ${r["Specification"]}${r["Code"] && !r["Specification"].toLowerCase().includes(r["Code"].split(/[;,]/)[0].trim().toLowerCase()) ? ` (${r["Code"]})` : ""} specification${r["Version"] ? `, ${r["Version"]}` : ""}`, url: r["Source document"] };
   }

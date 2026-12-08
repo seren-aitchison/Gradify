@@ -110,7 +110,7 @@ export function qaGate(L, text) {
 // ---------- 4. no 8-word run of the specification; its key terms appear ----------
 // a specification's command and skill words ("demonstrate an understanding of") say what learners do, not what a lesson
 // teaches, so they aren't key terms: requiring them only pushes writers to pad lessons with exam wording
-export const SKILL_WORDS = new Set(tokens("demonstrate demonstrating demonstration understanding recognise recognising recognize recognizing outline outlining define defining appreciate appreciation aware awareness consider considering develop developing developed skills skill knowledge"));
+export const SKILL_WORDS = new Set(tokens("demonstrate demonstrating demonstration understanding recognise recognising recognize recognizing outline outlining define defining appreciate appreciation aware awareness consider considering develop developing developed skills skill knowledge learner learners student students candidate candidates teaching taught content specified specification unit aqa ocr cambridge pearson edexcel btec wjec eduqas ccea sqa igcse gcse"));
 /** reqs: [{ id, text, title }] with the specification's text (local only, never committed) */
 export function specGate(L, text, reqs) {
   const issues = [], lessonWords = new Set(tokens(text));
