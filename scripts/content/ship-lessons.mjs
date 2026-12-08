@@ -31,7 +31,9 @@ const subject = args.includes("--subject") ? args[args.indexOf("--subject") + 1]
 const rel = (p) => new URL(p, ROOT);
 
 function specStatements(fw) {
-  const f = rel(`data/curriculum/specs/${fw}.json`);
+  // official imports (engine.mjs) first; else the board's bullets from the private sheet (boards.mjs specs), kept apart so
+  // coverage reports never count them as imported
+  const f = [rel(`data/curriculum/specs/${fw}.json`), rel(`data/curriculum/board-specs/${fw}.json`)].find(existsSync) || rel(`data/curriculum/specs/${fw}.json`);
   if (!existsSync(f)) throw new Error(`${fw}: specification text not imported. Run node scripts/curriculum/engine.mjs fetch ${fw} && node scripts/curriculum/engine.mjs import ${fw}`);
   const s = JSON.parse(readFileSync(f, "utf8"));
   return (s.statements || s).map((x) => ({ id: `${fw}:${x.ref}`, text: x.text, title: x.section || x.title || "" }));

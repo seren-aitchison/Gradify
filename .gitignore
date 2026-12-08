@@ -29,3 +29,4 @@ content/inbox/
 content/queue/**/*.req.txt
 # content engine: templates for an external model quote specification text (gradify template); never committed
 content/templates/
+data/curriculum/board-specs/

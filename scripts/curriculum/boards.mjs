@@ -634,7 +634,8 @@ function catalogue() {
 
 // ---------- specs: each board's bullets as private specification text, so a lesson can name the statement it teaches ----------
 // AQA's own text is imported from its PDFs (engine.mjs); the other boards' bullets come from the sheet. A statement id is
-// <spec>:<section>.<n>, the n-th bullet of that section in sheet order. Written to data/curriculum/specs (git-ignored).
+// <spec>:<section>.<n>, the n-th bullet of that section in sheet order. Written to data/curriculum/board-specs (git-ignored;
+// apart from data/curriculum/specs, the official imports that coverage reports count).
 const slug = (x) => String(x || "s").toLowerCase().replace(/[()]/g, "").trim().replace(/[^a-z0-9.]+/g, "-").replace(/^-|-$/g, "") || "s";
 function boardSpecs(file = args[1]) {
   if (!file || !fs.existsSync(file)) throw new Error("usage: boards.mjs specs <the subject tab as CSV> [--subject biology]");
@@ -646,10 +647,10 @@ function boardSpecs(file = args[1]) {
     (bySpec.get(spec) || bySpec.set(spec, []).get(spec)).push({ ref, section: r["Section"] || "", title: "", text, kind: (r["Kind"] || "content").toLowerCase() });
     sids[`${spec}|${r["Section"] || ""}|${r["Ref"] || `row ${i + 2}`}`] = `${spec}:${ref}`;
   }
-  const out = path.join(root, "data/curriculum/specs"); fs.mkdirSync(out, { recursive: true });
+  const out = path.join(root, "data/curriculum/board-specs"); fs.mkdirSync(out, { recursive: true });
   for (const [spec, statements] of bySpec) fs.writeFileSync(path.join(out, `${spec}.json`), JSON.stringify({ spec, source: "the specifications sheet (private)", made: today(), statements }));
   fs.writeFileSync(path.join(DIR, "sids.json"), JSON.stringify(sids));
-  console.log(`${bySpec.size} board specifications → data/curriculum/specs/ (private), ${Object.keys(sids).length} statement ids`);
+  console.log(`${bySpec.size} board specifications → data/curriculum/board-specs/ (private), ${Object.keys(sids).length} statement ids`);
 }
 
 // ---------- status ----------
