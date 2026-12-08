@@ -432,7 +432,7 @@ function fixSources(text) {
   SRCS ??= (() => { const f = path.join(DIR, "srcs.json"); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : {}; })();
   return text.split(/\n(?=## )/).map((L) => {
     const specs = [...new Set([...L.matchAll(/^REQ:\s*([^:\s]+):/gm)].map((m) => m[1]))].filter((x) => SRCS[x]);
-    return L.replace(/^SRC: ([^|\n]+?) \| standard \| [^|\n]* \| \S+$/gm, (line, cite) => {
+    return L.replace(/^SRC: ([^|\n]+?) \| standard(?: \|[^\n]*)?$/gm, (line, cite) => {
       if (/^AQA\b/.test(cite)) return line;
       const low = cite.toLowerCase(), codes = (id) => id.match(/[a-z]?\d{3,4}/g) || [];
       const pick = specs.find((x) => codes(x).some((c) => low.includes(c))) ||
