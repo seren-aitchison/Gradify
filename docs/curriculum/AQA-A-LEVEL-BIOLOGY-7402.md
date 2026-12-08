@@ -66,7 +66,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 
 
-585 of 688 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+498 of 605 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -200,7 +200,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.4.4.d | Genetic diversity and adaptation | content | 35 | Awaiting verification | undefined | u15-129 |
 | 3.4.4.e | Genetic diversity and adaptation | content | 35 | Awaiting verification | undefined | u15-128 |
 | 3.4.4.f | Genetic diversity and adaptation | skill | 35 | Awaiting verification | undefined | u15-128 |
-| 3.4.4.RP6 | Genetic diversity and adaptation | practical | 35 | Awaiting verification | undefined | u15-129 |
+| 3.4.4.RP6 | Genetic diversity and adaptation | practical | 35 | Awaiting verification | undefined | u15-129, u15-211 |
 | 3.4.5.a | Species and taxonomy | content | 36 | Awaiting verification | undefined | u15-130 |
 | 3.4.5.b | Species and taxonomy | content | 36 | Awaiting verification | undefined | u15-130 |
 | 3.4.5.c | Species and taxonomy | content | 36 | Awaiting verification | undefined | u15-130 |
@@ -242,7 +242,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.6.1.1.a | Survival and response | content | 43 | Awaiting verification | undefined | u15-137 |
 | 3.6.1.1.b | Survival and response | content | 43 | Awaiting verification | undefined | u15-137 |
 | 3.6.1.1.c | Survival and response | content | 43 | Awaiting verification | undefined | u15-138 |
-| 3.6.1.1.RP10 | Survival and response | practical | 43 | Awaiting verification | undefined | u15-138 |
+| 3.6.1.1.RP10 | Survival and response | practical | 43 | Awaiting verification | undefined | u15-138, u15-212 |
 | 3.6.1.2.a | Receptors | content | 43 | Awaiting verification | undefined | u15-139 |
 | 3.6.1.2.b | Receptors | content | 43 | Awaiting verification | undefined | u15-139 |
 | 3.6.1.2.c | Receptors | content | 43 | Awaiting verification | undefined | u15-139 |
@@ -279,7 +279,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.6.4.2.f | Control of blood glucose concentration | content | 47 | Awaiting verification | undefined | u15-148 |
 | 3.6.4.2.g | Control of blood glucose concentration | content | 47 | Awaiting verification | undefined | u15-149 |
 | 3.6.4.2.h | Control of blood glucose concentration | skill | 47 | Awaiting verification | undefined | u15-149 |
-| 3.6.4.2.RP11 | Control of blood glucose concentration | practical | 47 | Awaiting verification | undefined | u15-149 |
+| 3.6.4.2.RP11 | Control of blood glucose concentration | practical | 47 | Awaiting verification | undefined | u15-149, u15-213 |
 | 3.6.4.3.a | Control of blood water potential | content | 48 | Awaiting verification | undefined | u15-150 |
 | 3.6.4.3.b | Control of blood water potential | content | 48 | Awaiting verification | undefined | u15-150 |
 | 3.6.4.3.c | Control of blood water potential | content | 48 | Awaiting verification | undefined | u15-150 |
@@ -300,7 +300,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.7.4.e | Populations in ecosystems | content | 52 | Awaiting verification | undefined | u15-181 |
 | 3.7.4.f | Populations in ecosystems | content | 52 | Awaiting verification | undefined | u15-181 |
 | 3.7.4.g | Populations in ecosystems | skill | 52 | Awaiting verification | undefined | u15-180, u15-181 |
-| 3.7.4.RP12 | Populations in ecosystems | practical | 53 | Awaiting verification | undefined | u15-180 |
+| 3.7.4.RP12 | Populations in ecosystems | practical | 53 | Awaiting verification | undefined | u15-180, u15-214 |
 | 3.8.1.a | Alteration of the sequence of bases in DNA can alter the structure of proteins | content | 53 | Awaiting verification | undefined | u15-156 |
 | 3.8.1.b | Alteration of the sequence of bases in DNA can alter the structure of proteins | content | 53 | Awaiting verification | undefined | u15-156 |
 | 3.8.1.c | Alteration of the sequence of bases in DNA can alter the structure of proteins | skill | 53 | Awaiting verification | undefined | u15-156 |

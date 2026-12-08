@@ -78722,6 +78722,11 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "Directional and stabilising selection"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 6: antimicrobial substances"
    }
   ],
   "renderer": "anatomy",
@@ -78739,6 +78744,11 @@
    },
    {
     "name": "also placed in biology: Directional and stabilising selection",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: Required practical 6: antimicrobial substances",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
    },
@@ -103683,7 +103693,13 @@
   ],
   "course": "biology",
   "lesson": "Directional and stabilising selection",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 6: antimicrobial substances"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -103696,6 +103712,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 6: antimicrobial substances",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -104752,7 +104773,13 @@
   ],
   "course": "biology",
   "lesson": "Taxes, kineses and simple reflexes",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 10: choice chambers and mazes"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -104765,6 +104792,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 10: choice chambers and mazes",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -111290,7 +111322,13 @@
   ],
   "course": "biology",
   "lesson": "Estimating population size and RP12",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 12: the distribution of a species"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -111303,6 +111341,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 12: the distribution of a species",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -111421,7 +111464,13 @@
   ],
   "course": "biology",
   "lesson": "The chi-squared test in genetics",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 10: choice chambers and mazes"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -111434,6 +111483,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 10: choice chambers and mazes",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -112561,7 +112615,13 @@
   ],
   "course": "biology",
   "lesson": "Estimating population size and RP12",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 12: the distribution of a species"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -112574,6 +112634,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 12: the distribution of a species",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -115443,6 +115508,408 @@
     "name": "every labelled part is drawn, and has a name and a function",
     "ok": true,
     "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-serial-dilution-al": {
+  "title": "Serial dilution and colony counts",
+  "caption": "A broth culture treated with an antimicrobial substance is serially diluted: 1 cm³ into 9 cm³ of sterile broth gives a 1/10 dilution, and repeating gives 1/100, 1/1000 and so on. A lawn plate is spread from each dilution and incubated. A plate with about 20 to 100 separate colonies is counted; each colony grew from one bacterium, so the count is scaled up by the volume and dilution to give the population density.",
+  "alt": "Four numbered panels: a yellow bottle of broth; four test tubes, each paler than the last, with curved arrows from each tube to the next; three agar plates with the word incubate; an agar plate with brown dots and the words 20–100.",
+  "description": [
+   "Start with the treated broth culture.",
+   "Serial dilution: 1 cm³ into 9 cm³ each step.",
+   "Spread a lawn plate from each dilution and incubate.",
+   "Count a plate with 20–100 separate colonies and scale up."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 6: antimicrobial substances",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 6: antimicrobial substances"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_serialDilutionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-rp10-method-al": {
+  "title": "Using a choice chamber",
+  "caption": "AQA's example method. First a control: with nothing in the base, put 12 animals in through the central hole, wait four minutes and count how many are in each half; six in each half are expected if there is no effect. To test light, cover half the chamber with black paper. To test humidity, put damp paper in one half and silica gel in the other, checking the gradient with cobalt chloride paper. Each time, count the animals in each half after four minutes, and use a chi-squared test.",
+  "alt": "Four numbered panels, each a round chamber seen from above with grey woodlice: one with woodlice spread across both halves and the words nothing in the base; one with the right half shaded dark and the words half covered; one with blue dots on the left marked damp and grey dots on the right marked dry; one with most woodlice in the left half and the words count each half.",
+  "description": [
+   "Control: nothing in the base.",
+   "Light: cover half with black paper.",
+   "Humidity: damp paper and silica gel.",
+   "Add 12 animals; count each half after four minutes."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 10: choice chambers and mazes",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 10: choice chambers and mazes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_rp10MethodAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-dilution-series-al": {
+  "title": "Making a glucose dilution series",
+  "caption": "Start with a 10 mmol dm⁻³ glucose standard. For each tube, measure the volume of standard with a graduated pipette (final concentration ÷ 10 × 2 cm³), then make it up to 2 cm³ with distilled water. This gives six tubes of known concentration, from 0.0 to 10.0 mmol dm⁻³.",
+  "alt": "Four numbered panels: an orange-tinted bottle marked 10 mmol dm⁻³; a graduated pipette; a test tube with a blue arrow of water going in; six tubes, getting more orange from left to right, with the words 0 to 10.",
+  "description": [
+   "Glucose standard: 10 mmol dm⁻³.",
+   "Measure the standard with graduated pipettes.",
+   "Make up to 2 cm³ with distilled water.",
+   "Six tubes from 0.0 to 10.0 mmol dm⁻³."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 11: a glucose calibration curve",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 11: a glucose calibration curve"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_dilutionSeriesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-rp11-method-al": {
+  "title": "Benedict's test and the colorimeter",
+  "caption": "Add 2 cm³ of Benedict's solution to each tube of standard and each unknown sample. Heat all the tubes together in a water bath at 90 °C for four minutes, then cool. Set the colorimeter to zero absorbance with the 0.0 mmol dm⁻³ tube heated with Benedict's, the blank, then read the absorbance of each sample in a cuvette.",
+  "alt": "Four numbered panels: a blue test tube with an arrow adding 2 cm³; three tubes in a pale blue water bath; a colorimeter reading 0.00 beside a blue cuvette; a colorimeter reading 1.19 beside an orange cuvette.",
+  "description": [
+   "Add 2 cm³ of Benedict's solution to every tube.",
+   "Heat together in a water bath at 90 °C for four minutes.",
+   "Zero the colorimeter with the blank.",
+   "Read the absorbance of each sample."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 11: a glucose calibration curve",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 11: a glucose calibration curve"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_rp11MethodAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-glucose-calibration-al": {
+  "title": "A glucose calibration curve (AQA sample results)",
+  "caption": "AQA's sample results at 600 nm with qualitative Benedict's solution. Absorbance rises steeply at low glucose concentrations, then more slowly: 0.76 at 2.0, 1.00 at 4.0, 1.15 at 6.0, 1.22 at 8.0 and 1.39 at 10.0 mmol dm⁻³. An unknown with an absorbance of 1.19 reads off at about 7 mmol dm⁻³.",
+  "alt": "A graph of absorbance from 0 to 1.6 against glucose concentration from 0 to 10 mmol dm⁻³. Six points joined by straight lines: 0 at 0, 0.76 at 2, 1.00 at 4, 1.15 at 6, 1.22 at 8 and 1.39 at 10. The line rises steeply at first and then flattens.",
+  "description": [
+   "0.0 mmol dm⁻³: absorbance 0.00 (the blank).",
+   "2.0: 0.76. 4.0: 1.00. 6.0: 1.15.",
+   "8.0: 1.22. 10.0: 1.39.",
+   "The curve flattens at higher concentrations."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 11: a glucose calibration curve",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 11: a glucose calibration curve"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "0.0 mmol dm⁻³: the blank, absorbance 0.00",
+    "ok": true,
+    "detail": "y(0) = 0"
+   },
+   {
+    "name": "2.0 mmol dm⁻³: absorbance 0.76",
+    "ok": true,
+    "detail": "y(2) = 0.76"
+   },
+   {
+    "name": "4.0 mmol dm⁻³: absorbance 1.00",
+    "ok": true,
+    "detail": "y(4) = 1"
+   },
+   {
+    "name": "6.0 mmol dm⁻³: absorbance 1.15",
+    "ok": true,
+    "detail": "y(6) = 1.15"
+   },
+   {
+    "name": "8.0 mmol dm⁻³: absorbance 1.22",
+    "ok": true,
+    "detail": "y(8) = 1.22"
+   },
+   {
+    "name": "10.0 mmol dm⁻³: absorbance 1.39",
+    "ok": true,
+    "detail": "y(10) = 1.39"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-point-quadrat-al": {
+  "title": "Using a point quadrat",
+  "caption": "Generate 10 sets of random coordinates before sampling, and lay two tape measures at right angles. Place the point quadrat frame at each pair of coordinates and lower each of its pointers in turn, recording a hit for every dandelion a pointer touches. With 10 placements there are 100 pointer samples, and percentage cover = hits ÷ pointer samples × 100.",
+  "alt": "Four numbered panels: two tape measures at right angles with red dots at random points and the label (6, 7); a frame with ten grey pointers above a green line of grass; the frame with a dandelion under one pointer, circled in red; the words hits ÷ samples × 100 and a red percent sign.",
+  "description": [
+   "Random coordinates, with tapes at right angles.",
+   "Place the point quadrat frame.",
+   "Record a hit for each dandelion touched.",
+   "Percentage cover = hits ÷ pointer samples × 100."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 12: the distribution of a species",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 12: the distribution of a species"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_pointQuadratAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
    },
    {
     "name": "at least two parts are labelled",

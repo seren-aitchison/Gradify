@@ -2538,26 +2538,6 @@
      "module": "Organisation"
     },
     {
-     "id": "u15-298",
-     "title": "Measuring the energy in food",
-     "module": "Organisation"
-    },
-    {
-     "id": "u15-299",
-     "title": "A balanced diet",
-     "module": "Organisation"
-    },
-    {
-     "id": "u15-300",
-     "title": "Diagnosing by sound and X-ray",
-     "module": "Organisation"
-    },
-    {
-     "id": "u15-301",
-     "title": "Joints as levers",
-     "module": "Organisation"
-    },
-    {
      "id": "u15-217",
      "title": "Starch digestion by germinating seeds",
      "module": "Organisation"
@@ -2723,8 +2703,28 @@
      "module": "Organisation"
     },
     {
+     "id": "u15-298",
+     "title": "Measuring the energy in food",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-299",
+     "title": "A balanced diet",
+     "module": "Organisation"
+    },
+    {
      "id": "u15-30",
      "title": "Investigating amylase and pH",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-300",
+     "title": "Diagnosing by sound and X-ray",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-301",
+     "title": "Joints as levers",
      "module": "Organisation"
     },
     {
@@ -3688,6 +3688,11 @@
      "module": "Genetic information, variation and relationships between organisms"
     },
     {
+     "id": "u15-211",
+     "title": "Required practical 6: antimicrobial substances",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
      "id": "u15-218",
      "title": "Karyotypes and chromosome disorders",
      "module": "Genetic information, variation and relationships between organisms"
@@ -3763,6 +3768,16 @@
      "module": "Organisms respond to changes in their internal and external environments"
     },
     {
+     "id": "u15-212",
+     "title": "Required practical 10: choice chambers and mazes",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-213",
+     "title": "Required practical 11: a glucose calibration curve",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
      "id": "u15-171",
      "title": "Genotype, phenotype and monohybrid inheritance",
      "module": "Genetics, populations, evolution and ecosystems"
@@ -3815,6 +3830,11 @@
     {
      "id": "u15-181",
      "title": "Succession and the conservation of habitats",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-214",
+     "title": "Required practical 12: the distribution of a species",
      "module": "Genetics, populations, evolution and ecosystems"
     },
     {

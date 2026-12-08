@@ -31,5 +31,12 @@
    "id": "controlNone",
    "text": "the control disc has no zone"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Required practical 6: antimicrobial substances"
+  }
  ]
 }

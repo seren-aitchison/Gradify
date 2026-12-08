@@ -2364,247 +2364,6 @@ SUM: Epidemiologists study large random samples and record incidence in frequenc
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.5 "Health issues" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: NHS, "Cancer": a condition in which cells in the body grow in an uncontrolled way | guidance | 2026-12-06 | https://www.nhs.uk/conditions/cancer/
 
-## Measuring the energy in food
-TIER: AI-checked
-S: Food labels tell you how many kilojoules are in a packet, but where does that number come from? The energy in food is stored in its molecules and is released when the food is burned, or respired in your cells. This lesson covers a simple practical for comparing the energy in foods by burning them, how to calculate the result, and what happens to energy you take in but don't use.
-LV: GCSE · Foundation and Higher
-O: Describe how to investigate the energy content of a food by burning a sample, and calculate the energy released
-O: Explain why foods differ in energy content, and what happens to energy taken in beyond the body's needs
-REQ: aqa-gcse-biology:4.2.2.1.m @2
-PRE: Digestive enzymes and bile
-H: Burning food to measure its energy @1
-HOOK: A peanut is small, but if you set fire to one it can burn for over a minute and boil a little water. How could you use that to compare foods?
-P: When a food burns, the energy stored in it is released as heat. If that heat warms a known amount of water, the temperature rise tells you how much energy was released. The method:
-- Measure a known volume of water, for example 20 cm³ (which has a mass of 20 g), into a boiling tube, clamp it and record its starting temperature.
-- Find the **mass** of a small piece of food, such as a crisp or nut.
-- Hold the food on a mounted needle, light it in a Bunsen flame, then hold it under the boiling tube until it has burned completely. Relight it if it goes out.
-- Stir and record the **highest temperature** the water reaches.
-P: Then calculate:
-- **Energy released (J) = mass of water (g) × 4.2 × temperature rise (°C)**. The 4.2 is the energy, in joules, needed to warm 1 g of water by 1 °C.
-- **Energy per gram of food = energy released ÷ mass of food (g)**, so foods of different masses can be compared fairly.
-P: For example, 20 g of water warmed by 30 °C has gained 20 × 4.2 × 30 = 2520 J. If the food had a mass of 0.5 g, that is 2520 ÷ 0.5 = 5040 J/g, about 5.0 kJ/g.
-DNEED: Labelled apparatus: burning food sample on a mounted needle under a clamped boiling tube of water with a thermometer
-DNEED: Flow of the calculation: mass of water × 4.2 × temperature rise = energy released, then ÷ mass of food = energy per gram
-!: "The result is the real energy in the food." This method always gives a value **lower** than the true figure. Heat escapes to the air and warms the tube, the food may not burn completely, and some energy is lost as light.
-M1@1: 10 g of water is heated from 20 °C to 45 °C by burning a food sample. How much energy did the water gain? | 1050 J | 105 J | 250 J | 1890 J | Temperature rise = 45 − 20 = 25 °C. Energy = 10 × 4.2 × 25 = 1050 J.
-M2@1: Why is the energy measured by this method lower than the true energy in the food? | Some heat is lost to the surroundings rather than warming the water | The water absorbs more heat than the food releases | The food gains mass as it burns, so less energy is released | The thermometer adds extra heat to the water as it is read | Heat escapes to the air and warms the tube and clamp, and some food may not burn fully, so the water gains less than the total energy released.
-SA1@1: Suggest two ways to make this investigation fairer when comparing two foods. | Use the same volume of water each time and the same distance between the food and the tube. Calculate the energy per gram of food so that samples of different mass can be compared. | Same volume / mass of water ; Same distance from food to tube / same apparatus ; Calculate energy per gram (to allow for different masses) ; Burn each sample completely
-K: **Energy (J) = mass of water (g) × 4.2 × temperature rise (°C)**; divide by the **mass of food** for energy per gram. Heat loss makes the result an **underestimate**.
-H: Energy content and storing extra energy @2
-P: Different foods store different amounts of energy per gram. **Fats** release about **37 kJ per gram**, more than twice as much as **carbohydrates** or **proteins**, which release about **17 kJ per gram**. That is why foods high in fat, such as nuts, butter and crisps, have the most energy per gram, while foods with lots of water or fibre, such as fruit and vegetables, have little.
-P: Cells respire **glucose** and other products of digestion to release the energy the body needs for keeping warm, moving, growing and keeping cells working. If a person regularly takes in **more energy than they use**, the extra is not wasted: the body uses the spare products of digestion to build **lipid (fat)** and stores it, mainly under the skin and around organs. Over time this causes weight gain and can lead to **obesity**. If a person takes in less energy than they use, the body uses its stores and they lose weight.
-DNEED: Bar chart of energy per gram: fat about 37 kJ/g, carbohydrate about 17 kJ/g, protein about 17 kJ/g
-!: "Only eating fat makes you put on fat." Any extra energy, whether from carbohydrate, fat or protein, can be turned into body fat if it is more than the body uses.
-M3@2: Which type of food releases the most energy per gram? | Fat | Carbohydrate | Protein | Fibre | Fat releases about 37 kJ/g, compared with about 17 kJ/g for carbohydrate and protein. Fibre is not digested, so it provides very little energy.
-SA2@2: Explain why someone who regularly eats more energy than they use gains weight. | The extra energy is not used in respiration, so the body converts it into fat and stores it, mainly under the skin and around organs. The stored fat increases body mass. | Energy taken in is more than energy used ; Excess is converted into fat ; Fat is stored (under skin / around organs), increasing mass
-K: **Fat** has about **37 kJ/g**; carbohydrate and protein about **17 kJ/g**. Energy taken in beyond what is used is **stored as fat**, leading to weight gain.
-EXAM4#biology-u15-298-e1@1: A student burned a 0.8 g piece of bread under 25 g of water. The water temperature rose from 21 °C to 37 °C. Calculate the energy released per gram of bread. Use energy = mass of water × 4.2 × temperature rise. | 4 | Temperature rise = 37 − 21 = 16 °C. Energy = 25 × 4.2 × 16 = 1680 J. Energy per gram = 1680 ÷ 0.8 = 2100 J/g (2.1 kJ/g). | Temperature rise = 16 °C ; → Energy = 1680 J ; → Divided by 0.8 ; → 2100 J/g | Using 37 °C as the temperature rise ; Forgetting to divide by the mass of food ; Dividing by the mass of water |  | Allow error carried forward from an incorrect temperature rise.
-EXAM2#biology-u15-298-e2@1: Give two reasons why the value calculated in this investigation is lower than the value on the food label. | 2 | Heat is lost to the surroundings and warms the boiling tube instead of the water, and the food may not burn completely. | Heat lost to the air / surroundings / tube ; Incomplete burning of the food ; Energy lost as light | Saying the thermometer was wrong, with no reason ; Saying the water was too cold ; Human error with no detail |  | Any two valid reasons; a general "human error" gains no mark.
-EXAM3#biology-u15-298-e3@2: Explain why eating large amounts of peanuts, which contain a lot of fat, every day without more exercise could lead to weight gain. | 3 | Fat releases about 37 kJ per gram, more than twice as much as carbohydrate or protein, so peanuts have a high energy content. If the energy intake is greater than the energy used by the body, the extra is converted into fat and stored, so the person's mass increases. | Fat has a high energy content (about 37 kJ/g / more than carbohydrate or protein) ; Energy intake greater than energy used ; → Excess stored as fat, increasing mass | Saying fat from peanuts is stored unchanged ; Saying protein in peanuts causes weight gain ; No idea of energy balance |  | The second and third marks need the idea of intake exceeding use.
-EV: established | Burning a food sample under water and using energy = mass of water × 4.2 × temperature rise gives an estimate of its energy content that is lower than the true value because of heat loss and incomplete combustion.
-EV: established | Fats release about 37 kJ/g and carbohydrates and proteins about 17 kJ/g; energy intake beyond expenditure is stored as body fat.
-T: Energy content | The energy released by a set mass of a food, usually given in kJ per gram or per 100 g
-T: Kilojoule (kJ) | A unit of energy equal to 1000 joules
-T: Energy balance | The balance between energy taken in from food and energy used by the body
-Q: What equation gives the energy released when food heats water? | Energy (J) = mass of water (g) × 4.2 × temperature rise (°C).
-Q: Why divide by the mass of the food? | So that samples of different mass can be compared fairly (energy per gram).
-Q: Why does burning food underestimate its energy? | Heat is lost to the surroundings and the food may not burn completely.
-Q: About how much energy does 1 g of fat release? | About 37 kJ.
-Q: What happens to energy taken in beyond what the body uses? | It is converted into fat and stored.
-SUM: Burning a food under a known mass of water and measuring the temperature rise estimates its energy content.
-SUM: Energy (J) = mass of water × 4.2 × temperature rise; divide by the mass of food to compare foods fairly.
-SUM: The result is an underestimate because heat escapes and food may not burn completely.
-SUM: Fat has about twice the energy per gram of carbohydrate or protein; extra energy intake is stored as body fat.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1 "The human digestive system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: OpenStax, Biology 2e, section 34.2 "Nutrition and Energy Production": energy from food, and storage of excess energy as fat | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/34-2-nutrition-and-energy-production
-
-## A balanced diet
-TIER: AI-checked
-S: Your body needs more than just energy from food: it needs raw materials to grow and repair, and small amounts of substances that keep cells and organs working. A balanced diet provides all of these in the right amounts. This lesson covers the main components of a diet and what each does, and the health problems caused by eating too much sugar, fat and salt.
-LV: GCSE · Foundation and Higher
-O: Describe the components of a balanced diet and the function of each
-O: Explain the effects on health of eating too much sugar, fat and salt
-REQ: aqa-gcse-biology:4.2.2.1.m @1
-PRE: Digestive enzymes and bile
-H: What a balanced diet contains @1
-HOOK: Sailors on long voyages used to lose their teeth and bleed from their gums, even though they had plenty to eat. What was missing?
-P: A **balanced diet** contains all the nutrients the body needs, in the right proportions, along with enough energy for the person's activity. The main components:
-- **Carbohydrates** (such as starch and sugars): the main source of **energy** for respiration.
-- **Fats (lipids):** a concentrated energy store; also used to make cell membranes and to insulate the body.
-- **Protein:** for **growth and repair**, building new cells, enzymes and antibodies.
-- **Minerals:** needed in small amounts. **Iron** is used to make **haemoglobin** in red blood cells; too little causes **anaemia** (tiredness, pale skin). **Calcium** is needed for bones and teeth.
-- **Vitamins:** needed in tiny amounts. **Vitamin C** keeps skin, gums and blood vessels healthy; too little causes **scurvy** (bleeding gums). **Vitamin D** helps absorb calcium; too little causes weak, soft bones (rickets).
-- **Fibre:** cellulose from plants, which is not digested but gives the gut something to push against, keeping food moving and preventing **constipation**.
-- **Water:** needed for chemical reactions in cells, for transporting substances in blood, and to replace water lost in sweat, urine and breath.
-P: How much of each a person needs depends on their **age**, **sex**, **activity** and whether they are pregnant. A growing teenager needs more protein than an adult of the same mass, and an active person needs more energy than an inactive one.
-DNEED: Plate-style chart of a balanced meal divided into carbohydrate, protein, fruit and vegetables (vitamins, minerals, fibre) and a small portion of fat, with water alongside
-DNEED: Table of nutrients with each one's function and the deficiency it prevents: iron (anaemia), vitamin C (scurvy), vitamin D (rickets), fibre (constipation)
-!: "Fibre provides lots of energy." Fibre is not digested, so it gives almost no energy. Its job is to keep the gut working properly.
-M1@1: A person feels tired and has pale skin. A blood test shows too little haemoglobin. Which mineral is most likely lacking? | Iron | Calcium | Sodium | Iodine | Iron is needed to make haemoglobin. Too little iron causes anaemia, with tiredness and pale skin.
-M2@1: What is the main function of protein in the diet? | Growth and repair of tissues | Providing fibre for the gut | Insulating the body under the skin | Supplying most of the body's energy | Protein supplies amino acids, which cells use to build new proteins for growth and repair.
-SA1@1: Explain why fibre is an important part of the diet, even though it is not digested. | Fibre adds bulk to the food in the intestines, giving the gut muscles something to push against. This keeps food moving through the gut and prevents constipation. | Adds bulk ; Muscles of gut can push it along / keeps food moving ; Prevents constipation
-K: **Carbohydrate** and **fat** for energy, **protein** for growth and repair, **iron** for haemoglobin, **vitamin C** for healthy skin and gums, **fibre** against constipation, and **water** for reactions and transport.
-H: Too much sugar, fat and salt @2
-P: Many processed foods and drinks contain a lot of sugar, fat and salt. Eating too much of them over a long time harms health:
-- **Too much sugar:** adds a lot of energy, so it can lead to weight gain and **obesity**, which raises the risk of **type 2 diabetes**. Sugar is also used by bacteria in the mouth, which make acid that causes **tooth decay**.
-- **Too much fat:** fat has a high energy content, so it can lead to obesity. A diet high in **saturated fat** raises blood **cholesterol**, which can build up in the walls of arteries, narrowing them and increasing the risk of **coronary heart disease** and heart attacks.
-- **Too much salt:** linked to **high blood pressure**, which strains the heart and blood vessels and increases the risk of **stroke**, heart disease and kidney damage.
-P: Food labels show how much sugar, fat, saturated fat and salt a food contains, often with traffic-light colours, so people can compare foods and choose a healthier diet.
-DNEED: Front-of-pack food label with traffic-light colours for fat, saturated fat, sugar and salt, each linked by an arrow to its health risk (obesity and type 2 diabetes, heart disease, high blood pressure)
-!: "All fat in the diet is bad for you." The body needs some fat for energy, cell membranes and some vitamins. The risk comes from eating too much, especially of saturated fat.
-M3@2: Which health problem is most closely linked with eating too much salt? | High blood pressure | Scurvy and bleeding gums | Rickets and soft bones | Anaemia and tiredness | A high salt intake is linked with high blood pressure, which increases the risk of stroke and heart disease. Scurvy, rickets and anaemia are caused by deficiencies.
-SA2@2: Explain how a diet high in saturated fat can increase the risk of a heart attack. | Saturated fat raises the level of cholesterol in the blood. Cholesterol builds up in the walls of the coronary arteries, narrowing them, so less blood and oxygen reaches the heart muscle. | Raises blood cholesterol ; Fatty deposits build up in (coronary) arteries, narrowing them ; Less blood / oxygen reaches heart muscle
-K: Too much **sugar**: obesity, **type 2 diabetes**, tooth decay. Too much **saturated fat**: obesity, high **cholesterol**, **coronary heart disease**. Too much **salt**: **high blood pressure** and stroke.
-EXAM3#biology-u15-299-e1@1: Give the function in the body of each of these components of a balanced diet: protein, iron and vitamin C. | 3 | Protein is used for growth and repair of tissues. Iron is used to make haemoglobin in red blood cells. Vitamin C keeps skin, gums and blood vessels healthy and prevents scurvy. | Protein: growth and repair ; Iron: making haemoglobin / red blood cells ; Vitamin C: healthy skin / gums, prevents scurvy | Saying protein is the main energy source ; Saying iron makes bones strong ; Saying vitamin C prevents rickets |  | One mark for each component; naming the deficiency disease alone (anaemia, scurvy) is allowed.
-EXAM2#biology-u15-299-e2@1: Explain why a teenager may need more protein than an adult of the same mass. | 2 | Teenagers are still growing, so they need more protein to make new cells and tissues than an adult, who mainly needs protein for repair. | Teenager is still growing ; → Protein needed to build new cells / tissues | Saying teenagers need protein for energy ; Saying adults need no protein ; No link to growth |  | The second mark is for linking growth to the use of protein.
-EXAM4#biology-u15-299-e3@2: A ready meal contains a lot of sugar and salt. Explain two ways that eating such meals regularly could harm a person's health. | 4 | Too much sugar adds extra energy that may be stored as fat, leading to obesity, which increases the risk of type 2 diabetes. Too much salt can cause high blood pressure, which increases the risk of a stroke or heart disease. | Sugar: extra energy / stored as fat / obesity ; → Increased risk of type 2 diabetes (or tooth decay) ; Salt: raises blood pressure ; → Increased risk of stroke / heart disease | Saying salt causes diabetes ; Saying sugar causes high blood pressure directly ; Naming diseases with no explanation |  | Two marks for each substance: the effect, then the linked health risk.
-EV: established | A balanced diet provides carbohydrate and fat for energy, protein for growth and repair, minerals such as iron for haemoglobin, vitamins such as vitamin C, fibre to prevent constipation, and water.
-EV: established | Excess sugar is linked to obesity, type 2 diabetes and tooth decay; excess saturated fat to raised cholesterol and coronary heart disease; and excess salt to high blood pressure and stroke.
-T: Balanced diet | A diet with all the nutrients the body needs, in the right proportions
-T: Fibre | Undigested plant material that keeps food moving through the gut
-T: Anaemia | A shortage of red blood cells or haemoglobin, for example from too little iron
-T: Scurvy | A disease caused by too little vitamin C, with bleeding gums
-T: Obesity | Being very overweight, with a lot of stored body fat
-Q: What is protein used for? | Growth and repair.
-Q: What is iron needed for? | Making haemoglobin in red blood cells.
-Q: What does a lack of vitamin C cause? | Scurvy.
-Q: Why is fibre needed? | To keep food moving through the gut and prevent constipation.
-Q: What is too much salt linked to? | High blood pressure, stroke and heart disease.
-Q: What is too much saturated fat linked to? | High cholesterol and coronary heart disease.
-SUM: A balanced diet has carbohydrate, fat, protein, vitamins, minerals, fibre and water in the right amounts.
-SUM: Iron makes haemoglobin (lack: anaemia); vitamin C keeps gums and skin healthy (lack: scurvy); fibre prevents constipation.
-SUM: Too much sugar leads to obesity, type 2 diabetes and tooth decay; too much saturated fat to heart disease.
-SUM: Too much salt raises blood pressure, increasing the risk of stroke and heart disease.
-SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1 "The human digestive system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
-SRC: OpenStax, Biology 2e, section 34.2 "Nutrition and Energy Production": nutrients, vitamins and minerals, and their roles | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/34-2-nutrition-and-energy-production
-SRC: NHS, "The Eatwell Guide": the proportions of food groups in a healthy diet, and limiting sugar, saturated fat and salt | secondary | 2026-12-07 | https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
-
-## Diagnosing by sound and X-ray
-TIER: AI-checked
-S: Some of the most useful clues about the inside of the body can be gathered without a single cut. A practitioner with a stethoscope can listen to the heart, lungs and gut, and a low-dose X-ray of the breast can show a tumour long before it can be felt. This lesson looks at how these two techniques work, what they reveal, and where they fall short.
-LV: Level 3 · Applied human biology
-O: Describe how a practitioner uses auscultation to assess the heart, lungs and gut, and what the sounds can reveal
-O: Describe how a mammogram is carried out and what it can show
-O: Evaluate the benefits and drawbacks of auscultation and mammography as diagnostic techniques
-REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.2 @1,3
-REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.15 @2,3
-H: Listening to the body @1
-HOOK: The "lub-dub" of your heartbeat is not the sound of muscle squeezing. Before reading on, guess: what is actually making the noise?
-P: **Auscultation** means listening to sounds made inside the body, usually with a **stethoscope**. The chest piece picks up vibrations from the skin and carries them along tubes to the practitioner's ears. A doctor, nurse or paramedic presses it on set places on the chest, back or abdomen, and compares what they hear with what a healthy body sounds like.
-- **Heart:** the first sound ("lub") is the valves between the atria and ventricles snapping shut; the second ("dub") is the valves into the arteries closing. A **murmur**, a whooshing between the sounds, can mean a valve is leaking or narrowed.
-- **Lungs:** healthy air flow makes soft, even sounds. **Crackles** can mean fluid in the air sacs, as in pneumonia or heart failure; a high-pitched **wheeze** suggests narrowed airways, as in asthma.
-- **Gut:** gurgling bowel sounds show the intestines are moving food along; silence or very high-pitched sounds can point to a blockage.
-P: The practitioner also notes the **rate** and **rhythm** of the heartbeat, and whether sounds are the same on both sides of the chest.
-DNEED: Front of a chest outline showing where a stethoscope is placed to listen to each of the four heart valves (aortic, pulmonary, tricuspid, mitral), with a separate panel of the stethoscope labelled: chest piece, tubing, earpieces
-!: "The heart sounds are the muscle contracting." The sounds come from heart valves closing, which is why a faulty valve changes the sound.
-M1@1: A doctor hears a whooshing sound between the "lub" and the "dub" of a patient's heartbeat. What does this most likely suggest? | A heart valve is leaking or narrowed | The patient's airways are narrowed | The patient's intestines are blocked | The heart muscle has stopped contracting | A murmur is caused by blood flowing unevenly through a faulty valve. Wheezes come from airways and bowel sounds from the gut.
-M2@1: A practitioner hears crackles at the base of both lungs. What is the most likely cause? | Fluid in the air sacs | Narrowed airways | A leaking heart valve | A blocked intestine | Crackles come from fluid in the air sacs, as in pneumonia or heart failure. Narrowed airways give a wheeze, and valves and the gut make their own, different sounds.
-K: **Auscultation** is listening to body sounds with a **stethoscope**. Heart sounds come from **valves closing**, and a **murmur** suggests a faulty valve; **crackles** and **wheezes** point to lung problems; bowel sounds show gut movement.
-H: Mammography @2
-P: A **mammogram** is an X-ray picture of the breast. The breast is pressed firmly between two flat plates for a few seconds while a low dose of X-rays passes through. Pressing spreads the tissue thin, which gives a sharper picture with a smaller dose. Usually two pictures are taken of each breast, from above and from the side.
-P: X-rays pass easily through fatty tissue but are absorbed more by dense tissue. A **tumour** shows up as a pale lump, and tiny pale specks called **calcifications** can be an early sign of cancer. A specialist reads the images; anything unusual leads to more tests, such as an ultrasound scan or a **biopsy**, where a small sample of tissue is removed and looked at under a microscope.
-P: In the UK, women aged about 50 to 71 are invited for **screening** every three years, so cancers can be found before there are any symptoms. Mammograms are also used to investigate a lump that someone has already noticed.
-DNEED: Side view of a breast compressed between an upper and a lower plate, an X-ray source above and a detector below, with labels: compression plate, X-ray beam, detector; plus a sketch mammogram with a pale irregular mass and small pale specks labelled tumour and calcifications
-!: "A mammogram shows for certain whether someone has cancer." It shows areas that look abnormal. Only a biopsy can confirm cancer, and many recalled people turn out not to have it.
-M1@2: Why is the breast pressed between two plates during a mammogram? | To spread the tissue thin, so a lower dose gives a clearer image | To push any tumour to the surface where it shows up | To slow blood flow so the tissue absorbs more X-rays | To warm the tissue so that tumours appear brighter | Compression makes the tissue thinner and evenly spread, so fewer X-rays are needed and small details are easier to see.
-K: A **mammogram** is a low-dose **X-ray** of a compressed breast. Dense areas such as **tumours** and **calcifications** show up pale; a **biopsy** is needed to confirm cancer.
-H: Weighing up the techniques @3
-P: Both techniques are **non-invasive**: nothing enters the body. But they differ in cost, risk and how much they can tell you.
-- **Auscultation, benefits:** quick, cheap, painless, needs only a stethoscope, so it can be done anywhere, by many kinds of practitioner.
-- **Auscultation, drawbacks:** it depends on the listener's skill and hearing, so it is **subjective**; it suggests a problem but rarely names the cause, so tests such as an echocardiogram or chest X-ray usually follow.
-- **Mammography, benefits:** finds tumours too small to feel, so treatment can start earlier, when it is more likely to work; it gives an image that can be stored and compared with later ones.
-- **Mammography, drawbacks:** a small dose of **ionising radiation**; it can be uncomfortable; **false positives** cause worry and extra tests; it can find slow cancers that would never have caused harm (**overdiagnosis**); and it works less well in dense breast tissue, common in younger women.
-P: That is why these techniques are usually first steps: they decide who needs further, more specific tests.
-DNEED: Flow chart from symptom or screening invitation, through auscultation or mammogram, to 'normal' or 'abnormal: further tests' (echocardiogram, chest X-ray, ultrasound, biopsy), ending at diagnosis
-MS1@3: Which are drawbacks of mammography? | It uses a small dose of ionising radiation ; It can give false positive results ; It is less clear in dense breast tissue | It is invasive, because a tube enters the body ; It depends entirely on the practitioner's hearing ; It cannot detect lumps that are too small to feel | Mammography uses X-rays, can wrongly flag healthy tissue, and dense tissue hides detail. It is non-invasive, and its big strength is finding lumps too small to feel; hearing matters for auscultation, not imaging.
-M3@2,3: A 40-year-old woman with dense breast tissue can feel a lump, but her mammogram looks clear. What is the best advice? | Have further tests, since dense tissue can hide a tumour | Ignore the lump, because the mammogram was clear | Have auscultation of the breast to listen for the lump | Repeat the same mammogram, as the first one was faulty | Dense tissue is pale on a mammogram, just like a tumour, so a lump can be missed. A clear image does not rule cancer out; an ultrasound or biopsy is the next step.
-SA2@3: Explain why auscultation is usually followed by other tests before a diagnosis is made. | Auscultation shows that something sounds abnormal, such as a murmur or crackles, but several different conditions can make the same sound, and what is heard depends on the practitioner's skill. So it points to where the problem is rather than naming the cause; tests such as an echocardiogram or chest X-ray then show the structure directly and confirm the diagnosis. | Shows an abnormality but not its cause ; Different conditions make similar sounds ; Subjective (depends on skill or hearing) ; Further tests (imaging) show the structure and confirm the diagnosis
-K: Both techniques are **non-invasive** first steps. Auscultation is cheap and quick but **subjective**; mammography finds small tumours early but uses **ionising radiation** and can give **false positives**.
-EXAM3#biology-u15-300-e1@1: Describe how auscultation of the heart can help a practitioner identify a problem with a heart valve. | 3 | The practitioner listens to the heart with a stethoscope placed on the chest. The normal sounds are made by valves closing. A faulty valve, leaking or narrowed, makes blood flow unevenly, which causes a murmur: an extra whooshing sound. | Listens with a stethoscope (on the chest) ; Normal heart sounds are made by valves closing ; A faulty (leaking or narrowed) valve causes a murmur | Saying the sounds are made by the heart muscle ; Describing lung sounds instead of heart sounds |  | Link the sound to the valve: one mark for the stethoscope, one for what makes normal sounds, one for what a faulty valve adds.
-EXAM4#biology-u15-300-e2@2,3: Explain why women aged 50 to 71 are offered mammograms even when they have no symptoms. | 4 | A mammogram can show a tumour that is too small to feel, so cancer can be found before symptoms appear. Treatment can then start earlier, when it is more likely to succeed. The risk of breast cancer rises with age, so screening this group finds more cancers. The benefit is judged to outweigh the small radiation dose and the risk of false positives. | Detects tumours too small to feel (before symptoms) ; → Earlier treatment is more likely to succeed ; Risk of breast cancer is higher in older women ; Benefits judged to outweigh risks (radiation dose, false positives) | Saying a mammogram prevents cancer ; Saying a mammogram confirms cancer without further tests |  | Screening is about finding disease early. Chain the reasons: small tumour found, earlier treatment, better outcome; then show you know there is a trade-off.
-EXAM4#biology-u15-300-e3@3: Evaluate auscultation as a way of diagnosing lung disease. | 4 | Auscultation is quick, cheap and non-invasive, and crackles or wheezes can show that something is wrong with the lungs. However, it is subjective, because it depends on the practitioner's skill and hearing, and several diseases make similar sounds, so it rarely identifies the exact cause. It is best used as a first check, followed by tests such as a chest X-ray. | Quick, cheap or non-invasive ; Crackles or wheezes show an abnormality ; Subjective (depends on skill or hearing) ; Cannot identify the exact cause, so further tests are needed ; Judgement: useful as a first check | Giving only benefits or only drawbacks ; No overall judgement |  | Evaluate needs both sides and a conclusion. A sentence such as "useful as a first check, but not enough on its own" earns the judgement mark.
-EV: established | Heart sounds are produced by the closing of the heart valves, and murmurs are caused by turbulent blood flow, often through a damaged valve.
-EV: established | Mammography detects breast tumours and calcifications before they can be felt, but screening also produces false positives and some overdiagnosis.
-T: Auscultation | Listening to sounds inside the body, usually with a stethoscope, to help diagnose disease
-T: Stethoscope | An instrument that carries sounds from the body surface to the listener's ears
-T: Murmur | An extra whooshing heart sound caused by uneven blood flow, often through a faulty valve
-T: Mammogram | A low-dose X-ray image of the breast, used to look for tumours
-T: Biopsy | Removing a small sample of tissue so it can be examined under a microscope
-T: False positive | A test result suggesting disease in someone who does not have it
-Q: What makes the "lub" and "dub" heart sounds? | The heart valves closing: first the valves between atria and ventricles, then the valves into the arteries.
-Q: What can crackles and wheezes heard in the lungs suggest? | Crackles suggest fluid in the air sacs; a wheeze suggests narrowed airways, as in asthma.
-Q: What does a tumour look like on a mammogram? | A pale area, because dense tissue absorbs more X-rays than the fatty tissue around it.
-Q: Name two drawbacks of mammography. | Any two of: ionising radiation, false positives, overdiagnosis, discomfort, less clear in dense breast tissue.
-SUM: Auscultation uses a stethoscope to listen to the heart, lungs and gut; heart sounds come from valves closing, and murmurs suggest a faulty valve.
-SUM: A mammogram is a low-dose X-ray of a compressed breast that can reveal tumours and calcifications too small to feel.
-SUM: Both are non-invasive first steps: auscultation is cheap but subjective, and mammography finds cancer early but uses radiation and can give false positives.
-SRC: OpenStax, Anatomy and Physiology 2e, section 19.3 "Cardiac Cycle": heart sounds and murmurs | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle
-SRC: NHS, "Breast cancer screening" | secondary | 2026-12-07 | https://www.nhs.uk/conditions/breast-screening-mammogram/
-
-## Joints as levers
-TIER: AI-checked
-S: Every time you nod, stand on tiptoe or lift a cup, your skeleton is working as a set of levers. Bones are the rigid bars, joints are the pivots and muscles supply the pull. Sorting a movement into a first, second or third order lever explains why some movements are strong and others are fast.
-LV: A level
-O: Describe how bones, joints and muscles act together as a lever
-O: Identify first, second and third order levers in the body, with an example of each
-O: Use the principle of moments to explain the trade-off between force and range of movement
-REQ: eduqas-a-level-biology:section-b.494 @1,2
-REQ: wjec-a-level-biology:section-b.510 @1,2
-H: The parts of a lever @1
-HOOK: Your biceps attaches only a few centimetres from your elbow. Guess: to hold a 1 kg bag in your hand, does it pull with less, the same, or far more force than the bag's weight?
-P: A **lever** is a rigid bar that turns about a fixed point. Every lever has three parts:
-- the **fulcrum** (pivot): the point the bar turns about; in the body this is a **joint**
-- the **effort**: the force that moves the bar; in the body this is a **muscle** pulling through its tendon where it attaches to the bone
-- the **load**: the force being moved or resisted, such as the weight of the body part plus anything it holds
-P: The bone is the rigid bar. Muscles can only pull, never push, so each movement in one direction needs a muscle on that side, and an **antagonistic** muscle to move the bone back.
-DNEED: A plain lever bar on a triangular pivot with arrows for effort and load, labelled fulcrum, effort, load, effort arm and load arm, beside the forearm drawn the same way with the elbow, biceps and hand labelled
-M1@1: In the body, which structure acts as the fulcrum of a lever? | A joint | A muscle | A tendon | The load being lifted | The bar turns about the joint, so the joint is the fulcrum. The muscle supplies the effort, through its tendon.
-K: In a body lever, the **bone** is the bar, the **joint** is the **fulcrum**, the **muscle** gives the **effort**, and the **load** is the weight being moved.
-H: Three orders of lever @2
-P: The order of a lever depends on which part sits in the **middle**. A quick way to remember: "**F-L-E**, 1-2-3": in a first order lever the Fulcrum is in the middle, in a second the Load, in a third the Effort.
-- **First order** (fulcrum in the middle): nodding your head. The joint between the skull and the top vertebra is the fulcrum; the weight of the front of the face is the load; neck muscles at the back pull down as the effort.
-- **Second order** (load in the middle): rising onto tiptoe. The ball of the foot is the fulcrum; the body's weight, passing down through the ankle, is the load; the calf muscle pulls up on the heel through the Achilles tendon as the effort.
-- **Third order** (effort in the middle): bending the elbow. The elbow is the fulcrum; the biceps pulls on the forearm just below the elbow as the effort; the weight of the forearm and hand is the load further away.
-P: Third order levers are by far the most common in the body; most limb movements work this way.
-DNEED: Three panels side by side, one per lever order, each showing a body example (head nodding on the neck, rising onto tiptoe, biceps bending the elbow) above a simple bar diagram with F, L and E marked in their positions and the middle part highlighted
-!: "Standing on tiptoe is a first order lever because the ankle is in the middle." The pivot is the ball of the foot, and the body's weight acts between it and the heel, so the load is in the middle: second order.
-M2@2: When the biceps bends the arm at the elbow, which order of lever is working, and why? | Third order: the effort is between the fulcrum and the load | First order: the fulcrum is between the effort and the load | Second order: the load is between the fulcrum and the effort | Third order: the load is between the effort and the fulcrum | The elbow is the fulcrum, the biceps attaches close to it, and the load is in the hand further away, so the effort is in the middle.
-M3@2,3: When you bite, the jaw joint is the fulcrum, the chewing muscles attach between the joint and the teeth, and the food is at the teeth. Which order of lever is this, and how does the force on food at the front teeth compare with the muscle force? | Third order; the force on the food is smaller | Second order; the force on the food is larger | First order; the two forces are equal | Third order; the force on the food is larger | The effort lies between the fulcrum and the load, so it is third order: the effort arm is shorter than the load arm, so the force on the food is less than the muscle force. That is why tough food is chewed with the back teeth, nearer the joint.
-K: **First order**: fulcrum in the middle (nodding). **Second order**: load in the middle (tiptoe). **Third order**: effort in the middle (biceps bending the elbow).
-H: Force against speed @3
-P: A lever balances when the turning effects, or **moments**, on each side are equal. A moment is the force multiplied by its distance from the fulcrum.
-E: effort × effort arm = load × load arm
-DNEED: Forearm held horizontal with the elbow as the fulcrum, biceps attached 4 cm from the elbow pulling up, and a 20 N weight in the hand 32 cm from the elbow, with both distances marked
-P: The **effort arm** is the distance from the fulcrum to where the effort acts; the **load arm** is the distance to the load. Their ratio is the **mechanical advantage**. In a second order lever the effort arm is always longer, so a small muscle force can move a large load. In a third order lever the effort arm is always shorter, so the muscle must pull much harder than the load, but a small shortening of the muscle swings the end of the limb a long way, quickly.
-X: The biceps attaches 4 cm from the elbow. The hand holds a 20 N weight 32 cm from the elbow. Ignoring the forearm's own weight, what force must the biceps produce?
-> effort × 4 cm = 20 N × 32 cm
-> effort = 640 ÷ 4 = 160 N
-> The biceps pulls with 8 times the load's weight: a third order lever trades force for speed and range.
-M2@3: Why are third order levers in the limbs described as giving speed and range of movement rather than strength? | A short effort arm means a small muscle shortening moves the load far | A long effort arm means the muscle needs less force than the load | The fulcrum lies between effort and load, so the forces always balance | The load lies between effort and fulcrum, so the muscle moves further | With the effort close to the joint, the muscle must pull harder than the load, but the far end of the bone moves much further and faster.
-NUM2@3: A calf muscle acts 15 cm from the ball of the foot. The body's weight of 600 N acts 10 cm from the ball of the foot. What force must the calf muscle produce to lift the heel? | 400 | 0 | N | effort × 15 = 600 × 10, so effort = 6000 ÷ 15 = 400 N. The effort arm is longer, so the muscle needs less force than the load: a second order lever.
-SA2@3: Explain why most limb movements use third order levers, even though the muscles must then pull harder than the load. | In a third order lever the muscle attaches close to the joint, so its effort arm is short. A small shortening of the muscle swings the far end of the limb through a large distance, quickly. Speed and range of movement matter for running, throwing and reaching, and muscles can produce large forces, so the body trades force for speed. | Muscle attaches close to the joint (short effort arm) ; → Small muscle shortening moves the end of the limb a long way ; Gives speed or range of movement ; Muscles can produce large forces, so force is traded for speed
-K: effort × effort arm = load × load arm. **Second order** levers give a **mechanical advantage** (strength); **third order** levers need more muscle force but give **speed and range** of movement.
-EXAM3#biology-u15-301-e1@2: Identify the fulcrum, the effort and the load when a person rises onto their toes, and explain why this is a second order lever. | 3 | The fulcrum is the ball of the foot. The effort is the calf muscle pulling on the heel through the Achilles tendon. The load is the body's weight acting through the ankle. The load lies between the fulcrum and the effort, so it is second order. | Fulcrum: ball of the foot ; Effort: calf muscle (via Achilles tendon) and Load: body weight (at the ankle) ; → Load is between the fulcrum and the effort | Naming the ankle as the fulcrum ; Saying the effort is in the middle |  | Name all three parts, then use their positions to justify the order: the order depends on which part is in the middle.
-EXAM2#biology-u15-301-e2@3: Calculate the force the biceps must produce when a student holds a 30 N weight in the hand, 30 cm from the elbow. The biceps attaches 5 cm from the elbow. Ignore the weight of the forearm. | 2 | Correct use of moments: effort × 5 = 30 × 30. So the biceps force = 900 ÷ 5 = 180 N. | Correct use of moments: effort × 5 = 30 × 30 ; Biceps force = 180 N | Multiplying instead of dividing ; Missing unit |  | Write the moments equation first, with both distances in the same unit, then rearrange for the effort.
-EXAM4#biology-u15-301-e3@2,3: Compare first, second and third order levers in the human body, giving an example of each. | 4 | In a first order lever the fulcrum is between the effort and the load, as when the neck muscles nod the head. In a second order lever the load is in the middle, as when the calf raises the body onto the toes; it gives a mechanical advantage. In a third order lever the effort is in the middle, as when the biceps bends the elbow; it needs a large force but gives speed and range. | First order: fulcrum in the middle, with example ; Second order: load in the middle, with example ; Third order: effort in the middle, with example ; Second order gives strength, whereas third order gives speed or range | Examples without saying where each part lies ; Mixing up second and third order |  | Compare means set them side by side: for each order say which part is in the middle, give a body example, and contrast what each lever is good for.
-EV: established | Most joints of the limbs work as third order levers, with muscles inserting close to the joint, which favours speed and range of movement over force.
-EV: established | For a lever in balance, the effort multiplied by its distance from the fulcrum equals the load multiplied by its distance from the fulcrum.
-T: Lever | A rigid bar that turns about a fixed point; in the body, a bone moved by a muscle about a joint
-T: Fulcrum | The fixed point a lever turns about; in the body, a joint
-T: Effort | The force that moves a lever; in the body, the pull of a muscle
-T: Load | The force a lever moves or resists, such as the weight of a body part
-T: Moment | The turning effect of a force: force multiplied by its distance from the fulcrum
-T: Mechanical advantage | The ratio of effort arm to load arm; above 1 means a small effort can move a bigger load
-Q: Which part is in the middle in each order of lever? | First order: fulcrum. Second order: load. Third order: effort.
-Q: Give an example of a third order lever in the body. | The biceps bending the arm at the elbow.
-Q: Give an example of a second order lever in the body. | Rising onto the toes: fulcrum at the ball of the foot, calf muscle as effort.
-Q: Why does the biceps pull with a much larger force than the weight in the hand? | It attaches close to the elbow, so its effort arm is much shorter than the load arm.
-SUM: In a body lever the bone is the bar, the joint the fulcrum, the muscle the effort and the body part's weight the load.
-SUM: The order depends on what sits in the middle: fulcrum (first, nodding), load (second, tiptoe), effort (third, elbow flexion).
-SUM: Using moments, second order levers give strength, while third order levers need large muscle forces but give speed and range.
-SRC: OpenStax, Anatomy and Physiology 2e, section 11.1 "Interactions of Skeletal Muscles, Their Fascicle Arrangement, and Their Lever Systems" | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems
-SRC: OpenStax, College Physics 2e, section 9.6 "Forces and Torques in Muscles and Joints" | secondary | 2026-12-08 | https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints
-
 ## Starch digestion by germinating seeds
 TIER: AI-checked
 S: A seed is packed with starch, but a growing shoot needs sugar. As a seed germinates it makes amylase to break its store down. You can watch this happen by laying seeds on agar that contains starch: wherever the starch has been digested, the agar stays clear when iodine is added.
@@ -4902,6 +4661,121 @@ SUM: Health education, laws and preventive medicines reduce risk in whole popula
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 2.3 on preventative health care strategies | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: NHS, "Allergies": allergy testing and avoiding allergens | secondary | 2026-12-08 | https://www.nhs.uk/conditions/allergies/
 
+## Measuring the energy in food
+TIER: AI-checked
+S: Food labels tell you how many kilojoules are in a packet, but where does that number come from? The energy in food is stored in its molecules and is released when the food is burned, or respired in your cells. This lesson covers a simple practical for comparing the energy in foods by burning them, how to calculate the result, and what happens to energy you take in but don't use.
+LV: GCSE · Foundation and Higher
+O: Describe how to investigate the energy content of a food by burning a sample, and calculate the energy released
+O: Explain why foods differ in energy content, and what happens to energy taken in beyond the body's needs
+REQ: aqa-gcse-biology:4.2.2.1.m @2
+PRE: Digestive enzymes and bile
+H: Burning food to measure its energy @1
+HOOK: A peanut is small, but if you set fire to one it can burn for over a minute and boil a little water. How could you use that to compare foods?
+P: When a food burns, the energy stored in it is released as heat. If that heat warms a known amount of water, the temperature rise tells you how much energy was released. The method:
+- Measure a known volume of water, for example 20 cm³ (which has a mass of 20 g), into a boiling tube, clamp it and record its starting temperature.
+- Find the **mass** of a small piece of food, such as a crisp or nut.
+- Hold the food on a mounted needle, light it in a Bunsen flame, then hold it under the boiling tube until it has burned completely. Relight it if it goes out.
+- Stir and record the **highest temperature** the water reaches.
+P: Then calculate:
+- **Energy released (J) = mass of water (g) × 4.2 × temperature rise (°C)**. The 4.2 is the energy, in joules, needed to warm 1 g of water by 1 °C.
+- **Energy per gram of food = energy released ÷ mass of food (g)**, so foods of different masses can be compared fairly.
+P: For example, 20 g of water warmed by 30 °C has gained 20 × 4.2 × 30 = 2520 J. If the food had a mass of 0.5 g, that is 2520 ÷ 0.5 = 5040 J/g, about 5.0 kJ/g.
+DNEED: Labelled apparatus: burning food sample on a mounted needle under a clamped boiling tube of water with a thermometer
+DNEED: Flow of the calculation: mass of water × 4.2 × temperature rise = energy released, then ÷ mass of food = energy per gram
+!: "The result is the real energy in the food." This method always gives a value **lower** than the true figure. Heat escapes to the air and warms the tube, the food may not burn completely, and some energy is lost as light.
+M1@1: 10 g of water is heated from 20 °C to 45 °C by burning a food sample. How much energy did the water gain? | 1050 J | 105 J | 250 J | 1890 J | Temperature rise = 45 − 20 = 25 °C. Energy = 10 × 4.2 × 25 = 1050 J.
+M2@1: Why is the energy measured by this method lower than the true energy in the food? | Some heat is lost to the surroundings rather than warming the water | The water absorbs more heat than the food releases | The food gains mass as it burns, so less energy is released | The thermometer adds extra heat to the water as it is read | Heat escapes to the air and warms the tube and clamp, and some food may not burn fully, so the water gains less than the total energy released.
+SA1@1: Suggest two ways to make this investigation fairer when comparing two foods. | Use the same volume of water each time and the same distance between the food and the tube. Calculate the energy per gram of food so that samples of different mass can be compared. | Same volume / mass of water ; Same distance from food to tube / same apparatus ; Calculate energy per gram (to allow for different masses) ; Burn each sample completely
+K: **Energy (J) = mass of water (g) × 4.2 × temperature rise (°C)**; divide by the **mass of food** for energy per gram. Heat loss makes the result an **underestimate**.
+H: Energy content and storing extra energy @2
+P: Different foods store different amounts of energy per gram. **Fats** release about **37 kJ per gram**, more than twice as much as **carbohydrates** or **proteins**, which release about **17 kJ per gram**. That is why foods high in fat, such as nuts, butter and crisps, have the most energy per gram, while foods with lots of water or fibre, such as fruit and vegetables, have little.
+P: Cells respire **glucose** and other products of digestion to release the energy the body needs for keeping warm, moving, growing and keeping cells working. If a person regularly takes in **more energy than they use**, the extra is not wasted: the body uses the spare products of digestion to build **lipid (fat)** and stores it, mainly under the skin and around organs. Over time this causes weight gain and can lead to **obesity**. If a person takes in less energy than they use, the body uses its stores and they lose weight.
+DNEED: Bar chart of energy per gram: fat about 37 kJ/g, carbohydrate about 17 kJ/g, protein about 17 kJ/g
+!: "Only eating fat makes you put on fat." Any extra energy, whether from carbohydrate, fat or protein, can be turned into body fat if it is more than the body uses.
+M3@2: Which type of food releases the most energy per gram? | Fat | Carbohydrate | Protein | Fibre | Fat releases about 37 kJ/g, compared with about 17 kJ/g for carbohydrate and protein. Fibre is not digested, so it provides very little energy.
+SA2@2: Explain why someone who regularly eats more energy than they use gains weight. | The extra energy is not used in respiration, so the body converts it into fat and stores it, mainly under the skin and around organs. The stored fat increases body mass. | Energy taken in is more than energy used ; Excess is converted into fat ; Fat is stored (under skin / around organs), increasing mass
+K: **Fat** has about **37 kJ/g**; carbohydrate and protein about **17 kJ/g**. Energy taken in beyond what is used is **stored as fat**, leading to weight gain.
+EXAM4#biology-u15-298-e1@1: A student burned a 0.8 g piece of bread under 25 g of water. The water temperature rose from 21 °C to 37 °C. Calculate the energy released per gram of bread. Use energy = mass of water × 4.2 × temperature rise. | 4 | Temperature rise = 37 − 21 = 16 °C. Energy = 25 × 4.2 × 16 = 1680 J. Energy per gram = 1680 ÷ 0.8 = 2100 J/g (2.1 kJ/g). | Temperature rise = 16 °C ; → Energy = 1680 J ; → Divided by 0.8 ; → 2100 J/g | Using 37 °C as the temperature rise ; Forgetting to divide by the mass of food ; Dividing by the mass of water |  | Allow error carried forward from an incorrect temperature rise.
+EXAM2#biology-u15-298-e2@1: Give two reasons why the value calculated in this investigation is lower than the value on the food label. | 2 | Heat is lost to the surroundings and warms the boiling tube instead of the water, and the food may not burn completely. | Heat lost to the air / surroundings / tube ; Incomplete burning of the food ; Energy lost as light | Saying the thermometer was wrong, with no reason ; Saying the water was too cold ; Human error with no detail |  | Any two valid reasons; a general "human error" gains no mark.
+EXAM3#biology-u15-298-e3@2: Explain why eating large amounts of peanuts, which contain a lot of fat, every day without more exercise could lead to weight gain. | 3 | Fat releases about 37 kJ per gram, more than twice as much as carbohydrate or protein, so peanuts have a high energy content. If the energy intake is greater than the energy used by the body, the extra is converted into fat and stored, so the person's mass increases. | Fat has a high energy content (about 37 kJ/g / more than carbohydrate or protein) ; Energy intake greater than energy used ; → Excess stored as fat, increasing mass | Saying fat from peanuts is stored unchanged ; Saying protein in peanuts causes weight gain ; No idea of energy balance |  | The second and third marks need the idea of intake exceeding use.
+EV: established | Burning a food sample under water and using energy = mass of water × 4.2 × temperature rise gives an estimate of its energy content that is lower than the true value because of heat loss and incomplete combustion.
+EV: established | Fats release about 37 kJ/g and carbohydrates and proteins about 17 kJ/g; energy intake beyond expenditure is stored as body fat.
+T: Energy content | The energy released by a set mass of a food, usually given in kJ per gram or per 100 g
+T: Kilojoule (kJ) | A unit of energy equal to 1000 joules
+T: Energy balance | The balance between energy taken in from food and energy used by the body
+Q: What equation gives the energy released when food heats water? | Energy (J) = mass of water (g) × 4.2 × temperature rise (°C).
+Q: Why divide by the mass of the food? | So that samples of different mass can be compared fairly (energy per gram).
+Q: Why does burning food underestimate its energy? | Heat is lost to the surroundings and the food may not burn completely.
+Q: About how much energy does 1 g of fat release? | About 37 kJ.
+Q: What happens to energy taken in beyond what the body uses? | It is converted into fat and stored.
+SUM: Burning a food under a known mass of water and measuring the temperature rise estimates its energy content.
+SUM: Energy (J) = mass of water × 4.2 × temperature rise; divide by the mass of food to compare foods fairly.
+SUM: The result is an underestimate because heat escapes and food may not burn completely.
+SUM: Fat has about twice the energy per gram of carbohydrate or protein; extra energy intake is stored as body fat.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1 "The human digestive system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 34.2 "Nutrition and Energy Production": energy from food, and storage of excess energy as fat | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/34-2-nutrition-and-energy-production
+
+## A balanced diet
+TIER: AI-checked
+S: Your body needs more than just energy from food: it needs raw materials to grow and repair, and small amounts of substances that keep cells and organs working. A balanced diet provides all of these in the right amounts. This lesson covers the main components of a diet and what each does, and the health problems caused by eating too much sugar, fat and salt.
+LV: GCSE · Foundation and Higher
+O: Describe the components of a balanced diet and the function of each
+O: Explain the effects on health of eating too much sugar, fat and salt
+REQ: aqa-gcse-biology:4.2.2.1.m @1
+PRE: Digestive enzymes and bile
+H: What a balanced diet contains @1
+HOOK: Sailors on long voyages used to lose their teeth and bleed from their gums, even though they had plenty to eat. What was missing?
+P: A **balanced diet** contains all the nutrients the body needs, in the right proportions, along with enough energy for the person's activity. The main components:
+- **Carbohydrates** (such as starch and sugars): the main source of **energy** for respiration.
+- **Fats (lipids):** a concentrated energy store; also used to make cell membranes and to insulate the body.
+- **Protein:** for **growth and repair**, building new cells, enzymes and antibodies.
+- **Minerals:** needed in small amounts. **Iron** is used to make **haemoglobin** in red blood cells; too little causes **anaemia** (tiredness, pale skin). **Calcium** is needed for bones and teeth.
+- **Vitamins:** needed in tiny amounts. **Vitamin C** keeps skin, gums and blood vessels healthy; too little causes **scurvy** (bleeding gums). **Vitamin D** helps absorb calcium; too little causes weak, soft bones (rickets).
+- **Fibre:** cellulose from plants, which is not digested but gives the gut something to push against, keeping food moving and preventing **constipation**.
+- **Water:** needed for chemical reactions in cells, for transporting substances in blood, and to replace water lost in sweat, urine and breath.
+P: How much of each a person needs depends on their **age**, **sex**, **activity** and whether they are pregnant. A growing teenager needs more protein than an adult of the same mass, and an active person needs more energy than an inactive one.
+DNEED: Plate-style chart of a balanced meal divided into carbohydrate, protein, fruit and vegetables (vitamins, minerals, fibre) and a small portion of fat, with water alongside
+DNEED: Table of nutrients with each one's function and the deficiency it prevents: iron (anaemia), vitamin C (scurvy), vitamin D (rickets), fibre (constipation)
+!: "Fibre provides lots of energy." Fibre is not digested, so it gives almost no energy. Its job is to keep the gut working properly.
+M1@1: A person feels tired and has pale skin. A blood test shows too little haemoglobin. Which mineral is most likely lacking? | Iron | Calcium | Sodium | Iodine | Iron is needed to make haemoglobin. Too little iron causes anaemia, with tiredness and pale skin.
+M2@1: What is the main function of protein in the diet? | Growth and repair of tissues | Providing fibre for the gut | Insulating the body under the skin | Supplying most of the body's energy | Protein supplies amino acids, which cells use to build new proteins for growth and repair.
+SA1@1: Explain why fibre is an important part of the diet, even though it is not digested. | Fibre adds bulk to the food in the intestines, giving the gut muscles something to push against. This keeps food moving through the gut and prevents constipation. | Adds bulk ; Muscles of gut can push it along / keeps food moving ; Prevents constipation
+K: **Carbohydrate** and **fat** for energy, **protein** for growth and repair, **iron** for haemoglobin, **vitamin C** for healthy skin and gums, **fibre** against constipation, and **water** for reactions and transport.
+H: Too much sugar, fat and salt @2
+P: Many processed foods and drinks contain a lot of sugar, fat and salt. Eating too much of them over a long time harms health:
+- **Too much sugar:** adds a lot of energy, so it can lead to weight gain and **obesity**, which raises the risk of **type 2 diabetes**. Sugar is also used by bacteria in the mouth, which make acid that causes **tooth decay**.
+- **Too much fat:** fat has a high energy content, so it can lead to obesity. A diet high in **saturated fat** raises blood **cholesterol**, which can build up in the walls of arteries, narrowing them and increasing the risk of **coronary heart disease** and heart attacks.
+- **Too much salt:** linked to **high blood pressure**, which strains the heart and blood vessels and increases the risk of **stroke**, heart disease and kidney damage.
+P: Food labels show how much sugar, fat, saturated fat and salt a food contains, often with traffic-light colours, so people can compare foods and choose a healthier diet.
+DNEED: Front-of-pack food label with traffic-light colours for fat, saturated fat, sugar and salt, each linked by an arrow to its health risk (obesity and type 2 diabetes, heart disease, high blood pressure)
+!: "All fat in the diet is bad for you." The body needs some fat for energy, cell membranes and some vitamins. The risk comes from eating too much, especially of saturated fat.
+M3@2: Which health problem is most closely linked with eating too much salt? | High blood pressure | Scurvy and bleeding gums | Rickets and soft bones | Anaemia and tiredness | A high salt intake is linked with high blood pressure, which increases the risk of stroke and heart disease. Scurvy, rickets and anaemia are caused by deficiencies.
+SA2@2: Explain how a diet high in saturated fat can increase the risk of a heart attack. | Saturated fat raises the level of cholesterol in the blood. Cholesterol builds up in the walls of the coronary arteries, narrowing them, so less blood and oxygen reaches the heart muscle. | Raises blood cholesterol ; Fatty deposits build up in (coronary) arteries, narrowing them ; Less blood / oxygen reaches heart muscle
+K: Too much **sugar**: obesity, **type 2 diabetes**, tooth decay. Too much **saturated fat**: obesity, high **cholesterol**, **coronary heart disease**. Too much **salt**: **high blood pressure** and stroke.
+EXAM3#biology-u15-299-e1@1: Give the function in the body of each of these components of a balanced diet: protein, iron and vitamin C. | 3 | Protein is used for growth and repair of tissues. Iron is used to make haemoglobin in red blood cells. Vitamin C keeps skin, gums and blood vessels healthy and prevents scurvy. | Protein: growth and repair ; Iron: making haemoglobin / red blood cells ; Vitamin C: healthy skin / gums, prevents scurvy | Saying protein is the main energy source ; Saying iron makes bones strong ; Saying vitamin C prevents rickets |  | One mark for each component; naming the deficiency disease alone (anaemia, scurvy) is allowed.
+EXAM2#biology-u15-299-e2@1: Explain why a teenager may need more protein than an adult of the same mass. | 2 | Teenagers are still growing, so they need more protein to make new cells and tissues than an adult, who mainly needs protein for repair. | Teenager is still growing ; → Protein needed to build new cells / tissues | Saying teenagers need protein for energy ; Saying adults need no protein ; No link to growth |  | The second mark is for linking growth to the use of protein.
+EXAM4#biology-u15-299-e3@2: A ready meal contains a lot of sugar and salt. Explain two ways that eating such meals regularly could harm a person's health. | 4 | Too much sugar adds extra energy that may be stored as fat, leading to obesity, which increases the risk of type 2 diabetes. Too much salt can cause high blood pressure, which increases the risk of a stroke or heart disease. | Sugar: extra energy / stored as fat / obesity ; → Increased risk of type 2 diabetes (or tooth decay) ; Salt: raises blood pressure ; → Increased risk of stroke / heart disease | Saying salt causes diabetes ; Saying sugar causes high blood pressure directly ; Naming diseases with no explanation |  | Two marks for each substance: the effect, then the linked health risk.
+EV: established | A balanced diet provides carbohydrate and fat for energy, protein for growth and repair, minerals such as iron for haemoglobin, vitamins such as vitamin C, fibre to prevent constipation, and water.
+EV: established | Excess sugar is linked to obesity, type 2 diabetes and tooth decay; excess saturated fat to raised cholesterol and coronary heart disease; and excess salt to high blood pressure and stroke.
+T: Balanced diet | A diet with all the nutrients the body needs, in the right proportions
+T: Fibre | Undigested plant material that keeps food moving through the gut
+T: Anaemia | A shortage of red blood cells or haemoglobin, for example from too little iron
+T: Scurvy | A disease caused by too little vitamin C, with bleeding gums
+T: Obesity | Being very overweight, with a lot of stored body fat
+Q: What is protein used for? | Growth and repair.
+Q: What is iron needed for? | Making haemoglobin in red blood cells.
+Q: What does a lack of vitamin C cause? | Scurvy.
+Q: Why is fibre needed? | To keep food moving through the gut and prevent constipation.
+Q: What is too much salt linked to? | High blood pressure, stroke and heart disease.
+Q: What is too much saturated fat linked to? | High cholesterol and coronary heart disease.
+SUM: A balanced diet has carbohydrate, fat, protein, vitamins, minerals, fibre and water in the right amounts.
+SUM: Iron makes haemoglobin (lack: anaemia); vitamin C keeps gums and skin healthy (lack: scurvy); fibre prevents constipation.
+SUM: Too much sugar leads to obesity, type 2 diabetes and tooth decay; too much saturated fat to heart disease.
+SUM: Too much salt raises blood pressure, increasing the risk of stroke and heart disease.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1 "The human digestive system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 34.2 "Nutrition and Energy Production": nutrients, vitamins and minerals, and their roles | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/34-2-nutrition-and-energy-production
+SRC: NHS, "The Eatwell Guide": the proportions of food groups in a healthy diet, and limiting sugar, saturated fat and salt | secondary | 2026-12-07 | https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
+
 ## Investigating amylase and pH
 TIER: AI-checked
 S: This is the fifth required practical in GCSE Biology: finding out how pH affects the rate at which the enzyme amylase breaks down starch. The Enzymes lesson explains why pH matters and sets out the basic method. This lesson goes further into the practical itself: why each step is done, how to turn your timings into rates and a graph, and how to judge how good your results are.
@@ -4988,6 +4862,132 @@ SUM: Improve with more frequent samples, repeats and more pH values around the f
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1, required practical activity 5 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: AQA, GCSE Biology (8461) Required practical handbook, "Enzymes": continuous sampling with iodine every 10 seconds at 35 °C, and trial results of 29 s at pH 5, 46 s at pH 6, 160 s at pH 7 and over 300 s at pH 8 | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": temperature and pH outside an optimal range affect the active site, and extreme pH can denature enzymes | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
+
+## Diagnosing by sound and X-ray
+TIER: AI-checked
+S: Some of the most useful clues about the inside of the body can be gathered without a single cut. A practitioner with a stethoscope can listen to the heart, lungs and gut, and a low-dose X-ray of the breast can show a tumour long before it can be felt. This lesson looks at how these two techniques work, what they reveal, and where they fall short.
+LV: Level 3 · Applied human biology
+O: Describe how a practitioner uses auscultation to assess the heart, lungs and gut, and what the sounds can reveal
+O: Describe how a mammogram is carried out and what it can show
+O: Evaluate the benefits and drawbacks of auscultation and mammography as diagnostic techniques
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.2 @1,3
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.15 @2,3
+H: Listening to the body @1
+HOOK: The "lub-dub" of your heartbeat is not the sound of muscle squeezing. Before reading on, guess: what is actually making the noise?
+P: **Auscultation** means listening to sounds made inside the body, usually with a **stethoscope**. The chest piece picks up vibrations from the skin and carries them along tubes to the practitioner's ears. A doctor, nurse or paramedic presses it on set places on the chest, back or abdomen, and compares what they hear with what a healthy body sounds like.
+- **Heart:** the first sound ("lub") is the valves between the atria and ventricles snapping shut; the second ("dub") is the valves into the arteries closing. A **murmur**, a whooshing between the sounds, can mean a valve is leaking or narrowed.
+- **Lungs:** healthy air flow makes soft, even sounds. **Crackles** can mean fluid in the air sacs, as in pneumonia or heart failure; a high-pitched **wheeze** suggests narrowed airways, as in asthma.
+- **Gut:** gurgling bowel sounds show the intestines are moving food along; silence or very high-pitched sounds can point to a blockage.
+P: The practitioner also notes the **rate** and **rhythm** of the heartbeat, and whether sounds are the same on both sides of the chest.
+DNEED: Front of a chest outline showing where a stethoscope is placed to listen to each of the four heart valves (aortic, pulmonary, tricuspid, mitral), with a separate panel of the stethoscope labelled: chest piece, tubing, earpieces
+!: "The heart sounds are the muscle contracting." The sounds come from heart valves closing, which is why a faulty valve changes the sound.
+M1@1: A doctor hears a whooshing sound between the "lub" and the "dub" of a patient's heartbeat. What does this most likely suggest? | A heart valve is leaking or narrowed | The patient's airways are narrowed | The patient's intestines are blocked | The heart muscle has stopped contracting | A murmur is caused by blood flowing unevenly through a faulty valve. Wheezes come from airways and bowel sounds from the gut.
+M2@1: A practitioner hears crackles at the base of both lungs. What is the most likely cause? | Fluid in the air sacs | Narrowed airways | A leaking heart valve | A blocked intestine | Crackles come from fluid in the air sacs, as in pneumonia or heart failure. Narrowed airways give a wheeze, and valves and the gut make their own, different sounds.
+K: **Auscultation** is listening to body sounds with a **stethoscope**. Heart sounds come from **valves closing**, and a **murmur** suggests a faulty valve; **crackles** and **wheezes** point to lung problems; bowel sounds show gut movement.
+H: Mammography @2
+P: A **mammogram** is an X-ray picture of the breast. The breast is pressed firmly between two flat plates for a few seconds while a low dose of X-rays passes through. Pressing spreads the tissue thin, which gives a sharper picture with a smaller dose. Usually two pictures are taken of each breast, from above and from the side.
+P: X-rays pass easily through fatty tissue but are absorbed more by dense tissue. A **tumour** shows up as a pale lump, and tiny pale specks called **calcifications** can be an early sign of cancer. A specialist reads the images; anything unusual leads to more tests, such as an ultrasound scan or a **biopsy**, where a small sample of tissue is removed and looked at under a microscope.
+P: In the UK, women aged about 50 to 71 are invited for **screening** every three years, so cancers can be found before there are any symptoms. Mammograms are also used to investigate a lump that someone has already noticed.
+DNEED: Side view of a breast compressed between an upper and a lower plate, an X-ray source above and a detector below, with labels: compression plate, X-ray beam, detector; plus a sketch mammogram with a pale irregular mass and small pale specks labelled tumour and calcifications
+!: "A mammogram shows for certain whether someone has cancer." It shows areas that look abnormal. Only a biopsy can confirm cancer, and many recalled people turn out not to have it.
+M1@2: Why is the breast pressed between two plates during a mammogram? | To spread the tissue thin, so a lower dose gives a clearer image | To push any tumour to the surface where it shows up | To slow blood flow so the tissue absorbs more X-rays | To warm the tissue so that tumours appear brighter | Compression makes the tissue thinner and evenly spread, so fewer X-rays are needed and small details are easier to see.
+K: A **mammogram** is a low-dose **X-ray** of a compressed breast. Dense areas such as **tumours** and **calcifications** show up pale; a **biopsy** is needed to confirm cancer.
+H: Weighing up the techniques @3
+P: Both techniques are **non-invasive**: nothing enters the body. But they differ in cost, risk and how much they can tell you.
+- **Auscultation, benefits:** quick, cheap, painless, needs only a stethoscope, so it can be done anywhere, by many kinds of practitioner.
+- **Auscultation, drawbacks:** it depends on the listener's skill and hearing, so it is **subjective**; it suggests a problem but rarely names the cause, so tests such as an echocardiogram or chest X-ray usually follow.
+- **Mammography, benefits:** finds tumours too small to feel, so treatment can start earlier, when it is more likely to work; it gives an image that can be stored and compared with later ones.
+- **Mammography, drawbacks:** a small dose of **ionising radiation**; it can be uncomfortable; **false positives** cause worry and extra tests; it can find slow cancers that would never have caused harm (**overdiagnosis**); and it works less well in dense breast tissue, common in younger women.
+P: That is why these techniques are usually first steps: they decide who needs further, more specific tests.
+DNEED: Flow chart from symptom or screening invitation, through auscultation or mammogram, to 'normal' or 'abnormal: further tests' (echocardiogram, chest X-ray, ultrasound, biopsy), ending at diagnosis
+MS1@3: Which are drawbacks of mammography? | It uses a small dose of ionising radiation ; It can give false positive results ; It is less clear in dense breast tissue | It is invasive, because a tube enters the body ; It depends entirely on the practitioner's hearing ; It cannot detect lumps that are too small to feel | Mammography uses X-rays, can wrongly flag healthy tissue, and dense tissue hides detail. It is non-invasive, and its big strength is finding lumps too small to feel; hearing matters for auscultation, not imaging.
+M3@2,3: A 40-year-old woman with dense breast tissue can feel a lump, but her mammogram looks clear. What is the best advice? | Have further tests, since dense tissue can hide a tumour | Ignore the lump, because the mammogram was clear | Have auscultation of the breast to listen for the lump | Repeat the same mammogram, as the first one was faulty | Dense tissue is pale on a mammogram, just like a tumour, so a lump can be missed. A clear image does not rule cancer out; an ultrasound or biopsy is the next step.
+SA2@3: Explain why auscultation is usually followed by other tests before a diagnosis is made. | Auscultation shows that something sounds abnormal, such as a murmur or crackles, but several different conditions can make the same sound, and what is heard depends on the practitioner's skill. So it points to where the problem is rather than naming the cause; tests such as an echocardiogram or chest X-ray then show the structure directly and confirm the diagnosis. | Shows an abnormality but not its cause ; Different conditions make similar sounds ; Subjective (depends on skill or hearing) ; Further tests (imaging) show the structure and confirm the diagnosis
+K: Both techniques are **non-invasive** first steps. Auscultation is cheap and quick but **subjective**; mammography finds small tumours early but uses **ionising radiation** and can give **false positives**.
+EXAM3#biology-u15-300-e1@1: Describe how auscultation of the heart can help a practitioner identify a problem with a heart valve. | 3 | The practitioner listens to the heart with a stethoscope placed on the chest. The normal sounds are made by valves closing. A faulty valve, leaking or narrowed, makes blood flow unevenly, which causes a murmur: an extra whooshing sound. | Listens with a stethoscope (on the chest) ; Normal heart sounds are made by valves closing ; A faulty (leaking or narrowed) valve causes a murmur | Saying the sounds are made by the heart muscle ; Describing lung sounds instead of heart sounds |  | Link the sound to the valve: one mark for the stethoscope, one for what makes normal sounds, one for what a faulty valve adds.
+EXAM4#biology-u15-300-e2@2,3: Explain why women aged 50 to 71 are offered mammograms even when they have no symptoms. | 4 | A mammogram can show a tumour that is too small to feel, so cancer can be found before symptoms appear. Treatment can then start earlier, when it is more likely to succeed. The risk of breast cancer rises with age, so screening this group finds more cancers. The benefit is judged to outweigh the small radiation dose and the risk of false positives. | Detects tumours too small to feel (before symptoms) ; → Earlier treatment is more likely to succeed ; Risk of breast cancer is higher in older women ; Benefits judged to outweigh risks (radiation dose, false positives) | Saying a mammogram prevents cancer ; Saying a mammogram confirms cancer without further tests |  | Screening is about finding disease early. Chain the reasons: small tumour found, earlier treatment, better outcome; then show you know there is a trade-off.
+EXAM4#biology-u15-300-e3@3: Evaluate auscultation as a way of diagnosing lung disease. | 4 | Auscultation is quick, cheap and non-invasive, and crackles or wheezes can show that something is wrong with the lungs. However, it is subjective, because it depends on the practitioner's skill and hearing, and several diseases make similar sounds, so it rarely identifies the exact cause. It is best used as a first check, followed by tests such as a chest X-ray. | Quick, cheap or non-invasive ; Crackles or wheezes show an abnormality ; Subjective (depends on skill or hearing) ; Cannot identify the exact cause, so further tests are needed ; Judgement: useful as a first check | Giving only benefits or only drawbacks ; No overall judgement |  | Evaluate needs both sides and a conclusion. A sentence such as "useful as a first check, but not enough on its own" earns the judgement mark.
+EV: established | Heart sounds are produced by the closing of the heart valves, and murmurs are caused by turbulent blood flow, often through a damaged valve.
+EV: established | Mammography detects breast tumours and calcifications before they can be felt, but screening also produces false positives and some overdiagnosis.
+T: Auscultation | Listening to sounds inside the body, usually with a stethoscope, to help diagnose disease
+T: Stethoscope | An instrument that carries sounds from the body surface to the listener's ears
+T: Murmur | An extra whooshing heart sound caused by uneven blood flow, often through a faulty valve
+T: Mammogram | A low-dose X-ray image of the breast, used to look for tumours
+T: Biopsy | Removing a small sample of tissue so it can be examined under a microscope
+T: False positive | A test result suggesting disease in someone who does not have it
+Q: What makes the "lub" and "dub" heart sounds? | The heart valves closing: first the valves between atria and ventricles, then the valves into the arteries.
+Q: What can crackles and wheezes heard in the lungs suggest? | Crackles suggest fluid in the air sacs; a wheeze suggests narrowed airways, as in asthma.
+Q: What does a tumour look like on a mammogram? | A pale area, because dense tissue absorbs more X-rays than the fatty tissue around it.
+Q: Name two drawbacks of mammography. | Any two of: ionising radiation, false positives, overdiagnosis, discomfort, less clear in dense breast tissue.
+SUM: Auscultation uses a stethoscope to listen to the heart, lungs and gut; heart sounds come from valves closing, and murmurs suggest a faulty valve.
+SUM: A mammogram is a low-dose X-ray of a compressed breast that can reveal tumours and calcifications too small to feel.
+SUM: Both are non-invasive first steps: auscultation is cheap but subjective, and mammography finds cancer early but uses radiation and can give false positives.
+SRC: OpenStax, Anatomy and Physiology 2e, section 19.3 "Cardiac Cycle": heart sounds and murmurs | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle
+SRC: NHS, "Breast cancer screening" | secondary | 2026-12-07 | https://www.nhs.uk/conditions/breast-screening-mammogram/
+
+## Joints as levers
+TIER: AI-checked
+S: Every time you nod, stand on tiptoe or lift a cup, your skeleton is working as a set of levers. Bones are the rigid bars, joints are the pivots and muscles supply the pull. Sorting a movement into a first, second or third order lever explains why some movements are strong and others are fast.
+LV: A level
+O: Describe how bones, joints and muscles act together as a lever
+O: Identify first, second and third order levers in the body, with an example of each
+O: Use the principle of moments to explain the trade-off between force and range of movement
+REQ: eduqas-a-level-biology:section-b.494 @1,2
+REQ: wjec-a-level-biology:section-b.510 @1,2
+H: The parts of a lever @1
+HOOK: Your biceps attaches only a few centimetres from your elbow. Guess: to hold a 1 kg bag in your hand, does it pull with less, the same, or far more force than the bag's weight?
+P: A **lever** is a rigid bar that turns about a fixed point. Every lever has three parts:
+- the **fulcrum** (pivot): the point the bar turns about; in the body this is a **joint**
+- the **effort**: the force that moves the bar; in the body this is a **muscle** pulling through its tendon where it attaches to the bone
+- the **load**: the force being moved or resisted, such as the weight of the body part plus anything it holds
+P: The bone is the rigid bar. Muscles can only pull, never push, so each movement in one direction needs a muscle on that side, and an **antagonistic** muscle to move the bone back.
+DNEED: A plain lever bar on a triangular pivot with arrows for effort and load, labelled fulcrum, effort, load, effort arm and load arm, beside the forearm drawn the same way with the elbow, biceps and hand labelled
+M1@1: In the body, which structure acts as the fulcrum of a lever? | A joint | A muscle | A tendon | The load being lifted | The bar turns about the joint, so the joint is the fulcrum. The muscle supplies the effort, through its tendon.
+K: In a body lever, the **bone** is the bar, the **joint** is the **fulcrum**, the **muscle** gives the **effort**, and the **load** is the weight being moved.
+H: Three orders of lever @2
+P: The order of a lever depends on which part sits in the **middle**. A quick way to remember: "**F-L-E**, 1-2-3": in a first order lever the Fulcrum is in the middle, in a second the Load, in a third the Effort.
+- **First order** (fulcrum in the middle): nodding your head. The joint between the skull and the top vertebra is the fulcrum; the weight of the front of the face is the load; neck muscles at the back pull down as the effort.
+- **Second order** (load in the middle): rising onto tiptoe. The ball of the foot is the fulcrum; the body's weight, passing down through the ankle, is the load; the calf muscle pulls up on the heel through the Achilles tendon as the effort.
+- **Third order** (effort in the middle): bending the elbow. The elbow is the fulcrum; the biceps pulls on the forearm just below the elbow as the effort; the weight of the forearm and hand is the load further away.
+P: Third order levers are by far the most common in the body; most limb movements work this way.
+DNEED: Three panels side by side, one per lever order, each showing a body example (head nodding on the neck, rising onto tiptoe, biceps bending the elbow) above a simple bar diagram with F, L and E marked in their positions and the middle part highlighted
+!: "Standing on tiptoe is a first order lever because the ankle is in the middle." The pivot is the ball of the foot, and the body's weight acts between it and the heel, so the load is in the middle: second order.
+M2@2: When the biceps bends the arm at the elbow, which order of lever is working, and why? | Third order: the effort is between the fulcrum and the load | First order: the fulcrum is between the effort and the load | Second order: the load is between the fulcrum and the effort | Third order: the load is between the effort and the fulcrum | The elbow is the fulcrum, the biceps attaches close to it, and the load is in the hand further away, so the effort is in the middle.
+M3@2,3: When you bite, the jaw joint is the fulcrum, the chewing muscles attach between the joint and the teeth, and the food is at the teeth. Which order of lever is this, and how does the force on food at the front teeth compare with the muscle force? | Third order; the force on the food is smaller | Second order; the force on the food is larger | First order; the two forces are equal | Third order; the force on the food is larger | The effort lies between the fulcrum and the load, so it is third order: the effort arm is shorter than the load arm, so the force on the food is less than the muscle force. That is why tough food is chewed with the back teeth, nearer the joint.
+K: **First order**: fulcrum in the middle (nodding). **Second order**: load in the middle (tiptoe). **Third order**: effort in the middle (biceps bending the elbow).
+H: Force against speed @3
+P: A lever balances when the turning effects, or **moments**, on each side are equal. A moment is the force multiplied by its distance from the fulcrum.
+E: effort × effort arm = load × load arm
+DNEED: Forearm held horizontal with the elbow as the fulcrum, biceps attached 4 cm from the elbow pulling up, and a 20 N weight in the hand 32 cm from the elbow, with both distances marked
+P: The **effort arm** is the distance from the fulcrum to where the effort acts; the **load arm** is the distance to the load. Their ratio is the **mechanical advantage**. In a second order lever the effort arm is always longer, so a small muscle force can move a large load. In a third order lever the effort arm is always shorter, so the muscle must pull much harder than the load, but a small shortening of the muscle swings the end of the limb a long way, quickly.
+X: The biceps attaches 4 cm from the elbow. The hand holds a 20 N weight 32 cm from the elbow. Ignoring the forearm's own weight, what force must the biceps produce?
+> effort × 4 cm = 20 N × 32 cm
+> effort = 640 ÷ 4 = 160 N
+> The biceps pulls with 8 times the load's weight: a third order lever trades force for speed and range.
+M2@3: Why are third order levers in the limbs described as giving speed and range of movement rather than strength? | A short effort arm means a small muscle shortening moves the load far | A long effort arm means the muscle needs less force than the load | The fulcrum lies between effort and load, so the forces always balance | The load lies between effort and fulcrum, so the muscle moves further | With the effort close to the joint, the muscle must pull harder than the load, but the far end of the bone moves much further and faster.
+NUM2@3: A calf muscle acts 15 cm from the ball of the foot. The body's weight of 600 N acts 10 cm from the ball of the foot. What force must the calf muscle produce to lift the heel? | 400 | 0 | N | effort × 15 = 600 × 10, so effort = 6000 ÷ 15 = 400 N. The effort arm is longer, so the muscle needs less force than the load: a second order lever.
+SA2@3: Explain why most limb movements use third order levers, even though the muscles must then pull harder than the load. | In a third order lever the muscle attaches close to the joint, so its effort arm is short. A small shortening of the muscle swings the far end of the limb through a large distance, quickly. Speed and range of movement matter for running, throwing and reaching, and muscles can produce large forces, so the body trades force for speed. | Muscle attaches close to the joint (short effort arm) ; → Small muscle shortening moves the end of the limb a long way ; Gives speed or range of movement ; Muscles can produce large forces, so force is traded for speed
+K: effort × effort arm = load × load arm. **Second order** levers give a **mechanical advantage** (strength); **third order** levers need more muscle force but give **speed and range** of movement.
+EXAM3#biology-u15-301-e1@2: Identify the fulcrum, the effort and the load when a person rises onto their toes, and explain why this is a second order lever. | 3 | The fulcrum is the ball of the foot. The effort is the calf muscle pulling on the heel through the Achilles tendon. The load is the body's weight acting through the ankle. The load lies between the fulcrum and the effort, so it is second order. | Fulcrum: ball of the foot ; Effort: calf muscle (via Achilles tendon) and Load: body weight (at the ankle) ; → Load is between the fulcrum and the effort | Naming the ankle as the fulcrum ; Saying the effort is in the middle |  | Name all three parts, then use their positions to justify the order: the order depends on which part is in the middle.
+EXAM2#biology-u15-301-e2@3: Calculate the force the biceps must produce when a student holds a 30 N weight in the hand, 30 cm from the elbow. The biceps attaches 5 cm from the elbow. Ignore the weight of the forearm. | 2 | Correct use of moments: effort × 5 = 30 × 30. So the biceps force = 900 ÷ 5 = 180 N. | Correct use of moments: effort × 5 = 30 × 30 ; Biceps force = 180 N | Multiplying instead of dividing ; Missing unit |  | Write the moments equation first, with both distances in the same unit, then rearrange for the effort.
+EXAM4#biology-u15-301-e3@2,3: Compare first, second and third order levers in the human body, giving an example of each. | 4 | In a first order lever the fulcrum is between the effort and the load, as when the neck muscles nod the head. In a second order lever the load is in the middle, as when the calf raises the body onto the toes; it gives a mechanical advantage. In a third order lever the effort is in the middle, as when the biceps bends the elbow; it needs a large force but gives speed and range. | First order: fulcrum in the middle, with example ; Second order: load in the middle, with example ; Third order: effort in the middle, with example ; Second order gives strength, whereas third order gives speed or range | Examples without saying where each part lies ; Mixing up second and third order |  | Compare means set them side by side: for each order say which part is in the middle, give a body example, and contrast what each lever is good for.
+EV: established | Most joints of the limbs work as third order levers, with muscles inserting close to the joint, which favours speed and range of movement over force.
+EV: established | For a lever in balance, the effort multiplied by its distance from the fulcrum equals the load multiplied by its distance from the fulcrum.
+T: Lever | A rigid bar that turns about a fixed point; in the body, a bone moved by a muscle about a joint
+T: Fulcrum | The fixed point a lever turns about; in the body, a joint
+T: Effort | The force that moves a lever; in the body, the pull of a muscle
+T: Load | The force a lever moves or resists, such as the weight of a body part
+T: Moment | The turning effect of a force: force multiplied by its distance from the fulcrum
+T: Mechanical advantage | The ratio of effort arm to load arm; above 1 means a small effort can move a bigger load
+Q: Which part is in the middle in each order of lever? | First order: fulcrum. Second order: load. Third order: effort.
+Q: Give an example of a third order lever in the body. | The biceps bending the arm at the elbow.
+Q: Give an example of a second order lever in the body. | Rising onto the toes: fulcrum at the ball of the foot, calf muscle as effort.
+Q: Why does the biceps pull with a much larger force than the weight in the hand? | It attaches close to the elbow, so its effort arm is much shorter than the load arm.
+SUM: In a body lever the bone is the bar, the joint the fulcrum, the muscle the effort and the body part's weight the load.
+SUM: The order depends on what sits in the middle: fulcrum (first, nodding), load (second, tiptoe), effort (third, elbow flexion).
+SUM: Using moments, second order levers give strength, while third order levers need large muscle forces but give speed and range.
+SRC: OpenStax, Anatomy and Physiology 2e, section 11.1 "Interactions of Skeletal Muscles, Their Fascicle Arrangement, and Their Lever Systems" | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems
+SRC: OpenStax, College Physics 2e, section 9.6 "Forces and Torques in Muscles and Joints" | secondary | 2026-12-08 | https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints
 
 ## The light-dependent reaction
 TIER: AI-checked
@@ -20295,6 +20295,80 @@ SUM: Polymorphic loci measure genetic diversity, and the t-test checks whether t
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.7 "Investigating diversity" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: The Chimpanzee Sequencing and Analysis Consortium (2005) "Initial sequence of the chimpanzee genome and comparison with the human genome", Nature 437 | primary | 2005-09-01 | https://doi.org/10.1038/nature04072
 
+## Required practical 6: antimicrobial substances
+TIER: AI-checked
+S: How do you test whether a disinfectant or an antibiotic stops bacteria growing, without contaminating yourself or the culture? This lesson takes you through AQA's example method: aseptic technique, lawn plates and zones of inhibition, then serial dilution and colony counts to measure the effect on a bacterial population.
+LV: A level · AS and A level
+O: Describe and explain the aseptic techniques used when culturing bacteria
+O: Compare antimicrobial substances using zones of inhibition on a lawn plate
+O: Use serial dilution and colony counts to estimate the population density of a culture
+REQ: aqa-a-level-biology:3.4.4.RP6 @1,2,3
+PRE: Directional and stabilising selection
+H: Aseptic technique @1
+HOOK: A single colony on an agar plate grew from one bacterium, so counting colonies lets you count bacteria you can't see.
+P: **Aseptic technique** stops unwanted microorganisms getting into the culture, and stops the culture escaping to you or the room. In AQA's example, bacteria such as *E. coli* K12, which are not considered hazardous for people with normal immunity, are grown in a **broth culture**:
+- Work on a plastic sheet that has been soaked in **disinfectant**, and wash your hands before you start.
+- Work close to a **Bunsen burner** flame.
+- When you open the culture bottle, pass its neck quickly through the flame, without putting the lid down. This helps to stop microorganisms from the air getting in. Flame the neck again before replacing the lid.
+- Use a **sterile pipette** and **sterile spreader**, unwrapped only when needed, and put each one straight into the **discard pot** of disinfectant after use.
+- Lift the lid of the agar plate only at an angle, facing the Bunsen, and close it again quickly.
+D: bio-gcse-aseptic-technique
+P: The lid is fastened with two pieces of tape, and the plate must not be opened after it has been incubated. Plates are incubated **upside down** at **25–30 °C**, because the bacteria chosen grow well without temperatures above 30 °C.
+!: "The plate is sealed all the way round with tape." It is fastened with two pieces of tape so that it can't be opened, but not sealed all round.
+M1@1: Why is the neck of the culture bottle passed through a Bunsen flame? | To kill microorganisms on the neck so they don't enter | To warm the broth so the bacteria grow faster | To sterilise the bacteria in the broth culture | To dry the neck so the lid fits more tightly | Flaming the neck kills microorganisms that could get into the culture.
+SA1@1: Explain two ways in which aseptic technique prevents contamination of a culture. | Flame the neck of the culture bottle, which helps to stop microorganisms from the air getting in. Lift the lid of the plate only at an angle and close it quickly, so fewer microorganisms from the air reach the agar. | Flame the neck of the culture bottle ; Stops microorganisms from the air getting in ; Lift the lid only at an angle ; Close it quickly
+K: **Aseptic technique**: disinfected bench, **Bunsen burner**, flame the bottle neck, **sterile pipette** and **spreader**, **discard pot**, lift the lid at an angle. Incubate **upside down** at **25–30 °C**.
+H: Zones of inhibition @2
+P: In **Part A**, you compare antimicrobial substances on a **lawn plate**: a layer of bacteria spread evenly over the agar.
+- Drop 2–3 drops of broth culture onto sterile nutrient agar and spread them evenly with a sterile spreader. Leave it for 5–10 minutes so the broth is absorbed.
+- Label sections on the base of the plate, one for each substance.
+- Dip **filter paper discs** in each test solution using forceps, shake off drops, and place each disc in its section. Ready-made antibiotic discs can be used too.
+- Tape the lid, and incubate for 24–72 hours.
+D: bio-rp6-al
+P: Each substance diffuses into the agar. Where it stops the bacteria growing, a clear **zone of inhibition** forms around the disc. The **diameter** of the zone shows how effective the substance is. To compare zones, you can work out the **area**: halve the diameter to find the radius, then the area is π times the radius squared (πr²). For example, a zone 14 mm across has a radius of 7 mm, so its area is π × 7² = **154 mm²**.
+P: A wider zone doesn't always mean a more potent substance. Some substances **diffuse** through the agar faster than others, or react with it. That's why AQA's method has a Part B.
+!: "The clear zone is where all the bacteria have been killed." It shows where growth was inhibited; some substances stop bacteria growing without killing them.
+M2@2: A zone of inhibition is 10 mm in diameter. What is its area? | 79 mm² | 31 mm² | 314 mm² | 100 mm² | The radius is 5 mm, so area = π × 5² = 79 mm².
+SA2@2: Suggest why the substance with the largest zone of inhibition might not be the most effective antimicrobial. | Substances diffuse through the agar at different rates. Some react with the agar. So the zone size depends on diffusion as well as how effective the substance is. | Diffuse at different rates ; Some react with the agar ; Zone size depends on diffusion
+K: **Lawn plate** + **filter paper discs**. A clear **zone of inhibition** shows the substance stopped growth; compare **diameter** or **area** = πr². Zones also depend on how fast the substance **diffuses**.
+H: Serial dilution and colony counts @3
+P: In **Part B**, a broth culture is treated with an antimicrobial substance, such as 50% Dettol, and incubated. You then estimate how many bacteria are in it:
+- **Serial dilution**: use a sterile pipette to move 1 cm³ of the culture into 9 cm³ of sterile broth: a 1/10 dilution. Shake gently, then move 1 cm³ of that into the next tube: 1/100. Carry on to 1/100 000.
+- Make a **lawn plate** from each dilution, and incubate.
+- Choose a plate with about **20–100 separate colonies**, and count them. Each colony grew from **one bacterium**, by binary fission.
+D: bio-serial-dilution-al
+P: Then scale up: divide the colony count by the volume plated, then multiply by the dilution factor, and give the answer per cm³. For example, if 0.1 cm³ of the 1/1000 dilution grew **45 colonies**:
+- bacteria per cm³ of the dilution = 45 ÷ 0.1 = 450.
+- bacteria per cm³ of the original culture = 450 × 1 000 = **450 000**, or 4.5 × 10⁵. This is the **population density**.
+P: Do the same for an untreated culture. Comparing the two shows how much the antimicrobial substance reduced the population.
+!: "Count the plate with the most colonies." Colonies on a crowded plate overlap and merge, so they can't be counted accurately; choose a plate with separate colonies.
+M3@3: 0.1 cm³ of a 1/100 dilution grew 30 colonies. How many bacteria per cm³ were in the original culture? | 30 000 | 3 000 | 300 | 300 000 | 30 ÷ 0.1 = 300 per cm³ in the dilution; × 100 = 30 000 in the original.
+SA3@3: Explain why serial dilution is needed before counting colonies. | The original culture has so many bacteria that the colonies would overlap. Diluting it gives a plate with separate colonies. Each colony grew from one bacterium, so they can be counted and scaled up. | So many bacteria that colonies would overlap ; Separate colonies ; Each colony grew from one bacterium
+K: **Serial dilution**: 1 cm³ into 9 cm³ = 1/10 each step. Count a plate with **20–100 separate colonies**; each grew from **one bacterium**. Colonies ÷ volume × dilution factor = **population density**.
+EXAM4#biology-u15-211-e1@1: Describe how you would use aseptic technique to make a lawn plate from a broth culture. | 4 | Work close to a Bunsen burner on a disinfected surface. Flame the neck of the culture bottle when opening and closing it. Use a sterile pipette to put a few drops on the agar, lifting the lid only at an angle. Spread with a sterile spreader, and put the pipette and spreader in disinfectant. | Close to a Bunsen burner ; Flame the neck of the bottle ; Sterile pipette, lifting the lid only at an angle ; Sterile spreader, then into disinfectant | Opening the plate fully on the bench ; Incubating at 37 °C |  | Describe means give the steps. One mark for each step.
+EXAM2#biology-u15-211-e2@2: Calculate the area of a zone of inhibition with a diameter of 18 mm. | 2 | Halve the diameter to find the radius: 9 mm. The area is π times the radius squared: π × 9² = 254 mm². | Halve the diameter to find the radius ; The area is π times the radius squared | Using the diameter in πr² ; Forgetting to square the radius |  | One mark for the radius, one for the answer.
+EXAM3#biology-u15-211-e3@3: Calculate the population density of a culture if 0.1 cm³ of a 1/10 000 dilution grew 52 colonies. Show your working. | 3 | Divide the colony count by the volume plated: 52 ÷ 0.1 = 520. Multiply by the dilution factor: 520 × 10 000 = 5 200 000. Give the answer per cm³: 5.2 × 10⁶ per cm³. | Divide the colony count by the volume plated ; Multiply by the dilution factor ; Give the answer per cm³ | Dividing by the dilution factor ; Forgetting the volume plated |  | One mark for each step.
+EV: established | AQA's example method for required practical 6: work on a plastic sheet soaked in disinfectant (Virkon); use a broth culture of bacteria such as E. coli K12, not considered hazardous for people with normal immunity and not needing incubation above 30 °C; flame the neck of the culture bottle on opening and closing; use sterile pipettes and spreaders and discard them into disinfectant; lift the lid of the plate at an angle facing the Bunsen; put 2–3 drops of culture on the agar, spread it and leave 5–10 minutes; place filter paper discs dipped in test solutions with forceps; fasten the lid with two pieces of tape; incubate upside down at 25–30 °C for 24–72 hours; the diameter of the zone of inhibition indicates the potency of each chemical; differences in zones may be due to interaction with the agar or different rates of diffusion, so Part B follows; in Part B a culture treated with an antimicrobial (eg 50% Dettol) is serially diluted, 1 cm³ into 9 cm³ of sterile broth to 1/100 000; plates with about 20–100 non-overlapping colonies are counted; each colony formed from one bacterium; plates must not be opened after incubation (AQA A-level Biology practical handbook, required practical 6).
+EV: established | Antimicrobial drugs selectively kill or inhibit the growth of microbial targets; some, such as tetracyclines and macrolides, are bacteriostatic, inhibiting growth, while others, such as aminoglycosides, are bactericidal (OpenStax Microbiology 14.3).
+T: Aseptic technique | Methods that stop unwanted microorganisms contaminating a culture, and stop the culture escaping
+T: Lawn plate | An agar plate with bacteria spread evenly over the whole surface
+T: Zone of inhibition | The clear area around a disc where an antimicrobial substance has stopped bacteria growing
+T: Serial dilution | Diluting a culture by the same factor, again and again, such as 1 cm³ into 9 cm³ each time
+T: Population density | The number of bacteria per cm³ of the original culture
+Q: Why is the neck of the culture bottle flamed? | To help stop microorganisms from the air getting in.
+Q: At what temperature are AQA's plates incubated? | 25–30 °C, upside down.
+Q: What does a zone of inhibition show? | Where the substance has stopped bacteria growing.
+Q: How is the area of a zone calculated? | πr², using the radius.
+Q: How is a 1/10 dilution made? | 1 cm³ of culture into 9 cm³ of sterile broth.
+Q: How many colonies should the plate you count have? | About 20–100 separate colonies.
+SUM: Aseptic technique: Bunsen, flamed bottle neck, sterile pipettes and spreaders, discard into disinfectant.
+SUM: Zones of inhibition around discs compare antimicrobial substances; area = πr².
+SUM: Zone size also depends on how fast substances diffuse through the agar.
+SUM: Serial dilution and colony counts give the population density of a culture.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.4 "Genetic diversity and adaptation", required practical 6 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 6 (antimicrobial substances) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
+SRC: OpenStax, Microbiology, section 14.3 "Mechanisms of Antibacterial Drugs": bacteriostatic and bactericidal drugs | secondary | 2026-12-08 | https://openstax.org/books/microbiology/pages/14-3-mechanisms-of-antibacterial-drugs
+
 ## Karyotypes and chromosome disorders
 TIER: AI-checked
 S: A karyotype is a photograph of all of a person's chromosomes, sorted into matching pairs. From it a doctor can tell whether a fetus is male or female, and spot whole chromosomes that are missing or extra, which cause conditions such as Down's syndrome, or Klinefelter's and Turner's syndromes, which affect the sex chromosomes.
@@ -21443,6 +21517,151 @@ SUM: Urine flows from the kidney's cortex and medulla through the ureter to the 
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.4.3 "Control of blood water potential" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 41.2 "The Kidneys and Osmoregulatory Organs" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/41-2-the-kidneys-and-osmoregulatory-organs
 
+## Required practical 10: choice chambers and mazes
+TIER: AI-checked
+S: Do woodlice really prefer the dark, or did they just happen to end up there? This lesson takes you through AQA's example methods for investigating how an environmental variable affects the movement of an animal, using a choice chamber or a maze, and shows how a chi-squared test tells you whether the results could be due to chance.
+LV: A level · AS and A level
+O: Describe how to use a choice chamber to investigate the effect of light or humidity on the movement of an animal
+O: Describe a maze method, and how to treat the animals safely and ethically
+O: Use a chi-squared test to decide whether results differ from chance
+REQ: aqa-a-level-biology:3.6.1.1.RP10 @1,2,3
+PRE: Taxes, kineses and simple reflexes
+H: The choice chamber @1
+HOOK: In AQA's trials, 11 out of 12 woodlice ended up on the humid side of a choice chamber within four minutes.
+P: A **choice chamber** is a round dish divided into sections, with a **gauze** floor that the animals walk on. Small invertebrates such as **woodlice** or **maggots** are used. AQA's example method:
+- **Control**: set up the chamber with nothing in the base. Put **12** animals in through the central hole with a teaspoon, wait **four minutes**, then count how many are in each half.
+- **Light**: cover half the chamber with **black paper** to make it dark. Put 12 animals in, wait four minutes, and count the animals in the dark and light halves.
+- **Humidity**: put damp paper towel in one half, and a drying agent, such as **silica gel**, in the other half. Use **cobalt chloride paper**, blue when dry and pink when moist, to check there is a humidity gradient. Wait five minutes, then add 12 animals, wait four minutes and count.
+D: bio-rp10-method-al
+P: If the variable has no effect, you would expect **6** animals in each half. The control checks that the chamber itself doesn't make animals go to one side. Keep other variables the same, such as the number of animals, the time, and the temperature.
+D: bio-choice-chamber-al
+!: "If 7 woodlice are on the dark side and 5 on the light side, woodlice prefer the dark." A small difference like this could easily be due to chance; you need a statistical test.
+M1@1: Why is a control set up with nothing in the base of the choice chamber? | To check the chamber itself has no effect | To let the woodlice get used to the light first | To measure how fast the woodlice walk | To check the cobalt chloride paper works | If the halves are the same, any uneven spread must be due to chance or the chamber.
+SA1@1: Describe how you would use a choice chamber to find out whether humidity affects where woodlice move. | Put damp paper towel in one half and silica gel in the other. Check the humidity gradient with cobalt chloride paper. Put 12 woodlice in through the central hole. After four minutes, count the woodlice in each half. | Damp paper towel in one half, silica gel in the other ; Check with cobalt chloride paper ; Put 12 woodlice in through the central hole ; Count after four minutes
+K: **Choice chamber**: **control** first; **black paper** for dark; damp paper and **silica gel** for humid and dry, checked with **cobalt chloride paper**. **12** animals, **four minutes**, count each half; expect **6** each if no effect.
+H: Mazes, safety and ethics @2
+P: A **maze** is a simple alternative. In AQA's example, a maze made of card has a T-shaped **junction**:
+- Place a maggot at the start, and record whether it turns **left** or **right** at the junction.
+- Remove it, and wipe the inside of the maze with a cotton wool bud, then test the next maggot. Repeat until you have results for 10 maggots.
+- With no other variable, equal numbers should turn each way. You can then test a variable, such as light, by covering one side of the maze with black paper, then the other side.
+P: The same maze can test **turn alternation**: an animal forced to turn one way is more likely to turn the other way at the next junction.
+P: Treat the animals **ethically**: handle them gently with a teaspoon, keep the time in the chamber short, and return woodlice to the tank they came from afterwards. For **safety**, use **forceps** to handle cobalt chloride paper, because cobalt chloride can cause skin sensitisation.
+!: "You don't need to wipe the maze between maggots." Wiping it removes any trail the last maggot may have left, which could affect the next one.
+M2@2: Why should cobalt chloride paper be handled with forceps? | Cobalt chloride can cause skin sensitisation | The paper would turn pink from moisture on your fingers only | It stops the woodlice from being harmed | It keeps the paper at the right temperature | Cobalt chloride is a hazard to skin, so it isn't touched directly.
+SA2@2: Suggest why the maze is wiped with a cotton wool bud between maggots. | A maggot may leave a trail or scent in the maze. The next maggot could follow it. So wiping makes each trial independent. | May leave a trail or scent ; Next maggot could follow it ; Each trial independent
+K: **Maze**: record **left** or **right** at the **junction**; wipe between animals; cover one side with black paper to test light. Treat animals **ethically**; handle cobalt chloride with **forceps**.
+H: Is it due to chance? @3
+P: Animals don't always split evenly, even when nothing is affecting them. A **chi-squared (χ²) test** tells you whether a difference between **observed** and **expected** numbers is likely to be due to chance:
+- **Null hypothesis**: the variable has no effect on where the animals go.
+- χ² = Σ (O − E)² ÷ E, where E is 6 for each half.
+- There are 2 categories, so there is **1 degree of freedom**. At a probability of 0.05, the **critical value** is **3.84**.
+- If χ² is **greater** than 3.84, the difference is **significant**: reject the null hypothesis.
+P: AQA's trial results with 12 woodlice:
+- **Control**: 8 and 4. χ² = (8 − 6)² ÷ 6 + (4 − 6)² ÷ 6 = **1.33**, less than 3.84: due to chance.
+- **Light**: 2 on the light side, 10 on the dark side. χ² = 16 ÷ 6 + 16 ÷ 6 = **5.33**, greater than 3.84: woodlice move to the dark.
+- **Humidity**: 1 on the dry side, 11 on the humid side. χ² = 25 ÷ 6 + 25 ÷ 6 = **8.33**: woodlice move to humid conditions.
+D: bio-chi-decision-al
+P: With only 12 animals, chance has a big effect, so **repeats** make the results more reliable.
+!: "χ² proves that light causes the woodlice to move." It only tells you the difference is unlikely to be due to chance; other variables, such as temperature under the black paper, must also be controlled.
+M3@3: 12 maggots split 9 and 3 in a choice chamber. What is χ²? | 3.0 | 1.5 | 6.0 | 0.5 | (9 − 6)² ÷ 6 + (3 − 6)² ÷ 6 = 1.5 + 1.5 = 3.0.
+SA3@3: In a choice chamber, 9 woodlice moved to the dark side and 3 to the light side. χ² is 3.0. Explain what you can conclude. | The critical value at 1 degree of freedom and 0.05 is 3.84. 3.0 is less than 3.84. So the difference is not significant and could be due to chance: accept the null hypothesis. | Critical value 3.84 ; 3.0 is less than 3.84 ; Could be due to chance: accept the null hypothesis
+K: **χ²** = Σ (O − E)² ÷ E, E = 6 per half. **1 degree of freedom**; **critical value 3.84** at 0.05. Greater: **significant**. AQA trials: light **5.33**, humidity **8.33**, control **1.33**.
+EXAM4#biology-u15-212-e1@1: Describe how you would use a choice chamber to investigate whether light affects the movement of maggots. | 4 | Set up a control with nothing in the chamber. Cover half of the chamber with black paper. Put 12 maggots in through the central hole. After four minutes, count the maggots in the dark and light halves, and repeat. | Control with nothing in the chamber ; Cover half with black paper ; Put 12 maggots in the centre ; Count each half after a set time | Leaving out a set time ; Counting only one half |  | Describe means give the steps. One mark for each step.
+EXAM3#biology-u15-212-e2@2: Explain how a student could make sure that woodlice are treated ethically in this practical. | 3 | Handle them gently, with a teaspoon. Keep them in the chamber for only a short time. Return them to the tank they came from afterwards. | Handle them gently ; Short time in the chamber ; Return them afterwards | Saying the woodlice should be kept in the dark ; Saying ethics doesn't apply to invertebrates |  | Explain means give reasons. One mark for each point.
+EXAM3#biology-u15-212-e3@3: Calculate χ² for 12 woodlice that split 10 on the humid side and 2 on the dry side, and state whether the difference is significant. | 3 | E = 6 for each side. χ² = (10 − 6)² ÷ 6 + (2 − 6)² ÷ 6 = 5.33. This is greater than the critical value of 3.84, so the difference is significant. | E = 6 for each side ; χ² = 5.33 ; Greater than 3.84, so significant | Using 12 as the expected number ; Comparing with the wrong critical value |  | One mark for E, one for χ², one for the conclusion.
+EV: established | AQA's example method for required practical 10: a choice chamber with nylon mesh; maggots or woodlice; a control with nothing in the base, 12 animals added through the central hole with a teaspoon, counted in each half after four minutes, with six expected in each half if there is no effect and a statistical test used to find the probability of the results occurring by chance; black paper over half for light; damp paper towel and silica gel for humidity, checked with cobalt chloride paper (blue when dry, pink when moist) placed with forceps, leaving five minutes before adding animals; a card maze where maggots are recorded turning left or right at a junction, the maze wiped with a cotton wool bud between maggots, 10 maggots tested; turn alternation; cobalt chloride causes skin sensitisation so students use forceps. Trial results with 12 woodlice: control 8 and 4; light 2 and dark 10; dry 1 and humid 11 (AQA A-level Biology practical handbook, required practical 10).
+EV: established | The critical value of χ² at 1 degree of freedom and a probability of 0.05 is 3.84 (the square of 1.96, the two-tailed 5% point of the normal distribution).
+T: Choice chamber | A divided dish with a gauze floor, used to see which conditions small animals move to
+T: Maze | A set of paths with junctions, used to record which way an animal turns
+T: Null hypothesis | The idea that the variable has no effect, so any difference is due to chance
+T: Critical value | The value of χ² that the result must exceed to be significant
+T: Degrees of freedom | The number of categories minus one
+Q: How many woodlice are expected in each half if light has no effect? | 6, out of 12.
+Q: What is cobalt chloride paper used for? | To check the humidity: blue when dry, pink when moist.
+Q: Why is a control set up? | To check the chamber itself doesn't affect where animals go.
+Q: Why wipe the maze between maggots? | To remove any trail the last maggot may have left.
+Q: What is the critical value of χ² at 1 degree of freedom? | 3.84, at a probability of 0.05.
+Q: What did AQA's light trial show? | 10 woodlice in the dark; χ² = 5.33, significant.
+SUM: Choice chambers test light (black paper) or humidity (damp paper and silica gel).
+SUM: Use 12 animals, wait four minutes, count each half; run a control.
+SUM: Mazes record left or right turns; treat animals ethically and handle cobalt chloride with forceps.
+SUM: χ² with 1 degree of freedom: above 3.84 means a significant difference.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.1.1 "Survival and response", required practical 10 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 10 (choice chambers and mazes) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
+
+## Required practical 11: a glucose calibration curve
+TIER: AI-checked
+S: Glucose in the urine is one of the first signs of diabetes, but Benedict's test on its own only gives a rough colour. This lesson takes you through AQA's example method: making a dilution series of glucose, using a colorimeter to make a calibration curve, and reading off the glucose concentration of unknown "urine" samples.
+LV: A level · AS and A level
+O: Dilute a glucose standard to make solutions of known concentration, and calculate the volumes
+O: Describe how a colorimeter is used to measure the colour after Benedict's test
+O: Draw and use a calibration curve, and evaluate the results
+REQ: aqa-a-level-biology:3.6.4.2.RP11 @1,2,3
+PRE: Diabetes and measuring glucose concentration
+H: The dilution series @1
+HOOK: In AQA's trials, a "urine" sample made up at 8 mmol dm⁻³ glucose was read from the calibration curve as only about 7.
+P: To find an unknown concentration, you first need samples of **known** concentration. These are made by diluting a **glucose standard**, here 10 mmol dm⁻³, with **distilled water**. In AQA's example each tube holds **2 cm³** in total:
+- 0.0 mmol dm⁻³: 0.0 cm³ glucose standard + 2.0 cm³ water.
+- 2.0 mmol dm⁻³: 0.4 cm³ glucose standard + 1.6 cm³ water.
+- 4.0 mmol dm⁻³: 0.8 cm³ + 1.2 cm³.
+- 6.0 mmol dm⁻³: 1.2 cm³ + 0.8 cm³.
+- 8.0 mmol dm⁻³: 1.6 cm³ + 0.4 cm³.
+- 10.0 mmol dm⁻³: 2.0 cm³ + 0.0 cm³.
+P: To work out the volume of standard, divide the final concentration by the concentration of the standard, then multiply by the total volume. For 6.0 mmol dm⁻³: 6.0 ÷ 10 × 2 = **1.2 cm³**, made up to 2 cm³ with 0.8 cm³ of water. Measure the volumes with **graduated pipettes** or syringes.
+D: bio-dilution-series-al
+!: "To make 6 mmol dm⁻³, add 6 cm³ of standard." The volume of standard is the fraction of the final concentration, 6 ÷ 10, times the total volume, 2 cm³: 1.2 cm³.
+M1@1: How much 10 mmol dm⁻³ glucose standard is needed to make 2 cm³ of a 3.0 mmol dm⁻³ solution? | 0.6 cm³ | 0.3 cm³ | 1.4 cm³ | 3.0 cm³ | 3.0 ÷ 10 × 2 = 0.6 cm³, made up to 2 cm³ with 1.4 cm³ of water.
+SA1@1: Describe how you would make 2 cm³ of a 4.0 mmol dm⁻³ glucose solution from a 10 mmol dm⁻³ standard. | Divide the final concentration by the concentration of the standard, then multiply by 2 cm³: 4.0 ÷ 10 × 2 = 0.8 cm³. Measure 0.8 cm³ of standard with a graduated pipette. Add 1.2 cm³ of distilled water and mix. | Divide the final concentration by the concentration of the standard ; Measure with a graduated pipette ; Add 1.2 cm³ of distilled water
+K: **Dilution series**: known concentrations from a **glucose standard** and **distilled water**. Volume of standard = final ÷ standard × total volume. Measure with **graduated pipettes**.
+H: Benedict's test and the colorimeter @2
+P: Next, each tube is tested with **Benedict's solution**, and so is each unknown sample:
+- Put 2 cm³ of each "urine" sample in a labelled tube.
+- Add **2 cm³ of Benedict's solution** to every tube, and mix.
+- Put all the tubes in a **water bath at 90 °C** together, for **four minutes**, then let them cool.
+- Wear **eye protection** when using Benedict's solution.
+D: bio-rp11-method-al
+P: A **colorimeter** shines light through a sample in a **cuvette** and measures how much is absorbed: the **absorbance**. The more glucose, the more the blue colour changes, so the absorbance changes.
+- Use the 0.0 mmol dm⁻³ tube, heated with Benedict's, as a **blank**: set the colorimeter to zero absorbance with it.
+- Then read the absorbance of each of the other samples. With ordinary (qualitative) Benedict's solution, AQA used a wavelength of **600 nm**.
+!: "Use distilled water as the blank." The blank should be the 0.0 mmol dm⁻³ tube heated with Benedict's, so that the colour of the Benedict's solution itself is zeroed.
+M2@2: Why is the 0.0 mmol dm⁻³ tube heated with Benedict's used as a blank? | So Benedict's colour alone reads zero absorbance | So the colorimeter can warm up before it is used | Because it contains the most glucose of all the tubes | Because distilled water would damage the cuvette | Zeroing with this tube means the readings only show the effect of glucose.
+SA2@2: Explain why all the tubes are put in the water bath at the same time and for the same length of time. | The colour change depends on how long the tubes are heated. Heating them together for the same time keeps this variable the same. So differences in absorbance are only due to glucose concentration. | Colour change depends on heating time ; Same time keeps it controlled ; Differences only due to glucose concentration
+K: Add **2 cm³ Benedict's**, heat at **90 °C** for **four minutes**, cool. **Colorimeter**: zero with the **0.0 mmol dm⁻³ blank**, then read **absorbance** (600 nm for qualitative Benedict's).
+H: The calibration curve @3
+P: Plot **absorbance** against the **known glucose concentrations**, and draw a smooth curve or line through the points: the **calibration curve**. AQA's sample results:
+- 0.0 mmol dm⁻³: 0.00. 2.0: 0.76. 4.0: 1.00. 6.0: 1.15. 8.0: 1.22. 10.0: 1.39.
+D: bio-glucose-calibration-al
+P: To find an unknown concentration, read across from its absorbance to the curve, then down to the concentration. For example, "Harry" had an absorbance of 1.19. That falls between 1.15 (6.0 mmol dm⁻³) and 1.22 (8.0 mmol dm⁻³), at about **7 mmol dm⁻³**.
+P: Evaluating the results:
+- Harry's sample was actually made at **8 mmol dm⁻³**. The curve is flat at high concentrations, so a small error in absorbance gives a big error in concentration.
+- An unknown can only be read **within the range** of the standards. If a sample is more concentrated than the highest standard, dilute it first.
+- AQA notes that **quantitative Benedict's solution** gives more reliable results. It forms a white precipitate instead of a red one, and the loss of the blue colour is measured, at 680 nm.
+!: "You can read any absorbance off the calibration curve." Only absorbances within the range of your standards can be read reliably; beyond it, the curve is a guess.
+M3@3: On AQA's calibration curve, which glucose concentration gives an absorbance of 1.00? | 4.0 mmol dm⁻³ | 2.0 mmol dm⁻³ | 6.0 mmol dm⁻³ | 10.0 mmol dm⁻³ | AQA's results show an absorbance of 1.00 for the 4.0 mmol dm⁻³ standard.
+SA3@3: Suggest why the glucose concentration of samples at high concentrations is hard to find accurately from AQA's calibration curve. | The curve is flatter at high concentrations. Absorbance changes only a little as concentration rises. So a small error in absorbance gives a large error in concentration. | Curve is flatter at high concentrations ; Absorbance changes only a little ; Small error in absorbance, large error in concentration
+K: **Calibration curve**: absorbance against known concentration. Read the unknown **across and down**. Only read **within the range**; the curve is **flat** at high concentrations, so errors there are larger.
+EXAM3#biology-u15-213-e1@1: Calculate the volumes of 10 mmol dm⁻³ glucose standard and distilled water needed to make 2 cm³ of 8.0 mmol dm⁻³ glucose solution. | 3 | Divide the final concentration by the concentration of the standard, then multiply by the total volume: 8.0 ÷ 10 × 2 = 1.6 cm³ of standard. Volume of water = 2 − 1.6 = 0.4 cm³. | Divide the final concentration by the concentration of the standard ; 1.6 cm³ of standard ; 0.4 cm³ of water | Using 8 cm³ of standard ; Adding 2 cm³ of water |  | One mark for the working, one for each volume.
+EXAM4#biology-u15-213-e2@2: Describe how you would use Benedict's solution and a colorimeter to measure the absorbance of a set of glucose solutions. | 4 | Add the same volume of Benedict's solution to each tube. Heat all the tubes in a water bath at 90 °C for the same time, then cool. Set the colorimeter to zero with the 0.0 mmol dm⁻³ tube. Read the absorbance of each sample in a cuvette. | Same volume of Benedict's solution ; Heat all tubes at 90 °C for the same time ; Zero with the 0.0 mmol dm⁻³ tube ; Read the absorbance of each sample | Zeroing with an empty cuvette ; Leaving out the heating step |  | Describe means give the steps. One mark for each step.
+EXAM2#biology-u15-213-e3@3: Explain why a sample with a higher absorbance than the 10.0 mmol dm⁻³ standard should be diluted before it is tested again. | 2 | Its absorbance is outside the range of the calibration curve. Diluting it brings it within the range, so its concentration can be read off. | Outside the range of the calibration curve ; Diluting brings it within the range | Saying the colorimeter can't read it ; Saying dilution increases accuracy without reason |  | Explain means give reasons. One mark for each point.
+EV: established | AQA's example method for required practical 11: glucose in urine is one of the first indications of diabetes; dilute a 10 mmol dm⁻³ glucose standard with water to give 0.0, 2.0, 4.0, 6.0, 8.0 and 10.0 mmol dm⁻³, with 2.0 cm³ of water in the 0.0 tube; add 2 cm³ urine sample or glucose solution and 2 cm³ Benedict's solution to each tube; heat all the tubes in a 90 °C water bath for four minutes, then cool; use the 0.0 mmol dm⁻³ tube heated with Benedict's as a blank to set zero absorbance; plot absorbance against known concentration and read off the unknowns; eye protection should be worn; quantitative Benedict's gives more reliable results, measures the loss of blue colour, and uses 680 nm; 600 nm is used for qualitative Benedict's. Sample results at 600 nm: 0.0, 0.00; 2.0, 0.76; 4.0, 1.00; 6.0, 1.15; 8.0, 1.22; 10.0, 1.39; "Harry", made at 8 mmol dm⁻³, had an absorbance of 1.19, equated to 7.00 mmol dm⁻³ (AQA A-level Biology practical handbook, required practical 11).
+T: Dilution series | A set of solutions of known concentration made by diluting a stock solution
+T: Colorimeter | An instrument that measures how much light a coloured solution absorbs
+T: Absorbance | How much light is absorbed by a sample in a colorimeter
+T: Blank | A sample used to set the colorimeter to zero absorbance
+T: Calibration curve | A graph of readings for known concentrations, used to find unknown concentrations
+Q: What concentration is AQA's glucose standard? | 10 mmol dm⁻³.
+Q: How do you work out the volume of standard needed? | Final ÷ standard concentration × total volume.
+Q: At what temperature are the tubes heated? | 90 °C, for four minutes.
+Q: What is used as the blank? | The 0.0 mmol dm⁻³ tube heated with Benedict's.
+Q: What does a calibration curve plot? | Absorbance against known glucose concentration.
+Q: Why should unknowns be within the range of the standards? | Readings outside the range can't be read reliably.
+SUM: Make a dilution series from a glucose standard and distilled water.
+SUM: Heat each with Benedict's at 90 °C, then read the absorbance with a colorimeter, zeroed with the blank.
+SUM: Plot a calibration curve and read the unknowns across and down.
+SUM: Read only within the range; the curve is flat at high concentrations.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.4.2 "Control of blood glucose concentration", required practical 11 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 11 (glucose calibration curve) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
+
 ## Genotype, phenotype and monohybrid inheritance
 TIER: AI-checked
 S: Why do two plants with the same alleles sometimes look different, and why do some offspring look like neither parent? This lesson sets out the language of inheritance and uses genetic diagrams to predict the results of monohybrid crosses, including codominance and multiple alleles.
@@ -22233,6 +22452,79 @@ SUM: Conservation often manages succession, balanced with human needs.
 SUM: Managing succession, reforesting and using renewable resources let human needs and conservation exist side by side.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.4 "Populations in ecosystems" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 45.6 "Community Ecology" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/45-6-community-ecology
+
+## Required practical 12: the distribution of a species
+TIER: AI-checked
+S: Does weedkiller really keep dandelions out of a lawn, and by how much? This lesson takes you through AQA's example method for investigating how a named environmental factor affects where a species grows: random sampling with a point quadrat, calculating percentage cover, and choosing a statistical test to analyse the results.
+LV: A level · AS and A level
+O: Use a point quadrat or a square quadrat to estimate percentage cover
+O: Plan random sampling to compare the distribution of a species in two areas fairly
+O: Investigate other environmental factors with transects, and choose a statistical test
+REQ: aqa-a-level-biology:3.7.4.RP12 @1,2,3
+PRE: Estimating population size and RP12
+H: Point quadrats and percentage cover @1
+HOOK: AQA's example practical can be done on a small patch of school lawn, half of which has been treated with weedkiller.
+P: In AQA's example, you compare **dandelions** in a lawn treated with **herbicide** (weedkiller) and in a lawn that has not been treated. The environmental factor is the herbicide.
+P: A **point quadrat** (or pin frame) is a frame holding a row of 10 **pointers** that can be lowered to the ground:
+- Lower each pointer in turn, and record a **hit** in a tally chart for every dandelion it touches.
+- Place the frame 10 times in each lawn, so you take **100 pointer samples** at each site.
+- Calculate the **percentage cover**: divide hits by pointer samples, multiply by 100, and give the answer as a percentage.
+D: bio-point-quadrat-al
+P: For example, if 7 of the 100 pointer samples hit a dandelion in the treated lawn, the percentage cover is 7 ÷ 100 × 100 = **7%**. If 32 hit a dandelion in the untreated lawn, it is **32%**.
+P: You can also use a **square quadrat** divided into **100 small squares**. Count how many small squares contain dandelions, which gives the percentage cover of that quadrat directly.
+!: "Percentage cover is the number of dandelion plants in the lawn." It is the proportion of sample points or small squares where the species is present, so it measures area covered, not a count of plants.
+M1@1: A point quadrat was placed 10 times, with 10 pointers each time. Dandelions were hit 18 times. What is the percentage cover? | 18% | 1.8% | 10% | 180% | 18 hits ÷ 100 pointer samples × 100 = 18%.
+SA1@1: Describe how a point quadrat is used to estimate the percentage cover of dandelions. | Lower each pointer in the frame, and record a hit for each dandelion it touches. Place the frame 10 times, giving 100 pointer samples. Divide the number of hits by the number of pointer samples, then multiply by 100. | Lower each pointer and record a hit ; Place the frame 10 times, giving 100 pointer samples ; Divide hits by pointer samples, multiply by 100
+K: **Point quadrat**: 10 **pointers**; record each **hit**. 10 placements = **100 pointer samples**. **Percentage cover** = hits ÷ pointer samples × 100. A **square quadrat** of **100 small squares** works too.
+H: Random sampling and a fair comparison @2
+P: To avoid **bias**, the position of each quadrat must be chosen at **random**:
+- Before going to the lawn, generate **10 sets of random coordinates**.
+- Lay two **tape measures** at **right angles** along the edges of the area.
+- Place the frame at each pair of coordinates in turn.
+D: bio-random-quadrat-al
+P: To make the comparison fair:
+- Take the **same number** of samples, 100 pointer samples, in each lawn.
+- Make sure you can identify a dandelion by the shape of its leaves.
+- Use lawns that are otherwise similar, such as one small lawn with half of it treated. The herbicide may need to be applied up to **2 weeks** before the investigation, following its instructions, and the groundsperson should be asked first.
+!: "Choose places where there are dandelions, so you get some results." Choosing where to sample is biased; random coordinates make every point equally likely to be sampled.
+M2@2: Why are random coordinates used to place the point quadrat? | To avoid bias in where samples are taken | To make sure every sample contains dandelions | To make the quadrats cover the whole lawn | To reduce the time needed to sample the lawn | Random positions mean the sampler can't choose where to sample.
+SA2@2: Explain why it is important to take the same number of pointer samples in each lawn. | Percentage cover depends on the number of samples. Using the same number in both lawns means the results can be compared fairly. A larger number also makes each estimate more representative. | Percentage cover depends on the number of samples ; Results can be compared fairly ; More representative
+K: **Random coordinates**, generated in advance; **tape measures** at **right angles**. Same **number of samples** at each site; similar lawns; identify the species correctly.
+H: Other factors and statistical tests @3
+P: The same methods work for other environmental factors, for example:
+- **Light intensity**: under trees and in the open, with species such as ivy, nettle or bramble.
+- **Trampling**: near a path and away from it, with species such as plantain, daisy or dandelion. Quadrats are placed along a **transect** at intervals from the path. In AQA's trial, using 1 m intervals, plantain fell rapidly beyond 1 m from the path, where it was out-competed by clover.
+D: bio-belt-transect-al
+P: Choose a statistical test to see whether the difference or trend is **significant**, or could be due to chance:
+- To compare the **means** of two sites, such as treated and untreated lawns, use **Student's t-test**.
+- To see whether abundance changes with a factor measured at each point, such as distance from a path, use a **correlation coefficient**, such as Spearman's rank. Use it when both variables are measured at each point.
+- A **correlation** doesn't prove that the factor causes the change: other factors, such as competition, may also vary.
+!: "A correlation between trampling and plantain cover proves trampling controls plantain." In AQA's trial, competition from clover also changed with distance from the path.
+M3@3: Which statistical test compares the mean percentage cover in two lawns? | Student's t-test | Spearman's rank correlation | The chi-squared test | The Hardy–Weinberg equation | A t-test compares the means of two sets of data.
+SA3@3: Suggest why plantain cover fell away from a path, other than because of less trampling. | Other plants, such as clover, grow better away from the path. They out-compete the plantain. So competition, not only trampling, affects its distribution. | Other plants grow better away from the path ; Out-compete the plantain ; Competition affects its distribution
+K: Other factors: **light intensity**, **trampling** along a **transect**. **Student's t-test** compares two **means**; a **correlation coefficient** tests a trend. **Correlation** doesn't prove cause.
+EXAM4#biology-u15-214-e1@2: Describe how you would compare the percentage cover of dandelions in a lawn treated with herbicide and an untreated lawn. | 4 | Generate random coordinates, and lay tape measures at right angles. Place a point quadrat at each pair of coordinates and record the hits on dandelions. Take 100 pointer samples in each lawn. Calculate the percentage cover for each lawn. | Random coordinates ; Tape measures at right angles ; 100 pointer samples in each lawn ; Calculate the percentage cover | Choosing where to place the quadrat ; Counting only one lawn |  | Describe means give the steps. One mark for each step.
+EXAM2#biology-u15-214-e2@1: Calculate the percentage cover of dandelions if 23 of 100 pointer samples hit a dandelion. | 2 | Divide the hits by the pointer samples, then multiply by 100, and give the answer as a percentage: 23 ÷ 100 × 100 = 23%. | Divide hits by pointer samples, multiply by 100 ; Give the answer as a percentage | Dividing by the number of placements ; Leaving out the percentage |  | One mark for the working, one for the answer.
+EXAM3#biology-u15-214-e3@3: Explain which statistical test you would use to find out whether plantain cover is related to distance from a path. | 3 | A correlation coefficient, such as Spearman's rank. Both variables are measured at each point along the transect. It tests whether the relationship is significant or due to chance. | A correlation coefficient, such as Spearman's rank ; Both variables measured at each point ; Tests whether the relationship is significant | Choosing the t-test ; Saying the test proves cause |  | Explain means give reasons. One mark for each point.
+EV: established | AQA's example method for required practical 12: compare dandelions in a herbicide-treated and an untreated lawn using a point quadrat (pin frame) and two tape measures; generate 10 sets of random coordinates before going to the lawn; lay the tapes at right angles; identify dandelions by leaf shape; record each dandelion hit by a pointer in a tally chart; take 100 pointer samples at each site (10 placements); percentage cover = dandelion plants hit ÷ total pointer samples × 100; a square quadrat split into 100 small squares can be used instead; herbicide may need to be applied up to 2 weeks before, following its instructions, asking the groundsperson first; alternative factors: light intensity (ivy, nettle, bramble, dog's mercury) and trampling (plantain, daisy, dandelion). Sample result: trampling assessed with plantain, quadrats every 1 m from the centre of a path; plantain decreased rapidly after 1 m, as it was out-competed by clover (AQA A-level Biology practical handbook, required practical 12).
+EV: established | Statistical tests that AQA expects students to choose between and use include the chi-squared test, the Student's t-test and the correlation coefficient (AQA A-level Biology specification, mathematical skill MS 1.9).
+T: Point quadrat | A frame holding a row of pointers that are lowered to record which species they touch
+T: Percentage cover | The proportion of an area covered by a species, as a percentage
+T: Random sampling | Choosing sample positions by chance, such as with random coordinates, to avoid bias
+T: Transect | A line across an area along which samples are taken at intervals
+T: Student's t-test | A statistical test that compares the means of two sets of data
+Q: How many pointers does AQA's point quadrat hold? | 10.
+Q: How is percentage cover calculated? | Hits ÷ pointer samples × 100.
+Q: Why use random coordinates? | To avoid bias.
+Q: How far in advance might herbicide be applied? | Up to 2 weeks before.
+Q: Which test compares two means? | Student's t-test.
+Q: Why did plantain fall away from the path in AQA's trial? | It was out-competed by clover.
+SUM: A point quadrat records hits; percentage cover = hits ÷ pointer samples × 100.
+SUM: Random coordinates and tapes at right angles avoid bias; take the same number of samples at each site.
+SUM: Transects test factors such as trampling or light intensity.
+SUM: Use a t-test to compare two means, and a correlation coefficient for a trend; correlation doesn't prove cause.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.4 "Populations in ecosystems", required practical 12, and mathematical skill MS 1.9 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 12 (distribution of a species) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
 
 ## Incomplete dominance and codominance
 TIER: AI-checked

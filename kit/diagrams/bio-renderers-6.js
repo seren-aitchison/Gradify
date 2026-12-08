@@ -1287,5 +1287,46 @@ Object.assign(ICON, {
 Object.assign(D, {
   eutrophicationAL: ["steps", [["leaching", "Rain washes soluble nitrates and phosphates from fields into lakes and rivers.", "leachRun", "runoff"], ["algal bloom", "Algae grow fast and cover the surface, blocking light.", "bloomIcon", "more nutrients"], ["plants die", "Plants below get too little light, so photosynthesis falls and they die.", "plantsDie", "less light"], ["saprobionts", "Saprobiotic bacteria decompose the dead matter and respire aerobically.", "saprobResp", "decomposition"], ["oxygen falls", "Dissolved oxygen falls, so fish and other animals die.", "fishDie", "fish die"]]],
 });
+// ------------------------------------------------------------------ A-level required practicals 6, 10 and 11
+const agarDish = (x = 0, y = 0, k = 1, inner = "") => G(x, y, E(0, 0, 30, 12, { fill: "#fde68a", op: 0.45, stroke: C.ink, w: 1.4 }) + inner, k);
+const louse = (x, y) => E(x, y, 4, 2.6, { fill: GREY, op: 0.9, stroke: C.ink, w: 0.6 });
+const chamberTop = (x = 0, y = 0, darkHalf = false) => G(x, y, E(0, 0, 32, 20, { fill: WHITE, stroke: C.ink, w: 1.4 }) + (darkHalf ? P("M0 -20 A32 20 0 0 1 0 20 Z", { fill: C.ink, op: 0.75, stroke: "none", w: 0 }) : "") + L(0, -20, 0, 20, C.soft, 0.8) + E(0, 0, 3, 3, { fill: C.panel, stroke: C.ink, w: 0.8 }));
+const cuvette = (x, y, fill, op = 0.5) => R(x - 6, y - 14, 12, 28, { fill, op, stroke: C.ink, w: 1.2 });
+Object.assign(ICON, {
+  brothBottle: () => R(-10, -20, 20, 36, { fill: "#fde68a", op: 0.55, stroke: C.ink, w: 1.3 }, 3) + R(-6, -28, 12, 8, { fill: C.panel, stroke: C.ink, w: 1.1 }),
+  serialTubes: () => [-33, -11, 11, 33].map((x, i) => ttube(x, 4, "#fde68a", 0.6 - i * 0.14)).join("") + [-22, 0, 22].map((x) => P(`M${x - 9} -26 Q${x} -38 ${x + 7} -27`, { stroke: C.ink, w: 1.1 }) + P(`M${x + 3} -29 L${x + 7} -27 L${x + 6} -32`, { stroke: C.ink, w: 1.1 })).join(""),
+  lawnPlates: () => agarDish(-18, -6, 0.6, "") + agarDish(18, -6, 0.6, "") + agarDish(0, 16, 0.6, "") + TX(0, 34, "incubate", 7, C.ink),
+  countColonies: () => agarDish(0, 0, 1.1, dots([[-14, -3], [-6, 4], [2, -5], [10, 3], [16, -2], [-2, 2], [6, 6]], 2.2, BROWN, 0.85)) + TX(0, 26, "20–100", 7, C.ink),
+  controlChamber: () => chamberTop(0, -4) + [[-18, -6], [-10, 4], [12, -8], [20, 2], [-14, 8], [6, 6]].map(([a, b]) => louse(a, b)).join("") + TX(0, 28, "nothing in the base", 7, C.ink),
+  darkChamber: () => chamberTop(0, -4, true) + [[-18, -6], [-10, 4]].map(([a, b]) => louse(a, b)).join("") + TX(0, 28, "half covered", 7, C.ink),
+  humidDry: () => chamberTop(0, -4) + dots([[-18, -8], [-10, 2], [-20, 4]], 2.4, BLUE, 0.6) + dots([[14, -6], [20, 2], [10, 6]], 2.4, GREY, 0.8) + TX(-16, 28, "damp", 7, BLUE) + TX(18, 28, "dry", 7, C.ink),
+  countHalves: () => chamberTop(0, -4) + [[-18, -6], [-10, 4], [-14, 8], [-22, 0], [12, -8]].map(([a, b]) => louse(a, b)).join("") + TX(0, 28, "count each half", 7, C.ink),
+  standardBottle: () => R(-12, -22, 24, 40, { fill: ORANGE, op: 0.18, stroke: C.ink, w: 1.3 }, 3) + TX(0, -2, "10", 9, C.ink) + TX(0, 30, "mmol dm⁻³", 7, C.ink),
+  pipetteIcon: () => L(0, -34, 0, 18, C.ink, 2.2) + P("M-3 18 L0 26 L3 18", { stroke: C.ink, w: 1.2 }) + [-24, -14, -4, 6].map((y) => L(-4, y, 4, y, C.ink, 0.8)).join("") + E(0, -38, 5, 5, { fill: RED, op: 0.4, stroke: C.ink, w: 1 }),
+  waterAdd: () => ttube(0, 0, BLUE, 0.25) + AR(18, -30, 6, -18, BLUE, 1.2),
+  sixTubes: () => [-30, -18, -6, 6, 18, 30].map((x, i) => R(x - 4, -6, 8, 24, { fill: ORANGE, op: 0.05 + i * 0.07, stroke: C.ink, w: 1 })).join("") + TX(0, 30, "0 to 10", 7, C.ink),
+  addBenedicts: () => ttube(0, 0, BLUE, 0.45) + AR(18, -30, 6, -18, BLUE, 1.2) + TX(22, 10, "2 cm³", 7, C.ink),
+  hotBath: () => bath(72) + [-18, 0, 18].map((x) => ttube(x, -2, ORANGE, 0.4)).join(""),
+  blankZero: () => R(-26, -16, 40, 30, { fill: C.panel, stroke: C.ink, w: 1.3 }, 3) + TX(-6, -2, "0.00", 9, C.ink) + cuvette(26, 0, BLUE, 0.4),
+  readAbs: () => R(-26, -16, 40, 30, { fill: C.panel, stroke: C.ink, w: 1.3 }, 3) + TX(-6, -2, "1.19", 9, C.ink) + cuvette(26, 0, ORANGE, 0.45),
+});
+Object.assign(D, {
+  serialDilutionAL: ["steps", [["broth culture", "A broth culture treated with an antimicrobial substance.", "brothBottle", "treated"], ["serial dilution", "1 cm³ into 9 cm³ of sterile broth, again and again: 1/10, 1/100 and so on.", "serialTubes", "1/10 each time"], ["lawn plate", "Spread a lawn plate from each dilution, and incubate.", "lawnPlates", "aseptic"], ["separate colonies", "Count a plate with about 20–100 separate colonies; scale up to the population density.", "countColonies", "one colony = one bacterium"]]],
+  rp10MethodAL: ["steps", [["control", "Nothing in the base: 12 animals in, count each half after four minutes.", "controlChamber", "expect 6 and 6"], ["black paper", "Cover half the chamber with black paper to test light.", "darkChamber", "light and dark"], ["silica gel", "Damp paper in one half, silica gel in the other, checked with cobalt chloride paper.", "humidDry", "humid and dry"], ["four minutes", "Add 12 animals, wait four minutes, count each half, and repeat.", "countHalves", "then χ²"]]],
+  dilutionSeriesAL: ["steps", [["glucose standard", "Start with a 10 mmol dm⁻³ glucose standard.", "standardBottle", "known"], ["graduated pipettes", "Measure the volume of standard: final ÷ 10 × 2 cm³.", "pipetteIcon", "accurate volumes"], ["distilled water", "Make each tube up to 2 cm³ with distilled water.", "waterAdd", "dilute"], ["dilution series", "Six tubes, from 0.0 to 10.0 mmol dm⁻³.", "sixTubes", "known concentrations"]]],
+  rp11MethodAL: ["steps", [["Benedict's solution", "Add 2 cm³ of Benedict's solution to every tube, and mix.", "addBenedicts", "all tubes"], ["water bath at 90 °C", "Heat all the tubes together for four minutes, then cool.", "hotBath", "same time"], ["blank", "Zero the colorimeter with the 0.0 mmol dm⁻³ tube.", "blankZero", "zero absorbance"], ["absorbance", "Read the absorbance of each sample in a cuvette.", "readAbs", "colorimeter"]]],
+});
+// ------------------------------------------------------------------ A-level required practical 12
+const dandelion = (x, y, k = 1) => G(x, y, P("M0 0 L-8 -3 L-5 -1 L-10 2 L-3 1 Z M0 0 L8 -3 L5 -1 L10 2 L3 1 Z", { fill: LEAF, op: 0.7, stroke: LEAF, w: 0.8 }) + L(0, 0, 0, -12, LEAF, 1.2) + E(0, -14, 3.5, 3.5, { fill: YELLOW, op: 0.95, stroke: C.ink, w: 0.6 }), k);
+const pinFrame = (x = 0, y = 0) => G(x, y, L(-34, -18, 34, -18, C.ink, 2) + L(-34, -18, -34, 16, C.ink, 2) + L(34, -18, 34, 16, C.ink, 2) + [-27, -21, -15, -9, -3, 3, 9, 15, 21, 27].map((px) => L(px, -24, px, 12, GREY, 1.1)).join(""));
+Object.assign(ICON, {
+  randomGrid: () => L(-30, 20, 30, 20, C.ink, 2) + L(-30, 20, -30, -26, C.ink, 2) + [-18, -6, 6, 18].map((x) => L(x, 18, x, 22, C.ink, 1)).join("") + [8, -4, -16].map((y) => L(-32, y, -28, y, C.ink, 1)).join("") + E(6, -4, 3, 3, { fill: RED, op: 0.85, stroke: "none", w: 0 }) + E(-12, 8, 3, 3, { fill: RED, op: 0.85, stroke: "none", w: 0 }) + TX(16, -14, "(6, 7)", 7, RED),
+  pinFrameIcon: () => pinFrame(0, -2) + L(-36, 14, 36, 14, LEAF, 1.4),
+  pinHit: () => pinFrame(0, -6) + L(-36, 10, 36, 10, LEAF, 1.4) + dandelion(-3, 12, 0.9) + E(-3, -2, 5, 5, { fill: "none", stroke: RED, w: 1.4 }),
+  coverCalc: () => TX(0, -14, "hits ÷ samples", 8, C.ink) + L(-30, -4, 30, -4, C.soft, 0.8) + TX(0, 8, "× 100", 8, C.ink) + TX(0, 26, "%", 10, RED),
+});
+Object.assign(D, {
+  pointQuadratAL: ["steps", [["random coordinates", "Generate 10 sets of random coordinates; lay two tape measures at right angles.", "randomGrid", "avoid bias"], ["point quadrat", "Place the frame at each pair of coordinates.", "pinFrameIcon", "10 pointers"], ["hit", "Lower each pointer; record a hit for each dandelion it touches.", "pinHit", "tally"], ["percentage cover", "Hits ÷ 100 pointer samples × 100.", "coverCalc", "each site"]]],
+});
 for (const [name, [layout, panels]] of Object.entries(D)) T[`pic_${name}`] = picture(layout, panels);
 export const PICTURES = D;
