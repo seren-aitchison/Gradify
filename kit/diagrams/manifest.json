@@ -113134,5 +113134,48 @@
     "detail": "700px wide, shown at 101% (labels 15.2px)"
    }
   ]
+ },
+ "chem-gcse-waste-water": {
+  "title": "Stages of sewage treatment",
+  "caption": "Sewage is screened to remove large objects and grit, then left to settle. The solids sink as sewage sludge, which bacteria digest without oxygen. The liquid effluent is treated with air, so bacteria that need oxygen break down the rest of the organic matter before the water is released.",
+  "alt": "A flow chart: screening and grit removal, then sedimentation. Sedimentation gives sewage sludge, which goes to anaerobic digestion, and effluent, which goes to aerobic treatment and then is released.",
+  "description": [
+   "Screening and grit removal take out large objects and grit.",
+   "Sedimentation separates sewage sludge from effluent.",
+   "The sludge is digested by bacteria without oxygen.",
+   "Air is bubbled through the effluent so bacteria that need oxygen break down organic matter.",
+   "The treated water is released."
+  ],
+  "course": "chemistry",
+  "lesson": "Waste water and alternative methods of extracting metals",
+  "also": [],
+  "renderer": "flow",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/chemistry/notes/u21.js: Waste water and alternative methods of extracting metals"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "every step is linked: no box without an arrow",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
  }
 }

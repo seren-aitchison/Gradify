@@ -11,8 +11,12 @@ the same standard, so every board's chemistry specification can then be covered 
 - Its exam unit is now **u21, "GCSE Chemistry"** (`kit/courses/chemistry/published.js`, `notes/u21.js`). It was made by
   `ship-lessons.mjs publish`, which now creates a subject's published unit on its first publish (the first number after
   the course's own units) and wires it into `syllabus.js`, `ids.js`, `qa.js` and `course.js` (`installHooks`).
-- Written: AQA GCSE 4.1.1.1 (u21-01 Atoms, elements and compounds) and 4.1.1.2 (u21-02 Mixtures and how to separate
-  them). **Next: 4.1.1.3** (the development of the model of the atom), then on through 4.1 to 4.10 in order.
+- Written (2026-12-08): **all of AQA GCSE (8462) and AQA A level (7405)**, 134 lessons in u21: u21-01 to u21-70 GCSE
+  (modules 4.1 to 4.10), u21-71 to u21-134 A level (one module per 3-level section, 3.1.1 "Atomic structure" to
+  3.3.16 "Chromatography": `modules: 3` on the spec in `kit/curriculum/uk.js`, because AQA's 3.1 is all of physical
+  chemistry). Every module is placed in `kit/courses/chemistry/concepts.js`.
+- Still to do: draw the diagrams the lessons' DNEED: lines ask for (as `chem-gcse-*` specs), then the other boards
+  (below).
 
 ## Writing the rest: packets for cheap writers (the default)
 

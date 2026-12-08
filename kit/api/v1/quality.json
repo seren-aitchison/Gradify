@@ -2,7 +2,7 @@
  "api": 1,
  "about": "Gradify's quality audit: structural scores for every written lesson (scripts/quality-audit.mjs). Not proof that students learn; see docs/QUALITY-CONSTITUTION.md.",
  "at": "2026-12-04",
- "lessons": 10169,
+ "lessons": 10301,
  "reviewed": 0,
  "overall": 82,
  "dims": {
@@ -14,7 +14,7 @@
   "assessment": 87,
   "accessibility": 98,
   "engagement": 78,
-  "retention": 81
+  "retention": 82
  },
  "coverage": {
   "verified": 0,
@@ -118,18 +118,18 @@
   {
    "slug": "chemistry",
    "name": "Chemistry",
-   "lessons": 412,
+   "lessons": 544,
    "overall": 82,
    "dims": {
-    "accuracy": 58,
-    "completeness": 97,
-    "clarity": 98,
-    "progression": 37,
+    "accuracy": 59,
+    "completeness": 98,
+    "clarity": 95,
+    "progression": 36,
     "application": 99,
-    "assessment": 92,
+    "assessment": 93,
     "accessibility": 99,
-    "engagement": 81,
-    "retention": 75
+    "engagement": 80,
+    "retention": 81
    },
    "serves": [
     {

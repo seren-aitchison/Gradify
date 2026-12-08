@@ -28,8 +28,11 @@ const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 export function placeOf(reqs = []) {
   const id = String(reqs[0] || ""), fw = id.split(":")[0], ref = id.slice(fw.length + 1), reg = REGISTRY.find((x) => x.id === fw);
   if (!reg || !ref) return null;
-  const top = ref.split(".").slice(0, 2).join("."), sec = loadIndex(fw)?.sections?.find((x) => x.ref === top);
-  return { level: QUAL_TYPES[reg.qual]?.name || null, ref: top, topic: sec?.title?.replace(/\s*\(A-\s?level only\)/i, "") || null };   // the module is named without the spec's "(A-level only)" flag
+  // a module is the spec's 2-level section (4.1 "Cell biology"), or deeper where the registry says so (AQA A level
+  // Chemistry's 3.1 is all of physical chemistry: its modules are 3.1.1 "Atomic structure" and so on)
+  const top = ref.split(".").slice(0, reg.content?.modules || 2).join(".");
+  const sec = loadIndex(fw)?.sections?.find((x) => x.ref === top && !/\(page \d+\)/i.test(x.title));   // not the contents page's entry
+  return { level: QUAL_TYPES[reg.qual]?.name || null, ref: top, topic: sec?.title?.replace(/\s*\(A-\s?level only\)/i, "").replace(/\bK ([cp])\b/g, "K$1") || null };   // the module is named without the spec's "(A-level only)" flag
 }
 /** the published unit's title: its lessons' level and the subject ("GCSE Biology"), or "<Subject> lessons" if they're mixed */
 export function unitTitle(subject, meta) {
