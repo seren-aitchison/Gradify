@@ -44,6 +44,8 @@ export function mergeProgress(local = {}, cloud = {}) {
     quiz: union(local.quiz, cloud.quiz, quiz),
     ws: union(local.ws, cloud.ws, ws),
     cards: union(local.cards, cloud.cards, card),
+    // blind spots (kit/learning/blindspots.js): each missed question's record, the more recently changed one wins
+    miss: union(local.miss, cloud.miss, (x, y) => ((y?.t || y?.at || 0) > (x?.t || x?.at || 0) ? y : x)),
     // lesson time (kit/course/lesson-time.js): the larger record wins, so copies merged again and again never double count
     time: union(local.time, cloud.time, (x, y) => ({ s: Math.max(x.s || 0, y.s || 0), v: Math.max(x.v || 0, y.v || 0), depth: Math.max(x.depth || 0, y.depth || 0), first: Math.min(x.first || Infinity, y.first || Infinity), last: Math.max(x.last || 0, y.last || 0) })),
     mocks,

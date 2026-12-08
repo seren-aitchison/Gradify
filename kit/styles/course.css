@@ -3844,3 +3844,35 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
   .qx-topic summary { grid-template-columns: 34px minmax(0, 1fr); } .qx-n { width: 34px; height: 34px; }
   .qx-meta { grid-column: 2; white-space: normal; } .qx-lessons { padding-left: 12px; } .qx-topic .co-empty { padding-left: 16px; }
 }
+
+/* ---------- blind spots (kit/learning/blindspots.js): what tricked you, and where it sits in the mind maps ---------- */
+.cx-miss { --blind: #f5b14c; --blind: light-dark(#a1560a, #f5b14c); }
+.cx-miss h3 { margin: 0 0 4px; }
+.cx-misssub { margin: 0 0 12px; color: var(--mute); font-size: 14px; }
+.cx-misspat { margin: 0 0 12px; padding: 10px 14px; border-radius: 12px; font-size: 14px; color: var(--fg); background: color-mix(in srgb, var(--blind) 12%, transparent); border: 1px solid color-mix(in srgb, var(--blind) 30%, transparent); }
+.cx-misslist { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.cx-misslist > li { display: grid; gap: 8px; padding: 14px; border-radius: 12px; border: 1px solid var(--line); background: rgba(var(--ink-rgb), .02); }
+.cx-misslist p { margin: 0; line-height: 1.45; }
+.cx-mq { font-weight: 600; }
+.cx-ma, .cx-mtrap { font-size: 14px; color: var(--mute); }
+.cx-mtrap b { color: var(--blind); }
+.cx-mact { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.cx-mcard { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 12px; font: 600 13.5px var(--sans); color: var(--fg); cursor: pointer; background: var(--panel, transparent); border: 1px solid var(--line-strong); }
+.cx-mcard svg { width: 16px; height: 16px; }
+.cx-mcard[aria-pressed="true"] { color: #13a37a; color: light-dark(#0b7a5a, #3ed3a3); border-color: color-mix(in srgb, currentColor 40%, transparent); background: color-mix(in srgb, currentColor 10%, transparent); }
+.cx-msrc { font-size: 13px; color: var(--mute); }
+.cx-why { display: flex; flex-wrap: wrap; gap: 8px; }
+.cx-chip { min-height: 32px; padding: 0 12px; border-radius: 999px; font: 500 12.5px var(--sans); color: var(--mute); cursor: pointer; background: none; border: 1px solid var(--line-strong); }
+.cx-chip[aria-pressed="true"] { color: var(--fg); border-color: color-mix(in srgb, var(--blind) 55%, transparent); background: color-mix(in srgb, var(--blind) 16%, transparent); }
+.mm-section { --blind: #f5b14c; --blind: light-dark(#a1560a, #f5b14c); }
+.mm-blind { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: -4px 0 14px; }
+.mm-bpill, .mm-bdot { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; font: 600 12px var(--sans); color: var(--blind); background: color-mix(in srgb, var(--blind) 14%, transparent); }
+.mm-bdot { justify-self: start; margin-top: 4px; }
+.mm-bsub { font-size: 13px; color: var(--mute); }
+.mm-drill { min-height: 40px; padding: 0 14px; border-radius: 12px; font: 600 13.5px var(--sans); color: var(--fg); cursor: pointer; background: none; border: 1px solid var(--line-strong); margin-left: auto; }
+.mm-drill:hover { border-color: var(--blind); }
+.mm-card.has-blind { border-color: color-mix(in srgb, var(--blind) 40%, var(--line)); }
+@media (pointer: coarse) {
+  .cx-chip { min-height: 40px; }
+  .mm-drill { margin-left: 0; }
+}
