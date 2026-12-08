@@ -163,8 +163,11 @@ async function match() {
   // candidate is a lesson written since: that one is asked again, so the new lesson gets the credit
   const prev = fs.existsSync(STATE) ? load() : null, old = new Map((prev?.ideas || []).filter((x) => x.verdict?.by === "model").map((x) => [x.key, x.verdict])),
     written = new Set((prev?.ideas || []).filter((x) => x.written).map((x) => x.key));
+  // the lessons a writer already had a point for (ship marks them): plan never offers it to those again
+  const offered = new Map((prev?.ideas || []).filter((x) => x.offered).map((x) => [x.key, x.offered]));
   let kept = 0;
   for (const x of list) {
+    if (offered.has(x.key)) x.offered = offered.get(x.key);
     const v = old.get(x.key); if (!v || x.status === "auto" || x.status === "rule") continue;
     if (/[PN]/.test(v.v) && x.cands[0] && !prev.lessons[x.cands[0].id]) continue;
     // written for since (ship marks a packet's points): ask again, against the extended or new lessons
