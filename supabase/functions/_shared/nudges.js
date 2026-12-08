@@ -9,9 +9,8 @@ export const KINDS = {
   fading: { label: "About to forget", what: "When a topic you'd learned is about to slip below 70% recall." },
   deadline: { label: "Deadlines", what: "The day before an exam or deadline." },
   session: { label: "Session starting", what: "A few minutes before a planned study session (while Gradify is open, or installed)." },
-  streak: { label: "Streak at risk", what: "In the evening, if you haven't studied today and have a streak going." },
 };
-export const DEFAULT_PREFS = { on: false, digestHour: 8, quietFrom: 21 * 60 + 30, quietTo: 8 * 60, cap: 2, kinds: { digest: true, fading: true, deadline: true, session: true, streak: true } };
+export const DEFAULT_PREFS = { on: false, digestHour: 8, quietFrom: 21 * 60 + 30, quietTo: 8 * 60, cap: 2, kinds: { digest: true, fading: true, deadline: true, session: true } };
 export const prefsOf = (p) => ({ ...DEFAULT_PREFS, ...(p || {}), kinds: { ...DEFAULT_PREFS.kinds, ...(p?.kinds || {}) } });
 
 // minutes since midnight in the learner's own time zone (the server runs in UTC)
@@ -52,8 +51,7 @@ export function decideNudges(s, { now = Date.now(), tz = "Europe/London", prefs,
   }
   if (want("fading") && s.fading?.length && minute >= 12 * 60)
     out.push({ kind: "fading", title: `${s.fading[0].name} is slipping`, body: `${s.fading.length > 1 ? `And ${s.fading.length - 1} more topics. ` : ""}A 3-minute review now saves relearning it later.`, url: `app.html#/study/t:${encodeURIComponent(s.fading[0].key || "")}?n=fading`, tag: "fading" });
-  if (want("streak") && !s.studiedToday && (s.streak || 0) >= 2 && minute >= 19 * 60)
-    out.push({ kind: "streak", title: `Keep your ${s.streak}-day streak`, body: s.dueCards ? `${Math.min(s.dueCards, 10)} quick cards are enough.` : "Any lesson or review counts.", url: "app.html#/study?n=streak", tag: "streak" });
+  // there is no "keep your streak" nudge: a notification is never loss-framed, and ignoring one costs nothing (minutes §17)
   return out.slice(0, left);
 }
 

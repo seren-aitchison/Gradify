@@ -39,7 +39,7 @@ import { clusterPages } from "./seo/clusters.mjs";
 import { libraryIndex, libraryRules } from "./seo/library-pages.mjs";
 import { registry, applySeo } from "./seo/registry.mjs";
 import { applyAudience } from "./seo/audience.mjs";
-import { featurePages, FEATURE_PAGES } from "./seo/features.mjs";
+import { featurePages, FEATURE_PAGES, FEATURE_MOVES, movedPage } from "./seo/features.mjs";
 import { FEATURES, featureSlug } from "../kit/data/features.js";
 import { SITES, slugOf } from "../kit/core/site.js";
 import { withPreloads } from "./preload-modules.mjs";
@@ -261,6 +261,7 @@ export async function outputs() {
   for (const [p, html] of files) if (/^(guides|topics|vs|checklists|terms|compare)\/.+\.html$/.test(p) && !html.startsWith("<!doctype html>\n<html lang=\"en-GB\"><head><meta charset")) files.set(p, autoLink(html, `/${p.replace(/index\.html$/, "")}`));
   // each page lists the modules it loads, like every other page (scripts/preload-modules.mjs)
   for (const [p, html] of files) if (p.endsWith(".html")) files.set(p, withPreloads(fileURLToPath(new URL(p, root)), html));
+  for (const [from, to, name] of FEATURE_MOVES) files.set(`features/${from}/index.html`, movedPage(to, name));
   files.set(`${INDEXNOW_KEY}.txt`, `${INDEXNOW_KEY}\n`);
   files.set("llms-full.txt", llmsFull(files));
   for (const [p, html] of await headTagged()) files.set(p, html);

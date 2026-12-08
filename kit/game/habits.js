@@ -2,13 +2,14 @@
 //
 // Two kinds, so the tracker is honest and costs nothing to keep up:
 //   learning habits  fill themselves in from what the learner actually did in their courses (the same events the
-//                    level and streak come from: kit/game/engine.js eventsOf). No ticking: a lesson completed counts.
+//                    level and Momentum come from: kit/game/engine.js eventsOf). No ticking: a lesson completed counts.
 //   own habits       anything else they want to keep up (read for 20 minutes, study without the phone…), checked in
 //                    by hand, once or several times a day. Past days can be corrected for a week, not forever.
-// Each habit has a weekly target (every day, or 3, 4, 5 days a week), so a rest day isn't a broken streak.
-// What helps someone keep a habit is shown with it: the streak (and whether today still needs doing), the last 30
-// days' rate, the best ever streak, and one coaching line that comes from the grid itself (the weekday that keeps
-// slipping, a streak about to end tonight, a habit coming back).
+// Each habit has a weekly target (every day, or 3, 4, 5 days a week), so a rest day is just a rest day.
+// What helps someone keep a habit is shown with it: how many of the last 14 days it was done (a trend, not a chain:
+// strategy minutes §19), whether today still needs doing, the last 30 days' rate, and one coaching line from the grid
+// itself (the weekday that keeps slipping, a habit coming back). Nothing ever "ends at midnight".
+// `streak` and `best` are still worked out (old data and records) but no screen shows them as a chain to protect.
 //
 // Pure: no DOM, no storage. kit/game/habits-view.js draws it on the Journey page.
 import { dayKey, weekStart, DAY } from "./engine.js";
@@ -71,7 +72,8 @@ export function habitStats(counts, { target = 1, perWeek = 7, now = Date.now() }
   let met30 = 0; for (let i = 0; i < 30; i++) if (met(dayKey(now - i * DAY))) met30++;
   const want30 = perWeek >= 7 ? 30 : Math.round((30 / 7) * perWeek);
   const weekDone = (() => { let n = 0; const ws = weekStart(now); for (let i = 0; i < 7; i++) if (met(dayKey(ws + i * DAY + 12 * 36e5))) n++; return n; })();
-  return { streak, best, unit: unitWord, checkins: keys.length, rate30: Math.min(1, met30 / Math.max(1, want30)), todayCount: counts.get(today) || 0, todayMet: met(today), weekDone, perWeek, target };
+  let met14 = 0; for (let i = met(today) ? 0 : 1, n = 0; n < 14; i++, n++) if (met(dayKey(now - i * DAY))) met14++;
+  return { met14, streak, best, unit: unitWord, checkins: keys.length, rate30: Math.min(1, met30 / Math.max(1, want30)), todayCount: counts.get(today) || 0, todayMet: met(today), weekDone, perWeek, target };
 }
 
 /** the grid: weeks × 7 days, oldest first, each cell { d, v: 0…1, lvl: 0…4, future, today } */
@@ -101,16 +103,11 @@ export function weekdayPattern(counts, { target = 1, now = Date.now() } = {}) {
 
 /** one coaching line, the most useful thing to say right now, with an action; null when there's nothing worth saying */
 export function coach(list, { now = Date.now() } = {}) {
-  const hour = new Date(now).getHours();
-  // a streak that ends tonight comes first
-  const atRisk = list.filter((h) => h.stats.perWeek >= 7 && !h.stats.todayMet && h.stats.streak >= 3).sort((a, b) => b.stats.streak - a.stats.streak)[0];
-  if (atRisk) return { kind: "risk", habit: atRisk.id, title: `Your ${atRisk.stats.streak}-day “${atRisk.name}” streak ends at midnight`,
-    text: hour >= 18 ? `It's evening: ${atRisk.need} keeps it going.` : `${atRisk.need[0].toUpperCase() + atRisk.need.slice(1)} today keeps it going.`, act: atRisk.act };
-  // then a weekday that keeps slipping
+  // no "your streak ends at midnight": coaching is never loss-framed (strategy minutes §17). First, a weekday that keeps slipping
   for (const h of list) { const p = h.pattern; if (p && !p.even) return { kind: "pattern", habit: h.id, title: `${p.weakest} are when “${h.name}” slips`,
     text: `Done on ${p.weakHits} of the last ${p.of} ${p.weakest.toLowerCase()}, against ${p.strongHits} ${p.strongest.toLowerCase()}. A small version on ${p.weakest.toLowerCase()} still counts.`, act: h.act }; }
   // then a comeback: met today after a gap
   const back = list.find((h) => h.stats.todayMet && h.stats.streak === 1 && h.stats.checkins > 3);
-  if (back) return { kind: "back", habit: back.id, title: `“${back.name}” is back`, text: "Restarting is the hard part. Tomorrow makes it a streak.", act: null };
+  if (back) return { kind: "back", habit: back.id, title: `“${back.name}” is back`, text: "Restarting is the hard part, and that's done. Nothing was lost while you were away.", act: null };
   return null;
 }

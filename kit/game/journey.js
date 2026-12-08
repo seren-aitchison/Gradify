@@ -44,14 +44,14 @@ async function outsideActivity(store) {
   try { return outsideCourses(await store.listActivity(400), Object.keys(COURSES)); } catch { return []; }
 }
 
-/** The learner's level, XP, rank and streak, worked out exactly as the Journey does (for the LifeOS Command Centre). */
+/** The learner's level, XP, rank and Momentum, worked out exactly as the Journey does (for the LifeOS Command Centre). */
 export async function journeySummary({ store = null, now = Date.now() } = {}) {
   store = await resolveStore(store);
   const [courses, extra] = await Promise.all([loadCourses(store), outsideActivity(store)]);
   const s = gameState(courses, read(GAME_KEY) || {}, { now, extra });
   const graphs = Object.fromEntries(courses.filter((c) => c.cfg.concepts).map((c) => [c.slug, conceptGraph(c.units, c.cfg.concepts)]));
   const Q = courses.length ? quests(s, { graphs }) : [];
-  return { xp: s.xp, level: s.level, rank: s.rank, streak: s.habits.streak, restBank: s.habits.restBank, todayXp: s.habits.todayXp, goal: s.habits.goal, today: s.habits.today,
+  return { xp: s.xp, level: s.level, rank: s.rank, momentum: s.habits.momentum, todayXp: s.habits.todayXp, goal: s.habits.goal, today: s.habits.today,
     goalMet: s.habits.goalMet, quests: Q.filter((q) => q.kind === "daily").map(({ key, title, why, n, of, xp, done, paid }) => ({ key, title, why, n, of, xp, done, paid })),
     readyToClaim: Q.filter((q) => q.done && !q.paid).length, nextAchievement: (() => { const a = nextAchievement(achievements(s)); return a && { name: a.name, d: a.d, n: a.n, of: a.of }; })() };
 }
@@ -110,8 +110,9 @@ export async function mountJourney(root, { embedded = false, store = null, dotsE
         <article class="gj-card gj-level"><div class="gj-ring" style="--p:${(s.level.into / (s.level.to - s.level.from)) * 100}%"><b>${s.level.n}</b><small>level</small></div>
           <div><span class="gj-label">${esc(s.rank.name)}</span><b class="gj-big">${fmt(s.xp)}</b><span class="gj-sub">XP earned${s.todayGain ? ` · <em>+${fmt(s.todayGain)} today</em>` : ""}</span>
           <span class="gj-sub">${fmt(s.level.need)} XP until level ${s.level.n + 1}${s.rank.next ? ` · ${esc(s.rank.next.name)} at level ${s.rank.next.at}` : ""}</span></div></article>
-        <article class="gj-card"><span class="gj-label">${ic("flame")} Streak</span><b class="gj-big">${H.streak}<small> day${H.streak === 1 ? "" : "s"}</small></b>
-          <span class="gj-sub">${H.today ? "Today counts." : H.streak ? "Learn today to extend it." : "Any learning today starts one."}${H.restBank ? ` ${H.restBank} rest day${H.restBank > 1 ? "s" : ""} banked.` : ""}</span></article>
+        <article class="gj-card gj-mo"><span class="gj-label">${ic("sparkles")} Momentum</span><b class="gj-big">${H.momentum.n}<small> of ${H.momentum.of} days</small></b>
+          <span class="gj-mospark" aria-hidden="true">${H.momentum.spark.map((on) => `<i class="${on ? "on" : ""}"></i>`).join("")}</span>
+          <span class="gj-sub">${esc(H.momentum.line)}</span></article>
         <article class="gj-card gj-goal"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="${R}" class="bg"/><circle cx="40" cy="40" r="${R}" class="fg" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - goalPct)}"/></svg>
           <div><span class="gj-label">Daily goal</span><b class="gj-big">${H.todayXp}<small> / ${H.goal} XP</small></b><span class="gj-sub">${H.goalDays} of ${dayOfWeek} day${dayOfWeek > 1 ? "s" : ""} met this week${H.goalMet ? " · done today" : ""}</span>
           <label class="gj-sub">Goal <select data-goal aria-label="Daily XP goal">${[20, 30, 50, 80, 120].map((g) => `<option ${g === H.goal ? "selected" : ""} value="${g}">${g} XP</option>`).join("")}</select></label></div></article>
@@ -134,10 +135,10 @@ export async function mountJourney(root, { embedded = false, store = null, dotsE
         <div>
           ${nextA ? `<section class="gj-card gj-nexta"><span class="gj-label">Next achievement</span><div class="gj-ach">${badge(nextA)}<div><b>${esc(nextA.name)}</b><span class="gj-sub">${esc(nextA.d)}</span><div class="gj-bar"><i style="width:${(100 * nextA.n) / nextA.of}%"></i></div><span class="gj-sub">${nextA.n} / ${nextA.of}</span></div></div></section>` : ""}
           <section class="gj-card"><h2>Learning calendar</h2>${calendar(H.calendar, H.restDays)}</section>
-          <section class="gj-card"><h2>Personal records</h2><dl class="gj-records">
-            <div><dt>Best streak</dt><dd>${H.best} days</dd></div><div><dt>Best day</dt><dd>${fmt(H.bestDay)} XP</dd></div>
+          <section class="gj-card"><h2>Personal bests</h2><dl class="gj-records">
+            <div><dt>Learning days</dt><dd>${fmt(H.calendar.size)}</dd></div><div><dt>Best day</dt><dd>${fmt(H.bestDay)} XP</dd></div>
             <div><dt>Best week</dt><dd>${fmt(H.bestWeek)} XP</dd></div><div><dt>Consistent weeks</dt><dd>${H.consistentWeeks}</dd></div></dl>
-            <p class="gj-sub">A consistent week is three or more days of study. Every seven days of learning banks a rest day (up to three) that covers a missed day automatically, so illness or a break doesn't wipe your streak.</p></section>
+            <p class="gj-sub">A consistent week is three or more days of study. Every best here is yours, against your own past self. Nothing here resets, and nobody else is on this page.</p></section>
           <section class="gj-card"><h2>Recent rewards</h2>${s.recent.length ? `<ul class="gj-recent">${s.recent.map((e) => `<li><b>+${e.xp}</b> ${esc(label(e))}<time>${new Date(e.t).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</time></li>`).join("")}</ul>` : `<p class="gj-sub">Nothing yet.</p>`}</section>
         </div>
       </div>

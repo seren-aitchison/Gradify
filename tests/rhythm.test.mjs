@@ -51,7 +51,7 @@ test("the Sunday reset is due on Sunday and on Monday morning for a week not res
 test("the morning brief: yesterday, the top three not yet done, slipstreams", () => {
   const rows = [{ id: "a", name: "A", c: 0.2 }, { id: "b", name: "B", c: 0.9 }, { id: "c", name: "C", c: 0.5, done: true }, { id: "d", name: "D", c: 0.1 }, { id: "e", name: "E", c: 0.4 }];
   assert.deepEqual(topThree(rows, { first: ["d"] }).map((x) => x.id), ["d", "b", "e"]);
-  const b = briefOf({ yesterday: { done: 3, total: 3 }, streak: 12, top: topThree(rows), slips: [{ name: "Sam", habit: "Reading" }], runway: { left: 9 }, deadline: { name: "Finals" } });
-  assert.equal(b.lines[0], "Yesterday: 3 of 3, a perfect day · 12-day streak."); assert.equal(b.lines[1], "9 days to Finals.");
+  const b = briefOf({ yesterday: { done: 3, total: 3 }, momentum: { n: 12, of: 14 }, top: topThree(rows), slips: [{ name: "Sam", habit: "Reading" }], runway: { left: 9 }, deadline: { name: "Finals" } });
+  assert.equal(b.lines[0], "Yesterday: 3 of 3, a perfect day · 12 of the last 14 days."); assert.equal(b.lines[1], "9 days to Finals.");
   assert.match(b.lines.join(" "), /Today: B, E, A\./); assert.match(b.lines.join(" "), /Sam is on Reading/);
 });

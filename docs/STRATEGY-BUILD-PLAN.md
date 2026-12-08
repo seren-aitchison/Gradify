@@ -30,6 +30,27 @@ appears on the site, in a pitch or in the App Store listing.
 
 ---
 
+## Build batches (the working order)
+
+The founder's direction (8 December 2026) is that every feature in the minutes gets built **to the level the minutes
+describe**, including features that already exist in a weaker form. Fixing the conflicts comes first, and the wedge has
+to be ready for exam season. Work is grouped into **batches of features that touch the same code**, so each area is
+opened once.
+
+| Batch | What goes together | Shares | Status |
+|---|---|---|---|
+| 1. Compare to yourself | Momentum replaces every streak; Past Self; Personal Bests; no league, leaderboards, "keep your streak" nudges or shields; duels become co-op Pairs; club and group boards become one shared total | `kit/game/`, `kit/course/course.js`, `kit/intel/nudges.js`, community | **Done** |
+| 2. Trust and search surface | "Checked, not generated" everywhere; schema gaps; exam traps per board and paper; Verified page and waitlist; Check a flashcard tool; Source-checked badge on shared packs; GA4 funnel events | `scripts/seo/`, `build-seo`, static pages, `pack.html`, analytics | Next |
+| 3. First run and conversion | One-thing onboarding; the contextual Pro prompt after a pack, to spec; reverse trial; exam-season prompt | `kit/app/onboarding.js`, `welcome*`, `kit/notes/studio.js`, `kit/data/billing.js` | |
+| 4. The daily loop and feel | Morning Door; Restart and the Re-entry Ramp; silent replan; Today's 10-second win to spec; the haptic language; Wind Down, Reset and Quiet Mode; soft mode | `kit/intel/`, `kit/app/main.js` Today, `kit/core/haptics.js`, push | |
+| 5. The spine and the wallet | Card registry and the Primary Card Stack; the evidence ledger; wallet v0; the Proof page; Seasons and Fallows; Compass | new `kit/cards/`, `kit/wallet/`, a migration | |
+| 6. Support cards | Starter Board habits with XP; Wellbeing (Weather Report, soundscapes, companion); Fitness recovery; Life Admin (the title is the form) | `kit/game/habits*`, `kit/sport/`, planner | |
+| 7. Proof employers trust | Evidence Grade; Open Badges 3.0 signing and the verify page; Qualifications; The Chapter | functions, `kit/wallet/` | |
+| 8. Optional surfaces | Visibility modes, props, masks, Gradify ID, circles, Shield, Proof of Day, swipe feeds | community, stream, migrations | |
+| 9. Institutions and Career | Admin portal, compliance card, Interview Mirror | new web portal | |
+
+Database migrations and edge-function deploys in any batch still need the owner's approval (`docs/ACTIVATION.md`).
+
 ## 1. What the scan found
 
 ### 1a. Already built (reuse it, don't rebuild it)

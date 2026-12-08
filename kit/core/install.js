@@ -54,7 +54,7 @@ export function offerInstall({ reason = "", force = false } = {}) {
   if (!el) { el = document.createElement("aside"); el.className = "install-sheet"; el.setAttribute("aria-label", "Get the Gradify app"); document.body.append(el); }
   el.innerHTML = `<div class="install-card">
     <img src="${new URL("../../assets/icons/icon-192.png", import.meta.url)}" alt="" width="56" height="56">
-    <div class="install-copy"><b>${url ? "Get the Gradify app" : "The Gradify app is coming to the App Store"}</b><span>${url ? (reason || "Your plan, reviews and streak one tap away, on iPhone, iPad and Mac.") : "Gradify for iPhone, iPad and Mac will be on the App Store soon. Until then, Gradify works in any browser, and your progress will move straight across."}</span>
+    <div class="install-copy"><b>${url ? "Get the Gradify app" : "The Gradify app is coming to the App Store"}</b><span>${url ? (reason || "Your plan, reviews and progress one tap away, on iPhone, iPad and Mac.") : "Gradify for iPhone, iPad and Mac will be on the App Store soon. Until then, Gradify works in any browser, and your progress will move straight across."}</span>
       ${url ? `<p class="install-fine">Free on the App Store. Sign in with the same account and everything's there.</p>` : ""}</div>
     <div class="install-actions">${url ? `<a class="btn btn-primary lg btn-sm" href="${url}" target="_blank" rel="noopener" data-store>${BADGE}<span>View on the App Store</span></a>` : ""}<button type="button" class="btn btn-ghost lg btn-sm" data-later><span>${url ? "Not now" : "Got it"}</span></button></div>
   </div>`;

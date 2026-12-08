@@ -25,8 +25,7 @@ test("live items: what's worth knowing now, each with where to go and what can b
   assert.match(by("missed")[0].title, /didn't happen/);
   assert.equal(by("due")[0].href, "app.html#/study");
   assert.equal(by("fading").length, 2);
-  assert.equal(by("streak").length, 0, "not before 18:00");
-  assert.equal(liveItems({ ...S, nowMin: 18 * 60 + 30 }, NOW).filter((x) => x.kind === "streak").length, 1);
+  assert.equal(liveItems({ ...S, nowMin: 18 * 60 + 30 }, NOW).filter((x) => x.kind === "streak").length, 0, "never a keep-your-streak item");
   assert.deepEqual(by("sync")[0].actions, ["retry", "open"]);
   assert.equal(liveItems({ ...S, sync: { state: "failed", waiting: 1, since: NOW - 60e3 } }, NOW).some((x) => x.kind === "sync"), false, "a brief blip isn't worth saying");
   assert.equal(liveItems({ ...S, nextSession: { ...S.nextSession, start_min: 19 * 60 } }, NOW).some((x) => x.kind === "session"), false);
@@ -37,13 +36,13 @@ test("the centre: stored state sticks to live items, events are kept, dismissed 
   let rec = addEvent({}, { kind: "import", title: "Imported 40 cards", href: "app.html#/deck/x" }, NOW - 3600e3);
   rec = mark(rec, `due:${S.today}`, { read: true }, NOW);
   rec = mark(rec, `fading:${S.today}:d|Osmosis`, { dismissed: true }, NOW);
-  rec = mark(rec, `streak:${S.today}`, { snoozed: NOW + 3600e3 }, NOW);
+  rec = mark(rec, `fading:${S.today}:d|Mitosis`, { snoozed: NOW + 3600e3 }, NOW);
   const V = visible(rec, L, null, NOW);
   assert.ok(V.some((x) => x.kind === "import" && x.event));
   assert.equal(V.find((x) => x.kind === "due").read, true);
   assert.equal(V.some((x) => x.key === `fading:${S.today}:d|Osmosis`), false, "dismissed");
-  assert.equal(V.some((x) => x.kind === "streak"), false, "snoozed");
-  assert.equal(visible(rec, L, null, NOW + 2 * 3600e3).some((x) => x.kind === "streak"), true, "back after the snooze");
+  assert.equal(V.some((x) => x.key === `fading:${S.today}:d|Mitosis`), false, "snoozed");
+  assert.equal(visible(rec, L, null, NOW + 2 * 3600e3).some((x) => x.key === `fading:${S.today}:d|Mitosis`), true, "back after the snooze");
   assert.equal(V[0].cat, "important", "important first");
   assert.equal(V.at(-1).read, true, "read ones last");
   assert.equal(unread(V), V.length - 1);

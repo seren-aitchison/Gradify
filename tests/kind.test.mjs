@@ -49,8 +49,8 @@ test("burnout: two effort habits at their top for fourteen days in a row; sleep,
 
 test("rescue: a quest one step away, today not yet counted; the last one clears the week and earns a shield", () => {
   const q = [{ id: "checkin", title: "Check in on 5 days", goal: 5, have: 5, done: true }, { id: "t:workout", title: "Workout on 4 days", goal: 4, have: 3, done: false }];
-  assert.equal(rescueLine({ quests: q, nameOf: () => "workout" }).line, "One workout today clears the week and earns a streak shield.");
-  assert.equal(rescueLine({ quests: q, shieldRoom: false, nameOf: () => "workout" }).line, "One workout today clears the week.");
+  assert.equal(rescueLine({ quests: q, nameOf: () => "workout" }).line, "One workout today clears the week.");
+  assert.doesNotMatch(rescueLine({ quests: q, nameOf: () => "workout" }).line, /streak|shield/);
   assert.equal(rescueLine({ quests: q, todayDone: new Set(["t:workout"]) }), null, "today's already in");
   const two = [{ id: "hours", title: "Log 8 study hours", goal: 8, have: 7, done: false }, { id: "perfect", title: "Have 2 perfect days", goal: 2, have: 0, done: false }];
   assert.equal(rescueLine({ quests: two }).line, 'One more hour today finishes "Log 8 study hours".');

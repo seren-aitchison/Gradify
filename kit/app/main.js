@@ -40,6 +40,7 @@ import { sixHtml, calibrationHtml, HOW } from "../learning/mastery-view.js";
 import { levelOf as gameLevelOf } from "../game/engine.js";
 import { loadLearner, COURSES, LIVE_COURSES, leafKind } from "../learning/learner-data.js";
 import { mountJourney, journeySummary } from "../game/journey.js";
+import { momentum } from "../game/self.js";
 import { AREAS, METRICS, PERIODS, HABIT_MODES, validateGoal, goalProgress, focusGoals } from "../learning/goals.js";
 import { goalData } from "../learning/goal-data.js";
 import { PLUS_ON_SALE, TRIAL_DAYS } from "../data/billing.js";
@@ -141,7 +142,7 @@ async function stats() {
   const learned = live.filter(isLearned);
   const right = reviews.filter((r) => r.rating !== "again").length;
   return {
-    cards: live, due, learned, docs, acts, byDay, streak, longest,
+    cards: live, due, learned, docs, acts, byDay, streak, longest, momentum: momentum(Object.keys(byDay)), learningDays: Object.keys(byDay).length,
     accuracy: reviews.length ? right / reviews.length : null, reviews30: reviews.length,
     // readiness: average mastery across topics, weighted by how many cards each has
     topics: topicProfiles(live, allReviews, { examDate: profile.exam_date || null }),
@@ -1264,7 +1265,7 @@ async function renderStudy(arg) {
       <h1>Session done</h1>
       <p class="sub">${answered} ${answered === 1 ? "answer" : "answers"} · ${Math.round((right / answered) * 100)}% right first time<span class="g-pts"> · +${Math.min(xp, 500)} XP</span></p>
       <div class="deck-stats">
-        <div class="g-pts"><b>${s.streak}</b><span>day streak ${icon("flame")}</span></div>
+        <div class="g-pts"><b>${s.momentum.n}/${s.momentum.of}</b><span>days, last fortnight</span></div>
         <div><b>${s.learned.length}</b><span>cards learned</span></div>
         <div><b>${s.due.length}</b><span>still due</span></div>
         <div class="g-pts"><b>Level ${levelOf(s.xp)}</b><span>${s.xp} XP</span></div>
@@ -1315,7 +1316,7 @@ async function boardData() {
   const [s, L, G] = await Promise.all([stats(), learnerAcross().catch(() => null), journeySummary({ store }).catch(() => null)]);
   const M = await model({ autoMove: false });
   const xp = G ? G.xp : s.xp, lv = levelOf(xp);
-  return { m: M, s, G, L, streak: G ? G.streak : s.streak, xp, lv, xpForLevel, heat: heatmap(s.byDay), topicHref, studyHref };
+  return { m: M, s, G, L, mo: G?.momentum || s.momentum, xp, lv, xpForLevel, heat: heatmap(s.byDay), topicHref, studyHref };
 }
 // one flashcard answered outside a session (the Quick flashcards widget): the same records a session makes for it
 async function reviewOne(c, r, ms = null) {
@@ -1434,8 +1435,8 @@ async function renderToday() {
   const [reviews, ahead] = await Promise.all([store.listReviews(400).catch(() => []), store.listBlocks(today(), dayKey(Date.now() + 14 * DAY)).catch(() => [])]);
   const allowance = store.mode === "cloud" ? myAllowance(store).then((u) => u.map((x) => ({ ...x, label: AI_ALLOWANCES.find((a) => a.feature === x.feature)?.label || x.feature }))) : null;
   const site = siteOf(profile.site);
-  // level and streak as the Journey works them out (rest days included), so every screen agrees
-  const gxp = G ? G.xp : s.xp, streakDays = G ? G.streak : s.streak;
+  // level and Momentum as the Journey works them out, so every screen agrees
+  const gxp = G ? G.xp : s.xp, mo = G?.momentum || s.momentum;
   const lv = levelOf(gxp), into = gxp - xpForLevel(lv), need = xpForLevel(lv + 1) - xpForLevel(lv);
   const examIn = profile.exam_date ? Math.ceil((new Date(profile.exam_date) - new Date(today())) / DAY) : null;
   const mins = Math.ceil((s.due.length * SEC_PER_CARD) / 60);
@@ -1474,7 +1475,7 @@ async function renderToday() {
   // nothing to revise and no course yet: the welcome card is the whole job, so nothing else competes with it
   const firstRun = !s.cards.length && !courses.length;
   // the widget board: its data (also rebuilt for one widget's refresh: boardData) and the learner's widgets, in order
-  const boardD = { m: M, s, G, L, streak: streakDays, xp: gxp, lv, xpForLevel, heat: heatmap(s.byDay), topicHref, studyHref };
+  const boardD = { m: M, s, G, L, mo, xp: gxp, lv, xpForLevel, heat: heatmap(s.byDay), topicHref, studyHref };
   const boardIds = (Array.isArray(M.intel.widgets) ? M.intel.widgets : DEFAULT_WIDGETS).filter((id) => ACCESS.has("intelligence") || !INTEL_WIDGETS.has(id));
   // the data took a while and the learner has gone elsewhere meanwhile: Today doesn't draw over that screen
   // the welcome's answers put their actions first (kit/app/welcome.js studySetup), with the first chosen course
@@ -1483,8 +1484,8 @@ async function renderToday() {
   view.innerHTML = `<section class="today">
     <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
-      <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${streakDays ? `<span class="g-pts"> · ${streakDays}-day streak</span>` : ""}.` : "Nice to have you here."}</p></div>
-      ${heroArt(firstRun ? "path" : streakDays ? "streak" : "cards", { cls: "today-art" })}</div>
+      <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${mo.n ? `<span class="g-pts"> · ${mo.n} of the last ${mo.of} days</span>` : ""}.` : "Nice to have you here."}</p></div>
+      ${heroArt(firstRun ? "path" : mo.n ? "streak" : "cards", { cls: "today-art" })}</div>
     <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
     ${microHtml(s)}
     ${setupCardHtml(learnerOf(profile).welcome, welcomeCourse, { icon, esc })}

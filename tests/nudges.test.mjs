@@ -24,11 +24,11 @@ test("the morning digest leads with the most valuable thing", () => {
 
 test("a daily cap, and never the same kind twice in a day", () => {
   const evening = decideNudges(s, { now: at(19, 30), prefs });
-  assert.deepEqual(evening.map((n) => n.kind), ["fading", "streak"]);
+  assert.deepEqual(evening.map((n) => n.kind), ["fading"], "never a keep-your-streak nudge");
   const after = decideNudges(s, { now: at(20), prefs, sent: { day: "2026-11-13", kinds: ["fading"] } });
-  assert.deepEqual(after.map((n) => n.kind), ["streak"]);
-  assert.deepEqual(decideNudges(s, { now: at(20), prefs, sent: { day: "2026-11-13", kinds: ["fading", "streak"] } }), []);
-  assert.equal(decideNudges(s, { now: at(20), prefs: { on: true, kinds: { fading: false, streak: false } } }).length, 0, "kinds can be turned off");
+  assert.deepEqual(after.map((n) => n.kind), []);
+  assert.deepEqual(decideNudges(s, { now: at(20), prefs, sent: { day: "2026-11-13", kinds: ["fading"] } }), []);
+  assert.equal(decideNudges(s, { now: at(20), prefs: { on: true, kinds: { fading: false } } }).length, 0, "kinds can be turned off");
 });
 
 test("a session starting in the next ten minutes, and tomorrow's deadline", () => {

@@ -1,9 +1,9 @@
 // The together side of clubs and friends (kit/app/stream.js, kit/game/dots-view.js). Pure helpers and card HTML;
 // the rules live in supabase/migrations/20261209120000_dots_rivals.sql.
 //   Open sessions    a two-hour drop-in block each weekend per club, in UK time; checking in inside it earns a stamp
-//   Duels            best of seven with a friend on one habit: a day you both do scores a point each, so it's never
-//                    a reason to hope the other one slips
-//   Hall of fame     the club's firsts, which never move once set
+//   Pairs            a week side by side with a friend on one habit: one shared count out of 14 (seven days, two of
+//                    you), no winner, no lead. It's never a reason to hope the other one slips (strategy minutes §19)
+//   Club firsts      the club's shared milestones, which never move once set
 //   Shelf            what the reading and study clubs are on, and how far along everyone on the same title is
 //   Partners         up to three friends who pick each other; a ripple when a shared habit is still open late
 import { esc } from "../core/text.js";
@@ -77,19 +77,20 @@ export function duelScore({ starts, mine_days = [], their_days = [] }, now = Dat
   const played = days.filter((x) => !x.future).length, status = played === 0 ? "upcoming" : days[6].d < today ? "done" : "on";
   return { days, mine, theirs, played, status, lead: mine > theirs ? "me" : theirs > mine ? "them" : "level", left: 7 - played, both: days.filter((x) => x.me && x.them).length };
 }
+// one shared count, never a score between the two of you: no winner, no lead (strategy minutes §19)
 export function duelLine(s, other) {
   if (s.status === "pending") return "Waiting for an answer";
   if (s.status === "upcoming") return "Starts tomorrow";
-  const sc = `${s.mine}–${s.theirs}`;
-  if (s.status === "done") return s.lead === "level" ? `Drawn ${sc}${s.both ? `, ${s.both} day${s.both === 1 ? "" : "s"} side by side` : ""}` : s.lead === "me" ? `You won ${sc}` : `${other} won ${sc}`;
-  return `${sc} · ${s.left} day${s.left === 1 ? "" : "s"} left${s.lead === "level" ? ", level" : s.lead === "me" ? ", you lead" : `, ${other} leads`}`;
+  const together = s.mine + s.theirs, side = s.both ? `, ${s.both} day${s.both === 1 ? "" : "s"} side by side` : "";
+  if (s.status === "done") return `Together: ${together} of 14${side}. Nice week, you two.`;
+  return `Together: ${together} of 14 · ${s.left} day${s.left === 1 ? "" : "s"} left${side}`;
 }
 export function duelHtml(d, now = Date.now()) {
   const s = d.status === "pending" ? duelScore({}, now) : duelScore(d, now), who = esc(d.other_name);
   const pend = d.status === "pending";
-  return `<li class="st-duel${s.status === "done" ? " done" : ""}"><span class="st-duelh"><b>${esc(d.habit)} with ${who}</b><small>${esc(pend ? (d.i_challenged ? `Waiting for ${d.other_name} to accept` : `${d.other_name} challenged you: best of seven`) : duelLine(s, d.other_name))}</small></span>
+  return `<li class="st-duel${s.status === "done" ? " done" : ""}"><span class="st-duelh"><b>${esc(d.habit)} with ${who}</b><small>${esc(pend ? (d.i_challenged ? `Waiting for ${d.other_name} to accept` : `${d.other_name} asked you to pair up for a week`) : duelLine(s, d.other_name))}</small></span>
     ${pend ? (d.i_challenged ? `<button type="button" class="btn btn-ghost lg btn-sm" data-duel="${Number(d.id)}" data-ok="0"><span>Withdraw</span></button>` : `<span class="st-duelb"><button type="button" class="btn btn-light lg btn-sm" data-duel="${Number(d.id)}" data-ok="1"><span>Accept</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-duel="${Number(d.id)}" data-ok="0"><span>Not now</span></button></span>`)
-      : `<span class="st-duelrow" aria-label="${esc(`${s.mine} days for you, ${s.theirs} for ${d.other_name}`)}">${s.days.map((x) => `<i class="${x.me ? "m" : ""}${x.them ? " t" : ""}${x.future ? " f" : ""}" title="${x.d}"></i>`).join("")}</span>`}</li>`;
+      : `<span class="st-duelrow" aria-label="${esc(`Together: ${s.mine + s.theirs} of 14 days`)}">${s.days.map((x) => `<i class="${x.me ? "m" : ""}${x.them ? " t" : ""}${x.future ? " f" : ""}" title="${x.d}"></i>`).join("")}</span>`}</li>`;
 }
 
 // ---------- the hall of fame ----------
@@ -107,7 +108,7 @@ const weekName = (w) => (w ? `week of ${new Date(`${w}T12:00:00`).toLocaleDateSt
 export function hallHtml(rows = []) {
   const known = (rows || []).filter((r) => LEGACY[r.kind]);
   if (!known.length) return "";
-  return `<div class="st-hall"><h4>${icon("award")}Hall of fame</h4><ol>${known.map((r) => { const [t, s] = LEGACY[r.kind](r.value); return `<li><b>${esc(t)}</b><small>${esc(s)}${r.week ? ` · ${esc(weekName(r.week))}` : ""}</small></li>`; }).join("")}</ol></div>`;
+  return `<div class="st-hall"><h4>${icon("award")}Club firsts</h4><ol>${known.map((r) => { const [t, s] = LEGACY[r.kind](r.value); return `<li><b>${esc(t)}</b><small>${esc(s)}${r.week ? ` · ${esc(weekName(r.week))}` : ""}</small></li>`; }).join("")}</ol></div>`;
 }
 
 // ---------- the shelf ----------

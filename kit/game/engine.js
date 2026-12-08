@@ -11,6 +11,8 @@
 //   claimable(state)                                    rewards that are earned and not yet paid
 //   claim(game, reward, now)                            → a new ledger with the reward paid once
 
+import { momentum } from "./self.js";
+
 export const DAY = 864e5;
 
 // ---------- XP, levels and ranks ----------
@@ -63,10 +65,11 @@ const addDays = (t, n) => { const d = new Date(t); d.setDate(d.getDate() + n); r
 // weeks start on Monday
 export const weekStart = (t) => { const d = new Date(dayStart(t)); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return d.getTime(); };
 
-// ---------- streaks and habits ----------
-// A day counts when the learner earns any XP. Missed days don't wipe a streak straight away: every 7 active days
-// bank a rest day (up to 3), and a missed day is covered by a banked rest day automatically. Being away longer than
-// the rest days cover ends the streak quietly; the best streak is kept as a personal record.
+// ---------- habits and Momentum ----------
+// A day counts when the learner earns any XP. What learners see is Momentum (kit/game/self.js): how many of the last
+// 14 days they showed up, against their own average. A miss nudges the line; nothing resets to zero, and nothing
+// asks them to "keep" anything (strategy minutes §17, §19). The older run count (`streak`, rest days) is still
+// worked out for records and old badges, but no screen shows it as a chain to protect.
 export const REST_EVERY = 7, REST_MAX = 3;
 export function habits(events, { now = Date.now(), goal = 30 } = {}) {
   const byDay = new Map();
@@ -96,6 +99,7 @@ export function habits(events, { now = Date.now(), goal = 30 } = {}) {
   const consistentWeeks = [...weeks.values()].filter((n) => n >= 3).length;
   const lastActive = events.length ? events.filter((e) => e.xp > 0).at(-1)?.t ?? null : null;
   return {
+    momentum: momentum(byDay, { now }),
     streak, best, restBank: bank, restUsed, restDays: [...restDays], today: byDay.has(dayKey(now)), todayXp, weekXp,
     goal, goalMet: todayXp >= goal, goalDays, weekGoal: goal * 5, consistentWeeks,
     daysAway: lastActive == null ? null : Math.floor((today - dayStart(lastActive)) / DAY),
