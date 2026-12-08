@@ -1736,7 +1736,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - ATP: Adenosine triphosphate, the cell's energy currency (https://getgradify.com/terms/atp/)
 - Attrition: Wear from tooth-to-tooth contact (https://getgradify.com/terms/attrition/)
 - Automaticity: Performing a behaviour with little conscious thought (https://getgradify.com/terms/automaticity/)
-- Autonomic nervous system: The involuntary part of the nervous system, supplying smooth muscle, cardiac muscle and glands (https://getgradify.com/terms/autonomic-nervous-system/)
+- Autonomic nervous system: The part of the PNS that controls involuntary activities of organs and glands (https://getgradify.com/terms/autonomic-nervous-system/)
 - Autonomy: Respect for people's right to make their own decisions (https://getgradify.com/terms/autonomy/)
 - Balanced diet: A diet with all the nutrients in the right amounts and enough energy (https://getgradify.com/terms/balanced-diet/)
 - Barrier to entry: A factor that makes it difficult for new firms to enter an industry (https://getgradify.com/terms/barrier-to-entry/)
