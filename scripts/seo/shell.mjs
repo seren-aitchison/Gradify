@@ -180,6 +180,12 @@ export function page({ path, title: rawTitle, description: rawDesc, crumbs = [],
 `.replace(/\n\s*\n/g, "\n");
 }
 
+// one contextual next step for a page: where someone on this page usually needs to go next (an AP course → its exam
+// countdown, the UCAS calculator → Clearing, a formula sheet → its flashcards). A calm compact action card with one
+// button: 15px text, 44px tall, 12px corners (.next-step in assets/seo.css). `cta` names it for the counts.
+export const nextStep = ({ kicker = "Next step", title, why = "", href, label, icon = "route", cta = "next-step" }) =>
+  actionCard({ tag: "aside", cls: "next-step compact", kicker, title, why, actions: [{ label, icon, href, attrs: `data-cta="${esc(cta)}"` }] });
+
 export const CTA = actionCard({
   tag: "aside", heading: "h2", cls: "cta-box", kicker: "Your next step",
   title: "Turn your own notes into checked flashcards",
@@ -198,6 +204,22 @@ export function flashcardQuiz(name, about, cards, educationalLevel) {
   if (!list.length) return null;
   return { "@type": "Quiz", name, about: { "@type": "Thing", name: about }, ...(educationalLevel ? { educationalLevel } : {}),
     hasPart: list.map(([f, b]) => ({ "@type": "Question", eduQuestionType: "Flashcard", text: String(f), acceptedAnswer: { "@type": "Answer", text: String(b) } })) };
+}
+/**
+ * A formula or equation sheet's own flashcards, shown on the page: takes the sheet's Flashcard Quiz (above) and adds
+ * a "Flashcards for this sheet" set before its questions, and a next step under the answer that goes to it. So the
+ * Quiz markup describes cards a reader can see, and the sheet leads straight into testing yourself on it.
+ */
+export function withSheetCards(spec) {
+  const quiz = (spec.schema || []).find((x) => x?.["@type"] === "Quiz");
+  const cards = quiz ? quiz.hasPart.map((q) => [q.text, q.acceptedAnswer.text]) : [];
+  if (cards.length < 2) return spec;
+  const set = `<section id="flashcards" class="sheet-cards"><h2>Flashcards for this sheet</h2><p>${cards.length} cards. Say the answer from memory, then open the card to check.</p>${cards.map(([q, a]) => `<details class="flash"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}</section>`;
+  const step = nextStep({ kicker: "Matching flashcards", title: `Test yourself on this sheet: ${cards.length} flashcards`, why: "Every line on this page as a card. Say it from memory, then check.", href: "#flashcards", label: "Start the flashcards", icon: "layers", cta: "sheet-flashcards" });
+  let body = spec.body.replace(/(<p class="answer">[\s\S]*?<\/p>)/, `$1\n    ${step}`);
+  const at = ['<section class="faq-block"', "<h2>Source", '<h2 id="sources">'].map((m) => body.indexOf(m)).filter((i) => i >= 0).sort((a, b) => a - b)[0];
+  body = at === undefined ? `${body}\n    ${set}` : `${body.slice(0, at)}${set}\n    ${body.slice(at)}`;
+  return { ...spec, body };
 }
 export function faq(items, heading = "Questions") {
   return {

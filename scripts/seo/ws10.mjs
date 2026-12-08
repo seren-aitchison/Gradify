@@ -7,12 +7,16 @@
 //   test-prep/<test>/           how to study for the SAT, ACT, MCAT, TEAS and NCLEX, from the test owners' pages
 // Course and exam facts: data/subjects/ap-2027.json (College Board pages, checked 7 December 2026).
 import { readFileSync } from "node:fs";
-import { faq, esc, ORG, related } from "./shell.mjs";
+import { faq, esc, ORG, related, nextStep, flashcardQuiz, withSheetCards } from "./shell.mjs";
 
 const UPDATED = "2026-12-08", LANG = "en-US";
 export const AP = JSON.parse(readFileSync(new URL("../../data/subjects/ap-2027.json", import.meta.url), "utf8"));
 const article = (headline, description) => ({ "@type": "Article", headline, description, author: ORG, publisher: ORG, dateModified: UPDATED, inLanguage: LANG });
 const usDate = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+// an equation as plain text for a flashcard: subscripts run on, superscripts get a caret
+const plainEq = (h) => h.replace(/<sup>(.*?)<\/sup>/g, "^$1").replace(/<sub>(.*?)<\/sub>/g, "$1").replace(/<[^>]+>/g, "");
+// the exam countdown opened with this exam filled in: the tools' shared ?s= state (assets/seo.js enc), base64url JSON
+const countdownState = (label, date) => Buffer.from(JSON.stringify({ f: { label: label.slice(0, 40), exam: date } })).toString("base64url");
 const wrap = (label, inner) => `<div class="table-wrap" role="region" aria-label="${esc(label)}" tabindex="0">${inner}</div>`;
 const topicTitle = (s, u) => { try { return readFileSync(new URL(`../../topics/${s}/${u}/index.html`, import.meta.url), "utf8").match(/<h1[^>]*>([^<]*)/)[1].replace(/: revision notes$/, ""); } catch { return null; } };
 
@@ -50,6 +54,7 @@ function coursePage(slug) {
   ]);
   const body = `<h1>${esc(name)}: units, exam format and study plan</h1>
     <p class="answer">The ${esc(name)} exam is on <b>${usDate(d.date)}</b>. It's ${esc(d.duration.replace("hrs", " hours").replace("hr", " hour").replace("mins", " minutes"))} long with ${d.sections.length} sections${d.sections.every((s) => s[3] === "50% of Score") ? ", each worth half the score" : ""}. Below are College Board's ${d.units.length} units${hasW ? " with their exam weightings" : ""}, the matching Gradify topics, and how to study.</p>
+    ${nextStep({ kicker: "Count down to exam day", title: `${short}: ${usDate(d.date)}`, why: "See the days left and the study hours you really have, with this exam's date already filled in.", href: `/tools/exam-countdown/?s=${countdownState(short, d.date)}`, label: "Start my countdown", icon: "clock", cta: "ap-countdown" })}
     <h2>The ${d.units.length} units</h2>${unitTable}
     ${hasW ? "" : `<p>College Board's course page doesn't list a weighting for each unit of this course. See the <a href="${d.url}" rel="noopener">course and exam description</a> for details.</p>`}
     <h2>The exam</h2>${examTable}${parts}<p>${esc(d.format)}</p>
@@ -98,7 +103,8 @@ function formulaPage(kind) {
     crumbs: [["AP", "ap/"], [isP ? "Physics 1" : "Statistics", `ap/${kind}/`], [isP ? "Equations" : "Formulas", `ap/${kind}/${isP ? "equations" : "formulas"}/`]],
     title: isP ? "AP Physics 1 Equation Sheet Explained (2027)" : "AP Statistics Formula Sheet Explained (2027)",
     description: isP ? "Every equation on the AP Physics 1 equation sheet, grouped by unit with a plain-English note on what each means and when to use it." : "Every formula on the AP Statistics formula sheet, grouped by topic with a plain-English note on what each means and when to use it.",
-    schema: [article(`AP ${isP ? "Physics 1 equations" : "Statistics formulas"} explained`, "The reference sheet, explained.")] };
+    schema: [article(`AP ${isP ? "Physics 1 equations" : "Statistics formulas"} explained`, "The reference sheet, explained."),
+      flashcardQuiz(`AP ${isP ? "Physics 1 equations" : "Statistics formulas"}`, isP ? "AP Physics 1" : "AP Statistics", groups.flatMap(([, rows]) => rows.map(([eq, note]) => [`AP ${isP ? "Physics 1" : "Statistics"}: ${note.replace(/\.$/, "")}`, plainEq(eq)])), "AP")] };
 }
 
 // ---------- score calculator ----------
@@ -182,4 +188,4 @@ function indexes() {
 }
 
 export const WS10 = { AP, COURSES, WEIGHTS, TESTS, PHYS1, STATS };
-export const ws10Pages = () => [...indexes(), ...Object.keys(COURSES).map(coursePage), formulaPage("physics-1"), formulaPage("statistics"), calcPage(), ...Object.keys(TESTS).map(testPage)];
+export const ws10Pages = () => [...indexes(), ...Object.keys(COURSES).map(coursePage), withSheetCards(formulaPage("physics-1")), withSheetCards(formulaPage("statistics")), calcPage(), ...Object.keys(TESTS).map(testPage)];
