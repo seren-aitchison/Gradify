@@ -4204,6 +4204,206 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.3.2 "Plant
 SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": water moves up the xylem, pulled by transpiration; phloem sieve-tube elements connected by sieve plates with pores; companion cells; translocation of sugars from sources to sinks | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
 SRC: OpenStax, Biology 2e, section 30.3 "Roots": root hairs increase the surface area for absorbing water and minerals | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-3-roots
 
+## Anaemia, thalassaemia and sickle cell disease
+TIER: AI-checked
+S: Red blood cells carry oxygen to every tissue, so when they are too few, too small or the wrong shape, the whole body suffers. This lesson covers the main types of anaemia and their causes, two inherited red cell disorders, and how blood tests confirm iron deficiency.
+LV: Level 3 · BTEC National in Applied Human Biology
+O: Describe anaemia and the anaemias caused by a lack of iron, vitamin B12 or folate
+O: Explain how sickle cell anaemia and thalassaemia are caused
+O: Describe how blood analysis is used to detect iron deficiency
+REQ: pearson-btec-national-applied-human-biology-2:unit-7.17 @2
+REQ: pearson-btec-national-applied-human-biology-2:unit-7.29 @3
+H: Anaemia and its causes @1
+HOOK: A patient feels tired all the time, gets breathless climbing stairs and looks pale. Their GP orders a blood test. What might be wrong with their red blood cells?
+P: **Anaemia** means the blood carries too little oxygen because it has too little **haemoglobin**, or too few healthy **red blood cells** (erythrocytes). Common signs are **tiredness**, **pale skin**, **shortness of breath** and a fast heartbeat.
+- **Iron deficiency anaemia**: iron is needed to make haem. Without enough, red cells are **small** (microcytic) and **pale** (hypochromic). Causes include blood loss, a poor diet and poor absorption.
+- **Vitamin B12 and folate deficiency**: both are needed to make DNA in dividing cells in the bone marrow. Without them, cells can't divide normally, so red cells are **large** and immature (megaloblastic, or macrocytic, anaemia). B12 deficiency can also damage nerves. **Pernicious anaemia** is B12 deficiency caused by a lack of intrinsic factor, which is needed to absorb B12 in the gut.
+DNEED: Three blood film drawings side by side: normal red cells; small, pale iron-deficient cells with large central pale areas; large, oval megaloblastic cells, each labelled with its cause
+!: "All anaemia is caused by a lack of iron." Lack of B12 or folate, inherited disorders and blood loss all cause anaemia too, and the red cells look different in each.
+M1@1: Why does vitamin B12 deficiency produce large red blood cells? | DNA synthesis is impaired, so cells grow but can't divide normally | B12 is part of the haemoglobin molecule, so cells swell without it | Iron is absorbed faster without B12, enlarging the cells | B12 normally makes cells lose water, so without it they swell | B12 and folate are needed to make DNA, so dividing marrow cells grow without dividing properly, giving large, immature red cells.
+MS2@1: Which are common signs of anaemia? | Tiredness ; Pale skin ; Shortness of breath | High blood pressure ; Increased appetite ; Red, flushed skin | Too little oxygen reaches the tissues, causing tiredness, pallor and breathlessness.
+K: **Anaemia**: too little **haemoglobin** or too few red cells. **Iron** lack: small, pale cells. **Vitamin B12** or **folate** lack: large, immature cells. **Pernicious anaemia**: no intrinsic factor, so B12 isn't absorbed.
+H: Inherited red cell disorders @2
+P: Some anaemias are inherited, caused by mutations in the genes for **globin**, the protein chains of haemoglobin.
+- **Sickle cell anaemia**: a single base substitution in the β-globin gene swaps one amino acid (glutamic acid to valine). The altered haemoglobin (HbS) sticks together at low oxygen, so red cells become rigid and **sickle-shaped**. They block capillaries, causing pain and tissue damage, and are destroyed early, causing anaemia. It is **recessive**: a person with one copy has sickle cell trait and is usually healthy.
+- **Thalassaemia**: mutations reduce or stop the production of **α- or β-globin chains**, so too little normal haemoglobin is made. Red cells are small and pale and break down easily. Severe forms (thalassaemia major) need regular blood transfusions, which can lead to iron overload.
+DNEED: A drawing comparing a normal disc-shaped red cell with a sickle-shaped cell, and a capillary blocked by sickle cells, labelled "HbS fibres form at low oxygen"
+!: "Sickle cell disease is caused by a lack of iron." It is caused by a mutation in the β-globin gene. Iron supplements don't cure it.
+M2@2: What causes red cells to sickle in sickle cell anaemia? | Altered haemoglobin sticks together at low oxygen | A lack of vitamin B12 in the diet over many years | Too few globin chains being made in the marrow | Too much iron building up in the blood | A base substitution changes one amino acid in β-globin, and the altered haemoglobin forms long fibres when oxygen is low, distorting the cell.
+SA1@2: Explain how thalassaemia causes anaemia. | A mutation reduces or stops the making of α- or β-globin chains. Too little normal haemoglobin is made, so red cells are small, carry less oxygen and break down easily. | Mutation reduces globin chain production ; Too little haemoglobin, so less oxygen carried (or cells destroyed)
+K: **Sickle cell anaemia**: base substitution in β-globin; HbS makes cells **sickle**, block capillaries, and break down; **recessive**. **Thalassaemia**: too few α- or β-**globin** chains; small cells; severe forms need **transfusions**.
+H: Testing for iron deficiency @3
+P: A **full blood count** (FBC) is the first test. In iron deficiency it shows:
+- Low **haemoglobin** concentration.
+- Low **mean cell volume** (MCV): small cells.
+- Low **mean cell haemoglobin** (MCH): pale cells.
+P: Iron studies then show whether the body's iron stores are low:
+- **Serum ferritin** measures stored iron. Low ferritin is the most reliable sign of iron deficiency.
+- **Serum iron** and **transferrin saturation** are low; total iron-binding capacity (transferrin) is high, as the body tries to capture more iron.
+P: A **blood film**, a stained smear viewed under a microscope, shows the shape and colour of the cells, which helps separate iron deficiency from thalassaemia or B12 deficiency.
+DNEED: A table-style diagram of blood test results for iron deficiency: haemoglobin, MCV, MCH, serum ferritin, serum iron and transferrin, each with an arrow showing low or high compared with the normal range
+!: "A normal ferritin rules out iron deficiency." Ferritin rises during inflammation and infection, so it can look normal even when stores are low. Results are read together.
+M3@3: Which result best shows that the body's iron stores are low? | Low serum ferritin | High mean cell volume | Low white blood cell count | High serum ferritin | Ferritin stores iron, so a low serum ferritin shows iron stores are depleted.
+SA2@3: Give two results from a full blood count that suggest iron deficiency anaemia. | Low haemoglobin, and a low mean cell volume, showing small cells. A low mean cell haemoglobin, showing pale cells, also fits. | Low haemoglobin ; Low MCV (or low MCH)
+K: Iron deficiency: **FBC** shows low **haemoglobin**, low **MCV** and **MCH**. Iron studies: low **ferritin** (best measure of stores), low serum iron and saturation, high transferrin. A **blood film** shows cell shape.
+EXAM4#biology-u15-281-e1@2: Compare sickle cell anaemia and thalassaemia. | 4 | Both are inherited and both affect globin. In sickle cell anaemia, a mutation changes the structure of β-globin, so cells become sickle-shaped. In thalassaemia, mutations reduce the amount of globin chains made. Both cause anaemia because red cells are destroyed early. | Both inherited, caused by globin gene mutations ; Sickle cell: changed structure of β-globin (amino acid swap) ; Thalassaemia: reduced amount of α- or β-globin made ; Both cause anaemia (cells break down) | Describing only one disorder ; Saying either is caused by diet |  | Compare means give similarities and differences. One mark for each point.
+EXAM3#biology-u15-281-e2@3: Describe how blood analysis is used to confirm iron deficiency anaemia. | 3 | A full blood count shows low haemoglobin. It also shows a low MCV or MCH, showing small, pale cells. Serum ferritin is measured, and a low result shows iron stores are depleted. | Full blood count: low haemoglobin ; Low MCV or MCH, showing small, pale cells ; Low serum ferritin (low stores) | Saying ferritin is raised ; Saying MCV is raised |  | Describe means give the facts. One mark for each test result.
+EXAM2#biology-u15-281-e3@1: Explain why a lack of folate causes anaemia. | 2 | Folate is needed to make DNA. Without it, red cell precursors in the bone marrow can't divide properly, so fewer, large, immature red cells are made. | Folate needed for DNA synthesis ; → Marrow cells can't divide normally, so fewer (or large immature) red cells | Saying folate is part of haemoglobin ; Saying folate carries oxygen |  | Explain means give the reason. One mark for folate's role, one for its effect on red cells.
+EV: established | Iron deficiency causes microcytic, hypochromic anaemia; vitamin B12 or folate deficiency causes megaloblastic anaemia; sickle cell anaemia results from a β-globin point mutation, and thalassaemias from reduced globin chain synthesis.
+EV: established | Iron deficiency is assessed with a full blood count (haemoglobin, MCV, MCH) and iron studies, in which low serum ferritin indicates depleted iron stores.
+T: Anaemia | A shortage of haemoglobin or healthy red blood cells, so less oxygen is carried
+T: Megaloblastic anaemia | Anaemia with large, immature red cells, caused by a lack of vitamin B12 or folate
+T: Sickle cell anaemia | An inherited disorder in which altered haemoglobin makes red cells sickle-shaped
+T: Thalassaemia | An inherited disorder in which too few globin chains are made
+T: Ferritin | A protein that stores iron; its level in the blood reflects iron stores
+T: Full blood count | A blood test measuring haemoglobin and the number and size of blood cells
+Q: What is anaemia? | Too little haemoglobin or too few healthy red cells.
+Q: What do red cells look like in iron deficiency? | Small and pale.
+Q: What does a lack of B12 or folate cause? | Megaloblastic anaemia: large, immature red cells.
+Q: What causes sickle cell anaemia? | A base substitution in the β-globin gene.
+Q: What goes wrong in thalassaemia? | Too few α- or β-globin chains are made.
+Q: Which test best shows iron stores? | Serum ferritin.
+SUM: Anaemia is a shortage of haemoglobin or healthy red cells, causing tiredness, pallor and breathlessness.
+SUM: Iron deficiency gives small, pale cells; B12 or folate deficiency gives large, immature cells.
+SUM: Sickle cell anaemia is caused by a β-globin mutation that makes red cells sickle-shaped.
+SUM: Thalassaemia is caused by reduced production of globin chains.
+SUM: Iron deficiency is confirmed by low haemoglobin, MCV and MCH and low serum ferritin.
+SRC: Pearson BTEC Level 3 National in Applied Human Biology specification, unit 7 "Biomedical science", erythrocytic diseases and analysis for iron deficiency | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: OpenStax, Anatomy and Physiology 2e, section 18.3 "Erythrocytes": anaemias, including iron deficiency, pernicious anaemia, sickle cell disease and thalassaemia | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes
+
+## Lymphomas
+TIER: AI-checked
+S: Lymphocytes defend the body, but they can also become cancerous. This lesson covers what a lymphoma is and how it shows itself, the differences between Hodgkin's and non-Hodgkin's lymphoma, and how lymphomas are diagnosed and treated.
+LV: Level 3 · BTEC National in Applied Human Biology
+O: Describe what a lymphoma is and its main symptoms
+O: Compare Hodgkin's and non-Hodgkin's lymphoma
+O: Describe how lymphomas are diagnosed and treated
+REQ: pearson-btec-national-applied-human-biology-2:unit-7.21 @2
+PRE: Monoclonal antibodies
+H: What a lymphoma is @1
+HOOK: A young adult notices a lump in their neck. It doesn't hurt, and it hasn't gone away after a month. Why would a doctor take it seriously?
+P: A **lymphoma** is a **cancer of lymphocytes**, the white blood cells of the immune system. Lymphocytes divide uncontrollably, usually in the **lymph nodes**, but also in the spleen, bone marrow or other organs. It is one of the blood cancers.
+P: Common symptoms are:
+- **Painless swelling** of lymph nodes, often in the neck, armpit or groin.
+- **"B symptoms"**: fever, drenching **night sweats** and unexplained **weight loss**.
+- Tiredness, itching and repeated infections, because the immune system works less well.
+DNEED: An outline of the human body showing the lymphatic system with the main lymph node groups (neck, armpit, chest, abdomen, groin), the spleen and bone marrow labelled, and one neck node shown swollen
+!: "A swollen lymph node always means cancer." Nodes swell during most infections, and that swelling is usually painful and goes down. A painless node that persists needs checking.
+M1@1: Which cells become cancerous in a lymphoma? | Lymphocytes | Red blood cells | Platelets | Skin cells | Lymphomas are cancers of lymphocytes, usually starting in lymph nodes.
+MS2@1: Which are typical symptoms of lymphoma? | Painless swollen lymph nodes ; Night sweats ; Unexplained weight loss | Painful joints after exercise ; Yellow skin from birth ; Increased appetite and weight gain | Lymphoma typically causes painless swollen nodes and B symptoms: fever, night sweats and weight loss.
+K: A **lymphoma** is a cancer of **lymphocytes**, usually in **lymph nodes**. Signs: **painless swollen nodes**, fever, **night sweats**, **weight loss**, tiredness.
+H: Hodgkin's and non-Hodgkin's lymphoma @2
+P: Lymphomas are split into two main types by what the cancer cells look like under a microscope.
+- **Hodgkin's lymphoma**: the tissue contains **Reed–Sternberg cells**, large abnormal B lymphocytes, often with two nuclei. It usually starts in one group of nodes, often in the neck or chest, and spreads in an orderly way to nearby nodes. It is most common in young adults and in older people, and is linked with past Epstein–Barr virus infection. Most people are cured.
+DNEED: A microscope drawing of a Reed–Sternberg cell: a large cell with two mirror-image nuclei, each with a prominent nucleolus ("owl's eye"), surrounded by small normal lymphocytes
+- **Non-Hodgkin's lymphoma**: **no Reed–Sternberg cells**. It is a large group of lymphomas, far more common than Hodgkin's, and most start in **B cells**, some in T cells. It is more common with age, spreads less predictably, and ranges from **slow-growing** (low-grade) to **fast-growing** (high-grade) types.
+!: "Non-Hodgkin's lymphoma is one disease." It is a family of many lymphomas that behave very differently, from slow-growing types to aggressive ones.
+M2@2: What finding identifies Hodgkin's lymphoma? | Reed–Sternberg cells in the biopsy | Sickle-shaped red cells in a blood film | A low platelet count on its own | Cancer that starts in T cells only | Reed–Sternberg cells are found in Hodgkin's lymphoma and not in non-Hodgkin's lymphoma.
+SA1@2: Give two differences between Hodgkin's and non-Hodgkin's lymphoma. | Hodgkin's lymphoma has Reed–Sternberg cells; non-Hodgkin's doesn't. Hodgkin's usually spreads in order to neighbouring nodes, while non-Hodgkin's spreads less predictably and is more common. | Reed–Sternberg cells only in Hodgkin's ; Orderly spread in Hodgkin's (or non-Hodgkin's more common, or many types)
+K: **Hodgkin's**: **Reed–Sternberg cells**, orderly spread between nearby nodes, young adults and older people. **Non-Hodgkin's**: no Reed–Sternberg cells, mostly **B cells**, more common, **low- to high-grade** types.
+H: Diagnosis and treatment @3
+P: Diagnosis relies on a **lymph node biopsy**: a node, or part of one, is removed and examined.
+- Under the **microscope**, pathologists look for Reed–Sternberg cells and the pattern of cells.
+- **Immunophenotyping** uses labelled antibodies to find marker proteins on the cells, showing whether they are B or T cells and which subtype.
+- **Staging** with CT or PET scans and blood tests shows how far it has spread.
+P: Treatment depends on the type and stage. It includes **chemotherapy**, **radiotherapy**, and **monoclonal antibodies** such as rituximab, which binds to the CD20 protein on B cells and marks them for destruction. Some patients have a **stem cell transplant**. Slow-growing types may be monitored before treating.
+DNEED: A diagram of rituximab (a Y-shaped monoclonal antibody) binding to CD20 proteins on the surface of a B cell, with immune cells and complement then attacking the B cell
+!: "A blood test alone diagnoses lymphoma." Blood tests help with staging and general health, but a biopsy is needed to confirm the type.
+M3@3: Why is rituximab useful for treating many non-Hodgkin's lymphomas? | It binds to CD20 on B cells, marking them for destruction | It kills every dividing cell in the body equally | It replaces the lymphocytes lost to the cancer | It stops red blood cells from sickling | Most non-Hodgkin's lymphomas are B-cell cancers, and rituximab is a monoclonal antibody that binds the CD20 protein found on B cells.
+SA2@3: Describe how a lymph node biopsy is used to diagnose lymphoma. | A node is removed and examined under a microscope for abnormal cells such as Reed–Sternberg cells. Labelled antibodies are used to identify the cell type. | Node removed and examined under a microscope ; Cell type identified (Reed–Sternberg cells, or labelled antibodies for B or T cells)
+K: Diagnose with a **lymph node biopsy** (microscope and **immunophenotyping**), then **stage** with scans. Treat with **chemotherapy**, **radiotherapy**, **monoclonal antibodies** (rituximab) or a **stem cell transplant**.
+EXAM4#biology-u15-282-e1@2: Compare Hodgkin's and non-Hodgkin's lymphoma. | 4 | Both are cancers of lymphocytes, usually starting in lymph nodes. Hodgkin's lymphoma has Reed–Sternberg cells, but non-Hodgkin's doesn't. Hodgkin's spreads in order to nearby nodes, while non-Hodgkin's spreads less predictably. Non-Hodgkin's is more common and includes many types, mostly of B cells. | Both cancers of lymphocytes in lymph nodes ; Reed–Sternberg cells only in Hodgkin's ; Hodgkin's spreads in order, non-Hodgkin's less predictably ; Non-Hodgkin's more common (or many types, mostly B cell) | Describing only one type ; Saying Hodgkin's affects red blood cells |  | Compare means give similarities and differences. One mark for each point.
+EXAM3#biology-u15-282-e2@1: Describe three symptoms of lymphoma. | 3 | Painless swelling of lymph nodes in the neck, armpit or groin. Drenching night sweats. Unexplained weight loss. | Painless swollen lymph nodes ; Night sweats (or fever) ; Weight loss (or tiredness, itching) | Saying the swollen nodes are painful ; Repeating one symptom |  | Describe means give the facts. One mark for each symptom.
+EXAM2#biology-u15-282-e3@3: Suggest why monoclonal antibodies that bind CD20 are used for B-cell lymphoma but not for T-cell lymphoma. | 2 | CD20 is a protein found on B cells. The antibody only binds cells carrying CD20, so it targets B-cell lymphoma cells but would not bind T-cell lymphoma cells. | CD20 is found on B cells ; → Antibody binds only cells with CD20, so it doesn't target T cells | Saying the antibody kills all lymphocytes ; Not linking binding to the antigen |  | Suggest means apply what you know. One mark for where CD20 is found, one for linking it to specificity.
+EV: established | Lymphomas are cancers of lymphocytes; Hodgkin lymphoma is defined by Reed–Sternberg cells and usually spreads to contiguous node groups, while non-Hodgkin lymphomas are a more common, varied group, mostly of B-cell origin.
+EV: established | Lymphoma is diagnosed by lymph node biopsy with histology and immunophenotyping, staged by imaging, and treated with chemotherapy, radiotherapy, anti-CD20 monoclonal antibodies such as rituximab, and stem cell transplantation.
+T: Lymphoma | A cancer of lymphocytes, usually starting in the lymph nodes
+T: Reed–Sternberg cell | A large abnormal B cell, often with two nuclei, found in Hodgkin's lymphoma
+T: B symptoms | Fever, night sweats and weight loss linked with lymphoma
+T: Biopsy | Removal of a small piece of tissue to examine for disease
+T: Immunophenotyping | Using labelled antibodies to identify the type of cell from its surface proteins
+Q: What is a lymphoma? | A cancer of lymphocytes.
+Q: What is the commonest sign of lymphoma? | A painless swollen lymph node.
+Q: What are B symptoms? | Fever, night sweats, weight loss.
+Q: Which cells identify Hodgkin's lymphoma? | Reed–Sternberg cells.
+Q: Which type is more common? | Non-Hodgkin's lymphoma.
+Q: How is lymphoma diagnosed? | Lymph node biopsy.
+SUM: A lymphoma is a cancer of lymphocytes, usually starting in lymph nodes.
+SUM: Symptoms include painless swollen nodes, fever, night sweats and weight loss.
+SUM: Hodgkin's lymphoma has Reed–Sternberg cells and spreads in order between nearby nodes.
+SUM: Non-Hodgkin's lymphoma is more common, mostly of B cells, and ranges from slow- to fast-growing.
+SUM: Lymphoma is diagnosed by biopsy and treated with chemotherapy, radiotherapy and monoclonal antibodies.
+SRC: Pearson BTEC Level 3 National in Applied Human Biology specification, unit 7 "Biomedical science", leucocytic diseases including lymphomas | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: OpenStax, Anatomy and Physiology 2e, section 18.4 "Leukocytes and Platelets": lymphoma as a cancer of lymphocytes, including Hodgkin and non-Hodgkin lymphoma | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets
+
+## Nutrient deficiency diseases in humans
+TIER: AI-checked
+S: A diet can be large enough and still make someone ill if it lacks the right nutrients. This lesson covers what happens when macronutrients run short, up to starvation, how a lack of vitamin C causes scurvy and gum disease, and how a lack of iron causes iron deficiency anaemia.
+LV: Level 3 · Cambridge Advanced National in Human Biology
+O: Explain how an unbalanced diet or a lack of macronutrients can lead to malnutrition and starvation
+O: Describe the causes and signs of scurvy and gum disease
+O: Describe the causes and signs of iron deficiency anaemia
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.2.1.9 @1
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.2.1.12 @2
+REQ: ocr-cambridge-advanced-national-human-biology-h049:1.2.1.17 @3
+H: Macronutrients and starvation @1
+HOOK: Two children eat the same number of calories a day. One is healthy; the other has a swollen belly and thin limbs. How can the same energy intake give such different results?
+P: A **balanced diet** has the right amounts of **macronutrients** (carbohydrates, fats and proteins), **micronutrients** (vitamins and minerals), fibre and water. An **unbalanced** diet with too little of any of these leads to **malnutrition** and **deficiencies**, each with its own **symptoms**.
+- **Not enough energy** (carbohydrate and fat): the body uses its glycogen, then its fat stores, then breaks down **muscle protein** for energy. In **starvation**, this leads to severe weight loss, weakness, low body temperature and, eventually, organ failure. Long-term energy shortage in children is called **marasmus**.
+- **Not enough protein**: the body can't make enough enzymes, antibodies or plasma proteins. **Kwashiorkor** is protein deficiency, causing **oedema** (fluid swelling, often of the belly and legs), poor growth and damaged skin and hair.
+- In all these, the **immune system** weakens, so infections are more common and more serious.
+DNEED: A bar chart of the body's energy sources over time during starvation: glycogen used first in the first day, fat stores used over the following weeks, then muscle protein, with labels for each stage
+!: "Malnutrition only means not eating enough." Someone can eat plenty of energy and still be malnourished if their diet lacks protein, vitamins or minerals.
+M1@1: Why does a person in starvation lose muscle? | Muscle protein is broken down for energy once fat stores run low | Muscles absorb too much water and then shrink | Vitamins dissolve the muscle fibres when food is short | Muscle is converted into fat to store energy | Once glycogen and fat stores are used, the body breaks down muscle protein to release energy.
+MS2@1: Which are effects of protein deficiency? | Oedema ; Poor growth ; Weakened immune system | Bleeding gums ; Bowed legs from soft bones ; Large red blood cells | Too little protein means too few plasma proteins (causing oedema), poor growth and fewer antibodies.
+K: **Unbalanced** diets cause **malnutrition**. Energy lack → fat, then **muscle protein** used (**starvation**, **marasmus**). Protein lack → **kwashiorkor**, with **oedema**. Both weaken **immunity**.
+H: Scurvy and gum disease @2
+P: **Vitamin C** (ascorbic acid) is needed to make **collagen**, the strong protein in skin, blood vessel walls, gums and bones. Humans can't make vitamin C, so it must come from food, mainly fruit and vegetables.
+P: A long-term lack of vitamin C causes **scurvy**. Without enough collagen, tissues weaken:
+- **Swollen, bleeding gums**, and teeth that loosen and may fall out.
+- Easy **bruising** and small bleeds under the skin, because blood vessel walls are weak.
+- **Slow wound healing**, tiredness and painful joints.
+P: **Gum disease** (gingivitis, and later periodontitis) is mostly caused by plaque bacteria on the teeth, but a lack of vitamin C makes the gums more fragile, so they bleed and break down more easily. Scurvy is treated by giving vitamin C, and its signs improve within days to weeks.
+DNEED: A labelled flow diagram: vitamin C needed to make collagen, collagen strengthens gums, skin and blood vessel walls, so lack of vitamin C gives bleeding gums, loose teeth, bruising and slow wound healing
+!: "Scurvy only happened to sailors long ago." It still occurs in people with very poor diets, such as some older people living alone and people with severe alcohol problems.
+M2@2: Why does a lack of vitamin C cause bleeding gums? | Vitamin C is needed to make collagen, which strengthens gums and vessels | Vitamin C is part of haemoglobin, which carries oxygen to gums | Vitamin C kills plaque bacteria that live on the teeth | Vitamin C is the main substance that makes blood clot | Without vitamin C the body can't make normal collagen, so gum tissue and blood vessel walls weaken and bleed.
+SA1@2: Give two signs of scurvy. | Swollen, bleeding gums and loose teeth. Easy bruising and slow wound healing are also signs. | Bleeding (or swollen) gums, or loose teeth ; Bruising (or slow wound healing, tiredness)
+K: **Vitamin C** is needed to make **collagen**. Lack causes **scurvy**: **bleeding gums**, loose teeth, **bruising**, slow healing. It makes **gum disease** worse.
+H: Iron deficiency anaemia @3
+P: **Iron** is a **mineral** needed to make **haemoglobin**, the protein in red blood cells that carries oxygen. With too little iron, the body makes less haemoglobin and smaller, paler red cells. This is **iron deficiency anaemia**, the most common nutritional deficiency in the world.
+- **Causes**: too little iron in the diet; blood loss, such as heavy periods or bleeding in the gut; higher needs in pregnancy and growth; poor absorption.
+- **Signs**: tiredness, **pale skin**, **shortness of breath**, a fast heartbeat, headaches, and brittle nails.
+- **Diagnosis and treatment**: a blood test shows low haemoglobin and low iron stores. Treatment is iron tablets and iron-rich foods (red meat, beans, dark green vegetables), and finding the cause of any blood loss.
+DNEED: A diagram of the causes of iron deficiency anaemia feeding into one box (low iron diet, blood loss, pregnancy, poor absorption) leading to less haemoglobin, then to signs: tiredness, pale skin, breathlessness
+!: "Anaemia means you have too little blood." The volume of blood is usually normal; it carries too little haemoglobin, so less oxygen.
+M3@3: Why does iron deficiency make a person breathless? | Less haemoglobin is made, so the blood carries less oxygen | Iron is needed for the muscles that make the lungs expand | Iron deficiency causes mucus that blocks the airways | The total volume of blood in the body falls sharply | Iron is needed to make haemoglobin, so with less iron less oxygen is carried, and the person gets breathless with little effort.
+SA2@3: Give two causes of iron deficiency anaemia. | Too little iron in the diet, and blood loss, for example from heavy periods. Pregnancy and poor absorption are other causes. | Low dietary iron ; Blood loss (or pregnancy, poor absorption)
+K: **Iron** is needed for **haemoglobin**. **Iron deficiency anaemia**: less oxygen carried; **tiredness**, **pale skin**, **breathlessness**. Causes: poor diet, **blood loss**, pregnancy. Treat with **iron**.
+EXAM4#biology-u15-285-e1@1: Explain how an unbalanced diet low in protein can lead to disease. | 4 | Protein is needed to make enzymes, antibodies and plasma proteins. Too few plasma proteins means fluid leaks into tissues, causing oedema. Too few antibodies weakens the immune system, so infections are more likely. Growth is also poor because new tissue can't be made. | Protein needed to make enzymes, antibodies or plasma proteins ; Low plasma protein → oedema (kwashiorkor) ; Fewer antibodies → more infections ; Poor growth (or tissue repair) | Saying protein is the main energy source ; Describing only energy shortage |  | Explain means give the reasons. One mark for each linked point.
+EXAM3#biology-u15-285-e2@2: Explain why a person with scurvy has bleeding gums and bruises easily. | 3 | Scurvy is caused by a lack of vitamin C. Vitamin C is needed to make collagen. Without enough collagen, gums and blood vessel walls are weak, so they bleed and bruise easily. | Lack of vitamin C ; Vitamin C needed to make collagen ; → Weak gums and vessel walls, so bleeding and bruising | Saying vitamin C is needed for blood clotting ; Saying scurvy is caused by bacteria |  | Explain means give the reasons. One mark for each linked point.
+EXAM2#biology-u15-285-e3@3: Suggest why women with heavy periods are at higher risk of iron deficiency anaemia. | 2 | They lose iron in the blood each month. If they don't take in enough iron to replace it, haemoglobin production falls. | Blood loss means iron is lost ; → Not enough iron replaced to make haemoglobin | Saying periods destroy red cells ; Not linking blood loss to iron |  | Suggest means apply what you know. One mark for the loss, one for its effect.
+EV: established | Protein-energy malnutrition includes marasmus and kwashiorkor (with oedema); vitamin C is required for collagen synthesis and its deficiency causes scurvy, with bleeding gums, bruising and poor wound healing.
+EV: established | Iron is required for haemoglobin; iron deficiency anaemia, the commonest nutritional deficiency worldwide, causes fatigue, pallor and breathlessness, and results from low intake, blood loss, increased need or poor absorption.
+T: Malnutrition | Ill health caused by a diet with too much or too little of some nutrients
+T: Macronutrients | Nutrients needed in large amounts: carbohydrates, fats and proteins
+T: Kwashiorkor | A disease caused by protein deficiency, with oedema and poor growth
+T: Scurvy | A disease caused by a lack of vitamin C, with bleeding gums and bruising
+T: Collagen | A strong structural protein that needs vitamin C to be made
+T: Iron deficiency anaemia | Anaemia caused by too little iron to make enough haemoglobin
+Q: What are macronutrients? | Carbohydrates, fats and proteins.
+Q: What does the body use for energy after fat stores run out? | Muscle protein.
+Q: What causes kwashiorkor? | Protein deficiency.
+Q: What is vitamin C needed for? | Making collagen.
+Q: Give a sign of scurvy. | Bleeding gums (or bruising, loose teeth).
+Q: Why is iron needed? | To make haemoglobin.
+Q: Give two signs of iron deficiency anaemia. | Tiredness and pale skin (or breathlessness).
+SUM: An unbalanced diet causes malnutrition, with deficiencies that each have their own symptoms.
+SUM: In starvation, the body uses fat stores and then muscle protein; protein lack causes kwashiorkor with oedema.
+SUM: Vitamin C is needed to make collagen; a lack causes scurvy, with bleeding gums, bruising and slow healing.
+SUM: Iron is needed for haemoglobin; a lack causes iron deficiency anaemia, with tiredness, pallor and breathlessness.
+SRC: OCR Cambridge Advanced National in Human Biology (H049) specification, section 2.2.1 "Nutrition and diet" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: OCR Cambridge Advanced National in Human Biology (H049) specification, section 1.2.1 "Disorders and diseases" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+
 ## Transpiration
 TIER: AI-checked
 S: A large tree can lose hundreds of litres of water in a day, almost all of it as water vapour from its leaves. This lesson explains transpiration and how it pulls water up the plant, how temperature, humidity, air movement and light intensity change its rate, and how to measure the rate with a potometer.
@@ -4309,6 +4509,398 @@ SUM: Cohesion between water molecules lets the tension made by transpiration pul
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.3.2 "Plant organ system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": transpiration is the loss of water vapour through the stomata, and the tension it creates pulls water up the xylem; at night the stomata shut and transpiration stops; humidity affects the rate | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
 SRC: OpenStax, Biology 2e, section 30.4 "Leaves": stomata and guard cells control gas exchange and water loss | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-4-leaves
+
+## Gene mutations and disease: albinism and sickle cell anaemia
+TIER: AI-checked
+S: A single faulty gene can change how a person looks or how well their blood carries oxygen. This lesson follows two genes from DNA to phenotype: TYR, which codes for the enzyme tyrosinase, and HBB, which codes for part of haemoglobin, and explains how mutations in them cause albinism and sickle cell anaemia.
+LV: A level · Cambridge International
+O: Explain how the TYR gene codes for tyrosinase, and how mutant alleles of TYR cause albinism
+O: Explain how a base substitution in the HBB gene alters haemoglobin and causes sickle cell anaemia
+REQ: cambridge-cambridge-a-level-biology-9700:16.2.3 @1
+REQ: cambridge-cambridge-a-level-biology-9700:16.2.4 @2
+PRE: Genetic inheritance
+PRE: DNA and the genome
+H: TYR, tyrosinase and albinism @1
+HOOK: In a litter of dark-coated rabbits, one is pure white with pink eyes. Its parents both look perfectly normal. What has gone missing?
+P: The **TYR gene** codes for the enzyme **tyrosinase**. In pigment cells called **melanocytes**, tyrosinase catalyses the first steps in converting the amino acid **tyrosine** into the dark pigment **melanin**, which colours skin, hair and the iris and protects the skin from UV light.
+P: Some **mutant alleles** of TYR code for tyrosinase that is **non-functional**, for example because a changed amino acid alters the shape of the active site, or because a premature stop codon gives a shortened polypeptide. Without working tyrosinase, tyrosine is not converted, so **no melanin** is made.
+P: A person **homozygous** for mutant alleles has **albinism**: very pale skin, white or pale hair and pale eyes, with sensitivity to bright light and poor vision. The condition is **recessive**: a **heterozygous** carrier has one normal allele, which makes enough functional tyrosinase for normal pigmentation.
+!: "People with albinism have no melanocytes." The melanocytes are present; they simply cannot make melanin because their tyrosinase doesn't work.
+DNEED: Pathway diagram: TYR gene to tyrosinase enzyme, which converts tyrosine to melanin in a melanocyte; a mutant allele shown giving non-functional tyrosinase and no melanin
+M1@1: Why is albinism caused by TYR mutations recessive? | One normal allele makes enough tyrosinase | Mutant alleles are never transcribed at all | Melanin is only ever made in homozygotes | Tyrosinase is coded for by two separate genes | A heterozygote still has one functional allele, producing enough enzyme.
+SA1@1: Explain how a mutation in the TYR gene can lead to pale skin and hair. | The mutation changes the base sequence, so tyrosinase has a changed amino acid sequence and shape and no longer works. Tyrosine is not converted to melanin, so no pigment is made in skin and hair. | Changed base sequence, changed amino acid sequence ; Tyrosinase non-functional ; No melanin made from tyrosine
+K: **TYR** codes for **tyrosinase**, which catalyses **tyrosine → melanin** in **melanocytes**. Mutant alleles give **non-functional** tyrosinase, so no melanin: **albinism**. It is **recessive** because one normal allele makes enough enzyme.
+H: HBB, haemoglobin and sickle cell anaemia @2
+P: The **HBB gene** codes for the **β-globin** polypeptide; two β-globin and two α-globin chains make one **haemoglobin** molecule. The normal allele is written **Hb^A** and the sickle cell allele **Hb^S**.
+P: Hb^S differs from Hb^A by a single **base substitution**. In the triplet for the sixth amino acid, the DNA coding strand reads **GTG** instead of **GAG**, so the mRNA codon is GUG instead of GAG. As a result, **valine** replaces **glutamic acid** in the β-globin chain.
+P: Glutamic acid is **charged and hydrophilic**; valine is **non-polar and hydrophobic**. At **low oxygen concentration**, the valine forms a hydrophobic patch on the outside of the molecule, so haemoglobin S molecules **stick together** into long, insoluble fibres. These distort red blood cells into a rigid **sickle shape**.
+P: Sickle cells carry less oxygen, **block capillaries**, causing pain and tissue damage, and are broken down quickly, giving **anaemia**. People who are **Hb^S Hb^S** have sickle cell anaemia. **Hb^A Hb^S** heterozygotes have **sickle cell trait**: usually mild symptoms, because the alleles are **codominant** and half their haemoglobin is normal. Heterozygotes are also partly protected against malaria, which is why Hb^S is common where malaria is widespread.
+!: "Sickle cell anaemia is caused by a missing gene." The HBB gene is present; one base is substituted, changing one amino acid out of 146 in β-globin.
+DNEED: DNA coding strand GAG versus GTG, mRNA GAG versus GUG, and amino acid glutamic acid versus valine at position 6 of beta-globin
+DNEED: Normal biconcave red blood cell beside a sickle cell, with haemoglobin S molecules joined into fibres inside, and a sickle cell blocking a capillary
+M2@2: Which amino acid change in β-globin causes sickle cell anaemia? | Glutamic acid replaced by valine | Valine replaced by glutamic acid | Glycine replaced by alanine | The sixth amino acid is deleted | A base substitution changes GAG to GTG, so valine replaces glutamic acid.
+SA2@2: Explain why replacing glutamic acid with valine makes red blood cells sickle at low oxygen concentrations. | Valine is hydrophobic whereas glutamic acid is charged and hydrophilic. At low oxygen, the hydrophobic valine on the surface makes haemoglobin molecules stick together into long fibres, which pull the red blood cell into a sickle shape. | Valine hydrophobic, glutamic acid hydrophilic ; Haemoglobin molecules stick together into fibres at low oxygen ; Fibres distort the cell into a sickle shape
+K: **HBB** codes for **β-globin**. A **base substitution** (GAG → GTG) puts **valine** in place of **glutamic acid**. At **low oxygen** haemoglobin S forms **fibres**, red cells **sickle**, block capillaries and are destroyed: **sickle cell anaemia** in Hb^S Hb^S people.
+EXAM3#biology-u15-290-e1@1: Explain how a mutation in the TYR gene can result in albinism. | 3 | A mutation changes the base sequence of the TYR gene, so the amino acid sequence of tyrosinase changes. The enzyme's shape or active site is altered, so it no longer works. Tyrosine is therefore not converted to melanin, so no pigment is made. | Changed base sequence gives a changed amino acid sequence ; Tyrosinase active site or shape changed, so non-functional ; → Tyrosine not converted to melanin, so no pigment | Saying the gene is missing ; Saying melanocytes are absent ; Not naming tyrosinase |  | One mark for each step in the sequence from gene to phenotype.
+EXAM4#biology-u15-290-e2@2: Explain how a change in the HBB gene leads to the symptoms of sickle cell anaemia. | 4 | A base substitution in HBB changes the codon for the sixth amino acid of β-globin, so valine replaces glutamic acid. Valine is hydrophobic, so at low oxygen concentration the haemoglobin molecules stick together into long fibres. The red blood cells become sickle-shaped and rigid. They carry less oxygen, block capillaries and are destroyed quickly, causing anaemia. | Base substitution changes one codon ; Valine replaces glutamic acid in β-globin ; Haemoglobin forms fibres at low oxygen; cells sickle ; → Sickle cells block capillaries and carry less oxygen, causing anaemia | Calling it a deletion ; Saying the whole haemoglobin molecule is missing ; Not linking to low oxygen |  | One mark for each linked step, up to four.
+EXAM2#biology-u15-290-e3@2: Explain why a person who is heterozygous for the sickle cell allele usually has only mild symptoms. | 2 | The alleles Hb^A and Hb^S are codominant, so the person makes both normal and sickle haemoglobin. The normal haemoglobin means their red blood cells rarely sickle except at very low oxygen concentrations. | Codominant: both normal and sickle haemoglobin made ; Normal haemoglobin means cells rarely sickle | Saying Hb^S is recessive so has no effect ; Saying the person has no sickle haemoglobin |  | Accept "about half the haemoglobin is normal" for the first mark.
+EV: established | The TYR gene encodes tyrosinase, which catalyses early steps of melanin synthesis from tyrosine; loss-of-function TYR mutations cause oculocutaneous albinism type 1, inherited recessively.
+EV: established | Sickle cell anaemia is caused by a single base substitution in HBB that replaces glutamic acid with valine at position 6 of β-globin, causing haemoglobin S to polymerise at low oxygen concentration.
+T: Tyrosinase | The enzyme coded for by TYR that catalyses the conversion of tyrosine towards melanin
+T: Albinism | An inherited lack of melanin pigment in the skin, hair and eyes
+T: Base substitution | A mutation in which one base in DNA is replaced by another
+T: β-globin | The polypeptide coded for by HBB; two β-globin chains are part of each haemoglobin molecule
+T: Codominance | Both alleles in a heterozygote are fully expressed in the phenotype
+Q: What does the TYR gene code for? | The enzyme tyrosinase, which converts tyrosine towards melanin.
+Q: Why does a non-functional tyrosinase cause albinism? | Tyrosine is not converted to melanin, so no pigment is made.
+Q: What type of mutation causes sickle cell anaemia? | A base substitution in the HBB gene.
+Q: Which amino acid replaces which in sickle cell haemoglobin? | Valine replaces glutamic acid.
+Q: When do red blood cells containing haemoglobin S sickle? | At low oxygen concentrations.
+SUM: TYR codes for tyrosinase, which converts tyrosine to melanin in melanocytes.
+SUM: Mutant TYR alleles give non-functional tyrosinase, so no melanin is made: albinism, a recessive condition.
+SUM: HBB codes for β-globin; a base substitution puts valine in place of glutamic acid.
+SUM: At low oxygen, haemoglobin S forms fibres, red cells sickle and block capillaries, causing sickle cell anaemia.
+SUM: Hb^A and Hb^S are codominant, so heterozygotes usually have only mild symptoms.
+SRC: Cambridge International, Cambridge International AS & A Level Biology (9700) syllabus, section 16.2 "Genetic crosses" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/664560-2025-2027-syllabus.pdf
+SRC: OpenStax, Biology 2e, section 3.4 "Proteins": sickle cell anaemia and the effect of one amino acid change | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/3-4-proteins
+SRC: NHS, "Sickle cell disease" | secondary | 2026-12-08 | https://www.nhs.uk/conditions/sickle-cell-disease/
+
+## Allergies, asthma and anaphylaxis
+TIER: AI-checked
+S: For most people a peanut or a cloud of pollen is harmless, but for some it sets off sneezing, wheezing or even a life-threatening collapse. This lesson explains how the immune system overreacts to allergens, and how that overreaction causes allergic asthma, anaphylaxis and dermatitis.
+LV: Level 3 · BTEC National Applied Human Biology
+O: Define allergy and allergen, and explain how sensitisation and mast cells cause an allergic reaction
+O: Explain how allergy-induced asthma affects the airways and how it is treated
+O: Describe anaphylaxis, its signs and its emergency treatment
+O: Describe allergic contact dermatitis and how it differs from an immediate allergic reaction
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.63 @1,2,3,4
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.244 @1,2,3,4
+H: Allergens and the allergic response @1
+HOOK: Two children eat the same peanut butter sandwich. One is fine; the other's lips swell within minutes. The peanut is the same, so the difference must lie in their immune systems.
+P: An **allergy** is an immune response to a substance that is normally harmless. The substance that triggers it is an **allergen**. Common allergens include **pollen**, **house dust mite** droppings, **animal dander**, foods such as **peanuts**, eggs and shellfish, **insect stings**, **latex** and some medicines, such as penicillin.
+P: The first contact with an allergen causes no symptoms. Instead the body becomes **sensitised**:
+- B lymphocytes treat the allergen as foreign and make a class of antibody called **IgE**;
+- the IgE antibodies attach to **mast cells**, which sit in the skin, the airways and the lining of the gut;
+- the person is now primed, often for years.
+DNEED: A flow diagram in two stages. First contact: allergen → B lymphocyte → IgE antibodies → IgE attached to a mast cell. Second contact: allergen binding across two IgE on the mast cell → mast cell releasing granules of histamine → arrows to vasodilation, leaky capillaries, smooth muscle contraction, mucus.
+P: On a later contact, the allergen binds to the IgE on the mast cells. This makes the mast cells release **histamine** and other chemicals within minutes. Histamine **widens blood vessels**, makes capillaries **leaky** so tissue swells, makes **smooth muscle contract** and increases **mucus**. This gives itching, redness, swelling, a runny nose and sneezing.
+!: "You have an allergic reaction the very first time you meet an allergen." The first contact only sensitises the body by making IgE. Symptoms appear on a later contact.
+M1@1: What is the role of IgE antibodies in an allergy? | They sit on mast cells and trigger histamine release | They engulf and destroy the allergen by phagocytosis | They stop histamine from being made in the tissues | They make the blood vessels in the skin narrower | IgE sits on mast cells; allergen binding to it triggers histamine release.
+MATCH1@1: Match each term to its meaning. | Allergen = A normally harmless substance that triggers an allergy ; Sensitisation = The first contact, when IgE is made ; Mast cell = A cell that releases histamine ; Histamine = A chemical that widens and leaks blood vessels | These are the stages and players in an allergic reaction.
+K: An **allergy** is an immune overreaction to a harmless **allergen**. First contact **sensitises**: B cells make **IgE**, which binds to **mast cells**. Later contact makes mast cells release **histamine**: **vasodilation**, **leaky capillaries**, swelling, **smooth muscle contraction** and **mucus**.
+H: Allergy-induced asthma @2
+P: In **allergic asthma**, inhaled allergens such as pollen, dust mite droppings or pet dander trigger a mast cell reaction in the **bronchi** and **bronchioles**. Three things narrow the airways:
+- the **smooth muscle** in the airway walls contracts (**bronchoconstriction**);
+- the airway lining becomes **inflamed** and swells;
+- extra **mucus** is produced and can block the airways.
+DNEED: Two cross-sections of a bronchiole side by side, labelled normal and during an asthma attack. Label the smooth muscle (thicker and contracted in the attack), the inflamed swollen lining, the mucus, and the much narrower central space for air.
+P: Narrow airways make it hard to move air, especially out of the lungs. The person **wheezes**, feels **breathless** and has a **tight chest** and a cough. Less oxygen reaches the alveoli, so in a severe attack the lips can turn blue.
+P: Asthma is controlled with inhalers. A **reliever** (often blue), such as salbutamol, relaxes the airway smooth muscle within minutes. A **preventer** (often brown), containing a **corticosteroid**, is taken daily to reduce inflammation over time. Avoiding known triggers also helps.
+!: "A preventer inhaler will stop an asthma attack that has already started." A preventer works slowly by reducing inflammation. A reliever is needed to open the airways during an attack.
+M2@2: Which change does a reliever inhaler reverse during an asthma attack? | Contraction of the smooth muscle in the bronchioles | Damage to the walls of the alveoli | Production of IgE by B lymphocytes | Loss of cilia from the lining of the trachea | Relievers such as salbutamol relax the airway smooth muscle, so the airways widen.
+SA2@2: Explain why a person having an allergic asthma attack becomes breathless. | The allergen triggers mast cells in the airways. The smooth muscle contracts, the lining swells and mucus is made. The airways narrow, so less air reaches the alveoli and less oxygen enters the blood. | Bronchoconstriction or smooth muscle contraction ; Inflammation or swelling and mucus ; Airways narrower so less air or oxygen reaches the alveoli
+K: In **allergic asthma**, mast cell chemicals cause **bronchoconstriction**, **inflammation** and **mucus**, narrowing the airways: wheeze, breathlessness and a tight chest. **Relievers** relax the smooth muscle; **preventers** (corticosteroids) reduce inflammation.
+H: Anaphylaxis @3
+P: **Anaphylaxis** is a severe allergic reaction affecting the **whole body**. It develops within minutes of contact with the allergen, often a food, an insect sting or a medicine. Mast cells all over the body release histamine at once.
+P: Its signs come from the same effects, spread through the body:
+- widespread **vasodilation** and leaky capillaries make the **blood pressure fall**, causing dizziness, confusion or collapse;
+- swelling of the **throat and tongue** can block the airway;
+- the bronchioles constrict, causing wheezing and difficulty breathing;
+- the skin may show an itchy raised rash (hives).
+DNEED: An outline of a human body with labels pointing to where anaphylaxis acts: swollen lips, tongue and throat; constricted airways; widened blood vessels with falling blood pressure; hives on the skin; and an adrenaline auto-injector held against the outer thigh.
+P: Anaphylaxis is a **medical emergency**. **Adrenaline** is injected into the outer thigh with an **auto-injector**, and an ambulance is called. Adrenaline narrows blood vessels to raise blood pressure and relaxes the airways. A second dose can be given after 5 minutes if there is no improvement, and the person is still taken to hospital because symptoms can return.
+!: "Antihistamine tablets are enough to treat anaphylaxis." They act too slowly. Adrenaline is the emergency treatment.
+M3@3: Why does anaphylaxis cause a person to collapse? | Widespread vasodilation lowers blood pressure | Their heart stops beating straight away | Their blood glucose rises very sharply | Their muscles are paralysed by the IgE | Histamine widens blood vessels all over the body, so blood pressure falls.
+K: **Anaphylaxis**: a fast, **whole-body** allergic reaction. **Vasodilation** drops **blood pressure**; throat swelling and **bronchoconstriction** block breathing. Treat with **adrenaline** from an **auto-injector** and call an ambulance.
+H: Dermatitis @4
+P: **Dermatitis** means inflamed skin: it is red, itchy, dry and may blister or crack. In **allergic contact dermatitis**, the skin reacts to an allergen it touches, such as **nickel** in jewellery, chemicals in hair dye or perfume, or latex gloves.
+P: Unlike hay fever or anaphylaxis, this is a **delayed** reaction. It is caused by **T lymphocytes**, not IgE and mast cells, so the rash appears **one to three days** after contact and only where the allergen touched. A **patch test** identifies the allergen, and treatment is avoiding it and using **emollients** and **steroid creams**.
+P: **Atopic dermatitis** (eczema) is a related condition, common in children with other allergies such as asthma or hay fever.
+M1@4: A hairdresser develops a red, itchy rash on her hands two days after using a new hair dye. What is the most likely cause? | Allergic contact dermatitis | Anaphylaxis | Allergic asthma | A bacterial infection of the blood | A delayed, local skin reaction where the allergen touched is contact dermatitis.
+K: **Allergic contact dermatitis**: a **delayed** skin reaction caused by **T cells**, appearing a day or more after touching an allergen such as **nickel**. Diagnosed by a **patch test**; treated by avoiding the allergen, **emollients** and **steroid creams**.
+EXAM4#biology-u15-291-e1@1: Describe how a person becomes sensitised to an allergen and what happens when they meet it again. | 4 | On first contact, B lymphocytes make IgE antibodies against the allergen. The IgE binds to mast cells. On a later contact, the allergen binds to the IgE on the mast cells, which then release histamine. Histamine causes vasodilation, leaky capillaries and swelling. | B cells make IgE on first contact ; IgE binds to mast cells ; Allergen binds to IgE on mast cells on second contact ; → Histamine released, causing vasodilation or swelling | Saying symptoms occur on first contact ; Saying antibodies release histamine ; Confusing mast cells with phagocytes |  | Allow named effects of histamine for the final mark.
+EXAM3#biology-u15-291-e2@2: Explain how inhaling pollen can cause an asthma attack in a sensitised person. | 3 | Pollen binds to IgE on mast cells in the airways, which release histamine. This causes bronchoconstriction, as the smooth muscle of the bronchioles contracts, and inflammation, with swelling and extra mucus. The airways narrow, so it is harder to breathe. | Mast cells in the airways release histamine ; Bronchoconstriction or inflammation or mucus ; Airways narrow so breathing is harder | Saying the alveoli contract ; Describing the reaction without naming the airways |  | Any one of bronchoconstriction, swelling or mucus earns the second mark.
+EXAM3#biology-u15-291-e3@3: Explain why a person who has swollen lips and is dizzy after a wasp sting should be given adrenaline straight away. | 3 | These are signs of anaphylaxis. Widespread vasodilation lowers blood pressure, causing dizziness, and swelling may block the airway. Adrenaline narrows blood vessels to raise blood pressure and relaxes the airways, so it can save their life. | Signs of anaphylaxis ; Blood pressure falls or airway swelling is life-threatening ; Adrenaline raises blood pressure or opens the airways | Saying adrenaline kills the allergen ; Suggesting antihistamine alone |  | Accept constricts blood vessels for raising blood pressure.
+EV: established | Immediate allergic reactions are caused by allergen binding to IgE on mast cells, which release histamine and other mediators.
+EV: established | Intramuscular adrenaline is the first-line emergency treatment for anaphylaxis.
+T: Allergy | An immune response to a substance that is normally harmless
+T: Allergen | A substance that triggers an allergy
+T: IgE | The class of antibody made in allergies, which binds to mast cells
+T: Mast cell | A cell in tissues that releases histamine when an allergen binds to it
+T: Histamine | A chemical that widens blood vessels and makes capillaries leaky
+T: Anaphylaxis | A severe, whole-body allergic reaction that can be fatal
+T: Bronchoconstriction | Narrowing of the airways caused by contraction of their smooth muscle
+T: Dermatitis | Inflammation of the skin, making it red, itchy and dry
+Q: What is an allergen? | A normally harmless substance that triggers an allergic reaction.
+Q: Which cells release histamine in an allergic reaction? | Mast cells.
+Q: Name three changes that narrow the airways in an asthma attack. | Smooth muscle contraction, inflammation and swelling of the lining, and extra mucus.
+Q: What is the emergency treatment for anaphylaxis? | An adrenaline injection, plus calling an ambulance.
+Q: Why does allergic contact dermatitis appear days after contact? | It is a delayed reaction caused by T cells, not by IgE and mast cells.
+SUM: An allergy is an immune overreaction to a harmless allergen; first contact sensitises the body by making IgE.
+SUM: On later contact, mast cells release histamine, causing vasodilation, swelling, smooth muscle contraction and mucus.
+SUM: Allergic asthma narrows the airways; relievers relax the smooth muscle and preventers reduce inflammation.
+SUM: Anaphylaxis drops blood pressure and blocks breathing, and is treated with adrenaline.
+SUM: Allergic contact dermatitis is a delayed, T-cell skin reaction to allergens such as nickel.
+SRC: Pearson BTEC National, Applied Human Biology specification, Unit 1, content on allergies | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: OpenStax, Biology 2e, section 42.4 "Disruptions in the Immune System": hypersensitivities, IgE, mast cells and anaphylaxis | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/42-4-disruptions-in-the-immune-system
+SRC: NHS, "Anaphylaxis": symptoms and emergency treatment with adrenaline | secondary | 2026-12-08 | https://www.nhs.uk/conditions/anaphylaxis/
+
+## Urinalysis
+TIER: AI-checked
+S: A single urine sample can hint at diabetes, a kidney infection or liver disease. This lesson explains what clinicians look for in urine: its colour and clarity, the results of a dipstick test, and what can be seen under a microscope.
+LV: Level 3 · BTEC National Applied Human Biology
+O: Describe how the colour and clarity of urine are used as visual indicators
+O: Explain what dipstick tests for specific gravity, pH, blood, protein, glucose, ketones, bilirubin, urobilinogen, nitrites and leucocytes can show
+O: Describe the cells, casts and crystals that can be seen when urine is examined under a microscope
+REQ: pearson-btec-national-applied-human-biology-2:unit-7.50 @1,2,3
+H: Looking at the sample @1
+HOOK: Doctors once tasted urine to check for diabetes, because the urine of a diabetic patient is sweet. Today a strip of paper does the same job in a minute.
+P: **Urinalysis** is the testing of a urine sample. It is cheap and quick and gives clues about the **kidneys**, the **urinary tract**, the **liver** and the body's **metabolism**. A **midstream** sample is collected in a sterile pot so that bacteria from the skin don't contaminate it.
+P: The first of the **key** indicators is **visual**:
+- **colour**: healthy urine is pale straw to amber. Very pale urine is dilute; **dark yellow** urine is concentrated, often from **dehydration**. **Red or brown** urine may contain blood, although beetroot and some medicines can colour it too. Dark brown urine can be a sign of liver disease;
+- **clarity**: healthy urine is clear. **Cloudy** urine may contain white blood cells, bacteria or crystals, as in a **urinary tract infection**. **Frothy** urine can mean there is protein in it.
+DNEED: A row of five urine sample pots shaded from very pale straw, to pale yellow, dark amber, red-brown and cloudy, each labelled with what it may suggest: very dilute, normal, concentrated or dehydrated, possible blood, possible infection.
+!: "Red urine always means bleeding." Foods such as beetroot and some drugs also colour urine, so a chemical test for blood is needed to confirm it.
+M1@1: A patient's urine is cloudy and smells strongly. What does this most suggest? | A urinary tract infection | Mild dehydration | Healthy kidney function | Low blood glucose | Cloudiness often comes from white blood cells and bacteria in an infection.
+K: **Urinalysis** tests a **midstream** urine sample. **Visual** checks: **colour** (dark yellow = concentrated; red or brown = possible blood) and **clarity** (cloudy = possible infection or crystals; frothy = possible protein).
+H: Dipstick tests @2
+P: A **dipstick** (reagent strip) has pads, each with a chemical that changes colour when a particular substance is present. The strip is dipped in urine, and after a set time each pad is compared with a colour chart on the bottle.
+DNEED: A urine dipstick drawn horizontally with ten coloured pads, each labelled in order: leucocytes, nitrites, urobilinogen, protein, pH, blood, specific gravity, ketones, bilirubin, glucose, beside a bottle with a matching colour chart.
+P: What each pad shows:
+- **specific gravity**: used for **determining** how **concentrated** the urine is, compared with water. High values suggest dehydration; low values suggest very dilute urine, as in diabetes insipidus;
+- **pH**: urine is usually slightly **acidic**, around 6. It can be alkaline in some infections or kidney disorders;
+- **blood**: red blood cells or haemoglobin, from infection, **kidney stones**, kidney damage or a tumour;
+- **protein**: large proteins are normally too big to be filtered, so **proteinuria** suggests damage to the **glomeruli**, or pre-eclampsia in pregnancy;
+- **glucose**: normally all reabsorbed. **Glucose in urine** usually means blood glucose is too high for the kidneys to reabsorb it all, as in **diabetes mellitus**;
+- **ketones**: made when fat is broken down for energy, in uncontrolled diabetes or starvation;
+- **bilirubin** and **urobilinogen** (called urobilirubin in some specifications): products of haemoglobin breakdown, which point to **liver disease**, a blocked bile duct or fast breakdown of red blood cells;
+- **nitrites** and **leucocytes**: many bacteria convert nitrates to nitrites, and white blood cells show inflammation, so together they suggest a **urinary tract infection**.
+P: A separate strip tests for **human chorionic gonadotropin** (**hCG**), a hormone made by the placenta. hCG in urine shows that a woman is **pregnant**; this is how home pregnancy tests work.
+!: "Glucose in the urine proves the kidneys are failing." It usually means blood glucose is too high, so the kidney tubules can't reabsorb all of it, as in diabetes.
+M2@2: Which dipstick result would most suggest damage to the glomeruli? | Protein present | Low specific gravity | pH 6 | Nitrites absent | Healthy glomeruli don't let large proteins through, so protein in urine suggests glomerular damage.
+MATCH2@2: Match each dipstick finding to a likely cause. | Glucose = Diabetes mellitus ; Nitrites and leucocytes = Urinary tract infection ; Bilirubin = Liver disease or a blocked bile duct ; High specific gravity = Dehydration | Each pad points towards a different body system.
+SA2@2: Explain why glucose is found in the urine of a person with untreated diabetes. | Glucose is filtered into the kidney tubules and is normally all reabsorbed. In untreated diabetes, blood glucose is so high that the tubules can't reabsorb it all, so some stays in the urine. | Glucose normally all reabsorbed ; Blood glucose too high ; Tubules can't reabsorb it all, so it stays in urine
+K: A **dipstick** has pads that change colour. **Specific gravity**: concentration. **pH**: usually slightly acidic. **Blood**: infection, stones or damage. **Protein**: **glomerular** damage. **Glucose** and **ketones**: **diabetes**. **Bilirubin**, **urobilinogen**: **liver**. **Nitrites**, **leucocytes**: **infection**.
+H: Under the microscope @3
+P: If the dipstick shows something abnormal, the urine can be spun in a centrifuge and the sediment examined under a **microscope**. This shows things a dipstick can't identify:
+DNEED: A microscope field of view of urine sediment showing labelled red blood cells (small pale discs), white blood cells (larger, with a nucleus), a flat epithelial cell, a cylindrical cast, envelope-shaped calcium oxalate crystals and rod-shaped bacteria.
+- **cells**: red blood cells (bleeding), white blood cells (infection or inflammation) and epithelial cells from the lining of the urinary tract;
+- **casts**: cylinder-shaped clumps of protein, sometimes with cells trapped in them, formed in the kidney tubules. Some casts are a sign of **kidney disease**;
+- **crystals**: salts such as calcium oxalate or uric acid, which can point to a risk of **kidney stones**;
+- **microorganisms**: bacteria or yeast, showing infection.
+P: A sample can also be sent for **culture**, where bacteria are grown to identify them and find which **antibiotic** will kill them.
+M3@3: Why are casts in urine a useful clue? | They form in the kidney tubules, so they show the problem is in the kidney | They show the patient has recently eaten beetroot or another red food | They are made by bacteria living in the bladder lining | They show the urine is very dilute because the patient drank a lot | Casts are moulds of the tubules, so they point to disease inside the kidney itself.
+K: **Microscopy** of urine sediment shows **cells** (red, white, epithelial), **casts** formed in the **tubules** (kidney disease), **crystals** (stone risk) and **bacteria** or yeast. **Culture** identifies bacteria and the right **antibiotic**.
+EXAM3#biology-u15-292-e1@1: Explain what dark yellow urine suggests about a patient, and how a dipstick test could confirm it. | 3 | Dark yellow urine is concentrated, which suggests the patient is dehydrated. A dipstick measures specific gravity. A high specific gravity would confirm that the urine is concentrated. | Concentrated urine ; Suggests dehydration ; High specific gravity on the dipstick confirms it | Saying dark urine always shows blood ; Saying specific gravity measures pH |  | Accept density for specific gravity.
+EXAM4#biology-u15-292-e2@2: A dipstick shows glucose and ketones in a patient's urine. Explain what this suggests. | 4 | Glucose is normally all reabsorbed in the kidney. Glucose in urine shows blood glucose is so high that not all of it can be reabsorbed. Ketones show the body is breaking down fat for energy because cells can't use glucose. Together they suggest uncontrolled diabetes mellitus. | Glucose normally all reabsorbed ; Blood glucose too high to reabsorb all of it ; Ketones from fat breakdown ; → Suggests uncontrolled diabetes mellitus | Saying glucose shows kidney failure ; Saying ketones come from protein |  | Allow type 1 diabetes for the final mark.
+EXAM3#biology-u15-292-e3@3: Explain why a patient with a positive nitrite and leucocyte dipstick result might have their urine sent for culture. | 3 | Nitrites and leucocytes suggest a bacterial urinary tract infection. Culture grows the bacteria so they can be identified. It also shows which antibiotic will kill them, so the right treatment is given. | Result suggests a bacterial infection ; Culture identifies the bacteria ; Shows which antibiotic works | Saying culture measures glucose ; Saying leucocytes are bacteria |  | Accept antibiotic sensitivity testing.
+EV: established | Glucose appears in the urine when blood glucose rises above the level the kidney tubules can fully reabsorb, as happens in uncontrolled diabetes mellitus.
+EV: established | Positive nitrite and leucocyte tests together suggest a bacterial urinary tract infection.
+T: Urinalysis | The testing of a urine sample to help diagnose disease
+T: Specific gravity | A measure of how concentrated urine is compared with water
+T: Dipstick | A strip with chemical pads that change colour to show substances in urine
+T: Proteinuria | Protein in the urine, often a sign of kidney damage
+T: Bilirubin | A yellow product of haemoglobin breakdown, processed by the liver
+T: Cast | A cylinder of protein and cells formed in the kidney tubules
+Q: What does dark yellow urine usually show? | Concentrated urine, often from dehydration.
+Q: What does glucose in urine usually suggest? | Diabetes mellitus.
+Q: Which two dipstick results suggest a urinary tract infection? | Nitrites and leucocytes.
+Q: Which organ is suggested by bilirubin in urine? | The liver.
+Q: Where are casts formed? | In the kidney tubules.
+SUM: Urinalysis checks colour and clarity: dark urine is concentrated, red may mean blood, cloudy may mean infection.
+SUM: Dipstick pads test specific gravity, pH, blood, protein, glucose, ketones, bilirubin, urobilinogen, nitrites and leucocytes.
+SUM: Protein suggests glomerular damage, glucose and ketones suggest diabetes, nitrites and leucocytes suggest infection.
+SUM: Microscopy shows cells, casts, crystals and microorganisms; culture identifies bacteria and the right antibiotic.
+SRC: Pearson BTEC National, Applied Human Biology specification, Unit 7, content on urinalysis | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: OpenStax, Anatomy and Physiology 2e, section 25.1 "Physical Characteristics of Urine": colour, clarity, pH and specific gravity | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/25-1-physical-characteristics-of-urine
+
+## Implications of disease diagnosis
+TIER: AI-checked
+S: A diagnosis is more than a name for an illness. It changes what happens to the patient, their family, the health service and wider society. This lesson explains why a correct and timely diagnosis matters, and what it means for prognosis, quality of life and the use of health service resources.
+LV: Level 3 · BTEC National Applied Human Biology
+O: Explain why correct and timely diagnosis and treatment are important
+O: Describe how a diagnosis and prognosis affect the quality of life of individuals and their families
+O: Explain the implications of disease diagnosis for the health service and society
+REQ: pearson-btec-national-applied-human-biology-2:unit-7.37 @1,2,3
+H: Getting it right, and early @1
+HOOK: Two people develop the same cancer. One is diagnosed in six weeks, the other in a year. The disease is the same, but their chances could be very different.
+P: A **diagnosis** identifies the disease causing a patient's signs and symptoms. It is built from the patient's history, an examination and tests such as blood tests, urinalysis, imaging or biopsies.
+P: A **correct** diagnosis means the patient gets the right treatment. A **misdiagnosis** can mean the wrong treatment, with side effects and no benefit, while the real disease carries on.
+P: A **timely** diagnosis means treatment starts while it can work best. Many diseases, such as cancers, diabetes and infections, are easier to treat and less likely to cause lasting damage when caught early. For an infectious disease, quick diagnosis also lets the patient be isolated and treated so it doesn't spread.
+P: Tests are not perfect. A **false positive** says a person has a disease when they don't, causing worry and unneeded tests. A **false negative** misses a disease, delaying treatment.
+DNEED: A timeline of a disease from first changes, to symptoms, to advanced disease, with diagnosis points marked early and late; under each, show the treatment options (simple at the early point, intensive at the late point) and the likely outcome.
+!: "A negative test result always means you don't have the disease." False negatives happen, so symptoms that continue should be checked again.
+M1@1: Why does a timely diagnosis of cancer usually improve the outcome? | Treatment starts before the cancer has spread | It makes the cancer cells divide faster | It guarantees the cancer is cured | It means no treatment is needed | Early cancers are smaller and less likely to have spread, so treatment works better.
+K: A **correct** diagnosis gives the right treatment; **misdiagnosis** delays it. A **timely** diagnosis lets treatment start early, when it works best, and stops infectious diseases spreading. **False positives** and **false negatives** mean tests aren't perfect.
+H: Prognosis and quality of life @2
+P: The **prognosis** is the likely course and outcome of the disease: whether the patient will recover, how long it may take, and their expected life span. It helps patients and families plan and make choices about treatment.
+DNEED: A central circle labelled diagnosis with arrows out to four boxes: physical effects, psychological effects, social and financial effects, and effects on family and carers, each with two short examples.
+P: A diagnosis affects **quality of life** in many ways:
+- **physical**: pain, fatigue, loss of mobility, side effects of treatment;
+- **psychological**: shock, anxiety or depression, but also relief at having an explanation;
+- **social and financial**: time off work or school, changes to relationships, travel to appointments, loss of income.
+P: **Families** are affected too. Relatives may become **carers**, change their work and face stress. For an **inherited** disease, a diagnosis may lead relatives to have genetic tests themselves. For a disease with a poor prognosis, such as CJD, care focuses on comfort, and the family may need support with grief.
+M2@2: What is meant by a patient's prognosis? | The likely outcome of their disease | The name of the disease they have | The test used to find their disease | The main drug used to treat it | Prognosis describes what is expected to happen, such as recovery or life expectancy.
+SA2@2: Give two ways a diagnosis of a long-term illness can affect a patient's family. | Family members may have to become carers, which can affect their work and income. They may also feel stress or anxiety, and relatives may need tests if the disease is inherited. | Become carers or change their work ; Loss of income or financial strain ; Emotional stress or anxiety ; Relatives tested for an inherited disease
+K: The **prognosis** is the likely course and outcome. A diagnosis affects **quality of life** physically, psychologically, socially and financially. **Families** may become **carers**, face stress and, for **inherited** diseases, need testing themselves.
+H: The health service and society @3
+P: Diagnosis affects how the **health service** uses its money, staff and equipment:
+- **early** diagnosis is often **cheaper**: treating a small tumour or well-controlled diabetes costs less than treating spread cancer or complications such as kidney failure;
+- data on how many people are diagnosed with a disease helps the service **plan** resources, such as clinics, beds and specialist staff;
+- **misdiagnosis** wastes resources on the wrong treatment and can lead to legal claims;
+- diagnostic tests and screening programmes cost money, so they are used where the benefits are greatest.
+DNEED: Three linked circles labelled individual, health service and society, each listing two implications of diagnosis: treatment and prognosis; cost and planning; contact tracing and workforce.
+P: For **society**, diagnosing **infectious** diseases lets public health teams trace contacts and stop outbreaks; some diseases must be **notified** to the authorities. Diagnosis of a disease like variant CJD led to changes in food safety laws. People who are treated early are more likely to return to **work**, which helps the economy.
+M3@3: Why can early diagnosis save the health service money? | Early disease is usually simpler and cheaper to treat | Early diagnosis needs no tests or scans of any kind | Patients diagnosed early never need any treatment | Hospitals are paid less for patients diagnosed late | Treating complications or spread disease needs longer, more intensive care.
+K: For the **health service**, early diagnosis is usually **cheaper**, diagnosis data helps **plan** resources, and misdiagnosis wastes them. For **society**, diagnosis allows **contact tracing**, **notification** of infectious diseases, public health changes and people returning to **work**.
+EXAM4#biology-u15-294-e1@1: Explain why a correct and timely diagnosis is important for a patient. | 4 | A correct diagnosis means the patient receives the right treatment, rather than a treatment that doesn't work and may cause side effects. A timely diagnosis means treatment starts early, when the disease is less advanced. Treatment is then more likely to work, so the prognosis is better and lasting damage is less likely. | Correct diagnosis gives the right treatment ; Misdiagnosis gives ineffective treatment or side effects ; Timely diagnosis means treatment starts earlier ; → Better prognosis or less damage | Describing only one of correct and timely ; Saying early diagnosis guarantees a cure |  | Allow an example, such as cancer caught before it spreads.
+EXAM3#biology-u15-294-e2@2: Describe how a diagnosis with a poor prognosis can affect the quality of life of a patient. | 3 | Physical effects such as pain or fatigue, and side effects from treatment, limit what the patient can do. Psychological effects such as anxiety or depression about the future are common. They may have to stop work and lose income, so their quality of life falls. | Physical effects such as pain or fatigue ; Psychological effects such as anxiety or depression ; → Loss of work or income, so quality of life falls | Listing symptoms without linking to quality of life ; Describing only family effects |  | One mark for each different type of effect.
+EXAM4#biology-u15-294-e3@3: Discuss the implications of early disease diagnosis for the health service and society. | 4 | Early diagnosis usually means simpler, cheaper treatment, so the health service saves money and avoids treating complications. Data on diagnoses helps it plan staff and resources. For society, diagnosing infectious diseases quickly allows contact tracing and stops outbreaks. People treated early can return to work, which benefits the economy. However, tests and screening cost money and false positives cause unnecessary tests. | Cheaper treatment or fewer complications ; Helps plan resources ; Contact tracing or preventing spread ; People return to work or benefits the economy | Discussing only the individual ; Giving no societal implication |  | Allow a valid drawback, such as the cost of testing, for one mark.
+EV: established | Early diagnosis of many cancers is associated with better survival and less intensive treatment.
+EV: established | No diagnostic test is perfect; all have some rate of false positive and false negative results.
+T: Diagnosis | Identifying the disease that is causing a patient's signs and symptoms
+T: Misdiagnosis | Identifying the wrong disease, or missing a disease
+T: Prognosis | The likely course and outcome of a disease
+T: Quality of life | A person's physical, mental and social well-being
+T: False positive | A test result showing a disease that is not present
+T: False negative | A test result that misses a disease that is present
+Q: What does timely diagnosis mean? | Diagnosis early enough for treatment to work best.
+Q: What is a prognosis? | The likely course and outcome of a disease.
+Q: What is a false negative? | A test result that misses a disease that is present.
+Q: Give one way early diagnosis helps the health service. | Treatment is usually simpler and cheaper.
+Q: How does diagnosing infectious disease help society? | It allows contact tracing and stops outbreaks.
+SUM: A correct diagnosis gives the right treatment; a timely one lets treatment start when it works best.
+SUM: Tests can give false positives and false negatives, so no test is perfect.
+SUM: The prognosis and the disease affect a patient's quality of life and their family, who may become carers.
+SUM: Early diagnosis usually saves the health service money and helps it plan resources.
+SUM: For society, diagnosis helps control infectious disease, shapes public health and keeps people in work.
+SRC: Pearson BTEC National, Applied Human Biology specification, Unit 7, content on the effects of diagnosis | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: NHS, "NHS screening": benefits and risks of screening, including false results | secondary | 2026-12-08 | https://www.nhs.uk/conditions/nhs-screening/
+
+## Cancer screening and early detection
+TIER: AI-checked
+S: Most people who die of cancer die because it has spread. This lesson explains why finding a cancer early makes survival far more likely, and how screening programmes and self-checks find breast, cervical, testicular and skin cancers before they spread.
+LV: GCSE · Foundation and Higher
+O: Explain why early detection improves the survival rate of cancer patients
+O: Describe screening for breast and cervical cancer
+O: Describe how testicular and skin cancers can be detected early by self-examination
+REQ: ccea-gcse-biology:3.2.92 @1,2,3
+H: Why early matters @1
+HOOK: For breast cancer found at the earliest stage, almost every woman is alive five years later. If it is found after it has spread, far fewer are.
+P: Cancer is caused by cells dividing **out of control**, forming a **tumour**. At first a malignant tumour stays where it started. Later, cells can break off and travel in the blood or lymph to form **secondary tumours** in other organs. This spread is much harder to treat.
+DNEED: Three stages of a tumour in tissue: a small group of abnormal cells, a larger tumour still in one place, and cells breaking away into a blood vessel to form a secondary tumour in another organ, labelled with how easy each stage is to treat.
+P: **Early detection** means finding the cancer while the tumour is **small** and **hasn't spread**. It can then often be removed by surgery or treated with less radiotherapy or chemotherapy, so the **survival rate** is much higher.
+P: **Screening** means testing people who have **no symptoms**, to find a disease, or changes that could become a disease, early. A screening programme invites everyone in an **at-risk group**, chosen by age and sex.
+!: "Screening is only for people who already feel ill." Screening is for people with no symptoms. Anyone with a symptom should see a doctor straight away.
+M1@1: Why are cancers found by screening more likely to be cured? | They are usually found while small and before they have spread | The X-rays used in screening kill the cancer cells | Screening changes a malignant tumour into a benign one | Cancers found by screening are always the slow-growing type | Small tumours that haven't spread are easier to remove and treat.
+K: A cancer found **early** is **small** and **hasn't spread**, so treatment works better and the **survival rate** is higher. **Screening** tests people with **no symptoms** in an **at-risk group**.
+H: Breast and cervical screening @2
+P: **Breast screening** uses a **mammogram**, an X-ray of each breast. It can show small lumps or changes too small to feel. In the UK, women aged about 50 to 70 are invited every 3 years, because the risk of breast cancer rises with age.
+P: **Cervical screening** is offered to women and people with a cervix aged 25 to 64. A small sample of cells is taken from the **cervix**. It is first tested for **HPV** (human papillomavirus), the virus that causes most cervical cancers. If HPV is found, the cells are checked under a microscope for **abnormal cells**, which can be removed **before** they become cancer.
+DNEED: Two side-by-side panels: a woman at a mammogram machine with the breast between two plates, and a simple diagram of the cervix showing where a cell sample is collected, with arrows to an HPV test and then a microscope check.
+P: Screening has drawbacks. It can give **false positives**, causing worry and extra tests, or **miss** a cancer. Some small cancers found would never have caused harm. Even so, screening saves many lives.
+M2@2: What is the main aim of cervical screening? | To find HPV or abnormal cells before cancer develops | To cure cervical cancer by giving the HPV vaccine | To take an X-ray of the cervix to look for tumours | To test the blood for signs of breast cancer | Finding HPV and abnormal cells early means they can be removed before they turn into cancer.
+MATCH2@2: Match each cancer to how it is detected early. | Breast = Mammogram (X-ray) ; Cervical = Sample of cells tested for HPV ; Testicular = Self-examination for lumps ; Skin = Checking moles for changes | Each cancer has its own early check.
+K: **Breast screening**: a **mammogram** (X-ray) for women aged about 50 to 70. **Cervical screening**: cells from the **cervix**, tested for **HPV** and **abnormal cells**, which are removed before becoming cancer. Screening can give **false positives** or miss cancers.
+H: Checking yourself @3
+P: There is no national screening programme for **testicular** or **skin** cancer, so people are encouraged to check themselves regularly.
+P: **Testicular cancer** is most common in young men aged 15 to 49. Men should feel their testicles about once a month and see a doctor about any **lump**, swelling or change in size or feel. Found early, testicular cancer is cured in almost all cases.
+P: **Skin cancer** is linked to **UV light** from the Sun and sunbeds. People should check their **moles** and see a doctor about one that:
+- is **asymmetrical** or has a ragged **border**;
+- has more than one **colour**;
+- is **larger** than about 6 mm;
+- is **changing** in size, shape or colour, or bleeds or itches.
+DNEED: Pairs of moles drawn side by side, a normal mole and a warning mole, for each sign: symmetrical vs asymmetrical, smooth vs ragged border, one colour vs several colours, small vs larger than 6 mm, and unchanged vs changing.
+P: Self-checks only work if people know what to look for and act on it quickly, so health campaigns raise awareness.
+M3@3: A man finds a small painless lump on one testicle. What should he do? | See a doctor promptly | Wait a year to see if it grows | Ignore it because it isn't painful | Use sun cream | Early diagnosis makes testicular cancer very treatable, so any lump should be checked.
+SA3@3: Explain why people are advised to check their moles regularly. | Skin cancer can develop from a mole. A mole that changes in size, shape or colour may be cancerous. Checking regularly means it is found early, before it spreads, so treatment is more likely to succeed. | Skin cancer can start in a mole ; Changes in size, shape or colour are warning signs ; Found early before spreading so better survival
+K: **Testicular** and **skin** cancer have no national screening, so people **self-check**: monthly for testicular **lumps**, and **moles** for changes in shape, **border**, **colour** and **size**. Acting quickly gives a high cure rate.
+EXAM3#biology-u15-296-e1@1: Explain why early detection of cancer improves a patient's chance of survival. | 3 | Early on, the tumour is small and has not spread to other parts of the body. It can often be removed completely or treated with less intensive treatment. Once cells spread to form secondary tumours, the cancer is much harder to treat. | Tumour is small or hasn't spread ; Easier to remove or treat ; Spread to form secondary tumours is harder to treat | Saying early cancers are benign ; Saying screening prevents cancer |  | Accept metastasis for spread.
+EXAM3#biology-u15-296-e2@2: Describe how breast cancer screening is carried out and why it is offered mainly to older women. | 3 | A mammogram, an X-ray of each breast, is taken. It can show lumps too small to feel. It is offered to women aged about 50 to 70 because the risk of breast cancer increases with age. | Mammogram or X-ray ; Finds lumps too small to feel ; Risk increases with age | Describing a blood test ; Saying younger women can't get breast cancer |  | Accept every three years as extra detail but not required.
+EXAM2#biology-u15-296-e3@3: Give two features of a mole that could be signs of skin cancer. | 2 | A mole could be a sign of skin cancer if it is changing in size or shape, or if it has an uneven border or more than one colour. | Changing size or shape ; Uneven border or asymmetry ; More than one colour ; Bleeding or itching | Giving only that it is a mole ; Saying all moles are cancerous |  | Any two for one mark each.
+EV: established | Survival rates for breast, testicular and skin cancers are much higher when they are diagnosed at an early stage.
+EV: established | Most cervical cancers are caused by persistent infection with high-risk types of HPV.
+T: Tumour | A mass of cells formed by uncontrolled cell division
+T: Secondary tumour | A tumour formed when cancer cells spread to another part of the body
+T: Screening | Testing people with no symptoms to find a disease early
+T: Mammogram | An X-ray of the breast used to look for cancer
+T: HPV | Human papillomavirus, which causes most cervical cancers
+T: Survival rate | The percentage of patients still alive a set time after diagnosis
+Q: Why does early detection improve cancer survival? | The tumour is small and hasn't spread, so it is easier to treat.
+Q: What is screening? | Testing people with no symptoms to find disease early.
+Q: What is used to screen for breast cancer? | A mammogram, an X-ray of the breast.
+Q: What virus is tested for in cervical screening? | HPV, human papillomavirus.
+Q: How are testicular and skin cancers detected early? | By regular self-examination for lumps and changes to moles.
+SUM: Cancers found early are small and haven't spread, so survival rates are much higher.
+SUM: Screening tests people with no symptoms in at-risk groups.
+SUM: Breast screening uses mammograms; cervical screening tests cells for HPV and abnormal cells.
+SUM: Testicular and skin cancers are found early by self-checks for lumps and changing moles.
+SUM: Screening can give false positives or miss cancers, but it saves many lives.
+SRC: CCEA, GCSE Biology specification, Unit 3, section 3.2 on cancer and early detection | standard | 2026-12-08 | https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Biology%20%282017%29/GCSE%20Biology%20%282017%29-specification-Standard_0.pdf
+SRC: NHS, "NHS screening": screening programmes offered in the UK | secondary | 2026-12-08 | https://www.nhs.uk/conditions/nhs-screening/
+
+## Preventative health care
+TIER: AI-checked
+S: It is better to stop a disease happening than to treat it. This lesson explains what preventative health care aims to do, the three levels of prevention, and the main strategies used: vaccination, screening and testing, health education and lifestyle change.
+LV: Level 3 · Cambridge Advanced National Human Biology
+O: Explain the aims of preventative health care
+O: Distinguish primary, secondary and tertiary prevention
+O: Describe preventative strategies, including vaccination, screening and testing, and health education
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.3.1 @1,2,3
+H: Why prevent? @1
+HOOK: Smallpox killed hundreds of millions of people. It has not killed anyone since the 1970s, not because a cure was found, but because it was prevented.
+P: **Preventative health care** aims to stop disease, injury and disability before they happen, or to stop them getting worse. Its aims are to:
+- **prevent disease** and **disability**;
+- improve patient **well-being** and quality of life;
+- **reduce deaths** and increase healthy life expectancy;
+- reduce the **cost** and pressure on health services, since prevention is often cheaper than treatment.
+P: There are several **types** of preventative **therapy**: vaccination, screening and regular **check-ups**, **health promotion**, and preventive medicines. Each aims either to stop disease starting or to allow its early **detection**.
+DNEED: A balance scale with prevention costs on one side (a vaccine, a screening test, a leaflet) outweighed by treatment costs on the other (a hospital bed, surgery, long-term medicines).
+P: It is delivered by doctors, nurses, pharmacists and public health teams, and depends on people taking part: getting vaccinated, attending screening and changing their lifestyle.
+M1@1: Which is an aim of preventative health care? | Reducing the number of people who develop a disease | Treating patients only once they are seriously ill | Increasing hospital admissions | Replacing all medicines | Prevention stops disease happening or getting worse.
+K: **Preventative health care** aims to **prevent disease** and **disability**, improve **well-being**, **reduce deaths** and lower **costs** to health services.
+H: Three levels of prevention @2
+P: Prevention works at three levels:
+- **primary prevention** stops a disease from starting in healthy people, for example **vaccination**, healthy eating, not smoking and wearing sun cream;
+- **secondary prevention** detects a disease **early**, before symptoms or while mild, so it can be treated before it does harm, for example **screening**, blood pressure checks and testing for allergies;
+- **tertiary prevention** reduces the harm of a disease someone already has, preventing complications and disability, for example **rehabilitation** after a heart attack, or foot checks for people with diabetes.
+DNEED: Three steps along a line from healthy, to early disease, to established disease, with primary prevention placed before the first step, secondary prevention at early disease, and tertiary prevention at established disease, each with one example.
+!: "Screening prevents disease from starting." Screening is secondary prevention: it finds disease or early changes, so treatment can start sooner.
+M2@2: A person with diabetes has regular eye and foot checks to prevent blindness and amputation. Which level of prevention is this? | Tertiary | Primary | Secondary | None | The disease is already present; the checks stop its complications.
+MATCH2@2: Match each example to its level of prevention. | Flu vaccination = Primary ; Mammogram screening = Secondary ; Cardiac rehabilitation = Tertiary | The level depends on whether the disease has started.
+K: **Primary**: stop disease starting (**vaccination**, healthy lifestyle). **Secondary**: find it **early** (**screening**, testing). **Tertiary**: reduce harm from existing disease (**rehabilitation**, preventing complications).
+H: Preventative strategies @3
+P: **Vaccination** gives a harmless form of a pathogen's antigens so the body makes **memory cells**. If enough people are vaccinated, **herd immunity** protects those who can't be.
+P: **Screening and testing** find disease early. Examples are cancer screening, newborn blood spot tests, and **allergy and food intolerance testing**. Allergy testing (a **skin prick test** or a blood test for IgE) identifies what a person reacts to, so they can avoid it and carry an adrenaline auto-injector if needed. A **food intolerance** isn't an immune reaction, so it is usually identified by removing a food from the diet and seeing if symptoms improve.
+P: **Health education** and **lifestyle** campaigns encourage people to stop smoking, eat well, exercise, drink less alcohol and practise safe sex. Laws can help too: smoking bans, sugar taxes and clean water supplies.
+P: **Preventive medicines** can be given to people at high risk, such as statins to lower cholesterol, or drugs taken before travel to prevent malaria.
+DNEED: A population of 20 figures: most shaded as vaccinated, a few unshaded as unvaccinated, and an infected figure whose arrows of spread are blocked by the vaccinated people around it, labelled herd immunity.
+M3@3: Why is a skin prick test used for a person with suspected peanut allergy? | To identify the allergen so it can be avoided | To vaccinate them so they stop reacting to peanuts | To cure the allergy by exposing them to peanut | To check whether they have a food intolerance instead | Identifying the allergen lets the person avoid it and be prepared for a reaction.
+SA3@3: Explain how vaccination programmes protect people who cannot be vaccinated. | When most people are vaccinated, they are immune, so the pathogen can't spread easily. This herd immunity means unvaccinated people are less likely to meet the pathogen. | Most people immune ; Pathogen can't spread ; Herd immunity protects unvaccinated people
+K: Strategies: **vaccination** (memory cells, **herd immunity**), **screening and testing** (including **allergy** and **food intolerance** testing), **health education** and laws, and **preventive medicines** for high-risk groups.
+EXAM3#biology-u15-297-e1@1: Describe the aims of preventative health care. | 3 | Preventative health care aims to stop disease and disability from happening or getting worse. It aims to improve people's well-being and quality of life and reduce deaths. It also reduces costs and pressure on health services. | Prevent disease or disability ; Improve well-being or reduce deaths ; Reduce costs to health services | Describing only treatment ; Giving examples with no aims |  | One mark for each aim.
+EXAM4#biology-u15-297-e2@2: Compare primary, secondary and tertiary prevention, giving an example of each. | 4 | Primary prevention stops a disease starting in healthy people, for example vaccination. Secondary prevention finds a disease early, before it causes harm, for example screening. Tertiary prevention reduces the effects of a disease a person already has, for example rehabilitation after a heart attack. | Primary stops disease starting ; Secondary detects disease early ; Tertiary reduces harm of existing disease ; Correct example for each level | Calling screening primary prevention ; Giving examples without levels |  | All three examples needed for the fourth mark.
+EXAM3#biology-u15-297-e3@3: Explain how allergy testing can improve the well-being of a patient. | 3 | A skin prick test or a blood test for IgE identifies the allergen. The patient can then avoid it and so have fewer reactions. If the allergy is severe, they can be given an adrenaline auto-injector, which could save their life. | Test identifies the allergen ; Patient can avoid it so fewer reactions ; Prepared for severe reactions with adrenaline | Confusing allergy with food intolerance ; Saying the test cures the allergy |  | Accept skin prick or IgE blood test.
+EV: established | Vaccination programmes have eradicated smallpox and greatly reduced many other infectious diseases.
+EV: established | Prevention is commonly classified as primary, secondary and tertiary.
+T: Preventative health care | Care that aims to stop disease or disability happening or getting worse
+T: Primary prevention | Stopping a disease from starting in healthy people
+T: Secondary prevention | Detecting a disease early so it can be treated before it does harm
+T: Tertiary prevention | Reducing the harm of a disease that a person already has
+T: Herd immunity | Protection of unvaccinated people when most of a population is immune
+T: Food intolerance | Difficulty digesting a food that doesn't involve the immune system
+Q: What is primary prevention? | Stopping a disease from starting in healthy people.
+Q: Which level of prevention is screening? | Secondary.
+Q: Give an example of tertiary prevention. | Rehabilitation after a heart attack.
+Q: How does a food intolerance differ from a food allergy? | An intolerance doesn't involve the immune system.
+Q: What is herd immunity? | Protection of unvaccinated people when most of a population is immune.
+SUM: Preventative health care aims to prevent disease and disability, improve well-being, reduce deaths and save costs.
+SUM: Primary prevention stops disease starting, secondary finds it early, tertiary reduces harm from existing disease.
+SUM: Vaccination protects individuals and gives herd immunity.
+SUM: Screening and testing, including allergy and food intolerance testing, find problems early.
+SUM: Health education, laws and preventive medicines reduce risk in whole populations.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 2.3 on preventative health care strategies | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: NHS, "Allergies": allergy testing and avoiding allergens | secondary | 2026-12-08 | https://www.nhs.uk/conditions/allergies/
 
 ## Investigating amylase and pH
 TIER: AI-checked
@@ -6022,66 +6614,69 @@ SRC: OpenStax, Biology 2e, section 8.2 "The Light-Dependent Reactions of Photosy
 
 ## Eutrophication
 TIER: AI-checked
-S: A pond can turn bright green in a few warm weeks, then fill with dead fish. This lesson explains how fertiliser run-off and untreated sewage add nutrients to water, follows the chain of events that strips the water of oxygen, and looks at ways to prevent it.
-LV: GCSE · Foundation and Higher
-O: Describe how fertilisers and sewage add nutrients to rivers and lakes
-O: Explain the sequence of events in eutrophication that leads to the death of fish
-O: Describe ways of reducing eutrophication
-REQ: ccea-gcse-biology:3.1.88 @2
-REQ: wjec-gcse-biology:1.6.19 @2
-PRE: Aerobic and anaerobic respiration
-H: Where the extra nutrients come from @1
-HOOK: Farmers add fertiliser to make crops grow faster. What happens when that fertiliser reaches a river instead?
-P: Farmers spread **fertilisers** on fields to supply crops with **nitrates** and **phosphates**, ions plants need to make proteins and DNA. If more is added than the crop can take up, or heavy rain falls soon after spreading, the soluble ions are washed through the soil and into ditches, rivers and lakes. This is called **run-off** or **leaching**.
-P: Poor **sewage disposal**, letting **untreated sewage** reach rivers, also adds nutrients to water. It contains nitrogen and phosphorus compounds and a lot of **organic matter**, such as faeces, that bacteria can feed on directly.
-P: Rising levels of nutrients in water is called **eutrophication**. Lakes, slow rivers and ponds are affected most, because the water is not quickly replaced.
-DNEED: A sloping field beside a river, with arrows showing nitrates and phosphates from fertiliser washing through the soil into the river after rain, and a sewage pipe discharging into the same river
-!: "Fertilisers poison fish directly." At normal levels the nitrates are not what kill the fish. The fish die because the water loses its oxygen, as the next section shows.
-M1@1: Which ions in fertiliser run-off cause eutrophication? | Nitrates and phosphates | Sodium and chloride | Calcium and carbonate | Hydrogen and hydroxide | Nitrates and phosphates are plant nutrients, so when they reach water they make algae and plants grow fast.
-K: **Fertiliser run-off** and **untreated sewage** add **nitrates** and **phosphates** to water; sewage also adds **organic matter**.
-H: How eutrophication kills fish @2
-P: Eutrophication follows a chain of events:
-- the extra nitrates and phosphates, stimulating the growth of **algae** and **aquatic** plants, cause an **algal bloom** on the surface;
-- the bloom blocks light from reaching plants deeper in the water, so they cannot photosynthesise and they **die**; the algae themselves start dying too, due to the nutrients running out;
-- **decomposers**, mainly bacteria, feed on the dead plants and algae (and on organic matter from sewage), and their numbers increase rapidly;
-- the bacteria respire **aerobically**, and their subsequent use of the **dissolved oxygen** leaves too little in the water;
-- **fish** and other animals that need oxygen, such as mayfly larvae, **die** of suffocation.
-P: With little oxygen left, only organisms that tolerate low oxygen, such as some worms and anaerobic bacteria, survive. The number of species living in the water falls sharply.
-DNEED: A five-step flow chart: nutrients enter water → algal bloom blocks light → plants and algae die → decomposing bacteria multiply and use oxygen → fish die, with a small graph of dissolved oxygen falling as bacteria numbers rise
-!: "The algae use up the oxygen." The main cause of the oxygen loss is the huge number of decomposing bacteria respiring aerobically. Living algae actually release oxygen in daylight.
-M2@2: Why does the oxygen level in eutrophic water fall? | Decomposing bacteria use it in respiration | Fertiliser ions react with the dissolved oxygen | Algae stop photosynthesising at night only | Fish take in more oxygen than they usually do | The number of decomposers rises sharply and their aerobic respiration uses up the dissolved oxygen.
-SA1@2: Explain why water plants below an algal bloom die. | The bloom covers the surface and blocks light. The plants below cannot get enough light to photosynthesise, so they cannot make glucose and they die. | The algal bloom blocks light ; Plants below cannot photosynthesise ; So they die
-K: Nutrients → **algal bloom** → light blocked, plants **die** → **decomposers** multiply → their **aerobic respiration** uses up **oxygen** → fish die.
-H: Reducing eutrophication @3
-P: Eutrophication can be reduced by:
-- applying only as much fertiliser as the crop needs, and not spreading it before heavy rain or near water;
-- leaving **buffer strips** of grass or hedges between fields and rivers, which take up nutrients before they reach the water;
-- **treating sewage** before it is released, which removes organic matter and some nitrates and phosphates;
-- using manure or crop rotation with legumes, which release nutrients more slowly.
-P: Farmers also save money by not wasting fertiliser, so reducing run-off helps both the farm and the river.
-DNEED: A field and river shown twice: without a buffer strip, fertiliser reaches the water; with a strip of grass and hedge along the bank, the nutrients are taken up before reaching the water
-!: "Treated sewage cannot cause eutrophication." Treatment removes most organic matter, but some nitrates and phosphates can remain unless extra treatment steps remove them.
-MS1@3: Which actions reduce eutrophication? | Leaving buffer strips beside rivers ; Treating sewage before release ; Spreading fertiliser only when crops need it | Spreading fertiliser before heavy rain ; Releasing untreated sewage into rivers ; Removing hedges beside streams | These actions stop nutrients and organic matter reaching the water.
-K: Use fertiliser **carefully**, keep **buffer strips** beside water, and **treat sewage** to stop nutrients reaching rivers and lakes.
-EXAM6#biology-u15-262-e4@2: Explain how fertiliser run-off from farmland can lead to the death of fish in a lake. | 6 | Nitrates and phosphates from fertiliser are washed into the lake. They cause rapid growth of algae, forming an algal bloom on the surface. The bloom blocks light, so plants below cannot photosynthesise and die, and the algae also die. Decomposing bacteria feed on the dead material and increase in number. They respire aerobically and use up the dissolved oxygen. Fish cannot get enough oxygen for respiration and die. | Nitrates/phosphates washed into the water ; Rapid growth of algae (algal bloom) ; Light blocked so plants below die ; Bacteria/decomposers increase in number ; Bacteria respire aerobically and use up oxygen ; Fish die from lack of oxygen | Saying fertiliser poisons the fish ; Saying the algae use up the oxygen ; Missing out the decomposers |  | Credit each correct step in the sequence, in the right order.
-EXAM3#biology-u15-262-e5@1: Explain why untreated sewage released into a river reduces the oxygen level further downstream. | 3 | Sewage contains organic matter that bacteria feed on. The bacteria multiply and respire aerobically, using up oxygen. Sewage also adds nitrates and phosphates, causing algal growth whose decay feeds more bacteria. | Sewage contains organic matter that decomposers feed on ; Bacteria multiply and use oxygen in aerobic respiration ; Nutrients in sewage cause algal growth, and dead algae feed more bacteria | Saying sewage contains no nutrients ; Saying the river water reacts with the sewage |  | Two marks for the organic matter route, one for the nutrient route.
-EXAM2#biology-u15-262-e6@3: Give two ways a farmer could reduce the risk of fertiliser causing eutrophication in a nearby stream. | 2 | Apply fertiliser only in the amount the crop needs and not before heavy rain. Leave a buffer strip of grass or hedge between the field and the stream. | Apply only the amount needed / not before rain ; Leave a buffer strip between field and stream | Saying use more fertiliser ; Saying remove hedges |  | One mark per correct way.
-EV: established | Nutrient enrichment of water by fertiliser run-off and sewage causes algal blooms; decomposition of dead organisms by bacteria depletes dissolved oxygen, killing fish.
-EV: established | Buffer strips, careful fertiliser use and sewage treatment reduce nutrient input to fresh water.
-T: Eutrophication | The build-up of nutrients in water, leading to algal growth and loss of oxygen
-T: Algal bloom | A rapid growth of algae covering the surface of water
+S: Fertiliser that helps a crop can kill the fish in a nearby lake. This lesson follows how extra nitrate and other ions get into water, the chain of events that strips the water of oxygen, and why animals die as a result.
+LV: GCSE · Cambridge IGCSE and O Level
+O: Describe how nitrate and other ions get into rivers and lakes
+O: Describe the sequence of events in eutrophication
+O: Explain why eutrophication kills fish and other aquatic animals
+REQ: cambridge-igcse-biology-9-1-0970:20.3.5 @1
+REQ: cambridge-igcse-biology-0610:20.3.5 @1
+REQ: cambridge-o-level-biology-5090:19.4.5 @1
+PRE: Detecting and identifying plant diseases
+H: Extra ions in the water @1
+HOOK: A farmer spreads fertiliser before heavy rain. A few weeks later, the pond at the bottom of the field is bright green, and dead fish float on the surface. What links the two?
+P: Plants need **nitrate ions** and other mineral ions, such as **phosphate**, to grow. Water usually holds only small amounts of them. **Eutrophication** starts when far more of these ions get into a river or lake. They come from:
+- **Fertiliser** washed off fields by rain. This washing-off is called **leaching** or run-off.
+- **Sewage** and animal waste, which release nitrate and phosphate as they break down.
+DNEED: A drawing of a field sloping down to a lake, with arrows showing fertiliser washing off the field in rain and a sewage pipe discharging into the lake, labelled "nitrate and phosphate ions enter the water"
+!: "The fertiliser poisons the fish directly." The ions aren't toxic at these levels. The harm comes from the chain of events they start.
+M1@1: Which of these adds nitrate ions to a lake? | Fertiliser washed off nearby fields | Sunlight on the water | Fish breathing | Wind blowing over the surface | Rain carries nitrate from fertiliser off fields into rivers and lakes.
+MS2@1: Which are sources of extra nitrate and other ions in water? | Fertiliser run-off ; Untreated sewage ; Animal waste from farms | Rainwater falling on a forest ; Oxygen from plants ; Heat from the sun | Fertiliser, sewage and animal waste all release nitrate and phosphate into water.
+K: **Eutrophication** begins with extra **nitrate** and other ions in water, from **fertiliser** run-off (**leaching**) and **sewage**.
+H: The chain of events @2
+P: The extra ions set off a sequence, each step causing the next:
+- **Producers grow faster**: algae and water plants use the ions and grow rapidly. Algae can cover the surface, called an **algal bloom**.
+- **Light is blocked**: plants lower down get too little light for photosynthesis, and they die. Producers also die naturally in large numbers.
+- **Decomposition increases**: there is much more dead material, so populations of **decomposers** (bacteria) grow.
+- **Decomposers respire aerobically**: breaking down the dead material, they use up **dissolved oxygen** in the water.
+- **Oxygen falls**: the level of dissolved oxygen drops sharply.
+DNEED: A flowchart of eutrophication with one box per step joined by arrows: extra ions, rapid growth of algae and plants, light blocked and producers die, more decomposers, aerobic respiration by decomposers, dissolved oxygen falls, fish and other animals die
+!: "The algae use up the oxygen." Living algae make oxygen by photosynthesis. Most of the oxygen is used by the bacteria decomposing dead plants and algae.
+M2@2: Which organisms use up most of the dissolved oxygen during eutrophication? | Bacteria decomposing dead material | Living algae on the surface | Fish swimming near the bottom | Water plants photosynthesising | Decomposing bacteria respire aerobically as they break down the dead producers, using up the dissolved oxygen.
+SA1@2: Put these in order: decomposers increase; nitrate enters the water; producers grow rapidly; producers die. | Nitrate enters the water; producers grow rapidly; producers die; decomposers increase. | Nitrate first, then rapid growth of producers ; Producers die before decomposers increase
+K: Extra ions → **rapid growth of producers** → producers **die** → more **decomposition** → decomposers' **aerobic respiration** uses up **dissolved oxygen**.
+H: Why animals die @3
+P: Fish, insect larvae and other aquatic animals take **dissolved oxygen** from the water for aerobic respiration. When the oxygen level falls too low, they can't respire enough to stay alive, and they **die**.
+DNEED: A line graph against time (weeks) after fertiliser enters a lake, with three lines: algae population rising then falling, decomposer bacteria rising later, and dissolved oxygen falling as bacteria rise, with a marked point where fish die
+P: Their bodies add yet more dead material, so decomposers increase further and oxygen falls even more. Eutrophication can be reduced by using less fertiliser, not spreading it before rain, and treating sewage before release.
+!: "Eutrophication means lots of life, so it's good for the lake." There are more algae and bacteria, but the animals that need oxygen die, so biodiversity falls.
+M3@3: Why do fish die during eutrophication? | There is too little dissolved oxygen for respiration | The water becomes too warm for fish to survive | The fish eat too much algae and are poisoned | The nitrate ions build up and poison them directly | Decomposers use up the dissolved oxygen, so fish can't respire aerobically and die.
+SA2@3: Suggest one way a farmer could reduce eutrophication in a nearby river. | Use less fertiliser, or avoid spreading it just before heavy rain, so fewer ions are washed into the river. | Less fertiliser (or not before rain, or a strip of land left unfertilised by the river) ; So fewer ions reach the water
+K: Animals that need **dissolved oxygen** die when it runs low; their bodies feed more decomposition. Reduce it by using less **fertiliser** and treating **sewage**.
+EXAM4#biology-u15-262-e1@2: Describe how extra nitrate ions in a lake can lead to a fall in dissolved oxygen. | 4 | The nitrate makes algae and plants grow quickly. Many of them die, partly because algae block light. Decomposers increase to break down the dead material. They respire aerobically and use up the dissolved oxygen. | Producers grow rapidly ; Producers die (light blocked) ; More decomposers / more decomposition ; Decomposers respire aerobically, using up oxygen | Saying living algae use the oxygen ; Saying nitrate poisons the plants |  | Describe means give the steps in order. One mark for each step.
+EXAM2#biology-u15-262-e2@3: Explain why fish die in a lake affected by eutrophication. | 2 | Dissolved oxygen falls very low. Fish need dissolved oxygen for aerobic respiration, so they can't release enough energy and die. | Dissolved oxygen level falls ; → Fish can't respire aerobically, so die | Saying the fertiliser poisons the fish ; Saying the fish run out of food |  | Explain means give the reason. One mark for the oxygen fall, one for linking it to respiration.
+EXAM2#biology-u15-262-e3@1: Give two sources of the extra ions that cause eutrophication. | 2 | Fertiliser run-off (leaching) from fields, and sewage. | Fertiliser run-off (leaching) ; Sewage (or animal waste) | Giving rain itself as the source ; Giving pesticides |  | Give means a short answer. One mark for each source.
+EV: established | Eutrophication follows enrichment of water with nitrate and phosphate from fertiliser and sewage: producers grow rapidly and die, decomposers increase, their aerobic respiration depletes dissolved oxygen, and oxygen-requiring organisms die.
+T: Eutrophication | The chain of events caused by extra mineral ions in water, ending in low oxygen and the death of animals
+T: Leaching | The washing of ions such as nitrate out of soil by rain
+T: Algal bloom | A rapid growth of algae that can cover the surface of water
 T: Decomposer | An organism, such as a bacterium, that breaks down dead material
-T: Run-off | Water carrying fertiliser from land into rivers and lakes
-Q: Which ions cause eutrophication? | Nitrates and phosphates.
-Q: Why do plants under an algal bloom die? | The bloom blocks light, so they cannot photosynthesise.
-Q: What uses up the oxygen in eutrophic water? | Decomposing bacteria respiring aerobically.
-Q: Name one way to reduce eutrophication. | Leave buffer strips beside rivers, use fertiliser carefully, or treat sewage.
-SUM: Fertiliser run-off and untreated sewage add nitrates and phosphates to water.
-SUM: An algal bloom blocks light, plants die, decomposers multiply and use up the oxygen, so fish die.
-SUM: Careful fertiliser use, buffer strips and sewage treatment reduce eutrophication.
-SRC: CCEA, GCSE Biology specification, unit 3 "Body systems, genetics, microorganisms and health" | standard | 2026-12-08 | https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Biology%20%282017%29/GCSE%20Biology%20%282017%29-specification-Standard_0.pdf
-SRC: WJEC, GCSE Biology specification, unit 1, topic 1.6 | standard | 2026-12-08 | https://www.wjec.co.uk/media/m1lm4qb5/wjec-gcse-biology-from-2016-spec.pdf
-SRC: OpenStax, Biology 2e, section 46.3 "Biogeochemical Cycles": fertiliser run-off, eutrophication, algal blooms and dead zones | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles
+T: Dissolved oxygen | Oxygen gas held in water, used by aquatic organisms for respiration
+Q: Where do the extra ions in eutrophication come from? | Fertiliser run-off and sewage.
+Q: What happens to producers first? | They grow rapidly.
+Q: Why do many producers die? | Light is blocked, and many die naturally.
+Q: What uses up the dissolved oxygen? | Aerobic respiration by decomposers.
+Q: Why do fish die? | Too little dissolved oxygen for respiration.
+Q: Give one way to reduce eutrophication. | Use less fertiliser, or treat sewage.
+SUM: Extra nitrate and other ions enter water from fertiliser run-off and sewage.
+SUM: Producers grow rapidly, then die in large numbers.
+SUM: Decomposers increase and their aerobic respiration uses up dissolved oxygen.
+SUM: Animals that need dissolved oxygen, such as fish, die.
+SUM: Using less fertiliser and treating sewage reduce eutrophication.
+SRC: Cambridge IGCSE Biology (0610) syllabus, section 20.3 "Pollution" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf
+SRC: Cambridge IGCSE (9-1) Biology (0970) syllabus, section 20.3 "Pollution" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697234-2026-2028-syllabus.pdf
+SRC: Cambridge O Level Biology (5090) syllabus, section 19.4 "Pollution" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697330-2026-2028-syllabus.pdf
+SRC: OpenStax, Biology 2e, section 46.3 "Biogeochemical Cycles": nutrient run-off from fertiliser and sewage causes eutrophication, algal blooms, decomposition and oxygen depletion | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles
 
 ## Nitrification and farming
 TIER: AI-checked
@@ -6320,6 +6915,76 @@ SUM: More hydrogen atoms per gram means more reduced NAD and FAD, more oxidative
 SRC: OCR, A level Biology A (H420) specification, 5.2.2 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171693-specification-accredited-as-level-gce-biology-a-h020.pdf
 SRC: OpenStax, Biology 2e, section 7.4 "Oxidative Phosphorylation": electrons from NADH and FADH2 pass along the electron transport chain to oxygen, driving ATP synthesis | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation
 SRC: OpenStax, Biology 2e, section 7.6 "Connections of Carbohydrate, Protein, and Lipid Metabolic Pathways": lipids and proteins feed into glycolysis and the Krebs cycle | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways
+
+## Investigating mineral deficiencies in plants
+TIER: AI-checked
+S: You know plants need nitrogen and magnesium, but how would you show it? This lesson covers what each element does in the plant, how to plan an investigation that grows plants with and without each one, and how to analyse and evaluate the results.
+LV: A level · Eduqas and WJEC
+O: Explain why plants need nitrogen and magnesium to grow
+O: Plan an investigation into the effect of nitrogen and magnesium deficiency, controlling variables
+O: Analyse and evaluate the results of a mineral deficiency investigation
+REQ: eduqas-a-level-biology:section-b.166 @2
+REQ: wjec-a-level-biology:section-b.291 @2
+PRE: Detecting and identifying plant diseases
+H: What nitrogen and magnesium do @1
+HOOK: Two batches of seedlings are grown side by side. One is tall and green, one is short and yellow. The only difference is the solution in their pots. What could be missing?
+P: Plants absorb **nitrogen** mainly as **nitrate ions** and **magnesium** as **Mg²⁺ ions**, by active transport into root hair cells.
+D: bio-gcse-ion-deficiency
+- **Nitrogen** is part of **amino acids** and so **proteins** (including enzymes), **nucleotides** (DNA, RNA, ATP) and **chlorophyll**. A shortage limits protein synthesis and cell division, so growth is **stunted**, and leaves show **chlorosis**.
+- **Magnesium** is the central atom of each **chlorophyll** molecule, and activates enzymes, including some that use ATP. A shortage means less chlorophyll, so leaves show **chlorosis**, often between the veins, and less photosynthesis.
+P: Both ions are mobile in the plant, so it moves them from old leaves to new growth. Deficiency symptoms therefore usually show first in the **older leaves**.
+!: "Chlorosis always means magnesium deficiency." Nitrogen is also part of chlorophyll, so nitrogen deficiency causes yellowing too, alongside stunting.
+M1@1: Why does magnesium deficiency reduce photosynthesis? | Magnesium is part of the chlorophyll molecule | Magnesium is needed to make cellulose | Magnesium is part of every amino acid | Magnesium carries water up the xylem | Each chlorophyll molecule has a magnesium atom at its centre, so less magnesium means less chlorophyll and less light absorbed.
+MS2@1: Which molecules contain nitrogen? | Amino acids ; Nucleotides ; Chlorophyll | Glucose ; Starch ; Cellulose | Amino acids, nucleotides and chlorophyll all contain nitrogen. Glucose, starch and cellulose contain only carbon, hydrogen and oxygen.
+K: **Nitrogen**: amino acids, proteins, nucleotides, chlorophyll; shortage gives **stunting** and **chlorosis**. **Magnesium**: centre of **chlorophyll**, enzyme activation; shortage gives **chlorosis** and less photosynthesis. Symptoms appear in **older leaves** first.
+H: Planning the investigation @2
+P: Plants are grown in **culture solutions** of known composition, so you control exactly which ions they get. A common method uses **duckweed** (*Lemna*), a small floating plant that multiplies quickly, or cereal seedlings supported over solution.
+- **Independent variable**: the solution: complete (all ions), lacking nitrate, lacking magnesium, and distilled water as a further comparison.
+- **Dependent variable**: growth, measured as the number of fronds (for duckweed), dry or fresh mass, or shoot length, plus a record of leaf colour.
+- **Control variables**: light intensity and duration, temperature, volume of solution, the starting number and size of plants, and the length of the investigation.
+- The **complete solution** is the control: it shows how the plants grow when nothing is missing.
+DNEED: A labelled diagram of the set-up: four rows of covered containers of duckweed (complete solution, minus nitrate, minus magnesium, distilled water), several replicates per row, under the same lamp, with labels for the independent, dependent and control variables
+P: Use several **replicates** of each solution, cover the containers to stop algae growing, and keep them away from dust that could add ions. Clean glassware with distilled water so no ions are carried over.
+!: "Distilled water on its own is the control." Plants in distilled water lack every ion, so they can't show which one matters. The complete solution is the control for each single-ion treatment.
+M2@2: In this investigation, what is the purpose of the complete culture solution? | It shows normal growth, to compare with each deficient solution | It provides extra magnesium for the nitrate-deficient plants | It is the independent variable | It stops algae growing in the containers | The complete solution is the control, so any difference in the deficient solutions can be put down to the missing ion.
+SA1@2: Give three variables that must be kept the same in a duckweed mineral deficiency investigation. | Light intensity, temperature and the volume of culture solution. The starting number of fronds and the length of the investigation should also be the same. | Light intensity (or duration) ; Temperature ; Volume of solution (or starting number of fronds, or time)
+K: Grow plants in **culture solutions**: complete (the **control**), minus nitrate, minus magnesium. Measure **growth** and leaf colour; control **light**, **temperature**, **volume** and starting plants; use **replicates**.
+H: Analysing and evaluating results @3
+P: Typical results: plants in the complete solution grow most and stay green. Without nitrate, growth is much lower and leaves turn pale. Without magnesium, growth is reduced and leaves show clear chlorosis. Plants in distilled water grow least.
+DNEED: A bar chart of mean number of duckweed fronds after 14 days for complete, minus-nitrate, minus-magnesium and distilled water solutions, with standard deviation error bars; complete highest, distilled water lowest
+P: To analyse, calculate a **mean** for each solution and a measure of spread, such as the standard deviation, then compare means. A statistical test, such as a t-test, shows whether the difference between two solutions is significant.
+P: When evaluating, consider:
+- Frond counts treat every frond the same, whatever its size; **dry mass** is more valid but kills the plants.
+- Leaf colour is **subjective**; a colour chart or extracting and measuring chlorophyll with a colorimeter is more objective.
+- Contamination with ions from dust or glassware, and seeds' own stored minerals, may hide a deficiency early on.
+!: "If the nitrate-deficient plants grew a little, the method failed." Seeds and fronds carry stored ions, so some early growth is expected. A longer investigation shows the effect more clearly.
+M3@3: Why is dry mass a more valid measure of growth than counting duckweed fronds? | It measures the amount of tissue, whatever the frond size | It is quicker to record than counting fronds | It keeps the plants alive for later measurements | It avoids the need for replicates of each solution | Frond counts ignore frond size, and fresh mass includes variable water; dry mass measures the actual organic material made.
+SA2@3: Suggest why nitrate-deficient seedlings may still grow for the first few days. | The seed contains stored nitrogen compounds, such as proteins, that the seedling can use until they run out. | Seed contains stored nitrogen (or protein) ; Used until the store runs out
+K: Compare **means** with spread and a **statistical test**. Evaluate the measure of growth (**dry mass** is most valid), **subjective** colour scoring, **contamination** and stored minerals in seeds.
+EXAM4#biology-u15-280-e1@2: Describe how you would investigate the effect of magnesium deficiency on the growth of duckweed. | 4 | Set up containers of complete culture solution and of solution lacking magnesium only. Add the same number of fronds to each. Keep light, temperature and volume the same, with several replicates of each. After two weeks, count the fronds and note leaf colour. | Complete solution as control and magnesium-free solution ; Same starting number of fronds ; Named control variable (light, temperature or volume) ; Count fronds (or mass) after a stated time, with replicates | Using distilled water as the only comparison ; Changing more than one ion |  | Describe means give the steps. One mark for each point.
+EXAM3#biology-u15-280-e2@1: Explain why a plant short of nitrogen shows stunted growth. | 3 | Nitrogen is needed to make amino acids, and so proteins, including enzymes. It is also needed for nucleotides, so for DNA replication. With too little, protein synthesis and cell division slow, so growth is stunted. | Nitrogen needed for amino acids (or proteins) ; Needed for nucleotides (or DNA) ; → Less protein synthesis (or cell division), so less growth | Saying nitrogen is only used for chlorophyll ; Saying nitrogen is taken in as N₂ gas |  | Explain means give the reasons. One mark for each linked point.
+EXAM2#biology-u15-280-e3@3: Suggest one improvement to a method that measures plant growth by scoring leaf colour by eye. | 2 | Extract the chlorophyll and measure its absorbance with a colorimeter, because this gives a number rather than a judgement. This removes subjectivity, so results are more valid and repeatable. | Use a colorimeter on extracted chlorophyll (or a standard colour chart) ; → Removes subjectivity, so results are more valid or repeatable | Saying "do more repeats" with no link to colour ; Saying "be more careful" |  | Suggest means apply what you know. One mark for the improvement, one for why it helps.
+EV: established | Nitrogen is a component of amino acids, proteins, nucleic acids and chlorophyll; magnesium is a component of chlorophyll and activates enzymes; deficiencies of mobile nutrients such as nitrogen and magnesium show first in older leaves.
+EV: established | Mineral deficiency investigations grow plants in complete and deficient culture solutions under controlled conditions and compare growth and leaf colour.
+T: Culture solution | A solution of known mineral ions in which plants are grown
+T: Chlorosis | Yellowing of leaves caused by a lack of chlorophyll
+T: Control | A treatment in which nothing is missing, used for comparison
+T: Replicate | A repeat of the same treatment, used to judge reliability
+T: Dry mass | The mass of an organism after all its water has been removed
+Q: Give three nitrogen-containing molecules in a plant. | Amino acids (proteins), nucleotides (DNA, ATP), chlorophyll.
+Q: What is magnesium's main role? | It is the central atom of chlorophyll.
+Q: Where do deficiency symptoms show first? | In older leaves.
+Q: What is the control in a mineral deficiency investigation? | The complete culture solution.
+Q: Why is dry mass a good measure of growth? | It measures organic material, not water or frond number.
+Q: Why might nitrate-deficient seedlings grow at first? | They use nitrogen stored in the seed.
+SUM: Nitrogen is needed for amino acids, proteins, nucleotides and chlorophyll; a shortage stunts growth and causes chlorosis.
+SUM: Magnesium is part of chlorophyll; a shortage causes chlorosis and reduces photosynthesis.
+SUM: Grow plants in complete and deficient culture solutions, with the complete solution as the control.
+SUM: Control light, temperature, volume and starting plants, and use replicates.
+SUM: Dry mass is the most valid measure of growth; colour scoring by eye is subjective.
+SRC: Eduqas A level Biology specification, component 2, specified practical on nitrogen and magnesium deficiency in plants | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
+SRC: WJEC A level Biology specification, unit 4, specified practical on nitrogen and magnesium deficiency in plants | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+SRC: OpenStax, Biology 2e, section 31.1 "Nutritional Requirements of Plants": nitrogen and magnesium as essential nutrients; deficiencies cause stunted growth and chlorosis | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants
 
 ## Trophic levels
 TIER: AI-checked
@@ -6901,6 +7566,60 @@ SUM: It is slow and the agent can harm other species, as cane toads did.
 SUM: Invasive non-native species compete with, eat or infect native species and reduce biodiversity.
 SRC: WJEC, GCSE Biology specification, unit 2 | standard | 2026-12-08 | https://www.wjec.co.uk/media/m1lm4qb5/wjec-gcse-biology-from-2016-spec.pdf
 SRC: GB Non-native Species Secretariat, information on invasive non-native species in Britain | guidance | 2026-12-06 | https://www.nonnativespecies.org/
+
+## Seed germination
+TIER: AI-checked
+S: A dry seed can wait in a packet for years, then burst into life within days of being planted. This lesson explains why seeds need water, oxygen and a suitable temperature to germinate, and how to investigate those conditions with a fair test.
+LV: GCSE · Foundation and Higher
+O: Describe germination and explain why seeds need water, oxygen and a suitable temperature to germinate
+O: Plan and interpret an investigation into the conditions that affect the germination of seeds
+REQ: cambridge-igcse-biology-9-1-0970:16.3.12 @1,2
+REQ: cambridge-igcse-biology-0610:16.3.12 @1,2
+PRE: Fertilisation in flowering plants
+H: What a seed needs @1
+HOOK: Seeds found in ancient tombs and frozen ground have sprouted after hundreds of years. What was stopping them all that time, and what finally switched them on?
+P: **Germination** is when a seed starts to grow into a new plant: the seed takes up water, swells, and the root and then the shoot push out. Until then the seed is **dormant**: dry and barely active.
+P: A seed needs three conditions to germinate:
+- **Water**: the seed absorbs water and swells, splitting the seed coat. Water lets the **enzymes** become active, so stored food can be broken down and carried to the growing embryo.
+- **Oxygen**: the embryo needs oxygen for **aerobic respiration**, which releases the energy for growth.
+- **A suitable temperature**: enzymes work best at a warm temperature. If it is too cold they work very slowly; if it is too hot they are **denatured**.
+P: Most seeds do **not** need light to germinate. The young shoot needs light later, once it reaches the surface and starts to photosynthesise.
+!: "Seeds need soil to germinate." Seeds germinate on damp cotton wool or paper, as long as they have water, oxygen and warmth; soil provides these but isn't itself needed.
+DNEED: Bean seed germinating: dry seed, seed swollen after taking up water with split coat, then root and shoot emerging, labelled with water, oxygen and warmth arrows
+DNEED: Graph of percentage germination against temperature, rising to an optimum and falling sharply at high temperature where enzymes are denatured
+M1@1: Why does a germinating seed need oxygen? | For aerobic respiration | To make chlorophyll in the leaves | To soften and split the seed coat | To photosynthesise in the dark | The embryo respires aerobically to release energy for growth.
+SA1@1: Explain why seeds kept in a fridge germinate much more slowly than seeds kept in a warm room. | At a low temperature the enzymes in the seed work very slowly, so food reserves are broken down and respiration happens only slowly, leaving little energy for growth. | Low temperature ; Enzymes work slowly ; Less respiration or food breakdown, so slower growth
+K: **Germination** needs **water** (activates **enzymes**, swells the seed), **oxygen** (for **aerobic respiration**) and a **suitable temperature** (for enzyme activity; too hot **denatures** them). Most seeds don't need light to germinate.
+H: Investigating germination @2
+P: A typical investigation sets up four tubes, each with the same number of seeds of the same type, such as cress:
+- **A (control)**: damp cotton wool, open to the air, kept warm.
+- **B (no water)**: dry cotton wool, open to the air, kept warm.
+- **C (no oxygen)**: damp cotton wool, sealed with a chemical that absorbs oxygen, kept warm.
+- **D (cold)**: damp cotton wool, open to the air, kept in a fridge at about 4 °C.
+P: Each tube lacks **only one** condition, so any difference from the control must be caused by that condition. Keep the type and number of seeds, the volume of water and the time the same. After a few days, count the seeds that have germinated in each tube and work out the **percentage**.
+P: Typical result: most seeds in A germinate, and few or none do in B, C or D. This shows that water, oxygen and a suitable temperature are **all** needed. Using lots of seeds per tube, and repeating the experiment, makes the results more **reliable**, because a few seeds in any batch may be dead.
+!: "If one seed in the control doesn't germinate, the experiment has failed." Some seeds are never viable; that is why we use many seeds and compare percentages.
+DNEED: Four labelled boiling tubes of cress seeds on cotton wool: A control (damp, air, warm), B dry, C damp sealed with oxygen absorber, D damp in a fridge
+M2@2: In a germination experiment, why is the control tube given water, oxygen and warmth? | To compare against the other tubes | To make the seeds grow much faster | To kill any microorganisms on the seeds | To stop the seeds from respiring | The control shows what happens with every condition present, so the effect of removing one can be seen.
+SA2@2: A student counts 18 germinated seeds out of 20 in the control tube. Calculate the percentage germination. | 18 ÷ 20 × 100 = 90%. | Divide germinated by total ; Multiply by 100 ; 90%
+K: Change **one condition** per tube and keep the rest the same; compare with a **control** that has water, oxygen and warmth. Use **many seeds**, calculate **percentage germination** and **repeat** for reliable results.
+EXAM3#biology-u15-288-e1@1: Explain why a seed needs water to germinate. | 3 | Water makes the seed swell and the seed coat split. Enzymes in the seed become active. The enzymes break down stored food, and the products dissolve in water and are carried to the growing embryo. | Seed swells or seed coat splits ; Enzymes become active ; Stored food is broken down and transported to the embryo | Saying water is used for photosynthesis ; Saying water gives the seed energy |  | One mark for each point.
+EXAM4#biology-u15-288-e2@2: Describe how you could investigate whether seeds need oxygen to germinate. | 4 | Set up two tubes, each with the same number of the same seeds on damp cotton wool, at the same warm temperature. Seal one tube with a chemical that absorbs oxygen, and leave the other with air as a control. After a few days, count the seeds that have germinated in each tube and compare the percentages. | Two tubes: one with oxygen removed, one control with air ; Same seeds, number, water and temperature in both ; Leave for a few days and count germinated seeds ; → Compare percentage germination between the tubes | Removing water as well as oxygen ; No control ; Not saying what is measured |  | Award one mark for each point; the plan must change only oxygen.
+EXAM2#biology-u15-288-e3@1: Explain why seeds kept at 60 °C do not germinate. | 2 | At 60 °C the enzymes in the seed are denatured. So stored food cannot be broken down and respiration cannot release energy for growth. | Enzymes are denatured ; So food cannot be broken down or respiration stops | Saying the enzymes are killed ; Saying the seed is too dry |  | Enzymes must be described as denatured, not killed.
+EV: established | Seeds require water, oxygen and a suitable temperature to germinate; water activates enzymes that mobilise stored food, and oxygen is needed for aerobic respiration.
+T: Germination | The start of growth of a seed into a new plant
+T: Dormant | Alive but inactive, as a dry seed is before germination
+T: Denatured | Describes an enzyme whose shape has been changed by heat so it no longer works
+Q: What three conditions do seeds need to germinate? | Water, oxygen and a suitable temperature.
+Q: Why is water needed for germination? | It swells the seed and activates enzymes that break down stored food.
+Q: Why is oxygen needed for germination? | For aerobic respiration to release energy for growth.
+Q: Why do germination experiments use many seeds in each tube? | Some seeds are not viable, so many seeds give a reliable percentage.
+SUM: Germination needs water, oxygen and a suitable temperature.
+SUM: Water activates enzymes; oxygen allows aerobic respiration; warmth lets enzymes work, but too much heat denatures them.
+SUM: Most seeds don't need light to germinate.
+SUM: To investigate, remove one condition per tube, compare with a control and calculate percentage germination.
+SRC: Cambridge International, Cambridge IGCSE Biology (0610) syllabus, section 16.3 "Sexual reproduction in plants" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf
+SRC: OpenStax, Biology 2e, section 32.2 "Pollination and Fertilization": seed dormancy and germination | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization
 
 ## Sampling with quadrats and transects
 TIER: AI-checked
@@ -8076,6 +8795,355 @@ SUM: Continuous data go in a histogram with no gaps; discontinuous data go in a 
 SRC: CCEA, GCSE Biology specification (2017), unit 3 "Variation and selection" | standard | 2026-12-08 | https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Biology%20%282017%29/GCSE%20Biology%20%282017%29-specification-Standard_0.pdf
 SRC: BBC Bitesize, "Variation": continuous and discontinuous variation and how to show them on graphs | guidance | 2026-12-08 | https://www.bbc.co.uk/bitesize/guides/zcqg2v4/revision/1
 
+## Classifying arthropods by their features
+TIER: AI-checked
+S: Arthropods are the largest group of animals on Earth, from ants to crabs to centipedes. This lesson covers the features every arthropod shares, the features that separate the four main groups, and how to use those features to place an animal you've never seen before.
+LV: GCSE · Cambridge IGCSE
+O: Describe the features shared by all arthropods
+O: Describe the features of insects, arachnids, crustaceans and myriapods
+O: Use observable features to place an arthropod in its group
+REQ: cambridge-igcse-biology-9-1-0970:1.3.14 @2
+REQ: cambridge-igcse-biology-0610:1.3.14 @2
+REQ: cambridge-igcse-biology-9-1-0970:1.3.15 @3
+REQ: cambridge-igcse-biology-0610:1.3.15 @3
+H: What makes an arthropod @1
+HOOK: A spider, a woodlouse, a bee and a millipede look very different. Yet biologists put them all in one group. What do they have in common?
+P: An **arthropod** is an invertebrate animal with three shared features:
+- An **exoskeleton**: a hard outer covering that supports and protects the body.
+- A **segmented body**: the body is built from repeated sections.
+- **Jointed legs**: the legs bend at joints, which is where the group's name comes from ("jointed foot").
+DNEED: A labelled drawing of a generalised arthropod (such as a beetle) with labels for exoskeleton, body segments and jointed legs
+!: "Anything with lots of legs is an insect." Spiders, crabs and centipedes have jointed legs too, but they are not insects. Insects are one group of arthropods.
+M1@1: Which feature do all arthropods share? | Jointed legs | Wings | Six legs | A backbone | All arthropods have jointed legs, an exoskeleton and a segmented body. Only some have wings, and none has a backbone.
+MS2@1: Which of these are features of every arthropod? | Exoskeleton ; Segmented body ; Jointed legs | Wings ; Eight legs ; Two pairs of antennae | Every arthropod has an exoskeleton, a segmented body and jointed legs. The others belong to particular groups only.
+K: All **arthropods** have an **exoskeleton**, a **segmented body** and **jointed legs**.
+H: The four main groups @2
+P: Arthropods are split into four main groups by counting body parts, legs and antennae:
+- **Insects**: the body has **three parts** (head, thorax and abdomen), with **three pairs of legs** and **one pair of antennae**. Most adults have wings. Examples: bee, beetle, fly.
+- **Arachnids**: the body has **two parts** (a cephalothorax and an abdomen), with **four pairs of legs** and **no antennae**. Examples: spider, scorpion, tick.
+- **Crustaceans**: usually **more than four pairs of legs** and **two pairs of antennae**; many have a cephalothorax and abdomen. Most live in water. Examples: crab, shrimp, woodlouse.
+- **Myriapods**: a long body of **many segments**, each with **legs**, and **one pair of antennae**. Examples: centipede, millipede.
+DNEED: Four side-by-side outline drawings of an insect, a spider, a crab and a centipede, each labelled with its number of body parts, pairs of legs and pairs of antennae
+!: "Spiders are insects." A spider has eight legs, two body parts and no antennae, so it is an arachnid.
+M2@2: An animal has two body parts, four pairs of legs and no antennae. Which group is it in? | Arachnids | Insects | Crustaceans | Myriapods | Two body parts, four pairs of legs and no antennae are the features of an arachnid.
+SA1@2: Give two features that separate an insect from an arachnid. | An insect has three pairs of legs, but an arachnid has four pairs. An insect has three body parts and one pair of antennae, but an arachnid has two body parts and no antennae. | Insect three pairs of legs, arachnid four pairs ; Insect has antennae (or three body parts), arachnid has none (or two body parts)
+K: **Insects**: 3 body parts, 3 pairs of legs, 1 pair of antennae. **Arachnids**: 2 body parts, 4 pairs of legs, no antennae. **Crustaceans**: more than 4 pairs of legs, 2 pairs of antennae. **Myriapods**: many segments with legs, 1 pair of antennae.
+H: Placing an unknown arthropod @3
+P: To classify an animal, you look at features you can **observe** and compare them with each group's list. Work through them in order:
+- Check it is an arthropod: exoskeleton, segments, jointed legs.
+- **Count the legs**. Three pairs suggests an insect; four pairs an arachnid.
+- **Count the antennae**. None suggests an arachnid; two pairs a crustacean.
+- **Count the body parts or segments**. Many similar segments, each with legs, suggests a myriapod.
+DNEED: A dichotomous key flowchart for arthropods: "three pairs of legs?" yes to insect; no to "four pairs of legs and no antennae?" yes to arachnid; no to "many segments each with legs?" yes to myriapod, no to crustacean
+P: Use several features, not just one. A woodlouse lives on land, but its many legs and two pairs of antennae show it is a crustacean, not an insect.
+!: "You can classify an animal by where it lives." Habitat isn't a body feature: woodlice live on land and many insects live in water. Classify by structure.
+M3@3: A small animal found under a log has many body segments, each with legs, and one pair of antennae. What is it? | A myriapod | An insect | An arachnid | A crustacean | Many segments each with legs, and one pair of antennae, are the features of a myriapod, such as a centipede or millipede.
+SA2@3: A student says a woodlouse is an insect because it lives on land. Explain why this is wrong. | Classification uses body features, not habitat. A woodlouse has more than four pairs of legs and two pairs of antennae, so it is a crustacean. | Classify by features, not where it lives ; More than four pairs of legs (or two pairs of antennae), so a crustacean
+K: Classify by **observable features**: check for arthropod features, then count **legs**, **antennae** and **body parts**. Use several features, never habitat.
+EXAM3#biology-u15-279-e1@2: Describe three features of an insect. | 3 | The body has three parts: head, thorax and abdomen. It has three pairs of legs. It has one pair of antennae. | Three body parts (head, thorax, abdomen) ; Three pairs of legs ; One pair of antennae (or wings in most adults) | Saying insects have eight legs ; Giving features shared by all arthropods only |  | Describe means give the facts. One mark for each feature.
+EXAM2#biology-u15-279-e2@3: Identify the group of an animal with a body in two parts, more than four pairs of legs and two pairs of antennae, and give a reason. | 2 | It is a crustacean, because it has two pairs of antennae and more than four pairs of legs. | Crustacean ; → Two pairs of antennae (or more than four pairs of legs) | Saying arachnid because of the two body parts ; Naming the group with no reason |  | Identify means name it; then give the feature that decides it. One mark for the group, one for the reason.
+EXAM3#biology-u15-279-e3@1: Name three features that all arthropods have. | 3 | An exoskeleton, a segmented body and jointed legs. | Exoskeleton ; Segmented body ; Jointed legs | Giving wings or antennae ; Saying they have a backbone |  | Name means give the words only. One mark for each feature.
+EV: established | All arthropods have a jointed exoskeleton and a segmented body; the main groups are insects, arachnids (chelicerates), crustaceans and myriapods.
+EV: established | Insects have three body parts, three pairs of legs and one pair of antennae; arachnids have four pairs of legs and no antennae; crustaceans have two pairs of antennae; myriapods have many leg-bearing segments.
+T: Arthropod | An invertebrate with an exoskeleton, a segmented body and jointed legs
+T: Exoskeleton | A hard outer covering that supports and protects the body
+T: Insect | An arthropod with three body parts, three pairs of legs and one pair of antennae
+T: Arachnid | An arthropod with two body parts, four pairs of legs and no antennae
+T: Crustacean | An arthropod with more than four pairs of legs and two pairs of antennae
+T: Myriapod | An arthropod with many segments, each with legs, and one pair of antennae
+Q: What three features do all arthropods share? | Exoskeleton, segmented body, jointed legs.
+Q: How many legs does an insect have? | Three pairs: six legs.
+Q: How many legs does an arachnid have? | Four pairs: eight legs.
+Q: How many pairs of antennae does a crustacean have? | Two.
+Q: Which group has many segments, each with legs? | Myriapods.
+Q: Should you classify an animal by its habitat? | No: use its body features.
+SUM: All arthropods have an exoskeleton, a segmented body and jointed legs.
+SUM: Insects have three body parts, three pairs of legs and one pair of antennae.
+SUM: Arachnids have two body parts, four pairs of legs and no antennae.
+SUM: Crustaceans have more than four pairs of legs and two pairs of antennae; myriapods have many segments with legs and one pair of antennae.
+SUM: To classify an arthropod, count its legs, antennae and body parts.
+SRC: Cambridge IGCSE Biology (0610) syllabus, section 1.3 "Features of organisms" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf
+SRC: Cambridge IGCSE (9-1) Biology (0970) syllabus, section 1.3 "Features of organisms" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697234-2026-2028-syllabus.pdf
+SRC: OpenStax, Biology 2e, section 28.5 "Superphylum Ecdysozoa: Arthropods": jointed exoskeleton, segmented body, and the features of the main arthropod groups | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/28-5-superphylum-ecdysozoa-arthropods
+
+## Gametogenesis and fertilisation in mammals
+TIER: AI-checked
+S: A human life begins when one sperm and one oocyte meet, but both gametes take years to prepare. This lesson covers how sperm and oocytes are made, the events at fertilisation that let only one sperm in, and how the embryo reaches the uterus and implants.
+LV: A level · Eduqas, WJEC and Pearson Edexcel
+O: Describe spermatogenesis and oogenesis
+O: Describe the acrosome and cortical reactions and the fusion of the two nuclei at mammalian fertilisation
+O: Describe the events from sexual intercourse to implantation
+REQ: eduqas-a-level-biology:section-b.270 @1
+REQ: wjec-a-level-biology:section-b.393 @1
+REQ: pearson-a-level-biology-a-9bn0:topic-3.10 @2
+REQ: pearson-a-level-biology-a-as-8bn0:topic-3.10 @2
+PRE: Sexual and asexual reproduction
+PRE: Mitosis and the cell cycle
+H: Making the gametes @1
+HOOK: A man makes millions of sperm every day, yet a woman is born with all the egg cells she will ever have. How can the two processes be so different?
+P: Both sexes make gametes by **mitosis**, growth and then **meiosis**, but the timing and the products differ.
+- **Spermatogenesis** happens in the **seminiferous tubules** of the testes, from puberty onwards. **Spermatogonia** (2n) divide by mitosis. Some grow into **primary spermatocytes** (2n), which complete meiosis I to give **secondary spermatocytes** (n), then meiosis II to give **spermatids** (n). Spermatids differentiate into **spermatozoa**, nourished by **Sertoli cells**. Each primary spermatocyte gives four sperm.
+- **Oogenesis** begins before birth. **Oogonia** (2n) divide by mitosis and grow into **primary oocytes**, which start meiosis I and stop in prophase I. From puberty, in each cycle a primary oocyte completes meiosis I, giving a large **secondary oocyte** (n) and a small **polar body**. The secondary oocyte stops at metaphase II and is released at **ovulation**. It finishes meiosis II only if a sperm enters it.
+DNEED: Two parallel flow diagrams, spermatogenesis and oogenesis, showing each cell stage with its ploidy (2n or n), where mitosis, meiosis I and meiosis II occur, four spermatids from one primary spermatocyte, and one secondary oocyte plus polar bodies
+!: "A woman releases a mature ovum at ovulation." She releases a secondary oocyte, still in meiosis II. Meiosis is only completed after a sperm penetrates it.
+M1@1: Which cell is released from the ovary at ovulation? | A secondary oocyte | A primary oocyte | An oogonium | A mature ovum with a fused nucleus | The secondary oocyte is released, arrested in metaphase II; it completes meiosis II only after a sperm enters.
+MS2@1: Which statements about spermatogenesis are correct? | It takes place in the seminiferous tubules ; Secondary spermatocytes are haploid ; Sertoli cells nourish developing sperm | It begins before birth ; Each primary spermatocyte makes one sperm and three polar bodies ; It stops at metaphase II until fertilisation | Spermatogenesis happens in the seminiferous tubules from puberty, gives four sperm per primary spermatocyte, and is supported by Sertoli cells.
+K: **Spermatogenesis**: spermatogonia → primary spermatocytes → (meiosis I) secondary spermatocytes → (meiosis II) spermatids → **spermatozoa**; four per cell. **Oogenesis**: oogonia → primary oocytes (stop in prophase I) → **secondary oocyte** + polar body; released at ovulation, completes meiosis II only after sperm entry.
+H: Fertilisation @2
+P: Fertilisation usually happens in the **oviduct**. The secondary oocyte is surrounded by follicle cells and a glycoprotein layer, the **zona pellucida**.
+- **Acrosome reaction**: when a sperm's head binds to the zona pellucida, the **acrosome**, a sac at the tip of the head, releases **hydrolytic enzymes**. These digest a path through the zona pellucida.
+- The sperm's cell membrane **fuses** with the oocyte's membrane, and the sperm nucleus enters.
+- **Cortical reaction**: entry triggers a rise in calcium ions, so **cortical granules** just under the oocyte membrane release their contents by exocytosis. Their enzymes **harden the zona pellucida**, so no other sperm can get through. This stops **polyspermy**.
+- The secondary oocyte completes **meiosis II**. The haploid sperm and egg nuclei then **fuse**, forming a **diploid zygote**.
+DNEED: A labelled sequence of three drawings of a sperm meeting a secondary oocyte: sperm head binding the zona pellucida with the acrosome releasing enzymes; membranes fusing; cortical granules releasing their contents and the zona hardening
+!: "The cortical reaction helps the sperm get in." It happens after one sperm has entered, and it keeps any more sperm out.
+M2@2: What is the role of the cortical reaction? | To harden the zona pellucida so no more sperm can enter | To digest a path through the zona pellucida | To make the sperm swim faster | To start meiosis I in the oocyte | Cortical granules release enzymes that harden the zona pellucida, preventing polyspermy.
+SA1@2: Describe the acrosome reaction. | When the sperm binds to the zona pellucida, the acrosome releases hydrolytic enzymes. These digest the zona pellucida, so the sperm can reach the oocyte membrane. | Acrosome releases (hydrolytic) enzymes on contact with the zona pellucida ; Enzymes digest the zona pellucida so the sperm reaches the oocyte
+K: **Acrosome reaction**: acrosome enzymes digest the **zona pellucida**. Membranes fuse; sperm nucleus enters. **Cortical reaction**: cortical granules harden the zona, preventing **polyspermy**. Oocyte completes meiosis II; **nuclei fuse** → diploid **zygote**.
+H: From intercourse to implantation @3
+P: During **sexual intercourse**, semen containing millions of sperm is ejaculated into the vagina near the cervix. Sperm swim through the cervix and uterus into the oviducts. In the female tract they undergo **capacitation**, changes to their membranes that make the acrosome reaction possible.
+P: After **fertilisation** in the oviduct:
+- The zygote divides by **mitosis** (cleavage) as cilia and muscle contractions move it towards the uterus.
+- After about five days it is a hollow ball of cells, a **blastocyst**.
+- At around days 6 to 7, the blastocyst **implants** in the **endometrium**, the lining of the uterus. Its outer cells (the trophoblast) grow into the lining and later help form the placenta.
+DNEED: A diagram of the female reproductive tract showing ovulation from the ovary, fertilisation in the oviduct, cleavage stages moving along the oviduct, and the blastocyst implanting in the endometrium
+!: "Fertilisation happens in the uterus." It usually happens in the oviduct; the embryo then travels to the uterus and implants.
+M3@3: Where does a blastocyst implant? | In the endometrium of the uterus | In the wall of the oviduct | In the ovary | In the cervix | The blastocyst embeds in the endometrium, the lining of the uterus, about a week after fertilisation.
+SA2@3: Describe what happens to the zygote between fertilisation and implantation. | It divides by mitosis as it moves along the oviduct to the uterus, forming a blastocyst, which then implants in the endometrium. | Divides by mitosis (cleavage) while moving to the uterus ; Forms a blastocyst, which implants in the endometrium
+K: Sperm deposited at **intercourse** swim to the oviduct and undergo **capacitation**. After fertilisation the zygote divides by **mitosis**, forms a **blastocyst** and **implants** in the **endometrium** at about days 6 to 7.
+EXAM4#biology-u15-284-e1@2: Describe the events of fertilisation in a mammal, from the sperm reaching the zona pellucida to the formation of a zygote. | 4 | The acrosome releases hydrolytic enzymes that digest the zona pellucida. The sperm and oocyte membranes fuse and the sperm nucleus enters. The cortical reaction hardens the zona pellucida so no other sperm enter. The oocyte completes meiosis II and the two haploid nuclei fuse to form a diploid zygote. | Acrosome reaction: enzymes digest zona pellucida ; Membranes fuse and sperm nucleus enters ; Cortical reaction: cortical granules harden the zona, preventing polyspermy ; Meiosis II completed and haploid nuclei fuse to form a diploid zygote | Saying the cortical reaction lets the sperm in ; Saying the ovum is already haploid and finished meiosis before entry |  | Describe means give the steps in order. One mark for each step.
+EXAM3#biology-u15-284-e2@1: Compare spermatogenesis and oogenesis. | 3 | Both involve mitosis, growth and meiosis to make haploid gametes. Spermatogenesis gives four sperm from each primary spermatocyte, but oogenesis gives one secondary oocyte and polar bodies. Spermatogenesis is continuous from puberty, while oogenesis starts before birth and pauses at prophase I and metaphase II. | Both use mitosis then meiosis to make haploid gametes ; Four sperm per primary spermatocyte, but one oocyte plus polar bodies ; Sperm made continuously from puberty; oogenesis starts before birth with arrests | Describing only one process ; Saying oocytes are made by mitosis only |  | Compare means give similarities and differences. One mark for each point.
+EXAM2#biology-u15-284-e3@3: Suggest why a woman with blocked oviducts may be unable to become pregnant naturally. | 2 | Sperm can't reach the secondary oocyte in the oviduct, so fertilisation can't happen. Any embryo that did form couldn't travel to the uterus to implant. | Sperm can't reach the oocyte, so no fertilisation ; Or embryo can't reach the uterus to implant | Saying ovulation stops ; Saying the uterus can't make an endometrium |  | Suggest means apply what you know. One mark for each linked point.
+EV: established | In mammals, spermatogenesis produces four spermatozoa per primary spermatocyte, while oogenesis produces one secondary oocyte (arrested at metaphase II and ovulated) and polar bodies; meiosis II is completed only after sperm entry.
+EV: established | At fertilisation, the acrosome reaction releases enzymes that let the sperm penetrate the zona pellucida; the cortical reaction hardens the zona to block polyspermy; the haploid nuclei fuse to form a zygote, which develops into a blastocyst that implants in the endometrium.
+T: Spermatogenesis | The production of sperm in the seminiferous tubules of the testes
+T: Oogenesis | The production of oocytes in the ovaries
+T: Secondary oocyte | The haploid cell released at ovulation, arrested in metaphase II
+T: Zona pellucida | The glycoprotein layer around the oocyte
+T: Acrosome reaction | Release of enzymes from the sperm's acrosome to digest the zona pellucida
+T: Cortical reaction | Release of cortical granule contents that hardens the zona pellucida, preventing polyspermy
+T: Implantation | The embedding of the blastocyst in the endometrium
+Q: Where does spermatogenesis happen? | In the seminiferous tubules of the testes.
+Q: Which cell is released at ovulation? | A secondary oocyte, arrested in metaphase II.
+Q: How many sperm come from one primary spermatocyte? | Four.
+Q: What does the acrosome release? | Hydrolytic enzymes that digest the zona pellucida.
+Q: What does the cortical reaction prevent? | Polyspermy: more than one sperm entering.
+Q: Where does fertilisation usually happen? | In the oviduct.
+Q: What implants in the endometrium? | The blastocyst.
+SUM: Spermatogenesis gives four haploid sperm from each primary spermatocyte, continuously from puberty.
+SUM: Oogenesis starts before birth; a secondary oocyte is released at ovulation and completes meiosis II only after sperm entry.
+SUM: In the acrosome reaction, enzymes from the acrosome digest the zona pellucida.
+SUM: In the cortical reaction, cortical granules harden the zona pellucida to prevent polyspermy, and the haploid nuclei fuse to form a zygote.
+SUM: The zygote divides as it moves to the uterus and implants in the endometrium as a blastocyst.
+SRC: Eduqas A level Biology specification, component 3, "Human reproduction" | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
+SRC: WJEC A level Biology specification, unit 4, "Human reproduction" | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+SRC: Pearson Edexcel A level Biology A (9BN0) specification, topic 3 "Cell structure, reproduction and development", statement 3.10 | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930885-gce2015-a-bioa-spec.pdf
+SRC: Pearson Edexcel AS level Biology A (8BN0) specification, topic 3 "Cell structure, reproduction and development", statement 3.10 | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930908_GCE2015_AS_BioA_spec.pdf
+SRC: OpenStax, Biology 2e, section 43.6 "Fertilization and Early Embryonic Development": acrosomal reaction, cortical reaction, prevention of polyspermy, cleavage, blastocyst and implantation | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/43-6-fertilization-and-early-embryonic-development
+
+## Flower structure and pollination
+TIER: AI-checked
+S: A flower is a plant's reproductive organ, and every part of it has a job. This lesson names and draws the parts of an insect-pollinated flower, explains self-pollination and cross-pollination, and compares flowers that rely on insects with flowers that rely on the wind.
+LV: GCSE · Foundation and Higher
+O: Identify and draw the parts of an insect-pollinated flower and state the function of each part
+O: Describe self-pollination and cross-pollination and explain how they affect variation
+O: Compare insect-pollinated and wind-pollinated flowers, linking each feature to how the pollen travels
+REQ: cambridge-igcse-biology-9-1-0970:16.3.1 @1
+REQ: cambridge-igcse-biology-0610:16.3.1 @1
+REQ: cambridge-igcse-biology-9-1-0970:16.3.2 @2
+REQ: cambridge-igcse-biology-0610:16.3.2 @2
+REQ: cambridge-igcse-biology-9-1-0970:16.3.10 @3
+REQ: cambridge-igcse-biology-0610:16.3.10 @3
+PRE: Sexual and asexual reproduction
+H: Parts of a flower @1
+HOOK: A bee visits hundreds of flowers in a morning, feeding on nectar. Without meaning to, it is doing the plant's matchmaking. How is a flower built to make that happen?
+P: A flower contains the plant's **sex organs**. Working from the outside in, the parts are:
+- **Sepals**: small, leaf-like parts that **protect the flower while it is a bud**.
+- **Petals**: in insect-pollinated flowers these are usually large, brightly coloured and scented to **attract insects**.
+- **Stamens**: the **male** parts. Each stamen is an **anther** on a stalk called a **filament**. The anther **makes pollen**, which contains the male gametes; the filament **holds the anther up** where pollen can be picked up.
+- **Carpels**: the **female** parts. Each carpel has a **stigma** at the top, which **catches pollen**; a **style**, which joins the stigma to the ovary and holds the stigma up; and an **ovary**, which contains one or more **ovules**. Each ovule holds a female gamete and becomes a **seed** after fertilisation.
+P: When you **draw** a flower, use clear single lines with no shading, draw the parts in proportion, and add label lines with a ruler that touch the part they name. You should be able to label all ten parts above on a diagram or a photograph of a real flower.
+!: "The whole stamen makes pollen." Only the **anther** makes pollen; the filament is just the stalk that supports it.
+DNEED: Labelled half-flower section of an insect-pollinated flower (e.g. buttercup) showing sepals, petals, stamens with anther and filament, and a carpel with stigma, style, ovary and ovules
+M1@1: Which part of a flower catches pollen? | Stigma | Anther | Sepal | Filament | The stigma is the top of the carpel; it is often sticky so pollen grains stay on it.
+MATCH1@1: Match each part of a flower to its function. | Anther = Makes pollen ; Sepal = Protects the flower in bud ; Ovary = Contains the ovules ; Petal = Attracts insects | Each part's structure suits its job.
+K: Male part: **stamen** = **anther** (makes pollen) + **filament** (holds it up). Female part: **carpel** = **stigma** (catches pollen) + **style** + **ovary** (contains **ovules**, which become seeds). **Sepals** protect the bud; **petals** attract insects.
+H: Self-pollination and cross-pollination @2
+P: **Pollination** is the transfer of pollen from an anther to a stigma. It must happen before the male and female gametes can meet.
+P: In **self-pollination**, the pollen comes from the **same plant**: either from an anther of the same flower, or from another flower growing on that same plant.
+P: In **cross-pollination**, pollen from one plant reaches a stigma on **another plant**, which must be **the same species**. Cross-pollination needs something to carry the pollen between plants, usually **insects** or the **wind**.
+P: Cross-pollination mixes genetic information from **two parents**, so the offspring show more **variation**. Self-pollination gives **less variation**, because all the genetic information comes from one plant, but it does not depend on insects or wind arriving, so it is more reliable.
+P: Think about the effect on a whole **population**. A population that cross-pollinates contains many different combinations of alleles, so if the environment changes, for example a new disease or a drier climate, some plants are likely to cope; the population has a greater **capacity to respond** through natural selection. A population that mostly self-pollinates becomes more uniform over the generations, so a single change could harm all of it. In a stable environment, though, self-pollination keeps well-suited combinations of alleles together. When you **discuss** the two, weigh up both sides like this.
+!: "Pollination and fertilisation are the same thing." Pollination only moves pollen onto a stigma. Fertilisation happens later, when the gametes' nuclei fuse inside the ovule.
+DNEED: Two plants of one species: an arrow from an anther to a stigma on the same plant labelled self-pollination, and an arrow from one plant's anther to the other plant's stigma labelled cross-pollination
+M2@2: A bee carries pollen from a flower on one apple tree to a flower on another apple tree. What is this? | Cross-pollination | Self-pollination | Fertilisation | Asexual reproduction | The pollen moved between two different plants of the same species.
+SA2@2: Give one advantage and one disadvantage of self-pollination for a plant. | Advantage: it does not rely on insects or wind reaching another plant, so pollination is more certain. Disadvantage: the offspring show less variation, so they may be less able to survive if conditions change. | Reliable, no need for a pollinator or another plant ; Less variation ; Less able to survive change
+K: **Pollination**: pollen moves from an **anther** to a **stigma**. **Self-pollination**: pollen from the **same flower or same plant**; reliable but **less variation**. **Cross-pollination**: pollen from **another plant** of the same species; needs insects or wind but gives **more variation**.
+H: Insect-pollinated and wind-pollinated flowers @3
+P: Flowers are shaped by how their pollen is carried. Compare the two kinds:
+- **Petals**: insect-pollinated flowers have **large, brightly coloured** petals; wind-pollinated flowers have **small, dull or green** petals, or none at all.
+- **Scent and nectar**: insect-pollinated flowers are often **scented** and make **nectar** as a reward; wind-pollinated flowers have **neither**, because they don't need to attract animals.
+- **Anthers**: in insect-pollinated flowers they sit **inside** the flower, where an insect brushes against them; in wind-pollinated flowers they **hang outside** on long filaments so the wind can shake pollen out.
+- **Stigmas**: in insect-pollinated flowers they are **inside** the flower and **sticky**; in wind-pollinated flowers they are **large and feathery** and hang outside, giving a big surface to trap pollen from the air.
+- **Pollen**: insect-pollinated flowers make **less** pollen, in **larger, sticky or spiky** grains that cling to insects; wind-pollinated flowers make **huge amounts** of **small, light, smooth** grains that blow easily. So much is needed because most of it never reaches a stigma.
+P: Examples: peas, beans and foxgloves are **insect-pollinated**; grasses and cereals such as wheat and maize are **wind-pollinated**.
+!: "Wind-pollinated flowers are just flowers that haven't evolved petals yet." Their features are adaptations: petals would only get in the way of the wind reaching the anthers and stigmas.
+DNEED: Side-by-side labelled drawings of an insect-pollinated flower and a grass flower, contrasting petals, anther position, stigma shape and pollen grain size and surface
+M3@3: Which feature would you expect in a wind-pollinated flower? | Feathery stigmas hanging outside the flower | Large, brightly coloured petals | Sticky, spiky pollen grains | A strong scent and plenty of nectar | Feathery stigmas give a large surface for catching pollen carried by the air.
+SA3@3: Explain why wind-pollinated flowers produce far more pollen than insect-pollinated flowers. | Wind carries pollen in random directions, so most grains never land on a stigma of the right species. Making huge amounts makes it likely that some will. Insects carry pollen more directly from flower to flower, so less is wasted. | Wind dispersal is random ; Most pollen is wasted ; Large amounts make pollination likely
+K: Insect-pollinated: **large, coloured petals**, **scent** and **nectar**, anthers and **sticky stigmas inside**, fewer **large sticky** pollen grains. Wind-pollinated: **small or no petals**, no scent or nectar, anthers and **feathery stigmas outside**, **huge amounts** of **small, light** pollen.
+EXAM3#biology-u15-286-e1@1: State the function of the anther, the stigma and the ovary of a flower. | 3 | The anther makes pollen. The stigma receives and traps pollen grains that land on it. The ovary contains the ovules, which become seeds after fertilisation. | Anther makes pollen ; Stigma receives or traps pollen ; Ovary contains ovules | Saying the filament makes pollen ; Saying the stigma makes pollen ; Confusing the ovary and the ovule |  | One mark for each correct function.
+EXAM2#biology-u15-286-e2@2: Explain why cross-pollination produces more variation in the offspring than self-pollination. | 2 | In cross-pollination the pollen comes from a different plant, so the offspring receive genetic information from two different parents. In self-pollination all the genetic information comes from the same plant, so there is less mixing. | Pollen comes from a different plant, so two parents' genetic information mixes ; → Self-pollination uses only one plant's genetic information, so less mixing and less variation | Saying self-pollination gives clones ; Describing the agents of pollination instead of the genetics |  | The second mark needs a comparison with self-pollination.
+EXAM4#biology-u15-286-e3@3: Describe how the structure of a wind-pollinated flower differs from that of an insect-pollinated flower, and explain the advantage of each difference. | 4 | A wind-pollinated flower has small green petals or none, because it does not need to attract insects. Its anthers hang outside the flower on long filaments, so the wind can blow the pollen away. Its stigmas are large and feathery and outside the flower, giving a large surface to catch pollen from the air. It makes large amounts of small, light pollen that is easily carried by the wind. | Small or no petals, no need to attract insects ; Anthers outside on long filaments so wind removes pollen ; Large feathery stigmas outside to trap pollen ; Large amounts of small, light pollen carried by wind | Describing features without explaining them ; Saying wind-pollinated flowers have sticky pollen ; Describing an insect-pollinated flower only |  | One mark for each difference with a matching explanation, up to four.
+EV: established | A flower's stamens (anther and filament) make and present pollen, and its carpels (stigma, style and ovary) receive pollen and contain the ovules.
+EV: established | Wind-pollinated flowers typically have reduced petals, exposed anthers, large feathery stigmas and abundant light pollen; insect-pollinated flowers have showy petals, scent, nectar and sticky pollen.
+T: Anther | The part of the stamen that makes pollen
+T: Stigma | The top of the carpel, which catches pollen
+T: Ovule | A structure in the ovary that contains a female gamete and becomes a seed
+T: Pollination | The transfer of pollen from an anther to a stigma
+T: Cross-pollination | Pollination using pollen from another plant, of the same species
+Q: What are the two parts of a stamen? | The anther and the filament.
+Q: What are the three parts of a carpel? | The stigma, the style and the ovary (containing ovules).
+Q: What is self-pollination? | Pollen reaching a stigma of the same flower, or of another flower on the same plant.
+Q: Why does cross-pollination give more variation? | Genetic information from two different plants is mixed.
+Q: Give two features of a wind-pollinated flower. | Any two: small or no petals; anthers and feathery stigmas outside the flower; lots of small, light pollen.
+SUM: Stamens (anther and filament) are the male parts; carpels (stigma, style, ovary with ovules) are the female parts.
+SUM: Sepals protect the bud and petals attract insects.
+SUM: Self-pollination uses pollen from the same plant; cross-pollination uses pollen from another plant and gives more variation.
+SUM: Insect-pollinated flowers have showy petals, scent, nectar and sticky pollen inside the flower.
+SUM: Wind-pollinated flowers have small petals, exposed anthers, feathery stigmas and huge amounts of light pollen.
+SRC: Cambridge International, Cambridge IGCSE Biology (0610) syllabus, section 16.3 "Sexual reproduction in plants" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf
+SRC: OpenStax, Biology 2e, section 32.2 "Pollination and Fertilization": self-pollination, cross-pollination, and insect and wind pollination | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization
+
+## Fertilisation in flowering plants
+TIER: AI-checked
+S: Pollen landing on a stigma is only the start. This lesson follows a pollen grain as it grows a tube down to the ovule, explains how the male and female nuclei join at fertilisation, and shows how the ovule and ovary then become a seed and a fruit.
+LV: GCSE · Foundation and Higher
+O: Describe how a pollen tube grows from the stigma to an ovule
+O: Describe fertilisation as the fusion of the pollen nucleus with the nucleus of the female gamete, and describe what develops afterwards
+REQ: cambridge-igcse-biology-9-1-0970:16.3.6 @1,2
+REQ: cambridge-igcse-biology-0610:16.3.6 @1,2
+PRE: Flower structure and pollination
+H: From stigma to ovule @1
+HOOK: A pollen grain is far too small to see, and the ovule it needs to reach is hidden deep inside the flower. How does the male gamete get there?
+P: After pollination, a pollen grain sits on the stigma. Pollen has no tail and cannot swim, so it reaches the ovule a different way.
+P: The pollen grain grows a **pollen tube**. The tube grows **down through the style** and into the **ovary**, using enzymes to digest a path through the tissue. It then enters an **ovule** through a tiny hole called the **micropyle**.
+P: The **male nucleus** from the pollen grain moves down inside the tube, so the tube delivers it right to the female gamete.
+!: "The pollen grain itself travels down to the ovule." The grain stays on the stigma; only the **tube** grows down, carrying the male nucleus.
+DNEED: Section through a carpel showing a pollen grain on the stigma and a pollen tube growing down the style into the ovary and entering an ovule through the micropyle, with the male nucleus in the tube
+M1@1: What carries the male nucleus from the stigma to the ovule? | The pollen tube | The filament | The sepal | The petal | The pollen tube grows down through the style into the ovary and enters the ovule.
+SEQ1@1: Put these events in order. | Pollen lands on the stigma ; A pollen tube grows down the style ; The tube enters an ovule through the micropyle ; The male nucleus reaches the female gamete | The tube grows from the stigma to the ovule, carrying the male nucleus.
+K: After pollination the pollen grain grows a **pollen tube** **down the style** into the **ovary**; it enters an **ovule** through the **micropyle**, carrying the **male nucleus**.
+H: Fertilisation and after @2
+P: **Fertilisation** happens when the **pollen nucleus** (the male nucleus) **fuses** with the **nucleus** of the female gamete inside the **ovule**. The two nuclei join to form a **zygote**, which divides by mitosis to become an **embryo**.
+P: Each ovule needs **its own pollen grain** and pollen tube. A pea pod with six peas came from six ovules, each fertilised by a different pollen grain.
+P: After fertilisation:
+- each fertilised **ovule** develops into a **seed**, containing the embryo and a food store;
+- the **ovary** develops into the **fruit**, which protects the seeds and helps to spread them;
+- the petals, stamens and stigma are no longer needed, so they **wither** and fall off.
+!: "Pollination is the same as fertilisation." Pollination moves pollen onto the stigma; fertilisation is the later fusion of nuclei inside the ovule. A flower can be pollinated but never fertilised if no tube reaches the ovule.
+DNEED: Close-up of an ovule with the pollen tube at the micropyle and the male nucleus fusing with the female gamete nucleus to form a zygote
+DNEED: Before-and-after flow diagram: flower with ovary and ovules, then fruit (pea pod) with seeds, arrows showing ovule to seed and ovary to fruit, petals and stamens withered
+M2@2: What does the ovary develop into after fertilisation? | A fruit | A seed | A pollen grain | A petal | The ovary becomes the fruit; the ovules inside it become seeds.
+SA2@2: A pod contains eight seeds. How many pollen grains were needed to make them? Explain your answer. | Eight. Each seed develops from one ovule, and each ovule must be fertilised by the nucleus from its own pollen grain. | Eight ; One pollen nucleus fertilises each ovule ; Each seed comes from one ovule
+K: **Fertilisation**: the **pollen nucleus** fuses with the nucleus of the female gamete in the **ovule**, forming a **zygote**. Each **ovule** becomes a **seed**; the **ovary** becomes the **fruit**; petals and stamens wither.
+EXAM3#biology-u15-287-e1@1: Describe how the male nucleus reaches the ovule after pollination. | 3 | The pollen grain grows a pollen tube. The tube grows down through the style into the ovary. It enters the ovule through the micropyle, and the male nucleus travels down the tube. | Pollen grain grows a pollen tube ; Tube grows down the style into the ovary ; Enters the ovule through the micropyle, carrying the male nucleus | Saying the pollen grain swims to the ovule ; Saying the tube grows down the filament ; Confusing pollination with fertilisation |  | One mark for each step in the correct order.
+EXAM2#biology-u15-287-e2@2: Describe what happens at fertilisation in a flowering plant. | 2 | The nucleus from the pollen grain fuses with the nucleus of the female gamete inside the ovule. This forms a zygote, which develops into an embryo. | Male (pollen) nucleus fuses with the female nucleus ; In the ovule, forming a zygote | Saying the pollen grain fuses with the stigma ; Describing pollination instead |  | The answer must say where fusion happens for the second mark.
+EXAM3#biology-u15-287-e3@2: State what each of these parts becomes after fertilisation: the ovule, the ovary, the petals. | 3 | The ovule becomes a seed. The ovary becomes the fruit. The petals wither and fall off. | Ovule becomes a seed ; Ovary becomes the fruit ; Petals wither and fall off | Swapping seed and fruit ; Saying the petals become the fruit |  | One mark for each part.
+EV: established | In flowering plants a pollen tube grows from the stigma through the style to the ovule, delivering the male nucleus, which fuses with the nucleus of the egg cell at fertilisation.
+EV: established | After fertilisation, each fertilised ovule becomes a seed, while the ovary becomes the fruit.
+T: Pollen tube | A tube that grows from a pollen grain down the style to an ovule, carrying the male nucleus
+T: Micropyle | A small hole in the ovule through which the pollen tube enters
+T: Zygote | The cell formed when the male and female nuclei fuse
+T: Fruit | The structure that develops from the ovary and contains the seeds
+Q: How does the male nucleus reach the ovule? | It travels down a pollen tube that grows from the pollen grain through the style.
+Q: What fuses at fertilisation in a flowering plant? | The pollen nucleus and the nucleus of the female gamete in the ovule.
+Q: What does a fertilised ovule become? | A seed.
+Q: What does the ovary become? | The fruit.
+SUM: After pollination, the pollen grain grows a pollen tube down the style into the ovary.
+SUM: The tube enters an ovule through the micropyle, carrying the male nucleus.
+SUM: At fertilisation the pollen nucleus fuses with the female nucleus in the ovule, forming a zygote.
+SUM: Each ovule becomes a seed and the ovary becomes the fruit.
+SRC: Cambridge International, Cambridge IGCSE Biology (0610) syllabus, section 16.3 "Sexual reproduction in plants" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf
+SRC: OpenStax, Biology 2e, section 32.2 "Pollination and Fertilization": pollen tube growth and fertilisation in flowering plants | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization
+
+## Breeding disease-resistant wheat and rice
+TIER: AI-checked
+S: Fungal rusts can wipe out a wheat field, and rice blast destroys enough rice each year to feed millions. This lesson explains how plant breeders find resistance genes, often in wild relatives, and move them into high-yielding varieties of wheat and rice, and why the job is never finished.
+LV: A level · Cambridge International
+O: Explain why disease resistance is bred into wheat and rice, and where resistance alleles are found
+O: Describe how crossing and repeated backcrossing introduce a resistance allele into a high-yielding variety
+O: Explain why resistance based on one gene often breaks down, and how breeders make it last longer
+REQ: cambridge-cambridge-a-level-biology-9700:17.2.2 @1,2,3
+PRE: Selective breeding
+PRE: Genetic inheritance
+H: Why resistance matters @1
+HOOK: In 1999 a new strain of wheat stem rust, Ug99, appeared in Uganda. Most of the world's wheat varieties had no defence against it.
+P: **Wheat** and **rice** are two of the world's most important food crops. Modern varieties have been bred for **high yield**, often with short stems, but many are vulnerable to **pathogens**. Major diseases include:
+- in wheat, fungal **rusts** (stem, leaf and stripe rust), which take nutrients from the leaves and stems, and powdery mildew;
+- in rice, **rice blast**, a fungal disease that kills leaves and the stalks carrying the grain, and **bacterial leaf blight**.
+DNEED: Two drawings side by side: a wheat leaf and stem covered in orange-brown rust pustules, and a rice leaf with diamond-shaped grey-centred blast lesions, each labelled with the pathogen and the part of the plant affected.
+P: Spraying fungicides is costly and harms the environment, and pathogens can become resistant to them. Breeding **disease resistance** into the crop is cheaper for farmers and safer for the environment.
+P: Resistance usually depends on **resistance (R) genes**. An R allele codes for a protein that recognises a molecule made by a particular strain of pathogen and triggers the plant's defences, such as killing the infected cells so the pathogen can't spread.
+P: Breeders find resistance alleles in **old local varieties** (landraces) and **wild relatives** of the crop, which have kept more **genetic diversity** than modern, inbred varieties. For example, the rice resistance gene **Xa21**, against bacterial leaf blight, came from a wild African rice species, and several wheat rust resistance genes came from rye and wild grasses.
+!: "A resistant variety is resistant to all diseases." Each R allele usually recognises only certain strains of one pathogen.
+M1@1: Why do breeders search wild relatives of wheat and rice for resistance alleles? | Wild relatives keep more genetic diversity than modern inbred varieties | Wild relatives always give higher yields than modern varieties | Wild relatives cannot be infected by any pathogen at all | Modern varieties have lost all of their resistance genes | Intensive selection for yield has reduced diversity in modern varieties, so useful alleles are often only found in wild or older plants.
+K: **Rusts** in wheat and **blast** and **leaf blight** in rice cut yields. Breeding in **resistance** avoids costly **fungicides**. **R alleles** code for proteins that recognise a pathogen and trigger defences. They are found in **landraces** and **wild relatives**, which keep more **genetic diversity**.
+H: Crossing and backcrossing @2
+P: A wild plant may carry an R allele but have low yield, long weak stems or small grains. The breeder wants the high-yielding variety with just the one new allele. This is done by **crossing** and **backcrossing**:
+- **cross** the resistant donor with the high-yielding (**elite**) variety;
+- infect the offspring with the pathogen, or test them for the allele, and **select** the resistant ones;
+- **backcross** the selected plants to the elite parent;
+- repeat the selection and backcrossing for several generations: each backcross halves, on average, the remaining donor DNA;
+- finally **self-pollinate** (inbreed) the plants and select those **homozygous** for the R allele, so the variety breeds true.
+DNEED: A breeding scheme flowing down the page: resistant wild donor × elite variety → F1 (50% donor) → select resistant → backcross to elite (25%) → select → backcross (12.5%) → repeat → self-pollinate → homozygous resistant elite variety. Shade the donor share of a chromosome bar at each step.
+P: Wheat and rice are mainly **self-pollinating**, so breeders must remove the anthers by hand from the plants used as female parents, then transfer pollen from the chosen male parent.
+P: Breeders now often use **marker-assisted selection**. A DNA marker close to the R gene is detected in a tiny sample of seedling leaf, so resistant plants can be chosen without infecting them, and many plants can be screened quickly.
+X: A donor plant is crossed with an elite variety, and the offspring are backcrossed to the elite parent four times. Roughly what proportion of the genome is still from the donor?
+> The first cross gives plants with half their DNA from the donor: 1/2.
+> Each backcross halves the donor share: 1/4, 1/8, 1/16, 1/32.
+> After four backcrosses, about 1/32, or about 3%, is from the donor.
+> Selection each generation makes sure the R allele is in that small part.
+!: "Backcrossing removes the resistance allele." Breeders select resistant offspring every generation, so the R allele is kept while the rest of the donor DNA is diluted.
+M2@2: Why are the offspring of a resistant donor and an elite variety repeatedly backcrossed to the elite parent? | To keep the resistance allele and regain the elite traits | To remove the resistance allele once yield has improved | To make the plants heterozygous at every gene they carry | To increase the genetic diversity of the elite variety | Backcrossing dilutes unwanted donor DNA; selection keeps the R allele.
+NUM2@2: After a first cross and three backcrosses to the elite parent, what percentage of the genome, on average, is from the donor? | 6.25 | 0.1 | % | 1/2 then 1/4, 1/8, 1/16: 1 ÷ 16 × 100 = 6.25%.
+K: **Cross** the resistant donor with the **elite** variety, **select** resistant offspring, **backcross** to the elite parent for several generations, then **self** and select **homozygous** resistant plants. **Marker-assisted selection** finds the allele with DNA tests instead of infection.
+H: Keeping one step ahead @3
+P: Pathogens evolve. A variety with a single R allele puts strong **selection pressure** on the pathogen. A mutant strain whose molecule is no longer recognised escapes detection, survives and spreads, and the resistance **breaks down**, sometimes within a few years. Ug99 overcame a stem rust resistance gene that had protected wheat for decades.
+DNEED: A graph of percentage of fields infected against years after a variety is released: low for the first few years, then rising sharply after a new pathogen strain appears, labelled single resistance gene; a second, flatter line labelled several stacked genes stays low for longer.
+P: Breeders make resistance last longer by:
+- **gene pyramiding** (stacking): combining several R alleles in one variety, so the pathogen would need several mutations at once to overcome it;
+- using genes that give **partial** resistance against many strains;
+- growing **mixtures** of varieties with different R alleles, so a new strain can't spread through a whole region;
+- **monitoring** pathogen strains and releasing new varieties before resistance fails.
+P: Breeding for resistance also reduces genetic diversity if one variety is grown everywhere, so gene banks keep seeds of wild relatives and landraces as a store of alleles for the future.
+M3@3: Why does a wheat variety with several stacked R alleles stay resistant for longer than one with a single R allele? | A pathogen would need several mutations at once to overcome them | Stacked alleles kill every species of fungus in the field | Stacked alleles stop the pathogen reproducing anywhere in the world | Each extra allele doubles the yield, so losses don't matter | Overcoming several recognition proteins at once is far less likely than overcoming one.
+SA3@3: Explain why a new variety of rice with a single resistance allele may become susceptible within a few years. | The variety creates strong selection pressure on the pathogen. A mutant strain that is not recognised by the R protein survives and reproduces. It spreads, so the variety is no longer resistant. | Selection pressure on the pathogen ; Mutant strain not recognised survives and reproduces ; Mutant strain spreads so resistance breaks down
+K: A single **R allele** puts **selection pressure** on the pathogen, so a mutant strain can **overcome** it. **Gene pyramiding**, partial resistance, variety **mixtures** and **monitoring** make resistance last. **Gene banks** keep wild alleles for the future.
+EXAM5#biology-u15-295-e1@2: Describe how a plant breeder could introduce resistance to rice blast from a low-yielding wild rice into a high-yielding variety. | 5 | The breeder crosses the wild rice with the high-yielding variety, removing anthers from the female parent and transferring pollen by hand. The offspring are tested by infecting them with blast, or using a DNA marker, and resistant plants are selected. These are backcrossed to the high-yielding parent, selecting resistant offspring each generation, for several generations. Finally the plants are self-pollinated and plants homozygous for resistance are selected. | Cross wild rice with high-yielding variety ; Hand pollination with anthers removed ; Select resistant offspring by infection or a marker ; Backcross to the high-yielding parent for several generations ; Self and select homozygous resistant plants | Missing the backcrossing stage ; Not selecting for resistance each generation ; Describing genetic engineering instead |  | Accept marker-assisted selection for the selection mark.
+EXAM3#biology-u15-295-e2@1: Explain why wild relatives of wheat are a useful source of disease resistance. | 3 | Modern wheat varieties are inbred and have been selected for yield, so they have low genetic diversity. Wild relatives have not been through this selection and keep more alleles. Some of these are resistance alleles against pathogens such as rusts. | Modern varieties have low genetic diversity ; Wild relatives keep more alleles or diversity ; Some are resistance alleles | Saying wild relatives have higher yields ; Saying wild plants can't get diseases |  | Accept landraces for wild relatives.
+EXAM3#biology-u15-295-e3@3: Suggest why breeders combine several resistance genes in one variety of wheat. | 3 | A single resistance gene can be overcome by one mutation in the pathogen. The pathogen strain is selected for and spreads by natural selection. If there are several resistance genes, the pathogen would need several mutations at the same time. This is much less likely, so resistance lasts longer. | One gene can be overcome by a single mutation ; Pathogen strain is selected for and spreads ; Several genes need several mutations at once so resistance lasts longer | Saying more genes increase yield ; Not mentioning pathogen evolution |  | Accept gene pyramiding or stacking.
+EV: established | Single-gene resistance in cereal crops is often overcome by new pathogen strains, as shown by the Ug99 strain of wheat stem rust.
+EV: established | The rice gene Xa21, giving resistance to bacterial leaf blight, was identified in a wild rice species and has been introduced into cultivated rice.
+T: Resistance gene | A gene whose allele lets a plant recognise a pathogen and defend itself
+T: Landrace | A traditional local crop variety with high genetic diversity
+T: Wild relative | A wild species closely related to a crop
+T: Backcross | Crossing offspring back to one of their parents
+T: Marker-assisted selection | Choosing plants by testing for a DNA marker linked to a wanted allele
+T: Gene pyramiding | Combining several resistance genes in one variety
+Q: Name a fungal disease of wheat and one of rice. | Wheat: stem rust (or another rust); rice: rice blast.
+Q: Where do breeders often find resistance alleles? | In wild relatives and landraces of the crop.
+Q: Why is repeated backcrossing used? | To keep the resistance allele while recovering the elite variety's other characteristics.
+Q: What is marker-assisted selection? | Choosing plants by testing for a DNA marker linked to the allele.
+Q: Why does single-gene resistance break down? | A mutant pathogen strain that isn't recognised survives and spreads.
+SUM: Rusts in wheat and blast and leaf blight in rice cut yields; resistant varieties reduce the need for fungicides.
+SUM: Resistance alleles are found in wild relatives and landraces, which keep more genetic diversity.
+SUM: Breeders cross a resistant donor with an elite variety, then select and backcross for several generations.
+SUM: Marker-assisted selection finds plants with the allele using DNA tests.
+SUM: Pathogens evolve to overcome single resistance genes, so breeders stack genes and monitor new strains.
+SRC: Cambridge International, AS & A Level Biology (9700) syllabus, section 17.2 "Natural and artificial selection", learning outcome 17.2.2 | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/664560-2025-2027-syllabus.pdf
+SRC: Wikipedia, "Ug99": a wheat stem rust strain that overcame widely used resistance genes | secondary | 2026-12-08 | https://en.wikipedia.org/wiki/Ug99
+
 ## Sexual and asexual reproduction
 TIER: AI-checked
 S: Some living things need a partner to reproduce; others can copy themselves. This lesson compares sexual reproduction, where two gametes fuse, with asexual reproduction, where one parent makes identical copies, and weighs up the advantages of each, including organisms such as fungi and strawberries that can do both.
@@ -8083,6 +9151,7 @@ LV: GCSE · Foundation and Higher
 O: Describe sexual reproduction as the fusion of male and female gametes, and asexual reproduction as one parent making clones
 O: Explain why sexual reproduction produces variation and asexual reproduction doesn't
 O: Evaluate the advantages and disadvantages of sexual and asexual reproduction, including for organisms that use both
+O: Describe how pollination leads to fertilisation in a flowering plant
 REQ: aqa-gcse-biology:4.6.1.1.b @1
 REQ: aqa-gcse-biology:4.6.1.1.d @1
 REQ: aqa-gcse-biology:4.6.1.1.a @2
@@ -8091,6 +9160,10 @@ REQ: aqa-gcse-biology:4.6.1.3.a @3
 REQ: aqa-gcse-biology:4.6.1.3.b @3
 REQ: aqa-gcse-biology:4.6.1.3.c @3
 REQ: aqa-gcse-biology:4.6.1.3.d @3
+REQ: cambridge-igcse-biology-9-1-0970:16.3.4 @4
+REQ: cambridge-igcse-biology-0610:16.3.4 @4
+REQ: cambridge-igcse-biology-9-1-0970:16.3.7 @4
+REQ: cambridge-igcse-biology-0610:16.3.7 @4
 PRE: Mitosis and the cell cycle
 H: Two ways to reproduce @1
 HOOK: A single strawberry plant can fill a whole bed with new plants in one summer without ever flowering. Yet it flowers and makes seeds as well. Why would a plant bother with both?
@@ -8132,6 +9205,17 @@ P: In the exam you may be given information about an organism you have never met
 M3@3: Which is an advantage of asexual reproduction? | It is faster and needs no mate | It gives variation in the offspring | It mixes genetic information | It helps survival when conditions change | Asexual reproduction is fast, needs only one parent and doesn't require finding a mate.
 SA3@3: Suggest why a strawberry plant reproduces using runners as well as by making seeds. | Runners are a fast way to make many identical new plants nearby, using only one parent, when conditions are good. Seeds come from sexual reproduction, so they give variation, which may help some offspring survive if conditions change. | Runners: quick, one parent, many offspring ; Seeds give variation ; Variation helps survival if conditions change
 K: Sexual: **variation**, so a better chance of **survival** when the environment changes, and **selective breeding** is possible. Asexual: **one parent**, **faster**, saves time and energy, **many offspring** when conditions are good. Some organisms, such as the malaria parasite, fungi and strawberries, use **both**.
+H: Fertilisation in flowering plants @4
+P: In a flowering plant, the male gamete is carried inside a **pollen grain**, and the female gamete sits inside an **ovule** in the ovary. Getting pollen onto the stigma is called **pollination**, but that alone isn't fertilisation.
+D: bio-gcse-sexual-asexual
+- After landing on the **stigma**, the pollen grain grows a **pollen tube**.
+- The tube grows down through the **style** towards the **ovary**.
+- It enters an **ovule** through a tiny opening, and the male nucleus passes along the tube.
+- The tube's **entry** into the ovule is **followed** by **fertilisation**: it happens when the nucleus from the pollen grain fuses with the nucleus of the female gamete in the ovule.
+P: The fertilised ovule then develops into a **seed**, and the ovary develops into a **fruit**.
+!: "Pollination and fertilisation are the same thing." Pollination only moves pollen to the stigma. Fertilisation comes later, when the nuclei fuse inside the ovule.
+M1@4: Where does fertilisation happen in a flowering plant? | Inside an ovule | On the stigma | On the anther | Inside the pollen grain on the petal | The pollen tube carries the male nucleus into an ovule, where it fuses with the female gamete's nucleus.
+K: Pollen lands on the **stigma**, grows a **pollen tube** down the **style** into an **ovule**, and **fertilisation** is the fusion of the pollen nucleus with the female gamete's nucleus.
 EXAM3#biology-u15-52-e1@2: Compare sexual and asexual reproduction. | 3 | Sexual reproduction needs two parents, but asexual reproduction needs only one. In sexual reproduction gametes fuse, so genetic information is mixed and the offspring vary; in asexual reproduction there are no gametes and only mitosis happens, so the offspring are clones. | Sexual needs two parents but asexual needs only one parent ; Gametes fuse in sexual, none in asexual ; → So sexual gives variation, asexual gives clones | Saying asexual reproduction uses meiosis ; Saying both kinds give variation ; Describing only one kind |  | One mark for each correct comparison; the comparison must cover both kinds.
 EXAM4#biology-u15-52-e2@3: Evaluate the advantages and disadvantages of asexual reproduction for a fungus growing on a large supply of food. | 4 | With plenty of food, asexual reproduction by spores lets the fungus quickly make huge numbers of offspring, and it needs only one parent and no mate, saving time and energy. However, all the offspring are clones with no variation, so if conditions change, for example the food runs out or a new disease appears, they could all die. Many fungi can also reproduce sexually, which gives variation. | Fast, many offspring while food lasts ; Only one parent; no mate needed, saving energy ; No variation, so all could die if conditions change ; → Conclusion linking the method to the conditions, e.g. sexual reproduction is useful when conditions change | Saying asexual reproduction gives variation ; Giving only advantages ; Not linking to the situation |  | Award marks for advantages and disadvantages, and one for a reasoned judgement.
 EV: established | Sexual reproduction combines genetic material from two parents through the fusion of gametes, producing genetically varied offspring; asexual reproduction produces offspring genetically identical to one parent.
@@ -8141,17 +9225,20 @@ T: Fertilisation | The fusion of a male and a female gamete
 T: Clone | An organism that is genetically identical to another
 T: Variation | Differences between individuals of the same species
 T: Asexual reproduction | Reproduction with one parent and no gametes, giving clones
+T: Pollen tube | A tube that grows from a pollen grain down to an ovule, carrying the male nucleus
 Q: What fuses in sexual reproduction? | A male and a female gamete.
 Q: What are the gametes in flowering plants? | Pollen (male) and egg cells (female).
 Q: Why are the offspring of asexual reproduction clones? | There is no mixing of genetic information; only mitosis happens.
 Q: Give two advantages of sexual reproduction. | It gives variation, which can help survival when the environment changes; it allows selective breeding.
 Q: Give two advantages of asexual reproduction. | Only one parent is needed; it is faster and makes many offspring.
 Q: Name an organism that reproduces both sexually and asexually. | The malaria parasite, many fungi, strawberries or daffodils.
+Q: What is fertilisation in a flowering plant? | The fusion of a nucleus from a pollen grain with the nucleus of a female gamete in an ovule.
 SUM: Sexual reproduction: two parents' gametes fuse, mixing genetic information and giving variation.
 SUM: Asexual reproduction: one parent, no gametes, only mitosis, giving clones.
 SUM: Variation helps a species survive when the environment changes, and allows selective breeding.
 SUM: Asexual reproduction is faster and needs no mate, so it suits good, stable conditions.
 SUM: Some organisms, such as malaria parasites, fungi and strawberries, reproduce in both ways.
+SUM: In flowering plants, a pollen tube grows from the stigma into an ovule, where the pollen nucleus fuses with the female gamete's nucleus.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.1.1 "Sexual and asexual reproduction" and 4.6.1.3 "Advantages and disadvantages of sexual and asexual reproduction" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 11.2 "Sexual Reproduction": advantages of variation; life cycles that alternate asexual and sexual stages | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/11-2-sexual-reproduction
 SRC: OpenStax, Biology 2e, section 43.1 "Reproduction Methods": asexual and sexual reproduction compared | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-1-reproduction-methods
@@ -8428,6 +9515,7 @@ REQ: aqa-gcse-biology:4.6.1.6.i @2,3
 REQ: aqa-gcse-biology:4.6.1.6.j @2
 REQ: aqa-gcse-biology:4.6.1.6.f @3
 REQ: aqa-gcse-biology:4.6.1.6.g @3
+REQ: wjec-gcse-biology:2.3.10 @4
 PRE: Meiosis
 PRE: DNA and the genome
 H: The language of inheritance @1
@@ -8473,6 +9561,9 @@ H: Genetic profiling @4
 P: Apart from identical twins, everyone's DNA is slightly different. In **genetic profiling**, DNA from a sample such as blood or a cheek swab is cut into fragments. The fragments are separated by **size** on a gel, giving a pattern of **bands**.
 D: bio-fingerprints-al
 P: Because half of a person's DNA comes from each parent, every band in a child's profile must match a band from the mother or the father. Profiles are compared to identify suspects from crime scene samples, to check who is related to whom, and to match people to disaster victims.
+P: Profiling can also be used in **medicine**, to check for the **presence** of certain alleles. Some alleles are **associated** with a particular **disease**, such as the faulty allele that causes cystic fibrosis or alleles that raise the risk of some breast cancers. Testing a person's DNA for these alleles can show whether they **have** the disorder, **carry** it, or have a **higher risk** of developing it.
+P: Knowing this early has benefits: treatment or extra check-ups can start sooner, people can make lifestyle choices that lower their risk, and couples can find out the chance of passing an allele on to their children. A test only shows a risk for many conditions, not a certainty, so results are explained by a genetic counsellor.
+M2@4: Why might a woman choose to have her DNA tested for an allele linked to breast cancer? | To find out if she has a higher risk, so checks or treatment can start early | To cure any cancer she already has, so no other treatment is needed | To change the allele she passes on to her children | To prove she will definitely develop breast cancer later in life | The test shows a raised risk, not a certainty, so she can have earlier and more frequent checks.
 M1@4: In a paternity test, how can you tell which man is the father? | The child's bands not from the mother all match his | His whole profile is identical to the child's | His profile has more bands than the child's | None of his bands match any of the mother's | The child gets half its DNA from each parent, so bands not from the mother must come from the father.
 K: **Genetic profiling** cuts DNA into fragments and separates them by **size** into a pattern of **bands**. Matching bands identify people and show who is **related**.
 EXAM4#biology-u15-56-e1@2: Construct a Punnett square for a cross between a heterozygous brown mouse and a white mouse, and use it to predict the probability that an offspring is white. B is brown (dominant), b is white (recessive). | 4 | The heterozygous parent is Bb and the white parent is bb. The gametes are B and b from one parent and b and b from the other. The offspring genotypes are Bb, Bb, bb and bb. Two of the four are bb, so the probability of a white offspring is 2 in 4, which is 1/2 or 50%. | Parents Bb and bb ; Gametes B, b and b, b ; Offspring Bb, Bb, bb, bb ; → Probability of white 1/2 or 50% | Giving the white parent as Bb ; Writing gametes with two alleles ; Giving a ratio with no probability |  | Allow the probability as 0.5, 1/2 or 50%.
@@ -8494,12 +9585,14 @@ Q: What ratio do you expect from a cross between two heterozygotes? | 3 dominant
 Q: What does a shaded circle show on a family tree? | A female with the characteristic.
 Q: Are most characteristics controlled by one gene? | No: most are controlled by many genes interacting.
 Q: Why must every band in a child's genetic profile match a band in one of the parents? | The child inherits half its DNA from each parent.
+Q: How can genetic profiling help in medicine? | It can show whether a person has an allele linked to a disease, so they can be treated or checked early.
 SUM: Alleles are different forms of a gene; the genotype is the alleles present, the phenotype the characteristic shown.
 SUM: A dominant allele is expressed with one copy; a recessive allele only with two.
 SUM: Homozygous means two identical alleles; heterozygous means two different alleles.
 SUM: A Punnett square predicts offspring as ratios and probabilities, not certainties.
 SUM: In a family tree, unaffected parents with an affected child show a recessive allele; most characteristics involve many genes.
 SUM: Genetic profiling turns DNA differences into band patterns that identify people and their relatives.
+SUM: Testing DNA for disease-linked alleles shows a person's risk, so checks and treatment can begin early.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.1.6 "Genetic inheritance" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 12.2 "Characteristics and Traits": alleles, dominant and recessive, genotype and phenotype, Punnett squares | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits
 SRC: OpenStax, Biology 2e, section 12.1 "Mendel's Experiments and the Laws of Probability": predicting offspring with probability | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability
@@ -12212,6 +13305,187 @@ SUM: Adverse drug reactions are unwanted effects at normal doses, including alle
 SUM: Drug interactions happen when one substance changes the level or effect of another.
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, topic 1.2 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: OpenStax, Microbiology, section 14.4 "Drug Resistance" and 14.1 "History of Chemotherapy and Antimicrobial Discovery": drugs can have toxic effects on the host and side effects, and selective toxicity shapes drug development | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/14-1-history-of-chemotherapy-and-antimicrobial-discovery
+
+## Septate fungal hyphae
+TIER: AI-checked
+S: Many fungi that infect people, such as the ones behind athlete's foot, grow as threads divided by cross-walls. This lesson covers how a fungus is built from hyphae, how the perforated cross-walls let substances move yet can seal off damage, and how this structure helps identify a fungal infection.
+LV: Level 3 · Cambridge Advanced National in Human Biology
+O: Describe the structure of fungal hyphae and a mycelium
+O: Explain how a perforated septum allows transport between compartments and isolates damaged ones
+O: Compare septate and aseptate hyphae and link hyphal structure to identifying fungal infections
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.2.9 @2
+PRE: Fungal and protist diseases
+H: Hyphae and mycelium @1
+HOOK: A skin scraping from an itchy foot is looked at under a microscope. The scientist sees branching threads with lines across them. What are the threads, and why do the lines matter?
+P: Except for yeasts, most fungi grow as **hyphae**: long, thin, branching tubes. A mass of hyphae is a **mycelium**.
+- Each hypha has a **cell wall** made of **chitin**, a cell membrane, and cytoplasm containing nuclei, mitochondria and other organelles.
+- Hyphae grow at their **tips**, so the fungus spreads through skin, food or soil.
+- Hyphae release **enzymes** that digest the material around them, then absorb the products. This is extracellular digestion.
+DNEED: A drawing of a branching mycelium on a surface, with one hypha enlarged to show the chitin cell wall, cell membrane, cytoplasm, nuclei, and the growing tip releasing enzymes
+!: "Fungal cell walls are made of cellulose, like plants." Fungal walls are made of chitin.
+M1@1: What is a mycelium? | A network of many hyphae | A single fungal spore | The cell wall of a fungus | A type of yeast cell | A mycelium is the whole mass of branching hyphae that makes up the body of a fungus.
+MS2@1: Which are features of fungal hyphae? | Cell wall made of chitin ; Growth at the tips ; Release of digestive enzymes | Cell wall made of cellulose ; Chloroplasts for photosynthesis ; A single nucleus in the whole mycelium | Hyphae have chitin walls, grow at their tips and digest food outside themselves. Fungi have no chloroplasts.
+K: Fungi grow as **hyphae** (thin tubes with **chitin** walls) forming a **mycelium**; they grow at their **tips** and digest food **outside** the hyphae.
+H: Septa: walls with holes @2
+P: In many fungi, each hypha is divided into compartments by cross-walls, each called a **septum** (plural septa). These hyphae are **septate**. The compartments are often called "cells", though they aren't fully separate.
+- Each septum has **perforations**: one or more **pores** through it.
+- **Movement**: cytoplasm, nutrients, **ions** and other molecules, and even organelles and nuclei, pass through the pores from compartment to compartment. Food absorbed in one part of the mycelium reaches the growing tips.
+- **Isolation**: if a compartment is damaged or stops working, the pore can be **plugged**. In many fungi a dense structure (a Woronin body) blocks the pore. This seals off the damaged compartment so the rest of the hypha doesn't lose its cytoplasm.
+P: Septa also give the hyphae extra strength.
+DNEED: A labelled longitudinal section of a septate hypha: septa with central pores, arrows showing cytoplasm, ions and a nucleus passing through a pore, and one damaged compartment whose pore is blocked by a Woronin body
+!: "Septa split the hypha into fully separate cells." The pores keep the compartments connected, so the hypha works as one continuous system until a pore is sealed.
+M2@2: Why does a septum have perforations? | So molecules and ions can move between compartments | So the hypha can photosynthesise in the light | So spores can be released out through it | So chitin can be added to the cell wall | The pores let cytoplasm, molecules and ions flow from compartment to compartment, so the hypha works as one system.
+SA1@2: Explain how septa help a hypha survive damage. | When a compartment is damaged, the pore in the septum is plugged. This isolates the damaged compartment, so the rest of the hypha doesn't lose cytoplasm. | Pore in septum is plugged (blocked) ; Isolates the damaged compartment, so the rest doesn't lose cytoplasm
+K: A **septum** is a cross-wall with **perforations** (pores). Pores allow **movement** of molecules and **ions** between compartments; plugging a pore **isolates** a damaged compartment.
+H: Septate, aseptate and diagnosis @3
+P: Not all fungi have septa. **Aseptate** (coenocytic) hyphae are one long tube with many nuclei and no cross-walls, as in the bread mould *Rhizopus*. A break in an aseptate hypha can drain more of its cytoplasm.
+DNEED: Side-by-side drawings of a septate hypha (regular cross-walls, one or two nuclei per compartment) and an aseptate hypha (one continuous tube with many nuclei and no cross-walls)
+P: Hyphal structure helps identify an infection:
+- The **dermatophytes** that cause athlete's foot and ringworm, and moulds such as ***Aspergillus***, have **septate** hyphae.
+- Moulds such as *Mucor* and *Rhizopus* have broad, **aseptate** hyphae.
+- In a skin, nail or hair sample, potassium hydroxide dissolves the human cells, leaving the fungal hyphae to view under a **microscope**. Seeing septate hyphae confirms a fungal infection and narrows down the type, and culture can then name the species.
+!: "Every fungus can be identified just by looking at its hyphae." Microscopy shows whether hyphae are septate, but naming the species usually needs culture or molecular tests.
+M3@3: A skin scraping shows branching hyphae with regular cross-walls. What does this suggest? | A fungus with septate hyphae, such as a dermatophyte | A bacterial infection | A fungus with aseptate hyphae, such as Rhizopus | A viral infection | Regular cross-walls are septa, so the fungus has septate hyphae, as dermatophytes do.
+SA2@3: Give one difference between septate and aseptate hyphae. | Septate hyphae are divided into compartments by perforated cross-walls; aseptate hyphae have no cross-walls and are one continuous tube with many nuclei. | Septate: cross-walls (septa) dividing compartments ; Aseptate: no cross-walls, one continuous tube
+K: **Septate** hyphae have cross-walls; **aseptate** ones don't. **Dermatophytes** and *Aspergillus* are septate. **Microscopy** of a sample shows hyphae and whether they are septate.
+EXAM3#biology-u15-283-e1@2: Describe the structure and functions of a septum in a fungal hypha. | 3 | A septum is a cross-wall that divides the hypha into compartments. It has pores, so molecules and ions can move between compartments. A pore can be plugged to isolate a damaged compartment. | Cross-wall dividing hypha into compartments ; Pores let molecules (or ions, cytoplasm) move between compartments ; Pore plugged to isolate a damaged compartment | Saying septa make fully separate cells ; Saying septa are made of cellulose |  | Describe means give the facts. One mark for the structure and one for each function.
+EXAM2#biology-u15-283-e2@3: Suggest why an aseptate hypha may be harmed more by damage than a septate hypha. | 2 | An aseptate hypha has no septa (cross-walls) to plug. So damage can't be isolated, and more cytoplasm is lost from a large part of the hypha. | No septa (cross-walls) to plug ; → Damage can't be isolated, so more cytoplasm is lost | Saying aseptate hyphae have no cytoplasm ; Not linking to isolation |  | Suggest means apply what you know. One mark for the missing septa, one for the consequence.
+EXAM2#biology-u15-283-e3@1: Name the substance that makes up a fungal cell wall and describe how a fungus obtains its food. | 2 | Chitin. Hyphae release enzymes that digest food outside the hypha, then absorb the products. | Chitin ; Extracellular digestion: enzymes released, products absorbed | Saying cellulose ; Saying fungi photosynthesise |  | One mark for the wall substance, one for how food is obtained.
+EV: established | Fungal hyphae have chitin cell walls; in septate fungi, perforated septa allow cytoplasm, organelles and nutrients to pass between compartments, and septal pores can be plugged (for example by Woronin bodies) to isolate damaged compartments.
+EV: established | Dermatophytes and Aspergillus have septate hyphae, while Mucor and Rhizopus have broad aseptate hyphae; potassium hydroxide microscopy of skin, hair or nail samples reveals fungal hyphae.
+T: Hypha | A thin, branching, tube-like thread that makes up the body of most fungi
+T: Mycelium | The network of hyphae that forms the body of a fungus
+T: Septum | A perforated cross-wall that divides a hypha into compartments
+T: Septate | Describes hyphae divided by septa
+T: Aseptate | Describes hyphae with no cross-walls, forming one continuous tube
+T: Chitin | The tough polysaccharide that makes up fungal cell walls
+Q: What is a hypha? | A thin, branching fungal thread.
+Q: What are fungal cell walls made of? | Chitin.
+Q: What is a septum? | A cross-wall with pores, dividing a hypha into compartments.
+Q: What can pass through septal pores? | Cytoplasm, molecules, ions and organelles.
+Q: How is a damaged compartment isolated? | Its septal pore is plugged.
+Q: Name a fungus with septate hyphae. | A dermatophyte (athlete's foot) or Aspergillus.
+SUM: Most fungi grow as hyphae with chitin walls, forming a mycelium.
+SUM: In septate hyphae, cross-walls called septa divide the hypha into compartments.
+SUM: Pores in the septa let molecules, ions and cytoplasm move between compartments.
+SUM: Plugging a pore isolates a damaged or non-functioning compartment.
+SUM: Microscopy shows whether hyphae are septate, helping to identify fungal infections.
+SRC: OCR Cambridge Advanced National in Human Biology (H049) specification, section 4.1.2 "Structure of fungi" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: OpenStax, Biology 2e, section 24.1 "Characteristics of Fungi": hyphae, mycelium, chitin cell walls, and septate and coenocytic hyphae with perforated septa | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi
+
+## Sources of pathogens
+TIER: AI-checked
+S: Some infections only ever pass between people; others come from animals, or from soil and water. This lesson classifies infectious diseases by where the pathogen lives, as anthroponoses, zoonoses and sapronoses, and explains why the source decides how a disease can be controlled.
+LV: Level 3 · BTEC National Applied Human Biology
+O: Classify infectious diseases by the source of the pathogen as anthroponoses, zoonoses or sapronoses, with examples
+O: Explain how the source of a pathogen affects the way a disease can be prevented or controlled
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.97 @1
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.278 @1,2
+H: Where pathogens come from @1
+HOOK: Smallpox has been wiped out, yet rabies, which also has a vaccine, still kills tens of thousands of people every year. Why could one be eradicated and not the other?
+P: The **source**, or **reservoir**, of a pathogen is where it normally lives and multiplies, and from where it reaches people. Infectious diseases are grouped into three kinds by their source.
+P: **Anthroponoses** have **humans** as their only reservoir: the pathogen passes from one person to another. Examples include **measles**, **typhoid** and **smallpox**.
+P: **Zoonoses** have **other animals** as their reservoir, and the pathogen passes from animals to humans: by bites, by contact, by eating infected food, or through a vector such as a tick. Examples include **rabies** (dogs and bats), **salmonellosis** (poultry and eggs), **avian influenza** (birds) and **Lyme disease** (from deer and rodents, via ticks).
+P: **Sapronoses** have the **non-living environment**, such as **soil** or **water**, as their reservoir: the pathogen can grow there without any host. Examples include **Legionnaires' disease** (Legionella bacteria in water systems), **tetanus** (Clostridium tetani spores in soil) and **aspergillosis** (a fungus in soil and decaying plants).
+P: The groups can shift over time. **HIV** began as a zoonosis, when a related virus passed from chimpanzees to humans, but it now spreads from person to person as an anthroponosis.
+!: "A zoonosis is any disease carried by an insect." A vector such as a mosquito may carry an anthroponosis between people, as in human malaria; a disease is a zoonosis only when **animals** are the reservoir.
+DNEED: Three-column diagram with a person, an animal and soil/water as reservoirs, arrows to a human labelled anthroponosis, zoonosis and sapronosis, with two example diseases under each
+DNEED: Timeline of HIV moving from a chimpanzee reservoir (zoonosis) to person-to-person spread (anthroponosis)
+M1@1: Legionnaires' disease is caught from bacteria living in water systems. Which type of disease is it? | Sapronosis | Zoonosis | Anthroponosis | Inherited disease | The reservoir is the non-living environment (water), so it is a sapronosis.
+MATCH1@1: Match each disease to its source. | Measles = Other humans ; Rabies = Infected animals ; Tetanus = Soil ; Legionnaires' disease = Water systems | The source is where the pathogen normally lives.
+K: **Anthroponoses**: reservoir is **humans** (measles, typhoid, smallpox). **Zoonoses**: reservoir is **other animals** (rabies, salmonellosis, avian influenza, Lyme disease). **Sapronoses**: reservoir is **soil or water** (Legionnaires' disease, tetanus, aspergillosis).
+H: Why the source matters for control @2
+P: **Anthroponoses** can, in principle, be **eradicated**. If enough people are immune, by vaccination, the pathogen has nowhere left to survive. This is how **smallpox** was declared eradicated in 1980. Isolation, contact tracing and treating cases all break the chain between people.
+P: **Zoonoses** cannot be eradicated by protecting humans alone, because the pathogen keeps surviving in animals. Control targets the animal reservoir and the route to people: **vaccinating dogs** against rabies, **culling** infected poultry, cooking meat and eggs thoroughly, and avoiding tick bites. Linking human, animal and environmental health in this way is called a **One Health** approach.
+P: **Sapronoses** cannot be eradicated, because the pathogen lives freely in the environment. Control means managing the environment and protecting people: keeping hot water systems above about 60 °C and cleaning cooling towers to stop Legionella growing, cleaning wounds, and **vaccinating** against tetanus.
+!: "If there is a vaccine, a disease can always be eradicated." A human vaccine can protect people from rabies or tetanus, but the pathogen still survives in animals or soil, so the disease cannot be wiped out.
+DNEED: Table-style diagram linking each source type to its control: vaccination and isolation for anthroponoses, animal vaccination and culling for zoonoses, water and soil management for sapronoses
+M2@2: Why can't rabies be eradicated by vaccinating people alone? | The virus survives in animal reservoirs | Rabies has no vaccine | Rabies only spreads between people | The virus lives in soil | Rabies is a zoonosis: wild and domestic animals keep the virus circulating.
+SA2@2: Suggest two ways of reducing cases of Legionnaires' disease in a hotel. | Keep hot water above about 60 °C and cold water cool so the bacteria cannot grow; regularly clean and disinfect showers, water tanks and air-conditioning cooling towers. | Control water temperature ; Clean or disinfect water systems ; Targets the environmental reservoir
+K: **Anthroponoses**: break person-to-person spread; can be **eradicated** by vaccination (smallpox). **Zoonoses**: control the **animal reservoir** and route to people (**One Health**). **Sapronoses**: manage **soil and water** sources and protect people; cannot be eradicated.
+EXAM3#biology-u15-289-e1@1: Explain the difference between an anthroponosis, a zoonosis and a sapronosis. | 3 | An anthroponosis is a disease whose pathogen lives only in humans and spreads from person to person. A zoonosis is a disease whose pathogen lives in other animals and passes from them to humans. A sapronosis is a disease whose pathogen lives in the non-living environment, such as soil or water. | Anthroponosis: reservoir is humans ; Zoonosis: reservoir is other animals ; Sapronosis: reservoir is soil or water | Defining zoonoses as diseases spread by insects ; Giving examples without definitions |  | One mark for each correct definition.
+EXAM2#biology-u15-289-e2@1: Identify the source of each disease, salmonellosis and tetanus, and classify it. | 2 | Salmonellosis is a zoonosis, because the bacteria come from animals such as poultry. Tetanus is a sapronosis, because the bacteria live as spores in soil. | Salmonellosis: zoonosis, from animals such as poultry ; Tetanus: sapronosis, from soil | Calling tetanus an anthroponosis ; No reason given |  | Each mark needs the type and a reason.
+EXAM4#biology-u15-289-e3@2: Smallpox has been eradicated but rabies has not. Explain why, with reference to the source of each pathogen. | 4 | Smallpox is an anthroponosis: the virus only lives in humans. Vaccinating enough people left the virus with no host, so it died out. Rabies is a zoonosis: the virus lives in animals such as dogs and bats. Vaccinating humans protects them, but the virus keeps circulating in animals, so it cannot be eradicated without controlling it in the animal reservoir. | Smallpox is an anthroponosis; humans are the only reservoir ; Vaccination removed all hosts, so the virus died out ; Rabies is a zoonosis with an animal reservoir ; → Virus survives in animals, so human vaccination alone cannot eradicate it | Saying rabies has no vaccine ; Not mentioning the reservoir ; Describing symptoms instead |  | Two marks for each disease; the answer must link source to control.
+EV: established | Infectious diseases can be classified by reservoir: anthroponoses (human reservoir), zoonoses (animal reservoir) and sapronoses (abiotic environment such as soil or water).
+EV: established | Smallpox, an anthroponosis, was declared eradicated in 1980; diseases with animal or environmental reservoirs cannot be eradicated by human vaccination alone.
+T: Reservoir | The place where a pathogen normally lives and multiplies
+T: Anthroponosis | A disease whose pathogen's reservoir is humans
+T: Zoonosis | A disease whose pathogen passes to humans from an animal reservoir
+T: Sapronosis | A disease whose pathogen's reservoir is the non-living environment, such as soil or water
+T: One Health | An approach that links human, animal and environmental health to control disease
+Q: What is the reservoir of a zoonosis? | Other animals.
+Q: Give an example of a sapronosis. | Legionnaires' disease, tetanus or aspergillosis.
+Q: Give an example of an anthroponosis. | Measles, typhoid or smallpox.
+Q: Why can anthroponoses in principle be eradicated? | Humans are the only host, so immunising enough people leaves the pathogen nowhere to survive.
+SUM: Anthroponoses spread between humans, who are the only reservoir.
+SUM: Zoonoses come from animal reservoirs; sapronoses come from soil or water.
+SUM: The source decides control: vaccination can eradicate anthroponoses, zoonoses need animal control, and sapronoses need environmental management.
+SRC: Pearson, BTEC Level 3 National in Applied Human Biology specification, Unit 1 "Principles of Applied Human Biology" | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: OpenStax, Microbiology, section 16.3 "Modes of Disease Transmission": reservoirs, zoonoses and transmission routes | secondary | 2026-12-08 | https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission
+
+## Prion diseases
+TIER: AI-checked
+S: Most infections are caused by living things or viruses, but one group of brain diseases is passed on by a protein. This lesson explains what prions are, how they damage the brain, and how Creutzfeldt-Jakob disease and kuru are caught.
+LV: Level 3 · BTEC National Applied Human Biology
+O: Explain what a prion is and how prions damage the brain
+O: Describe sporadic, acquired and variant Creutzfeldt-Jakob disease and how each arises
+O: Describe kuru and how it was spread and brought under control
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.106 @1,2,3
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.287 @1,2,3
+H: What prions are @1
+HOOK: Surgical instruments boiled and sterilised in the normal way have still passed on a fatal brain disease. The cause turned out to be a protein, not a microbe.
+P: A **prion** is an **abnormally folded protein** that can cause disease. Everyone makes a normal **prion protein** (PrP), found mostly on the surface of nerve cells. A prion has the same amino acid sequence but is folded into a different shape.
+P: When a prion touches a normal prion protein, it makes the normal protein **refold** into the abnormal shape. Each new prion can then convert more, in a chain reaction. The abnormal proteins stick together into clumps that nerve cells can't break down, so the cells die.
+DNEED: A chain-reaction diagram: a normal prion protein drawn as a coiled shape, a prion drawn as a flat folded sheet, the prion touching a normal protein and converting it, then two prions converting two more, ending in a clump of prions beside a dying nerve cell.
+P: As nerve cells die, tiny holes form in the brain, so it looks like a sponge under a microscope. These diseases are called **transmissible spongiform encephalopathies** (TSEs). They cause rapidly worsening **dementia**, loss of coordination (**ataxia**) and jerky movements, and they are always **fatal**.
+DNEED: Two brain tissue sections under a microscope side by side: healthy tissue with closely packed nerve cells, and prion-diseased tissue full of small round holes, labelled spongiform change.
+P: Prions contain **no DNA or RNA**. They are **not destroyed** by normal cooking or sterilisation, and the immune system doesn't attack them because they are the body's own protein in a different shape. There is no cure.
+!: "Prion diseases can be treated with antibiotics or antivirals." Prions aren't living and have no genetic material, so these drugs have nothing to act on.
+M1@1: How does a prion cause more prions to form? | It makes normal prion protein refold into its abnormal shape | It copies its own DNA inside the nucleus of nerve cells | It divides into two by binary fission in the brain | It injects its RNA into nerve cells to make new copies | Prions have no genetic material; they convert the normal protein by changing its shape.
+SA1@1: Explain why prions are so difficult to destroy and to treat. | Prions are proteins, not living cells, and have no DNA or RNA, so antibiotics and antivirals don't work. They aren't destroyed by normal sterilisation or cooking. The immune system doesn't recognise them as foreign. | Not living, no DNA or RNA, so drugs don't act ; Resist normal sterilisation or cooking ; Not recognised by the immune system
+K: A **prion** is a **misfolded protein** that makes normal **prion protein** refold. Clumps kill nerve cells, leaving the brain **spongy**: **dementia**, **ataxia**, always **fatal**. No DNA or RNA, **resistant to sterilisation**, no immune response, **no cure**.
+H: Creutzfeldt-Jakob disease @2
+P: **Creutzfeldt-Jakob disease** (**CJD**) is the main human prion disease. It is rare and has several forms:
+- **sporadic CJD**, the most common, arises for no known reason when a normal prion protein misfolds by chance, usually in people over 60;
+- **inherited CJD** is caused by a mutation in the prion protein gene, passed on in families;
+- **acquired** (**iatrogenic**) **CJD** is caught accidentally through medical treatment: from contaminated brain surgery instruments, grafts of tissue from infected donors, or growth hormone extracted from human pituitary glands before synthetic hormone was used;
+- **variant CJD** (**vCJD**) comes from eating beef products infected with **BSE** ("mad cow disease"), a prion disease of cattle.
+DNEED: A four-branch chart titled forms of CJD: sporadic (chance misfolding), inherited (gene mutation), acquired (instruments, grafts, pituitary hormone) and variant (BSE-infected beef), each with its main source shown by a small icon.
+P: Variant CJD was first identified in the UK in 1996. Compared with sporadic CJD, it affects **younger people**, often starts with **anxiety or depression**, and progresses more slowly. Banning cattle brain and spinal cord from food, and changing how cattle feed was made, caused cases to fall to very few.
+!: "All CJD comes from eating infected beef." Only variant CJD is linked to BSE. Most cases are sporadic.
+M2@2: A patient developed CJD years after receiving growth hormone extracted from human pituitary glands. Which form is this? | Acquired CJD | Sporadic CJD | Variant CJD | Inherited CJD | It was caught through a medical treatment, so it is acquired, or iatrogenic.
+MATCH2@2: Match each form of CJD to its cause. | Sporadic = A protein misfolds by chance ; Inherited = A mutation in the prion protein gene ; Acquired = Medical procedures with contaminated tissue or instruments ; Variant = Eating BSE-infected beef | Each form of CJD starts in a different way.
+K: **CJD** forms: **sporadic** (chance misfolding, most common), **inherited** (gene mutation), **acquired** or **iatrogenic** (instruments, grafts, pituitary hormone) and **variant** (**BSE**-infected beef; younger patients, psychiatric symptoms first).
+H: Kuru @3
+P: **Kuru** is a prion disease once common among the **Fore people** of **Papua New Guinea**. It spread through **funeral rites** in which relatives ate the bodies of the dead, including the brain, as a mark of respect. Women and children, who ate more of the brain, were most affected.
+P: The local name means "trembling", from the shaking and loss of coordination it causes. When the practice ended in the late 1950s, new cases fell. A few appeared decades later, showing that prion diseases can have an **incubation period of over 50 years**.
+P: Some Fore people who survived the epidemic carry a variant of the prion protein gene that protects against kuru, an example of natural selection in humans.
+M3@3: Why did kuru cases fall after the late 1950s? | The practice of eating dead relatives at funerals stopped | A vaccine against kuru was developed and given to all children | Antibiotics were used to cure everyone who was infected | The prions evolved over time to become harmless to people | Without eating infected brain tissue, the prions were no longer passed on.
+K: **Kuru**: a prion disease of the **Fore people** of **Papua New Guinea**, spread by eating dead relatives at **funerals**. Cases fell when the practice stopped, but its **incubation** can exceed **50 years**.
+EXAM3#biology-u15-293-e1@1: Explain how a prion causes damage to the brain. | 3 | A prion is a misfolded protein. It makes normal prion protein in nerve cells refold into the abnormal shape, so more prions form. The prions clump together and kill nerve cells, leaving holes so the brain becomes spongy. | Prion is a misfolded protein ; Converts normal prion protein to the abnormal shape ; Clumps kill nerve cells or brain becomes spongy | Calling a prion a virus or bacterium ; Saying prions contain DNA |  | Accept chain reaction for the second mark.
+EXAM4#biology-u15-293-e2@2: Compare variant CJD with sporadic CJD. | 4 | Variant CJD is caught by eating beef infected with BSE, while sporadic CJD arises by chance with no known cause. Variant CJD affects younger people, whereas sporadic CJD usually affects people over 60. Variant CJD often begins with psychiatric symptoms and lasts longer. Sporadic CJD is far more common. | Variant from BSE-infected beef; sporadic by chance ; Variant in younger people; sporadic in older people ; Variant starts with psychiatric symptoms or progresses more slowly ; Sporadic is more common | Describing one form only ; Saying sporadic CJD is caught from food |  | Each mark needs a comparison or a clear point about both forms.
+EXAM3#biology-u15-293-e3@3: Explain how the spread of kuru shows that prion diseases can have very long incubation periods. | 3 | Kuru was spread by eating the bodies of dead relatives. This practice stopped in the late 1950s, so no new infections could happen after then. Yet cases appeared decades later, so the incubation period is very long: it can exceed 50 years. | Spread by eating dead relatives ; Practice ended in the late 1950s, so no new infections ; → Cases appeared decades later, so the incubation period is very long | Saying kuru is caught from cattle ; Not linking the end of the practice to the timing |  | Allow 40 or more years.
+EV: established | Prion diseases are caused by a misfolded form of the prion protein that converts the normal protein to the abnormal shape.
+EV: established | Variant CJD is linked to eating products from cattle infected with BSE.
+T: Prion | An abnormally folded protein that can make normal prion protein misfold
+T: Spongiform encephalopathy | A disease that leaves holes in the brain, making it look like a sponge
+T: Creutzfeldt-Jakob disease | A fatal human prion disease of the brain
+T: Iatrogenic | Caused accidentally by medical treatment
+T: Variant CJD | A form of CJD caught from eating beef infected with BSE
+T: Kuru | A prion disease once spread by eating dead relatives in Papua New Guinea
+T: Incubation period | The time between infection and the first symptoms
+Q: What is a prion? | A misfolded protein that makes normal prion protein misfold.
+Q: Why can't antibiotics treat prion diseases? | Prions aren't living and have no DNA or RNA.
+Q: Which is the most common form of CJD? | Sporadic CJD.
+Q: What causes variant CJD? | Eating beef products infected with BSE.
+Q: How was kuru spread? | By eating the bodies of dead relatives at funerals.
+SUM: Prions are misfolded proteins that convert normal prion protein and kill nerve cells, leaving the brain spongy.
+SUM: Prions have no DNA or RNA, resist sterilisation, trigger no immune response and cause fatal disease with no cure.
+SUM: CJD can be sporadic, inherited, acquired through medical treatment, or variant, from BSE-infected beef.
+SUM: Kuru spread through funeral cannibalism in Papua New Guinea and showed incubation periods can exceed 50 years.
+SRC: Pearson BTEC National, Applied Human Biology specification, Unit 1, content on prion diseases | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: OpenStax, Biology 2e, section 21.4 "Other Acellular Entities: Prions and Viroids": prion structure and disease | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/21-4-other-acellular-entities-prions-and-viroids
+SRC: NHS, "Creutzfeldt-Jakob disease (CJD)": types of CJD and how it is caught | secondary | 2026-12-08 | https://www.nhs.uk/conditions/creutzfeldt-jakob-disease-cjd/
 
 ## Communicable diseases
 TIER: AI-checked

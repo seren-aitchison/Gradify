@@ -2110,6 +2110,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Lasting power of attorney: A legal document letting someone make decisions on another's behalf (https://getgradify.com/terms/lasting-power-of-attorney/)
 - Latency: A period when a virus stays inactive inside host cells (https://getgradify.com/terms/latency/)
 - Latent condition: A hidden weakness in a system created by earlier decisions (https://getgradify.com/terms/latent-condition/)
+- Leaching: Water washing soluble ions out of the soil into rivers and lakes (https://getgradify.com/terms/leaching/)
 - Leading question: A question that suggests the answer the interviewer wants (https://getgradify.com/terms/leading-question/)
 - Learning styles: The idea that people learn best in a preferred mode, which lacks evidence (https://getgradify.com/terms/learning-styles/)
 - Lever: A rigid bar that turns about a fixed point; in the body, a bone moved by a muscle about a joint (https://getgradify.com/terms/lever/)

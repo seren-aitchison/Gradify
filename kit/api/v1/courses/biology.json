@@ -2673,8 +2673,53 @@
      "module": "Organisation"
     },
     {
+     "id": "u15-281",
+     "title": "Anaemia, thalassaemia and sickle cell disease",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-282",
+     "title": "Lymphomas",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-285",
+     "title": "Nutrient deficiency diseases in humans",
+     "module": "Organisation"
+    },
+    {
      "id": "u15-29",
      "title": "Transpiration",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-290",
+     "title": "Gene mutations and disease: albinism and sickle cell anaemia",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-291",
+     "title": "Allergies, asthma and anaphylaxis",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-292",
+     "title": "Urinalysis",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-294",
+     "title": "Implications of disease diagnosis",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-296",
+     "title": "Cancer screening and early detection",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-297",
+     "title": "Preventative health care",
      "module": "Organisation"
     },
     {
@@ -2823,6 +2868,11 @@
      "module": "Energy transfers in and between organisms"
     },
     {
+     "id": "u15-280",
+     "title": "Investigating mineral deficiencies in plants",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
      "id": "u15-100",
      "title": "Trophic levels",
      "module": "Ecology"
@@ -2860,6 +2910,11 @@
     {
      "id": "u15-252",
      "title": "Biological control and invasive species",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-288",
+     "title": "Seed germination",
      "module": "Ecology"
     },
     {
@@ -2935,6 +2990,31 @@
     {
      "id": "u15-246",
      "title": "Continuous and discontinuous variation",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-279",
+     "title": "Classifying arthropods by their features",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-284",
+     "title": "Gametogenesis and fertilisation in mammals",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-286",
+     "title": "Flower structure and pollination",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-287",
+     "title": "Fertilisation in flowering plants",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-295",
+     "title": "Breeding disease-resistant wheat and rice",
      "module": "Inheritance, variation and evolution"
     },
     {
@@ -3180,6 +3260,21 @@
     {
      "id": "u15-278",
      "title": "How drugs act in the body",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-283",
+     "title": "Septate fungal hyphae",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-289",
+     "title": "Sources of pathogens",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-293",
+     "title": "Prion diseases",
      "module": "Infection and response"
     },
     {
