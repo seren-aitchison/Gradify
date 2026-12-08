@@ -9,6 +9,7 @@ LV: GCSE · Foundation and Higher
 O: Describe the features that plant and animal (eukaryotic) cells share
 O: Describe the structure of a bacterial (prokaryotic) cell and explain how to tell it apart from a eukaryotic cell
 O: Compare the sizes of cells using micrometres, standard form and orders of magnitude
+O: Describe the cell wall, capsule and shapes of bacteria, explain Gram staining, and compare bacteria with viruses
 REQ: aqa-gcse-biology:4.1.1.1.a @1
 REQ: aqa-gcse-biology:4.1.1.1.b @2
 REQ: aqa-gcse-biology:4.1.1.1.c @3
@@ -77,6 +78,17 @@ K: An order of magnitude is a factor of 10. Bacteria (about 1 µm) are one to tw
 IX: cell-scale
 M3@2,3: A student sees a cell 50 µm across with a nucleus and no cell wall, and says it is a bacterium because it is too small to see without a microscope. Which correction is right? | It has a nucleus, so it is eukaryotic, and it is 10 to 50 times bigger than most bacteria | It has no cell wall, so it is prokaryotic, but it is too big to be a bacterium | It has a nucleus, so it is a bacterium, as it is too small to be a plant or animal cell | Being too small to see by eye shows it is prokaryotic, whatever its structures | The nucleus decides it: this cell is eukaryotic. 50 µm is a normal size for a plant or animal cell and well over the 1–5 µm of bacteria. Nearly all cells are too small to see by eye, so that tells you nothing.
 SA2@3: Explain why scientists write cell sizes in standard form when comparing a virus, a bacterium and a human egg cell. | Their sizes cover a huge range, from about 1 × 10^{-7} m for a flu virus to about 1 × 10^{-4} m for an egg cell, so written in metres they need long strings of zeros that are easy to miscount. In standard form the power of ten shows the size at a glance, and subtracting powers of ten shows how many orders of magnitude apart two sizes are: the egg cell (10^{-4} m) is two orders of magnitude bigger than a bacterium (10^{-6} m). | The sizes span several orders of magnitude ; Avoids lots of zeros (long strings that are easy to miscount) ; The power of ten shows the size (at a glance) ; Subtracting powers of ten gives the orders of magnitude between two sizes
+H: Bacteria up close, and viruses @4
+P: An **electron microscope** shows much more detail than a light microscope, including the small **ribosomes** of bacteria and the **mitochondria** and **chloroplasts** of a plant cell such as a palisade cell.
+- **Cell wall**: in bacteria it is made of **peptidoglycan**, not the cellulose found in plant cell walls.
+- **Capsule** (slime layer): a sticky outer layer in some bacteria. It helps them stick to surfaces and protects them from drying out and from white blood cells.
+- **Gram staining**: **Gram-positive** bacteria have a thick peptidoglycan wall that keeps a purple stain. **Gram-negative** bacteria have a thin wall with an extra outer membrane, so they lose the purple and look pink.
+- Shapes: **cocci** are spheres, **bacilli** are rods and **spirilla** are spirals.
+- **Viruses** are not cells. A virus is a protein coat around DNA or RNA, with no cytoplasm, membrane or ribosomes. Most are about 20–300 nm across, so they can only be seen with an electron microscope.
+- **Units**: each smaller unit is 1000 times smaller: 1 mm = 10⁻³ m, 1 µm = 10⁻⁶ m, 1 nm (**nanometre**) = 10⁻⁹ m and 1 pm (**picometre**) = 10⁻¹² m. A virus 100 nm across is 0.1 µm, or 1 × 10⁻⁷ m.
+D: bio-gcse-bacterial-cell
+M1@4: Which feature do bacteria have but viruses do not? | Ribosomes | Genetic material | A protein coat | A nucleus | Viruses have genetic material inside a protein coat, but no ribosomes; neither has a nucleus.
+K: Bacterial walls are **peptidoglycan**; Gram-positive walls are thick, Gram-negative are thin with an outer membrane. Shapes: **cocci**, **bacilli**, **spirilla**. **Viruses** are not cells: just nucleic acid in a protein coat.
 EXAM3#biology-u15-01-e1@2: Describe how the genetic material in a bacterial cell is different from the genetic material in an animal cell. | 3 | In an animal cell, the DNA is enclosed in a nucleus. A bacterial cell has no nucleus, so its DNA is not inside a nucleus: it lies free in the cytoplasm as a single loop. Bacteria may also have small rings of DNA called plasmids. | Animal cell: DNA inside a nucleus ; Bacterial cell: DNA not inside a nucleus (free in the cytoplasm) ; Bacterial DNA is a single loop ; Bacteria may have plasmids (small rings of DNA) | Saying bacteria have no DNA, rather than no nucleus ; Calling plasmids the bacterium's nucleus or main DNA ; Describing only the bacterium, with nothing about the animal cell |  | A describe question rewards accurate facts, one mark each. It asks for a difference, so say where the DNA is in both cells: in a nucleus in the animal cell, free in the cytoplasm in the bacterium. The single loop and the plasmids are the other marks.
 EXAM3#biology-u15-01-e2@1,2: Compare the structure of a eukaryotic cell with the structure of a prokaryotic cell. | 4 | Both have a cell membrane and cytoplasm, and both contain genetic material (DNA). In a eukaryotic cell the DNA is in a nucleus, but a prokaryotic cell has no nucleus. Prokaryotic DNA is a single loop, and there may be plasmids. Prokaryotic cells are much smaller than eukaryotic cells. | Both have a cell membrane ; Both have cytoplasm ; Both have genetic material (DNA) ; Nucleus (in eukaryotic cells only) ; Prokaryotic DNA is a single loop (and may have plasmids) ; Prokaryotic cells are much smaller | Giving only differences: "compare" needs at least one similarity ; Saying prokaryotic cells have no DNA ; Saying a cell wall shows a cell is prokaryotic, when plant cells have one too |  | Compare means similarities and differences, so the best answers pair them using words such as "both", "but" and "whereas". The nucleus is the difference examiners look for first; the DNA loop and the size difference earn the rest.
 EXAM3#biology-u15-01-e3@2: Explain why a cell that is 2 µm long, with a cell wall but no nucleus, cannot be a plant cell. | 3 | The cell has no nucleus, so it is prokaryotic, most likely a bacterium. Plant cells are eukaryotic, so a plant cell would have a nucleus. Bacteria have cell walls too, so having a cell wall does not show it is a plant cell. | Has no nucleus, so it is a bacterium (prokaryotic) ; → Plant cells are eukaryotic, so they would have a nucleus ; Bacteria have cell walls too, so a wall does not mean plant | Saying only that it is too small, without using the missing nucleus ; Saying "it has no nucleus" without linking it to what a plant cell would have |  | An explain question rewards reasons that are linked. The mark most often missed is the linking one: not just "it has no nucleus", but that a plant cell is eukaryotic and so would have one. The cell wall point shows why the obvious clue is a trap.
@@ -89,6 +101,10 @@ T: Cell wall | A layer outside the cell membrane that strengthens the cell; foun
 T: Plasmid | A small ring of DNA, separate from the main DNA loop, found in many bacteria
 T: Micrometre (µm) | One millionth of a metre (1 × 10^{-6} m); 1000 µm make 1 mm
 T: Order of magnitude | A factor of ten: two orders of magnitude bigger means about 100 times bigger
+T: Peptidoglycan | The substance that bacterial cell walls are made of
+T: Capsule | A sticky protective layer outside the cell wall of some bacteria
+T: Gram stain | A stain that sorts bacteria into Gram-positive and Gram-negative by the structure of their cell walls
+T: Virus | A non-living particle of DNA or RNA inside a protein coat, which can only reproduce inside a host cell
 Q: What is the key difference between a eukaryotic cell and a prokaryotic cell? | A eukaryotic cell keeps its DNA in a nucleus; a prokaryotic cell has no nucleus, so its DNA lies free in the cytoplasm.
 Q: Name three things that every plant and animal cell has. | A cell membrane, cytoplasm, and a nucleus that holds the cell's DNA.
 Q: Describe the genetic material of a bacterial cell. | A single loop of DNA free in the cytoplasm, often with plasmids: small extra rings of DNA.
@@ -97,12 +113,14 @@ Q: What should you look for first to decide if a cell is eukaryotic or prokaryot
 Q: How many micrometres are there in one millimetre? | 1000. One micrometre is 1 × 10^{-6} m.
 Q: How big are most bacteria compared with plant and animal cells? | Most bacteria are about 1 µm long; plant and animal cells are about 10–100 µm, one to two orders of magnitude bigger.
 Q: Something is about 1000 times bigger than another thing. How many orders of magnitude is that? | Three, because 1000 = 10 × 10 × 10 = 10^{3}.
+Q: Why do Gram-negative bacteria not stay purple in a Gram stain? | Their peptidoglycan wall is thin and covered by an outer membrane, so the purple stain washes out.
 SUM: Plant and animal cells are eukaryotic: their genetic material sits inside a nucleus, surrounded by cytoplasm and a cell membrane.
 SUM: Bacterial cells are prokaryotic: they have a cell membrane, cytoplasm and a cell wall, but no nucleus.
 SUM: A bacterium's main DNA is a single loop free in the cytoplasm, and many bacteria also carry plasmids, which are small extra rings of DNA.
 SUM: To tell the designs apart, look for a nucleus; a cell wall alone doesn't decide it, because plant cells have one too.
 SUM: Most bacteria are about 1 µm long, while plant and animal cells are about 10–100 µm: one to two orders of magnitude bigger.
 SUM: An order of magnitude is a factor of ten, and sizes in standard form can be compared by subtracting their powers of ten.
+SUM: Bacteria have peptidoglycan walls and come in three shapes; viruses are not cells at all.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.1 "Eukaryotes and prokaryotes" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 4.2 "Prokaryotic Cells": structure, and cell sizes (prokaryotic 0.1–5.0 µm; eukaryotic 10–100 µm; Figure 4.6) | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells
 SRC: OpenStax, Biology 2e, section 4.1 "Studying Cells": red blood cell about 8 µm across | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/4-1-studying-cells
@@ -217,6 +235,7 @@ LV: GCSE · Foundation and Higher
 O: Explain how sperm cells, nerve cells and muscle cells are adapted to their functions
 O: Explain how root hair cells, xylem cells and phloem cells are adapted to their functions
 O: Use information you are given about any cell to explain how its structure helps it do its job in a tissue, an organ or the whole organism
+O: Explain how egg cells and ciliated epithelial cells are adapted to their functions, and describe where and how fertilisation happens
 REQ: aqa-gcse-biology:4.1.1.3.b @1,2
 REQ: aqa-gcse-biology:4.1.1.3.a @3
 PRE: Animal and plant cells
@@ -269,6 +288,16 @@ NUM2@3: A question gives an axon of a nerve cell as 0.9 m long, and the cell bod
 M4@3: A ciliated cell lines the airways. It has tiny hairs (cilia) on its surface that beat to sweep mucus away from the lungs, and it contains many mitochondria. Why does it need many mitochondria? | To release energy for the cilia to keep beating | To make the mucus stick to dust and germs | To give the cell a larger surface area | To store the mucus until it is swept away | Beating cilia uses energy, and mitochondria release energy by respiration. The surface area comes from the cell's shape, and mucus is not made or stored by mitochondria.
 SA2@1: Explain how a sperm cell is adapted to its function. | Its job is to reach an egg and fertilise it. It has a tail so it can swim to the egg. Its middle section is packed with mitochondria, which release energy by respiration for the tail. Its acrosome holds enzymes that digest a way into the egg. Its nucleus has half the usual genetic material, so the fertilised egg has the full amount. | Tail so it can swim (to the egg) ; Many mitochondria release energy (for the tail) ; Acrosome holds enzymes that digest into the egg ; Nucleus has half the genetic material
 K: For any cell: find its job, pick out each feature, and link the feature to the job with "so" or "which means". Its job is its part in a tissue, an organ or the whole organism.
+H: Egg cells, ciliated cells and fertilisation @4
+P: An **egg cell** is one of the largest cells in the body. Its adaptations:
+- Its **cytoplasm is packed with nutrients**, such as lipids and proteins, to feed the embryo through its first cell divisions.
+- It has a **haploid nucleus**, with half the normal number of chromosomes, made by **meiosis**. When it joins with a haploid sperm, the new cell gets the full number.
+- Its **outer layer changes** straight after one sperm gets in, so **no other sperm** can enter.
+P: **Ciliated epithelial cells** line the airways and the **oviducts**. Their surface is covered in tiny hair-like **cilia** that beat together in waves. In the trachea they sweep **mucus**, with trapped dust and microorganisms, up to the throat. In the oviduct they move the **egg** towards the uterus. They contain many **mitochondria** to release energy for the beating.
+P: **Fertilisation** usually happens in the **oviduct**. Sperm swim from the vagina, through the uterus and into the oviduct. When a sperm reaches the egg, its **acrosome** releases enzymes that digest a path through the egg's outer layer. The membranes of the sperm and egg fuse, the sperm's nucleus enters, and the two haploid nuclei join to make a **diploid zygote**.
+D: bio-gcse-sperm-cell
+M1@4: Why does the egg's outer layer change once a sperm has got in? | To keep any other sperm out | To help the egg move down the oviduct | To stop the egg's nutrients leaking out | To let the acrosome release its enzymes | Extra sperm would give the zygote too many chromosomes, so the changed layer keeps them out.
+K: An **egg cell** has **nutrients** in its cytoplasm, a **haploid nucleus** and an **outer layer** that changes after one sperm enters. **Ciliated cells** beat **cilia** to move mucus or the egg. **Fertilisation** happens in the **oviduct**: the **acrosome** digests the outer layer, and the nuclei fuse into a **diploid zygote**.
 EXAM3#biology-u15-03-e1@2: Explain how xylem cells are adapted to their function. | 4 | Xylem carries water and mineral ions up the plant. The cells are dead, with no contents, and have no end walls, so they form hollow tubes that water can flow through without anything in the way. Their walls are strengthened with lignin, so the tubes don't collapse and they support the plant. | Xylem carries water (and mineral ions) ; Dead cells with no contents ; → No end walls, so a hollow tube for water to flow through ; → Lignin strengthens the walls (so they don't collapse) | Saying xylem carries sugars, which is phloem's job ; Listing features with no link to carrying water ; Saying xylem cells are alive |  | An explain-adaptation question rewards features linked to the job. State the job first, then give each feature with "so" and what it does for water transport. A list of features alone earns only some of the marks.
 EXAM2#biology-u15-03-e2@2: Explain why root hair cells are good at absorbing water from the soil. | 2 | A root hair cell has a long, thin root hair that grows out between the soil particles. This gives it a large surface area, so it can absorb more water. | Long, thin extension (root hair) into the soil ; → Gives a large surface area (for absorbing water) | Saying it has many chloroplasts ; Saying "it has a root hair" without saying it gives a large surface area |  | The second mark is for the link: the root hair matters because it gives a large surface area, so more water can be absorbed. Naming the root hair alone is half the answer.
 EXAM3#biology-u15-03-e3@3: Explain how protein filaments and many mitochondria help a muscle cell do its job in the body. | 3 | Muscle cells contract to move parts of the body. The protein filaments slide over each other, making the cell shorter, so it contracts. The many mitochondria release the energy needed for contraction by respiration. | Muscle cells contract (to move the body) ; → Protein filaments slide over each other to make the cell shorter ; → Mitochondria release energy (for contraction) by respiration | Saying mitochondria make energy, rather than release it ; Saying muscle cells use the filaments to carry impulses, which is nerve cells' job ; Not saying what the muscle cell's job is |  | This question gives you the features and asks you to link them to the job, so the marks are for the links. Start with the job (contraction), then explain each feature in turn. Say energy is released or transferred by respiration, never made.
@@ -282,6 +311,8 @@ T: Root hair | A long, thin extension of a root hair cell that gives a large sur
 T: Xylem | Hollow tubes of dead cells, strengthened with lignin, that carry water and mineral ions up a plant
 T: Phloem | Tubes of living cells with pores in their end walls that carry dissolved sugars around a plant
 T: Lignin | A strong substance that thickens and strengthens the walls of xylem cells
+T: Cilia | Tiny hair-like structures on the surface of some cells that beat to move substances along
+T: Fertilisation | The fusing of a sperm nucleus with an egg nucleus to make a zygote
 Q: What is a specialised cell? | A cell whose structure (its shape and the parts it has) is adapted to carry out one particular job.
 Q: Give three ways a sperm cell is adapted. | A tail to swim; many mitochondria to release energy for the tail; an acrosome with enzymes to digest into the egg. (Also: a nucleus with half the genetic material.)
 Q: How is a nerve cell adapted to carry impulses? | It has a long axon to carry impulses a long way, and branched ends to connect with many other cells.
@@ -290,12 +321,14 @@ Q: Why does a root hair cell have a long extension? | It gives a large surface a
 Q: Why are xylem tubes hollow? | The cells are dead and have lost their end walls, so water can flow through without anything in the way.
 Q: What lets cell sap pass from one phloem cell to the next? | Pores in their end walls (sieve plates).
 Q: What three steps help you explain an unfamiliar specialised cell? | Find its job, pick out its features, and link each feature to the job with "so" or "which means".
+Q: How is an egg cell adapted to its function? | Nutrients in its cytoplasm feed the embryo, its haploid nucleus gives the zygote the right chromosome number, and its outer layer changes to stop more than one sperm entering.
 SUM: Most cells in animals and plants are specialised: their structure is adapted to do one job well.
 SUM: Sperm cells have a tail, many mitochondria and an acrosome of enzymes; nerve cells have a long axon and branched ends; muscle cells have sliding protein filaments and many mitochondria.
 SUM: Root hair cells have a long root hair that gives a large surface area for absorbing water and mineral ions, and no chloroplasts.
 SUM: Xylem is hollow tubes of dead cells, strengthened with lignin, that carry water and mineral ions up the plant.
 SUM: Phloem is tubes of living cells with pores in their end walls that carry dissolved sugars up and down the plant, supported by companion cells.
 SUM: To explain any specialised cell, find its job, pick out each feature and link the feature to the job.
+SUM: Egg cells store nutrients, have a haploid nucleus and an outer layer that blocks extra sperm; ciliated cells move mucus or eggs; fertilisation happens in the oviduct.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.3 "Cell specialisation" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, sections 30.2 "Stems", 30.3 "Roots" and 30.5 "Transport of Water and Solutes in Plants": xylem dead at maturity and lignified, vessel end walls, living sieve-tube cells with sieve plates, companion cells, root hairs increase surface area, phloem flow in both directions | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/30-2-stems
 SRC: OpenStax, Biology 2e, section 35.1 "Neurons and Glial Cells": long axon, branched dendrites | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/35-1-neurons-and-glial-cells
@@ -310,6 +343,7 @@ LV: GCSE · Foundation and Higher
 O: Describe what cell differentiation is, and how a cell gains new parts as it becomes specialised
 O: Compare when animal and plant cells differentiate, and say what cell division is mainly for in an adult animal
 O: Explain why cell differentiation is important for an organism made of many cells
+O: Explain that cells become specialised by switching genes on and off
 REQ: aqa-gcse-biology:4.1.1.4.b @1,2
 REQ: aqa-gcse-biology:4.1.1.4.c @1,2
 REQ: aqa-gcse-biology:4.1.1.4.a @3
@@ -354,6 +388,15 @@ X: Explain why cell differentiation is important for a human.
 M3@3: Why is cell differentiation important for a multicellular organism? | Its cells can become specialised to carry out different jobs | Its cells can all be the same, so they can do every job | It lets every cell divide much faster than before | It stops the organism's cells from ever dividing again | Differentiation produces specialised cells that each do one job well, which a large organism needs. It doesn't make cells identical, speed up division or stop division altogether.
 SA2@3: Explain why being able to differentiate throughout its life is useful to a plant. | A plant can't move away from animals that eat it or from damage. Its meristems keep making new cells, and these can differentiate into any type of cell, so the plant can keep growing and replace damaged or eaten parts, such as leaves or stems. | Plants can't move away (from damage or being eaten) ; Meristems keep making new cells (throughout life) ; New cells differentiate to replace damaged or lost parts
 K: Differentiation lets a multicellular organism have **specialised cells** that share out its jobs; they build up into tissues, organs and organ systems.
+H: Switching genes on and off @4
+HOOK: A nerve cell in your toe carries the gene for the protein that makes your hair, but never uses it.
+P: Almost every cell in your body has exactly the same genes. Cells become different because each type uses only some of them:
+- A gene that is **switched on** is used to make its protein.
+- A gene that is **switched off** is not used, although it is still in the nucleus.
+- Each kind of cell has its own pattern. A muscle cell switches on genes for the proteins that contract; a cell that will become a red blood cell switches on the gene for haemoglobin.
+D: bio-gcse-differentiation
+M1@4: Why does a nerve cell look different from a muscle cell in the same person? | Different genes are switched on in each | They contain different genes | Nerve cells have no nucleus | Muscle cells have more chromosomes | Both cells have the same genes, but each uses a different set of them.
+K: Body cells carry the **same genes**; they **specialise** by switching **different genes on and off**.
 EXAM2#biology-u15-04-e1@3: Explain the importance of cell differentiation in a multicellular organism. | 3 | A multicellular organism has many different jobs to carry out. Differentiation lets its cells become specialised, so each type of cell has the parts it needs to do one job well. These specialised cells form tissues and organs, so the organism can carry out all its life processes. | Organism has many different jobs (to do) ; → Cells become specialised to do one job (well) ; → Specialised cells form tissues and organs | Saying differentiation is cells dividing ; Saying differentiation gives cells different DNA ; Saying "cells become specialised" without saying why that helps the organism |  | The command word is explain, so give reasons: why does a big organism need specialised cells? The middle mark needs the idea that each type of cell is suited to one job, and the last links this to tissues and organs.
 EXAM3#biology-u15-04-e2@2: Compare cell differentiation in animals with cell differentiation in plants. | 4 | In both animals and plants, cells differentiate to become specialised cells as the organism develops. In animals, most cells differentiate early in development, and in an adult animal cell division is mainly for repair and replacement. In plants, many cells can differentiate throughout the plant's life, in the meristems. | Both: cells differentiate to become specialised ; Animal cells mostly differentiate early (in the embryo) ; Adult animals divide cells mainly for repair and replacement ; Many plant cells can differentiate throughout life (in meristems) | Describing only animals or only plants ; Saying plant cells never become specialised ; Saying adult animal cells never divide |  | Compare needs both sides, with at least one similarity. The best answers set the two side by side: "in animals … whereas in plants …". The point most often missed is the similarity: in both, differentiation makes specialised cells.
 EXAM3#biology-u15-04-e3@2: Explain why a piece of stem cut from a plant can grow into a whole new plant, but a piece cut from an adult animal cannot. | 3 | Many plant cells keep the ability to differentiate throughout the plant's life, so cells in the stem can differentiate into the new types the plant needs, such as root cells. Most animal cells differentiate early and then can't become a different type of cell, so the piece can't make the new types of cell it would need. | Many plant cells can differentiate throughout life ; → Stem cells (of the cutting) can form new types, such as roots ; Most animal cells can't become other types once specialised | Saying animal cells can't divide at all ; Saying the stem already contains root cells ; Explaining only the plant |  | The question asks about both organisms, so a full answer explains the plant and the animal. Link the plant's ability to the new roots, and contrast it with specialised animal cells, which mostly can't become other types.
@@ -365,6 +408,7 @@ T: Sub-cellular structure | A part inside a cell, such as a nucleus, a mitochond
 T: Meristem | A region at the tip of a plant's root or shoot where cells keep dividing, making new cells that can differentiate
 T: Multicellular | Made of many cells
 T: Cutting | A piece cut from a plant, such as a stem, that can grow into a new plant
+T: Gene switching | Turning genes on (used to make a protein) or off (not used) so a cell becomes specialised
 Q: What is cell differentiation? | The process by which a cell changes to become a specialised type of cell, gaining the parts it needs for its job.
 Q: When do most animal cells differentiate? | Early in development, in the embryo.
 Q: What is cell division mainly for in an adult animal? | Repairing damage and replacing cells that wear out, such as skin and red blood cells.
@@ -373,12 +417,14 @@ Q: Where do new plant cells that can differentiate come from? | The meristems, a
 Q: Give one change as a muscle cell differentiates. | It gains many more mitochondria (or lots of protein filaments).
 Q: Do different types of cell in your body have different DNA? | No: almost all have the same DNA, but each type uses different genes.
 Q: Why is differentiation important for a multicellular organism? | It produces specialised cells that each do one job well, and these form tissues and organs, so the organism can carry out all its jobs.
+Q: Do specialised cells lose the genes they do not use? | No. The genes are still there but are switched off.
 SUM: As an organism develops, its cells differentiate: they change to become specialised types of cell.
 SUM: A differentiating cell gains the sub-cellular structures its job needs, such as extra mitochondria in a muscle cell.
 SUM: Most types of animal cell differentiate early in development and then stay the same type.
 SUM: In adult animals, cell division is mainly for repairing damage and replacing worn-out cells.
 SUM: Many types of plant cell keep the ability to differentiate all their lives, in meristems at root and shoot tips.
 SUM: Differentiation matters because it gives a multicellular organism specialised cells to share out its jobs.
+SUM: Cells specialise by switching different genes on and off, not by losing genes.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.4 "Cell differentiation" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Anatomy and Physiology 2e, section 3.6 "Cellular Differentiation": unspecialised cells becoming specialised; the same DNA in every cell, read differently; development from a fertilised egg | secondary | 2026-12-05 | https://openstax.org/books/anatomy-and-physiology-2e/pages/3-6-cellular-differentiation
 SRC: OpenStax, Biology 2e, sections 30.1 "The Plant Body" and 30.2 "Stems": meristems at root and shoot tips make cells that differentiate; stems and roots grow throughout life | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/30-1-the-plant-body
@@ -392,6 +438,7 @@ LV: GCSE · Foundation and Higher
 O: Describe how microscopes have developed over time, and explain how electron microscopes have increased our understanding of the parts inside cells
 O: Compare light and electron microscopes in terms of magnification and resolving power
 O: Calculate magnification, real size or image size, giving answers in standard form where needed
+O: Explain how microscopy led to the cell theory, and describe how to prepare a blood smear
 REQ: aqa-gcse-biology:4.1.1.5.a @1
 REQ: aqa-gcse-biology:4.1.1.5.b @1,2
 REQ: aqa-gcse-biology:4.1.1.5.c @3
@@ -450,6 +497,16 @@ NUM3@3: In an electron micrograph at ×50000, a ribosome's image is 1.25 mm acro
 M3@3: A chloroplast's real length is 0.005 mm. Which is this length in metres, in standard form? | 5 × 10^{-6} m | 5 × 10^{-3} m | 5 × 10^{-5} m | 5 × 10^{-4} m | 0.005 mm ÷ 1000 = 0.000005 m. Count the places the decimal point moves to reach 5: six, so it is 5 × 10^{-6} m (5 µm).
 SA2@2: Explain why an electron microscope shows ribosomes but a light microscope does not. | Ribosomes are very small, smaller than the smallest detail a light microscope can resolve (about 200 nm), so with light they cannot be seen as separate structures, however much the image is magnified. An electron microscope has a far higher resolving power, so it can separate structures that small and show them clearly. | Ribosomes are very small (smaller than about 200 nm) ; Light microscope resolving power is too low to separate them ; Electron microscope has much higher resolving power
 K: magnification = image size ÷ real size. Put both sizes in the **same unit** first; magnification has **no unit**; give tiny real sizes in **standard form**.
+H: Microscopy and the cell theory @4
+HOOK: For thousands of years no one knew that living things are made of cells. What changed?
+P: Early light microscopes let Robert Hooke see "cells" in cork in 1665. As lenses improved, scientists saw cells in every plant and animal they studied, and later saw new cells forming by division. This led to the **cell theory**: all living things are made of cells, the cell is the basic unit of life, and new cells come only from existing cells. It links all of biology together, and it grew as better microscopes gave better evidence.
+P: To prepare a **blood smear** for a light microscope:
+- Put a small drop of blood near one end of a clean slide.
+- Hold a second slide at an angle, draw it back into the drop, then push it smoothly along to spread a thin film.
+- Let it dry, then add a stain so nuclei of white cells show up.
+D: bio-gcse-light-microscope
+M1@4: Why was the light microscope essential for the cell theory? | It showed cells, too small to see by eye, in every organism | It let scientists see the tiny parts inside mitochondria | It proved that every cell is built from atoms | It showed that viruses are a type of living cell | Without magnification nobody could see cells. Microscopes showed that every organism studied was made of cells, the evidence behind the theory.
+K: The **cell theory**: all organisms are made of **cells**, the cell is the **basic unit** of life, new cells come from **existing cells**. It grew as **microscopes** improved. A **blood smear** is a thin, stained film of blood.
 EXAM2#biology-u15-05-e1@3: Calculate the magnification of a student's drawing of a cell. The drawing is 40 mm wide and the real cell is 0.08 mm wide. | 2 | magnification = image size ÷ real size = 40 mm ÷ 0.08 mm = 500. The magnification is ×500, with no unit. | Uses magnification = image size ÷ real size (40 ÷ 0.08) ; Magnification is ×500 (no unit) | Dividing the real size by the image size (0.002) ; Giving a unit such as mm with the answer |  | A calculate question gives one mark for using the right method and one for the answer. Both sizes are already in mm, so no conversion is needed here; check the units match before you divide.
 EXAM3#biology-u15-05-e2@2: Compare a light microscope with an electron microscope. | 4 | Both magnify images of cells. Compared with a light microscope, an electron microscope gives a far greater magnification and a far higher resolving power, so it shows sub-cellular structures such as ribosomes in finer detail. A light microscope can be used to view living cells, whereas an electron microscope cannot, because the specimen is in a vacuum and is killed. | Both magnify images (of cells) ; Electron microscope gives greater magnification ; Electron microscope has higher resolving power (shows finer detail) ; Light microscope can view living cells, electron cannot | Saying only that the electron microscope is "better" ; Mixing up magnification and resolving power ; Describing only one microscope |  | Compare needs similarities and differences, side by side. The two differences examiners look for first are magnification and resolving power; the living-cells point and a similarity earn the rest.
 EXAM3#biology-u15-05-e3@1: Explain how the development of the electron microscope increased biologists' understanding of cells. | 3 | Compared with a light microscope, the electron microscope magnifies far more and has a far higher resolving power. This meant cells could be seen in far more detail. So biologists could see sub-cellular structures, such as ribosomes, that were too small to see before, and work out what they do. | Magnifies more and has higher resolving power ; → So cells can be seen in far more detail ; → So more sub-cellular structures were seen (and understood) | Saying only that it magnifies more ; Saying that it showed cells for the first time ; Not linking the detail to understanding |  | Explain questions reward a chain of linked reasons. Start with the difference in the microscope, link it to finer detail, then link that to seeing and understanding sub-cellular structures. A list of facts with no links scores less.
@@ -461,6 +518,7 @@ T: Light microscope | A microscope that uses light and glass lenses; it can show
 T: Electron microscope | A microscope that uses a beam of electrons; much higher magnification and resolving power, but no living cells
 T: Micrograph | A photograph taken through a microscope
 T: Stain | A dye used to colour parts of a cell so they show up under a microscope
+T: Cell theory | The idea that all living things are made of cells, which are the basic unit of life and come from existing cells
 Q: What is the formula for magnification? | magnification = image size ÷ real size
 Q: What is resolving power? | How close two points can be and still be seen as separate; it decides how much detail a microscope shows.
 Q: Give two advantages of an electron microscope over a light microscope. | Much higher magnification and much higher resolving power, so finer detail of sub-cellular structures.
@@ -469,12 +527,14 @@ Q: Does magnification have a unit? | No: it is a number of times, written like �
 Q: What must you do before dividing image size by real size? | Put both sizes in the same unit (1 mm = 1000 µm).
 Q: An image is 10 mm long at ×400. What is the real size in µm? | 10 mm = 10000 µm; 10000 ÷ 400 = 25 µm.
 Q: Who named cells, and when? | Robert Hooke, in 1665, from looking at cork.
+Q: State the three parts of the cell theory. | All living things are made of cells; the cell is the basic unit of life; new cells come from existing cells.
 SUM: Cells were first seen with light microscopes in the 1600s; better lenses and stains later showed some parts inside them.
 SUM: Electron microscopes magnify far more than light microscopes and resolve far finer detail, so they show far more of a cell.
 SUM: Electron microscopes revealed many more sub-cellular structures, such as ribosomes, and helped biologists work out what they do.
 SUM: Light microscopes can show living cells; electron microscopes can't, because specimens are killed and kept in a vacuum.
 SUM: magnification = image size ÷ real size, with both sizes in the same unit and no unit on the answer.
 SUM: Rearrange the formula to find real size or image size, and give very small sizes in standard form.
+SUM: Better microscopes gave the evidence for the cell theory, the idea that all life is built from cells.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.5 "Microscopy" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 4.1 "Studying Cells": Hooke (1665) and van Leeuwenhoek (1670s); lenses and staining; light microscopes about ×400 (×1000 with oil), resolution about 200 nm; electron microscopes about ×100000, resolution 50 pm; specimens killed, vacuum, no living cells; bulkier and more expensive | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/4-1-studying-cells
 
@@ -755,6 +815,7 @@ P: Stem cells are found in three places you need to know, and each has a differe
 - **In adult animals.** Adult stem cells, such as those in **bone marrow**, can only form a narrower range of cells. Bone marrow stem cells form many types of cell, including the **blood cells**: the red blood cells and white blood cells. Their job is to **replace** cells that are worn out, damaged or lost.
 - **In plant meristems.** A **meristem** is a region of dividing cells at the tips of a plant's roots and shoots. Meristem cells can become **any kind of plant cell**, and they keep this ability **for as long as the plant lives**.
 D: bio-gcse-stem-cells
+P: In a plant, the same meristem cells give rise to quite different cells. Some become **xylem vessels**: they lose their contents and end walls, and their walls are strengthened with **lignin**, forming hollow tubes for water. Others become **phloem sieve tubes**: they keep a thin layer of cytoplasm, lose most organelles, and their end walls become **sieve plates**, with **companion cells** beside them.
 !: "Adult stem cells can turn into any kind of cell." Adult stem cells form a narrower range of cells. Bone marrow stem cells, for example, form many types of cell, including blood cells, but they can't make every kind of body cell, as embryonic stem cells can.
 !: "Plants only have stem cells when they are young." Meristems keep dividing and differentiating throughout the plant's life. That is why a plant can keep growing new shoots, roots and leaves.
 M1@1: What is a stem cell? | An unspecialised cell that can divide and form other kinds of cell | A specialised cell found only in the stems of flowering plants | A cell that has lost its nucleus, so it can no longer divide | Any cell taken from the tip of a plant's root or shoot | A stem cell hasn't specialised yet. It can make more cells like itself, and some of its daughter cells can differentiate into specialised cells. The name has nothing to do with plant stems.
@@ -804,6 +865,7 @@ T: Meristem | A region of dividing, undifferentiated cells at the tips of a plan
 T: Therapeutic cloning | Making an embryo with the same genes as a patient, so its stem cells can treat the patient without being rejected
 T: Clone | An organism, or cell, genetically identical to the one it came from
 T: Rejection | When the immune system attacks cells or tissue from another person
+T: Sieve tube | A phloem cell with perforated end walls that carries dissolved sugars
 Q: What is a stem cell? | An undifferentiated cell that can divide to make more cells, some of which differentiate into specialised cells.
 Q: What can embryonic stem cells become? | Most kinds of human cell.
 Q: What can stem cells from adult bone marrow form? | Many types of cell, including blood cells.
@@ -831,6 +893,7 @@ O: Describe diffusion, and give examples of substances that move into and out of
 O: Explain how the concentration gradient, temperature and surface area affect the rate of diffusion
 O: Work out surface area to volume ratios and compare them, and use them to explain why multicellular organisms need exchange surfaces and transport systems
 O: Explain how the small intestine, lungs, gills, roots and leaves are adapted for exchanging materials
+O: Describe the structure of a villus, explain why water matters as a solvent, and explain how Visking tubing models a cell membrane
 REQ: aqa-gcse-biology:4.1.3.1.a @1
 REQ: aqa-gcse-biology:4.1.3.1.b @1
 REQ: aqa-gcse-biology:4.1.3.1.c @1
@@ -900,6 +963,15 @@ P: How the main exchange surfaces are adapted:
 M4@4: How do villi help the small intestine absorb digested food? | They give a much larger surface area for absorption | They make the wall of the intestine thicker | They push food along the intestine faster | They produce the enzymes that digest food | Villi, and the microvilli on them, fold the lining into a huge surface area, so more digested food can be absorbed at once. Each villus also has a thin lining and a good blood supply.
 SEQ2@4: Put these in order of the path an oxygen molecule takes from the air to a red blood cell in the lungs. | Air in the alveolus ; The thin wall of the alveolus ; The thin wall of a capillary ; The blood plasma ; A red blood cell | Oxygen diffuses from the air in the alveolus across the one-cell-thick alveolar wall and capillary wall into the blood, where red blood cells pick it up.
 K: Exchange surfaces have a **large surface area** and a **thin** wall; in animals, a **good blood supply** and **ventilation** keep the gradient steep. Examples: **alveoli**, **villi**, **gill filaments**, **root hairs**, **leaves** with stomata.
+H: Villi, water and model membranes @5
+P: Diffusion happens because particles move randomly, using their own **kinetic energy**; the cell supplies none. Much of this movement takes place in water.
+- A **villus** is a finger-like fold of the small intestine wall. Its lining is **one cell thick**, and those cells have **microvilli**, which increase the surface area even more.
+- Inside each villus, **capillaries** take up glucose and amino acids, and a **lacteal** takes up fatty acids and glycerol into the lymph.
+- **Water as a solvent**: digested food dissolves in water so enzymes can act on it; blood plasma carries dissolved substances around the body; urea leaves in solution in urine.
+- **Visking tubing** is partially permeable: small molecules such as water and glucose pass through it, but large ones such as starch cannot. Filled with a mixture and placed in water, it models the gut wall or a cell membrane.
+D: bio-gcse-exchange-surfaces
+M1@5: Visking tubing containing starch and glucose is placed in water. What is found in the water after an hour? | Glucose only | Starch only | Starch and glucose | Neither | Glucose molecules are small enough to pass through the tubing; starch molecules are too large.
+K: A **villus** has a one-cell-thick lining with **microvilli**, **capillaries** for glucose and amino acids, and a **lacteal** for fats. **Visking tubing** lets small molecules through, not large ones.
 EXAM3#biology-u15-10-e1@4: Explain how the alveoli in the lungs are adapted for gas exchange. | 4 | There are millions of alveoli, which give a very large surface area. Their walls are one cell thick, so the diffusion path is short. Each alveolus is surrounded by many capillaries, giving a good blood supply that carries oxygen away and keeps the concentration gradient steep. Breathing ventilates the alveoli, bringing in fresh air with a high oxygen concentration. | Many alveoli give a large surface area ; Thin walls (one cell thick) give a short diffusion path ; Good blood supply (many capillaries) → keeps the concentration gradient steep ; Ventilation (breathing) brings in fresh air / keeps the gradient steep | Giving features with no explanation of how they help ; Saying alveoli have thick walls to protect them ; Saying oxygen is pumped into the blood |  | Explain questions want each feature linked to its effect on diffusion. "Large surface area" alone is a description; add what it does: more oxygen can diffuse at once.
 EXAM2#biology-u15-10-e2@3: Calculate the surface area to volume ratio of a cube-shaped cell with sides of 4 µm. Show your working. | 3 | Surface area = 6 × 4 × 4 = 96 µm². Volume = 4 × 4 × 4 = 64 µm³. Ratio = 96 ÷ 64 = 1.5, so 1.5:1. | Surface area = 6 × 4 × 4 = 96 µm² ; Volume = 4 × 4 × 4 = 64 µm³ ; Ratio = 96 ÷ 64 = 1.5 (1.5:1) | Using 4 × 4 = 16 for the surface area, forgetting the six faces ; Dividing volume by surface area ; Giving the ratio as 96:64 without simplifying |  | One mark for each step. Remember a cube has six faces, and divide the surface area by the volume, not the other way round.
 EXAM2#biology-u15-10-e3@2: Explain why oxygen diffuses into a cell faster when the oxygen concentration outside the cell is higher. | 2 | A higher concentration outside makes the concentration gradient steeper, so there is a bigger difference between the outside and the inside of the cell. More oxygen particles then move into the cell than move out in a given time, so the net rate of diffusion is faster. | The concentration gradient is steeper / bigger difference in concentration ; → So more particles move in than out in a given time / faster net movement | Saying the oxygen particles move faster ; Saying diffusion needs more energy ; Describing the change without linking it to the gradient |  | Two linked marks: name the steeper gradient, then link it to a faster net movement. A higher concentration doesn't make the particles themselves faster.
@@ -913,6 +985,9 @@ T: Exchange surface | A surface specialised for substances to pass into or out o
 T: Alveoli | Tiny air sacs in the lungs, where gas exchange takes place
 T: Villi | Finger-like folds of the small intestine's lining that increase its surface area for absorption
 T: Stomata | Pores, mostly on the underside of a leaf, that let gases in and out
+T: Lacteal | A lymph vessel inside a villus that absorbs the products of fat digestion
+T: Microvilli | Tiny folds on the surface of cells lining the villi that increase surface area
+T: Visking tubing | A partially permeable tubing used as a model of a living membrane
 Q: What is diffusion? | The spreading out of particles, giving a net movement from a higher to a lower concentration.
 Q: Give three substances that move into or out of cells by diffusion. | Oxygen, carbon dioxide and urea.
 Q: Name three factors that affect the rate of diffusion. | The concentration gradient, the temperature and the surface area of the membrane.
@@ -921,12 +996,14 @@ Q: Why do large organisms need exchange surfaces and a transport system? | Their
 Q: Name four features of an efficient exchange surface. | A large surface area, a thin wall (short diffusion path), a good blood supply and ventilation.
 Q: How are alveoli adapted for gas exchange? | Many alveoli give a large surface area; walls one cell thick; many capillaries; ventilated by breathing.
 Q: How are leaves adapted for gas exchange? | Flat and thin; stomata let gases in and out; air spaces inside.
+Q: Why is glucose absorbed quickly across a villus? | The lining is one cell thick, microvilli give a large surface area, and capillaries keep the concentration gradient steep.
 SUM: Diffusion is the net movement of particles from a higher to a lower concentration, needing no energy from the cell.
 SUM: Oxygen, carbon dioxide and urea move into or out of cells by diffusion.
 SUM: Diffusion is faster with a bigger concentration gradient, a higher temperature and a larger surface area.
 SUM: SA:V ratio = surface area ÷ volume; it falls as size increases.
 SUM: Large organisms have a small SA:V ratio, so they need exchange surfaces and a transport system.
 SUM: Exchange surfaces have a large area and thin walls, and in animals a good blood supply and ventilation.
+SUM: Villi absorb food through a thin, folded lining; Visking tubing models how membranes let only small molecules through.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.3.1 "Diffusion" (including urea diffusing from cells into the blood plasma) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport": diffusion from higher to lower concentration; factors affecting the rate (temperature, surface area, membrane thickness, distance); oxygen and carbon dioxide cross membranes by simple diffusion | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
 SRC: OpenStax, Biology 2e, section 4.2 "Prokaryotic Cells": as a cell grows its volume rises faster than its surface area, so its surface area to volume ratio falls | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells
@@ -940,6 +1017,7 @@ LV: GCSE · Foundation and Higher
 O: Describe osmosis, and predict which way water will move between two solutions
 O: Describe how to investigate the effect of different concentrations of salt or sugar solution on the mass of plant tissue
 O: Calculate percentage change in mass and rate of water uptake, and plot and interpret a graph of the results
+O: Describe how osmosis makes plant cells turgid, flaccid or plasmolysed, and how turgor pressure supports a plant
 REQ: aqa-gcse-biology:4.1.3.2.a @1
 REQ: aqa-gcse-biology:4.1.3.2.RP3 @2
 REQ: aqa-gcse-biology:4.1.3.2.b @3
@@ -995,6 +1073,18 @@ NUM2@3: A potato cylinder had a mass of 6.08 g. After soaking in 1.0 mol/dm³ su
 NUM3@3: A cylinder gained 0.36 g of mass in 45 minutes. Calculate its mean rate of water uptake in g per hour. | 0.48 | 0.01 | g per hour | 45 minutes = 0.75 hours. Rate = 0.36 ÷ 0.75 = 0.48 g per hour.
 M4@3: On a graph of percentage change in mass against concentration, the curve crosses zero at 0.3 mol/dm³. What does this show? | At 0.3 mol/dm³ there is no net water movement: it matches the concentration inside the cells | At 0.3 mol/dm³ the potato cells all burst | Above 0.3 mol/dm³ the potato gains mass | At 0.3 mol/dm³ osmosis is at its fastest | Zero change in mass means water entered and left at the same rate, so the solution was about as concentrated as the cytoplasm. Above it the tissue loses mass; below it the tissue gains mass.
 K: % change in mass = (final − initial) ÷ initial × 100. Rate of water uptake = change in mass ÷ time. Where the graph crosses zero, the solution matches the concentration inside the cells.
+H: Turgid, flaccid and plasmolysed plant cells @4
+P: A plant cell can be in one of three states, depending on how much water it has gained or lost by osmosis:
+- **Turgid**: the cell sat in a more dilute solution, so water moved in. The vacuole swells and presses the cytoplasm and membrane hard against the wall.
+- **Flaccid**: the cell has lost some water. The vacuole shrinks, the cell is no longer firm, and it goes soft.
+- **Plasmolysed**: the cell has lost so much water that the cytoplasm and membrane shrink away from the wall, leaving gaps.
+P: The **cell wall** is strong and can stretch only a little. As water enters, the swelling cell pushes out on the wall, and the wall pushes back. This stops more water coming in, so plant cells don't burst the way red blood cells can.
+P: The outward push of water inside the cell on its wall is called **turgor pressure**. Turgid cells packed together hold up soft stems and leaves. When a plant is short of water, its cells become flaccid and the plant **wilts**.
+P: You can use this to estimate the concentration of a cell's cytoplasm. Put thin pieces of plant tissue, such as onion skin, into a range of salt or sugar solutions and look at them under a microscope. The solution in which about half the cells have just started to pull away from the wall (**incipient plasmolysis**) has roughly the same concentration as the cells.
+D: bio-gcse-osmosis
+!: "A plant cell in pure water bursts." The cell wall resists the swelling, so the cell becomes turgid instead of bursting.
+M1@4: A leaf is left in a concentrated salt solution. What happens to its cells? | They lose water by osmosis, and the membrane pulls away from the cell wall | They gain water by osmosis, swell up and then burst open | They take in salt by osmosis and so become firm and turgid | Nothing happens, because the cell wall stops all water movement | The salt solution is more concentrated than the cytoplasm, so water leaves the cells. With enough water lost, the cytoplasm shrinks away from the wall: the cells are plasmolysed.
+K: **Turgid** cells are swollen with water and press on the wall; **flaccid** cells are soft; **plasmolysed** cells have pulled away from the wall. The **cell wall** limits water entry, and **turgor pressure** supports the plant.
 EXAM3#biology-u15-11-e1@2: Describe a method to investigate the effect of sugar concentration on the mass of potato tissue. | 4 | Cut potato cylinders of the same length and diameter with a cork borer, and measure the mass of each. Put each cylinder into a boiling tube containing the same volume of a different concentration of sugar solution, and one in distilled water. Leave them all for the same time, at the same temperature. Remove them, blot them dry with paper towel, and measure the mass again; calculate the percentage change in mass. | Cut cylinders of the same size (length and diameter) and measure their mass ; Put each into a different concentration of sugar solution (and distilled water), same volume ; Leave for the same time (at the same temperature) ; Blot dry, reweigh, and calculate the percentage change in mass | Leaving the cylinders for different times ; Not blotting before weighing ; Comparing final masses instead of percentage changes |  | Describe a method in a sensible order, with the details that make it a fair test: same size, same volume, same time. Each step that controls a variable earns credit.
 EXAM2#biology-u15-11-e2@1: Explain why a potato cylinder gains mass in distilled water. | 2 | Distilled water is more dilute than the solution inside the potato cells. Water moves into the cells by osmosis, through the partially permeable cell membranes, so the cylinder gains mass. | Distilled water is more dilute than the inside of the cells / the cytoplasm is more concentrated ; → Water moves into the cells by osmosis (through the partially permeable membrane) | Saying sugar or salt moves out of the potato ; Saying water moves in by active transport ; Saying water moves into the more dilute solution |  | Two linked marks: compare the concentrations, then say water moves in by osmosis. The word osmosis is expected.
 EXAM3#biology-u15-11-e3@3: Calculate the percentage change in mass of a potato cylinder whose mass fell from 6.10 g to 4.00 g, and explain this change. | 3 | Change in mass = 4.00 − 6.10 = −2.10 g. Percentage change = −2.10 ÷ 6.10 × 100 = −34.4%. The solution was more concentrated than the inside of the cells, so water moved out of the cells by osmosis and the mass fell. | Change in mass = −2.10 g ; Percentage change = −2.10 ÷ 6.10 × 100 = −34.4% ; The solution was more concentrated, so water left the cells by osmosis | Dividing by the final mass, 4.00 g ; Giving the answer as a positive number ; Saying sugar entered the potato |  | Two marks for the calculation and one for the explanation. A fall in mass gives a negative percentage change: keep the minus sign.
@@ -1006,6 +1096,9 @@ T: Dilute solution | A solution with a low concentration of dissolved substance,
 T: Turgid | Describes a plant cell swollen with water, its cell wall pushing back
 T: Plasmolysis | When a plant cell loses so much water that its membrane pulls away from the cell wall
 T: Percentage change in mass | The change in mass divided by the starting mass, multiplied by 100
+T: Flaccid | Describes a plant cell that has lost water, so it is soft and no longer pressing on its cell wall
+T: Turgor pressure | The outward pressure of the water inside a plant cell pushing against its cell wall
+T: Incipient plasmolysis | The point at which a plant cell's membrane is just starting to pull away from its wall
 Q: What is osmosis? | Water diffusing out of a dilute solution and into a more concentrated one, across a partially permeable membrane.
 Q: What does a partially permeable membrane do? | Lets small molecules such as water through, but not larger ones such as sugar.
 Q: What happens to an animal cell in pure water? | Water enters by osmosis; it swells and may burst.
@@ -1013,11 +1106,13 @@ Q: Why doesn't a plant cell burst in pure water? | Its cell wall pushes back; th
 Q: How do you calculate percentage change in mass? | (Final mass − initial mass) ÷ initial mass × 100.
 Q: Why are potato cylinders blotted before weighing? | To remove solution on the surface, which would add to the mass.
 Q: What does it mean where the graph of % change in mass crosses zero? | No net water movement: the solution has about the same concentration as the inside of the cells.
+Q: Why don't plant cells burst in pure water? | The strong cell wall pushes back on the swelling cell, so it stops more water entering and the cell becomes turgid.
 SUM: In osmosis, water diffuses out of a dilute solution and into a more concentrated one, across a partially permeable membrane.
 SUM: Animal cells can burst in dilute solutions; plant cells become turgid, and in concentrated solutions they lose water and plasmolyse.
 SUM: Required practical: equal potato cylinders in a range of solutions for the same time, blotted and reweighed.
 SUM: Percentage change in mass = (final − initial) ÷ initial × 100; rate of water uptake = change in mass ÷ time.
 SUM: On the graph, the concentration where the change is zero is about the concentration inside the cells.
+SUM: Water entering plant cells makes them turgid, and turgor pressure supports the plant; losing water makes them flaccid and then plasmolysed.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.3.2 "Osmosis" and required practical 3 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: AQA, GCSE Biology Required practical handbook, version 5.2, "Osmosis": method (cork borer, same diameter and length, 10 cm³ of each solution, same time, blot dry, reweigh, percentage change) and the technician's trial data | guidance | 2018-11 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport": osmosis through a semipermeable membrane; red blood cells lyse in hypotonic solutions; plant cell walls prevent lysis; plasmolysis | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
@@ -1039,6 +1134,8 @@ HOOK: Water naturally runs downhill, but a pump can push it uphill, as long as i
 P: **Active transport** moves a substance **from where it is less concentrated to where it is more concentrated**: **against** its concentration gradient, the opposite way to diffusion.
 P: Because the substance is moving the "wrong" way, the cell must supply **energy**. That energy comes from **respiration**. Active transport is carried out by **carrier proteins** in the cell membrane, which pick up particles on one side and release them on the other.
 D: bio-gcse-active-transport
+P: **Where the energy comes from.** The energy for active transport comes from **aerobic respiration** in the **mitochondria**. Cells that do a lot of active transport, such as root hair cells and the cells lining the small intestine, contain **many mitochondria**. If respiration stops, for example when soil has no oxygen, active transport stops too.
+M1@1: Why do root hair cells contain many mitochondria? | To release energy for active transport | To make glucose by photosynthesis | To store mineral ions | To absorb water by osmosis | Active transport needs energy from respiration, which happens in the mitochondria.
 P: So active transport depends on respiration. In plant and animal cells, aerobic respiration happens in the **mitochondria**, and a cell that can't respire can't carry out active transport.
 !: "Active transport moves substances down the gradient, but faster." It moves them up the gradient, from low to high concentration, which diffusion can never do.
 !: "Active transport uses energy from sunlight." The energy comes from respiration, in every living cell, plant or animal.
@@ -1080,11 +1177,13 @@ Q: How does the gut use active transport? | To absorb sugar into the blood when 
 Q: Why can't a cell carry out active transport if it can't respire? | Active transport needs energy, and respiration (in the mitochondria) releases it.
 Q: Which of diffusion, osmosis and active transport need energy from the cell? | Only active transport.
 Q: Which process moves water only? | Osmosis.
+Q: Why do root hair cells contain many mitochondria? | To release lots of energy by respiration for the active transport of mineral ions.
 SUM: Active transport moves substances against their concentration gradient, using energy from respiration.
 SUM: Root hair cells absorb mineral ions from dilute soil water by active transport; plants need the ions for healthy growth.
 SUM: The gut absorbs sugar into blood with a higher sugar concentration by active transport; cells use the sugar for respiration.
 SUM: Diffusion and osmosis go down a gradient with no energy needed; osmosis moves water only.
 SUM: Active transport goes against the gradient and needs energy, so it stops if a cell can't respire.
+SUM: Mitochondria release the energy that active transport needs, so cells that do a lot of it are packed with them.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.3.3 "Active transport" (mineral ion uptake by root hairs and sugar absorption from the gut), and section 4.4.1.3 (plants use nitrate ions from the soil to make proteins) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 5.3 "Active Transport": moving a substance against its concentration gradient needs the cell's energy, usually ATP, and uses carrier proteins or pumps | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-3-active-transport
 SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport": diffusion and osmosis move substances down their concentration gradients without the cell's energy | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
@@ -1096,6 +1195,7 @@ LV: GCSE · Foundation and Higher
 O: Describe how to use a light microscope to observe plant and animal cells, focusing safely from low to high power
 O: Make a clear, labelled scientific drawing of cells, with the magnification or a scale bar
 O: Calculate the total magnification of a microscope, and use a drawing to estimate the real size of a cell
+O: Draw a low-power plan of a tissue section and annotated drawings of blood cells from a smear
 REQ: aqa-gcse-biology:4.1.1.2.RP1 @1,2,3
 PRE: Animal and plant cells
 PRE: Microscopy
@@ -1148,6 +1248,19 @@ NUM1@3: A microscope has a ×10 eyepiece and a ×10 objective. What is the total
 NUM2@3: A cell measures 30 mm in a drawing made at a total magnification of ×300. Calculate the real length of the cell in µm. | 100 | 0 | µm | Real size = 30 mm ÷ 300 = 0.1 mm, and 0.1 mm × 1000 = 100 µm.
 M3@3: A student changes from a ×10 objective to a ×40 objective, keeping a ×10 eyepiece. What happens to the total magnification? | It goes from ×100 to ×400 | It goes from ×100 to ×140 | It goes from ×20 to ×50 | It stays the same, at ×100 | Total magnification = eyepiece × objective: 10 × 10 = ×100, then 10 × 40 = ×400. The magnifications are multiplied, not added.
 K: **Total magnification** = eyepiece × objective. **Real size** = image size ÷ magnification. A **scale bar** shows a real length on the drawing.
+H: Tissue plans and blood smears @4
+HOOK: A slice of leaf holds thousands of cells. How can one drawing show the whole slice without drawing every cell?
+P: At low power you can see a whole section, such as a thin cross-section (**T.S.**) of a leaf or an anther. A **low-power plan** shows only the **outlines of the tissues**, not single cells. Each tissue is drawn as an area with a clear boundary, kept in the right proportion, and labelled.
+P: A **blood smear** is a thin film of blood spread on a slide and stained. At high power you can draw and annotate the individual cells:
+- **Red blood cells**: small, many, pale centre, no nucleus.
+- **White blood cells**: fewer, larger, with a stained nucleus; lobed in some types.
+- **Platelets**: tiny fragments between the cells.
+- Annotations add a short note about each feature, not just its name.
+P: Some practicals involve dissecting a plant or animal organ. Use a sharp scalpel on a board, cut away from your fingers, and wash your hands afterwards.
+D: bio-gcse-drawing-rules
+!: "A tissue plan should show every cell." A plan shows only where each tissue lies; drawing the cells belongs in a high-power drawing.
+M1@4: What does a low-power plan of a leaf section show? | The outlines of the tissues only | Every cell in the section, drawn in detail | The organelles inside one cell, shaded in | Only the cells that have taken up the stain | A plan shows the position and proportion of each tissue as an outlined area. Individual cells and organelles are left out.
+K: A **low-power plan** outlines **tissues** only, in proportion, with **no cells**. In a **blood smear**, draw and **annotate** red cells, white cells and platelets.
 EXAM3#biology-u15-24-e1@1: Describe how to use a light microscope to observe the cells on a prepared slide. | 4 | Put the slide on the stage and select the lowest-power objective lens. Watching from the side, use the coarse focus to bring the lens close to the slide. Looking through the eyepiece, turn the coarse focus to move the lens away until the cells come into focus, then sharpen the image with the fine focus. To see more detail, change to a higher-power objective and refocus using only the fine focus. | Slide on the stage, lowest-power objective first ; Lens brought close while watching from the side ; Coarse focus away from the slide, then fine focus ; Higher power, refocus with fine focus only | Starting with the highest-power lens ; Focusing towards the slide while looking through the eyepiece ; Missing out the fine focus |  | Describe means give the steps in order. Examiners look for the safe sequence: low power first, watch from the side, focus away from the slide, fine focus at high power.
 EXAM2#biology-u15-24-e2@2: Suggest why a student who drew onion cells could not label any mitochondria or ribosomes. | 2 | Mitochondria and ribosomes are very small, smaller than a light microscope can show clearly, because its resolution is limited. You would need an electron microscope to see them. | They are too small (to see clearly) ; The resolution of a light microscope is too low (an electron microscope is needed) | Saying onion cells have no mitochondria ; Saying the stain didn't work ; Saying the student used the wrong lens |  | Suggest means apply what you know. Onion cells do contain mitochondria and ribosomes: the point is that they are too small for the light microscope to resolve.
 EXAM2#biology-u15-24-e3@3: Calculate the real length of a cell that is 24 mm long in a drawing made using a ×10 eyepiece and a ×40 objective. Give your answer in µm. | 3 | Total magnification = 10 × 40 = ×400. Real size = 24 mm ÷ 400 = 0.06 mm. Multiply by 1000 to convert to µm: 0.06 mm × 1000 = 60 µm. | Total magnification ×400 ; Real size = image size ÷ magnification = 0.06 mm ; Multiply by 1000 to convert mm to µm (60 µm) | Adding the lens magnifications (×50) ; Multiplying by the magnification instead of dividing ; Not converting mm to µm |  | Three steps, a mark each: total magnification, real size in mm, then convert to µm by multiplying by 1000. Show each step so a slip in one doesn't cost all the marks.
@@ -1159,6 +1272,8 @@ T: Coarse focus | The knob that moves the lens a long way, used at low power
 T: Fine focus | The knob that moves the lens a tiny amount, to sharpen the image
 T: Stain | A dye that colours parts of a cell so they are easier to see
 T: Scale bar | A line on a drawing or image labelled with the real length it represents
+T: Low-power plan | A drawing showing the outlines and positions of tissues in a section, without individual cells
+T: Blood smear | A thin, stained film of blood on a slide, used to look at blood cells
 Q: Which objective lens should you start with? | The lowest-power one.
 Q: Why watch from the side when bringing the lens close to the slide? | So the lens doesn't hit and crack the slide.
 Q: Which focus knob do you use at high power? | Only the fine focus.
@@ -1167,11 +1282,13 @@ Q: How do you calculate total magnification? | Eyepiece magnification × objecti
 Q: Give three rules for a scientific drawing. | Pencil with clear lines and no shading; ruled label lines that don't cross; a title and the magnification.
 Q: Which parts of a plant cell can you usually see with a light microscope? | Cell wall, cell membrane, cytoplasm, nucleus, vacuole, and chloroplasts in green cells.
 Q: Why can't you see ribosomes with a light microscope? | They are too small: the light microscope's resolution is too low.
+Q: What does a low-power plan leave out? | Individual cells; it shows only the outlines of tissues.
 SUM: Start on the lowest-power objective, bring the lens close while watching from the side, then focus by moving it away.
 SUM: Sharpen with the fine focus; at high power use the fine focus only.
 SUM: Draw in pencil with clear lines and no shading, label with ruled lines, and add a title and the magnification or a scale bar.
 SUM: Label only what you see: nucleus, cytoplasm, membrane, and in plant cells the wall, vacuole and chloroplasts.
 SUM: Total magnification = eyepiece × objective; real size = image size ÷ magnification.
+SUM: A low-power plan maps where the tissues lie; a blood smear lets you draw and annotate single blood cells.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.2, required practical activity 1 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: AQA, GCSE Biology (8461) Required practical handbook, "Microscopy": method for focusing from low to high power and drawing cells with the magnification | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 SRC: OpenStax, Microbiology, section 2.3 "Instruments of Microscopy": total magnification is the product of the ocular and objective magnifications; coarse focus with low-power objectives, fine focus with high-power ones | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/2-3-instruments-of-microscopy
@@ -1439,6 +1556,7 @@ S: A human is built from trillions of cells, but they aren't just piled together
 LV: GCSE · Foundation and Higher
 O: Describe how cells are organised into tissues, organs, organ systems and organisms
 O: Describe how the organs of the digestive system work together to digest food and absorb it into the blood
+O: Describe how body cells take in and use the nutrients absorbed from the gut (assimilation)
 REQ: aqa-gcse-biology:4.2.1.a @1
 REQ: aqa-gcse-biology:4.2.1.b @1
 REQ: aqa-gcse-biology:4.2.1.c @1
@@ -1475,6 +1593,15 @@ M2@2: Why must large food molecules be digested before they can be used by the b
 M3@2: In which organ are most of the products of digestion absorbed into the blood? | Small intestine | Stomach | Large intestine | Oesophagus | Digestion is completed in the small intestine, and its villi absorb the small soluble molecules into the blood. The large intestine mainly absorbs water.
 SA2@2: Explain why the digestive system is described as an organ system. | The digestive system is made of several organs, such as the stomach, small intestine, pancreas and liver. These organs work together to do one job: to digest food and absorb the products into the blood. | Made of several organs (e.g. stomach, small intestine, pancreas, liver) ; The organs work together ; To digest food and absorb it into the blood
 K: The **digestive system** is an organ system: its organs work together to break large insoluble food molecules into **small soluble molecules**, which are **absorbed** into the blood in the **small intestine**.
+H: Assimilation: using the absorbed nutrients @3
+P: Absorbing food into the blood is not the end of the story. The blood carries the small soluble molecules all around the body, and each cell takes in the ones it needs and turns them into part of itself or uses them. This uptake and use of nutrients by body cells is called **assimilation**.
+- **Glucose** is taken into cells and used in respiration to release energy. Spare glucose is turned into **glycogen** in the liver and muscles, or into fat.
+- **Amino acids** are joined together in cells to build the body's own **proteins**, such as enzymes, antibodies and muscle proteins. Amino acids the body doesn't need are broken down in the liver, and the nitrogen part becomes **urea**.
+- **Fatty acids and glycerol** are rebuilt into lipids, used to make cell membranes or stored as fat under the skin and around organs.
+D: bio-gcse-digestion-absorption
+!: "Absorption and assimilation mean the same thing." Absorption is nutrients moving from the gut into the blood. Assimilation comes afterwards: body cells taking those nutrients in and using them.
+M1@3: Which of these is an example of assimilation? | A muscle cell using amino acids to build new protein | Glucose passing through the villi into the blood | Amylase breaking starch into sugars | Water being absorbed in the large intestine | Assimilation is cells taking in nutrients and using them. Passing through the villi is absorption, and amylase breaking down starch is digestion.
+K: **Assimilation** is body cells taking in the absorbed nutrients and using them: glucose for **respiration**, amino acids to build **proteins**, fatty acids and glycerol to make **lipids**.
 EXAM3#biology-u15-13-e1@1: Describe the difference between a tissue, an organ and an organ system, using an example of each. | 3 | A tissue is a group of cells, similar in structure and function,, such as muscle tissue. An organ is made of several tissues working together to do a particular job, such as the stomach. An organ system is a group of organs working together, such as the digestive system. | Tissue: group of similar cells, e.g. muscle tissue ; Organ: several tissues working together, e.g. stomach ; Organ system: several organs working together, e.g. the digestive system | Calling a tissue a group of different cells ; Giving the stomach as an organ system ; Giving definitions with no examples |  | One mark for each level, defined with a correct example. The commonest slip is to swap organ and organ system.
 EXAM2#biology-u15-13-e2@2: Explain why starch must be digested before it can be absorbed into the blood. | 2 | Starch molecules are large and insoluble, so they can't pass through the wall of the small intestine into the blood. Enzymes break starch down into small soluble sugar molecules, which can be absorbed. | Starch is a large / insoluble molecule (can't be absorbed) ; → Enzymes break it into small soluble sugars that can be absorbed | Saying starch is digested so it can give energy, with no mention of size or solubility ; Saying starch is absorbed in the large intestine ; Saying starch is broken down into amino acids |  | Two linked marks: the problem (large, insoluble) and the solution (small, soluble products that can be absorbed).
 EV: established | Similar cells form tissues; tissues form organs with distinct functions; organs work together as organ systems, which make up the organism.
@@ -1484,16 +1611,19 @@ T: Organ | A structure made of several tissues working together to do a particul
 T: Organ system | A group of organs working together, such as the digestive system
 T: Digestion | Breaking large insoluble food molecules down into small soluble ones
 T: Absorption | Small soluble molecules passing from the gut into the blood
+T: Assimilation | Body cells taking in absorbed nutrients and using them, for example to build proteins
 Q: What is a tissue? | A group of cells, similar in structure and function,.
 Q: What is an organ? | Several tissues working together to do a particular job.
 Q: What is an organ system? | A group of organs working together, such as the digestive system.
 Q: What do digestive enzymes do? | Break large insoluble food molecules into small soluble molecules that can pass into the blood.
 Q: Where are most products of digestion absorbed? | The small intestine.
 Q: What does the large intestine mainly absorb? | Water.
+Q: What is assimilation? | Body cells taking in nutrients from the blood and using them, for example to build new proteins.
 SUM: Cells form tissues, tissues form organs, organs form organ systems, and organ systems make up the organism.
 SUM: The digestive system is an organ system: its organs cooperate to digest food and absorb the products.
 SUM: Enzymes break large insoluble molecules into small soluble ones, absorbed into the blood in the small intestine.
 SUM: Food passes through the mouth, oesophagus, stomach, small intestine and large intestine; the pancreas and liver add enzymes and bile.
+SUM: After absorption, cells assimilate nutrients: glucose is respired, amino acids are built into proteins and fatty acids into lipids.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.2.1 "Principles of organisation" and 4.2.2.1 "The human digestive system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 1.2 "Themes and Concepts of Biology": cells form tissues, tissues form organs, organs work together as organ systems | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology
 SRC: OpenStax, Biology 2e, section 34.1 "Digestive Systems": mouth, oesophagus, stomach, small intestine (enzymes from the liver, small intestine and pancreas; villi) and large intestine (water absorbed) | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-1-digestive-systems
@@ -1505,6 +1635,7 @@ LV: GCSE · Foundation and Higher
 O: Describe what enzymes are, and use the lock and key model to explain how they work and why each is specific
 O: Explain how temperature and pH affect the activity of an enzyme
 O: Describe how to investigate the effect of pH on amylase, and calculate rates of reaction
+O: Explain how enzyme and substrate concentration affect the rate of reaction, and use a model gut to show digestion
 REQ: aqa-gcse-biology:4.2.2.1.b @1
 REQ: aqa-gcse-biology:4.2.2.1.e @1
 REQ: aqa-gcse-biology:4.2.2.1.f @1
@@ -1555,6 +1686,17 @@ X: In a student's results, the starch was completely broken down in 50 seconds a
 NUM2@3: Starch was completely digested in 80 seconds. Calculate the rate of reaction, in per second. | 0.0125 | 0.0001 | per second | Rate = 1 ÷ time = 1 ÷ 80 = 0.0125 per second.
 M2@3: Why is a water bath used in the amylase practical? | To keep the temperature constant, as temperature also affects enzyme activity | To keep the pH of every tube the same, as the buffers can't do this | To stop the iodine solution on the spotting tile changing colour | To make the starch break down even when no amylase is added | Temperature affects the rate of an enzyme-controlled reaction, so it must be kept the same for a fair test of pH. The buffers control the pH.
 K: Amylase practical: **buffers** set the pH, a **water bath** keeps the temperature constant, and iodine on a spotting tile is tested **every 30 seconds** until it stays orange-brown. **Rate = 1 ÷ time**.
+H: Enzyme and substrate concentration @4
+HOOK: If you double the amount of enzyme in a test tube, will the reaction always go twice as fast?
+P: A reaction only happens when a substrate molecule collides with an **active site**. Changing the number of enzyme or substrate molecules changes how often this happens.
+D: bio-gcse-lock-and-key
+- Raising the **substrate concentration** speeds up the reaction, because there are more collisions. Eventually every active site is in use, so the rate **levels off**.
+- Raising the **enzyme concentration** gives more active sites, so the rate goes up as long as there is **plenty of substrate**.
+- You can model the gut with **Visking tubing**, which acts like the gut wall. Put starch and amylase inside, stand the tubing in water at **37 °C**, and test the water. **Sugar** appears, but **starch** doesn't, because only **small molecules** fit through the tiny holes.
+- With stronger amylase solutions, sugar appears in the water sooner. The model is much simpler than a real gut: it has no muscles, no villi and no blood supply.
+!: "More substrate always makes the reaction faster." Once all the active sites are full, adding more substrate makes no difference.
+M1@4: Why does the rate stop rising at high substrate concentrations? | All the active sites are in use | The enzyme has been denatured | The substrate has run out | The temperature has fallen | When every active site is busy, the amount of enzyme limits the rate.
+K: More **substrate** or more **enzyme** means more **collisions** with **active sites**, until all the active sites are **in use** and the rate **levels off**.
 EXAM3#biology-u15-14-e1@3: Describe a method to find out how pH affects how quickly amylase breaks down starch. | 4 | Put a drop of iodine solution in each dip of a spotting tile. Use a buffer to set the pH. Warm starch solution, the buffer and amylase solution in a water bath at a constant temperature. Mix them and start a timer. Every 30 seconds, add a drop of the mixture to the iodine and record the time when the iodine no longer turns blue-black. Repeat at different pH values with other buffers. | Use a buffer to set the pH, and repeat at different pH values ; Keep the temperature constant with a water bath ; Mix starch and amylase and start a timer ; Test drops with iodine every 30 seconds until it no longer turns blue-black, and record the time | Testing for starch with Benedict's solution ; Leaving out how the temperature is controlled ; Not saying how you know when the starch has gone |  | Each mark is for a step that makes the investigation work: setting the pH, controlling temperature, timing, and the iodine end point.
 EXAM3#biology-u15-14-e2@1: Explain, using the lock and key model, why amylase can break down starch but not protein. | 3 | Amylase has an active site with a specific shape. Starch has a shape that fits into the active site, like a key in a lock, so amylase can catalyse its breakdown. Protein has a different shape, so it doesn't fit the active site and can't be broken down by amylase. | The active site has a specific shape ; Starch fits the active site (like a key in a lock) ; Protein has a different shape, so it doesn't fit | Saying the protein is too big for the enzyme ; Saying amylase is used up by starch ; Describing the model without applying it to starch and protein |  | Apply the model: say what the lock and key stand for, and why one substrate fits and the other doesn't.
 EXAM2#biology-u15-14-e3@3: Calculate the rate of reaction if the starch was completely broken down in 120 seconds. Give your answer in standard form. | 2 | Rate = 1 ÷ 120 = 0.00833 per second. In standard form this is 8.3 × 10^-3 per second. | Rate = 1 ÷ 120 = 0.00833 ; 8.3 × 10^-3 per second (standard form) | Calculating 120 ÷ 1 = 120 ; Writing 0.83 × 10^-2, which isn't standard form ; Leaving out the unit |  | One mark for using rate = 1 ÷ time, one for writing it in standard form with one digit before the decimal point.
@@ -1568,6 +1710,7 @@ T: Substrate | The molecule an enzyme acts on
 T: Denatured | Describes an enzyme whose active site has changed shape, so the substrate no longer fits
 T: Optimum | The temperature or pH at which an enzyme works fastest
 T: Metabolism | The sum of all the reactions in a cell or the body
+T: Visking tubing | A partially permeable tube used as a model of the gut wall
 Q: What is an enzyme? | A protein that acts as a biological catalyst.
 Q: What is the active site? | The part of the enzyme the substrate fits into.
 Q: How does the lock and key model explain why enzymes are specific? | Only a substrate with the right shape fits the active site, like a key in a lock.
@@ -1575,11 +1718,13 @@ Q: What does denatured mean? | The active site has changed shape, so the substra
 Q: What two factors change the shape of an enzyme's active site? | High temperature and a pH too far from the optimum.
 Q: How is the end point found in the amylase practical? | Drops are tested with iodine; when it no longer turns blue-black, the starch has gone.
 Q: How do you calculate rate from the time taken? | Rate = 1 ÷ time.
+Q: Why does sugar, but not starch, pass out of Visking tubing? | Sugar molecules are small enough to pass through the holes; starch molecules are too large.
 SUM: Enzymes are protein biological catalysts, involved in all of metabolism.
 SUM: The substrate fits the active site like a key in a lock, so each enzyme is specific.
 SUM: Each enzyme has an optimum temperature and pH; above the optimum temperature, or at the wrong pH, it denatures.
 SUM: Amylase practical: buffers set the pH, a water bath controls temperature, and iodine shows when the starch has gone.
 SUM: Rate of reaction = 1 ÷ time taken.
+SUM: The rate rises with enzyme and substrate concentration until all active sites are in use; Visking tubing models digestion.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1 "The human digestive system", including required practical 5 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": catalysts; substrates bind at the active site, whose specific environment makes enzymes specific; the lock-and-key model; temperature and pH outside the optimal range; denaturing | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
 SRC: AQA, GCSE Biology Required practical handbook, version 5.2, "Enzymes": buffers, water bath at 35 °C, iodine on a spotting tile, blue-black with starch and brown when it has gone | guidance | 2018-11 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
@@ -1591,6 +1736,7 @@ LV: GCSE · Foundation and Higher
 O: Recall what carbohydrases (amylase), proteases and lipases break down, the products, and where each is made, using word equations
 O: Describe how the body uses the products of digestion
 O: Explain how bile helps the digestion of fats
+O: Explain how stomach acid and the different pH conditions in the gut affect digestion
 REQ: aqa-gcse-biology:4.2.2.1.g @1
 REQ: aqa-gcse-biology:4.2.2.1.h @1
 REQ: aqa-gcse-biology:4.2.2.1.j @1
@@ -1610,6 +1756,7 @@ E: starch → sugars (catalysed by amylase)
 E: protein → amino acids (catalysed by protease)
 E: lipid → glycerol + fatty acids (catalysed by lipase)
 D: bio-gcse-digestive-enzymes
+P: Amylase breaks starch only as far as **maltose**, a sugar made of two glucose units. A second carbohydrase, **maltase**, made in the lining of the small intestine, then splits each maltose into two **glucose** molecules, which are small enough to absorb: starch → (amylase) → maltose → (maltase) → glucose.
 !: "Lipase breaks fats down into fatty acids only." It produces glycerol as well as fatty acids.
 !: "Proteases break proteins into sugars." Proteins are made of amino acids, so that is what proteases break them into.
 M1@1: What are the products when lipase breaks down a lipid? | Glycerol and fatty acids | Amino acids | Simple sugars | Glucose and glycerol | Lipases break lipids (fats and oils) into glycerol and fatty acids. Amino acids come from proteins, and sugars from carbohydrates.
@@ -1632,12 +1779,24 @@ P: **Bile** is produced by the **liver** and kept in the **gall bladder**, which
 - It **emulsifies** fat: it breaks large drops of fat into many **small droplets**. This gives a much **larger surface area** for lipase to act on.
 P: Together, the alkaline conditions and the larger surface area make **lipase** break down fat **faster**.
 D: bio-gcse-bile
+P: The **liver** does more than make bile. When there is more glucose in the blood than the body needs, the liver turns the spare glucose into **glycogen** and stores it. When blood glucose falls, it breaks the glycogen back down into glucose and releases it into the blood.
 !: "Bile is an enzyme that digests fat." Bile contains no enzymes. It breaks fat into small droplets and neutralises acid; lipase does the digesting.
 !: "Bile breaks fat into glycerol and fatty acids." Emulsifying only breaks fat into smaller droplets of fat. Lipase breaks the fat molecules into glycerol and fatty acids.
 M3@3: How does bile help fats to be digested? | It emulsifies fat into small droplets, giving a larger surface area for lipase | It breaks fat molecules down into glycerol and fatty acids itself | It makes the small intestine acidic, the best pH for lipase to work | It carries the fat molecules across the gut wall into the blood | Bile breaks large fat drops into small droplets, so lipase has a much larger surface area to work on. It is alkaline, neutralising stomach acid, and contains no enzymes.
 SA2@3: Explain how bile increases the rate at which fat is digested. | Bile emulsifies fat, breaking large drops into small droplets, which gives a larger surface area for lipase to act on. Bile is also alkaline, so it neutralises the acid from the stomach, giving the alkaline conditions that lipase works best in. Both make lipase break the fat down faster. | Bile emulsifies fat into small droplets ; This increases the surface area for lipase ; Bile is alkaline and neutralises stomach acid, giving alkaline conditions for lipase
 M2@2: What happens to some of the glucose absorbed from the gut? | It is used in respiration to release energy | It is broken down into amino acids | It is turned into bile in the liver | It is digested again by amylase | Some glucose is used in respiration to release energy; the rest of the products of digestion become the building blocks of the body's own carbohydrates, lipids and proteins.
 K: Products of digestion build the body's own **carbohydrates, lipids and proteins**; some **glucose** is respired to release energy. **Bile** (made in the liver, kept in the gall bladder) is **alkaline**, neutralising stomach acid, and **emulsifies** fat, increasing the surface area for lipase.
+H: Acid, pH and where each enzyme works best @4
+P: Each digestive enzyme has an **optimum pH**, and the gut provides different conditions in different places. All of them work best at about body temperature, **37 °C**.
+- **Stomach:** the stomach wall releases **hydrochloric acid**, making the contents about **pH 2**. The acid **kills most bacteria and other microorganisms** swallowed with food, and gives the right conditions for **pepsin**, the stomach's protease, which works best in acid.
+- **Small intestine:** the pancreas releases **trypsin**, another protease, along with amylase and lipase. These work best in slightly **alkaline** conditions, about **pH 8**. Bile, and alkaline pancreatic juice, neutralise the acid arriving from the stomach.
+- **Mouth:** salivary amylase works best near **neutral**, about pH 7, so it stops working once it reaches the acid stomach.
+D: bio-gcse-enzyme-sites
+!: "Stomach acid digests the food." The acid doesn't break down food molecules itself: it kills microorganisms and provides the acid pH that pepsin needs. The enzyme does the digesting.
+!: "All proteases work best in acid." Pepsin, in the stomach, works best at about pH 2, but trypsin, in the small intestine, works best at about pH 8.
+M1@4: Why does pepsin stop working when it passes into the small intestine? | The pH there is alkaline, far from its acid optimum | The temperature there is much lower than in the stomach | All the protein has already been digested by then | Bile breaks pepsin down into amino acids at once | Pepsin's optimum is about pH 2. In the slightly alkaline small intestine it works very slowly or not at all.
+SA4@4: Give two functions of the hydrochloric acid made in the stomach. | It kills bacteria and other microorganisms in food, and it provides the acid pH at which pepsin, the stomach protease, works best. | Kills bacteria / microorganisms in food ; Provides acid / low pH, the optimum for pepsin (stomach protease)
+K: **Hydrochloric acid** (about pH 2) kills microorganisms and suits **pepsin**. In the small intestine, **trypsin**, amylase and lipase work best in slightly **alkaline** conditions (about pH 8).
 EXAM3#biology-u15-15-e1@3: Explain how bile helps the digestion of fat in the small intestine. | 4 | Bile comes from the liver and is kept in the gall bladder. Being alkaline, it neutralises the hydrochloric acid from the stomach, giving the alkaline conditions lipase needs. It emulsifies fat, breaking large drops into small droplets, which increases the surface area for lipase to act on. So lipase breaks fat down faster. | Bile is alkaline and neutralises the (hydrochloric) acid from the stomach ; Bile emulsifies fat into small droplets ; → Increasing the surface area for lipase ; → So lipase digests fat faster (alkaline conditions and larger surface area) | Saying bile is an enzyme ; Saying bile digests fat into glycerol and fatty acids ; Saying bile makes the intestine acidic |  | Two features of bile, each linked to its effect on lipase. Bile does not digest fat itself: that is lipase's job.
 EXAM2#biology-u15-15-e2@1: Describe what proteases do, and name two places where they are made. | 3 | Proteases break down proteins into amino acids. They are made in the stomach and the pancreas, and also in the small intestine. | Proteases break down proteins ; into amino acids ; Made in two of: stomach, pancreas, small intestine | Saying proteases break down protein into sugars ; Naming the liver as a source of proteases ; Naming the salivary glands as a source of proteases |  | Three separate points: what is broken down, what it becomes, and where the enzymes are made. The liver makes bile, not enzymes.
 EV: established | Amylase from the salivary glands and the pancreas breaks starch down; proteases from the stomach (pepsin), the pancreas and the small intestine break proteins into amino acids; pancreatic lipase digests most lipids in the small intestine.
@@ -1648,6 +1807,9 @@ T: Protease | An enzyme that breaks down proteins into amino acids
 T: Lipase | An enzyme that breaks down lipids into glycerol and fatty acids
 T: Bile | An alkaline liquid made by the liver and kept in the gall bladder that emulsifies fat
 T: Emulsify | To break large drops of fat into many small droplets
+T: Pepsin | A protease made in the stomach that works best in acid, about pH 2
+T: Trypsin | A protease made by the pancreas that works best in the small intestine, about pH 8
+T: Maltase | An enzyme in the small intestine that breaks maltose into glucose
 Q: What does amylase break down, and into what? | Starch into sugars.
 Q: What do proteases produce? | Amino acids.
 Q: What does lipase break lipids into? | Glycerol and fatty acids.
@@ -1656,10 +1818,12 @@ Q: Where are proteases made? | Stomach, pancreas and small intestine.
 Q: Where is bile made and stored? | Made in the liver, kept in the gall bladder.
 Q: Give two ways bile helps fat digestion. | It neutralises stomach acid (it is alkaline), and emulsifies fat to increase the surface area for lipase.
 Q: What does the body do with the products of digestion? | They become the body's own carbohydrates, lipids and proteins; some glucose is respired to release energy.
+Q: What are the two jobs of stomach acid? | Killing microorganisms in food, and giving the acid pH that pepsin needs.
 SUM: Carbohydrases such as amylase break carbohydrates into sugars; proteases break proteins into amino acids; lipases break lipids into glycerol and fatty acids.
 SUM: Amylase is made in the salivary glands and pancreas; proteases in the stomach, pancreas and small intestine; lipase mainly in the pancreas.
 SUM: Absorbed products become the body's own carbohydrates, lipids and proteins; some glucose is respired to release energy.
 SUM: Bile, from the liver and kept in the gall bladder, neutralises stomach acid and emulsifies fat, so lipase works faster.
+SUM: Stomach acid kills microorganisms and suits pepsin (about pH 2); trypsin and the other pancreatic enzymes work best at about pH 8.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1 "The human digestive system" (the three groups of enzymes and their products; the uses of the products; bile) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 34.3 "Digestive System Processes": salivary and pancreatic amylase; pepsin in the stomach and proteases from the pancreas and peptidases reduce proteins to amino acids; pancreatic lipase; bile from the liver, kept in the gallbladder, emulsifies lipids | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-3-digestive-system-processes
 
@@ -1669,6 +1833,7 @@ S: Which foods contain starch, sugar, protein or fat? You can find out with a fe
 LV: GCSE · Foundation and Higher
 O: Describe how to test foods for sugars, starch, protein and lipids, and recognise a positive result for each
 O: Describe how to prepare a food sample, and use the results of the tests to draw conclusions safely
+O: Use the information on food labels, including traffic-light colours, to judge how healthy a food is
 REQ: aqa-gcse-biology:4.2.2.1.RP4 @1,2
 PRE: Digestive enzymes and bile
 H: The four food tests @1
@@ -1702,6 +1867,16 @@ D: bio-gcse-benedicts-test
 M3@2: Why must ethanol be kept away from the Bunsen burner? | It is highly flammable | It is poisonous | It reacts with the water bath | It stops Benedict's solution working | Ethanol catches fire easily, so it must be kept away from any flame, including the one used to heat the water bath for the Benedict's test.
 SA2@2: Describe how to test a sample of bread for starch and for sugar. | Grind the bread with distilled water and filter it. For starch, add a few drops of iodine solution to one sample: it turns blue-black if starch is present. For sugar, add Benedict's solution to another sample and heat it in a water bath: a green, yellow, orange or brick red colour shows sugar. | Grind with water (and filter) to make a solution ; Add iodine solution: blue-black shows starch ; Add Benedict's solution and heat in a water bath: green/yellow/orange/brick red shows sugar
 K: Grind food with **water** and **filter** it, then test separate samples. **Biuret** is poisonous and corrosive; **ethanol** is flammable; take care with the hot water bath.
+H: Reading food labels @3
+P: Food tests tell you **which** nutrients a food contains. A **food label** tells you **how much**. Labels list the energy (in kJ and kcal), fat, saturates, sugars and salt, usually **per 100 g** and **per portion**.
+P: Many UK labels use a **traffic-light system** for fat, saturates, sugars and salt:
+- **Green** means low, so this is a healthier choice.
+- **Amber** means medium, which is fine most of the time.
+- **Red** means high, so eat this less often or in smaller amounts.
+P: Labels also show the **reference intake** (RI): the percentage of an adult's daily amount that a portion gives. To compare foods fairly, use the **per 100 g** values. To find how much is in a portion, multiply: amount per 100 g × portion mass ÷ 100. For example, 5 g of sugar per 100 g in a 30 g portion is 5 × 30 ÷ 100 = 1.5 g.
+D: bio-gcse-food-tests
+M1@3: A cereal has 20 g of sugar per 100 g. How much sugar is in a 40 g portion? | 8 g | 20 g | 50 g | 2 g | Multiply the amount per 100 g by the portion mass and divide by 100: 20 × 40 ÷ 100 = 8 g.
+K: Food labels give nutrients **per 100 g** and **per portion**. **Traffic lights**: **green** low, **amber** medium, **red** high. Compare foods using **per 100 g** values.
 EXAM3#biology-u15-16-e1@1: Describe how you would test a food sample for protein, starch and sugar. | 6 | Grind the food with distilled water and filter it. For protein, add Biuret solution: it turns purple if protein is present. For starch, add iodine solution: it turns blue-black if starch is present. For sugar, add Benedict's solution and heat in a water bath at 65 °C or above: it turns green, yellow, orange or brick red if sugar is present. | Grind the food with water (and filter) ; Protein: add Biuret solution ; It turns purple ; Starch: add iodine solution, which turns blue-black ; Sugar: add Benedict's solution and heat in a water bath ; It turns green, yellow, orange or brick red | Using iodine to test for sugar ; Not heating Benedict's solution ; Describing iodine's positive result as purple |  | For full marks, describe all three tests: the reagent and the positive result for each, plus heating for Benedict's. Mixing up the tests is the commonest error.
 EXAM2#biology-u15-16-e2@2: Suggest why a food sample containing only sucrose does not give a positive Benedict's test. | 2 | Benedict's solution only gives a colour change with some sugars, such as glucose. Sucrose is a sugar that does not react with Benedict's solution, so the colour stays blue even though sugar is present. | Benedict's only reacts with some sugars (e.g. glucose) ; → Sucrose doesn't react, so the colour stays blue | Saying sucrose isn't a sugar ; Saying the sample wasn't heated enough, with no mention of sucrose ; Saying Benedict's tests for starch |  | Suggest questions reward reasoning from what you know: link the result to the kind of sugar.
 EV: established | Benedict's solution heated at 65 °C or above turns green, yellow, orange or brick red with reducing sugars such as glucose, maltose and lactose, but not with sucrose; iodine turns blue-black with starch; Biuret turns purple or lilac with protein; shaking a lipid with ethanol and water gives a cloudy layer.
@@ -1711,6 +1886,7 @@ T: Benedict's solution | A blue reagent that, when heated, changes colour if cer
 T: Iodine solution | An orange-brown reagent that turns blue-black with starch
 T: Biuret solution | A blue reagent that turns purple with protein
 T: Emulsion test | Shaking a sample with ethanol and water; a cloudy white layer shows lipids
+T: Reference intake | The amount of a nutrient an average adult should have in a day
 Q: What is the test for sugars, and the positive result? | Benedict's solution, heated in a water bath: green, yellow, orange or brick red.
 Q: What is the test for starch, and the positive result? | Iodine solution: orange-brown to blue-black.
 Q: What is the test for protein, and the positive result? | Biuret solution: blue to purple.
@@ -1718,10 +1894,12 @@ Q: What is the test for lipids, and the positive result? | Shake with ethanol, a
 Q: Which test needs heating? | Benedict's test.
 Q: How is solid food prepared for testing? | Grind it with distilled water and filter it.
 Q: Name a sugar that doesn't give a positive Benedict's test. | Sucrose.
+Q: Why should you compare foods using the per 100 g values? | Portion sizes differ, so per 100 g values give a fair comparison.
 SUM: Sugars: Benedict's solution, heated, turns green, yellow, orange or brick red; sucrose doesn't react.
 SUM: Starch: iodine turns blue-black. Protein: Biuret turns purple. Lipids: ethanol then water gives a cloudy white layer.
 SUM: Grind food with water and filter it before testing.
 SUM: Biuret is poisonous and corrosive; ethanol is highly flammable.
+SUM: Food labels and traffic-light colours show how much fat, sugar and salt a food contains.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1, required practical 4 (food tests) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: AQA, GCSE Biology Required practical handbook, version 5.2, "Food tests": methods for Benedict's, iodine, ethanol and Biuret tests; sample preparation with pestle, mortar and filter; sucrose is not a reducing sugar; Biuret and ethanol hazards | guidance | 2018-11 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 SRC: AQA, GCSE Combined Science: Trilogy 8464/B/1H mark scheme, June 2021: Biuret turns purple or lilac; iodine turns blue-black; Benedict's heated at 65 °C or above in a water bath turns brick red, orange, brown, green or yellow | standard | 2021-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-8464B1H-MS-NOV21.PDF
@@ -1733,6 +1911,8 @@ LV: GCSE · Foundation and Higher
 O: Describe the structure of the heart and explain how its double circulatory system works
 O: Describe how the resting heart rate is controlled, and what artificial pacemakers do
 O: Describe the structure of the lungs and explain how they are adapted for gas exchange
+O: Compare single, double, open and closed circulatory systems, and explain the advantage of a double circulation
+O: Describe how the structure of the heart can be examined, how its activity is monitored, and the main vessels that supply the organs
 REQ: aqa-gcse-biology:4.2.2.2.b @1
 REQ: aqa-gcse-biology:4.2.2.2.c @2
 REQ: aqa-gcse-biology:4.2.2.2.a @1,3
@@ -1774,6 +1954,24 @@ P: Oxygen **diffuses** from the air in the alveoli into the blood, and carbon di
 M4@3: Why is it useful that the walls of the alveoli are only one cell thick? | Gases have a short distance to diffuse | It lets the lungs hold more air | It stops the alveoli from bursting | It makes the blood flow more slowly past them | A thin wall means a short diffusion distance, so oxygen and carbon dioxide diffuse across quickly.
 SA3@3: Explain two ways the alveoli are adapted for efficient gas exchange. | There are millions of alveoli, giving a very large surface area for diffusion. Their walls are one cell thick, so gases only have a short distance to diffuse. They are surrounded by many capillaries, which keep the concentration gradient steep. | Millions of alveoli give a large surface area ; Thin walls give a short diffusion distance ; Many capillaries keep a steep concentration gradient
 K: Air flows down the **trachea**, **bronchi** and **bronchioles** to the **alveoli**. A **large surface area**, **thin walls**, a rich **blood supply** and **ventilation** make gas exchange fast.
+H: Other kinds of circulation @4
+P: Not every animal moves blood the way we do. A **fish** has a **single circulatory system**: its heart pumps blood to the **gills** to collect oxygen, and from there the blood flows straight on round the body before it returns to the heart. It passes through the heart only **once** per trip.
+P: After the gills, the blood in a fish has lost much of its pressure, so it moves slowly round the body. In our **double circulation** the blood comes back to the heart after the lungs and gets a second push, so it reaches the body cells at **high pressure** and delivers oxygen quickly. That suits warm, active animals that respire fast.
+- In a **closed circulatory system**, such as ours, a fish's or an earthworm's, blood always stays inside vessels. An earthworm has several simple pumping vessels instead of one heart, and its blood carries oxygen to the cells.
+- In an **open circulatory system**, such as an insect's, a long tube-like heart along the back pumps blood into an open body space where it bathes the organs. Insect blood carries food but hardly any oxygen: air reaches the cells through a system of tubes instead.
+D: bio-gcse-double-circulation
+!: "A double circulation means there are two hearts." There is one heart, but it is divided into two sides, and blood passes through it twice per trip round the body.
+M1@4: What is the main advantage of a double circulation over the single circulation of a fish? | Blood is pumped again after the lungs, so it reaches the body at higher pressure | Blood skips the lungs, so it reaches the body cells sooner | Oxygenated and deoxygenated blood mix, so all blood carries oxygen | The heart needs only two chambers, so it uses less energy | Returning to the heart after the lungs lets blood be pumped a second time, so it travels round the body faster and at higher pressure.
+K: A **fish** has a **single circulation**: heart → gills → body → heart. Our **double circulation** re-pumps blood after the lungs, giving **higher pressure**. In **closed** systems blood stays in vessels; in the **open** system of insects it bathes the organs.
+H: Examining and monitoring the heart @5
+P: In a **heart dissection** (usually a sheep's or pig's heart) you can see the structures that make the heart a **one-way pump**. Cutting it open shows the **four chambers**, the **valves** with their tough strings that stop them turning inside out, and that the **left ventricle wall** is much thicker than the right.
+P: The heart wall has three layers: a thin inner lining (**endocardium**), a thick layer of cardiac muscle (**myocardium**) and a thin outer layer. On the outside run the **coronary arteries**, which supply the heart muscle itself with oxygen and glucose.
+- Other organs have their own vessels: the **renal artery and vein** serve the kidneys, the **hepatic artery and vein** serve the liver, and the **hepatic portal vein** carries food-rich blood from the gut to the liver.
+- Doctors check the heart by taking the **pulse** (beats per minute), by listening with a stethoscope to the **sounds of the valves** closing, and with an **ECG**, which records the electrical activity of each heartbeat.
+D: bio-gcse-heart-path
+!: "The heart gets its oxygen from the blood inside its chambers." Its thick muscle needs its own supply, which comes from the coronary arteries on its surface.
+M1@5: Which vessel carries blood rich in digested food from the intestine to the liver? | The hepatic portal vein | The renal artery | The pulmonary vein | The coronary artery | The hepatic portal vein links the gut to the liver, so food absorbed into the blood goes to the liver first.
+K: A **dissection** shows the **four chambers**, **valves** and **thick left ventricle**; **coronary arteries** feed the heart muscle (**myocardium**). The heart is monitored by **pulse**, **valve sounds** and an **ECG**.
 EXAM3#biology-u15-17-e1@1: Describe how blood flows through the heart and lungs in the double circulatory system. | 4 | Blood from the body enters the right atrium and passes to the right ventricle. The right ventricle pumps it to the lungs, where it picks up oxygen. The blood returns to the left atrium, then the left ventricle pumps it round the rest of the body. So the blood passes through the heart twice. | Blood from the body enters the right side of the heart ; The right ventricle pumps it to the lungs, where it picks up oxygen ; It returns to the left side, and the left ventricle pumps it round the body ; → So the blood passes through the heart twice | Saying the left ventricle pumps blood to the lungs ; Saying blood goes from the lungs straight to the body ; Mixing up atria and ventricles |  | Follow the blood in order, naming which ventricle pumps where, and link the route to the idea of passing through the heart twice.
 EXAM2#biology-u15-17-e2@3: Explain how the alveoli are adapted for gas exchange. | 3 | There are millions of alveoli, giving a large surface area. The walls of the alveoli and capillaries are thin, giving a short diffusion distance. A good blood supply keeps the concentration gradient steep, so oxygen diffuses into the blood quickly. | Large surface area (millions of alveoli) ; Thin walls, so a short diffusion distance ; Good blood supply keeps a steep concentration gradient | Saying the alveoli have thick walls to stop them bursting ; Describing the trachea instead of the alveoli ; Naming features without saying how they help diffusion |  | Each mark is for a feature linked to why it speeds up diffusion.
 EV: established | Mammals have a double circulation: the right side of the heart pumps blood to the lungs (pulmonary circuit) and the left side pumps it to the rest of the body (systemic circuit); the left ventricle wall is thicker because it pumps blood further.
@@ -1785,6 +1983,10 @@ T: Double circulatory system | A system in which blood passes through the heart 
 T: Pacemaker | Cells in the right atrium that set the resting heart rate; or an electrical device that corrects it
 T: Alveoli | Tiny air sacs in the lungs where gas exchange happens
 T: Bronchioles | Small branching tubes that carry air to the alveoli
+T: Single circulatory system | A system in which blood passes through the heart once for each complete trip round the body, as in fish
+T: Open circulatory system | A system in which blood is pumped into a body space and bathes the organs directly, as in insects
+T: Coronary artery | A blood vessel on the surface of the heart that supplies the heart muscle with oxygenated blood
+T: ECG | A trace of the electrical activity of the heart, recorded from electrodes on the skin
 Q: How many chambers does the heart have? | Four: two atria and two ventricles.
 Q: Where does the right ventricle pump blood? | To the lungs.
 Q: Where does the left ventricle pump blood? | Round the rest of the body.
@@ -1793,11 +1995,15 @@ Q: What controls the natural resting heart rate? | A group of pacemaker cells in
 Q: What is an artificial pacemaker? | An electrical device that corrects an irregular heart rate.
 Q: Where does gas exchange happen in the lungs? | In the alveoli.
 Q: Give three adaptations of the alveoli. | Large surface area, thin walls, good blood supply.
+Q: How many times does blood pass through a fish's heart on one trip round its body? | Once: heart, gills, body, then back to the heart.
+Q: What do the coronary arteries do? | Supply the heart muscle itself with oxygen and glucose.
 SUM: The heart has two atria and two ventricles, with valves to stop backflow.
 SUM: In the double circulation, the right ventricle sends blood to the lungs and the left ventricle pumps it round the body.
 SUM: Pacemaker cells in the right atrium set the resting heart rate; artificial pacemakers correct irregular rhythms.
 SUM: Air reaches the alveoli through the trachea, bronchi and bronchioles.
 SUM: Alveoli have a large surface area, thin walls and a good blood supply for fast diffusion.
+SUM: Fish have a single circulation; our double circulation re-pumps blood after the lungs, giving higher pressure.
+SUM: A heart dissection shows chambers, valves and wall thickness; pulse, valve sounds and an ECG monitor the heart.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.2 "The heart and blood vessels" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 40.3 "Mammalian Heart and Blood Vessels": the path through the right atrium and ventricle to the pulmonary circuit and back to the left atrium and ventricle and the aorta; thinner right ventricle wall; one-way valves; the internal pacemaker at the sinoatrial node near the wall of the right atrium | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels
 SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange": trachea, bronchi, bronchioles and alveoli; alveolar walls typically one cell thick; large surface area for diffusion | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange
@@ -1866,6 +2072,7 @@ S: Blood looks like a simple red liquid, but under a microscope it is a tissue f
 LV: GCSE · Foundation and Higher
 O: Name the components of blood and describe the function of each
 O: Recognise red and white blood cells and platelets, and explain how each is suited to its job
+O: Describe how blood clots, how substances are exchanged between capillaries and cells, and how haemoglobin carries oxygen and carbon dioxide
 REQ: aqa-gcse-biology:4.2.2.3.a @1
 REQ: aqa-gcse-biology:4.2.2.3.b @1
 REQ: aqa-gcse-biology:4.2.2.3.c @2
@@ -1899,6 +2106,15 @@ M3@2: Why does a red blood cell have no nucleus? | To leave more room for haemog
 M4@2: In a photo of blood, a large cell with a lobed nucleus is seen. What is it? | A white blood cell | A red blood cell | A platelet | A plasma cell fragment with no nucleus | White blood cells are larger than red cells and have a nucleus, often lobed. Red cells have no nucleus, and platelets are tiny fragments.
 SA3@2: Explain two ways a red blood cell is adapted to carry oxygen. | It is a biconcave disc, which gives it a large surface area for oxygen to diffuse in and out. It has no nucleus, so there is more room for haemoglobin, which combines with oxygen. | Biconcave shape gives a large surface area ; No nucleus leaves more room for haemoglobin ; Haemoglobin combines with oxygen
 K: **Red blood cells**: biconcave (large surface area), **no nucleus**, full of **haemoglobin**. **White blood cells**: have a **nucleus**; some engulf pathogens, others make antibodies. **Platelets**: tiny cell fragments.
+H: Clotting, exchange and gas transport @3
+P: Blood does more than carry cells around: it seals wounds, swaps substances with every cell, and carries the gases of respiration.
+- **Clotting**: platelets and damaged tissue release chemicals that start a chain of **enzyme**-controlled reactions. Soluble **fibrinogen**, a plasma protein, is turned into insoluble **fibrin**, which forms a mesh that traps red blood cells. The clot stops blood loss and keeps pathogens out. In first aid, press firmly on a bleeding wound and raise it.
+- **Exchange**: plasma carries glucose, amino acids, ions, hormones, vitamins, urea and carbon dioxide. At capillaries, some plasma leaks out as **tissue fluid**; glucose and oxygen diffuse into cells, while carbon dioxide and urea diffuse back into the blood.
+- **Haemoglobin** combines with oxygen in the lungs to form **oxyhaemoglobin** and releases it in the tissues. It also carries some carbon dioxide back to the lungs. A fetus has haemoglobin that holds oxygen more tightly than its mother's, so it can take oxygen from her blood.
+- **White blood cells**: **neutrophils** (lobed nucleus) and **monocytes** engulf pathogens; **lymphocytes** (large round nucleus) make antibodies; **eosinophils** fight parasites and are involved in allergies.
+D: bio-gcse-white-blood-cells
+M1@3: Which change forms the mesh of a blood clot? | Soluble fibrinogen becomes insoluble fibrin | Insoluble fibrin becomes soluble fibrinogen | Platelets become red blood cells | Haemoglobin becomes oxyhaemoglobin | Enzymes turn the soluble plasma protein fibrinogen into insoluble fibrin threads.
+K: **Clotting**: an enzyme chain turns soluble **fibrinogen** into an insoluble **fibrin** mesh. **Tissue fluid** links capillaries and cells. **Haemoglobin** carries oxygen as **oxyhaemoglobin**, plus some carbon dioxide.
 EXAM3#biology-u15-19-e1@2: Explain how a red blood cell is adapted to its function. | 3 | A red blood cell carries oxygen. It has a biconcave shape, giving a large surface area for oxygen to diffuse in and out. It has no nucleus, so there is more room for haemoglobin, which combines with oxygen. | Biconcave shape ; → Gives a large surface area for diffusion of oxygen ; No nucleus, so more room for haemoglobin (which carries oxygen) | Saying the red cell has a large nucleus ; Saying red cells fight infection ; Naming features without saying how they help |  | Each feature should be linked to how it helps carry oxygen.
 EXAM2#biology-u15-19-e2@1: Name the four components of blood, and give the function of plasma. | 3 | Blood is made of plasma, platelets, red blood cells and white blood cells. Plasma carries dissolved substances, such as glucose, carbon dioxide and urea, around the body. | Names plasma and red blood cells ; Names white blood cells and platelets ; Plasma carries dissolved substances, e.g. glucose, carbon dioxide, urea | Naming haemoglobin as a component of blood ; Saying plasma carries oxygen ; Calling platelets white blood cells |  | Two marks for all four components, one for the function of plasma with an example.
 EV: established | Blood consists of plasma, which carries water, proteins, salts, lipids and glucose, with red and white blood cells and platelets; platelets are responsible for clotting.
@@ -1908,16 +2124,21 @@ T: Red blood cell | A biconcave cell with no nucleus, full of haemoglobin, that 
 T: White blood cell | A cell with a nucleus that defends the body against pathogens
 T: Platelet | A small cell fragment that helps blood to clot
 T: Haemoglobin | The red pigment in red blood cells that combines with oxygen
+T: Fibrin | An insoluble protein that forms the mesh of a blood clot
+T: Tissue fluid | Fluid that leaks out of capillaries and surrounds the body's cells
+T: Oxyhaemoglobin | Haemoglobin combined with oxygen
 Q: What are the four components of blood? | Plasma, platelets, red blood cells and white blood cells.
 Q: What does plasma carry? | Dissolved substances, such as glucose, carbon dioxide, urea and hormones, and the blood cells.
 Q: What do red blood cells carry? | Oxygen.
 Q: What do platelets do? | Help the blood to clot.
 Q: How is a red blood cell adapted? | Biconcave, no nucleus, packed with haemoglobin.
 Q: How can you recognise a white blood cell in a photo? | It is larger than a red cell and has a nucleus.
+Q: Why does a fetus need haemoglobin that holds oxygen more tightly than its mother's? | So oxygen moves from the mother's blood to the fetus's blood across the placenta.
 SUM: Blood is a tissue of plasma, platelets, red blood cells and white blood cells.
 SUM: Plasma carries dissolved substances; red cells carry oxygen; white cells fight pathogens; platelets help clotting.
 SUM: Red blood cells are biconcave with no nucleus and full of haemoglobin.
 SUM: White blood cells have a nucleus; some engulf pathogens, others make antibodies.
+SUM: Blood clots by turning fibrinogen into fibrin, and haemoglobin carries oxygen and some carbon dioxide.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.3 "Blood" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 40.2 "Components of the Blood": plasma and its dissolved contents; red and white cells and platelets; platelets clot; red cells biconcave with no nucleus, packed with haemoglobin; white cells in the immune response, phagocytic macrophages and lymphocytes | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/40-2-components-of-the-blood
 
@@ -1928,6 +2149,7 @@ LV: GCSE · Foundation and Higher
 O: Describe coronary heart disease and how stents and statins are used to treat it
 O: Describe the consequences of faulty heart valves and how they can be replaced
 O: Describe the treatments for heart failure, and evaluate treatments for cardiovascular diseases
+O: Describe the causes and symptoms of stroke, COPD, high and low blood pressure, and the benefits and risks of drugs that treat cardiovascular disease
 REQ: aqa-gcse-biology:4.2.2.4.b @1
 REQ: aqa-gcse-biology:4.2.2.4.c @2
 REQ: aqa-gcse-biology:4.2.2.4.d @3
@@ -1982,6 +2204,19 @@ P: Comparing the treatments for cardiovascular diseases:
 M3@3: Why must a patient who has had a heart transplant take drugs for the rest of their life? | To stop their immune system rejecting the heart | To stop the new heart beating too quickly | To dissolve fatty material in the new arteries | To help the donor heart grow larger | The immune system recognises the donor heart as foreign and could attack it, so drugs are taken to suppress this rejection.
 MS2@3: Which are uses of an artificial heart? | Keeping a patient alive while they wait for a transplant ; Letting the patient's own heart rest, to help it recover | Lowering the patient's blood cholesterol ; Widening narrowed coronary arteries ; Replacing a faulty valve inside the heart | An artificial heart is a pump used occasionally to keep someone alive until a donor heart is available, or to rest their own heart so it can recover.
 K: For **heart failure**, doctors can transplant a **donor heart**, or a heart together with lungs. **Artificial hearts** keep patients alive while they wait for a transplant, or let the heart rest.
+H: Other circulatory and lung conditions, and their drugs @4
+P: Coronary heart disease is one of several diseases of the heart, blood vessels and lungs:
+- **Stroke**: blood flow to part of the **brain** is cut off, usually by a **clot** in an artery or by a burst vessel. Brain cells die. Signs include a drooping face, a weak arm and slurred speech.
+- **COPD** (chronic obstructive pulmonary disease): long-term damage to the airways and alveoli, mostly caused by **smoking**. It causes breathlessness, coughing and chest infections.
+- **Hypertension**: blood pressure that is too high, linked to a salty diet, obesity, stress and lack of exercise. It often has no symptoms, but it damages arteries and raises the risk of heart attack and stroke.
+- **Hypotension**: blood pressure that is too low. It can cause dizziness and fainting.
+P: As well as statins, doctors use other drugs to treat cardiovascular disease:
+- **Antihypertensives** lower blood pressure. Risks include dizziness and tiredness.
+- **Anticoagulants**, such as warfarin, make blood slower to clot, and **platelet inhibitors**, such as aspirin, stop platelets sticking together. Both lower the risk of clots, heart attack and stroke, but the patient may **bleed** too easily.
+P: An **electrocardiogram** (ECG) records the electrical activity of the heart. An unusual trace can show a doctor that the heartbeat is irregular or that heart muscle has been damaged.
+D: bio-gcse-narrowed-artery
+M1@4: What is a risk of taking an anticoagulant? | The patient may bleed more easily | The patient's blood pressure rises sharply | The coronary arteries become narrower | The patient's cholesterol level rises | Anticoagulants make blood slower to clot. This lowers the risk of a clot causing a heart attack or stroke, but cuts and internal injuries may bleed for longer.
+K: **Stroke**: blood supply to the **brain** cut off. **COPD**: damaged airways, mainly from **smoking**. **Hypertension** is high and **hypotension** low blood pressure. **Antihypertensives**, **anticoagulants** and **platelet inhibitors** cut risk but have side effects.
 EXAM3#biology-u15-20-e1@1: Explain how coronary heart disease can damage the heart muscle. | 3 | Fatty material builds up in the coronary arteries. This narrows them and reduces blood flow to the heart muscle. So the heart muscle gets too little oxygen for respiration, and can be damaged. | Fatty material builds up in the coronary arteries ; → This narrows them and reduces blood flow ; → So the heart muscle gets too little oxygen | Saying the blood inside the heart chambers is blocked ; Saying the heart muscle gets too much oxygen ; Not saying which arteries are narrowed |  | Follow the chain: fatty build-up, narrower coronary arteries, less blood flow, less oxygen for the muscle.
 EXAM4#biology-u15-20-e2@3: Evaluate the use of stents and statins to treat coronary heart disease. | 4 | A stent widens the artery straight away and recovery is quick, but fitting it carries a small risk of complications and the artery may narrow again. Statins lower blood cholesterol and slow the build-up of fatty material, with no surgery, but they must be taken every day for life and can cause side effects. A stent is better for an artery that is already badly narrowed, while statins help to prevent further build-up, so the two are often used together. | Stent: works straight away, quick recovery ; Stent: risk of complications, or the artery may narrow again ; Statins: slow fatty build-up with no surgery, but must be taken long term and have side effects ; A judgement: e.g. a stent for a badly narrowed artery, statins to prevent further build-up | Saying statins remove fatty material ; Giving only advantages ; Not reaching a judgement |  | Give an advantage and a disadvantage of each, then a reasoned conclusion.
 EV: established | In coronary heart disease the coronary arteries are narrowed by fatty deposits (atheroma), reducing the heart's blood supply; a stent is a short wire mesh tube left in a coronary artery after a balloon has stretched it open.
@@ -1992,16 +2227,21 @@ T: Coronary heart disease | A disease in which fatty material narrows the corona
 T: Stent | A mesh tube placed in an artery to hold it open
 T: Statin | A drug that lowers blood cholesterol and slows the build-up of fatty material
 T: Heart failure | When the heart can no longer pump enough blood round the body
+T: Stroke | Damage to the brain caused when its blood supply is cut off by a clot or a burst blood vessel
+T: Hypertension | Blood pressure that stays higher than normal
+T: Anticoagulant | A drug that makes blood slower to clot
 Q: What do the coronary arteries do? | They supply the heart muscle with oxygenated blood.
 Q: What happens in coronary heart disease? | Fatty material narrows the coronary arteries, so the heart muscle gets less blood and oxygen.
 Q: What does a stent do? | Holds a narrowed artery open so blood can flow.
 Q: How do statins help? | They lower blood cholesterol, slowing the build-up of fatty material.
 Q: What are two faults a heart valve can have? | It can be stiff and not open fully, or leak and let blood flow backwards.
 Q: When is an artificial heart used? | To keep a patient alive while they wait for a transplant, or to let their heart rest.
+Q: What do platelet inhibitors do? | They stop platelets sticking together, which lowers the risk of blood clots.
 SUM: In coronary heart disease, fatty material narrows the coronary arteries and the heart muscle gets too little oxygen.
 SUM: Stents hold arteries open; statins lower cholesterol and slow the build-up.
 SUM: Faulty valves can be replaced by mechanical or biological valves.
 SUM: Heart failure can be treated by a transplant; artificial hearts are used while waiting, or to rest the heart.
+SUM: Stroke, COPD and abnormal blood pressure are other cardiovascular and lung diseases; drugs that lower blood pressure or stop clotting help but carry risks.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.4 "Coronary heart disease: a non-communicable disease" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: NHS, "Coronary heart disease": a build-up of fatty deposits (atheroma) in the coronary arteries blocks or interrupts the heart's blood supply; risk raised by smoking, alcohol, high cholesterol, high blood pressure and diabetes | guidance | 2026-12-06 | https://www.nhs.uk/conditions/coronary-heart-disease/
 SRC: NHS, "Coronary angioplasty and stent insertion": a balloon stretches open a narrowed coronary artery and a short wire mesh tube, the stent, is left in place permanently | guidance | 2026-12-06 | https://www.nhs.uk/conditions/coronary-angioplasty/
@@ -2090,6 +2330,121 @@ SUM: Epidemiologists study large random samples and record incidence in frequenc
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.5 "Health issues" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: NHS, "Cancer": a condition in which cells in the body grow in an uncontrolled way | guidance | 2026-12-06 | https://www.nhs.uk/conditions/cancer/
 
+## Measuring the energy in food
+TIER: AI-checked
+S: Food labels tell you how many kilojoules are in a packet, but where does that number come from? The energy in food is stored in its molecules and is released when the food is burned, or respired in your cells. This lesson covers a simple practical for comparing the energy in foods by burning them, how to calculate the result, and what happens to energy you take in but don't use.
+LV: GCSE · Foundation and Higher
+O: Describe how to investigate the energy content of a food by burning a sample, and calculate the energy released
+O: Explain why foods differ in energy content, and what happens to energy taken in beyond the body's needs
+REQ: aqa-gcse-biology:4.2.2.1.m @2
+PRE: Digestive enzymes and bile
+H: Burning food to measure its energy @1
+HOOK: A peanut is small, but if you set fire to one it can burn for over a minute and boil a little water. How could you use that to compare foods?
+P: When a food burns, the energy stored in it is released as heat. If that heat warms a known amount of water, the temperature rise tells you how much energy was released. The method:
+- Measure a known volume of water, for example 20 cm³ (which has a mass of 20 g), into a boiling tube, clamp it and record its starting temperature.
+- Find the **mass** of a small piece of food, such as a crisp or nut.
+- Hold the food on a mounted needle, light it in a Bunsen flame, then hold it under the boiling tube until it has burned completely. Relight it if it goes out.
+- Stir and record the **highest temperature** the water reaches.
+P: Then calculate:
+- **Energy released (J) = mass of water (g) × 4.2 × temperature rise (°C)**. The 4.2 is the energy, in joules, needed to warm 1 g of water by 1 °C.
+- **Energy per gram of food = energy released ÷ mass of food (g)**, so foods of different masses can be compared fairly.
+P: For example, 20 g of water warmed by 30 °C has gained 20 × 4.2 × 30 = 2520 J. If the food had a mass of 0.5 g, that is 2520 ÷ 0.5 = 5040 J/g, about 5.0 kJ/g.
+DNEED: Labelled apparatus: burning food sample on a mounted needle under a clamped boiling tube of water with a thermometer
+DNEED: Flow of the calculation: mass of water × 4.2 × temperature rise = energy released, then ÷ mass of food = energy per gram
+!: "The result is the real energy in the food." This method always gives a value **lower** than the true figure. Heat escapes to the air and warms the tube, the food may not burn completely, and some energy is lost as light.
+M1@1: 10 g of water is heated from 20 °C to 45 °C by burning a food sample. How much energy did the water gain? | 1050 J | 105 J | 250 J | 1890 J | Temperature rise = 45 − 20 = 25 °C. Energy = 10 × 4.2 × 25 = 1050 J.
+M2@1: Why is the energy measured by this method lower than the true energy in the food? | Some heat is lost to the surroundings rather than warming the water | The water absorbs more heat than the food releases | The food gains mass as it burns, so less energy is released | The thermometer adds extra heat to the water as it is read | Heat escapes to the air and warms the tube and clamp, and some food may not burn fully, so the water gains less than the total energy released.
+SA1@1: Suggest two ways to make this investigation fairer when comparing two foods. | Use the same volume of water each time and the same distance between the food and the tube. Calculate the energy per gram of food so that samples of different mass can be compared. | Same volume / mass of water ; Same distance from food to tube / same apparatus ; Calculate energy per gram (to allow for different masses) ; Burn each sample completely
+K: **Energy (J) = mass of water (g) × 4.2 × temperature rise (°C)**; divide by the **mass of food** for energy per gram. Heat loss makes the result an **underestimate**.
+H: Energy content and storing extra energy @2
+P: Different foods store different amounts of energy per gram. **Fats** release about **37 kJ per gram**, more than twice as much as **carbohydrates** or **proteins**, which release about **17 kJ per gram**. That is why foods high in fat, such as nuts, butter and crisps, have the most energy per gram, while foods with lots of water or fibre, such as fruit and vegetables, have little.
+P: Cells respire **glucose** and other products of digestion to release the energy the body needs for keeping warm, moving, growing and keeping cells working. If a person regularly takes in **more energy than they use**, the extra is not wasted: the body uses the spare products of digestion to build **lipid (fat)** and stores it, mainly under the skin and around organs. Over time this causes weight gain and can lead to **obesity**. If a person takes in less energy than they use, the body uses its stores and they lose weight.
+DNEED: Bar chart of energy per gram: fat about 37 kJ/g, carbohydrate about 17 kJ/g, protein about 17 kJ/g
+!: "Only eating fat makes you put on fat." Any extra energy, whether from carbohydrate, fat or protein, can be turned into body fat if it is more than the body uses.
+M3@2: Which type of food releases the most energy per gram? | Fat | Carbohydrate | Protein | Fibre | Fat releases about 37 kJ/g, compared with about 17 kJ/g for carbohydrate and protein. Fibre is not digested, so it provides very little energy.
+SA2@2: Explain why someone who regularly eats more energy than they use gains weight. | The extra energy is not used in respiration, so the body converts it into fat and stores it, mainly under the skin and around organs. The stored fat increases body mass. | Energy taken in is more than energy used ; Excess is converted into fat ; Fat is stored (under skin / around organs), increasing mass
+K: **Fat** has about **37 kJ/g**; carbohydrate and protein about **17 kJ/g**. Energy taken in beyond what is used is **stored as fat**, leading to weight gain.
+EXAM4#biology-u15-211-e1@1: A student burned a 0.8 g piece of bread under 25 g of water. The water temperature rose from 21 °C to 37 °C. Calculate the energy released per gram of bread. Use energy = mass of water × 4.2 × temperature rise. | 4 | Temperature rise = 37 − 21 = 16 °C. Energy = 25 × 4.2 × 16 = 1680 J. Energy per gram = 1680 ÷ 0.8 = 2100 J/g (2.1 kJ/g). | Temperature rise = 16 °C ; → Energy = 1680 J ; → Divided by 0.8 ; → 2100 J/g | Using 37 °C as the temperature rise ; Forgetting to divide by the mass of food ; Dividing by the mass of water |  | Allow error carried forward from an incorrect temperature rise.
+EXAM2#biology-u15-211-e2@1: The value calculated in this investigation is lower than the value on the food label. Give two reasons why. | 2 | Heat is lost to the surroundings and warms the boiling tube instead of the water, and the food may not burn completely. | Heat lost to the air / surroundings / tube ; Incomplete burning of the food ; Energy lost as light | Saying the thermometer was wrong, with no reason ; Saying the water was too cold ; Human error with no detail |  | Any two valid reasons; a general "human error" gains no mark.
+EXAM3#biology-u15-211-e3@2: Peanuts contain a lot of fat. Explain why eating large amounts of peanuts every day, without more exercise, could lead to weight gain. | 3 | Fat releases about 37 kJ per gram, more than twice as much as carbohydrate or protein, so peanuts have a high energy content. If the energy taken in is more than the body uses, the extra is converted into fat and stored, so the person's mass increases. | Fat has a high energy content (about 37 kJ/g / more than carbohydrate or protein) ; Energy intake greater than energy used ; → Excess stored as fat, increasing mass | Saying fat from peanuts is stored unchanged ; Saying protein in peanuts causes weight gain ; No idea of energy balance |  | The second and third marks need the idea of intake exceeding use.
+EV: established | Burning a food sample under water and using energy = mass of water × 4.2 × temperature rise gives an estimate of its energy content that is lower than the true value because of heat loss and incomplete combustion.
+EV: established | Fats release about 37 kJ/g and carbohydrates and proteins about 17 kJ/g; energy intake beyond expenditure is stored as body fat.
+T: Energy content | The energy released by a set mass of a food, usually given in kJ per gram or per 100 g
+T: Kilojoule (kJ) | A unit of energy equal to 1000 joules
+T: Energy balance | The balance between energy taken in from food and energy used by the body
+Q: What equation gives the energy released when food heats water? | Energy (J) = mass of water (g) × 4.2 × temperature rise (°C).
+Q: Why divide by the mass of the food? | So that samples of different mass can be compared fairly (energy per gram).
+Q: Why does burning food underestimate its energy? | Heat is lost to the surroundings and the food may not burn completely.
+Q: About how much energy does 1 g of fat release? | About 37 kJ.
+Q: What happens to energy taken in beyond what the body uses? | It is converted into fat and stored.
+SUM: Burning a food under a known mass of water and measuring the temperature rise estimates its energy content.
+SUM: Energy (J) = mass of water × 4.2 × temperature rise; divide by the mass of food to compare foods fairly.
+SUM: The result is an underestimate because heat escapes and food may not burn completely.
+SUM: Fat has about twice the energy per gram of carbohydrate or protein; extra energy intake is stored as body fat.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1 "The human digestive system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 34.2 "Nutrition and Energy Production": energy from food, and storage of excess energy as fat | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/34-2-nutrition-and-energy-production
+
+## A balanced diet
+TIER: AI-checked
+S: Your body needs more than just energy from food: it needs raw materials to grow and repair, and small amounts of substances that keep cells and organs working. A balanced diet provides all of these in the right amounts. This lesson covers the main components of a diet and what each does, and the health problems caused by eating too much sugar, fat and salt.
+LV: GCSE · Foundation and Higher
+O: Describe the components of a balanced diet and the function of each
+O: Explain the effects on health of eating too much sugar, fat and salt
+REQ: aqa-gcse-biology:4.2.2.1.m @1
+PRE: Digestive enzymes and bile
+H: What a balanced diet contains @1
+HOOK: Sailors on long voyages used to lose their teeth and bleed from their gums, even though they had plenty to eat. What was missing?
+P: A **balanced diet** contains all the nutrients the body needs, in the right proportions, along with enough energy for the person's activity. The main components:
+- **Carbohydrates** (such as starch and sugars): the main source of **energy** for respiration.
+- **Fats (lipids):** a concentrated energy store; also used to make cell membranes and to insulate the body.
+- **Protein:** for **growth and repair**, building new cells, enzymes and antibodies.
+- **Minerals:** needed in small amounts. **Iron** is used to make **haemoglobin** in red blood cells; too little causes **anaemia** (tiredness, pale skin). **Calcium** is needed for bones and teeth.
+- **Vitamins:** needed in tiny amounts. **Vitamin C** keeps skin, gums and blood vessels healthy; too little causes **scurvy** (bleeding gums). **Vitamin D** helps absorb calcium; too little causes weak, soft bones (rickets).
+- **Fibre:** cellulose from plants, which is not digested but gives the gut something to push against, keeping food moving and preventing **constipation**.
+- **Water:** needed for chemical reactions in cells, for transporting substances in blood, and to replace water lost in sweat, urine and breath.
+P: How much of each a person needs depends on their **age**, **sex**, **activity** and whether they are pregnant. A growing teenager needs more protein than an adult of the same mass, and an active person needs more energy than an inactive one.
+DNEED: Plate-style chart of a balanced meal divided into carbohydrate, protein, fruit and vegetables (vitamins, minerals, fibre) and a small portion of fat, with water alongside
+DNEED: Table of nutrients with each one's function and the deficiency it prevents: iron (anaemia), vitamin C (scurvy), vitamin D (rickets), fibre (constipation)
+!: "Fibre provides lots of energy." Fibre is not digested, so it gives almost no energy. Its job is to keep the gut working properly.
+M1@1: A person feels tired and has pale skin. A blood test shows too little haemoglobin. Which mineral is most likely lacking? | Iron | Calcium | Sodium | Iodine | Iron is needed to make haemoglobin. Too little iron causes anaemia, with tiredness and pale skin.
+M2@1: What is the main function of protein in the diet? | Growth and repair of tissues | Providing fibre for the gut | Insulating the body under the skin | Supplying most of the body's energy | Protein supplies amino acids, which cells use to build new proteins for growth and repair.
+SA1@1: Explain why fibre is an important part of the diet, even though it is not digested. | Fibre adds bulk to the food in the intestines, giving the gut muscles something to push against. This keeps food moving through the gut and prevents constipation. | Adds bulk ; Muscles of gut can push it along / keeps food moving ; Prevents constipation
+K: **Carbohydrate** and **fat** for energy, **protein** for growth and repair, **iron** for haemoglobin, **vitamin C** for healthy skin and gums, **fibre** against constipation, and **water** for reactions and transport.
+H: Too much sugar, fat and salt @2
+P: Many processed foods and drinks contain a lot of sugar, fat and salt. Eating too much of them over a long time harms health:
+- **Too much sugar:** adds a lot of energy, so it can lead to weight gain and **obesity**, which raises the risk of **type 2 diabetes**. Sugar is also used by bacteria in the mouth, which make acid that causes **tooth decay**.
+- **Too much fat:** fat has a high energy content, so it can lead to obesity. A diet high in **saturated fat** raises blood **cholesterol**, which can build up in the walls of arteries, narrowing them and increasing the risk of **coronary heart disease** and heart attacks.
+- **Too much salt:** linked to **high blood pressure**, which strains the heart and blood vessels and increases the risk of **stroke**, heart disease and kidney damage.
+P: Food labels show how much sugar, fat, saturated fat and salt a food contains, often with traffic-light colours, so people can compare foods and choose a healthier diet.
+DNEED: Front-of-pack food label with traffic-light colours for fat, saturated fat, sugar and salt, each linked by an arrow to its health risk (obesity and type 2 diabetes, heart disease, high blood pressure)
+!: "All fat in the diet is bad for you." The body needs some fat for energy, cell membranes and some vitamins. The risk comes from eating too much, especially of saturated fat.
+M3@2: Which health problem is most closely linked with eating too much salt? | High blood pressure | Scurvy and bleeding gums | Rickets and soft bones | Anaemia and tiredness | A high salt intake is linked with high blood pressure, which increases the risk of stroke and heart disease. Scurvy, rickets and anaemia are caused by deficiencies.
+SA2@2: Explain how a diet high in saturated fat can increase the risk of a heart attack. | Saturated fat raises the level of cholesterol in the blood. Cholesterol builds up in the walls of the coronary arteries, narrowing them, so less blood and oxygen reaches the heart muscle. | Raises blood cholesterol ; Fatty deposits build up in (coronary) arteries, narrowing them ; Less blood / oxygen reaches heart muscle
+K: Too much **sugar**: obesity, **type 2 diabetes**, tooth decay. Too much **saturated fat**: obesity, high **cholesterol**, **coronary heart disease**. Too much **salt**: **high blood pressure** and stroke.
+EXAM3#biology-u15-212-e1@1: Give the function in the body of each of these components of a balanced diet: protein, iron and vitamin C. | 3 | Protein is used for growth and repair of tissues. Iron is used to make haemoglobin in red blood cells. Vitamin C keeps skin, gums and blood vessels healthy and prevents scurvy. | Protein: growth and repair ; Iron: making haemoglobin / red blood cells ; Vitamin C: healthy skin / gums, prevents scurvy | Saying protein is the main energy source ; Saying iron makes bones strong ; Saying vitamin C prevents rickets |  | One mark for each component; naming the deficiency disease alone (anaemia, scurvy) is allowed.
+EXAM2#biology-u15-212-e2@1: Explain why a teenager may need more protein than an adult of the same mass. | 2 | Teenagers are still growing, so they need more protein to make new cells and tissues than an adult, who mainly needs protein for repair. | Teenager is still growing ; → Protein needed to build new cells / tissues | Saying teenagers need protein for energy ; Saying adults need no protein ; No link to growth |  | The second mark is for linking growth to the use of protein.
+EXAM4#biology-u15-212-e3@2: A ready meal contains a lot of sugar and salt. Explain two ways that eating such meals regularly could harm a person's health. | 4 | Too much sugar adds extra energy that may be stored as fat, leading to obesity, which increases the risk of type 2 diabetes. Too much salt can cause high blood pressure, which increases the risk of a stroke or heart disease. | Sugar: extra energy / stored as fat / obesity ; → Increased risk of type 2 diabetes (or tooth decay) ; Salt: raises blood pressure ; → Increased risk of stroke / heart disease | Saying salt causes diabetes ; Saying sugar causes high blood pressure directly ; Naming diseases with no explanation |  | Two marks for each substance: the effect, then the linked health risk.
+EV: established | A balanced diet provides carbohydrate and fat for energy, protein for growth and repair, minerals such as iron for haemoglobin, vitamins such as vitamin C, fibre to prevent constipation, and water.
+EV: established | Excess sugar is linked to obesity, type 2 diabetes and tooth decay; excess saturated fat to raised cholesterol and coronary heart disease; and excess salt to high blood pressure and stroke.
+T: Balanced diet | A diet with all the nutrients the body needs, in the right proportions
+T: Fibre | Undigested plant material that keeps food moving through the gut
+T: Anaemia | A shortage of red blood cells or haemoglobin, for example from too little iron
+T: Scurvy | A disease caused by too little vitamin C, with bleeding gums
+T: Obesity | Being very overweight, with a lot of stored body fat
+Q: What is protein used for? | Growth and repair.
+Q: What is iron needed for? | Making haemoglobin in red blood cells.
+Q: What does a lack of vitamin C cause? | Scurvy.
+Q: Why is fibre needed? | To keep food moving through the gut and prevent constipation.
+Q: What is too much salt linked to? | High blood pressure, stroke and heart disease.
+Q: What is too much saturated fat linked to? | High cholesterol and coronary heart disease.
+SUM: A balanced diet has carbohydrate, fat, protein, vitamins, minerals, fibre and water in the right amounts.
+SUM: Iron makes haemoglobin (lack: anaemia); vitamin C keeps gums and skin healthy (lack: scurvy); fibre prevents constipation.
+SUM: Too much sugar leads to obesity, type 2 diabetes and tooth decay; too much saturated fat to heart disease.
+SUM: Too much salt raises blood pressure, increasing the risk of stroke and heart disease.
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.1 "The human digestive system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: OpenStax, Biology 2e, section 34.2 "Nutrition and Energy Production": nutrients, vitamins and minerals, and their roles | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/34-2-nutrition-and-energy-production
+SRC: NHS, "The Eatwell Guide": the proportions of food groups in a healthy diet, and limiting sugar, saturated fat and salt | secondary | 2026-12-07 | https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/
+
 ## Risk factors and non-communicable diseases
 TIER: AI-checked
 S: Why do some people get heart disease or lung cancer and others don't? Scientists look for risk factors: things linked to a higher rate of a disease. This lesson explains how diet, smoking, alcohol and exercise affect the risk of non-communicable diseases, what those diseases cost, and how to read the data that links them.
@@ -2097,6 +2452,7 @@ LV: GCSE · Foundation and Higher
 O: Describe what a risk factor is, and the difference between a correlation and a causal mechanism
 O: Explain how diet, exercise, smoking and alcohol affect the risk of non-communicable diseases, and their human and financial costs
 O: Interpret charts, tables and scatter diagrams about risk factors
+O: Explain the costs of disease, how energy balance and body measurements relate to health, and how to judge a health study
 REQ: aqa-gcse-biology:4.2.2.6.b @1
 REQ: aqa-gcse-biology:4.2.2.6.c @1
 REQ: aqa-gcse-biology:4.2.2.6.d @1,2
@@ -2151,6 +2507,17 @@ X: How many times more common is Type 2 diabetes in the group with a BMI of 35 a
 NUM2@3: In a sample of 400 smokers, 36 developed a lung disease. In a sample of 400 non-smokers, 6 did. How many times more common was the disease in smokers? | 6 | 0 | times | Rate in smokers = 36 ÷ 400 = 0.09. Rate in non-smokers = 6 ÷ 400 = 0.015. Ratio = 0.09 ÷ 0.015 = 6 times more common.
 M3@3: A scatter diagram shows that people who eat more fast food tend to have higher blood pressure. What can you conclude? | There is a positive correlation between the two | Fast food is proved to cause high blood pressure | High blood pressure makes people eat fast food | There is no link between the two variables | The points show a positive correlation. On its own, this doesn't prove that one causes the other.
 K: Risk factor studies use large **random samples**. A **scatter diagram** shows whether two variables are **correlated**, but a correlation alone doesn't prove **causation**.
+H: Costs, energy balance and judging the evidence @4
+P: Disease costs money as well as health. The **NHS** pays for doctors, drugs, operations and long hospital stays, and the country loses output when sick people cannot work. Much of this cost comes from **non-communicable diseases** linked to lifestyle, which is why governments run **health campaigns** on smoking, alcohol, diet and exercise.
+P: Two chemicals in cigarette smoke are especially harmful to the heart. **Nicotine** is **addictive** and makes the heart beat faster. **Carbon monoxide** attaches to the haemoglobin in **red blood cells**, so the blood can carry **less oxygen**.
+- If you take in **more energy** from food than you use, the extra is stored as fat and body mass rises; take in less than you use and body mass falls. A long-term surplus leads to **obesity**.
+- **BMI** = mass in kg ÷ (height in m)². A **waist : hip ratio** (waist measurement divided by hip measurement) shows whether fat is stored round the middle, which carries a higher risk.
+- Exercise has limits too: **too much** can wear out joints and weaken the immune system, while **too little** raises the risk of obesity and heart disease.
+P: To judge a study of a risk factor, check that the **sample is large** and chosen **at random**, that it is repeated, and that other factors were controlled. A small or biased sample may give a misleading result.
+D: bio-gcse-bmi-diabetes
+!: "Carbon monoxide damages the lungs, so less oxygen gets in." The main effect is in the blood: carbon monoxide takes up space on haemoglobin that oxygen would have used.
+M1@4: A person is 1.60 m tall with a mass of 64 kg. What is their BMI? | 25 | 40 | 102 | 16 | BMI = 64 ÷ (1.60 × 1.60) = 64 ÷ 2.56 = 25.
+K: Lifestyle diseases cost the **NHS** and the economy. **Nicotine** is addictive and raises heart rate; **carbon monoxide** cuts the blood's **oxygen-carrying capacity**. An **energy surplus** causes weight gain; **BMI** and **waist : hip ratio** estimate risk. Trust studies with **large random samples**.
 EXAM4#biology-u15-22-e1@2: Explain how diet, smoking and exercise affect the risk of cardiovascular disease. | 4 | A diet high in saturated fat raises blood cholesterol, which speeds up the build-up of fatty material in the arteries. Smoking damages the artery walls and raises blood pressure, which also speeds up the build-up. Regular exercise lowers blood pressure and cholesterol, so it reduces the risk. So a poor diet and smoking increase the risk of cardiovascular disease, and exercise lowers it. | A high-fat diet raises blood cholesterol ; Smoking damages arteries and raises blood pressure ; → Both speed up fatty build-up in the arteries ; Exercise lowers blood pressure and cholesterol, reducing the risk | Saying smoking causes cardiovascular disease only through lung cancer ; Saying exercise raises cholesterol ; Listing the factors without saying how they work |  | Each factor needs an effect on the body, linked to the build-up of fatty material.
 EXAM3#biology-u15-22-e2@3: Evaluate whether a study showing that people who smoke more cigarettes a day have a higher rate of lung cancer proves that smoking causes lung cancer. | 3 | The data show a positive correlation between the number of cigarettes and the rate of lung cancer. A correlation alone doesn't prove causation. But a causal mechanism is known: carcinogens in tobacco smoke damage the DNA in lung cells. So, with this mechanism, the evidence does show that smoking causes lung cancer. | The data show a positive correlation ; A correlation alone doesn't prove causation ; A causal mechanism is known (carcinogens in smoke damage DNA), so it does cause lung cancer | Saying a correlation always proves causation ; Saying smokers will definitely get lung cancer ; Not reaching a conclusion |  | Separate the correlation from the mechanism, then reach a conclusion.
 EV: established | Risk factors for cardiovascular disease include smoking, high blood pressure, high cholesterol, diabetes and inactivity; obesity is a major risk factor for Type 2 diabetes.
@@ -2160,16 +2527,20 @@ T: Risk factor | Something linked to an higher rate of a disease
 T: Causal mechanism | The way in which a factor actually causes a disease
 T: Carcinogen | Something that can cause cancer, such as chemicals in tobacco smoke or ionising radiation
 T: Positive correlation | As one variable increases, the other tends to increase too
+T: BMI | Body mass index: body mass in kg divided by the square of height in m
+T: Energy balance | The difference between the energy taken in as food and the energy used by the body
 Q: What is a risk factor? | Something linked to an higher rate of a disease.
 Q: What two kinds of risk factor are there? | Parts of a person's lifestyle, and substances in their body or surroundings.
 Q: Which disease is obesity a risk factor for? | Type 2 diabetes.
 Q: Which organs does alcohol damage? | The liver and the brain.
 Q: Does a correlation prove causation? | No: it shows a link, but a causal mechanism is needed to show causation.
 Q: Name a carcinogen. | Ionising radiation, or chemicals in tobacco smoke.
+Q: How does carbon monoxide in smoke affect the blood? | It binds to haemoglobin in red blood cells, so the blood carries less oxygen.
 SUM: A risk factor is linked to an higher rate of a disease; some have a proven causal mechanism.
 SUM: Diet, smoking, exercise, obesity, alcohol and carcinogens affect the risk of non-communicable diseases.
 SUM: These diseases have human and financial costs, from individuals to the whole world.
 SUM: Scatter diagrams show correlations, but a correlation alone doesn't prove causation.
+SUM: Nicotine raises heart rate, carbon monoxide cuts oxygen carriage, and an energy surplus leads to obesity.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.6 "Risk factors" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: NHS, "Coronary heart disease": fatty deposits in the coronary arteries; risk raised by smoking, alcohol, high cholesterol, high blood pressure and diabetes | guidance | 2026-12-06 | https://www.nhs.uk/conditions/coronary-heart-disease/
 SRC: NHS, "Alcohol-related liver disease (ARLD)": the liver is damaged by drinking too much alcohol over a long time | guidance | 2026-12-06 | https://www.nhs.uk/conditions/alcohol-related-liver-disease-arld/
@@ -2184,6 +2555,7 @@ LV: GCSE · Foundation and Higher
 O: Explain how changes in a cell's genes can make it divide out of control, causing cancer
 O: Describe the difference between benign and malignant tumours, and how cancers spread
 O: Describe the lifestyle and genetic risk factors for cancer
+O: Describe how mutagens, carcinogens and oncogenes lead to cancer, and give features of some common cancers
 REQ: aqa-gcse-biology:4.2.2.7.a @1
 REQ: aqa-gcse-biology:4.2.2.7.b @2
 REQ: aqa-gcse-biology:4.2.2.7.c @2
@@ -2222,6 +2594,17 @@ P: Cancer is usually caused by a combination of factors, so having a risk factor
 M3@3: Which is a genetic risk factor for cancer? | Inheriting faulty BRCA genes | Spending long periods on a sunbed | Smoking twenty cigarettes a day | Drinking a lot of alcohol each week | Inherited faulty BRCA genes raise the risk of breast and ovarian cancer. Sunbeds, smoking and alcohol are lifestyle risk factors.
 MS3@3: Which are lifestyle risk factors for cancer? | Smoking ; Obesity ; UV light from sunbeds | Inheriting faulty BRCA genes ; Being the child of a parent with cancer ; Having a benign tumour | Smoking, obesity and UV exposure are lifestyle risk factors. Inherited genes are genetic risk factors, and a benign tumour is not cancer.
 K: Cancer has **lifestyle risk factors** (smoking, obesity, alcohol, UV light, some viral infections) and, for some cancers, **genetic risk factors** (inherited faulty genes).
+H: Causes and types of cancer @4
+P: A **mutagen** is anything that changes the DNA of a cell, such as UV light, X-rays or chemicals in tobacco smoke. A mutagen that leads to cancer is a **carcinogen**. Some mutations change genes that control cell division. A gene that has mutated so that it **switches division on** all the time is an **oncogene**. Each mutation adds to the risk, so cancer is more common in older people.
+D: bio-gcse-tumour-growth
+P: Different cancers have different risk factors and tests:
+- **Lung cancer**: mostly caused by **smoking**; symptoms include a long-lasting cough and breathlessness.
+- **Breast cancer**: a lump or change in the breast; some cases link to inherited **BRCA** genes. Screening uses X-rays (mammograms).
+- **Cervical cancer**: nearly all cases follow infection with **HPV**, a virus. Screening tests and the HPV vaccine reduce cases.
+- **Prostate cancer**: common in older men; it often grows slowly. A blood test (**PSA**) can help detect it.
+- **Stomach cancer**: raised by infection with the bacterium **H. pylori**, which also causes **stomach ulcers** (sore areas in the stomach lining).
+M1@4: What is an oncogene? | A mutated gene that keeps switching on cell division | A normal gene that stops cells dividing when they should not | A chemical in tobacco smoke that causes mutations | A virus that infects cells and causes cancer | Oncogenes are mutated genes that make cells divide when they should not.
+K: **Mutagens** change DNA; **carcinogens** are mutagens that cause cancer. A mutated gene that keeps division switched on is an **oncogene**. Lung (**smoking**), breast (**BRCA**), cervical (**HPV**), prostate (**PSA** test) and stomach (**H. pylori**) cancers have different causes.
 EXAM3#biology-u15-23-e1@2: Compare benign and malignant tumours. | 3 | Both are masses of abnormal cells formed by uncontrolled cell division. A benign tumour stays in one area, usually inside a membrane, and doesn't invade other tissues. A malignant tumour is a cancer: its cells invade neighbouring tissues and spread in the blood to form secondary tumours. | Both form from uncontrolled cell division ; Benign: stays in one area, inside a membrane, doesn't spread ; Malignant: invades tissues and spreads in the blood to form secondary tumours | Saying benign tumours are cancers ; Saying benign tumours spread in the blood ; Describing only one type of tumour |  | A comparison needs a similarity or difference of both types, side by side.
 EXAM2#biology-u15-23-e2@3: Give two lifestyle risk factors and one genetic risk factor for cancer. | 3 | Lifestyle risk factors include smoking and UV light from sunbeds. A genetic risk factor is inheriting faulty BRCA genes. | Smoking ; UV light (or obesity, alcohol, viral infection) ; Inherited faulty genes, e.g. BRCA | Giving a treatment instead of a risk factor ; Calling smoking a genetic risk factor ; Saying all cancer is inherited |  | Two marks for lifestyle factors, one for a genetic factor.
 EV: established | Cancer is a condition in which cells grow in an uncontrolled way; it results from changes (mutations) to genes that control the cell cycle.
@@ -2232,14 +2615,19 @@ T: Tumour | A mass of abnormal cells formed by uncontrolled cell division
 T: Benign tumour | A tumour that stays in one area, usually inside a membrane, and is not cancer
 T: Malignant tumour | A cancerous tumour whose cells invade tissues and spread to form secondary tumours
 T: Secondary tumour | A new tumour formed where cancer cells carried in the blood settle
+T: Mutagen | Anything that changes the DNA of a cell
+T: Carcinogen | A mutagen that causes cancer
+T: Oncogene | A mutated gene that keeps cell division switched on
 Q: What is cancer? | Uncontrolled growth and division of cells, caused by changes in the cells.
 Q: What is a tumour? | A mass of abnormal cells formed by uncontrolled division.
 Q: What is a benign tumour? | A tumour that stays in one area, usually in a membrane, and doesn't spread.
 Q: How do malignant tumours spread? | Their cells invade nearby tissues and travel in the blood to form secondary tumours.
 Q: Give a genetic risk factor for cancer. | Inheriting faulty genes, such as BRCA genes.
+Q: How can a carcinogen cause a tumour? | It causes mutations in genes controlling division, so the cell divides out of control.
 SUM: In cancer, changes in cells cause uncontrolled growth and division.
 SUM: Benign tumours stay in one area; malignant tumours invade tissues and spread in the blood to form secondary tumours.
 SUM: Cancer has lifestyle and genetic risk factors.
+SUM: Carcinogens cause mutations, such as oncogenes, that lead to cancers with different risk factors.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.2.7 "Cancer" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: NHS, "Cancer": a condition in which cells in the body grow in an uncontrolled way | guidance | 2026-12-06 | https://www.nhs.uk/conditions/cancer/
 SRC: OpenStax, Concepts of Biology, section 6.3 "Cancer and the Cell Cycle": cancer results from mutations in genes that regulate the cell cycle, leading to uncontrolled cell division | secondary | 2026-12-06 | https://openstax.org/books/concepts-biology/pages/6-3-cancer-and-the-cell-cycle
@@ -2251,6 +2639,7 @@ LV: GCSE · Foundation and Higher
 O: Name the main plant tissues and say where they are found
 O: Explain how the structure of each tissue in a leaf is related to its function
 O: Describe how stomata and guard cells control gas exchange and water loss
+O: Investigate plant tissues by counting stomata and by locating vascular tissue in dissected and stained plant organs
 REQ: aqa-gcse-biology:4.2.3.1.b @1
 REQ: aqa-gcse-biology:4.2.3.1.c @2
 REQ: aqa-gcse-biology:4.2.3.1.a @2
@@ -2278,6 +2667,7 @@ P: A leaf is adapted for **photosynthesis**: it must absorb light, take in carbo
 - **Xylem and phloem**, in the veins: xylem brings water and mineral ions to the leaf, and phloem carries away the sugars it makes.
 - **Lower epidermis:** contains most of the **stomata**, the pores that let gases in and out, each surrounded by two **guard cells**.
 D: bio-gcse-leaf-section
+P: The **epidermis** and its **waxy cuticle** also protect the leaf. The cells are tightly packed with tough walls, forming a physical barrier that pathogens and insects find hard to get through, while still letting light through to the cells below.
 !: "The epidermis is where most photosynthesis happens." The epidermis is transparent and has (almost) no chloroplasts. Most photosynthesis happens in the palisade mesophyll just below it.
 M2@2: Why are the palisade mesophyll cells near the top of the leaf? | They get the most light for photosynthesis | They need to lose water to the air quickly | They protect the leaf from being eaten | They let gases into the leaf through pores | Near the top they receive the most light, and they are packed with chloroplasts, so most photosynthesis happens there.
 M3@2: How does the spongy mesophyll help gas exchange? | Its air spaces let gases diffuse quickly | Its cells are packed tightly with no gaps | It has a waxy layer that lets gases in | It pumps air through the leaf's veins | Air spaces between the loosely packed cells let carbon dioxide and oxygen diffuse quickly through the leaf, and give a large surface area.
@@ -2294,6 +2684,17 @@ P: Most stomata are on the **lower** surface of the leaf, which is cooler and sh
 M2@3: What makes a stoma open? | The guard cells take in water and swell | The guard cells lose water and shrink | The waxy cuticle melts in the warm sun | The xylem pushes the pore open with water | When guard cells take in water they become turgid and bend apart, opening the stoma.
 MS3@3: Which are jobs of the stomata and guard cells? | Letting carbon dioxide into the leaf ; Controlling how much water vapour is lost | Making sugars by photosynthesis ; Carrying water up from the roots ; Storing starch for the winter | Stomata let carbon dioxide in and oxygen and water vapour out, and the guard cells control this by opening and closing them.
 K: **Guard cells** open and close the **stomata**, controlling **gas exchange** and **water loss**. Turgid guard cells open the stoma; flaccid ones close it.
+H: Practical work with plant tissues @4
+HOOK: Paint a leaf with clear nail varnish, peel it off, and you can count its stomata under a microscope.
+P: To count stomata:
+- Paint a thin layer of clear nail varnish on the leaf surface and let it dry.
+- Lift it off with clear sticky tape and stick it onto a microscope slide.
+- Count the stomata in the field of view at a set magnification, repeat in several places, and find a mean. Compare the upper and lower surfaces, or leaves from sun and shade.
+D: bio-gcse-stomata
+P: Most leaves have far more stomata on the **lower surface**, which is cooler and shaded, so less water is lost.
+P: To find the vascular tissue, cut thin **transverse** and **longitudinal** sections of a stem, root or leaf. A stain such as **toluidine blue** or **phloroglucinol** makes the lignified xylem stand out. In a stem the **vascular bundles** sit in a ring near the outside, giving support; in a root the xylem and phloem are in the centre, to resist pulling forces. Draw what you see with clear lines, no shading, and label the tissues.
+M1@4: Why are thin sections stained before looking at them? | To make tissues such as xylem stand out | To kill the cells in the section | To make the sections thicker and stronger | To stop the stomata from closing | Staining colours particular tissues, such as lignified xylem, so they stand out.
+K: **Stomata** are counted from a **nail varnish** peel; most are on the **lower surface**. Stained **transverse** and **longitudinal** sections show **vascular bundles** in a ring in stems and in the centre of roots.
 EXAM4#biology-u15-27-e1@2: Explain how the structure of a leaf is adapted for photosynthesis. | 4 | The upper epidermis is transparent, so light reaches the cells below. The palisade mesophyll cells are packed with chloroplasts and are near the top, so they absorb a lot of light. The spongy mesophyll has air spaces, so carbon dioxide can diffuse to the cells quickly. Stomata let carbon dioxide into the leaf, and xylem brings water. | Transparent upper epidermis lets light through ; Palisade cells packed with chloroplasts, near the top ; Air spaces in the spongy mesophyll let carbon dioxide diffuse ; Stomata let carbon dioxide in (or xylem brings water) | Saying photosynthesis happens mainly in the epidermis ; Saying stomata let oxygen in for photosynthesis ; Naming tissues without saying how they help |  | Each mark is for a feature linked to how it helps photosynthesis.
 EXAM3#biology-u15-27-e2@3: Describe how guard cells open and close a stoma. | 3 | When the guard cells take in water they become turgid, bend apart and open the stoma. When they lose water they become flaccid, and the stoma closes. This controls gas exchange and water loss. | Guard cells take in water and become turgid ; → They bend apart and open the stoma ; Losing water makes them flaccid, and the stoma closes | Saying the stoma itself is a cell ; Saying stomata open in the dark to save water ; Not mentioning water moving in or out |  | Link the water content of the guard cells to whether the stoma is open or closed.
 EV: established | The mesophyll of most leaves has a palisade layer of tightly packed columnar cells above a spongy layer of loosely packed cells; stomata on the leaf underside allow gas exchange; a waxy cuticle reduces water loss.
@@ -2304,14 +2705,18 @@ T: Spongy mesophyll | Loosely packed leaf cells with air spaces for gas exchange
 T: Stoma | A pore in the leaf surface that lets gases in and out (plural stomata)
 T: Guard cells | A pair of cells that open and close a stoma
 T: Meristem | Tissue at the growing tips of roots and shoots, where cells divide
+T: Vascular bundle | A group of xylem and phloem tissue running through a plant organ
+T: Transverse section | A slice cut across an organ, at right angles to its length
 Q: Name four plant tissues. | Epidermis, palisade mesophyll, spongy mesophyll, xylem, phloem, meristem (any four).
 Q: Where does most photosynthesis happen? | In the palisade mesophyll.
 Q: What is the waxy cuticle for? | To reduce water loss from the leaf.
 Q: Why does the spongy mesophyll have air spaces? | So gases can diffuse quickly through the leaf.
 Q: What do guard cells do? | Open and close the stomata, to control gas exchange and water loss.
+Q: How can you count the stomata on a leaf? | Make a nail varnish peel, put it on a slide and count under a microscope.
 SUM: Plant tissues include epidermis, palisade and spongy mesophyll, xylem, phloem and meristem; the leaf is an organ.
 SUM: Each layer of a leaf is adapted to its job in photosynthesis or gas exchange.
 SUM: Guard cells open and close the stomata, controlling gas exchange and water loss.
+SUM: Nail varnish peels let you count stomata, and stained sections show where xylem and phloem lie in stems, roots and leaves.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.2.3.1 "Plant tissues" and 4.2.3.2 "Plant organ system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 30.4 "Leaves": upper and lower epidermis; columnar, tightly packed palisade cells above loosely packed spongy cells; stomata on the underside for gas exchange; guard cells; a waxy cuticle to minimise water loss | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-4-leaves
 
@@ -2322,6 +2727,7 @@ LV: GCSE · Foundation and Higher
 O: Describe the roots, stem and leaves as an organ system for transport
 O: Explain how root hair cells and xylem are adapted to take in and carry water and mineral ions
 O: Explain how phloem is adapted to carry dissolved sugars, in translocation
+O: Describe where vascular tissue lies in roots, stems and leaves, the path of water through a plant, and how sugars move from sources to sinks
 REQ: aqa-gcse-biology:4.2.3.2.e @1
 REQ: aqa-gcse-biology:4.2.3.2.g @2
 REQ: aqa-gcse-biology:4.2.3.2.h @2
@@ -2367,6 +2773,17 @@ D: bio-gcse-phloem
 M2@3: What is translocation? | The movement of dissolved sugars through the phloem | The movement of water through the xylem | The loss of water vapour from the leaves | Taking in mineral ions by active transport | Translocation is the movement of dissolved food molecules, such as sugars, through phloem tissue.
 MATCH2@3: Match each structure to its feature. | Xylem = Hollow tubes strengthened by lignin ; Phloem = Elongated living cells with pores in their end walls ; Root hair cell = Long, thin extension that increases surface area | Xylem is a dead, lignified tube; phloem is a column of living cells joined by sieve plates; root hair cells are long and thin for absorption.
 K: **Phloem** carries **dissolved sugars** from the leaves for immediate use or storage: **translocation**. It is made of **elongated** cells with **pores in their end walls** (sieve plates).
+H: Vascular bundles, sources and sinks @4
+P: Water follows a set path: from the soil into **root hair cells**, across the **root cortex** cells, into the **xylem**, up the stem, and out into the **mesophyll** cells of the leaf. You can trace this by standing a celery stalk in coloured dye: after a while, slices of the stem show the xylem stained.
+P: Xylem and phloem lie together in **vascular bundles**, arranged differently in each organ:
+- In a **root**, they sit in the **centre**, which helps the root resist pulling forces.
+- In the **stem** of a non-woody plant, the bundles form a **ring** near the outside, which helps the stem resist bending. **Sclerenchyma** fibres, with thick walls, give extra support.
+- In a **leaf**, they run through the **veins** in the midrib and across the blade.
+P: Phloem carries sugars (mainly **sucrose**) and amino acids from a **source**, where they are made or released, such as a leaf, to a **sink**, where they are used or stored, such as a root, fruit or growing tip. Sucrose is pumped into the phloem at the source by **active transport**, which uses energy. Water follows by osmosis, building up pressure that pushes the sap along towards the sink: this idea is called **mass flow**.
+D: bio-gcse-plant-transport
+!: "Phloem only carries sugar downwards." Phloem carries sugar from sources to sinks in whichever direction they lie, so it can move up to a fruit or down to a root.
+M1@4: Which part of a plant is a sink for sugars? | A growing root | A mature leaf in sunlight | The xylem | A root hair taking in water | A growing root uses sugar for respiration and growth, so sugar moves to it. A mature leaf in sunlight makes sugar, so it is a source.
+K: Water moves **root hair** → **cortex** → **xylem** → **mesophyll**. Vascular bundles are **central** in roots, in a **ring** in stems and in **veins** in leaves. Phloem moves sucrose from **sources** to **sinks**, loaded by **active transport**.
 EXAM4#biology-u15-28-e1@2: Compare the structure and function of xylem and phloem. | 4 | Xylem carries water and mineral ions, up from the roots; phloem carries dissolved sugars, both up and down. Xylem is made of dead cells forming hollow tubes with no end walls, strengthened by lignin. Phloem is made of living, elongated cells, with pores in their end walls so cell sap can move between them. | Xylem carries water and mineral ions; phloem carries dissolved sugars ; Xylem: one way, up; phloem: up and down ; Xylem: dead hollow tubes with no end walls, strengthened by lignin ; Phloem: living elongated cells with pores in the end walls | Saying xylem carries sugars ; Saying phloem cells are dead ; Describing only one tissue |  | A comparison needs both tissues, side by side, for each feature.
 EXAM3#biology-u15-28-e2@2: Explain how root hair cells are adapted for taking in water and mineral ions. | 3 | Root hairs are long and thin, giving a large surface area for absorption. Water moves in by osmosis. Mineral ions are taken in by active transport, so the cells have many mitochondria to release energy. | Large surface area ; Water taken in by osmosis ; Mineral ions by active transport, using energy from many mitochondria | Saying mineral ions move in by osmosis ; Saying root hair cells photosynthesise ; Naming features without saying how they help |  | Link each feature to the process it helps.
 EV: established | Water and minerals move from the roots up the xylem; xylem vessels are dead, hollow and lignified, with no end walls; root hairs increase surface area for absorption.
@@ -2376,16 +2793,21 @@ T: Phloem | Tissue of living cells that carries dissolved sugars around the plan
 T: Translocation | The movement of dissolved sugars through the phloem
 T: Root hair cell | A root cell with a long, thin extension that takes in water and mineral ions
 T: Lignin | A tough substance that strengthens the walls of xylem
+T: Source | A part of a plant that releases sugars into the phloem, such as a leaf
+T: Sink | A part of a plant that uses or stores sugars, such as a root or fruit
+T: Vascular bundle | A group of xylem and phloem running together through a plant organ
 Q: Which organs form the plant's transport system? | The roots, stem and leaves.
 Q: What does phloem carry? | Dissolved sugars, both up and down the plant.
 Q: How is water taken into root hair cells? | By osmosis.
 Q: What strengthens xylem? | Lignin.
 Q: What is translocation? | The movement of dissolved sugars through the phloem.
 Q: How does cell sap move between phloem cells? | Through pores in the end walls (sieve plates).
+Q: Where are the vascular bundles in a root? | In the centre of the root.
 SUM: Roots, stem and leaves form an organ system for transport.
 SUM: Root hair cells absorb water by osmosis; they take in mineral ions by active transport.
 SUM: Xylem is hollow tubes strengthened by lignin, carrying water and mineral ions up.
 SUM: Phloem carries dissolved sugars up and down: translocation.
+SUM: Water moves from root hairs through the cortex into xylem; phloem moves sugars from sources to sinks.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.3.2 "Plant organ system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": water moves up the xylem, pulled by transpiration; phloem sieve-tube elements connected by sieve plates with pores; companion cells; translocation of sugars from sources to sinks | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
 SRC: OpenStax, Biology 2e, section 30.3 "Roots": root hairs increase the surface area for absorbing water and minerals | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-3-roots
@@ -2397,6 +2819,7 @@ LV: GCSE · Foundation and Higher
 O: Describe the process of transpiration and the transpiration stream
 O: Explain how the rate of transpiration is changed by temperature, humidity, air movement and light intensity
 O: Calculate and interpret rates of transpiration from measurements and graphs
+O: Explain how water crosses the root and is pulled up the xylem by cohesion and tension, and why plants wilt
 REQ: aqa-gcse-biology:4.2.3.2.f @1
 REQ: aqa-gcse-biology:4.2.3.2.b @2
 REQ: aqa-gcse-biology:4.2.3.2.c @3
@@ -2435,6 +2858,11 @@ P: A **potometer** measures how fast a leafy shoot takes up water, which is very
 - Measure the distance the bubble moves along the **scale** in a set time. Use water from the **reservoir** to push the bubble back to the start, and repeat.
 - Change one factor at a time (for example, use a fan for air movement, or a lamp at different distances for light), keeping the others the same.
 D: bio-gcse-potometer
+P: There is more than one way to run the investigation:
+- A **bubble potometer** tracks an air bubble along a capillary tube as the shoot takes up water. Cut the shoot under water and seal every joint, so no air gets in.
+- A **mass potometer** stands a plant or shoot in a sealed pot of water on a balance; the fall in mass over time shows how much water is lost.
+- In the **washing line method**, cut leaves are hung on a line with their cut ends sealed, and each leaf is weighed at intervals as it dries out.
+P: Change one factor at a time, such as a fan for air movement or a lamp at different distances for light, and keep the others the same. Strictly, a potometer measures **water uptake**, which is slightly more than the water lost, because some water is used in photosynthesis and to keep cells turgid.
 P: The **rate of transpiration** is a **compound measure**: a quantity per unit of time, such as millimetres per minute.
 X: In a potometer, the air bubble moved 42 mm in 6 minutes. Calculate the rate of water uptake.
 > Rate = distance ÷ time.
@@ -2445,6 +2873,23 @@ NUM2@3: An air bubble moved 54 mm along a potometer's scale in 9 minutes. What w
 NUM3@3: With a fan on, the bubble moved 36 mm in 4 minutes; with no fan, 18 mm in 4 minutes. By what percentage did the fan increase the rate? | 100 | 0.5 | % | Rate with fan = 36 ÷ 4 = 9 mm per minute. Rate without = 18 ÷ 4 = 4.5 mm per minute. Increase = (9 − 4.5) ÷ 4.5 × 100 = 100%.
 M3@3: Why must the shoot be cut under water before putting it in a potometer? | So that no air gets into the xylem | So that the leaves can't photosynthesise | So that the stomata all close at once | So that the shoot takes up less water | An air bubble in the xylem would break the column of water and stop it taking water up properly.
 K: A **potometer** measures water uptake by the distance an **air bubble** moves in a set time. **Rate = distance ÷ time**, a compound measure such as mm per minute.
+H: Cohesion, tension and wilting @4
+HOOK: A column of water in a tree can be over 100 metres tall, yet it does not snap. What holds it together?
+P: Water enters the **root hair cells** by osmosis, then crosses the root cortex to the xylem by two routes:
+- In the **apoplast pathway**, water moves through the cell walls and the spaces between cells, without crossing a membrane.
+- In the **symplast pathway**, water moves through the cytoplasm, passing from cell to cell through the **plasmodesmata**.
+P: Around the xylem is a ring of cells called the **endodermis**. Their walls contain a waterproof band of **suberin**, the **Casparian strip**, which blocks the apoplast route. Water must cross into the cytoplasm here, so the plant can control which ions reach the xylem.
+D: bio-gcse-transpiration-stream
+P: Inside the leaf, water evaporates from the wet surfaces of the mesophyll cells into the **air spaces**. These spaces connect to each other and give a very large internal surface area for evaporation. The water vapour then diffuses out through the stomata, so leaves with more stomata, or larger ones, lose water faster.
+P: The **cohesion-tension theory** explains how water rises:
+- Water molecules are polar and form **hydrogen bonds** with each other, so they stick together. This is **cohesion**, and it keeps the column unbroken.
+- Water molecules also stick to the walls of the xylem vessels. This is **adhesion**, and it helps the water creep upwards.
+- As water is lost from the leaf, the column is pulled up from the top and put under **tension**, a negative pressure, a bit like water in a drinking straw.
+P: Water always moves from a higher **water potential** to a lower one. The soil water has the highest water potential and the air has the lowest, so water flows down this gradient from soil to root, to leaf, to air.
+P: If a plant loses water faster than its roots can take it up, its cells lose water by osmosis and become **flaccid**. The cells no longer press against each other, so the stems and leaves droop: the plant **wilts**. Wilting closes the stomata and folds the leaves, which cuts water loss but also slows photosynthesis.
+!: "Wilting only happens when the soil is dry." It can happen in moist soil too, on a hot, dry, windy day, when transpiration outpaces water uptake.
+M1@4: What is cohesion? | Water molecules sticking to each other | Water molecules sticking to xylem walls | Water passing through plasmodesmata | Water evaporating from leaf cells | Cohesion is the attraction between water molecules; adhesion is water sticking to other surfaces.
+K: Water crosses the root by the **apoplast** and **symplast** pathways; the **Casparian strip** forces it into the cytoplasm at the **endodermis**. Evaporation from the leaf puts the xylem column under **tension**, and **cohesion** keeps it unbroken. Losing water faster than it is taken up makes cells **flaccid**, so the plant **wilts**.
 EXAM4#biology-u15-29-e1@2: Explain how temperature and humidity affect the rate of transpiration. | 4 | A higher temperature gives water molecules more energy, so water evaporates and diffuses out of the leaf faster, increasing the rate of transpiration. Higher humidity means there is more water vapour in the air, so the concentration gradient between the leaf and the air is smaller. Water vapour diffuses out more slowly, so the rate of transpiration decreases. | Higher temperature: faster evaporation and diffusion ; → So the rate increases ; Higher humidity: smaller concentration gradient ; → So the rate decreases | Saying humidity increases transpiration ; Saying higher temperature closes the stomata ; Giving the effect without the reason |  | One mark for each effect and one for each reason.
 EXAM3#biology-u15-29-e2@3: Describe how a potometer can be used to measure the effect of air movement on the rate of transpiration. | 3 | Set up the potometer with a leafy shoot cut under water and sealed in. Measure the distance the air bubble moves in a set time, with and without a fan, keeping the temperature and light intensity the same. Calculate the rate as distance divided by time for each, and compare. | Measure the distance the bubble moves in a set time ; Compare with and without a fan (or at different fan speeds), keeping other factors the same ; Rate = distance ÷ time | Saying to measure how much the leaves weigh ; Changing more than one factor at a time ; Not saying how the rate is calculated |  | A method needs what is measured, what is changed and controlled, and how the rate is worked out.
 EV: established | Transpiration is the loss of water vapour from leaves through the stomata; evaporation at the leaf surfaces creates the tension that pulls water up the xylem from the roots.
@@ -2454,15 +2899,21 @@ T: Transpiration stream | The flow of water from the roots, up the xylem, to the
 T: Potometer | Apparatus that measures the rate at which a leafy shoot takes up water
 T: Humidity | The amount of water vapour in the air
 T: Compound measure | A quantity combining two measurements, such as distance per unit of time
+T: Cohesion | The attraction between water molecules, caused by hydrogen bonds
+T: Adhesion | The attraction between water molecules and other surfaces, such as xylem walls
+T: Casparian strip | A waterproof band of suberin in the walls of endodermis cells that blocks the apoplast pathway
+T: Wilting | Drooping of a plant when its cells lose water and become flaccid
 Q: What is transpiration? | The loss of water vapour from the leaves.
 Q: What is the transpiration stream? | The flow of water from the roots up the xylem to the leaves, and out into the air.
 Q: Which factors increase the rate of transpiration? | Higher temperature, more air movement and brighter light.
 Q: How does humidity affect transpiration? | Higher humidity lowers the rate, because the concentration gradient is smaller.
 Q: What does a potometer measure? | The rate at which a leafy shoot takes up water.
 Q: How do you work out the rate from a potometer? | Distance the bubble moves ÷ time.
+Q: What does the cohesion-tension theory explain? | How water is pulled up the xylem as a continuous, unbroken column.
 SUM: Transpiration is the loss of water vapour from leaves; it pulls water up the xylem in the transpiration stream.
 SUM: Temperature, air movement and light intensity increase the rate; humidity decreases it.
 SUM: A potometer measures the rate of water uptake: distance the bubble moves ÷ time.
+SUM: Cohesion between water molecules lets the tension made by transpiration pull an unbroken column of water up the xylem; when water loss outpaces uptake, the plant wilts.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.2.3.2 "Plant organ system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": transpiration is the loss of water vapour through the stomata, and the tension it creates pulls water up the xylem; at night the stomata shut and transpiration stops; humidity affects the rate | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
 SRC: OpenStax, Biology 2e, section 30.4 "Leaves": stomata and guard cells control gas exchange and water loss | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-4-leaves
@@ -2646,6 +3097,7 @@ LV: GCSE · Foundation and Higher
 O: Describe the symptoms of measles, how it spreads and why children are vaccinated against it
 O: Describe how HIV is spread, how it affects the immune system, and how it is controlled
 O: Describe the symptoms of tobacco mosaic virus and explain how it affects plant growth
+O: Describe how other infections, including chlamydia, influenza, Ebola, norovirus, cholera and TB, are spread and controlled, and the factors that affect disease control
 REQ: aqa-gcse-biology:4.3.1.2.a @1
 REQ: aqa-gcse-biology:4.3.1.2.b @2
 REQ: aqa-gcse-biology:4.3.1.2.c @3
@@ -2685,6 +3137,18 @@ P: Plant viruses like TMV are mostly spread by **contact** between plants, and c
 SA1@3: Explain why a tomato plant infected with tobacco mosaic virus grows less than a healthy plant. | TMV causes a mosaic pattern of pale patches on the leaves. The discoloured parts can't photosynthesise properly, so the plant makes less glucose for growth. | Mosaic pattern of pale patches on the leaves ; Less photosynthesis, so less glucose for growth
 M3@3: Which symptom is caused by tobacco mosaic virus? | A mosaic pattern of discoloured patches on the leaves | Purple or black spots on the leaves, which then fall | A thick yellow or green discharge | Recurring episodes of fever | TMV causes a mosaic pattern of discolouration on leaves. Purple or black spots are rose black spot, a fungal disease.
 K: **TMV**: a plant virus (e.g. tomatoes); **mosaic** discolouration of leaves; less **photosynthesis**, so slower **growth**.
+H: Other infections and controlling them @4
+P: Some important infections are caused by bacteria rather than viruses, but they are controlled in similar ways: stopping the spread, vaccination and treatment.
+- **Chlamydia**: a **bacterium** passed on by sexual contact. Often there are no symptoms, but it can cause infertility. Prevented by **condoms** and **screening**, and treated with antibiotics.
+- **Influenza**: a virus spread in droplets; a new **vaccine** is made each year because the virus changes. **SARS** spreads the same way.
+- **Ebola**: a virus spread through body fluids; controlled by **isolating** patients and protective clothing.
+- **Norovirus**: a virus causing vomiting and diarrhoea, spread on hands, surfaces and food; controlled by **handwashing** and cleaning.
+- **Cholera**: a bacterium in dirty water; controlled by **clean water** and sewage treatment. **TB**: a bacterium spread through the air; controlled by the **BCG vaccine** and long courses of antibiotics.
+- Control depends on **biological** factors (drug resistance), **social** factors (stigma, crowded housing), **economic** factors (cost of drugs and clean water) and **ethical** ones (testing and privacy).
+- Plants get other infections too: **barley powdery mildew** is a fungus, and **crown gall** is caused by a bacterium.
+D: bio-gcse-virus-cycle
+M1@4: Which disease is controlled mainly by providing clean drinking water? | Cholera | Chlamydia | Influenza | HIV | Cholera bacteria spread in water contaminated with sewage.
+K: **Chlamydia**: bacterial STI, prevented by condoms and screening. **Influenza**: droplets, yearly vaccine. **Cholera**: dirty water. **TB**: airborne, BCG vaccine. Control is limited by **social**, **economic** and **ethical** factors.
 EXAM2#biology-u15-37-e1@1: Explain why most young children are vaccinated against measles. | 2 | Measles can be fatal, because it can lead to complications. Vaccination makes children immune, so they don't become ill and don't spread the virus. | Measles can be fatal (complications) ; → Vaccination makes children immune (so they don't catch it or spread it) | Saying antibiotics are used instead ; Not saying why measles is dangerous |  | Explain means give the reason. One mark for how serious measles is, one for what vaccination does.
 EXAM3#biology-u15-37-e2@2: Describe how HIV affects the body if it is not treated. | 3 | At first, HIV causes a flu-like illness. The virus then attacks the body's immune cells. Eventually the immune system is so badly damaged that it can't fight off other infections or cancers: this is AIDS. | Flu-like illness at first ; Virus attacks the immune cells ; AIDS: the immune system can't fight other infections or cancers | Saying HIV and AIDS are the same ; Saying HIV causes a rash |  | Describe means give the stages in order. Three marks for three stages: the early illness, the attack on immune cells, and AIDS.
 EXAM2#biology-u15-37-e3@3: Explain how tobacco mosaic virus reduces the growth of a plant. | 2 | TMV causes a mosaic pattern of pale patches on the leaves. The discoloured areas can't photosynthesise properly, so the plant makes less glucose and grows less. | Mosaic discolouration of the leaves ; → Less photosynthesis, so less glucose for growth | Saying TMV kills the plant immediately ; Not linking the discolouration to photosynthesis |  | Explain means give the reason. One mark for the symptom, one for linking it to less photosynthesis and growth.
@@ -2695,6 +3159,9 @@ T: AIDS | Late-stage HIV infection, when the immune system can no longer fight o
 T: Antiretroviral drugs | Drugs that control HIV so it can't damage the immune system
 T: Tobacco mosaic virus | A plant virus that causes mosaic discolouration of leaves
 T: Discolouration | A change from the normal colour, such as pale patches on a leaf
+T: Chlamydia | A sexually transmitted infection caused by a bacterium
+T: Cholera | A disease spread by water contaminated with the bacterium that causes it
+T: Tuberculosis (TB) | A bacterial lung disease spread through the air
 Q: What are the symptoms of measles? | Fever and a red skin rash.
 Q: How is measles spread? | In droplets from coughs and sneezes.
 Q: Why are young children vaccinated against measles? | Measles is serious and can be fatal.
@@ -2703,11 +3170,13 @@ Q: What is AIDS? | Late-stage HIV, when the immune system can't fight other infe
 Q: How is HIV controlled? | With antiretroviral drugs.
 Q: How is HIV spread? | Sexual contact, or passing on body fluids like blood.
 Q: How does TMV affect a plant? | It discolours leaves in a mosaic pattern, reducing photosynthesis and growth.
+Q: Why is chlamydia hard to control? | Many infected people have no symptoms, so they pass it on without knowing.
 SUM: Measles is a virus causing fever and a red rash; it spreads in droplets and can be fatal, so young children are vaccinated.
 SUM: HIV first causes a flu-like illness, then attacks immune cells unless controlled by antiretroviral drugs.
 SUM: AIDS is late-stage HIV: the immune system can no longer fight other infections or cancers.
 SUM: HIV spreads by sexual contact and exchange of body fluids, for example blood, for example shared needles.
 SUM: TMV causes a mosaic pattern on leaves, reducing photosynthesis and so the plant's growth.
+SUM: Infections are controlled by stopping spread, vaccination and treatment, limited by social and economic factors.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.1.2 "Viral diseases" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Microbiology, section 25.3 "Viral Infections of the Circulatory and Lymphatic Systems": HIV infects CD4 T cells; casual contact is not enough for transmission; antiviral treatment greatly extends life expectancy | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/25-3-viral-infections-of-the-circulatory-and-lymphatic-systems
 SRC: OpenStax, Microbiology, section 6.2 "The Viral Life Cycle": most plant viruses are transmitted by contact between plants and can enter through wounds | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle
@@ -2719,6 +3188,7 @@ LV: GCSE · Foundation and Higher
 O: Describe how Salmonella food poisoning is spread, its symptoms, and how its spread is controlled
 O: Describe the symptoms of gonorrhoea, how it is spread, and how its spread is controlled
 O: Explain why gonorrhoea has become harder to treat with antibiotics
+O: Describe how cholera is spread, how the cholera toxin causes diarrhoea, and how the disease is controlled
 REQ: aqa-gcse-biology:4.3.1.3.a @1
 REQ: aqa-gcse-biology:4.3.1.3.b @2,3
 PRE: Communicable diseases
@@ -2741,6 +3211,7 @@ K: **Salmonella**: bacteria swallowed in **food**; **fever**, **cramps**, **vomi
 H: Gonorrhoea @2
 P: **Gonorrhoea** is a **sexually transmitted disease** (STD), caused by a **bacterium**.
 D: bio-gcse-gonorrhoea
+P: Condoms help to stop gonorrhoea and other sexually transmitted infections, such as HIV, spreading. A male or female condom is a **barrier**: it stops body fluids, and the pathogens in them, passing between partners. It also blocks sperm, so it works as a contraceptive too.
 - **Symptoms**: a thick **discharge**, yellow or green, from the penis or vagina, and **pain when urinating**.
 - **Spread**: by **sexual contact** with an infected person.
 P: Its spread is controlled in two ways:
@@ -2758,6 +3229,16 @@ P: Because of resistance, doctors now have to use other antibiotics to treat gon
 M3@3: Why is penicillin no longer a reliable treatment for gonorrhoea? | Many strains of the bacterium are now resistant to it | Gonorrhoea is now known to be caused by a virus | Penicillin only works on diseases caught from food | The bacteria now hide inside cells where drugs can't reach | Many resistant strains have appeared: penicillin no longer kills them, so other antibiotics have to be used.
 SA2@3: Explain why preventing gonorrhoea is now especially important. | Many strains of the bacterium are resistant to penicillin, so the disease is harder to treat. Preventing infection, for example by using condoms, avoids the need for treatment. | Resistant strains make it harder to treat ; Preventing infection (e.g. condoms) avoids the need for treatment
 K: Gonorrhoea was easily treated with **penicillin**, until many **resistant strains** appeared. Resistant bacteria survive and reproduce, so prevention with **condoms** matters more.
+H: Cholera @4
+P: **Cholera** is a disease caused by a bacterium, *Vibrio cholerae*. It is spread in **water** or food contaminated with the faeces of infected people, so it is most common where there is no clean water supply or proper sewage treatment.
+P: In the small intestine the bacteria release a **toxin**. The toxin makes the cells lining the gut pump **chloride ions** out into the gut. Water follows the ions by **osmosis**, so large amounts of water leave the body in watery **diarrhoea**.
+P: The main danger is **dehydration**. Patients lose water and salts very quickly, and can die within hours without treatment. Cholera is controlled by:
+- giving **clean drinking water**, and treating **sewage** before it reaches rivers;
+- treating patients with **oral rehydration** drinks of water, salts and glucose, and sometimes antibiotics;
+- **vaccination** in areas at risk.
+D: bio-gcse-salmonella-control
+M1@4: Why does cholera cause severe diarrhoea? | The bacterial toxin makes gut cells release chloride ions, and water follows by osmosis | The bacteria use up the water in the gut, leaving it dry and irritated | The toxin stops the kidneys from reabsorbing any water into the blood | The bacteria block the large intestine so food cannot be digested | The toxin makes the cells lining the small intestine secrete chloride ions into the gut. This makes the gut contents more concentrated, so water moves out of the cells by osmosis and is lost.
+K: **Cholera** is spread in **contaminated water**. Its **toxin** makes gut cells release **chloride ions**; water follows by **osmosis**, causing **diarrhoea** and **dehydration**. Controlled by **clean water**, **sewage treatment** and **rehydration**.
 EXAM3#biology-u15-38-e1@1: Describe how Salmonella food poisoning is spread and how its spread is controlled in the UK. | 3 | People swallow Salmonella bacteria in food, or in food prepared in unhygienic conditions. UK poultry farms vaccinate their birds against Salmonella. Cooking food thoroughly and preparing it hygienically also stop the spread. | Bacteria swallowed in food (or food prepared unhygienically) ; Poultry are vaccinated against Salmonella ; Cooking food thoroughly or hygienic food preparation | Saying Salmonella is a virus ; Saying it spreads through the air |  | Describe means give the facts. One mark for how it spreads and two for ways it is controlled.
 EXAM2#biology-u15-38-e2@2: Give two ways the spread of gonorrhoea can be controlled. | 2 | Treating infected people with antibiotics, and using a barrier method, such as a condom. | Treating infected people with antibiotics ; Using a barrier method such as a condom | Saying "vaccination" ; Saying any contraceptive, such as the pill |  | Give means a short answer. One mark for each way.
 EXAM2#biology-u15-38-e3@3: Explain why gonorrhoea is now harder to treat than it was when penicillin was first used. | 2 | Many strains of the gonorrhoea bacterium have become resistant to penicillin, so penicillin no longer kills them. Doctors have to use other antibiotics instead. | Many strains are resistant to penicillin ; → So penicillin no longer kills the bacteria (other antibiotics needed) | Saying the bacteria "got used to" penicillin ; Saying gonorrhoea is a virus |  | Explain means give the reason. One mark for resistance, one for its effect on treatment.
@@ -2769,6 +3250,8 @@ T: Gonorrhoea | A sexually transmitted disease caused by a bacterium
 T: Sexually transmitted disease | A disease spread by sexual contact (an STD)
 T: Resistant strain | A type of bacterium that an antibiotic no longer kills
 T: Barrier method | A form of contraception, such as a condom, that stops body fluids passing between partners
+T: Cholera | A disease caused by a bacterium spread in contaminated water, whose toxin causes severe watery diarrhoea
+T: Dehydration | A dangerous loss of water from the body
 Q: What type of pathogen causes Salmonella food poisoning? | A bacterium.
 Q: What are the symptoms of Salmonella food poisoning? | Fever, stomach cramps, vomiting and diarrhoea.
 Q: How is Salmonella controlled in UK poultry? | The poultry are vaccinated.
@@ -2777,11 +3260,13 @@ Q: What are the symptoms of gonorrhoea? | A thick yellow or green discharge and 
 Q: How is gonorrhoea spread? | By sexual contact.
 Q: Why is gonorrhoea harder to treat than it used to be? | Many strains are resistant to penicillin.
 Q: Which contraception stops gonorrhoea spreading? | A barrier method, such as a condom.
+Q: How is cholera spread? | In drinking water or food contaminated with faeces from an infected person.
 SUM: Salmonella bacteria are swallowed in food; they and their toxins cause fever, cramps, vomiting and diarrhoea.
 SUM: UK poultry are vaccinated to control Salmonella; thorough cooking and hygiene also stop it spreading.
 SUM: Gonorrhoea is a bacterial STD causing a yellow or green discharge and pain on urinating; it spreads by sexual contact.
 SUM: Gonorrhoea is controlled by antibiotic treatment and by condoms.
 SUM: Many strains are now resistant to penicillin, so gonorrhoea is harder to treat.
+SUM: Cholera bacteria in dirty water release a toxin that draws chloride ions and water into the gut, causing diarrhoea and dehydration.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.1.3 "Bacterial diseases" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Microbiology, section 24.3 "Bacterial Infections of the Gastrointestinal Tract": Salmonella infection causes fever, nausea, abdominal cramps, vomiting and diarrhoea; raw eggs and raw poultry increase the risk | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/24-3-bacterial-infections-of-the-gastrointestinal-tract
 SRC: OpenStax, Microbiology, section 13.2 "Using Physical Methods to Control Microorganisms": heat kills microbes by damaging membranes and denaturing proteins | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms
@@ -2793,6 +3278,7 @@ LV: GCSE · Foundation and Higher
 O: Describe the symptoms of rose black spot, how it spreads and how it is treated
 O: Describe how malaria is caused and spread, and how the mosquito carries it
 O: Explain how the spread of malaria is controlled
+O: Describe some fungal diseases of humans, and the difference between parasitic and saprophytic fungi
 REQ: aqa-gcse-biology:4.3.1.4.a @1
 REQ: aqa-gcse-biology:4.3.1.5.a @2
 REQ: aqa-gcse-biology:4.3.1.5.b @2,3
@@ -2836,6 +3322,14 @@ P: Both methods break the life cycle: if mosquitoes can't bite infected people a
 M3@3: Why does stopping mosquitoes from breeding reduce the spread of malaria? | There are fewer vectors to carry the protist between people | It kills the protist inside people who are already ill | It makes people immune to the malarial protist | It stops the protist spreading through the air | Fewer mosquitoes means fewer vectors, so the protist is passed from person to person less often.
 SA2@3: Explain how sleeping under a mosquito net reduces the spread of malaria. | The net stops mosquitoes biting people while they sleep. Mosquitoes can't pick up the protist from infected people, so the protist can't be passed on and the life cycle is broken. | Stops mosquitoes biting people ; The protist can't be passed on (life cycle broken)
 K: Control malaria by **stopping mosquitoes breeding** and using **mosquito nets**: both stop the vector passing on the protist.
+H: Fungal diseases in humans @4
+P: Fungi feed in two ways. **Saprophytic** fungi feed on **dead** material, releasing enzymes and absorbing the products. **Parasitic** fungi feed on **living** tissue, harming their host. Some fungi live harmlessly on or in the body but can become parasitic if the immune system is weak.
+- **Ringworm**: not a worm but a fungus that grows on the skin, causing a red, itchy, ring-shaped rash. It spreads by touch or shared towels and is treated with antifungal cream.
+- **Candidiasis** (thrush): caused by the yeast **Candida**, which normally lives in the mouth and gut. If antibiotics kill the competing bacteria, or immunity is low, it grows out of control, causing white patches and soreness.
+- **Mucormycosis**: a rare but dangerous infection by moulds whose spores are breathed in. It mainly affects people with weak immune systems or uncontrolled diabetes, and can destroy tissue in the sinuses and lungs.
+D: bio-gcse-black-spot
+M1@4: Why might a person taking antibiotics develop candidiasis? | Antibiotics kill bacteria that normally compete with Candida | Antibiotics are made from Candida and release it into the body | Antibiotics weaken the skin so that fungi can enter | Antibiotics carry Candida spores into the mouth and gut | With fewer bacteria competing, the yeast grows out of control.
+K: **Saprophytic** fungi feed on **dead** material; **parasitic** fungi feed on **living** tissue. Human fungal diseases include **ringworm**, **candidiasis** and **mucormycosis**, treated with **antifungal** drugs.
 EXAM3#biology-u15-39-e1@1: Describe the symptoms of rose black spot and two ways it can be treated. | 3 | Purple or black spots develop on the leaves, which often turn yellow and fall off early. It can be treated by spraying with fungicides, and by removing and destroying the infected leaves. | Purple or black spots on leaves (which turn yellow and fall early) ; Spraying with fungicides ; Removing and destroying infected leaves | Saying it is caused by a virus ; Suggesting antibiotics as a treatment |  | Describe means give the facts. One mark for the symptoms, and one for each treatment.
 EXAM2#biology-u15-39-e2@2: Explain why mosquitoes are called vectors of malaria. | 2 | Malaria is caused by a protist, not by the mosquito itself. The mosquito carries the protist from an infected person to the next person it bites. | Malaria is caused by a protist (not the mosquito) ; → The mosquito carries the protist from one person to another | Saying the mosquito causes malaria ; Saying malaria is caused by a bacterium |  | Explain means give the reason. One mark for the pathogen, one for what the mosquito does with it.
 EXAM2#biology-u15-39-e3@3: Suggest two ways a village could reduce the number of people who catch malaria. | 2 | Stop mosquitoes breeding near the village, so there are fewer mosquitoes to carry the protist. Give people mosquito nets to sleep under, so they aren't bitten. | Stop mosquitoes breeding (fewer vectors) ; Use mosquito nets (so people aren't bitten) | Suggesting antibiotics ; Suggesting isolation as if malaria spread through the air |  | Suggest means apply what you know. Target the vector: fewer mosquitoes, and fewer bites.
@@ -2847,6 +3341,8 @@ T: Malaria | A disease caused by a protist and spread by mosquitoes
 T: Protist | A single-celled eukaryotic organism; some cause disease
 T: Vector | An organism that carries a pathogen from one host to another
 T: Recurrent | Happening again and again
+T: Saprophytic | Feeding on dead or decaying material
+T: Parasitic | Living on or in a living host and harming it
 Q: What type of pathogen causes rose black spot? | A fungus.
 Q: What are the symptoms of rose black spot? | Purple or black spots on leaves, which turn yellow and fall early.
 Q: How is rose black spot spread? | By water or wind.
@@ -2855,11 +3351,13 @@ Q: What type of pathogen causes malaria? | A protist.
 Q: What is the vector for malaria? | The mosquito.
 Q: What is the main symptom of malaria? | Recurrent episodes of fever.
 Q: Give two ways to control the spread of malaria. | Stop mosquitoes breeding; use mosquito nets.
+Q: What is the difference between a saprophytic and a parasitic fungus? | A saprophytic fungus feeds on dead material; a parasitic fungus feeds on a living host.
 SUM: Rose black spot is a fungal disease: purple or black spots, and leaves that turn yellow and fall early.
 SUM: Black spot reduces photosynthesis and growth; it spreads by water or wind, and is treated with fungicides and by destroying infected leaves.
 SUM: Malaria is caused by a protist whose life cycle includes the mosquito, the vector.
 SUM: Malaria brings bouts of fever that keep returning, and it can kill.
 SUM: Malaria is controlled by stopping mosquitoes breeding and using mosquito nets to avoid bites.
+SUM: Fungi can feed on dead matter or living hosts; ringworm, candidiasis and mucormycosis infect humans.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.3.1.4 "Fungal diseases" and 4.3.1.5 "Protist diseases" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Microbiology, section 25.4 "Parasitic Infections of the Circulatory and Lymphatic Systems": malaria is transmitted by Anopheles mosquitoes, causes cycles of fever and chills and can be fatal; insecticide-treated bed nets limit its spread | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/25-4-parasitic-infections-of-the-circulatory-and-lymphatic-systems
 
@@ -2870,6 +3368,7 @@ LV: GCSE · Foundation and Higher
 O: Describe how the skin, nose, trachea and bronchi, and stomach stop pathogens entering the body
 O: Explain how the immune system protects the body from disease
 O: Describe how white blood cells destroy pathogens by phagocytosis and by producing antibodies and antitoxins
+O: Describe other non-specific defences: skin bacteria, tears, blood clotting and inflammation
 REQ: aqa-gcse-biology:4.3.1.6.a @1
 REQ: aqa-gcse-biology:4.3.1.6.b @2,3
 REQ: aqa-gcse-biology:4.3.1.6.c @2
@@ -2910,6 +3409,16 @@ ALT: analogy | An antibody is like a key cut for one lock. It fits one kind of p
 M3@3: What is an antitoxin? | A substance that neutralises toxins made by bacteria | A white blood cell that engulfs pathogens | A medicine that kills bacteria in the body | A chemical in the stomach that kills pathogens | White blood cells make antitoxins, which stick to bacterial toxins and neutralise them so they can't damage tissues.
 SA1@3: Describe how a phagocyte destroys a pathogen. | The phagocyte engulfs the pathogen, taking it inside the cell, and then digests it using enzymes. | Engulfs the pathogen ; Digests it (using enzymes)
 K: White blood cells: **phagocytosis** (engulf and **digest** pathogens), **antibodies** (**specific** proteins that help destroy pathogens), **antitoxins** (neutralise **toxins**).
+H: More non-specific defences @4
+P: The body has more ways to stop pathogens that do not depend on recognising them:
+- **Skin flora**: harmless bacteria living on the skin take up space and nutrients, so pathogens find it hard to settle.
+- **Tears**: they wash the eyes and contain an enzyme, **lysozyme**, that breaks down bacterial cell walls.
+- **Blood clotting**: at a cut, **platelets** help form a **clot** that seals the wound, so pathogens cannot get in.
+P: If pathogens do get into a tissue, **inflammation** follows. The area becomes **red, warm and swollen** because blood vessels **widen** and become leakier. More blood brings **white blood cells** to the site, where phagocytes engulf the pathogens.
+D: bio-gcse-body-barriers
+!: "Inflammation is a sign the body is failing." It is part of the defence, bringing white blood cells to where they are needed.
+M1@4: How does a blood clot help defend the body? | It seals the wound so pathogens cannot enter | It makes antibodies against the pathogens | It digests bacteria that land on the skin | It traps pathogens in a layer of mucus | The clot closes the gap in the skin that pathogens could use.
+K: **Skin flora** crowd out pathogens; **tears** contain **lysozyme**; **platelets** form **clots** to seal wounds; **inflammation** (red, warm, swollen) brings **white blood cells** to infected tissue.
 EXAM3#biology-u15-40-e1@1: Describe how the body stops pathogens entering through the nose, trachea and bronchi. | 3 | Mucus in the nose traps pathogens. The trachea and bronchi are also lined with mucus, which traps pathogens. Cilia beat to sweep the mucus up and away from the lungs. | Mucus in the nose traps pathogens ; Mucus in the trachea and bronchi traps pathogens ; Cilia sweep the mucus away from the lungs | Saying cilia kill pathogens ; Saying the airways make acid |  | Describe means give the facts. One mark for the nose, and two for how the airways trap pathogens and remove them.
 EXAM3#biology-u15-40-e2@3: Describe three ways white blood cells defend the body against pathogens. | 3 | Some white blood cells engulf and digest pathogens: this is phagocytosis. Some make antibodies, which help to destroy pathogens. Some make antitoxins, which neutralise the toxins made by bacteria. | Phagocytosis: engulf and digest pathogens ; Make antibodies that help destroy pathogens ; Make antitoxins that neutralise toxins | Saying white blood cells make antibiotics ; Saying antibodies are cells |  | Describe means give the facts. One mark for each way.
 EXAM2#biology-u15-40-e3@2: Explain why a person who has been infected by a pathogen may not feel ill. | 2 | The white blood cells of the immune system destroy the pathogen quickly. This happens before the pathogen's numbers build up enough to make the person feel ill. | White blood cells destroy the pathogen quickly ; → Before its numbers build up enough to make the person feel ill | Saying the skin destroys the pathogen inside the body ; Not mentioning white blood cells |  | Explain means give the reason. One mark for what the immune system does, one for linking speed to not feeling ill.
@@ -2921,6 +3430,8 @@ T: Immune system | The body's system of white blood cells that destroys pathogen
 T: Phagocytosis | Engulfing and digesting a pathogen
 T: Antibody | A protein made by white blood cells that is specific to one kind of pathogen
 T: Antitoxin | A substance made by white blood cells that neutralises a toxin
+T: Inflammation | A response where an injured or infected area becomes red, warm and swollen as more blood reaches it
+T: Lysozyme | An enzyme in tears that breaks down bacterial cell walls
 Q: How does the skin protect the body? | It is a barrier that pathogens can't easily cross.
 Q: What traps pathogens in the nose? | Mucus.
 Q: What do cilia do? | Sweep mucus, with trapped pathogens, away from the lungs.
@@ -2929,11 +3440,13 @@ Q: What does the immune system do? | Tries to destroy pathogens that enter the b
 Q: What is phagocytosis? | White blood cells engulfing and digesting pathogens.
 Q: What are antibodies? | Proteins made by white blood cells, specific to one kind of pathogen.
 Q: What do antitoxins do? | Neutralise toxins made by bacteria.
+Q: Why does an inflamed area become red and warm? | Blood vessels widen, so more blood flows to the area.
 SUM: The skin, nose, trachea and bronchi, and stomach are non-specific barriers that stop pathogens getting in.
 SUM: Mucus traps pathogens and cilia sweep it away; stomach acid stops swallowed pathogens growing.
 SUM: If a pathogen gets inside, the immune system tries to destroy it.
 SUM: White blood cells engulf and digest pathogens (phagocytosis), and make antibodies and antitoxins.
 SUM: Antibodies are specific to one kind of pathogen; antitoxins neutralise bacterial toxins.
+SUM: Skin bacteria, tears, clotting and inflammation also protect the body from pathogens.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.1.6 "Human defence systems" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 42.1 "Innate Immune Response": the skin is a continuous barrier; mucus and cilia remove pathogens from the airways; low stomach pH inhibits pathogen growth; phagocytes engulf and digest pathogens | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/42-1-innate-immune-response
 SRC: OpenStax, Microbiology, section 18.1 "Overview of Specific Adaptive Immunity": antibodies are specific to one antigen, and can neutralise toxins | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/18-1-overview-of-specific-adaptive-immunity
@@ -2945,6 +3458,7 @@ LV: GCSE · Foundation and Higher
 O: Describe what a vaccine contains and how it makes white blood cells produce antibodies
 O: Explain how vaccination prevents a person becoming ill when the pathogen enters the body again
 O: Explain how vaccinating a large part of a population reduces the spread of a pathogen
+O: Explain why vaccination works better against some diseases than others, and what affects people's decisions to vaccinate
 REQ: aqa-gcse-biology:4.3.1.7.b @1,2
 REQ: aqa-gcse-biology:4.3.1.7.a @2,3
 REQ: aqa-gcse-biology:4.3.1.7.c @1
@@ -2980,6 +3494,17 @@ D: bio-gcse-herd-immunity
 M3@3: Why does vaccinating most of a population protect people who aren't vaccinated? | The pathogen has few people to spread through | Vaccinated people pass antibodies on to others | The vaccine spreads from person to person | Unvaccinated people's skin becomes a better barrier | Vaccinated people don't catch or pass on the pathogen, so it has few people to infect and can't spread to the unvaccinated.
 SA2@3: Explain why it is important to vaccinate a large proportion of a population. | Vaccinated people don't catch or pass on the pathogen, so it can't spread far. This protects people who can't be vaccinated, such as young babies (herd immunity). | Vaccinated people don't pass the pathogen on ; Protects people who can't be vaccinated (herd immunity)
 K: Vaccinating a **large proportion** of a population stops a pathogen spreading, protecting those who **can't be vaccinated** (**herd immunity**).
+H: Why vaccines work better for some diseases @4
+P: Vaccination has wiped out smallpox, but some diseases are much harder to control:
+- **Changing antigens**: the flu virus mutates quickly, so its antigens change and a new vaccine is needed each year. HIV changes even faster.
+- **Many strains**: if a pathogen has many different types, one vaccine may not protect against all of them.
+- **Hiding inside cells**: the malaria protist spends much of its life inside body cells, out of reach of antibodies, and has a complex life cycle.
+- **Practical problems**: some vaccines must be kept cold, need several doses, or are too expensive for poorer countries.
+P: Vaccines come in several forms. As well as dead or inactive pathogens, a **toxoid** vaccine contains an inactivated toxin (as for tetanus), a **conjugate** vaccine joins an antigen to a protein so that babies respond better, and a **viral vector** vaccine uses a harmless virus to carry a gene for the antigen.
+D: bio-gcse-herd-immunity
+P: **Deciding whether to vaccinate**: parents weigh up the **risk of the disease** against the small **risk of side effects**. Their choice can be affected by misleading stories in the media, religious or personal beliefs, whether the disease seems rare, and how easy it is to get to a clinic. If too few children are vaccinated, herd immunity is lost and outbreaks return.
+M1@4: Why is a new flu vaccine needed every year? | The flu virus mutates, changing its antigens | Flu vaccines contain antibiotics that wear off | People's white blood cells die each year | Flu is caused by a protist | The old memory cells no longer recognise the changed antigens.
+K: Vaccines work less well against pathogens that **change their antigens**, have **many strains** or **hide inside cells**. Parents weigh **disease risk** against **side effects**; low uptake loses **herd immunity**.
 EXAM3#biology-u15-41-e1@2: Explain how vaccination prevents a person becoming ill with a disease. | 4 | The vaccine contains a dead or inactive form of the pathogen. This stimulates white blood cells to make antibodies against it. If the live pathogen gets into the body later, white blood cells respond quickly, making the right antibodies. The pathogen is destroyed before it can cause illness. | Vaccine contains a dead or inactive pathogen ; White blood cells make antibodies ; → If the pathogen enters again, white blood cells respond quickly ; → Pathogen destroyed before it causes illness | Saying the vaccine contains antibodies ; Saying the vaccine kills the pathogen |  | Explain means give the reasons, in order. One mark for what the vaccine contains, one for the first response, and two for the fast second response and its effect.
 EXAM2#biology-u15-41-e2@3: Suggest why only a few pupils became ill when a disease broke out in a school where most pupils were vaccinated against it. | 2 | The vaccinated pupils were immune, so they didn't become ill or pass the pathogen on. The pathogen had few people it could spread to, so only a few unvaccinated pupils caught it. | Vaccinated pupils are immune (don't catch it or pass it on) ; → Pathogen has few people to spread to | Saying the vaccinated pupils had the pathogen killed by the vaccine ; Not linking vaccination to spread |  | Suggest means apply what you know. One mark for the vaccinated pupils, one for the effect on spread.
 EXAM2#biology-u15-41-e3@1: Explain why the pathogen in a vaccine does not make the person ill. | 2 | The pathogen in the vaccine is dead or inactive. So it can't reproduce in the body and cause the disease. | The pathogen is dead or inactive ; → So it can't reproduce and cause disease | Saying the vaccine contains antibodies ; Saying the person is already immune |  | Explain means give the reason. One mark for the state of the pathogen, one for what that means.
@@ -2989,6 +3514,8 @@ T: Vaccination | Giving a vaccine to make a person immune to a pathogen
 T: Immune | Able to destroy a pathogen before it causes illness
 T: Inactive | Unable to reproduce or cause disease
 T: Herd immunity | Protection for unvaccinated people when most of a population is vaccinated
+T: Toxoid | An inactivated toxin used as a vaccine
+T: Side effect | An unwanted effect of a medicine or vaccine
 Q: What does a vaccine contain? | A dead or inactive form of a pathogen.
 Q: What do white blood cells do in response to a vaccine? | Make antibodies against the pathogen.
 Q: Why can't the pathogen in a vaccine cause disease? | It is dead or inactive.
@@ -2997,11 +3524,13 @@ Q: Does a vaccine contain antibodies? | No: the person's own white blood cells m
 Q: How does vaccination reduce the spread of a pathogen? | Vaccinated people don't catch or pass it on.
 Q: What is herd immunity? | Protection for unvaccinated people when most of the population is vaccinated.
 Q: Who does herd immunity protect? | People who can't be vaccinated, such as young babies.
+Q: Why is it hard to make a vaccine against malaria? | The protist hides inside body cells, has a complex life cycle and changes its antigens.
 SUM: A vaccine contains a dead or inactive pathogen, which can't cause disease.
 SUM: It stimulates white blood cells to make antibodies against that pathogen.
 SUM: If the live pathogen enters later, white blood cells quickly make the right antibodies, so the person doesn't become ill.
 SUM: Vaccinated people don't pass the pathogen on.
 SUM: Vaccinating a large proportion of a population protects those who can't be vaccinated (herd immunity).
+SUM: Vaccines work less well against pathogens that change their antigens; parents weigh disease risk against side effects.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.1.7 "Vaccination" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Microbiology, section 18.5 "Vaccines": vaccines contain weakened or inactivated pathogens; vaccinating most of a population gives herd immunity | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/18-5-vaccines
 SRC: OpenStax, Microbiology, section 18.1 "Overview of Specific Adaptive Immunity": the secondary response is faster and stronger than the primary response | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/18-1-overview-of-specific-adaptive-immunity
@@ -3013,6 +3542,7 @@ LV: GCSE · Foundation and Higher
 O: Explain how antibiotics treat bacterial diseases, and why the right antibiotic must be used for each bacterium
 O: Explain why antibiotics can't treat viral diseases, and why drugs against viruses are hard to develop
 O: Describe what painkillers and other medicines do, and why antibiotic resistance is a concern
+O: Define a drug, and explain how antibiotics can kill or stop bacteria without harming human cells
 REQ: aqa-gcse-biology:4.3.1.8.a @1,2,3
 REQ: aqa-gcse-biology:4.3.1.8.b @1
 REQ: aqa-gcse-biology:4.3.1.8.c @3
@@ -3049,6 +3579,16 @@ P: The appearance of resistant strains is a serious worry, because some infectio
 M3@3: What does a painkiller do? | It treats the symptoms but doesn't kill the pathogen | It kills the bacteria that cause the disease | It kills viruses without harming body cells | It makes the person immune to the disease | Painkillers relieve symptoms such as pain. They don't kill pathogens, so the immune system still has to destroy them.
 SA2@3: Explain why antibiotic-resistant bacteria are a concern. | Antibiotics no longer kill resistant bacteria, so the diseases they cause are hard to treat. | Antibiotics no longer kill resistant bacteria ; Diseases become hard to treat
 K: **Painkillers** treat **symptoms** but **don't kill pathogens**. **Resistant strains** of bacteria survive antibiotics and spread, making diseases hard to treat.
+H: What a drug is, and how antibiotics work @4
+P: A **drug** is any substance taken into the body that changes the chemical reactions going on in it. Medicines, caffeine and alcohol are all drugs.
+P: Antibiotics can treat infections without harming us because bacterial cells are **prokaryotic** and are built differently from our **eukaryotic** cells. An antibiotic targets a part that only bacteria have:
+- **Penicillin** stops bacteria building their **cell walls**, which human cells don't have. The weakened bacteria burst.
+- **Tetracycline** acts on bacterial **ribosomes**, which are smaller than ours, stopping the bacteria making proteins.
+P: Some antibiotics are **bactericidal**: they kill bacteria. Others are **bacteriostatic**: they stop bacteria growing and dividing, so the immune system can destroy them.
+P: **Gram-negative** bacteria have an extra outer membrane around a thin cell wall. This keeps many antibiotics out, so they are harder to treat than **Gram-positive** bacteria.
+D: bio-gcse-bacterial-cell
+M1@4: Why does penicillin not harm human cells? | It stops cell walls forming, and human cells have no cell wall | It only acts on cells that have a nucleus, and human cells lack one | Human cells make an enzyme that quickly destroys all penicillin | It can only travel in the blood plasma and never enters any cells | Penicillin targets cell wall building, which only bacteria do. Human cells are eukaryotic and have no cell wall, so they are not affected.
+K: A **drug** changes the body's chemical reactions. Antibiotics target features only bacteria have: **penicillin** blocks **cell wall** building; **tetracycline** acts on bacterial **ribosomes**. **Bactericidal** drugs kill; **bacteriostatic** drugs stop growth.
 EXAM2#biology-u15-42-e1@2: Explain why a doctor would not give antibiotics to a patient with flu. | 2 | Flu is caused by a virus. Antibiotics can't kill viruses, so they would not cure the flu. | Flu is caused by a virus ; → Antibiotics can't kill viruses | Saying flu is caused by bacteria ; Saying antibiotics make flu worse |  | Explain means give the reason. One mark for the type of pathogen, one for linking it to what antibiotics can do.
 EXAM2#biology-u15-42-e2@3: Compare how antibiotics and painkillers help a person with a bacterial disease. | 2 | Antibiotics kill the bacteria causing the disease, so they cure it. Painkillers only treat the symptoms: they don't kill the bacteria. | Antibiotics kill the bacteria ; Painkillers treat symptoms but don't kill the bacteria | Saying painkillers kill pathogens ; Describing only one of the medicines |  | Compare means say how they differ. One mark for each medicine.
 EXAM2#biology-u15-42-e3@2: Explain why it is difficult to develop drugs to kill viruses. | 2 | Viruses reproduce inside the body's own cells. So a drug that kills the virus is likely to damage the body's cells and tissues too. | Viruses reproduce inside the body's cells ; → So the drug may damage the body's tissues | Saying viruses have cell walls ; Saying viruses are too big |  | Explain means give the reason. One mark for where viruses live, one for the effect on the body.
@@ -3059,6 +3599,9 @@ T: Penicillin | The first widely used antibiotic
 T: Painkiller | A medicine that relieves pain but doesn't kill pathogens
 T: Symptom | A sign of disease that the person notices, such as pain or fever
 T: Resistant strain | A type of bacterium that an antibiotic no longer kills
+T: Drug | Any substance taken into the body that changes its chemical reactions
+T: Bactericidal | Describes an antibiotic that kills bacteria
+T: Bacteriostatic | Describes an antibiotic that stops bacteria growing and dividing
 Q: What do antibiotics do? | Kill bacteria inside the body.
 Q: Name an antibiotic. | Penicillin.
 Q: Why must the right antibiotic be chosen? | Each antibiotic only kills certain bacteria.
@@ -3067,11 +3610,13 @@ Q: Why are drugs against viruses hard to make? | Viruses reproduce inside our ce
 Q: What do painkillers do? | Treat symptoms; they don't kill pathogens.
 Q: What is a resistant strain? | Bacteria that an antibiotic no longer kills.
 Q: What effect have antibiotics had on deaths from bacterial disease? | They have greatly reduced them.
+Q: How does tetracycline affect bacteria? | It acts on their ribosomes and stops them making proteins.
 SUM: Antibiotics such as penicillin kill bacteria inside the body, curing bacterial diseases.
 SUM: Each antibiotic kills certain bacteria, so it must be matched to the bacterium causing the disease.
 SUM: Antibiotics can't kill viruses, and drugs against viruses are hard to make without damaging our tissues.
 SUM: Painkillers and many other medicines treat symptoms but don't kill pathogens.
 SUM: Antibiotics have greatly cut deaths, but resistant strains of bacteria are a serious concern.
+SUM: Antibiotics exploit differences between bacterial and human cells, either killing bacteria or stopping their growth.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.1.8 "Antibiotics and painkillers" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Microbiology, section 14.3 "Mechanisms of Antibacterial Drugs": antibiotics show selective toxicity, for example by blocking the peptidoglycan cell wall that human cells don't make | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/14-3-mechanisms-of-antibacterial-drugs
 SRC: OpenStax, Microbiology, section 14.4 "Mechanisms of Other Antimicrobial Drugs": antiviral drugs are hard to develop because viruses use the host cell's machinery | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/14-4-mechanisms-of-other-antimicrobial-drugs
@@ -3084,6 +3629,7 @@ LV: GCSE · Foundation and Higher
 O: Describe how some drugs were first found in plants and microorganisms, and how most new drugs are made today
 O: Describe preclinical testing, and explain why new drugs are tested for toxicity, efficacy and dose
 O: Describe how clinical trials are carried out, including double blind trials with a placebo
+O: Describe how penicillin was discovered and developed, the full stages of drug development, and the ethical issues it raises
 REQ: aqa-gcse-biology:4.3.1.9.a @2,3
 REQ: aqa-gcse-biology:4.3.1.9.b @1
 REQ: aqa-gcse-biology:4.3.1.9.c @1
@@ -3127,6 +3673,20 @@ P: In a **double blind trial**, patients are put into the drug group or the plac
 M3@3: In a double blind trial, who knows which patients are getting the drug? | Neither the patients nor the doctors | Only the patients | Only the doctors | Both the patients and the doctors | In a double blind trial, neither the patients nor the doctors know who gets the drug and who gets the placebo, so expectations can't affect the results.
 SA2@3: Explain why clinical trials start with very low doses given to healthy volunteers. | Very low doses are given first to check the drug is safe in humans, so if it is harmful, little harm is done. | Very low doses first ; To check the drug is safe in humans
 K: **Clinical trials**: **healthy volunteers** get **very low doses** to check safety; then **patients**, to find the **optimum dose**. In **double blind** trials, some get a **placebo**, and neither patients nor doctors know who.
+H: From discovery to market @4
+P: **Alexander Fleming** noticed in 1928 that bacteria would not grow around a mould, *Penicillium*, that had contaminated a culture plate. His careful observation was the start, but he could not purify the substance. In the 1940s **Howard Florey** and **Ernst Chain** isolated and purified **penicillin**, and tested it on mice and then patients. It was then grown on a large scale in **fermenters**.
+P: Drugs from nature are often changed to improve them: the active compound is **isolated**, **purified**, and then its structure is modified to make it work better or have fewer side effects.
+P: Drug testing has changed a lot. In the 1780s **William Withering** treated heart patients with foxglove extract by trial and error, adjusting the dose by watching patients. Today trials are carefully planned, with placebos, double blinding and three phases.
+P: The full process of developing a drug:
+- **Discovery** of a possible drug.
+- **Preclinical research** on cells and animals.
+- **Clinical research** in trials on people.
+- **Regulatory approval**: a regulator checks all the data before the drug can be sold.
+- **Post-market surveillance**: rare side effects are reported and monitored once many people use it.
+P: Challenges include the huge cost, the long time taken, and the fact that most possible drugs fail. Ethical issues include using animals, getting **informed consent** from volunteers, withholding a working drug from a placebo group, and drug prices.
+D: bio-gcse-drug-sources
+M1@4: Why is a drug still monitored after it goes on sale? | Rare side effects may only appear once very many people take it | The drug has not yet been tested on any people before it goes on sale | To find out whether it works on cells and tissues in a laboratory | To choose the safe starting dose for the very first clinical trial | Clinical trials involve thousands of people at most. Some side effects are so rare that they only show up when millions use the drug, so it is monitored after approval.
+K: **Fleming** discovered penicillin; **Florey and Chain** purified it and it was made in **fermenters**. Drugs pass through **discovery**, **preclinical**, **clinical** trials, **regulatory approval** and **post-market surveillance**. Ethics: **animals**, **consent**, **placebos**.
 EXAM3#biology-u15-43-e1@2: Describe the stages a new drug goes through before it can be used to treat patients. | 4 | First it is tested in a laboratory on cells and tissues, then on live animals: this is preclinical testing. Then, in clinical trials, healthy volunteers are given very low doses to check it is safe. Then it is tested on patients to find the optimum dose. | Tested on cells and tissues in a laboratory ; Tested on live animals ; Healthy volunteers given very low doses ; Patients tested to find the optimum dose | Putting the stages in the wrong order ; Saying animals are tested after people |  | Describe means give the stages in order. One mark for each stage.
 EXAM2#biology-u15-43-e2@3: Explain why some patients in a clinical trial are given a placebo. | 2 | A placebo contains no drug. Comparing patients given the placebo with patients given the drug shows whether the drug itself has an effect. | A placebo contains no drug ; → Comparing the two groups shows whether the drug has an effect | Saying a placebo is a weak dose of the drug ; Not saying what the comparison shows |  | Explain means give the reason. One mark for what a placebo is, one for why the comparison matters.
 EXAM2#biology-u15-43-e3@3: Explain why a trial is done double blind. | 2 | In a double blind trial, neither the patients nor the doctors know who is getting the drug. This stops their expectations affecting the results. | Neither the patients nor the doctors know who gets the drug ; → So expectations can't affect the results | Saying only the patients don't know ; Saying it makes the drug safer |  | Explain means give the reason. One mark for what double blind means, one for why it matters.
@@ -3138,6 +3698,8 @@ T: Preclinical testing | Testing a drug in a laboratory on cells, tissues and li
 T: Clinical trial | Testing a drug on people: healthy volunteers, then patients
 T: Placebo | A dummy treatment that looks like the drug but contains no drug
 T: Double blind trial | A trial in which neither the patients nor the doctors know who is given the drug
+T: Regulatory approval | Permission from a regulator to sell a drug, given after it checks the trial data
+T: Post-market surveillance | Monitoring a drug for side effects after it has gone on sale
 Q: Where did digitalis come from? | Foxgloves.
 Q: Where did aspirin come from? | Willow.
 Q: Who discovered penicillin, and from what? | Alexander Fleming, from Penicillium mould.
@@ -3146,11 +3708,13 @@ Q: What three things are new drugs tested for? | Toxicity, efficacy and dose.
 Q: What is used in preclinical testing? | Cells, tissues and live animals.
 Q: Who is given the drug first in a clinical trial? | Healthy volunteers, at very low doses.
 Q: What is a placebo? | A dummy treatment containing no drug.
+Q: What did Florey and Chain do? | They isolated and purified penicillin and showed it could treat infections, so it could be mass produced.
 SUM: Drugs were first extracted from living things: digitalis from foxgloves, aspirin from willow, penicillin from Penicillium.
 SUM: Most new drugs are synthesised by chemists, though the starting chemical may come from a plant.
 SUM: New drugs are tested for toxicity, efficacy and dose.
 SUM: Preclinical testing uses cells, tissues and live animals; clinical trials then use healthy volunteers and patients.
 SUM: Low doses come first; later trials find the optimum dose, and double blind trials use a placebo.
+SUM: Penicillin went from Fleming's observation to mass production; modern drugs pass trials, approval and ongoing monitoring, raising ethical issues.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.1.9 "Discovery and development of drugs" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Microbiology, section 14.1 "History of Chemotherapy and Antimicrobial Discovery": Alexander Fleming discovered penicillin from Penicillium mould | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/14-1-history-of-chemotherapy-and-antimicrobial-discovery
 
@@ -3161,6 +3725,7 @@ LV: GCSE · Higher (biology only)
 O: Explain what monoclonal antibodies are and why each one targets a single molecule
 O: Describe how monoclonal antibodies are produced using hybridoma cells
 O: Describe how monoclonal antibodies are used, and evaluate their advantages and drawbacks
+O: Describe how immunotherapy, hormone therapy and complementary therapies are used to treat cancer or support patients
 REQ: aqa-gcse-biology:4.3.2.1.b @1
 REQ: aqa-gcse-biology:4.3.2.1.a @2
 REQ: aqa-gcse-biology:4.3.2.1.c @2
@@ -3203,6 +3768,16 @@ P: However, monoclonal antibodies have caused **more side effects** than people 
 M3@3: Why can a drug attached to a monoclonal antibody treat cancer without harming other cells? | The antibody binds only to the cancer cells | The drug only works inside tumour cells | The antibody makes the cancer cells divide faster | The drug is too weak to harm other cells | The antibody binds only to the cancer cells, so the drug it carries is delivered to them and not to other body cells.
 SA2@3: Give one advantage and one disadvantage of using monoclonal antibodies to treat cancer. | Advantage: the drug is delivered only to the cancer cells, so other cells aren't harmed. Disadvantage: they cause more side effects than expected. | Delivered only to cancer cells (other cells unharmed) ; More side effects than expected
 K: Uses: **pregnancy tests**, measuring **hormones** and detecting **pathogens**, finding molecules with a **fluorescent dye**, and carrying drugs to **cancer cells**. Drawback: **more side effects** than expected.
+H: Other cancer treatments @4
+P: Monoclonal antibodies are one kind of **immunotherapy**: a treatment that uses the immune system, or parts of it such as antibodies, to attack cancer cells. Some antibodies block the signals that tell cancer cells to keep dividing; others stick to cancer cells so that the patient's own white blood cells destroy them.
+P: Some cancers, such as many breast and prostate cancers, need a **hormone** to grow. **Hormone therapy** uses drugs that stop the body making that hormone, or that block the receptors for it on the cancer cells, so the tumour grows more slowly or shrinks.
+P: **Complementary therapies**, such as massage, acupuncture or relaxation, are used **alongside** medical treatment, not instead of it. They do not kill cancer cells, but they can ease symptoms such as pain, sickness and stress, which helps patients cope with their treatment.
+- Immunotherapy: uses antibodies or immune cells to attack cancer cells
+- Hormone therapy: cuts off or blocks a hormone that a tumour needs to grow
+- Complementary therapy: eases symptoms and stress; does not cure the cancer
+!: "Complementary therapies can replace chemotherapy." They support the patient, but they do not destroy cancer cells.
+M1@4: A breast tumour grows faster when the hormone oestrogen is present. Which treatment is most likely to slow its growth? | A drug blocking oestrogen receptors on tumour cells | A course of massage and relaxation sessions | An antibiotic to kill bacteria in the tumour | A vaccine against a common bacterium | Blocking the receptors stops oestrogen stimulating the cancer cells to divide. This is hormone therapy.
+K: **Immunotherapy** uses the immune system, for example **monoclonal antibodies**; **hormone therapy** stops or blocks a **hormone** a tumour needs to grow; **complementary therapies** ease symptoms **alongside** treatment but do not cure.
 EXAM3#biology-u15-44-e1@2: Describe how monoclonal antibodies are produced. | 4 | A mouse is injected with an antigen, which stimulates its lymphocytes to make the antibody. The lymphocytes are fused with tumour cells to make hybridoma cells, which divide and make the antibody. A single hybridoma cell is cloned, so all the cells make the same antibody. The antibody is collected and purified. | Mouse lymphocytes stimulated to make the antibody ; Lymphocytes fused with tumour cells to make hybridoma cells ; A single hybridoma cell is cloned ; Antibody collected and purified | Saying the antibody comes from the mouse's blood ; Saying the tumour cell makes the antibody |  | Describe means give the stages in order. One mark for each stage.
 EXAM2#biology-u15-44-e2@1: Explain why monoclonal antibodies can be used to target one specific type of cell. | 2 | All the antibodies are identical, made by one clone of cells. Each binds to one binding site on one antigen, found only on that type of cell. | All the antibodies are identical (one clone) ; → Each binds to one binding site on one antigen | Saying the antibodies are cells ; Not saying what the antibody binds to |  | Explain means give the reason. One mark for identical antibodies, one for linking that to binding one antigen.
 EXAM3#biology-u15-44-e3@3: Evaluate the use of monoclonal antibodies to treat cancer. | 3 | For: the antibody binds only to the cancer cells, so the drug is delivered to them and other cells aren't harmed. Against: they cause more side effects than expected, and are not yet as widely used as hoped. Overall, they are a useful treatment, but not a complete answer. | Binds only to cancer cells, so other cells aren't harmed ; More side effects than expected ; Overall: a useful treatment, but not a complete answer | Giving only advantages ; Saying the antibody destroys the cancer on its own |  | Evaluate means weigh up both sides and reach a judgement. One mark for an advantage, one for a drawback, and one for a conclusion.
@@ -3213,6 +3788,9 @@ T: Monoclonal antibodies | Identical antibodies made by a single clone of cells
 T: Lymphocyte | A white blood cell that makes antibodies
 T: Hybridoma cell | A cell made by fusing a lymphocyte with a tumour cell; it divides and makes an antibody
 T: Clone | A group of genetically identical cells from one original cell
+T: Immunotherapy | A treatment that uses the immune system, or parts of it such as antibodies, to fight a disease
+T: Hormone therapy | A cancer treatment that stops a hormone being made, or blocks it, so a tumour that depends on it cannot grow
+T: Complementary therapy | A treatment used alongside medical care to ease symptoms and stress, not to cure the disease
 Q: What are monoclonal antibodies? | Identical antibodies made by a single clone of cells.
 Q: What does a monoclonal antibody bind to? | One binding site on one antigen.
 Q: Which cells are fused to make a hybridoma? | A mouse lymphocyte and a tumour cell.
@@ -3221,11 +3799,13 @@ Q: Why is a single hybridoma cell cloned? | So all the cells make the same antib
 Q: Give one use of monoclonal antibodies in diagnosis. | Pregnancy tests.
 Q: How are monoclonal antibodies used in research? | Attached to a fluorescent dye to find specific molecules.
 Q: What is a drawback of monoclonal antibodies? | More side effects than expected.
+Q: How does hormone therapy slow the growth of some cancers? | It stops the body making a hormone the tumour needs, or blocks the tumour's receptors for it.
 SUM: Monoclonal antibodies are identical antibodies from one clone of cells; each binds one site on one antigen.
 SUM: Mouse lymphocytes are stimulated to make the antibody, then fused with tumour cells to form hybridoma cells.
 SUM: A single hybridoma is cloned; the antibody is collected and purified.
 SUM: Uses: pregnancy tests, measuring hormones, detecting pathogens, research with fluorescent dyes, and treating cancer.
 SUM: They have caused more side effects than expected, so are not yet as widely used as hoped.
+SUM: Cancer can also be treated with immunotherapy and hormone therapy; complementary therapies ease symptoms but do not cure.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.2 "Monoclonal antibodies" (biology only, Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Microbiology, section 20.1 "Polyclonal and Monoclonal Antibody Production": B cells from an immunised mouse are fused with myeloma cells to make hybridomas that grow continuously while producing an antibody to a single epitope; monoclonal antibodies are used to treat cancer | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/20-1-polyclonal-and-monoclonal-antibody-production
 SRC: OpenStax, Microbiology, section 20.2 "Detecting Antigen-Antibody Complexes": fluorescent labelling of antibodies identifies the location of a specific protein | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/20-2-detecting-antigen-antibody-complexes
@@ -3314,6 +3894,7 @@ LV: GCSE · Foundation and Higher (biology only)
 O: Describe the physical barriers that stop microorganisms getting into plants
 O: Describe the chemical defences plants use against bacteria and herbivores
 O: Describe mechanical adaptations that protect plants from animals
+O: Describe how a plant responds after infection to stop a pathogen spreading
 REQ: aqa-gcse-biology:4.3.3.2.a @1,2,3
 REQ: aqa-gcse-biology:4.3.3.2.b @1
 REQ: aqa-gcse-biology:4.3.3.2.c @2
@@ -3350,6 +3931,16 @@ D: bio-gcse-mechanical-defences
 M3@3: How do thorns protect a plant? | They put off animals that would eat it | They stop microorganisms reaching the leaves | They make chemicals that kill bacteria | They let the plant absorb more light | Thorns are a mechanical adaptation: they make the plant painful to eat, so animals stay away.
 SA2@3: Name two mechanical adaptations that protect plants from animals. | Thorns and hairs, and leaves that droop or curl when touched. Mimicry is another. | Thorns or hairs ; Leaves that droop or curl when touched (or mimicry)
 K: **Mechanical** adaptations put off animals: **thorns** and **hairs**, leaves that **droop or curl** when touched, and **mimicry**.
+H: Active responses to infection @4
+HOOK: Physical barriers sometimes fail and a fungus gets in. Can the plant do anything once the invader is already inside?
+P: Once a pathogen gets past the barriers, a plant can **detect** it and **respond actively**, much as your immune system reacts to an infection.
+D: bio-gcse-plant-defences
+- **Callose deposition**: the plant lays down **callose**, a polysaccharide, between the cell wall and the membrane near the infection. This thickens the wall and blocks the **plasmodesmata** and sieve plates, so the pathogen can't move easily from cell to cell.
+- **Defence chemicals**: infected cells start making extra chemicals, such as **phenols** and enzymes that break down the pathogen's cell walls.
+- **Sealing off**: cells right next to the infection may die on purpose, leaving the pathogen surrounded by dead tissue with nothing to feed on.
+!: "Plant defences are all there before infection." Barriers are always present, but callose deposition and extra defence chemicals are switched on only after the plant detects a pathogen.
+M1@4: How does callose deposition limit the spread of a pathogen in a plant? | It thickens cell walls and blocks the links between cells | It kills herbivores that carry the pathogen | It makes the waxy cuticle thicker | It makes leaves droop so the pathogen falls off | Callose is laid down near the infection, strengthening walls and plugging plasmodesmata and sieve plates, so the pathogen is trapped.
+K: After infection, plants **respond actively**: **callose** blocks cell links and sieve plates, cells make extra **defence chemicals**, and nearby cells may die to **seal off** the pathogen.
 EXAM3#biology-u15-46-e1@1: Describe three physical defences that stop microorganisms entering a plant. | 3 | Cellulose cell walls around every cell. A tough, waxy cuticle covering the leaves. Bark: layers of dead cells around the stem, which fall off and take microorganisms with them. | Cellulose cell walls ; Waxy cuticle on leaves ; Bark, dead cells that fall off | Giving thorns as a defence against microorganisms ; Giving chemical defences |  | Describe means give the facts. One mark for each physical defence.
 EXAM2#biology-u15-46-e2@2: Explain how making poisons helps a plant to survive. | 2 | The poisons are toxic to herbivores. So animals avoid eating the plant, and it keeps its leaves for photosynthesis. | Poisons are toxic to herbivores ; → So animals avoid eating the plant | Saying the poisons kill microorganisms ; Not saying what the poison does to animals |  | Explain means give the reason. One mark for the effect on herbivores, one for linking that to the plant.
 EXAM2#biology-u15-46-e3@3: Compare how a rose's thorns and its waxy cuticle protect it. | 2 | Thorns are a mechanical adaptation that puts off animals. The waxy cuticle is a physical barrier that stops microorganisms getting in. | Thorns put off animals ; The waxy cuticle keeps microorganisms out | Saying both protect against the same thing ; Describing only one feature |  | Compare means say how they differ. One mark for each feature and what it protects against.
@@ -3360,6 +3951,7 @@ T: Bark | Layers of dead cells around a tree's stem, which fall off
 T: Herbivore | An animal that eats plants
 T: Antibacterial | Killing bacteria or stopping them growing
 T: Mimicry | Looking like something else, to trick animals
+T: Callose | A polysaccharide a plant deposits after infection to thicken walls and block links between cells
 Q: Name three physical defences of plants. | Cellulose cell walls, a waxy cuticle, and bark.
 Q: How does bark protect a tree? | Its dead cells fall off, taking microorganisms with them.
 Q: What do antibacterial chemicals do? | Kill bacteria or stop them growing.
@@ -3368,11 +3960,13 @@ Q: What are thorns and hairs for? | To put off animals.
 Q: What is mimicry? | Looking like something else, to trick animals.
 Q: What do physical defences protect against? | Microorganisms.
 Q: What do mechanical adaptations protect against? | Animals.
+Q: Name a polysaccharide plants deposit to stop a pathogen spreading. | Callose.
 SUM: Plants have physical, chemical and mechanical defences.
 SUM: Physical barriers keep microorganisms out: cellulose cell walls, a waxy cuticle, and bark that falls off.
 SUM: Chemical defences: antibacterial chemicals kill bacteria; poisons put off herbivores.
 SUM: Mechanical adaptations put off animals: thorns, hairs, drooping or curling leaves, and mimicry.
 SUM: Each defence matches what it protects against: microorganisms or animals.
+SUM: Once infected, plants deposit callose and make extra chemicals to limit the pathogen's spread.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.3.2 "Plant defence responses" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses", "Defense Responses against Herbivores and Pathogens": bark and the waxy cuticle protect plants; thorns deter animals; many metabolites are toxic | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
 
@@ -3383,6 +3977,7 @@ LV: GCSE · Foundation and Higher
 O: Explain why almost all life on Earth depends on photosynthesis
 O: Describe how respiration supplies the energy that organisms need
 O: Explain how photosynthesis and respiration cycle carbon between living things and the air
+O: Describe how energy flows from the Sun through living things and is lost to the surroundings as heat, while matter is recycled
 REQ: aqa-gcse-biology:4.4.1.1.a @1
 REQ: aqa-gcse-biology:4.4.1.1.b @1
 REQ: aqa-gcse-biology:4.4.2.1.a @2
@@ -3427,6 +4022,16 @@ D: bio-gcse-key-matter-cycle
 M3@3: How does respiration help to cycle carbon? | It returns carbon dioxide to the air | It takes carbon dioxide from the air | It turns carbon into oxygen | It locks carbon in the soil for ever | Respiration releases carbon dioxide, which plants can take in again for photosynthesis.
 SA3@3: Explain how carbon in the air could become part of an animal. | A plant takes in the carbon dioxide for photosynthesis and uses it to make glucose; the animal then eats the plant. | Photosynthesis makes glucose ; Animal eats the plant
 K: Photosynthesis and respiration are opposites: each makes what the other uses, so **carbon** keeps **cycling** between the air and living things.
+H: Energy flows, matter cycles @4
+P: The **Sun** is the main source of energy for almost all living things. The energy moves through a food chain like this:
+- **Producers** absorb **light energy** and store it as **chemical energy** in glucose and other molecules.
+- When an animal eats the producer, the chemical energy passes on in the **food**.
+- At every stage, organisms **respire** to release energy for movement, growth and keeping warm. Most of this ends up as **heat**, which is lost to the surroundings.
+P: Plants can't use heat energy to make glucose, so the energy lost as heat can't be used again. Energy therefore **flows** through living things in **one direction** and has to be supplied all the time by sunlight. **Matter** is different: elements such as carbon and nitrogen are **recycled** by decomposers and used again and again.
+D: bio-gcse-key-energy-uses
+!: "Energy is recycled, just like carbon." Carbon goes round and round, but energy doesn't: it ends up as heat in the surroundings, which plants can't use. That's why life needs a constant input of light from the Sun.
+M1@4: What finally happens to most of the energy a producer traps from sunlight? | It is lost to the surroundings as heat | It is recycled back to the producer by decomposers | It stays stored in the top consumer | It is turned back into light | At each stage, energy released by respiration ends up as heat lost to the surroundings, so energy flows one way and isn't recycled.
+K: The **Sun** supplies the energy. **Light** → **chemical energy** in producers → passed along in **food** → released by **respiration** → lost as **heat**. Energy **flows** one way; **matter is recycled**.
 EXAM3#biology-u15-119-e1@1: Explain why almost all living things depend on photosynthesis. | 3 | Photosynthesis makes glucose using energy from light. Plants and algae are producers, so food chains begin with them, and animals get their energy by eating them. Photosynthesis also releases the oxygen used in aerobic respiration. | Makes glucose using light energy ; Food chains begin with producers ; Releases oxygen used in respiration | Saying plants make energy ; Not mentioning food chains |  | Explain means give the reasons. One mark for each reason.
 EXAM3#biology-u15-119-e2@2: Compare photosynthesis and aerobic respiration. | 4 | Photosynthesis is endothermic, but respiration is exothermic. Photosynthesis uses carbon dioxide and water, which respiration produces. Photosynthesis produces glucose and oxygen, which respiration uses. Photosynthesis happens only in cells with chloroplasts, but respiration happens in every living cell. | Endothermic compared with exothermic ; Photosynthesis uses carbon dioxide and water, respiration produces them ; Photosynthesis produces glucose and oxygen, respiration uses them ; Only cells with chloroplasts compared with every living cell | Describing only one process ; Saying plants don't respire |  | Compare means give similarities or differences between the two. One mark for each difference.
 EXAM2#biology-u15-119-e3@3: Describe how carbon is cycled between the air and living things. | 3 | Plants take in carbon dioxide from the air for photosynthesis. Feeding passes the carbon on to animals when they eat plants. Respiration by plants, animals and decomposers returns carbon dioxide to the air. | Photosynthesis takes in carbon dioxide ; Feeding passes carbon to animals ; Respiration returns carbon dioxide to the air | Saying only animals respire ; Leaving out decomposers |  | Describe means give the steps. One mark for each step.
@@ -3438,16 +4043,19 @@ T: Respiration | The reaction in every living cell that transfers energy from gl
 T: Exothermic | Giving out energy to the surroundings
 T: Producer | An organism, usually a plant or alga, that makes its own food; food chains begin with it
 T: Decomposer | A microorganism that feeds on dead organisms and waste
+T: Energy flow | The one-way movement of energy from the Sun through living things to the surroundings as heat
 Q: What are the reactants and products of photosynthesis? | Carbon dioxide and water react to make glucose and oxygen.
 Q: Is photosynthesis endothermic or exothermic? | Endothermic.
 Q: Where does respiration happen? | In every living cell.
 Q: Give three uses of the energy from respiration. | Building larger molecules, movement and keeping warm.
 Q: What are the reactants and products of aerobic respiration? | Glucose and oxygen react to make carbon dioxide and water.
 Q: What returns carbon dioxide to the air? | Respiration by plants, animals and decomposers.
+Q: Why is energy said to flow through an ecosystem, while carbon is cycled? | Energy ends up as heat lost to the surroundings and can't be used again; carbon is released and taken up again over and over.
 SUM: Photosynthesis uses light energy to make glucose; almost all life depends on it.
 SUM: Respiration is exothermic and supplies the energy for all living processes.
 SUM: Photosynthesis and respiration are opposite reactions.
 SUM: Carbon cycles between the air and living things through photosynthesis, feeding and respiration.
+SUM: Energy enters as light, passes along food chains as chemical energy and leaves as heat, while matter is recycled.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.8 "Key ideas", 4.4.1.1 "Photosynthetic reaction", 4.4.2.1 "Aerobic and anaerobic respiration", 4.7.2.1 "Levels of organisation" and 4.7.2.2 "How materials are cycled" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, sections 8.1 "Overview of Photosynthesis" (photosynthesis is essential to almost all life; carbon dioxide and water used, oxygen released, using light absorbed by chlorophyll) and 46.3 "Biogeochemical Cycles" (consumers take in carbon by eating producers; respiration and decomposition return carbon dioxide) | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
 
@@ -3527,6 +4135,8 @@ O: Explain how light intensity, temperature, chlorophyll and carbon dioxide conc
 O: Interpret graphs of photosynthesis rate and identify the limiting factor
 O: Use the inverse square law for light intensity, and calculate rates of photosynthesis
 O: Explain how limiting factors are used to manage greenhouses profitably
+O: Describe experiments with a starch test showing that photosynthesis needs chlorophyll, light and carbon dioxide, using suitable controls
+O: Explain how the balance between photosynthesis and respiration changes a plant's gas exchange in bright light, dim light and darkness
 REQ: aqa-gcse-biology:4.4.1.2.a @1
 REQ: aqa-gcse-biology:4.4.1.2.c @2
 REQ: aqa-gcse-biology:4.4.1.2.d @2
@@ -3586,6 +4196,28 @@ P: Each of these costs money, for fuel and electricity. Growers must balance the
 !: "A grower should always raise every factor as high as possible." Raising a factor that isn't limiting doesn't increase the rate, so it adds cost without adding yield.
 SA3@4: Explain why adding extra carbon dioxide to a greenhouse on a dull winter day may waste money. | On a dull day light intensity is probably the limiting factor. Adding carbon dioxide won't increase the rate of photosynthesis unless carbon dioxide is limiting, so the grower pays for it without getting a bigger crop. | Light is the limiting factor on a dull day ; Increasing a factor that isn't limiting doesn't raise the rate ; So it costs money with no extra yield
 K: Greenhouses use **lamps**, **heaters** and extra **carbon dioxide** to raise the rate of photosynthesis, but growers only add a factor while it is **limiting**, to keep a **profit**.
+H: Showing what photosynthesis needs @5
+P: Plants turn much of the glucose they make into **starch**, so a leaf that has been photosynthesising contains starch. You can test for it:
+- Put the leaf in boiling water for about a minute. This kills it and makes the cells easier for chemicals to get into.
+- Turn off any flame, then put the leaf in a tube of **ethanol** standing in the hot water. The ethanol removes the green **chlorophyll**, which would hide the colour change.
+- Rinse the leaf in warm water to soften it, spread it on a tile and add **iodine solution**.
+- Parts with starch turn **blue-black**; parts without starch stay **orange-brown**.
+P: First the plant is **destarched** by keeping it in the dark for two days, so it uses up its starch. Then any starch found must have been made during the experiment. Each test changes one factor:
+- **Chlorophyll**: use a **variegated** leaf, with green and white patches. After a day in the light, only the green parts turn blue-black.
+- **Light**: cover part of a leaf with black paper or foil. Only the uncovered part makes starch.
+- **Carbon dioxide**: seal one plant in a bag with **soda lime**, which absorbs carbon dioxide. Its leaves make no starch. The **control** is an identical plant in a bag without soda lime, which does make starch.
+!: "Heat the ethanol directly over the Bunsen burner." Ethanol is flammable. Turn the flame off and warm the ethanol in a beaker of hot water instead.
+M1@5: Why is a plant kept in the dark for two days before a starch test experiment? | So any starch found was made during the test | So the leaves make more chlorophyll first | So the plant takes in more carbon dioxide | So the iodine reacts with the starch faster | Destarching uses up the plant's starch, so any starch found afterwards must have been made in the experiment.
+K: **Destarch** the plant first. Boil the leaf, remove chlorophyll in hot **ethanol** (no flame), then add **iodine**: **blue-black** means starch. Use a **variegated** leaf for chlorophyll, foil for light and **soda lime** for carbon dioxide, each with a **control**.
+H: Gas exchange in light and dark @6
+P: A plant **respires all the time**, taking in oxygen and giving out carbon dioxide. It only **photosynthesises in light**, taking in carbon dioxide and giving out oxygen. What you measure is the difference between the two.
+- In **darkness** there is only respiration: the plant gives out carbon dioxide and takes in oxygen.
+- In **dim light** the two rates can be equal. This is the **compensation point**: there is no overall gas exchange.
+- In **bright light** photosynthesis is faster than respiration: the plant takes in carbon dioxide and gives out oxygen overall.
+P: You can show this with **hydrogencarbonate indicator**, which is orange-red at normal carbon dioxide levels. Put leaves in sealed tubes of indicator, some in bright light, some in dim light and some wrapped in foil. With **more** carbon dioxide it turns **yellow**; with **less** it turns **purple**. A tube with no leaf is the control.
+D: bio-gcse-key-matter-cycle
+M1@6: Leaves in hydrogencarbonate indicator are kept in bright light. What colour does the indicator turn, and why? | Purple: photosynthesis outpaces respiration | Yellow: respiration stops in bright light | Yellow: photosynthesis gives out carbon dioxide | Orange-red: the leaves stop exchanging gases | In bright light photosynthesis is faster than respiration, so carbon dioxide is taken from the water and the indicator turns purple.
+K: Plants **respire all the time** but only **photosynthesise in light**. **Dark**: carbon dioxide given out. **Compensation point**: no overall exchange. **Bright light**: carbon dioxide taken in. **Hydrogencarbonate indicator**: **yellow** = more CO₂, **purple** = less.
 EXAM4#biology-u15-32-e1@1: Explain how temperature affects the rate of photosynthesis. | 4 | Photosynthesis is controlled by enzymes. As temperature rises, the molecules move faster and collide more often, so the rate increases. The rate is highest at the optimum temperature. Above the optimum, the enzymes denature, their active sites change shape, and the rate falls quickly. | Photosynthesis is controlled by enzymes ; Rate increases as temperature rises (more collisions) ; Fastest at the optimum ; Above the optimum the enzymes denature and the rate falls | Saying enzymes are killed ; Saying the rate keeps rising with temperature ; Not mentioning enzymes |  | Describe the rise, the optimum and the fall, and explain each using enzymes.
 EXAM3#biology-u15-32-e2@4: Evaluate the use of lamps to raise crop yields in a greenhouse in winter. | 3 | In winter light is often the limiting factor, so lamps increase the rate of photosynthesis and the crop grows faster, giving a bigger yield. However, lamps cost money for electricity, and once light is no longer limiting, more light gives no extra growth. So lamps are worth using only if the value of the extra crop is greater than the cost. | Light is often limiting in winter, so lamps raise the rate and the yield ; Lamps cost money, and extra light is wasted once another factor limits ; A judgement: worth it only if the extra crop earns more than the cost | Saying more light always increases the rate ; Ignoring cost ; Not reaching a conclusion |  | Give a benefit and a drawback, then a reasoned conclusion.
 EV: established | The rate of photosynthesis is limited by light intensity, carbon dioxide concentration and temperature; the factor in shortest supply limits the rate.
@@ -3594,15 +4226,23 @@ T: Limiting factor | The factor in shortest supply, which stops the rate increas
 T: Inverse square law | Light intensity is inversely proportional to the square of the distance from the source
 T: Rate of photosynthesis | How fast photosynthesis happens, e.g. bubbles of oxygen per minute
 T: Optimum temperature | The temperature at which an enzyme-controlled process is fastest
+T: Destarching | Keeping a plant in the dark so it uses up its starch before an experiment
+T: Variegated leaf | A leaf with green parts that contain chlorophyll and white parts that don't
+T: Compensation point | The light intensity at which photosynthesis and respiration happen at the same rate, so there is no overall gas exchange
+T: Hydrogencarbonate indicator | An indicator that turns yellow when carbon dioxide rises and purple when it falls
 Q: Name four factors that affect the rate of photosynthesis. | Light intensity, carbon dioxide concentration, temperature and the amount of chlorophyll.
 Q: What is a limiting factor? | The factor in shortest supply, which stops the rate going higher.
 Q: What does a flat section on a rate graph show? | Another factor is limiting the rate.
 Q: What happens to light intensity if you double the distance from the lamp? | It falls to a quarter.
 Q: Why don't growers always raise every factor? | Raising a factor that isn't limiting costs money but doesn't increase the rate.
+Q: Why is a leaf put in hot ethanol before testing it for starch? | To remove the chlorophyll, so the colour change with iodine can be seen.
+Q: What is the compensation point? | The light intensity at which the rates of photosynthesis and respiration are equal, so there is no overall gas exchange.
 SUM: Light intensity, carbon dioxide, temperature and chlorophyll affect the rate of photosynthesis.
 SUM: The limiting factor is the one in shortest supply; raising it raises the rate.
 SUM: Light intensity is inversely proportional to the square of the distance.
 SUM: Greenhouse growers balance the cost of light, heat and carbon dioxide against the extra yield.
+SUM: Starch tests on destarched plants, with variegated leaves, foil and soda lime, show photosynthesis needs chlorophyll, light and carbon dioxide.
+SUM: Plants give out carbon dioxide in the dark, exchange no gas overall at the compensation point, and take in carbon dioxide in bright light.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.4.1.2 "Rate of photosynthesis" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 8.1 "Overview of Photosynthesis": photosynthesis needs light, carbon dioxide and water, and is controlled by enzymes in the chloroplasts | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
 
@@ -3613,6 +4253,7 @@ LV: GCSE · Foundation and Higher
 O: Describe respiration as an exothermic reaction that happens all the time in living cells, and what the energy is used for
 O: Write the equations for aerobic respiration and for anaerobic respiration in muscles, plants and yeast
 O: Compare aerobic and anaerobic respiration
+O: Describe how exercise changes breathing, and how to investigate the rate of respiration in yeast and the energy in food
 REQ: aqa-gcse-biology:4.4.2.1.a @1
 REQ: aqa-gcse-biology:4.4.2.1.b @1
 REQ: aqa-gcse-biology:4.4.2.1.e @1
@@ -3660,6 +4301,16 @@ M3@3: Why does anaerobic respiration release much less energy than aerobic respi
 P: Compare the two with regard to whether oxygen is needed, their differing products and the relative amount of energy transferred: aerobic respiration transfers far more.
 SA3@3: Compare aerobic respiration with anaerobic respiration in muscles. | Aerobic respiration needs oxygen; anaerobic doesn't. Aerobic makes carbon dioxide and water; anaerobic makes lactic acid. Aerobic transfers much more energy, because anaerobic only partly oxidises the glucose. | Aerobic needs oxygen, anaerobic doesn't ; Products: carbon dioxide and water, or lactic acid ; Aerobic transfers much more energy
 K: Aerobic respiration needs **oxygen** and transfers **much more energy**. Anaerobic respiration needs no oxygen, makes **different products**, and transfers less energy because the **oxidation of glucose is incomplete**.
+H: Investigating respiration @4
+P: During **exercise**, muscles respire faster, so they need more oxygen and make more carbon dioxide. Your **breathing rate** and the **depth** of each breath both increase, so more air reaches the alveoli each minute. After hard exercise you keep breathing fast for a while to supply extra oxygen.
+P: The rate of respiration in **yeast** can be measured in the lab. Mix yeast with a sugar solution and count the **bubbles of carbon dioxide** given off each minute, or collect the gas in a **gas syringe**.
+- Change one factor, such as **temperature**, sugar concentration or type of sugar, and keep the rest the same.
+- The rate rises with temperature up to an optimum, then falls as the yeast's enzymes denature.
+P: The energy stored in food can be measured by **burning** a sample under a known volume of water and measuring the temperature rise. Energy (J) = mass of water (g) × 4.2 × temperature rise (°C). Dividing by the mass of food gives energy per gram. The value is an underestimate, because much heat escapes to the air.
+D: bio-gcse-anaerobic
+!: "During exercise only your breathing rate goes up." Both the rate and the depth of breathing increase.
+M1@4: Burning a 1 g food sample warms 20 g of water by 15 °C. How much energy was transferred to the water? | 1260 J | 300 J | 63 J | 35 J | Energy = mass of water × 4.2 × temperature rise = 20 × 4.2 × 15 = 1260 J.
+K: Exercise increases the **rate** and **depth** of breathing. Yeast respiration is measured by counting **CO₂ bubbles** or using a **gas syringe**. Food energy (J) = mass of water × **4.2** × temperature rise.
 EXAM4#biology-u15-33-e1@3: Compare aerobic respiration in humans with anaerobic respiration in yeast. | 4 | Aerobic respiration needs oxygen, but anaerobic respiration in yeast doesn't. Aerobic respiration produces carbon dioxide and water, while yeast produces ethanol and carbon dioxide. Both release energy from glucose, but aerobic respiration transfers much more energy, because in anaerobic respiration the glucose isn't fully oxidised. | Aerobic needs oxygen, anaerobic doesn't ; Aerobic makes carbon dioxide and water; yeast makes ethanol and carbon dioxide ; Both release energy from glucose (both make carbon dioxide) ; Aerobic transfers much more energy: glucose is fully oxidised | Saying yeast makes lactic acid ; Saying anaerobic respiration releases no energy ; Describing only one type |  | Each mark needs both types compared on the same point.
 EXAM2#biology-u15-33-e2@2: Give the word equation for anaerobic respiration in yeast, and one use of this reaction. | 2 | Glucose → ethanol + carbon dioxide. It is used in making bread, where the carbon dioxide makes the dough rise (or in brewing alcoholic drinks). | glucose → ethanol + carbon dioxide ; Making bread or alcoholic drinks | Writing lactic acid as the product ; Including oxygen as a reactant ; Giving a use that isn't fermentation |  | One mark for the equation, one for the use.
 EV: established | Aerobic respiration oxidises glucose to carbon dioxide and water in the mitochondria, releasing much more energy than anaerobic pathways.
@@ -3669,15 +4320,19 @@ T: Anaerobic respiration | Respiration without oxygen, which releases much less 
 T: Fermentation | Anaerobic respiration in yeast, making ethanol and carbon dioxide
 T: Exothermic | Transferring energy to the surroundings
 T: Lactic acid | The product of anaerobic respiration in muscles
+T: Breathing rate | The number of breaths taken per minute
+T: Calorimetry | Measuring the energy in food by burning it and measuring the temperature rise of water
 Q: What is the word equation for aerobic respiration? | Glucose + oxygen → carbon dioxide + water.
 Q: What does anaerobic respiration in muscles produce? | Lactic acid.
 Q: What does fermentation in yeast produce? | Ethanol and carbon dioxide.
 Q: Which releases more energy: aerobic or anaerobic respiration? | Aerobic respiration.
 Q: What three things do organisms need energy for? | Building larger molecules, movement and keeping warm.
+Q: Why is the energy measured by burning food under water an underestimate? | Much of the heat escapes to the air instead of warming the water.
 SUM: Respiration is an exothermic reaction happening all the time in living cells.
 SUM: Aerobic: glucose + oxygen → carbon dioxide + water, in the mitochondria.
 SUM: Anaerobic: glucose → lactic acid in muscles; glucose → ethanol + carbon dioxide in plants and yeast.
 SUM: Anaerobic respiration transfers much less energy, because glucose isn't fully oxidised.
+SUM: Exercise raises breathing rate and depth; yeast respiration and food energy can be measured in the lab.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.4.2.1 "Aerobic and anaerobic respiration" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 7.1 "Energy in Living Systems": cells release energy from glucose in respiration to power cellular work | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems
 SRC: OpenStax, Biology 2e, section 7.5 "Metabolism without Oxygen": lactic acid fermentation in muscle cells; alcohol fermentation in yeast produces ethanol and carbon dioxide; fermentation yields far less energy | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen
@@ -3689,6 +4344,7 @@ LV: GCSE · Foundation and Higher
 O: Describe how heart rate, breathing rate and breath volume change during exercise, and why
 O: Explain how anaerobic respiration in muscles leads to lactic acid build-up, fatigue and an oxygen debt
 O: Describe how the oxygen debt is repaid after exercise
+O: Investigate the effect of exercise on pulse rate, and describe how exercise affects the heart and circulation
 REQ: aqa-gcse-biology:4.4.2.2.a @1
 REQ: aqa-gcse-biology:4.4.2.2.b @1
 REQ: aqa-gcse-biology:4.4.2.2.c @2
@@ -3722,6 +4378,17 @@ D: bio-gcse-oxygen-debt
 M3@3: Where is lactic acid converted back into glucose? | In the liver | In the lungs | In the muscles themselves | In the kidneys | The blood carries lactic acid to the liver. There it is turned back into glucose.
 SA3@3: Explain why a person keeps breathing deeply for some time after hard exercise. | During exercise the muscles respired anaerobically and lactic acid built up, creating an oxygen debt. Extra oxygen is needed after exercise to react with the lactic acid, which is carried to the liver and converted back into glucose. So breathing stays deep to take in the extra oxygen. | Lactic acid built up from anaerobic respiration ; An oxygen debt was created ; Extra oxygen is needed to remove the lactic acid (in the liver)
 K: After exercise the blood carries **lactic acid** to the **liver**. There it is turned back into **glucose**. The **oxygen debt** is the extra oxygen needed to remove the lactic acid.
+H: Investigating exercise and the heart @4
+HOOK: Your pulse races during a sprint, then slows again. How could you measure how quickly someone recovers?
+P: To investigate exercise and **pulse rate**:
+- Sit still, then count the pulse at the wrist or neck for 15 seconds and multiply by 4 to get beats per minute.
+- Do a set exercise, such as stepping up and down for 2 minutes.
+- Measure the pulse straight after, then every minute until it returns to the resting rate (the **recovery time**).
+- Keep the same person, exercise and timing for a fair test, and repeat to check results. Heart sensors or monitors can record the heart's electrical activity instead.
+P: During exercise the heart beats faster and more strongly, so **cardiac output** (the volume of blood pumped each minute) and blood flow to the muscles rise. Regular training strengthens the heart muscle, so it pumps more blood per beat and the resting heart rate falls. A **spirometer** can measure the volume of each breath and how it changes with exercise.
+D: bio-gcse-breathing-chart
+M1@4: Why does a fit person usually have a lower resting heart rate? | Their stronger heart pumps more blood per beat | Their muscles need no oxygen at all when resting | Their blood carries no carbon dioxide at rest | Their heart has grown extra chambers from training | Training strengthens the heart muscle, raising the volume pumped per beat. The same blood flow needs fewer beats per minute.
+K: Measure **pulse** before and after exercise and time the **recovery**. Exercise raises **cardiac output**; training strengthens the **heart muscle** and lowers resting heart rate.
 EXAM4#biology-u15-34-e1@1: Explain how the body responds to the increased demand for energy during exercise. | 4 | The muscles need more energy, so they respire faster. Heart rate increases, so blood is pumped to the muscles faster. Breathing rate and breath volume increase, so more oxygen enters the blood and more carbon dioxide is removed. So the muscles receive more oxygenated blood for aerobic respiration. | Muscles respire faster to release more energy ; Heart rate increases ; Breathing rate and breath volume increase ; → To supply more oxygenated blood to the muscles | Saying the heart beats faster to remove lactic acid ; Saying the muscles make oxygen ; Listing changes without the reason |  | Link each change to supplying the muscles with oxygen.
 EXAM3#biology-u15-34-e2@3: Describe what is meant by an oxygen debt and how it is repaid. | 3 | During hard exercise, muscles respire anaerobically and lactic acid builds up. The oxygen debt is the extra oxygen needed after exercise to react with the lactic acid and clear it out of the cells. The blood carries the lactic acid to the liver. There it is turned back into glucose. | Lactic acid builds up from anaerobic respiration ; Oxygen debt: extra oxygen needed after exercise to remove the lactic acid ; Lactic acid is carried to the liver and converted to glucose | Saying the oxygen debt is the oxygen breathed in during exercise ; Saying lactic acid is breathed out ; Saying lactic acid is converted in the lungs |  | Define the debt, then say where and how the lactic acid is removed.
 EV: established | Strenuous exercise produces an oxygen debt: oxygen is needed afterwards to convert lactic acid, partly in the liver, into glucose or glycogen.
@@ -3730,14 +4397,18 @@ T: Oxygen debt | The extra oxygen needed after exercise to react with lactic aci
 T: Muscle fatigue | When muscles get tired and stop contracting efficiently
 T: Breath volume | The volume of air taken in with each breath
 T: Heart rate | The number of heartbeats per minute
+T: Cardiac output | The volume of blood pumped by the heart each minute
+T: Recovery time | The time taken for the pulse to return to its resting rate after exercise
 Q: How do heart rate and breathing change during exercise? | Heart rate, breathing rate and breath volume all increase.
 Q: Why do they increase? | So the muscles get more oxygenated blood.
 Q: What builds up in muscles during anaerobic respiration? | Lactic acid.
 Q: What is the oxygen debt? | The extra oxygen needed after exercise to remove lactic acid.
 Q: What happens to lactic acid in the liver? | It is converted back into glucose.
+Q: How is recovery time measured? | Time how long the pulse takes to return to its resting rate after exercise.
 SUM: Heart rate, breathing rate and breath volume rise during exercise, to supply more oxygenated blood.
 SUM: Short of oxygen, muscles respire anaerobically, making lactic acid and an oxygen debt; muscles fatigue.
 SUM: After exercise, lactic acid is carried to the liver and converted back into glucose, using extra oxygen.
+SUM: Pulse rises with exercise and falls back during recovery; training strengthens the heart so it pumps more per beat.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.4.2.2 "Response to exercise" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Anatomy and Physiology 2e, section 10.3 "Muscle Fiber Contraction and Relaxation": without enough oxygen, pyruvic acid becomes lactic acid, which may contribute to fatigue; intense activity creates an oxygen debt; the liver converts lactic acid into glucose | secondary | 2026-12-06 | https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation
 
@@ -3809,6 +4480,8 @@ LV: GCSE · Foundation and Higher
 O: Describe how to measure the way light intensity changes the rate of photosynthesis in pondweed, explaining the reason for each step
 O: Calculate rates of photosynthesis, and use the inverse square law to compare light intensities (Higher)
 O: Explain the shape of a graph of rate against light intensity using limiting factors, and evaluate the investigation
+O: Describe how to separate chloroplast pigments by chromatography and how the Hill reaction shows the light-dependent stage at work
+O: Explain the compensation point and why it matters for growing crops
 REQ: aqa-gcse-biology:4.4.1.2.RP6 @1,2,3
 H: Measuring photosynthesis @1
 HOOK: On a sunny day, a pond plant can be covered in tiny bubbles. What is in the bubbles, and why might there be fewer on a cloudy day?
@@ -3866,6 +4539,24 @@ P: When you evaluate the investigation, think about:
 SA1@3: In an experiment, the rate of photosynthesis stopped increasing above a certain light intensity. Suggest two factors that could have been limiting it. | Light was no longer the limiting factor. The rate could have been limited by the carbon dioxide concentration or by the temperature. | Carbon dioxide concentration ; Temperature
 M3@3: Why does the graph of rate against light intensity level off at high light intensity? | Another factor, such as carbon dioxide, is now limiting | The pondweed has stopped photosynthesising in bright light | The lamp is too hot and has denatured all the chlorophyll | Light intensity is still the limiting factor at that point | Above a certain light intensity, light is no longer limiting: another factor, such as carbon dioxide concentration or temperature, stops the rate rising further.
 K: A **limiting factor** stops the rate rising. At low light, **light** limits the rate; where the graph **levels off**, **carbon dioxide** or **temperature** limits it.
+H: Pigments and the Hill reaction @4
+P: Chloroplasts hold **several pigments**, not just one. To separate them:
+- Grind a leaf with a solvent (such as propanone) and put a small, concentrated **spot** of the extract on a pencil line on chromatography paper or a thin layer plate.
+- Stand it in a **solvent**, keeping the spot above the solvent level, until the solvent front nearly reaches the top.
+- Each pigment travels a different distance. Work out **Rf = distance moved by pigment ÷ distance moved by solvent** and compare with known values to identify chlorophyll a, chlorophyll b and carotenoids.
+P: In the **Hill reaction**, chloroplasts taken from leaves are mixed with a blue dye, **DCPIP**. In light, electrons released from water reduce the DCPIP, which turns **colourless**. The faster the colour change, the faster the light-dependent reaction is running.
+P: Keep the isolated chloroplasts **cold** and in an **isotonic buffer**, so their membranes and enzymes stay undamaged. A tube kept in the **dark** acts as a control.
+D: bio-gcse-photo-variables
+M1@4: In the Hill reaction, why does DCPIP lose its blue colour? | It gains electrons from the light-dependent reaction | It is broken down by heat from the lamp | It is absorbed by the chlorophyll | It reacts with carbon dioxide in the tube | DCPIP accepts electrons released when light splits water, and the reduced form is colourless.
+K: **Chromatography** separates pigments; identify each by its **Rf value** (pigment distance ÷ solvent distance). **Hill reaction**: isolated chloroplasts reduce blue **DCPIP** to colourless in light; keep them **cold** in **isotonic buffer**, with a **dark control**.
+H: The compensation point @5
+P: Plants **respire** all the time but only **photosynthesise** in light. The **compensation point** is the light intensity at which the two rates are **equal**, so there is **no net exchange** of oxygen or carbon dioxide.
+P: Below it, the plant uses more sugar than it makes, so it cannot grow. Above it, there is spare sugar for **growth**.
+P: For **crops**, growers aim to keep plants well **above** the compensation point for as long as possible each day, for example with extra lighting in greenhouses, so there is more net gain of biomass and a bigger **yield**. On a graph of net gas exchange against light intensity, the compensation point is where the line crosses **zero**.
+D: bio-gcse-light-rate-graph
+!: "At the compensation point the plant is not photosynthesising." It is photosynthesising, but only as fast as it respires.
+M1@5: What is true at a plant's compensation point? | Photosynthesis and respiration have equal rates | Photosynthesis has stopped completely | Respiration has stopped completely | The plant grows at its fastest rate | The gas made by one process is used up by the other, so net exchange is zero.
+K: **Compensation point**: rate of **photosynthesis = rate of respiration**, no net gas exchange. Crops must spend long periods **above** it to gain biomass and give a good **yield**.
 EXAM2#biology-u15-47-e1@1: Explain why counting bubbles is a less accurate way to measure the rate of photosynthesis than collecting the gas in a measuring cylinder. | 2 | Bubbles can be different sizes, so the same number of bubbles may contain different amounts of oxygen. Collecting the gas measures the total volume of oxygen given off. | Bubbles can be different sizes ; → So a bubble count does not show the volume of oxygen (collecting gas measures the volume) | Saying bubbles are hard to count without a reason ; Not linking bubble size to the amount of oxygen |  | Explain means give the reason. One mark for bubble size, one for linking it to the amount of oxygen.
 EXAM2#biology-u15-47-e2@2: Calculate how many times greater the light intensity is when a lamp is moved from 40 cm to 20 cm from the pondweed. | 2 | The distance is halved: 40 ÷ 20 = 2. Light intensity ∝ 1 ÷ distance², so the light intensity increases by 2² = 4 times. | The distance is halved (40 ÷ 20 = 2) ; Light intensity increases by 2² = 4 times | Saying the intensity doubles ; Squaring the distances but not comparing them |  | Two marks: one for the ratio of the distances, one for squaring it, using the inverse square law.
 EXAM2#biology-u15-47-e3@3: Explain why the rate of photosynthesis stops increasing when the light intensity is high. | 2 | Light is no longer the limiting factor. Another factor, such as the carbon dioxide concentration or the temperature, is now limiting the rate of photosynthesis. | Light is no longer the limiting factor ; → Another factor (carbon dioxide concentration or temperature) is limiting | Saying the plant stops photosynthesising ; Naming another factor without saying it is limiting |  | Explain means give the reason. One mark for light no longer limiting, one for naming another limiting factor.
@@ -3877,6 +4568,9 @@ T: Limiting factor | The factor in shortest supply, which stops a rate increasin
 T: Inverse square law | Light intensity is proportional to 1 ÷ distance², so doubling the distance gives a quarter of the light
 T: Rate of photosynthesis | How fast photosynthesis happens; here the volume of oxygen made per minute
 T: Control variable | A variable kept the same so that a test is fair
+T: Rf value | Distance moved by a substance divided by distance moved by the solvent front
+T: DCPIP | A blue dye that turns colourless when it is reduced
+T: Compensation point | The light intensity at which photosynthesis and respiration happen at the same rate
 Q: Which gas does pondweed give off when it photosynthesises? | Oxygen.
 Q: How do you change the light intensity in this practical? | Move the lamp closer to or further from the pondweed.
 Q: Why must the temperature be kept the same? | Temperature also affects the rate of photosynthesis.
@@ -3885,11 +4579,15 @@ Q: How do you calculate the rate of photosynthesis? | Volume of oxygen ÷ time.
 Q: (Higher) What happens to light intensity if you double the distance? | It falls to a quarter.
 Q: What is a limiting factor? | The factor in shortest supply, which stops the rate increasing.
 Q: Why does the graph level off at high light intensity? | Another factor, such as carbon dioxide or temperature, is limiting.
+Q: What does a fast colour change of DCPIP show? | That the light-dependent reaction is happening quickly.
+Q: Why can a plant not grow if it stays below its compensation point? | It uses more sugar in respiration than it makes in photosynthesis.
 SUM: Pondweed gives off oxygen as it photosynthesises; the volume made in a fixed time measures the rate.
 SUM: Move the lamp to change the light intensity, and keep the temperature, carbon dioxide and timing the same.
 SUM: Rate = volume of oxygen ÷ time.
 SUM: (Higher) Light intensity ∝ 1 ÷ distance²: doubling the distance gives a quarter of the light.
 SUM: At low light intensity, light limits the rate; where the graph levels off, another factor such as carbon dioxide or temperature is limiting.
+SUM: Chromatography separates leaf pigments by Rf value; the Hill reaction uses DCPIP to show the light-dependent stage.
+SUM: At the compensation point photosynthesis balances respiration; crops need to stay above it to grow.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.4.1.1 and 4.4.1.2: photosynthesis, limiting factors, the inverse square law, and required practical activity 6 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: AQA, GCSE Biology (8461) Required practical handbook, "Photosynthesis": pondweed under a funnel and measuring cylinder, a lamp at measured distances from 100 cm to 20 cm, gas measured over 3 minutes, and the temperature kept steady | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 SRC: OpenStax, Biology 2e, section 8.1 "Overview of Photosynthesis": photosynthesis releases oxygen | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
@@ -4291,6 +4989,7 @@ LV: GCSE · Foundation and Higher (biology only)
 O: Identify the structures of the eye and explain how each is related to its function
 O: Explain how the eye focuses on near and distant objects (accommodation)
 O: Explain how the eye adapts to dim and bright light
+O: Dissect an eye safely to identify its main structures
 REQ: aqa-gcse-biology:4.5.2.3.a @2,3
 REQ: aqa-gcse-biology:4.5.2.3.b @1
 REQ: aqa-gcse-biology:4.5.2.3.c @1
@@ -4333,6 +5032,15 @@ P: This is a **reflex**: it happens automatically, without you deciding.
 M3@3: What happens to the pupil when you walk into a dark room? | It gets larger, so more light enters | It gets smaller, so less light enters | It stays the same, but the lens gets thicker | It closes until your eyes adjust | In dim light the pupil gets larger, letting more light in to reach the retina.
 SA2@3: Explain why the pupil gets smaller in bright light. | The iris makes the pupil smaller, so less light enters the eye. This protects the retina from damage. | Pupil smaller so less light enters ; Protects the retina
 K: **Dim light**: pupil **larger**, more light in. **Bright light**: pupil **smaller**, less light in, protecting the **retina**. This is a **reflex**.
+H: Dissecting an eye @4
+P: Dissecting a sheep's or cow's eye lets you see the parts in real life. Wear gloves, use a sharp **scalpel** carefully on a cutting board, and cut away from your fingers.
+- Outside, find the tough white **sclera**, the clear **cornea**, and the **optic nerve** at the back.
+- Cut around the middle of the eye. Inside you will see the jelly that fills the eye, the **lens**, and the coloured **iris** at the front.
+- The **retina** is a thin layer lining the back; it lifts away easily and stays attached at the optic nerve.
+P: Hold the lens over some print: because it is a **convex** lens, it magnifies the words.
+D: bio-gcse-eye
+M1@4: Where is the retina found when an eye is dissected? | As a thin layer lining the back of the eye | As the clear front part of the eye | Around the outside as a tough white layer | Inside the lens | The retina lines the back of the eye and joins the optic nerve.
+K: In an **eye dissection**, find the **sclera**, **cornea** and **optic nerve** outside, and the **lens**, **iris** and **retina** inside. Cut **carefully** with a **scalpel**.
 EXAM3#biology-u15-74-e1@1: Describe the functions of the cornea, the retina and the optic nerve. | 3 | The cornea refracts light as it enters the eye. The retina contains receptors that detect light. The optic nerve carries impulses from the retina to the brain. | Cornea refracts light ; Retina contains receptors that detect light ; Optic nerve carries impulses to the brain | Saying the retina focuses light ; Saying the cornea controls the light entering |  | Describe means give the facts. One mark for each structure.
 EXAM3#biology-u15-74-e2@2: Explain how the eye focuses on a near object. | 3 | First, the ciliary muscles contract, so the suspensory ligaments become slack. The lens becomes thicker. So it refracts light more strongly, focusing it on the retina. | Ciliary muscles contract ; Suspensory ligaments become slack ; → Lens becomes thicker and refracts light more strongly | Saying the ciliary muscles relax ; Saying the ligaments pull the lens thicker |  | Explain means give the steps and why. One mark each for the muscles, the ligaments, and the lens.
 EXAM2#biology-u15-74-e3@3: Explain why the pupil gets larger in dim light. | 2 | The iris makes the pupil larger in dim light. So more light can enter the eye and reach the retina. | The pupil gets larger in dim light ; → So more light enters and reaches the retina | Saying the lens gets larger ; Saying the pupil gets smaller |  | Explain means give the reason. One mark for the change, one for why it helps.
@@ -4344,6 +5052,7 @@ T: Retina | The light-sensitive layer at the back of the eye
 T: Ciliary muscles | A ring of muscle that changes the shape of the lens
 T: Suspensory ligaments | Connect the ciliary muscles to the lens
 T: Accommodation | Altering the lens's shape so the eye can focus on objects near or far
+T: Sclera | The tough white outer layer of the eye
 Q: What does the cornea do? | Refracts light entering the eye.
 Q: What does the iris do? | Controls the size of the pupil.
 Q: Where are the eye's light receptors? | In the retina.
@@ -4352,11 +5061,13 @@ Q: What is accommodation? | Altering the lens's shape so the eye can focus on ob
 Q: What do the ciliary muscles do for a near object? | Contract.
 Q: What shape is the lens for a distant object? | Thin.
 Q: What happens to the pupil in dim light? | It gets larger.
+Q: What does the lens do when placed over print? | It magnifies the words, because it is a convex lens.
 SUM: The eye is a sense organ with receptors sensitive to light intensity and colour.
 SUM: The cornea refracts light; the iris controls the pupil; the lens focuses light on the retina; the optic nerve carries impulses to the brain.
 SUM: Near object: ciliary muscles contract, ligaments slacken, lens thicker.
 SUM: Distant object: ciliary muscles relax, ligaments tight, lens thinner.
 SUM: In dim light the pupil gets larger; in bright light it gets smaller.
+SUM: Dissecting an eye shows the sclera, cornea, lens, iris, retina and optic nerve.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.2.3 "The eye" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 36.5 "Vision": the cornea and lens refract light; the iris enlarges the pupil in low light; rods detect dim light and cones colour; muscles let the lens thicken or flatten | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/36-5-vision
 
@@ -4367,6 +5078,7 @@ LV: GCSE · Foundation and Higher (biology only)
 O: Describe myopia and hyperopia, and where light is focused in each
 O: Interpret ray diagrams to show how spectacle lenses correct myopia and hyperopia
 O: Describe newer treatments: contact lenses, laser surgery and replacement lenses
+O: Describe colour blindness and cataracts, and how cataracts are treated
 REQ: aqa-gcse-biology:4.5.2.3.g @1,2,3
 REQ: aqa-gcse-biology:4.5.2.3.h @2
 PRE: The eye
@@ -4400,6 +5112,13 @@ P: Each has advantages and drawbacks. For example, surgery can remove the need f
 M3@3: What does laser eye surgery change? | The shape of the cornea | The shape of the lens | The length of the optic nerve | The size of the pupil | Laser surgery reshapes the cornea, changing how much it refracts light.
 SA2@3: Give two treatments for myopia other than spectacles. | Contact lenses, which can be hard or soft, and laser surgery to reshape the cornea. A replacement lens is another option. | Contact lenses (hard or soft) ; Laser surgery to reshape the cornea (or a replacement lens)
 K: Newer treatments: **contact lenses** (hard or soft), **laser surgery** to reshape the **cornea**, and a **replacement lens**.
+H: Colour blindness and cataracts @4
+P: Some defects are not about focusing at all.
+- **Colour blindness**: some of the **cone cells** in the retina do not work properly, so the person cannot tell certain colours apart, most often red and green. It is usually **inherited** and is more common in boys. It cannot be cured, but special tinted lenses can help some people.
+- **Cataracts**: the **lens** becomes **cloudy**, so less light reaches the retina and vision becomes blurred and faded. They are more common in older people. They are treated by an operation that removes the cloudy lens and puts in a clear **artificial lens**.
+D: bio-gcse-eye-treatments
+M1@4: How is a cataract usually treated? | The cloudy lens is replaced with an artificial lens | Concave spectacle lenses are worn to spread the light | Laser surgery is used to reshape the cornea | The faulty cone cells in the retina are replaced | A cataract is a cloudy lens, so surgery swaps it for a clear artificial one.
+K: **Colour blindness**: faulty **cone cells**, usually **inherited**, cannot be cured. **Cataract**: a **cloudy lens**, treated by replacing it with an **artificial lens**.
 EXAM2#biology-u15-75-e1@1: Describe the difference between myopia and hyperopia. | 2 | In myopia, light is focused in front of the retina, so distant objects are blurred. In hyperopia, light is focused behind the retina, so near objects are blurred. | Myopia: focused in front of the retina (distant objects blurred) ; Hyperopia: focused behind the retina (near objects blurred) | Mixing up which is short and which is long sight ; Saying light doesn't reach the retina at all |  | Describe means give the facts. One mark for each defect.
 EXAM3#biology-u15-75-e2@2: Identify the defect shown when a ray diagram has light from a distant object meeting in front of the retina, and explain how it is corrected. | 3 | The defect is myopia (short sight). It is corrected with a concave lens. The lens spreads the rays out slightly, so the eye focuses them on the retina. | Myopia (short sight) ; Concave lens ; → Spreads the rays out, so they are focused on the retina | Naming hyperopia ; Saying a convex lens |  | Identify means name it; explain means say why. One mark for the defect, one for the lens, one for how it works.
 EXAM2#biology-u15-75-e3@3: Give two ways, other than spectacles, that a defect of the eye can be treated. | 2 | Contact lenses, which can be hard or soft. Laser surgery to reshape the cornea. | Contact lenses (hard or soft) ; Laser surgery to reshape the cornea (or a replacement lens) | Saying laser surgery changes the lens ; Giving spectacles as one answer |  | Give means a short answer. One mark for each treatment.
@@ -4410,6 +5129,8 @@ T: Hyperopia | Long sightedness: light from near objects focuses behind the reti
 T: Concave lens | A diverging lens, thinner in the middle; corrects myopia
 T: Convex lens | A converging lens, thicker in the middle; corrects hyperopia
 T: Laser surgery | Surgery that reshapes the cornea to correct sight
+T: Cataract | A cloudy area in the lens of the eye that blurs vision
+T: Colour blindness | Being unable to tell certain colours apart because some cone cells do not work
 Q: What is myopia? | Short sightedness: focus in front of the retina.
 Q: What is hyperopia? | Long sightedness: focus behind the retina.
 Q: Which objects look blurred with myopia? | Distant objects.
@@ -4418,11 +5139,13 @@ Q: Which lens corrects hyperopia? | A convex (converging) lens.
 Q: How do spectacle lenses work? | They refract light so the eye focuses it on the retina.
 Q: What does laser surgery change? | The shape of the cornea.
 Q: Give two newer treatments for eye defects. | Contact lenses and laser surgery (or a replacement lens).
+Q: Why does a cataract make vision blurred? | The lens is cloudy, so less light passes through to the retina.
 SUM: In myopia (short sight), light is focused in front of the retina; distant objects are blurred.
 SUM: In hyperopia (long sight), light is focused behind the retina; near objects are blurred.
 SUM: Myopia is corrected with a concave lens; hyperopia with a convex lens.
 SUM: Ray diagrams show where the rays meet, before and after correction.
 SUM: Newer treatments: contact lenses, laser surgery on the cornea, and replacement lenses.
+SUM: Colour blindness comes from faulty cone cells; cataracts are cloudy lenses replaced by surgery.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.2.3 "The eye" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 36.5 "Vision": in myopia the eyeball is elongated and the image focus falls in front of the retina; hyperopia is caused by an eyeball that is too short | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/36-5-vision
 SRC: OpenStax, College Physics 2e, section 26.2 "Vision Correction": nearsightedness is corrected with a diverging lens and farsightedness with a converging lens; contact lenses and laser surgery (LASIK) also correct vision | secondary | 2026-12-06 | https://openstax.org/books/college-physics-2e/pages/26-2-vision-correction
@@ -4434,6 +5157,7 @@ LV: GCSE · Foundation and Higher (biology only)
 O: Describe how body temperature is monitored by the thermoregulatory centre and skin receptors
 O: Describe the responses when the body is too hot and when it is too cold
 O: Explain how vasodilation, sweating, vasoconstriction and shivering lower or raise body temperature (Higher)
+O: Identify the structures of the skin, describe how ectotherms and endotherms control temperature, and describe the effects of extreme temperatures
 REQ: aqa-gcse-biology:4.5.2.4.a @1
 REQ: aqa-gcse-biology:4.5.2.4.b @2
 REQ: aqa-gcse-biology:4.5.2.4.c @2
@@ -4475,6 +5199,21 @@ P: In a question, decide first whether the body is too hot or too cold, then exp
 M3@3: How does shivering raise body temperature? | It increases respiration, releasing energy | It stops blood flowing to the skin surface | It moves the body closer to warmer air | It makes the sweat glands stop working | Shivering is rapid muscle contraction. It needs more respiration, and respiration releases energy that warms the body.
 SA1@3: Explain how vasoconstriction reduces energy loss from the body. | Blood vessels supplying the skin narrow, so less blood flows near the surface. So less energy is transferred from the skin to the surroundings. | Less blood flows near the surface ; Less energy transferred to the surroundings
 K: **Vasodilation** and **sweating** (evaporation) increase energy transfer to the surroundings. **Vasoconstriction** reduces it; **shivering** releases energy through **respiration**.
+H: The skin, ectotherms and temperature extremes @4
+P: A section through the skin shows the structures involved in temperature control:
+- **hairs**, each with a **hair erector muscle**;
+- **sweat glands**, with a **sweat duct** leading to a **sweat pore** on the surface;
+- **blood vessels** near the surface, and **receptors** that detect temperature.
+P: When you are cold, the hair erector muscles contract and pull the hairs upright. In furry mammals this traps a thicker layer of air, which insulates the body. In humans it only gives "goose bumps".
+P: Mammals and birds are **endotherms**: they keep a steady temperature using heat released by their own metabolism. Reptiles and insects are **ectotherms**: their temperature depends on their surroundings, so they control it mainly by **behaviour**, such as basking in the sun or moving into shade. Endotherms use behaviour too, such as putting on clothes or seeking shade.
+P: If control fails, the body can be harmed:
+- **Hypothermia**: core temperature falls below about 35 °C; shivering, confusion and eventually loss of consciousness.
+- **Hyperthermia**: core temperature rises too high, for example in heatstroke; enzymes stop working well.
+- **Frostbite**: skin and tissues freeze and are damaged.
+- **Burns**: tissue is damaged by heat.
+D: bio-gcse-skin-temperature
+M1@4: How does a lizard warm up in the morning? | It basks in the sun | It shivers to release energy | It sweats to gain heat | It uses vasodilation to make heat | A lizard is an ectotherm, so its temperature depends on its surroundings. It controls its temperature mainly by behaviour, such as moving into the sun.
+K: Skin: **hairs** and **hair erector muscles**, **sweat glands**, ducts and pores, **blood vessels**. **Endotherms** use metabolic heat; **ectotherms** rely on **behaviour**. Extremes: **hypothermia**, **hyperthermia**, **frostbite**, **burns**.
 EXAM3#biology-u15-76-e1@1: Describe how the body detects a change in its temperature. | 3 | The thermoregulatory centre in the brain contains receptors that detect the temperature of the blood. The skin also contains temperature receptors. They send nervous impulses to the thermoregulatory centre. | Thermoregulatory centre in the brain ; It detects the temperature of the blood ; Skin receptors send impulses to it | Saying the skin decides on the response ; Not naming the thermoregulatory centre |  | Describe means give the facts. One mark for the centre, one for what it detects, one for the skin receptors.
 EXAM3#biology-u15-76-e2@3: Explain how the body responds to lower its temperature after exercise. | 4 | Blood vessels supplying the skin dilate (vasodilation), so more blood flows near the surface. So more energy is transferred to the surroundings. Sweat glands release sweat. The sweat evaporates, transferring energy away from the skin. | Vasodilation ; → More blood near the surface, so more energy transferred to the surroundings ; Sweat is released ; → Sweat evaporates, transferring energy away from the skin | Saying vessels move nearer the surface ; Saying shivering cools the body |  | Explain means give each response and how it works. Two marks for vasodilation, two for sweating.
 EXAM2#biology-u15-76-e3@3: Suggest why a person stranded in the cold shivers. | 2 | Shivering is rapid contraction of skeletal muscles. This increases respiration, which releases energy and warms the body. | Skeletal muscles contract rapidly ; → Respiration releases energy, warming the body | Saying shivering stops sweating ; Not linking shivering to respiration |  | Suggest means apply what you know. One mark for what shivering is, one for how it warms the body.
@@ -4485,6 +5224,10 @@ T: Vasodilation | Widening of blood vessels supplying the skin
 T: Vasoconstriction | Narrowing of blood vessels supplying the skin
 T: Sweat gland | A gland in the skin that releases sweat
 T: Shivering | Rapid contraction of skeletal muscles, which releases energy
+T: Hair erector muscle | A small muscle in the skin that contracts to make a hair stand upright
+T: Endotherm | An animal that keeps a steady body temperature using heat from its own metabolism
+T: Ectotherm | An animal whose body temperature depends on its surroundings
+T: Hypothermia | A dangerous fall in core body temperature
 Q: Where is the thermoregulatory centre? | In the brain.
 Q: What does the thermoregulatory centre detect? | The temperature of the blood.
 Q: What do skin temperature receptors do? | Send impulses to the thermoregulatory centre.
@@ -4493,11 +5236,13 @@ Q: Give two responses when the body is too hot. | Vasodilation and sweating.
 Q: Give three responses when the body is too cold. | Vasoconstriction, sweating stops, shivering.
 Q: How does sweat cool the body? | It evaporates, transferring energy away from the skin.
 Q: How does shivering warm the body? | Respiration in the muscles releases energy.
+Q: What is the difference between an endotherm and an ectotherm? | An endotherm keeps its temperature steady using its own metabolic heat; an ectotherm's temperature depends on its surroundings.
 SUM: Body temperature is kept at about 37 °C by negative feedback.
 SUM: The thermoregulatory centre in the brain detects blood temperature; skin receptors send it impulses.
 SUM: Too hot: vasodilation and sweating transfer more energy to the surroundings.
 SUM: Too cold: vasoconstriction, no sweating, and shivering.
 SUM: Shivering warms the body because respiration in the muscles releases energy.
+SUM: Skin structures help control temperature; ectotherms control it mainly by behaviour, and failures of control cause hypothermia or hyperthermia.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.2.4 "Control of body temperature" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 33.3 "Homeostasis": temperature control centres in the hypothalamus; vasodilation and sweating when too warm; vasoconstriction and shivering when too cold | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/33-3-homeostasis
 SRC: OpenStax, Anatomy and Physiology 2e, section 24.6 "Energy and Heat Balance": sweat evaporating on the skin cools its surface; core temperature is around 36.5–37.5 °C | secondary | 2026-12-06 | https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance
@@ -4580,6 +5325,7 @@ LV: GCSE · Foundation and Higher
 O: Describe how the pancreas monitors blood glucose and releases insulin when it is too high
 O: Explain how insulin lowers blood glucose, and how glucose is stored as glycogen
 O: Explain how glucagon and insulin work together by negative feedback (Higher)
+O: Describe the signs and treatment of Type 1 diabetes
 REQ: aqa-gcse-biology:4.5.3.2.a @1
 REQ: aqa-gcse-biology:4.5.3.2.b @1,2
 REQ: aqa-gcse-biology:4.5.3.2.c @2
@@ -4613,6 +5359,17 @@ P: Insulin and glucagon work together in a **negative feedback** cycle. A rise i
 M3@3: What does glucagon do? | Causes glycogen to be converted into glucose | Causes glucose to move into cells | Causes glucose to be stored as glycogen | Causes the pancreas to make insulin | Glucagon is released when blood glucose is too low; it makes the liver break glycogen down into glucose, which enters the blood.
 SA2@3: Explain how insulin and glucagon keep the blood glucose concentration steady. | If glucose rises, insulin is released and glucose moves into cells. If glucose falls, glucagon is released and glycogen is converted into glucose. This negative feedback reverses each change. | Rise: insulin, glucose into cells ; Fall: glucagon, glycogen converted to glucose ; Negative feedback reverses each change
 K: **Glucagon** (Higher): when glucose is **too low**, glycogen is converted to **glucose** and released. **Insulin** and **glucagon** work by **negative feedback**.
+H: Type 1 diabetes @4
+P: In **Type 1 diabetes** the pancreas makes **little or no insulin**, usually because the body's own immune system has destroyed the insulin-making cells. Glucose can't move into cells properly, so blood glucose stays **too high**. It often starts in childhood.
+P: Signs of Type 1 diabetes include:
+- feeling very **thirsty** and passing a lot of urine
+- **glucose in the urine**
+- **tiredness** and **weight loss**, because cells can't use glucose for energy
+- blurred vision
+P: It is treated with **insulin**, given by injection or by a small **pump** worn on the body. People with Type 1 diabetes **check their blood glucose** regularly and match their insulin dose to what they eat and how active they are.
+D: bio-gcse-glucose-feedback
+M1@4: Why does a person with untreated Type 1 diabetes lose weight? | Cells can't take in glucose, so fat is used instead | They make too much insulin, so they eat less | Their liver stores far too much glycogen | Glucose is turned into protein in the liver | Without insulin, glucose stays in the blood instead of entering cells, so the body breaks down its stores of fat and protein for energy instead.
+K: **Type 1 diabetes**: the pancreas makes **little or no insulin**, so blood glucose stays **high**. Signs: **thirst**, lots of urine, **glucose in urine**, **tiredness**, **weight loss**. Treated with **insulin** and **glucose monitoring**.
 EXAM3#biology-u15-78-e1@2: Describe how the blood glucose concentration returns to normal after a meal. | 3 | The pancreas detects the rise in blood glucose and releases insulin. Insulin makes glucose move from the blood into cells. Liver and muscle cells convert excess glucose to glycogen for storage. | Pancreas releases insulin ; Glucose moves from the blood into cells ; Converted to glycogen in liver and muscle cells | Saying glucagon is released after a meal ; Saying insulin breaks down glucose |  | Describe means give the steps. One mark for each step.
 EXAM3#biology-u15-78-e2@3: Explain how the body responds to a low blood glucose concentration. | 3 | The pancreas detects the low concentration and releases glucagon. Glucagon causes glycogen to be converted into glucose. This glucose is released into the blood, so the concentration rises. | Pancreas releases glucagon ; Glycogen converted into glucose ; → Glucose released into the blood, so the level rises | Saying insulin is released ; Mixing up glucagon and glycogen |  | Explain means give each step and why. One mark for the hormone, one for its effect, one for the result.
 EXAM2#biology-u15-78-e3@3: Explain why insulin and glucagon are said to work by negative feedback. | 2 | A change in blood glucose triggers the hormone that reverses it: a rise triggers insulin, which lowers it; a fall triggers glucagon, which raises it. | A rise triggers insulin (which lowers it) or a fall triggers glucagon (which raises it) ; → Each change is reversed | Saying both hormones raise blood glucose ; Not saying the change is reversed |  | Explain means give the reason. One mark for the hormones' effects, one for linking them to reversing the change.
@@ -4621,6 +5378,7 @@ T: Insulin | A hormone from the pancreas that lowers blood glucose
 T: Glucagon | A hormone from the pancreas that raises blood glucose
 T: Glycogen | A storage carbohydrate made from glucose in liver and muscle cells
 T: Blood glucose concentration | How much glucose is dissolved in the blood
+T: Type 1 diabetes | A condition in which the pancreas makes little or no insulin, so blood glucose stays too high
 Q: Which organ controls blood glucose? | The pancreas.
 Q: When is insulin released? | When blood glucose is too high.
 Q: What does insulin do? | Makes glucose move from the blood into cells.
@@ -4629,11 +5387,13 @@ Q: When is glucagon released? | When blood glucose is too low.
 Q: What does glucagon do? | Causes glycogen to be converted into glucose.
 Q: What is the difference between glucagon and glycogen? | Glucagon is a hormone; glycogen is a storage carbohydrate.
 Q: How do insulin and glucagon work together? | By negative feedback, each reversing a change.
+Q: How is Type 1 diabetes treated? | With insulin injections or a pump, and regular blood glucose checks to match the dose to diet and exercise.
 SUM: The pancreas monitors and controls blood glucose.
 SUM: When glucose is too high, insulin makes it move from the blood into cells.
 SUM: Liver and muscle cells store extra glucose as glycogen.
 SUM: When glucose is too low, glucagon causes glycogen to be converted to glucose (Higher).
 SUM: Insulin and glucagon work by negative feedback to keep blood glucose steady.
+SUM: Type 1 diabetes means little or no insulin, causing high blood glucose, thirst and weight loss; it is treated with insulin.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.2 "Control of blood glucose concentration" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 37.3 "Regulation of Body Processes": insulin lowers blood glucose by increasing glucose uptake; glucagon stimulates glycogen breakdown to glucose; negative feedback | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/37-3-regulation-of-body-processes
 
@@ -4644,6 +5404,7 @@ LV: GCSE · Foundation and Higher
 O: Describe why Type 1 diabetes happens and its usual treatment
 O: Describe the cause of Type 2 diabetes, its risk factor and its treatment, and compare the two types
 O: Interpret graphs of blood glucose in people with and without diabetes
+O: Describe how diet helps prevent and treat malnutrition, obesity, diabetes and non-alcoholic fatty liver disease, and how pancreatic cancer can affect the islets
 REQ: aqa-gcse-biology:4.5.3.2.d @1
 REQ: aqa-gcse-biology:4.5.3.2.e @2
 REQ: aqa-gcse-biology:4.5.3.2.f @1,2
@@ -4678,6 +5439,16 @@ P: When reading such a graph, compare the starting level, the highest point (pea
 M3@3: On a graph, how does blood glucose after a meal differ in a person with untreated diabetes? | It peaks higher and stays high for longer | It peaks lower and falls back sooner | It stays exactly at the starting level | It falls below normal straight away | Without enough insulin, glucose rises much higher and takes much longer to come down.
 NUM1@3: A person's blood glucose rises from 5.0 to 8.2 mmol/dm³ after a meal. Calculate the increase in mmol/dm³. | 3.2 | 0.01 | mmol/dm³ | Increase = 8.2 − 5.0 = 3.2 mmol/dm³.
 K: On a graph, untreated diabetes means a **higher** start, a **higher peak** and a **slower return** to normal.
+H: Diet and the pancreas @4
+P: The **insulin**-making cells sit in small clusters in the pancreas called the **islets of Langerhans**. If a **tumour** grows in the pancreas (**pancreatic cancer**), or the pancreas is removed to treat it, the islets may be damaged, so too little insulin is made and the person can develop **diabetes**.
+P: A **balanced diet** gives the right amounts of each nutrient and the right amount of energy. Getting this wrong causes several conditions:
+- **Malnutrition**: too little of some nutrients (or energy). Treated by eating a varied diet, sometimes with **supplements**.
+- **Obesity**: more energy taken in than used, stored as fat. Treated by eating less energy-rich food and exercising more.
+- **Type 2 diabetes**: linked to obesity, so a lower-sugar, lower-fat diet and weight loss help.
+- **Non-alcoholic fatty liver disease**: fat builds up in the liver, usually in people who are overweight. Losing weight through diet and exercise can reverse it.
+D: bio-gcse-diabetes-treatment
+M1@4: Which change would best help to treat non-alcoholic fatty liver disease? | Losing weight through a healthier diet and exercise | Injecting insulin into the blood after every meal | Eating more sugary food to give the liver energy | Taking vitamin supplements without changing the diet | The fat in the liver usually comes from being overweight, so losing weight helps.
+K: **Pancreatic cancer** can destroy the **islets of Langerhans**, causing diabetes. A **balanced diet** helps prevent and treat **malnutrition**, **obesity**, **Type 2 diabetes** and **non-alcoholic fatty liver disease**.
 EXAM3#biology-u15-79-e1@2: Compare Type 1 and Type 2 diabetes, including how each is treated. | 4 | In Type 1 diabetes the pancreas makes too little insulin; in Type 2 the cells of the body stop responding to insulin. Type 1 is treated with insulin injections. Type 2 is treated with a carbohydrate-controlled diet and exercise. | Type 1: too little insulin made ; Type 2: cells no longer respond to insulin ; Type 1 treated with insulin injections ; Type 2 treated with diet and exercise | Saying Type 2 makes no insulin ; Mixing up the treatments |  | Compare means give similarities or differences. One mark for each cause and each treatment.
 EXAM2#biology-u15-79-e2@2: Suggest why being obese makes Type 2 diabetes more likely, and how the risk could be reduced. | 2 | Obesity increases the risk of body cells no longer responding to insulin. Losing weight, with a controlled diet and exercise, reduces the risk. | Obesity increases the risk (cells stop responding to insulin) ; Losing weight through diet and exercise reduces the risk | Saying obesity stops the pancreas making insulin ; Suggesting insulin injections to prevent it |  | Suggest means apply what you know. One mark for the link, one for a way to reduce the risk.
 EXAM2#biology-u15-79-e3@3: Describe how blood glucose after a meal differs in a person with untreated diabetes compared with a person without diabetes. | 2 | In the person with diabetes, blood glucose rises to a much higher peak. It also stays high for longer instead of returning to normal within about two hours. | Rises to a much higher peak ; Stays high for longer (doesn't return to normal) | Only describing one person ; Not comparing the peaks |  | Describe means say what the graph shows. One mark for the peak, one for how long it stays high.
@@ -4686,6 +5457,8 @@ T: Diabetes | A condition in which blood glucose isn't controlled properly
 T: Type 1 diabetes | The pancreas makes too little insulin
 T: Type 2 diabetes | Body cells no longer respond properly to insulin
 T: Risk factor | Something that increases the chance of developing a disease
+T: Islets of Langerhans | Groups of cells in the pancreas that make insulin and glucagon
+T: Malnutrition | Ill health caused by a diet with too little, too much or the wrong balance of nutrients
 Q: What is the cause of Type 1 diabetes? | The pancreas makes too little insulin.
 Q: How is Type 1 diabetes treated? | With insulin injections.
 Q: What is the cause of Type 2 diabetes? | Body cells no longer respond to insulin.
@@ -4694,11 +5467,13 @@ Q: What increases the risk of Type 2 diabetes? | Obesity.
 Q: In which type is insulin still made? | Type 2.
 Q: How does diabetes show on a blood glucose graph? | A higher peak that stays high for longer.
 Q: What units is blood glucose often measured in? | mmol/dm³.
+Q: How can pancreatic cancer lead to diabetes? | It can damage the islets of Langerhans, so too little insulin is made.
 SUM: In Type 1 diabetes the pancreas makes too little insulin; it is treated with insulin injections.
 SUM: In Type 2 diabetes cells no longer respond to insulin; it is treated with diet and exercise.
 SUM: Being obese increases the risk of Type 2 diabetes.
 SUM: Without control, blood glucose stays high.
 SUM: On a graph, untreated diabetes gives a higher peak that takes longer to fall.
+SUM: A balanced diet helps prevent several conditions, and pancreatic cancer can cause diabetes by damaging the islets.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.2 "Control of blood glucose concentration" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Anatomy and Physiology 2e, section 17.9 "The Endocrine Pancreas": type 1 diabetes, beta cells do not produce insulin, treated with insulin; type 2, cells resistant to insulin, linked to obesity, helped by weight loss and exercise | secondary | 2026-12-06 | https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas
 
@@ -4709,6 +5484,7 @@ LV: GCSE · Foundation and Higher (biology only)
 O: Explain how osmotic changes in body fluids affect cells
 O: Describe the routes by which the body loses water, ions and urea, and which losses are controlled
 O: Describe how the kidneys make urine by filtration and selective reabsorption, and interpret data on it
+O: Describe the structure of the human excretory system, define excretion, and explain what urine tests can show
 REQ: aqa-gcse-biology:4.5.3.3.a @1
 REQ: aqa-gcse-biology:4.5.3.3.f @1
 REQ: aqa-gcse-biology:4.5.3.3.b @2
@@ -4751,6 +5527,17 @@ P: Data about filtration often come as tables or bar charts showing how much glu
 M3@3: Why is there normally no glucose in urine? | All the filtered glucose is reabsorbed | Glucose is too large to be filtered | Glucose is broken down in the bladder | Glucose leaves the body in sweat instead | Glucose is filtered out of the blood, but all of it is then reabsorbed, so none is normally left in urine.
 SA1@3: Describe how the kidneys produce urine. | The blood is filtered, so small molecules such as water, glucose, ions and urea pass out of it. Useful substances, all the glucose and some ions and water, are reabsorbed. The rest forms urine. | Blood is filtered ; Selective reabsorption of glucose, some ions and some water ; The rest forms urine
 K: **Filtration**, then **selective reabsorption** of **all the glucose**, **some ions** and **some water**. Urine: **urea**, excess water and ions.
+H: The excretory system @4
+P: **Excretion** is getting rid of the waste products of **metabolism**, the chemical reactions in cells. If wastes such as **urea** built up, they would poison cells and upset the internal conditions the body has to keep steady.
+P: The excretory system has these parts:
+- Two **kidneys**. Each receives blood from the **aorta** through a **renal artery**, and returns cleaned blood to the **vena cava** through a **renal vein**.
+- Inside each kidney is an outer **cortex**, an inner **medulla**, and a space called the **pelvis** where urine collects.
+- A **ureter** carries urine from each kidney down to the **bladder**, which stores it.
+- The **urethra** carries urine from the bladder out of the body.
+P: Urine can be tested to check health. **Glucose** in urine can be a sign of diabetes, and **protein** can be a sign that the kidneys are damaged.
+D: bio-gcse-kidney-steps
+M1@4: Which tube carries urine from a kidney to the bladder? | Ureter | Urethra | Renal vein | Renal artery | The ureter joins each kidney to the bladder. The urethra carries urine from the bladder out of the body.
+K: **Excretion** removes waste from **metabolism**. Blood enters each kidney in a **renal artery** and leaves in a **renal vein**; urine passes down a **ureter** to the **bladder** and out through the **urethra**.
 EXAM2#biology-u15-80-e1@1: Explain why it is important to keep the water content of body fluids steady. | 2 | If the fluids become too dilute or too concentrated, cells gain or lose water by osmosis. Cells that gain or lose too much water do not work efficiently. | Cells gain or lose water by osmosis ; → Cells then don't work efficiently | Saying cells only ever gain water ; Not mentioning osmosis |  | Explain means give the reason. One mark for osmosis, one for the effect on cells.
 EXAM3#biology-u15-80-e2@2: Describe the ways water is lost from the body, and state which of them is controlled. | 3 | Water is lost from the lungs when we breathe out, and in sweat from the skin. Excess water is also removed by the kidneys in urine. Only the loss through the kidneys is controlled. | Lungs, when breathing out ; Skin, in sweat ; Kidneys, in urine (the only controlled loss) | Saying sweat is controlled to keep water balance ; Leaving out the kidneys |  | Describe and state means give the facts. One mark for each route, with the kidneys named as controlled.
 EXAM2#biology-u15-80-e3@3: Explain why glucose is found in the filtrate but not in the urine of a healthy person. | 2 | Glucose is a small molecule, so it is filtered out of the blood. It is then all reabsorbed back into the blood, so none is left in the urine. | Glucose is filtered out of the blood ; → All of it is reabsorbed, so none is left in the urine | Saying glucose isn't filtered ; Saying glucose is broken down |  | Explain means give the reason. One mark for filtration, one for reabsorption.
@@ -4761,6 +5548,9 @@ T: Filtration | Removing small molecules from the blood under pressure in the ki
 T: Selective reabsorption | Taking useful substances back into the blood after filtration
 T: Urine | Urea, with excess water and ions, removed by the kidneys
 T: Urea | A waste product, made from excess amino acids, removed in urine
+T: Excretion | Removing the waste products of metabolism from the body
+T: Ureter | The tube that carries urine from a kidney to the bladder
+T: Urethra | The tube that carries urine from the bladder out of the body
 Q: What happens to cells in a fluid that is too dilute? | They gain water by osmosis and swell.
 Q: How is water lost from the lungs? | In the air breathed out.
 Q: What does sweat contain? | Water, ions and urea.
@@ -4769,11 +5559,13 @@ Q: What are the two stages of making urine? | Filtration and selective reabsorpt
 Q: What is reabsorbed? | All the glucose, some ions and some water.
 Q: Why is there no glucose in normal urine? | It is all reabsorbed.
 Q: What does urine contain? | Urea, excess water and ions.
+Q: What might glucose in a person's urine show? | That they may have diabetes.
 SUM: If cells gain or lose too much water by osmosis, they don't work efficiently.
 SUM: Water leaves via the lungs (breathing out), skin (sweat) and kidneys (urine).
 SUM: Losses from the lungs and skin aren't controlled; the kidneys control the water balance.
 SUM: The kidneys filter the blood, then selectively reabsorb all the glucose, some ions and some water.
 SUM: Urine contains urea with excess water and ions.
+SUM: Kidneys filter blood from the renal arteries; urine travels down the ureters to the bladder and leaves through the urethra.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.3 "Maintaining water and nitrogen balance in the body" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, sections 41.1 and 41.2: cells swell in water and shrivel in concentrated solutions; water is lost from the lungs and in sweat; the kidneys filter the blood and reabsorb most nutrients | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/41-2-the-kidneys-and-osmoregulatory-organs
 
@@ -4784,6 +5576,8 @@ LV: GCSE · Foundation and Higher (biology only)
 O: Explain how excess amino acids are converted to urea in the liver (Higher)
 O: Describe how ADH changes the permeability of the kidney tubules to control water balance by negative feedback (Higher)
 O: Describe the basic principles of kidney dialysis, and the treatment of kidney failure by transplant
+O: Describe excretion and how the lungs and kidneys remove waste, including how water balance affects blood pressure
+O: Describe the causes and diagnosis of kidney failure, and how a dialysis machine works
 REQ: aqa-gcse-biology:4.5.3.3.g @1
 REQ: aqa-gcse-biology:4.5.3.3.k @2
 REQ: aqa-gcse-biology:4.5.3.3.l @2
@@ -4824,6 +5618,27 @@ D: bio-gcse-dialysis
 M3@3: How does urea get from the blood into the dialysis fluid? | By diffusion across a membrane | By active transport into the blood | By osmosis into the blood cells | It is filtered out by the liver | Urea is concentrated in the blood and absent from the fresh fluid, so it diffuses across the membrane into the fluid.
 SA3@3: Give two ways kidney failure can be treated. | Kidney dialysis, in regular sessions, or a kidney transplant from a donor. | Kidney dialysis ; Kidney transplant
 K: Kidney failure: **dialysis** or a **transplant**. In dialysis, **urea** **diffuses** from the **blood** across a **membrane** into **dialysis fluid**.
+H: Excretion @4
+HOOK: Every breath out carries away a waste gas your cells have just made. What else does your body need to get rid of?
+P: **Excretion** means getting rid of the waste made by **metabolism**, the chemical reactions in your cells, along with substances that would be **toxic** if they built up.
+D: bio-gcse-urea
+- **Carbon dioxide** is made in **respiration**. It diffuses into the blood, and you breathe it out through the **lungs**.
+- **Urea** is made in the **liver** and removed by the **kidneys** in urine.
+- The kidneys also control how much **water** leaves the body. Keeping more water in the blood raises the **blood volume**, so **blood pressure** goes up. Losing more water in urine lowers it.
+!: "Getting rid of faeces is excretion." Faeces are mostly undigested food that never entered your cells, so removing them is egestion, not excretion.
+M1@4: Which organ excretes the carbon dioxide made in respiration? | The lungs | The kidneys | The liver | The bladder | Carbon dioxide diffuses from the blood into the alveoli and is breathed out.
+K: **Excretion** removes waste made by **metabolism**: the **lungs** remove **carbon dioxide**, and the **kidneys** remove **urea** and excess **water**, which also affects **blood pressure**.
+H: Kidney failure and the dialysis machine @5
+HOOK: Someone on dialysis is connected to a machine for several hours, three times a week. What is the machine actually doing to their blood?
+P: Kidneys can be damaged slowly over many years. Common causes are **diabetes**, **high blood pressure**, infections and injury. Doctors find kidney failure with **blood tests**, which show a build-up of **urea**, and **urine tests**, which find **protein** that healthy kidneys would keep in the blood.
+D: bio-gcse-dialysis
+- Blood is taken from a vein in the arm, pumped through the machine, and then returned to the body.
+- In the machine, the blood flows past a **partially permeable membrane**, with **dialysis fluid** flowing the **opposite way** on the other side. This keeps a **concentration gradient** along the whole membrane.
+- The fluid has the **same concentration** of glucose and useful ions as healthy blood, so these are not lost. It has **no urea**, so urea diffuses out of the blood.
+- A drug called **heparin** stops the blood clotting in the machine, and a **bubble trap** removes air before the blood goes back.
+!: "Dialysis fluid is pure water." It contains glucose and ions at normal blood levels, so only urea and excess ions move out.
+M1@5: Why does dialysis fluid flow in the opposite direction to the blood? | It keeps a concentration gradient along the whole membrane | It stops the blood from clotting | It adds urea to the blood | It pushes red blood cells through the membrane | Flowing the opposite way means the fluid next to the blood always has less urea than the blood, so urea keeps diffusing out.
+K: Kidney failure is often caused by **diabetes** or **high blood pressure** and is found with **blood and urine tests**. In a dialysis machine, blood and **dialysis fluid** flow in **opposite directions** across a **partially permeable membrane**.
 EXAM3#biology-u15-81-e1@1: Explain why excess amino acids are converted to urea. | 3 | Excess amino acids can't be stored. In the liver they are deaminated, forming ammonia. Ammonia is toxic, so it is converted to urea, which can be excreted safely. | Excess amino acids can't be stored ; Deaminated in the liver, forming ammonia ; → Ammonia is toxic, so it is converted to urea | Saying urea is made in the kidneys ; Saying amino acids are stored as urea |  | Explain means give the reasons. One mark for why they must go, one for deamination, one for why urea is made.
 EXAM3#biology-u15-81-e2@2: Describe how the body responds when the blood becomes too concentrated. | 4 | The pituitary gland releases more ADH into the blood. ADH makes the kidney tubules more permeable to water. More water is reabsorbed into the blood. The blood becomes less concentrated and returns to normal, so less ADH is released (negative feedback). | Pituitary gland releases more ADH ; Kidney tubules become more permeable ; More water reabsorbed into the blood ; Less ADH released as the blood returns to normal (negative feedback) | Saying ADH makes more urine ; Saying the kidney releases ADH |  | Describe means give the steps in order. One mark for each step.
 EXAM2#biology-u15-81-e3@3: Explain how dialysis removes urea from the blood. | 2 | Urea is concentrated in the blood but there is none in the fresh dialysis fluid. So urea diffuses across the membrane from the blood into the fluid. | Urea is concentrated in the blood, absent from the fluid ; → So it diffuses across the membrane into the fluid | Saying urea is pumped out by active transport ; Not mentioning diffusion |  | Explain means give the reason. One mark for the concentration difference, one for diffusion across the membrane.
@@ -4835,6 +5650,8 @@ T: ADH | A hormone from the pituitary gland that makes the kidney tubules reabso
 T: Permeable | Letting substances pass through
 T: Dialysis | Treatment in which a machine removes urea and other wastes from the blood by diffusion
 T: Transplant | Replacing a failed organ with a healthy one from a donor
+T: Excretion | Getting rid of the waste products made by metabolism
+T: Partially permeable membrane | A membrane that lets small molecules through but not large ones
 Q: Where is urea made? | In the liver.
 Q: What is deamination? | Removing the nitrogen part of excess amino acids, forming ammonia.
 Q: Why is ammonia converted to urea? | Ammonia is toxic.
@@ -4843,11 +5660,13 @@ Q: When is more ADH released? | When the blood is too concentrated.
 Q: What does ADH do? | Makes the kidney tubules more permeable, so more water is reabsorbed.
 Q: How does urea leave the blood in dialysis? | By diffusion across a membrane.
 Q: Give two treatments for kidney failure. | Dialysis and a kidney transplant.
+Q: Which waste product do the lungs excrete? | Carbon dioxide.
 SUM: Excess amino acids are deaminated in the liver, forming toxic ammonia, which becomes urea (Higher).
 SUM: The kidneys remove urea from the blood in urine.
 SUM: When the blood is too concentrated, the pituitary releases ADH; the tubules reabsorb more water (Higher).
 SUM: ADH is controlled by negative feedback.
 SUM: Kidney failure is treated by dialysis, in which urea diffuses out of the blood, or by a transplant.
+SUM: Excretion removes waste such as carbon dioxide and urea; a dialysis machine uses opposite flows across a membrane to remove urea.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.3 "Maintaining water and nitrogen balance in the body" (biology only; urea and ADH Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, sections 41.4 "Nitrogenous Wastes" and 41.5 "Hormonal Control of Osmoregulatory Functions": ammonia is toxic and is converted to urea in the liver; ADH from the pituitary increases the water permeability of the collecting ducts, with negative feedback | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/41-5-hormonal-control-of-osmoregulatory-functions
 SRC: OpenStax, Biology 2e, section 41.1 "Osmoregulation and Osmotic Balance": dialysis removes wastes and excess water from the blood by diffusion; patients may dialyse until they are eligible for a kidney transplant | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/41-1-osmoregulation-and-osmotic-balance
@@ -4935,6 +5754,7 @@ S: The four menstrual-cycle hormones don't act alone: each one changes how much 
 LV: GCSE · Higher
 O: Explain how FSH, oestrogen, LH and progesterone affect each other to control the cycle (Higher)
 O: Read and interpret a graph of hormone levels across the cycle (Higher)
+O: Describe how oxytocin, prolactin and hCG control pregnancy, birth and breastfeeding (Higher)
 REQ: aqa-gcse-biology:4.5.3.4.f @1
 REQ: aqa-gcse-biology:4.5.3.4.g @2
 PRE: Hormones in human reproduction
@@ -4965,6 +5785,16 @@ M2@2: On the graph, which hormone peaks at day 14? | LH | Progesterone | FSH | O
 M3@2: Why does progesterone fall at the end of the cycle? | No pregnancy has happened | LH has reached its peak | FSH has stopped the ovary | A new egg is maturing | With no pregnancy, progesterone falls, so the lining breaks down.
 NUM1@2: On the graph, LH is about 2 units on day 7 and about 14 units on day 14. How many times higher is LH at its peak? | 7 | 0.2 | times | 14 ÷ 2 = 7, so LH at its peak is about 7 times its level on day 7.
 K: On the graph: **oestrogen** peaks just before **day 14**; the **LH** peak at day 14 means **ovulation**; **progesterone** is high in the second half, then falls.
+H: Hormones in pregnancy, birth and breastfeeding (Higher) @3
+HOOK: If an egg is fertilised, the cycle has to stop, or the uterus lining would be lost along with the embryo. How does the body keep it?
+P: After fertilisation, the early embryo releases **hCG** (human chorionic gonadotrophin). hCG keeps the **corpus luteum** alive, so it keeps making **progesterone**, which keeps the **uterus lining** in place. Pregnancy tests detect hCG in urine.
+D: bio-gcse-hormone-effects
+- **Oxytocin**, from the **pituitary gland**, makes the **uterus muscle contract** during birth. Contractions cause more oxytocin release, so they get stronger: this is **positive feedback**.
+- **Prolactin**, also from the pituitary, makes the **mammary glands produce milk** after birth.
+- Oxytocin also makes milk **flow out** when the baby suckles.
+!: "All hormones work by negative feedback." In birth, oxytocin works by positive feedback, which makes contractions stronger until the baby is born.
+M1@3: Why does the uterus lining stay in place in early pregnancy? | hCG keeps the corpus luteum making progesterone | Oxytocin makes the muscle of the uterus contract | Prolactin makes the uterus lining grow thicker | FSH levels rise sharply as the egg matures | The embryo's hCG keeps the corpus luteum alive, so progesterone stays high and the lining isn't lost.
+K: **hCG** keeps the **corpus luteum** making **progesterone**, so the lining stays. **Oxytocin** drives contractions by **positive feedback** and lets milk flow; **prolactin** makes milk.
 EXAM3#biology-u15-83-e1@1: Explain how FSH, oestrogen, LH and progesterone interact to control the menstrual cycle. | 4 | FSH makes an egg mature, and the follicle releases oestrogen. A high level of oestrogen triggers a surge of LH. The LH surge causes ovulation. After ovulation, progesterone is released, which inhibits FSH and LH. | FSH: egg matures, oestrogen released ; High oestrogen triggers LH surge ; → LH causes ovulation ; Progesterone inhibits FSH and LH | Saying oestrogen causes ovulation ; Listing hormones without links between them |  | Explain means link each hormone to the next. One mark for each link in the sequence.
 EXAM2#biology-u15-83-e2@2: Explain, using the graph, why ovulation happens at about day 14. | 2 | Oestrogen peaks just before day 14 and triggers the LH surge. LH peaks at day 14, and LH causes ovulation. | Oestrogen peaks before day 14, triggering LH ; → LH peaks at day 14, causing ovulation | Saying FSH peaks cause ovulation ; Giving the day without a reason |  | Explain means use the graph to give reasons. One mark for the oestrogen peak, one for LH causing ovulation.
 EXAM2#biology-u15-83-e3@1: Explain why the uterus lining breaks down at the end of a cycle in which no pregnancy happens. | 2 | With no pregnancy, progesterone falls. Progesterone maintains the lining, so when it falls the lining breaks down. | Progesterone falls ; → So the lining is no longer maintained and breaks down | Saying oestrogen breaks down the lining ; Saying LH causes menstruation |  | Explain means give the cause. One mark for progesterone falling, one for linking it to the lining.
@@ -4972,6 +5802,8 @@ EV: established | FSH stimulates follicle development and the follicles release 
 T: Follicle | A small structure in the ovary in which an egg matures
 T: LH surge | The sudden rise in LH just before ovulation
 T: Inhibit | Reduce or stop the release of something
+T: Oxytocin | A hormone that makes the uterus contract in birth and releases milk
+T: Prolactin | A hormone that makes the mammary glands produce milk
 Q: What does the follicle release as the egg matures? | Oestrogen.
 Q: What triggers the LH surge? | A high level of oestrogen.
 Q: What does the LH surge cause? | Ovulation.
@@ -4979,11 +5811,13 @@ Q: Which two hormones does progesterone inhibit? | FSH and LH.
 Q: What happens to the lining when progesterone falls? | It breaks down.
 Q: On the graph, which hormone peaks at day 14? | LH.
 Q: When is progesterone highest? | In the second half of the cycle, at about day 21.
+Q: Which hormone do pregnancy tests detect? | hCG (human chorionic gonadotrophin).
 SUM: FSH makes an egg mature; the follicle releases oestrogen (Higher).
 SUM: A high level of oestrogen triggers the LH surge, which causes ovulation.
 SUM: Progesterone maintains the lining and inhibits FSH and LH.
 SUM: When progesterone falls, the lining breaks down and FSH rises again.
 SUM: On a hormone graph, LH peaks at day 14, just after oestrogen peaks.
+SUM: hCG maintains pregnancy, oxytocin drives birth, and prolactin makes milk.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.4 "Hormones in human reproduction" (interactions and graphs: Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 43.4 "Hormonal Control of Human Reproduction": follicles release estrogen; high estrogen causes FSH and especially LH to rise rapidly; the LH spike causes ovulation; progesterone inhibits FSH and LH; the endometrium degenerates as progesterone drops | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-4-hormonal-control-of-human-reproduction
 
@@ -4994,6 +5828,7 @@ LV: GCSE · Foundation and Higher
 O: Describe how hormonal methods of contraception work
 O: Describe how non-hormonal methods of contraception work
 O: Evaluate methods of contraception, using data on how effective they are
+O: Describe the health implications of different contraceptive methods
 REQ: aqa-gcse-biology:4.5.3.5.b @1
 REQ: aqa-gcse-biology:4.5.3.5.c @1
 REQ: aqa-gcse-biology:4.5.3.5.c @2
@@ -5034,6 +5869,15 @@ M3@3: Which method in the chart has the highest failure rate? | Barrier methods 
 NUM1@3: In a group of 200 women using the pill for a year, 8% become pregnant. How many women is that? | 16 | 0 | women | 8% of 200 = 0.08 × 200 = 16.
 SA3@3: Give one advantage and one disadvantage of sterilisation. | Advantage: it fails in under 1% of cases. Disadvantage: it is permanent. | Very effective, under 1% fail ; It is permanent
 K: To **evaluate**, compare **failure rates** (implant and sterilisation under 1%; barrier 15 to 24%) and other points, such as how long it lasts and whether it is **permanent**.
+H: Health effects of contraception @4
+P: Choosing a method is not only about how well it works. Each method has effects on health, good and bad, that a person should weigh up.
+D: bio-gcse-contraception-failure
+- **Hormonal methods** can cause side effects such as headaches, mood changes or weight gain, and the combined pill slightly raises the risk of blood clots.
+- **Condoms** are the only common method that also protects against **sexually transmitted infections (STIs)**, such as HIV.
+- An **IUD** can make periods heavier or more painful, and rarely causes infection when fitted.
+- **Sterilisation** is surgery, so it carries small surgical risks and is very hard to reverse.
+M1@4: Which method of contraception also protects against sexually transmitted infections? | Condoms | Contraceptive implant | Oral contraceptive pill | Intrauterine device | Only a barrier that stops body fluids mixing, like a condom, stops infections passing between partners.
+K: Hormonal methods can have **side effects** (e.g. **blood clots** with the pill); only **condoms** protect against **STIs**; **sterilisation** has surgical risks and is **permanent**.
 EXAM2#biology-u15-84-e1@1: Explain how the oral contraceptive prevents pregnancy. | 2 | It contains hormones that inhibit FSH. So no eggs mature, and there is no egg to fertilise. | Hormones inhibit FSH ; → So no eggs mature | Saying it kills sperm ; Saying it blocks sperm |  | Explain means give how it works and the result. One mark each.
 EXAM3#biology-u15-84-e2@2: Describe three non-hormonal methods of contraception and how each one works. | 3 | Condoms are a barrier method that stops sperm reaching the egg. Spermicides kill sperm. An intrauterine device stops an embryo implanting. | Barrier (condom or diaphragm): stops sperm reaching egg ; Spermicide: kills sperm ; IUD: stops implantation | Naming the pill or implant as non-hormonal ; Naming methods without how they work |  | Describe means name each method and say how it works. One mark for each method with its action.
 EXAM3#biology-u15-84-e3@3: Evaluate the use of a contraceptive implant compared with condoms. | 4 | The implant fails in under 1% of women a year, but barrier methods such as condoms fail in 15 to 24%. The implant lasts for months or years, so there is nothing to remember. But the implant uses hormones, while condoms don't. Overall, the implant is more effective. | Implant under 1% vs barrier 15 to 24% ; Implant lasts months or years ; Condoms use no hormones ; Overall judgement, implant more effective | Only describing one method ; No conclusion |  | Evaluate means give points for both and reach a judgement. Up to three marks for points, one for the conclusion.
@@ -5046,6 +5890,7 @@ T: Intrauterine device | A device in the uterus that stops an embryo implanting
 T: Spermicide | A chemical that kills sperm
 T: Sterilisation | A permanent operation that prevents pregnancy
 T: Failure rate | The percentage of women using a method who become pregnant in a year
+T: Sexually transmitted infection | An infection passed on during sexual contact, such as HIV
 Q: Which hormone does the oral contraceptive inhibit? | FSH.
 Q: Which hormone does an implant release? | Progesterone.
 Q: How long can an implant or injection work? | Months or years.
@@ -5054,11 +5899,13 @@ Q: How does an IUD prevent pregnancy? | It stops an embryo implanting.
 Q: What do spermicides do? | Kill or disable sperm.
 Q: Which method is permanent? | Sterilisation.
 Q: Which methods in the chart fail most often? | Barrier methods.
+Q: Why might someone using the pill also use condoms? | Condoms protect against sexually transmitted infections; the pill does not.
 SUM: Contraception uses hormonal and non-hormonal methods.
 SUM: The pill inhibits FSH; implants, injections and patches release progesterone for months or years.
 SUM: Barrier methods block sperm; IUDs stop implantation; spermicides kill sperm.
 SUM: Sterilisation is permanent; abstaining avoids sex around ovulation.
 SUM: To evaluate, compare failure rates and other points such as permanence.
+SUM: Contraceptives differ in side effects and risks; only condoms also guard against STIs.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.3.5 "Contraception" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 43.5 "Human Pregnancy and Birth", Contraception and Birth Control and Table 43.3: how each method works, and failure rates in typical use over 12 months | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-5-human-pregnancy-and-birth
 
@@ -5208,6 +6055,7 @@ S: Plants have no nervous system, but they still respond to their surroundings: 
 LV: GCSE · Foundation and Higher (biology only)
 O: Explain how an unequal spread of auxin makes shoots and roots respond to light and gravity
 O: Describe the roles of gibberellins and ethene in plants (Higher)
+O: Describe how plant hormones control stomatal closure and leaf fall, and how day length controls flowering
 REQ: aqa-gcse-biology:4.5.4.1.a @1
 REQ: aqa-gcse-biology:4.5.4.1.b @2
 REQ: aqa-gcse-biology:4.5.4.1.c @2
@@ -5240,6 +6088,16 @@ M2@2: Which plant hormone is important in starting seed germination? | Gibberell
 M3@2: Which plant hormone controls the ripening of fruit? | Ethene | Auxin | Gibberellins | Oestrogen | Ethene controls the ripening of fruit, and cell division.
 SA2@2: Give two roles of ethene in plants. | It controls cell division and the ripening of fruit. | Cell division ; Ripening of fruit
 K: **Gibberellins**: start **seed germination**. **Ethene**: controls **cell division** and **ripening** of fruit.
+H: Leaves, stomata and flowering @3
+P: **Abscisic acid** (ABA) is a plant hormone made when a plant is short of water. It makes the **guard cells** lose water, so the **stomata close** and less water is lost by transpiration. ABA also keeps seeds **dormant** until conditions suit germination.
+P: In autumn, **deciduous** trees drop their leaves. As days shorten, the leaves make less auxin, and **ethene** with abscisic acid weakens a layer of cells where the leaf stalk joins the stem, so the leaf falls off. In winter there is little light for photosynthesis, so losing leaves saves water and protects the tree from frost damage.
+P: Many plants flower only at one time of year. They detect the length of the night (the **photoperiod**) with a light-sensitive pigment called **phytochrome**. **Long-day plants** flower when nights are short, in summer; **short-day plants** flower when nights are long. Growers use lamps or blackout covers to make plants flower out of season.
+- Abscisic acid: closes stomata, keeps seeds dormant
+- Ethene and abscisic acid: leaf fall in autumn
+- Photoperiod: night length, sensed by phytochrome, controls flowering
+!: "Stomata close by themselves when it is dry." The plant makes abscisic acid, and this hormone is what makes the guard cells close the stomata.
+M1@3: Which hormone makes the stomata close when a plant is short of water? | Abscisic acid | Auxin | Gibberellin | Ethene | Abscisic acid makes the guard cells lose water, so the stomata close and less water is lost.
+K: **Abscisic acid** **closes stomata** in dry conditions and keeps seeds **dormant**. **Ethene** with abscisic acid causes **leaf fall** in **deciduous** trees. Night length (**photoperiod**), sensed by **phytochrome**, controls **flowering**.
 EXAM3#biology-u15-87-e1@1: Explain why a shoot lit from one side grows towards the light. | 3 | Auxin collects on the shaded side of the shoot. In shoots, auxin makes cells elongate. So the shaded side grows faster than the lit side, and the shoot bends towards the light. | Auxin collects on the shaded side ; Auxin makes cells elongate in shoots ; → Shaded side grows faster, so it bends towards light | Saying auxin collects on the lit side ; Saying light pulls the shoot |  | Explain means give the reasons in order. One mark for where auxin goes, one for its effect, one for the result.
 EXAM2#biology-u15-87-e2@2: Describe the roles of gibberellins and ethene in plants. | 2 | Gibberellins are important in starting seed germination. Ethene controls cell division and the ripening of fruit. | Gibberellins: start seed germination ; Ethene: cell division and fruit ripening | Swapping the two hormones ; Saying auxin ripens fruit |  | Describe means say what each does. One mark for each hormone.
 EV: established | Auxins are the main hormones responsible for cell elongation in phototropism and gravitropism: auxin accumulates on the shaded side of a shoot, which elongates faster; in roots a high concentration of auxin inhibits cell elongation.
@@ -5250,6 +6108,9 @@ T: Gravitropism | A growth response to gravity, also called geotropism
 T: Auxin | A plant hormone that controls cell elongation
 T: Gibberellins | Plant hormones important in starting seed germination
 T: Ethene | A gaseous plant hormone that controls cell division and fruit ripening
+T: Abscisic acid | A plant hormone that closes stomata when water is short and keeps seeds dormant
+T: Deciduous | Describes a tree that loses all its leaves for part of the year, usually in autumn
+T: Photoperiod | The length of day or night, which some plants detect to control when they flower
 Q: What is phototropism? | A growth response to light.
 Q: What is gravitropism also called? | Geotropism.
 Q: Where does auxin collect in a shoot lit from one side? | On the shaded side.
@@ -5257,11 +6118,13 @@ Q: What does auxin do to cells in shoots? | Makes them elongate.
 Q: Where does auxin collect in a root on its side? | On the lower side.
 Q: Which hormone starts seed germination? | Gibberellins.
 Q: Name two things ethene controls. | Cell division and fruit ripening.
+Q: Why do deciduous trees lose their leaves in autumn? | Little light for photosynthesis in winter, so dropping leaves saves water and avoids frost damage.
 SUM: Plant hormones coordinate and control growth, including tropisms.
 SUM: Unequal auxin makes the two sides grow at different rates, so shoots and roots bend.
 SUM: Shoots bend towards light; roots bend downwards.
 SUM: Gibberellins start seed germination (Higher).
 SUM: Ethene controls cell division and fruit ripening (Higher).
+SUM: Abscisic acid closes stomata, ethene and abscisic acid cause leaf fall, and night length controls flowering.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.4.1 "Control and coordination" (biology only; gibberellins and ethene Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses", Growth Responses: auxins and cell elongation in phototropism and gravitropism; gibberellins and germination; ethylene and fruit ripening | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
 
@@ -5272,6 +6135,7 @@ LV: GCSE · Higher (biology only)
 O: Describe how auxins are used as weed killers, in rooting powders and in tissue culture (Higher)
 O: Describe how ethene is used to control fruit ripening (Higher)
 O: Describe how gibberellins are used to make seeds germinate, to promote flowering and to enlarge fruit (Higher)
+O: Plan an investigation into the effect of a plant hormone on plant growth (Higher)
 REQ: aqa-gcse-biology:4.5.4.2.a @1
 REQ: aqa-gcse-biology:4.5.4.2.b @1
 REQ: aqa-gcse-biology:4.5.4.2.c @1
@@ -5309,6 +6173,17 @@ D: bio-gcse-gibberellin-uses
 M3@3: Grapes are treated with gibberellins. What is the effect? | The fruit grows larger | The fruit ripens sooner | The vines grow roots | Weeds nearby are killed | Gibberellins can increase fruit size; grapes are routinely treated to make bigger fruit.
 SA3@3: Give three uses of gibberellins. | To end seed dormancy, to promote flowering and to give bigger fruit. | End seed dormancy ; Promote flowering ; Bigger fruit
 K: **Gibberellins**: **end seed dormancy**, **promote flowering**, **bigger fruit**.
+H: Investigating plant hormones (Higher) @4
+HOOK: A packet of rooting powder claims it helps cuttings grow roots. How could you test whether it really works?
+P: To test a hormone, you compare plants given **different concentrations** of it with a **control** group. The hormone concentration should be the only thing that changes.
+D: bio-gcse-gibberellin-uses
+- Spray seedlings of the **same species and age** with gibberellin solutions of different concentrations. Spray a control group with **water only**.
+- Keep the **light**, **temperature** and **watering** the same for every group.
+- Measure each seedling's **height** with a ruler at the start and after a set number of days, then work out the **mean increase** for each concentration.
+- Use **several plants** in each group, so you can spot anomalous results and get a more reliable mean.
+!: "The control group gets nothing at all." It is sprayed with water, so the hormone is the only difference between the groups.
+M1@4: Why is one group of seedlings sprayed with water only? | To show that changes are caused by the hormone | To give the plants extra water and nutrients | To make all the plants grow faster | To kill any weeds growing in the pots | The control group shows what happens without the hormone, so differences can be put down to the hormone.
+K: Treat groups of plants with **different hormone concentrations** and a **water control**, keep other **variables** the same, and compare the **mean growth**.
 EXAM3#biology-u15-88-e1@1: Describe three ways in which auxins are used. | 3 | Auxins are used as weed killers. They are used in rooting powders, so cuttings grow roots. They promote growth in tissue culture. | Weed killers ; Rooting powders for cuttings ; Promote growth in tissue culture | Saying auxins ripen fruit ; Saying auxins end dormancy |  | Describe means give each use. One mark for each use.
 EXAM2#biology-u15-88-e2@2: Explain how ethene is used by the food industry. | 2 | Fruit is picked unripe and its ripening is controlled while it is stored and transported. Ethene is then added to make it ripen when it is needed. | Ripening controlled during storage and transport ; → Ethene added to ripen it when needed | Saying ethene stops ripening ; Confusing ethene with gibberellins |  | Explain means say what is done and why. One mark each.
 EXAM3#biology-u15-88-e3@3: Describe how gibberellins are used to control plant growth. | 3 | Gibberellins are used to end seed dormancy, so seeds germinate. They are used to promote flowering. They give bigger fruit, for example in grapes. | End seed dormancy ; Promote flowering ; Bigger fruit | Saying gibberellins ripen fruit ; Saying they are weed killers |  | Describe means give the uses. One mark for each use.
@@ -5320,16 +6195,19 @@ T: Weed killer | A chemical that kills weeds, also called a herbicide
 T: Rooting powder | A powder containing auxin that makes cuttings grow roots
 T: Tissue culture | Growing new plants from small pieces of plant tissue
 T: Dormancy | A resting state in which a seed doesn't germinate
+T: Control group | A group treated in the same way, but without the factor being tested
 Q: Name three uses of auxins. | Weed killers, rooting powders and tissue culture.
 Q: What does rooting powder make a cutting do? | Grow roots.
 Q: Which hormone is used to control fruit ripening? | Ethene.
 Q: When is ethene added to stored fruit? | When the fruit is needed for sale.
 Q: Name three uses of gibberellins. | Ending seed dormancy, promoting flowering and increasing fruit size.
 Q: Which fruit is routinely treated with gibberellins? | Grapes.
+Q: Name two variables to keep the same when testing a hormone on seedlings. | Any two of: light, temperature, watering, species, age of the seedlings.
 SUM: Plant hormones are used in agriculture and horticulture (Higher).
 SUM: Auxins are used as weed killers, in rooting powders and in tissue culture.
 SUM: Ethene controls fruit ripening during storage and transport.
 SUM: Gibberellins end seed dormancy, promote flowering and increase fruit size.
+SUM: The effect of a plant hormone is tested with several concentrations, a water control and the mean growth of each group.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.5.4.2 "Use of plant hormones" (biology only, Higher Tier) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses", Growth Responses: synthetic auxins as herbicides; auxin as a rooting hormone for cuttings; gibberellins break dormancy and enlarge grapes; growers control ripening with ethylene | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
 
@@ -5562,6 +6440,7 @@ LV: GCSE · Foundation and Higher (DNA structure: biology only)
 O: Describe DNA as a polymer of two strands in a double helix, found in chromosomes, and define a gene and the genome
 O: Describe DNA as made of nucleotides, each with a sugar, a phosphate and one of four bases
 O: Explain how the order of bases codes for the order of amino acids in a protein, and discuss the importance of the human genome
+O: Explain why each body cell uses only some of its genes, and describe how DNA can be extracted from living tissue
 REQ: aqa-gcse-biology:4.6.1.4.b @1
 REQ: aqa-gcse-biology:4.6.1.4.c @1
 REQ: aqa-gcse-biology:4.6.1.4.a @1,2
@@ -5612,6 +6491,17 @@ P: Understanding the human genome matters for **medicine**:
 M3@3: What is the genome of an organism? | All of its genetic material | One gene that codes for a protein | The pair of sex chromosomes | The proteins its cells produce | The genome is the entire genetic material of an organism.
 SA3@3: Discuss why studying the human genome is important for medicine. | Knowing the order of bases in the human genome lets scientists find genes linked to diseases, such as inherited disorders and some cancers. This helps doctors understand and diagnose these diseases and may lead to new treatments, or to medicines matched to each person's genes. | Find genes linked to disease ; Helps understand and treat inherited disorders ; May lead to new or personalised treatments
 K: **Three bases** code for one **amino acid**; the base order sets the amino acid order, and so the **protein**. The **genome** is all of an organism's genetic material; studying the **human genome** helps find disease genes and develop treatments.
+H: Which genes a cell uses, and extracting DNA @4
+P: Almost every cell in your body has the **same full set of genes**, but each cell only uses, or **expresses**, the genes it needs. The other genes are **switched off**. A cell in the pancreas makes insulin, and a red blood cell precursor makes haemoglobin, even though both carry the genes for both proteins. Switching different genes on is how cells become specialised.
+P: Many of the proteins that genes code for are **enzymes**. An enzyme is a **biological catalyst**: it speeds up a reaction in a cell without being used up. So by controlling which enzymes are made, genes control the reactions that happen in each cell.
+P: You can extract DNA from fruit such as strawberries or kiwi:
+- Mash the fruit with a solution of **washing-up liquid** and **salt**. The detergent breaks down the cell and nuclear **membranes**, releasing the DNA. The salt makes the DNA strands clump together.
+- Filter the mixture to remove the solid bits of cell.
+- Gently pour **ice-cold ethanol** down the side of the tube so it forms a layer on top.
+- **White, stringy strands** of DNA appear where the two layers meet, because DNA does not dissolve in cold ethanol.
+D: bio-gcse-cell-to-gene
+M1@4: In the DNA extraction practical, what does the washing-up liquid do? | Breaks down the membranes so the DNA is released | Makes the DNA strands visible as white threads | Breaks the DNA into separate genes | Stops the DNA dissolving in water | Detergent breaks down the cell membrane and the nuclear membrane, so the DNA can get out into the solution.
+K: Body cells have the **same genes**, but each **expresses** only the ones it needs. Many genes code for **enzymes**, which are **biological catalysts**. Extract DNA with **detergent** (breaks membranes), **salt**, filtering and **ice-cold ethanol**, where DNA appears as **white strands**.
 EXAM4#biology-u15-54-e1@2: Describe the structure of DNA. | 4 | DNA is a polymer made of two strands twisted into a double helix. It is made of repeating units called nucleotides. Each nucleotide is a sugar and a phosphate with one of four bases, A, C, G or T, attached to the sugar. Each strand has a backbone of alternating sugar and phosphate. | Two strands in a double helix ; A polymer of nucleotides ; Each nucleotide: sugar, phosphate and one of four bases ; Alternating sugar and phosphate backbone | Saying DNA is made of amino acids ; Naming bases wrongly ; Saying DNA has one strand |  | One mark per point, up to four.
 EXAM2#biology-u15-54-e2@3: Explain how a gene controls the protein a cell makes. | 2 | A gene is a sequence of bases on DNA. Each group of three bases codes for one amino acid, so the order of the bases decides the order of the amino acids, which decides which protein is made. | Three bases code for one amino acid ; → So the base order decides the amino acid order, and so the protein | Saying each base codes for a protein ; Saying genes are made of protein ; Leaving out the order |  | One mark for the triplet code, one for the link to the order.
 EV: established | DNA is a double-stranded polymer of nucleotides, each consisting of a deoxyribose sugar, a phosphate group and one of four bases (A, C, G, T).
@@ -5621,17 +6511,21 @@ T: Gene | A short section of DNA on a chromosome that codes for a particular pro
 T: Genome | The entire genetic material of an organism
 T: Nucleotide | The repeating unit of DNA: a sugar, a phosphate and one base
 T: Double helix | The shape of DNA: two strands twisted round each other
+T: Gene expression | When a gene is switched on and used to make its protein
+T: Enzyme | A protein that acts as a biological catalyst, speeding up a reaction without being used up
 Q: What shape is a DNA molecule? | A double helix.
 Q: What are the three parts of a nucleotide? | A sugar, a phosphate and a base.
 Q: Name the four bases in DNA. | A, C, G and T.
 Q: How many bases code for one amino acid? | Three.
 Q: Define the genome. | The entire genetic material of an organism.
 Q: Give one reason the human genome is important for medicine. | It helps find genes linked to diseases and develop treatments.
+Q: Why does a nerve cell not make insulin, even though it has the insulin gene? | The insulin gene is switched off in nerve cells; each cell only expresses the genes it needs.
 SUM: DNA is a polymer of two strands in a double helix, packed into chromosomes in the nucleus.
 SUM: Each gene, a short stretch of DNA, codes for a specific protein.
 SUM: DNA is made of nucleotides: a sugar, a phosphate and one of four bases, A, C, G or T.
 SUM: Three bases code for one amino acid, so the order of bases sets the order of amino acids.
 SUM: The genome is all of an organism's genetic material; the human genome helps medicine find and treat disease.
+SUM: Cells express only the genes they need, many of which code for enzymes; DNA is extracted with detergent, salt and ice-cold ethanol.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.1.4 "DNA and the genome" and 4.6.1.5 "DNA structure" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 14.2 "DNA Structure and Sequencing": nucleotides of sugar, phosphate and base; the double helix and its sugar-phosphate backbone | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing
 SRC: OpenStax, Biology 2e, section 17.4 "Applying Genomics": using genome information to understand and treat disease | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/17-4-applying-genomics
@@ -5643,6 +6537,7 @@ LV: GCSE · Higher (biology only)
 O: Describe how complementary base pairing holds the two strands of DNA together
 O: Describe simply how a protein is made on a ribosome and folds into its shape
 O: Explain how mutations and variants in coding and non-coding DNA can affect a protein and the phenotype
+O: Extract DNA from fruit and explain each step
 REQ: aqa-gcse-biology:4.6.1.5.g @1
 REQ: aqa-gcse-biology:4.6.1.5.i @2
 REQ: aqa-gcse-biology:4.6.1.5.j @2
@@ -5692,6 +6587,12 @@ M3@3: A mutation changes one base in a gene for an enzyme. Why might the enzyme 
 MS3@3: Which statements about mutations and variants are true? | Most mutations do not change the protein ; A variant in non-coding DNA can switch a gene off ; A mutation can change the shape of a protein | Every mutation makes a protein useless ; Non-coding DNA codes for enzymes ; Mutations only happen in old cells | Most mutations have no effect; some change a protein's shape; non-coding variants change gene expression.
 SA3@3: Explain how a change in one base of a gene could stop a structural protein such as collagen from working. | The change alters a group of three bases, so a different amino acid may be added to the chain. The protein then folds into a different shape. A structural protein with the wrong shape may lose its strength. | One base change alters a triplet ; A different amino acid in the chain ; The protein folds into a different shape ; So it may lose its strength
 K: **Mutations** happen continuously; most don't change the protein. A few change its **shape**: an **enzyme's active site** may not fit its **substrate**, or a structural protein may lose strength. Variants in **coding DNA** change protein activity; variants in **non-coding DNA** change **how genes are expressed**.
+H: Extracting DNA from fruit @4
+P: You can see DNA for yourself. Mash soft fruit such as strawberries or kiwi in a mixture of **washing-up liquid** and **salt**. The detergent breaks down the **cell membranes** and nuclear membranes, releasing the DNA. The salt makes the DNA strands clump together.
+P: **Filter** the mixture to remove the solid pieces. Then pour **ice-cold ethanol** gently down the side of the tube so it forms a layer on top. DNA does not dissolve in ethanol, so it comes out as white, stringy strands where the layers meet, and can be wound onto a glass rod.
+!: "The white strands are a single DNA molecule." Each strand is a tangle of millions of DNA molecules clumped together.
+M1@4: Why is detergent added when extracting DNA from fruit? | To break down the cell and nuclear membranes | To make the DNA dissolve in ethanol | To break DNA into bases | To colour the DNA white | Detergent breaks down the lipids in membranes, releasing DNA from the nucleus.
+K: Mash fruit with **detergent** (breaks **membranes**) and **salt** (clumps DNA), **filter**, then add **ice-cold ethanol**: DNA appears as **white strands**.
 EXAM4#biology-u15-55-e1@3: Explain how a change in the structure of DNA can result in an enzyme that does not work. | 4 | A mutation changes the sequence of bases in the gene. This can change a group of three bases, so a different amino acid is added to the protein chain. The chain then folds into a different shape. The active site has a different shape, so the substrate no longer fits and the enzyme cannot catalyse the reaction. | Base sequence changes ; Different amino acid added ; → Protein folds into a different shape ; → Active site no longer fits the substrate | Saying the substrate changes shape ; Saying all mutations stop proteins working ; Leaving out the folding step |  | One mark for each linked step.
 EXAM3#biology-u15-55-e2@2: Describe how a protein is made in a cell. | 3 | A template copy of the gene is made in the nucleus and moves to a ribosome. Carrier molecules bring specific amino acids, which are added to the growing chain in the order set by the template. The finished chain folds into its unique shape. | Template of the gene goes to a ribosome ; Carrier molecules bring amino acids in the right order ; The chain folds into a unique shape | Saying proteins are made in the nucleus ; Saying DNA leaves the nucleus ; Leaving out the order |  | Award one mark for each of any three correct steps of protein synthesis.
 EV: established | In DNA, adenine pairs with thymine and cytosine pairs with guanine; proteins are synthesised on ribosomes, with transfer molecules bringing amino acids in the order specified by a messenger copy of the gene.
@@ -5701,16 +6602,19 @@ T: Ribosome | The part of a cell where proteins are made
 T: Mutation | A change in the DNA
 T: Non-coding DNA | DNA that doesn't code for a protein; some of it switches genes on and off
 T: Gene expression | Whether a gene is used to make its protein, and how much
+T: Ethanol | A solvent in which DNA does not dissolve, so it comes out of solution
 Q: Which bases link together in DNA? | C with G, and T with A.
 Q: Where are proteins made? | On ribosomes.
 Q: What do carrier molecules do? | Bring specific amino acids to the ribosome in the right order.
 Q: Why does a protein's shape matter? | It lets the protein do its job, for example as an enzyme.
 Q: How can a variant in non-coding DNA affect an organism? | It can switch genes on or off, changing how genes are expressed.
+Q: Why does DNA appear when ice-cold ethanol is added to the filtrate? | DNA is insoluble in ethanol, so it comes out of solution as white strands.
 SUM: The DNA strands are complementary: C with G, and T with A.
 SUM: A template of the gene goes to a ribosome, where carrier molecules bring amino acids in order.
 SUM: The finished chain folds into a unique shape, which lets it work as an enzyme, hormone or structural protein.
 SUM: Most mutations don't change the protein, but a few change its shape, so it may not work.
 SUM: Variants in non-coding DNA can change how genes are switched on and off.
+SUM: Detergent, salt and cold ethanol release and collect DNA from fruit cells.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.1.5 "DNA structure" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 15.5 "Ribosomes and Protein Synthesis": amino acids are brought to the ribosome and joined in the order set by the template | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis
 SRC: OpenStax, Biology 2e, section 16.1 "Regulation of Gene Expression": genes are switched on and off by regulatory regions of DNA | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/16-1-regulation-of-gene-expression
@@ -5722,6 +6626,7 @@ LV: GCSE · Foundation and Higher
 O: Explain what is meant by allele, gene, chromosome, gamete, dominant and recessive, heterozygous and homozygous, phenotype and genotype
 O: Complete and interpret Punnett squares, and express outcomes as ratios, proportions and probabilities
 O: Extract and interpret information from family trees, and recall that most characteristics depend on many genes
+O: Describe how genetic profiling shows differences between individuals
 REQ: aqa-gcse-biology:4.6.1.6.a @1
 REQ: aqa-gcse-biology:4.6.1.6.b @1
 REQ: aqa-gcse-biology:4.6.1.6.c @1
@@ -5773,6 +6678,12 @@ P: Single-gene characteristics are useful for learning genetics, but they are un
 M3@3: Two unaffected parents have a child with an inherited disorder. What does this show about the allele that causes it? | It is recessive | It is dominant | It is on the Y chromosome | It is caused by the environment | Each parent must carry the allele without showing it, so it is recessive.
 SA3@3: Explain why most human characteristics can't be predicted with a single Punnett square. | Most characteristics, such as height, are controlled by many genes interacting, not one gene. They are also affected by the environment. A Punnett square only follows one gene, so it can't predict these characteristics. | Most characteristics are controlled by many genes ; Environment also affects them ; A Punnett square follows only one gene
 K: In a **family tree**, two **unaffected** parents with an **affected** child show the allele is **recessive**. **Most characteristics** are controlled by **many genes** interacting, so single-gene crosses only predict a few.
+H: Genetic profiling @4
+P: Apart from identical twins, everyone's DNA is slightly different. In **genetic profiling**, DNA from a sample such as blood or a cheek swab is cut into fragments. The fragments are separated by **size** on a gel, giving a pattern of **bands**.
+D: bio-fingerprints-al
+P: Because half of a person's DNA comes from each parent, every band in a child's profile must match a band from the mother or the father. Profiles are compared to identify suspects from crime scene samples, to check who is related to whom, and to match people to disaster victims.
+M1@4: In a paternity test, how can you tell which man is the father? | The child's bands not from the mother all match his | His whole profile is identical to the child's | His profile has more bands than the child's | None of his bands match any of the mother's | The child gets half its DNA from each parent, so bands not from the mother must come from the father.
+K: **Genetic profiling** cuts DNA into fragments and separates them by **size** into a pattern of **bands**. Matching bands identify people and show who is **related**.
 EXAM4#biology-u15-56-e1@2: Construct a Punnett square for a cross between a heterozygous brown mouse and a white mouse, and use it to predict the probability that an offspring is white. B is brown (dominant), b is white (recessive). | 4 | The heterozygous parent is Bb and the white parent is bb. The gametes are B and b from one parent and b and b from the other. The offspring genotypes are Bb, Bb, bb and bb. Two of the four are bb, so the probability of a white offspring is 2 in 4, which is 1/2 or 50%. | Parents Bb and bb ; Gametes B, b and b, b ; Offspring Bb, Bb, bb, bb ; → Probability of white 1/2 or 50% | Giving the white parent as Bb ; Writing gametes with two alleles ; Giving a ratio with no probability |  | Allow the probability as 0.5, 1/2 or 50%.
 EXAM2#biology-u15-56-e2@1: Define the terms genotype and phenotype. | 2 | The genotype is the combination of alleles an organism has, such as Bb. The phenotype is the characteristic that results, such as brown fur. | Genotype: the alleles present ; Phenotype: the characteristic shown | Swapping the two definitions ; Saying genotype means the genes on one chromosome ; Giving examples without definitions |  | One mark for each correct definition; examples alone earn nothing.
 EV: established | For a characteristic controlled by one gene with a dominant and a recessive allele, crossing two heterozygotes gives an expected 3 : 1 ratio of phenotypes in the offspring.
@@ -5784,17 +6695,20 @@ T: Homozygous | Having two identical alleles of a gene
 T: Heterozygous | Having two different alleles of a gene
 T: Genotype | The alleles an organism has
 T: Phenotype | The characteristic shown, resulting from the genotype
+T: Genetic profile | The pattern of DNA bands that is almost unique to each person
 Q: What is an allele? | A different form of a gene.
 Q: When is a recessive allele expressed? | Only when two copies are present.
 Q: What is the genotype of a heterozygous organism with alleles B and b? | Bb.
 Q: What ratio do you expect from a cross between two heterozygotes? | 3 dominant : 1 recessive.
 Q: What does a shaded circle show on a family tree? | A female with the characteristic.
 Q: Are most characteristics controlled by one gene? | No: most are controlled by many genes interacting.
+Q: Why must every band in a child's genetic profile match a band in one of the parents? | The child inherits half its DNA from each parent.
 SUM: Alleles are different forms of a gene; the genotype is the alleles present, the phenotype the characteristic shown.
 SUM: A dominant allele is expressed with one copy; a recessive allele only with two.
 SUM: Homozygous means two identical alleles; heterozygous means two different alleles.
 SUM: A Punnett square predicts offspring as ratios and probabilities, not certainties.
 SUM: In a family tree, unaffected parents with an affected child show a recessive allele; most characteristics involve many genes.
+SUM: Genetic profiling turns DNA differences into band patterns that identify people and their relatives.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.1.6 "Genetic inheritance" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 12.2 "Characteristics and Traits": alleles, dominant and recessive, genotype and phenotype, Punnett squares | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits
 SRC: OpenStax, Biology 2e, section 12.1 "Mendel's Experiments and the Laws of Probability": predicting offspring with probability | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability
@@ -5806,6 +6720,7 @@ LV: GCSE · Foundation and Higher
 O: Describe polydactyly and cystic fibrosis as inherited disorders caused by a dominant and a recessive allele
 O: Weigh up the economic, social and ethical issues of embryo screening to reach an informed judgement
 O: Describe how sex is determined by the X and Y chromosomes, and use a genetic cross to show how sex is inherited
+O: Describe the causes and effects of other genetic disorders, including Huntington's disease, sickle cell anaemia, PKU, haemophilia and Down's syndrome, and how cystic fibrosis affects the body
 REQ: aqa-gcse-biology:4.6.1.7.a @1
 REQ: aqa-gcse-biology:4.6.1.7.b @2
 REQ: aqa-gcse-biology:4.6.1.8.a @3
@@ -5853,6 +6768,18 @@ P: The cross shows two XX boxes and two XY boxes: a ratio of **1 : 1**, so each 
 M3@3: Why does a baby have a 50% chance of being a boy? | Half of sperm carry a Y chromosome | Half of eggs carry a Y chromosome | Eggs carry two X chromosomes | Boys need two Y chromosomes | Eggs always carry X; half of sperm carry X and half carry Y.
 NUM2@3: A couple already have three girls. What is the percentage chance that their next baby is a boy? | 50 | 0 | % | Each baby is a separate chance: 2 ÷ 4 × 100 = 50% of the boxes in the cross are XY, whatever happened before.
 K: Body cells have **23 pairs** of chromosomes; one pair are the **sex chromosomes**: **XX** in females, **XY** in males. Eggs carry X; sperm carry X or Y, so the chance of a boy is **50%**, a **1 : 1** ratio.
+H: More genetic disorders @4
+P: Most inherited disorders are caused by one faulty allele of a single gene. A few are caused by having the wrong number of chromosomes.
+- **Huntington's disease**: a **dominant** allele. It slowly damages nerve cells in the brain. Symptoms usually start in adulthood, so a parent may pass it on before they know they have it.
+- **Sickle cell anaemia**: a **recessive** allele. Red blood cells become sickle-shaped, carry less oxygen and can block capillaries.
+- **Phenylketonuria (PKU)**: a recessive allele. The body cannot break down phenylalanine, an amino acid, which builds up and harms the brain. Newborn babies are tested and given a special diet.
+- **Haemophilia**: a recessive allele on the **X chromosome**, so it mostly affects boys. The blood does not clot properly.
+- **Down's syndrome**: an **extra copy of chromosome 21**, usually from a mistake when an egg or sperm forms. It can be diagnosed before birth by testing cells from the fetus.
+- **Cystic fibrosis** makes thick, sticky **mucus**. It blocks the airways (lung infections and poor gas exchange), the pancreatic duct (poor digestion) and the tubes of the reproductive system (lower fertility). Gene therapy to add working alleles to lung cells has been tried, but the effect wears off and it raises safety questions.
+- **Preimplantation testing** in IVF: one cell is taken from each embryo a few days old, its DNA is tested, and only embryos without the faulty allele are placed in the womb.
+D: bio-gcse-inherited-disorders
+M1@4: Which disorder is caused by an extra chromosome rather than a faulty allele? | Down's syndrome | Huntington's disease | Cystic fibrosis | Sickle cell anaemia | Down's syndrome comes from a third copy of chromosome 21; the others are single-gene disorders.
+K: **Huntington's**: dominant allele. **Sickle cell anaemia**, **PKU**, **cystic fibrosis**: recessive alleles. **Haemophilia**: recessive, on the X chromosome. **Down's syndrome**: an extra chromosome 21.
 EXAM3#biology-u15-57-e1@3: Explain, using a genetic cross, why there is an equal chance of a baby being a boy or a girl. | 3 | The mother is XX, so all her eggs carry X. The father is XY, so half his sperm carry X and half carry Y. The cross gives XX, XX, XY and XY: two girls and two boys, a 1 : 1 ratio, so a 50% chance of each. | Mother XX gives X gametes; father XY gives X or Y ; Offspring XX, XX, XY, XY ; → 1 : 1 ratio, 50% chance | Giving the mother as XY ; Saying eggs carry Y ; Giving a ratio with no explanation |  | The cross may be shown as a Punnett square.
 EXAM3#biology-u15-57-e2@1: Explain how two parents who do not have cystic fibrosis can have a child who has it. | 3 | Cystic fibrosis is caused by a recessive allele. Both parents are carriers: each has one normal allele and one cystic fibrosis allele (Ff), so they don't have the disorder. If the child inherits the recessive allele from both parents (ff), it has cystic fibrosis; the chance of this is 1 in 4. | Cystic fibrosis allele is recessive ; Both parents are carriers, Ff ; → Child inherits two recessive alleles, ff (1 in 4 chance) | Saying cystic fibrosis is dominant ; Saying the child caught it ; Not saying both parents carry it |  | Credit a correct Punnett square.
 EV: established | Cystic fibrosis is an autosomal recessive disorder affecting cell membranes, causing thick mucus; two carrier parents have a 1 in 4 chance of an affected child with each pregnancy.
@@ -5861,17 +6788,22 @@ T: Inherited disorder | A disorder caused by inheriting certain alleles
 T: Carrier | A person with one copy of a recessive allele who doesn't have the disorder but can pass it on
 T: Embryo screening | Testing the DNA of embryos for faulty alleles before implantation
 T: Sex chromosomes | The pair of chromosomes that determine sex: XX in females and XY in males
+T: Huntington's disease | An inherited disorder of the nervous system caused by a dominant allele
+T: Sickle cell anaemia | An inherited disorder caused by a recessive allele, in which red blood cells are sickle-shaped
+T: Down's syndrome | A disorder caused by an extra copy of chromosome 21
 Q: What causes polydactyly? | A dominant allele.
 Q: What causes cystic fibrosis? | A recessive allele.
 Q: What is a carrier? | Someone with one copy of a recessive allele who doesn't have the disorder.
 Q: Give one ethical issue with embryo screening. | Embryos with the faulty allele are destroyed.
 Q: How many pairs of chromosomes are in a human body cell? | 23.
 Q: What are the sex chromosomes of a male? | XY.
+Q: Why can Huntington's disease be passed on by a parent who seems healthy? | Its symptoms usually appear in adulthood, often after the person has already had children.
 SUM: Polydactyly comes from a dominant allele; cystic fibrosis, which affects cell membranes, from a recessive allele.
 SUM: Two carriers of cystic fibrosis have a 1 in 4 chance of an affected child.
 SUM: Embryo screening raises economic, social and ethical issues to weigh up.
 SUM: Body cells have 23 pairs of chromosomes; females are XX and males XY.
 SUM: Sperm carry X or Y, so each baby has a 50% chance of being a boy.
+SUM: Some genetic disorders come from a single faulty allele; Down's syndrome comes from an extra chromosome.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.6.1.7 "Inherited disorders" and 4.6.1.8 "Sex determination" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: NHS, "Cystic fibrosis: causes": a faulty gene inherited from both parents; carriers; chances when two carriers have a baby | guidance | 2026-12-06 | https://www.nhs.uk/conditions/cystic-fibrosis/causes/
 SRC: OpenStax, Biology 2e, section 13.2 "Chromosomal Basis of Inherited Disorders": sex chromosomes, XX and XY | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders
@@ -5883,6 +6815,7 @@ LV: GCSE · Foundation and Higher
 O: Describe variation and explain that it can have genetic causes, environmental causes or both
 O: Describe simply how the genome and the environment together shape the phenotype
 O: Explain that all variants arise from mutations, and how often a mutation changes the phenotype
+O: Compare continuous and discontinuous variation, and distinguish variation within and between species
 REQ: aqa-gcse-biology:4.6.2.1.b @1
 REQ: aqa-gcse-biology:4.6.2.1.a @2
 REQ: aqa-gcse-biology:4.6.2.1.c @3
@@ -5929,6 +6862,16 @@ D: bio-gcse-variation-survival
 M3@3: What is the effect on the phenotype of most mutations? | Nothing at all | A brand-new characteristic | The death of the organism | A harmful genetic disorder | Most mutations don't change the phenotype; only very few determine a characteristic.
 MS3@3: Which statements about mutations are true? | Mutations happen continuously ; All variants first arose as mutations | Most mutations cause disease ; Most mutations change the phenotype | Mutations occur all the time and are the source of every variant. Most have no effect on the phenotype, and only a few are harmful.
 K: All variants come from **mutations**, which happen **continuously**. Most have **no effect**, some **influence** the phenotype, very few **determine** it. A rare new phenotype that suits a **changed environment** can spread quickly.
+H: Continuous and discontinuous variation @4
+HOOK: You can rank your class by height but not by blood group. Why do these two features vary so differently?
+P: **Continuous variation** gives a range of values between two extremes, such as **height**, **body mass** or leaf length. It is usually controlled by **many genes** and also affected by the environment, and it is plotted as a **histogram**, often bell-shaped.
+P: **Discontinuous variation** gives a few distinct categories with nothing in between, such as **blood group** or whether you can roll your tongue. It is usually controlled by **one or a few genes**, with little effect from the environment, and is plotted as a **bar chart**.
+P: Variation between individuals of the **same species** is **intraspecific**; differences between **different species** are **interspecific**. To investigate, measure one feature in a sample of a species, then plot the results:
+- A smooth spread of values means continuous variation.
+- Separate groups mean discontinuous variation.
+D: bio-gcse-variation-causes
+M1@4: Which feature shows discontinuous variation? | Blood group | Height | Body mass | Hand span | Blood group falls into a few separate types with no in-between values. Height, mass and hand span can take any value in a range, so they vary continuously.
+K: **Continuous**: a **range** of values, **many genes** plus environment, **histogram**. **Discontinuous**: distinct **categories**, **few genes**, **bar chart**. **Intraspecific** = within a species; **interspecific** = between species.
 EXAM2#biology-u15-58-e1@1: Explain why one identical twin may be 3 cm taller than the other, even though identical twins have the same genes. | 2 | Identical twins have identical genes, so the difference cannot be genetic. It must be caused by the environment, such as differences in their diet or illness while growing. | Same genes so the difference is not genetic ; → So it is caused by the environment, e.g. diet | Saying it is caused by genes ; Saying it is caused by a mutation without explanation |  | Accept any sensible environmental factor such as diet, exercise or illness.
 EXAM3#biology-u15-58-e2@3: Explain how a mutation could cause a rapid change in a species. | 3 | Mutations occur all the time and occasionally one produces a new phenotype. If the environment changes and the new phenotype is suited to the new conditions, individuals with it are more likely to survive and reproduce. They pass on the new variant, so it spreads quickly through the species. | A mutation produces a new phenotype ; It suits a change in the environment, so these individuals survive and reproduce ; → So the new variant is passed on and spreads quickly | Saying all mutations are useful ; Saying the organism decides to mutate ; Not linking to an environmental change |  | The final mark needs the link between survival and passing on the variant.
 EV: established | Phenotypic variation results from genetic variation, environmental influences and interactions between the two.
@@ -5938,17 +6881,21 @@ T: Genome | All of the genetic material of an organism
 T: Phenotype | The characteristics an organism actually shows
 T: Variant | One of the different versions of a gene in a population
 T: Mutation | A change in the base sequence of DNA
+T: Continuous variation | Variation in which a feature can take any value within a range
+T: Discontinuous variation | Variation in which a feature falls into a few distinct categories
 Q: Name the three possible causes of variation. | Genetic, environmental, or a combination of both.
 Q: Give an example of a characteristic with a purely genetic cause. | Eye colour, blood group, or an inherited disorder such as cystic fibrosis.
 Q: Why must differences between clones be environmental? | Clones have identical genes.
 Q: Where do all variants come from? | Mutations.
 Q: What effect do most mutations have on the phenotype? | None at all: the phenotype is unchanged.
 Q: When can a new phenotype spread quickly? | When it suits a change in the environment.
+Q: How many genes usually control continuous variation? | Many genes, plus environmental effects.
 SUM: Variation can be genetic, environmental or, most often, both.
 SUM: The genome sets a range; the environment decides where the phenotype falls in it.
 SUM: Populations usually have lots of genetic variation, and every variant began as a mutation.
 SUM: Most mutations have no effect, some influence the phenotype and very few determine it.
 SUM: A rare new phenotype that suits an environmental change can spread quickly.
+SUM: Continuous variation spreads across a range and is controlled by many genes; discontinuous variation falls into distinct groups, usually from one or a few genes.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.1 "Variation" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 19.1 "Population Evolution": sources of genetic variation, mutation, and the effects of environment on phenotype | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/19-1-population-evolution
 SRC: OpenStax, Biology 2e, section 14.6 "DNA Repair": mutations and their consequences | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/14-6-dna-repair
@@ -5960,6 +6907,7 @@ LV: GCSE · Foundation and Higher
 O: Describe evolution as inherited characteristics of a population changing over time, driven by natural selection
 O: Explain, step by step, how natural selection leads to evolution
 O: Explain how two populations of one species can become two separate species
+O: Describe fossil evidence for human evolution, and use a model to show how camouflage affects survival
 REQ: aqa-gcse-biology:4.6.2.2.a @1
 REQ: aqa-gcse-biology:4.6.2.2.b @1
 REQ: aqa-gcse-biology:4.6.2.2.c @2
@@ -6001,6 +6949,19 @@ D: bio-gcse-speciation
 !: "A horse and a donkey must be one species because they can produce a mule." Mules are infertile, so horses and donkeys are separate species.
 M3@3: When have two populations become separate species? | They can't produce fertile offspring together | They look slightly different from each other | They live on different sides of a wide river | They eat different foods from each other | The test of a species is the ability to interbreed and produce fertile offspring.
 K: Two populations have become **two new species** once their phenotypes differ so much that they **can't breed together** and have **fertile offspring**.
+H: Human fossils and modelling camouflage @4
+HOOK: How do we know humans evolved? Part of the answer lies in bones dug out of rock in Africa.
+P: Fossils of **hominids** (humans and their extinct relatives) show changes over millions of years:
+D: bio-gcse-life-timeline
+- **Ardi** (about **4.4 million years** old): a mix of ape and human features, with a small brain, long arms and a big toe that could grip, but could probably walk upright.
+- **Lucy** (about **3.2 million years** old): walked upright on two legs, but still had a small brain, similar in size to a chimpanzee's.
+- **Turkana Boy**, found by Richard Leakey's team (about **1.6 million years** old): taller, with a larger brain and a body much more like ours.
+P: Over time the fossils show a **larger brain**, **upright walking** and **more human-like** limbs.
+D: bio-gcse-natural-selection
+P: You can model camouflage by scattering coloured paper "prey" on a background and letting people "hunt" them for a short time. Colours that match the background are picked less often, like well-camouflaged animals that predators miss.
+!: "The model shows exactly how evolution happens." It shows only which colours survive one round of hunting. Real prey breed, vary, and face many predators over many generations.
+M1@4: Which is a limitation of a paper-prey model of camouflage? | The "prey" can't breed, so there are no generations | It shows that matching colours are picked less often | It uses a background that is like a real habitat | It has a hunter that acts like a real predator | The model shows survival in one round, but real natural selection depends on survivors breeding and passing on alleles.
+K: Hominid fossils (**Ardi**, **Lucy**, **Turkana Boy**) show **bigger brains** and **upright walking** over time. A **camouflage model** shows matching prey survive, but the prey can't **breed** or **vary**.
 EXAM4#biology-u15-59-e1@2: Some rabbits in a cold, snowy area have thicker fur than others. Explain how natural selection could lead to most rabbits in the area having thick fur. | 4 | Rabbits show variation in fur thickness because of different alleles. Rabbits with thicker fur are better suited to the cold, so they are more likely to survive the winter. They reproduce and pass on the alleles for thick fur to their offspring. Over many generations the allele for thick fur becomes more common, so most rabbits have thick fur. | Variation in fur thickness due to different alleles ; Thick-furred rabbits more likely to survive the cold ; They reproduce and pass on their alleles ; → Over many generations most of the population has thick fur | Saying rabbits grow thicker fur because they need it ; Saying the cold causes the mutation ; Missing the idea of many generations |  | Marks are for the steps of natural selection applied to the rabbits.
 EXAM2#biology-u15-59-e2@3: Explain what it tells you about two populations of birds on different islands if they can no longer produce fertile offspring together. | 2 | They have become two separate species. Over time, natural selection made their phenotypes so different that they can no longer produce fertile offspring together. | They are now two different species ; → Because their phenotypes have become so different that they cannot produce fertile offspring | Saying they are the same species ; Saying they cannot breed because they are on different islands |  | The second mark needs the link between different phenotypes and not producing fertile offspring.
 EV: established | Natural selection acts on heritable variation; individuals with advantageous traits leave more offspring, so the frequency of those alleles increases in the population.
@@ -6010,17 +6971,20 @@ T: Evolution | How a population's inherited characteristics change across many g
 T: Natural selection | The process by which individuals best suited to their environment survive and pass on their alleles
 T: Species | A group of organisms that can interbreed to produce fertile offspring
 T: Competition | The struggle between organisms for limited resources such as food, mates and space
+T: Hominid | A human or an extinct close relative of humans
 Q: What is evolution? | A population's inherited characteristics changing over time, by natural selection.
 Q: From what did all species evolve? | Simple life forms that appeared over three billion years ago.
 Q: Which individuals are most likely to survive and reproduce? | Those with phenotypes best suited to their environment.
 Q: What do survivors pass on to their offspring? | Their alleles.
 Q: Why did dark moths increase in polluted areas? | They were camouflaged on dark bark, so birds ate fewer of them.
 Q: How do you know two populations are different species? | They can't breed together to give fertile young.
+Q: Name two trends shown by hominid fossils over time. | Larger brain size and walking upright on two legs.
 SUM: Evolution is a change in a population's inherited characteristics over time, through natural selection.
 SUM: All species evolved from simple life forms that first appeared over three billion years ago.
 SUM: Variation, competition, survival of the best suited and passing on alleles drive natural selection.
 SUM: Populations change over many generations, not individuals during their lifetimes.
 SUM: Two populations become two species when they can no longer produce fertile offspring together.
+SUM: Hominid fossils show brain size and upright walking increasing over time; camouflage models show survival but leave out breeding.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.2 "Evolution" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": natural selection, variation and the origin of species | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
 SRC: OpenStax, Biology 2e, section 18.2 "Formation of New Species": reproductive isolation and allopatric speciation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species
@@ -6032,6 +6996,7 @@ LV: GCSE · Foundation and Higher
 O: Describe selective breeding as people choosing which plants and animals breed, to bring out chosen characteristics
 O: Describe the steps of selective breeding and give examples of characteristics chosen
 O: Explain the impact of selective breeding, including the problem of inbreeding
+O: Compare selective breeding with natural selection, and discuss the ethics of selective breeding
 REQ: aqa-gcse-biology:4.6.2.3.b @1
 REQ: aqa-gcse-biology:4.6.2.3.c @2
 REQ: aqa-gcse-biology:4.6.2.3.d @2
@@ -6074,6 +7039,17 @@ P: **Problems**: breeding the **closest relatives** with the best features again
 M3@3: Why are some pedigree dog breeds prone to inherited defects? | Inbreeding makes harmful recessive alleles common | Selective breeding causes many new mutations | The dogs are fed the wrong kind of diet | Their genes are changed in a laboratory first | Breeding close relatives reduces variation and makes it more likely that offspring inherit two harmful recessive alleles.
 SA3@3: Suggest one benefit and two problems of growing a field of wheat produced by many generations of selective breeding. | Benefit: it may give a high yield or resist a known disease. Problems: there is little variation, so a new disease could kill the whole crop; and inbreeding may have made harmful recessive alleles common. | A benefit such as higher yield or disease resistance ; Little variation, so a new disease could destroy it all ; Inbreeding may cause inherited defects
 K: **Benefits**: higher **yields**, better food, faster change than nature. **Problems**: **inbreeding** reduces variation, so breeds become **prone to disease** and **inherited defects**, and a new disease could wipe them out.
+H: Natural selection and ethics @4
+P: Selective breeding and natural selection both change a species over many generations, but they differ:
+- In **natural selection** the **environment** does the selecting; in selective breeding **people** do.
+- Natural selection favours features that help an organism **survive and reproduce**. Selective breeding favours features **useful to people**, which may not help the organism at all, such as a very high milk yield.
+- Selective breeding is usually much **faster**, and it tends to **reduce variation** more.
+P: Selective breeding raises **ethical questions**:
+- **Animal welfare**: some broiler chickens grow so fast their legs struggle to carry them, and some dog breeds have breathing or joint problems.
+- **Benefits**: higher yields help feed more people, and gentler, healthier animals are easier to farm.
+D: bio-gcse-wild-to-crop
+M1@4: How does selective breeding differ from natural selection? | People choose which organisms breed, for features useful to them | Only organisms that survive best in the wild are chosen | It is much slower than natural selection | It increases the variation in a species | In selective breeding, humans choose the parents for features they want. In natural selection, the environment decides which organisms survive to breed.
+K: **Natural selection**: the **environment** selects for **survival**. **Selective breeding**: **people** select for **usefulness**, faster, with less variation. Ethics: animal **welfare** against **more food**.
 EXAM4#biology-u15-60-e1@2: Describe how a plant breeder could produce a variety of tomato plant that is resistant to a disease. | 4 | Start with a mixed population of tomato plants and expose them to the disease. Choose the plants that resist the disease best and breed them together. From their offspring, again choose the most resistant plants and breed those. Repeat this over many generations until all the offspring are resistant. | Choose the most resistant plants as parents ; Breed them together ; Select the most resistant offspring and breed them ; Repeat over many generations until all offspring are resistant | Describing genetic engineering ; Saying the plants become resistant because they are exposed ; Missing the idea of many generations |  | One mark for each correct step in a logical sequence.
 EXAM3#biology-u15-60-e2@3: Explain why breeds of animal produced by selective breeding can suffer from inherited defects. | 3 | Selective breeding often involves breeding closely related animals, which is inbreeding. This reduces variation in the breed. So harmful recessive alleles become more common, and more offspring inherit two copies and show the defect. | Selective breeding often involves breeding close relatives (inbreeding) ; Variation in the breed is reduced ; → So harmful recessive alleles are more likely to be inherited in pairs | Saying selective breeding causes mutations ; Saying the defects are caused by the environment ; Not mentioning recessive alleles |  | The final mark needs the link from reduced variation to inheriting two harmful alleles.
 EV: established | Domestication of crops such as maize from teosinte, and of animals such as dogs and cattle, began about 10,000 years ago or earlier through human selection.
@@ -6082,17 +7058,20 @@ T: Selective breeding | People choosing which plants or animals breed, to bring 
 T: Artificial selection | Another name for selective breeding
 T: Inbreeding | Breeding closely related individuals together
 T: Domesticated | Bred by people over generations from wild ancestors, for farming or as pets
+T: Natural selection | The process by which organisms best suited to their environment survive and reproduce more, passing on their alleles
 Q: What is selective breeding? | Humans choosing which plants and animals breed, for particular genetic characteristics.
 Q: How long have people been doing it? | Thousands of years.
 Q: Which individuals are chosen as parents? | Those that show the desired characteristic most strongly.
 Q: When does the process stop? | When all the offspring show the characteristic.
 Q: Give two characteristics people breed for. | Any two of: disease resistance, more meat or milk, gentle nature, large or unusual flowers.
 Q: What problem can inbreeding cause? | Breeds prone to disease or inherited defects.
+Q: Who does the selecting in natural selection, and who in selective breeding? | The environment in natural selection; people in selective breeding.
 SUM: Selective breeding means humans choose which plants and animals breed.
 SUM: Choose the best parents, breed, choose the best offspring, and repeat for many generations.
 SUM: Characteristics are chosen for usefulness or appearance.
 SUM: It has greatly increased food production since farming began thousands of years ago.
 SUM: Inbreeding reduces variation, so breeds become prone to disease and inherited defects.
+SUM: In selective breeding people, not the environment, choose which organisms breed; it raises animal welfare questions as well as feeding more people.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.3 "Selective breeding" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": artificial selection compared with natural selection | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
 SRC: Smithsonian National Museum of Natural History, "Teosinte to maize": domestication of maize by selection | secondary | 2026-12-06 | https://naturalhistory.si.edu/education/teaching-resources/life-science/teosinte-maize
@@ -6104,6 +7083,7 @@ LV: GCSE · Foundation and Higher
 O: Describe genetic engineering as changing an organism's genome by adding a gene from another organism
 O: Give examples of genetic engineering in crops and bacteria, and explain its benefits, risks and objections
 O: Describe the main steps in genetic engineering (Higher)
+O: Describe how genetic engineering of animal cells produces knockout mice for studying human diseases
 REQ: aqa-gcse-biology:4.6.2.4.a @1
 REQ: aqa-gcse-biology:4.6.2.4.e @1
 REQ: aqa-gcse-biology:4.6.2.4.b @2
@@ -6156,6 +7136,15 @@ P: When genes are transferred into **plants or animals**, it is done at an **ear
 SEQ3@3: Put the steps of making human insulin in bacteria in order. | Cut out the insulin gene with enzymes ; Cut open a plasmid with the same enzymes ; Insert the gene into the plasmid ; Put the plasmid into a bacterium ; The bacteria multiply and make insulin | The gene is isolated, put into a vector, and the vector carries it into the bacteria.
 M3@3: Why are genes put into plant or animal cells at an early stage of development? | So every cell that grows contains the gene | So the cells stop dividing at that point | So no vector is needed to carry the gene | So the gene can easily be removed later | All the cells of the organism come from that early cell, so they all carry the gene.
 K: **Steps (Higher)**: **enzymes** isolate the gene → it goes into a **vector** (**plasmid** or **virus**) → the vector inserts it into the **required cells** → for plants and animals, done at an **early stage** of development.
+H: Genetic engineering in animals: knockout mice @4
+P: Genetic engineering is not only used on bacteria and plants. Scientists can also change the genome of animal cells, including mammals.
+P: In a **knockout mouse**, one particular gene has been switched off, or "knocked out", in every cell. Scientists alter the gene in a mouse embryo's cells, then breed the mice so that all the cells of the offspring carry the inactive gene.
+P: Mice share most of their genes with humans. By seeing what goes wrong when a gene is missing, scientists learn what that gene normally does. Knockout mice are used as **models** for human diseases such as cystic fibrosis, some cancers and diabetes, so new treatments can be tested on them.
+- **Benefit**: scientists can study a disease in a whole living animal.
+- **Objection**: some people think it is wrong to breed animals that will suffer from a disease.
+D: bio-gcse-ge-scales
+M1@4: Why are knockout mice useful in medical research? | Turning off one gene shows what it does and can model a human disease | They make large amounts of human insulin in their milk | They have been engineered so they cannot catch any diseases | They carry genes that make them resistant to all herbicides | Knocking out a gene shows what happens when it is missing. If the gene is linked to a human disease, the mouse can be used to study the disease and test treatments.
+K: A **knockout mouse** has one gene **switched off**. It shows what the gene does and acts as a **model** for studying a human disease and testing treatments.
 EXAM4#biology-u15-61-e1@3: Describe how bacteria can be genetically engineered to produce human insulin. | 4 | Enzymes are used to cut the insulin gene out of a human chromosome. The same enzymes cut open a bacterial plasmid, and the insulin gene is inserted into it, so the plasmid becomes the vector. The plasmid is put into a bacterium. The bacteria multiply, and each makes human insulin, which is collected. | Enzymes isolate the insulin gene ; The gene is inserted into a plasmid (vector) ; The vector is put into bacteria ; The bacteria multiply and make insulin | Saying the bacteria are bred selectively ; Saying the whole chromosome is inserted ; Not naming a vector |  | One mark per correct step; accept a virus as the vector.
 EXAM4#biology-u15-61-e2@2: Some farmers grow GM maize that is resistant to herbicides. Evaluate the use of this GM maize. | 4 | Benefits: the field can be sprayed with herbicide to kill weeds without harming the maize, so the maize has less competition and gives a higher yield. Risks: the resistance gene might spread to wild plants, producing herbicide-resistant weeds, and wild flowers and the insects that depend on them could be reduced. Some people think health effects are not fully known. Overall it raises yields, but its effects on wildlife should be monitored. | Weeds killed without killing the crop ; Less competition, so a higher yield ; Gene could spread to wild plants, or wild flowers and insects reduced ; → A reasoned judgement weighing benefits against risks | Giving only benefits ; Saying GM maize kills insects ; No conclusion |  | Up to three marks for benefits and risks; one for a judgement linked to them.
 EV: established | Recombinant human insulin, produced by genetically modified bacteria, was approved for medical use in 1982 and has largely replaced animal insulin.
@@ -6165,17 +7154,20 @@ T: GM crop | A crop plant whose genes have been changed by genetic engineering
 T: Vector | Something used to carry a gene into a cell, such as a plasmid or virus
 T: Plasmid | A small ring of DNA found in bacteria
 T: Herbicide | A chemical that kills weeds
+T: Knockout mouse | A mouse genetically engineered so that one particular gene no longer works
 Q: What is genetic engineering? | Changing an organism's genome by adding a gene from another organism.
 Q: What useful substance is made by engineered bacteria? | Human insulin, to treat diabetes.
 Q: Give two ways crops have been genetically modified. | Any two of: resist insect attack, resist herbicides, resist disease, bigger better fruits.
 Q: Give two concerns about GM crops. | Effects on wild flowers and insects; health effects of eating them not fully explored.
 Q: Higher: what is used to cut out a gene? | Enzymes, which cut DNA at particular places.
 Q: Higher: name two types of vector. | A bacterial plasmid and a virus.
+Q: What is a knockout mouse used for? | Finding out what a gene does, and acting as a model of a human disease for testing treatments.
 SUM: Genetic engineering adds a gene from another organism to change a genome.
 SUM: Bacteria make human insulin; GM crops resist insects, herbicides or disease and give higher yields.
 SUM: Concerns include effects on wild flowers and insects and on human health.
 SUM: Research is exploring genetic modification to treat inherited disorders.
 SUM: Higher: enzymes isolate the gene, a vector carries it into cells, early in development.
+SUM: Knockout mice have one gene switched off, so they can model human diseases and show what genes do.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.4 "Genetic engineering" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology": gene cloning with plasmids, restriction enzymes and transgenic organisms | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
 SRC: National Academies of Sciences, Engineering, and Medicine, "Genetically Engineered Crops: Experiences and Prospects" (2016) | secondary | 2016-05-17 | https://nap.nationalacademies.org/catalog/23395/genetically-engineered-crops-experiences-and-prospects
@@ -6187,6 +7179,7 @@ LV: GCSE · Foundation and Higher
 O: Describe how plants are cloned by tissue culture and by cuttings
 O: Describe how animals are cloned by embryo transplants and by adult cell cloning
 O: Evaluate the benefits and risks of cloning
+O: Describe natural clones in plants and animals, including vegetative propagation and identical twins
 REQ: aqa-gcse-biology:4.6.2.5.a @1
 REQ: aqa-gcse-biology:4.6.2.5.b @1
 REQ: aqa-gcse-biology:4.6.2.5.c @2
@@ -6243,6 +7236,15 @@ P: **Risks and problems:**
 M3@3: What is the main risk of planting a whole field with a single clone? | One disease could kill every plant | The plants will all grow to different heights | The plants will be unable to grow roots | The plants will produce no seeds at all | With no genetic variation, if one plant is not resistant to a disease, none of them are.
 SA3@3: Suggest why a farmer might use embryo transplants rather than natural breeding for a prize dairy herd. | Many calves can be produced from one pair of prize parents in a short time, because the embryos are split and carried by host mothers. All the calves have the same useful genes, so the herd is uniform. | Many offspring from the best parents quickly ; Host mothers carry them, not the prize cow ; All calves share the useful genes
 K: **Benefits**: copy useful organisms **quickly**, save **rare species**, medical research. **Risks**: **no variation** (disease could wipe them out), **low success rate** and health problems in animals, **ethical** concerns.
+H: Natural clones @4
+P: People did not invent cloning. Many plants reproduce asexually by **vegetative propagation**: a new plant grows from part of the parent, not from a seed, so it is a **natural clone**. Strawberry plants send out **runners** that root where they touch the soil, potato plants grow **tubers**, daffodils and onions form **bulbs**, and elm trees send up **suckers** from their roots.
+P: **Horticulturalists** use these natural clones to grow more of a plant they want, quickly and cheaply. They peg down runners, split clumps of bulbs, or cut tubers into pieces, and every new plant has the same useful features as the parent.
+P: **Identical twins** are natural clones in animals. One egg is fertilised and divides into a small ball of cells, which then **splits into two**. Each half grows into a baby, so the twins have the same genes. Embryo transplants in farming copy this natural splitting. Non-identical twins come from two eggs fertilised by two sperm, so they are not clones.
+- Plants: runners, tubers, bulbs and suckers
+- Animals: identical twins from one embryo splitting
+!: "Twins are always clones." Only identical twins are; non-identical twins come from two separate eggs and sperm.
+M1@4: Why are identical twins genetically identical? | They both develop from one fertilised egg that split into two | They come from two eggs fertilised by the same sperm | They were made by adult cell cloning | They grew in the same uterus | One embryo split early on, so both twins have the same genes.
+K: **Vegetative propagation** (**runners**, **tubers**, **bulbs**, **suckers**) makes **natural clones** of plants, used in **horticulture**. **Identical twins** form when one **embryo splits**, so they are natural clones.
 EXAM4#biology-u15-62-e1@2: Describe how adult cell cloning is used to produce a clone of a sheep. | 4 | An unfertilised egg cell has its nucleus taken out. The nucleus of a skin cell from the sheep to be cloned is put into the empty egg. An electric shock makes the egg cell divide to form an embryo. The embryo is put into the womb of a host mother, where it develops into a lamb that is a clone of the sheep that gave the skin cell. | Remove the nucleus from an unfertilised egg cell ; Insert the nucleus from an adult body (skin) cell ; An electric shock makes it divide into an embryo ; The embryo is implanted into the womb of a host mother | Saying the egg is fertilised by sperm ; Saying the clone is of the egg donor ; Describing embryo transplants instead |  | One mark per correct step; steps should be in a logical order.
 EXAM3#biology-u15-62-e2@1: Explain why a nursery might use tissue culture rather than growing plants from seed. | 3 | Seeds come from sexual reproduction, so the plants would vary. Tissue culture gives plants that are genetically identical to a parent with the desired features, so the nursery can sell plants that are all the same. It also produces many plants quickly from a small amount of material, all year round. | Plants from seed vary, because of sexual reproduction ; → So tissue culture gives identical plants with the desired features ; Many plants quickly from little material | Saying tissue culture gives variation ; Saying seeds are clones ; Giving no reason |  | Credit any correct advantage of identical plants, such as uniform size or flowering time.
 EV: established | Plant tissue culture and micropropagation are widely used in horticulture and for conserving endangered plant species.
@@ -6252,17 +7254,22 @@ T: Tissue culture | Growing new plants from small groups of cells on a growth me
 T: Cuttings | Pieces of a plant that grow into new plants
 T: Embryo transplant | Splitting an embryo and putting the identical pieces into host mothers
 T: Adult cell cloning | Putting a body cell's nucleus into an empty egg cell to grow a clone of the adult
+T: Vegetative propagation | Asexual reproduction in plants in which a new plant grows from part of the parent
+T: Runner | A side shoot that grows along the ground and roots to form a new, identical plant
+T: Identical twins | Twins formed when one embryo splits into two, so they have the same genes
 Q: Give two uses of tissue culture. | Preserving rare plant species; producing plants commercially in nurseries.
 Q: What does rooting powder contain? | Plant hormones that help roots grow.
 Q: When must an embryo be split in an embryo transplant? | Before its cells become specialised.
 Q: What is removed from the egg cell in adult cell cloning? | Its nucleus.
 Q: What makes the egg cell start to divide? | An electric shock.
 Q: Who is a cloned animal genetically identical to? | The animal that gave the body cell nucleus.
+Q: How are identical twins formed? | One fertilised egg divides, and the early embryo splits into two.
 SUM: Tissue culture grows identical plants from small groups of cells; it preserves rare species and supplies nurseries.
 SUM: Cuttings are an old, simple way for gardeners to make identical plants.
 SUM: Embryo transplants split an early embryo before its cells specialise and use host mothers.
 SUM: Adult cell cloning: empty egg + adult nucleus + electric shock → embryo → womb.
 SUM: Clones lack variation, so disease is a risk; animal cloning has low success and raises ethical issues.
+SUM: Runners, tubers, bulbs and suckers are natural plant clones; identical twins are natural animal clones from one embryo splitting.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.2.5 "Cloning" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology": reproductive cloning by somatic cell nuclear transfer | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
 SRC: The Roslin Institute, University of Edinburgh, "Dolly the sheep" | secondary | 2026-12-06 | https://www.ed.ac.uk/roslin/about/dolly
@@ -6298,6 +7305,7 @@ P: Darwin's theory took many years to be accepted, for three main reasons:
 - In 1859 there **wasn't enough evidence** to convince many scientists.
 - Nobody knew **how** characteristics were inherited, or what caused variation. This **mechanism** wasn't understood until about **50 years later**, when genes were discovered.
 D: bio-gcse-slow-acceptance
+P: Today, new evidence for evolution is checked by the **scientific community** before it is trusted. Scientists publish in **scientific journals** after **peer review**, where other experts check the methods and conclusions. They also present findings at **conferences** so others can question them and repeat the work. Evidence from comparing DNA (**genomics**) and proteins (**proteomics**) has been confirmed this way and strongly supports evolution.
 !: "Darwin's theory was accepted at once by scientists." Many scientists doubted it for decades, until genetics explained how variation and inheritance work.
 M2@2: Why couldn't Darwin explain how characteristics were inherited? | Genes hadn't been discovered yet | He never studied any animals | He didn't believe in variation | Fossils hadn't been found yet | The mechanism of inheritance only became clear about 50 years after his book.
 SA3@2: Suggest why many people in 1859 did not accept Darwin's theory. | It went against the religious belief that God created every living thing. There was little evidence at the time. Darwin could not explain how characteristics were inherited, because genes were unknown. | Challenged belief that God made all living things ; Not enough evidence at the time ; Mechanism of inheritance unknown
@@ -6319,12 +7327,14 @@ EV: established | Inheritance of acquired characteristics (Lamarckism) is not su
 T: Natural selection | The process by which the individuals best suited to their environment survive and pass on their characteristics
 T: Lamarckism | The idea that changes gained during an organism's life can be passed to its offspring
 T: Theory | A well-tested explanation supported by evidence
+T: Peer review | Checking of a scientist's work by other experts before it is published
 Q: What ship did Darwin sail on? | HMS Beagle, from 1831 to 1836.
 Q: What did Darwin notice about Galápagos finches? | Each island had its own kinds, with beaks suited to different foods.
 Q: Name Darwin's book and its date. | On the Origin of Species, 1859.
 Q: Give one reason the theory was slow to be accepted. | It challenged the belief that God made all living things, there was little evidence, or inheritance wasn't understood.
 Q: How long after the book was the mechanism of inheritance known? | About 50 years.
 Q: What did Lamarck think was inherited? | Changes an organism developed during its life.
+Q: How does peer review help validate new evidence? | Other experts check the methods and conclusions before the work is published.
 SUM: Darwin's voyage, experiments, discussions, geology and fossils led to his theory of natural selection.
 SUM: Individuals vary; the best suited survive and breed; their characteristics are passed on.
 SUM: On the Origin of Species (1859) was controversial.
@@ -6620,6 +7630,7 @@ LV: GCSE · Foundation and Higher
 O: Explain why bacteria can evolve rapidly and how an antibiotic-resistant strain develops and spreads
 O: Describe ways of reducing the rate at which resistant strains develop
 O: Explain why developing new antibiotics is unlikely to solve the problem
+O: Explain how mutation drives the evolution of pathogens and other resistant organisms
 REQ: aqa-gcse-biology:4.6.3.7.a @1
 REQ: aqa-gcse-biology:4.6.3.7.b @1
 REQ: aqa-gcse-biology:4.6.3.7.c @1
@@ -6658,6 +7669,16 @@ P: Developing a **new antibiotic** is **costly and slow**: it can take 10 to 15 
 P: So new antibiotics are **unlikely to keep up** with the appearance of new resistant strains. That is why preventing resistance, by using antibiotics carefully, matters so much.
 M3@3: Why is developing new antibiotics unlikely to solve the problem of resistance? | Resistance evolves faster than new drugs are made | New antibiotics never work on bacteria | Bacteria cannot become resistant to new drugs | There are no more bacteria to study | Developing antibiotics is slow and expensive, while resistant strains appear quickly.
 K: New antibiotics are **costly and slow** to develop, so they're **unlikely to keep up** with new **resistant strains**.
+H: Ongoing evolution: TB, HIV, pests and rats @4
+HOOK: Antibiotic resistance isn't a one-off. Pests, rats and viruses keep evolving too. What do they have in common?
+P: Every case of resistance starts with a random **mutation**, then **natural selection** does the rest.
+D: bio-gcse-resistance-steps
+- **Tuberculosis (TB)**: the bacterium that causes TB has evolved strains resistant to several antibiotics, so patients need long courses of more than one drug.
+- **HIV**: the virus copies its genes with many mistakes, so it **mutates very fast**. New variants escape drugs and the immune system, which is why patients take a mix of drugs.
+- **Pesticide resistance**: insects with a mutation that lets them survive a pesticide go on to breed, so the pesticide works less well each year.
+- **Warfarin-resistant rats**: warfarin is a rat poison. Rats with a resistance allele survived and bred, so in some areas most rats are now resistant.
+M1@4: Why do rat populations exposed to warfarin become mostly resistant over time? | Resistant rats survive and pass on the allele | Warfarin causes every rat that eats it to mutate | Rats learn to avoid eating warfarin in their food | Warfarin makes all the rats breed much faster | The resistance allele arose by chance; warfarin kills non-resistant rats, so resistant ones breed and the allele becomes common.
+K: **Mutation** plus **natural selection** explains ongoing evolution: **drug-resistant TB**, fast-mutating **HIV**, **pesticide-resistant** insects and **warfarin-resistant rats**.
 EXAM4#biology-u15-68-e1@1: Explain how a population of bacteria can become resistant to an antibiotic. | 4 | A mutation in one bacterium makes it resistant to the antibiotic. When the antibiotic is used, the non-resistant bacteria are killed, but the resistant one survives. It reproduces quickly, passing on the resistance allele. So the number of resistant bacteria increases. | A mutation produces a resistant bacterium ; The antibiotic kills the non-resistant bacteria ; The resistant bacteria survive and reproduce ; → So the resistant strain increases in the population | Saying the antibiotic causes the mutation ; Saying the bacteria become immune ; Saying people become resistant |  | Do not accept 'immune' for resistant; the final mark needs the link to the population.
 EXAM3#biology-u15-68-e2@2: Describe three ways to reduce the rate at which antibiotic-resistant strains of bacteria develop. | 3 | Doctors should not prescribe antibiotics for viral or minor infections. Patients should finish the whole course so every bacterium is killed. The use of antibiotics in agriculture should be restricted. | Don't prescribe for viral or minor infections ; Finish the whole course ; Restrict agricultural use | Saying 'take more antibiotics' ; Saying 'use antibiotics on viruses' ; Repeating the same point |  | One mark per correct method; accept hospital hygiene as an alternative only for spread, not development.
 EV: established | Antimicrobial resistance arises by mutation and gene transfer and is selected by antibiotic use; misuse in medicine and agriculture accelerates it.
@@ -6666,17 +7687,20 @@ T: Antibiotic | A medicine that kills bacteria or stops them growing
 T: Strain | A genetic variant of a species of bacterium
 T: Antibiotic resistance | When bacteria are not killed by an antibiotic
 T: MRSA | A strain of Staphylococcus aureus resistant to many antibiotics
+T: Warfarin | A poison used to kill rats, to which some rats have evolved resistance
 Q: Why can bacteria evolve quickly? | They reproduce at a fast rate.
 Q: What produces new strains of bacteria? | Mutations.
 Q: Why does a resistant strain spread? | People aren't immune to it and there's no effective treatment.
 Q: Name a bacterium resistant to many antibiotics. | MRSA.
 Q: Give three ways to slow resistance. | Don't prescribe for viral or non-serious infections; complete the course; restrict use in farming.
 Q: Why won't new antibiotics solve the problem? | They are costly and slow to develop, so can't keep up.
+Q: Why does HIV evolve resistance to drugs so quickly? | It mutates very fast, so new variants that survive the drugs appear often.
 SUM: Bacteria evolve quickly because they reproduce fast.
 SUM: Mutations make new strains; resistant ones survive antibiotics, reproduce and spread.
 SUM: MRSA is resistant to antibiotics.
 SUM: Use antibiotics only when needed, finish the course and restrict farm use.
 SUM: New antibiotics are costly and slow, so unlikely to keep up with resistance.
+SUM: Resistance in TB, HIV, insects and rats shows evolution by natural selection is still happening.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.7 "Resistant bacteria" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: World Health Organization, "Antimicrobial resistance" fact sheet | guidance | 2026-12-06 | https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance
 SRC: NHS, "Antibiotic resistance" | guidance | 2026-12-06 | https://www.nhs.uk/conditions/antibiotics/antibiotic-antimicrobial-resistance/
@@ -6688,6 +7712,7 @@ LV: GCSE · Foundation and Higher
 O: Describe how Linnaeus classified living things by their structure and characteristics
 O: Name the seven levels of the Linnaean system, in order
 O: Use the binomial system and other information to show understanding of the Linnaean system
+O: Define a species, describe the five kingdoms, and use and build dichotomous keys
 REQ: aqa-gcse-biology:4.6.4.a @1
 REQ: aqa-gcse-biology:4.6.4.b @2,3
 REQ: aqa-gcse-biology:4.6.4.c @3
@@ -6731,6 +7756,20 @@ X: The wolf is *Canis lupus*, the coyote is *Canis latrans* and the red fox is *
 M3@3: The brown bear is Ursus arctos. What is its genus? | Ursus | arctos | Ursidae | Mammalia | In a binomial name, the first part (with a capital letter) is the genus.
 SA3@3: Explain how you can tell from their scientific names that Panthera leo and Panthera tigris are closely related. | Both names start with the same genus, Panthera. Organisms in the same genus share more features than those in different genera, so the lion and tiger are closely related, though they are different species. | Same genus, Panthera ; Same genus means many shared features ; Different second name means different species
 K: **Binomial system**: **genus** (capital) + **species** (lower case), in italics, e.g. ***Panthera leo***. The same genus means **closely related**.
+H: Species, kingdoms and keys @4
+HOOK: You find a beetle you've never seen. With no expert nearby, how could you name it in a few minutes?
+P: A **species** is a group of organisms that can breed together to produce **fertile offspring**. Horses and donkeys can mate, but their mules are infertile, so they are different species.
+P: The top level groups living things into **five kingdoms**:
+- **Animals**: multicellular, no cell walls, feed on other organisms.
+- **Plants**: multicellular, cellulose cell walls, photosynthesise. These include **ferns** (spores, no flowers) and **flowering plants** (seeds made in flowers).
+- **Fungi**: cell walls of chitin, feed by digesting food outside their cells.
+- **Prokaryotes**: single cells with no nucleus, such as bacteria.
+- **Protoctists**: mostly single-celled eukaryotes, such as *Amoeba*.
+P: A **dichotomous key** identifies an organism through a series of paired choices, each about one visible feature. To build one, split the organisms into two groups by a clear feature, then keep splitting each group until every organism stands alone.
+D: bio-gcse-classify-evidence
+!: "Use features like size or colour in a key." These vary between individuals; choose features that are clear and fixed, such as number of legs or presence of wings.
+M1@4: Why is a mule not counted as a species? | Mules are infertile and cannot breed | Mules look different from both of their parents | Mules are only ever bred by humans on farms | Mules belong to two different kingdoms at once | A species is defined by producing fertile offspring. Mules cannot breed, so horses and donkeys are separate species.
+K: **Species**: can breed to give **fertile offspring**. **Five kingdoms**: animals, plants, fungi, prokaryotes, protoctists. A **dichotomous key** uses **paired choices** about clear features.
 EXAM2#biology-u15-69-e1@3: Explain the advantage of using binomial names rather than common names. | 2 | Binomial names are the same in every country and language, whereas common names vary. So scientists everywhere know exactly which organism is meant. | Binomial names are the same in every language or country ; → So there is no confusion about which organism is meant | Saying binomial names are shorter ; Saying common names are in Latin ; Not explaining the benefit |  | Accept an example of a confusing common name as part of the explanation.
 EXAM3#biology-u15-69-e2@2: Name the levels of the Linnaean system between kingdom and genus, in order. | 3 | Phylum, then class, then order, then family. | Phylum then class ; Then order ; Then family | Including species or kingdom ; Putting order before class ; Missing a level |  | Three marks for all four in the correct order; two for one error; one for two errors.
 EV: established | Carl Linnaeus introduced consistent binomial nomenclature in Species Plantarum (1753) and Systema Naturae (10th edition, 1758).
@@ -6740,17 +7779,21 @@ T: Binomial system | Naming a species with two parts: genus then species
 T: Genus | A group of closely related species; the first part of a binomial name
 T: Species | The smallest group; organisms that can breed to give fertile offspring
 T: Kingdom | The largest group in the Linnaean system
+T: Dichotomous key | An identification key made of a series of questions, each with two possible answers
+T: Fertile offspring | Young that can themselves reproduce
 Q: Who developed the traditional system of classification? | Carl Linnaeus.
 Q: What did he base groups on? | Structure and characteristics.
 Q: List the seven levels from largest to smallest. | Kingdom, phylum, class, order, family, genus, species.
 Q: Which two levels make up a binomial name? | Genus and species.
 Q: How is a binomial name written? | Genus with a capital letter, species lower case, in italics.
 Q: Why are the lion and tiger closely related? | They share the genus Panthera.
+Q: Name the five kingdoms. | Animals, plants, fungi, prokaryotes and protoctists.
 SUM: Linnaeus classified living things by structure and characteristics.
 SUM: Levels: kingdom, phylum, class, order, family, genus, species.
 SUM: Lower levels contain fewer, more similar organisms.
 SUM: Binomial names give genus then species, e.g. Panthera leo.
 SUM: Binomial names are the same worldwide, avoiding confusion.
+SUM: A species breeds to give fertile offspring; all life fits into five kingdoms, and dichotomous keys identify organisms by paired choices.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.4 "Classification of living organisms" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 20.1 "Organizing Life on Earth": taxonomic levels and binomial nomenclature | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth
 SRC: Natural History Museum, London, "What is taxonomy?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/what-is-taxonomy.html
@@ -6762,6 +7805,7 @@ LV: GCSE · Foundation and Higher
 O: Describe how improvements in microscopes and biochemistry led to new models of classification
 O: Describe the three-domain system and what each domain contains
 O: Interpret evolutionary trees and explain the data they are built from
+O: Describe the five kingdoms, compare archaea with bacteria, and explain why classification is useful but always open to change
 REQ: aqa-gcse-biology:4.6.4.d @1
 REQ: aqa-gcse-biology:4.6.4.e @1
 REQ: aqa-gcse-biology:4.6.4.f @2
@@ -6796,6 +7840,22 @@ D: bio-gcse-evo-tree
 M3@3: What data are used to place extinct organisms on an evolutionary tree? | Fossil data | DNA from living cells | Blood samples | Their binomial names alone | Extinct organisms can only be studied from fossils.
 SA3@3: Suggest why classification based on DNA can differ from classification based on appearance. | Organisms can look similar because they live in similar environments, not because they are closely related. DNA shows how many genetic differences there are, which reflects how recently they shared a common ancestor. So DNA can reveal relationships that appearance hides. | Similar appearance can come from similar environments ; DNA shows genetic similarity ; Reflects how recently they shared a common ancestor
 K: **Evolutionary trees** show how scientists believe organisms are **related**, drawing on **classification data** about living species and **fossil data** for extinct ones.
+H: Five kingdoms, two kinds of prokaryote @4
+P: Before the three-domain system, many biologists sorted living things into **five kingdoms**:
+- **Prokaryotae**: single cells with **no nucleus**, such as bacteria.
+- **Protoctista**: eukaryotes that are mostly **single-celled**, such as Amoeba.
+- **Fungi**: eukaryotes with walls made of **chitin** that absorb their food from their surroundings.
+- **Plantae**: many-celled eukaryotes with **cellulose** walls that **photosynthesise**.
+- **Animalia**: many-celled eukaryotes with **no cell walls** that eat other organisms.
+P: Archaea and bacteria both lack a nucleus, so both are **prokaryotes**. Chemical analysis shows three key differences between them:
+- **Lipids in the membrane**: archaea have branched chains joined by ether links; bacteria have fatty acids joined by ester links.
+- **rRNA**: the base sequences of their ribosomal RNA differ a lot.
+- **Cell walls**: bacterial walls contain **peptidoglycan**; archaea walls do not.
+P: Classification **organises** millions of species, gives each a name scientists everywhere share, and shows how groups are **related**. But every system is **provisional**: new evidence can move an organism to a different group.
+D: bio-gcse-three-domains
+!: "Archaea are just a type of bacteria." Both are prokaryotes, but their lipids, rRNA and walls differ so much that they form separate domains.
+M1@4: Which substance is found in the cell walls of bacteria but not archaea? | Peptidoglycan | Cellulose fibres | Chitin chains | Lignin layers | Bacterial walls contain peptidoglycan; archaea build their walls without it.
+K: **Five kingdoms**: **Prokaryotae**, **Protoctista**, **Fungi**, **Plantae**, **Animalia**. **Archaea** and **bacteria** are both prokaryotes but differ in **membrane lipids**, **rRNA** and **cell walls**. Classification is useful but always **provisional**.
 EXAM3#biology-u15-70-e1@1: Explain why new models of classification have been proposed since Linnaeus. | 3 | Better microscopes showed internal structures of cells. Chemical analysis of DNA became possible as understanding of biochemical processes improved. So relationships were found that appearance had hidden, and new models were needed. | Better microscopes showed internal structures ; Chemical analysis of DNA became possible ; → So relationships were found that appearance had hidden | Saying Linnaeus used DNA ; Saying new species were invented ; Not linking new evidence to new models |  | The third mark needs the link between new evidence and changing the classification.
 EXAM3#biology-u15-70-e2@2: Describe the three-domain system. | 3 | Carl Woese divided organisms into three domains using evidence from chemical analysis. Archaea are primitive bacteria, mostly found in extreme environments; bacteria are the true bacteria; eukaryota include protists, fungi, plants and animals. | Archaea: primitive bacteria, mostly found in extreme environments ; Bacteria: true bacteria ; Eukaryota: protists, fungi, plants and animals | Naming kingdoms instead of domains ; Saying archaea have a nucleus ; Missing one domain |  | One mark for each correctly described domain.
 EV: established | Carl Woese and colleagues identified the Archaea from ribosomal RNA sequences in 1977 and proposed the three domains Archaea, Bacteria and Eukarya in 1990.
@@ -6804,17 +7864,21 @@ T: Domain | The highest level of classification, above kingdom
 T: Archaea | Primitive bacteria, mostly found in extreme environments
 T: Eukaryota | Organisms whose cells contain a nucleus: protists, fungi, plants and animals
 T: Evolutionary tree | A diagram showing how scientists believe organisms are related
+T: Prokaryotae | The kingdom of single-celled organisms that have no nucleus
+T: Peptidoglycan | A polymer of sugars and amino acids found in bacterial cell walls
 Q: What two developments led to new classification models? | Better microscopes and better understanding of biochemical processes.
 Q: Who developed the three-domain system? | Carl Woese.
 Q: What kind of evidence was it based on? | Chemical analysis, such as comparing DNA and RNA.
 Q: Name the three domains. | Archaea, bacteria and eukaryota.
 Q: Where do archaea usually live? | Extreme environments, such as hot springs.
 Q: What data are evolutionary trees built from? | Current classification data for living species, and fossils for extinct ones.
+Q: Give three ways archaea differ from bacteria. | Their membrane lipids, their ribosomal RNA and the make-up of their cell walls.
 SUM: Better microscopes and biochemistry gave new evidence about relationships.
 SUM: New evidence led to new models of classification.
 SUM: Carl Woese's three-domain system is based on chemical analysis.
 SUM: Domains: archaea, bacteria and eukaryota.
 SUM: Evolutionary trees use classification data and fossil data to show relationships.
+SUM: Five kingdoms came before three domains; archaea and bacteria differ chemically, and all classification can change.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.4 "Classification of living organisms" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: Woese, C. R., Kandler, O. and Wheelis, M. L., "Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya", PNAS 87 (12), 4576–4579 | primary | 1990-06-01 | https://doi.org/10.1073/pnas.87.12.4576
 SRC: OpenStax, Biology 2e, section 20.2 "Determining Evolutionary Relationships" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships
@@ -6894,6 +7958,8 @@ LV: GCSE · Foundation and Higher (biology only)
 O: Construct and describe pyramids of biomass from data
 O: Explain how biomass is lost between trophic levels and how this limits the number of organisms at each level
 O: Calculate the efficiency of biomass transfer between trophic levels
+O: Compare pyramids of numbers, biomass and energy, and explain why short food chains are more efficient
+O: Explain how humans increase the efficiency of food production and how this affects sustainability
 REQ: aqa-gcse-biology:4.7.4.2.a @1
 REQ: aqa-gcse-biology:4.7.4.2.b @1
 REQ: aqa-gcse-biology:4.7.4.3.a @1,2
@@ -6939,6 +8005,29 @@ X: Caterpillars have a biomass of 60 g/m²; the blue tits that eat them have 8 g
 NUM3@3: A field has 2400 kg of grass and 216 kg of rabbits. Calculate the percentage efficiency of biomass transfer from grass to rabbits. | 9 | 0 | % | efficiency = 216 ÷ 2400 × 100 = 9 per cent
 M3@3: A level has 300 kg of biomass and the level above has 30 kg. What is the efficiency as a fraction? | 1/10 | 1/30 | 10 | 1/3 | Divide the higher level by the lower: 30 ÷ 300 = 1/10, which is 10%.
 K: **Efficiency** = higher level ÷ lower level (**fraction**), × 100 for a **percentage**.
+H: Pyramids of energy and short food chains @4
+HOOK: One field can feed far more people growing wheat than raising cattle. Why?
+P: There are three kinds of ecological pyramid:
+- A **pyramid of numbers** counts organisms at each level; it can be an odd shape, for example when one oak tree feeds thousands of caterpillars.
+- A **pyramid of biomass** shows dry mass; it can be inverted when producers such as plankton reproduce fast but are eaten quickly.
+- A **pyramid of energy** shows the energy passed through each level in a set area over a year. It is **never inverted**, because energy is lost at every stage.
+D: bio-gcse-biomass-losses
+P: At each level, energy is lost as **heat** from respiration, in **egestion** (faeces) and in **excretion** (urine), and in parts that are not eaten. So by the fourth or fifth level there is too little energy left to support another population. This is why food chains rarely have more than five levels.
+P: Each extra link loses energy, so **short food chains** deliver more of the producers' energy to the top. If humans eat **crops** directly rather than eating animals fed on crops, far more of the energy captured by plants reaches people, so the same land can feed more of them.
+M1@4: Why is a pyramid of energy never inverted? | Energy is lost at every level | Organisms at the top are much larger | Producers reproduce very quickly | Biomass is always measured dry | Energy only decreases going up, so each bar must be narrower than the one below.
+K: Pyramids of **numbers** and **biomass** can be odd shapes, but a pyramid of **energy** is never inverted. Energy lost as **heat**, in **egestion** and **excretion** limits chains to about five levels, so **short chains**, and eating **crops**, feed more people.
+H: Farming for efficiency @5
+P: To measure biomass transfer, samples are dried to constant mass, so water does not distort the results. Then:
+- **efficiency** = biomass transferred to the next level ÷ biomass taken in × 100
+P: Farmers raise efficiency by cutting losses:
+- Animals kept indoors, warm and with little room to move use less energy for keeping warm and moving, so more goes into growth.
+- High-protein feed helps animals grow quickly.
+- Pesticides and fungicides stop other organisms taking a share of the crop.
+- Harvesting animals young, while they are still growing fast, makes the most of their feed.
+D: bio-gcse-biomass-pyramid
+P: These methods raise welfare concerns, and feeding crops to livestock still wastes much of the biomass. Producing more food from less land, water and fuel, such as eating more plants, makes food production more **sustainable**.
+M1@5: Why do animals kept in warm sheds convert more feed into biomass? | Less energy goes on warmth and moving | They respire faster in the warmth | They eat less food each day | They excrete more urea in urine | Less energy is lost as heat in respiration, so more is available for growth.
+K: **Efficiency** = biomass transferred ÷ biomass taken in × 100, using **dry mass**. Keeping animals **warm** and **still**, using **high-protein feed** and controlling **pests** raise efficiency, but eating more **plants** is more **sustainable**.
 EXAM4#biology-u15-101-e1@2: Explain why biomass is lost between trophic levels. | 4 | Part of the food passes through unabsorbed and is egested as faeces. Of what is absorbed, some leaves as waste: carbon dioxide and water from respiration, and urea and water in urine. Much of the glucose is used in respiration to release energy for movement and keeping warm. So only about 10% of the biomass becomes new tissue for the next level. | Some is egested as faeces ; Waste lost as carbon dioxide and water from respiration, or urea in urine ; Much glucose is used in respiration ; → So only about 10% becomes new tissue | Saying energy is used up ; Saying biomass is destroyed by digestion ; Giving no percentage or link to the next level |  | The final mark needs the link to new tissue for the next level.
 EXAM2#biology-u15-101-e2@3: Calculate the percentage efficiency of transfer from plankton (4500 g/m²) to small fish (360 g/m²). | 2 | Efficiency = 360 ÷ 4500 × 100 = 8 per cent. | 360 ÷ 4500 × 100 ; 8 per cent | Dividing the wrong way round ; Forgetting to multiply by 100 ; Giving no unit |  | Allow 1 mark for 0.08 without conversion to a percentage.
 EV: established | Typical ecological efficiencies between trophic levels are around 10%, ranging from about 5% to 20%.
@@ -6947,17 +8036,21 @@ T: Biomass | The mass of living material
 T: Pyramid of biomass | A diagram showing the biomass at each trophic level, drawn to scale
 T: Egestion | Getting rid of undigested food as faeces
 T: Efficiency | The fraction or percentage of biomass passed to the next level
+T: Pyramid of energy | A diagram showing the energy passing through each trophic level in a set area and time
+T: Pyramid of numbers | A diagram showing how many organisms there are at each feeding level
 Q: What does a pyramid of biomass show? | The relative amount of biomass at each trophic level.
 Q: About what percentage of light do producers capture? | About 1%.
 Q: About what percentage of biomass passes up each level? | About 10%.
 Q: Give three ways biomass is lost between levels. | Faeces, urine, and carbon dioxide and water from respiration.
 Q: How do you calculate transfer efficiency? | Biomass at higher level ÷ biomass at lower level, × 100 for a percentage.
 Q: Why are there fewer organisms at higher trophic levels? | Less biomass reaches each level, so it can support fewer organisms.
+Q: Why can eating crops feed more people than eating livestock? | Less energy is lost, because the food chain is shorter.
 SUM: Pyramids of biomass are drawn to scale with producers at the bottom.
 SUM: Producers capture about 1% of incident light.
 SUM: About 10% of biomass passes to the next level.
 SUM: Biomass is lost in faeces, urine and respiration.
 SUM: Efficiency = higher level ÷ lower level × 100.
+SUM: Pyramids of energy are never inverted; short food chains and efficient farming pass more biomass to humans, though eating more plants is the most sustainable choice.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.7.4.2 "Pyramids of biomass" and 4.7.4.3 "Transfer of biomass" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 46.2 "Energy Flow through Ecosystems": ecological pyramids and efficiency | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems
 SRC: OpenStax, Biology 2e, section 46.1 "Ecology of Ecosystems" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems
@@ -6969,6 +8062,7 @@ LV: GCSE · Foundation and Higher (biology only)
 O: Define food security
 O: Describe biological factors that threaten food security
 O: Explain why sustainable methods are needed to feed the world's population
+O: Explain how birth and death rates change human population size, and why cereals matter for food security
 REQ: aqa-gcse-biology:4.7.5.1.b @1
 REQ: aqa-gcse-biology:4.7.5.1.a @2
 REQ: aqa-gcse-biology:4.7.5.1.c @2
@@ -7004,6 +8098,17 @@ P: To feed everyone now and in the future, we need **sustainable** ways of produ
 M3@3: Why does eating more plants help feed more people? | Less biomass is lost in a shorter food chain | Plants contain more protein than meat | Animals use no energy for movement | Plants need no water to grow | About 90% of biomass is lost at each step, so eating producers directly feeds more people per hectare.
 SA3@3: Suggest why the world needs sustainable methods of food production. | The population is growing, so more food is needed. If we use up soil, water or fish stocks faster than they are replaced, food production will fall in future. Sustainable methods keep producing food without damaging the environment. | Growing population needs more food ; Using resources too fast reduces future production ; Sustainable methods protect the environment while producing food
 K: **Sustainable** methods produce enough food without using resources faster than they're replaced.
+H: Population growth and staple foods @4
+HOOK: The world's population passed 8 billion in 2022. What makes a population grow, and which crops feed most of those people?
+P: A human population grows when the **birth rate** is higher than the **death rate**.
+D: bio-gcse-population-food
+- **Birth rate** falls with better **education** (especially for women), access to **contraception**, and lower child death rates, so families choose to have fewer children.
+- **Death rate** falls with better **healthcare**, **vaccination**, **clean water**, **sanitation** and a reliable **food supply**.
+- When death rates fall faster than birth rates, the population grows quickly.
+P: **Cereals** such as **rice**, **wheat** and **maize** are **staple foods**: they supply most of the energy in the diets of billions of people. They are cheap, high in **starch**, easy to store, and give a large yield per hectare.
+!: "A bigger population is only caused by more babies." Falling death rates matter just as much: people living longer also increase the population.
+M1@4: Which change would make a human population grow fastest? | The death rate falls while the birth rate stays high | Both birth and death rates rise equally | The birth rate falls below the death rate | Both birth and death rates fall equally | The population grows by the gap between births and deaths, so a falling death rate with a high birth rate widens that gap.
+K: Population grows when **birth rate** exceeds **death rate**; healthcare, clean water and food lower deaths, education and contraception lower births. **Cereals** (rice, wheat, maize) are the world's **staple foods**.
 EXAM4#biology-u15-102-e1@2: Describe four factors that threaten food security. | 4 | An increasing birth rate means more people to feed. New pests and pathogens destroy crops and animals. Environmental changes, such as rains failing, cause crops to fail. Conflicts can cut off water or food supplies. | Increasing birth rate ; New pests or pathogens ; Environmental change, e.g. rains failing ; Conflict, costs of inputs, or changing diets | Repeating the same factor ; Giving solutions instead of threats ; Vague answers such as 'bad weather' with no effect |  | Accept the cost of agricultural inputs or changing diets for the last mark.
 EXAM2#biology-u15-102-e2@1: Define food security and give one reason why it is a growing challenge. | 2 | Food security is having enough food for everyone in a population. It is a growing challenge because the world population is still increasing. | Having enough food for everyone in a population ; The world population is increasing | Defining it as food safety ; Giving no reason ; Saying the population is falling |  | Accept any valid threat as the reason.
 EV: established | The FAO estimates that around 700–750 million people faced hunger in 2023.
@@ -7012,17 +8117,21 @@ T: Food security | Having enough food for everyone in a population
 T: Famine | A severe shortage of food in an area, causing hunger and death
 T: Pathogen | A microorganism that causes disease
 T: Sustainable | Able to continue without using up resources or harming the environment
+T: Staple food | A food eaten regularly that supplies most of a population's energy
+T: Birth rate | The number of live births per 1000 people per year
 Q: What is food security? | Having enough food for everyone in a population.
 Q: Give two biological threats to food security. | Any two of new pests, new pathogens, failed rains or a rising birth rate.
 Q: How do changing diets in developed countries affect others? | Scarce food is transported away from where it is grown.
 Q: How can conflict affect food security? | It can cut off supplies of water or food.
 Q: What does 'sustainable' mean? | Able to continue without using up resources or harming the environment.
 Q: Why does eating more plants help food security? | Less biomass is lost in shorter food chains.
+Q: Why are cereals so important to world food security? | They are staple foods: cheap, starchy, easy to store, and supply most of the energy for billions of people.
 SUM: Food security means having enough food for everyone in a population.
 SUM: The world population is still rising.
 SUM: Threats include birth rate, diets, pests, pathogens, failed rains, costs and conflict.
 SUM: Scarce food is sometimes transported to richer countries.
 SUM: Sustainable methods are needed to feed everyone.
+SUM: Birth and death rates set population growth, and cereals supply most of the world's food energy.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.5.1 "Factors affecting food security" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: FAO, "The State of Food Security and Nutrition in the World 2024" | primary | 2024-07-24 | https://www.fao.org/publications/home/fao-flagship-publications/the-state-of-food-security-and-nutrition-in-the-world
 SRC: United Nations, "World Population Prospects 2024" | primary | 2024-07-11 | https://population.un.org/wpp/
@@ -7034,6 +8143,7 @@ LV: GCSE · Foundation and Higher (biology only)
 O: Explain how limiting movement and controlling temperature make food production more efficient
 O: Evaluate intensive farming of animals
 O: Explain how net size and fishing quotas help conserve fish stocks
+O: Explain what makes a resource sustainable, describe how forests and fish stocks can be conserved, and evaluate monocultures and intensive crop farming
 REQ: aqa-gcse-biology:4.7.5.2.a @1
 REQ: aqa-gcse-biology:4.7.5.2.b @1
 REQ: aqa-gcse-biology:4.7.5.3.a @3
@@ -7068,6 +8178,15 @@ D: bio-gcse-fish-quota
 M3@3: Why do larger mesh sizes help conserve fish stocks? | Young fish escape and grow up to breed | More fish of every size are caught | Fish swim into the nets more easily | Nets last for a longer time | Letting young fish escape means they can reach breeding age.
 SA3@3: Explain why fishing quotas help to keep fish stocks sustainable. | Quotas limit how many fish of each species can be caught. So enough fish are left in the sea to breed. This keeps the population at a level where it can replace the fish that are caught. | Limit the number or mass of fish caught ; Enough fish are left to breed ; Population is maintained or can recover
 K: **Fish stocks** must be kept at breeding levels. Larger **mesh size** lets **young fish** escape; **fishing quotas** limit the catch.
+H: Sustainable resources and crop farming @4
+P: A **sustainable resource** is replaced at least as fast as people use it, so it never runs out. Forests and fish stocks can be managed this way.
+- **Forests**: replanting trees that are cut down, **quotas** on how many trees are felled, **protected areas** and **education** about why forests matter.
+- **Fish stocks**: as well as mesh size and quotas, **closed seasons** stop fishing while fish breed, **protected areas** ban fishing in some places, **monitoring** checks numbers and **education** explains the rules.
+- **Monocultures**: one crop over a large area. Advantages: easier to plant, spray and harvest by machine, so food is cheaper. Disadvantages: fewer habitats, lower **biodiversity**, and pests or diseases spread quickly through the crop.
+- **Fertilisers** and **pesticides** raise yields, but run-off can pollute rivers and pesticides can kill harmless insects. **Disease control** with chemicals or resistant varieties protects crops but costs money.
+D: bio-gcse-fish-quota
+M1@4: Which method lets fish breed without being caught? | Closed seasons | Larger fishing fleets | Monocultures | Smaller mesh size | A closed season bans fishing during the breeding season, so more young fish are produced.
+K: A **sustainable resource** is replaced as fast as it is used. Conserve forests by **replanting**, quotas and protected areas; fish by **closed seasons**, protected areas and **monitoring**. **Monocultures** are efficient but reduce **biodiversity**.
 EXAM3#biology-u15-103-e1@1: Explain how keeping cattle indoors in a warm shed increases the efficiency of meat production. | 3 | The cattle can't move around much, so less energy is used for movement. The shed is warm, so less energy is used keeping warm. So more of the energy from their food is used for growth, producing more meat from the same feed. | Movement is limited, so less energy used moving ; Warm conditions, so less energy used keeping warm ; → So more energy for growth | Saying they eat less ; Saying they make more energy ; No link to growth |  | The third mark needs the link to growth.
 EXAM3#biology-u15-103-e2@3: Describe two methods used to conserve fish stocks and explain why they are needed. | 3 | Fish stocks are declining because of overfishing, so fish must be left to breed or species may disappear. Nets with a larger mesh size let young fish escape and grow to breed. Fishing quotas limit the amount of fish that can be caught. | Fish stocks are declining, so enough must be left to breed ; Larger mesh size lets young fish escape ; Fishing quotas limit the catch | Saying quotas ban all fishing ; Saying small mesh lets fish escape ; No reason why conservation is needed |  | One mark for the reason and one for each method.
 EV: established | Modern broiler chickens reach slaughter weight in about 5–7 weeks, roughly half the time of mid-20th-century breeds.
@@ -7077,17 +8196,22 @@ T: Free range | Animals allowed to move outdoors
 T: Fish stock | The number of a species of fish in an area
 T: Fishing quota | A limit on the amount of fish that can be caught
 T: Mesh size | The size of the holes in a fishing net
+T: Sustainable resource | A resource that is replaced at least as fast as it is used, so it does not run out
+T: Monoculture | Growing a single crop over a large area
+T: Closed season | A time of year, usually the breeding season, when fishing is not allowed
 Q: How does limiting movement increase efficiency? | Less energy is used for movement, so more goes into growth.
 Q: Why are some animals fed high protein foods? | To make them grow faster.
 Q: Give one ethical objection to intensive farming. | Animals can't behave naturally, which many think is cruel.
 Q: Why are fish stocks declining? | Overfishing: fish are caught faster than they can breed.
 Q: How does net mesh size help fish stocks? | Larger holes let young fish escape to breed.
 Q: What is a fishing quota? | A limit on the amount of each species that can be caught.
+Q: Give one advantage and one disadvantage of a monoculture. | It is easy to farm by machine, so food is cheaper; but it reduces biodiversity and lets pests spread quickly.
 SUM: Limiting movement and warmth cut energy lost to surroundings.
 SUM: High protein food makes animals grow faster.
 SUM: Intensive farming raises welfare and disease concerns.
 SUM: Fish stocks must stay at a level where breeding continues.
 SUM: Mesh size and quotas keep fishing sustainable.
+SUM: Sustainable resources are replaced as fast as they are used; monocultures trade biodiversity for efficiency.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.7.5.2 "Farming techniques" and 4.7.5.3 "Sustainable fisheries" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: FAO, "The State of World Fisheries and Aquaculture 2024" | primary | 2024-06-07 | https://www.fao.org/publications/home/fao-flagship-publications/the-state-of-world-fisheries-and-aquaculture
 SRC: Marine Conservation Society, "Good Fish Guide" | guidance | 2026-12-07 | https://www.mcsuk.org/goodfishguide/
@@ -7182,6 +8306,9 @@ D: bio-gcse-random-quadrats
 P: To estimate the population, scale up from the area you sampled to the whole area:
 E: estimated population = (total area ÷ area sampled) × number counted
 D: bio-gcse-population-estimate
+P: **Other ways to place quadrats.** In **systematic sampling**, quadrats go at **regular intervals**, for example every 5 m along a line. This suits an area where conditions change from one side to the other. In **stratified sampling**, you split the habitat into zones that are clearly different, such as shaded and open ground, then sample each zone in proportion to its size, so no zone is missed. Choosing spots by eye (**non-random** sampling) is quick but **biased**.
+P: **Sample the whole range.** Use enough quadrats to find the **rare** species as well as the common ones. Too few samples can miss species and make a habitat look less varied than it really is.
+M1@1: A field is half shaded by trees and half in full sun. Which method makes sure both areas are sampled fairly? | Stratified sampling | Choosing places by eye | Placing every quadrat in the centre | Using one large quadrat | Stratified sampling splits the field into the two zones and samples each in proportion to its area.
 X: A field is 20 m × 30 m. A student counted 45 daisies in 10 quadrats, each 0.5 m × 0.5 m. Estimate the number of daisies in the field.
 > Total area = 20 × 30 = 600 m^{2}.
 > Area of one quadrat = 0.5 × 0.5 = 0.25 m^{2}, so the area sampled = 10 × 0.25 = 2.5 m^{2}.
@@ -7236,6 +8363,8 @@ T: Random sampling | Choosing sample positions by chance, so the sample is not b
 T: Population | The number of individuals of one species in an area
 T: Distribution | Where a species is found in an area
 T: Median | The middle value when a set of values is put in order
+T: Systematic sampling | Taking samples at regular intervals, such as along a line
+T: Stratified sampling | Dividing a habitat into different zones and sampling each one in proportion to its size
 Q: Why are quadrats placed at random? | To avoid bias, so the sample represents the whole area.
 Q: How do you choose random positions for quadrats? | Use random numbers as coordinates along two tapes at right angles.
 Q: Give the equation for estimating a population. | (Total area ÷ area sampled) × number counted.
@@ -7244,11 +8373,13 @@ Q: How are quadrats placed along a transect? | At regular intervals.
 Q: What is the mode? | The value that appears most often.
 Q: What can you use for plants that are hard to count? | Percentage cover.
 Q: Why doesn't a correlation along a transect prove cause? | Other factors may change along the transect too.
+Q: When is systematic sampling better than random sampling? | When conditions change gradually across an area, such as from a hedge into a field.
 SUM: Place quadrats at random, using random coordinates, so the sample isn't biased.
 SUM: Estimated population = (total area ÷ area sampled) × number counted.
 SUM: A transect has quadrats at regular intervals along a line; count the plants and measure a factor such as light at each.
 SUM: Mean = total ÷ number of values; median = middle value; mode = most common value.
 SUM: More quadrats, a rule for edge plants and careful identification improve the results; a correlation doesn't prove cause.
+SUM: Random, systematic and stratified sampling each suit different habitats, and enough samples are needed to include rare species.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.2.1 "Levels of organisation": transects and quadrats, mean, median and mode, and required practical activity 9 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: AQA, GCSE Biology (8461) Required practical handbook, "Field investigations": random quadrats placed with numbered coordinates along two tapes at right angles, scaling up to estimate a population, and a transect from a tree into open ground with a light meter | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 SRC: OpenStax, Biology 2e, section 45.1 "Population Demography": multiple quadrat samples at random locations are used to estimate population size and density | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/45-1-population-demography
@@ -7348,6 +8479,7 @@ LV: GCSE · Foundation and Higher
 O: Describe how ecologists group living things, from a single organism up to a whole ecosystem
 O: Describe what plants and animals compete for, and suggest the factors organisms compete for in a given habitat
 O: Explain interdependence and what makes a community stable
+O: Describe parasitism and mutualism, and explain how competition affects survival and breeding success
 REQ: aqa-gcse-biology:4.7.1.1.a @1,3
 REQ: aqa-gcse-biology:4.7.1.1.c @1
 REQ: aqa-gcse-biology:4.7.1.1.d @1
@@ -7391,6 +8523,15 @@ P: In the exam you may need to **extract** data from **charts**, **graphs** or *
 !: "If a predator is removed, its prey will just increase and everything else stays the same." Changes spread: more prey eat more of their food, which affects other species too.
 M3@3: Foxes are removed from an island where they ate rabbits. What is the most likely first effect? | The number of rabbits increases | The number of rabbits falls | The amount of grass increases | Nothing changes at all | With no predators, more rabbits survive, so the population rises; then grass may decrease.
 K: **Interdependence**: species depend on each other for **food**, **shelter**, **pollination** and **seed dispersal**; removing one affects the **whole community**. A **stable community**: species and factors **in balance**, population sizes roughly **constant**.
+H: Parasites, partners and competition @4
+HOOK: A tapeworm and a bee both depend on another species. What makes one a pest and the other a partner?
+P: Some species depend closely on another species:
+- In **parasitism**, the **parasite** lives on or in a **host** and gains food from it, harming the host. Examples: tapeworms, fleas, head lice.
+- In **mutualism**, both species benefit. Bees get nectar and carry pollen between flowers; bacteria in clover root nodules get sugars and give the plant nitrogen compounds.
+P: Competition can be between members of the **same species** (**intraspecific**) or between **different species** (**interspecific**). Organisms that win more food, space or mates are more likely to **survive** and **breed**, while losers may starve or fail to reproduce. Intraspecific competition is often fiercer, because the individuals need exactly the same resources.
+D: bio-gcse-interdependence
+M1@4: Which is an example of mutualism? | Bees pollinating flowers they feed from | A flea feeding on a dog's blood | Two robins fighting over a territory | A fox hunting and eating a rabbit | Both the bee and the flower benefit, so this is mutualism. The flea is a parasite, the robins are competing, and the fox is a predator.
+K: **Parasitism**: parasite gains, **host** is harmed. **Mutualism**: **both** gain. **Intraspecific** and **interspecific** competition decide who **survives** and **breeds**.
 EXAM3#biology-u15-89-e1@1: Describe the difference between a population, a community and an ecosystem. | 3 | A population is all the organisms of one species living in an area. A community is all the populations of different species living in that habitat. An ecosystem is a community interacting with the non-living parts of its environment. | Population: one species in an area ; Community: all the populations of different species ; Ecosystem: community plus non-living (abiotic) parts | Saying a population includes several species ; Confusing community and ecosystem ; Leaving out the abiotic parts |  | One mark for each correctly defined term.
 EXAM3#biology-u15-89-e2@3: Explain what would happen in a meadow community if a disease killed most of the bees. | 3 | Bees pollinate many flowering plants, so fewer flowers would be pollinated and fewer seeds and fruit would form. So there would be fewer new plants, and animals that eat the seeds, fruit or plants would have less food, so their numbers could fall. | Bees pollinate flowering plants ; Fewer seeds or fruit are made ; → So animals depending on those plants have less food and decrease | Saying plants would grow better ; Only saying 'the food chain is affected' ; Missing the role of pollination |  | Credit any valid chain of effects that shows interdependence.
 EV: established | Ecological communities are structured by competition, predation and mutualisms such as pollination and seed dispersal; removing key species can cause cascading effects.
@@ -7400,17 +8541,22 @@ T: Community | All the populations of different species living in a habitat
 T: Ecosystem | The interaction of a community with the non-living parts of its environment
 T: Interdependence | The way species in a community depend on each other
 T: Stable community | A community whose population sizes stay roughly constant
+T: Parasitism | A relationship in which one organism lives on or in a host and harms it
+T: Mutualism | A relationship between two species in which both benefit
+T: Intraspecific competition | Competition between members of the same species
 Q: What is a population? | All the organisms of one species living in an area.
 Q: What makes an ecosystem different from a community? | An ecosystem includes the non-living (abiotic) parts.
 Q: What do plants compete for? | Light, space, water and mineral ions.
 Q: What do animals compete for? | Food, mates and territory.
 Q: Give three ways species depend on each other. | Food, shelter, pollination and seed dispersal (any three).
 Q: What is a stable community? | One where populations and conditions are balanced, so population sizes stay roughly constant.
+Q: What is the difference between parasitism and mutualism? | In parasitism one species gains and the host is harmed; in mutualism both gain.
 SUM: Individual, population, community, ecosystem: each level contains the last.
 SUM: An ecosystem is a community interacting with its abiotic surroundings.
 SUM: Plants compete for light, space, water and mineral ions; animals for food, mates and territory.
 SUM: Species depend on each other: interdependence.
 SUM: In a stable community, population sizes stay roughly constant.
+SUM: Parasites harm their hosts, mutualistic partners both gain, and competition within and between species decides who survives and breeds.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.1.1 "Communities" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 45.6 "Community Ecology": competition, predation and keystone species | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/45-6-community-ecology
 SRC: OpenStax, Biology 2e, section 46.1 "Ecology of Ecosystems" | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems
@@ -7648,6 +8794,7 @@ LV: GCSE · Foundation and Higher
 O: Explain why materials must be recycled in ecosystems
 O: Describe the carbon cycle and the water cycle and explain why they matter to living organisms
 O: Explain the role of microorganisms in returning carbon and mineral ions
+O: Describe how microorganisms recycle nitrogen, and how people affect nutrient cycles
 REQ: aqa-gcse-biology:4.7.2.2.a @1,2
 REQ: aqa-gcse-biology:4.7.2.2.b @1
 REQ: aqa-gcse-biology:4.7.2.2.c @2
@@ -7689,6 +8836,17 @@ P: Without decomposers, dead material would pile up, carbon would be locked away
 M3@3: How do microorganisms return carbon to the atmosphere? | By respiring as they decay dead material | By photosynthesising in the soil | By burning fossil fuels | By making mineral ions | As decomposers feed and respire, they release carbon dioxide.
 SA3@3: Explain why decomposers are important for plants. | Decomposers break down dead organisms and waste. As they respire they release carbon dioxide, which plants use for photosynthesis. They also release mineral ions into the soil, which plants absorb through their roots. | Break down dead material and waste ; Release carbon dioxide used in photosynthesis ; Release mineral ions absorbed by roots
 K: **Microorganisms** (decomposers) return **carbon dioxide** to the air by **respiring** and **mineral ions** to the **soil**.
+H: The nitrogen cycle @4
+P: Living things need **nitrogen** to make proteins and DNA. The air is about 78% nitrogen gas, but plants cannot use it directly; they take in **nitrate ions** from the soil. Microorganisms keep nitrogen moving round the cycle:
+- **Decomposers** (bacteria and fungi) break down proteins and urea in dead matter and waste, releasing **ammonium** ions.
+- **Nitrifying bacteria** (such as *Nitrosomonas* and *Nitrobacter*) turn ammonium into nitrites and then **nitrates**. They need oxygen.
+- **Nitrogen-fixing bacteria** turn nitrogen gas into nitrogen compounds. Some live free in the soil (*Azotobacter*); others (*Rhizobium*) live in **root nodules** of plants such as peas and clover. Lightning also fixes some nitrogen.
+- **Denitrifying bacteria** turn nitrates back into nitrogen gas. They thrive in waterlogged soil, where there is little oxygen.
+P: Human activity changes these cycles. Farmers add **fertiliser** to replace nitrates removed in crops, but excess runs off into water. Burning fossil fuels and clearing forests add carbon dioxide to the air; planting trees and protecting peat bogs help take it back out. Where fresh water is scarce, **desalination** can remove salt from seawater to make drinkable water.
+D: bio-gcse-decomposers-return
+!: "Plants take nitrogen gas straight from the air." Plants absorb nitrogen as nitrate ions through their roots; only some bacteria can use nitrogen gas.
+M1@4: Which bacteria convert nitrogen gas into compounds that plants can use? | Nitrogen-fixing bacteria | Denitrifying bacteria | Decomposers | Nitrifying bacteria | Nitrogen-fixing bacteria, such as Rhizobium in root nodules, turn nitrogen gas into nitrogen compounds. Denitrifying bacteria do the reverse.
+K: **Decomposers** make **ammonium**; **nitrifying bacteria** turn it into **nitrates**; **nitrogen-fixing bacteria** (e.g. in **root nodules**) use nitrogen gas; **denitrifying bacteria** return nitrogen to the air. Human activity alters nutrient cycles.
 EXAM4#biology-u15-93-e1@2: Describe how carbon from the air becomes part of an animal and is then returned to the air. | 4 | Plants take in carbon dioxide from the air for photosynthesis and use it to make glucose and other molecules. Animals eat the plants, so the carbon becomes part of the animal's body. The animal respires, releasing carbon dioxide. When the animal dies, microorganisms decay its body and respire, returning carbon dioxide to the air. | Plants absorb carbon dioxide by photosynthesis ; Animals eat plants, so carbon passes to them ; Respiration releases carbon dioxide ; Decomposers respire, returning carbon dioxide | Saying animals take in carbon dioxide by photosynthesis ; Saying decay destroys carbon ; Leaving out how carbon gets into the animal |  | Award marks for each correct stage in sequence.
 EXAM2#biology-u15-93-e2@2: Explain why the water cycle is important to organisms that live on land. | 2 | Water evaporates from the sea and falls as precipitation on the land. This provides fresh water, which land plants and animals need to survive. | Water evaporates from the sea and falls as rain on land ; → So land organisms get the fresh water they need | Saying plants make water ; Saying land animals drink sea water ; Describing the cycle without the importance |  | The second mark needs the link to fresh water for land organisms.
 EV: established | Photosynthesis, respiration, decomposition and combustion are the main fluxes of the global carbon cycle; fossil fuel burning adds carbon long held in rocks.
@@ -7697,17 +8855,22 @@ T: Decomposer | A microorganism that breaks down dead organisms and waste
 T: Combustion | Burning, which releases carbon dioxide
 T: Precipitation | Water falling from clouds as rain, snow or hail
 T: Transpiration | The loss of water vapour from plant leaves
+T: Nitrification | The conversion of ammonium ions into nitrites and then nitrates by bacteria
+T: Nitrogen fixation | The conversion of nitrogen gas into nitrogen compounds, by bacteria or lightning
+T: Denitrification | The conversion of nitrates back into nitrogen gas by bacteria in low-oxygen soil
 Q: Why must materials be recycled? | To provide building blocks for future organisms.
 Q: Which process takes carbon dioxide out of the air? | Photosynthesis.
 Q: Name three processes that return carbon dioxide to the air. | Respiration, decay (by decomposers) and combustion.
 Q: What does the water cycle provide for land organisms? | Fresh water.
 Q: What two things do microorganisms return when they decay dead material? | Carbon dioxide to the air and mineral ions to the soil.
 Q: What are fossil fuels? | Coal, oil and gas, formed from remains buried millions of years ago.
+Q: Why are peas and clover able to grow well in soil low in nitrates? | Their root nodules contain nitrogen-fixing bacteria that supply nitrogen compounds.
 SUM: Materials cycle through living and non-living parts of ecosystems.
 SUM: Photosynthesis takes in carbon dioxide; respiration, decay and combustion return it.
 SUM: The water cycle provides fresh water on land through evaporation and precipitation.
 SUM: Decomposers return carbon dioxide to the air and mineral ions to the soil.
 SUM: Recycling provides the building blocks for new organisms.
+SUM: Decomposers, nitrifying, nitrogen-fixing and denitrifying bacteria keep nitrogen cycling.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.2.2 "How materials are cycled" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 46.3 "Biogeochemical Cycles": the water and carbon cycles | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles
 SRC: Met Office, "The water cycle" | secondary | 2026-12-06 | https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/water-cycle
@@ -7784,6 +8947,7 @@ LV: GCSE · Higher
 O: Describe how changes in temperature, water availability and atmospheric gases affect the distribution of species
 O: Describe changes as seasonal, geographic or caused by human interaction
 O: Weigh up, from given information, how far environmental changes have shifted where species live
+O: Explain how human activities change the carbon cycle and how the resulting climate change can shift distributions or cause extinction
 REQ: aqa-gcse-biology:4.7.2.4.b @1
 REQ: aqa-gcse-biology:4.7.2.4.c @2
 REQ: aqa-gcse-biology:4.7.2.4.a @3
@@ -7823,6 +8987,12 @@ X: A survey shows that a cold-loving mountain plant was found at 800 m and above
 SA3@3: Lichens are counted on trees at different distances from a city centre. Few lichens grow near the centre; many grow 10 km away. Suggest an explanation. | Air near the city centre is more polluted, for example with sulfur dioxide from traffic and industry. Many lichens can't survive in polluted air. Further away the air is cleaner, so more lichens can grow. | City centre air is more polluted (e.g. sulfur dioxide) ; Lichens are sensitive to air pollution ; Cleaner air further away, so more lichens
 M3@3: When evaluating data on species distribution, why should you consider other possible causes? | Another factor might explain the change | It makes the conclusion shorter | Other causes are always more important | It stops the data being reliable | A change may coincide with several factors; considering them avoids an unsupported conclusion.
 K: **Evaluate**: describe the change with numbers, explain the effect on the species, consider **other causes** and **data quality**, then reach a supported **conclusion**.
+H: Humans and the carbon cycle @4
+P: **Adding carbon.** **Burning fossil fuels** releases carbon that was locked away for millions of years. **Deforestation** removes trees that took in carbon dioxide for photosynthesis, and burning or rotting the wood adds more. Draining peat bogs also releases stored carbon. So carbon dioxide enters the air faster than it is removed, and its concentration rises.
+D: bio-gcse-change-causes
+P: **Effects on species.** More carbon dioxide traps more heat, so the climate warms. Species that can move shift their **distribution** towards the poles or uphill to stay in suitable conditions. Species that cannot move, or that are already at the top of a mountain or the edge of the ice, may lose all their habitat and become **extinct**.
+M1@4: Why does cutting down forests increase the carbon dioxide in the atmosphere? | Fewer trees take it in, and burnt wood releases more | Trees give out carbon dioxide only at night | Bare soil absorbs extra carbon dioxide from the air | Felled trees photosynthesise faster than standing ones | Removing trees reduces photosynthesis, and burning or decay of the wood releases stored carbon.
+K: **Burning fossil fuels** and **deforestation** raise atmospheric **carbon dioxide**, warming the climate. Species shift their **distribution**; those that cannot move may become **extinct**.
 EXAM4#biology-u15-95-e1@3: A wading bird that feeds in wet meadows has become rarer in an area where many meadows have been drained for farming. Evaluate the evidence that draining the meadows caused the decline. | 4 | Draining meadows removes the wet habitat the bird needs to feed, so it is likely that this reduced the population. The decline happened in the same area as the draining, which supports the link. However, other factors such as predators, climate change or pesticides may also have changed, and correlation does not prove cause. Overall, draining is a likely cause, but data from undrained areas would make the conclusion stronger. | Draining removes the bird's wet feeding habitat ; The decline is in the same area as the draining ; Other factors may also be involved; correlation is not proof ; → A conclusion supported by the evidence | Stating it definitely proves the cause ; Giving no other factors ; No conclusion |  | Award the last mark only for a judgement that weighs the evidence.
 EXAM3#biology-u15-95-e2@1: Describe how changes in temperature, water and atmospheric gases can each affect the distribution of a species. | 3 | Warmer temperatures can let a species spread to places that were too cold, or push cold-loving species uphill or towards the poles. Less water, as in a drought, shrinks the area where species needing wet conditions can live. Pollutant gases such as sulfur dioxide stop sensitive species, like some lichens, growing in polluted areas. | Temperature change moves species, e.g. uphill or towards the poles ; Less water shrinks the area where species needing wet conditions can live ; Atmospheric gases, e.g. sulfur dioxide, exclude sensitive species | Describing only one factor ; Saying species choose to move ; Giving no example of an effect |  | One mark for each factor with a correct effect.
 EV: established | Many species' ranges in Britain have shifted northwards and to higher altitudes in recent decades, consistent with climate warming.
@@ -7830,17 +9000,20 @@ EV: established | Lichen diversity on trees is a well-established bioindicator o
 T: Distribution | Where a species is found
 T: Seasonal change | A change that follows the time of year
 T: Indicator species | A species whose presence or absence shows the level of pollution
+T: Deforestation | Cutting down large areas of forest
 Q: What is meant by distribution? | Where a species is found.
 Q: Name three environmental changes that affect distribution. | Temperature, availability of water and composition of atmospheric gases.
 Q: Why are lichens missing near some cities? | They can't survive the air pollution, such as sulfur dioxide.
 Q: Give an example of a seasonal change in distribution. | Birds migrating, such as swallows arriving in spring.
 Q: Give two human activities that change species distribution. | Any two of: clearing forest, draining wetlands, pollution, climate change.
 Q: What should an evaluation end with? | A conclusion supported by the evidence.
+Q: Why are mountain-top species at high risk of extinction as the climate warms? | They cannot move any higher to find cooler conditions, so their habitat disappears.
 SUM: Distribution is where a species is found.
 SUM: Changes in temperature, water and atmospheric gases alter distribution.
 SUM: Changes may be seasonal or geographic, or come from human interaction.
 SUM: Evaluate by describing data, explaining effects and considering other causes.
 SUM: Conclusions must be supported by the evidence given.
+SUM: Human activity adds carbon dioxide to the air, and the warming that follows moves species or drives some to extinction.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.2.4 "Impact of environmental change" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: Butterfly Conservation, "The State of the UK's Butterflies 2022": range changes with climate | secondary | 2022-12-08 | https://butterfly-conservation.org/state-of-uk-butterflies-2022
 SRC: OpenStax, Biology 2e, section 47.2 "Threats to Biodiversity": climate change and species distribution | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/47-2-threats-to-biodiversity
@@ -7852,6 +9025,7 @@ LV: GCSE · Foundation and Higher
 O: Define biodiversity and explain why high biodiversity makes ecosystems more stable
 O: Explain why a growing human population produces more waste
 O: Describe how water, air and land are polluted, and how pollution reduces biodiversity
+O: Explain the stages of eutrophication, the harm done by pesticides and plastics, and how indicator species show pollution
 REQ: aqa-gcse-biology:4.7.3.1.a @1
 REQ: aqa-gcse-biology:4.7.3.1.b @1
 REQ: aqa-gcse-biology:4.7.3.1.c @1
@@ -7888,6 +9062,19 @@ MATCH3@3: Match each source to where it pollutes. | Sewage = Water ; Acidic gase
 SA3@3: Suggest how fertiliser running into a lake could reduce biodiversity. | Fertiliser makes algae grow quickly. When the algae die, bacteria decay them and use up the oxygen in the water. Fish and other animals die, so there are fewer species in the lake. | Algae grow quickly ; Decaying bacteria use up the oxygen ; Animals die, so fewer species
 M3@3: How does pollution reduce biodiversity? | It kills plants and animals | It makes animals breed faster | It adds new species to habitats | It only affects humans | When organisms die, some species can disappear from an area.
 K: **Water** (sewage, fertiliser, toxic chemicals), **air** (smoke, acidic gases), **land** (landfill, toxic chemicals). Pollution **kills** organisms and **reduces biodiversity**.
+H: Eutrophication, pesticides and plastics @4
+P: When **fertiliser** or sewage washes into a lake or river, the extra nitrates and phosphates start a chain of events called **eutrophication**:
+- The nutrients make **algae** grow fast, covering the water surface.
+- The algae block **light**, so plants below cannot photosynthesise, and they die. The algae soon die too.
+- **Decomposer** bacteria feed on the dead material and multiply. Their **respiration** uses up the **dissolved oxygen** in the water.
+- Fish and other animals that need oxygen **die**, and biodiversity falls.
+P: **Insecticides** and **herbicides** kill more than the pests and weeds they target. They can wash into water, harm harmless species, and build up in food chains so that top predators get the largest dose.
+P: Most **plastics** are **non-biodegradable**: decomposers cannot break them down. On land they fill landfill sites and litter habitats; in water, animals get tangled in them or swallow them, and tiny pieces enter food chains.
+P: **Indicator species** show how clean a place is. Some, like stonefly larvae, live only in clean, well-oxygenated water; others, like sludgeworms, survive in polluted water. On land, many **lichens** die where the air contains sulfur dioxide, so the number of kinds of lichen shows air quality. Measuring **pH** and **oxygen** levels also reveals water pollution.
+D: bio-gcse-pollution-types
+!: "In eutrophication, the algae use up all the oxygen." The main cause of oxygen loss is the respiration of decomposers feeding on dead plants and algae.
+M1@4: In eutrophication, why does the oxygen level of the water fall? | Decomposers feeding on dead plants and algae use it in respiration | The fertiliser reacts chemically with oxygen dissolved in the water | Algae absorb oxygen from the water when they photosynthesise | Fish breathe much faster because the nutrients excite them | Dead plants and algae feed huge numbers of decomposers, and their respiration uses up the dissolved oxygen.
+K: **Eutrophication**: fertiliser → **algae** grow → light blocked, plants die → **decomposers** multiply and use up **oxygen** → animals die. **Pesticides** harm non-target species; **plastics** do not decompose. **Indicator species** and **lichens** show pollution levels.
 EXAM3#biology-u15-96-e1@1: Explain why an ecosystem with high biodiversity is more stable than one with low biodiversity. | 3 | High biodiversity means there are many different species. Each species depends less on any single other species for food and shelter. So if one species declines, others can replace it, and the ecosystem stays stable. | Many different species ; Species depend less on any one other species for food or shelter ; → So if one species declines, others can replace it | Saying there are more individuals ; Saying there is no competition ; No explanation of why it is stable |  | The last mark needs the link to a species being lost.
 EXAM3#biology-u15-96-e2@3: Describe how pollution of water, air and land can each be caused. | 3 | Water can be polluted by sewage, fertiliser or toxic chemicals. Air can be polluted by smoke and acidic gases. Land can be polluted by landfill and toxic chemicals. | Water: sewage, fertiliser or toxic chemicals ; Air: smoke or acidic gases ; Land: landfill or toxic chemicals | Giving only one place ; Mixing up the sources ; Saying carbon dioxide pollutes water |  | One mark for each place with a correct source.
 EV: established | Higher species richness tends to increase the stability of ecosystem functions such as productivity, through redundancy among species.
@@ -7896,17 +9083,22 @@ T: Biodiversity | The variety of all the different species on Earth or in an eco
 T: Pollution | Harmful substances released into the environment
 T: Landfill | A site where waste is buried in the ground
 T: Standard of living | How well off people are, and how much they use
+T: Eutrophication | The over-enrichment of water with nutrients, leading to algal growth and loss of oxygen
+T: Indicator species | A species whose presence or absence shows the level of pollution in a place
+T: Non-biodegradable | Not able to be broken down by decomposers
 Q: What is biodiversity? | The variety of all the different species on Earth or within an ecosystem.
 Q: Why does high biodiversity make an ecosystem stable? | Species depend less on any single other species, so losing one has less effect.
 Q: Why is more waste produced today? | The population is growing and living standards are rising, so more resources are used.
 Q: Name two sources of water pollution. | Any two of sewage, fertiliser and toxic chemicals.
 Q: Name two sources of air pollution. | Smoke and acidic gases such as sulfur dioxide.
 Q: How does pollution affect biodiversity? | Pollution kills plants and animals, so some species are lost.
+Q: What can the number of lichen species tell you? | How polluted the air is: many lichens cannot survive in air containing sulfur dioxide.
 SUM: Biodiversity is the variety of species on Earth or in an ecosystem.
 SUM: High biodiversity makes ecosystems more stable.
 SUM: A growing, richer population uses more resources and makes more waste.
 SUM: Pollution affects water, air and land.
 SUM: Pollution kills organisms and reduces biodiversity.
+SUM: Fertiliser causes eutrophication, pesticides and plastics harm wildlife, and indicator species reveal pollution.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.7.3.1 "Biodiversity" and 4.7.3.2 "Waste management" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: United Nations, "World Population Prospects 2024" | primary | 2024-07-11 | https://population.un.org/wpp/
 SRC: OpenStax, Biology 2e, section 47.1 "The Biodiversity Crisis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/47-1-the-biodiversity-crisis
@@ -7918,6 +9110,7 @@ LV: GCSE · Foundation and Higher
 O: Describe how building, quarrying, farming and dumping waste reduce the land available to other species
 O: Explain why destroying peat bogs reduces biodiversity and releases carbon dioxide
 O: Describe why large areas of tropical forest are cleared
+O: Explain the harmful effects of deforestation on habitats, food webs, soil, flooding and the atmosphere
 REQ: aqa-gcse-biology:4.7.3.3.a @1
 REQ: aqa-gcse-biology:4.7.3.3.b @2
 REQ: aqa-gcse-biology:4.7.3.3.c @2
@@ -7952,6 +9145,18 @@ D: bio-gcse-deforestation
 P: Rainforests have the highest biodiversity of any land habitat, so clearing them destroys the homes of countless species. It also releases carbon dioxide (when trees are burned or decay) and means fewer trees are left to absorb it by photosynthesis.
 M3@3: Which is a reason tropical forests are cleared? | To grow crops for biofuels | To make peat for compost | To build quarries for sand | To create new nature reserves | Land is cleared for cattle, rice fields and biofuel crops.
 K: Tropical **deforestation** gives land for **cattle**, **rice fields** and **biofuel** crops. It destroys habitats and adds **carbon dioxide** to the air.
+H: Why deforestation is harmful @4
+P: Tropical forests hold more species than any other habitat on land. Clearing them **destroys habitats**, so many species lose their food and shelter. Some live nowhere else, so they become **extinct**. Losing one species also affects others in the **food web**: animals that ate it lose a food source.
+P: Tree roots hold the soil together, and the leaves shield it from heavy rain. Without trees, rain washes the topsoil away (**soil erosion**), taking nutrients with it, so the land soon becomes too poor to farm. The washed-off soil can block rivers.
+P: Trees soak up rainwater and release it slowly by transpiration. Without them, rain runs straight off the land, causing **flooding** downstream. Less water vapour enters the air, so the area can become **drier** with less rain.
+P: Fewer trees means less **photosynthesis**, so less carbon dioxide is taken from the air and less oxygen is released. Burning or rotting the felled trees releases more **carbon dioxide**, adding to global warming.
+- Habitats and food webs: species lost, extinction
+- Soil: erosion and loss of nutrients
+- Water: more flooding, less rainfall
+- Air: more carbon dioxide, less oxygen
+!: "Cleared forest land stays good for farming." Without trees the soil is soon eroded and loses its nutrients, so crops grow poorly after a few years.
+M1@4: Why does deforestation increase the risk of flooding? | Less rain is absorbed, so more runs off | Trees produce extra rain over cleared land | Cleared land soaks up more water | Burning trees melts snow on hills | Tree roots and leaves hold back rainwater; without them it runs quickly into rivers.
+K: Deforestation **destroys habitats** (extinction, disrupted **food webs**), causes **soil erosion** and nutrient loss, increases **flooding**, reduces rainfall, and adds **carbon dioxide** to the air.
 EXAM4#biology-u15-97-e1@2: Explain how destroying peat bogs affects both biodiversity and the atmosphere. | 4 | Peat bogs are a habitat for many plants, animals and microorganisms that live only there. Destroying them reduces the area of habitat, so biodiversity falls. When peat is dug up it is exposed to oxygen and decays, or it is burned. This releases carbon dioxide into the atmosphere. | Bogs are habitats for particular species ; Destroying them reduces biodiversity ; Peat decays or is burned ; → Releasing carbon dioxide into the atmosphere | Saying peat absorbs carbon dioxide when dug ; Only describing one effect ; Saying peat is a fossil fuel only |  | Two marks for biodiversity and two for the atmosphere.
 EXAM2#biology-u15-97-e2@3: Give two reasons why large areas of tropical forest have been cleared. | 2 | To make room for cattle and rice fields. To grow crops for biofuels. | Land for cattle or rice fields ; Growing crops for biofuels | Saying 'for wood' only ; Giving the same reason twice ; Giving an effect instead of a reason |  | Accept cattle and rice fields as separate reasons.
 EV: established | Peatlands store about a third of the world's soil carbon; drained or extracted peat oxidises and releases carbon dioxide.
@@ -7960,17 +9165,21 @@ T: Peat bog | A waterlogged habitat where dead plants build up as peat
 T: Deforestation | Cutting down large areas of forest
 T: Biofuel | A fuel made from plant material, such as sugar cane or oil palm
 T: Quarrying | Digging rock, sand or gravel out of the ground
+T: Soil erosion | The removal of topsoil by wind or rain, often after plants that held it are removed
+T: Extinction | The permanent loss of every member of a species
 Q: Name four ways humans reduce land for wildlife. | Building, quarrying, farming and dumping waste.
 Q: Why doesn't peat decay in a bog? | The waterlogged soil has very little oxygen.
 Q: Why is peat dug up? | To sell as garden compost, or to burn as fuel.
 Q: How does digging peat affect the atmosphere? | The peat decays or is burned, releasing carbon dioxide.
 Q: Why is tropical forest cleared? | For cattle, rice fields and biofuel crops.
 Q: How can gardeners help protect peat bogs? | By buying peat-free compost.
+Q: Give three harmful effects of deforestation. | Any three: habitat loss or extinction, soil erosion, flooding, less rainfall, more carbon dioxide in the air.
 SUM: Building, quarrying, farming and dumping waste reduce wildlife habitat.
 SUM: Peat bogs store carbon and support special species.
 SUM: Digging peat reduces biodiversity and releases carbon dioxide.
 SUM: Tropical forests are cleared for cattle, rice fields and biofuels.
 SUM: Deforestation destroys habitats and adds carbon dioxide to the air.
+SUM: Deforestation causes extinction and disrupts food webs, erodes soil, increases flooding and adds carbon dioxide to the air.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.7.3.3 "Land use" and 4.7.3.4 "Deforestation" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: Royal Horticultural Society, "Peat-free gardening" | guidance | 2026-12-07 | https://www.rhs.org.uk/advice/peat-free-gardening
 SRC: OpenStax, Biology 2e, section 47.2 "Threats to Biodiversity": habitat loss | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/47-2-threats-to-biodiversity
@@ -8014,6 +9223,7 @@ P: A warmer world affects living things in many ways:
 - **Biodiversity** falls, because species that can't move or adapt fast enough die out. Coral reefs bleach and die in warmer seas.
 - Pests and diseases may spread into new areas.
 D: bio-gcse-warming-effects
+- **Extreme weather**, such as **storms** and **droughts**, is expected to happen more often.
 M3@3: Why might a species of mountain plant die out as the climate warms? | It cannot move any higher to stay cool | It grows faster in the warmer air | Its seeds spread out much further | It gains extra insect pollinators | Species move uphill to stay cool; at the top there is nowhere left to go.
 SA3@3: Suggest why global warming could reduce biodiversity in the Arctic. | Warmer temperatures melt the sea ice that animals such as polar bears use for hunting. Species adapted to cold can't move further north. Warmth-loving species may move in and outcompete them. | Ice melts, so habitat is lost ; Cold-adapted species have nowhere further to go ; New species may move in and outcompete them
 K: Consequences: rising **sea levels**, changes in **distribution** and **migration**, loss of **biodiversity**, spread of pests and diseases.
@@ -8047,6 +9257,7 @@ LV: GCSE · Foundation and Higher
 O: Describe positive and negative human interactions in ecosystems and explain their impact on biodiversity
 O: Describe programmes that reduce human damage to ecosystems and biodiversity
 O: Explain how hedgerows and field margins increase biodiversity on farmland
+O: Explain the ecological, economic and aesthetic reasons for conservation, and how genetic variety is protected in the wild and in captivity
 REQ: aqa-gcse-biology:4.7.3.6.a @1
 REQ: aqa-gcse-biology:4.7.3.6.b @2
 REQ: aqa-gcse-biology:4.7.3.6.c @2,3
@@ -8082,6 +9293,18 @@ D: bio-gcse-hedgerow-farm
 SA3@3: Explain why replanting hedgerows on farmland increases biodiversity. | Hedgerows provide food and shelter for many species, such as insects, birds and small mammals. They connect habitats, so animals can move between them. So more species can live on the farm than in a monoculture. | Provide food and shelter ; Act as corridors linking habitats ; More species than a monoculture
 M3@3: What is a monoculture? | A large area growing just one crop | A field left to grow wild flowers | A hedgerow planted around a field | A farm mixing crops and animals | A monoculture is one crop species over a wide area: low biodiversity.
 K: **Monocultures** have low biodiversity. **Hedgerows** and **field margins** give food, shelter and corridors, increasing biodiversity.
+H: Why and how we conserve species @4
+HOOK: A zoo keeps the last few dozen of a rare species alive. Why might that still not be enough to save it?
+P: People give three kinds of reason for keeping biodiversity:
+- **Ecological**: every species plays a part in food webs, nutrient cycling and pollination, so losing one can harm many others.
+- **Economic**: wild species give us food, fuel, timber and medicines, and tourists pay to see them (**ecotourism**).
+- **Aesthetic**: many people value wildlife and landscapes for their beauty and for wellbeing.
+P: Species can be protected **in the wild** by nature reserves, laws that ban hunting or trade in endangered species, replanting forests and international agreements. Countries sign **treaties** to cut carbon dioxide emissions, but agreeing and checking them is hard because each nation has different needs.
+P: Species can also be protected **in captivity**. Zoos run **captive breeding** programmes, sometimes using **artificial insemination** (AI) or **IVF** so animals far apart can breed, then return animals to the wild. **Seed banks** store dried seeds at low temperature for many years. A small captive group has a small **gene pool**, so zoos swap animals to keep genetic variation high.
+D: bio-gcse-conservation-programmes
+!: "Breeding more animals in a zoo always saves a species." If the group is small, inbreeding lowers genetic variation and makes it less able to cope with disease or change.
+M1@4: Why do zoos move animals between collections for breeding? | To keep the genetic variation in the captive population high | To make the animals easier to tame | To stop the animals from ever being released | To increase the number of different species in each zoo | Swapping animals widens the gene pool and reduces inbreeding, so the population stays healthier and more able to adapt after release.
+K: Conserve for **ecological**, **economic** and **aesthetic** reasons. Protect species **in the wild** (reserves, laws, treaties) and **in captivity** (**captive breeding**, AI, IVF, **seed banks**), keeping the **gene pool** varied.
 EXAM4#biology-u15-99-e1@2: Describe four programmes that reduce the negative effects of humans on biodiversity. | 4 | Breeding programmes for endangered species. Protecting and regenerating rare habitats. Reintroducing hedgerows and field margins on farms. Recycling rather than dumping waste in landfill. | Breeding programmes for endangered species ; Protecting or regenerating rare habitats ; Reintroducing hedgerows or field margins ; Recycling rather than landfill | Listing problems instead of solutions ; Repeating the same programme ; Vague answers such as 'be nicer to nature' |  | Accept reducing deforestation or carbon dioxide emissions as an alternative.
 EXAM3#biology-u15-99-e2@1: Evaluate the impact of clearing a hedgerow to make a larger field. | 3 | Clearing the hedgerow removes food and shelter for insects, birds and mammals, so biodiversity falls. It also removes a corridor between habitats. However, the farmer gains more land for crops, so more food is produced. | Removes food and shelter, so biodiversity falls ; Removes a corridor between habitats ; → But gives more land for crops, a benefit to the farmer | Only giving one side ; Saying biodiversity increases ; No judgement or balance |  | Award the last mark for recognising a benefit.
 EV: established | Captive breeding and reintroduction brought the Mauritius kestrel from four known wild birds in 1974 to several hundred.
@@ -8090,17 +9313,22 @@ T: Breeding programme | Breeding endangered animals in captivity to release them
 T: Monoculture | A large area growing just one type of crop
 T: Hedgerow | A line of shrubs and trees between fields
 T: Field margin | A strip of wild plants left at the edge of a field
+T: Seed bank | A store of dried seeds kept cold to conserve plant species and their genetic variety
+T: Ecotourism | Tourism based on visiting wildlife and natural areas, which can fund conservation
+T: Gene pool | All the different alleles in a population
 Q: Give a negative human interaction with an ecosystem. | Pollution, deforestation, landfill or habitat destruction.
 Q: Name three conservation programmes. | Any three of breeding programmes, habitat protection, hedgerows, less deforestation, recycling.
 Q: Who sets up programmes to protect biodiversity? | Scientists and concerned citizens, and some governments.
 Q: Why does a monoculture have low biodiversity? | It provides food and shelter for only a few species.
 Q: How do hedgerows help wildlife? | They provide food, shelter and corridors between habitats.
 Q: How does recycling protect biodiversity? | It reduces the land used for landfill.
+Q: Why is a small captive population a problem? | It has little genetic variation, so it is less able to survive disease or change.
 SUM: Human interactions can reduce or protect biodiversity.
 SUM: Breeding programmes help endangered species recover.
 SUM: Rare habitats can be protected and regenerated.
 SUM: Hedgerows and field margins boost biodiversity on farms.
 SUM: Less deforestation and more recycling reduce our impact.
+SUM: We conserve biodiversity for ecological, economic and aesthetic reasons, protecting species and their genetic variety both in the wild and in captivity.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.3.6 "Maintaining biodiversity" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: Durrell Wildlife Conservation Trust, "Mauritius kestrel" | secondary | 2026-12-07 | https://www.durrell.org/wildlife/animals/mauritius-kestrel/
 SRC: OpenStax, Biology 2e, section 47.3 "Preserving Biodiversity" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/47-3-preserving-biodiversity
@@ -8252,6 +9480,7 @@ LV: A level · AS and A level
 O: Describe how glycogen, starch and cellulose are formed by condensation of α-glucose or β-glucose
 O: Describe the basic structure of glycogen, starch and cellulose
 O: Explain how the structure of each polysaccharide is related to its function in animal or plant cells
+O: Describe the structure of chitin, and explain how cellulose and lignin give xylem vessels and plant fibres their strength
 REQ: aqa-a-level-biology:3.1.2.d @1
 REQ: aqa-a-level-biology:3.1.2.e @2,3
 PRE: Monosaccharides and disaccharides
@@ -8262,6 +9491,7 @@ P: A **polysaccharide** is a polymer of many glucose units, made by **condensati
 - **glycogen**, the energy store of animals, also made from **α-glucose**;
 - **cellulose**, the main structural material of plant cell walls, made from **β-glucose**.
 D: bio-alpha-beta-glucose
+P: Glucose is a **hexose**, a sugar with six carbon atoms. Other monosaccharides include **trioses**, with three carbons, made during respiration and photosynthesis, and **pentoses**, with five carbons, such as **ribose** in RNA and **deoxyribose** in DNA.
 P: Because the –OH on carbon 1 points below the ring in α-glucose and above it in β-glucose, chains of the two isomers take very different shapes: α-glucose chains coil, while β-glucose chains are straight.
 !: "Starch and cellulose are made of different sugars." Both are made only of glucose; starch uses α-glucose and cellulose β-glucose.
 M1@1: Which polysaccharide is formed by the condensation of β-glucose? | Cellulose | Starch | Glycogen | Amylopectin | Starch and glycogen are made from α-glucose; only cellulose is made from β-glucose.
@@ -8290,6 +9520,19 @@ P: Straight chains lie side by side, and **hydrogen bonds** form between neighbo
 M3@3: What links cellulose chains together into microfibrils? | Hydrogen bonds between neighbouring chains | Glycosidic bonds between neighbouring chains | Peptide bonds between β-glucose units | Ionic bonds between α-glucose units | Hydrogen bonds form between parallel straight chains; many together make microfibrils strong.
 SA3@3: Explain how the structure of cellulose makes it suitable for plant cell walls. | Cellulose is made of β-glucose, so its chains are long and straight. Neighbouring chains are linked by many hydrogen bonds, forming microfibrils, which give the cell wall strength. | β-glucose gives long straight chains ; Many hydrogen bonds between chains ; Form microfibrils ; Give the cell wall strength
 K: **Cellulose**: **β-glucose** gives **straight**, unbranched chains; many **hydrogen bonds** link them into **microfibrils**, giving the **cell wall** **strength**.
+H: Chitin and plant fibres @4
+HOOK: A crab's shell and a cotton shirt are both made of polysaccharides. Why are both so tough?
+P: **Chitin** is a structural polysaccharide very like cellulose:
+- It is made of **β-glucose** units with a nitrogen-containing **acetylamine** group added to each.
+- Alternate units are turned over, so the chains are long and straight, and they are linked by **hydrogen bonds** into strong fibres.
+- It is tough, light and waterproof, forming the **exoskeleton** of insects and crustaceans and the cell walls of **fungi**.
+D: bio-cellulose-al
+P: In plant cell walls, cellulose **microfibrils** are laid in layers at different angles, set in a matrix, like the fibres in a composite. Some cells then add **secondary thickening**, extra wall layers impregnated with **lignin**:
+- **Xylem vessels** are dead, hollow tubes; lignin stops them collapsing under the tension of the transpiration stream and makes them waterproof.
+- **Sclerenchyma fibres** are long, dead cells with very thick, lignified walls that support the plant.
+P: Because they are so strong, plant fibres such as hemp, flax and cotton are used for ropes and textiles. You can compare the **tensile strength** of fibres by hanging masses from a fibre of known length until it breaks, keeping length and thickness the same. Plant fibres are also renewable and biodegradable, unlike many plastics.
+M1@4: What makes chitin different from cellulose? | Its units carry nitrogen groups | It is made of α-glucose units | It has many branched chains | It dissolves easily in water | Chitin is like cellulose but each β-glucose has an acetylamine group added.
+K: **Chitin** is like cellulose, but its **β-glucose** units carry **nitrogen-containing** groups; it strengthens **exoskeletons** and fungal walls. Layered **microfibrils** and **lignin** in **secondary thickening** give **xylem vessels** and **sclerenchyma fibres** great **tensile strength**.
 EXAM2#biology-u15-135-e1@1: State two differences between the structures of starch and cellulose. | 2 | Starch is made of α-glucose but cellulose is made of β-glucose. Starch is coiled and branched but cellulose is straight and unbranched. | Starch α-glucose, cellulose β-glucose ; Starch coiled or branched, cellulose straight or unbranched | Saying they are made of different monosaccharides ; Giving features of one molecule without comparing |  | Each point must compare the two molecules. One mark each.
 EXAM3#biology-u15-135-e2@2: Explain how the structure of starch makes it suitable as an energy store in plant cells. | 3 | Starch is insoluble, so it doesn't affect the water potential of the cell. It is coiled and branched, so it is compact. It is a large molecule, so it can't leave the cell. | Insoluble so doesn't affect water potential ; Coiled or branched so compact ; Large so can't leave the cell | Saying starch is soluble ; Listing features without saying how they help |  | Explain means link each feature to its use. One mark each.
 EXAM3#biology-u15-135-e3@3: Explain how the structure of cellulose is related to its function. | 3 | Cellulose is made of β-glucose, which forms long, straight chains. The chains are linked by many hydrogen bonds into microfibrils. Microfibrils provide strength to the plant cell wall. | Long straight chains of β-glucose ; Many hydrogen bonds form microfibrils ; Strength for the cell wall | Saying cellulose is made of α-glucose ; Saying cellulose is a store of energy |  | One mark each for the chain, the bonding and the function.
@@ -8301,16 +9544,22 @@ T: Amylopectin | The branched part of starch, made of α-glucose
 T: Glycogen | The highly branched storage polysaccharide of animals, made of α-glucose
 T: Cellulose | The structural polysaccharide of plant cell walls, made of β-glucose
 T: Microfibril | A bundle of cellulose chains held together by hydrogen bonds
+T: Chitin | A structural polysaccharide of modified β-glucose found in exoskeletons and fungal cell walls
+T: Lignin | A strong, waterproof substance that thickens the walls of xylem vessels and sclerenchyma
+T: Sclerenchyma | Plant tissue of dead cells with thick, lignified walls that give support
+T: Tensile strength | The pulling force a material can withstand before it breaks
 Q: Which monomer makes starch and glycogen? | α-glucose.
 Q: Which monomer makes cellulose? | β-glucose.
 Q: Which is more highly branched, amylopectin or glycogen? | Glycogen.
 Q: Why doesn't starch affect the water potential of a cell? | It is insoluble.
 Q: What holds cellulose chains together in microfibrils? | Hydrogen bonds.
 Q: Where do animals store glycogen? | In liver and muscle cells.
+Q: Where is chitin found? | In the exoskeletons of insects and crustaceans, and in fungal cell walls.
 SUM: Starch and glycogen are made of α-glucose; cellulose of β-glucose.
 SUM: Amylose is unbranched and helical; amylopectin and glycogen are branched.
 SUM: Starch and glycogen are insoluble, compact stores that don't affect water potential.
 SUM: Cellulose's straight chains form microfibrils held by hydrogen bonds, strengthening cell walls.
+SUM: Chitin is a nitrogen-containing relative of cellulose that strengthens exoskeletons, while cellulose microfibrils and lignin make xylem and plant fibres strong.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1.2 "Carbohydrates" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 3.2 "Carbohydrates": amylose and amylopectin with helical chains; glycogen more highly branched, stored in liver and muscle, broken down when blood glucose falls; glucose an important source of energy; cellulose β 1-4 bonds, alternate units flipped, hydrogen-bonded microfibrils | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/3-2-carbohydrates
 SRC: AQA, A-level Biology Paper 1 (7402/1) specimen mark scheme, version 1.1, questions 04.1–04.3: starch insoluble, no effect on water potential, helical, compact, large; cellulose long straight chains, hydrogen bonds, fibrils, strength | standard | 2015 | https://filestore.aqa.org.uk/resources/biology/AQA-74021-SMS.PDF
@@ -8322,6 +9571,8 @@ LV: A level · AS and A level
 O: Describe how to use Benedict's solution to test for reducing sugars, and how to adapt the test for non-reducing sugars
 O: Describe the iodine test for starch
 O: Describe how lipids are detected with the emulsion test, and proteins with biuret reagent
+O: Describe the DCPIP and Sudan III tests and Fehling's solution, and explain how to choose a suitable test and work safely
+O: Explain how colorimetry and paper or thin layer chromatography give more detail than simple tests
 REQ: aqa-a-level-biology:3.1.2.f @1,2
 REQ: aqa-a-level-biology:3.1.3.g @3
 REQ: aqa-a-level-biology:3.1.4.1.f @3
@@ -8364,6 +9615,30 @@ P: **Proteins** are detected with **Biuret** reagent, a mixture of sodium hydrox
 M3@3: A sample is shaken with ethanol and poured into water. A milky white emulsion forms. What does the sample contain? | A lipid | A protein | A reducing sugar | Starch | A milky white emulsion after shaking with ethanol and adding water is the positive result for lipids.
 SA3@3: Describe the biuret test for proteins and give a positive result. | Add biuret reagent, sodium hydroxide and copper sulfate, to the sample; a purple colour shows protein is present. | Add biuret reagent ; Sodium hydroxide and copper sulfate ; Purple colour shows protein
 K: **Emulsion test**: shake with **ethanol**, add **water**; a **milky white emulsion** shows **lipid**. **Biuret**: blue → **purple** shows **protein**.
+H: More tests, and choosing between them @4
+HOOK: Benedict's tells you sugar is there, but not how much. Sometimes you need a different test.
+P: Some further tests you may meet:
+- **DCPIP** is a blue dye. Add the solution drop by drop to a set volume of DCPIP; **vitamin C** turns it colourless. The fewer drops needed, the more vitamin C the sample contains.
+- **Fehling's solution** works like Benedict's: heat it with the sample, and a red-brown precipitate shows a reducing sugar, because these sugars have an aldehyde or ketone group.
+- **Sudan III** is a red stain that dissolves in fat. Shaken with a sample and water, it forms a red-stained oily layer on top if **lipids** are there.
+P: Most fats are **triglycerides**, made when one **glycerol** joins to three **fatty acids** by condensation; hydrolysis breaks them back down. Testing for lipids picks up this whole group.
+D: bio-gcse-food-tests
+P: When choosing a test, think about:
+- whether you need to know only if a molecule is present (**qualitative**) or how much (**quantitative**)
+- how sensitive the test is, and whether colour changes can be judged by eye
+- the **hazards**: ethanol is flammable, so keep it away from flames; biuret reagent contains an alkali that harms skin and eyes; use a water bath, not a flame, to heat test tubes, and wear eye protection.
+M1@4: Which result shows that a sample contains vitamin C? | Blue DCPIP turns colourless | Iodine turns blue-black | Biuret turns purple | Sudan III stains a red layer | Vitamin C decolourises the blue dye DCPIP.
+K: **DCPIP**: blue → **colourless** shows **vitamin C**. **Fehling's**: red-brown precipitate shows a reducing sugar. **Sudan III**: red-stained layer shows **lipid**. Choose a test by whether you need **qualitative** or **quantitative** results, and handle **ethanol** and alkalis safely.
+H: Colorimetry and chromatography @5
+P: A **colorimeter** shines light through a solution and measures how much is absorbed. After an iodine or Benedict's test, the reading shows how strong the colour is, so you can find the **concentration** of starch or sugar from a **calibration curve** made with known concentrations.
+P: **Chromatography** separates the molecules in a mixture:
+- A spot of the mixture is put on a line near the bottom of **paper**, or of a plate coated with silica gel for **thin layer chromatography** (TLC).
+- A **solvent** rises through the paper or plate and carries each molecule a different distance, depending on how well it dissolves in the solvent and how strongly it sticks to the paper or gel.
+- Colourless spots, such as amino acids, are made visible with a stain like **ninhydrin**.
+P: Each molecule is identified from its **Rf value** = distance moved by the spot ÷ distance moved by the solvent front. TLC is faster and gives sharper spots than paper.
+D: bio-gcse-food-tests
+M1@5: How is an Rf value calculated? | Distance moved by the spot ÷ distance moved by the solvent | Distance moved by the solvent ÷ distance moved by the spot | Distance moved by the spot × time | Number of spots ÷ distance moved | Rf compares how far a spot travels with how far the solvent front travels.
+K: A **colorimeter** turns a colour change into a **quantitative** result using a **calibration curve**. **Paper** and **thin layer chromatography** separate a mixture; each molecule has its own **Rf value**.
 EXAM2#biology-u15-136-e1@1: Describe how you would test a solution for a reducing sugar. | 2 | Add Benedict's solution and heat it in a water bath. A colour change from blue to green, orange or brick red shows a reducing sugar. | Add Benedict's solution and heat ; Blue to green, orange or brick red shows a reducing sugar | Not heating ; Saying it turns blue-black |  | One mark for the method, including heating, and one for the result.
 EXAM3#biology-u15-136-e2@2: Describe how you would test for a non-reducing sugar in a solution that gave a negative result with Benedict's solution. | 4 | Boil a fresh sample with dilute hydrochloric acid to hydrolyse it. Neutralise it with sodium hydrogencarbonate. Heat it with Benedict's solution in a water bath. An orange or brick-red colour shows a non-reducing sugar. | Boil with dilute acid ; Neutralise with an alkali such as sodium hydrogencarbonate ; Heat with Benedict's solution ; Orange or brick red shows a non-reducing sugar | Leaving out neutralisation ; Saying it turns purple |  | Describe means give the steps in order. One mark for each step.
 EXAM2#biology-u15-136-e3@3: Describe the emulsion test for lipids. | 2 | Shake the sample with ethanol, then add water. A milky white emulsion shows a lipid is present. | Shake with ethanol then add water ; Milky white emulsion shows lipid | Heating the emulsion ; Calling the result a precipitate |  | One mark for the method in the right order and one for the result.
@@ -8375,16 +9650,21 @@ T: Non-reducing sugar | A sugar, such as sucrose, that gives a positive Benedict
 T: Benedict's solution | A blue reagent that changes colour when heated with a reducing sugar
 T: Emulsion test | The test for lipids: shake with ethanol, add water, look for a milky white emulsion
 T: Biuret reagent | A blue reagent that turns purple with protein
+T: DCPIP | A blue dye that turns colourless when vitamin C is added
+T: Colorimeter | An instrument that measures how much light a coloured solution absorbs
+T: Rf value | Distance moved by a spot divided by distance moved by the solvent front
 Q: What colour does Benedict's solution go with a lot of reducing sugar? | Brick red.
 Q: What colour shows starch in the iodine test? | Blue-black.
 Q: Name a non-reducing sugar. | Sucrose.
 Q: Which two sugars does hydrolysis of sucrose produce? | Glucose and fructose.
 Q: What does a milky white emulsion show? | A lipid is present.
 Q: What colour shows protein in the biuret test? | Purple.
+Q: What does a colorimeter add to a food test? | It measures the colour, so you can find the concentration.
 SUM: Benedict's, heated: blue to green, orange or brick red shows a reducing sugar.
 SUM: Non-reducing sugars: hydrolyse with acid, neutralise, then do Benedict's test again.
 SUM: Iodine turns blue-black with starch.
 SUM: Emulsion test: ethanol then water gives a milky emulsion with lipid; biuret turns purple with protein.
+SUM: DCPIP, Fehling's and Sudan III extend the basic tests; colorimetry makes tests quantitative, and chromatography separates and identifies molecules by their Rf values.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, sections 3.1.2, 3.1.3 and 3.1.4.1 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: AQA, AS Biology 7401/2 mark scheme, June 2021: emulsion test (ethanol, then water, white or milky emulsion); Benedict's heated, red, green or orange with a reducing sugar such as maltose | standard | 2021-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74012-MS-NOV21.PDF
 SRC: AQA, GCSE Biology Required practical handbook, version 5.2, "Food tests": Benedict's, iodine, ethanol and Biuret methods; sucrose is not a reducing sugar | guidance | 2018-11 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
@@ -8398,6 +9678,7 @@ LV: A level · AS and A level
 O: Describe how a triglyceride is formed by condensation of glycerol and three fatty acids, making ester bonds
 O: Recognise saturated and unsaturated fatty acids from diagrams of their R-groups
 O: Explain how the structures of triglycerides and phospholipids give them different properties
+O: Describe the main roles of lipids in the body
 REQ: aqa-a-level-biology:3.1.3.a @1
 REQ: aqa-a-level-biology:3.1.3.b @1
 REQ: aqa-a-level-biology:3.1.3.c @1
@@ -8439,6 +9720,17 @@ P: This one change gives the two kinds of lipid different properties:
 M3@3: How does the structure of a phospholipid differ from that of a triglyceride? | A phosphate group replaces one fatty acid | It has four fatty acids instead of three | Its fatty acids are joined by peptide bonds | It has no glycerol in its structure | A phospholipid has glycerol, two fatty acids and a phosphate-containing group instead of the third fatty acid.
 SA3@3: Explain why phospholipids form a bilayer in a cell membrane. | The phosphate head is hydrophilic, so it faces the water on either side, and the fatty acid tails are hydrophobic, so they point inwards, away from the water. | Phosphate head is hydrophilic and faces water ; Fatty acid tails are hydrophobic ; Tails point inwards, away from water
 K: A **phospholipid** has **two fatty acids** and a **phosphate-containing group**: a **hydrophilic head** and **hydrophobic tails**, so it forms a **bilayer**. **Triglycerides** are wholly hydrophobic and **insoluble**: an **energy store**.
+H: What lipids do in the body @4
+P: Lipids do far more than store fuel. Their non-polar, insoluble nature suits them to several different jobs around the body.
+D: bio-lipids-compare-al
+- **Energy source**: triglycerides release more than twice as much energy per gram as carbohydrates when respired.
+- **Insulation**: fat under the skin reduces heat loss, and the **myelin sheath** around many neurones is rich in lipid, so it electrically insulates the axon.
+- **Protection**: fat packed around organs such as the kidneys cushions them against knocks.
+- **Membranes**: phospholipids form the bilayer of every cell membrane.
+- **Vitamins**: vitamins A, D, E and K dissolve in fat, so they are absorbed and carried along with lipids.
+- **Hormones**: cholesterol is the starting material for **steroid hormones** such as oestrogen and testosterone.
+M1@4: Which of these is a role of lipids in the body? | Making steroid hormones from cholesterol | Catalysing reactions as enzymes | Carrying oxygen in red blood cells | Storing genetic information | Cholesterol is a lipid used to make steroid hormones; enzymes and haemoglobin are proteins and DNA is a nucleic acid.
+K: Lipids act as an **energy store**, **insulate** the body and **nerves**, **protect organs**, build **membranes**, carry **fat-soluble vitamins** and make **steroid hormones**.
 EXAM2#biology-u15-151-e1@1: Describe how a triglyceride is formed. | 3 | One glycerol molecule joins to three fatty acids in condensation reactions. Each reaction forms an ester bond. Three molecules of water are released. | One glycerol and three fatty acids ; Condensation forms ester bonds ; Three water molecules released | Calling the bond a glycosidic or peptide bond ; Saying water is used |  | One mark each for the molecules, the reaction and bond, and the water.
 EXAM2#biology-u15-151-e2@2: Give two differences between the structure of a triglyceride and the structure of a phospholipid. | 2 | A triglyceride has three fatty acids, but a phospholipid has only two. A triglyceride has no phosphate group, but a phospholipid has a phosphate-containing group in place of the third fatty acid. | Three fatty acids rather than two ; Phospholipid has a phosphate-containing group and a triglyceride has none | Saying a phospholipid has no glycerol ; Describing only one molecule |  | Each difference must compare the two molecules. One mark each.
 EXAM3#biology-u15-151-e3@3: Explain why phospholipids, but not triglycerides, can form a bilayer. | 3 | Phospholipids are both hydrophilic and hydrophobic: the phosphate group is polar and attracts water. The fatty acid tails are hydrophobic. Triglycerides are only hydrophobic, so they have no part that faces water. | Phospholipid has a hydrophilic or polar phosphate head ; Phosphate head attracts water while tails are hydrophobic ; Triglycerides are only hydrophobic or non-polar | Saying triglycerides have a phosphate group ; Saying fatty acids attract water |  | One mark for each property and one for the comparison with triglycerides.
@@ -8452,16 +9744,20 @@ T: Unsaturated fatty acid | A fatty acid with one or more C=C double bonds in it
 T: Phospholipid | A lipid with glycerol, two fatty acids and a phosphate-containing group
 T: Hydrophilic | Attracted to water
 T: Hydrophobic | Repelled by water
+T: Myelin sheath | A lipid-rich layer around many axons that electrically insulates them
+T: Steroid hormone | A hormone, such as oestrogen, made from cholesterol
 Q: Which molecules make a triglyceride? | One glycerol and three fatty acids.
 Q: What bond joins a fatty acid to glycerol? | An ester bond.
 Q: What feature makes a fatty acid unsaturated? | One or more C=C double bonds in its R-group.
 Q: What replaces one fatty acid in a phospholipid? | A phosphate-containing group.
 Q: Which part of a phospholipid is hydrophilic? | The phosphate-containing head.
 Q: Why are triglycerides good energy stores? | They store energy and are insoluble in water.
+Q: Name three roles of lipids other than storing energy. | Any three: insulation, protecting organs, membranes, carrying fat-soluble vitamins, making steroid hormones.
 SUM: A triglyceride is glycerol + three fatty acids, joined by three ester bonds by condensation.
 SUM: Saturated R-groups have no C=C double bonds; unsaturated ones have one or more.
 SUM: A phospholipid has a phosphate-containing group in place of one fatty acid.
 SUM: Phospholipids have a hydrophilic head and hydrophobic tails, so form bilayers; triglycerides are wholly hydrophobic.
+SUM: Lipids store energy, insulate, protect organs, form membranes, carry vitamins A, D, E and K, and make steroid hormones.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1.3 "Lipids" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 3.3 "Lipids": ester bonds and three waters; saturated and unsaturated fatty acids and packing; phospholipid structure and bilayer; fats for energy storage and insulation | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/3-3-lipids
 SRC: AQA, AS and A-level Biology 7401/1 mark scheme, June 2023, questions 03.2–03.3: triglycerides have three fatty acids, three ester bonds and no phosphate; phospholipids are hydrophobic and hydrophilic | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74011-MS-JUN23.PDF
@@ -8473,6 +9769,7 @@ LV: A level · AS and A level
 O: Describe what every amino acid has in common, and how amino acids join by condensation into dipeptides and polypeptides
 O: Describe the four levels of protein structure, and explain which bonds hold each level in place
 O: Relate the structure of a protein to its function
+O: Compare globular and fibrous proteins, using haemoglobin, enzymes and collagen as examples
 REQ: aqa-a-level-biology:3.1.4.1.a @1
 REQ: aqa-a-level-biology:3.1.4.1.b @1
 REQ: aqa-a-level-biology:3.1.4.1.c @2
@@ -8518,6 +9815,17 @@ P: If heat or a change in pH breaks the bonds holding the tertiary structure, th
 M3@3: How can changing one amino acid in the primary structure stop an enzyme working? | It can change the tertiary structure and active site | It removes every peptide bond in the enzyme's chain | It turns the enzyme into a lipid | It stops the enzyme from dissolving at all | A new R group can form different bonds, so the chain folds differently and the active site's shape changes.
 SA3@3: Explain why heating a protein can stop it from working. | Heat breaks the hydrogen bonds holding the tertiary structure, so the protein's 3D shape changes. It is denatured and loses its function. | Heat breaks hydrogen bonds ; The tertiary structure or 3D shape changes ; Denatured, so it loses its function
 K: The **sequence** decides where bonds form, so it decides the **tertiary structure** and **3D shape**, and the shape decides the **function**. Breaking those bonds **denatures** the protein.
+H: Globular and fibrous proteins @4
+HOOK: Haemoglobin dissolves in your blood, but collagen in your tendons never does. Both are proteins, so what makes the difference?
+P: Proteins fall into two broad groups by shape:
+- **Globular proteins** fold into compact, round shapes with their **hydrophilic** R groups on the outside, so they are **soluble** in water. They do jobs inside the body, such as enzymes, hormones and carriers.
+- **Fibrous proteins** form long chains that lie side by side, with many **hydrophobic** R groups, so they are **insoluble**. They have structural roles.
+P: **Haemoglobin** is a globular protein with **quaternary structure**: four polypeptide chains, two α and two β. Each chain holds a **haem group**, which contains an iron ion that binds oxygen. Haemoglobin is a **conjugated protein**, because it has this non-protein part, a **prosthetic group**.
+P: **Enzymes** are globular too. The exact folding of the tertiary structure makes an **active site** of a precise shape, which is why each enzyme works on only one substrate.
+D: bio-disulfide-al
+P: **Collagen** is fibrous. Three polypeptide chains wind around each other in a tight triple helix, held by many hydrogen bonds. Every third amino acid is the small **glycine**, letting the chains pack closely. Covalent cross-links join neighbouring molecules into fibrils, then fibres, with staggered ends so there is no weak point. This gives great **tensile strength** for tendons, skin and artery walls.
+M1@4: Why is haemoglobin described as a conjugated protein? | It has a non-protein haem group | It has four polypeptide chains | It is soluble in water | It contains disulfide bridges | A conjugated protein has a prosthetic group; in haemoglobin this is haem.
+K: **Globular** proteins (**haemoglobin**, **enzymes**) are compact and **soluble**, with functional roles. **Fibrous** proteins (**collagen**) are long and **insoluble**, with structural roles. Haemoglobin is a **conjugated protein** with four chains and a **haem** prosthetic group; collagen's **triple helix** and **cross-links** give strength.
 EXAM3#biology-u15-152-e1@1: Describe how amino acids are joined to form a polypeptide. | 3 | Amino acids join by condensation reactions. The carboxyl group of one reacts with the amine group of the next, forming a peptide bond. A molecule of water is released for each bond. | Condensation reactions ; Peptide bond between the carboxyl group and the amine group ; Water released | Calling the bond a glycosidic bond ; Saying water is used |  | One mark each for the reaction, the bond and the water.
 EXAM3#biology-u15-152-e2@2: Describe the structure of a protein with quaternary structure. | 5 | The primary structure is the sequence of amino acids joined by peptide bonds. The secondary structure is an α-helix or β-pleated sheet held by hydrogen bonds. The tertiary structure is the 3D folding held by hydrogen bonds, ionic bonds and disulfide bridges. The quaternary structure is two or more polypeptide chains. | Primary is the sequence of amino acids ; Secondary is an α-helix or β-pleated sheet held by hydrogen bonds ; Tertiary is the 3D folding ; Tertiary is held by hydrogen bonds, ionic bonds and disulfide bridges ; Quaternary is two or more polypeptide chains | Calling the primary structure the 3D shape ; Leaving out the bonds |  | Describe means give each level in turn. One mark for each point.
 EXAM3#biology-u15-152-e3@3: Explain how a change in the primary structure of an enzyme could stop it working. | 3 | A change in the sequence changes where hydrogen bonds, ionic bonds and disulfide bridges form. So the tertiary structure changes, and the active site has a different shape. The substrate no longer fits, so no enzyme-substrate complexes form. | Bonds form in different places ; Tertiary structure and active site change shape ; Substrate no longer fits or no enzyme-substrate complexes | Saying the enzyme is killed ; Saying the peptide bonds break |  | Explain means link each step. One mark for each.
@@ -8531,16 +9839,22 @@ T: Primary structure | The order of amino acids in a polypeptide chain
 T: Tertiary structure | The 3D folding of a polypeptide, held by bonds between R groups
 T: Disulfide bridge | A strong covalent bond between the sulfur atoms of two cysteines
 T: Denatured | Having lost the 3D shape, and so the function, after the bonds holding it break
+T: Globular protein | A compact, soluble protein with a functional role, such as an enzyme
+T: Fibrous protein | A long, insoluble protein with a structural role, such as collagen
+T: Conjugated protein | A protein joined to a non-protein prosthetic group
+T: Prosthetic group | A non-protein part permanently attached to a protein, such as haem
 Q: What are the three groups on every amino acid's central carbon, besides hydrogen? | An amine group, a carboxyl group and an R group.
 Q: What bond joins two amino acids? | A peptide bond.
 Q: What is the primary structure of a protein? | The sequence of amino acids.
 Q: Name the two kinds of secondary structure. | The α-helix and the β-pleated sheet.
 Q: Which amino acid forms disulfide bridges? | Cysteine.
 Q: What is quaternary structure? | More than one polypeptide chain in a protein.
+Q: Give one difference between globular and fibrous proteins. | Globular proteins are soluble with functional roles; fibrous ones are insoluble with structural roles.
 SUM: Amino acids differ only in their R group and join by condensation, forming peptide bonds.
 SUM: Primary structure is the sequence; secondary is held by hydrogen bonds.
 SUM: Tertiary structure is held by hydrogen bonds, ionic bonds and disulfide bridges; quaternary is more than one chain.
 SUM: The sequence decides the 3D shape, and the shape decides the function.
+SUM: Globular proteins such as haemoglobin and enzymes are compact and soluble; fibrous proteins such as collagen are long, insoluble and strong.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1.4.1 "General properties of proteins" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 3.4 "Proteins": amino acid structure and the 20 R groups; peptide bonds by dehydration; primary to quaternary structure and their bonds; haemoglobin's four chains; protein functions; denaturation | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/3-4-proteins
 SRC: AQA, A-level Biology Paper 1 (7402/1) specimen mark scheme, version 1.1, question 11.2: the four levels of protein structure and their bonds | standard | 2015 | https://filestore.aqa.org.uk/resources/biology/AQA-74021-SMS.PDF
@@ -8552,6 +9866,7 @@ LV: A level · AS and A level
 O: Explain that an enzyme speeds up a reaction by lowering its activation energy
 O: Explain enzyme specificity in terms of the tertiary structure of the active site and the enzyme-substrate complex
 O: Describe the induced-fit model, and how it replaced the earlier lock-and-key model
+O: Distinguish intracellular and extracellular enzymes, with examples
 REQ: aqa-a-level-biology:3.1.4.2.a @1
 REQ: aqa-a-level-biology:3.1.4.2.b @3
 REQ: aqa-a-level-biology:3.1.4.2.d @1,3
@@ -8581,11 +9896,19 @@ P: Scientists build **models** to explain how enzymes work, and the model has **
 - The earlier **lock-and-key model** pictured the active site as a rigid shape that already exactly fits the substrate, as a key fits a lock.
 - The **induced-fit model**, the one used today, says the active site is not a perfect fit at first. When the substrate binds, the active site **changes shape slightly**, moulding around the substrate.
 D: bio-induced-fit
+P: **Lysozyme**, an enzyme in tears and saliva, is a classic example of induced fit. It breaks bonds in bacterial cell walls; as the wall carbohydrate binds, the active site closes around it and strains the bond until it breaks.
 P: In the induced-fit model, the change of shape puts **strain** on bonds in the substrate, distorting them so they break or form more easily. This is how the enzyme lowers the activation energy. The model also explains why the active site still has to be broadly complementary: only the right substrate can induce the fit.
 !: "In the induced-fit model, any substrate can bind because the active site changes shape." The active site changes only slightly, and only a substrate that is broadly complementary can induce that change.
 M3@3: How does the induced-fit model differ from the lock-and-key model? | The active site changes shape when the substrate binds | The substrate changes the enzyme's primary structure | The enzyme binds many different substrates | The active site is rigid and never changes | In induced fit the active site moulds around the substrate as it binds; in lock and key it is rigid.
 SA3@3: Explain how the induced-fit model accounts for an enzyme lowering the activation energy. | When the substrate binds, the active site changes shape slightly around it. This puts strain on bonds in the substrate, distorting them so they break more easily, which lowers the activation energy. | Active site changes shape when the substrate binds ; Puts strain on or distorts bonds in the substrate ; Lowers the activation energy
 K: **Lock and key**: a rigid active site. **Induced fit** (today's model): the active site **changes shape slightly** as the substrate binds, **straining its bonds** and lowering the activation energy.
+H: Enzymes inside and outside cells @4
+HOOK: Your gut enzymes digest food outside any cell, yet other enzymes never leave the cell that made them. Why the difference?
+P: **Intracellular** enzymes work inside the cell that made them. **Catalase**, for example, breaks down hydrogen peroxide, a toxic by-product of metabolism, into water and oxygen. **Respiration** is a pathway of many steps, each catalysed by its own intracellular enzyme.
+P: **Extracellular** enzymes are secreted and work outside the cell. **Amylase** is released by the salivary glands and pancreas to hydrolyse starch to maltose in the gut. Fungi and bacteria also release extracellular enzymes to digest food around them.
+D: bio-activation-energy-al
+M1@4: Which enzyme is extracellular? | Amylase | Catalase | The enzymes of respiration | DNA polymerase | Amylase is secreted into the mouth and small intestine to digest starch there. Catalase, respiration enzymes and DNA polymerase all work inside cells.
+K: **Intracellular** enzymes work **inside** cells (e.g. **catalase**, respiration enzymes). **Extracellular** enzymes are **secreted** and work **outside** (e.g. **amylase**).
 EXAM2#biology-u15-153-e1@1: Explain how enzymes increase the rate of reactions. | 2 | Enzymes lower the activation energy of a reaction. So more molecules have enough energy to react. | Lower the activation energy ; More molecules have enough energy to react | Saying enzymes supply energy ; Saying enzymes increase the temperature |  | One mark for activation energy and one for its effect.
 EXAM3#biology-u15-153-e2@2: Explain why an enzyme can only catalyse one type of reaction. | 3 | The enzyme has a specific tertiary structure, which gives its active site a specific shape. Only one substrate is complementary to the active site. So only that substrate can bind and form an enzyme-substrate complex. | Specific tertiary structure ; Active site complementary to only one substrate ; Only that substrate forms an enzyme-substrate complex | Saying the enzyme and substrate have the same shape ; Not mentioning the active site |  | Explain means give the reasons in order. One mark each.
 EXAM3#biology-u15-153-e3@3: Describe the induced-fit model of enzyme action. | 3 | The substrate binds to the active site. The active site changes shape slightly to mould around the substrate, forming an enzyme-substrate complex. This puts strain on bonds in the substrate, lowering the activation energy. | Substrate binds to the active site ; The active site changes shape around the substrate ; Strain on bonds lowers the activation energy | Describing a rigid active site ; Saying the substrate changes the enzyme permanently |  | Describe means give the steps in order. One mark each.
@@ -8596,15 +9919,19 @@ T: Active site | The region of an enzyme where the substrate binds
 T: Enzyme-substrate complex | An enzyme with its substrate bound in the active site
 T: Specific | Catalysing only one reaction, or one kind of reaction
 T: Induced fit | The model in which the active site changes shape slightly as the substrate binds
+T: Intracellular enzyme | An enzyme that catalyses reactions inside the cell that made it
+T: Extracellular enzyme | An enzyme secreted from a cell that catalyses reactions outside it
 Q: What does an enzyme lower? | The activation energy needed for its reaction to start.
 Q: What gives the active site its shape? | The enzyme's tertiary structure.
 Q: What forms when a substrate binds to an active site? | An enzyme-substrate complex.
 Q: Which model of enzyme action is used today? | The induced-fit model.
 Q: How does the active site change in the induced-fit model? | It changes shape slightly around the substrate as it binds.
+Q: Give one intracellular and one extracellular enzyme. | Catalase (intracellular) and amylase (extracellular).
 SUM: Enzymes lower the activation energy, so reactions are fast at body temperature.
 SUM: The tertiary structure shapes the active site; only a complementary substrate binds.
 SUM: Binding forms an enzyme-substrate complex, so enzymes are specific.
 SUM: Induced fit replaced lock and key: the active site changes shape slightly as the substrate binds.
+SUM: Intracellular enzymes such as catalase work inside cells; extracellular enzymes such as amylase are secreted to work outside.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1.4.2 "Many proteins are enzymes" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": activation energy; active site and enzyme-substrate complex; specificity; induced fit as a refinement of lock and key | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
 SRC: AQA, A-level Biology 7402/1 mark scheme, November 2021: the active site changes shape slightly, distorting bonds in the substrate, and reduces activation energy | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74021-MS-NOV21.PDF
@@ -8616,6 +9943,7 @@ LV: A level · AS and A level
 O: Explain how temperature and pH change how fast an enzyme works
 O: Explain the effects of enzyme concentration and substrate concentration on the rate
 O: Explain how competitive and non-competitive inhibitors reduce the rate
+O: Use Vmax and Km to compare enzymes, and describe a practical that varies how much enzyme or substrate is present
 REQ: aqa-a-level-biology:3.1.4.2.c @1,2,3
 PRE: How enzymes work
 H: Temperature and pH @1
@@ -8647,6 +9975,19 @@ P: The difference shows when you add more substrate. With a competitive inhibito
 M3@3: Increasing the substrate concentration overcomes the effect of an inhibitor. What kind of inhibitor is it? | Competitive | Non-competitive | A denaturing agent | A product of the reaction | More substrate out-competes a competitive inhibitor for the active site; a non-competitive inhibitor isn't affected.
 SA3@3: Explain how a non-competitive inhibitor reduces the rate of an enzyme reaction. | It binds to the enzyme at a site other than the active site, changing the tertiary structure, so the active site changes shape and fewer enzyme-substrate complexes form. | Binds at a site other than the active site ; Changes the tertiary structure ; Active site changes shape ; Fewer enzyme-substrate complexes form
 K: **Competitive** inhibitors bind the **active site** and are overcome by more substrate. **Non-competitive** inhibitors bind **elsewhere**, changing the **active site**'s shape; more substrate can't overcome them.
+H: Vmax, Km and investigating concentration @4
+P: On a graph of rate against substrate concentration, the curve levels off at the **maximum rate**, **Vmax**, when all the active sites are occupied. The **Michaelis constant**, **Km**, is the substrate concentration that gives **half of Vmax**.
+P: Km shows how strongly an enzyme binds its substrate, its **affinity**. An enzyme with a **low Km** reaches half its maximum rate at a low substrate concentration, so it has a **high affinity**. An enzyme with a high Km needs much more substrate and has a lower affinity.
+P: To investigate the effect of concentration, you can use **catalase**, which breaks hydrogen peroxide into water and oxygen:
+- Make a range of hydrogen peroxide concentrations by diluting a stock solution with distilled water.
+- Keep **temperature** constant with a water bath, **pH** constant with a buffer, and the **volume** and concentration of catalase the same.
+- Add the catalase and collect the oxygen in a **gas syringe**, reading the volume every 10 seconds.
+- Plot volume against time for each concentration. Draw a **tangent** at time zero; its gradient is the **initial rate**.
+- To test **enzyme** concentration instead, vary the catalase and keep the hydrogen peroxide the same.
+P: The **initial rate** is used because, as the reaction goes on, substrate is used up and the rate falls.
+D: bio-michaelis-menten
+M1@4: Enzyme A has a Km of 2 mmol dm⁻³ and enzyme B a Km of 8 mmol dm⁻³ for the same substrate. Which statement is correct? | Enzyme A has the higher affinity for the substrate | Enzyme B has the higher affinity for the substrate | Enzyme A has the higher Vmax | Both enzymes have the same affinity | A lower Km means half of Vmax is reached at a lower substrate concentration, so enzyme A binds its substrate more strongly.
+K: **Vmax**: the maximum rate, when all active sites are full. **Km**: the substrate concentration at **half Vmax**; **low Km = high affinity**. Investigate with **catalase** and **hydrogen peroxide**, controlling **temperature**, **pH** and volumes; find the **initial rate** from a **tangent** at time zero.
 EXAM3#biology-u15-154-e1@1: Explain why the rate of an enzyme-controlled reaction increases as the temperature rises towards the optimum. | 3 | As the temperature rises, the molecules gain kinetic energy. They move faster, so there are more collisions. So more enzyme-substrate complexes form each second. | More kinetic energy ; More collisions ; More enzyme-substrate complexes form | Saying the enzyme is denatured below the optimum ; Saying the enzyme has more energy to react |  | Explain means give the reasons in order. One mark each.
 EXAM2#biology-u15-154-e2@2: Explain why the rate of an enzyme reaction stops increasing at high substrate concentrations. | 2 | All the active sites are occupied at any moment. So the enzyme concentration is the limiting factor. | All active sites occupied ; Enzyme concentration is the limiting factor | Saying the substrate is used up ; Saying the enzyme is denatured |  | One mark for the active sites and one for the limiting factor.
 EXAM3#biology-u15-154-e3@3: Explain how a competitive inhibitor reduces the rate of an enzyme reaction, and why its effect is reduced at high substrate concentrations. | 3 | A competitive inhibitor has a shape similar to the substrate and binds to the active site. So fewer enzyme-substrate complexes form. At high substrate concentration, substrate molecules out-compete the inhibitor for the active sites. | Similar shape to the substrate, binds to the active site ; Fewer enzyme-substrate complexes form ; Substrate out-competes the inhibitor at high concentration | Saying it binds elsewhere on the enzyme ; Saying it denatures the enzyme |  | One mark for how it binds, one for the effect and one for the substrate.
@@ -8657,16 +9998,21 @@ T: Denatured | Having lost the shape of its active site, so it no longer works
 T: Limiting factor | The factor whose level is restricting the rate
 T: Competitive inhibitor | An inhibitor that binds to the active site, competing with the substrate
 T: Non-competitive inhibitor | An inhibitor that binds elsewhere and changes the shape of the active site
+T: Vmax | The maximum rate of an enzyme reaction, reached when all active sites are occupied
+T: Michaelis constant (Km) | The substrate concentration at which an enzyme reaction reaches half its maximum rate
+T: Initial rate | The rate at the very start of a reaction, found from the gradient of a tangent at time zero
 Q: Why does the rate rise as temperature increases towards the optimum? | Molecules have more kinetic energy, so more enzyme-substrate complexes form.
 Q: Which bonds does a change in pH mostly affect? | Ionic and hydrogen bonds between R groups.
 Q: What limits the rate when all active sites are occupied? | The enzyme concentration.
 Q: Where does a competitive inhibitor bind? | The active site.
 Q: Where does a non-competitive inhibitor bind? | A site other than the active site.
 Q: Which kind of inhibitor can be overcome by more substrate? | A competitive inhibitor.
+Q: What does a low Km tell you about an enzyme? | It has a high affinity for its substrate, reaching half its maximum rate at a low substrate concentration.
 SUM: Higher temperature means more enzyme-substrate complexes, until the enzyme denatures above the optimum.
 SUM: Away from the optimum pH, ionic and hydrogen bonds break and the active site changes shape.
 SUM: More substrate raises the rate until all active sites are occupied; then enzyme concentration limits it.
 SUM: Competitive inhibitors bind the active site; non-competitive inhibitors bind elsewhere and change its shape.
+SUM: Km, the substrate concentration at half Vmax, compares enzyme affinity; concentration effects are investigated by measuring initial rates with other variables controlled.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1.4.2 "Many proteins are enzymes" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": temperature and pH optima and denaturation; competitive and noncompetitive inhibition, and overcoming competitive inhibition with substrate | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
 SRC: AQA, A-level Biology 7402/1 mark scheme, June 2021, question 01.4: more enzyme-substrate complexes with more substrate; all active sites occupied, or enzyme concentration limiting | standard | 2021-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74021-MS-NOV21.PDF
@@ -8678,6 +10024,7 @@ LV: A level · AS and A level
 O: Plan a practical to find how one factor changes how fast an enzyme works, keeping other factors fixed
 O: Process results by calculating rates from times, and find an initial rate by drawing a tangent
 O: Explain the results using enzyme-substrate complexes and denaturation
+O: Adapt the method to investigate how pH or substrate concentration affects the rate of an enzyme-controlled reaction
 REQ: aqa-a-level-biology:3.1.4.2.RP1 @1,2,3
 PRE: Factors that affect the rate of enzyme reactions
 H: The method: trypsin and milk @1
@@ -8712,6 +10059,14 @@ P: With only five temperatures, 10 °C apart, the true optimum could lie anywher
 M3@3: The highest rate was at 40 °C, with readings at 30 and 50 °C either side. What can you conclude? | The optimum is between 30 and 50 °C | The optimum is exactly 40 °C | Trypsin is denatured at 40 °C | Temperature has no effect on rate | The true optimum could lie anywhere between the readings either side of the highest rate.
 SA3@3: Explain why the rate of the trypsin reaction falls between 50 °C and 60 °C. | At high temperature, bonds in trypsin's tertiary structure break, so the active site changes shape; the enzyme is denatured and fewer enzyme-substrate complexes form. | Bonds in the tertiary structure break ; Active site changes shape ; Denatured ; Fewer enzyme-substrate complexes
 K: Below the **optimum**: more **kinetic energy**, more **enzyme-substrate complexes**. Above it: the **active site** changes shape and the enzyme is **denatured**. Smaller intervals pin down the optimum.
+H: Changing a different factor @4
+P: The same plan works for other factors. You change **one** independent variable and keep the rest fixed.
+- **pH**: use a set of **buffer solutions** of different pH, at one temperature in a **water bath**. The rate rises to an **optimum pH** and then falls, because ions change the charges in the **active site** and the enzyme is denatured.
+- **Substrate concentration**: make a **dilution series** of the substrate, keeping the enzyme concentration, pH and temperature constant. The rate rises, then **levels off** when all active sites are occupied, so the **enzyme concentration** becomes the limiting factor.
+- **Enzyme concentration**: change the volume of enzyme in the same total volume; with excess substrate, the rate rises in proportion.
+D: bio-gcse-amylase-ph-graph
+M1@4: Why does the rate level off at high substrate concentrations? | All the active sites are occupied, so enzyme concentration limits the rate | The extra substrate denatures the enzyme so fewer active sites work | All of the substrate is used up before the rate can be measured | The temperature falls as more substrate is added to the tubes | At high substrate concentration every active site is in use, so adding more substrate has no effect.
+K: To test **pH**, use **buffers** at a fixed temperature; to test **substrate concentration**, use a **dilution series**. Rate levels off when **all active sites** are occupied.
 EXAM3#biology-u15-155-e1@1: Describe a method to find how temperature affects how fast trypsin digests the protein in milk. | 5 | Put the milk solution and the trypsin, mixed with a pH buffer, in a water bath at the first temperature until they reach it. Mix them and start a timer. Record the time until the solution clears. Repeat three times at each temperature. Repeat at several different temperatures, keeping the volumes and concentrations the same. | Solutions brought to temperature in a water bath before mixing ; Use a buffer to keep pH the same ; Time until the solution clears ; Repeat three times at each temperature ; Same volumes and concentrations at several temperatures | Mixing before heating ; Not controlling pH |  | Describe means give the steps in order. One mark for each point.
 EXAM2#biology-u15-155-e2@2: Calculate the rate, as 1000 ÷ time, when the milk took 25 s to clear at 50 °C, and give one reason for doing three repeats. | 2 | The rate is 1000 ÷ 25 = 40. Repeats let you calculate a mean time. | Rate is 40 ; Calculate a mean time | Giving the time as the rate ; Saying repeats make results accurate without a reason |  | One mark for the calculation and one for the reason.
 EXAM3#biology-u15-155-e3@3: Suggest how the investigation could be improved to find the optimum temperature of trypsin more precisely. | 2 | Take readings at smaller temperature intervals, such as every 2 °C, around the temperature with the highest rate. Use a thermostatically controlled water bath to keep each temperature constant. | Smaller temperature intervals around the highest rate ; Thermostatically controlled water bath keeps each temperature constant | Repeating at the same temperatures only ; Changing the pH |  | Suggest means apply what you know to a new situation. One mark each.
@@ -8722,15 +10077,19 @@ T: Dependent variable | The variable you measure
 T: Control variable | A variable kept the same so that it can't affect the results
 T: Initial rate | The rate at the start of a reaction: the gradient of a tangent at time zero
 T: Tangent | A straight line touching a curve at one point, with the same gradient there
+T: Buffer | A solution that keeps the pH constant
+T: Dilution series | A set of solutions, each a known fraction of the concentration of the one before
 Q: In the trypsin practical, what makes the solution go clear? | Trypsin digesting casein, the protein in milk.
 Q: What controls the pH in the practical? | A pH buffer.
 Q: How do you calculate a rate from a time? | Rate = 1 ÷ time (or 1000 ÷ time).
 Q: How do you find the initial rate from a curve? | Draw a tangent at time zero and find its gradient.
 Q: Why does the rate fall above the optimum temperature? | The enzyme is denatured: its active site changes shape.
+Q: How would you keep pH constant while changing substrate concentration? | Add the same volume of the same buffer solution to every tube.
 SUM: Change one variable, such as temperature, and time how long the reaction takes.
 SUM: Control pH with a buffer, and keep volumes and concentrations the same.
 SUM: Rate = 1 ÷ time; the initial rate is the gradient of a tangent at time zero.
 SUM: The rate rises to an optimum, then falls as the enzyme is denatured.
+SUM: The method can be adapted to test pH, substrate concentration or enzyme concentration by changing only that factor.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1.4.2, required practical 1 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 1 (trypsin and milk at five temperatures) and "Graphing" (tangents) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK.PDF
 SRC: AQA, GCSE Biology Required practical handbook, version 5.2, "Amylase": sample results at pH 5 to 8 | guidance | 2018-11 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
@@ -8743,6 +10102,7 @@ LV: A level · AS and A level
 O: Describe the components of DNA and RNA nucleotides, and how phosphodiester bonds join them
 O: Describe the double helix, with its complementary base pairs held by hydrogen bonds, and compare it with RNA
 O: Explain the roles of DNA and RNA, and why DNA's simplicity made scientists doubt it was the genetic material
+O: Explain how Chargaff's base ratios supported complementary base pairing, and describe how DNA is purified by precipitation
 REQ: aqa-a-level-biology:3.1.5.1.c @1,2
 REQ: aqa-a-level-biology:3.1.5.1.d @2
 REQ: aqa-a-level-biology:3.1.5.1.e @2
@@ -8790,6 +10150,18 @@ P: Experiments changed their minds. In 1944 Avery, MacLeod and McCarty showed th
 M3@3: Why did many scientists once doubt that DNA carried the genetic code? | It is built from only four kinds of nucleotide | It is found only in the cytoplasm of cells | It contains no phosphate groups at all | It is a much longer molecule than proteins | With only four nucleotides, DNA seemed too simple compared with proteins, which have twenty amino acids.
 SA3@3: State what makes up a ribosome, and describe the role of RNA in protein synthesis. | Ribosomes are made of RNA and proteins. RNA carries the genetic information from DNA to the ribosomes, where proteins are made. | RNA and proteins ; Carries genetic information from DNA ; To the ribosomes
 K: **DNA holds** the genetic information; **RNA carries** it to the **ribosomes**, which are made of **RNA and proteins**. DNA's **relative simplicity**, four nucleotides against twenty amino acids, made many scientists **doubt** it carried the code.
+H: Evidence for base pairing, and purifying DNA @4
+P: In the late 1940s Erwin Chargaff measured the four bases in DNA from many different species. The proportions changed from one species to the next, but in every sample the amount of **adenine** was almost equal to the amount of **thymine**, and the amount of **guanine** almost equal to **cytosine**. These are **Chargaff's rules**. Watson and Crick's double helix explained them: A on one strand always pairs with T on the other, and G with C, so they must be present in equal amounts.
+P: Worked example: a DNA sample is 30% adenine. Thymine is also 30%, so A + T = 60%. That leaves 40% for G + C, so guanine is **20%** and cytosine is **20%**.
+P: Two kinds of RNA are made from DNA. **Messenger RNA (mRNA)** is a single, unfolded strand that copies the base sequence of a gene and carries it to a ribosome. **Transfer RNA (tRNA)** is a short strand folded into a clover-leaf shape, held by hydrogen bonds between its own bases; it carries one particular amino acid and has three exposed bases, the **anticodon**.
+P: DNA can be **purified** from plant or animal tissue in the lab:
+- Grind the tissue with a **detergent** and **salt** solution. The detergent breaks down the phospholipids in the cell surface and nuclear membranes, releasing the DNA; the salt helps the DNA strands clump together.
+- Add a **protease** to break down the histone proteins wound round the DNA.
+- Filter, then slowly pour **ice-cold ethanol** down the side of the tube so it forms a layer on top.
+- DNA is insoluble in cold ethanol, so it **precipitates** as white strands where the two layers meet. These can be wound onto a glass rod.
+D: bio-dna-rna-pairing
+M1@4: A DNA sample contains 22% guanine. What percentage of its bases are adenine? | 28% | 22% | 44% | 56% | Guanine = cytosine = 22%, so G + C = 44%. That leaves 56% for A + T, and A = T, so adenine is 28%.
+K: **Chargaff's rules**: in DNA, **A = T** and **G = C**, explained by **complementary base pairing**. **mRNA** copies a gene; **tRNA** carries an amino acid. Purify DNA with **detergent** (breaks membranes), **salt**, **protease** (removes histones) and **ice-cold ethanol** (DNA **precipitates**).
 EXAM3#biology-u15-167-e1@1: Describe the structure of a DNA nucleotide. | 3 | A DNA nucleotide has a pentose sugar called deoxyribose. It has a phosphate group. It has a nitrogen-containing base: adenine, cytosine, guanine or thymine. | Deoxyribose ; Phosphate group ; Base: adenine, cytosine, guanine or thymine | Naming ribose ; Including uracil |  | One mark for each of the three components.
 EXAM3#biology-u15-167-e2@2: Describe how the structure of DNA is held together. | 4 | Within each strand, condensation reactions form phosphodiester bonds between nucleotides. The two polynucleotide strands are held together by hydrogen bonds. These form between complementary base pairs. Adenine pairs with thymine and guanine pairs with cytosine. | Phosphodiester bonds within each strand ; Hydrogen bonds hold the two strands together ; Between complementary base pairs ; Adenine pairs with thymine and guanine pairs with cytosine | Saying phosphodiester bonds join the bases ; Pairing adenine with uracil |  | Describe means give the features in turn. One mark for each.
 EXAM2#biology-u15-167-e3@3: Suggest why many scientists once thought proteins, not DNA, carried the genetic code. | 2 | DNA is built from only four kinds of nucleotide. Proteins are built from twenty kinds of amino acid, so they seemed able to carry more information. | Only four kinds of nucleotide ; Twenty kinds of amino acid in proteins | Saying DNA was not found in cells ; Saying DNA is too large |  | One mark for DNA's simplicity and one for the comparison with proteins.
@@ -8802,16 +10174,21 @@ T: Phosphodiester bond | The bond joining the phosphate of one nucleotide to the
 T: Polynucleotide | A chain of many nucleotides joined by phosphodiester bonds
 T: Double helix | Two polynucleotide strands twisted around each other, as in DNA
 T: Complementary base pairs | Bases that always pair: adenine with thymine (or uracil in RNA), guanine with cytosine
+T: Chargaff's rules | In double-stranded DNA, the amount of adenine equals thymine and the amount of guanine equals cytosine
+T: Precipitation | When a dissolved substance comes out of solution as a solid, as DNA does in cold ethanol
+T: Transfer RNA (tRNA) | A folded RNA molecule that carries a specific amino acid and has an anticodon
 Q: What are the three components of a nucleotide? | A pentose sugar, a phosphate group and a nitrogen-containing base.
 Q: Which sugar is in DNA, and which in RNA? | Deoxyribose in DNA, ribose in RNA.
 Q: Which base in DNA is replaced by uracil in RNA? | Thymine.
 Q: What bond joins nucleotides into a strand? | A phosphodiester bond, formed by condensation.
 Q: Which bases pair in DNA? | Adenine with thymine, and guanine with cytosine.
 Q: What are ribosomes made of? | RNA and proteins.
+Q: How did Chargaff's results support complementary base pairing? | In every species he tested, adenine equalled thymine and guanine equalled cytosine, as expected if A always pairs with T and G with C.
 SUM: A nucleotide is a pentose, a phosphate group and a base; DNA has deoxyribose and T, RNA has ribose and U.
 SUM: Condensation forms phosphodiester bonds, joining nucleotides into polynucleotides.
 SUM: DNA is a double helix held by hydrogen bonds between complementary base pairs; RNA is a relatively short, single strand.
 SUM: DNA holds genetic information and RNA carries it to the ribosomes; DNA's simplicity once made scientists doubt its role.
+SUM: Chargaff found A = T and G = C in all DNA, supporting base pairing; DNA is purified with detergent, salt, protease and ice-cold ethanol.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1.5.1 "Structure of DNA and RNA" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 3.5 "Nucleic Acids": nucleotide components; deoxyribose and ribose; bases of DNA and RNA; purines and pyrimidines; double helix; complementary pairing; RNA types; rRNA in ribosomes | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids
 SRC: OpenStax, Biology 2e, section 14.1 "Historical Basis of Modern Understanding": DNA thought too simple to carry information; Avery, MacLeod and McCarty; Hershey and Chase | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/14-1-historical-basis-of-modern-understanding
@@ -8824,6 +10201,7 @@ LV: A level · AS and A level
 O: Describe semi-conservative replication, including the roles of DNA helicase and DNA polymerase
 O: Explain how semi-conservative replication gives genetic continuity between generations of cells
 O: Evaluate the evidence from Meselson and Stahl's experiment for the Watson–Crick model of replication
+O: Explain why the leading strand is made continuously and the lagging strand in fragments, as DNA polymerase only builds in the 5′ to 3′ direction
 REQ: aqa-a-level-biology:3.1.5.2.b @1
 REQ: aqa-a-level-biology:3.1.5.2.a @2
 REQ: aqa-a-level-biology:3.1.5.2.c @3
@@ -8864,6 +10242,15 @@ P: Only semi-conservative replication explains both results, so the experiment *
 M3@3: In Meselson and Stahl's experiment, which result ruled out conservative replication? | One hybrid band after one generation | Two bands after two generations | A heavy band before the transfer | A light band after the second generation | Conservative replication predicts one heavy and one light band after one generation, but only a single hybrid band was found.
 SA3@3: Explain why the result after two generations was needed to rule out the dispersive model. | After one generation, both models predict a single hybrid band. After two generations, the dispersive model predicts one band, but two bands were found, one hybrid and one light. | Both models predict one hybrid band after one generation ; Dispersive predicts one band after two generations ; Two bands were found: hybrid and light
 K: Bacteria grown in **¹⁵N** then moved to **¹⁴N**: one **hybrid** band after one generation, then **hybrid and light** bands after two. Only **semi-conservative** replication fits both, supporting **Watson and Crick**.
+H: Leading and lagging strands @4
+P: The two strands of DNA are **antiparallel**: one runs 5′ to 3′ and the other 3′ to 5′. **DNA polymerase** can only add nucleotides to the free **3′ end** of a growing strand, so every new strand is built in the **5′ to 3′** direction.
+P: As helicase opens the **replication fork**, one template strand is oriented so that its new strand can grow in the same direction as the fork moves. This new strand, the **leading strand**, is made **continuously**.
+P: On the other template, the new strand must grow **away from** the fork. This **lagging strand** is made in short pieces called **Okazaki fragments**, each started from a short RNA **primer**. **DNA ligase** then joins the fragments with **phosphodiester bonds** into one continuous strand.
+- Leading strand: continuous, grows towards the fork, one primer
+- Lagging strand: Okazaki fragments, grows away from the fork, many primers, joined by DNA ligase
+!: "DNA polymerase works in opposite directions on the two strands." It always builds 5′ to 3′; it is because the templates are antiparallel that one strand is made in fragments.
+M1@4: Why is the lagging strand made in short fragments? | Polymerase builds only 5′ to 3′, here away from the fork | Helicase only unwinds short sections at a time | The lagging template has fewer bases to copy | DNA ligase can only join short strands of DNA | The strands are antiparallel and DNA polymerase only builds 5′ to 3′, so on one template the new strand is made in pieces.
+K: **DNA polymerase** builds only **5′ to 3′**. The **leading strand** is made **continuously** towards the fork; the **lagging strand** is made in **Okazaki fragments** away from it, joined by **DNA ligase**.
 EXAM3#biology-u15-168-e1@1: Describe the semi-conservative replication of DNA. | 5 | DNA helicase unwinds the double helix and breaks the hydrogen bonds between the bases. Both strands act as templates. Free DNA nucleotides are attracted to the exposed bases and pair by complementary base pairing. DNA polymerase joins adjacent nucleotides in condensation reactions. Each new molecule has one original strand and one new strand. | Helicase breaks the hydrogen bonds ; Both strands act as templates ; Free nucleotides pair by complementary base pairing ; DNA polymerase joins nucleotides by condensation ; One original strand and one new strand in each molecule | Saying helicase hydrolyses hydrogen bonds ; Saying RNA nucleotides are used |  | Describe means give the steps in order. One mark for each point.
 EXAM2#biology-u15-168-e2@2: Explain why the two DNA molecules made by replication have the same base sequence as the original. | 2 | Each original strand acts as a template. Complementary base pairing means each new strand matches the strand it replaces. | Each strand acts as a template ; Complementary base pairing | Saying both new strands are copied from one template ; Saying the bases are joined by DNA polymerase |  | One mark for the template and one for base pairing.
 EXAM3#biology-u15-168-e3@3: Evaluate how Meselson and Stahl's results support the semi-conservative model of DNA replication. | 3 | After one generation there was a single hybrid band, which ruled out conservative replication. After two generations there was a hybrid band and a light band, which ruled out dispersive replication. Only the semi-conservative model fits both results. | One hybrid band rules out conservative ; Hybrid and light bands rule out dispersive ; Only the semi-conservative model fits both | Saying one generation alone proves it ; Describing the method without the results |  | Evaluate means judge the evidence. One mark for each point.
@@ -8876,16 +10263,22 @@ T: DNA polymerase | The enzyme that joins DNA nucleotides by condensation reacti
 T: Template strand | A strand of DNA whose exposed bases are copied by complementary pairing
 T: Semi-conservative replication | Copying in which each new DNA molecule has one original strand and one new strand
 T: Genetic continuity | Genetic information passing unchanged from one generation of cells to the next
+T: Leading strand | The new DNA strand made continuously in the same direction as the replication fork moves
+T: Lagging strand | The new DNA strand made in short fragments, away from the replication fork
+T: Okazaki fragment | A short section of new DNA made on the lagging strand
+T: DNA ligase | An enzyme that joins DNA fragments by forming phosphodiester bonds
 Q: Which enzyme breaks the hydrogen bonds between DNA strands? | DNA helicase.
 Q: Which enzyme joins DNA nucleotides together? | DNA polymerase.
 Q: What type of reaction joins the nucleotides? | Condensation.
 Q: What does each new DNA molecule contain? | One original strand and one new strand.
 Q: What did Meselson and Stahl find after one generation in ¹⁴N? | A single band of hybrid DNA.
 Q: What did they find after two generations? | Two bands: hybrid and light.
+Q: Why is one new strand made in fragments during replication? | DNA polymerase only builds 5′ to 3′, and the template strands are antiparallel.
 SUM: Helicase unwinds DNA and breaks the hydrogen bonds; both strands act as templates.
 SUM: Free nucleotides pair with exposed bases; DNA polymerase joins them by condensation.
 SUM: Each new molecule has one original and one new strand, giving genetic continuity.
 SUM: Meselson and Stahl's hybrid band, then hybrid and light bands, supported the semi-conservative model.
+SUM: DNA polymerase works only 5′ to 3′, so the leading strand is continuous and the lagging strand is made in Okazaki fragments joined by ligase.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.1.5.2 "DNA replication" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 14.3 "Basics of DNA Replication": Watson and Crick's copying mechanism; three models; Meselson and Stahl's method and results | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication
 SRC: OpenStax, Biology 2e, section 14.4 "DNA Replication in Prokaryotes": helicase breaks hydrogen bonds; DNA polymerase adds complementary nucleotides | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/14-4-dna-replication-in-prokaryotes
@@ -8968,6 +10361,7 @@ LV: A level · AS and A level
 O: Explain how water acts as a metabolite and as a solvent
 O: Explain how water's heat capacity, latent heat of vaporisation and cohesion are important to organisms
 O: Describe the roles of hydrogen, iron, sodium and phosphate ions
+O: Describe the roles of calcium, magnesium and iron(II) ions
 REQ: aqa-a-level-biology:3.1.7.a @1,2
 REQ: aqa-a-level-biology:3.1.8.a @3
 REQ: aqa-a-level-biology:3.1.8.b @3
@@ -8981,6 +10375,7 @@ P: Water is important in two ways inside cells:
 - It is a **metabolite**: a substance used or made in **metabolic reactions**. Water is used to break bonds in every **hydrolysis** reaction, such as digesting starch, and is released in every **condensation** reaction, such as making a polypeptide.
 - It is a **solvent**. Because it is polar, ions and other polar molecules, such as glucose, **dissolve** in it. Many metabolic reactions happen in solution, and dissolved substances can be transported, for example in the blood.
 D: bio-water-properties-al
+P: Because so much dissolves in it, water is the main part of **cytoplasm**, **tissue fluid** and **blood plasma**, and it is the **transport medium** in xylem, phloem and blood. In digestion, enzymes and food molecules work in solution; in excretion, urea leaves the body dissolved in urine.
 !: "Water is just the background that reactions happen in." Water also takes part in reactions: it is used up in every hydrolysis and released in every condensation.
 M1@1: Why do ions and polar molecules dissolve in water? | Water molecules are polar | Water has a high heat capacity | Water molecules have no charge | Water is used in condensation | The slight charges on polar water molecules are attracted to ions and polar molecules, so they dissolve.
 SA1@1: Explain what is meant by water acting as a metabolite. | Water is used or made in metabolic reactions. It is used to break bonds in hydrolysis reactions and is released in condensation reactions. | Used or made in metabolic reactions ; Used in hydrolysis ; Released in condensation
@@ -9009,6 +10404,16 @@ D: bio-active-transport-gut
 M3@3: Which ion is a component of both DNA and ATP? | Phosphate | Sodium | Iron | Hydrogen | Phosphate groups form DNA's sugar-phosphate backbone, and ATP has three of them.
 SA3@3: Describe the roles of iron ions and sodium ions in the body. | Iron ions are part of haemoglobin, where they bind oxygen. Sodium ions are co-transported with glucose and amino acids into the cells of the small intestine. | Iron in haemoglobin ; Iron binds oxygen ; Sodium co-transported with glucose and amino acids
 K: **Inorganic ions** occur in solution, each with a **specific role**: **H⁺** sets the **pH**, **iron** binds oxygen in **haemoglobin**, **Na⁺** is **co-transported** with glucose and amino acids, and **phosphate** is part of **DNA** and **ATP**.
+H: Calcium and magnesium ions @4
+HOOK: Milk is famous for calcium, and green vegetables for magnesium. What does each ion actually do inside the body?
+P: More inorganic ions with specific roles:
+- **Calcium ions** (Ca²⁺) harden **bones** and **teeth**, as calcium phosphate, and are needed for **muscle contraction** and **blood clotting**.
+- **Magnesium ions** (Mg²⁺) are part of the **chlorophyll** molecule, so plants short of magnesium turn yellow.
+- **Iron(II) ions** (Fe²⁺) sit in **haem** in haemoglobin; a lack of iron causes **anaemia**.
+P: In compact bone, the **organic** part (collagen fibres) gives flexibility, while the **inorganic** part (calcium phosphate) gives hardness.
+D: bio-ion-roles-al
+M1@4: Why do plants grown without magnesium have yellow leaves? | Magnesium is needed to make chlorophyll | Magnesium is needed to make cellulose | Magnesium carries oxygen in the leaves | Magnesium sets the pH of the leaf cells | Each chlorophyll molecule contains a magnesium ion. Without it the plant cannot make enough chlorophyll, so the leaves turn yellow.
+K: **Ca²⁺**: bones, teeth, **muscle contraction**, **clotting**. **Mg²⁺**: part of **chlorophyll**. **Fe²⁺**: in **haem**, carrying oxygen.
 EXAM3#biology-u15-170-e1@1: Explain why water is important as a solvent in cells. | 3 | Water molecules are polar. So ions and polar molecules dissolve in water. Metabolic reactions happen in solution, and dissolved substances can be transported. | Water molecules are polar ; Ions and polar molecules dissolve ; Metabolic reactions happen in solution or substances can be transported | Saying water is non-polar ; Saying lipids dissolve in water |  | Explain means link each step. One mark for each.
 EXAM3#biology-u15-170-e2@2: Explain how two properties of water help mammals to keep their body temperature stable. | 4 | Water has a high heat capacity, so a lot of energy is needed to change its temperature, which buffers temperature changes. Water has a large latent heat of vaporisation, so evaporating sweat removes a lot of heat, giving a cooling effect. | High heat capacity ; Temperature changes slowly or buffers changes ; Large latent heat of vaporisation ; Evaporating sweat has a cooling effect | Saying water heats up quickly ; Naming cohesion as a temperature property |  | Two marks for each property and its effect.
 EXAM2#biology-u15-170-e3@3: Describe the roles of hydrogen ions and phosphate ions. | 2 | The concentration of hydrogen ions determines the pH. Phosphate ions are a component of DNA and of ATP. | Hydrogen ions determine the pH ; Phosphate is a component of DNA and ATP | Saying more hydrogen ions raise the pH ; Saying phosphate is in haemoglobin |  | One mark for each ion.
@@ -9023,6 +10428,7 @@ T: Heat capacity | The energy needed to raise the temperature of a substance
 T: Latent heat of vaporisation | The energy needed to turn a liquid into a gas
 T: Cohesion | The attraction between water molecules, caused by hydrogen bonding
 T: Inorganic ion | A charged particle, such as H⁺, Na⁺, an iron ion or phosphate, found in solution in organisms
+T: Transport medium | A liquid in which substances are carried around an organism
 Q: What makes a water molecule polar? | Oxygen pulls the shared electrons more strongly, so it is slightly negative and the hydrogens slightly positive.
 Q: In which reactions is water used, and in which is it released? | Used in hydrolysis; released in condensation.
 Q: How does water's high heat capacity help organisms? | Its temperature changes slowly, buffering temperature changes.
@@ -9030,10 +10436,12 @@ Q: What does cohesion allow in plants? | Continuous columns of water to be pulle
 Q: What do hydrogen ions determine? | The pH: more hydrogen ions mean a lower pH.
 Q: Which ion is part of haemoglobin? | Iron.
 Q: Which ion is co-transported with glucose? | Sodium.
+Q: Which ion is part of chlorophyll? | Magnesium (Mg²⁺).
 SUM: Water is polar and forms hydrogen bonds; it is a metabolite and a solvent.
 SUM: Its high heat capacity buffers temperature, and its large latent heat of vaporisation cools by evaporation.
 SUM: Cohesion supports columns of water in xylem and gives surface tension.
 SUM: H⁺ sets the pH; iron is in haemoglobin; Na⁺ is co-transported with glucose; phosphate is in DNA and ATP.
+SUM: Water is the medium cells live and transport in, and ions such as calcium, magnesium and iron each have a specific job.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, sections 3.1.7 "Water" and 3.1.8 "Inorganic ions" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 2.2 "Water": polarity and hydrogen bonds; heat capacity; heat of vaporisation and sweating; solvent properties; cohesion and surface tension; pH and hydrogen ions | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/2-2-water
 SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": cohesion–tension theory | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
@@ -9047,6 +10455,8 @@ LV: A level · AS and A level
 O: Describe the structure and function of the organelles of eukaryotic cells
 O: Explain how the organelles of specialised cells adapt them to their function
 O: Describe how specialised cells are organised into tissues, organs and organ systems
+O: Explain how organelles work together to make and secrete proteins
+O: Describe the structure of cilia, flagella, centrioles and cell membranes, and the extra structures of plant cells
 REQ: aqa-a-level-biology:3.2.1.1.a @1
 REQ: aqa-a-level-biology:3.2.1.1.b @3
 REQ: aqa-a-level-biology:3.2.1.1.c @2
@@ -9089,6 +10499,26 @@ P: Several tissues working together form an **organ**: the stomach contains epit
 SEQ2@3: Put these in order, from smallest to largest level of organisation. | Specialised cell ; Tissue ; Organ ; Organ system | Cells form tissues, tissues form organs and organs form organ systems.
 M3@3: Why is the stomach described as an organ rather than a tissue? | It is made of several tissues working together | It is made of one type of specialised cell | It is found in only one organ system | It contains cells with nuclei | A tissue is one type of cell working together; an organ, like the stomach, contains several tissues.
 K: Specialised **cells** → **tissues** (similar cells) → **organs** (several tissues) → **organ systems** (several organs).
+H: Making and secreting proteins @4
+P: A cell that secretes protein, such as a pancreas cell making enzymes, uses several organelles in turn:
+- The **nucleus** holds the gene; mRNA is made and leaves through a **nuclear pore**.
+- **Ribosomes** on the **rough ER** make the polypeptide, which enters the ER, where it folds.
+- **Transport vesicles** bud off the ER and fuse with the **Golgi apparatus**.
+- The Golgi **modifies** the protein, for example adding carbohydrate to make a glycoprotein, or joining polypeptides together, then packages it into **secretory vesicles**.
+- These vesicles move to the cell-surface membrane and fuse with it, releasing the protein by **exocytosis**. **Mitochondria** supply the ATP needed.
+D: bio-organelles-al
+M1@4: What is the role of the Golgi apparatus in protein secretion? | Modifies proteins and packages them into vesicles | Makes polypeptides by translating the mRNA | Releases the ATP needed for exocytosis | Stores the DNA that codes for the protein | The Golgi adds carbohydrate or joins polypeptides, then sorts the proteins into secretory vesicles.
+K: **Nucleus** (mRNA) → **ribosomes on rough ER** (polypeptide) → **vesicle** → **Golgi** (modifies, packages) → **secretory vesicle** → **exocytosis**, using ATP from **mitochondria**.
+H: More cell structures @5
+P: **Cilia** and **flagella** both contain a ring of **nine pairs of microtubules** around **two central microtubules** (the **9 + 2** arrangement), covered by the cell-surface membrane. Cilia are short and many, and beat to move fluid, as in the airways. A flagellum is long and usually single, and whips to move the whole cell, as in a sperm. The **centrosome** near the nucleus holds two **centrioles**, which organise microtubules, including the spindle in cell division.
+P: All membranes have the **fluid mosaic** structure: a **phospholipid bilayer** in which proteins float and move, like tiles in a moving mosaic, with cholesterol and glycoproteins.
+P: Plant cells have structures that animal cells lack:
+- **Cell wall** of cellulose, with a **middle lamella** of pectin gluing neighbouring cells together.
+- **Plasmodesmata**: channels of cytoplasm through the walls linking cells, and **pits**, thin areas of wall between cells.
+- **Vacuole** surrounded by the **tonoplast** membrane; **chloroplasts**; and **amyloplasts**, which store starch.
+D: bio-plant-cell
+M1@5: What is the arrangement of microtubules in a cilium? | Nine pairs around two central microtubules | Two pairs around nine central microtubules | Nine single microtubules in a ring | Microtubules spread randomly through it | The 9 + 2 arrangement lets the microtubules slide and bend the cilium.
+K: **Cilia** and **flagella** have a **9 + 2** arrangement of **microtubules**; **centrioles** organise microtubules. Membranes are a **fluid mosaic**. Plant cells add a **cell wall**, **middle lamella**, **plasmodesmata**, **pits**, **tonoplast** and **amyloplasts**.
 EXAM4#biology-u15-105-e1@1: Describe the structure of a mitochondrion and explain how its structure is related to its function. | 4 | A mitochondrion is surrounded by a double membrane. The inner membrane is folded into cristae, which gives a large surface area for the enzymes of aerobic respiration. The cristae enclose a fluid matrix, which also contains enzymes of respiration. → So a lot of ATP can be made quickly. | Double membrane ; Inner membrane folded into cristae ; Cristae give a large surface area for enzymes ; → So a lot of ATP can be made | Saying the cristae are the outer membrane ; Saying it makes energy ; Describing a chloroplast |  | The last mark needs the link from surface area to producing ATP.
 EXAM3#biology-u15-105-e2@2: Explain how the structure of a pancreatic cell is adapted for secreting digestive enzymes. | 3 | Lots of rough ER, whose ribosomes make the enzymes, which are proteins. A large Golgi apparatus modifies and packages the enzymes into Golgi vesicles. → So the vesicles can carry them to the cell-surface membrane, where they are released. | Lots of rough ER ; Golgi apparatus packages the enzymes ; → So Golgi vesicles carry them to the membrane | Saying the Golgi apparatus makes proteins ; Saying smooth ER makes enzymes ; No link to secretion |  | Credit many mitochondria for ATP for vesicle movement as an alternative to the third point.
 EV: established | Electron microscopy shows mitochondria have a double membrane with a folded inner membrane (cristae) that houses the respiratory chain.
@@ -9099,17 +10529,25 @@ T: Thylakoid | A flattened membrane sac inside a chloroplast; stacks of them for
 T: Golgi vesicle | A small sac that buds from the Golgi apparatus, carrying modified proteins or lipids
 T: Lysosome | A vesicle holding hydrolytic enzymes, with a single membrane
 T: Tissue | A group of similar specialised cells working together
+T: Exocytosis | Release of substances from a cell when a vesicle fuses with the cell-surface membrane
+T: Tonoplast | The membrane around the vacuole of a plant cell
+T: Amyloplast | A plant organelle that stores starch
+T: Middle lamella | A layer of pectin that holds neighbouring plant cell walls together
 Q: What does the nucleus contain? | Chromosomes of linear DNA bound to histone proteins, and one or more nucleoli.
 Q: What is the difference between rough and smooth ER? | Rough ER has ribosomes and makes proteins; smooth ER has none and makes lipids.
 Q: What does the Golgi apparatus do? | It modifies proteins and lipids and packages them into Golgi vesicles.
 Q: Which organelles are found only in plant cells? | A cellulose cell wall, chloroplasts and a permanent vacuole.
 Q: Why do intestinal epithelial cells have microvilli? | They give a large surface area for absorbing digested food.
 Q: What is an organ? | A structure made of several tissues working together to carry out a function.
+Q: Describe the route of a secreted protein after it is made on the rough ER. | Vesicle to the Golgi, modified and packaged into a secretory vesicle, which fuses with the membrane: exocytosis.
+Q: How does a cilium differ from a flagellum? | Both have 9 + 2 microtubules, but cilia are short and many, and a flagellum is long and usually single.
 SUM: Eukaryotic cells contain membrane-bound organelles, each with its own function.
 SUM: The nucleus, mitochondria and chloroplasts have double membranes; ribosomes have none.
 SUM: Rough ER makes proteins, the Golgi apparatus packages them, and Golgi vesicles carry them away.
 SUM: The organelles a cell has most of explain its adaptations.
 SUM: Specialised cells form tissues, tissues form organs and organs form organ systems.
+SUM: Organelles pass proteins from rough ER to Golgi to secretory vesicles, released by exocytosis.
+SUM: Cilia and flagella have 9 + 2 microtubules, and plant cells have walls, a tonoplast and amyloplasts.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.1.1 "Structure of eukaryotic cells" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 4.3 "Eukaryotic Cells" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells
 SRC: OpenStax, Biology 2e, section 4.4 "The Endomembrane System and Proteins" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins
@@ -9120,6 +10558,7 @@ S: Bacteria are the most numerous cells on Earth, yet they have no nucleus at al
 LV: A level · AS and A level
 O: Describe how prokaryotic cells differ from eukaryotic cells
 O: Describe the structure of a virus particle and explain why viruses are described as non-living
+O: Describe the features and growth of bacteria, and how viruses and prions reproduce or cause disease
 REQ: aqa-a-level-biology:3.2.1.2.a @1
 REQ: aqa-a-level-biology:3.2.1.2.b @1
 REQ: aqa-a-level-biology:3.2.1.2.c @2
@@ -9156,6 +10595,21 @@ M2@2: Why can a virus infect only certain types of cell? | Its attachment protei
 M3@2: Which statement best explains why viruses are described as non-living? | They cannot reproduce or respire outside a host cell | They contain genetic material made of RNA | They are smaller than prokaryotic cells | They have a protein coat called a capsid | Viruses are acellular and have no metabolism of their own; they can be copied only by a host cell.
 SA3@2: Compare the structure of a virus particle with that of a bacterium. | Both contain genetic material. A bacterium has a cell-surface membrane, cytoplasm, 70S ribosomes and a murein cell wall; a virus particle has none of these. Instead the virus has a protein capsid and attachment proteins. The bacterium's DNA is circular; a virus may have DNA or RNA. | Both contain nucleic acid ; Only bacteria have cytoplasm, ribosomes and a cell wall ; Viruses have a capsid and attachment proteins
 K: Viruses are **acellular** and **non-living**. A virus particle has **genetic material** (DNA or RNA), a protein **capsid** and **attachment proteins**.
+H: Bacteria, viruses and prions in detail @3
+HOOK: A single bacterium can become millions overnight, yet a virus can't make anything on its own, and a prion isn't even alive. How do they each multiply?
+P: Bacteria are sorted into two groups by **Gram staining**:
+D: bio-prokaryotic-cell
+- **Gram-positive** bacteria have a **thick** murein wall that holds the purple stain.
+- **Gram-negative** bacteria have a **thin** murein wall with an **outer membrane**, so they lose the purple and stain red or pink. The outer membrane also makes some antibiotics less effective.
+- Many bacteria move with **flagella**; **pili** help them stick to surfaces and swap plasmids.
+P: In a fresh culture, a bacterial population follows a **growth curve**: a **lag phase** (cells adjust and make enzymes), a **log phase** (fast, exponential division), a **stationary phase** (births equal deaths as nutrients run low) and a **death phase**.
+D: bio-virus-particle-al
+P: Viruses reproduce only inside a host cell. Some are wrapped in an **envelope** taken from the host's membrane.
+- **Lytic cycle**: the virus injects its genetic material, the cell makes new virus particles, then **bursts** (lyses) to release them.
+- **Lysogenic cycle**: the viral DNA is **inserted into the host's DNA** and copied quietly with it each time the cell divides, until a trigger switches it into the lytic cycle.
+P: A **prion** is a **misfolded protein** with no genetic material. It makes normal copies of the same protein fold wrongly, and these clump together and damage the brain, as in CJD.
+M1@3: What happens in the lysogenic cycle of a virus? | Viral DNA joins the host's DNA and is copied with it | The host cell bursts at once to release new viruses | The virus divides on its own by binary fission | The capsid makes other proteins in the cell fold wrongly | In the lysogenic cycle, the viral DNA hides in the host's genome and is copied with it until it switches to the lytic cycle.
+K: **Gram-positive** walls are thick, **Gram-negative** thin with an outer membrane. Growth curve: **lag**, **log**, **stationary**, **death**. Viruses use **lytic** or **lysogenic** cycles; **prions** are misfolded proteins with no genetic material.
 EXAM4#biology-u15-106-e1@1: Give four differences between a prokaryotic cell and a eukaryotic cell. | 4 | A prokaryotic cell is much smaller. It has no nucleus; its DNA is circular and not bound to proteins. It has no membrane-bound organelles such as mitochondria. Its ribosomes are smaller. Its cell wall contains murein. | Much smaller ; No nucleus or circular DNA not bound to proteins ; No membrane-bound organelles ; Smaller ribosomes ; Cell wall contains murein | Saying prokaryotes have no DNA ; Saying prokaryotes have no ribosomes ; Saying prokaryotes have no cell wall |  | Any four; each difference must be a comparison or clearly about prokaryotes.
 EXAM2#biology-u15-106-e2@2: Describe the structure of a virus particle. | 2 | It has genetic material, which is DNA or RNA, inside a protein coat called a capsid. Attachment proteins on the surface bind to receptors on host cells. | Genetic material in a capsid ; Attachment proteins | Saying a virus has a cell wall ; Saying a virus has ribosomes ; Saying a virus has a nucleus |  | Credit "protein coat" for capsid.
 EV: established | Prokaryotes lack a nucleus and membrane-bound organelles; their chromosome is usually a single circular DNA molecule in the nucleoid, and their ribosomes are 70S.
@@ -9166,16 +10620,22 @@ T: Plasmid | A small loop of DNA separate from a prokaryote's main DNA
 T: Acellular | Not made of cells
 T: Capsid | The protein coat of a virus particle
 T: Attachment protein | A protein on a virus that binds to a receptor on a host cell
+T: Gram stain | A stain that separates bacteria by the thickness of their cell wall
+T: Lytic cycle | Viral reproduction that ends with the host cell bursting
+T: Lysogenic cycle | Viral reproduction where viral DNA is inserted into the host's DNA
+T: Prion | A misfolded protein that causes normal proteins to misfold
 Q: How is prokaryotic DNA different from eukaryotic DNA? | It is a single circular molecule, free in the cytoplasm and not associated with proteins.
 Q: How big are prokaryotic ribosomes compared with eukaryotic ones? | Smaller: 70S rather than 80S.
 Q: What is a capsule? | A slimy layer outside the cell wall of some bacteria that protects them.
 Q: What three structures does every virus particle have? | Genetic material, a protein capsid and attachment proteins.
 Q: Why are viruses called acellular? | They are not made of cells and have no cytoplasm or organelles.
+Q: Name the four phases of a bacterial growth curve. | Lag, log (exponential), stationary and death.
 SUM: Bacteria and other prokaryotes are far smaller than eukaryotic cells.
 SUM: They have no nucleus or membrane-bound organelles, and smaller ribosomes.
 SUM: Their DNA is circular and not bound to proteins; their wall contains murein.
 SUM: Many have plasmids, a capsule and flagella.
 SUM: Viruses are acellular and non-living: genetic material, a capsid and attachment proteins.
+SUM: Bacteria differ by Gram stain and grow in four phases; viruses reproduce by lytic or lysogenic cycles, and prions spread by misfolding proteins.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.1.2 "Structure of prokaryotic cells and of viruses" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 4.2 "Prokaryotic Cells" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells
 SRC: OpenStax, Biology 2e, section 21.1 "Viral Evolution, Morphology, and Classification" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification
@@ -9187,6 +10647,7 @@ LV: A level · AS and A level
 O: Compare the principles and limitations of optical, transmission electron and scanning electron microscopes
 O: Calculate magnification and size, and measure cells with a calibrated eyepiece graticule
 O: Explain how cell fractionation and ultracentrifugation separate organelles
+O: Prepare temporary mounts and thin sections, and explain how differential staining picks out cell components
 REQ: aqa-a-level-biology:3.2.1.3.a @1
 REQ: aqa-a-level-biology:3.2.1.3.b @2,3
 REQ: aqa-a-level-biology:3.2.1.3.c @1
@@ -9198,6 +10659,8 @@ D: bio-microscopes-al
 P: **Optical (light) microscope.** Light is focused by glass lenses. Because light has a long wavelength, the resolution is only about **200 nm**, so useful magnification is about ×1500. Small organelles such as ribosomes, ER and lysosomes can't be seen, and mitochondria are just visible. But living specimens can be viewed, and stains give colour.
 P: **Transmission electron microscope (TEM).** A beam of **electrons** passes through a **very thin** specimen and is focused by **electromagnets**. Denser parts absorb more electrons and look darker. Electrons have a much shorter wavelength, so resolution is about **0.1 nm**, showing the internal structure of organelles. Limitations: the specimen must be in a **vacuum**, so it must be **dead**; preparation is complex; images are black and white and flat (2-D).
 P: **Scanning electron microscope (SEM).** A beam of electrons is **scanned across the surface** of a specimen, and electrons knocked off are collected to build a **3-D image** of the surface. Specimens need not be thin, but they are also viewed in a vacuum; resolution is lower than a TEM, about **20 nm**.
+P: **Confocal (laser scanning) microscope.** A laser is focused on one thin plane inside a specimen that has usually been tagged with **fluorescent** dyes. A tiny **pinhole** blocks the light coming from above and below that plane, so the image is sharp with no blur. Scanning plane after plane lets a computer build a **3-D image**. It still uses light, so living cells can be watched, but resolution stays close to the light limit.
+P: **Serial section TEM.** A specimen is cut into a long run of consecutive ultra-thin slices, and each one is imaged with a TEM. Lining the images up lets a computer rebuild the **3-D shape** of cells and organelles at very high resolution. Researchers use it to trace the connections between nerve cells, and clinicians use it to study how tissues are damaged in disease.
 P: **Artefacts.** Preparing specimens for electron microscopy (fixing, cutting, staining, vacuum) can create structures that are not really there, such as bubbles or folds. For a considerable period, scientists argued over whether some structures, such as the Golgi apparatus and mesosomes, were real organelles or artefacts. Only when the same structure was seen with different preparation methods was it accepted as real. Mesosomes in bacteria turned out to be artefacts.
 !: "A higher magnification always shows more detail." Detail depends on resolution; above the resolution limit you only get a larger, blurred image.
 M1@1: Why does a TEM have a higher resolution than an optical microscope? | Electrons have a shorter wavelength than light | Electromagnets magnify more than glass lenses | The specimen is placed in a vacuum | The specimen is stained with heavy metals | Resolution is limited by wavelength; the short wavelength of electrons lets a TEM resolve points about 0.1 nm apart.
@@ -9235,6 +10698,14 @@ SEQ2@3: Put the steps of cell fractionation and ultracentrifugation in order. | 
 M2@3: Why is the solution used in cell fractionation isotonic? | So organelles neither gain nor lose water by osmosis | So enzymes that damage organelles are slowed | So the pH of the solution does not change | So the homogenate can be filtered easily | An isotonic solution has the same water potential as the organelles, so they don't burst or shrivel.
 M3@3: After the first low-speed spin, the supernatant is spun faster. Which organelle forms the main pellet now? | Mitochondria | Nuclei | Ribosomes | Whole cells | Nuclei, the densest, are removed first; at the next, higher speed mitochondria form the pellet; ribosomes need the highest speeds.
 K: **Cold** (slows enzymes), **isotonic** (no osmosis), **buffered** (stable pH). **Homogenise**, **filter**, then **ultracentrifuge**: nuclei first, then mitochondria, then smaller organelles, spinning the **supernatant** faster each time.
+H: Preparing and staining specimens @4
+P: **Temporary mounts.** Put a thin, flat specimen on a clean slide in a drop of water or stain. Lower a **coverslip** at an angle with a mounted needle so that no **air bubbles** are trapped, then blot away extra liquid. The specimen must be thin enough for light to pass through it.
+D: bio-microscopes-al
+P: **Thin sections.** Most tissue is too thick to view whole. It is fixed, embedded in wax or resin, then sliced with a **microtome**, a machine that cuts sections of an exact, even thickness so the whole section is in focus. An ultramicrotome with a glass or diamond knife cuts the far thinner sections a TEM needs.
+P: **Differential staining.** Most cell parts are colourless. A **differential stain** colours different components, or different cell types, in different ways so they can be told apart. In a **Gram stain**, Gram-positive bacteria keep crystal violet and look purple, while Gram-negative bacteria lose it and take up a red counterstain. **Haematoxylin and eosin** colour nuclei blue-purple and cytoplasm pink. Iodine turns starch grains blue-black, and methylene blue picks out the nuclei of animal cells.
+!: "A stain makes cells bigger and clearer by magnifying them." Stains only add **contrast**; magnification and resolution are set by the microscope.
+M1@4: Why is tissue sliced with a microtome before it is viewed with an optical microscope? | Light must pass through a thin section of even thickness | Slicing kills the cells so they take up stain | Thin sections give a higher magnification | The microtome adds a stain to the tissue | Light only passes through very thin specimens, and an even thickness keeps the whole section in focus.
+K: Mount specimens **thinly** under a coverslip with **no air bubbles**. A **microtome** cuts thin, even sections. **Differential stains** such as the **Gram stain** and **H&E** colour different parts or cell types differently to add **contrast**.
 EXAM4#biology-u15-107-e1@3: Describe how cell fractionation and ultracentrifugation can be used to obtain a sample of mitochondria from liver tissue. | 4 | Put the tissue in a cold, isotonic, buffered solution. Homogenise it to break open the cells, then filter to remove debris. Spin the filtrate at low speed in an ultracentrifuge so the nuclei form a pellet. → Spin the supernatant at a higher speed: the pellet now contains mitochondria. | Cold, isotonic, buffered solution ; Homogenise then filter ; Spin at low speed so the nuclei form a pellet ; → Spin the supernatant at a higher speed to get a pellet of mitochondria | Saying the mitochondria come out first ; Saying the pellet is spun again ; No mention of the supernatant |  | Credit an explanation of cold, isotonic or buffered in place of naming all three.
 EXAM3#biology-u15-107-e2@1: Explain why a transmission electron microscope shows more detail of organelles than an optical microscope, and give one limitation of the transmission electron microscope. | 3 | A TEM uses electrons, which have a shorter wavelength than light. So it has a higher resolution, about 0.1 nm compared with 200 nm, and shows smaller details. One limitation is that the specimen must be in a vacuum, so living cells can't be viewed. | Uses electrons with a shorter wavelength ; → So it has a higher resolution ; Limitation: vacuum, so living cells can't be viewed | Saying it has a higher magnification only ; Saying the specimen must be stained ; Saying it gives 3-D images |  | Other limitations: thin specimens needed, complex preparation, artefacts, black and white images.
 EV: established | The resolution of light microscopes is limited by diffraction to about 200 nm; electron microscopes, using electrons of very short wavelength, resolve below 1 nm.
@@ -9245,17 +10716,22 @@ T: Artefact | A structure seen in a specimen that was created by the way it was 
 T: Eyepiece graticule | A scale in the eyepiece, calibrated with a stage micrometer
 T: Homogenate | The fluid containing organelles after cells are broken open in a blender
 T: Supernatant | The fluid above the pellet after centrifuging
+T: Microtome | A machine that cuts very thin slices of tissue of an even thickness
+T: Differential staining | Staining that colours different cell components or cell types differently so they can be told apart
+T: Confocal microscope | A light microscope that scans a laser across one thin plane at a time to give sharp images that build into 3-D
 Q: What is the difference between magnification and resolution? | Magnification is how much larger the image is; resolution is how much detail can be seen.
 Q: Give two limitations of a TEM. | The specimen must be dead in a vacuum, and very thin; the images are black and white and flat.
 Q: What does an SEM show? | A 3-D image of the surface of a specimen.
 Q: What is the formula for magnification? | Magnification equals the size of the image divided by the size of the real object.
 Q: Why is the tissue kept cold in cell fractionation? | To slow enzymes that would otherwise break down the organelles.
 Q: Which organelles form the pellet in the first, slowest spin? | The nuclei, which are the densest organelles.
+Q: What does a confocal microscope do that an ordinary optical microscope cannot? | It blocks out-of-focus light, giving a sharp image of one plane at a time that a computer builds into a 3-D image.
 SUM: Resolution, not magnification, decides how much detail a microscope shows.
 SUM: Optical: living cells, resolution about 200 nm. TEM: about 0.1 nm, thin dead sections. SEM: 3-D surfaces.
 SUM: Magnification equals image size divided by real size.
 SUM: An eyepiece graticule is calibrated against a stage micrometer.
 SUM: Cells are homogenised in a cold, isotonic, buffered solution, then spun at increasing speeds.
+SUM: Thin, evenly cut and well-stained specimens show cells clearly, and confocal and serial section methods add a third dimension.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.1.3 "Methods of studying cells" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 4.1 "Studying Cells" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/4-1-studying-cells
 SRC: Lodish H. et al., Molecular Cell Biology, 4th edition, section 5.3 "Purification of Cells and Their Parts" (NCBI Bookshelf) | secondary | 2000-01-01 | https://www.ncbi.nlm.nih.gov/books/NBK21492/
@@ -9279,6 +10755,8 @@ H: The cell cycle @1
 HOOK: A human cell growing in culture takes about 22 hours to complete one cell cycle, but spends only about an hour of it actually dividing.
 P: In a multicellular organism, **not all cells keep the ability to divide**. Many specialised cells, such as most nerve cells and red blood cells, never divide again. Cells that **can** divide, such as those in skin, bone marrow and plant meristems, go through a **cell cycle**.
 D: bio-cell-cycle-al
+P: **Checkpoints.** The cell cycle is controlled by **checkpoints** where the cell checks it is ready before moving on. The **G1 checkpoint** checks cell size, nutrients and growth factors, and for DNA damage. The **G2 checkpoint** checks that DNA has been copied completely and correctly. The **spindle (metaphase) checkpoint** checks every chromosome is attached to the spindle before anaphase. If a problem cannot be repaired, the cell stops dividing or dies; failed checkpoints can lead to **cancer**.
+M1@1: What is checked at the G2 checkpoint? | That DNA has been copied fully and correctly | That chromosomes are attached to the spindle | That the cell has enough nutrients to grow | That cytokinesis has finished | The G2 checkpoint stops a cell entering mitosis until its DNA replication is complete and error-free.
 P: The cycle has two main parts:
 - **Interphase**, by far the longest. In G1 the cell grows and makes organelles and proteins; in the S phase **DNA replication** happens, so each chromosome becomes two identical **sister chromatids**; in G2 the cell grows more and prepares to divide.
 - **Mitosis**, when the nucleus divides to produce two daughter nuclei, each with an **identical copy** of the DNA that was replicated in interphase. This is followed by **cytokinesis**.
@@ -9329,17 +10807,20 @@ T: Chromatid | One of two identical copies of a chromosome, joined at the centro
 T: Centromere | The point where two sister chromatids are joined, and spindle fibres attach
 T: Cytokinesis | Division of the cytoplasm after mitosis
 T: Mitotic index | The proportion of cells in a tissue that are in mitosis
+T: Checkpoint | A control point in the cell cycle where the cell checks conditions before continuing
 Q: What happens to DNA in interphase? | It replicates, so each chromosome becomes two identical sister chromatids.
 Q: What happens in metaphase? | Chromosomes line up on the equator, attached to spindle fibres by their centromeres.
 Q: What happens in anaphase? | Centromeres divide and spindle fibres pull the sister chromatids to opposite poles.
 Q: What happens in telophase? | Chromatids uncoil at the poles and a nuclear envelope forms around each set.
 Q: Why is a root tip used to observe mitosis? | It contains the meristem, where many cells are dividing.
 Q: How is the mitotic index calculated? | Divide the number of cells in mitosis by the total number of cells counted.
+Q: What does the G2 checkpoint check? | That all the DNA has been replicated fully and without errors before mitosis.
 SUM: Only some cells keep the ability to divide; those that do go through a cell cycle.
 SUM: DNA replicates in interphase; mitosis gives two genetically identical nuclei.
 SUM: Prophase, metaphase, anaphase and telophase: spindle fibres pull chromatids apart by their centromeres.
 SUM: Cytokinesis divides the cytoplasm into two cells.
 SUM: A stained root tip squash shows the stages; mitotic index equals cells in mitosis divided by total cells.
+SUM: Checkpoints at G1, G2 and the spindle keep the cell cycle from producing faulty cells.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.2 "All cells arise from other cells" and required practical 2 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 10.2 "The Cell Cycle" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle
 SRC: Alberts B. et al., Molecular Biology of the Cell, 4th edition, "An Overview of the Cell Cycle" (NCBI Bookshelf) | secondary | 2002-01-01 | https://www.ncbi.nlm.nih.gov/books/NBK26869/
@@ -9351,6 +10832,7 @@ LV: A level · AS and A level
 O: Explain how uncontrolled cell division causes tumours and how cancer treatments target cell division
 O: Describe binary fission in prokaryotic cells
 O: Explain why viruses do not divide, and describe how a host cell replicates them
+O: Compare cancer treatments, describe the roles of telomeres and stem cells, and explain how the way a virus replicates makes it harmful
 REQ: aqa-a-level-biology:3.2.2.f @1
 REQ: aqa-a-level-biology:3.2.2.g @2
 REQ: aqa-a-level-biology:3.2.2.h @3
@@ -9396,6 +10878,17 @@ P: Because a virus uses the host's machinery, there are few targets for drugs, w
 M2@3: Why is it incorrect to say a virus divides? | It is non-living; the host cell makes copies of it | It divides by binary fission, not mitosis | It has a nucleus but no cytoplasm | It divides only when outside a host cell | A virus has no cell to divide; the infected host cell copies its nucleic acid and makes its proteins.
 SA3@3: Describe how a virus particle is replicated after it enters a host cell. | The viral nucleic acid is injected into the host cell. The host cell's ribosomes and enzymes copy the nucleic acid and make viral proteins, such as capsid proteins. New virus particles are assembled and released, often bursting the cell. | Viral nucleic acid enters the host ; Host ribosomes and enzymes copy it and make viral proteins ; New particles are assembled and released
 K: Viruses **don't divide**. After their **nucleic acid** is injected, the **host cell** copies it and makes viral proteins, assembling new **virus particles**.
+H: Treating cancer, protecting chromosomes and how viruses cause disease @4
+P: Each cancer treatment removes or kills tumour cells in a different way, and each has drawbacks. Viruses cause disease largely because of how they replicate.
+- **Surgery** removes a tumour; effective if it has not spread, but some cells may be left behind.
+- **Radiotherapy** damages DNA in tumour cells with targeted radiation; it can harm nearby healthy tissue.
+- **Chemotherapy** uses drugs that stop DNA replication or spindle formation; it also affects healthy dividing cells, causing hair loss and nausea.
+- **Immunotherapy** uses antibodies that bind to proteins on cancer cells, marking them for the immune system; it is more targeted but expensive.
+- **Telomeres** are repeated, non-coding base sequences at the ends of chromosomes. A little is lost each time DNA is replicated, so genes near the ends are not lost. **Stem cells** divide by mitosis to replace cells and repair damaged tissue.
+- **Pathogenicity**: new virus particles burst out of the host cell (lysis), killing it and damaging tissue, and each cycle infects more cells. SARS-CoV-2, which causes COVID-19, spreads in droplets and aerosols; its **spike protein** binds to **ACE2 receptors** on cells lining the airways, and the virus enters the cell.
+D: bio-virus-replication-al
+M1@4: Why does chemotherapy often cause hair loss? | Hair follicle cells divide rapidly | The drugs break down the keratin protein in hair | Tumour cells spread into the hair follicles | Hair follicle cells have lost all their telomeres | Chemotherapy targets cell division, so any rapidly dividing healthy cells are also harmed.
+K: Cancer treatments: **surgery**, **radiotherapy**, **chemotherapy**, **immunotherapy**, each with side effects. **Telomeres** protect chromosome ends; **stem cells** repair tissue. Viruses harm by **lysing** host cells as they replicate.
 EXAM3#biology-u15-109-e1@2: Describe how a bacterium divides by binary fission. | 3 | The circular DNA replicates, and so do the plasmids. The cytoplasm divides into two. Each daughter cell gets one circular DNA molecule, but the plasmid numbers vary. | Circular DNA replicates ; Plasmids replicate ; Cytoplasm divides; each daughter gets one copy of the circular DNA | Mentioning a spindle ; Saying the nucleus divides ; Saying bacteria divide by mitosis |  | Credit "variable number of plasmids" for the plasmid mark.
 EXAM3#biology-u15-109-e2@1: Explain how a drug that prevents DNA replication could slow the growth of a tumour. | 3 | DNA replicates in interphase before a cell can divide. If the drug prevents DNA replication, cells can't complete interphase and so can't enter mitosis. → The cancer cells stop dividing, so the tumour stops growing. | DNA replicates in interphase ; Cells can't enter mitosis ; → So the tumour cells stop dividing | Saying the drug kills the DNA ; Saying it stops cytokinesis only ; No link to the cell cycle |  | Credit "fewer new cells are made" for the last mark.
 EV: established | Cancer arises from mutations in genes that regulate cell division, such as proto-oncogenes and tumour suppressor genes, leading to uncontrolled proliferation.
@@ -9405,17 +10898,22 @@ T: Malignant tumour | A cancer: a tumour whose cells can invade tissue and sprea
 T: Binary fission | The way prokaryotic cells divide, giving two daughter cells
 T: Host cell | A cell that a virus infects and uses to make new virus particles
 T: Chemotherapy | Treatment with drugs that slow or stop the division of cancer cells
+T: Telomere | A repeated, non-coding DNA sequence at the end of a chromosome that stops genes being lost during replication
+T: Immunotherapy | Cancer treatment using antibodies that bind to cancer cells so the immune system destroys them
+T: Pathogenicity | The ability of a pathogen to cause disease
 Q: What can cause cells to divide uncontrollably? | Mutations in genes that control mitosis and the cell cycle.
 Q: Give two ways cancer drugs can stop cell division. | Blocking DNA replication, or stopping spindle fibres forming or shortening.
 Q: What is copied in binary fission? | The circular DNA and the plasmids.
 Q: What does each daughter cell of binary fission receive? | One circular DNA molecule each, and a number of plasmids that varies.
 Q: Why don't viruses undergo cell division? | They are non-living and have no cell; the host cell copies them.
 Q: What do virus attachment proteins do? | They bind to complementary receptors on the host cell.
+Q: How does viral replication damage tissue? | New virus particles burst out of host cells, killing them, and then infect more cells.
 SUM: Mitosis is controlled; uncontrolled division forms tumours and cancers.
 SUM: Many cancer treatments block DNA replication or spindle fibres.
 SUM: Prokaryotes divide by binary fission: DNA and plasmids replicate, then the cytoplasm divides.
 SUM: Each daughter gets one circular DNA molecule; plasmid numbers vary.
 SUM: Viruses don't divide; infected host cells copy their nucleic acid and make new particles.
+SUM: Cancer treatments each target tumour cells differently, and viruses cause disease by destroying host cells as they replicate.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.2 "All cells arise from other cells" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 10.4 "Cancer and the Cell Cycle" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle
 SRC: OpenStax, Biology 2e, section 10.5 "Prokaryotic Cell Division" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/10-5-prokaryotic-cell-division
@@ -9427,6 +10925,7 @@ S: A membrane only about 7 nm thick decides what enters and leaves every cell, a
 LV: A level · AS and A level
 O: Explain why all cell membranes, including those around organelles, share the same basic structure
 O: Describe the arrangement and movement of phospholipids, proteins, glycoproteins, glycolipids and cholesterol in the fluid-mosaic model
+O: Explain how experimental evidence led scientists to the fluid-mosaic model
 REQ: aqa-a-level-biology:3.2.3.a @1
 REQ: aqa-a-level-biology:3.2.3.b @2
 PRE: Eukaryotic cell structure and organelles
@@ -9454,6 +10953,15 @@ MATCH3@2: Match each component of the membrane to its role. | Glycoprotein = Rec
 M3@2: Why is the model of membrane structure described as fluid? | The phospholipids and many proteins move sideways | The membrane is made of liquid water | The membrane has no fixed thickness | Proteins move from one side of the bilayer to the other constantly | Molecules in each layer drift past each other, so the membrane behaves like a fluid; the proteins form a mosaic.
 SA3@2: Explain why ions cannot diffuse directly through the phospholipid bilayer. | The middle of the bilayer is made of the hydrophobic fatty acid tails of the phospholipids. Ions are charged, so they are repelled by this hydrophobic core and cannot pass through it. They cross only through channel or carrier proteins. | The core of the bilayer is hydrophobic ; Ions are charged ; So they are repelled and need channel or carrier proteins
 K: **Fluid-mosaic model**: a **phospholipid bilayer** (hydrophilic heads out, hydrophobic tails in) whose molecules **move**, with **proteins** scattered like a mosaic, **glycoproteins** and **glycolipids** facing out, and **cholesterol** restricting movement.
+H: Building the model from evidence @3
+P: The fluid-mosaic model is an **interpretation of data**, and it replaced earlier ideas as new evidence came in:
+- In the 1930s, the **Davson–Danielli** model placed a phospholipid bilayer between two continuous **layers of protein**.
+- **Electron micrographs** showed membranes as a dark–light–dark "railway track", which seemed to fit.
+- But **freeze-fracture** images showed proteins **embedded within** the bilayer, and some proteins were found to span it. Experiments fusing cells with **labelled proteins** showed the proteins **mixed** quickly, so the membrane must be fluid.
+P: In **1972**, **Singer and Nicolson** proposed the fluid-mosaic model to explain all of this evidence. Like any scientific model, it could still change if new data does not fit.
+D: bio-fluid-mosaic
+M1@3: Which evidence showed that membrane proteins can move? | Labelled proteins mixed after cell fusion | Membranes look like a railway track | Membranes are only about 7 nm thick | Phospholipids have hydrophilic heads | The labels spread across the whole fused cell, so the proteins were free to move.
+K: **Davson–Danielli** (protein layers either side of a bilayer) was replaced when **freeze-fracture** showed proteins **inside** the bilayer and **cell fusion** showed proteins **move**. **Singer and Nicolson** (1972) proposed the **fluid-mosaic model**.
 EXAM4#biology-u15-110-e1@2: Describe the fluid-mosaic model of membrane structure. | 4 | A bilayer of phospholipids, with hydrophilic heads facing outwards and hydrophobic tails facing inwards. Proteins are scattered through the bilayer like a mosaic; some span it. Glycoproteins and glycolipids face outwards. The phospholipids move sideways, so it is fluid. | Phospholipid bilayer ; Heads outwards and tails inwards ; Proteins scattered or spanning the bilayer ; Phospholipids move, so it is fluid | Saying the tails are hydrophilic ; Saying proteins are only on the surface ; Saying the membrane is made of cellulose |  | Credit cholesterol restricting movement as an alternative to the third point.
 EXAM2#biology-u15-110-e2@2: Explain the role of cholesterol in cell-surface membranes. | 2 | Cholesterol binds to the fatty acid tails of the phospholipids. → So it restricts their movement, making the membrane less fluid and more stable. | Binds to the phospholipid tails ; → So it restricts movement, making the membrane less fluid or more stable | Saying cholesterol increases fluidity ; Saying cholesterol transports substances ; No link to movement |  | The second mark needs the effect on movement or fluidity.
 EV: established | The fluid-mosaic model (Singer and Nicolson, 1972) describes membranes as a lipid bilayer in which proteins are embedded and free to diffuse laterally.
@@ -9464,16 +10972,19 @@ T: Hydrophobic | Repelled by water
 T: Glycoprotein | A protein with a carbohydrate chain attached
 T: Glycolipid | A lipid with a carbohydrate chain attached
 T: Cholesterol | A lipid that restricts the movement of phospholipids in animal membranes
+T: Freeze-fracture | A technique that splits a frozen membrane between its two layers so the inside can be seen
 Q: Which membranes in a eukaryotic cell share the same basic structure? | The cell-surface membrane and the membranes around all the organelles.
 Q: Which part of a phospholipid is hydrophobic? | The two fatty acid tails, which point into the middle of the bilayer.
 Q: What do glycoproteins do? | They act as receptors and antigens and help cells recognise and stick to each other.
 Q: Why is the membrane called a mosaic? | Proteins are scattered through the bilayer like tiles in a mosaic.
 Q: What does cholesterol do in a membrane? | It restricts the movement of the phospholipids, making the membrane more stable.
+Q: Who proposed the fluid-mosaic model, and when? | Singer and Nicolson, in 1972.
 SUM: All cell membranes share the same basic structure.
 SUM: Phospholipids form a bilayer: hydrophilic heads out, hydrophobic tails in.
 SUM: Proteins are scattered like a mosaic; the molecules move, so it is fluid.
 SUM: Glycoproteins and glycolipids face outwards, for recognition.
 SUM: Cholesterol restricts the movement of phospholipids.
+SUM: New evidence from freeze-fracture and cell fusion replaced older models with the fluid-mosaic model.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.3 "Transport across cell membranes" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: Singer S.J. and Nicolson G.L., "The fluid mosaic model of the structure of cell membranes", Science 175, 720–731 | primary | 1972-02-18 | https://doi.org/10.1126/science.175.4023.720
 SRC: OpenStax, Biology 2e, section 5.1 "Components and Structure" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/5-1-components-and-structure
@@ -9485,6 +10996,7 @@ LV: A level · AS and A level
 O: Explain simple and facilitated diffusion, including the roles of channel and carrier proteins
 O: Explain osmosis in terms of water potential
 O: Use a dilution series and calibration curve to find water potential, and investigate membrane permeability
+O: Describe how solutions of different water potential affect animal and plant cells, and use incipient plasmolysis to find solute potential
 REQ: aqa-a-level-biology:3.2.3.RP3 @2,3
 REQ: aqa-a-level-biology:3.2.3.RP4 @3
 PRE: The fluid-mosaic model of membranes
@@ -9534,6 +11046,16 @@ P: Above about 40 °C absorbance rises steeply: membrane **proteins denature**, 
 M3@3: Why does more pigment leak from beetroot at 70 °C than at 30 °C? | Membrane proteins denature, making the membrane more permeable | Pigment molecules become smaller at high temperature | The cell wall dissolves, releasing the vacuole | Cholesterol leaves the membrane as it melts | High temperature denatures membrane proteins and increases phospholipid movement, so the pigment escapes.
 SA3@3: Suggest why the beetroot cubes are rinsed before being placed in the water baths. | Cutting the cubes breaks open the cells on the surface, which release pigment. Rinsing removes this pigment, so any colour in the water must have leaked through intact membranes during the experiment, making the results valid. | Cutting releases pigment from damaged cells ; Rinsing removes it ; So colour only comes from leakage during the experiment
 K: **RP3**: dilution series → potato cylinders → % change in mass → **calibration curve**; zero change gives the tissue's water potential. **RP4**: beetroot pigment leakage, measured with a **colorimeter**, shows **permeability**.
+H: Lysis, plasmolysis and solute potential @4
+P: What happens to a cell depends on the water potential of the **solution** around it compared with the cell:
+- **Animal cells** have no wall. In a solution of **higher** water potential they take in water, swell and may burst (**lysis**). In a **lower** one they lose water and shrink (**crenation**).
+- **Plant cells** have a wall. In a higher water potential they become **turgid**; the wall stops them bursting. In a lower one the protoplast shrinks and pulls away from the wall (**plasmolysis**).
+P: **Incipient plasmolysis** is the point where the membrane is just starting to pull away from the wall. Here the pressure potential is **zero**, so the cell's water potential equals its **solute potential**.
+P: To find it, place strips of epidermis (for example, red onion) in a range of sucrose solutions, then count plasmolysed cells under a microscope. Plot % plasmolysed against concentration. The concentration giving **50%** plasmolysed is taken as incipient plasmolysis; convert it to solute potential with a table.
+D: bio-osmosis-cells
+!: "Plant cells burst in pure water, just like red blood cells." The cell wall resists the swelling, so the plant cell becomes turgid instead.
+M1@4: At incipient plasmolysis, what is the pressure potential of the cell? | Zero | Equal to the solute potential | Positive and at its maximum | Equal to the water potential of pure water | The membrane has only just left the wall, so the wall pushes back with no pressure.
+K: Higher external water potential: animal cells **burst (lysis)**, plant cells go **turgid**. Lower: animal cells **shrink**, plant cells **plasmolyse**. At **incipient plasmolysis** (50% of cells), pressure potential = **0**, so water potential = **solute potential**.
 EXAM4#biology-u15-111-e1@3: Describe how a student could use a dilution series of sucrose to find the water potential of potato tissue. | 4 | Make a dilution series of sucrose solutions of different concentrations. Put equal-sized, weighed potato cylinders in each for the same time. Reweigh them and calculate the percentage change in mass. → Plot a calibration curve and find the concentration where there is no change in mass. | Make a dilution series of sucrose ; Weigh potato cylinders before and after ; Calculate the percentage change in mass ; → Read off where there is no change in mass from the calibration curve | Saying the water potential is where mass is highest ; No control of time or temperature ; Using different-sized cylinders without percentages |  | Credit "look up the water potential of that concentration" as part of the last point.
 EXAM3#biology-u15-111-e2@2: Explain why water moves into a root hair cell from the soil. | 3 | The soil water has a higher water potential than the cytoplasm of the root hair cell, which contains dissolved solutes. Water moves by osmosis across the partially permeable membrane. → So it moves down the water potential gradient, from higher to lower water potential. | Soil water has a higher water potential ; Osmosis across a partially permeable membrane ; → So water moves from higher to lower water potential | Saying water moves from a high to low concentration of water without water potential ; Saying it is active transport ; Saying solutes move in by osmosis |  | Water potential must be used for full marks.
 EV: established | Small non-polar molecules such as O2 and CO2 cross lipid bilayers by simple diffusion, whereas ions and polar molecules require channel or carrier proteins.
@@ -9543,17 +11065,22 @@ T: Facilitated diffusion | Passive movement of particles down a concentration gr
 T: Water potential | The tendency of water to move out of a solution, in kPa; pure water is 0
 T: Osmosis | Net movement of water from higher to lower water potential across a partially permeable membrane
 T: Calibration curve | A graph of known values used to read off an unknown one
+T: Plasmolysis | When the cytoplasm of a plant cell shrinks and pulls away from the cell wall after losing water
+T: Incipient plasmolysis | The point where half the cells in a sample are plasmolysed and pressure potential is zero
+T: Lysis | The bursting of a cell, such as a red blood cell taking in too much water
 Q: What is the water potential of pure water? | 0 kPa, the highest possible value.
 Q: Which molecules cross by simple diffusion? | Small, non-polar molecules such as oxygen and carbon dioxide.
 Q: How do channel proteins work? | They form water-filled pores that let specific ions pass through.
 Q: What happens to a plant cell in a solution of lower water potential? | Water leaves by osmosis and the cell becomes plasmolysed.
 Q: How do you find the water potential of potato tissue from a calibration curve? | Find the concentration where the percentage change in mass is zero.
 Q: Why does absorbance rise when beetroot is heated? | Membrane proteins denature, so more pigment leaks out.
+Q: Why is the solute potential of a cell equal to its water potential at incipient plasmolysis? | Pressure potential is zero, as the wall is no longer pushing on the cell contents.
 SUM: Simple diffusion: small, non-polar molecules cross the bilayer directly.
 SUM: Facilitated diffusion uses channel and carrier proteins; it is passive.
 SUM: Osmosis moves water from higher to lower water potential.
 SUM: A dilution series and calibration curve give the water potential of a tissue.
 SUM: Beetroot pigment leakage shows how membrane permeability changes.
+SUM: Water potential differences make animal cells burst or shrink and plant cells turgid or plasmolysed; incipient plasmolysis reveals solute potential.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.3, required practicals 3 and 4 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
 SRC: Royal Society of Biology, "Practical Biology: Investigating the effect of temperature on plant cell membranes" | guidance | 2026-12-07 | https://www.rsb.org.uk/education/teaching-resources
@@ -9565,6 +11092,7 @@ LV: A level · AS and A level
 O: Compare simple diffusion, facilitated diffusion, osmosis, active transport and co-transport
 O: Explain active transport, including the roles of carrier proteins and ATP hydrolysis, and co-transport in the ileum
 O: Explain how surface area, the number of channel and carrier proteins and gradients affect the rate of transport
+O: Describe bulk transport by endocytosis and exocytosis, and explain why a respiratory poison such as cyanide stops active processes
 REQ: aqa-a-level-biology:3.2.3.c @1,2
 REQ: aqa-a-level-biology:3.2.3.d @3
 REQ: aqa-a-level-biology:3.2.3.e @3
@@ -9611,6 +11139,16 @@ P: Cells specialised for rapid transport, like ileum epithelial cells, combine t
 M3@3: The rate of facilitated diffusion of glucose levels off as glucose concentration rises. Why? | All the carrier proteins are in use | The glucose gradient becomes steeper | The membrane becomes impermeable to glucose | Glucose starts to need ATP to cross | When every carrier protein is occupied, the number of carriers limits the rate.
 SA3@3: Explain how the epithelial cells of the ileum are adapted for rapid absorption of glucose. | They have microvilli, which give a large surface area. Their membranes contain many co-transporter and carrier proteins, so more glucose can be carried at once. They contain many mitochondria, which provide ATP for the sodium–potassium pumps that keep the sodium gradient. | Microvilli give a large surface area ; Many carrier or co-transporter proteins ; Many mitochondria for ATP for active transport
 K: Faster transport with a larger **surface area**, more **channel and carrier proteins**, and a steeper **concentration gradient** or water potential gradient.
+H: Bulk transport in vesicles @4
+P: Large particles and large volumes of liquid are too big for carrier proteins. Cells move them inside **vesicles**, and this needs energy from **ATP**.
+- **Endocytosis**: the cell surface membrane folds inwards around the material and pinches off to form a vesicle inside the cell.
+- **Phagocytosis**: endocytosis of solid particles, for example a white blood cell engulfing a bacterium.
+- **Pinocytosis**: endocytosis of small droplets of fluid and the substances dissolved in them.
+- **Exocytosis**: vesicles from the **Golgi apparatus** fuse with the cell surface membrane and empty their contents outside, which is how cells secrete enzymes and hormones.
+- **Cyanide** stops aerobic respiration, so the cell runs out of ATP. Active transport, co-transport and bulk transport stop; simple diffusion, facilitated diffusion and osmosis carry on.
+- **Practical**: rates of diffusion can be compared using agar blocks of different sizes stained with an indicator, timing how long acid takes to change the colour all the way through.
+M1@4: A cell is treated with cyanide. Which process continues at the same rate? | Facilitated diffusion | Active transport of ions | Exocytosis of enzymes | Phagocytosis of bacteria | Cyanide stops ATP being made; facilitated diffusion is passive, so it does not depend on ATP.
+K: **Endocytosis** (**phagocytosis** of solids, **pinocytosis** of liquids) brings material in; **exocytosis** secretes it. Both use **ATP**, so **cyanide** stops them.
 EXAM5#biology-u15-112-e1@2: Describe how glucose is absorbed from the lumen of the ileum into the blood. | 5 | Sodium ions are actively transported out of the epithelial cell into the blood by the sodium–potassium pump, using ATP. This keeps the sodium concentration in the cell lower than in the lumen. Sodium ions diffuse into the cell through a co-transporter protein, carrying glucose with them. Glucose moves into the blood by facilitated diffusion. → So glucose is absorbed even against its concentration gradient. | Sodium ions actively transported out into the blood ; Sodium concentration in the cell kept lower than in the lumen ; Sodium ions diffuse in through a co-transporter ; Carrying glucose with them ; Glucose moves into the blood by facilitated diffusion | Saying glucose is actively pumped by ATP at the co-transporter ; Saying sodium moves by osmosis ; Mixing up the lumen and the blood |  | One mark for each step in the correct place.
 EXAM3#biology-u15-112-e2@1: Compare active transport with facilitated diffusion. | 3 | Both use carrier proteins, which are specific. Active transport moves substances against a concentration gradient, but facilitated diffusion moves them down a gradient. Active transport uses ATP; facilitated diffusion is passive. | Both use carrier proteins ; Active against, facilitated down a gradient ; Active uses ATP, facilitated is passive | Saying facilitated diffusion uses ATP ; Saying active transport uses channel proteins only ; Describing only one process |  | Each mark needs a direct comparison.
 EV: established | In intestinal epithelium, SGLT1 couples Na+ entry down its gradient to glucose uptake; the gradient is maintained by basolateral Na+/K+-ATPase, and glucose exits via GLUT2.
@@ -9620,16 +11158,22 @@ T: Co-transport | Movement of one substance down its gradient carrying another a
 T: ATP hydrolysis | Breaking ATP into ADP and phosphate, releasing energy
 T: Sodium–potassium pump | A carrier that actively moves sodium out of and potassium into a cell
 T: Microvilli | Folds of the cell-surface membrane that increase surface area
+T: Endocytosis | Taking material into a cell by folding the cell surface membrane around it to form a vesicle
+T: Exocytosis | Releasing substances from a cell when a vesicle fuses with the cell surface membrane
+T: Phagocytosis | Endocytosis of solid particles
+T: Pinocytosis | Endocytosis of droplets of liquid
 Q: Which processes need ATP? | Active transport, and co-transport indirectly through the sodium gradient.
 Q: What does ATP hydrolysis do in active transport? | It releases energy that changes the shape of the carrier protein.
 Q: How is the sodium gradient in ileum cells maintained? | Sodium–potassium pumps actively transport sodium out into the blood.
 Q: How does glucose leave the ileum cell? | By facilitated diffusion into the blood.
 Q: Give three factors affecting the rate of transport across membranes. | Surface area, the number of channel or carrier proteins, and the concentration gradient.
+Q: Why does cyanide stop exocytosis but not osmosis? | Cyanide stops respiration, so no ATP is made; exocytosis needs ATP but osmosis is passive.
 SUM: Simple diffusion, facilitated diffusion and osmosis are passive.
 SUM: Active transport uses carrier proteins and ATP hydrolysis to move substances against a gradient.
 SUM: In the ileum, sodium ions diffuse in through co-transporters, carrying glucose.
 SUM: The sodium gradient is kept up by the sodium–potassium pump.
 SUM: Larger surface area, more transport proteins and steeper gradients speed transport.
+SUM: Bulk transport moves large particles in vesicles by endocytosis and exocytosis, using ATP.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.3 "Transport across cell membranes" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 5.3 "Active Transport" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/5-3-active-transport
 SRC: Wright E.M. et al., "Biology of human sodium glucose transporters", Physiological Reviews 91, 733–794 | primary | 2011-04-01 | https://doi.org/10.1152/physrev.00055.2009
@@ -9641,6 +11185,8 @@ LV: A level · AS and A level
 O: Explain how molecules on cell surfaces allow the immune system to identify pathogens, foreign cells, abnormal cells and toxins
 O: Define antigen and explain how antigen variability affects disease and its prevention
 O: Describe phagocytosis and the destruction of pathogens by lysozymes
+O: Describe the roles of opsonins, cytokines, inflammation and interferon in the non-specific response to infection
+O: Examine a stained blood smear, and identify and draw the main types of blood cell
 REQ: aqa-a-level-biology:3.2.4.a @1
 REQ: aqa-a-level-biology:3.2.4.b @2
 REQ: aqa-a-level-biology:3.2.4.c @3
@@ -9677,6 +11223,28 @@ SEQ2@3: Put the steps of phagocytosis in order. | Phagocyte is attracted and bin
 M3@3: What is the role of lysozymes in phagocytosis? | They hydrolyse the pathogen inside the phagosome | They attract the phagocyte to the pathogen | They form the membrane of the phagosome | They present antigens to T cells | Lysozymes from the lysosome are hydrolytic enzymes that break down the pathogen, for example its cell wall.
 SA3@3: Explain why phagocytes contain many lysosomes. | Phagocytes engulf many pathogens into phagosomes. Each pathogen must be digested, so many lysosomes are needed to fuse with the phagosomes and release lysozymes, which hydrolyse the pathogens. | Phagocytes engulf many pathogens ; Lysosomes fuse with phagosomes ; Release lysozymes to hydrolyse the pathogens
 K: **Phagocytosis**: bind → engulf into a **phagosome** → **lysosome** fuses → **lysozymes** hydrolyse the pathogen → antigens presented (an **antigen-presenting cell**).
+H: Opsonins, cytokines and inflammation @4
+P: **Opsonins** are proteins, such as some antibodies and complement proteins, that coat a pathogen. Phagocytes have receptors that bind opsonins, so a coated pathogen is bound and engulfed into a phagosome **much faster**.
+P: **Cytokines** are small signalling proteins released by cells such as phagocytes. They act as messengers: they attract more phagocytes to the site of infection and stimulate other immune cells, such as lymphocytes.
+P: Damaged tissue and mast cells release **histamine**, causing **inflammation**. Arterioles widen, so more blood reaches the area (redness and heat), and capillary walls become more permeable, so fluid, phagocytes and antibodies pass into the tissue (swelling).
+P: Cells infected by a virus release **interferon**. It acts on neighbouring cells and makes them slow down protein synthesis, so the virus cannot replicate and spread as easily. Like lysozyme, interferon is **non-specific**: it works against many viruses.
+- Opsonins: tag pathogens so phagocytes engulf them faster
+- Cytokines: signals that recruit and activate immune cells
+- Inflammation: more blood flow and leakier capillaries bring defences to the site
+- Interferon: slows viral replication in nearby cells
+!: "Inflammation means the infection is spreading." It is the body's own response, bringing phagocytes and fluid to the infected area.
+M1@4: How do opsonins help phagocytosis? | They coat pathogens for faster engulfing | They hydrolyse the pathogen inside lysosomes | They make capillary walls more permeable | They stop infected cells making proteins | Phagocytes have receptors for opsonins, so a coated pathogen is bound and engulfed more quickly.
+K: **Opsonins** coat pathogens for faster engulfing; **cytokines** signal to recruit and activate immune cells; **inflammation** (histamine: wider arterioles, leakier capillaries) brings defences to the site; **interferon** slows viral replication.
+H: Looking at blood smears @5
+P: A **blood smear** is a thin film of blood spread on a slide and stained, so that nuclei show up clearly under a light microscope. Most of the cells seen are **red blood cells**: small, biconcave discs with no nucleus.
+P: **Neutrophils**, the most common phagocytes, have a nucleus with several lobes and grainy cytoplasm. **Monocytes** are larger, with a kidney-shaped nucleus; in the tissues they become **macrophages**. **Lymphocytes** are small, with a large round nucleus that fills most of the cell.
+P: To draw what you see, use a sharp pencil and clear, continuous lines with no shading. Draw a few cells of each type, keeping their sizes in proportion, label with ruled lines, and state the magnification.
+- Neutrophil: lobed nucleus, phagocyte
+- Monocyte: large, kidney-shaped nucleus, becomes a macrophage
+- Lymphocyte: large round nucleus, little cytoplasm
+!: "The red blood cells look empty, so the stain has failed." Mature red blood cells have no nucleus, so they stain pale.
+M1@5: A white blood cell in a stained smear has a nucleus with three lobes. What is it most likely to be? | A neutrophil | A lymphocyte | A monocyte | A red blood cell | Neutrophils are phagocytes with a lobed nucleus; lymphocytes have one large round nucleus.
+K: In a stained **blood smear**: **red cells** have no nucleus; **neutrophils** a **lobed** nucleus; **monocytes** a large **kidney-shaped** nucleus; **lymphocytes** a large **round** nucleus. Draw with clear lines, no shading, ruled labels.
 EXAM4#biology-u15-113-e1@3: Describe how a phagocyte destroys a bacterium. | 4 | The phagocyte is attracted to the bacterium and binds to it. It engulfs the bacterium into a phagosome. A lysosome fuses with the phagosome. Lysozymes hydrolyse the bacterium, including its cell wall. | Attracted to and binds to the bacterium ; Engulfs it into a phagosome ; Lysosome fuses with the phagosome ; Lysozymes hydrolyse the bacterium | Saying lysosomes digest the phagocyte ; Saying antibodies digest the bacterium ; Missing the phagosome |  | Credit "hydrolytic enzymes" for lysozymes.
 EXAM3#biology-u15-113-e2@2: Explain why antigen variability makes it difficult to develop a long-lasting vaccine against some viruses. | 3 | Mutations in the virus change the shape of its antigens. Memory cells made after vaccination are specific to the old antigen. → So they no longer recognise the new antigen, and the vaccine stops protecting. | Mutations change the antigen's shape ; Memory cells or antibodies are specific to the old antigen ; → So they no longer recognise or bind the new antigen | Saying the virus becomes resistant to the vaccine ; Saying antibodies mutate ; No reference to shape or specificity |  | The last mark needs the link to recognition.
 EV: established | Cell-surface proteins such as the major histocompatibility complex distinguish self from non-self and underlie transplant rejection.
@@ -9687,16 +11255,26 @@ T: Phagocyte | A white blood cell that engulfs and digests pathogens
 T: Phagosome | A vesicle containing an engulfed pathogen
 T: Lysozyme | A hydrolytic enzyme from lysosomes that breaks down pathogens
 T: Antigen variability | Changes in a pathogen's antigens caused by mutation
+T: Opsonin | A protein that coats a pathogen so phagocytes bind and engulf it more easily
+T: Cytokine | A small signalling protein released by cells that attracts and activates other immune cells
+T: Inflammation | Swelling, redness and heat at an infected site, caused by histamine widening arterioles and making capillaries leaky
+T: Interferon | A protein released by virus-infected cells that slows protein synthesis in nearby cells, limiting viral replication
+T: Neutrophil | The most common phagocyte in blood, with a lobed nucleus
+T: Blood smear | A thin, stained film of blood on a slide, used to see and identify blood cells
 Q: What four things can the immune system identify by their surface molecules? | Pathogens, cells from other individuals, abnormal body cells and toxins.
 Q: What is an antigen? | A foreign molecule, usually a protein, that triggers an immune response.
 Q: Why must flu vaccines be updated each year? | The virus's antigens change by mutation, so old memory cells don't recognise them.
 Q: What is a phagosome? | The vesicle formed when a phagocyte engulfs a pathogen.
 Q: What do lysozymes do? | They hydrolyse the engulfed pathogen inside the phagosome.
+Q: What do cells infected by a virus release to protect neighbouring cells? | Interferon, which slows protein synthesis so the virus cannot replicate as easily.
+Q: How can you recognise a lymphocyte in a blood smear? | It is small, with a large round nucleus filling most of the cell.
 SUM: Surface proteins identify cells as self or non-self.
 SUM: The immune system identifies pathogens, foreign cells, abnormal cells and toxins.
 SUM: An antigen is a foreign molecule that triggers an immune response.
 SUM: Antigen variability lets pathogens escape memory cells and vaccines.
 SUM: Phagocytes engulf pathogens; lysozymes from lysosomes hydrolyse them.
+SUM: Opsonins speed phagocytosis, cytokines recruit immune cells, inflammation brings defences to the site and interferon slows viruses.
+SUM: In a blood smear, red cells lack a nucleus; neutrophils, monocytes and lymphocytes are told apart by their nuclei.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.4 "Cell recognition and the immune system" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 42.1 "Innate Immune Response" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/42-1-innate-immune-response
 SRC: World Health Organization, "Influenza (seasonal)" fact sheet | guidance | 2026-12-07 | https://www.who.int/news-room/fact-sheets/detail/influenza-(seasonal)
@@ -9708,6 +11286,7 @@ LV: A level · AS and A level
 O: Describe the cellular response, including antigen-presenting cells and the roles of helper T cells
 O: Describe the humoral response, including clonal selection, plasma cells and memory cells, and primary and secondary responses
 O: Describe antibody structure and how antigen-antibody complexes lead to the destruction of the antigen
+O: Describe how opsonins, agglutinins and antitoxins help to destroy pathogens and their toxins
 REQ: aqa-a-level-biology:3.2.4.d @1
 REQ: aqa-a-level-biology:3.2.4.e @2,3
 PRE: Antigens and phagocytosis
@@ -9753,6 +11332,16 @@ M2@3: Why does each antibody bind to only one antigen? | Its variable region giv
 M3@3: How does agglutination help destroy bacteria? | Clumped bacteria are engulfed together by phagocytes | Antibodies hydrolyse the bacterial cell wall | Clumped bacteria release their toxins | Agglutination makes bacteria divide more slowly | Antibodies with two binding sites link bacteria into clumps, which phagocytes engulf many at a time.
 SA3@3: Describe the structure of an antibody. | An antibody has four polypeptide chains, two heavy chains and two light chains, held together by disulfide bridges. Each arm has a variable region forming an antigen-binding site complementary to one antigen. The rest is a constant region, the same in all antibodies. | Four polypeptide chains: two heavy and two light ; Disulfide bridges ; Variable region forms a specific antigen-binding site
 K: **Antibody**: four chains (two **heavy**, two **light**), **disulfide bridges**, **variable region** with two **antigen-binding sites**, **constant region**. Antigen-antibody complexes cause **agglutination**, then **phagocytosis**.
+H: How antibodies act @4
+HOOK: An antibody has no enzymes and can't kill a cell on its own. So how does it get rid of a pathogen?
+P: Antibodies mostly work by marking pathogens, clumping them or blocking them, so other cells can deal with them.
+D: bio-agglutination-al
+- **Opsonins** bind to antigens and act as **tags**. Phagocytes have receptors for the antibody's constant region, so they recognise and engulf tagged pathogens more quickly.
+- **Agglutinins** have two or more binding sites, so they **clump** pathogens together. Clumped pathogens can't spread and are easier for phagocytes to engulf.
+- **Antitoxins** bind to **toxins** released by bacteria and **neutralise** them.
+!: "Antibodies kill bacteria directly." Antibodies tag, clump or neutralise; phagocytes and other cells do the destroying.
+M1@4: How do agglutinins help destroy pathogens? | They clump pathogens together for phagocytes | They digest the cell wall of the pathogen | They neutralise toxins released into the blood | They present antigens to helper T cells | Each agglutinin binds two or more pathogens, making clumps that can't spread and are easy to engulf.
+K: **Opsonins** tag pathogens for **phagocytosis**, **agglutinins** **clump** them together, and **antitoxins** **neutralise** toxins.
 EXAM5#biology-u15-114-e1@2: Describe the role of B cells in the humoral response to a pathogen. | 5 | An antigen binds to the B cell with a complementary antibody receptor. A helper T cell activates this B cell: clonal selection. The B cell divides by mitosis into a clone. Most become plasma cells, which secrete antibodies against the antigen. Some become memory cells, giving a faster secondary response. | Antigen binds to a B cell with a complementary receptor ; Activated by a helper T cell ; Divides by mitosis to form a clone ; Plasma cells secrete antibodies ; Memory cells formed | Saying B cells engulf pathogens ; Saying plasma cells kill infected cells ; Saying B cells produce antigens |  | Credit "clonal selection" for either of the first two points.
 EXAM3#biology-u15-114-e2@1: Explain the role of helper T cells in the immune response. | 3 | A helper T cell with a complementary receptor binds to an antigen on an antigen-presenting cell. It divides to form clones. → These stimulate cytotoxic T cells, B cells and phagocytes. | Binds to an antigen on an antigen-presenting cell ; Divides to form clones ; → Stimulates cytotoxic T cells, B cells and phagocytes | Saying helper T cells make antibodies ; Saying helper T cells kill infected cells ; Naming only one cell type stimulated |  | The last mark needs at least two of the three cell types.
 EV: established | Clonal selection theory (Burnet, 1957) holds that antigen selects pre-existing lymphocytes with complementary receptors, which proliferate into effector and memory cells.
@@ -9763,17 +11352,22 @@ T: Cytotoxic T cell | A T lymphocyte that kills infected body cells using perfor
 T: Clonal selection | Activation of the B cell whose antibody receptor is complementary to an antigen
 T: Plasma cell | A cell cloned from a B cell that secretes antibodies
 T: Memory cell | A long-lived lymphocyte that allows a fast secondary response
+T: Opsonin | An antibody that tags a pathogen so phagocytes engulf it more easily
+T: Agglutinin | An antibody that clumps pathogens together
+T: Antitoxin | An antibody that binds to and neutralises a toxin
 Q: What is the cellular response? | The response of T lymphocytes to antigens presented on cells.
 Q: What do cytotoxic T cells do? | They kill infected body cells by releasing perforin, which makes holes in their membranes.
 Q: What do plasma cells do? | They secrete large amounts of one type of antibody.
 Q: Why is the secondary response faster? | Memory cells quickly divide into plasma cells that make the antibody.
 Q: How many antigen-binding sites does an antibody have? | Two, one at the tip of each arm in the variable region.
 Q: What is agglutination? | Clumping of bacteria by antibodies that each bind two bacteria.
+Q: What does an antitoxin do? | It binds to a toxin and neutralises it.
 SUM: Antigen-presenting cells activate complementary helper T cells, which clone.
 SUM: Helper T cells stimulate cytotoxic T cells, B cells and phagocytes.
 SUM: Clonal selection: the complementary B cell clones into plasma and memory cells.
 SUM: Antibodies have two heavy and two light chains; the variable region binds the antigen.
 SUM: Antigen-antibody complexes cause agglutination and phagocytosis.
+SUM: Antibodies act as opsonins that tag pathogens, agglutinins that clump them and antitoxins that neutralise toxins.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.4 "Cell recognition and the immune system" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 42.2 "Adaptive Immune Response" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response
 SRC: OpenStax, Biology 2e, section 42.3 "Antibodies" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/42-3-antibodies
@@ -9784,6 +11378,9 @@ S: Vaccines have wiped out smallpox and pushed polio to the brink of extinction,
 LV: A level · AS and A level
 O: Explain how vaccines protect individuals and populations, including herd immunity
 O: Compare active and passive immunity
+O: Describe the main types of vaccine and explain why booster doses are given
+O: Explain how antiseptics, disinfectants, clean water and behaviour reduce the spread of infection
+O: Explain how an allergy results from an overreaction of the immune system
 REQ: aqa-a-level-biology:3.2.4.f @1
 REQ: aqa-a-level-biology:3.2.4.g @2
 PRE: T cells, B cells and antibodies
@@ -9808,6 +11405,32 @@ M2@2: A baby receives antibodies in breast milk. What type of immunity is this? 
 M3@2: Why is passive immunity short-lived? | No memory cells are made and the antibodies break down | The antibodies are made too slowly | Passive immunity produces too many memory cells | The antigen is not recognised by the antibodies | Received antibodies are broken down over weeks, and with no memory cells there is nothing to replace them.
 SA3@2: Explain why an injection of antibodies is used to treat a person bitten by a venomous snake, rather than a vaccine. | The venom acts quickly. A vaccine would cause a primary response, which takes days to make antibodies. An injection of antibodies gives passive immunity, which neutralises the venom immediately. | Venom acts quickly ; A vaccine needs time for a primary response ; Injected antibodies work immediately
 K: **Active**: your own antibodies, **memory cells**, slow to develop, **long-term**. **Passive**: antibodies from outside, **immediate**, no memory cells, **short-term**.
+H: Types of vaccine and booster doses @3
+P: Vaccines differ in the **form the antigen takes**, which affects how safe they are and how strong a response they give:
+- **Inactivated**: whole pathogens killed by heat or chemicals. They cannot reproduce, so several doses are usually needed.
+- **Live attenuated**: weakened pathogens that reproduce slowly. They give a strong, long-lasting response but are unsuitable for people with weak immune systems.
+- **Subunit**: only purified antigens, such as surface proteins. There is no risk of infection, but boosters are often needed.
+- **mRNA**: mRNA coding for one antigen is carried into body cells in lipid droplets. The cells make the antigen and display it, triggering a response. These can be designed quickly for a new pathogen.
+D: bio-vaccine-al
+P: After a first dose, antibody concentration rises slowly to a low peak, then falls. A **booster** dose given later causes a **secondary response**: antibody concentration rises **faster**, reaches a **much higher** peak, stays raised for longer, and **more memory cells** are made. On a graph of antibody concentration against time, the second peak is taller and steeper than the first.
+D: bio-gcse-antibody-response
+M1@3: Why are people with weak immune systems not usually given live attenuated vaccines? | The weakened pathogen can still reproduce and may cause disease | The vaccine contains no antigens their immune system can detect | Their memory cells would destroy the vaccine before it acts | The vaccine contains antibodies that their blood cannot use | An attenuated pathogen still reproduces slowly; a weak immune system may fail to control it.
+M2@3: What does a graph of antibody concentration show after a booster dose? | A faster rise to a much higher peak | A slower rise to a lower peak | No change from the first dose | Antibodies falling to zero at once | The booster triggers a secondary response from memory cells, so more antibody is made, more quickly.
+K: Vaccines contain **inactivated**, **live attenuated**, **subunit** or **mRNA** forms of antigen. A **booster** causes a secondary response: antibodies rise **faster** and **higher**, and **more memory cells** are made.
+H: Preventing infection without vaccines @4
+P: Vaccines are only one way to stop pathogens spreading. Others work by **killing pathogens outside the body** or by **breaking the chain of transmission**:
+- **Antiseptics** kill or slow microorganisms on **living tissue**, such as skin before surgery or a cut.
+- **Disinfectants** are stronger chemicals used on **non-living surfaces**, such as hospital floors and equipment.
+- **Clean water and sanitation**: treating drinking water and removing sewage stops water-borne diseases such as cholera.
+- **Behaviour**: hand washing, isolating infected patients in hospital, using condoms in sex, and covering coughs all reduce transmission.
+M1@4: Why are disinfectants not used on skin? | They are too harsh for living tissue | They do not kill microorganisms | They only work on viruses | They are not chemicals | Disinfectants are strong enough to damage living cells, so milder antiseptics are used on skin.
+K: **Antiseptics** act on **living tissue**; **disinfectants** on **surfaces**. **Clean water**, **sanitation** and **behaviours** such as hand washing and condom use break the chain of transmission.
+H: Allergy @5
+P: An **allergy** is a **hypersensitive** immune response to a substance that is usually **harmless**, such as pollen, peanut protein or dust mite droppings. This substance is called an **allergen**. On first exposure, B cells make antibodies against it and memory cells form, so the person is **sensitised**.
+P: On later exposure, the allergen binds to these antibodies on **mast cells**, which release **histamine**. Histamine causes inflammation: swelling, itching, a runny nose or, in asthma, narrowed airways. A severe, whole-body reaction is **anaphylaxis**, which can be fatal and is treated with adrenaline.
+D: bio-active-passive-al
+M1@5: What is an allergen? | A usually harmless substance that triggers an immune response | A pathogen that always causes disease in the body | An antibody made by plasma cells after infection | A drug that is used to reduce inflammation | The immune system wrongly treats an allergen as a threat.
+K: An **allergy** is **hypersensitivity** to a harmless **allergen**: after **sensitisation**, the allergen makes **mast cells** release **histamine**, causing **inflammation**.
 EXAM3#biology-u15-115-e1@1: Explain how vaccination of a large proportion of a population can protect people who have not been vaccinated. | 3 | Vaccinated people have memory cells and are immune, so they are unlikely to be infected or to pass the pathogen on. The pathogen therefore finds few people to infect. → So it cannot spread, and unvaccinated people are unlikely to come into contact with it: herd immunity. | Vaccinated people are immune or have memory cells ; Few people can be infected or pass it on ; → So the pathogen cannot spread to unvaccinated people (herd immunity) | Saying antibodies pass from vaccinated to unvaccinated people ; Saying vaccination kills all the pathogens ; No idea of reduced spread |  | Credit "herd immunity" only with an explanation.
 EXAM4#biology-u15-115-e2@2: Compare active and passive immunity. | 4 | In active immunity the person's own immune system makes antibodies after exposure to an antigen; in passive immunity antibodies are received from another source. Active immunity produces memory cells; passive does not. Active is long-term, but passive is short-term. Passive immunity is immediate, but active takes time to develop. | Own antibodies versus antibodies received ; Memory cells only in active ; Active long-term, passive short-term ; Passive immediate, active takes time | Saying passive immunity makes memory cells ; Saying vaccines give passive immunity ; Describing only one type |  | Each mark needs a comparison.
 EV: established | Smallpox was certified eradicated by the WHO in 1980 after a global vaccination programme; the last naturally occurring case was in 1977.
@@ -9817,16 +11440,29 @@ T: Herd immunity | Protection of unvaccinated people when most of a population i
 T: Active immunity | Immunity in which the body makes its own antibodies and memory cells
 T: Passive immunity | Immunity from antibodies received from another source
 T: Attenuated | Weakened, so it cannot cause disease
+T: Booster | A later dose of a vaccine that causes a secondary response, raising antibody levels and memory cells
+T: Subunit vaccine | A vaccine containing only purified antigens from a pathogen, not whole cells
+T: mRNA vaccine | A vaccine of mRNA that body cells translate into a pathogen's antigen
+T: Antiseptic | A chemical that kills or slows the growth of microorganisms on living tissue
+T: Disinfectant | A chemical that kills microorganisms on non-living surfaces
+T: Allergen | A usually harmless substance that triggers an allergic immune response
+T: Histamine | A chemical released by mast cells that causes inflammation
 Q: What does a vaccine contain? | Antigens: dead or weakened pathogens, isolated antigens, or instructions to make them.
 Q: Why does vaccination give long-term protection? | It produces memory cells, which cause a rapid secondary response.
 Q: What is herd immunity? | Protection of the unvaccinated because so many people are immune that the pathogen can't spread.
 Q: Give an example of natural passive immunity. | Antibodies passed from mother to baby across the placenta or in breast milk.
 Q: Why does passive immunity not last? | No memory cells are made and the antibodies are broken down.
+Q: Why does a booster dose give better protection than the first dose? | It causes a secondary response: antibodies are made faster and to a higher level, and more memory cells form.
+Q: What is the difference between an antiseptic and a disinfectant? | An antiseptic is used on living tissue; a disinfectant is stronger and used on non-living surfaces.
+Q: Why does an allergic reaction only happen on a second or later exposure? | The first exposure sensitises the person, making antibodies and memory cells; later exposures trigger histamine release.
 SUM: Vaccines give antigens safely, causing a primary response and memory cells.
 SUM: On infection, memory cells give a rapid secondary response.
 SUM: Vaccinating most of a population gives herd immunity.
 SUM: Active immunity: own antibodies and memory cells, long-term.
 SUM: Passive immunity: received antibodies, immediate but short-term.
+SUM: Vaccines can be inactivated, attenuated, subunit or mRNA; boosters raise antibody levels and memory cells.
+SUM: Antiseptics, disinfectants, clean water and safe behaviour reduce the spread of pathogens.
+SUM: An allergy is an immune overreaction to a harmless allergen, causing histamine release and inflammation.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.4 "Cell recognition and the immune system" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: World Health Organization, "Smallpox" | guidance | 2026-12-07 | https://www.who.int/health-topics/smallpox
 SRC: UK Health Security Agency, "Immunisation against infectious disease (the Green Book)", chapter 1 | guidance | 2026-12-07 | https://www.gov.uk/government/collections/immunisation-against-infectious-disease-the-green-book
@@ -9838,6 +11474,8 @@ LV: A level · AS and A level
 O: Describe HIV's structure and how it replicates inside helper T cells
 O: Explain how HIV causes the symptoms of AIDS
 O: Explain why antibiotics are ineffective against viruses
+O: Describe how Mycobacterium tuberculosis infects cells, and compare TB with other bacterial diseases and causes of immunodeficiency
+O: Compare bacteriostatic and bactericidal antibiotics, and broad and narrow spectrum antibiotics, and explain how hospitals reduce infections
 REQ: aqa-a-level-biology:3.2.4.h @1
 REQ: aqa-a-level-biology:3.2.4.i @2,3
 PRE: T cells, B cells and antibodies
@@ -9879,6 +11517,28 @@ P: Viruses have none of these targets: no murein cell wall, no 70S ribosomes and
 M3@3: Why is penicillin ineffective against HIV? | HIV has no cell wall for penicillin to act on | HIV is too large for penicillin to reach | HIV is resistant to all antibiotics by mutation | Penicillin is broken down by reverse transcriptase | Penicillin targets murein cell wall synthesis; viruses have no cell wall and use host machinery.
 SA3@3: Explain why antibiotics are effective against bacteria but not against viruses. | Antibiotics target structures or processes found in bacteria, such as murein cell wall synthesis or 70S ribosomes. Viruses have no cell wall, no ribosomes and no metabolism of their own. They are replicated inside host cells by the host's own enzymes, so there is nothing for the antibiotic to act on. | Antibiotics target bacterial structures such as the cell wall or ribosomes ; Viruses lack these ; Viruses are copied by host machinery inside cells
 K: **Antibiotics** target bacterial features (**murein cell wall**, 70S ribosomes, enzymes). Viruses lack them and are copied by the host cell, so antibiotics have **nothing to target**.
+H: Tuberculosis and other immunodeficiencies @4
+HOOK: Most people infected with TB never fall ill. So why is TB so often the infection that kills people with HIV?
+P: **Tuberculosis** (TB) is caused by the bacterium *Mycobacterium tuberculosis*, spread in droplets when an infected person coughs. In the lungs it is engulfed by **phagocytes** (macrophages) but resists being digested and survives inside them. The immune system walls the infected cells off in small lumps called **tubercles**, where the bacteria can lie dormant for years.
+P: If the immune system weakens, the bacteria multiply and destroy lung tissue, causing coughing (sometimes of blood), fever, weight loss and, untreated, death. **Cholera** is another bacterial disease: a toxin in the gut causes severe watery diarrhoea and dehydration.
+P: An immune system can be weakened in several ways:
+- **Primary** immunodeficiency is inherited, such as **SCID**, where few working T and B cells are made.
+- **Secondary** immunodeficiency is acquired: HIV infection, **chemotherapy** that kills dividing white cells, or drugs given after an **organ transplant** to stop rejection.
+- Epidemiological data show TB and HIV rising together in many regions, because HIV lets dormant TB become active.
+D: bio-aids-course-al
+M1@4: Why does HIV infection make active TB more likely? | Losing helper T cells lets dormant TB bacteria escape control | HIV makes TB bacteria resistant to every type of antibiotic | HIV and TB bacteria fuse together to form one new pathogen | HIV destroys lung tissue directly, letting TB bacteria enter | Helper T cells coordinate the response that keeps TB walled off in tubercles. When HIV kills them, the bacteria escape and multiply.
+K: **TB** bacteria survive inside **macrophages** and lie dormant in **tubercles**; weakened immunity lets them multiply. Immunodeficiency can be **primary** (e.g. **SCID**) or **secondary** (HIV, **chemotherapy**, transplant drugs).
+H: Types of antibiotic and their careful use @5
+HOOK: Some antibiotics kill bacteria outright; others just stop them multiplying. If they don't kill, how do they cure anything?
+P: A **bactericidal** antibiotic kills bacteria, for example by weakening the murein cell wall so the cell bursts. A **bacteriostatic** antibiotic stops bacteria growing and dividing, for example by blocking their ribosomes; the immune system then clears the bacteria that remain.
+P: A **broad-spectrum** antibiotic works against many kinds of bacteria; a **narrow-spectrum** one works against only a few. Narrow-spectrum drugs are preferred once the bacterium is known, because they harm fewer helpful bacteria and select for less resistance.
+P: Hospital-acquired infections spread between weak patients, so hospitals follow codes of practice:
+- Prescribe antibiotics only when needed, choose the narrowest suitable one, and finish the course.
+- Wash hands and use alcohol gel between patients; clean wards and equipment.
+- Isolate patients carrying resistant bacteria.
+D: bio-antibiotic-virus-al
+M1@5: A bacteriostatic antibiotic is given to a patient. How is the infection cleared? | It halts division; the immune system destroys them | The drug bursts every bacterial cell wall | The drug makes the bacteria release antibodies | The drug kills the patient's own infected cells | Bacteriostatic drugs only halt growth and division. The patient's own immune system removes the bacteria that are left.
+K: **Bactericidal**: kills bacteria. **Bacteriostatic**: stops them dividing, so the **immune system** clears them. **Broad** vs **narrow spectrum**. Careful **prescribing** and **hygiene** reduce hospital infections and resistance.
 EXAM5#biology-u15-116-e1@1: Describe how HIV is replicated after it infects a helper T cell. | 5 | The attachment protein binds to a CD4 receptor on the helper T cell. The RNA and reverse transcriptase enter the cell. Reverse transcriptase makes DNA from the viral RNA. This viral DNA is inserted into the helper T cell's DNA. The DNA is transcribed and viral proteins are made, and new HIV particles are assembled and released. | Attachment protein binds to a CD4 receptor ; RNA and reverse transcriptase enter ; Reverse transcriptase makes DNA from RNA ; Viral DNA inserted into the host DNA ; Viral proteins made and new particles released | Saying HIV divides by binary fission ; Saying the T cell makes RNA from DNA first ; Missing reverse transcriptase |  | Credit "DNA copy of the RNA" for the third point.
 EXAM3#biology-u15-116-e2@2: Explain how infection with HIV leads to the symptoms of AIDS. | 3 | HIV infects and destroys helper T cells. With fewer helper T cells, B cells and cytotoxic T cells are not stimulated, so the immune system cannot respond to pathogens. → So opportunistic infections develop, which cause the symptoms. | HIV destroys helper T cells ; B cells and cytotoxic T cells are not stimulated ; → So opportunistic infections cause the symptoms | Saying HIV causes the symptoms directly ; Saying HIV destroys all white blood cells ; Saying HIV makes antibodies ineffective |  | The last mark needs the link to opportunistic infections.
 EV: established | HIV-1 binds CD4 via its envelope glycoprotein gp120; reverse transcriptase copies the RNA genome into DNA, which integrase inserts into the host genome.
@@ -9888,16 +11548,25 @@ T: Reverse transcriptase | An enzyme that makes DNA from an RNA template
 T: AIDS | Acquired immune deficiency syndrome, when the immune system has failed
 T: Opportunistic infection | An infection that takes hold because the immune system is weakened
 T: Antibiotic | A drug that kills or stops the growth of bacteria
+T: Tuberculosis | A lung disease caused by the bacterium Mycobacterium tuberculosis
+T: SCID | Severe combined immunodeficiency: an inherited condition in which few working T and B cells are made
+T: Bactericidal | Describes an antibiotic that kills bacteria
+T: Bacteriostatic | Describes an antibiotic that stops bacteria growing and dividing
+T: Broad-spectrum antibiotic | An antibiotic that acts against many types of bacteria
 Q: What is HIV's genetic material? | RNA, two single strands.
 Q: Which receptor does HIV bind to? | CD4, on helper T cells.
 Q: What does reverse transcriptase do? | It makes DNA from the viral RNA.
 Q: What causes the symptoms of AIDS? | Opportunistic infections that the weakened immune system cannot fight.
 Q: Why don't antibiotics kill viruses? | Viruses have no cell wall, ribosomes or metabolism for the antibiotic to target.
+Q: Where does the TB bacterium survive in the body? | Inside macrophages, often walled off in tubercles in the lungs.
+Q: What is the difference between bactericidal and bacteriostatic? | Bactericidal kills bacteria; bacteriostatic only stops them multiplying.
 SUM: HIV has RNA, reverse transcriptase, a capsid, matrix, lipid envelope and attachment proteins.
 SUM: It binds CD4 on helper T cells and makes DNA from its RNA using reverse transcriptase.
 SUM: Viral DNA is inserted into the host DNA and new particles bud off.
 SUM: Falling helper T cell numbers allow opportunistic infections: the symptoms of AIDS.
 SUM: Antibiotics target bacterial structures that viruses don't have.
+SUM: TB bacteria hide inside macrophages and become dangerous when immunity is weakened by HIV, inherited conditions such as SCID, or drugs.
+SUM: Antibiotics either kill bacteria or halt their growth, and act on many or few types; careful prescribing and hygiene slow resistance.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.4 "Cell recognition and the immune system" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: UNAIDS, "Global HIV and AIDS statistics: fact sheet" | guidance | 2026-12-07 | https://www.unaids.org/en/resources/fact-sheet
 SRC: OpenStax, Biology 2e, section 42.4 "Disruptions in the Immune System" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/42-4-disruptions-in-the-immune-system
@@ -10052,6 +11721,7 @@ LV: A level · AS and A level
 O: Explain how a single-celled organism exchanges gases by diffusion through its membrane
 O: Describe how the tracheal system of an insect is adapted for gas exchange
 O: Explain how insects limit water loss while still exchanging gases
+O: Compare gas exchange in Amoeba, flatworms and earthworms
 REQ: aqa-a-level-biology:3.3.2.a.1 @1
 REQ: aqa-a-level-biology:3.3.2.a.2 @2
 REQ: aqa-a-level-biology:3.3.2.b.1 @3
@@ -10094,6 +11764,16 @@ P: The compromise shows when an insect is active. It needs more oxygen, so its s
 M3@3: Why do insects close their spiracles when less oxygen is needed? | To reduce water loss | To stop the tracheoles from branching | To let more oxygen reach the cells | To raise the pressure in the tracheae | Water vapour escapes through open spiracles, so closing them when less oxygen is needed saves water.
 SA3@3: Explain how two features of an insect reduce water loss. | Its impermeable cuticle means little water is lost across the body surface. Its spiracles can close, so water vapour is lost only when they open for gas exchange. | Impermeable cuticle ; Little water lost across the body surface ; Spiracles can close ; Water vapour lost only when spiracles open
 K: Insects limit water loss with an **impermeable cuticle**, spiracles that **close**, and **hairs around spiracles**; the **compromise** is that open spiracles let water out.
+H: Amoeba, flatworms and earthworms @4
+HOOK: An earthworm has no lungs or gills, yet it's far bigger than a single cell. How does it get enough oxygen?
+P: Small or flat animals can still exchange gases across their **body surface**:
+D: bio-simple-diffusion-al
+- **Amoeba**: a single cell. Gases diffuse across its **cell-surface membrane**; its large SA:V ratio and tiny diffusion distance are enough.
+- **Flatworm**: many cells, but its **flattened** body means no cell is far from the surface. It has a large SA:V ratio, so diffusion across the skin is enough, with no transport system needed.
+- **Earthworm**: a rounded body with a **smaller SA:V ratio**. It exchanges gases across its **moist skin**, but has a **blood system with haemoglobin** to carry oxygen to cells deep inside, keeping a steep concentration gradient at the surface.
+P: Earthworms secrete **mucus** to keep the skin moist, because gases must dissolve before they diffuse.
+M1@4: Why does an earthworm need a blood system for gas exchange but a flatworm does not? | Its rounded body has a smaller SA:V ratio | It has no skin for gases to diffuse across | It is a single-celled organism, like Amoeba | It lives in water, so it needs more oxygen | A flatworm's flat shape keeps every cell close to the surface; an earthworm's cells are too far away, so blood carries oxygen to them.
+K: **Amoeba** uses its membrane; a **flatworm**'s **flat** body keeps cells near the surface; an **earthworm** uses its **moist skin** plus **blood with haemoglobin**, as its SA:V ratio is smaller.
 EXAM3#biology-u15-183-e1@1: Explain how a single-celled organism is adapted for gas exchange. | 2 | It has a large surface area to volume ratio, so there is plenty of membrane for diffusion. It has a short diffusion distance, so gases diffuse quickly to every part of the cell. | Large surface area to volume ratio ; Short diffusion distance | Saying it has a small surface area to volume ratio ; Saying oxygen is actively transported |  | Explain means give reasons. One mark for each point.
 EXAM3#biology-u15-183-e2@2: Describe and explain how the tracheal system of an insect is adapted for efficient gas exchange. | 4 | Air enters through spiracles and passes along tracheae into tracheoles. The tracheoles are highly branched, so they have a large surface area. Their walls are thin, so the diffusion distance is short. They enter the tissues, so oxygen diffuses directly into the cells. | Spiracles, tracheae and tracheoles ; Highly branched so large surface area ; Thin walls so short diffusion distance ; Enter tissues so oxygen diffuses directly into cells | Saying the blood carries the oxygen ; Confusing tracheae with tracheoles |  | One mark for the structures and one for each adaptation with its reason.
 EXAM3#biology-u15-183-e3@3: Explain the compromise between efficient gas exchange and limiting water loss in insects. | 3 | Spiracles must open to let oxygen in for gas exchange. Water vapour is lost through open spiracles. So the spiracles close when less oxygen is needed, and hairs around spiracles reduce water loss. | Spiracles open for gas exchange ; Water vapour lost through open spiracles ; Spiracles close when less oxygen is needed | Saying insects lose water through their cuticle freely ; Saying spiracles never close |  | Explain means give reasons. One mark for each point.
@@ -10105,15 +11785,18 @@ T: Spiracle | An opening on the side of an insect's body that lets air into the 
 T: Trachea (insect) | A tube, made of chitin, that carries air from a spiracle into the body
 T: Tracheole | A tiny, thin-walled branch of a trachea that reaches the cells
 T: Cuticle | The tough, impermeable outer covering of an insect that limits water loss
+T: Flatworm | A small animal with a thin, flattened body
 Q: How does a single-celled organism exchange gases? | By diffusion across its cell-surface membrane.
 Q: Through which openings does air enter an insect? | Spiracles.
 Q: Name the tubes of the insect tracheal system, from largest to smallest. | Tracheae, then tracheoles.
 Q: Give two adaptations of tracheoles for gas exchange. | Highly branched (large surface area) and thin walls (short diffusion distance).
 Q: Give three ways insects limit water loss. | An impermeable cuticle, spiracles that close and hairs around the spiracles.
+Q: How does an earthworm keep its skin suited to gas exchange? | It secretes mucus to keep the skin moist so gases can dissolve and diffuse.
 SUM: A single-celled organism exchanges gases by diffusion across its membrane, thanks to a large SA:V ratio.
 SUM: In insects, air passes from spiracles along tracheae into tracheoles, which reach the cells.
 SUM: Tracheoles are highly branched, thin-walled and enter tissues, so diffusion is fast and direct.
 SUM: Insects limit water loss with an impermeable cuticle, closing spiracles and hairs, but open spiracles still lose water.
+SUM: Amoeba and flatworms rely on diffusion across their surface; earthworms add a blood system to their moist skin.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.2 "Gas exchange" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange": diffusion in small organisms; the insect tracheal system and spiracles | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange
 SRC: OpenStax, Biology 2e, section 5.2 "Passive Transport": simple diffusion of oxygen and carbon dioxide through the bilayer | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/5-2-passive-transport
@@ -10127,6 +11810,7 @@ LV: A level · AS and A level
 O: Describe the structure of fish gills, including gill filaments and gill lamellae
 O: Explain how the counter-current principle keeps a diffusion gradient along the whole lamella
 O: Compare counter-current and parallel flow using graphs of oxygen saturation
+O: Describe how a bony fish ventilates its gills, and how the gills can be dissected and examined
 REQ: aqa-a-level-biology:3.3.2.a.3 @1,2,3
 PRE: Surface area to volume ratio and exchange
 H: The structure of the gills @1
@@ -10167,6 +11851,14 @@ P: So counter-current flow lets a fish take much more of the scarce dissolved ox
 M3@3: In parallel flow, why does diffusion of oxygen stop part-way along the lamella? | The water and blood reach the same concentration | The blood flows in the opposite direction | The lamellae become thicker along the gill | The water runs out of all its oxygen | Once the concentrations are equal there is no gradient, so net diffusion stops.
 SA3@3: Use the graphs to explain why counter-current flow loads the blood with more oxygen than parallel flow would. | In parallel flow the water and blood reach the same concentration, about 50%, and diffusion stops. In counter-current flow a gradient is maintained along the whole lamella, so the blood keeps taking up oxygen and leaves with a higher saturation. | Parallel flow reaches the same concentration ; Diffusion stops at about 50% ; Counter-current maintains a gradient along the whole lamella ; Blood leaves with a higher saturation
 K: In **parallel flow**, water and blood **equalise** at about **50%** and diffusion stops. **Counter-current flow** keeps a gradient all the way, so the blood gains **more oxygen**.
+H: Ventilating the gills @4
+P: A bony fish keeps water flowing **one way** over its gills, even when it is not swimming, by changing the **volume** and so the **pressure** in its **buccal cavity** (mouth) and **opercular cavity** (behind the gills):
+- **Water in**: the mouth opens and the floor of the buccal cavity lowers. Volume increases, pressure falls, and water flows in. The **operculum** (gill cover) is closed.
+- **Water out**: the mouth closes and the floor of the buccal cavity rises. Volume falls, pressure rises, and water is forced over the gill filaments. The operculum opens and water leaves.
+D: bio-gills-al
+P: **Dissecting the gills**: cut away the operculum with scissors to reveal four gill arches on each side. Each arch carries two rows of feathery **gill filaments**; under a hand lens or microscope, the **lamellae** can be seen on the filaments. Floating a gill in water spreads out the filaments. Draw with clear, unshaded lines and label the arch, filaments and lamellae. Wear gloves, cut away from yourself and wash hands afterwards.
+M1@4: What happens when the floor of a fish's buccal cavity is raised with the mouth closed? | Pressure rises and water is forced over the gills | Pressure falls and water enters the mouth | The operculum closes | Water flows back out of the mouth | A smaller volume means higher pressure, pushing water over the gills and out past the operculum.
+K: Lowering the floor of the **buccal cavity** **increases volume**, lowers **pressure** and draws water in; raising it pushes water over the gills and out under the **operculum**, giving a **one-way flow**.
 EXAM3#biology-u15-184-e1@1: Describe how the structure of fish gills is adapted for efficient gas exchange. | 3 | Each gill has many filaments covered in many lamellae, which give a large surface area. The lamellae are thin, so the diffusion distance is short. Each lamella has many capillaries, so blood carries oxygen away and maintains a concentration gradient. | Many filaments and lamellae give a large surface area ; Thin lamellae give a short diffusion distance ; Many capillaries maintain a concentration gradient | Saying exchange happens across the scales ; Saying lamellae are thick |  | Describe means give the features. One mark for each feature with its effect.
 EXAM2#biology-u15-184-e2@2: Explain how the counter-current principle allows efficient gas exchange in fish gills. | 2 | Blood and water flow in opposite directions. So a diffusion gradient is maintained along the whole length of the lamella. | Blood and water flow in opposite directions ; Diffusion gradient maintained along the lamella | Saying the gradient is greatest at one end only ; Saying blood and water flow the same way |  | One mark for each point.
 EXAM3#biology-u15-184-e3@3: Suggest why a fish whose gill lamellae have become thicker would take up oxygen more slowly. | 2 | Thicker lamellae give a longer diffusion distance between the water and the blood. So oxygen diffuses into the blood more slowly. | Longer diffusion distance ; Slower diffusion of oxygen into the blood | Saying the surface area falls ; Saying counter-current flow stops |  | Suggest means apply what you know to a new situation. One mark for each point.
@@ -10178,15 +11870,19 @@ T: Gill filament | One of the many thin plates that make up a fish gill
 T: Gill lamella | One of the many thin folds on a gill filament, containing capillaries, where most gas exchange happens
 T: Counter-current principle | Blood and water flowing in opposite directions, so a diffusion gradient is kept along the whole exchange surface
 T: Parallel flow | Blood and water flowing the same way, so their concentrations soon become equal
+T: Buccal cavity | The mouth cavity of a fish, whose volume changes to pump water
+T: Operculum | The bony flap that covers and protects a fish's gills
 Q: What covers each gill filament? | Many gill lamellae.
 Q: In which direction does blood flow relative to water in the lamellae? | In the opposite direction.
 Q: What does the counter-current principle maintain along the lamella? | A diffusion (concentration) gradient.
 Q: In parallel flow, at what saturation would water and blood level off? | About 50%.
 Q: Why do thin lamellae help gas exchange? | They give a short diffusion distance.
+Q: How does a fish keep water flowing over its gills when it is still? | It changes the volume and pressure of its buccal cavity, and the operculum opens and closes, giving a one-way flow.
 SUM: Gills are made of filaments covered in lamellae, giving a large surface area.
 SUM: Thin lamellae with many capillaries give a short diffusion distance and a steep gradient.
 SUM: In counter-current flow, blood and water flow in opposite directions, keeping a gradient along the whole lamella.
 SUM: In parallel flow the concentrations would equalise at about 50% and diffusion would stop.
+SUM: Fish pump water one way over the gills by changing pressure in the buccal cavity.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.2 "Gas exchange" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange": gills, filaments, lamellae and capillaries; oxygen in air | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange
 SRC: OpenStax, Biology 2e, section 39.3 "Breathing": counter-current exchange in birds | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-3-breathing
@@ -10200,6 +11896,7 @@ LV: A level · AS and A level
 O: Describe how gases move between the air and the mesophyll cells of a dicotyledonous leaf
 O: Explain how the mesophyll and stomata are adapted for efficient gas exchange
 O: Explain how xerophytes are adapted to limit water loss, and the compromise this involves
+O: Explain how hydrophytes are adapted to life in water, and how leaves are adapted to extremes of light and temperature
 REQ: aqa-a-level-biology:3.3.2.a.4 @1,2
 REQ: aqa-a-level-biology:3.3.2.b.2 @3
 PRE: Gas exchange in single-celled organisms and insects
@@ -10242,6 +11939,21 @@ P: The cost is slower gas exchange. A smaller leaf surface, such as spines, also
 M3@3: Why does a cactus with spines lose less water than a plant with broad leaves? | Spines lower the SA:V ratio | Spines have more stomata | Spines have a thinner cuticle | Spines raise the SA:V ratio | Leaves reduced to spines have a lower SA:V ratio, so less water is lost.
 SA3@3: Explain the compromise a plant makes between gas exchange and water loss. | Stomata must open to let carbon dioxide in for photosynthesis. But when stomata are open, water vapour diffuses out by transpiration. So the plant must balance photosynthesis against water loss. | Stomata open to let carbon dioxide in ; Water vapour diffuses out when stomata are open ; Balance photosynthesis against water loss
 K: Open stomata let in **carbon dioxide** but also let out **water vapour**. **Xerophytes** have a **thick waxy cuticle**, **sunken stomata**, **hairs** and **spines** to cut water loss.
+H: Hydrophytes and other adaptations @4
+HOOK: A water lily never runs short of water, yet it still has a problem with its leaves. What is it?
+P: **Hydrophytes** live in or on water, so they face the opposite problem to xerophytes: getting enough **air**, not saving water. A **water lily** shows several adaptations:
+- **Stomata** are on the **upper** surface of the floating leaves, where they meet the air.
+- The **cuticle** is thin or absent, as there is no need to save water.
+- Large **air spaces** (aerenchyma) in leaves and stems store gases and help the leaves float.
+- Leaves are broad and flat to absorb as much light as possible.
+D: bio-xerophyte-al
+P: Looking at a transverse section of **marram grass** under the microscope shows a xerophyte clearly: the leaf **rolls** inwards, trapping moist air; its **stomata** sit in **pits** on the inner surface; and **hairs** slow the air near them. A water lily section, by contrast, shows a thin upper epidermis full of stomata and huge air spaces.
+P: Plants are also adapted to light and temperature:
+- **Shade** plants have large, thin leaves with more chlorophyll to catch dim light; plants in bright sun have smaller, thicker leaves.
+- In very hot places, pale hairs or waxy coats reflect light, and some leaves turn edge-on to the sun to stay cool.
+- In cold places, small, low-growing plants keep out of the wind, and some make substances that stop ice forming in their cells.
+M1@4: Where are most stomata found on the floating leaf of a water lily? | On the upper surface | On the lower surface | In sunken pits | Only on the stem | Only the upper surface touches the air, so the stomata are there.
+K: **Hydrophytes** such as the **water lily** have stomata on the **upper surface**, a thin cuticle and large **air spaces**. **Marram grass** sections show **rolled** leaves and **sunken stomata**. **Shade** leaves are large and thin; plants in heat or cold have features that limit heating or freezing.
 EXAM3#biology-u15-185-e1@1: Describe how carbon dioxide reaches the chloroplasts in a palisade mesophyll cell. | 3 | Carbon dioxide diffuses through open stomata. It diffuses through the air spaces in the spongy mesophyll. It diffuses into the mesophyll cell and to the chloroplasts. | Through open stomata ; Through the air spaces ; Into the mesophyll cell by diffusion | Saying carbon dioxide travels in the xylem ; Saying it enters through the cuticle |  | Describe means give the steps in order. One mark for each step.
 EXAM3#biology-u15-185-e2@2: Explain how a dicotyledonous leaf is adapted for efficient gas exchange. | 3 | There are many stomata, so the diffusion distance to each cell is short. The spongy mesophyll has air spaces, so gases can diffuse to every cell. The mesophyll cells have a large surface area in contact with the air. | Many stomata give a short diffusion distance ; Air spaces let gases diffuse to every cell ; Large surface area of mesophyll cells | Saying gases are carried in the phloem ; Saying the cuticle is where gases enter |  | Explain means give reasons. One mark for each feature with its reason.
 EXAM3#biology-u15-185-e3@3: Explain how two adaptations of xerophytes reduce water loss. | 4 | A thick waxy cuticle reduces water loss across the leaf surface. Hairs block air flow across the leaf surface, so less water vapour is carried away. | Thick waxy cuticle ; Reduces water loss across the surface ; Hairs block air flow across the leaf ; Less water vapour carried away | Saying xerophytes have no stomata ; Saying hairs make the leaf waterproof |  | Two marks for each adaptation and its effect.
@@ -10253,15 +11965,19 @@ T: Guard cells | A pair of cells that open and close a stoma
 T: Spongy mesophyll | Loosely packed leaf cells with large air spaces between them
 T: Transpiration | The loss of water vapour from a plant, mainly through its stomata
 T: Xerophyte | A plant adapted to live where water is scarce
+T: Hydrophyte | A plant adapted to living in or on water
+T: Aerenchyma | Plant tissue with large air spaces that store gases and aid floating
 Q: Through which openings do gases enter a leaf? | Stomata.
 Q: What controls whether a stoma is open? | The guard cells.
 Q: Why do air spaces help gas exchange? | Gases can diffuse through them to every mesophyll cell.
 Q: Why must stomata open even though water is lost? | To let carbon dioxide in for photosynthesis.
 Q: Give four adaptations of xerophytes. | A thick waxy cuticle, sunken stomata, hairs and leaves reduced to spines.
+Q: Why does a water lily have stomata on the upper surface of its leaves? | That is the only surface in contact with the air.
 SUM: Gases diffuse through stomata and air spaces into the mesophyll cells.
 SUM: Many stomata, air spaces and a large mesophyll surface give fast diffusion.
 SUM: Open stomata let in carbon dioxide but let out water vapour: a compromise.
 SUM: Xerophytes have a thick waxy cuticle, sunken stomata, hairs and spines to cut water loss.
+SUM: Hydrophytes such as water lilies have upper-surface stomata and large air spaces, while other plants have leaf features suited to dim light, strong sun or cold.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.2 "Gas exchange" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 30.4 "Leaves": mesophyll, air spaces, stomata, guard cells, cuticle and trichomes | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/30-4-leaves
 SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": stomata and water loss; xerophyte adaptations | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
@@ -10274,6 +11990,7 @@ LV: A level · AS and A level
 O: Describe the route air takes through the trachea, bronchi and bronchioles to the alveoli of the lungs
 O: Explain how the alveolar epithelium is adapted for efficient gas exchange
 O: Explain how steep diffusion gradients are maintained between the alveoli and the blood
+O: Describe the other structures of the breathing system, the tissues in the airways, and how inhaled and exhaled air differ
 REQ: aqa-a-level-biology:3.3.2.c @1
 REQ: aqa-a-level-biology:3.3.2.d @2,3
 PRE: Surface area to volume ratio and exchange
@@ -10315,6 +12032,18 @@ P: If air stays in the lungs instead of being breathed out, more carbon dioxide 
 M3@3: How does blood flow help maintain the oxygen gradient at the alveoli? | It carries oxygenated blood away | It replaces the air in the alveoli | It makes the epithelium thinner | It adds oxygen to the alveolar air | Blood flow removes oxygenated blood and brings deoxygenated blood, keeping oxygen low on the blood side.
 SA3@3: Explain how ventilation and blood flow maintain a diffusion gradient for oxygen at the alveoli. | Ventilation brings in air high in oxygen, keeping the oxygen concentration high in the alveoli. Blood flow carries oxygenated blood away, keeping the oxygen concentration low in the blood. | Ventilation brings in air high in oxygen ; Oxygen concentration high in the alveoli ; Blood flow carries oxygenated blood away ; Oxygen concentration low in the blood
 K: **Ventilation** keeps oxygen high in the alveoli; **blood flow** keeps it low in the blood, maintaining a **steep diffusion gradient**.
+H: Breathing system structures and tissues @4
+P: Air usually enters through the **nasal cavity**, where it is warmed, moistened and filtered. It passes the **larynx** (voice box) at the top of the trachea. The lungs sit in the chest, protected by the **ribs**, with the **intercostal muscles** between the ribs and the **diaphragm** below. Two **pleural membranes** surround each lung, with **pleural fluid** between them so the lungs slide smoothly during breathing.
+P: Viewed under a microscope, the airways show a clear pattern of tissues:
+- **Cartilage** forms C-shaped rings in the trachea and plates in the bronchi; it is absent from the bronchioles.
+- **Ciliated epithelium** with **goblet cells** lines the trachea and bronchi: goblet cells make mucus that traps dust and microbes, and the cilia sweep it up and away. Ciliated cells also line the oviducts.
+- **Smooth muscle** in the walls, especially of the bronchioles, can narrow the airways.
+- The alveoli are lined with thin **squamous epithelium** and wrapped in **capillaries**.
+P: Exhaled air differs from inhaled air: it has **less oxygen** (about 16% instead of 21%), **more carbon dioxide** (about 4% instead of 0.04%), more water vapour, and is warmer. Breathing out through **limewater** turns it cloudy faster than breathing in through it, showing the extra carbon dioxide.
+D: bio-airway
+!: "We breathe out only carbon dioxide." Exhaled air is still mostly nitrogen and contains about 16% oxygen; it just has less oxygen and more carbon dioxide than inhaled air.
+M1@4: Which tissue is found in the walls of the trachea but not in the walls of the bronchioles? | Cartilage | Smooth muscle | Epithelium | Elastic fibres | Cartilage rings hold the trachea open; bronchioles have no cartilage and are held by smooth muscle and elastic fibres.
+K: Air enters via the **nasal cavity** and **larynx**; **pleural membranes** and fluid surround the lungs. **Cartilage** supports trachea and bronchi; **ciliated epithelium** and **goblet cells** clear mucus; **smooth muscle** lines the bronchioles. Exhaled air has **less oxygen** and **more carbon dioxide**.
 EXAM3#biology-u15-186-e1@1: Describe the pathway taken by air from the trachea to the alveoli. | 3 | Air passes along the trachea, which divides into two bronchi. Each bronchus branches into many bronchioles. The bronchioles end in alveoli. | Trachea divides into two bronchi ; Bronchi branch into bronchioles ; Bronchioles end in alveoli | Putting the bronchioles before the bronchi ; Saying air enters the alveoli through capillaries |  | Describe means give the steps in order. One mark for each step.
 EXAM3#biology-u15-186-e2@2: Explain how the structure of the alveolar epithelium is adapted for efficient gas exchange. | 3 | The epithelium is one cell thick, with flattened cells, so the diffusion distance is short. There are many alveoli, so the surface area is large. Each alveolus is surrounded by many capillaries. | One cell thick with flattened cells so short diffusion distance ; Many alveoli give a large surface area ; Surrounded by many capillaries | Saying the cell walls are one cell thick ; Saying the alveoli have thick walls for strength |  | Explain means give reasons. One mark for each feature with its reason.
 EXAM3#biology-u15-186-e3@3: Explain why a person who cannot breathe out fully has less carbon dioxide leaving their blood. | 2 | More carbon dioxide remains in the alveoli. So the diffusion gradient between the blood and the alveoli is reduced, and less carbon dioxide diffuses out of the blood. | More carbon dioxide remains in the alveoli ; Reduced diffusion gradient so less carbon dioxide diffuses out | Saying less oxygen enters the alveoli only ; Saying carbon dioxide is actively transported |  | Explain means give reasons. One mark for each point.
@@ -10327,16 +12056,20 @@ T: Bronchus | One of the two tubes, branching from the trachea, that carry air i
 T: Bronchiole | A small airway, branching from a bronchus, that ends in alveoli
 T: Alveolus | A tiny air sac in the lungs where gas exchange happens
 T: Alveolar epithelium | The single layer of thin, flattened cells forming the wall of an alveolus
+T: Goblet cell | A cell in the lining of the airways that secretes mucus
+T: Pleural membranes | The two thin layers around each lung, with fluid between them that reduces friction
 Q: Into what does the trachea divide? | Two bronchi.
 Q: What do the bronchioles end in? | Alveoli.
 Q: What keeps the trachea open? | Rings of cartilage.
 Q: How thick is the alveolar epithelium? | One cell thick.
 Q: Which two cell layers does oxygen cross to reach the blood? | The alveolar epithelium and the capillary endothelium.
 Q: What two processes keep the diffusion gradients steep? | Ventilation and blood flow.
+Q: What happens to limewater when you breathe out through it? | It turns cloudy, showing that exhaled air contains more carbon dioxide.
 SUM: Air passes along the trachea, bronchi and bronchioles to the alveoli in the lungs.
 SUM: Cartilage keeps the trachea and bronchi open; mucus and cilia clean the airways.
 SUM: The alveolar epithelium is one cell thick with flattened cells, and millions of alveoli give a large surface area.
 SUM: Ventilation and blood flow keep the diffusion gradients steep.
+SUM: Cartilage, ciliated epithelium, goblet cells and smooth muscle line the airways; exhaled air holds more carbon dioxide.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.2 "Gas exchange" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange": the human respiratory tract and alveoli | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange
 SRC: OpenStax, Biology 2e, section 39.2 "Gas Exchange across Respiratory Surfaces": diffusion down pressure gradients | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-2-gas-exchange-across-respiratory-surfaces
@@ -10350,6 +12083,7 @@ LV: A level · AS and A level
 O: Describe how the diaphragm and external intercostal muscles bring about breathing in
 O: Explain the antagonistic action of the external and internal intercostal muscles in breathing out
 O: Explain how changes of volume and pressure in the thoracic cavity move air, and why ventilation is needed for gas exchange
+O: Describe how lung volumes and breathing rate set pulmonary ventilation, how inhaled and exhaled air differ, and how exercise changes breathing
 REQ: aqa-a-level-biology:3.3.2.e @1,2,3
 PRE: The human gas exchange system
 H: Breathing in @1
@@ -10387,6 +12121,20 @@ P: Ventilation matters for **gas exchange**. Each breath replaces some of the ai
 M3@3: Why does air flow out of the lungs during breathing out? | Lung pressure rises above atmospheric | Lung pressure falls below atmospheric | Lung volume increases above normal | The alveoli actively pump air out | Smaller volume raises the pressure above atmospheric, so air flows out down the pressure gradient.
 SA3@3: Explain why ventilation is needed for efficient gas exchange in the lungs. | Ventilation replaces the air in the alveoli with fresh air. This keeps the oxygen concentration high and the carbon dioxide concentration low in the alveoli, maintaining steep diffusion gradients. | Replaces the air in the alveoli ; Oxygen concentration high ; Carbon dioxide concentration low ; Maintains steep diffusion gradients
 K: **Volume up, pressure down**: air flows **in**. **Volume down, pressure up**: air flows **out**. Ventilation keeps the **diffusion gradients** steep.
+H: Lung volumes and breathing during exercise @4
+HOOK: When you sprint, you breathe both faster and deeper. How much more air does that move?
+P: Lung volumes are measured with a **spirometer**:
+- **Tidal volume** is the volume of air breathed in or out in one normal breath, about 0.5 dm³ at rest.
+- **Vital capacity** is the largest volume you can breathe out after breathing in as deeply as possible.
+- **Breathing rate** is the number of breaths each minute.
+P: **Pulmonary ventilation** is the total volume of air moved into the lungs each minute:
+- **pulmonary ventilation = tidal volume × breathing rate**
+- For example, 0.5 dm³ × 12 breaths per minute = 6 dm³ per minute.
+P: Breathed-out air contains less **oxygen** (about 16% instead of 21%), much more **carbon dioxide** (about 4% instead of 0.04%), and more **water vapour** than breathed-in air. Bubble each through **limewater**: exhaled air turns it cloudy much faster, showing it has more carbon dioxide.
+D: bio-gcse-airways
+P: During exercise, muscles respire faster, using more oxygen and making more carbon dioxide. The rise in carbon dioxide in the blood is detected, and both the **rate** and the **depth** of breathing increase, so pulmonary ventilation rises and more oxygen is taken up. A spirometer trace shows this as more peaks per minute that are also taller. Vital capacity limits how deep each breath can be.
+M1@4: A person has a tidal volume of 0.6 dm³ and breathes 15 times a minute. What is the pulmonary ventilation? | 9 dm³ per minute | 25 dm³ per minute | 0.04 dm³ per minute | 15.6 dm³ per minute | Pulmonary ventilation = tidal volume × breathing rate = 0.6 × 15 = 9 dm³ per minute.
+K: **Pulmonary ventilation = tidal volume × breathing rate**. Exhaled air has less **oxygen** and more **carbon dioxide** (turns **limewater** cloudy) and water vapour. Exercise raises the **rate** and **depth** of breathing.
 EXAM3#biology-u15-187-e1@1: Describe how breathing in takes place. | 4 | The diaphragm contracts and flattens. The external intercostal muscles contract and the ribcage moves up and out. The volume of the thoracic cavity increases and the pressure falls below atmospheric. Air flows into the lungs down a pressure gradient. | Diaphragm contracts and flattens ; External intercostal muscles contract and ribcage moves up and out ; Volume increases and pressure falls ; Air flows in down a pressure gradient | Saying the lungs expand to suck air in ; Saying the internal intercostals contract |  | Describe means give the steps in order. One mark for each step.
 EXAM3#biology-u15-187-e2@2: Describe how breathing out takes place. | 3 | The diaphragm relaxes and moves up. The internal intercostal muscles contract and the ribcage moves down and in. The volume of the thoracic cavity decreases, so the pressure rises above atmospheric and air flows out. | Diaphragm relaxes and moves up ; Internal intercostal muscles contract and ribcage moves down and in ; Volume decreases and pressure rises | Saying the diaphragm contracts ; Saying the pressure falls |  | Describe means give the steps in order. One mark for each step.
 EXAM2#biology-u15-187-e3@3: Explain how ventilation maintains a diffusion gradient for oxygen at the alveoli. | 2 | Ventilation brings fresh air into the alveoli. So the oxygen concentration in the alveoli stays higher than in the blood. | Brings fresh air into the alveoli ; Oxygen concentration in the alveoli stays higher than in the blood | Saying ventilation is diffusion ; Saying ventilation pumps oxygen into the blood |  | One mark for each point.
@@ -10398,15 +12146,20 @@ T: Diaphragm | The sheet of muscle below the lungs that contracts and flattens d
 T: External intercostal muscles | Muscles between the ribs that contract to pull the ribcage up and out
 T: Internal intercostal muscles | Muscles between the ribs that contract to pull the ribcage down and in
 T: Antagonistic muscles | A pair of muscles that pull in opposite directions, so one relaxes as the other contracts
+T: Tidal volume | The volume of air breathed in or out in one normal breath
+T: Vital capacity | The largest volume of air that can be breathed out after the deepest breath in
+T: Pulmonary ventilation | The volume of air moved into the lungs in one minute
 Q: What does the diaphragm do during breathing in? | It contracts and flattens.
 Q: Which intercostal muscles contract during breathing in? | The external intercostal muscles.
 Q: What happens to the pressure in the thoracic cavity when its volume increases? | It falls.
 Q: Which intercostal muscles contract during breathing out? | The internal intercostal muscles.
 Q: Why are the intercostal muscles described as antagonistic? | They pull the ribs in opposite directions.
+Q: How is pulmonary ventilation calculated? | Tidal volume × breathing rate.
 SUM: Breathing in: the diaphragm and external intercostals contract, so volume rises and pressure falls.
 SUM: Breathing out: the diaphragm relaxes and the internal intercostals contract, so volume falls and pressure rises.
 SUM: Air flows from higher to lower pressure; the intercostal muscles work antagonistically.
 SUM: Ventilation keeps the diffusion gradients at the alveoli steep.
+SUM: Pulmonary ventilation is tidal volume times breathing rate; exercise raises both, and exhaled air carries more carbon dioxide and less oxygen.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.2 "Gas exchange" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 39.3 "Breathing": the diaphragm, intercostal muscles, volume and pressure | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-3-breathing
 SRC: AQA, AS Biology 7401/2 mark scheme, June 2022, question 09.2: breathing in and out | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74012-MS-JUN22.PDF
@@ -10418,6 +12171,7 @@ LV: A level · AS and A level
 O: Interpret information about how fibrosis, emphysema and asthma affect gas exchange and ventilation
 O: Analyse data linking smoking, pollution and other risk factors to how common lung disease is
 O: Distinguish correlation from causation, and evaluate how data can lead to laws restricting risk factors
+O: Explain how tobacco smoke, asbestos and fungal spores damage the respiratory system
 REQ: aqa-a-level-biology:3.3.2.f.1 @1
 REQ: aqa-a-level-biology:3.3.2.f.2 @2
 REQ: aqa-a-level-biology:3.3.2.f.3 @2
@@ -10460,6 +12214,17 @@ P: To **evaluate** how data led to a restriction, ask: were the data from **peop
 M3@3: Which would most strengthen the claim that a pollutant causes a lung disease? | A known way it damages the lungs | A strong positive correlation in one small town | A larger number of people with the disease | Data collected over a single year only | A mechanism, alongside the correlation, links cause and effect; correlation alone could be due to another variable.
 SA3@3: Explain why a correlation between a pollutant and lung disease does not prove that the pollutant causes the disease. | Another variable linked to both could be the real cause. The correlation could also be due to chance. | Another variable could be the cause ; Could be due to chance
 K: **Correlation** is not **causation**: another variable or chance may explain it. Evidence of a **mechanism** or controlled experiments can show a **cause** and support **laws** restricting risk factors.
+H: Smoking, asbestos and spores @4
+P: The airways are lined with **goblet cells**, which make **mucus** that traps dust and pathogens, and **ciliated cells**, whose **cilia** beat to sweep the mucus up to the throat. **Tobacco smoke** damages both:
+- **Tar** paralyses and then destroys cilia, and makes goblet cells produce **more mucus**. Mucus builds up, causing a **smoker's cough** and more chest infections.
+- Repeated irritation inflames and narrows the bronchi and bronchioles: **chronic bronchitis**.
+- Inflammation also breaks down the elastic alveolar walls, so there is less surface area across which gases can diffuse: **emphysema**. Chronic bronchitis and emphysema together are called **COPD** (chronic obstructive pulmonary disease).
+- Tar contains **carcinogens**, which cause mutations in airway cells and can lead to uncontrolled cell division: **lung cancer**.
+P: Smoking harms other organs too. **Nicotine** and **carbon monoxide** damage blood vessels, raising the risk of **stroke**, and smoking reduces fertility and can harm a fetus.
+D: bio-lung-disease-al
+P: **Asbestos** fibres are breathed in and lodge in the alveoli and pleura. They cause scarring (**fibrosis**, or asbestosis) and can cause cancers such as **mesothelioma**, often decades later. **Fungal spores**, for example from mouldy hay, can trigger **allergic reactions** and asthma, or grow in damaged lungs and cause infections such as **aspergillosis**.
+M1@4: Why do smokers often have a persistent cough? | Damaged cilia cannot remove the extra mucus, so it must be coughed up | Tar makes the alveoli larger, so more air must be pushed out | Carbon monoxide in smoke directly stimulates the cough reflex | Smoke kills the goblet cells, so the airways dry out | Without working cilia, mucus builds up in the airways and coughing is the only way to clear it.
+K: **Tar** destroys **cilia** and increases **mucus**, causing **chronic bronchitis**; with **emphysema** this is **COPD**. **Carcinogens** cause **lung cancer**. **Asbestos** causes **fibrosis** and cancer; **fungal spores** cause **allergy** or infection.
 EXAM3#biology-u15-188-e1@1: Explain why a person with emphysema feels short of breath, even at rest. | 3 | The walls of the alveoli are destroyed, so there is less surface area for gas exchange. Less oxygen diffuses into the blood. Loss of elastic recoil means air is trapped in the lungs, so less fresh air enters. | Alveolar walls destroyed so less surface area ; Less oxygen diffuses into the blood ; Loss of elastic recoil traps air in the lungs | Saying the alveoli become thicker ; Saying the airways are inflamed |  | Explain means give reasons. One mark for each point.
 EXAM2#biology-u15-188-e2@2: Describe the trend shown by a graph of cigarettes smoked per day against lung cancer cases per 1000 people, where the points rise from 0.1 at 0 cigarettes to 3.0 at 40 cigarettes. | 2 | As the number of cigarettes smoked per day increases, the number of lung cancer cases per 1000 people increases. It rises from 0.1 cases per 1000 people at 0 cigarettes to 3.0 cases per 1000 people at 40 cigarettes a day. | As cigarettes increase, lung cancer cases increase ; Quotes 0.1 and 3.0 cases per 1000 people | Saying smoking causes lung cancer ; Quoting values without units |  | Describe means give the pattern. One mark for the trend and one for the values.
 EXAM3#biology-u15-188-e3@3: Evaluate the use of a computer model, based on adults at rest, to set a legal limit of a gas pollutant for all people. | 3 | The model may not be accurate, because it did not use people. It only covers people at rest, and the effects of exercise are unknown. People vary in age, size and health, such as people with asthma, so the limit may not protect everyone. | Model may not be accurate or did not use people ; Only at rest, effects of exercise unknown ; People vary in age, size or health | Saying the model proves the limit is safe ; Giving only one side |  | Evaluate means judge the evidence. One mark for each point.
@@ -10473,16 +12238,20 @@ T: Incidence | The number of new cases of a disease in a population over a set t
 T: Correlation | A relationship in which two variables change together
 T: Causal relationship | A relationship in which a change in one variable produces a change in the other
 T: FEV1 | Forced expiratory volume in one second: the volume of air forced out in the first second
+T: COPD | Chronic obstructive pulmonary disease: chronic bronchitis and emphysema together
+T: Carcinogen | A substance that causes cancer by causing mutations
 Q: Which lung disease destroys the alveolar walls? | Emphysema.
 Q: Which lung disease makes the lung tissue stiff? | Fibrosis.
 Q: What happens to the airways in asthma? | They are inflamed and narrow.
 Q: Is FEV1 ÷ FVC high or low in asthma? | Low.
 Q: How do substances in cigarette smoke affect the cilia? | They damage or paralyse them.
 Q: Why doesn't a correlation prove a cause? | Another variable or chance could explain it.
+Q: How does tar in cigarette smoke lead to chest infections? | It destroys cilia and increases mucus, so mucus containing pathogens is not cleared from the airways.
 SUM: Fibrosis stiffens the lungs; emphysema destroys alveolar walls; asthma narrows the airways.
 SUM: FEV1 ÷ FVC is low in obstructive diseases such as asthma.
 SUM: Risk factors such as smoking and pollution increase the incidence of lung disease.
 SUM: A correlation is not a cause; a mechanism or controlled experiments are needed to show causation.
+SUM: Tobacco smoke, asbestos and fungal spores damage the airways, causing COPD, fibrosis, cancer or allergy.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.2 "Gas exchange" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 39.3 "Breathing": restrictive and obstructive diseases; fibrosis, emphysema and asthma; FEV1/FVC | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-3-breathing
 SRC: OpenStax, Biology 2e, section 39.2 "Gas Exchange across Respiratory Surfaces": FEV1, FVC and diagnosis | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-2-gas-exchange-across-respiratory-surfaces
@@ -11197,6 +12966,7 @@ LV: A level · AS and A level
 O: Describe how DNA is arranged in prokaryotic cells
 O: Describe how DNA and histones form chromosomes in the nucleus of eukaryotic cells
 O: Compare the DNA of mitochondria and chloroplasts with prokaryotic DNA
+O: Explain the endosymbiotic theory and compare the ribosomes of prokaryotic and eukaryotic cells
 REQ: aqa-a-level-biology:3.4.1.a @1
 REQ: aqa-a-level-biology:3.4.1.b @2
 REQ: aqa-a-level-biology:3.4.1.c @3
@@ -11225,6 +12995,17 @@ P: They also have 70S ribosomes, like bacteria. These similarities are evidence 
 M3@3: Which observation best supports the idea that mitochondria came from prokaryotes? | Their DNA is short, circular and free of histones | They have a double membrane and many cristae | They are found in nearly all eukaryotic cells | They release energy from glucose in respiration | Organelle DNA matches prokaryotic DNA in being short, circular and not bound to protein.
 SA3@3: Compare the DNA in the nucleus of a eukaryotic cell with the DNA in its mitochondria. | Both are DNA made of nucleotides that code for proteins. Nuclear DNA is very long and linear, while mitochondrial DNA is short and circular. Nuclear DNA is wound round histones to form chromosomes, while mitochondrial DNA is not associated with proteins. | Both carry genes made of DNA nucleotides ; Nuclear DNA is long and linear, mitochondrial DNA short and circular ; Nuclear DNA is bound to histones, mitochondrial DNA is not
 K: **Mitochondrial** and **chloroplast DNA** is **short** and **circular**, with **no histones**, like prokaryotic DNA.
+H: Endosymbiotic theory @4
+HOOK: Your mitochondria carry their own DNA, a bit like bacteria living inside your cells. Could that be how they started?
+P: The **endosymbiotic theory** says that mitochondria and chloroplasts were once **free-living prokaryotes** that were taken in by a larger cell, and lived on inside it.
+D: bio-dna-types-al
+P: Evidence that mitochondria and chloroplasts came from prokaryotes:
+- They have **short, circular DNA** with **no histones**, like bacteria.
+- They have **70S ribosomes**, the smaller prokaryote type, while the cytoplasm of eukaryotic cells has larger **80S ribosomes**.
+- They have a **double membrane**: the inner from the original prokaryote, the outer from the host cell.
+- They divide by splitting, like **binary fission**, and are similar in size to bacteria.
+M1@4: Which observation supports the endosymbiotic theory? | Mitochondria contain 70S ribosomes, like bacteria | Mitochondria contain 80S ribosomes, like the cytoplasm | Mitochondria have DNA wound round histones | Mitochondria are made in the nucleus | Mitochondria share prokaryote features: 70S ribosomes and circular DNA without histones.
+K: **Endosymbiotic theory**: mitochondria and chloroplasts were once **prokaryotes**. Evidence: **circular DNA** without histones, **70S ribosomes** (cytoplasm has **80S**), a **double membrane**, and division like **binary fission**.
 EXAM3#biology-u15-121-e1@1: Describe how the DNA of a prokaryotic cell differs from the DNA in the nucleus of a eukaryotic cell. | 3 | Prokaryotic DNA is short, while nuclear DNA is very long. Prokaryotic DNA is circular, while nuclear DNA is linear. Prokaryotic DNA is not associated with proteins, while nuclear DNA is wound round histones. | Short v very long ; Circular v linear ; Not associated with proteins v associated with histones | Saying prokaryotes have no DNA ; Saying eukaryotic DNA is circular ; Saying prokaryotic DNA is in a nucleus |  | Each point must give both sides of the comparison.
 EXAM2#biology-u15-121-e2@2: Define the term chromosome. | 2 | A chromosome is one DNA molecule, associated with histones that it is wound round. | One DNA molecule ; Associated with histones | Saying a chromosome is a gene ; Saying a chromosome is a protein |  | Accept "proteins" for histones.
 EV: established | Bacterial chromosomes are typically single circular DNA molecules in the nucleoid without nucleosomes; eukaryotic nuclear DNA is linear and packaged with histones into nucleosomes and chromatin.
@@ -11234,15 +13015,18 @@ T: Chromosome | One DNA molecule together with its associated proteins
 T: Nucleoid | The region of a prokaryotic cell's cytoplasm where its DNA lies
 T: Plasmid | A small extra loop of DNA in a prokaryotic cell
 T: Endosymbiotic theory | The idea that mitochondria and chloroplasts came from prokaryotes taken into another cell
+T: 70S ribosome | The smaller ribosome type found in prokaryotes, mitochondria and chloroplasts
 Q: How is prokaryotic DNA arranged? | As short circular molecules, free in the cytoplasm and not bound to proteins.
 Q: What are histones? | Proteins that the DNA in a eukaryotic nucleus is wound round.
 Q: How many DNA molecules are in one unreplicated chromosome? | One very long, linear DNA molecule.
 Q: Where else in a eukaryotic cell is DNA found? | In mitochondria and, in plants and algae, in chloroplasts.
 Q: How is DNA in mitochondria like prokaryotic DNA? | It is short and circular, with no histones bound to it.
+Q: Give two pieces of evidence for the endosymbiotic theory. | Mitochondria and chloroplasts have circular DNA without histones, and 70S ribosomes like bacteria.
 SUM: Prokaryotic DNA is short and circular, with no histones; plasmids are extra loops.
 SUM: Nuclear DNA in eukaryotes is very long and linear and wound round histones.
 SUM: One DNA molecule with its histones forms a chromosome.
 SUM: Mitochondria and chloroplasts have their own short, circular DNA without histones.
+SUM: Mitochondria and chloroplasts probably evolved from prokaryotes taken into a larger cell.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.1 "DNA, genes and chromosomes" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 14.3 "Basics of DNA Replication" and 14.2 "DNA Structure and Sequencing" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing
 
@@ -11374,6 +13158,7 @@ LV: A level · AS and A level
 O: Describe transcription, including the role of RNA polymerase
 O: Explain how pre-mRNA is spliced to form mRNA in eukaryotes
 O: Compare transcription in prokaryotes and eukaryotes
+O: Explain how one gene can give rise to many different mature mRNA molecules
 REQ: aqa-a-level-biology:3.4.2.c @1,2,3
 PRE: Genome, proteome, mRNA and tRNA
 H: Making mRNA @1
@@ -11402,6 +13187,15 @@ D: bio-prok-euk-gene-al
 M3@3: A bacterial gene and a human gene code for polypeptides of the same length. Which statement is most likely to be correct? | The human pre-mRNA is longer than its mature mRNA | The bacterial gene contains more introns | The bacterial mRNA must leave through a nuclear pore | The human mRNA is shorter than the bacterial mRNA | The human gene has introns, so its pre-mRNA is longer than the spliced mRNA.
 SA3@3: Describe how mRNA is produced from a gene in a eukaryotic cell. | Hydrogen bonds between the DNA strands break and the helix unwinds. RNA nucleotides pair with the exposed bases of the template strand. RNA polymerase joins them to form pre-mRNA. The pre-mRNA is spliced: introns are removed and exons joined to make mRNA. | DNA unwinds as hydrogen bonds break ; Complementary RNA nucleotides joined by RNA polymerase ; Pre-mRNA spliced to remove introns
 K: Prokaryotes: transcription gives **mRNA directly**. Eukaryotes: **pre-mRNA** is **spliced**, then mRNA leaves through a **nuclear pore**.
+H: One gene, many mRNAs @4
+HOOK: Human cells have about 20 000 genes that code for proteins, yet make far more kinds of protein than that.
+P: In human cells, **introns** are non-coding stretches of a gene and are always removed; **exons** are the coding stretches that remain. Many genes have several exons, which allows **alternative splicing**:
+- The exons of one pre-mRNA can be joined in **different combinations**.
+- An exon kept in one type of cell may be cut out in another.
+- Each combination is a different **mature mRNA**, which is translated into a different polypeptide.
+D: bio-splicing-al
+M1@4: How can one gene code for several different polypeptides? | Its exons are spliced together in different combinations | Its introns are translated in some cells | Its DNA is copied in different directions | Its mRNA is translated by different ribosomes | Alternative splicing joins exons in different combinations, giving different mature mRNAs.
+K: **Alternative splicing**: one pre-mRNA can join its **exons** in different combinations, so one gene gives several **mature mRNAs** and polypeptides.
 EXAM5#biology-u15-124-e1@1: Describe how mRNA is formed by transcription in a eukaryotic cell. | 5 | Hydrogen bonds between the DNA strands break, so the DNA unwinds. One strand acts as the template. Free RNA nucleotides pair with complementary bases on the template, with uracil pairing with adenine. RNA polymerase joins the nucleotides with phosphodiester bonds, forming pre-mRNA. Splicing removes the introns from pre-mRNA to give mRNA. | Hydrogen bonds break and DNA unwinds ; One strand acts as the template ; Free RNA nucleotides pair by complementary base pairing ; RNA polymerase joins nucleotides ; Splicing removes introns from pre-mRNA | Saying DNA polymerase joins the nucleotides ; Saying both strands are copied ; Saying thymine is used in mRNA |  | Credit uracil pairing with adenine as an example of complementary pairing.
 EXAM2#biology-u15-124-e2@3: Explain why prokaryotic mRNA does not need to be spliced. | 2 | Prokaryotic genes do not contain introns → so transcription produces mRNA directly, containing only coding sequences. | Prokaryotic genes have no introns ; → transcription produces mRNA directly | Saying prokaryotes have no mRNA ; Saying splicing happens in the cytoplasm |  | The second mark needs the link to transcription giving mRNA directly.
 EV: established | RNA polymerase synthesises RNA 5' to 3' using one DNA strand as template; eukaryotic primary transcripts (pre-mRNA) are spliced to remove introns before export from the nucleus.
@@ -11410,15 +13204,18 @@ T: RNA polymerase | The enzyme that joins RNA nucleotides during transcription
 T: Template strand | The DNA strand that is copied in transcription
 T: Pre-mRNA | The first RNA copy of a eukaryotic gene, still containing introns
 T: Splicing | Removing introns from pre-mRNA and joining the exons
+T: Alternative splicing | Joining the exons of one pre-mRNA in different combinations to give different mature mRNAs
 Q: Which bond does RNA polymerase form? | Phosphodiester bonds between RNA nucleotides.
 Q: Which RNA base pairs with adenine on the template strand? | Uracil.
 Q: What is removed from pre-mRNA during splicing? | The introns, the non-coding sections of the gene.
 Q: Why can prokaryotic ribosomes translate mRNA while it is being made? | There is no nucleus separating the DNA from the ribosomes.
 Q: How does mRNA leave the nucleus? | Through a nuclear pore in the nuclear envelope.
+Q: What happens to introns during splicing? | They are always removed; only exons stay in the mature mRNA.
 SUM: Transcription makes mRNA from the template strand of a gene.
 SUM: RNA polymerase joins RNA nucleotides paired with the exposed DNA bases.
 SUM: In prokaryotes, transcription produces mRNA directly.
 SUM: In eukaryotes, pre-mRNA is spliced: introns are removed and exons joined.
+SUM: Alternative splicing lets one gene make several mature mRNAs and so several polypeptides.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.2 "DNA and protein synthesis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 15.3 "Eukaryotic Transcription" and 15.4 "RNA Processing in Eukaryotes" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes
 
@@ -11429,6 +13226,7 @@ LV: A level · AS and A level
 O: Describe translation, including the roles of ribosomes, tRNA and ATP
 O: Use a table of the genetic code to relate base sequences to amino acid sequences
 O: Interpret data from experiments on the role of nucleic acids
+O: Describe how amino acids are activated and attached to tRNA, and the role of telomeres and how they change with age
 REQ: aqa-a-level-biology:3.4.2.d @1
 REQ: aqa-a-level-biology:3.4.2.e @2,3
 PRE: Transcription and splicing of pre-mRNA
@@ -11461,6 +13259,16 @@ D: bio-poly-u-al
 M3@3: In the poly-U experiment, why was the DNA removed from the cell-free extract? | So no mRNA was made other than the synthetic mRNA | So the ribosomes could not attach to any mRNA | So no ATP was available for peptide bond formation | So the amino acids could not join to tRNA | Removing DNA stops the bacteria's own mRNA being made, so any polypeptide formed came from the synthetic mRNA.
 SA3@3: Explain how the poly-U experiment showed that UUU codes for phenylalanine. | Synthetic mRNA made only of uracil was added to a cell-free extract containing ribosomes, tRNA and ATP but no DNA. The only polypeptide formed contained only phenylalanine, shown by the radioactive label. The only codon in poly-U is UUU, so UUU must code for phenylalanine. | Poly-U mRNA added to an extract with no DNA ; Only phenylalanine was built into the polypeptide ; Poly-U contains only the codon UUU, so UUU codes for phenylalanine
 K: Adding **synthetic mRNA** to a **cell-free extract** showed which amino acid each repeated codon codes for.
+H: Activating amino acids, and telomeres @4
+P: Before translation, each amino acid must be joined to a **tRNA** molecule carrying the matching anticodon. This is **amino acid activation**:
+- A specific **enzyme** recognises one amino acid and its own tRNA.
+- Energy from **ATP** is used to attach the amino acid to the tRNA, making a "charged" tRNA ready to go to the ribosome.
+P: **Telomeres** are repeated, non-coding base sequences at each end of a chromosome. Every time DNA is copied before a cell divides, the very end cannot be fully replicated, so a little of the telomere is lost instead of a gene.
+- Telomeres therefore protect the **genes** near the chromosome ends.
+- They get **shorter with age**. When they are very short, the cell stops dividing, which is one reason tissues repair less well in older people.
+D: bio-atp-translation-al
+M1@4: What is the role of ATP in amino acid activation? | It provides energy to attach an amino acid to its tRNA | It joins two amino acids by a peptide bond | It pairs anticodons with codons | It carries the amino acid to the nucleus | ATP is used to bond each amino acid to its specific tRNA before translation.
+K: In **amino acid activation**, an enzyme uses **ATP** to attach each amino acid to its **tRNA**. **Telomeres** protect chromosome ends during DNA copying and **shorten with age**.
 EXAM5#biology-u15-125-e1@1: Describe how a polypeptide is formed by translation of mRNA. | 5 | A ribosome attaches to the mRNA. tRNA molecules bring specific amino acids. The anticodon on each tRNA pairs with a complementary codon on the mRNA. A peptide bond forms between adjacent amino acids, using ATP. The ribosome moves along the mRNA until it reaches a stop codon. | Ribosome attaches to mRNA ; tRNA brings specific amino acid ; Anticodon pairs with complementary codon ; Peptide bond forms using ATP ; Ribosome moves along to a stop codon | Saying tRNA carries codons ; Saying RNA polymerase joins amino acids ; Saying translation happens in the nucleus |  | Credit "condensation reaction" for forming the peptide bond.
 EXAM3#biology-u15-125-e2@3: Explain why a cell-free extract containing ribosomes, tRNA and ATP made a polypeptide of only proline when poly-C mRNA was added. | 3 | The only codon present in poly-C is CCC → so only tRNA with the anticodon GGG could pair with it → so only proline was added to the chain, meaning CCC codes for proline. | The only codon present is CCC ; → only one tRNA anticodon can pair ; → CCC codes for proline | Saying the extract only contained proline ; Saying DNA in the extract coded for proline |  | The answer must link the single codon to the single amino acid.
 EV: established | Ribosomes catalyse peptide bond formation between amino acids delivered by aminoacyl-tRNAs matched to codons; aminoacyl-tRNA synthetases use ATP to charge tRNAs.
@@ -11470,16 +13278,20 @@ T: Ribosome | The organelle of rRNA and protein where translation takes place
 T: Peptide bond | The bond joining two amino acids, formed by condensation
 T: Stop codon | A codon that ends translation
 T: Cell-free extract | Contents of broken cells, with ribosomes, tRNA and enzymes, used to study translation
+T: Amino acid activation | Attaching an amino acid to its specific tRNA using energy from ATP
+T: Telomere | A repeated, non-coding DNA sequence at the end of a chromosome
 Q: How many tRNA molecules does a ribosome hold at once? | Two, each paired with a neighbouring codon.
 Q: Give two uses of ATP in translation. | Attaching amino acids to tRNA and forming peptide bonds.
 Q: What ends translation? | The ribosome reaching a stop codon on the mRNA.
 Q: How is an mRNA codon related to the DNA template triplet? | It is complementary to it, with uracil opposite adenine.
 Q: What did the poly-U experiment show? | That the codon UUU codes for phenylalanine.
+Q: Why do telomeres shorten with age? | A little of each chromosome end is lost every time the DNA is copied before cell division.
 SUM: Translation joins amino acids in the order set by mRNA codons.
 SUM: tRNA anticodons pair with codons; ribosomes hold two tRNAs at once.
 SUM: ATP is used to attach amino acids to tRNA and to form peptide bonds.
 SUM: A table of the code converts mRNA codons to amino acids.
 SUM: Synthetic mRNA in a cell-free extract revealed the first codons.
+SUM: Amino acids are joined to tRNA using ATP, and telomeres protect chromosome ends but shorten as cells keep dividing.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.2 "DNA and protein synthesis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: Nirenberg, M. W. and Matthaei, J. H. (1961) "The dependence of cell-free protein synthesis in E. coli upon naturally occurring or synthetic polyribonucleotides", PNAS 47(10) | primary | 1961-10-15 | https://doi.org/10.1073/pnas.47.10.1588
 SRC: OpenStax, Biology 2e, section 15.5 "Ribosomes and Protein Synthesis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis
@@ -11491,6 +13303,7 @@ LV: A level · AS and A level
 O: Describe base substitution and base deletion, and explain their effects on the polypeptide
 O: Explain why some substitutions do not change the amino acid sequence
 O: Describe how chromosome non-disjunction changes the number of chromosomes
+O: Describe how karyotypes are used to identify sex and chromosome mutations, including Down's, Turner's and Klinefelter's syndromes
 REQ: aqa-a-level-biology:3.4.3.a @1,2
 REQ: aqa-a-level-biology:3.4.3.b @3
 PRE: Translation at the ribosome
@@ -11522,6 +13335,15 @@ D: bio-non-disjunction-al
 P: Non-disjunction happens spontaneously. It is one reason why the daughter cells of meiosis are genetically different from each other, though normally that comes from the shuffling you will meet in the next lesson.
 SA3@3: Explain how non-disjunction can result in a child with 47 chromosomes. | During meiosis in a parent, one pair of homologous chromosomes fails to separate, so both go into the same cell. That gamete has 24 chromosomes instead of 23. When it is fertilised by a normal gamete with 23, the zygote has 47 chromosomes. | A pair of chromosomes fails to separate in meiosis ; A gamete gets 24 chromosomes ; Fertilised by a normal gamete with 23 gives 47
 K: **Non-disjunction**: chromosomes **fail to separate** in meiosis, giving gametes with an **extra** or a **missing** chromosome.
+H: Karyotypes and chromosome syndromes @4
+P: A **karyotype** is a picture of a cell's chromosomes, arranged in **pairs** by size and banding pattern. Fetal cells from an amniocentesis or a placenta sample can be used to make one. A karyotype shows the **sex** (XX female, XY male) and any **extra**, **missing** or **rearranged** chromosomes.
+- **Down's syndrome**: three copies of chromosome 21 (47 chromosomes), usually from non-disjunction. It causes learning difficulties and a higher risk of heart problems.
+- **Turner's syndrome**: a female with only one X chromosome (45, X). She is short and usually infertile.
+- **Klinefelter's syndrome**: a male with an extra X (47, XXY). He is often tall and has low fertility.
+P: In a **translocation**, part of one chromosome breaks off and joins another. The chromosome number may be normal, but if a gamete gets the extra piece of chromosome 21 attached to another chromosome, the child can have Down's syndrome. This **translocation Down's syndrome** can run in families.
+D: bio-non-disjunction-al
+M1@4: A karyotype shows 47 chromosomes, including X, X and Y. What is the condition? | Klinefelter's syndrome | Turner's syndrome | Down's syndrome | A normal female | XXY gives a male with an extra X chromosome: Klinefelter's syndrome.
+K: A **karyotype** shows chromosomes in **pairs**, revealing **sex** and chromosome mutations: **Down's** (three chromosome 21s), **Turner's** (45, X), **Klinefelter's** (47, XXY). A **translocation** moves part of one chromosome onto another.
 EXAM3#biology-u15-126-e1@1: Explain why a base substitution may not change the structure of a protein. | 3 | The genetic code is degenerate → so the new triplet may code for the same amino acid → so the primary structure, and therefore the tertiary structure, is unchanged. | The genetic code is degenerate ; → new triplet may code for the same amino acid ; → primary structure is unchanged | Saying substitutions never change proteins ; Saying the code is non-overlapping explains this |  | Credit an explanation that the mutation may be in an intron.
 EXAM2#biology-u15-126-e2@3: Describe how non-disjunction leads to gametes with an abnormal number of chromosomes. | 2 | During meiosis a pair of homologous chromosomes or sister chromatids fails to separate, so one gamete has an extra chromosome and another has one missing. | Chromosomes fail to separate in meiosis ; One gamete gains a chromosome, another lacks one | Saying non-disjunction happens in mitosis to make gametes ; Saying a gene is lost |  | Accept "both go to the same pole" for failing to separate.
 EV: established | Base substitutions may be silent because of code redundancy; insertions and deletions not in multiples of three cause frameshifts.
@@ -11532,16 +13354,20 @@ T: Deletion | A mutation in which a base is lost
 T: Frame shift | The change in how triplets are read after a base is deleted or added
 T: Mutagen | An agent that increases the rate of mutation
 T: Non-disjunction | Failure of chromosomes or chromatids to separate in meiosis
+T: Karyotype | A picture of a cell's chromosomes arranged in pairs
+T: Translocation | A chromosome mutation where part of one chromosome joins another
 Q: When do gene mutations arise spontaneously? | During DNA replication, when a base is copied wrongly.
 Q: Name three kinds of mutagenic agent. | Ultraviolet light, ionising radiation and chemical mutagens.
 Q: Why can a substitution have no effect on the polypeptide? | The new triplet may code for the same amino acid because the code is degenerate.
 Q: What is a frame shift? | A change in how every later triplet is read after a base is lost.
 Q: What is the cause of Down syndrome? | Non-disjunction giving three copies of chromosome 21.
+Q: How can a karyotype show that a fetus has Down's syndrome? | It shows three copies of chromosome 21, or extra chromosome 21 attached to another chromosome.
 SUM: Gene mutations change the base sequence, often during DNA replication.
 SUM: Substitutions change one triplet and may be silent because the code is degenerate.
 SUM: Deletions shift the reading frame, changing later triplets.
 SUM: Mutagens such as UV, ionising radiation and some chemicals raise the mutation rate.
 SUM: Non-disjunction in meiosis gives gametes with too many or too few chromosomes.
+SUM: Karyotypes reveal sex and chromosome mutations such as Down's, Turner's and Klinefelter's syndromes.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.3 "Genetic diversity can arise as a result of mutation or during meiosis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 14.6 "DNA Repair" and 13.2 "Chromosomal Basis of Inherited Disorders" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders
 
@@ -11552,6 +13378,7 @@ LV: A level · AS and A level
 O: Describe how meiosis produces four haploid daughter cells from one diploid cell
 O: Explain how independent segregation and crossing over produce genetically different daughter cells
 O: Explain how random fertilisation adds further variation, and compare the outcomes of mitosis and meiosis
+O: Prepare and observe an anther squash, and make a scientific drawing of cells at different stages of meiosis
 REQ: aqa-a-level-biology:3.4.3.c @1,2
 REQ: aqa-a-level-biology:3.4.3.d @3
 PRE: Gene mutations and non-disjunction
@@ -11588,6 +13415,16 @@ M3@3: In the life cycle of a moss, a diploid plant makes spores with half the ch
 MS2@3: Which are features of meiosis but not of mitosis? | Homologous chromosomes pair up ; Two nuclear divisions ; Daughter cells are haploid | Daughter cells are genetically identical ; One nuclear division | Pairing, two divisions and haploid cells belong to meiosis; identical cells from one division are mitosis.
 SA3@3: Explain three ways in which sexual reproduction produces genetic variation among offspring. | Independent segregation: homologous pairs line up randomly in meiosis I, so gametes get different combinations of maternal and paternal chromosomes. Crossing over: chromatids of homologous chromosomes exchange sections at chiasmata, making new combinations of alleles. Random fertilisation: any gamete can fuse with any other. | Homologous chromosomes segregate independently ; Chromatids of homologous chromosomes cross over ; Random fertilisation of gametes
 K: **Random fertilisation** adds more variation. **Mitosis** gives two identical diploid cells; **meiosis** gives four different haploid cells.
+H: Seeing meiosis in an anther squash @4
+P: Meiosis happens in the **anthers** of a flower bud, where pollen is made, so a young anther is a good place to see it. A lily bud is often used because its chromosomes are large.
+- Remove a young **anther**, put it on a slide and add a **stain** (such as acetic orcein) that colours the chromosomes dark.
+- Cover it, then press down firmly on the coverslip through filter paper to **squash** the tissue into a single layer of cells.
+- Look at it under the **light microscope**, first at low power to find dividing cells, then at high power.
+P: You may see cells with **homologous pairs** lined up on the equator (meiosis I), cells with two groups of chromosomes, and groups of **four cells** (a tetrad) at the end of meiosis II.
+P: A **scientific drawing** uses sharp, single pencil lines, no shading, labels with ruled lines, and a **magnification** or scale. Draw only what you can see, and keep the proportions of the cells correct.
+D: bio-meiosis-al
+M1@4: Why is the anther tissue pressed firmly under the coverslip? | To spread the cells into a thin single layer so light passes through | To kill the cells so that meiosis stops at one stage | To help the chromosomes take up more of the dark stain | To burst the cells open and release all the chromosomes | Squashing spreads the cells out, so separate cells and their chromosomes can be seen clearly.
+K: An **anther squash** is **stained** and **squashed** into a thin layer so cells at different **stages of meiosis** can be seen; draw them with **clear single lines**, **labels** and a **scale**.
 EXAM4#biology-u15-127-e1@2: Explain how meiosis produces genetically different daughter cells. | 4 | Homologous chromosomes pair up and line up randomly → so independent segregation gives different combinations of maternal and paternal chromosomes. Crossing over at chiasmata exchanges sections of chromatids → so new combinations of alleles form. | Homologous chromosomes pair up and line up randomly ; → independent segregation gives different combinations of chromosomes ; Crossing over at chiasmata exchanges sections of chromatids ; → new combinations of alleles | Saying crossing over happens between sister chromatids ; Saying meiosis creates new alleles |  | Two marks for each process explained.
 EXAM3#biology-u15-127-e2@3: Compare the outcomes of mitosis and meiosis. | 3 | Mitosis gives two cells while meiosis gives four. Mitosis gives diploid cells while meiosis gives haploid cells. Mitosis gives genetically identical cells while meiosis gives genetically different cells. | Two v four cells ; Diploid v haploid ; Identical v genetically different | Saying meiosis makes diploid gametes ; Saying mitosis makes gametes in animals |  | Each mark needs both sides of the comparison.
 EV: established | Meiosis consists of two divisions; independent assortment of homologues in meiosis I and crossing over at chiasmata during prophase I generate genetically distinct haploid products, and random fertilisation multiplies the combinations.
@@ -11596,16 +13433,19 @@ T: Homologous chromosomes | A pair of chromosomes with the same genes at the sam
 T: Independent segregation | Random separation of each homologous pair in meiosis I
 T: Chiasma | A point where chromatids of homologous chromosomes cross over
 T: Haploid | Having one set of chromosomes (n)
+T: Anther squash | A thin, stained preparation of squashed anther tissue used to see cells dividing by meiosis
 Q: What separates in meiosis I? | Homologous chromosomes, so the chromosome number halves.
 Q: What separates in meiosis II? | The sister chromatids of each chromosome.
 Q: How many combinations of chromosomes can human gametes have by independent segregation? | 2²³, which is more than 8 million.
 Q: What is exchanged at a chiasma? | Lengths of chromatid, carrying alleles, between homologous chromosomes.
 Q: How does random fertilisation increase variation? | Any of the many different sperm can fuse with any of the many different eggs.
+Q: Why are young anthers used to observe meiosis? | Pollen is made there, so many of their cells are dividing by meiosis.
 SUM: Meiosis has two divisions and gives four haploid cells from one diploid cell.
 SUM: Meiosis I separates homologous pairs; meiosis II separates chromatids.
 SUM: Independent segregation and crossing over make the gametes different.
 SUM: Random fertilisation increases variation further.
 SUM: Mitosis gives identical diploid cells; meiosis gives varied haploid ones.
+SUM: A stained anther squash shows cells at different stages of meiosis, which you record as a labelled scientific drawing.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.3 "Genetic diversity can arise as a result of mutation or during meiosis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 11.1 "The Process of Meiosis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis
 
@@ -11746,6 +13586,7 @@ LV: A level · AS and A level
 O: Define a species and explain the role of courtship behaviour
 O: Describe phylogenetic classification and the hierarchy of taxa from domain to species
 O: Explain how immunology and genome sequencing clarify evolutionary relationships
+O: Explain how territorial and courtship behaviour increase reproductive success
 REQ: aqa-a-level-biology:3.4.5.a @1
 REQ: aqa-a-level-biology:3.4.5.b @2
 REQ: aqa-a-level-biology:3.4.5.c @2
@@ -11785,6 +13626,15 @@ D: bio-immunology-compare-al
 M3@3: Anti-human antibodies gave 64% precipitate with chimpanzee serum and 8% with dog serum. What can you conclude? | Chimpanzees are more closely related to humans than dogs are | Dogs are more closely related to humans than chimpanzees are | Chimpanzees and dogs are equally related to humans | Chimpanzee serum contains more antibodies than dog serum | More precipitate means more similar proteins, so a more recent common ancestor.
 SA3@3: Explain how genome sequencing can show how closely related two species are. | The base sequences of the two genomes are compared. The more similar they are, the fewer mutations have built up since they split. So fewer differences mean the species shared a common ancestor more recently and are more closely related. | Compare base sequences of the genomes ; Fewer differences mean fewer mutations since they diverged ; So a more recent common ancestor and a closer relationship
 K: **Immunology** (antibody precipitate) and **genome sequencing** (base sequence differences) help clarify evolutionary relationships.
+H: Territories and reproductive success @4
+P: Many animals defend a **territory**, an area they keep other members of their species out of. This helps them breed because:
+- It secures enough **food** for the parent and its young.
+- It gives a safe place to **nest** and attract a **mate**.
+- It **spaces out** individuals, which cuts competition and the spread of disease.
+P: **Courtship** adds to this: it lets an animal pick a **healthy, fit mate** of the right species, and brings both partners to breeding condition at the **same time**. Both behaviours raise the number of offspring that survive.
+D: bio-courtship-al
+M1@4: How does holding a territory increase reproductive success? | It secures food and a safe place to raise young | It stops the animal needing to court a mate | It makes all offspring identical | It means the animal never meets others of its species | More food and safe nest sites mean more young survive.
+K: A **territory** secures **food**, **nest sites** and **mates** and reduces **competition**; **courtship** picks a **fit mate** and **synchronises** breeding. Both increase **reproductive success**.
 EXAM3#biology-u15-130-e1@2: Explain what is meant by a phylogenetic classification system. | 3 | It arranges species into groups based on their evolutionary relationships. It is a hierarchy, with smaller groups within larger groups → so there is no overlap between groups. | Groups based on evolutionary relationships ; A hierarchy of smaller groups within larger groups ; → no overlap between groups | Saying it is based only on appearance ; Saying groups can overlap |  | Accept "evolutionary history" for relationships.
 EXAM3#biology-u15-130-e2@3: Explain how comparing proteins with antibodies can show how closely related two species are. | 3 | Antibodies made against the proteins of one species are mixed with serum from another species. If the proteins are similar, more antibodies bind → so more precipitate forms, so the species are more closely related. | Antibodies against one species' proteins mixed with another's serum ; → more antibodies bind similar proteins ; → more precipitate forms, so more closely related | Saying antibodies are made against DNA ; Saying less precipitate means more closely related |  | The answer must link amount of precipitate to relatedness.
 EV: established | The biological species concept defines species by the ability to interbreed and produce fertile offspring; courtship signals act as prezygotic isolating mechanisms.
@@ -11794,16 +13644,19 @@ T: Courtship behaviour | A sequence of signals before mating that allows species
 T: Taxon | A group in a classification hierarchy
 T: Binomial | The two-part scientific name of a species: genus then species
 T: Phylogeny | The evolutionary history and relationships of species
+T: Territory | An area an animal defends against others of its own species
 Q: Why are a lion and a tiger different species? | Their hybrid offspring are not fertile.
 Q: What does a phylogenetic classification group species by? | Their evolutionary origins and relationships.
 Q: What is the binomial name of humans? | Homo sapiens: genus Homo, species sapiens.
 Q: Which taxon comes between class and family? | Order.
 Q: What does more precipitate show in an immunological test? | The proteins are more similar, so the species are more closely related.
+Q: Give two ways territorial behaviour helps an animal reproduce. | It guarantees food for its young and a safe place to nest.
 SUM: A species can interbreed to produce fertile offspring.
 SUM: Courtship allows species recognition and is needed for successful mating.
 SUM: Phylogenetic classification is a non-overlapping hierarchy based on evolutionary relationships.
 SUM: The eight taxa run from domain down through kingdom, phylum, class, order, family and genus to species.
 SUM: Immunology and genome sequencing help clarify relationships.
+SUM: Territories and courtship help animals raise more surviving offspring.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.5 "Species and taxonomy" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 20.1 "Organizing Life on Earth" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth
 
@@ -11814,6 +13667,7 @@ LV: A level · AS and A level
 O: Describe biodiversity at scales from a local habitat to the Earth
 O: Distinguish species richness from an index of diversity, and calculate the index
 O: Explain how farming reduces biodiversity and how conservation can balance it
+O: Explain how biodiversity changes across places and over time, how human activity affects it, and why species are worth conserving
 REQ: aqa-a-level-biology:3.4.6.a @1
 REQ: aqa-a-level-biology:3.4.6.b @2
 REQ: aqa-a-level-biology:3.4.6.c @2
@@ -11850,6 +13704,20 @@ D: bio-gcse-hedgerow-farm
 M3@3: A farmer leaves a wide strip of wildflowers round each field. How is this likely to affect biodiversity? | It increases it by providing habitats and food for insects | It decreases it by competing with the crop | It has no effect because the crop is a monoculture | It increases it only by adding more crop plants | Field margins provide nectar, shelter and food, supporting more species.
 SA3@3: Explain how removing hedgerows reduces biodiversity on farmland. | Hedgerows provide habitats, nesting sites and food for many species of birds, insects and small mammals. They also act as corridors between areas. Removing them destroys these habitats and food sources, so fewer species can live on the farm. | Hedgerows are habitats and food sources ; They link habitats as corridors ; Removing them means fewer species can survive
 K: Farming reduces biodiversity through **hedgerow removal**, **monoculture** and **pesticides**; **conservation** schemes balance food production with habitats.
+H: Changing biodiversity and why it matters @4
+P: Biodiversity is **not fixed**. It differs from place to place, for example it is usually higher near the **equator** than near the poles, and it changes over time, such as when a habitat goes through **succession**.
+P: Human activity is a major cause of change:
+- **Human population growth** needs more land for homes, roads and food, so natural habitats are lost and broken up.
+- **Agriculture**, especially **monoculture**, replaces many species with one crop.
+- **Climate change** shifts temperatures and rainfall, so some species cannot survive where they used to and must move or die out.
+P: There are strong reasons to keep species:
+- **Aesthetic**: people value the beauty of varied landscapes and wildlife.
+- **Medical**: many drugs come from wild organisms, and unknown species may hold future medicines.
+- **Agricultural**: wild relatives of crops carry **alleles** that could make crops resist disease or drought.
+P: To track change, ecologists sample a site at different times and calculate an index of diversity, so they can compare results statistically.
+D: bio-farming-conservation-al
+M1@4: Why might a wild relative of wheat be valuable to farmers? | It may carry alleles for disease resistance | It always gives a much larger yield | It can never be eaten by any pests | It will only grow well in monocultures | Wild relatives keep genetic variety that can be bred into crops.
+K: Biodiversity varies in **space** and **time**. **Population growth**, **monoculture** and **climate change** reduce it. Species matter for **aesthetic**, **medical** and **agricultural** reasons; an **index of diversity** tracks change.
 EXAM2#biology-u15-131-e1@2: Explain why an index of diversity is more useful than species richness when comparing two communities. | 2 | Species richness counts only the number of species. The index of diversity also takes into account the number of individuals of each species → so it shows whether a community is dominated by a few species. | Index includes the number of individuals of each species ; → shows whether a few species dominate | Saying species richness counts individuals ; Saying the index ignores rare species |  | The second mark needs the link to dominance or evenness.
 EXAM2#biology-u15-131-e2@2: Calculate the index of diversity for a sample containing 4 woodlice, 4 beetles and 2 spiders. Give your answer to two decimal places. | 2 | Using the formula with N = 10, N(N − 1) = 90 and Σn(n − 1) = 26 (12 + 12 + 2). d = 90 ÷ 26 = 3.46 | Using the formula with N = 10 ; d = 3.46 | Using N × N instead of N(N − 1) ; Adding the n values instead of n(n − 1) |  | Allow 3.5 for one mark if working is shown.
 EV: established | Simpson-type diversity indices combine species richness and evenness; the AQA form d = N(N − 1)/Σn(n − 1) increases with both.
@@ -11859,15 +13727,18 @@ T: Species richness | How many different species a community contains
 T: Index of diversity | A measure relating the number of species to the number of individuals of each
 T: Monoculture | Growing a single crop over a large area
 T: Agri-environment scheme | A scheme that pays farmers to manage land to benefit wildlife
+T: Climate change | A long-term shift in temperatures and weather patterns
 Q: What does N stand for in the index of diversity formula? | The total number of organisms of all species.
 Q: What does n stand for in the index of diversity formula? | The number of organisms of each species.
 Q: Why does a community dominated by one species have a low index? | Most individuals belong to one species, so it is not evenly spread.
 Q: Give two farming practices that reduce biodiversity. | Removing hedgerows and spraying pesticides.
 Q: Give two conservation measures on farmland. | Keeping hedgerows and leaving wildflower field margins.
+Q: Give three reasons for conserving species. | Aesthetic value, possible medicines, and useful alleles for crops.
 SUM: Biodiversity can be measured from a local habitat to the whole Earth.
 SUM: Species richness counts species; the index of diversity also counts individuals per species.
 SUM: d = N(N − 1) ÷ Σn(n − 1).
 SUM: Farming reduces biodiversity; conservation measures balance food production and wildlife.
+SUM: Biodiversity changes with place and time, is cut by human activity, and is worth keeping for beauty, medicine and farming.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.6 "Biodiversity within a community" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 47.1 "The Biodiversity Crisis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/47-1-the-biodiversity-crisis
 
@@ -11878,6 +13749,7 @@ LV: A level · AS and A level
 O: Describe ways of measuring genetic diversity within and between species
 O: Interpret DNA and amino acid sequence data to suggest relationships
 O: Interpret means and standard deviations from random samples
+O: Calculate the proportion of polymorphic loci, explain how biochemical evidence shows relatedness, and use the Student's t-test to compare two means
 REQ: aqa-a-level-biology:3.4.7.a @1
 REQ: aqa-a-level-biology:3.4.7.b @1,2
 REQ: aqa-a-level-biology:3.4.7.c @2
@@ -11913,6 +13785,15 @@ P: When comparing two samples, look at both the means and the standard deviation
 M3@3: Two samples of limpet shells have means of 32 mm ± 2 mm and 32 mm ± 6 mm (± standard deviation). What can you conclude? | The second sample shows more variation in shell length | The second sample has longer shells on average | The first sample was not randomly collected | The two samples have different mean shell lengths | Equal means but a larger standard deviation shows a wider spread of values.
 SA3@3: Describe how you would investigate variation in leaf length in a population of one species of tree. | Take a random sample of leaves, for example by using random numbers to choose branches or coordinates. Measure the length of each leaf with a ruler. Calculate the mean length and the standard deviation to describe the spread. | Collect a random sample ; Measure each leaf ; Calculate the mean and the standard deviation
 K: Use a **random sample**, find the **mean** and use the **standard deviation** to describe the spread.
+H: Polymorphic loci, biochemical evidence and the t-test @4
+P: Genetic diversity can be put into numbers, and differences between groups can be tested statistically.
+- A **polymorphic locus** is a gene position with two or more alleles in the population. **Proportion of polymorphic loci** = number of polymorphic loci ÷ total number of loci studied. For example, 12 out of 40 loci gives 0.3.
+- **Biochemical evidence**, such as **DNA fingerprinting** or comparing enzymes, shows relatedness directly. Physical features can mislead, because unrelated organisms may evolve similar features, such as the wings of bats and birds.
+- **Student's t-test** compares the means of two samples of **continuous** data. State a **null hypothesis** that there is no difference, calculate t, use n₁ + n₂ − 2 degrees of freedom, and compare t with the critical value at p = 0.05.
+- If t is greater than the critical value, reject the null hypothesis: the difference is **significant**.
+D: bio-mean-sd-al
+M1@4: In a population, 9 of 30 loci studied have more than one allele. What is the proportion of polymorphic loci? | 0.3 | 0.9 | 3.3 | 0.7 | Divide the polymorphic loci by the total loci studied: 9 ÷ 30 = 0.3.
+K: **Proportion of polymorphic loci** = polymorphic loci ÷ total loci. **Biochemical** evidence avoids being misled by similar features. The **t-test** compares two means; t above the critical value means a **significant** difference.
 EXAM2#biology-u15-132-e1@3: Explain why a random sample should be used when investigating variation in a population. | 2 | Choosing individuals by eye could favour some kinds → so a random sample avoids bias and is more likely to be representative of the population. | Choosing by eye could favour some kinds ; → random sample avoids bias and is representative | Saying a random sample means a larger sample ; Saying it makes the results identical |  | Credit "unbiased" for avoids bias.
 EXAM3#biology-u15-132-e2@1: Explain how gene technology has changed the way genetic diversity is investigated. | 3 | Genetic diversity used to be inferred from observable characteristics. Gene technology allows DNA base sequences to be read directly → so differences in DNA are measured rather than inferred, which is more precise. | Previously inferred from observable characteristics ; DNA base sequences can now be read directly ; → differences measured rather than inferred | Saying gene technology creates genetic diversity ; Saying characteristics are no longer studied at all |  | The third mark needs the link between direct reading and measuring.
 EV: established | Molecular comparisons of DNA and protein sequences quantify divergence between taxa; the human-chimpanzee single-nucleotide divergence is about 1.2% in aligned sequence.
@@ -11922,15 +13803,20 @@ T: Mean | The sum of the values divided by the number of values
 T: Standard deviation | A measure of the spread of values about the mean
 T: Base sequence | The order of bases in a DNA or RNA molecule
 T: Normal distribution | A symmetrical, bell-shaped distribution of values about the mean
+T: Polymorphic locus | A gene position with two or more alleles in a population
+T: Null hypothesis | A statement that there is no difference between the groups being compared
+T: Student's t-test | A statistical test of whether the means of two samples differ significantly
 Q: Name four things that can be compared to investigate genetic diversity. | Observable characteristics, DNA base sequences, mRNA base sequences and amino acid sequences.
 Q: Why are amino acid sequences less sensitive than DNA sequences for comparing species? | Some base changes do not change the amino acid because the code is degenerate.
 Q: What does a large standard deviation show? | The values are widely spread about the mean.
 Q: What percentage of values lies within one standard deviation of the mean? | About 68% in a normal distribution.
 Q: Why might observable characteristics give a misleading picture of relationships? | They can be affected by the environment and by many genes.
+Q: When do you reject the null hypothesis in a t-test? | When the calculated t is greater than the critical value at p = 0.05.
 SUM: Genetic diversity can be compared through characteristics, DNA, mRNA and amino acid sequences.
 SUM: Gene technology lets DNA be sequenced directly instead of inferred from features.
 SUM: Fewer sequence differences mean a closer evolutionary relationship.
 SUM: Random samples, means and standard deviations describe variation within a species.
+SUM: Polymorphic loci measure genetic diversity, and the t-test checks whether two means differ significantly.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.7 "Investigating diversity" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: The Chimpanzee Sequencing and Analysis Consortium (2005) "Initial sequence of the chimpanzee genome and comparison with the human genome", Nature 437 | primary | 2005-09-01 | https://doi.org/10.1038/nature04072
 
@@ -12998,6 +14884,7 @@ LV: A level · AS and A level
 O: Describe the structure of a Pacinian corpuscle
 O: Explain how pressure leads to a generator potential
 O: Explain why a receptor responds only to a specific stimulus and only above a threshold
+O: Describe how nociceptors connect to a spinal reflex arc, and explain why receptors differ around the body
 REQ: aqa-a-level-biology:3.6.1.2.b @1
 REQ: aqa-a-level-biology:3.6.1.2.c @2
 REQ: aqa-a-level-biology:3.6.1.2.a @2,3
@@ -13032,6 +14919,15 @@ P: If pressure is kept up, the lamellae slowly reshape and the generator potenti
 M3@3: A light touch produces a generator potential but no action potential. Why? | The generator potential did not reach threshold | Too many sodium channels were opened at once | Touch is not the specific stimulus for this receptor | The myelin sheath blocked the generator potential | Only a generator potential that reaches threshold triggers an action potential.
 SA3@2: Describe how pressure on a Pacinian corpuscle leads to a generator potential. | Pressure deforms the lamellae, which press on and stretch the membrane of the sensory neurone ending. This opens stretch-mediated sodium ion channels. Sodium ions diffuse into the neurone, depolarising it and giving a generator potential. | Pressure deforms the lamellae and stretches the membrane ; Stretch-mediated sodium ion channels open ; Sodium ions diffuse in, depolarising it
 K: The bigger the stimulus, the bigger the **generator potential**. Only one that reaches **threshold** produces an **action potential**.
+H: Nociceptors and the reflex arc @4
+HOOK: You pull your hand off a hot pan before you even feel the pain.
+P: **Nociceptors** are pain receptors: bare endings of sensory neurones in the skin, joints and internal organs. They respond to stimuli that could damage tissue, such as intense heat, crushing or harmful chemicals.
+- The nociceptor is part of a **sensory neurone**, so a generator potential that reaches threshold starts action potentials along that neurone.
+- The sensory neurone enters the **spinal cord** and synapses with a **relay neurone**, which synapses with a **motor neurone** to a muscle, the effector. The reflex happens before the brain is involved.
+- Receptors are placed where their stimulus is met: Pacinian corpuscles deep in skin and joints for pressure, rods and cones in the retina for light, and nociceptors almost everywhere so that damage is detected wherever it happens.
+D: bio-generator-threshold-al
+M1@4: In a withdrawal reflex, which neurone carries impulses from a nociceptor to the spinal cord? | Sensory neurone | Motor neurone | Relay neurone | Effector neurone | The nociceptor is the ending of a sensory neurone, which carries impulses into the spinal cord.
+K: **Nociceptors** are sensory neurone endings that detect damaging stimuli. They start a **reflex arc**: sensory → **relay** → **motor neurone** → effector.
 EXAM3#biology-u15-139-e1@2: Explain how applying pressure to a Pacinian corpuscle leads to a generator potential. | 3 | Pressure deforms the lamellae → the membrane of the neurone ending stretches and stretch-mediated sodium ion channels open → sodium ions diffuse in, depolarising the membrane to give a generator potential. | Lamellae deformed, membrane stretched ; Stretch-mediated sodium ion channels open ; Sodium ions diffuse in, depolarising the membrane | Saying potassium ions move in ; Saying sodium ions are actively pumped in |  | Accept Na⁺ for sodium ions.
 EXAM2#biology-u15-139-e2@3: Explain why a Pacinian corpuscle does not respond to light. | 2 | Its channels open only when the membrane is stretched by pressure → light does not stretch the membrane, so no sodium ions enter and no generator potential forms. | Channels open only when the membrane is stretched ; Light does not stretch the membrane | Saying the corpuscle is too deep for light to reach ; No reference to channels |  | Receptors are specific to one type of stimulus.
 EV: established | Pacinian corpuscles are rapidly adapting mechanoreceptors whose layered capsule transmits pressure to stretch-sensitive cation channels in the nerve ending, producing a graded receptor potential.
@@ -13040,15 +14936,18 @@ T: Pacinian corpuscle | A pressure receptor in the skin made of lamellae round a
 T: Generator potential | A graded depolarisation of a receptor caused by a stimulus
 T: Threshold | The level of depolarisation needed to trigger an action potential
 T: Transducer | Something that converts one form of energy into another
+T: Nociceptor | A receptor that detects stimuli likely to damage tissue, producing pain
 Q: What stimulus does a Pacinian corpuscle detect? | Mechanical pressure, which deforms its lamellae and stretches the membrane.
 Q: Which ions enter to create the generator potential? | Sodium ions diffuse in through the stretched channels.
 Q: What decides whether an action potential is produced? | Whether the generator potential reaches the threshold value.
 Q: Why does a firmer press give a bigger generator potential? | It stretches the membrane more, opening more sodium channels.
+Q: Why are nociceptors found in almost every tissue? | So that damage is detected wherever it happens.
 SUM: A Pacinian corpuscle is a neurone ending inside many lamellae.
 SUM: Pressure stretches the membrane and opens stretch-mediated sodium ion channels.
 SUM: Sodium ions diffuse in, giving a generator potential.
 SUM: Receptors respond only to their specific stimulus.
 SUM: An action potential follows only if the generator potential reaches threshold.
+SUM: Nociceptors detect harmful stimuli and trigger a fast reflex arc through the spinal cord.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.1.2 "Receptors" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 36.2 "Somatosensation" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/36-2-somatosensation
 
@@ -13114,6 +15013,7 @@ LV: A level · AS and A level
 O: Explain what is meant by myogenic and describe how a wave of excitation spreads through the heart
 O: Describe where chemoreceptors and pressure receptors are found and what they detect
 O: Explain how the autonomic nervous system changes heart rate
+O: Describe the pressure changes and valve movements in the cardiac cycle, calculate cardiac output, and explain how adrenaline and the ventilation centre adjust oxygen delivery
 REQ: aqa-a-level-biology:3.6.1.3.a @1
 REQ: aqa-a-level-biology:3.6.1.3.b @2,3
 PRE: The Pacinian corpuscle and generator potentials
@@ -13152,6 +15052,16 @@ P: Examples:
 M3@3: Blood pressure rises above normal. What happens next? | More impulses pass along the parasympathetic nerve, slowing the SAN | More impulses pass along the sympathetic nerve, speeding the SAN | The AVN stops passing on the wave of excitation | The chemoreceptors release adrenaline into the blood | Pressure receptors signal the medulla, which sends impulses along the parasympathetic (vagus) nerve to slow the heart.
 SA3@3: Describe how heart rate increases during exercise. | Respiration rises, so carbon dioxide concentration in the blood rises and pH falls. Chemoreceptors in the aorta and carotid arteries detect this and send impulses to the medulla oblongata. More impulses go along the sympathetic nerve to the SAN, which speeds up heart rate. | Carbon dioxide rises and pH falls ; Chemoreceptors send impulses to the medulla oblongata ; More impulses along the sympathetic nerve to the SAN
 K: The **sympathetic nerve** speeds up the SAN; the **parasympathetic nerve** slows it. Both run from the **medulla oblongata**.
+H: The cardiac cycle and cardiac output @4
+P: Valves open and close only because of **pressure differences**: a valve opens when the pressure behind it is higher than the pressure in front.
+- **Atrial systole**: the atria contract, atrial pressure rises and blood is pushed through the open **atrioventricular valves** into the ventricles.
+- **Ventricular systole**: the ventricles contract. Ventricular pressure rises above atrial pressure, so the AV valves close; when it rises above the pressure in the aorta and pulmonary artery, the **semilunar valves** open.
+- **Diastole**: the heart muscle relaxes. Ventricular pressure falls below arterial pressure, so the semilunar valves close, and the atria fill again.
+- **ECG**: the **P wave** shows the atria being excited, the **QRS complex** the ventricles, and the **T wave** the ventricles recovering.
+- **Cardiac output** = heart rate × stroke volume. **Adrenaline** from the adrenal glands speeds up the SAN, raising heart rate. The **ventilation centre** in the medulla raises breathing rate when CO₂ rises, so oxygen delivery keeps up with demand.
+D: bio-ecg-rate-al
+M1@4: A heart beats 70 times a minute with a stroke volume of 80 cm³. What is the cardiac output? | 5600 cm³ min⁻¹ | 150 cm³ min⁻¹ | 1.14 cm³ min⁻¹ | 560 cm³ min⁻¹ | Cardiac output = heart rate × stroke volume = 70 × 80 = 5600 cm³ per minute.
+K: Valves open when pressure behind is higher than in front. **Cardiac cycle**: atrial systole, ventricular systole, diastole. **Cardiac output = heart rate × stroke volume**.
 EXAM4#biology-u15-141-e1@1: Explain how the heart's conducting tissue makes the ventricles contract after the atria and from the apex upwards. | 4 | The SAN sends a wave of excitation over the atria → non-conducting tissue stops it passing directly to the ventricles → the AVN passes it on after a delay, so the atria empty first → the bundle of His carries it to the apex and Purkyne tissue spreads it up the ventricle walls, so contraction starts at the apex. | SAN sends a wave of excitation over the atria ; Non-conducting tissue stops it passing directly to the ventricles ; AVN passes it on after a delay ; Bundle of His and Purkyne tissue carry it from the apex up | Saying the SAN is in the left atrium ; Saying nerves from the brain start each beat |  | One mark per point, in a logical order.
 EXAM3#biology-u15-141-e2@3: Explain how a fall in blood pressure leads to an increase in heart rate. | 3 | Pressure receptors in the aorta and carotid arteries detect the fall → they send more impulses to the medulla oblongata → the medulla sends more impulses along the sympathetic nerve to the SAN, so heart rate increases. | Pressure receptors in the aorta and carotid arteries detect it ; More impulses to the medulla oblongata ; More impulses along the sympathetic nerve to the SAN | Saying chemoreceptors detect pressure ; Saying the vagus nerve speeds up the heart |  | Accept baroreceptors for pressure receptors.
 EV: established | Cardiac excitation originates in the sinoatrial node and passes via the atrioventricular node, bundle of His and Purkinje fibres; heart rate is adjusted by sympathetic and vagal input from cardiovascular centres in the medulla.
@@ -13161,15 +15071,21 @@ T: Atrioventricular node | Tissue that passes the wave of excitation to the vent
 T: Purkyne tissue | Conducting fibres that spread excitation through the ventricle walls
 T: Chemoreceptor | A receptor that detects chemical changes, such as pH
 T: Medulla oblongata | The part of the brain that controls heart rate
+T: Cardiac output | The volume of blood pumped by one ventricle in one minute
+T: Stroke volume | The volume of blood pumped out by one ventricle in each beat
+T: Systole | The stage of the cardiac cycle when heart muscle contracts
+T: Diastole | The stage of the cardiac cycle when heart muscle relaxes
 Q: Where is the SAN? | In the wall of the right atrium.
 Q: What does the bundle of His do? | It carries the wave of excitation down the septum to the apex.
 Q: Which nerve slows the heart? | The parasympathetic nerve (the vagus nerve).
 Q: What does an ECG's QRS complex show? | The wave of excitation spreading over the ventricles.
+Q: Why do the semilunar valves close at the start of diastole? | The ventricles relax, so pressure in them falls below the pressure in the arteries.
 SUM: Cardiac muscle is myogenic; the SAN starts each beat.
 SUM: Non-conducting tissue and the AVN delay make the atria contract before the ventricles.
 SUM: The bundle of His and Purkyne tissue make the ventricles contract from the apex up.
 SUM: Chemoreceptors and pressure receptors in the aorta and carotid arteries signal the medulla oblongata.
 SUM: Sympathetic impulses speed the SAN; parasympathetic impulses slow it.
+SUM: Pressure differences open and close the heart's valves, and cardiac output is heart rate multiplied by stroke volume.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.1.3 "Control of heart rate" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 40.3 "Mammalian Heart and Blood Vessels" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels
 
@@ -13180,6 +15096,7 @@ LV: A level · AS and A level
 O: Describe the structure of a myelinated motor neurone
 O: Explain how the resting potential is established
 O: Describe how the resting potential is measured
+O: Describe how the central and autonomic nervous systems are linked, and how neurones in a reflex arc connect a receptor to an effector
 REQ: aqa-a-level-biology:3.6.2.1.a @1
 REQ: aqa-a-level-biology:3.6.2.1.b @2,3
 PRE: Taxes, kineses and simple reflexes
@@ -13213,6 +15130,14 @@ P: Giant axons of squid, about 1 mm wide, were used in the first experiments bec
 M3@3: An oscilloscope shows −70 mV across a resting axon membrane. What does the negative sign mean? | The inside of the axon is negative relative to the outside | The outside of the axon is negative relative to the inside | No ions are moving across the membrane | The axon is sending an action potential | The microelectrode inside reads 70 mV lower than the reference electrode outside.
 SA3@2: Explain how a resting potential is maintained across an axon membrane. | The sodium-potassium pump actively transports three sodium ions out for every two potassium ions in. The membrane is more permeable to potassium ions because more potassium ion channels are open. Potassium ions diffuse out, so the inside is negative compared with the outside. | Sodium-potassium pump moves three sodium out and two potassium in ; More permeable to potassium ions because channels are open ; Potassium ions diffuse out, so the inside is negative
 K: A **microelectrode** inside and a **reference electrode** outside, linked to an **oscilloscope**, measure the resting potential.
+H: The nervous system and the reflex arc @4
+P: The **central nervous system** (CNS) is the brain and spinal cord. Nerves outside it carry impulses to and from the CNS. Part of this outer system, the **autonomic nervous system**, controls things you do not choose to do, such as heart rate and gut movement.
+- The autonomic system is itself controlled by parts of the CNS, such as the **medulla** and **hypothalamus** in the brain.
+- Its **sympathetic** branch prepares the body for action; its **parasympathetic** branch calms it down.
+P: In a **reflex arc** an impulse passes along a fixed route: **receptor** → **sensory neurone** → **relay neurone** (in the CNS) → **motor neurone** → **effector** (a muscle or gland). Because the route is short and the brain does not have to decide, the response is fast and protects the body.
+D: bio-motor-neurone-al
+M1@4: In a reflex arc, which neurone lies wholly inside the central nervous system? | Relay neurone | Sensory neurone | Motor neurone | Autonomic neurone | The relay neurone links the sensory and motor neurones inside the spinal cord or brain.
+K: The **CNS** is the brain and spinal cord; the **autonomic nervous system** controls involuntary actions and is directed by the CNS. A **reflex arc** runs **receptor → sensory → relay → motor neurone → effector**.
 EXAM3#biology-u15-142-e1@2: Explain how a resting potential is established in an axon. | 3 | The sodium-potassium pump actively transports three sodium ions out for every two potassium ions in → the membrane is more permeable to potassium ions, as more potassium channels are open → potassium ions diffuse out, so the inside becomes negative compared with the outside. | Sodium-potassium pump: three sodium out, two potassium in ; More permeable to potassium ions ; Potassium ions diffuse out, inside negative | Saying sodium ions diffuse out ; Saying the pump moves equal numbers of ions |  | Accept Na⁺ and K⁺ for the ion names; the K⁺ leak point is the key one.
 EXAM2#biology-u15-142-e2@1: Describe the role of Schwann cells in a motor neurone. | 2 | Schwann cells wrap round the axon to form the myelin sheath, which insulates the axon; the gaps between them are the nodes of Ranvier. | Wrap round the axon to form the myelin sheath ; Gaps between them are the nodes of Ranvier | Saying Schwann cells carry the impulse ; Saying they form the dendrites |  | Accept "insulate the axon" as part of the first point.
 EV: established | The neuronal resting potential (about −70 mV) results mainly from K⁺ leak through open channels down a gradient maintained by the Na⁺/K⁺-ATPase, which exchanges three Na⁺ for two K⁺.
@@ -13221,15 +15146,19 @@ T: Sodium-potassium pump | A carrier that actively moves 3 Na⁺ out and 2 K⁺ 
 T: Myelin sheath | Insulating layers of Schwann cell membrane round an axon
 T: Node of Ranvier | A short gap in the myelin sheath where the axon membrane is exposed
 T: Polarised | Having a potential difference across the membrane
+T: Autonomic nervous system | The part of the nervous system that controls involuntary activities such as heart rate
+T: Reflex arc | The pathway of neurones from receptor to effector that gives a rapid, automatic response
 Q: Which part of a neurone contains the nucleus? | The cell body, which also has lots of rough endoplasmic reticulum.
 Q: How many sodium ions does the pump move out per two potassium ions in? | Three sodium ions are moved out for every two potassium ions moved in.
 Q: Why can sodium ions not diffuse back in easily at rest? | Most sodium ion channels are closed, so the membrane is not very permeable to them.
 Q: What instrument displays the resting potential? | An oscilloscope, connected to a microelectrode and a reference electrode.
+Q: What are the two branches of the autonomic nervous system? | Sympathetic (prepares for action) and parasympathetic (calms the body).
 SUM: A motor neurone has a cell body, dendrites and a long myelinated axon.
 SUM: Schwann cells form the myelin sheath, with nodes of Ranvier between them.
 SUM: The sodium-potassium pump moves 3 Na⁺ out and 2 K⁺ in.
 SUM: Open potassium channels let K⁺ diffuse out, leaving the inside negative.
 SUM: The resting potential is about −70 mV, measured with microelectrodes and an oscilloscope.
+SUM: The CNS directs the autonomic nervous system, and a reflex arc links a receptor to an effector through three neurones.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.2.1 "Nerve impulses" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 35.2 "How Neurons Communicate" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate
 
@@ -13241,6 +15170,7 @@ O: Explain how changes in membrane permeability produce an action potential, and
 O: Describe how an action potential passes along non-myelinated and myelinated axons
 O: Explain the importance of the refractory period
 O: Describe the factors that affect the speed of conduction
+O: Explain how the resting potential is set up and maintained
 REQ: aqa-a-level-biology:3.6.2.1.c @1
 REQ: aqa-a-level-biology:3.6.2.1.d @2
 REQ: aqa-a-level-biology:3.6.2.1.e @3
@@ -13285,6 +15215,15 @@ P: Three factors affect how fast an impulse travels:
 NUM@4: An impulse travels 0.9 m along an axon in 0.015 s. What is its speed in m s⁻¹? | 60 | 0 | m s⁻¹ | Speed = distance ÷ time = 0.9 ÷ 0.015 = 60
 SA3@4: Describe three factors that increase the speed of conduction of a nerve impulse. | Myelination increases speed because depolarisation only happens at the nodes, so the impulse jumps between them. A larger axon diameter increases speed because there is less resistance to the flow of ions. A higher temperature increases speed because ions diffuse faster, up to about 40 °C. | Myelination, so the impulse jumps between nodes ; Larger axon diameter, less resistance to the flow of ions ; Higher temperature, ions diffuse faster
 K: Impulses are faster with **myelination**, larger **axon diameter** and higher **temperature** (up to about 40 °C).
+H: Setting up the resting potential @5
+HOOK: A large share of the ATP your brain uses goes on pumping sodium and potassium ions.
+P: Before and after each action potential, the axon membrane is held at a **resting potential** of about −70 mV, inside negative. It is set up in two ways:
+- **Sodium–potassium pump**: carrier proteins use ATP to actively transport 3 Na⁺ out for every 2 K⁺ in, so more positive ions leave than enter.
+- **Different permeability**: the membrane has many open potassium channels but few open sodium channels, so K⁺ diffuses back out while little Na⁺ leaks in.
+- After an action potential, the pump keeps these ion gradients in place so the neurone can carry further impulses.
+D: bio-ap-channels-al
+M1@5: What uses ATP to help set up the resting potential? | The sodium–potassium pump | Voltage-gated sodium channels | Open potassium channels | Local currents | The pump actively transports 3 Na⁺ out and 2 K⁺ in, using ATP.
+K: **Resting potential** (about −70 mV): the **sodium–potassium pump** moves 3 Na⁺ out for 2 K⁺ in, and **K⁺ diffuses out** through open channels.
 EXAM4#biology-u15-143-e1@1: Explain how an action potential is produced once the threshold is reached. | 4 | Voltage-gated sodium channels open → sodium ions diffuse in, so the inside reaches about +40 mV (depolarisation) → the sodium channels close and voltage-gated potassium channels open → potassium ions diffuse out, making the inside negative again (repolarisation), overshooting to hyperpolarisation. | Voltage-gated sodium channels open ; Sodium ions diffuse in, depolarisation ; Voltage-gated potassium channels open ; Potassium ions diffuse out, repolarisation | Saying the pump moves sodium in ; Saying potassium ions move in |  | One mark per point.
 EXAM3#biology-u15-143-e2@3: Explain the importance of the refractory period. | 3 | Sodium channels cannot reopen straight after an action potential → so impulses travel in one direction only → action potentials stay separate, and there is a maximum frequency of impulses. | Sodium channels cannot reopen straight away ; Impulses travel in one direction only ; Action potentials stay separate and frequency is limited | Saying it makes impulses faster ; Saying it makes action potentials bigger |  | Accept "discrete" for separate.
 EV: established | Action potentials result from sequential opening of voltage-gated Na⁺ and K⁺ channels; refractoriness from Na⁺ channel inactivation makes conduction unidirectional; myelin and larger diameter raise conduction velocity.
@@ -13294,15 +15233,19 @@ T: Repolarisation | The return of the inside of the membrane to a negative poten
 T: Refractory period | The time after an action potential when another cannot be produced
 T: Saltatory conduction | Conduction in which the impulse jumps from node to node
 T: All-or-nothing principle | Above threshold, action potentials are always the same size
+T: Resting potential | The potential difference across an axon membrane when no impulse is passing, about −70 mV
+T: Sodium–potassium pump | A carrier protein that uses ATP to move 3 Na⁺ out and 2 K⁺ in
 Q: What is the threshold value for an action potential? | About −55 mV; above it, an action potential always follows.
 Q: Which ions leave the axon during repolarisation? | Potassium ions, through voltage-gated potassium channels.
 Q: How does a stronger stimulus change the impulses sent? | It makes action potentials more frequent, not bigger.
 Q: Why does temperature above about 40 °C slow conduction? | Proteins such as channels and pumps begin to denature.
+Q: Why does the membrane become more positive outside at rest? | More Na⁺ is pumped out than K⁺ in, and K⁺ diffuses out through open channels.
 SUM: Above threshold, voltage-gated sodium channels open and Na⁺ floods in: depolarisation.
 SUM: Potassium channels then open and K⁺ leaves: repolarisation, then hyperpolarisation.
 SUM: Action potentials are all-or-nothing; strength is coded by frequency.
 SUM: Local currents pass the impulse along; myelin makes it jump between nodes.
 SUM: The refractory period makes impulses one-way and separate; myelination, diameter and temperature affect speed.
+SUM: The sodium–potassium pump and leaky potassium channels make the inside of a resting axon negative.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.2.1 "Nerve impulses" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 35.2 "How Neurons Communicate" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate
 
@@ -13314,6 +15257,7 @@ O: Describe how a synapse and a neuromuscular junction are built
 O: Explain transmission across a cholinergic synapse, including why it is one-way, summation and inhibition
 O: Compare a cholinergic synapse with a neuromuscular junction
 O: Predict and explain the effects of drugs on a synapse
+O: Describe the roles of inhibitory and other types of neurotransmitter, and explain the effects of too much or too little neurotransmitter, including in Parkinson's disease
 REQ: aqa-a-level-biology:3.6.2.2.a @1,3
 REQ: aqa-a-level-biology:3.6.2.2.b @2
 REQ: aqa-a-level-biology:3.6.2.2.c @3
@@ -13367,6 +15311,17 @@ P: You will not need to remember drug names, or the mode of action of each indiv
 P: Others may stop calcium channels opening (less transmitter released) or stop the transmitter being taken back up.
 M3@4: A drug binds to acetylcholine receptors without opening the sodium channels. What is its effect? | Fewer action potentials in the postsynaptic neurone | More action potentials in the postsynaptic neurone | More acetylcholine is released from the knob | Acetylcholine is broken down faster in the cleft | The drug blocks receptors so acetylcholine cannot bind and depolarise the membrane.
 K: Drugs can **mimic the neurotransmitter**, **block the receptors**, or **inhibit the enzyme**; work out whether more or fewer Na⁺ channels open.
+H: Other neurotransmitters and imbalances @5
+P: Acetylcholine is **excitatory**: it depolarises the postsynaptic membrane. An **inhibitory** neurotransmitter, such as **GABA**, opens channels that let Cl⁻ ions in or K⁺ ions out. The inside of the membrane becomes more negative than at rest (**hyperpolarisation**), so threshold is harder to reach and an action potential is less likely.
+P: Neurotransmitters fall into chemical groups: **acetylcholine**; **amino acids** such as glutamate (excitatory) and GABA and glycine (inhibitory); **monoamines** such as dopamine, noradrenaline and serotonin; and **peptides** such as endorphins. Many monoamines and peptides are **modulatory**: rather than firing the next neurone directly, they change how strongly it responds to its other inputs, often for longer.
+P: A neurone's activity depends on the right amount of neurotransmitter in the cleft. If **too little** is released, or it is **taken back up too quickly** into the presynaptic neurone, fewer receptors are bound and the postsynaptic neurone fires less often. If **too much** is released, or it is not removed, the neurone is over-stimulated.
+P: In **Parkinson's disease**, neurones in a part of the brain that controls movement die. These neurones release **dopamine**, so less dopamine reaches its receptors, causing tremor, stiff muscles and slow movement. The drug **L-dopa**, which the brain converts into dopamine, raises dopamine levels and eases the symptoms.
+- Excitatory: depolarises, so an action potential is more likely (e.g. acetylcholine, glutamate)
+- Inhibitory: hyperpolarises, so an action potential is less likely (e.g. GABA)
+- Imbalance: too little or too much neurotransmitter changes how often the next neurone fires
+!: "Inhibitory neurotransmitters stop the presynaptic neurone working." They act on receptors on the postsynaptic membrane, making it harder for that neurone to reach threshold.
+M1@5: GABA opens chloride ion channels in a postsynaptic membrane. What is the effect? | Cl⁻ enters and the membrane is hyperpolarised | Na⁺ enters and the membrane is depolarised | The presynaptic neurone stops releasing vesicles | Acetylcholinesterase in the cleft is inhibited | Negative chloride ions entering make the inside more negative, so more depolarisation is needed to reach threshold.
+K: **Inhibitory** neurotransmitters such as **GABA** **hyperpolarise** the postsynaptic membrane. Groups include **amino acids**, **monoamines** and **peptides**. Too little or too much neurotransmitter disrupts firing; in **Parkinson's disease**, loss of **dopamine** neurones impairs movement.
 EXAM3#biology-u15-144-e1@2: Explain why transmission across a cholinergic synapse only happens in one direction. | 2 | The vesicles of acetylcholine are only in the presynaptic knob → and the receptors are only on the postsynaptic membrane, so acetylcholine can only be released from one side and detected on the other. | Vesicles only in the presynaptic knob → released from one side ; Receptors only on the postsynaptic membrane → detected on the other side | Saying the impulse cannot jump back ; Referring to the refractory period only |  | Both points needed for two marks.
 EXAM3#biology-u15-144-e2@4: Explain how a drug that inhibits acetylcholinesterase affects transmission at a synapse. | 3 | Acetylcholine is not broken down → so it stays bound to the receptors for longer → sodium channels keep opening, so more action potentials are produced in the postsynaptic neurone. | Acetylcholine not broken down ; Stays bound to receptors for longer ; More action potentials produced | Saying less acetylcholine is released ; Saying the drug blocks receptors |  | Accept "continuous depolarisation" for the last point.
 EV: established | Cholinergic transmission depends on Ca²⁺-triggered exocytosis of acetylcholine, ligand-gated cation channels and hydrolysis by acetylcholinesterase; end plates are folded and transmission there is normally always suprathreshold.
@@ -13376,15 +15331,20 @@ T: Acetylcholinesterase | The enzyme that hydrolyses acetylcholine in the cleft
 T: Spatial summation | Several presynaptic neurones together reaching threshold
 T: Temporal summation | One presynaptic neurone firing rapidly to reach threshold
 T: Neuromuscular junction | A synapse between a motor neurone and a muscle fibre
+T: Inhibitory neurotransmitter | A neurotransmitter that hyperpolarises the postsynaptic membrane, making an action potential less likely
+T: Hyperpolarisation | A change that makes the inside of a membrane more negative than the resting potential
+T: Dopamine | A monoamine neurotransmitter; loss of the brain neurones that release it causes Parkinson's disease
 Q: Which ions enter the synaptic knob when an action potential arrives? | Calcium ions, through voltage-gated calcium ion channels.
 Q: What are the products of acetylcholine hydrolysis? | Choline and ethanoic acid, which are recycled to make more acetylcholine.
 Q: How does an inhibitory synapse make action potentials less likely? | Chloride ions enter and the membrane becomes hyperpolarised.
 Q: Why is the motor end plate folded? | Folding gives a larger area with more receptors for acetylcholine.
+Q: How does an inhibitory neurotransmitter make an action potential less likely? | It hyperpolarises the postsynaptic membrane, so threshold is harder to reach.
 SUM: Ca²⁺ entry makes vesicles release acetylcholine into the synaptic cleft.
 SUM: Acetylcholine binds to receptors, Na⁺ enters and the postsynaptic membrane depolarises.
 SUM: Transmission is one-way; summation and inhibition control whether threshold is reached.
 SUM: A neuromuscular junction is always excitatory and has a folded motor end plate.
 SUM: Drugs can mimic transmitters, block receptors or inhibit acetylcholinesterase.
+SUM: Inhibitory neurotransmitters hyperpolarise the postsynaptic membrane; too little or too much neurotransmitter disrupts neurone activity, as in Parkinson's disease.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.2.2 "Synaptic transmission" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 35.2 "How Neurons Communicate" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate
 
@@ -13395,6 +15355,7 @@ LV: A level · AS and A level
 O: Explain how muscles work in antagonistic pairs
 O: Describe the gross and microscopic structure of skeletal muscle and the ultrastructure of a myofibril
 O: Compare the structure, location and properties of slow and fast muscle fibres
+O: Compare skeletal, smooth and cardiac muscle, and describe how tendons, ligaments and muscle groups work with the skeleton
 REQ: aqa-a-level-biology:3.6.3.a @1
 REQ: aqa-a-level-biology:3.6.3.b @2
 REQ: aqa-a-level-biology:3.6.3.f @3
@@ -13435,6 +15396,18 @@ D: bio-fibre-types-al
 M3@3: Which feature is typical of slow fibres? | A high concentration of myoglobin | Large stores of phosphocreatine | Very few mitochondria per fibre | A poor supply of blood capillaries | Slow fibres respire aerobically and store oxygen in myoglobin, giving them their red colour.
 SA3@3: Describe how slow muscle fibres are adapted for aerobic respiration. | Slow fibres have many mitochondria, where aerobic respiration takes place. They have a good supply of blood capillaries to deliver oxygen. They have a lot of myoglobin, which stores oxygen. | Many mitochondria ; Many capillaries to supply oxygen ; Lots of myoglobin to store oxygen
 K: **Slow fibres**: aerobic, many mitochondria and capillaries, red with **myoglobin**, resist fatigue. **Fast fibres**: anaerobic, glycogen-rich, powerful but tire quickly.
+H: Muscle types and how movement happens @4
+P: Skeletal muscle is only one of three kinds of muscle tissue.
+- **Skeletal (striated) muscle** is attached to bones and is under **voluntary** control. Its fibres are long, striped and contain many nuclei. It contracts powerfully but tires.
+- **Smooth muscle** is found in the walls of the gut, blood vessels and airways. It is **involuntary**, its cells are spindle-shaped with one nucleus and no stripes, and it contracts slowly for long periods.
+- **Cardiac muscle** is found only in the heart. It is involuntary and **myogenic** (it contracts without nerve impulses), its cells are striated and branched and joined by intercalated discs, and it never fatigues.
+P: **Tendons** join muscle to bone and do not stretch, so the pull of a contracting muscle moves the bone. **Ligaments** join bone to bone at a joint and hold it together. A muscle that bends a joint is a **flexor** and one that straightens it is an **extensor**.
+P: In a movement, the muscle doing the work is the **agonist** and the one relaxing is the **antagonist**. **Synergists** help the agonist, and **fixators** hold other bones still so the movement is precise. Bones act as **levers** with the joint as the pivot.
+P: The skeleton itself **supports** the body, **protects** organs, gives **attachment for muscles**, makes **blood cells** in the bone marrow and **stores calcium**.
+D: bio-antagonistic-al
+!: "Tendons and ligaments are the same thing." Tendons connect muscle to bone; ligaments connect bone to bone.
+M1@4: Which feature is found in cardiac muscle but not in skeletal muscle? | It contracts without needing nerve impulses | It has striations | It is under voluntary control | Its cells contain actin and myosin | Cardiac muscle is myogenic: the heartbeat starts in the muscle itself. Both are striated and contain actin and myosin; only skeletal muscle is voluntary.
+K: **Skeletal** muscle is voluntary and striated; **smooth** muscle is involuntary and unstriped; **cardiac** muscle is striated, branched and **myogenic**. **Tendons** join muscle to bone, **ligaments** bone to bone; **synergists** and **fixators** help the **agonist**.
 EXAM3#biology-u15-145-e1@3: Explain why slow muscle fibres can contract for long periods without tiring. | 3 | They have many mitochondria and capillaries, and plenty of myoglobin → so they get and store a lot of oxygen → they respire aerobically, making plenty of ATP without building up lactate. | Many mitochondria, capillaries and myoglobin ; Get and store a lot of oxygen ; Respire aerobically → plenty of ATP without lactate | Saying they respire anaerobically ; Saying they have more glycogen |  | Accept "less lactate build-up" for the final point.
 EXAM2#biology-u15-145-e2@1: Explain why the biceps and triceps are described as an antagonistic pair. | 2 | They pull the forearm in opposite directions → when one contracts the other relaxes, so the biceps flexes the arm and the triceps extends it. | Pull in opposite directions → one bends the arm, the other straightens it ; When one contracts the other relaxes | Saying one muscle pushes ; Saying both contract together |  | Both points needed for two marks.
 EV: established | Skeletal muscle fibres are multinucleate syncytia containing myofibrils of repeating sarcomeres; slow oxidative fibres are rich in mitochondria and myoglobin, while fast glycolytic fibres are glycogen-rich and fatigue quickly.
@@ -13444,15 +15417,20 @@ T: Sarcolemma | The cell-surface membrane of a muscle fibre
 T: Myofibril | A long bundle of actin and myosin filaments in a muscle fibre
 T: Sarcomere | The repeating unit of a myofibril, between two Z-lines
 T: Myoglobin | A red protein that stores oxygen in muscle
+T: Smooth muscle | Involuntary muscle without striations, found in the walls of organs such as the gut and blood vessels
+T: Tendon | A tough, inelastic band that joins a muscle to a bone
+T: Ligament | A band of tissue that joins one bone to another at a joint
 Q: Why does a muscle fibre have many nuclei? | It formed from many cells fusing together into one long cell.
 Q: Which filaments make up the I-band? | Thin actin filaments only, with no myosin.
 Q: Why are fast fibres pale? | They contain little myoglobin and have few capillaries.
 Q: Where are slow fibres common? | In muscles used for a long time, such as the calf and back muscles.
+Q: What is the role of a fixator muscle? | To hold a bone still so that the movement made by the agonist is controlled.
 SUM: Muscles pull on an incompressible skeleton in antagonistic pairs.
 SUM: A muscle fibre is a long multinucleate cell packed with myofibrils.
 SUM: Myofibrils are made of actin and myosin arranged in sarcomeres.
 SUM: Slow fibres are aerobic, red with myoglobin and resist fatigue.
 SUM: Fast fibres are anaerobic, glycogen-rich and powerful but tire quickly.
+SUM: Skeletal, smooth and cardiac muscle differ in control and structure; tendons and ligaments link muscles and bones.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.3 "Skeletal muscles are stimulated to contract by nerves and act as effectors" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 38.4 "Muscle Contraction and Locomotion" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/38-4-muscle-contraction-and-locomotion
 
@@ -13536,6 +15514,7 @@ O: Define homeostasis and explain why core temperature and blood pH must be kept
 O: Explain why blood glucose concentration must be kept stable
 O: Explain how negative feedback works and why separate mechanisms give better control
 O: Interpret information about negative and positive feedback
+O: Describe how the hypothalamus detects temperature changes and controls the responses that warm or cool the body
 REQ: aqa-a-level-biology:3.6.4.1.a @1
 REQ: aqa-a-level-biology:3.6.4.1.b @1
 REQ: aqa-a-level-biology:3.6.4.1.c @2
@@ -13572,11 +15551,23 @@ H: Positive feedback @4
 P: In **positive feedback**, a change makes the same change bigger. It does not keep things steady, so it is not homeostasis, but it is useful when a rapid, large change is needed.
 P: Example: childbirth. The baby's head presses on the **cervix**. Stretch receptors there signal the brain, and the posterior pituitary releases more **oxytocin**. Oxytocin makes the uterus contract harder, so the head presses harder on the cervix, and even more oxytocin is released. The loop ends when the baby is born.
 D: bio-positive-feedback-al
+- Other examples: in **blood clotting**, activated clotting factors activate more clotting factors until a clot forms. In **lactation**, a baby suckling triggers more **oxytocin**, which releases milk, so the baby keeps suckling.
 P: Positive feedback can also be harmful. In hypothermia, a fall in body temperature slows enzymes and respiration, so less heat is made and the temperature falls further.
 !: "Positive feedback is good and negative feedback is bad." The words describe the direction of the response, not whether it helps.
 M3@4: When a nerve is stimulated, a few sodium channels open, which depolarises the membrane and opens more. What kind of feedback is this? | Positive feedback | Negative feedback | Homeostasis | Summation | The change causes more of the same change, so it is positive feedback.
 SA3@3: Describe how negative feedback controls a factor such as core temperature. | A change from the set point, such as a rise in core temperature, is detected by receptors. Effectors then act to reverse the change, such as sweating. The temperature returns towards the set point and the response is switched off. | A change from the set point is detected by receptors ; Effectors act to reverse the change ; The level returns towards the set point
 K: In **positive feedback** a change causes more of the same change, as with **oxytocin** in childbirth.
+H: Thermoregulation and the hypothalamus @5
+HOOK: During a long run your muscles release a lot of heat, yet your core temperature rises by only a degree or so. What keeps it in check?
+P: The **hypothalamus** in the brain controls body temperature. It gets information from two sets of **thermoreceptors**: receptors in the hypothalamus detect the temperature of the **blood**, and receptors in the **skin** detect the **external** temperature.
+D: bio-separate-mechanisms-al
+- Too hot: arterioles near the skin **dilate** (**vasodilation**), more **sweat** is made and heat is lost as it evaporates, and hairs lie flat.
+- Too cold: arterioles near the skin **constrict** (**vasoconstriction**), muscles **shiver** to release heat from respiration, hairs are raised, and less sweat is made.
+- The skin receptors give an **early warning**, so the hypothalamus can respond before the core temperature changes.
+- During **exercise**, respiration releases extra heat. The hypothalamus increases sweating and vasodilation, keeping the body in a **dynamic equilibrium** close to the set point.
+!: "Blood vessels move nearer to the skin surface." The arterioles widen or narrow; the vessels themselves do not move.
+M1@5: What do thermoreceptors in the skin detect? | The external temperature | The temperature of the blood | The blood glucose concentration | The blood pH | Skin receptors detect the temperature outside the body; receptors in the hypothalamus detect blood temperature.
+K: The **hypothalamus** detects **blood temperature** and receives signals from **skin thermoreceptors**. It triggers **sweating** and **vasodilation** to cool, or **shivering** and **vasoconstriction** to warm.
 EXAM3#biology-u15-147-e1@1: Explain why a large rise in core temperature reduces the rate of enzyme-controlled reactions. | 3 | Hydrogen bonds in the enzyme break → the active site changes shape → so fewer enzyme–substrate complexes form because the substrate no longer fits (the enzyme is denatured). | Hydrogen bonds in the enzyme break ; The active site changes shape ; Fewer enzyme–substrate complexes form | Saying the enzyme is killed ; Saying the substrate is denatured |  | Accept "denatured" for the second point if linked to the active site.
 EXAM2#biology-u15-147-e2@3: Explain the advantage of having separate negative feedback mechanisms for a rise and a fall in a factor. | 2 | Each departure can be actively corrected → giving a greater degree of control, so the factor stays closer to the set point. | Each departure can be actively corrected ; Greater control → factor stays closer to the set point | Saying it stops the factor ever changing ; Describing positive feedback |  | Accept "faster response" for the first point.
 EV: established | Mammalian homeostasis relies largely on negative feedback with antagonistic effector mechanisms; examples of positive feedback include oxytocin release during labour and voltage-gated Na⁺ channel opening.
@@ -13585,15 +15576,19 @@ T: Negative feedback | A response that reverses a change and restores the origin
 T: Positive feedback | A response that increases a change further
 T: Set point | The level that a homeostatic system tries to maintain
 T: Denatured | Describes an enzyme whose active site has permanently changed shape
+T: Thermoreceptor | A receptor that detects temperature
+T: Vasodilation | Widening of arterioles, which increases blood flow through them
 Q: Why does a change in pH affect enzymes? | It alters the charges on amino acids in the active site, changing its shape.
 Q: Why must blood glucose not fall too low? | Cells need glucose as a respiratory substrate to make ATP.
 Q: Name one warming mechanism. | Shivering, vasoconstriction of skin arterioles or hair erection.
 Q: Which hormone is involved in positive feedback during childbirth? | Oxytocin, released from the posterior pituitary.
+Q: Where are the two sets of thermoreceptors that send information to the hypothalamus? | In the hypothalamus itself (detecting blood temperature) and in the skin (detecting external temperature).
 SUM: Homeostasis keeps the internal environment within narrow limits.
 SUM: Stable temperature and pH keep enzymes near their optimum.
 SUM: Stable glucose supplies respiratory substrate and keeps blood water potential steady.
 SUM: Negative feedback reverses changes; separate mechanisms for each direction give tighter control.
 SUM: Positive feedback amplifies a change, as in childbirth.
+SUM: The hypothalamus uses blood and skin thermoreceptors to control sweating, shivering and blood flow to the skin.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.4.1 "Principles of homeostasis and negative feedback" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 33.3 "Homeostasis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/33-3-homeostasis
 
@@ -13699,6 +15694,7 @@ D: bio-diabetes-types-al
 M1@1: What is the main cause of type I diabetes? | The immune system destroys the beta cells | Target cells stop responding to insulin | Eating too much sugar over many years | The liver cannot store glycogen | Type I is an autoimmune disease in which insulin-producing beta cells are destroyed.
 K: **Type I diabetes**: beta cells destroyed, no insulin; treated with insulin injections. **Type II diabetes**: cells respond less to insulin; controlled by diet, exercise and sometimes drugs.
 H: Who is responsible? @2
+P: **The future burden.** The number of adults with diabetes worldwide is projected to keep climbing, to roughly 780 million by 2045 on International Diabetes Federation estimates, as populations age and obesity and inactivity spread. More cases mean more heart attacks, strokes, kidney failure, sight loss and amputations, longer waiting lists, a growing share of health budgets spent on one disease, and more working days lost.
 P: The number of people with type II diabetes has risen sharply, alongside rising obesity. Different groups take different positions:
 - **Health advisers** (such as doctors and government health agencies) recommend eating less sugar, salt and fat, more fruit, vegetables and whole grains, and regular exercise. They may call for clearer food labels, a sugar tax and limits on advertising to children.
 - **The food industry** points out that it has cut sugar in many products, uses traffic-light labels and sells low-sugar choices. It may argue that individuals choose what to eat and that inactivity is also to blame, and may resist taxes that raise prices or cut sales.
@@ -13713,6 +15709,9 @@ P: You can estimate the glucose concentration of an unknown "urine" sample by co
 - Plot readings against known concentrations to draw a **calibration curve**.
 - Treat the unknown sample the same way and read its concentration off the curve.
 D: bio-glucose-colorimeter-al
+P: **Choosing the wavelength.** Use the **filter** (or set the wavelength) that the coloured solution **absorbs most strongly**: the colour complementary to the solution's own colour. For the blue solution left after Benedict's reagent reacts, a **red** filter gives the biggest change in reading between concentrations.
+P: **Blanks.** Before any readings, put a cuvette of **distilled water** (or of the reagents with no glucose) in the colorimeter and set it to **zero absorbance**. This blank removes the effect of the cuvette and solvent, so only the substance being measured affects the reading. Re-check the zero between samples, and use the same cuvette and wavelength throughout.
+M1@3: Why is a colorimeter first set to zero with a cuvette of distilled water? | So that only the substance being measured affects the reading | So that the glucose reacts faster | So that the filter changes colour | So that the calibration curve is a straight line | The blank cancels out absorbance by the cuvette and solvent, so readings reflect only the coloured substance.
 P: Zero the colorimeter with distilled water, and keep the volumes, temperature and heating time the same for every tube.
 M3@3: Why is a calibration curve needed in this practical? | To convert a colorimeter reading into a glucose concentration | To check that Benedict's reagent has been heated | To measure the volume of each solution | To make the dilution series more accurate | The curve links known concentrations to readings, so an unknown reading can be converted to a concentration.
 NUM@3: To make 10 cm³ of 4 mmol dm⁻³ glucose from a 10 mmol dm⁻³ stock, what volume of stock is needed in cm³? | 4 | 0 | cm³ | Volume of stock = final concentration ÷ stock concentration × final volume = 4 ÷ 10 × 10 = 4
@@ -13726,15 +15725,18 @@ T: Type II diabetes | Diabetes in which target cells respond less to insulin
 T: Dilution series | Solutions of known concentration made by diluting a stock
 T: Calibration curve | A graph used to convert a measurement into a concentration
 T: Colorimeter | An instrument that measures how much light passes through a solution
+T: Blank | A sample without the substance being measured, used to set a colorimeter to zero
 Q: Why can insulin not be taken by mouth? | It is a protein, so it would be digested by protease enzymes in the gut.
 Q: Which type of diabetes is linked to obesity? | Type II diabetes, in which cells become less responsive to insulin.
 Q: Why is the Benedict's precipitate removed before using the colorimeter? | So the reading measures only the blue solution left, not the suspended solid.
 Q: What does a higher glucose concentration do to the blue colour left? | It reduces it, because more copper(II) ions are precipitated.
+Q: Which filter should be used to measure a blue solution in a colorimeter, and why? | A red filter, because the blue solution absorbs red light most strongly, giving the most sensitive readings.
 SUM: Type I diabetes: beta cells destroyed; treated with insulin injections.
 SUM: Type II diabetes: cells respond less to insulin; linked to obesity; controlled by diet and exercise.
 SUM: Health advisers and the food industry take different positions on rising type II diabetes.
 SUM: Judge claims by their evidence and by who funded it.
 SUM: A dilution series, Benedict's reagent and a colorimeter give a calibration curve for glucose.
+SUM: A suitable wavelength and a blank make colorimeter readings accurate, and diabetes is set to place a growing burden on populations.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.4.2 "Control of blood glucose concentration" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 37.3 "Regulation of Body Processes" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/37-3-regulation-of-body-processes
 
@@ -13746,6 +15748,8 @@ O: Describe the structure of the nephron and how glomerular filtrate is formed
 O: Explain how glucose and water are reabsorbed in the proximal convoluted tubule
 O: Explain how the loop of Henle makes the medulla salty, and how water is reabsorbed later
 O: Explain how the hypothalamus, posterior pituitary and ADH control the water potential of the blood
+O: Describe the structure of the kidney and urinary system, and how it is studied by dissection and microscopy
+O: Explain why animals excrete different nitrogenous wastes, and how the loop of Henle is adapted in dry habitats
 REQ: aqa-a-level-biology:3.6.4.3.c @1,2,3
 REQ: aqa-a-level-biology:3.6.4.3.a @4
 REQ: aqa-a-level-biology:3.6.4.3.b @4
@@ -13796,9 +15800,35 @@ P: **Osmoregulation** means controlling the blood's water potential. It is done 
 - More water is reabsorbed into the blood by osmosis, so a small volume of concentrated urine is made and the blood's water potential rises back.
 P: If the water potential of the blood **rises** (after drinking a lot of water), less ADH is released, fewer aquaporins are in the membranes, less water is reabsorbed and a large volume of dilute urine is made.
 D: bio-adh-al
+P: The **hypothalamus** does much more than control water balance. Working with the **pituitary gland**, it also controls body temperature, thirst, appetite, sleep and the body's responses to strong emotions such as fear or anger. The **anterior pituitary** releases hormones made in response to signals from the hypothalamus, while the **posterior pituitary** stores and releases hormones, such as ADH, made in the hypothalamus itself.
 M3@4: What happens when the water potential of the blood falls? | More ADH is released and more water is reabsorbed | Less ADH is released and more urine is made | Osmoreceptors swell and the pituitary stops releasing ADH | The loop of Henle stops pumping sodium ions | Low water potential is detected by osmoreceptors, more ADH is released and more water is reabsorbed.
 SA3@4: Describe how ADH reduces the volume of urine produced. | ADH binds to receptors on cells of the collecting duct and distal convoluted tubule. Vesicles containing aquaporins fuse with the membrane, so it becomes more permeable to water. More water is reabsorbed by osmosis into the blood, so less urine is made. | ADH binds to receptors on collecting duct cells ; Aquaporins added, so more permeable to water ; More water reabsorbed by osmosis, less urine
 K: Low blood water potential → **osmoreceptors** in the **hypothalamus** → more **ADH** from the **posterior pituitary** → more **aquaporins** → more water reabsorbed.
+H: The kidney and urinary system @5
+HOOK: Slice a kidney in half and you can see where the nephrons are packed, even without a microscope.
+P: The **urinary system** has four parts:
+- two **kidneys**, which filter the blood and make urine
+- two **ureters**, which carry urine to the bladder
+- the **bladder**, which stores urine
+- the **urethra**, which carries urine out of the body.
+P: A kidney cut lengthways shows:
+- the **renal artery** bringing blood in, and the **renal vein** taking it away
+- the outer **cortex**, which holds the glomeruli and convoluted tubules
+- the inner **medulla**, which holds the loops of Henle and collecting ducts
+- the **pelvis**, where urine collects before entering the **ureter**.
+D: bio-nephron-al
+P: To dissect a kidney, use a sharp scalpel on a cutting board, cut away from your body, and wear gloves. Draw what you see with clear lines and labels. Under a **light microscope**, stained sections of the cortex show round glomeruli surrounded by tubules; **electron micrographs** show the podocytes and the microvilli of the proximal tubule cells.
+M1@5: Which region of the kidney contains the loops of Henle? | The medulla | The cortex | The pelvis | The ureter | The cortex holds the glomeruli and convoluted tubules; the loops of Henle dip into the medulla.
+K: Urine passes from the **kidneys** down the **ureters** to the **bladder** and out through the **urethra**. A kidney has an outer **cortex**, an inner **medulla** and a **pelvis**, supplied by the **renal artery** and **renal vein**.
+H: Nitrogenous waste and desert mammals @6
+P: Breaking down excess amino acids makes **ammonia**, which is very toxic. Animals get rid of nitrogen in different forms:
+- **Ammonia** is very soluble and toxic, but fish can let it diffuse straight into the water around them.
+- **Urea** is less toxic, so mammals can store it briefly, but it still needs water to be excreted.
+- **Uric acid** is almost insoluble and needs very little water, so birds, reptiles and insects excrete it as a paste. It also suits animals that develop in eggs.
+P: Mammals that live in deserts, such as the **kangaroo rat**, have very long loops of Henle and a thick medulla. A longer loop builds a steeper gradient of salt in the medulla, so more water is drawn out of the collecting duct, and the urine is very concentrated. Beavers and other mammals with plenty of water have short loops.
+D: bio-loop-henle-al
+M1@6: Why do desert mammals have long loops of Henle? | To build a steeper salt gradient in the medulla | To filter more blood at the glomerulus | To excrete uric acid instead of urea | To release more ADH from the pituitary | A longer loop makes the medulla saltier, so more water leaves the collecting duct by osmosis.
+K: **Ammonia** (fish), **urea** (mammals) and **uric acid** (birds, reptiles, insects) need less and less water to excrete. Desert mammals have **long loops of Henle** and a thick **medulla**, making very **concentrated urine**.
 EXAM3#biology-u15-150-e1@3: Explain how the loop of Henle allows water to be reabsorbed from the collecting duct. | 3 | The ascending limb actively transports sodium ions out into the medulla but is impermeable to water → this gives a low water potential in the medulla → water leaves the collecting duct by osmosis down the water potential gradient. | Ascending limb transports sodium ions out, impermeable to water ; Low water potential in the medulla ; Water leaves the collecting duct by osmosis | Saying water is actively transported ; Saying sodium ions move into the loop |  | Accept Na⁺ for sodium ions.
 EXAM4#biology-u15-150-e2@4: Explain how the body responds to a fall in the water potential of the blood. | 4 | Osmoreceptors in the hypothalamus detect the fall and shrink → more ADH is released from the posterior pituitary → ADH makes the collecting duct and distal convoluted tubule more permeable to water by adding aquaporins → more water is reabsorbed into the blood by osmosis, so less, more concentrated urine is made. | Osmoreceptors in the hypothalamus detect it ; More ADH released from the posterior pituitary ; Aquaporins added, more permeable to water ; More water reabsorbed by osmosis | Saying ADH is made by the kidney ; Saying ADH makes the loop of Henle pump water |  | One mark per point in a logical order.
 EV: established | Glomerular ultrafiltration depends on hydrostatic pressure across fenestrated endothelium, basement membrane and podocyte slits; the loop of Henle sets up a medullary osmotic gradient; ADH inserts aquaporin-2 into collecting duct membranes.
@@ -13808,15 +15838,21 @@ T: Glomerular filtrate | The fluid forced from the glomerulus into the Bowman's 
 T: Osmoregulation | Controlling the water potential of blood plasma
 T: ADH | Antidiuretic hormone, which increases water reabsorption in the kidney
 T: Aquaporin | A channel protein that lets water cross a membrane
+T: Cortex | The outer region of the kidney, containing glomeruli and convoluted tubules
+T: Medulla | The inner region of the kidney, containing loops of Henle and collecting ducts
+T: Ureter | The tube that carries urine from a kidney to the bladder
+T: Uric acid | An almost insoluble nitrogenous waste that needs little water to excrete
 Q: Which layer acts as the filter in ultrafiltration? | The basement membrane, which stops large proteins and blood cells.
 Q: Where is all of the glucose in the filtrate reabsorbed? | In the proximal convoluted tubule, by co-transport with sodium ions.
 Q: Where is ADH released into the blood? | From the posterior pituitary gland.
 Q: Why do desert mammals have long loops of Henle? | They give a lower water potential in the medulla, so more water is reabsorbed.
+Q: Why do birds excrete uric acid rather than urea? | It is almost insoluble, so very little water is lost with it.
 SUM: High pressure forces small molecules from the glomerulus into the Bowman's capsule.
 SUM: Glucose and most water are reabsorbed in the proximal convoluted tubule.
 SUM: The loop of Henle makes the medulla salty, with a low water potential.
 SUM: Water is reabsorbed from the distal tubule and collecting duct by osmosis.
 SUM: ADH from the posterior pituitary adds aquaporins, increasing water reabsorption.
+SUM: Urine flows from the kidney's cortex and medulla through the ureter to the bladder; animals excrete ammonia, urea or uric acid depending on water supply, and desert mammals have long loops of Henle.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.4.3 "Control of blood water potential" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 41.2 "The Kidneys and Osmoregulatory Organs" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/41-2-the-kidneys-and-osmoregulatory-organs
 
@@ -13827,6 +15863,7 @@ LV: A level · AS and A level
 O: Define genotype and phenotype and explain how the environment affects phenotype
 O: Use the terms allele, locus, dominant, recessive, codominant, homozygous and heterozygous correctly
 O: Draw fully labelled genetic diagrams for monohybrid crosses, including codominance and multiple alleles
+O: Use test crosses and pedigree diagrams to work out unknown genotypes
 REQ: aqa-a-level-biology:3.7.1.a @1
 REQ: aqa-a-level-biology:3.7.1.b @1,2,3
 PRE: Meiosis and genetic variation
@@ -13863,6 +15900,18 @@ D: bio-abo-cross
 M3@3: What is the genotype of a person with blood group O? | IᴼIᴼ | IᴬIᴼ | IᴮIᴼ | IᴬIᴮ | Iᴼ is recessive to both other alleles, so group O must be homozygous.
 SA3@3: Explain why crossing two roan cattle gives offspring in a ratio of 1 red : 2 roan : 1 white. | Each roan parent is heterozygous, CᴿCᵂ, so it makes Cᴿ and Cᵂ gametes in equal numbers. Random fertilisation gives CᴿCᴿ, CᴿCᵂ, CᴿCᵂ and CᵂCᵂ. The alleles are codominant, so the heterozygotes are roan, not red. | Each parent is heterozygous and makes two kinds of gamete ; Offspring genotypes CᴿCᴿ, CᴿCᵂ, CᴿCᵂ, CᵂCᵂ ; Codominance means the heterozygotes show both alleles, as roan
 K: **Codominant** alleles are both expressed. Genes with **multiple alleles**, like ABO, have more than two alleles in the population.
+H: Test crosses and pedigree diagrams @4
+HOOK: A black guinea pig could carry a hidden allele for white fur. How can a breeder find out without sequencing its DNA?
+P: An organism with the dominant phenotype could be **homozygous dominant** or **heterozygous**. A **test cross** (back cross) shows which.
+D: bio-monohybrid-cross
+- Cross the organism with a **homozygous recessive** individual, which can only pass on recessive alleles.
+- If any offspring show the **recessive phenotype**, the parent must be **heterozygous** (expect a **1 : 1** ratio). If a large number of offspring all show the dominant phenotype, the parent is probably **homozygous dominant**.
+- A **pedigree diagram** follows a characteristic through a family: squares are males, circles are females, and shaded symbols are affected individuals.
+- If two **unaffected parents** have an **affected child**, the allele must be **recessive** and both parents must be heterozygous.
+- If the allele is **dominant**, every affected person has at least one affected parent.
+!: "If all ten offspring show the dominant phenotype, the parent must be homozygous." It is only likely, because a heterozygous parent could pass on the dominant allele every time by chance.
+M1@4: In a test cross, what is the organism of unknown genotype crossed with? | A homozygous recessive individual | A homozygous dominant individual | A heterozygous individual | Another organism of unknown genotype | A homozygous recessive parent passes on only recessive alleles, so the offspring reveal the other parent's alleles.
+K: A **test cross** with a **homozygous recessive** shows an unknown genotype. In a **pedigree**, two **unaffected parents** with an **affected child** means the allele is **recessive**.
 EXAM4#biology-u15-171-e1@2: In pea plants, tall (T) is dominant to dwarf (t). A tall plant is crossed with a dwarf plant and half the offspring are dwarf. Use a genetic diagram to explain this. | 4 | The dwarf parent must be tt → half the offspring are dwarf, so the tall parent must have passed t to half of them, making it Tt → gametes T and t from the tall parent, t only from the dwarf parent → offspring Tt (tall) and tt (dwarf) in a 1 : 1 ratio. | Dwarf parent tt ; Tall parent Tt ; Gametes T and t, and t ; Offspring Tt tall and tt dwarf in 1 : 1 | Giving the tall parent as TT ; Leaving out the gametes |  | A fully labelled diagram is needed for all four marks.
 EXAM3#biology-u15-171-e2@3: Explain how a man with blood group A and a woman with blood group B can have a child with blood group O. | 3 | Group O is IᴼIᴼ, so the child received Iᴼ from each parent → so the man must be IᴬIᴼ and the woman IᴮIᴼ → each parent passes on Iᴼ in half of their gametes, so there is a 1 in 4 chance of a group O child. | Child is IᴼIᴼ ; Parents are IᴬIᴼ and IᴮIᴼ ; Each passes on Iᴼ, a 1 in 4 chance | Saying Iᴼ is dominant ; Saying blood group O cannot happen |  | Accept other correct allele symbols.
 EV: established | Mendel's monohybrid ratios, codominance (e.g. roan shorthorn cattle) and the three-allele ABO system are standard textbook genetics; phenotypic plasticity in response to the environment is well documented.
@@ -13871,15 +15920,19 @@ T: Phenotype | The observable characteristics, produced by the genotype and envi
 T: Locus | The position of a gene on a chromosome
 T: Codominant | Describes alleles that are both expressed in a heterozygote
 T: Multiple alleles | More than two alleles of one gene in a population
+T: Test cross | Crossing an organism with a homozygous recessive individual to find its genotype
+T: Pedigree diagram | A chart showing how a characteristic is passed through a family
 Q: What ratio do you expect from crossing two heterozygotes for a dominant/recessive gene? | 3 : 1 dominant to recessive phenotype.
 Q: What is a test cross? | Crossing an organism with a homozygous recessive one to find its genotype.
 Q: How many alleles of one gene can a diploid organism carry? | Two, one on each chromosome of the pair.
 Q: What ratio comes from crossing two heterozygotes with codominant alleles? | 1 : 2 : 1.
+Q: In a test cross, what ratio of offspring shows the parent was heterozygous? | 1 dominant : 1 recessive phenotype.
 SUM: The genotype is the alleles present; the phenotype also depends on the environment.
 SUM: Homozygous means the same alleles; heterozygous means different alleles at a locus.
 SUM: Genetic diagrams show parents, gametes, a Punnett square and offspring.
 SUM: Codominant alleles are both expressed, as in roan cattle.
 SUM: The ABO gene has three alleles: Iᴬ and Iᴮ are codominant, Iᴼ recessive.
+SUM: Test crosses with a homozygous recessive and pedigree diagrams are used to work out unknown genotypes.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.1 "Inheritance" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 12.2 "Characteristics and Traits" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits
 
@@ -13890,6 +15943,7 @@ LV: A level · AS and A level
 O: Explain how independent assortment produces four types of gamete from a dihybrid
 O: Draw fully labelled genetic diagrams for dihybrid crosses
 O: Predict and explain the ratios 9 : 3 : 3 : 1 and 1 : 1 : 1 : 1
+O: Describe how to carry out a breeding investigation to test predicted phenotypic ratios
 REQ: aqa-a-level-biology:3.7.1.b @1,2,3
 PRE: Genotype, phenotype and monohybrid inheritance
 H: Four kinds of gamete @1
@@ -13921,6 +15975,15 @@ P: When a dihybrid cross gives a ratio far from what you expected, think about:
 M3@3: An RrYy plant is crossed with an rryy plant. What ratio of phenotypes is expected? | 1 : 1 : 1 : 1 | 9 : 3 : 3 : 1 | 3 : 1 | 1 : 2 : 1 | The test-cross parent gives only ry, so each of the four gametes from RrYy shows its own phenotype.
 SA3@3: Explain why an RrYy × rryy cross gives a 1 : 1 : 1 : 1 ratio of phenotypes. | The RrYy parent makes four kinds of gamete, RY, Ry, rY and ry, in equal numbers by independent assortment. The rryy parent makes only ry gametes. So the offspring are RrYy, Rryy, rrYy and rryy in equal numbers, each a different phenotype. | RrYy makes four gamete types in equal numbers ; rryy makes only ry gametes ; Offspring are four genotypes, each with a different phenotype, in equal numbers
 K: A dihybrid **test cross** gives **1 : 1 : 1 : 1**. Unexpected ratios suggest linkage, sex linkage or epistasis.
+H: Investigating ratios by breeding @4
+P: Predicted ratios can be tested by breeding real organisms. Fruit flies (*Drosophila*) and fast-growing plants are used because they breed quickly and produce many offspring with easy-to-see features.
+D: bio-dihybrid-peas-al
+- Cross parents of known genotype, for example two heterozygotes, and keep the offspring in controlled conditions.
+- Count the offspring of each phenotype: a large sample makes chance differences smaller.
+- Compare the observed numbers with those expected from a 3 : 1, 1 : 1, 9 : 3 : 3 : 1 or 1 : 1 : 1 : 1 ratio.
+- Use a **chi-squared test** to decide whether any difference is likely to be due to chance.
+M1@4: Why are large numbers of offspring counted in a breeding investigation? | So that chance differences have less effect on the ratio | So that every offspring has the same phenotype | So that no statistical test is needed | So that mutations cannot happen | Fertilisation is random, so small samples can stray far from the expected ratio by chance alone.
+K: Breed organisms with **short generation times**, count **many offspring**, compare **observed** with **expected** ratios and test the difference with **chi-squared**.
 EXAM4#biology-u15-172-e1@1,2: In fruit flies, grey body (G) is dominant to black (g) and long wings (L) are dominant to short (l). The genes are on different chromosomes. Two flies that are heterozygous for both genes are crossed. Use a genetic diagram to predict the ratio of phenotypes. | 4 | Parents are GgLl × GgLl → each makes four gametes: GL, Gl, gL and gl → a 4 × 4 Punnett square gives 16 combinations → 9 grey long : 3 grey short : 3 black long : 1 black short. | Parent genotypes GgLl ; Gametes GL, Gl, gL, gl ; Punnett square of 16 combinations ; Ratio 9 grey long : 3 grey short : 3 black long : 1 black short | Giving only two kinds of gamete ; Not naming the phenotypes in the ratio |  | Accept any correct method of showing the combinations.
 EXAM2#biology-u15-172-e2@1: Explain how independent assortment produces genetic variation in gametes. | 2 | Homologous pairs line up randomly at the equator in meiosis I → so the alleles of genes on different chromosomes end up in new combinations in different gametes. | Homologous pairs line up randomly in meiosis I ; Alleles of different genes combined in new ways in gametes | Confusing it with crossing over ; Saying it happens in mitosis |  | Accept "independent segregation".
 EV: established | Mendel's dihybrid pea crosses (1866) gave 315 : 108 : 101 : 32; independent assortment of genes on different chromosomes explains the 9 : 3 : 3 : 1 and 1 : 1 : 1 : 1 ratios.
@@ -13928,15 +15991,18 @@ T: Dihybrid cross | A cross that follows two genes at once
 T: Independent assortment | Random alignment of homologous pairs in meiosis I, giving new combinations of alleles
 T: Test cross | A cross with an organism that is homozygous recessive
 T: 9 : 3 : 3 : 1 | The ratio from crossing two dihybrids with unlinked genes
+T: Chi-squared test | A statistical test of whether observed results differ significantly from expected ones
 Q: How many squares does a Punnett square for RrYy × RrYy have? | 16.
 Q: What fraction of RrYy × RrYy offspring are round and yellow? | 9/16.
 Q: Why does rryy make only one kind of gamete? | It is homozygous for both genes, so every gamete is ry.
 Q: Name two reasons a dihybrid ratio might differ from 9 : 3 : 3 : 1. | Autosomal linkage, sex linkage, epistasis or chance.
+Q: Why are fruit flies useful for breeding investigations? | They breed quickly and produce many offspring with easily seen features.
 SUM: A dihybrid cross follows two genes.
 SUM: Independent assortment gives four gamete types in equal numbers from RrYy.
 SUM: RrYy × RrYy gives 9 : 3 : 3 : 1.
 SUM: RrYy × rryy gives 1 : 1 : 1 : 1.
 SUM: Ratios that differ suggest linkage, sex linkage, epistasis or chance.
+SUM: Breeding investigations count many offspring and compare observed with expected ratios using a chi-squared test.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.1 "Inheritance" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 12.3 "Laws of Inheritance" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance
 
@@ -14056,6 +16122,7 @@ LV: A level · AS and A level
 O: State a null hypothesis for a genetic cross and calculate expected numbers
 O: Calculate the chi-squared value from observed and expected numbers
 O: Use degrees of freedom and the critical value to accept or reject the null hypothesis
+O: Carry out a practical that shows gene segregation and use the chi-squared test to judge the results
 REQ: aqa-a-level-biology:3.7.1.c @1,2,3
 PRE: Dihybrid crosses and independent assortment
 H: Observed and expected @1
@@ -14084,6 +16151,15 @@ P: Mendel's χ² of 0.5 is far below 7.82, so the differences are small and due 
 M3@3: A χ² value of 9.2 is calculated for a cross with four phenotypes. The critical value at p = 0.05 is 7.82. What should you conclude? | Reject the null hypothesis | Accept the null hypothesis | The cross must be a monohybrid one | There are 4 degrees of freedom | 9.2 exceeds 7.82, so chance is unlikely to explain the difference.
 SA3@3: Explain how to use the critical value to decide whether observed results fit an expected ratio. | Work out the degrees of freedom as the number of categories minus one. Find the critical value in the table at p = 0.05. If χ² is less than the critical value, accept the null hypothesis: the difference is due to chance and the results fit. | Degrees of freedom = categories − 1 ; Find the critical value at p = 0.05 ; χ² less than critical value → accept the null hypothesis, a good fit
 K: Compare the **calculated value** with the **critical value** at p = 0.05 and categories − 1 degrees of freedom.
+H: A segregation practical @4
+P: You can see **segregation** of alleles in a real cross by counting offspring. A common choice is a **maize cob** from a cross between two heterozygous plants: each kernel is one offspring, and its colour shows its phenotype.
+- Count the **purple** and **yellow** kernels on the cob (mark each row as you go so none is counted twice).
+- For a monohybrid cross between heterozygotes, the expected ratio is **3 : 1**. For two genes, it is **9 : 3 : 3 : 1**.
+- Work out the **expected numbers** from the total, then calculate **χ²**.
+P: If the calculated value is **below** the critical value, the difference is due to chance and the results support the expected segregation. If it is **above**, something else may be happening, such as **linked genes**.
+D: bio-chi-squared-al
+M1@4: A maize cob has 300 kernels from a cross expected to give a 3 : 1 ratio. How many purple kernels are expected? | 225 | 150 | 100 | 75 | Three quarters of 300 is 225 purple; one quarter, 75, is yellow.
+K: Count offspring such as **maize kernels**, compare them with the **expected ratio**, and use **χ²** to decide whether any difference is due to **chance**.
 EXAM4#biology-u15-175-e1@2,3: A cross expected to give a 1 : 1 ratio produced 62 tall and 38 dwarf plants. Use the chi-squared test to decide whether the results fit the expected ratio. The critical value for 1 degree of freedom at p = 0.05 is 3.84. | 4 | Expected numbers are 50 and 50 → χ² = (62 − 50)² ÷ 50 + (38 − 50)² ÷ 50 = 2.88 + 2.88 = 5.76 → 5.76 is greater than 3.84 → so reject the null hypothesis: the difference is significant and not due to chance. | Expected 50 and 50 ; χ² = 5.76 ; Compared with 3.84 ; Reject the null hypothesis, a significant difference | Using percentages instead of counts ; Saying a large χ² means a good fit |  | Allow the method mark if the arithmetic is wrong.
 EXAM2#biology-u15-175-e2@3: Explain what is meant by a probability of 0.05 in a chi-squared test. | 2 | There is a 5% probability that a difference this large would arise by chance alone → if the probability is lower than this, the difference is taken as significant. | 5% probability the difference is due to chance ; Below this the difference is significant | Saying it means 5% of offspring ; Saying 0.05 is the χ² value |  | Accept "1 in 20" in place of 5%.
 EV: established | The chi-squared goodness-of-fit test (Pearson, 1900) is used to compare observed and expected genetic ratios; the critical value for 3 degrees of freedom at p = 0.05 is 7.815.
@@ -14091,15 +16167,18 @@ T: Chi-squared test | A test that compares observed and expected counts in categ
 T: Null hypothesis | The statement that there is no significant difference, so any difference is due to chance
 T: Degrees of freedom | The number of categories minus one
 T: Critical value | The value from the table that χ² is compared with at a chosen probability
+T: Segregation | The separation of the two alleles of a gene into different gametes
 Q: What kind of data is the χ² test used for? | Counts in categories, such as numbers of each phenotype.
 Q: How many degrees of freedom are there for a 3 : 1 ratio? | 1.
 Q: What does a χ² value below the critical value tell you? | Accept the null hypothesis: the difference is due to chance.
 Q: Which probability level do biologists normally use? | 0.05 (5%).
+Q: Why is a maize cob useful for studying segregation? | Each kernel is a separate offspring, so many can be counted from one cross.
 SUM: The χ² test compares observed with expected numbers.
 SUM: The null hypothesis says any difference is due to chance.
 SUM: χ² = Σ (O − E)² ÷ E.
 SUM: Degrees of freedom are categories minus one.
 SUM: If χ² is below the critical value at p = 0.05, accept the null hypothesis.
+SUM: Counting maize kernels and testing them with χ² shows whether alleles segregated in the expected ratio.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.1 "Inheritance" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Introductory Statistics 2e, section 11.2 "Goodness-of-Fit Test" | secondary | 2026-12-07 | https://openstax.org/books/introductory-statistics-2e/pages/11-2-goodness-of-fit-test
 
@@ -14171,6 +16250,7 @@ LV: A level · AS and A level
 O: Explain why individuals in a population show a wide range of phenotypes
 O: Explain how differential survival and reproduction change allele frequencies in a gene pool
 O: Compare how stabilising, directional and disruptive selection change a population
+O: Explain how polygenic inheritance and the environment give continuous variation
 REQ: aqa-a-level-biology:3.7.3.a @1
 REQ: aqa-a-level-biology:3.7.3.b @2,3
 REQ: aqa-a-level-biology:3.7.3.e @1,2
@@ -14203,6 +16283,18 @@ D: bio-selection-disruptive
 M3@3: Which type of selection favours both extremes of a range? | Disruptive | Stabilising | Directional | Artificial | Disruptive selection acts against the average phenotype and can split a population in two.
 MATCH@3: Match each kind of selection to its effect on the distribution. | Stabilising = Mean stays the same and the range narrows ; Directional = Mean moves towards one extreme ; Disruptive = Two peaks form at the extremes | Sketching the before and after curves helps.
 K: **Stabilising selection** favours the mean, **directional selection** one extreme, **disruptive selection** both extremes.
+H: Polygenic inheritance @4
+HOOK: Eye colour comes in a few types, but height comes in every value between short and tall. Why the difference?
+P: Some characteristics are controlled by **one gene** and show **discontinuous variation**: a few distinct categories, such as blood group.
+D: bio-variation-sources-al
+P: Others, such as height or skin colour, are **polygenic**: controlled by **many genes** at **different loci**, each with its own alleles, each adding a small effect.
+- With many genes, there are a huge number of allele combinations, so phenotypes form a smooth range.
+- The **environment**, such as diet or sunlight, changes the phenotype further.
+- Together they give **continuous variation**, often a **normal distribution** (bell-shaped curve).
+P: This wide range of phenotypes is the raw material for evolution. Acted on by selection or by **genetic drift**, and with **isolation** between populations, it can lead to the formation of new species over a long evolutionary period.
+!: "Polygenic means one gene with many alleles." It means many genes, at several loci, all affecting the same characteristic.
+M1@4: Why does human height show continuous variation? | Many genes control it, and the environment affects it | It is controlled by one gene with only two alleles | It depends only on the food a person eats | It is decided by a single dominant allele | Many genes each add a small effect, and the environment adds more, so heights form a smooth range.
+K: **Polygenic** characteristics are controlled by **many genes at many loci**; together with the **environment**, they give **continuous variation**, often a **normal distribution**.
 EXAM4#biology-u15-177-e1@2: Explain how natural selection can lead to an increase in the frequency of an allele for antibiotic resistance in a population of bacteria. | 4 | A mutation produces an allele for resistance → when the antibiotic is used, bacteria without the allele are killed → resistant bacteria survive and reproduce, passing on the allele → so its frequency increases over generations. | Mutation produces the resistance allele ; Non-resistant bacteria killed by the antibiotic ; Resistant bacteria survive and reproduce, passing on the allele ; Frequency increases over generations | Saying the antibiotic causes the mutation ; Saying bacteria become resistant to survive |  | One mark per point.
 EXAM3#biology-u15-177-e2@3: Compare stabilising and disruptive selection. | 3 | Stabilising selection favours the average phenotype, while disruptive selection favours both extremes → stabilising keeps the mean and narrows the range → disruptive can split the population into two groups and may lead to speciation. | Stabilising favours the average, disruptive favours both extremes ; Stabilising narrows the range around the mean ; Disruptive can split the population and may lead to speciation | Describing only one type ; Confusing disruptive with directional |  | Comparative points are needed for full marks.
 EV: established | Natural selection acting through differential survival and reproduction is supported by many field studies, including peppered moths (Biston betularia), Galápagos finch beaks and the evolution of antibiotic resistance.
@@ -14211,15 +16303,19 @@ T: Evolution | Change over time in how common alleles are in a population
 T: Stabilising selection | Selection that favours the average phenotype
 T: Directional selection | Selection that favours one extreme phenotype
 T: Disruptive selection | Selection that favours both extreme phenotypes
+T: Polygenic | Controlled by many genes at different loci
+T: Continuous variation | Variation where a characteristic can take any value within a range
 Q: Name three factors that cause differential survival. | Predation, disease and competition.
 Q: Which type of selection happens when the environment does not change? | Stabilising selection.
 Q: Which type of selection causes the mean to shift? | Directional selection.
 Q: How do meiosis and fertilisation add to variation? | They produce new combinations of existing alleles.
+Q: What causes continuous variation? | Polygenic inheritance (many genes at many loci) together with the effect of the environment.
 SUM: Variation comes from mutation, meiosis, random fertilisation and the environment.
 SUM: Predation, disease and competition cause differential survival and reproduction.
 SUM: Individuals with advantageous alleles have more offspring, changing allele frequencies.
 SUM: Evolution is a change in allele frequencies.
 SUM: Selection can be stabilising, directional or disruptive.
+SUM: Polygenic inheritance plus the environment gives continuous variation.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.3 "Evolution may lead to speciation" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 19.3 "Adaptive Evolution" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution
 
@@ -14230,6 +16326,7 @@ LV: A level · AS and A level
 O: Explain how reproductive isolation and natural selection can produce a new species
 O: Compare allopatric and sympatric speciation
 O: Explain why chance changes in allele frequency matter most in small populations, and how evolution produces diversity
+O: Explain how polyploidy can produce a new species in a single step
 REQ: aqa-a-level-biology:3.7.3.b @1
 REQ: aqa-a-level-biology:3.7.3.c @2
 REQ: aqa-a-level-biology:3.7.3.d @3
@@ -14265,6 +16362,16 @@ P: So drift matters most in small populations, such as those that colonise islan
 M3@3: Why does genetic drift have a bigger effect in small populations? | Chance events affect a larger share of the gene pool | Small populations have more mutations | Selection is stronger in small populations | Small populations are always isolated | With few individuals, who happens to breed changes frequencies a lot.
 SA3@3: Explain why genetic drift has a big effect only in a small population. | Genetic drift is a change in allele frequency caused by chance. In a large population, chance changes in which individuals breed average out. In a small population each individual is a large share of the gene pool, so chance can change allele frequencies a lot, even losing an allele. | Drift is a change in allele frequency by chance ; Chance effects average out in large populations ; In small populations chance can change frequencies a lot or lose an allele
 K: **Genetic drift** is change by chance; it matters in a **small population**, where an allele can be lost.
+H: Speciation by polyploidy @4
+P: Most speciation takes many generations, but in plants a new species can appear almost at once through **polyploidy**: having more than two full sets of chromosomes.
+D: bio-sympatric-al
+- A fault in meiosis can produce **diploid gametes** instead of haploid ones.
+- If two diploid gametes fuse, the offspring is **tetraploid** (4n).
+- A tetraploid crossed with its diploid parent gives **triploid** offspring, which are **sterile** because their chromosomes cannot pair evenly in meiosis.
+- So the tetraploid is **reproductively isolated** from its parents in one generation: a new species, formed sympatrically.
+- Once isolated, the new species evolves on its own: as in all speciation, natural selection acts on each population separately: differences in **predation**, **disease** and **competition** cause **differential** survival of **phenotypes**, providing different allele frequencies in each.
+M1@4: Why is a tetraploid plant reproductively isolated from its diploid parent? | Their offspring are triploid and sterile | They live in different habitats | They flower at different times | The tetraploid cannot make gametes | A cross gives triploid offspring whose chromosomes cannot pair in meiosis, so no fertile offspring are produced.
+K: **Polyploidy**: errors in meiosis give extra chromosome sets; **triploid** hybrids are **sterile**, so the polyploid is a new species at once.
 EXAM4#biology-u15-178-e1@1,2: A population of insects was split by a new river. After many generations, insects from the two sides could no longer interbreed. Explain how this happened. | 4 | The river is a geographical barrier, so there was no gene flow between the populations → different mutations arose on each side → different selection pressures favoured different alleles, changing allele frequencies → over many generations the gene pools became so different that the insects could not produce fertile offspring. | Geographical barrier, no gene flow ; Different mutations on each side ; Different selection pressures change allele frequencies ; Gene pools so different they cannot produce fertile offspring | Saying the insects chose not to breed ; Saying one generation was enough |  | Accept "allopatric speciation" with explanation.
 EXAM2#biology-u15-178-e2@3: Explain how genetic drift differs from natural selection. | 2 | Genetic drift changes allele frequencies by chance → natural selection changes them because some alleles give an advantage in survival and reproduction. | Drift is due to chance ; Selection is due to an advantage in survival or reproduction | Saying drift needs an advantage ; Saying selection is random |  | One mark for each correct point.
 EV: established | Allopatric speciation is the best-supported mode; sympatric speciation by polyploidy is common in plants, and genetic drift is strongest in small or founding populations, as described in population genetics theory.
@@ -14273,15 +16380,18 @@ T: Reproductive isolation | When two populations can no longer exchange alleles 
 T: Allopatric speciation | Speciation after a geographical barrier separates populations
 T: Sympatric speciation | Speciation within one area, without a geographical barrier
 T: Genetic drift | A change in allele frequencies due to chance
+T: Polyploidy | Having more than two complete sets of chromosomes
 Q: Give an example of a geographical barrier. | A river, mountain range or sea.
 Q: Give one cause of reproductive isolation in sympatric speciation. | Different flowering times, different courtship behaviour, or polyploidy.
 Q: What is the test that two organisms are different species? | They cannot breed to produce fertile offspring.
 Q: In which kind of population is genetic drift most important? | A small population.
+Q: How can polyploidy produce a new species quickly? | Hybrids between a polyploid and its parent are sterile, so it is reproductively isolated in one generation.
 SUM: Speciation needs reproductive isolation and diverging gene pools.
 SUM: Allopatric speciation follows a geographical barrier.
 SUM: Sympatric speciation happens in the same area, e.g. by different flowering times.
 SUM: Genetic drift changes allele frequencies by chance.
 SUM: Drift matters most in small populations.
+SUM: Polyploidy can create a new plant species in one generation, because hybrids with the parent are sterile.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.3 "Evolution may lead to speciation" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 18.2 "Formation of New Species" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species
 
@@ -14292,6 +16402,7 @@ LV: A level · AS and A level
 O: Define population, community and ecosystem
 O: Explain what a niche is and why each species occupies its own niche
 O: Explain how abiotic factors, competition and predation affect population size and carrying capacity
+O: Describe the phases of a sigmoid population growth curve, and explain the effect of density-dependent and density-independent factors
 REQ: aqa-a-level-biology:3.7.4.a @1
 REQ: aqa-a-level-biology:3.7.4.b @2
 REQ: aqa-a-level-biology:3.7.4.c @3
@@ -14328,6 +16439,18 @@ D: bio-gcse-predator-prey
 M3@3: What is intraspecific competition? | Competition between members of the same species | Competition between different species | A predator hunting its prey | Competition for light only | Intra means within: individuals of one species compete for the same resources.
 SA3@3: Explain why predator and prey numbers rise and fall in cycles. | When prey numbers rise, there is more food for the predators, so more predators survive and breed. The larger number of predators eats more prey, so prey numbers fall. With less food, predator numbers then fall, and the cycle repeats. | More prey means more food, so predators increase ; More predators eat more prey, so prey decrease ; Less food so predators decrease, and the cycle repeats
 K: Populations level off at the **carrying capacity**, set by abiotic factors, intra- and interspecific competition and predation.
+H: Population growth curves @4
+P: When a few individuals arrive in a new place with limited resources, the population usually grows in an **S-shaped** or **sigmoid curve**:
+- **Lag phase**: numbers rise slowly, because there are few individuals to breed and they are still settling in.
+- **Exponential (log) phase**: resources are plentiful, so numbers double again and again.
+- **Stationary phase**: resources run short, so births equal deaths and the population levels off at the carrying capacity.
+- **Death phase**: if resources run out or waste builds up, deaths outnumber births and the population falls. This is common in closed cultures such as yeast in a flask.
+P: Population change = (births + immigration) − (deaths + emigration). A population grows when more individuals are born or arrive than die or leave.
+P: **Density-dependent factors** have a larger effect as a population becomes more crowded: competition for food, predation and disease. **Density-independent factors** affect a population whatever its size: a flood, a fire or a sudden frost can kill a large share at once.
+D: bio-carrying-capacity-al
+!: "The stationary phase means no individuals are being born." Births are still happening; they are simply balanced by deaths.
+M1@4: Which of these is a density-independent factor? | A severe frost | Competition for food | Spread of a disease | Predation | A frost kills individuals regardless of how crowded the population is; the others become stronger as the population gets denser.
+K: A **sigmoid curve** has **lag**, **exponential**, **stationary** and sometimes **death** phases. Change in numbers = births + immigration − deaths − emigration. **Density-dependent** factors grow stronger with crowding; **density-independent** factors do not.
 EXAM3#biology-u15-179-e1@3: Explain why a population of rabbits stops growing even though no new predators arrive. | 3 | As numbers rise, there is more intraspecific competition for food and space → fewer rabbits survive and breed → so the population levels off at the carrying capacity of the ecosystem. | More intraspecific competition for food and space ; Fewer survive and breed ; Population levels off at the carrying capacity | Saying the rabbits decide to stop breeding ; Describing only predation |  | Accept disease spreading more easily at high density.
 EXAM2#biology-u15-179-e2@2: Explain the difference between a habitat and a niche. | 2 | A habitat is the place where an organism lives → a niche is its role in the ecosystem, including how it uses resources and interacts with other organisms. | Habitat is the place where it lives ; Niche is its role, including resources used and interactions | Saying they mean the same ; Saying a niche is a smaller habitat |  | One mark for each correct point.
 EV: established | Logistic population growth towards a carrying capacity, competitive exclusion, MacArthur's (1958) warbler resource partitioning and predator–prey cycles (e.g. lynx and snowshoe hare) are central results in ecology.
@@ -14337,15 +16460,20 @@ T: Niche | The role of a species in its ecosystem
 T: Carrying capacity | The maximum population size an ecosystem can support
 T: Intraspecific competition | Competition between individuals of the same species
 T: Interspecific competition | Competition between individuals of different species
+T: Sigmoid curve | An S-shaped growth curve with lag, exponential and stationary phases
+T: Density-dependent factor | A factor whose effect on a population increases as the population becomes denser
+T: Density-independent factor | A factor that affects a population to the same extent whatever its density
 Q: Give two abiotic factors. | Any two from: light, temperature, water, pH, soil nutrients.
 Q: What is interspecific competition? | Competition between different species for the same resource.
 Q: What happens to a population at its carrying capacity? | It levels off and fluctuates around that size.
 Q: Why do predator numbers lag behind prey numbers? | Predators take time to breed after food becomes plentiful.
+Q: What happens in the exponential phase of a sigmoid curve? | Resources are plentiful, so the population grows faster and faster.
 SUM: A community is many populations; an ecosystem adds abiotic factors.
 SUM: A niche is a species' role, and each species has its own.
 SUM: The carrying capacity is the largest population an ecosystem can support.
 SUM: Abiotic factors, competition and predation limit population size.
 SUM: Predator and prey populations rise and fall in cycles.
+SUM: Populations follow a sigmoid curve; density-dependent and density-independent factors limit their size.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.4 "Populations in ecosystems" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 45.3 "Environmental Limits to Population Growth" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/45-3-environmental-limits-to-population-growth
 
@@ -14356,8 +16484,8 @@ LV: A level · AS and A level
 O: Describe how to use random quadrats and belt transects to sample slow-moving or non-motile organisms
 O: Use the mark–release–recapture method to estimate population size and state its assumptions
 O: Plan an investigation into the effect of an environmental factor on the distribution of a species
+O: Describe how to sample motile invertebrates with nets, pitfall traps and pooters, identify them with keys and scale up the counts
 REQ: aqa-a-level-biology:3.7.4.d @1,2
-REQ: aqa-a-level-biology:3.7.4.g @2
 REQ: aqa-a-level-biology:3.7.4.RP12 @1,3
 PRE: Ecosystems, niches and carrying capacity
 H: Quadrats @1
@@ -14402,6 +16530,18 @@ P: Plan the investigation carefully:
 M3@3: When should a belt transect be used instead of random quadrats? | When conditions change across the area | When the area is uniform | When counting fast-moving animals | When the species is very common | A transect follows the gradient so changes in distribution can be linked to the factor.
 SA3@3: Describe how you would investigate the effect of light intensity on the distribution of bluebells from a wood into a field. | Lay a tape measure as a belt transect from the wood into the field. Place quadrats along it and estimate the percentage cover of bluebells in each. Measure light intensity at each quadrat with a light meter, and repeat the transect in other places. | Tape measure laid as a belt transect from the wood to the field ; Percentage cover of bluebells recorded in quadrats along it ; Light intensity measured with a light meter at each quadrat, transect repeated
 K: A **belt transect** along a **tape measure**, with a **light meter** or probe at each quadrat, links distribution to a factor.
+H: Sampling animals that move @4
+HOOK: Beetles scuttle away and insects fly off the moment you put a quadrat down. So how do ecologists count them?
+P: Quadrats work for plants and slow-moving animals, but most invertebrates move too fast. Ecologists **catch** them first, then **identify** and **count** them.
+D: bio-random-quadrat-al
+- **Pitfall trap**: a container sunk so its rim is level with the soil surface. Ground-living invertebrates walk in and can't climb out. A raised cover keeps out rain and predators, and the trap is emptied at fixed intervals.
+- **Sweep net**: swept through long grass or shrubs a set number of times to catch insects living on the vegetation.
+- **Pooter**: you suck through a mouthpiece covered with gauze, pulling small invertebrates into a collecting tube without harming them.
+- A **dichotomous key** identifies each specimen through a series of paired choices.
+- To **scale up**, find the **mean** per sample and multiply by the total area divided by the area sampled. Keep effort the same (same number of sweeps, same trapping time) so samples can be compared.
+!: "A pitfall trap tells you the size of the population." It shows which species are present and their relative abundance. To estimate population size, use mark–release–recapture.
+M1@4: Which method is best for sampling beetles that live on the ground surface? | Pitfall trap | Sweep net | Point quadrat | Light meter | Ground-living invertebrates fall into a pitfall trap as they move across the soil.
+K: **Pitfall traps**, **sweep nets** and **pooters** catch motile invertebrates, a **key** identifies them, and the **mean per sample** is scaled up to the whole area.
 EXAM4#biology-u15-180-e1@2: Describe how to use mark–release–recapture to estimate the size of a population of beetles, and give one assumption of the method. | 4 | Catch a sample of beetles, count and mark them in a way that does not harm them → release them and leave time for them to mix back into the population → catch a second sample and count the marked and total beetles → population = first × second ÷ marked; this assumes no births, deaths or migration between samples. | Catch, count and mark a first sample harmlessly ; Release and allow time to mix ; Second sample counted, with marked ones ; Calculation, with one valid assumption | Marking in a way that harms the beetles ; Leaving no time for mixing |  | Accept any valid assumption for the final mark.
 EXAM3#biology-u15-180-e2@3: Explain why a correlation between light intensity and bluebell cover does not show that light causes the change in distribution. | 3 | Other factors may change along the transect too, such as soil moisture or temperature → any of these could be the cause → so only a controlled experiment, changing light alone, could show cause. | Other factors also change along the transect ; Any of these could cause the change ; Only a controlled experiment could show cause | Saying correlation always proves cause ; Saying the data must be wrong |  | Accept named other abiotic factors.
 EV: established | Quadrat sampling, belt transects and the Lincoln–Petersen mark–release–recapture estimate are standard ecological methods; the estimate relies on mixing, unchanged catchability and a closed population.
@@ -14409,15 +16549,19 @@ T: Quadrat | A square frame for sampling plants or slow-moving animals
 T: Belt transect | A line of quadrats placed next to each other across an area
 T: Mark–release–recapture | A method for estimating the size of a population of moving animals
 T: Percentage cover | The percentage of a quadrat's area covered by one species
+T: Pitfall trap | A container sunk level with the ground that catches invertebrates moving across the surface
+T: Pooter | A tube device for sucking up small invertebrates without harming them
 Q: What can you record in a quadrat? | Number of individuals, percentage cover, or presence.
 Q: Write the formula for mark–release–recapture. | Population = first sample × second sample ÷ number marked in the second sample.
 Q: Why should the mark not make animals easier to see? | Predators might eat more of them, so fewer are recaptured and the estimate is too high.
 Q: Which test can show if two variables are significantly correlated? | Spearman's rank correlation test.
+Q: How do you scale up a mean count per quadrat to a whole field? | Multiply the mean per quadrat by the field area divided by the area of one quadrat.
 SUM: Random quadrats sample an area without bias.
 SUM: Scale up mean quadrat counts to the whole area.
 SUM: Mark–release–recapture estimates populations of moving animals.
 SUM: Its assumptions include full mixing, harmless marks and a closed population.
 SUM: In RP12 a belt transect links distribution to a measured factor.
+SUM: Pitfall traps, sweep nets and pooters sample motile invertebrates; keys identify them and mean counts are scaled up.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.4 "Populations in ecosystems" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 45.1 "Population Demography" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/45-1-population-demography
 
@@ -14428,6 +16572,7 @@ LV: A level · AS and A level
 O: Explain why ecosystems are dynamic and describe primary succession from pioneer species to climax community
 O: Explain how organisms change the abiotic environment and biodiversity at each stage
 O: Explain how conservation manages succession, and evaluate conflicts between human needs and conservation
+O: Explain how reforestation and sustainable resources, including biofuels, help balance human needs with conservation
 REQ: aqa-a-level-biology:3.7.4.e @1
 REQ: aqa-a-level-biology:3.7.4.f @1,2,3
 REQ: aqa-a-level-biology:3.7.4.g @3
@@ -14465,10 +16610,18 @@ P: Conservation has to be balanced against human needs for food, timber, housing
 - fishing quotas and net sizes protect fish stocks while allowing fishing;
 - on farmland, pesticides and hedgerow removal raise yields but cut biodiversity, so conservation schemes pay farmers to keep hedges and field margins.
 D: bio-farming-conservation-al
+P: **Conservation or preservation?** **Preservation** protects a habitat by leaving it untouched, with people kept out, as for some ancient woodland or Antarctica. **Conservation** actively **manages** a habitat, often while people still use it, to keep or raise biodiversity. Conservation is chosen for valued habitats that need intervention to survive, and because people need land and resources; preservation suits rare, fragile habitats that human activity would harm.
+P: **Deflected succession.** When human management stops succession from reaching the climax community, the result is a **plagioclimax**. Grazing by sheep, mowing, trampling and burning hold land at grassland or heathland. Many valued habitats, such as chalk grassland, only exist because of this deflected succession.
 P: When you evaluate evidence on conservation, look at sample sizes, who collected the data, whether other factors could explain the trends, and whether there is conflicting evidence.
 M3@3: Why is heathland grazed by sheep? | To stop trees taking over | To add nutrients for trees | To speed up succession | To reduce the heather | Grazing removes tree seedlings and holds succession at the heathland stage.
 SA3@3: Explain why conserving heathland often involves managing succession. | Heathland is not a climax community, so without management succession would continue. Shrubs and then trees would grow and turn it into woodland. Grazing or controlled burning removes woody plants, keeping the open heathland and its species. | Heathland is not the climax community, so succession would continue ; Shrubs and trees would take over to form woodland ; Grazing or controlled burning removes woody plants and keeps the heathland
 K: **Heathland** is kept by **grazing** and **controlled burning**; conservation must be balanced with human needs.
+H: Reforestation and biofuels @4
+P: **Reforestation.** Replanting trees where forest has been cut restores habitat, raises biodiversity, stores carbon, holds soil in place and protects water supplies. Sustainably managed forests are felled in small patches or by **coppicing**, and replanted, so timber can be harvested indefinitely.
+P: **Biofuels.** Fuels made from crops or waste, such as bioethanol and biodiesel, release carbon that the plants recently absorbed, so they cut net carbon dioxide emissions compared with fossil fuels. But growing fuel crops can take land from food or wild habitat, so biofuels are most sustainable when made from waste or grown on land not needed for food.
+!: "Biofuels release no carbon dioxide." They release CO₂ when burned; it is roughly balanced by the CO₂ taken in as the crop grew.
+M1@4: Why are biofuels described as more sustainable than fossil fuels? | The crops regrow and absorb the CO₂ released | Burning them releases no carbon dioxide at all | They never take any land away from food crops | They release more energy per gram when burned | Biofuel crops are renewable and absorb carbon dioxide as they grow, offsetting what is released when they burn.
+K: **Reforestation** restores habitat and stores carbon; **sustainable forestry** replants what it fells. **Biofuels** are renewable but compete for land.
 EXAM4#biology-u15-181-e1@1,2: Describe and explain how primary succession changes bare rock into woodland. | 4 | Pioneer species such as lichens colonise the bare rock → they weather it and, when they die and decompose, they form a thin soil → this makes conditions less hostile, so mosses, grasses and then shrubs can grow, each adding to the soil → eventually trees form a stable climax community. | Pioneer species colonise bare rock ; Weathering and decomposition form soil ; Less hostile conditions let new species grow, adding to the soil ; Trees form a climax community | Saying trees colonise first ; Saying soil is already present |  | Accept named pioneer species.
 EXAM3#biology-u15-181-e2@3: Suggest why managing a nature reserve can cause conflict with local people. | 3 | Protecting the habitat may limit farming, building or other land use that local people rely on → restrictions on access or activities can reduce jobs or income → but tourism to the reserve can bring money, so a balance is needed. | Limits on farming, building or land use ; Loss of jobs or income ; Tourism brings income, so a balance is needed | Saying conservation has no costs ; Saying people are never affected |  | Accept other valid social or economic points.
 EV: established | Primary succession on new volcanic islands such as Surtsey, and the management of lowland heathland by grazing and burning, are well documented; deflected succession is a standard conservation tool.
@@ -14476,15 +16629,21 @@ T: Succession | The change in the communities of an area over time
 T: Pioneer species | The first species to colonise bare ground
 T: Climax community | The final stable community reached by succession
 T: Conservation | Protecting and managing habitats and species
+T: Preservation | Protecting a habitat by leaving it undisturbed by people
+T: Plagioclimax | A stage where human activity stops succession from reaching the climax community
+T: Reforestation | Replanting trees in an area where forest has been cleared
+T: Biofuel | A fuel made from recently living material such as crops or waste
 Q: Give one feature of a pioneer species. | It tolerates harsh conditions, such as no soil and little water.
 Q: How do pioneer species start soil? | By weathering rock and adding organic matter when they decompose.
 Q: What happens to biodiversity during succession? | It usually increases.
 Q: Name two ways of managing succession on heathland. | Grazing and controlled burning.
+Q: What is the difference between conservation and preservation? | Conservation actively manages a habitat, often with human use; preservation leaves it untouched.
 SUM: Ecosystems change over time through succession.
 SUM: Pioneer species colonise bare rock and start soil.
 SUM: Each stage changes conditions so new species can take over.
 SUM: Biodiversity rises until the climax community is reached.
 SUM: Conservation often manages succession, balanced with human needs.
+SUM: Managing succession, reforesting and using renewable resources let human needs and conservation exist side by side.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.4 "Populations in ecosystems" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 45.6 "Community Ecology" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/45-6-community-ecology
 
@@ -14495,6 +16654,7 @@ LV: A level · AS and A level
 O: Describe the types of gene mutation and when they arise
 O: Explain how mutagenic agents increase the mutation rate
 O: Predict how a particular gene mutation will affect the polypeptide it codes for
+O: Explain how too much ultraviolet light can lead to skin cancer
 REQ: aqa-a-level-biology:3.8.1.a @1
 REQ: aqa-a-level-biology:3.8.1.b @2,3
 REQ: aqa-a-level-biology:3.8.1.c @3
@@ -14532,6 +16692,15 @@ P: In the diagram, the **normal enzyme** has an active site that fits its **subs
 M3@3: Why does a deletion of one base usually have a bigger effect than a substitution? | It causes a frameshift, changing every triplet after it | It always creates a stop triplet at once | It removes a whole amino acid only | It changes the DNA of every cell in the body | A deletion shifts the reading frame, so all downstream triplets and amino acids may change.
 SA3@3: Explain why a substitution mutation may have no effect on the polypeptide. | The genetic code is degenerate, so most amino acids are coded for by more than one triplet. A substitution changes only one triplet. The new triplet may code for the same amino acid, so the primary structure of the polypeptide is unchanged. | The genetic code is degenerate ; A substitution changes only one triplet ; The new triplet may code for the same amino acid
 K: A **substitution** affects one triplet and may be silent; an addition or deletion causes a **frameshift**. Changed amino acids can change the **tertiary structure**.
+H: UV light and skin cancer @4
+P: Sunlight contains **ultraviolet (UV) radiation**, a mutagen that can damage the DNA in skin cells.
+D: bio-mutagens-al
+- UV light can join neighbouring bases in DNA, so they are copied wrongly during replication.
+- If mutations affect genes that control cell division, such as **tumour suppressor genes**, cells may divide uncontrollably and form a **tumour**.
+- The more time spent in strong sun without protection, the more mutations build up and the higher the risk of skin cancer.
+- Sunscreen, clothing and avoiding sunburn reduce exposure.
+M1@4: How does UV radiation increase the risk of skin cancer? | It mutates genes controlling cell division | It kills every cell in the outer skin | It stops all DNA replication in skin cells | It lowers the pH inside the skin cells | UV is a mutagen; mutations in genes regulating the cell cycle can lead to uncontrolled division.
+K: **UV radiation** is a **mutagen**: too much sun causes mutations in genes controlling **cell division**, leading to **skin cancer**.
 EXAM4#biology-u15-156-e1@3: Explain how a deletion mutation in a gene can result in a non-functional enzyme. | 4 | The deletion causes a frameshift → so every triplet after it is changed and many amino acids change → this changes the primary structure, so the hydrogen, ionic and disulfide bonds in the tertiary structure change → the active site changes shape, so the substrate no longer fits. | Frameshift changes every triplet after it ; Primary structure (amino acid sequence) changes ; Bonds in the tertiary structure change ; Active site changes shape, so the substrate no longer fits | Saying the enzyme is denatured ; Saying only one amino acid changes |  | Accept "enzyme–substrate complexes cannot form" for the last point.
 EXAM2#biology-u15-156-e2@2: Explain why exposure to ultraviolet light increases the risk of mutation. | 2 | Ultraviolet light is a mutagenic agent → it damages DNA, for example by joining neighbouring thymine bases, so errors are more likely when the DNA is copied. | Ultraviolet light is a mutagen → it damages DNA ; Errors more likely when the DNA is copied | Saying UV changes the genes of every cell ; Saying UV causes cancer, with no mention of DNA |  | Accept a description of thymine dimers.
 EV: established | Gene mutations arise from replication errors and DNA damage by UV, ionising radiation and chemical mutagens; frameshifts generally have larger effects than substitutions because of the degenerate triplet code.
@@ -14540,15 +16709,18 @@ T: Mutagenic agent | Something that increases the rate of mutation, such as UV l
 T: Frameshift | A shift in the reading of every triplet after an addition or deletion
 T: Inversion | A mutation in which a section of bases is reversed
 T: Translocation | A mutation in which a section of bases moves to another place
+T: Tumour | A mass of cells formed by uncontrolled cell division
 Q: When do most gene mutations arise? | During DNA replication, before a cell divides.
 Q: Name a chemical mutagen source. | Tobacco smoke contains chemicals that change DNA bases.
 Q: Why might a substitution have no effect? | The code is degenerate, so the new triplet may code for the same amino acid.
 Q: Why does a frameshift usually change many amino acids? | It changes the reading of every triplet after the mutation.
+Q: Why does overexposure to the sun raise the risk of skin cancer? | UV radiation causes mutations that can lead to uncontrolled cell division.
 SUM: The six kinds of gene mutation are addition, deletion, substitution, inversion, duplication and translocation.
 SUM: They happen spontaneously, mostly in DNA replication.
 SUM: Mutagens such as UV, ionising radiation and some chemicals raise the mutation rate.
 SUM: Substitutions change one triplet and may be silent because the code is degenerate.
 SUM: Additions and deletions cause frameshifts, often changing the tertiary structure.
+SUM: UV in sunlight causes DNA mutations that can cause skin cancer.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.1 "Alteration of the sequence of bases in DNA can alter the structure of proteins" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 14.6 "DNA Repair" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/14-6-dna-repair
 
@@ -14560,6 +16732,7 @@ O: Describe totipotent, pluripotent, multipotent and unipotent cells and where t
 O: Explain how cells become specialised by expressing only some of their genes
 O: Describe how induced pluripotent stem cells are made
 O: Evaluate the use of stem cells to treat human disorders
+O: Describe where adult stem cells are found and how bone marrow stem cells produce different blood cells
 REQ: aqa-a-level-biology:3.8.2.1.a @1
 REQ: aqa-a-level-biology:3.8.2.1.c @1
 REQ: aqa-a-level-biology:3.8.2.1.b @2
@@ -14599,6 +16772,15 @@ P: When evaluating stem cell treatments, weigh up:
 - **Practical issues**: cost, and finding matched donors.
 SA3@4: Evaluate the use of induced pluripotent stem cells rather than embryonic stem cells to treat disease. | iPS cells can be made from the patient's own cells, so there is less risk of rejection. No embryo is destroyed, so there are fewer ethical objections. However, iPS cells may not behave exactly like embryonic cells and could form tumours, so more research is needed. | Patient's own cells, so less risk of rejection ; No embryo destroyed, fewer ethical objections ; May not behave like embryonic cells or could form tumours
 K: Stem cells can treat disease, e.g. **bone marrow** transplants. Weigh benefits against rejection, tumour risk, cost and the ethics of using embryos.
+H: Adult stem cells and blood cells @5
+P: Adults keep small numbers of **stem cells** in certain tissues to **replace** cells that wear out or are damaged, for example in **bone marrow**, the **skin**, the lining of the **gut** and the **brain**.
+P: Stem cells in bone marrow are **multipotent**. One kind can divide and differentiate into many types of blood cell, including:
+- **Erythrocytes** (red blood cells), which lose their nucleus and most organelles and fill with **haemoglobin** to carry oxygen.
+- **Neutrophils**, white blood cells with a **lobed nucleus** and many **lysosomes**, which engulf pathogens.
+P: Both come from the **same** stem cell, but each switches on a different set of genes as it specialises.
+D: bio-marrow-transplant-al
+M1@5: Which cells are both produced from stem cells in bone marrow? | Erythrocytes and neutrophils | Neurones and erythrocytes | Muscle cells and neutrophils | Epidermal cells and neurones | Bone marrow stem cells give rise to the different blood cells.
+K: Adult **stem cells** are found in tissues such as **bone marrow**, skin and gut lining, and **replace** lost cells. Bone marrow stem cells (**multipotent**) give rise to **erythrocytes** and **neutrophils**.
 EXAM3#biology-u15-157-e1@2: Explain how a totipotent cell can give rise to cells with different functions. | 3 | During development only part of the DNA is transcribed and translated → different genes are expressed in different cells → so different proteins are made, which give each cell its specialised structure and function. | Only part of the DNA is transcribed and translated ; Different genes are expressed in different cells ; Different proteins → specialised structure and function | Saying cells lose genes they do not use ; Saying cells contain different DNA |  | Accept "switched on" for expressed.
 EXAM3#biology-u15-157-e2@4: Give one advantage and two disadvantages of using embryonic stem cells to treat disease. | 3 | Advantage: they are pluripotent, so can form almost any cell type. Disadvantages: an embryo is destroyed, which some people object to; and there is a rejection or tumour risk, as the cells may be attacked by the patient's immune system or keep dividing. | Pluripotent, so form almost any cell type ; An embryo is destroyed ; Rejection or tumour risk | Saying they are unipotent ; Saying the patient's own embryo is used |  | One mark for each point.
 EV: established | Mammalian totipotency is limited to the zygote and early blastomeres; pluripotent cells derive from the inner cell mass; somatic cells can be reprogrammed to iPS cells with transcription factors such as Oct4, Sox2, Klf4 and c-Myc.
@@ -14608,15 +16790,19 @@ T: Pluripotent | Able to become almost any type of body cell
 T: Multipotent | Able to become a limited range of related cells
 T: Unipotent | Able to become only one type of cell
 T: iPS cell | An induced pluripotent stem cell made from an adult body cell
+T: Erythrocyte | A red blood cell, with no nucleus and full of haemoglobin
+T: Neutrophil | A phagocytic white blood cell with a lobed nucleus
 Q: Name the cells that unipotent heart cells form. | Cardiomyocytes, which are heart muscle cells.
 Q: Where are pluripotent cells found? | In the inner cell mass of an early embryo.
 Q: Why are iPS cells less likely to be rejected? | They can be made from the patient's own body cells.
 Q: Give one risk of stem cell treatment. | The cells could keep dividing and form a tumour.
+Q: Why do adults need stem cells? | To replace cells that wear out or are damaged.
 SUM: Totipotent cells, in the very early embryo, can become any cell.
 SUM: Pluripotent embryonic cells can become almost any body cell.
 SUM: Adult multipotent and unipotent cells form a limited range of cells.
 SUM: Cells specialise by expressing only some of their genes.
 SUM: iPS cells are made from adult cells using transcription factors; stem cell use needs careful evaluation.
+SUM: Adult stem cells replace lost cells; those in bone marrow make red cells and neutrophils.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.2.1 "Most of a cell's DNA is not translated" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: NIH, Stem Cell Information, "Stem Cell Basics" | secondary | 2026-12-07 | https://stemcells.nih.gov/info/basics/stc-basics
 
@@ -14627,6 +16813,7 @@ LV: A level · AS and A level
 O: Explain how transcription factors stimulate or inhibit transcription, using oestrogen as an example
 O: Explain how RNA interference stops translation of mRNA
 O: Interpret data on gene expression and on the influence of genes and environment on phenotype
+O: Describe how the expression of a gene can be measured
 REQ: aqa-a-level-biology:3.8.2.2.a @1
 REQ: aqa-a-level-biology:3.8.2.2.e @2
 REQ: aqa-a-level-biology:3.8.2.2.f @3
@@ -14662,6 +16849,14 @@ P: Studies of identical twins raised apart are especially useful, because they s
 M3@3: In a study, identical twins show 90% concordance for a trait and non-identical twins show 45%. What does this suggest? | Genes have a strong influence on the trait | The trait is caused only by the environment | The trait is not inherited at all | Non-identical twins share all their alleles | Concordance roughly doubles with twice the shared alleles, pointing to a strong genetic influence.
 SA3@3: Explain how twin studies can show the relative influence of genes and environment on a trait. | Identical twins have the same alleles, while non-identical twins share about half. Both kinds usually share a similar environment. If identical twins are much more often alike for the trait than non-identical twins, genes have a strong influence. | Identical twins have the same alleles ; Non-identical twins share about half, with a similar environment ; Higher concordance in identical twins shows a strong genetic influence
 K: Compare **identical twins** with **non-identical twins**; a big difference in **concordance** shows a strong genetic effect.
+H: Measuring gene expression @4
+HOOK: A liver cell and a skin cell carry the same genes, but a microarray shows thousands of differences in which ones they use.
+P: A gene is **expressed** when it is transcribed and its mRNA is translated. To measure expression, scientists find how much of the gene's product a cell is making:
+- **mRNA**: the enzyme reverse transcriptase copies the cell's mRNA into **cDNA**. Real-time PCR (RT-qPCR) then shows how much of one gene's cDNA there was.
+- **Microarrays**: labelled cDNA is washed over a chip carrying thousands of DNA probes. The brighter a spot, the more that gene was being transcribed.
+- **Protein**: the amount of a protein can be measured with labelled antibodies that bind only to it.
+M1@4: A spot on a DNA microarray glows brightly with labelled cDNA made from muscle cells. What does this show? | That gene is being transcribed a lot in muscle cells | That gene is missing from every other type of cell | That gene carries a mutation in muscle cells | That gene's protein is being broken down quickly | A bright spot means a lot of matching cDNA, so a lot of that gene's mRNA was present.
+K: Gene expression is measured by the amount of **mRNA** (copied to **cDNA**, then **RT-qPCR** or a **microarray**) or of **protein** (labelled **antibodies**).
 EXAM4#biology-u15-158-e1@1: Explain how oestrogen initiates transcription of a target gene. | 4 | Oestrogen is lipid-soluble and diffuses through the cell-surface membrane → it binds to a receptor site on a transcription factor, changing its shape → this releases an inhibitor molecule → the transcription factor enters the nucleus and binds to the promoter, so RNA polymerase can bind and transcribe the gene. | Diffuses through the cell-surface membrane ; Binds to a transcription factor, changing its shape ; Inhibitor molecule released ; Transcription factor binds the promoter so RNA polymerase can transcribe | Saying oestrogen binds to DNA ; Saying oestrogen binds to a receptor on the membrane surface |  | One mark per point.
 EXAM2#biology-u15-158-e2@2: Explain why siRNA can be used to reduce the production of one specific protein. | 2 | The siRNA strand has a base sequence complementary to only one mRNA → so only that mRNA is cut up and not translated, while other proteins are still made. | Base sequence complementary to only one mRNA ; Only that mRNA is cut up → not translated | Saying siRNA blocks transcription ; Saying it destroys the gene |  | Accept "specific base pairing" for the first point.
 EV: established | Steroid hormones such as oestrogen act via intracellular receptors that function as ligand-activated transcription factors; RNA interference silences genes post-transcriptionally through siRNA-guided cleavage of complementary mRNA.
@@ -14671,15 +16866,19 @@ T: Oestrogen | A steroid hormone that activates certain transcription factors
 T: RNA interference | Blocking translation of an mRNA using small interfering RNA
 T: siRNA | A short RNA that guides the cutting of complementary mRNA
 T: Concordance | The percentage of twin pairs that both show a trait
+T: Gene expression | The transcription and translation of a gene to make its product
+T: Microarray | A chip carrying many DNA probes, used to show which genes are being transcribed
 Q: Why can oestrogen pass through the cell-surface membrane? | It is a lipid-soluble steroid, so it diffuses through the phospholipid bilayer.
 Q: Where are transcription factors made? | In the cytoplasm, from where they move into the nucleus.
 Q: What happens to mRNA in RNA interference? | It is cut into fragments, so it cannot be translated.
 Q: Why are identical twins useful in genetic studies? | They have the same alleles, so differences between them come from the environment.
+Q: Why is mRNA copied into cDNA before gene expression is measured? | cDNA is more stable, can be amplified by PCR and binds to DNA probes.
 SUM: Transcription factors bind promoters to switch transcription on or off.
 SUM: Oestrogen frees a transcription factor from an inhibitor, so it can bind the promoter.
 SUM: In RNA interference, siRNA guides the cutting of a complementary mRNA.
 SUM: Phenotype depends on both genes and environment.
 SUM: Twin studies compare concordance in identical and non-identical twins.
+SUM: Gene expression is measured from the amounts of a gene's mRNA or protein in a cell.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.2.2 "Regulation of transcription and translation" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 16.4 "Eukaryotic Transcriptional Gene Regulation" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/16-4-eukaryotic-transcriptional-gene-regulation
 
@@ -14690,6 +16889,7 @@ LV: A level · AS and A level
 O: Explain what is meant by epigenetics
 O: Explain how increased DNA methylation and decreased histone acetylation inhibit transcription
 O: Explain how epigenetics helps explain how cancers develop and how they could be treated
+O: Explain how epigenetic marks are passed on through cell division, and how early-life experiences may affect later health
 REQ: aqa-a-level-biology:3.8.2.2.b @1
 REQ: aqa-a-level-biology:3.8.2.2.c @1,2
 REQ: aqa-a-level-biology:3.8.2.2.d @3
@@ -14727,6 +16927,17 @@ P: Unlike a mutation, an epigenetic change can be **reversed**. This opens up tr
 P: These drugs must be targeted at cancer cells, because changing the epigenome of normal cells could switch on harmful genes. Epigenetic markers can also be used in **diagnosis**, to detect cancers early.
 M3@3: Why could a drug that stops DNA methylation help treat some cancers? | It can switch silenced tumour suppressor genes back on | It changes the base sequence of oncogenes | It stops all genes in the cell being transcribed | It adds methyl groups to tumour suppressor genes | Removing methylation from a tumour suppressor gene's promoter lets it be transcribed again.
 K: Increased methylation can silence a **tumour suppressor gene** in cancer. A **demethylating drug** can switch it back on.
+H: Passing on epigenetic marks @4
+HOOK: A liver cell divides to make two liver cells, never a skin cell. How do the daughter cells know which genes to keep switched off?
+P: When DNA replicates, each new strand starts with no methyl groups. Enzymes called **DNA methyltransferases** recognise methylated sites on the **parent strand** and add methyl groups at the matching sites on the new strand, so the **methylation pattern is copied** into both daughter cells.
+D: bio-methylation-al
+- This is how specialised cells keep their identity through **mitosis**: the same genes stay silenced in every daughter cell.
+- Most marks are wiped in the formation of gametes, but a few escape, so some epigenetic changes may reach the **next generation**.
+- **Stress in early life**, such as neglect, has been linked to more methylation of a gene for a **stress hormone receptor** in the brain. Fewer receptors are made, so the stress response is harder to switch off. This may raise the **risk of mental illness**, such as depression, in adulthood.
+- Because marks are copied at every division, an environment in childhood can affect gene expression long after it has ended.
+!: "Epigenetic changes can never be undone." Marks can be added and removed, which is why demethylating drugs can switch genes back on.
+M1@4: How is a methylation pattern kept when DNA replicates? | Enzymes copy methyl groups from the parent strand | The methyl groups are coded for by the base sequence | Histones copy the methyl groups onto the new DNA | All methyl groups are removed and then replaced at random | DNA methyltransferases use the parent strand as a guide to methylate the matching sites on the new strand.
+K: **DNA methyltransferases** copy **methylation** from the **parent strand** to the new strand, so marks pass on through **mitosis**. Early-life **stress** may leave marks that raise the risk of **mental illness**.
 EXAM3#biology-u15-159-e1@2: Explain how increased methylation of a tumour suppressor gene can lead to a tumour. | 3 | Methyl groups are added to the promoter of the tumour suppressor gene → so transcription factors cannot bind and the gene is not transcribed → the protein that slows cell division is not made, so cells divide uncontrollably. | Methyl groups added to the promoter ; Transcription factors cannot bind → gene not transcribed ; Protein that slows division not made → uncontrolled division | Saying methylation changes the base sequence ; Saying methylation activates the gene |  | Accept "gene switched off" for not transcribed.
 EXAM2#biology-u15-159-e2@1: Explain why epigenetic changes are not mutations. | 2 | Epigenetic changes add or remove chemical groups such as methyl or acetyl groups → but the base sequence of the DNA stays the same, so the genetic code itself is unchanged. | Add or remove chemical groups such as methyl or acetyl groups ; Base sequence unchanged → genetic code itself is the same | Saying epigenetic changes are not inherited ; Saying they only affect proteins |  | Both points are needed; the unchanged base sequence is the key idea.
 EV: established | DNA methylation at CpG-rich promoters and histone deacetylation are associated with transcriptional silencing; promoter hypermethylation of tumour suppressor genes is common in cancer, and DNA methyltransferase and HDAC inhibitors are licensed for some cancers.
@@ -14735,15 +16946,18 @@ T: Methylation | Adding methyl groups to DNA, which tends to silence genes
 T: Acetylation | Adding acetyl groups to histones, which loosens chromatin
 T: Histone | A protein that DNA is wound round in eukaryotes
 T: Epigenome | All the chemical tags on the DNA and histones of a cell
+T: DNA methyltransferase | An enzyme that adds methyl groups to DNA
 Q: Which DNA base is methylated in epigenetic control? | Cytosine, especially in the promoter of a gene.
 Q: What does decreased acetylation do to chromatin? | It makes it condense, so genes are less likely to be transcribed.
 Q: Name one environmental factor that can change the epigenome. | Diet, stress, smoking or exposure to toxins.
 Q: Why can epigenetic cancer treatments work when mutation treatments cannot? | Epigenetic changes can be reversed, while mutations cannot.
+Q: Why do the daughter cells of a liver cell stay liver cells? | The methylation pattern is copied during replication, so the same genes stay switched off.
 SUM: Epigenetics is heritable change in gene function without a change in base sequence.
 SUM: The environment can alter the epigenome.
 SUM: Increased DNA methylation stops transcription factors binding.
 SUM: Decreased histone acetylation condenses chromatin and silences genes.
 SUM: Abnormal methylation contributes to cancer, and drugs can reverse it.
+SUM: Methylation patterns are copied when DNA replicates, so epigenetic marks, including those from early-life stress, can last for years.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.2.2 "Regulation of transcription and translation" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 16.3 "Eukaryotic Epigenetic Gene Regulation" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/16-3-eukaryotic-epigenetic-gene-regulation
 
@@ -14754,6 +16968,7 @@ LV: A level · AS and A level
 O: Compare benign and malignant tumours
 O: Explain the roles of oncogenes, tumour suppressor genes, abnormal methylation and oestrogen in tumour development
 O: Evaluate evidence on genetic and environmental factors in cancer, and how knowing about these genes can help prevention and treatment
+O: Outline how the cell cycle is normally controlled, and describe how cancer is detected and treated
 REQ: aqa-a-level-biology:3.8.2.3.a @1
 REQ: aqa-a-level-biology:3.8.2.3.b @2
 REQ: aqa-a-level-biology:3.8.2.3.c @3
@@ -14790,6 +17005,18 @@ P: Knowing which genes are involved helps:
 - **Cure**: gene therapy could one day replace a faulty tumour suppressor gene.
 M3@3: Data show that people who smoke have higher rates of lung cancer. Why does this not prove smoking causes cancer on its own? | A correlation alone does not show cause | The data must have used too few people | Lung cancer is only caused by inherited genes | Smoking only affects the heart | A correlation could be caused by other factors; a mechanism or controlled evidence is needed.
 K: Evaluate correlations carefully. Knowing about oncogenes and tumour suppressor genes helps screening, targeted drugs and possible gene therapy.
+H: Cell cycle control, screening and treatment @4
+HOOK: Your body makes millions of new cells every second, almost always the right number. What keeps that in check, and how do doctors spot when it fails?
+P: In a healthy cell, **checkpoints** in the cell cycle check the DNA is undamaged and copied correctly before the cell goes on to divide. Proteins from tumour suppressor genes can halt the cycle at a checkpoint, or trigger **apoptosis** (programmed cell death) if the damage can't be repaired.
+D: bio-tumour-types-al
+P: When the checkpoints fail, damaged cells keep dividing and form a tumour. If cells break away, travel in the **blood or lymph**, and start new tumours elsewhere, this is **metastasis**.
+P: Ways to prevent, find and treat cancer:
+- **Screening**: testing people with no symptoms, such as mammograms or cervical smear tests, so cancers are found early, when they're easier to treat.
+- **Medical imaging**: X-rays, CT, MRI and PET scans show where a tumour is and whether it has spread.
+- **Hormone therapy**: drugs that block **oestrogen** receptors, or stop oestrogen being made, slow tumours that need oestrogen to grow, such as some breast cancers.
+- **New approaches**: new drugs aimed at the faulty proteins, **stem-cell therapy** to replace cells lost in treatment, and drugs that undo abnormal **methylation** to switch tumour suppressor genes back on.
+M1@4: Why is screening useful in fighting cancer? | It finds cancers early, when they are easier to treat | It stops every mutation from happening in cells | It cures the cancer directly without any treatment | It prevents metastasis from happening in every case | Screening tests people without symptoms, so tumours are found when they are small and easier to treat.
+K: **Checkpoints** stop damaged cells dividing and can trigger **apoptosis**; when they fail, a **tumour** forms and may spread by **metastasis**. **Screening**, **imaging**, **hormone therapy** and new drugs help detect and treat cancer.
 EXAM3#biology-u15-160-e1@1: Give three differences between benign and malignant tumours. | 3 | Benign tumours grow slowly but malignant tumours grow fast; benign tumour cells are enclosed in a capsule but malignant ones are not; malignant tumours spread (metastasise) to other tissues but benign ones do not. | Benign grow slowly, malignant grow fast ; Benign have a capsule, malignant do not ; Malignant spread to other tissues, benign do not | Saying benign tumours are not made of cells ; Saying benign tumours are always harmless |  | Accept differences in cell appearance or ease of removal.
 EXAM3#biology-u15-160-e2@2: Explain how high oestrogen concentration can contribute to the development of some breast cancers. | 3 | Oestrogen binds to a receptor and activates a transcription factor in breast cells → genes that stimulate cell division are transcribed → so the cells divide more often, increasing the chance of uncontrolled division if a mutation is present. | Oestrogen activates a transcription factor in breast cells ; Genes that stimulate cell division are transcribed ; Cells divide more often → greater chance of a tumour | Saying oestrogen causes mutations directly ; Saying oestrogen is made by the breast cancer only |  | Accept references to fat tissue producing oestrogen.
 EV: established | Cancers result from accumulated mutations and epigenetic changes that activate oncogenes and inactivate tumour suppressor genes; oestrogen signalling drives proliferation in oestrogen-receptor-positive breast cancers.
@@ -14799,15 +17026,19 @@ T: Malignant tumour | A fast-growing, invasive tumour that can spread; a cancer
 T: Metastasis | The spread of cancer cells to form secondary tumours
 T: Oncogene | A mutated proto-oncogene that over-stimulates cell division
 T: Tumour suppressor gene | A gene whose protein slows cell division or triggers apoptosis
+T: Checkpoint | A point in the cell cycle where the cell checks its DNA before carrying on
+T: Apoptosis | Programmed cell death
 Q: What surrounds many benign tumours? | A capsule of connective tissue, which keeps them in one place.
 Q: What is a proto-oncogene? | A normal gene whose protein stimulates cell division when growth factor binds.
 Q: How does hypermethylation affect a tumour suppressor gene? | It silences the gene, so its protein is not made.
 Q: How can understanding oncogenes help treat cancer? | Drugs can be designed to block the specific oncogene's protein.
+Q: How does hormone therapy treat some breast cancers? | It blocks oestrogen receptors or stops oestrogen being made, so tumours that rely on oestrogen grow more slowly.
 SUM: Benign tumours are slow, contained and do not spread.
 SUM: Malignant tumours are fast, invasive and spread by metastasis.
 SUM: Oncogenes over-stimulate division; faulty tumour suppressor genes fail to slow it.
 SUM: Abnormal methylation and high oestrogen can also drive tumours.
 SUM: Evaluate cancer evidence carefully and use gene knowledge for prevention and treatment.
+SUM: Cell cycle checkpoints normally stop damaged cells dividing; screening, imaging and hormone therapy help catch and treat cancer.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.2.3 "Gene expression and cancer" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 16.7 "Cancer and Gene Regulation" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation
 
@@ -14819,6 +17050,8 @@ O: Describe what sequencing projects have achieved
 O: Explain how knowing the genome of a simple organism lets its proteome be worked out, and how this helps vaccine development
 O: Explain why the genome of a complex organism cannot easily be translated into its proteome
 O: Describe how sequencing methods have become automated
+O: Explain the principles of DNA sequencing and how newer methods differ
+O: Describe what genome sequencing has made possible, including comparing genomes, predicting proteins, synthetic biology and controlling malaria
 REQ: aqa-a-level-biology:3.8.3.a @1
 REQ: aqa-a-level-biology:3.8.3.b @2
 REQ: aqa-a-level-biology:3.8.3.c @3
@@ -14857,6 +17090,25 @@ P: Early sequencing was slow and done by hand, reading a few hundred bases at a 
 D: bio-sequencer-al
 P: As a result, sequencing has become faster and much cheaper, so whole genomes can now be read for individual patients.
 K: Sequencing is now **automated**: fluorescent labels, lasers and computers read huge numbers of bases quickly and cheaply.
+H: How DNA is sequenced @5
+P: The classic **chain-termination** (Sanger) method works like this:
+- Copy the DNA with **DNA polymerase**, using normal nucleotides plus a few **terminator** nucleotides, each base carrying a different **fluorescent** label.
+- When a terminator is added, copying **stops**, so you get fragments of every possible length.
+- Separate the fragments by **size** using capillary **electrophoresis**. A laser reads the colour at the end of each fragment, shortest first, giving the base sequence.
+P: **Newer (next-generation) methods** sequence millions of short fragments **at the same time**, then computers overlap them to rebuild the whole genome. This is why sequencing is now so fast and cheap.
+D: bio-sequencer-al
+M1@5: Why does copying stop when a terminator nucleotide is added in chain-termination sequencing? | No further nucleotide can join to it | It breaks down the DNA polymerase | It cuts the template strand in two | It removes the fluorescent label | The terminator lacks the group needed to bond to the next nucleotide.
+K: **Chain termination**: DNA polymerase + **fluorescent terminator** nucleotides → fragments of every length → **electrophoresis** by size → laser reads the sequence. **Next-generation** methods read millions of fragments **in parallel**.
+H: Using sequence data @6
+P: Cheap sequencing has opened up new kinds of biology:
+- **Comparing genomes**: scientists compare whole genomes between **individuals** (to find alleles linked to disease) and between **species** (to work out evolutionary relationships).
+- **Predicting proteins**: from a gene's base sequence, the **amino acid sequence** of its polypeptide can be predicted using the genetic code.
+- **Synthetic biology**: knowing sequences lets scientists design and build **new genes**, or even whole simple genomes, to make useful products.
+P: The genomes of the **Anopheles** mosquito and the **Plasmodium** parasite it carries have been sequenced. This helps scientists find target proteins for new **drugs** and **vaccines**, and ways to stop mosquitoes spreading the parasite.
+P: This builds on the work with simpler organisms: determining a parasite's genome lets scientists derive much of its proteome, and the proteins determined this way have a clear application in the identification of possible antigens.
+D: bio-genome-vaccine-al
+M1@6: How could the Plasmodium genome help in fighting malaria? | It reveals proteins to target with drugs | It makes mosquitoes unable to fly at all | It stops people from ever being bitten | It removes the parasite from the blood | Knowing its genes shows which proteins the parasite needs, giving targets.
+K: Sequencing allows **genome-wide comparisons** (between people and species), **prediction of amino acid sequences**, and **synthetic biology**. Sequencing **Anopheles** and **Plasmodium** points to new ways to **control malaria**.
 EXAM3#biology-u15-161-e1@2: Explain how sequencing the genome of a pathogenic bacterium could help in developing a vaccine. | 3 | The genome can be used to work out the proteome → so proteins on the bacterium's surface can be identified as possible antigens → the antigen can be made and used in a vaccine to stimulate an immune response. | Genome used to work out the proteome ; Surface proteins identified as possible antigens ; Antigen used in a vaccine → immune response | Saying the vaccine contains the genome ; Saying the bacterium is grown to find antigens |  | Accept "protein sequences" for proteome.
 EXAM2#biology-u15-161-e2@4: Suggest why the cost of sequencing a genome has fallen. | 2 | Sequencing has become automated → so many fragments are read at once, quickly, by machines with computers assembling the sequence, which reduces labour and time. | Sequencing is automated → many fragments read at once ; Computers assemble the sequence, reducing time and labour | Saying genomes have become smaller ; Saying fewer bases need to be read |  | Accept "faster methods" for the second point.
 EV: established | The Human Genome Project (completed 2003) produced a reference human sequence; bacterial genomes are gene-dense with little non-coding DNA, enabling reverse vaccinology such as the 4CMenB meningococcal B vaccine.
@@ -14865,15 +17117,21 @@ T: Proteome | The full range of proteins an organism's genome can code for
 T: Regulatory gene | A gene whose product controls the expression of other genes
 T: Sequencing | Working out the order of bases in DNA
 T: Reverse vaccinology | Using a pathogen's genome to find antigens for a vaccine
+T: Chain-termination sequencing | A method that uses labelled terminator nucleotides to produce fragments of every length, which are then sorted by size
+T: Synthetic biology | Designing and building new biological parts, such as genes, using known DNA sequences
 Q: Why was the Human Genome Project slow? | Early sequencing was done largely by hand, a few hundred bases at a time.
 Q: What does an automated sequencer use to tell bases apart? | A different coloured fluorescent label on each base, read by a laser.
 Q: Give one use of knowing a pathogen's proteome. | Identifying surface antigens to use in a vaccine.
 Q: What do regulatory genes do? | They control which other genes are expressed, and when.
+Q: Why do next-generation methods sequence genomes so quickly? | They read millions of fragments at the same time.
+Q: Name the two organisms whose genomes were sequenced to help control malaria. | The Anopheles mosquito and the Plasmodium parasite.
 SUM: Genome projects have sequenced many organisms, including humans.
 SUM: In simple organisms the genome reveals the proteome.
 SUM: This can identify antigens for vaccines.
 SUM: Non-coding DNA, introns and regulatory genes make complex proteomes hard to predict.
 SUM: Sequencing is now automated, fast and cheap.
+SUM: Sequencing uses labelled terminators and electrophoresis; newer methods read many fragments at once.
+SUM: Sequence data lets scientists compare genomes, predict proteins, build new genes and attack malaria.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.3 "Using genome projects" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: National Human Genome Research Institute, "The Human Genome Project" | secondary | 2026-12-07 | https://www.genome.gov/human-genome-project
 
@@ -14949,6 +17207,7 @@ LV: A level · AS and A level
 O: Explain the principles of the polymerase chain reaction
 O: Describe how a gene is inserted into a vector, including promoter and terminator regions
 O: Describe how host cells are transformed and how marker genes identify them
+O: Describe medical and forensic uses of PCR
 REQ: aqa-a-level-biology:3.8.4.1.c @1,2
 REQ: aqa-a-level-biology:3.8.4.1.d @1
 REQ: aqa-a-level-biology:3.8.4.1.e @2,3
@@ -14990,6 +17249,15 @@ P: The transformed bacteria are then cultured: each time they divide, the plasmi
 M3@3: What is the purpose of a marker gene? | To identify cells that have taken up the plasmid | To start transcription of the target gene | To cut the plasmid at the correct site | To make the bacteria divide faster | Only transformed cells express the marker, so they can be selected.
 SA3@3: Describe how bacteria that have taken up a recombinant plasmid can be identified using an antibiotic resistance marker gene. | The plasmid carries a gene for resistance to an antibiotic as well as the target gene. The bacteria are grown on agar containing that antibiotic. Only bacteria that took up the plasmid survive and form colonies. | The plasmid carries an antibiotic resistance gene ; Grow the bacteria on agar with the antibiotic ; Only transformed bacteria survive and form colonies
 K: **Calcium ions** and **heat shock** transform bacteria; a **marker gene** (antibiotic resistance or fluorescence) finds them.
+H: Why PCR is used @4
+P: PCR is useful whenever only a tiny DNA sample is available but enough DNA is needed to analyse it.
+D: bio-pcr-al
+- **DNA fingerprinting**: a trace of blood or hair from a crime scene is amplified so its DNA profile can be compared with suspects.
+- **Cancer diagnosis**: DNA from a biopsy is copied to look for mutations in genes linked to cancer.
+- **Tissue typing**: genes coding for cell-surface antigens are copied to match organ donors with recipients and lower the risk of rejection.
+- **Preimplantation genetic diagnosis**: one cell taken from an early IVF embryo is amplified and screened for a genetic disorder before the embryo is implanted.
+M1@4: Why is PCR needed in preimplantation genetic diagnosis? | One cell holds too little DNA to test | It cuts the DNA into short fragments | It inserts a healthy gene into the embryo | It switches off the faulty recessive allele | A single cell holds very little DNA, so PCR copies it many times before testing.
+K: PCR amplifies tiny samples for **DNA fingerprinting**, **cancer diagnosis**, **tissue typing** and **preimplantation genetic diagnosis**.
 EXAM4#biology-u15-163-e1@1: Explain how the polymerase chain reaction produces many copies of a DNA fragment. | 4 | Heating to 95 °C breaks hydrogen bonds, separating the strands → cooling to about 55 °C lets primers anneal to each strand → at 72 °C Taq polymerase adds complementary nucleotides from the primers, copying each strand → the cycle is repeated, doubling the DNA each time. | 95 °C breaks hydrogen bonds, separating the strands ; Primers anneal at about 55 °C ; Taq polymerase adds nucleotides at 72 °C ; Cycle repeated, doubling the DNA | Saying DNA ligase joins nucleotides ; Saying primers are made of protein |  | Accept DNA polymerase for Taq polymerase.
 EXAM3#biology-u15-163-e2@2: Explain why a promoter and a terminator are added to a gene before it is inserted into a plasmid. | 3 | The promoter allows RNA polymerase (and transcription factors) to bind → so transcription of the gene starts → the terminator makes transcription stop at the end of the gene. | Promoter allows RNA polymerase to bind ; So transcription of the gene starts ; Terminator stops transcription at the end of the gene | Saying the promoter starts translation ; Saying the terminator cuts the DNA |  | One mark for each point made.
 EV: established | PCR uses thermal cycling with a thermostable polymerase to amplify DNA exponentially; cloning in bacteria uses plasmid vectors with promoters, restriction–ligation and selection by antibiotic resistance or reporter genes such as GFP.
@@ -14999,15 +17267,19 @@ T: Vector | Something that carries DNA into a host cell, such as a plasmid
 T: DNA ligase | An enzyme that joins the sugar-phosphate backbones of DNA fragments
 T: Transformation | The uptake of a plasmid or other DNA by a host cell
 T: Marker gene | A gene used to identify cells that have been transformed
+T: Tissue typing | Matching the antigens of a donor and recipient to lower the risk of transplant rejection
+T: Preimplantation genetic diagnosis | Testing a cell from an IVF embryo for a genetic disorder before implantation
 Q: What happens at 55 °C in PCR? | Primers anneal to the complementary bases at the start of the target sequence.
 Q: What do the primers do in PCR? | Give DNA polymerase a starting point and stop the strands rejoining.
 Q: What does DNA ligase join? | The sugar-phosphate backbones of the gene and the plasmid.
 Q: Why are bacteria heat-shocked in transformation? | It helps the plasmids pass through the cell membranes.
+Q: Give two uses of PCR in medicine. | Any two: cancer diagnosis, tissue typing, preimplantation genetic diagnosis.
 SUM: DNA can be amplified in vitro by PCR or in vivo in host cells.
 SUM: PCR cycles through 95, 55 and 72 °C, doubling the DNA each time.
 SUM: Promoter and terminator regions are added to the gene.
 SUM: Restriction enzymes and ligase put the gene into a plasmid vector.
 SUM: Calcium ions and heat shock transform bacteria; marker genes identify them.
+SUM: PCR copies small DNA samples for fingerprinting, cancer diagnosis, tissue typing and embryo screening.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.4.1 "Recombinant DNA technology" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
 
@@ -15092,6 +17364,7 @@ LV: A level · AS and A level
 O: Describe how labelled DNA probes and DNA hybridisation locate specific alleles
 O: Describe how probes are used to screen for heritable conditions, drug responses and health risks
 O: Explain the use of screening results in genetic counselling and personalised medicine, and evaluate screening
+O: Compare prenatal tests and newborn screening, and evaluate the ethical issues of genetic screening and genomic medicine
 REQ: aqa-a-level-biology:3.8.4.2.a @1
 REQ: aqa-a-level-biology:3.8.4.2.b @2
 REQ: aqa-a-level-biology:3.8.4.2.c @3
@@ -15128,6 +17401,17 @@ P: When **evaluating screening**, consider:
 M3@3: Two parents are both carriers of a recessive allele for a condition. What is the chance their child will have it? | 0.25 | 0.5 | 0.75 | 1.0 | Each parent passes the recessive allele with probability 0.5, so 0.5 × 0.5 = 0.25.
 SA3@3: Describe how personalised medicine uses information from DNA screening. | Screening shows which alleles a patient has that affect how they respond to a drug. The doctor uses this to choose the drug that will work best for that genotype. The dose can be adjusted to reduce side effects. | Shows alleles that affect drug response ; Choose the drug that works best for the genotype ; Adjust the dose to reduce side effects
 K: **Genetic counselling** explains risks and options; **personalised medicine** matches drugs to genotype. Screening has benefits and problems.
+H: Prenatal tests, newborn screening and ethics @4
+P: **Prenatal testing** checks a fetus for genetic and chromosomal disorders:
+- **Amniocentesis** (about 15 to 20 weeks): a needle takes a sample of **amniotic fluid**, which contains fetal cells.
+- **Chorionic villus sampling** (CVS, about 10 to 13 weeks): a small sample of the **placenta** is taken. It gives results earlier, but carries a slightly higher risk of miscarriage.
+- Both carry a small risk of **miscarriage**. A **blood test** of the mother is safer but less certain, so it is often used first, with an invasive test only if the risk looks high.
+P: **Pre-implantation genetic diagnosis** (PGD) tests embryos made by IVF, so that only embryos without the allele are implanted. **Carrier screening** finds people with one copy of a recessive allele.
+P: **Newborn screening** uses a heel-prick blood sample in the first week of life. It is the most common genetic test because it is cheap, safe and targets conditions such as phenylketonuria and cystic fibrosis, where early treatment makes a big difference.
+P: Ethical questions include: who decides who is tested; whether a result could be used by insurers or employers; and what a carrier should tell relatives or a partner. As whole genomes become cheap to sequence, medicine may become more **personalised** and preventive, but huge amounts of private data must be kept secure.
+D: bio-counselling-al
+M1@4: Why might CVS be chosen instead of amniocentesis? | It can be done earlier in pregnancy | It has no risk of miscarriage | It tests the mother's blood, not the fetus | It can only be done after birth | CVS samples the placenta at about 10 to 13 weeks, earlier than amniocentesis, so parents get results sooner. It has a slightly higher miscarriage risk.
+K: **Amniocentesis** samples **amniotic fluid**; **CVS** samples the **placenta**, earlier but with slightly more risk. **Newborn screening** is safe and cheap. Screening raises questions of **consent**, **privacy** and what to tell relatives.
 EXAM4#biology-u15-165-e1@1: Describe how a DNA probe can be used to find out whether a person carries a particular allele. | 4 | A probe is made that is complementary to part of the allele and given a fluorescent label → the person's DNA is amplified by PCR and separated into single strands → the probe is added and binds (hybridises) if the complementary sequence is present → unbound probe is washed off and fluorescence shows the allele is present. | Probe complementary to the allele, with a label ; DNA amplified and made single-stranded ; Probe hybridises if the allele is present ; Wash off unbound probe, fluorescence shows it is present | Saying the probe is double-stranded ; Saying the probe binds to the protein |  | Accept radioactive label with X-ray film.
 EXAM3#biology-u15-165-e2@3: Evaluate screening people for an allele linked to a high risk of breast cancer. | 3 | For: people with the allele can have more frequent checks or preventive surgery, so cancers are found early. Against: a positive result can cause anxiety, and the result could be used unfairly by insurers or employers. Not everyone with the allele develops cancer. | More checks or preventive surgery → early detection ; Anxiety, or unfair use by insurers or employers ; Not everyone with the allele develops cancer | Saying screening prevents the allele ; Saying screening cures cancer |  | Award marks for points on both sides.
 EV: established | Labelled oligonucleotide probes and microarrays detect specific alleles by hybridisation; pharmacogenomic testing (e.g. for CYP2C19 or TPMT variants) guides drug choice and dose; genetic counselling is non-directive.
@@ -15136,15 +17420,20 @@ T: Hybridisation | The binding of two complementary single strands of nucleic ac
 T: DNA microarray | A slide holding many different probes, for testing many alleles at once
 T: Genetic counselling | Advice and support for people about genetic test results and risks
 T: Personalised medicine | Medical treatment chosen to suit a patient's genotype
+T: Amniocentesis | A prenatal test in which a sample of amniotic fluid containing fetal cells is taken
+T: Chorionic villus sampling | A prenatal test in which a small sample of placental tissue is taken
+T: Newborn screening | Testing babies, usually by a heel-prick blood sample, for conditions that benefit from early treatment
 Q: Why is the patient's DNA heated before adding a probe? | To separate the strands, so the probe can bind to a single strand.
 Q: What makes a DNA probe visible? | A fluorescent or radioactive label attached to it.
 Q: Give one problem with genetic screening. | It can cause anxiety, or the results could be misused by insurers.
 Q: What does a genetic counsellor do? | Explains results, risks and options, without telling people what to choose.
+Q: Why is newborn screening the most common genetic test? | It is cheap and safe, and finds conditions where early treatment greatly improves outcomes.
 SUM: DNA probes are short labelled single strands complementary to an allele.
 SUM: They find alleles by hybridisation.
 SUM: Probes screen for heritable conditions, drug responses and health risks.
 SUM: Genetic counselling explains risks; personalised medicine matches treatment to genotype.
 SUM: Screening has benefits and ethical and practical problems.
+SUM: Prenatal tests such as amniocentesis and CVS carry a small miscarriage risk; newborn screening is safe; all genetic screening raises ethical questions.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.4.2 "Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 17.4 "Applying Genomics" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/17-4-applying-genomics
 
@@ -15165,6 +17454,7 @@ HOOK: The first criminal case solved by genetic fingerprinting, in Leicestershir
 P: Much non-coding DNA is made of **variable number tandem repeats (VNTRs)**: short base sequences, such as GATA, repeated over and over, end to end.
 P: At each locus the **number of repeats** varies between people. Because there are many such loci, the chance of two people (other than identical twins) having the same VNTRs at all of them is very low. Close relatives share more VNTRs than unrelated people, because they inherit them.
 D: bio-vntr-al
+P: **SNPs and haplotypes.** A **single nucleotide polymorphism (SNP)** is one base position where people differ, for example A in some people and G in others. There are millions across the genome. SNPs that lie close together on a chromosome tend to be inherited together as a block called a **haplotype**. Genome studies compare SNPs and haplotypes across thousands of people to find variants linked to disease risk or drug response, and to trace human ancestry and migration; VNTRs are used alongside them to identify individuals.
 M1@1: Why are VNTRs useful for identifying people? | The number of repeats differs between people at many loci | They code for proteins that differ between people | They are only found in the nucleus of blood cells | They are the same in all members of a family | Repeat numbers vary so much that the overall pattern is almost unique.
 K: **VNTRs** are repeated sequences whose **number of repeats** differs between people, so the pattern is almost unique.
 H: Making a genetic fingerprint @2
@@ -15199,15 +17489,19 @@ T: Genetic fingerprint | The pattern of DNA fragments from a person's VNTRs
 T: Gel electrophoresis | Separating DNA fragments by size using an electric current through a gel
 T: Agarose gel | A gel used as a mesh to separate DNA fragments
 T: Paternity test | A comparison of DNA fingerprints to show who a child's father is
+T: SNP | A single base position in DNA where individuals differ
+T: Haplotype | A group of nearby alleles or SNPs on one chromosome that are inherited together
 Q: Why does DNA move through a gel when a current is applied? | It is negatively charged, so it is attracted to the positive electrode.
 Q: Which fragments travel furthest in a gel? | The smallest fragments, which move through the gel most easily.
 Q: Why do relatives have more similar fingerprints than strangers? | They inherit VNTRs from shared ancestors.
 Q: Give one use of fingerprinting in medicine. | Diagnosing conditions such as Huntington's disease, or checking a bone marrow transplant.
+Q: What is a haplotype? | A set of SNP alleles lying close together on one chromosome that are usually inherited together as a block.
 SUM: VNTRs are repeated sequences whose numbers differ between people.
 SUM: DNA is amplified by PCR, cut and separated by gel electrophoresis.
 SUM: Smaller fragments move further towards the positive electrode.
 SUM: Matching bands identify people in forensics and parentage cases.
 SUM: Fingerprinting is also used in diagnosis and animal and plant breeding.
+SUM: SNPs and haplotypes reveal small genetic differences between people and are used alongside VNTRs in genome studies.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.4.3 "Genetic fingerprinting" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
 `;
