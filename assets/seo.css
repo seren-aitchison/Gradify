@@ -854,3 +854,9 @@ main.seo .mt-table td.hit { background: var(--fg); color: var(--bg); font-weight
 .spell-table td { height: 40px; min-width: 6em; border: 1px solid var(--line); }
 @media (max-width: 480px) { .ws-list { columns: 1; } }
 @media print { .ws-sheet { color: #000; } .ws-list { columns: 2; } }
+
+/* a page's contextual next step (nextStep in scripts/seo/shell.mjs): one calm card, one button with 12px corners,
+   15px text and a 44px target */
+main.seo .g-action.next-step { margin: 20px 0; }
+main.seo .g-action.next-step .g-action-buttons { gap: 8px; margin-top: 10px; }
+main.seo .g-action.next-step .g-act { border-radius: 12px; min-height: 44px; font-size: 15px; }

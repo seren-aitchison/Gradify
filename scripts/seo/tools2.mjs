@@ -3,7 +3,7 @@
 // short FAQ and the tools that usually come next. The tool's code: assets/tools-plan.js or assets/tools-write.js
 // (data-mod), run by assets/seo.js, which adds Try an example, Reset, Copy summary, Share link, Print and Embed.
 import { clusterOfTool } from "./clusters.mjs";
-import { faq, related, esc } from "./shell.mjs";
+import { faq, related, esc, nextStep } from "./shell.mjs";
 import { toolExtraHtml, seriesNav } from "./links.mjs";
 
 const U = "2026-11-23";
@@ -227,7 +227,8 @@ export const TOOLS2 = [
     worked: "34,567 to 2 significant figures is 35,000 (3.5 × 10⁴). 0.0045678 to 3 significant figures is 0.00457 (4.57 × 10⁻³): the leading zeros don't count.",
     faq: [["How do you round to significant figures?", "Start at the first non-zero digit, count the number of figures you need, then round the last one by looking at the next digit."], ["Do zeros count as significant figures?", "Leading zeros never count; zeros between non-zero digits always count; trailing zeros count after a decimal point."], ["How many significant figures should my answer have?", "Usually the same as the least precise measurement in the question, often 2 or 3."]],
     next: [["terms/significant-figures/", "Significant figures explained"], ["terms/standard-form/", "Standard form explained"]] },
-  { slug: "ucas-points-calculator", updated: "2026-12-08", cat: "grades", mod: "tools-plan", tool: "ucas", name: "UCAS points calculator", line: "A levels, AS, EPQ, T Levels, Highers and BTEC to UCAS Tariff points.", best: "Best for Year 12 and 13 students choosing university courses",
+  { slug: "ucas-points-calculator", updated: "2026-12-08",
+    step: { kicker: "If your results don't match your offer", title: "Clearing: how it works in 2027", why: "Clearing opens on 2 July 2027. The guide covers who can use it, the key dates and how to find a place on results day.", href: "/a-level/clearing/", label: "Read the Clearing guide", icon: "route", cta: "ucas-to-clearing" }, cat: "grades", mod: "tools-plan", tool: "ucas", name: "UCAS points calculator", line: "A levels, AS, EPQ, T Levels, Highers and BTEC to UCAS Tariff points.", best: "Best for Year 12 and 13 students choosing university courses",
     title: "UCAS Points Calculator 2027: A Level, T Level, BTEC, Highers", description: "Free UCAS points calculator using the 2027 Tariff tables: pick A level, AS, EPQ, T Level, Scottish Higher or BTEC grades and get your total.",
     answer: "Choose each qualification and grade you have or expect. The calculator adds up your UCAS Tariff points: an A* at A level is 56, an A is 48 and a B is 40, an EPQ at A is 24, and a Scottish Higher at A is 33. AAA at A level is 144 points. Points are from UCAS's 2027 Tariff tables.",
     ui: `<div class="grid">${[1, 2, 3, 4, 5].map((k) => `<div><label for="g${k}">Qualification and grade ${k}</label><select id="g${k}" name="g${k}"><option value="">None</option>${Object.entries(UCAS_TABLE).map(([q, g]) => `<optgroup label="${q}">${Object.entries(g).map(([gr, pts]) => `<option value="${q}|${gr}"${(k === 1 && q === "A level" && gr === "A") || (k === 2 && q === "A level" && gr === "A") || (k === 3 && q === "A level" && gr === "B") ? " selected" : ""}>${q} ${gr} (${pts})</option>`).join("")}</optgroup>`).join("")}</select></div>`).join("")}</div>${RES}`,
@@ -474,6 +475,7 @@ export function toolPage(t, all) {
       ${t.ui}
       <noscript><p>This tool runs in your browser and needs JavaScript. The worked example below shows the method.</p></noscript>
     </div>
+    ${t.step ? nextStep(t.step) : ""}
     <h2>Worked example</h2><p>${t.worked}</p>${t.example ? '<p class="no-print"><button type="button" class="mini" data-load-example>Load this example into the tool</button></p>' : ""}
     ${toolExtraHtml(t.slug)}${(() => { const c = clusterOfTool(t.slug); return c ? `<p class="cluster-link"><b>Revising this topic?</b> <a href="/revision/${c.slug}/" data-cta="tool-cluster">${esc(c.h1)}</a>: the key formulae, common mistakes and ${c.questions.length} practice questions with answers.</p>` : ""; })()}
     <h2>Who it's for</h2><p>${esc(t.best)}. Free, no account, and nothing you type leaves your browser: it's saved on this device so it's here next time.</p>

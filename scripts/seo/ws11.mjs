@@ -6,7 +6,7 @@
 //   worksheets/math-worksheet-generator/       (en-US) printable worksheets with an answer key
 //   worksheets/spelling-practice-sheet/        (en-US) a practice sheet from your own spelling list
 // Facts: GOV.UK (STA), checked 8 December 2026.
-import { faq, esc, ORG, related } from "./shell.mjs";
+import { faq, esc, ORG, related, nextStep } from "./shell.mjs";
 
 const UPDATED = "2026-12-08";
 const article = (headline, description, lang = "en-GB") => ({ "@type": "Article", headline, description, author: ORG, publisher: ORG, dateModified: UPDATED, inLanguage: lang });
@@ -137,4 +137,19 @@ function indexes() {
   return [ks2, ws];
 }
 
-export const ws11Pages = () => [...indexes(), timesTables(), mtc(), arithmetic(), satsPapers(), mathWorksheet(), spelling()];
+// Primary pages end with more free practice, never a sign-up or account prompt: the site-wide "turn your notes into
+// flashcards" box is for older students, so it's off here (cta: false) and this step takes its place.
+const MORE = {
+  "times-tables/index.html": ["Practice in the check's format", "Multiplication tables check practice", "25 questions, 6 seconds each, like the real check in Year 4. Free, nothing to sign up for.", "times-tables/multiplication-tables-check/", "Try the check practice"],
+  "times-tables/multiplication-tables-check/index.html": ["More free practice", "KS2 arithmetic practice", "Arithmetic questions in the style of the KS2 paper, with answers. Free, nothing to sign up for.", "ks2/arithmetic-practice/", "Try arithmetic practice"],
+  "ks2/arithmetic-practice/index.html": ["More free practice", "Times tables game", "Choose the tables to practise, with no timer. Free, nothing to sign up for.", "times-tables/", "Play the times tables game"],
+  "ks2/sats-papers/index.html": ["More free practice", "KS2 arithmetic practice", "Arithmetic questions in the style of the KS2 paper, with answers. Free, nothing to sign up for.", "ks2/arithmetic-practice/", "Try arithmetic practice"],
+  "ks2/index.html": ["More free practice", "KS2 arithmetic practice", "Arithmetic questions in the style of the KS2 paper, with answers. Free, nothing to sign up for.", "ks2/arithmetic-practice/", "Try arithmetic practice"],
+  "worksheets/math-worksheet-generator/index.html": ["More free practice", "Times tables game", "Choose the tables to practice, with no timer. Free, nothing to sign up for.", "times-tables/", "Play the times tables game"],
+  "worksheets/spelling-practice-sheet/index.html": ["More free practice", "Math worksheet generator", "Printable math worksheets with an answer key. Free, nothing to sign up for.", "worksheets/math-worksheet-generator/", "Make a math worksheet"],
+  "worksheets/index.html": ["More free practice", "Times tables game", "Choose the tables to practice, with no timer. Free, nothing to sign up for.", "times-tables/", "Play the times tables game"],
+};
+export const primaryStep = (path) => { const m = MORE[path]; return m ? nextStep({ kicker: m[0], title: m[1], why: m[2], href: `/${m[3]}`, label: m[4], icon: "play", cta: "primary-more-practice" }) : ""; };
+export const PRIMARY_NEXT = MORE;
+export const ws11Pages = () => [...indexes(), timesTables(), mtc(), arithmetic(), satsPapers(), mathWorksheet(), spelling()]
+  .map((p) => (MORE[p.path] ? { ...p, cta: false, body: `${p.body}\n    ${primaryStep(p.path)}` } : p));

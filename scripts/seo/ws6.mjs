@@ -7,7 +7,7 @@
 //     Crown copyright, reused under the Open Government Licence v3.0.
 //   A level physics constants: exact values from the 2019 SI definitions; measured values from CODATA 2018.
 // Exam boards add their own data sheets and booklets on top of these minimums: each page says so.
-import { faq, esc, ORG, flashcardQuiz } from "./shell.mjs";
+import { faq, esc, ORG, flashcardQuiz, withSheetCards } from "./shell.mjs";
 
 const U = "2026-12-07";
 const DFE_SINGLE = ["https://www.gov.uk/government/publications/gcse-single-science", "DfE: GCSE single science subject content (updated May 2019), Appendix 1"];
@@ -230,5 +230,5 @@ export const SHEETS = {
   "a-level/maths": [["/a-level/maths/formulae/", "A level maths formulae you must learn"]],
   "a-level/physics": [["/a-level/physics/constants-and-equations/", "A level physics constants and equations"]],
 };
-export const ws6Pages = () => [gcsePhysics(), gcseChemistry(), alevelMaths(), alevelPhysics()];
+export const ws6Pages = () => [gcsePhysics(), gcseChemistry(), alevelMaths(), alevelPhysics()].map(withSheetCards);
 export const WS6 = { PHY, CHEM, MATHS, CONST };

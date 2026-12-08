@@ -6,7 +6,7 @@
 //   reference/multiplication-chart/ 12 × 12, with the multiplication tables check facts from GOV.UK
 // Each has a "test yourself" set (visible, and as Quiz schema) and links to the calculators that use it.
 import { readFileSync } from "node:fs";
-import { faq, esc, ORG, flashcardQuiz, related } from "./shell.mjs";
+import { faq, esc, ORG, flashcardQuiz, related, nextStep } from "./shell.mjs";
 
 const UPDATED = "2026-12-07";
 const DATA = JSON.parse(readFileSync(new URL("../../data/reference/elements.json", import.meta.url), "utf8"));
@@ -174,7 +174,9 @@ function multChart() {
     <h2>Sources</h2><p>Multiplication tables check: <a href="https://www.gov.uk/government/publications/multiplication-tables-check-information-for-parents" rel="noopener">Standards and Testing Agency, information for parents</a>, checked 7 December 2026.</p>
     ${related("More reference pages", [["reference/unit-circle/", "Unit circle", "Exact sin, cos and tan values"], ["reference/periodic-table/", "Periodic table", "118 elements with atomic masses"], ["gcse/maths/", "GCSE maths", "Specifications and 2027 exam dates"]])}`;
   return { path: "reference/multiplication-chart/index.html", title: "Multiplication Chart 1 to 12 (Printable Times Tables Chart)", description: "A free printable multiplication chart from 1 × 1 to 12 × 12, with square numbers marked, a quick quiz, and tips for the year 4 multiplication tables check.",
-    crumbs: [["Reference", "reference/"], ["Multiplication chart", "reference/multiplication-chart/"]], updated: UPDATED, body,
+    crumbs: [["Reference", "reference/"], ["Multiplication chart", "reference/multiplication-chart/"]], updated: UPDATED, cta: false,
+    // a primary page: more free practice to finish, not the sign-up box for older students
+    body: `${body}\n    ${nextStep({ kicker: "More free practice", title: "Times tables game", why: "Choose the tables to practise, with no timer. Free, nothing to sign up for.", href: "/times-tables/", label: "Play the times tables game", icon: "play", cta: "primary-more-practice" })}`,
     schema: [article("Multiplication chart 1 to 12", "A 12 × 12 times tables chart."), f.schema, flashcardQuiz("Times tables", "Multiplication", cards, "Primary")] };
 }
 
