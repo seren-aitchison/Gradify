@@ -43,6 +43,7 @@ only its summary, then push. The table below is what it runs, for running a step
 | # | Command | Model | Notes |
 |---|---|---|---|
 | 1 | `match data/curriculum/workbook/sheet/Biology.csv` | none, 3s | merges ideas across boards, settles strong matches and exam admin; keeps earlier answers |
+| 1b | `specs data/curriculum/workbook/sheet/Biology.csv` | none, 1s | every other board's bullets as private spec text (`data/curriculum/board-specs/`), so a lesson on a topic AQA lacks links `REQ: <board statement id>` and is checked against it |
 | 2 | `ask`, then `send` and `collect` | Opus, Batch API | 9 files, about 22k tokens each; only what the matcher couldn't settle |
 | 3 | `apply` | none | reads `ask-NN.out.txt`; lists bad lines; safe to re-run |
 | 4 | `plan`, then `packets --api` | none | EXTEND a lesson (10 groups a packet) or NEW lessons (3 a packet), ranked by boards × points × priority |

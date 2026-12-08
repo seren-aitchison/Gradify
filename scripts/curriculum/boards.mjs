@@ -531,6 +531,7 @@ async function auto() {
   for (let cycle = 1; cycle <= cycles; cycle++) {
     console.log(`— cycle ${cycle}`);
     say("match", run("match", csv), /verdicts:.*/);
+    if (cycle === 1) say("specs", run("specs", csv));
     say("ask", run("ask"), /^\d+ items in \d+ batch files/m);
     const sent = run("send"); say("send", sent);
     if (!/nothing to send/.test(sent)) { say("collect", run("collect")); say("apply", run("apply"), /verdicts:.*/); }
