@@ -1348,6 +1348,24 @@ export function mountCourse(root, cfg) {
     flow.addEventListener("keydown", (e) => { if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); step(e.key === "ArrowRight" ? 1 : -1); } });
     new ResizeObserver(paint).observe(flow); paint();
   }
+  // "Today's 10-second win": one calm starter at the top of Home, from the single most useful signal, in order: a card
+  // saved from a quiz miss that's due, a lesson whose mind map has ideas tinted by a miss, then a "10-minute recall"
+  // from the shelf on your dots board (kit/app/stream.js) that's due today. Nothing to point at → nothing shown.
+  function winSignal() {
+    const card = missCards(S.miss).find((c) => byId[c.lesson] && (!S.cards[c.id] || isDue(S.cards[c.id])));
+    if (card) return { href: "#/review", kick: "From your quiz", text: `1 card you missed: ${byId[card.lesson].title}`, cta: "Recall it" };
+    const open = Object.values(S.miss || {}).filter((m) => !m.fixed && byId[m.l]).sort((a, b) => (b.at || 0) - (a.at || 0));
+    if (open.length) { const l = byId[open[0].l], n = open.filter((m) => m.l === l.id).length;
+      return { href: `#/lesson/${l.id}?notes`, kick: "Weak ideas", text: `${l.title}: ${n === 1 ? "1 miss" : `${n} misses`} tinted in its mind map`, cta: "Tap through them" }; }
+    let D = {}; try { D = JSON.parse(localStorage.getItem("gradify.dots") || "{}") || {}; } catch {}
+    const rec = (Array.isArray(D.tasks) ? D.tasks : []).find((k) => k && !k.done && typeof k.text === "string" && k.text.startsWith("10-minute recall:") && (!k.day || k.day <= day()));
+    if (rec) return { href: "/journey.html#dots", kick: "From your shelf", text: rec.text.replace(/^10-minute recall:\s*/, "Recall "), cta: "Start" };
+    return null;
+  }
+  function winHtml() {
+    const w = winSignal();
+    return w ? `<a class="cx-win" href="${esc(w.href)}" data-cta="today-win"><span class="cx-wink">${ic("sparkles")}<span>Today's 10-second win</span></span><span class="cx-wint"><small>${esc(w.kick)}</small><b>${esc(w.text)}</b></span><span class="cx-wingo">${esc(w.cta)} ${ic("right")}</span></a>` : "";
+  }
   function viewHome() {
     const st = stats(), xp = st.xp, L = levelOf(xp), sk = streak(), tx = todayXp(), all = roll(lessons.map((l) => l.id));
     const nl = resumeLesson(), started = st.lessons > 0 || (S.recent || []).length > 0, t0 = nl ? trackOf(nl.unit) : cfg.tracks[0];
@@ -1379,7 +1397,7 @@ export function mountCourse(root, cfg) {
           <span class="cx-bcover" aria-hidden="true"><small>${U} ${l.unit.n}${l.module ? ` · ${esc(l.module)}` : ""}</small><b>${esc(l.title)}</b><em>${esc(cfg.name)}</em>${fin ? `<span class="cx-bdone">${ic("check")}</span>` : ""}</span>
           <span class="cx-bmeta" aria-hidden="true"><span class="cx-bbar"><i></i></span><small><b>${fin ? "Finished" : `${pct}%`}</b> · ${ago(r.t)}</small></span></a></li>`; }).join("")}</ul></section>` : "";
     const qp = QUAL ? (() => { const p = S.path && cfg.paths.find((x) => x.id === S.path); return trackOfPath(p) ? `<a class="qx-prompt on" href="#/qual/${esc(p.track.id)}">${ic("target")}<span><b>Your course: ${esc(p.name)}</b><small>${Math.round(trackProgress(p.track).pct * 100)}% of the course · open its topics</small></span>${ic("right")}</a>` : qualPrompt(); })() : "";
-    main.innerHTML = `${qp}${weekHtml}<section class="cx-hero g-gleam" style="--a:${t0.from};--b:${t0.to}">
+    main.innerHTML = `${winHtml()}${qp}${weekHtml}<section class="cx-hero g-gleam" style="--a:${t0.from};--b:${t0.to}">
         <div class="cx-herol">${heroArt(`${cfg.name} ${cfg.site}`, { cls: "co-heroart" })}
           <span class="co-kicker">${started ? `${hello} · pick up where you left off` : `Welcome to ${esc(cfg.name)}`}</span>${mineChip()}
           ${nl ? `<p class="cx-path"><a href="#/learn/${nl.unit.id}">${U} ${nl.unit.n} · ${esc(nl.unit.title)}</a>${g?.title ? `<span>›</span><span>${nl.unit.n}.${gi + 1} ${esc(g.title)}</span>` : ""}</p>
