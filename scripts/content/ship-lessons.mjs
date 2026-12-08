@@ -146,6 +146,7 @@ export const REBUILD = [
   "node scripts/seo-audit.mjs",
   "node scripts/sync-kit.mjs",   // again, for anything the steps above wrote
   "node scripts/build-seo.mjs",   // again: its pages read files the steps above rewrote (stale pages were the commonest CI failure)
+  "git add -A -N", "node scripts/seo-audit.mjs",   // and its inventory, which reads those pages
   "node scripts/build-api.mjs",
 ];
 export function rebuild() {
