@@ -77,7 +77,7 @@ function lowerUnlessProper(name, L) {
   return midCap && !lowSeen ? name : low;
 }
 export function questionsFor(L, skip = new Set()) {
-  const out = [], seen = new Set(skip), add = (q, a) => { const k = plain(q).toLowerCase(); if (!q || !a || seen.has(k)) return; seen.add(k); out.push([q, a]); };
+  const out = [], seen = new Set(skip), add = (q, a, kind = "card") => { const k = plain(q).toLowerCase(); if (!q || !a || seen.has(k)) return; seen.add(k); out.push([q, a, kind]); };
   for (const c of L.authorities.filter((x) => x.kind === "case")) {
     const n = caseName(c.name);
     add(`What happened in ${n}?`, `${c.facts} **Held:** ${c.held}`);
@@ -88,7 +88,7 @@ export function questionsFor(L, skip = new Set()) {
   // (no questions are made from list items: "**X**: …" can't tell a part from a process, a verb or a fragment, and gave
   // "What are phagocytosis?", "What is the against?". Every question here is written in the notes: terms, cards, checks.)
   // check questions not already on the page, with the right answer and why
-  for (const m of L.mcq) if (INTERROGATIVE.test(plain(m.q))) add(m.q.trim(), `**${m.right}.** ${m.why || ""}`.trim());
+  for (const m of L.mcq) if (INTERROGATIVE.test(plain(m.q))) add(m.q.trim(), `**${m.right}.** ${m.why || ""}`.trim(), "check");
   return out;
 }
 
@@ -115,7 +115,10 @@ export async function lessonPages() {
           title: lessonTitle(meta.title, api, counts),
           description: lessonDesc(meta.title, lead, slug, api, counts),
           crumbs: [["Subjects", "subjects/"], [api.name, `topics/${slug}/`], [unit.title, `topics/${slug}/${uid}/`], [meta.title, `lessons/${slug}/${meta.id}/`]],
-          schema: [{ "@type": "LearningResource", name: meta.title, description: lead, learningResourceType: "Lesson", keywords: [...new Set([meta.title, ...L.terms.map(([t]) => plain(t)), ...counts.cases].filter(Boolean))].join(", ") || undefined, educationalLevel: L.level || undefined, inLanguage: "en-GB", isAccessibleForFree: true, teaches: L.objectives.map(plain), url: `https://getgradify.com/lessons/${slug}/${meta.id}/`, isPartOf: { "@type": "Course", name: api.name, url: `https://getgradify.com${c.page}` }, provider: { "@id": "https://getgradify.com/#org" } }],
+          schema: [{ "@type": "LearningResource", name: meta.title, description: lead, learningResourceType: "Lesson", keywords: [...new Set([meta.title, ...L.terms.map(([t]) => plain(t)), ...counts.cases].filter(Boolean))].join(", ") || undefined, educationalLevel: L.level || undefined, inLanguage: "en-GB", isAccessibleForFree: true, teaches: L.objectives.map(plain), url: `https://getgradify.com/lessons/${slug}/${meta.id}/`, isPartOf: { "@type": "Course", name: api.name, url: `https://getgradify.com${c.page}` }, provider: { "@id": "https://getgradify.com/#org" } },
+            // Education Q&A (Google's flashcard rich result): only the question-and-answer pairs shown in "Questions this
+            // page answers", and not the check (multiple-choice) questions, which aren't flashcards
+            ...(() => { const fc = qa.filter(([, , k]) => k !== "check"); return fc.length ? [{ "@type": "Quiz", name: `${meta.title} flashcards`, about: { "@type": "Thing", name: api.name }, educationalLevel: L.level || undefined, inLanguage: "en-GB", isAccessibleForFree: true, provider: { "@id": "https://getgradify.com/#org" }, hasPart: fc.map(([q, a]) => ({ "@type": "Question", eduQuestionType: "Flashcard", text: plain(q), acceptedAnswer: { "@type": "Answer", text: plain(a) } })) }] : []; })()],
           body: `<article class="lesson-page">
     <p class="lesson-kicker">${esc(api.name)} revision notes · ${esc(U)} ${unit.n}: ${esc(unit.title)}${meta.module ? ` · ${esc(meta.module)}` : ""}${L.level ? ` · ${esc(L.level)}` : ""}</p>
     <h1>${esc(meta.title)}</h1>
