@@ -17,13 +17,13 @@ export const SPARK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
 
 /**
  * `tag` sets the outer element (an <aside> for a page's closing call to action) and `heading` turns the title into a
- * real heading ("h2") where it belongs in the page outline.
+ * real heading ("h2") where it belongs in the page outline. `extra` is trusted HTML shown under the reason.
  * @param {{ kicker?: string, title: string, why?: string, iconSvg?: string, cls?: string, tag?: string, heading?: string,
- *           art?: string | false,
+ *           art?: string | false, extra?: string,
  *           actions?: { label: string, icon?: string, iconSvg?: string, href?: string, attrs?: string, soft?: boolean }[] }} o
  * @returns {string} HTML
  */
-export function actionCard({ kicker = "Your next best action", title, why = "", iconSvg = SPARK, actions = [], cls = "", tag = "section", heading = "", art } = {}) {
+export function actionCard({ kicker = "Your next best action", title, why = "", iconSvg = SPARK, actions = [], cls = "", tag = "section", heading = "", art, extra = "" } = {}) {
   const btn = (a) => {
     const inner = `${a.iconSvg || (a.icon ? iconOf(a.icon) : "")}<span>${esc(a.label)}</span>`;
     const c = `g-act${a.soft ? " soft" : ""}`;
@@ -31,5 +31,5 @@ export function actionCard({ kicker = "Your next best action", title, why = "", 
   };
   const pic = art === false || /\bcompact\b/.test(cls) ? "" : drawArt(art || artFor(title, "") || artFor(`${kicker} ${why}`), { cls: "g-action-art", gleam: true });
   const t = heading ? `<${heading} class="g-title">${esc(title)}</${heading}>` : `<b>${esc(title)}</b>`;
-  return `<${tag} class="g-action${cls ? ` ${esc(cls)}` : ""}"><span class="g-sq">${iconSvg}</span><div class="g-action-text">${pic}<span class="g-kicker">${esc(kicker)}</span>${t}${why ? `<p>${esc(why)}</p>` : ""}${actions.length ? `<div class="g-action-buttons">${actions.map(btn).join("")}</div>` : ""}</div></${tag}>`;
+  return `<${tag} class="g-action${cls ? ` ${esc(cls)}` : ""}"><span class="g-sq">${iconSvg}</span><div class="g-action-text">${pic}<span class="g-kicker">${esc(kicker)}</span>${t}${why ? `<p>${esc(why)}</p>` : ""}${extra}${actions.length ? `<div class="g-action-buttons">${actions.map(btn).join("")}</div>` : ""}</div></${tag}>`;
 }

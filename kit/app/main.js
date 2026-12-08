@@ -43,6 +43,7 @@ import { mountJourney, journeySummary } from "../game/journey.js";
 import { AREAS, METRICS, PERIODS, HABIT_MODES, validateGoal, goalProgress, focusGoals } from "../learning/goals.js";
 import { goalData } from "../learning/goal-data.js";
 import { PLUS_ON_SALE, TRIAL_DAYS } from "../data/billing.js";
+import { packPreview } from "../data/pack-preview.js";
 import { cockpitHtml, wireCockpit, welcomeHtml } from "./cockpit.js";
 import { hydrate as glassIcons } from "../core/glass-icons.js";
 import { haptic, hapticsOn, setHaptics, hapticsSupported } from "../core/haptics.js";
@@ -791,9 +792,11 @@ function deckUpgradeHtml(n, title = "this pack") {
   if (store.mode !== "cloud" || !PLUS_ON_SALE || !ACCESS.enforced || ACCESS.plan !== "free" || n < 3) return "";
   const hidden = Number(readJsonSafe(UPSELL_KEY, 0)) || 0;
   if (Date.now() - hidden < 7 * 864e5) return "";
-  // the outcome, in the context of what they've just made; the price, the free plan and the confirmation step all said plainly
-  return actionCard({ cls: "deck-upgrade", kicker: "Take your revision further", title: `Turn these ${n} cards into a revision schedule`, iconSvg: icon("calendar"),
-    why: `You've made “${String(title).slice(0, 60)}”. Gradify Pro schedules when to revise it around your exam, shows the topics that need more practice, tracks your progress across subjects, and lets you make unlimited study packs. £${PLAN_PRICES.plus.month / 100}/month, cancel anytime. The free plan stays available, and no subscription starts until you confirm it at checkout.`,
+  // the outcome, worked out from this pack (its cards, the learner's exam date); the price, the free plan and the
+  // confirmation step all said plainly
+  const pv = packPreview({ cards: n, title, examDate: profile.exam_date || null });
+  return actionCard({ cls: "deck-upgrade", kicker: "Pro preview", title: pv.title, iconSvg: icon("calendar"), art: false,
+    extra: `<ul class="deck-upgrade-points">${pv.points.map((p) => `<li data-k="${p.k}">${esc(p.text)}</li>`).join("")}</ul><p class="deck-upgrade-price">Gradify Pro is £${PLAN_PRICES.plus.month / 100}/month, cancel anytime. The free plan stays available, and no subscription starts until you confirm it at checkout.</p>`,
     actions: [{ label: TRIAL_DAYS > 0 ? `Try Pro free for ${TRIAL_DAYS} days` : "Get Gradify Pro", icon: "sparkles", attrs: "data-upgrade" }, { label: "Not now", soft: true, attrs: "data-upgrade-later" }] });
 }
 function wireDeckUpgrade() {
