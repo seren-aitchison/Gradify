@@ -157,7 +157,7 @@ function index(lv) {
     body: `<h1>${esc(L.name)} subjects</h1>
     <p class="answer">Pick your subject for its specifications and past papers by exam board, the date and length of every 2027 paper, and free revision. Dates are from the boards' final June 2027 timetables, checked ${esc(longDate(CHECKED))}.</p>
     <ul class="link-list">${rows}</ul>
-    <p>Also: <a href="/${lv === "gcse" ? "a-level" : "gcse"}/">${lv === "gcse" ? "A level" : "GCSE"} subjects</a> · <a href="/exam-boards/">exam boards explained</a> · <a href="/tools/grade-boundaries/">grade boundaries</a></p>`,
+    <p>Also: <a href="/${lv === "gcse" ? "a-level" : "gcse"}/">${lv === "gcse" ? "A level" : "GCSE"} subjects</a> · <a href="/exam-boards/">exam boards explained</a> · <a href="/gcse/grade-boundaries/">grade boundaries</a> · <a href="/${lv}/results-day/">${lv === "gcse" ? "GCSE" : "A level"} results day 2027</a>${lv === "a-level" ? ` · <a href="/a-level/clearing/">Clearing 2027</a>` : ""}</p>`,
     schema: [{ "@type": "CollectionPage", name: title, dateModified: CHECKED, publisher: ORG }],
   };
 }

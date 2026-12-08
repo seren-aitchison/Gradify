@@ -10,7 +10,7 @@
 //     notes: (unitId) => import(`./notes/${unitId}.js`).then((m) => m.default), written: ["u01", …], extras: [...] });
 // written lists the units whose notes files exist, so the others aren't requested.
 import { schedule, isDue, preview, fmtInterval } from "../learning/srs.js";
-import { REASONS, missCard, missCards, reasonPattern, blindWords } from "../learning/blindspots.js";
+import { REASONS, missCard, missCards, reasonPattern, blindWords, drillKeys, reasonLabel } from "../learning/blindspots.js";
 import { LocalStore, CloudStore, scopeToSite } from "../data/store.js";
 import { roadDefs, car } from "./road.js";
 import { parseNotes, lessonHtml, lessonText, lessonFrame, authorityCards, esc, inline, norm } from "./notes.js";
@@ -340,11 +340,41 @@ export function mountCourse(root, cfg) {
     if (!list.length) return "";
     const pat = reasonPattern(S.miss);
     return `<section class="co-panel cx-miss" aria-labelledby="cx-miss-h"><h3 id="cx-miss-h">What tricked you</h3><p class="cx-misssub">Save any of these as a 10-second card, or tag why it caught you. Tags stay with your progress.</p>
-      <p class="cx-misspat" role="status"${pat ? "" : " hidden"}>${pat ? esc(pat.line) : ""}</p>
+      <div class="cx-misspat" role="status"${pat ? "" : " hidden"}>${patHtml(pat)}</div>
       <ul class="cx-misslist">${list.map((it) => { const m = S.miss[it.key] || {}, c = missCard({ q: it.Q.q, answer: missText(it), why: it.Q.why, pits: pitsOf(notes[it.l.id]) });
         return `<li data-mkey="${esc(it.key)}"><p class="cx-mq">${inline(c.f)}</p><p class="cx-ma"><b>Answer:</b> ${inline(c.b)}</p>${c.t ? `<p class="cx-mtrap"><b>Trap:</b> ${inline(c.t)}</p>` : ""}
           <div class="cx-mact"><button type="button" class="cx-mcard" data-mcard aria-pressed="${!!m.card}">${ic(m.card ? "check" : "cards")}<span>${m.card ? "Card saved" : "Save as 10-sec card"}</span></button><a class="cx-msrc" href="#/lesson/${it.l.id}">${esc(it.l.title)}</a></div>
           <div class="cx-why" role="group" aria-label="Why it tricked me">${REASONS.map(([id, label]) => `<button type="button" class="cx-chip" data-mwhy="${id}" aria-pressed="${m.why === id}">${label}</button>`).join("")}</div></li>`; }).join("")}</ul></section>`;
+  }
+  // the repeating "why it tricked me" tag, with a drill of the questions it caught that are still missed
+  const patHtml = (pat) => !pat ? "" : `<p>${esc(pat.line)}</p>${drillKeys(S.miss, pat.id).length ? `<a class="cx-mdrill" href="#/review/drill-${pat.id}">${ic("target")}<span>Drill this mistake</span></a>` : ""}`;
+  const drillLink = () => { const n = drillKeys(S.miss, null, { limit: 999 }).length, pat = reasonPattern(S.miss);
+    return n ? `<a class="btn btn-ghost btn-sm" href="#/review/drill${pat && drillKeys(S.miss, pat.id).length ? `-${pat.id}` : ""}"><span>${pat && drillKeys(S.miss, pat.id).length ? `Drill ${esc(pat.label.toLowerCase())}s` : `Drill ${Math.min(n, 5)} mistake${n === 1 ? "" : "s"}`}</span></a>` : ""; };
+  // a five-question drill of the questions still missed: one tag's, or the newest. Right answers clear them.
+  async function viewDrill(reason = null) {
+    const keys = drillKeys(S.miss, reason), name = reason ? reasonLabel(reason) : null;
+    const head = `<span class="co-kicker">Drill this mistake${name ? ` · ${esc(name)}` : ""}</span>`;
+    if (!keys.length) { main.innerHTML = `<div class="co-panel">${head}${(() => { const had = Object.values(S.miss).some((m) => m && (!reason || m.why === reason));
+      return had ? `<h2>Nothing left to drill</h2><p>${name ? `Every question you tagged “${esc(name)}” has since been answered right.` : "Every question you missed has since been answered right."} New ones join after a quiz or a target test.</p>`
+        : `<h2>Nothing to drill yet</h2><p>${name ? `No question is tagged “${esc(name)}” yet. After a quiz, tag what tricked you and it collects here.` : "Questions you miss in a quiz or a target test collect here."}</p>`; })()}<div class="co-row"><a class="btn btn-light lg btn-sm" href="#/revise"><span>Back to Revise</span></a></div></div>`; return; }
+    main.innerHTML = `<div class="co-panel">${skeleton("list", keys.length, "Loading your questions")}</div>`;
+    const need = new Set(keys.map((k) => byId[S.miss[k].l]?.unit.id).filter(Boolean));
+    const notes = Object.assign({}, ...(await Promise.all(units.filter((u) => need.has(u.id)).map(unitNotes))));
+    const items = keys.map((k) => (notes[S.miss[k].l]?.items || []).find((i) => i.key === k)).filter((it) => it && QTYPES[it.Q.type]?.auto);
+    if (!items.length) { main.innerHTML = `<div class="co-panel">${head}<h2>These questions have moved</h2><p>The lessons they came from have been rewritten. Try a target test instead.</p><div class="co-row"><a class="btn btn-light lg btn-sm" href="#/revise"><span>Back to Revise</span></a></div></div>`; return; }
+    main.innerHTML = `<div class="co-intro">${head}<h2>${items.length} ${items.length === 1 ? "question" : "questions"} that caught you</h2><p>${name ? `${esc(reasonPattern(S.miss)?.id === reason ? reasonPattern(S.miss).line.replace(/^[^.]*\.\s*/, "") : "")} ` : ""}Get one right and it stops being a blind spot.</p></div>
+      <div class="co-plist cx-drill">${items.map((it) => `<div class="co-prob"><div class="co-pmeta"><a href="#/lesson/${it.l.id}">${U} ${it.l.unit.n} · ${esc(it.l.title)}</a>${S.miss[it.key]?.why ? `<span class="cx-tag">${esc(reasonLabel(S.miss[it.key].why))}</span>` : ""}</div>${qHtml(it)}</div>`).join("")}</div>
+      <div class="cx-drilldone" hidden></div>`;
+    const seen = new Map();
+    wirePractice(main.querySelector(".co-plist"), "problems", "drill", XP.check, (it, res) => {
+      if (!seen.has(it.key)) seen.set(it.key, res.score >= 0.7);
+      if (seen.size < items.length) return;
+      const right = [...seen.values()].filter(Boolean).length, left = drillKeys(S.miss, reason).length, box = main.querySelector(".cx-drilldone");
+      box.hidden = false;
+      box.innerHTML = `<div class="co-panel"><h3>${right} of ${items.length} cleared</h3><p>${right === items.length ? "That mistake has stopped catching you, for now. It'll come back in Review to check it sticks." : "The ones still missed stay tinted in your mind maps and come back here."}</p><div class="co-row">${left ? `<a class="btn btn-light lg btn-sm" href="#/review/drill${reason ? `-${reason}` : ""}" data-redrill><span>${ic("target")} Drill again</span></a>` : ""}<a class="btn btn-ghost lg btn-sm" href="#/revise"><span>Back to Revise</span></a></div></div>`;
+      box.querySelector("[data-redrill]")?.addEventListener("click", (e) => { e.preventDefault(); viewDrill(reason); });
+      box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
   }
   function wireMiss(root, list, notes) {
     const box = root.querySelector(".cx-miss"); if (!box) return;
@@ -361,7 +391,7 @@ export function mountCourse(root, cfg) {
       } else if (wb) {
         m.why = m.why === wb.dataset.mwhy ? null : wb.dataset.mwhy;
         li.querySelectorAll("[data-mwhy]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.mwhy === m.why)));
-        const pat = reasonPattern(S.miss), p = box.querySelector(".cx-misspat"); p.hidden = !pat; p.textContent = pat ? pat.line : "";
+        const pat = reasonPattern(S.miss), p = box.querySelector(".cx-misspat"); p.hidden = !pat; p.innerHTML = patHtml(pat);
         haptic("select");
       } else return;
       m.t = Date.now(); save();
@@ -1285,6 +1315,8 @@ export function mountCourse(root, cfg) {
     if (w[0] && byId[w[0].lesson]) out.push({ icon: "target", tone: "warn", t: `Shore up ${byId[w[0].lesson].title}`, d: w[0].why, href: `#/target/${encodeTest({ minutes: 5, scope: "lessons", lessons: w.slice(0, 3).map((x) => x.lesson).filter((id) => byId[id]) })}`, cta: "5-minute target test", alt: [`#/lesson/${w[0].lesson}`, "Reread the lesson"] });
     if (due) out.push({ icon: "cards", t: `${due} flashcard${due === 1 ? "" : "s"} due`, d: "Cards come back just before you'd forget them. A few minutes now saves relearning later.", href: "#/review", cta: "Review now" });
     if (rq) out.push({ icon: "clock", t: `${rq} question${rq === 1 ? "" : "s"} to bring back`, d: "Ones you got wrong, and ones you got right a while ago. Recalling them now makes them last.", href: "#/review/questions", cta: "Revisit" });
+    const pat = reasonPattern(S.miss), pn = pat ? drillKeys(S.miss, pat.id).length : 0;
+    if (pn) out.push({ icon: "target", tone: "warn", t: `${pat.label} keeps catching you`, d: `${pn} question${pn === 1 ? "" : "s"} you tagged that way ${pn === 1 ? "is" : "are"} still missed. A short drill clears ${pn === 1 ? "it" : "them"}.`, href: `#/review/drill-${pat.id}`, cta: "Drill this mistake" });
     const ready = units.find((u) => unitDone(u) === u.lessons.length && !S.quiz[u.id]?.pass);
     if (ready) out.push({ icon: "trophy", tone: "good", t: `Take the ${U} ${ready.n} quiz`, d: `You've finished every lesson in ${ready.title}. Lock it in for +${XP.quiz} XP.`, href: `#/quiz/${ready.id}`, cta: "Start the quiz" });
     for (const u of units) { const items = pathItems(u).filter((x) => x.kind === "chest"); const c = items.find((x) => x.after.every((l) => S.done[l.id]) && !S.chests[x.id]); if (c) { out.push({ icon: "chest", tone: "good", t: "A reward chest is ready", d: `On the road in ${U} ${u.n}. Open it for +${XP.chest} XP.`, href: `#/learn/${u.id}`, cta: "Open it", pre: () => { S.learnView = "road"; keep(); } }); break; } }
@@ -2751,6 +2783,8 @@ export function mountCourse(root, cfg) {
         ${card("cards", "Spaced review", due ? `${due} flashcard${due === 1 ? "" : "s"} due` : total ? "All caught up" : "No cards yet", total ? `${Object.keys(S.cards).length} of ${total} cards seen. Each comes back just before you'd forget it.` : "Complete lessons and their flashcards join your review queue.", "#/review", due ? "Review now" : "Open", due, !due && !total)}
         ${card("clock", "Retrieval", rq ? `${rq} question${rq === 1 ? "" : "s"} to bring back` : "Nothing due", "Wrong answers, and written answers short of full marks, return in hours; right ones at 1, 3, 7, 21 and 60 days.", "#/review/questions", "Revisit", rq, !rq)}
         ${card("target", "Weak spots", w.length ? `${w.length} weak lesson${w.length === 1 ? "" : "s"}` : "None measured", w.length ? esc(w.slice(0, 2).map((x) => byId[x.lesson]?.title).filter(Boolean).join(", ")) : "Only your own answers can mark something as weak. Nothing does yet.", "#/review/weak", "Practise", w.length, !w.length)}
+        ${(() => { const n = drillKeys(S.miss, null, { limit: 999 }).length, pat = reasonPattern(S.miss), pn = pat ? drillKeys(S.miss, pat.id).length : 0;
+          return n ? card("target", "Mistakes", pn ? `${esc(pat.label)}: ${pn} to drill` : `${n} still catching you`, pn ? esc(pat.line.replace(/^[^.]*\.\s*/, "")) : "Questions you missed that you haven't got right since. Five at a time; get one right and it's cleared.", `#/review/drill${pn ? `-${pat.id}` : ""}`, "Drill this mistake", Math.min(pn || n, 5)) : ""; })()}
         ${card("trophy", `${U} quizzes`, ready.length ? `${ready.length} quiz${ready.length === 1 ? "" : "zes"} ready` : "Quizzes", ready.length ? esc(ready.slice(0, 2).map((u) => `${U} ${u.n}: ${u.title}`).join(" · ")) : `Ten questions at the end of each ${u1}. Pass with 75% for +${XP.quiz} XP.`, ready.length ? `#/quiz/${ready[0].id}` : "#/learn", ready.length ? "Take it" : "See the syllabus", ready.length)}
       </div>
       <section class="cx-tt" id="tt">
@@ -3002,7 +3036,7 @@ export function mountCourse(root, cfg) {
       ${evidenceLine(ev)}${sixHtml(all)}${calibrationHtml(all)}
       ${schools.length ? `<h4>By ${u1}</h4><ul class="co-weak">${schools.map(({ g, u }) => `<li><a href="#/learn/${u.id}">${U} ${u.n}: ${esc(u.title)}</a> <small>${g.mastery == null ? `${g.answers} answers: not enough evidence yet` : `${pc(g.mastery)}${g.weakest ? ` · weakest: ${label(g.weakest)}` : ""}`}${g.trend?.declining ? " · slipping: recent answers are weaker than before" : ""}</small></li>`).join("")}</ul>` : ""}
       ${labPracticeHtml()}
-      <p>${revisitLink()} ${weakLink()}</p>
+      <p>${revisitLink()} ${weakLink()} ${drillLink()}</p>
       <div class="co-dirbox"><h4>Your next session</h4><p class="co-empty">The Gradify AI study director turns this evidence into a plan for your next session.</p><button type="button" class="btn btn-ghost btn-sm" data-director><span>Plan my next session</span></button><div class="co-dirout" aria-live="polite"></div></div></section>`;
   }
   // what the mastery figures are built from, and the exploration that isn't counted (kit/learning/evidence-class.js)
@@ -3510,7 +3544,7 @@ export function mountCourse(root, cfg) {
     else if (view === "revise") await viewRevise();
     else if (view === "target") await viewTarget(arg);
     else if (view === "quiz") await viewQuiz(arg);
-    else if (view === "review") await (arg === "questions" ? viewRetrieval() : arg === "weak" ? viewWeak() : viewReview(arg || null));
+    else if (view === "review") await (arg === "questions" ? viewRetrieval() : arg === "weak" ? viewWeak() : /^drill(-|$)/.test(arg || "") ? viewDrill(arg.slice(6) || null) : viewReview(arg || null));
     else if (view === "paths") viewPaths();
     else if (view === "qual") viewQual(arg);
     else if (view === "tracks") viewTracks();

@@ -20,8 +20,6 @@ export const ORG = {
   founder: { "@id": `${ORIGIN}/#founder` },
   description: "Gradify turns your notes into flashcards and mind maps checked against what you wrote, and schedules revision with spaced repetition. Free courses across 30+ subjects.",
 };
-// the founder as one entity every page can point at (described in full on the home and About pages)
-export const FOUNDER_LD = { "@type": "Person", "@id": `${ORIGIN}/#founder`, name: "Seren Aitchison", worksFor: { "@id": `${ORIGIN}/#org` } };
 
 // ---------- internal links: the key terms a page mentions, linked to their pages ----------
 // Guides, tools, comparisons and checklists name terms that have their own pages (the study-technique glossary and

@@ -251,11 +251,10 @@ function subjectsIndex(all) {
   const lessons = all.reduce((n, c) => n + c.units.reduce((m, u) => m + u.lessons.length, 0), 0);
   return {
     path: "subjects/index.html", title: "All Subjects: Free Revision Notes, Courses and Questions", ogType: "website", updated: "2026-12-01",
-    // every course as a Course in one list; the qualification a course matches stays in its description, never its name
-    schema: [{ "@type": "ItemList", name: "Free Gradify courses", numberOfItems: all.length, itemListElement: all.map((c, i) => { const n = c.units.reduce((m, u) => m + u.lessons.length, 0);
-      return { "@type": "ListItem", position: i + 1, item: { "@type": "Course", name: c.name, url: `https://getgradify.com/topics/${c.slug}/`, description: fitDesc(`${n.toLocaleString("en-GB")} free ${c.name} lessons with revision notes, flashcards and practice questions. ${label(c)}.`), provider: { "@id": "https://getgradify.com/#org" }, isAccessibleForFree: true, inLanguage: "en-GB" } }; }) }],
     description: fitDesc(`Every subject on Gradify: ${all.length} free courses and ${lessons.toLocaleString("en-GB")} lessons, with revision notes, practice questions, exam traps and study plans.`),
     crumbs: [["Subjects", "subjects/"]],
+    // Google's course list: an ItemList on a summary page, each item the URL of a course page that has its own Course data
+    schema: [{ "@type": "ItemList", name: "Free Gradify courses", itemListElement: all.filter((c) => c.page).map((c, i) => ({ "@type": "ListItem", position: i + 1, url: `https://getgradify.com${c.page}` })) }],
     body: `<h1>All subjects</h1><p class="answer">${all.length} free courses with ${lessons.toLocaleString("en-GB")} lessons. Each subject has revision notes by topic, flashcards, practice questions with answers, its common exam mistakes and week-by-week study plans. Each also says honestly how closely it matches a qualification.</p>
     <div data-study-picker><p><a href="/explore.html#/pathways">Find your exact specification by level, subject and exam board</a> · <a href="/exam-boards/">Browse by exam board</a></p></div>
     ${groups.map(([h, list]) => `<h2>${esc(h)}</h2><ul class="cards">${list.map(row).join("")}</ul>`).join("\n    ")}
