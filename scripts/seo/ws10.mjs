@@ -6,6 +6,7 @@
 //   ap/score-calculator/        weighted composite estimate from College Board's published section weights
 //   test-prep/<test>/           how to study for the SAT, ACT, MCAT, TEAS and NCLEX, from the test owners' pages
 // Course and exam facts: data/subjects/ap-2027.json (College Board pages, checked 7 December 2026).
+import { learnCta } from "./ws6.mjs";
 import { readFileSync } from "node:fs";
 import { faq, esc, ORG, related } from "./shell.mjs";
 
@@ -13,6 +14,8 @@ const UPDATED = "2026-12-08", LANG = "en-US";
 export const AP = JSON.parse(readFileSync(new URL("../../data/subjects/ap-2027.json", import.meta.url), "utf8"));
 const article = (headline, description) => ({ "@type": "Article", headline, description, author: ORG, publisher: ORG, dateModified: UPDATED, inLanguage: LANG });
 const usDate = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+/** the exam countdown, opened with this exam's date and name (assets/study-tools.js reads ?date and ?label) */
+export const countdownLink = (iso, label) => `/tools/exam-countdown/?date=${iso}&label=${encodeURIComponent(label)}`;
 const wrap = (label, inner) => `<div class="table-wrap" role="region" aria-label="${esc(label)}" tabindex="0">${inner}</div>`;
 const topicTitle = (s, u) => { try { return readFileSync(new URL(`../../topics/${s}/${u}/index.html`, import.meta.url), "utf8").match(/<h1[^>]*>([^<]*)/)[1].replace(/: revision notes$/, ""); } catch { return null; } };
 
@@ -65,6 +68,8 @@ function coursePage(slug) {
   return { path: `ap/${slug}/index.html`, lang: LANG, updated: UPDATED, body, crumbs: [["AP", "ap/"], [short, `ap/${slug}/`]],
     title: `${short}: Units, Exam Format and Study Plan (2027)`.length <= 60 ? `${short}: Units, Exam Format and Study Plan (2027)` : `${short}: Units, Exam and Study Plan (2027)`,
     description: `${name} for 2027: every unit${hasW ? " with its exam weighting" : ""}, the exam format and date (${usDate(d.date).replace(/^\w+, /, "")}), and how to study.`,
+    cta: { title: `Count down to the ${short} exam`, why: `The 2027 exam is on ${usDate(d.date)}. See how many days and real study hours you have left, then share them across the units above.`,
+      actions: [{ label: "Start the countdown", icon: "clock", href: countdownLink(d.date, short) }, { label: "Turn your notes into flashcards", icon: "upload", href: "/app.html#/new", soft: true }] },
     schema: [article(`${name} units and exam`, `Units, exam format and study plan for ${name}.`), f.schema] };
 }
 
@@ -94,7 +99,7 @@ function formulaPage(kind) {
     ${isP ? `<h2>Conventions on the sheet</h2><ul><li>Frames of reference are inertial unless stated.</li><li>Air resistance is negligible unless stated.</li><li>Springs and strings are ideal unless stated.</li><li>Fluids are ideal, and pipes are completely filled, unless stated.</li></ul><p>Constants given include G = 6.67 × 10<sup>−11</sup> N·m²/kg², g = 9.8 m/s² and 1 atm = 1.0 × 10<sup>5</sup> Pa.</p>` : `<p>Tables provided: standard normal probabilities (like our <a href="/reference/z-table/">z table</a>), t-distribution critical values and χ² critical values.</p>`}
     <h2>Source</h2><p><a href="${official}" rel="noopener">College Board: AP ${isP ? "Physics 1 equation sheet" : "Statistics formulas and tables"} (PDF)</a>, from <a href="https://apcentral.collegeboard.org/exam-administration-ordering-scores/administering-exams/subject-specific/reference-information" rel="noopener">reference information for AP Exams</a>. Practice with the official sheet itself. Checked December 7, 2026.</p>
     ${related("Keep going", [[`ap/${kind}/`, `AP ${isP ? "Physics 1" : "Statistics"}: units and exam`, "Format, date and study plan"], ["ap/score-calculator/", "AP score calculator", "Estimate your composite"], isP ? ["reference/unit-circle/", "Unit circle", "Exact trig values"] : ["reference/z-table/", "Z table", "Standard normal probabilities"]])}`;
-  return { path: `ap/${kind}/${isP ? "equations" : "formulas"}/index.html`, lang: LANG, updated: UPDATED, body,
+  return { cta: learnCta(isP ? "equations" : "formulas", "practice"), path: `ap/${kind}/${isP ? "equations" : "formulas"}/index.html`, lang: LANG, updated: UPDATED, body,
     crumbs: [["AP", "ap/"], [isP ? "Physics 1" : "Statistics", `ap/${kind}/`], [isP ? "Equations" : "Formulas", `ap/${kind}/${isP ? "equations" : "formulas"}/`]],
     title: isP ? "AP Physics 1 Equation Sheet Explained (2027)" : "AP Statistics Formula Sheet Explained (2027)",
     description: isP ? "Every equation on the AP Physics 1 equation sheet, grouped by unit with a plain-English note on what each means and when to use it." : "Every formula on the AP Statistics formula sheet, grouped by topic with a plain-English note on what each means and when to use it.",
@@ -162,6 +167,8 @@ function testPage(slug) {
     <p class="hub-back"><a href="/test-prep/">← All test prep guides</a></p>`;
   return { path: `test-prep/${slug}/index.html`, lang: LANG, updated: UPDATED, body, crumbs: [["Test prep", "test-prep/"], [t.name, `test-prep/${slug}/`]],
     title: `How to Study for the ${t.name}: Format and Study Plan`, description: `How to study for the ${t.name}: the test format from ${t.owner}'s official pages, a step-by-step study plan, and where to find official practice.`,
+    cta: { title: `Count down to your ${t.name} date`, why: `Enter your test date to see the days and real study hours you have left, so you can plan practice tests and review around them.`,
+      actions: [{ label: "Start the countdown", icon: "clock", href: `/tools/exam-countdown/?label=${encodeURIComponent(t.name)}` }, { label: "Turn your notes into flashcards", icon: "upload", href: "/app.html#/new", soft: true }] },
     schema: [article(`How to study for the ${t.name}`, `Format and study plan for the ${t.name}.`), f.schema] };
 }
 

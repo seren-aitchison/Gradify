@@ -230,5 +230,9 @@ export const SHEETS = {
   "a-level/maths": [["/a-level/maths/formulae/", "A level maths formulae you must learn"]],
   "a-level/physics": [["/a-level/physics/constants-and-equations/", "A level physics constants and equations"]],
 };
-export const ws6Pages = () => [gcsePhysics(), gcseChemistry(), alevelMaths(), alevelPhysics()];
+/** the next step on every formula sheet: learn the list with flashcards (pdf-to-flashcards takes pasted text) */
+export const learnCta = (what, practise = "practise") => ({ title: `Learn these ${what} with flashcards`, why: `Paste the ${what} you need to learn, or your own notes, and get flashcards checked against what you pasted, then ${practise} them a little every day. Free, and no account needed to try it.`,
+  actions: [{ label: "Make flashcards", icon: "upload", href: "/pdf-to-flashcards/" }, { label: "Plan your revision", icon: "calendar", href: "/tools/revision-timetable-generator/", soft: true }] });
+const WHAT = { "gcse/physics/equations/index.html": "equations", "gcse/chemistry/equations/index.html": "equations", "a-level/maths/formulae/index.html": "formulae", "a-level/physics/constants-and-equations/index.html": "equations" };
+export const ws6Pages = () => [gcsePhysics(), gcseChemistry(), alevelMaths(), alevelPhysics()].map((p) => ({ ...p, cta: learnCta(WHAT[p.path]) }));
 export const WS6 = { PHY, CHEM, MATHS, CONST };

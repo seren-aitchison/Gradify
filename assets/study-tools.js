@@ -680,6 +680,10 @@ const TOOLS = {
   countdown(root) {
     const out = root.querySelector(".result"), q = (n) => root.querySelector(`[name=${n}]`), embed = root.querySelector("[data-embed]");
     const K = root.dataset.key || "countdown", s = load(K); if (s) for (const k in s) if (q(k)) q(k).value = s[k];
+    // a link can set the exam: ?date=2027-05-03&label=AP%20Biology (AP and test-prep pages); it wins over the saved one
+    const qs = new URLSearchParams(location.search), d = qs.get("date"), l = qs.get("label");
+    if (d && /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d))) q("exam").value = d;
+    if (l) q("label").value = l.slice(0, 40);
     if (!q("exam").value) q("exam").value = new Date(Date.now() + 42 * DAY).toISOString().slice(0, 10);
     const run = () => {
       const c = countdown(new Date(`${q("exam").value}T00:00`), new Date(), Number(q("hours").value), Number(q("rest").value));

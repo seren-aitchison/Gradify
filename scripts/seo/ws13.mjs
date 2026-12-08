@@ -52,7 +52,7 @@ function aLevelResults() {
     ["I missed my offer. What now?", "Don't decline anything yet. Your firm or insurance choice may still accept you, so check your UCAS application first, then call the university. If you aren't placed, you can find a course in Clearing."],
     ["Can I get my paper re-marked?", "Yes, through your school or college, which asks the board for a review of marking. If a university place depends on it, ask for a priority review: AQA's request deadline is 19 August 2027. Your grade can go up, stay the same or go down."],
   ]);
-  return { path: "a-level/results-day/index.html", updated: UPDATED, crumbs: [["A level", "a-level/"], ["Results day 2027", "a-level/results-day/"]],
+  return { cta: { title: "If your plans change on the day", why: "Clearing opens on 2 July 2027 and lists the courses with places. Know the dates and your UCAS points before results day.", actions: [{ label: "Clearing 2027 explained", icon: "route", href: "/a-level/clearing/" }, { label: "UCAS points calculator", icon: "sigma", href: "/tools/ucas-points-calculator/", soft: true }] }, path: "a-level/results-day/index.html", updated: UPDATED, crumbs: [["A level", "a-level/"], ["Results day 2027", "a-level/results-day/"]],
     title: "A Level Results Day 2027: Thursday 12 August", description: "A level results day 2027 is Thursday 12 August. What happens on the day, Confirmation and Clearing on UCAS, grade boundaries and re-mark deadlines.",
     body: `<h1>A level results day 2027</h1>
     <p class="answer">A level and AS results day 2027 is <strong>Thursday 12 August</strong>. You collect your results from your school or college, your UCAS application shows whether your university place is confirmed, and Clearing is open for anyone without a place.</p>
@@ -79,7 +79,7 @@ function gcseResults() {
     ["What if I don't get a 4 in English or maths?", "If you're 16 to 19 and studying in England, you keep studying the subject. With a grade 3 you work towards the GCSE again; with grade 2 or below, towards the GCSE or Functional Skills level 2. Your school or college will tell you when the resits are."],
     ["Can I get a GCSE re-marked?", "Yes. Your school or college asks the board for a review of marking. AQA's deadline for requests is 24 September 2027, but your school's own deadline is earlier. Your grade can go up, stay the same or go down."],
   ]);
-  return { path: "gcse/results-day/index.html", updated: UPDATED, crumbs: [["GCSE", "gcse/"], ["Results day 2027", "gcse/results-day/"]],
+  return { cta: { title: "Choosing your A levels?", why: "Each A level subject page has the exam boards' specifications, past papers and 2027 exam dates, so you can see what you're signing up for.", actions: [{ label: "A level subjects", icon: "book", href: "/a-level/" }, { label: "Plan resits with a timetable", icon: "calendar", href: "/tools/revision-timetable-generator/", soft: true }] }, path: "gcse/results-day/index.html", updated: UPDATED, crumbs: [["GCSE", "gcse/"], ["Results day 2027", "gcse/results-day/"]],
     title: "GCSE Results Day 2027: Thursday 19 August", description: "GCSE results day 2027 is Thursday 19 August. What happens on the day, what grades 9 to 1 mean, grade boundaries, resits and review of marking deadlines.",
     body: `<h1>GCSE results day 2027</h1>
     <p class="answer">GCSE results day 2027 is <strong>Thursday 19 August</strong>, a week after A level results. You collect your results from your school, and the exam boards publish grade boundaries the same morning.</p>
@@ -105,7 +105,7 @@ function gradeBoundaries() {
     ["Can I use last year's boundaries for a past paper?", "Yes, use the boundaries published for that exact paper and year. They show roughly where you are; the next exam's boundaries will be different."],
     ["Are there grade boundaries for each paper?", "In GCSE and A level your grade comes from your total mark for the subject. Boards also publish notional boundaries for each paper, for illustration only."],
   ]);
-  return { path: "gcse/grade-boundaries/index.html", updated: UPDATED, crumbs: [["GCSE", "gcse/"], ["Grade boundaries", "gcse/grade-boundaries/"]],
+  return { cta: { title: "Check a past paper against the boundaries", why: "Paste the official boundaries for the paper you sat, enter your mark, and see your grade and how many marks you are from the next one. Free, and nothing you type leaves your browser.", actions: [{ label: "Grade boundary checker", icon: "check", href: "/tools/grade-boundaries/" }, { label: "GCSE results day 2027", icon: "calendar", href: "/gcse/results-day/", soft: true }] }, path: "gcse/grade-boundaries/index.html", updated: UPDATED, crumbs: [["GCSE", "gcse/"], ["Grade boundaries", "gcse/grade-boundaries/"]],
     title: "GCSE Grade Boundaries: How They Work and Where to Find Them", description: "How GCSE and A level grade boundaries are set, when the 2027 boundaries come out, and links to every board's official grade boundaries page.",
     body: `<h1>GCSE grade boundaries</h1>
     <p class="answer">Grade boundaries are the minimum marks for each grade. Exam boards set them after marking and publish them on results day: the 2027 GCSE boundaries come out on Thursday 19 August 2027, and A level boundaries on Thursday 12 August. We don't copy them here; use your board's official page.</p>
@@ -131,7 +131,7 @@ function clearing() {
     ["How do I add a Clearing choice?", "Call the university first. If it offers you a place, add it as your Clearing choice in your UCAS application. You add one at a time, and the university then confirms it."],
     ["Can I use Clearing if I did better than expected?", "Yes, if you want a different course. You'd need to release yourself into Clearing with 'decline my place', which can't be undone, so talk to the new university first."],
   ]);
-  return { path: "a-level/clearing/index.html", updated: UPDATED, crumbs: [["A level", "a-level/"], ["Clearing 2027", "a-level/clearing/"]],
+  return { cta: { title: "Work out your UCAS points", why: "Some Clearing courses ask for points rather than grades. Add up your A levels, T Level, BTEC, EPQ or Highers with the 2027 Tariff values.", actions: [{ label: "UCAS points calculator", icon: "sigma", href: "/tools/ucas-points-calculator/" }, { label: "A level results day", icon: "calendar", href: "/a-level/results-day/", soft: true }] }, path: "a-level/clearing/index.html", updated: UPDATED, crumbs: [["A level", "a-level/"], ["Clearing 2027", "a-level/clearing/"]],
     title: "UCAS Clearing 2027: Dates and How It Works", description: "UCAS Clearing 2027 opens on 2 July. Who can use it, the key dates, how to find a course and call universities, and how to add your Clearing choice.",
     body: `<h1>UCAS Clearing 2027</h1>
     <p class="answer">Clearing is how universities fill the places left on their courses. For 2027 entry it opens on <strong>Friday 2 July 2027</strong>, and A level results day is Thursday 12 August. The last date to add a Clearing choice is Monday 18 October 2027.</p>

@@ -173,7 +173,9 @@ function multChart() {
     ${f.html}
     <h2>Sources</h2><p>Multiplication tables check: <a href="https://www.gov.uk/government/publications/multiplication-tables-check-information-for-parents" rel="noopener">Standards and Testing Agency, information for parents</a>, checked 7 December 2026.</p>
     ${related("More reference pages", [["reference/unit-circle/", "Unit circle", "Exact sin, cos and tan values"], ["reference/periodic-table/", "Periodic table", "118 elements with atomic masses"], ["gcse/maths/", "GCSE maths", "Specifications and 2027 exam dates"]])}`;
-  return { path: "reference/multiplication-chart/index.html", title: "Multiplication Chart 1 to 12 (Printable Times Tables Chart)", description: "A free printable multiplication chart from 1 × 1 to 12 × 12, with square numbers marked, a quick quiz, and tips for the year 4 multiplication tables check.",
+  return { cta: { title: "Practise the tables", why: "Pick the times tables to work on and answer 20 questions, or try the 6-second check. Free, with nothing to sign up for.",
+      actions: [{ label: "Play the times tables game", icon: "grid", href: "/times-tables/" }, { label: "Try the 6-second check", icon: "clock", href: "/times-tables/multiplication-tables-check/", soft: true }] },
+    path: "reference/multiplication-chart/index.html", title: "Multiplication Chart 1 to 12 (Printable Times Tables Chart)", description: "A free printable multiplication chart from 1 × 1 to 12 × 12, with square numbers marked, a quick quiz, and tips for the year 4 multiplication tables check.",
     crumbs: [["Reference", "reference/"], ["Multiplication chart", "reference/multiplication-chart/"]], updated: UPDATED, body,
     schema: [article("Multiplication chart 1 to 12", "A 12 × 12 times tables chart."), f.schema, flashcardQuiz("Times tables", "Multiplication", cards, "Primary")] };
 }
