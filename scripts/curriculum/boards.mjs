@@ -536,6 +536,8 @@ function assemble(s, draftText) {
   }
   const text = fixSources(out.join("\n\n")).replace(/^LV:.*$/gm, levelLine);
   for (const m of text.matchAll(/^SRC: (?!AQA\b)([^|\n]+) \| standard(?! \| \d{4}-\d\d-\d\d \| https:)/gm)) problems.push(`"SRC: ${m[1].slice(0, 60)}…": no board document matches it; name the board and the specification as its REQ: lines do`);
+  // a GCSE lesson never claims an A level or Level 3 statement: it would tell those learners the topic is covered
+  for (const c of text.split(/\n(?=## )/)) if (/^LV:\s*GCSE/m.test(c)) for (const m of c.matchAll(/^REQ:\s*((\S*?)(a-level|btec|advanced-nat|higher-biology)\S*)/gm)) problems.push(`${c.split("\n")[0].slice(0, 60)}: GCSE lesson, but "REQ: ${m[1]}" is a higher level; leave that point out (rule 0)`);
   for (const m of text.matchAll(/^LV:\s*(.*)$/gm)) if (!/^(GCSE|A level|Level 3)\b/.test(m[1])) problems.push(`"LV: ${m[1]}": write GCSE · …, A level · … or Level 3 · <course>`);
   return { text, problems };
 }
