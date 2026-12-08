@@ -129,3 +129,8 @@
   .flash-card { padding: 28px 20px; border-radius: 12px; min-height: 280px; }
   .rate4 { gap: 7px; } .rate4 button { border-radius: 12px; padding: 12px 4px; }
 }
+
+/* a card saved from a missed question (kit/learning/blindspots.js): the trap behind it, and where it came from */
+.flash-card .fc-trap { margin: 10px 0 0; font-size: 14px; color: var(--mute); max-width: 30em; }
+.flash-card .fc-trap b { color: #f5b14c; color: light-dark(#a1560a, #f5b14c); }
+.flash-card .fc-src { display: inline-block; margin-top: 10px; font-size: 13px; color: var(--mute); }
