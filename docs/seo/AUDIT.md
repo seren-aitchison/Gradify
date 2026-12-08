@@ -6,13 +6,13 @@ This says what is **eligible** to be indexed. It is not evidence that Google has
 
 | | Pages |
 |---|---|
-| Published HTML pages | 3146 |
-| Indexable (not noindex, not blocked, not an app screen) | 2170 |
+| Published HTML pages | 3138 |
+| Indexable (not noindex, not blocked, not an app screen) | 2162 |
 | In the sitemap | 2162 |
-| Indexable with complete metadata (title, description, canonical, link preview, valid JSON-LD) | 2170 |
-| Indexable with structured data | 2143 |
+| Indexable with complete metadata (title, description, canonical, link preview, valid JSON-LD) | 2162 |
+| Indexable with structured data | 2135 |
 | Indexable and passing every error check | 2162 |
-| Errors | 16 |
+| Errors | 0 |
 | Warnings | 1 |
 
 ## Pages by category
@@ -22,7 +22,7 @@ This says what is **eligible** to be indexed. It is not evidence that Google has
 | key term | 1736 | 878 |
 | topic | 527 | 527 |
 | study plan | 209 | 205 |
-| resource | 113 | 113 |
+| resource | 105 | 105 |
 | private / app | 102 | 0 |
 | lesson | 85 | 84 |
 | tool | 71 | 71 |
@@ -43,14 +43,7 @@ This says what is **eligible** to be indexed. It is not evidence that Google has
 
 ## Errors (CI fails on any)
 
-- 2 × same title as a-level/clearing/index.html
-- 2 × same title as a-level/results-day/index.html
-- 2 × same title as gcse/grade-boundaries/index.html
-- 2 × same title as gcse/results-day/index.html
-- 2 × same description as a-level/clearing/index.html
-- 2 × same description as a-level/results-day/index.html
-- 2 × same description as gcse/grade-boundaries/index.html
-- 2 × same description as gcse/results-day/index.html
+- none
 
 ## Warnings (worth fixing, don't fail CI)
 
