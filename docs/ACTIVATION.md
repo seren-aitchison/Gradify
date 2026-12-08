@@ -55,6 +55,23 @@ with a study pack presses "Try 7 days free" (docs/BILLING.md, "Reverse trial").
 Rehearse it with `node --test tests/evidence-db.test.mjs`. Until it's applied, the wallet still works (it reads packs and
 sessions directly). Making a Proof link fails with a plain message.
 
+### Batch 6: the household link
+
+`20261216120000_household.sql` (after `20261215120000_evidence_and_proof.sql`):
+
+- `household_links`: one link per learner (read own row only; no direct writes), holding a snapshot of the Life Admin
+  tasks they marked to share for this week and next, and the claims made on them.
+- `household_publish()` makes or refreshes the link (dropping claims on tasks that left the snapshot),
+  `household_unclaim()` clears a claim, and `household_revoke()` switches the link off. All three need a signed-in learner.
+- `household_view()` and `household_claim()` are callable without signing in, from `household.html#t=…`. They never
+  return a user id. A claim is a first name (40 characters, `<` and `>` removed), and the first claim on a task stands.
+
+Rehearse it with `node --test tests/household-db.test.mjs`. Until it's applied, Life Admin works in full on the
+learner's account; only "Make the link" fails, with a plain message.
+
+The Alter Ego line in the Morning Door (`alter` in the notification settings) needs the `push-send` function
+redeployed with the updated `_shared/nudges.js`, as for batch 4.
+
 ## 2. Review security and data handling
 
 - **Row-level security:** each new table enables it, and every policy is `user_id = auth.uid()`.

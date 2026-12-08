@@ -108,6 +108,11 @@ function resetHtml(mode) {
 export function wireDailyLoop(view, ctx) {
   view = view.querySelector(".daily-loop, .quiet-day"); if (!view) return;
   const today = local();
+  // arriving from the Wellbeing card (#/today?reset, ?quiet, ?wind): open or point at the one thing asked for
+  const ask = (location.hash.split("?")[1] || "").split("&")[0];
+  if (ask === "reset") { const p = view.querySelector("#reset-panel"), b = view.querySelector("[data-reset-open]"); if (p && b) { p.hidden = false; b.setAttribute("aria-expanded", "true"); p.scrollIntoView({ block: "center" }); } }
+  else if (ask === "quiet") view.querySelector("[data-day-quiet]")?.focus({ preventScroll: false });
+  else if (ask === "wind") view.querySelector(".wind-down")?.scrollIntoView({ block: "start" });
   // a day mode: saved on this device, and with the notification settings so the server sends nothing either
   const setDay = async (mode) => {
     write(DAY_KEY, mode ? { day: today, mode } : null);

@@ -2426,3 +2426,71 @@ a.onb-card.wel-first { text-decoration: none; color: var(--fg); }
 .compass-card { display: grid; grid-template-columns: 36px 1fr auto; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 12px; background: var(--inset, rgba(127, 127, 127, .08)); margin: 0 0 16px; }
 .compass-card > div { display: grid; gap: 2px; }
 @media (max-width: 520px) { .compass-card { grid-template-columns: 36px 1fr; } .compass-card > .pp-btn { grid-column: 1 / -1; } }
+
+/* ---------- support cards: Habits, Wellbeing, Fitness, Life Admin (kit/app/support-views.js) ---------- */
+.sup { max-width: 720px; margin: 0 auto; display: grid; gap: 16px; padding-bottom: 96px; }
+.sup-head { display: grid; gap: 6px; position: relative; padding-right: 52px; }
+.sup-back { position: absolute; right: 0; top: 0; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; color: var(--mute); }
+.sup-back:hover { color: var(--fg); background: var(--inset, rgba(127, 127, 127, .08)); }
+.sup-title { font-size: clamp(24px, 4.5vw, 34px); line-height: 1.15; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+.sup-h { font-size: 18px; margin: 0 0 8px; display: flex; gap: 8px; align-items: center; }
+.sup-sub { color: var(--mute); margin: 0; font-size: 15px; }
+.sup-note { margin: 0; padding: 12px 14px; border-radius: 12px; background: var(--inset, rgba(127, 127, 127, .08)); font-size: 15px; }
+.sup-toast, .sup-reply { min-height: 1.4em; margin: 0; font-weight: 600; font-size: 15px; }
+.sup-card { display: grid; gap: 10px; padding: 18px 20px; border-radius: 16px; }
+.sup-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.sup-row .input { flex: 1 1 200px; min-height: 44px; font-size: 15px; border-radius: 12px; }
+.sup-check { display: flex; gap: 10px; align-items: center; min-height: 44px; font-size: 15px; }
+.sup-check input { width: 20px; height: 20px; }
+.sup-more summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-size: 15px; color: var(--mute); }
+.sup-more[open] { display: grid; gap: 10px; }
+
+.hab-list, .hab-edit, .adm-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.hab-tick { width: 100%; min-height: 52px; display: grid; grid-template-columns: 28px 1fr auto; gap: 12px; align-items: center; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); font: inherit; font-size: 15px; text-align: left; cursor: pointer; }
+.hab-box { width: 24px; height: 24px; border-radius: 8px; border: 2px solid var(--line-strong); display: grid; place-items: center; }
+.hab-box svg { width: 16px; height: 16px; }
+.hab-xp { font-size: 13px; color: var(--mute); font-variant-numeric: tabular-nums; }
+.hab.is-done .hab-box { background: #16a34a; border-color: #16a34a; color: #fff; }
+.hab.is-done .hab-label { color: var(--mute); }
+.hab-edit li { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 44px; }
+.hab-edit label { display: flex; gap: 10px; align-items: center; font-size: 15px; }
+
+.wb-companion { display: grid; grid-template-columns: 120px 1fr; gap: 16px; align-items: center; }
+.companion { color: var(--fg); }
+.companion-body { fill: var(--inset, rgba(127, 127, 127, .08)); }
+.companion-tired .companion-body, .companion-sleeping .companion-body { opacity: .7; }
+@media (prefers-reduced-motion: no-preference) { .companion-bright, .companion-calm { animation: companion-breathe 5s ease-in-out infinite; transform-origin: 50% 90%; } }
+@keyframes companion-breathe { 50% { transform: scale(1.03); } }
+.wb-words { display: flex; flex-wrap: wrap; gap: 8px; }
+.wb-words .pp-btn { text-transform: capitalize; }
+.wb-mixer { display: grid; gap: 6px; }
+.wb-layer { display: grid; grid-template-columns: 110px 1fr; gap: 12px; align-items: center; min-height: 44px; font-size: 15px; }
+.wb-layer input { width: 100%; }
+@media (max-width: 520px) { .wb-companion { grid-template-columns: 1fr; justify-items: center; text-align: center; } }
+
+.fit-clock { font-size: clamp(48px, 12vw, 80px); font-weight: 750; letter-spacing: -.03em; margin: 0; font-variant-numeric: tabular-nums; }
+.recovery { margin: 0 0 16px; }
+
+.adm-add { display: flex; flex-wrap: wrap; gap: 8px; }
+.adm-add .input { flex: 1 1 220px; min-height: 44px; font-size: 15px; border-radius: 12px; }
+.adm-preview { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; padding: 16px; border-radius: 16px; border: 1px solid var(--line); background: var(--panel); }
+.adm-preview label { display: grid; gap: 4px; font-size: 13px; color: var(--mute); }
+.adm-preview label:first-child { grid-column: 1 / -1; }
+.adm-preview .input { min-height: 44px; font-size: 15px; border-radius: 12px; color: var(--fg); }
+.adm-preview .sup-row, .adm-preview .adm-prep, .adm-preview .sup-check { grid-column: 1 / -1; }
+.adm-need { color: #b45309; font-style: normal; font-weight: 650; }
+.adm-task { display: grid; grid-template-columns: 44px 1fr auto auto; gap: 10px; align-items: center; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); transition: opacity .25s, transform .25s; }
+.adm-task.is-late { border-color: rgba(180, 83, 9, .5); }
+.adm-task.is-going { opacity: 0; transform: translateX(16px); }
+.adm-done { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: none; border: 0; cursor: pointer; color: var(--fg); }
+.adm-body { display: grid; gap: 2px; min-width: 0; font-size: 15px; }
+.adm-meta { font-size: 13px; color: var(--mute); }
+.adm-nudge { font-size: 13px; font-weight: 600; }
+.adm-share { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 12px; cursor: pointer; color: var(--mute); position: relative; }
+.adm-share input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+.adm-share:has(input:checked) { color: var(--fg); background: var(--inset, rgba(127, 127, 127, .08)); }
+.adm-share:has(input:focus-visible) { outline: 2px solid currentColor; }
+.adm-qr { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.adm-qr svg { border-radius: 12px; }
+@media (max-width: 520px) { .adm-task { grid-template-columns: 44px 1fr 44px; } .adm-task > .pp-btn { grid-column: 2 / -1; } }
+@media (prefers-color-scheme: dark) { .adm-need { color: #fbbf24; } }

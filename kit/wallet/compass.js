@@ -11,10 +11,12 @@ export const compassTime = (now = Date.now()) => { const d = new Date(now), h = 
 /**
  * One sentence about the week.
  * @param {ReturnType<import("./evidence.js").weekReview>} w
- * @param {{ memory?: { q: string, a: string, at: number }[] }} o past Direction answers, newest first
+ * @param {{ memory?: { q: string, a: string, at: number }[], weather?: { line: string } | null }} o past Direction
+ *   answers, newest first; a Weather Report pattern from the Wellbeing card (kit/cards/wellbeing weatherPattern)
  */
-export function compass(w, { memory = [], now = Date.now() } = {}) {
+export function compass(w, { memory = [], weather = null, now = Date.now() } = {}) {
   if (!w) return null;
+  if (weather?.line) return { kind: "weather", line: weather.line };
   // Compass Memory: an answer from one to three weeks ago, and what changed since
   const past = memory.find((m) => m?.a && now - m.at > 10 * 864e5 && now - m.at < 25 * 864e5);
   if (past && w.accuracy != null && w.month.accuracy != null && w.accuracy - w.month.accuracy >= 0.05 && w.answers >= 20)

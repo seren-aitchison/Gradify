@@ -95,6 +95,8 @@ There are no partner or club pushes ("your pair studied"), because a social obli
 
 **Rest days and Quiet Mode.** "Rest today" on the Morning Door card, and Quiet Mode on Today, save `restDay` / `quietDay` with the learner's notification settings, so nothing is sent that day from the open app or the server. The next day is back to normal without comment.
 
+**Alter Ego days.** Choosing an Alter Ego on the Wellbeing card (`#/wellbeing`) saves `alter: { day, line }` with the notification settings. That morning the Morning Door is the learner's own softer line ("Tired Tina, the drill is 5 minutes today. That's it.") with "You don't have to be your best self today. Just be here.", and the day's plan drops to 5 minutes. It applies to that day only.
+
 The rules live in one file, `kit/intel/nudges.js`. `npm run sync` copies it to `supabase/functions/_shared/nudges.js`, and a test checks the two match, so the browser and the server always agree.
 
 ## Two levels

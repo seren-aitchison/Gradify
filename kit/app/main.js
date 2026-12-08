@@ -10,6 +10,7 @@ import { claimIfReferred, myCode, myStats, linkFor, REWARDS_ON } from "../data/r
 import { publishPanelHtml, wirePublishPanel, renderMyLibrary, renderReview } from "./library-views.js";
 import { dailyLoopHtml, wireDailyLoop, quietHtml, dayMode } from "./daily-views.js";
 import { spineContext, updateFab, renderCards, renderWallet, compassCardHtml } from "./cards-view.js";
+import { renderHabits, renderWellbeing, renderFitness, renderAdmin, recoveryNow, recoveryCardHtml, sessionSound } from "./support-views.js";
 import { compassTime } from "../wallet/compass.js";
 import { savePrefs } from "../core/push.js";
 import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalogue } from "./welcome-view.js";
@@ -232,7 +233,8 @@ mountQuickKeys({ app: location.pathname, store: async () => store });
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
 
 // ---------- Router ----------
-const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute };
+const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
+  habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), fitness: () => renderSupport(renderFitness), admin: () => renderSupport(renderAdmin) };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
 // rainbow line under the one that's open), so each is a short scroll. A pane is an element marked data-pane="id", or
@@ -1192,9 +1194,10 @@ async function renderStudy(arg) {
   // the ledger: the session starts, and a snapshot of what the learner knew, to see what changed by the end
   const before = queue.length && !practice ? learnerMemory({ cards: all, reviews: await store.listReviews(400) }) : null;
   let finished = false, answeredSoFar = 0;
+  if (queue.length) sessionSound(learnerOf(profile), true);   // the Study Soundscape, if the learner chose it (Wellbeing card)
   if (queue.length) record(store, { event: "session_started", site: profile.site, concept: topicKey, source: practice ? "practice" : topicKey ? "topic" : "due", detail: { cards: queue.length } });
   if (queue.length) globalThis.gradifyConsent?.event("flashcard_session_start", { cards: queue.length, mode: practice ? "practice" : topicKey ? "topic" : "due" });   // Google Analytics, with consent (kit/core/consent.js)
-  addEventListener("hashchange", () => { if (!finished && answeredSoFar) record(store, { event: "session_abandoned", site: profile.site, concept: topicKey, detail: { answered: answeredSoFar, of: queue.length } }); }, { once: true });
+  addEventListener("hashchange", () => { if (!finished) sessionSound(learnerOf(profile), false); if (!finished && answeredSoFar) record(store, { event: "session_abandoned", site: profile.site, concept: topicKey, detail: { answered: answeredSoFar, of: queue.length } }); }, { once: true });
   if (!queue.length) {
     view.innerHTML = actionCard({ cls: "empty-action", kicker: "Nothing due", title: topicKey ? "No cards in this topic" : "All caught up", iconSvg: icon("check"),
       why: kb ? "Nothing here is due right now. Practise all of them from the document's Practise button, or come back later." : "Nothing is due right now. Add more notes, or come back later.",
@@ -1261,7 +1264,7 @@ async function renderStudy(arg) {
     const answered = Object.values(results).reduce((a, b) => a + b, 0);
     xp += 10;
     const act = await store.logActivity({ site: profile.site, kind: "session", xp: Math.min(xp, 500), detail: { cards: answered, ...results, practice: Boolean(practice), topic: topicName } });
-    finished = true;
+    finished = true; sessionSound(learnerOf(profile), false);
     // the evidence ledger, silently: no "saved" pop-up (the wallet is a mirror, not a reward)
     if (!practice && answered && act?.id != null) store.logEvidence?.({ event: "drill_completed", site: profile.site, card: "learn", grade: "assessment", ref: `act:${act.id}`, metrics: { items: answered, accuracy: Math.round((1 - results.again / answered) * 1000) / 1000 }, detail: topicName ? { topic: String(topicName).slice(0, 120) } : null });
     logEvent({ act: "studied", href: `${location.pathname}${deckId ? `#/deck/${deckId}` : "#/study"}`, title: topicName || "Flashcards", kind: "flashcards", where: practice ? "Flashcards · practice" : "Flashcards", n: answered, unit: "cards" });
@@ -1505,7 +1508,7 @@ async function renderToday() {
   // the welcome's answers put their actions first (kit/app/welcome.js studySetup), with the first chosen course
   const wel = learnerOf(profile).welcome, welcomeCourse = wel?.subjects?.length ? (await loadCatalogue()).find((c) => c.slug === wel.subjects[0]) || null : null;
   if (mine !== routeSeq) return;
-  const X = spineContext({ s, m: M, profile, learner: learnerOf(profile) });
+  const X = spineContext({ s, m: M, profile, learner: learnerOf(profile), reviews });
   updateFab(X);
   // a Fallow after a Season: the daily loop rests and the wallet is the main surface (kit/wallet/seasons.js)
   if (X.sn.kind === "fallow") { await renderCards(view, spineCtx(X, { reviews })); return; }
@@ -1517,6 +1520,7 @@ async function renderToday() {
     <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
     ${firstRun ? "" : dailyLoopHtml({ s, m: M, ahead, missedCards: missedLately(s.cards, reviews), accuracy: accuracyOf(reviews) })}
     ${!firstRun && compassTime() ? compassCardHtml(X, reviews) : ""}
+    ${firstRun ? "" : recoveryCardHtml(recoveryNow(X, reviews))}
     ${microHtml(s)}
     ${setupCardHtml(learnerOf(profile).welcome, welcomeCourse, { icon, esc })}
     ${trialBannerHtml()}
@@ -1885,10 +1889,13 @@ async function renderTopic(arg) {
 const spineCtx = (x, extra = {}) => ({ x, store, toast, rerender, reviews: [], ...extra,
   saveLearner: async (patch) => { await saveLearner(store, patch); profile = await store.getProfile(); },
   // a Fallow pauses the daily loop, notifications included (kit/intel/nudges.js fallowUntil)
+  intel: () => intelOf(learnerOf(profile)),
+  // an Alter Ego day softens the morning notification too (kit/intel/nudges.js alter)
+  setAlter: async (alter) => { const n = intelOf(learnerOf(profile)).notify; if (!n) return; const next = { ...n, alter }; await saveIntel({ notify: next }); if (next.on) await savePrefs(store, next).catch(() => {}); },
   setFallow: async (day) => { const n = intelOf(learnerOf(profile)).notify; if (!n) return; const next = { ...n, fallowUntil: day || null }; await saveIntel({ notify: next }); if (next.on) await savePrefs(store, next).catch(() => {}); } });
 async function spineData() {
   const [s, m, events, reviews] = await Promise.all([stats(), model({ autoMove: false }).catch(() => null), store.listEvents?.(800).catch(() => []) ?? [], store.listReviews(2000).catch(() => [])]);
-  return { x: spineContext({ s, m, profile, learner: learnerOf(profile), events }), reviews };
+  return { x: spineContext({ s, m, profile, learner: learnerOf(profile), events, reviews }), reviews };
 }
 async function renderCardsRoute() {
   const mine = routeSeq, { x, reviews } = await spineData(); if (mine !== routeSeq) return;
@@ -1898,6 +1905,11 @@ async function renderWalletRoute() {
   const mine = routeSeq, { x, reviews } = await spineData(); if (mine !== routeSeq) return;
   updateFab(x); await renderWallet(view, spineCtx(x, { reviews }));
   if (location.hash.endsWith("#seasons")) view.querySelector("#seasons")?.scrollIntoView({ block: "start" });
+}
+// the support cards (kit/app/support-views.js): Habits, Wellbeing, Fitness, Life Admin
+async function renderSupport(draw) {
+  const mine = routeSeq, { x, reviews } = await spineData(); if (mine !== routeSeq) return;
+  updateFab(x); await draw(view, spineCtx(x, { reviews }));
 }
 async function renderProgress() {
   const s = await stats();

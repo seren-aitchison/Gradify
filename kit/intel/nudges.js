@@ -19,7 +19,7 @@ export const KINDS = {
 };
 // doorMinute: a time the learner chose (minutes since midnight), or null to learn it. restDay / quietDay: a day (YYYY-MM-DD)
 // they chose "rest today" or turned on Quiet Mode: nothing at all is sent that day.
-export const DEFAULT_PREFS = { on: false, digestHour: 8, doorMinute: null, quietFrom: 21 * 60 + 30, quietTo: 8 * 60, cap: 1, restDay: null, quietDay: null, fallowUntil: null, kinds: { digest: true, fading: true, deadline: true, session: true } };
+export const DEFAULT_PREFS = { on: false, digestHour: 8, doorMinute: null, quietFrom: 21 * 60 + 30, quietTo: 8 * 60, cap: 1, restDay: null, quietDay: null, fallowUntil: null, alter: null, kinds: { digest: true, fading: true, deadline: true, session: true } };
 // one a day, whatever an older setting said
 export const prefsOf = (p) => ({ ...DEFAULT_PREFS, ...(p || {}), cap: 1, kinds: { ...DEFAULT_PREFS.kinds, ...(p?.kinds || {}) } });
 
@@ -80,7 +80,8 @@ export function decideNudges(s, { now = Date.now(), tz = "Europe/London", prefs,
     out.push({ kind: "deadline", title: `Tomorrow: ${s.deadlinesTomorrow[0].title}`, body: s.deadlinesTomorrow.length > 1 ? `And ${s.deadlinesTomorrow.length - 1} more. Your plan has time set aside.` : "Your plan has time set aside today. Tap to see it.", url: "app.html#/plan?n=deadline", tag: "deadline" });
   const door = doorMinute(p, s.usualMinute);
   if (want("digest") && minute >= door && minute < door + 120) {
-    const d = morningDoor(s);
+    // an Alter Ego day (the Wellbeing card): the softer line the learner chose, and nothing else asked of them
+    const d = p.alter?.day === day && p.alter.line ? { state: "alter", title: String(p.alter.line).slice(0, 90), body: "You don't have to be your best self today. Just be here.", url: "app.html#/today?n=door" } : morningDoor(s);
     out.unshift({ kind: "digest", state: d.state, title: d.title, body: d.body, url: `${d.url}&state=${d.state}`, tag: "digest" });
   }
   if (want("fading") && s.fading?.length && minute >= 12 * 60)

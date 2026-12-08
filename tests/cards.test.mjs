@@ -22,14 +22,16 @@ test("every manifest has what the minutes ask for", () => {
 test("cards are earned one at a time: Learn first, the second after 5 sessions, nothing pushed", () => {
   const first = cardStates({ sessions: 0 });
   assert.deepEqual(ids(first, "active"), ["learn"]);
-  assert.deepEqual(ids(first, "locked"), ["qualifications", "habits"]);
+  assert.deepEqual(ids(first, "locked"), ["qualifications", "habits", "fitness", "wellbeing", "life_admin"]);
   assert.deepEqual(ids(first, "hidden"), ["compliance"], "an institution card nobody assigned isn't shown");
   const five = cardStates({ sessions: 5, course: "A-level Biology" });
-  assert.deepEqual(ids(five, "available"), ["qualifications", "habits"]);
+  assert.deepEqual(ids(five, "available"), ["qualifications", "habits", "life_admin"], "load cards wait for load");
+  assert.deepEqual(ids(cardStates({ sessions: 1, load: { fitness: true, wellbeing: true } }), "available"), ["fitness", "wellbeing"], "earned by load, not by counting");
+  assert.deepEqual(ids(cardStates({ sessions: 0, using: ["life_admin"] }), "active"), ["learn", "life_admin"], "a first Life Admin task makes the card");
   assert.match(five.find((c) => c.id === "qualifications").prompt, /^You're revising for A-level Biology\./);
   assert.deepEqual(ids(cardStates({ sessions: 5, added: ["habits"] }), "active"), ["learn", "habits"], "added, never auto-added");
   assert.deepEqual(ids(cardStates({ assigned: ["compliance"] }), "active"), ["learn", "compliance"]);
-  assert.ok(ids(first, "coming_soon").includes("fitness"));
+  assert.deepEqual(ids(first, "coming_soon"), ["career"]);
 });
 
 test("the selector's states: hidden, one card, a second earned (a dot, never a number), three or more", () => {
@@ -53,7 +55,7 @@ test("the primary card and the stack order", () => {
   assert.equal(primaryOf(cardStates({}), { chosen: "habits" }), "learn", "only an active card");
   const order = stackOrder(st, { primary: "habits", lastUsed: { qualifications: 5 } }).map((c) => [c.id, c.status, c.untouched]);
   assert.deepEqual(order.slice(0, 3), [["habits", "active", false], ["qualifications", "active", false], ["learn", "active", true]], "primary, then recent, then untouched (receding)");
-  assert.equal(order.at(-1)[1], "coming_soon");
+  assert.equal(order.at(-1)[1], "locked");
   assert.ok(!order.some((c) => c[1] === "hidden"));
 });
 
@@ -61,7 +63,8 @@ test("each card has one action for today", () => {
   assert.deepEqual(learnFace({ top: { title: "Cell Transport", mins: 12, href: "#/study/t:x" } }).action, "Today: 12 min on Cell Transport");
   assert.equal(learnFace({ due: 30 }).action, "Today: 4 min of reviews");
   assert.equal(learnFace({}).href, "#/new");
-  assert.match(habitsFace({ due: 2 }).action, /2 habits/);
+  assert.equal(habitsFace({ due: 2 }).action, "Today: 2 small things on the Starter Board");
+  assert.equal(habitsFace({ due: 2 }).href, "#/habits");
   assert.equal(qualificationsFace({ deadline: { title: "UCAS", days: 1 } }).action, "UCAS: tomorrow");
 });
 

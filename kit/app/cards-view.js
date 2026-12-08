@@ -14,6 +14,10 @@ import { seasonNow, PRESETS, newSeason, endSeason, endFallow, examSuggestion, se
 import { compass, direction } from "../wallet/compass.js";
 import { qrSvg } from "../wallet/qr.js";
 import { momentum } from "../game/self.js";
+import { weatherPattern, wellbeingEarned, todayWord, alterToday } from "../cards/wellbeing/index.js";
+import { board } from "../cards/habits/starter.js";
+import { adminView } from "../cards/life_admin/index.js";
+import { hoursByDay, fitnessEarned, recovery } from "../cards/fitness/index.js";
 
 const ev_ = (n, p) => globalThis.gradifyConsent?.event(n, p);
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
@@ -21,15 +25,27 @@ const link = (label, href, primary = false, attrs = "") => `<a class="btn ${prim
 const fmtDay = (d) => new Date(`${d}T12:00:00`).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
 
 /** What the cards and wallet need, from what the app already loads. */
-export function spineContext({ s, m = null, profile, learner, events = [] }) {
+export function spineContext({ s, m = null, profile, learner, events = [], reviews = [] }) {
   const sessions = (s.acts || []).filter((a) => a.kind === "session" && !a.detail?.practice && a.detail?.cards > 0).length;
   const c = learner.cards || {}, seasons = learner.seasons || [];
-  const states = cardStates({ sessions, added: c.added || [], assigned: c.assigned || [], course: learner.welcome?.focus || null });
+  const load = loadSignals({ s, profile, reviews });
+  const states = cardStates({ sessions, added: c.added || [], assigned: c.assigned || [], course: learner.welcome?.focus || null,
+    load: { fitness: fitnessEarned(load), wellbeing: wellbeingEarned(load) }, using: (learner.admin?.tasks || []).length ? ["life_admin"] : [] });
   const sn = seasonNow(seasons);
   const primary = primaryOf(states, { chosen: c.primary || null, season: sn.kind === "season" ? sn.season.card : null });
   const ev = evidenceFrom({ docs: s.docs || [], cards: s.cards || [], activity: s.acts || [], events });
   const dl = (m?.deadlines || []).map((d) => ({ title: d.title, days: Math.round((Date.parse(`${d.day}T12:00`) - Date.parse(`${m.today}T12:00`)) / 864e5) })).filter((d) => d.days >= 0).sort((a, b) => a.days - b.days)[0] || null;
-  return { s, m, profile, learner, sessions, states, seasons, sn, primary, ev, deadline: dl, lastUsed: c.lastUsed || {} };
+  return { s, m, profile, learner, sessions, states, seasons, sn, primary, ev, deadline: dl, lastUsed: c.lastUsed || {}, load };
+}
+const dk = (t) => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+/** Study load from what the learner already has (never a diagnosis): long days, late nights, runs of days, the exam. */
+export function loadSignals({ s, profile = {}, reviews = [], now = Date.now() }) {
+  const hours = hoursByDay(reviews.map((r) => ({ at: r.at || r.reviewed_at || r.created_at })), { now });
+  const days = new Set(Object.keys(s.byDay || {}));
+  let streakDays = 0; for (let i = 0; i < 30 && days.has(dk(now - i * 864e5)); i++) streakDays++;
+  const late = new Set((s.acts || []).map((a) => new Date(Date.parse(a.at || a.created_at))).filter((d) => now - d < 7 * 864e5 && (d.getHours() >= 23 || d.getHours() < 3)).map((d) => dk(+d)));
+  const examIn = profile.exam_date ? Math.round((Date.parse(`${profile.exam_date}T12:00`) - Date.parse(`${dk(now)}T12:00`)) / 864e5) : null;
+  return { longestDayH: Math.max(0, ...Object.values(hours)), todayH: hours[dk(now)] || 0, longDay: (hours[dk(now)] || 0) >= 4, lateNights: late.size, streakDays, examIn };
 }
 
 // ---------- the card selector ----------
@@ -47,6 +63,11 @@ async function faceOf(id, x) {
   const c = cardById(id); if (!c?.module) return null;
   const mod = await c.module(), top = x.m?.prio?.items?.[0];
   const academic = x.learner.academic || {};
+  const wb = x.learner.wellbeing || {}, alter = alterToday(wb);
+  if (id === "habits") { const b = board(x.learner.habits || {}, { alter: Boolean(alter) }).filter((h) => h.on); return mod.todayFace({ due: b.filter((h) => !h.done).length, done: b.filter((h) => h.done).length }); }
+  if (id === "wellbeing") return mod.todayFace({ word: todayWord(wb), alter });
+  if (id === "fitness") return mod.todayFace({ rec: recovery({ today: { hours: x.load?.todayH || 0, drop: null }, examIn: x.load?.examIn ?? null }) });
+  if (id === "life_admin") return mod.todayFace({ view: adminView(x.learner.admin || {}) });
   return mod.todayFace({
     top: top ? { title: top.title, mins: top.mins, href: top.href, why: top.why } : null, due: x.s.due?.length || 0, cards: x.s.cards?.length || 0,
     offering: academic.offering?.name || null, deadline: x.deadline,
@@ -139,7 +160,7 @@ export async function renderWallet(view, ctx) {
   const x = ctx.x, reviews = ctx.reviews || [], subject = x.learner.welcome?.focus || null;
   const prof = livingProfile({ ev: x.ev, reviews, subject }), pog = proofOfGrowth(reviews), last = latestArtifact(x.ev);
   const wk = weekReview({ ev: x.ev, reviews }), memory = x.learner.compass || [];
-  const comp = compass(wk, { memory }), q = direction(wk, { weeksActive: weeksActive(x.s.byDay) });
+  const comp = compass(wk, { memory, weather: weatherOf(x) }), q = direction(wk, { weeksActive: weeksActive(x.s.byDay) });
   const answered = memory.find((m) => m.week === wk.from);
   const cal = seasonCalendar(x.seasons);
   const links = ctx.store.mode === "cloud" ? await ctx.store.db.from("proof_links").select("token,title,fields,created_at,expires_at,revoked_at,views").order("created_at", { ascending: false }).limit(20).then((r) => r.data || [], () => []) : [];
@@ -239,9 +260,12 @@ function wireWallet(view, ctx, { wk, q }) {
   });
 }
 
+// the days with learning past 10pm, for the Weather Report's pattern
+const lateDays = (acts = []) => new Set(acts.map((a) => new Date(Date.parse(a.at || a.created_at))).filter((d) => d.getHours() >= 22).map((d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`));
+const weatherOf = (x) => weatherPattern(x.learner.wellbeing || {}, { late: lateDays(x.s.acts) });
 /** Today, Sunday evening: the Compass in one line (the wallet has it all week). */
 export function compassCardHtml(x, reviews) {
-  const c = compass(weekReview({ ev: x.ev, reviews }), { memory: x.learner.compass || [] });
+  const c = compass(weekReview({ ev: x.ev, reviews }), { memory: x.learner.compass || [], weather: weatherOf(x) });
   if (!c) return "";
   return `<aside class="daily compass-card"><span class="ten-win-ico" aria-hidden="true">${icon("compass") || icon("sparkles")}</span><div><b>This week</b><span class="small">${esc(c.line)}</span></div>${link("Open your wallet", "#/wallet")}</aside>`;
 }

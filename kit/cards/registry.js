@@ -4,7 +4,9 @@
 // kit/cards/<id>/ and never imports another card's folder (tests/cards.test.mjs checks), so a fitness change ships
 // without touching learn/. Cards share only kit/cards/shared/ and the evidence ledger.
 //   status        active | available | locked | coming_soon (and hidden: an institution card nobody assigned)
-//   trigger       what earns it: { kind: "always" } | { kind: "sessions", count } | { kind: "assigned" } | { kind: "none" }
+//   trigger       what earns it: { kind: "always" } | { kind: "sessions", count } | { kind: "load", signal } (study load,
+//                 never a diagnosis) | { kind: "assigned" } | { kind: "none" }. A card with something in it already
+//                 (a Life Admin task) is active.
 //   requires      cards that must be active first
 //   prompt        the one-line contextual offer when it's earned (state 3 of the selector)
 
@@ -19,20 +21,26 @@ export const CARDS = [
     evidence: ["habit_done"], shareable: false, owner: "self", widgets: ["habit_grid"], module: () => import("./habits/index.js"),
     prompt: () => "Five sessions in. Want to track the small habits around them too?" },
   { id: "career", name: "Career", icon: "briefcase", colour: "#f59e0b", status: "coming_soon", trigger: { kind: "none" }, requires: ["learn"], evidence: [], shareable: true, owner: "self", widgets: [] },
-  { id: "fitness", name: "Fitness", icon: "heart", colour: "#ef4444", status: "coming_soon", trigger: { kind: "none" }, requires: [], evidence: [], shareable: false, owner: "self", widgets: [] },
-  { id: "wellbeing", name: "Wellbeing", icon: "sun", colour: "#a78bfa", status: "coming_soon", trigger: { kind: "none" }, requires: [], evidence: [], shareable: false, owner: "self", widgets: [] },
-  { id: "life_admin", name: "Life Admin", icon: "calendar", colour: "#14b8a6", status: "coming_soon", trigger: { kind: "none" }, requires: [], evidence: [], shareable: false, owner: "self", widgets: [] },
+  { id: "fitness", name: "Fitness", icon: "dumbbell", colour: "#ef4444", status: "available", trigger: { kind: "load", signal: "fitness" }, requires: ["learn"],
+    evidence: ["habit_done"], shareable: false, owner: "self", widgets: ["recovery_trend"], module: () => import("./fitness/index.js"),
+    prompt: () => "Long study days and an exam coming up. Want a card that tells you when a 10-minute walk would help more than another hour?" },
+  { id: "wellbeing", name: "Wellbeing", icon: "sun", colour: "#a78bfa", status: "available", trigger: { kind: "load", signal: "wellbeing" }, requires: ["learn"],
+    evidence: [], shareable: false, owner: "self", widgets: ["weather"], module: () => import("./wellbeing/index.js"),
+    prompt: () => "You've been going hard lately. Want a quieter card for how your head's doing? One word a day, no forms." },
+  { id: "life_admin", name: "Life Admin", icon: "checklist", colour: "#14b8a6", status: "available", trigger: { kind: "sessions", count: 5 }, requires: ["learn"],
+    evidence: ["habit_done"], shareable: true, owner: "self", widgets: ["tasks_due"], module: () => import("./life_admin/index.js"),
+    prompt: () => "Got life admin piling up? Type one thing and Gradify fills in the rest." },
   { id: "compliance", name: "Work training", icon: "shield", colour: "#64748b", status: "locked", trigger: { kind: "assigned" }, requires: [], evidence: ["lesson_completed"], shareable: false, owner: "institution", widgets: [] },
 ];
 export const cardById = (id) => CARDS.find((c) => c.id === id) || null;
 
 /**
  * Each card's status for this learner.
- * @param {{ sessions?: number, added?: string[], assigned?: string[] }} ctx
+ * @param {{ sessions?: number, added?: string[], assigned?: string[], load?: { fitness?: boolean, wellbeing?: boolean }, using?: string[] }} ctx
  * @returns {{ id, name, icon, colour, status: "active"|"available"|"locked"|"coming_soon"|"hidden", prompt?: string }[]}
  */
 export function cardStates(ctx = {}, cards = CARDS) {
-  const sessions = ctx.sessions || 0, added = new Set(ctx.added || []), assigned = new Set(ctx.assigned || []);
+  const sessions = ctx.sessions || 0, added = new Set([...(ctx.added || []), ...(ctx.using || [])]), assigned = new Set(ctx.assigned || []), load = ctx.load || {};
   const out = new Map();
   for (const c of cards) {
     let status;
@@ -40,7 +48,8 @@ export function cardStates(ctx = {}, cards = CARDS) {
     else if (c.trigger.kind === "assigned") status = assigned.has(c.id) ? "active" : "hidden";
     else if (c.trigger.kind === "always") status = "active";
     else {
-      const met = c.trigger.kind === "sessions" && sessions >= c.trigger.count && c.requires.every((r) => out.get(r)?.status === "active");
+      const earned = c.trigger.kind === "sessions" ? sessions >= c.trigger.count : c.trigger.kind === "load" ? Boolean(load[c.trigger.signal]) : false;
+      const met = (earned || (ctx.using || []).includes(c.id)) && c.requires.every((r) => out.get(r)?.status === "active");
       status = !met ? "locked" : added.has(c.id) ? "active" : "available";
     }
     out.set(c.id, { id: c.id, name: c.name, icon: c.icon, colour: c.colour, status, ...(status === "available" && c.prompt ? { prompt: c.prompt(ctx) } : {}) });

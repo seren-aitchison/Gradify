@@ -1,8 +1,8 @@
-// The Habits card: the habits board on the Journey page (kit/game/habits-view.js). Today's one action.
+// The Habits card: the Starter Board (./starter.js) on #/habits. Today's one action.
 import { face } from "../shared/face.js";
 
 export function habitsFace({ due = 0, done = 0 } = {}) {
-  if (due) return face(`Today: ${due} ${due === 1 ? "habit" : "habits"} to tick off`, "journey.html#habits", { cta: "Open habits" });
-  return face(done ? "Today's habits are done" : "Pick one small habit to start with", "journey.html#habits", { cta: done ? "See the board" : "Choose one" });
+  if (due) return face(`Today: ${due} small ${due === 1 ? "thing" : "things"} on the Starter Board`, "#/habits", { cta: "Open the board", why: "The bare minimum. No judgement." });
+  return face(done ? "Today's board is done. Look at you." : "Your Starter Board is ready", "#/habits", { cta: done ? "See the board" : "Open it" });
 }
 export { habitsFace as todayFace };

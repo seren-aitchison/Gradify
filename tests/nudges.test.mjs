@@ -84,3 +84,14 @@ test("the server copy matches the browser's rules", async () => {
   const b = await readFile(new URL("../supabase/functions/_shared/nudges.js", import.meta.url), "utf8");
   assert.equal(a, b, "run npm run sync");
 });
+
+test("an Alter Ego day softens the Morning Door to the learner's own line, and only on that day", () => {
+  const alter = { day: "2026-11-13", line: "Tired Tina, the drill is 5 minutes today. That's it." };
+  const n = decideNudges(s, { now: at(8, 30), prefs: { on: true, alter } });
+  assert.equal(n.length, 1);
+  assert.equal(n[0].title, alter.line);
+  assert.equal(n[0].body, "You don't have to be your best self today. Just be here.");
+  assert.match(n[0].url, /state=alter/);
+  const next = decideNudges(s, { now: at(8, 30) + 864e5, prefs: { on: true, alter } });
+  assert.notEqual(next[0]?.title, alter.line, "tomorrow is a normal day");
+});

@@ -116,6 +116,13 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `direction_answered` | `kit/app/cards-view.js`, the Compass's Direction question (what's typed is never sent) | none |
 | `proof_link_created`, `proof_link_revoked` | `kit/app/cards-view.js`, Share my progress | `fields`, `days` on create |
 | `proof_page_open` | `proof.html` | `fields` (how many) |
+| `habit_ticked`, `habit_added`, `habit_suggestion` | `kit/app/support-views.js`, the Starter Board (`#/habits`); never the habit's name | `own` on tick; `id`, `accepted` on a suggestion |
+| `weather_report`, `alter_ego` | `kit/app/support-views.js`, the Wellbeing card; never the word itself | `heavy` (true or false); `id` (`tired`, `anxious`, `overwhelmed`, `off`) |
+| `soundscape_play` | `kit/app/support-views.js`, the Study Soundscape | `preset` |
+| `recovery_started`, `recovery_done`, `recovery_skipped` | `kit/app/support-views.js`, the Fitness card | `kind` (`stop`, `walk`, `sleep`, `start`) |
+| `admin_task_added`, `admin_task_done`, `admin_checklist` | `kit/app/support-views.js`, Life Admin; never the task's title | `type`, `edited`, `dated` on add; `id`, `tasks` for a checklist |
+| `household_published`, `household_revoked` | `kit/app/support-views.js`, the household link | `tasks` on publish |
+| `household_claim` | `household.html`; never the name typed | `ok` |
 
 Pricing page visits are `page_view`s of `/pricing.html`.
 

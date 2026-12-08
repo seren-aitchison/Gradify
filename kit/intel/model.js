@@ -28,7 +28,9 @@ export async function loadModel(store, profile, { courseNext = [], courses = [],
   const learner = learnerOf(profile), chosen = intelOf(learner);
   // the Re-entry Ramp (kit/intel/daily.js): after a gap, shorter days for a week or two, never announced
   const ramp = reentry([...activity.map((a) => a.at || a.created_at), ...reviews.map((r) => r.at || r.created_at)].filter(Boolean).map((t) => dayKey(Date.parse(t))), now);
-  const dailyMinutes = rampMinutes(profile.daily_minutes || 20, ramp);
+  // an Alter Ego day (kit/cards/wellbeing): today's drill is 5 minutes, whatever the plan said
+  const alterDay = learner.wellbeing?.alter?.day === dayKey(now);
+  const dailyMinutes = rampMinutes(profile.daily_minutes || 20, alterDay ? { minutes: 5 } : ramp);
   const concepts = learnerMemory({ cards, reviews, docs, examDate: profile.exam_date || null, now });
   const preds = predictions({ concepts, cards, reviews, blocks, examDate: profile.exam_date || null, dailyMinutes, now });
   const today = dayKey(now);

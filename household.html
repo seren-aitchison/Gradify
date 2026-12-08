@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>This week at home · Gradify</title>
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="A household's shared jobs for this week, from Gradify Life Admin: claim one by name, no account needed.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gradify">
+  <meta property="og:title" content="This week at home, on Gradify">
+  <meta property="og:description" content="Shared household jobs: claim one by name.">
+  <meta property="og:image" content="https://getgradify.com/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/icons/favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/kit/styles/base.css">
+  <script src="/kit/core/theme-boot.js"></script>
+  <style>
+    body { background: var(--bg); }
+    .top { max-width: 760px; margin: 0 auto; padding: 18px 16px 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .brand { font-weight: 800; font-size: 19px; color: var(--fg); text-decoration: none; letter-spacing: -.01em; }
+    main { max-width: 760px; margin: 0 auto; padding: 28px 16px 80px; display: grid; gap: 18px; }
+    .kicker { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); margin: 0; }
+    h1 { font-size: clamp(28px, 5vw, 40px); letter-spacing: -.02em; line-height: 1.1; margin: 6px 0; text-wrap: balance; }
+    h2 { font-size: 17px; margin: 0 0 6px; }
+    .sub, .fine { color: var(--mute); margin: 0; }
+    .fine { font-size: 13px; }
+    .box { border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 18px 20px; }
+    ul.jobs { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+    ul.jobs li { display: flex; justify-content: space-between; align-items: center; gap: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 12px 14px; }
+    .job-t { font-weight: 650; display: block; }
+    .who { color: #15803d; font-weight: 650; }
+    @media (prefers-color-scheme: dark) { .who { color: #4ade80; } }
+    .pp-btn { min-height: 44px; font-size: 15px; border-radius: 12px; padding: 0 16px; }
+    .name { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .name input { min-height: 44px; font-size: 15px; border-radius: 12px; border: 1px solid var(--line); padding: 0 12px; background: var(--bg); color: var(--fg); }
+    .qr { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+    .qr svg { border-radius: 12px; }
+    .empty { text-align: center; padding: 40px 0; }
+  </style>
+</head>
+<body>
+  <header class="top"><a class="brand" href="/">Gradify</a></header>
+  <main id="home" aria-live="polite"><p class="sub">Opening…</p></main>
+  <script type="module">
+    // The household link (kit/cards/life_admin, supabase/migrations/20261216120000_household.sql): this week's shared
+    // jobs and who's handling them. Anyone with the link can claim one by name, no account. Never shows whose it is.
+    import { SUPABASE_URL, SUPABASE_ANON_KEY } from "/gradify.config.js";
+    import { qrSvg } from "/kit/wallet/qr.js";
+    const root = document.getElementById("home");
+    const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const day = (d) => new Date(`${d}T12:00:00`).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "short" });
+    const ga = (n, p = {}) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
+    const token = new URLSearchParams(location.hash.slice(1)).get("t");
+    const NAME = "gradify-household-name";
+    const rpc = async (fn, args) => {
+      const res = await fetch(`${SUPABASE_URL}/rest/v1/rpc/${fn}`, { method: "POST", headers: { apikey: SUPABASE_ANON_KEY, Authorization: `Bearer ${SUPABASE_ANON_KEY}`, "Content-Type": "application/json" }, body: JSON.stringify(args) });
+      return res.ok ? res.json() : null;
+    };
+    async function draw(note = "") {
+      let r = null;
+      if (token && /^[\w-]{8,64}$/.test(token) && SUPABASE_URL) { try { r = await rpc("household_view", { p_token: token }); } catch { r = null; } }
+      if (!r?.ok) { root.innerHTML = `<div class="empty"><h1>Nothing to show here</h1><p class="sub">This link doesn't open a household page. It may have been switched off, or cut short when it was copied.</p></div>`; return; }
+      const s = r.snapshot || {}, claims = r.claims || {}, me = localStorage.getItem(NAME) || "";
+      const tasks = (s.tasks || []).slice().sort((a, b) => String(a.due).localeCompare(String(b.due)));
+      document.title = `${s.title || "This week at home"} · Gradify`;
+      root.innerHTML = `
+        <div><p class="kicker">Household</p><h1>${esc(s.title || "This week at home")}</h1><p class="sub">Tap "I'll do it" to take a job. First name only is fine: no account needed.</p></div>
+        ${tasks.length ? `<form class="name" data-name><label for="nm">Your name</label><input id="nm" maxlength="40" autocomplete="given-name" value="${esc(me)}" placeholder="e.g. Sam"></form>
+        <ul class="jobs">${tasks.map((t) => `<li><div><span class="job-t">${esc(t.title)}</span><span class="fine">${esc(day(t.due))}${t.cost ? ` · £${esc(t.cost)}` : ""}</span></div>
+          ${claims[t.id] ? `<span class="who">${esc(claims[t.id].name)} has this</span>` : `<button type="button" class="pp-btn" data-claim="${esc(t.id)}">I'll do it</button>`}</li>`).join("")}</ul>`
+          : `<section class="box"><p class="sub">Nothing shared for this week. Nice.</p></section>`}
+        <p class="fine" role="status">${esc(note)}</p>
+        <section class="box qr">${qrSvg(location.href, { label: "QR code for this page", size: 132 })}<p class="fine">Scan to open this on another phone. Updated ${new Date(r.updated_at).toLocaleDateString("en-GB", { day: "numeric", month: "long" })}. The person who shared it can switch it off at any time.</p></section>`;
+    }
+    root.addEventListener("click", async (e) => {
+      const b = e.target.closest("[data-claim]"); if (!b) return;
+      const input = root.querySelector("#nm"), name = (input?.value || "").trim();
+      if (!name) { input?.focus(); root.querySelector("[role=status]").textContent = "Add your name first, so everyone knows who's on it."; return; }
+      localStorage.setItem(NAME, name.slice(0, 40)); b.disabled = true;
+      let r = null; try { r = await rpc("household_claim", { p_token: token, p_task: b.dataset.claim, p_name: name }); } catch { r = null; }
+      ga("household_claim", { ok: Boolean(r?.ok) });
+      await draw(r?.ok ? "It's yours. Thanks." : r?.reason === "taken" ? `${r.name || "Someone"} got there first.` : "That didn't go through. Try again in a moment.");
+    });
+    draw();
+  </script>
+</body>
+</html>
