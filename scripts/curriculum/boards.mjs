@@ -366,7 +366,10 @@ own words, never 8 words in a row from it (the checker refuses it). Match the le
    patch instead (rule 1). Never repeat what the nearest lesson's outline already teaches. A new title must not be any
    existing lesson's title. REQ: lines: the nearest lesson's AQA statements it really teaches, else the REQ ids listed
    with its points (each REQ's terms must appear in the lesson). Never a REQ the lesson doesn't teach.
-3. Exam ids: EXAM<marks>#NEW-e1, #NEW-e2, … (real ids are given on publishing). Diagrams: reuse a D: line shown here.
+3. LV: "GCSE · …", "A level · …" or "Level 3 · <course>" (BTEC National, Cambridge Advanced National), spelt as in
+   the lessons shown. A board specification's SRC: line: name the document and section; its link and date are filled in for you.
+   Other SRC: lines: only a page you know exists at that exact link (an OpenStax section, an NHS page…); never guess a URL.
+   Exam ids: EXAM<marks>#NEW-e1, #NEW-e2, … (real ids are given on publishing). Diagrams: reuse a D: line shown here.
 ${api ? `4. Reply with the draft only: every patch and lesson, one after another, and nothing else (no preamble, no code fence).
    A checker runs the lesson gates on it and sends back anything to fix.` : `4. One Write call: all patches and lessons, one after another, to ${draft}
 5. Run: node scripts/curriculum/boards.mjs check ${n} --subject ${SUBJECT}
@@ -414,6 +417,31 @@ function packets() {
   console.log(`writer prompt: "Read ${path.relative(root, DIR)}/write-NN.md in one call and follow it exactly."  Then: boards.mjs ship`);
 }
 
+/** one spelling of each level, as the published lessons use it: "A level · AS and A level", "Level 3 · BTEC National" */
+const levelLine = (line) => {
+  let v = line.replace(/^LV:\s*/, "").replace(/\bA-level\b/g, "A level");
+  if (/^(BTEC National|Cambridge Advanced National)/.test(v)) v = `Level 3 · ${v}`;
+  v = v.replace(/^A level · Level 3$/, "A level and Level 3");
+  return `LV: ${v}`;
+};
+
+/** a board specification's SRC: line gets that document's real link and the date it was read (writers can't know either),
+ *  matched through the lesson's own REQ: lines: by the code in the citation, else by the board */
+let SRCS;
+function fixSources(text) {
+  SRCS ??= (() => { const f = path.join(DIR, "srcs.json"); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : {}; })();
+  return text.split(/\n(?=## )/).map((L) => {
+    const specs = [...new Set([...L.matchAll(/^REQ:\s*([^:\s]+):/gm)].map((m) => m[1]))].filter((x) => SRCS[x]);
+    return L.replace(/^SRC: ([^|\n]+?) \| standard \| [^|\n]* \| \S+$/gm, (line, cite) => {
+      if (/^AQA\b/.test(cite)) return line;
+      const low = cite.toLowerCase(), codes = (id) => id.match(/[a-z]?\d{3,4}/g) || [];
+      const pick = specs.find((x) => codes(x).some((c) => low.includes(c))) ||
+        (([...m]) => m.length === 1 ? m[0] : null)(specs.filter((x) => low.startsWith(SRCS[x].board.split(/[\s/]/)[0].toLowerCase())));
+      return pick ? `SRC: ${cite} | standard | ${SRCS[pick].date} | ${SRCS[pick].url}` : line;
+    });
+  }).join("\n");
+}
+
 /** a draft (patches and whole lessons) → whole lessons, each patch merged into the lesson's current source */
 function assemble(s, draftText) {
   const out = [], problems = [];
@@ -449,7 +477,9 @@ function assemble(s, draftText) {
     if (L.filter((x) => /^O:/.test(x)).length !== nObj + lines.filter((x) => /^O:/.test(x)).length) problems.push(`${id}: objectives lost`);
     out.push(L.join("\n"));
   }
-  return { text: out.join("\n\n"), problems };
+  const text = fixSources(out.join("\n\n")).replace(/^LV:.*$/gm, levelLine);
+  for (const m of text.matchAll(/^LV:\s*(.*)$/gm)) if (!/^(GCSE|A level|Level 3)\b/.test(m[1])) problems.push(`"LV: ${m[1]}": write GCSE · …, A level · … or Level 3 · <course>`);
+  return { text, problems };
 }
 
 // ---------- check: a writer's draft passes the lesson gates and copies no board's wording ----------
@@ -640,17 +670,20 @@ function catalogue() {
 const slug = (x) => String(x || "s").toLowerCase().replace(/[()]/g, "").trim().replace(/[^a-z0-9.]+/g, "-").replace(/^-|-$/g, "") || "s";
 function boardSpecs(file = args[1]) {
   if (!file || !fs.existsSync(file)) throw new Error("usage: boards.mjs specs <the subject tab as CSV> [--subject biology]");
-  const rows = table(file), bySpec = new Map(), sids = {}, n = new Map();
+  const rows = table(file), bySpec = new Map(), sids = {}, srcs = {}, n = new Map();
   for (const [i, r] of rows.entries()) {
     if (r["Exam board / body"] === "AQA") continue;
     const spec = specIdOf(r, SUBJECT), text = (r["Specification bullet"] || "").trim(); if (!spec || !text) continue;
     const sec = slug(r["Section"]), k = `${spec}|${sec}`, ref = `${sec}.${n.set(k, (n.get(k) || 0) + 1).get(k)}`;
     (bySpec.get(spec) || bySpec.set(spec, []).get(spec)).push({ ref, section: r["Section"] || "", title: "", text, kind: (r["Kind"] || "content").toLowerCase() });
     sids[`${spec}|${r["Section"] || ""}|${r["Ref"] || `row ${i + 2}`}`] = `${spec}:${ref}`;
+    // the document a source line cites: its real name, version and link from the sheet, read on the sheet's date
+    if (!srcs[spec] && r["Source document"]) srcs[spec] = { board: r["Exam board / body"], cite: `${r["Exam board / body"]}, ${r["Specification"]}${r["Code"] && !r["Specification"].toLowerCase().includes(r["Code"].split(/[;,]/)[0].trim().toLowerCase()) ? ` (${r["Code"]})` : ""} specification${r["Version"] ? `, ${r["Version"]}` : ""}`, url: r["Source document"] };
   }
   const out = path.join(root, "data/curriculum/board-specs"); fs.mkdirSync(out, { recursive: true });
   for (const [spec, statements] of bySpec) fs.writeFileSync(path.join(out, `${spec}.json`), JSON.stringify({ spec, source: "the specifications sheet (private)", made: today(), statements }));
   fs.writeFileSync(path.join(DIR, "sids.json"), JSON.stringify(sids));
+  fs.writeFileSync(path.join(DIR, "srcs.json"), JSON.stringify(Object.fromEntries(Object.entries(srcs).map(([k, v]) => [k, { ...v, date: today() }]))));
   console.log(`${bySpec.size} board specifications → data/curriculum/board-specs/ (private), ${Object.keys(sids).length} statement ids`);
 }
 
