@@ -103,14 +103,23 @@ function furnitureOf(rows) {
     for (let i = 0; i + 8 <= w.length; i++) seen.add(g8(w, i));
     for (const g of seen) m.set(g, (m.get(g) || 0) + 1);
   }
-  return (r, text) => {
+  // every page header or footer wherever it falls (a bullet running over a page break carries one in its middle), plus a
+  // section's introduction run on after it ("C Genetics and health Learners will understand …")
+  const all = (r, text) => {
+    const m = grams.get(specKey(r)), w = W(text), drop = new Set();
+    for (let i = 0; i + 8 <= w.length; i++) if ((m.get(g8(w, i)) || 0) >= 5) for (let j = i; j < i + 8; j++) drop.add(j);
+    return w.filter((_, i) => !drop.has(i)).join(" ").replace(/\s(?:[A-Z]\s)?[A-Z][\w ,-]{0,60}\s(?:Learners|Students|Candidates) (?:will|should)\b.*$/, "").replace(/^\d{1,3}\s+(?=[A-Z])/, "")
+      // a page number then the next page's heading in capitals ("80 7: BIOMEDICAL SCIENCE …"), or a page number at the end
+      .replace(/\s\d{1,3}\s+(?:\d{1,2}:\s*)?[A-Z]{4,}(?:\s[A-Z]{2,})*\b.*$/, "").replace(/\.\s\d{1,3}$/, ".").trim();
+  };
+  return Object.assign((r, text) => {
     const m = grams.get(specKey(r)), w = W(text), hot = (i) => (m.get(g8(w, i)) || 0) >= 5;
     let a = 0; while (a + 8 <= w.length && hot(a)) a++;
     const start = a ? a + 7 : 0;
     let b = w.length - 8; while (b >= start && hot(b)) b--;
     const end = b < w.length - 8 ? b + 1 : w.length;
     return w.slice(start, Math.max(start, end)).join(" ").replace(/^\d{1,3}\s+(?=[A-Z])/, "").trim();
-  };
+  }, { all });
 }
 const keyOf = (t) => [...new Set(tokens(t))].sort().join(" ");
 const jaccard = (a, b) => { const A = new Set(a.split(" ")), B = new Set(b.split(" ")); let n = 0; for (const x of A) if (B.has(x)) n++; return n / (A.size + B.size - n || 1); };
@@ -597,7 +606,15 @@ async function legacy() {
 // ---------- ship: every clean draft, on the latest main, in one publish and one rebuild ----------
 async function ship() {
   const { execSync } = await import("node:child_process"), sh = (c) => execSync(c, { cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], maxBuffer: 256e6 });
-  sh("git fetch -q origin main"); sh("git merge -q --no-edit origin/main");   // fails loudly on a conflict: resolve, then ship again
+  sh("git fetch -q origin main");
+  // a conflict only in generated pages (rebuilt below anyway) takes main's copy; anything in lessons or code stops here
+  try { sh("git merge -q --no-edit origin/main"); }
+  catch {
+    const u = sh("git diff --name-only --diff-filter=U").split("\n").filter(Boolean), src = u.filter((f) => /^(kit\/courses|kit\/curriculum|scripts|tests|data)\//.test(f));
+    if (!u.length || src.length) throw new Error(`merging main conflicts in ${(src.length ? src : ["(see git status)"]).join(", ")}: resolve, commit, then ship again`);
+    sh(`git checkout --theirs -- ${u.map((f) => `'${f}'`).join(" ")}`); sh("git add -A"); sh("git commit -q --no-edit");
+    console.log(`merged main: ${u.length} generated files conflicted, took main's copies (rebuilt below)`);
+  }
   unitSrc.clear();
   const ns = (opt("only") ? opt("only").split(",") : fs.readdirSync(DIR).map((f) => f.match(/^write-(\d+)\.draft\.txt$/)?.[1]).filter(Boolean))
     .filter((n) => !fs.existsSync(path.join(DIR, `write-${n}.shipped`)));
@@ -620,7 +637,15 @@ async function ship() {
   // commit, then test the commit the way CI does (clean-test.sh runs the whole suite too); print only what failed
   sh("git add -A"); sh(`git commit -q -m "Other boards (${SUBJECT}): ${r.done.length} lessons from packets ${good.map(([n]) => n).join(", ")}"`);
   try { sh("bash scripts/content/clean-test.sh"); console.log("✓ clean-test (CI checks) passed → push, then merge to main"); }
-  catch (e) { process.exitCode = 1; console.log(`✗ clean-test failed (the commit stays, fix and amend):\n${`${e.stdout || ""}${e.stderr || ""}`.split("\n").filter((l) => /^not ok|✗|Error|fail/i.test(l)).slice(0, 30).join("\n")}`); }
+  catch {
+    // derived pages sometimes read a file a later step rewrites (after a merge from main most of all): rebuild once more
+    console.log("clean-test failed: rebuilding derived files once more, then testing again");
+    rebuild(); sh("git add -A"); try { sh(`git commit -q -m "Rebuild derived files"`); } catch { /* nothing changed */ }
+    try { sh("bash scripts/content/clean-test.sh"); console.log("✓ clean-test (CI checks) passed → push, then merge to main"); return; } catch (e) { fail(e); }
+  }
+}
+function fail(e) {
+  { process.exitCode = 1; console.log(`✗ clean-test failed (the commit stays, fix and amend):\n${`${e.stdout || ""}${e.stderr || ""}`.split("\n").filter((l) => /^not ok|^\s+error:|Error:/.test(l)).slice(0, 30).join("\n")}`); }
 }
 
 // ---------- fetch: the workbook's tabs straight from the sheet (private: saved outside git) ----------
@@ -675,12 +700,13 @@ function catalogue() {
 const slug = (x) => String(x || "s").toLowerCase().replace(/[()]/g, "").trim().replace(/[^a-z0-9.]+/g, "-").replace(/^-|-$/g, "") || "s";
 function boardSpecs(file = args[1]) {
   if (!file || !fs.existsSync(file)) throw new Error("usage: boards.mjs specs <the subject tab as CSV> [--subject biology]");
-  const rows = table(file), bySpec = new Map(), sids = {}, srcs = {}, n = new Map();
+  const rows = table(file), clean = furnitureOf(rows), bySpec = new Map(), sids = {}, srcs = {}, n = new Map();
   for (const [i, r] of rows.entries()) {
     if (r["Exam board / body"] === "AQA") continue;
     const spec = specIdOf(r, SUBJECT), text = (r["Specification bullet"] || "").trim(); if (!spec || !text) continue;
     const sec = slug(r["Section"]), k = `${spec}|${sec}`, ref = `${sec}.${n.set(k, (n.get(k) || 0) + 1).get(k)}`;
-    (bySpec.get(spec) || bySpec.set(spec, []).get(spec)).push({ ref, section: r["Section"] || "", title: "", text, kind: (r["Kind"] || "content").toLowerCase() });
+    // numbered by the raw bullet (so ids never move), checked against it without page headers and footers
+    (bySpec.get(spec) || bySpec.set(spec, []).get(spec)).push({ ref, section: r["Section"] || "", title: "", text: clean.all(r, text) || text, kind: (r["Kind"] || "content").toLowerCase() });
     // a bullet longer than a few sentences is a table or page scraped whole: no lesson can be checked against it, so it is no REQ id
     if (text.length <= 600) sids[`${spec}|${r["Section"] || ""}|${r["Ref"] || `row ${i + 2}`}`] = `${spec}:${ref}`;
     // the document a source line cites: its real name, version and link from the sheet, read on the sheet's date
