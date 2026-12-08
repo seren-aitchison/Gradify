@@ -674,7 +674,7 @@ async function renderNew(arg) {
   view.innerHTML = `<section class="new">
     ${needsSetup(profile) ? "" : `<span class="kicker">${esc(s.n)}</span>`}
     <h1>Bring your notes</h1>
-    <p class="sub">Upload a PDF of your notes or paste them. Gradify turns them into flashcards checked against what you wrote, in about a minute.</p>
+    <p class="sub"><b>Checked, not generated.</b> Upload a PDF of your notes or paste them. Gradify turns them into flashcards, each matched to the line it came from, in about a minute.</p>
     ${needsSetup(profile) ? `<p class="try-sample"><button type="button" class="btn btn-ghost lg" data-sample-top><span>${icon("sparkles")} No notes to hand? Try it with sample notes</span></button></p>` : ""}
     <div class="engine-note ${ai ? "ai" : ""}">${ai ? `${icon("sparkles")}<span><b>Gradify AI</b> (Claude) will read your notes. Every flashcard is checked against them.</span>` : `${icon("lock")}<span><b>Working on this device.</b> The quick extractor runs in your browser. It works best on notes written in full sentences or as “term: definition” lines. ${user ? "Gradify AI, for messy notes and scans, isn't switched on yet." : cloudConfigured() ? '<a href="#/account">Sign in</a> to keep your packs on every device.' : ""}</span>`}</div>
     <form id="upload" class="upload panel glass">
@@ -762,6 +762,8 @@ async function renderNew(arg) {
       await store.logActivity({ site: profile.site, kind: "pack", xp: 15, detail: { title: doc.title, cards: out.cards.length } });
       // dates in the notes become plan items
       for (const d of out.pack.dates || []) if (d.date && d.date >= today()) await store.saveBlock({ day: d.date, start_min: 9 * 60, end_min: 9 * 60 + 30, title: d.what, cal: d.kind === "exam" ? "exam" : "deadline" });
+      // Google Analytics, with consent (kit/core/consent.js): the activation step, a pack made from the learner's own notes
+      try { globalThis.gradifyConsent?.event("notes_pack_completed", { cards: out.cards.length, engine: out.engine, checked: Math.round((out.cards.filter((c) => c.grounded === "yes").length / out.cards.length) * 100) }); } catch { /* analytics off */ }
       complete("Study pack ready", { sub: `${out.cards.length} cards from ${doc.title}` });
       if (out.notice) toast(esc(out.notice));
       record(store, { event: "pack_made", site: profile.site, concept: doc.id, source: out.engine, detail: { cards: out.cards.length, title: doc.title.slice(0, 120) } });

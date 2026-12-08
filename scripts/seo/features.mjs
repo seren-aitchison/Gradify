@@ -19,7 +19,7 @@ export const movedPage = (to, name) => `<!doctype html>
   <!-- This feature moved to /features/${to}/; this keeps old links working. -->
   <meta http-equiv="refresh" content="0; url=/features/${to}/">
   <link rel="canonical" href="https://getgradify.com/features/${to}/">
-  <meta name="robots" content="noindex, follow">
+  <meta name="robots" content="noindex">
 </head>
 <body><a href="/features/${to}/">${name}</a></body>
 </html>

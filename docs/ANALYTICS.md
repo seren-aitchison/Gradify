@@ -56,8 +56,8 @@ If you'd rather use a Google Ads conversion tag directly (an `AW-…` ID and con
 - Admin › Data streams › Web › Enhanced measurement: page views on; **turn off "Page changes based on browser history events"** if lesson routes (`#/lesson/…`) double-count page views; turn off form interactions (they can capture field names on sign-in forms).
 - Admin › Data filters: activate the **Internal traffic** filter (`traffic_type = internal`). Testers mark their own browsers with `localStorage.setItem("gradify.internal", "1")` in the console on getgradify.com.
 - Admin › Product links: link Google Ads (personalised advertising off), as in "Google Ads set-up" above. The banner already asks for advertising consent separately.
-- Key events: mark `sign_up`, `first_learning_action`, `begin_checkout` and `purchase`.
-- Admin › Custom definitions: add event-scoped dimensions for `gradify_site`, `method`, `plan`, `billing_interval`, `mode`, `passed`, `page_type`, `kind`, `experiment`, `variant`, `exp`, `where` and `landing`, and metrics for `cards` and `minutes`, to see them in reports.
+- Key events: mark `sign_up`, `first_learning_action`, `notes_pack_completed`, `begin_checkout`, `pro_trial_started`, `subscription_upgraded` and `purchase` (owner, in GA4 › Admin › Events).
+- Admin › Custom definitions: add event-scoped dimensions for `gradify_site`, `method`, `plan`, `billing_interval`, `mode`, `passed`, `page_type`, `kind`, `experiment`, `variant`, `exp`, `where`, `landing` and `engine`, and metrics for `cards`, `minutes` and `checked`, to see them in reports.
 
 ## Events
 
@@ -73,6 +73,8 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `tool_use`, `quiz_finish`, `cta_click`, `share`, `print`, `export` | free tools, guides, topics, study plans and feature pages, via `track()`; `cta_click` also counts each feature page's "Open" button (`data-cta`) | `page_type` (the page's first folder: `features`, `tools`, `guides`, `topics` …) |
 | `experiment_exposure` | `kit/core/experiments.js`, when a consenting visitor sees a running experiment | `experiment`, `variant`; `cta_click` and `first_learning_action` then carry `exp` (`id:variant`) |
 | `first_learning_action` | `kit/core/consent.js`, once per browser, after the first `lesson_complete`, `quiz_complete`, `quiz_finish`, `exam_finish`, `flashcard_session_complete` or `study_plan_block_done` (activation: a sign-up alone never counts) | `kind` (which of those it was) |
+| `notes_pack_completed` | `kit/app/main.js`, when a study pack made from the learner's own notes is saved (the activation step: account → first pack) | `cards`, `engine`, `checked` (the % of cards matched to the notes) |
+| `pro_trial_started` / `subscription_upgraded` | `pricing.html`, back from Stripe Checkout once the plan shows on the account, once per checkout return: a trial when the subscription is `trialing`, otherwise a paid upgrade (alongside `purchase`) | `plan`, `currency` |
 | `study_plan_block_done` | `kit/lifeos/calendar.js` | `minutes` |
 | `upgrade_prompt_click` | `kit/app/main.js`, the Gradify Pro card on a study pack (Free learners) | `where` |
 | `signup_started` | `kit/data/store.js`, when an email sign-in link is sent or Google sign-in begins (new and returning people alike; `sign_up` vs `login` then says which finished) | `method` |

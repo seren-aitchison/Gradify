@@ -132,7 +132,9 @@
   <link rel="modulepreload" href="/kit/core/subnav.js">
   <link rel="modulepreload" href="/kit/core/accent.js">
   <link rel="modulepreload" href="/kit/core/colour.js">
-  <!-- /module-preload --></head>
+  <!-- /module-preload -->
+  <script type="application/ld+json" data-pricing-schema>{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://getgradify.com/pricing.html#app","name":"Gradify","url":"https://getgradify.com/app.html","applicationCategory":"EducationalApplication","operatingSystem":"Web","publisher":{"@id":"https://getgradify.com/#org"},"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"GBP","url":"https://getgradify.com/pricing.html","description":"Flashcards and mind maps from your notes, spaced-repetition revision and every course, free with no card."},{"@type":"Offer","name":"Gradify Pro","price":"10.00","priceCurrency":"GBP","url":"https://getgradify.com/pricing.html","priceSpecification":{"@type":"UnitPriceSpecification","price":"10.00","priceCurrency":"GBP","billingDuration":"P1M","unitCode":"MON","referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"MON"}},"description":"Gradify organises, optimises and manages your learning. Cancel any time."}]}</script>
+</head>
 <body>
   <div class="aurora" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
   <div class="wrap">
@@ -207,6 +209,10 @@
         </div>
       </section>
 
+      <section class="more" aria-labelledby="why-h">
+        <h2 id="why-h">Why Gradify Pro costs £10: checked, not generated</h2>
+        <p>Anything can generate flashcards. Gradify checks them: every card made from your notes shows the line it came from, and every course lesson is audited, with exam-board courses matched to the specification point by point as they are mapped. That check is in Free too, because revising something wrong is worse than not revising. Gradify Pro pays for the rest of the work: a plan that organises your revision around your exams, and the time it saves you deciding what to do next. <a href="/verified/">See which courses are Verified</a>.</p>
+      </section>
       <section class="more" aria-labelledby="faq-h">
         <h2 id="faq-h">How billing works</h2>
         <p>Payments are handled by Stripe. Gradify never sees or stores your card number.</p>
@@ -222,7 +228,7 @@
     <!-- hub-footer: written by scripts/sync-headers.mjs; edit it there -->
     <footer class="hub-foot glass">
       <div class="hub-foot-cols">
-        <div class="hub-foot-brand"><b>Gradify™</b><p>Turn your notes into flashcards checked against what you wrote, and revise them at the right time.</p></div>
+        <div class="hub-foot-brand"><b>Gradify™</b><p><b>Checked, not generated.</b> Every flashcard matched to the line of your notes it came from, every course lesson audited. Then you revise them at the right time.</p></div>
         <nav aria-label="Gradify"><b>Gradify</b><a href="/subjects/">Subjects</a><a href="/exam-boards/">Exam boards</a><a href="/explore.html">Explore</a><a href="/pricing.html">Pricing</a><a href="/#find">Gradify sites</a><a href="/journey.html">Journey</a><a href="/app.html">Open Gradify</a></nav>
         <nav aria-label="Free resources"><b>Free resources</b><a href="/features/">Every feature</a><a href="/tools/">Study tools</a><a href="/guides/">Study guides</a><a href="/revision/">Topic revision hubs</a><a href="/library/">Student library</a><a href="/subjects/">All subjects</a><a href="/topics/">Revision topics</a><a href="/study-plan/">Study plans</a><a href="/checklists/">Checklists</a><a href="/questions/">Practice questions</a><a href="/exam-prep/">Exam preparation</a><a href="/exam-traps/">Exam traps</a><a href="/glossary/">Glossary</a><a href="/terms/">Key terms A–Z</a><a href="/vs/">Concept comparisons</a><a href="/research/">Research</a><a href="/templates/">Templates</a><a href="/compare/">Compare apps</a><a href="/changelog/">What's new</a></nav>
         <nav aria-label="Popular tools"><b>Popular tools</b><a href="/tools/degree-classification-calculator/">Degree calculator</a><a href="/tools/final-grade-calculator/">Final grade needed</a><a href="/tools/cram-planner/">Cram planner</a><a href="/tools/study-timer/">Study timer</a><a href="/tools/citation-helper/">Citation helper</a><a href="/pdf-to-flashcards/">PDF to flashcards</a></nav>
@@ -385,6 +391,8 @@
       const plan = planOf(sub);
       // Google Analytics and Google Ads, with consent (kit/core/consent.js): a purchase once per checkout return, not on a refresh
       if (plan !== "free") { try { if (!sessionStorage.getItem("gradify.ga.sub")) { sessionStorage.setItem("gradify.ga.sub", "1"); globalThis.gradifyConsent?.event("purchase", { plan, currency: "GBP", value: (PLAN_PRICES[plan]?.month || 0) / 100 }); } } catch { /* storage blocked */ } }
+      // the funnel's last two steps (docs/ANALYTICS.md): a trial that's started, or a plan that's paid for
+      if (plan !== "free") { try { if (!sessionStorage.getItem("gradify.ga.up")) { sessionStorage.setItem("gradify.ga.up", "1"); globalThis.gradifyConsent?.event(sub?.status === "trialing" ? "pro_trial_started" : "subscription_upgraded", { plan, currency: "GBP" }); } } catch { /* storage blocked */ } }
       if (plan !== "free") track("checkout_success", "Gradify", { path: `/plus/paid/${plan}` });
       if (plan !== "free") notice("ok", `Welcome to ${plan === "plus" ? "Gradify Pro" : "Gradify Ultra"}.`, describePlan(sub).line);
       else notice("warn", "Your payment went through, but your plan isn't showing yet.", "This can take a minute. Refresh this page shortly; if it still says Free, your receipt from Stripe is your proof of payment.");

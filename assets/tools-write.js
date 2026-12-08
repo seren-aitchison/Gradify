@@ -4,6 +4,7 @@
 // getgradify.com/checklists/. Pure functions first (tests/seo-tools.test.mjs). Everything stays in the browser.
 import { fmt, esc, longDay, formTool, setNext, NOTES, rowsTool, val, save, load } from "./study-tools.js";
 import { studied } from "./memory.js";
+import { answerSupport, reviewCard } from "../kit/notes/pack.js";
 
 // ---------- keyword coverage (syllabus checker, mark-scheme checker) ----------
 const STOP = new Set("about above after again against also because been before being below between both cannot could did does doing down during each from further have having here into itself just more most must other over same should some such than that their them then there these they this those through under until very were what when where which while will with would your you yours explain describe state outline evaluate discuss compare including example examples using used understand know able the and for are was its not but can has how why use one two all any may who out own per via".split(" "));
@@ -194,6 +195,24 @@ export function deconstruct(question, marks = 4) {
   };
 }
 
+// ---------- check a flashcard: the Notes Studio checker, on one card ----------
+// The same tests every card Gradify makes goes through (kit/notes/pack.js): is the answer in the notes, and is the card
+// itself a good one. Word matching, so "supported" means the notes say it, not that it's true.
+export const CARD_ISSUES = { empty: "The answer is empty.", leak: "The question gives the answer away.", trivial: "The answer is one character: is that the idea you want to remember?", "no-blank": "A fill-in-the-blank card needs a _____ in the question.", vague: "The question starts with \"it\" or \"this\": name the thing, so the card makes sense on its own.", "long-front": "The question is long: one clear question recalls better.", "long-back": "The answer is long: split it into a card per idea.", "yes-no": "It's a yes or no question, which you can guess: ask what, why or how instead.", negative: "The question asks what isn't so, which is easy to misread: ask it the positive way." };
+const sentencesOf = (t) => String(t || "").replace(/\s+/g, " ").split(/(?<=[.!?])\s+(?=[A-Z0-9"“(])/).map((x) => x.trim()).filter((x) => x.length > 3);
+/** @returns {{ verdict: "supported"|"partly"|"missing"|"empty", support: number, line: string, issues: string[] }} */
+export function checkCard(front, back, notes) {
+  front = String(front || "").trim(); back = String(back || "").trim();
+  if (!back || !String(notes || "").trim()) return { verdict: "empty", support: 0, line: "", issues: [] };
+  const kind = front.includes("_____") ? "cloze" : "definition";
+  const support = answerSupport(back, notes, kind);
+  // the line it most likely came from: the sentence that says most of the answer (ties go to the earlier one)
+  let line = "", best = 0;
+  for (const x of sentencesOf(notes)) { const v = answerSupport(back, x, kind); if (v > best) { best = v; line = x; } }
+  const verdict = support >= 0.85 ? "supported" : support >= 0.5 ? "partly" : "missing";
+  return { verdict, support, line: best >= 0.5 ? line : "", issues: front ? reviewCard({ front, back, kind }) : [] };
+}
+
 // ---------- on the page ----------
 const out = (root) => root.querySelector(".result");
 const lines = (s) => String(s || "").split("\n").map((x) => x.trim()).filter(Boolean);
@@ -205,6 +224,15 @@ const TOOLS = {
       const r = coverage(f.spec, f.notes || ""); out(root).innerHTML = covHtml(r, "specification points appear in your notes.");
       const gaps = r.filter((x) => !x.covered).length;
       setNext(root, gaps ? `fill the ${gaps} gap${gaps === 1 ? "" : "s"} first, then ${NOTES}.` : `${NOTES}, and test yourself on every point.`);
+    });
+  },
+  cardcheck(root) {
+    formTool(root, "cardcheck", (f) => {
+      const r = checkCard(f.front, f.back, f.notes);
+      if (r.verdict === "empty") { out(root).textContent = "Paste the card's answer and the notes it should come from."; return; }
+      const head = { supported: ["ok", "Supported by your notes", "The notes say what the answer says."], partly: ["part", "Partly supported", "Some of the answer is in the notes and some isn't. Check the words that aren't before you learn it."], missing: ["gap", "Not in your notes", "The notes don't say this. It may still be true, but it isn't what you were given: check it against your textbook or teacher before you learn it."] }[r.verdict];
+      out(root).innerHTML = `<p class="cardcheck ${head[0]}"><span class="big">${head[1]}</span> <small>${Math.round(r.support * 100)}% of the answer's key words are in the notes</small></p><p>${head[2]}</p>${r.line ? `<p><b>Closest line in your notes:</b><br><q>${esc(r.line)}</q></p>` : ""}${r.issues.length ? `<p><b>About the card itself:</b></p><ul>${r.issues.map((x) => `<li>${esc(CARD_ISSUES[x] || x)}</li>`).join("")}</ul>` : f.front?.trim() ? "<p>The card itself reads well: one clear question with an answer it doesn't give away.</p>" : ""}<p class="small">This matches words, so "supported" means your notes say it, not that it's correct. Gradify runs this check on every card it makes from your notes.</p>`;
+      setNext(root, `<a href="/app.html#/new" data-cta="cardcheck-studio">make a whole pack from your notes</a>, every card checked like this one.`);
     });
   },
   markscheme(root) {
