@@ -468,7 +468,10 @@ O: Describe how the diaphragm and external intercostal muscles bring about breat
 O: Explain the antagonistic action of the external and internal intercostal muscles in breathing out
 O: Explain how changes of volume and pressure in the thoracic cavity move air, and why ventilation is needed for gas exchange
 O: Describe how lung volumes and breathing rate set pulmonary ventilation, how inhaled and exhaled air differ, and how exercise changes breathing
+O: Plan and carry out an investigation into how exercise changes breathing rate and depth
 REQ: aqa-a-level-biology:3.3.2.e @1,2,3
+REQ: cambridge-igcse-biology-9-1-0970:11.1.13 @5
+REQ: cambridge-igcse-biology-0610:11.1.13 @5
 PRE: The human gas exchange system
 H: Breathing in @1
 HOOK: Your lungs have no muscles to pull air in. Instead, your chest acts like a pump that changes shape, and air rushes in to fill the extra space.
@@ -519,6 +522,17 @@ D: bio-gcse-airways
 P: During exercise, muscles respire faster, using more oxygen and making more carbon dioxide. The rise in carbon dioxide in the blood is detected, and both the **rate** and the **depth** of breathing increase, so pulmonary ventilation rises and more oxygen is taken up. A spirometer trace shows this as more peaks per minute that are also taller. Vital capacity limits how deep each breath can be.
 M1@4: A person has a tidal volume of 0.6 dm³ and breathes 15 times a minute. What is the pulmonary ventilation? | 9 dm³ per minute | 25 dm³ per minute | 0.04 dm³ per minute | 15.6 dm³ per minute | Pulmonary ventilation = tidal volume × breathing rate = 0.6 × 15 = 9 dm³ per minute.
 K: **Pulmonary ventilation = tidal volume × breathing rate**. Exhaled air has less **oxygen** and more **carbon dioxide** (turns **limewater** cloudy) and water vapour. Exercise raises the **rate** and **depth** of breathing.
+H: Investigating breathing and exercise @5
+HOOK: Run on the spot for a minute and your own chest gives you the data.
+P: Method for the investigation:
+- At rest, count how many breaths you take in one minute. Repeat and find the mean.
+- Exercise for a set time, for example step-ups for two minutes.
+- Count breaths straight away, then every minute until the rate returns to its resting value.
+- Measure depth with a tape measure around the chest, or with a spirometer trace of tidal volume.
+P: Both rate and depth rise during exercise. Working muscles respire faster and make more carbon dioxide, the rise is detected, and the brain speeds up the breathing muscles. Keep the same person, exercise and rest time each trial, and stop at once if you feel dizzy.
+D: bio-gcse-airways
+M1@5: What is the best way to make the breathing-rate results more reliable? | Repeat the count and calculate a mean | Count for ten seconds only | Use a different person each time | Change the type of exercise between trials | Repeating the measurement shows the spread of results and a mean reduces the effect of any single mistake.
+K: Exercise raises **breathing rate** and **depth**; investigate by **counting breaths**, measuring **chest expansion** and **controlling** the exercise.
 EXAM3#biology-u15-187-e1@1: Describe how breathing in takes place. | 4 | The diaphragm contracts and flattens. The external intercostal muscles contract and the ribcage moves up and out. The volume of the thoracic cavity increases and the pressure falls below atmospheric. Air flows into the lungs down a pressure gradient. | Diaphragm contracts and flattens ; External intercostal muscles contract and ribcage moves up and out ; Volume increases and pressure falls ; Air flows in down a pressure gradient | Saying the lungs expand to suck air in ; Saying the internal intercostals contract |  | Describe means give the steps in order. One mark for each step.
 EXAM3#biology-u15-187-e2@2: Describe how breathing out takes place. | 3 | The diaphragm relaxes and moves up. The internal intercostal muscles contract and the ribcage moves down and in. The volume of the thoracic cavity decreases, so the pressure rises above atmospheric and air flows out. | Diaphragm relaxes and moves up ; Internal intercostal muscles contract and ribcage moves down and in ; Volume decreases and pressure rises | Saying the diaphragm contracts ; Saying the pressure falls |  | Describe means give the steps in order. One mark for each step.
 EXAM2#biology-u15-187-e3@3: Explain how ventilation maintains a diffusion gradient for oxygen at the alveoli. | 2 | Ventilation brings fresh air into the alveoli. So the oxygen concentration in the alveoli stays higher than in the blood. | Brings fresh air into the alveoli ; Oxygen concentration in the alveoli stays higher than in the blood | Saying ventilation is diffusion ; Saying ventilation pumps oxygen into the blood |  | One mark for each point.
@@ -533,17 +547,20 @@ T: Antagonistic muscles | A pair of muscles that pull in opposite directions, so
 T: Tidal volume | The volume of air breathed in or out in one normal breath
 T: Vital capacity | The largest volume of air that can be breathed out after the deepest breath in
 T: Pulmonary ventilation | The volume of air moved into the lungs in one minute
+T: Breathing rate | The number of breaths taken in one minute
 Q: What does the diaphragm do during breathing in? | It contracts and flattens.
 Q: Which intercostal muscles contract during breathing in? | The external intercostal muscles.
 Q: What happens to the pressure in the thoracic cavity when its volume increases? | It falls.
 Q: Which intercostal muscles contract during breathing out? | The internal intercostal muscles.
 Q: Why are the intercostal muscles described as antagonistic? | They pull the ribs in opposite directions.
 Q: How is pulmonary ventilation calculated? | Tidal volume × breathing rate.
+Q: Why do you repeat the resting count? | To find a mean and make the result more reliable.
 SUM: Breathing in: the diaphragm and external intercostals contract, so volume rises and pressure falls.
 SUM: Breathing out: the diaphragm relaxes and the internal intercostals contract, so volume falls and pressure rises.
 SUM: Air flows from higher to lower pressure; the intercostal muscles work antagonistically.
 SUM: Ventilation keeps the diffusion gradients at the alveoli steep.
 SUM: Pulmonary ventilation is tidal volume times breathing rate; exercise raises both, and exhaled air carries more carbon dioxide and less oxygen.
+SUM: Breathing gets faster and deeper with exercise, and a controlled, repeated investigation shows it.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.2 "Gas exchange" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 39.3 "Breathing": the diaphragm, intercostal muscles, volume and pressure | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-3-breathing
 SRC: AQA, AS Biology 7401/2 mark scheme, June 2022, question 09.2: breathing in and out | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74012-MS-JUN22.PDF
@@ -1082,11 +1099,13 @@ O: Describe how a blocked coronary artery affects the heart muscle, and name ris
 O: Analyse and interpret data on risk factors and how common cardiovascular disease is
 O: Evaluate conflicting evidence about a risk factor, telling correlations from causal relationships
 O: Evaluate the design of studies into health risk factors
+O: Evaluate data on the effects of too little and too much exercise on health
 REQ: aqa-a-level-biology:3.3.4.1.d.2 @1,2
 REQ: aqa-a-level-biology:3.3.4.1.d.3 @3
 REQ: aqa-a-level-biology:3.3.4.1.d.4 @3
 REQ: pearson-a-level-biology-a-9bn0:topic-1.14 @4
 REQ: pearson-a-level-biology-a-as-8bn0:topic-1.14 @4
+REQ: pearson-a-level-biology-a-9bn0:topic-7.27 @5
 PRE: The heart and the cardiac cycle
 H: Blocked arteries and risk factors @1
 HOOK: The heart pumps blood to every organ, but its own muscle depends on two narrow arteries. A blockage in one of them can stop part of the heart working.
@@ -1139,6 +1158,14 @@ P: To judge how reliable a study on a **risk factor** is, look at its design:
 D: bio-cvd-scatter-al
 M1@4: Why is a larger sample size better in a risk factor study? | It reduces the effect of chance | It removes the need for a control group | It proves cause | It makes the groups differ more | Chance variation averages out in a big sample, so the results are more reliable.
 K: Good studies use **large**, **well-matched** samples and consistent **data collection** to be **valid** and **reliable**.
+H: Too little and too much exercise @5
+HOOK: Marathon runners can have excellent heart health yet still suffer more colds in the weeks after a race.
+P: **Too little** exercise is a risk factor for cardiovascular disease: inactive people have higher blood pressure, are more likely to be overweight and have higher rates of heart disease. Regular moderate exercise lowers these risks.
+P: **Too much** exercise has disadvantages too. Repeated heavy loading causes **wear and tear on joints**, damaging **cartilage**, which can lead to **osteoarthritis**. Long, intense training can also **suppress the immune system**, so athletes can have more infections.
+P: Data on this often show a **curve**: risk is highest at very low activity, lowest at moderate activity, and may rise again at extreme levels. When interpreting such data, compare **rates** for groups of different size, note the **trend**, and look for possible **other factors**, such as diet or genetics.
+!: "More exercise is always better for health." Moderate exercise gives the largest benefit; extreme exercise can cause damage and illness.
+M1@5: Which is a possible harm of excessive exercise? | Wear and tear on joints | Higher cartilage production | A stronger immune system | A lower risk of infections | Heavy repeated loading damages cartilage, and intense training can suppress the immune system.
+K: **Too little** exercise raises the risk of **cardiovascular disease**; **too much** can cause **joint wear and tear** and **immune suppression**, so moderate exercise is best.
 EXAM3#biology-u15-194-e1@1: Explain how atherosclerosis can lead to a heart attack. | 3 | Fatty plaque narrows a coronary artery. Less blood reaches the heart muscle, so it gets too little oxygen. If the artery is blocked, part of the heart muscle dies. | Fatty plaque narrows a coronary artery ; Heart muscle gets too little oxygen ; Part of the heart muscle dies | Saying the plaque forms inside the heart chambers ; Saying the heart muscle gets oxygen from blood in its chambers |  | Explain means give the steps with reasons. One mark for each point.
 EXAM2#biology-u15-194-e2@2: Calculate how many times greater the death rate is in smokers than in non-smokers at age 65, if the rates are 500 and 220 per 100 000 per year. | 2 | Divide the rate in smokers by the rate in non-smokers: 500 ÷ 220 = 2.27. So the rate in smokers is about 2.3 times greater. | Divide the rate in smokers by the rate in non-smokers ; About 2.3 times greater | Dividing 220 by 500 ; Subtracting the rates instead of dividing |  | Calculate means work out a value. One mark for the working, one for the answer.
 EXAM3#biology-u15-194-e3@3: Evaluate a claim from a study of 40 volunteers that a food supplement reduces the risk of CVD. | 3 | It is a small sample, so the result may be due to chance. The volunteers may not be representative of the population. Other risk factors may not have been controlled, and no statistical test is mentioned. | Small sample, so result may be due to chance ; Volunteers may not be representative ; Other risk factors not controlled or no statistical test | Saying the study proves the supplement works ; Saying a small sample is always more accurate |  | Evaluate means give points for and against. One mark for each point.
@@ -1151,6 +1178,7 @@ T: Heart attack | Death of part of the heart muscle when its blood supply is blo
 T: Incidence | The number of new cases of a disease in a population over a set time
 T: Causal relationship | A relationship in which a change in one variable produces a change in another
 T: Sample size | The number of people or items studied
+T: Osteoarthritis | A joint disease in which cartilage wears away
 Q: What is atherosclerosis? | A build-up of fatty plaque in the wall of an artery.
 Q: Which arteries supply the heart muscle? | The coronary arteries.
 Q: Name three risk factors for CVD. | Any three of: age, family history, smoking, high blood pressure, high blood lipids, obesity, diabetes, lack of exercise, high alcohol.
@@ -1158,11 +1186,13 @@ Q: Why are rates given per 100 000 people? | To compare groups of different size
 Q: Name two features of a reliable study. | Any two of: large sample, matched groups, controlled variables, a statistical test, repeated results.
 Q: Does a correlation prove a cause? | No: another variable or chance may explain it.
 Q: Why choose the sample randomly? | To avoid bias in who is studied.
+Q: Give two possible harms of excessive exercise. | Wear and tear on joints and suppression of the immune system.
 SUM: Fatty plaque can narrow a coronary artery, starving the heart muscle of oxygen.
 SUM: Risk factors such as age, smoking and high blood pressure raise the chance of CVD.
 SUM: Compare rates per 100 000, describe trends, quote values and process them.
 SUM: Judge conflicting studies by their methods; a correlation alone doesn't prove a cause.
 SUM: Valid and reliable risk factor studies need large, well-chosen samples.
+SUM: Both too little and too much exercise carry health risks; moderate exercise gives the greatest benefit.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.4.1 "Mass transport in animals" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 40.3 "Mammalian Heart and Blood Vessels": atherosclerosis and its risk factors | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels
 SRC: OpenStax, Anatomy and Physiology 2e, section 19.1 "Heart Anatomy": coronary arteries and myocardial infarction | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy
@@ -1660,6 +1690,86 @@ SUM: Each rate guides different public health decisions, from spotting outbreaks
 SRC: OCR, A Level Biology B (H422) specification, section 3.2.1 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
 SRC: OpenStax, Microbiology, section 16.1 "The Language of Epidemiologists": prevalence is the number or proportion of a population with a disease, incidence the number or proportion of new cases in a period, and mortality rate the deaths in a population | secondary | 2026-12-08 | https://openstax.org/books/microbiology/pages/16-1-the-language-of-epidemiologists
 
+## Transport in the blood
+TIER: AI-checked
+S: Blood is the body's delivery network. This lesson covers how plasma and red blood cells carry nutrients, hormones, waste products and heat from where they are made or absorbed to where they are used or removed.
+LV: A level
+O: Describe how the blood transports nutrients and hormones
+O: Describe how the blood transports excretory products and distributes heat
+O: Explain why excretory products must be removed from the body
+O: Explain how the circulatory system supports the other body systems
+REQ: eduqas-a-level-biology:section-b.376 @1,2
+REQ: wjec-a-level-biology:section-b.222 @1,2
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.3.3.2 @3
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.2.2.1.i @4
+H: Nutrients and hormones @1
+HOOK: A hormone made in your neck can change how fast cells in your toes respire. How does it get there?
+P: **Plasma** is a watery solution. Because water is a good **solvent**, many substances travel dissolved in it.
+- **Nutrients**: glucose, amino acids, vitamins and mineral ions are absorbed from the small intestine and carried, via the liver, to all respiring cells. Lipids travel as lipoproteins.
+- **Hormones**: endocrine glands secrete them into the blood, which carries them to every tissue; only **target cells** with the matching **receptors** respond.
+- **Oxygen** is carried mainly by **haemoglobin** in **red blood cells**, as oxyhaemoglobin.
+DNEED: Outline of the human body and circulation showing the blood carrying glucose from the small intestine, a hormone from a gland to its target cells, urea from the liver to the kidneys and carbon dioxide to the lungs
+DNEED: A hormone molecule in the plasma reaching two cells, one with matching receptors that responds and one without receptors that does not
+!: "Hormones are carried only to their target organs." Blood carries hormones all over the body; only cells with the right receptors respond.
+M1@1: Why can glucose be transported dissolved in the plasma? | Glucose is polar and water is a good solvent | Glucose binds to haemoglobin | Glucose is carried inside white blood cells | Glucose is a lipid | Water is polar, so polar molecules such as glucose dissolve in it and are carried in the plasma.
+SA1@1: Explain why a hormone carried in the blood affects only some cells. | The hormone is carried in the plasma to all tissues, but only target cells have receptors with a complementary shape, so only they respond. | Carried to all tissues ; Only target cells have complementary receptors
+K: **Plasma** carries dissolved **nutrients** and **hormones**; hormones affect only **target cells** with **receptors**. **Haemoglobin** in red blood cells carries **oxygen**.
+H: Excretory products and heat @2
+P: **Excretory products** are carried from where they are made to the organs that remove them:
+- **Carbon dioxide** from respiring cells to the lungs, mostly as **hydrogencarbonate ions** in the plasma, with some dissolved and some bound to haemoglobin.
+- **Urea**, made in the liver from excess amino acids, to the kidneys, where it is filtered into urine.
+P: **Heat**: water has a high specific heat capacity, so blood can absorb a lot of heat from very active organs such as the liver and contracting muscles without a large temperature rise. It carries this heat around the body, keeping temperature fairly even. Changing the blood flow to the skin controls how much heat is lost to the surroundings.
+DNEED: Flow diagram showing heat carried by the blood from the liver and active muscles to the skin and extremities, with heat lost to the surroundings at the skin
+M2@2: In which form is most carbon dioxide carried in the blood? | As hydrogencarbonate ions in the plasma | Bound to haemoglobin | Dissolved as carbon dioxide gas | As urea | Most carbon dioxide is converted to hydrogencarbonate ions, which travel in the plasma to the lungs.
+K: **CO₂** travels to the lungs mostly as **hydrogencarbonate ions**; **urea** goes from the **liver** to the **kidneys**. Blood's high **specific heat capacity** lets it carry **heat** from active organs around the body.
+H: Why waste must be removed @3
+HOOK: Your cells make poisons all day. The blood has to carry them away before they build up.
+P: **Excretion** is the removal of the waste products of metabolism. If they stayed in the body they would cause harm:
+- **Carbon dioxide** dissolves in blood to form acid, which lowers the **pH**. Enzymes work best at a narrow pH range, so reactions in cells would slow down.
+- **Urea** is made from excess amino acids in the liver. It is **toxic** at high concentrations and would disturb the **water balance** of cells.
+P: Blood carries both wastes away from the cells that make them to the **lungs** and **kidneys**, where they are removed.
+!: "Excretion means getting rid of undigested food." Undigested food is egested; excretion removes waste made by the cells.
+M1@3: Why must carbon dioxide be removed from the blood? | It lowers blood pH | It makes the blood too thick for the heart | It stops haemoglobin from forming | It raises the blood sugar too far | Carbon dioxide forms an acid and changes the pH enzymes need.
+K: **Excretory products** such as **carbon dioxide** and **urea** are **toxic** or change **pH**, so they must be removed to keep **enzymes** and cells working.
+H: Circulation and the other body systems @4
+HOOK: Cut off the blood supply to any organ and it fails within minutes, because every system relies on the circulation.
+P: The **circulatory system** links the body's systems by carrying substances between them.
+- **Digestive**: blood collects absorbed nutrients and takes them to the liver and cells.
+- **Respiratory**: blood picks up oxygen in the lungs and returns carbon dioxide to be breathed out.
+- **Nervous**: the brain needs a constant supply of glucose and oxygen from the blood.
+- **Endocrine**: hormones travel in the plasma to their target cells.
+- **Excretory**: urea is carried to the kidneys for removal.
+- **Lymphatic**: tissue fluid drains into lymph vessels and returns to the blood.
+- **Musculoskeletal**: working muscles squeeze veins and help return blood to the heart.
+K: The **circulatory system** carries **nutrients**, **oxygen**, **hormones**, **waste** and **lymph** fluid between systems, so each depends on it.
+EXAM3#biology-u15-343-e1@1: Describe how the blood transports a hormone from an endocrine gland to its target cells. | 3 | The gland secretes the hormone into the blood. The hormone dissolves in the plasma and is carried all around the body. Only target cells with complementary receptors respond to it. | Secreted into the blood ; Carried dissolved in the plasma around the body ; Only cells with specific receptors respond | Saying the blood carries it only to the target organ ; Saying hormones travel along nerves |  | Describe means give the facts in order. One mark per step.
+EXAM2#biology-u15-343-e2@2: Explain how the blood carries urea and why it is carried to the kidneys. | 2 | Urea is made in the liver from excess amino acids and dissolves in the plasma. It is carried to the kidneys, which filter it out of the blood into the urine. | Made in the liver, carried dissolved in the plasma ; Kidneys filter it into urine | Saying urea is made in the kidneys ; Saying urea is carried by red blood cells |  | Explain means give reasons. One mark for how it is carried, one for why it goes to the kidneys.
+EXAM3#biology-u15-343-e3@2: Explain how the properties of water allow blood to distribute heat around the body. | 3 | Water has a high specific heat capacity. So blood absorbs a lot of heat from active organs, such as the liver and muscles, with only a small rise in temperature. It carries this heat to cooler parts of the body, keeping temperature even. | High specific heat capacity ; → Absorbs much heat with little temperature rise ; Carries heat from active organs to other parts of the body | Saying blood makes heat ; Confusing specific heat capacity with latent heat |  | Explain means link the property to what the blood does. One mark for the property, two for the effect.
+EXAM3#biology-u15-343-e4@4: Explain how the circulatory system supports the digestive and excretory systems. | 3 | Blood carries absorbed nutrients from the small intestine to the liver and other cells. Blood carries urea from the liver to the kidneys. The circulation therefore links absorption and removal between organs. | Blood carries nutrients from the gut ; Blood carries urea to the kidneys ; Links absorption and removal between organs | Saying blood digests food ; Saying the kidneys make urea |  | Accept the liver for where urea is made.
+EV: established | Most carbon dioxide is transported in the blood as hydrogencarbonate ions in the plasma; urea is made in the liver and excreted by the kidneys.
+T: Plasma | The liquid part of the blood, mostly water with dissolved substances
+T: Hydrogencarbonate ion | The form in which most carbon dioxide is carried in the plasma
+T: Urea | A nitrogen-containing waste made in the liver from excess amino acids
+T: Specific heat capacity | The energy needed to raise the temperature of 1 kg of a substance by 1 °C
+T: Excretion | Removal of the waste products of metabolism from the body
+T: Circulatory system | The heart, blood vessels and blood that carry substances around the body
+Q: Name three nutrients carried in the plasma. | Glucose, amino acids and mineral ions (also vitamins).
+Q: Why do only some cells respond to a hormone? | Only target cells have the matching receptors.
+Q: How is most carbon dioxide carried in the blood? | As hydrogencarbonate ions in the plasma.
+Q: Where is urea made, and where is it removed? | Made in the liver; removed by the kidneys.
+Q: Which property of water lets blood carry heat? | Its high specific heat capacity.
+Q: Why is urea removed from the body? | It is toxic at high concentrations.
+Q: Why does the nervous system need the circulation? | It needs glucose and oxygen delivered in the blood.
+SUM: Plasma carries dissolved nutrients and hormones; red blood cells carry oxygen.
+SUM: Hormones reach all tissues but affect only target cells with receptors.
+SUM: Carbon dioxide goes to the lungs mainly as hydrogencarbonate ions; urea goes from the liver to the kidneys.
+SUM: Blood's high specific heat capacity lets it carry heat from active organs around the body.
+SUM: Excretory waste is removed because it is toxic or upsets pH and cell function.
+SUM: Every body system depends on the circulation to deliver and remove substances.
+SRC: Eduqas, A level Biology specification, component 2 section on transport in animals (blood) | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
+SRC: WJEC, A level Biology specification, unit 2 section on transport in animals (blood) | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+SRC: OpenStax, Anatomy and Physiology 2e, section 18.1 "An Overview of Blood": blood transports nutrients, hormones, wastes and heat | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood
+
 ## Tissue fluid
 TIER: AI-checked
 S: Blood never actually touches most of your cells. Instead, a thin layer of liquid squeezed out of the capillaries surrounds them, and every molecule passing between blood and cells crosses it. This lesson explains how that tissue fluid forms, how most of it returns to the blood, and why it matters.
@@ -2034,6 +2144,66 @@ SUM: Ruminants make human food from grass but release methane.
 SRC: OCR, A Level Biology B (Advancing Biology) H022/H422 specification, module 4 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
 SRC: OCR, A Level Biology B (Advancing Biology) H022/H422 specification, section 4.3 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
 
+## Layers of the heart wall
+TIER: AI-checked
+S: The heart is a muscular pump, but its wall is more than muscle. This lesson looks at the three tissue layers of the heart wall, links the structure of each to its job, and explains why the wall is thicker in some places than others.
+LV: Level 3 · Cambridge Advanced National
+O: Describe the endocardium, myocardium and epicardium and state the function of each
+O: Explain how the structure of each layer suits its function, including the thickness of the ventricle walls
+O: Describe how the pericardium and the coronary circulation protect and supply the heart wall
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.1.2.4 @1,2,3
+PRE: Skeletal muscle structure and fibre types
+H: Three layers, three jobs @1
+HOOK: Cut through the wall of the heart and you do not find one tissue, you find three.
+P: The wall of the heart is built in three layers, working from the blood on the inside to the outside surface:
+DNEED: Labelled cross-section through the heart wall showing endocardium, myocardium and epicardium, with the pericardial sac outside and blood in the chamber
+- The **endocardium** is the thin, smooth inner lining. It is a single layer of flat endothelial cells on a little connective tissue, and it also covers the heart valves.
+- The **myocardium** is the thick middle layer of **cardiac muscle**. It does the pumping.
+- The **epicardium** is the thin outer layer, a protective covering of connective tissue and a layer of cells that secrete a little fluid.
+P: Blood is in contact only with the endocardium. Its job is to give a slick surface so that blood flows without catching or clotting inside the chambers.
+M1@1: Which layer of the heart wall is in direct contact with the blood? | The endocardium | The myocardium | The epicardium | The pericardial sac | The endocardium lines the chambers and valves, so it is the only layer that touches the blood. The myocardium is the muscle and the epicardium is on the outside.
+K: The heart wall has three layers: the inner **endocardium** (smooth lining), the middle **myocardium** (cardiac muscle) and the outer **epicardium** (protective cover).
+H: The myocardium and the thickness of the wall @2
+P: The **myocardium** is made of branching cardiac muscle cells joined by intercalated discs, so the signal to contract spreads quickly and the chambers squeeze as one. It is the thickest layer because it must generate the force that drives blood round the body.
+DNEED: Vertical section of the heart showing the four chambers with wall thickness drawn to scale, left ventricle thickest
+P: Its thickness differs between chambers:
+- The **atria** have thin walls, because they only push blood a short way into the ventricles.
+- The **right ventricle** has a thicker wall, because it sends blood to the lungs, which are close by.
+- The **left ventricle** has the thickest wall, because it must push blood at high pressure through the whole body circulation.
+P: Cardiac muscle is **myogenic** and has many mitochondria, so it can keep up a steady beat for life without becoming fatigued.
+M2@2: Why is the myocardium of the left ventricle thicker than that of the right ventricle? | The left ventricle pumps blood at higher pressure to the whole body | The left ventricle holds more blood than any other chamber | The left ventricle receives blood from the lungs | The right ventricle has no muscle in its wall | More muscle produces a stronger contraction. The body circulation is much longer than the lung circulation, so the left side needs a higher pressure.
+SA3@2: Explain how the structure of the myocardium suits its function. | The myocardium is thick, so it can produce a strong contraction to push blood out. Its cells are branched and joined by intercalated discs, so impulses spread quickly and the cells contract together. It has many mitochondria, so it makes the ATP needed to beat all the time. | Thick muscle for a strong contraction ; Branched cells joined by intercalated discs so contraction is coordinated ; Many mitochondria for a constant ATP supply
+K: The **myocardium** is thick, branched, **myogenic** cardiac muscle; the **left ventricle** wall is thickest because it pumps blood the furthest.
+H: Protecting and supplying the wall @3
+P: The heart sits in a double-layered sac called the **pericardium**. The inner layer sticks to the **epicardium** and the outer layer is tough. Between them is a thin film of **pericardial fluid**, which lets the heart move against its surroundings with very little friction as it beats. The outer layer also stops the heart from stretching too far when it fills.
+DNEED: Front view of the heart showing the aorta, the left and right coronary arteries and the pericardial sac
+P: The myocardium is too thick to take in enough oxygen from the blood in the chambers, so it has its own blood supply. The **coronary arteries** branch from the aorta and run over the surface of the heart, carrying oxygenated blood into the muscle. If one is blocked, the part of the myocardium it supplies runs short of oxygen, which is what happens in a heart attack.
+!: "The heart is fed by the blood it pumps through its chambers." The chamber blood only touches the endocardium; the muscle is supplied by the coronary arteries.
+M1@3: What is the function of the pericardial fluid? | It reduces friction as the heart beats | It carries oxygen to the myocardium | It makes the heart wall thicker | It pumps blood into the aorta | The fluid between the layers of the pericardium acts as a lubricant, so the beating heart does not rub against surrounding tissues.
+K: The **pericardium** and its fluid reduce friction and limit over-stretching; the **coronary arteries** supply the myocardium with oxygen.
+EXAM3#biology-u15-490-e1@1: Name the three layers of the heart wall, from the inside outwards, and state one function of the innermost layer. | 3 | Endocardium, myocardium, epicardium. The endocardium is a smooth lining that lets blood flow easily and reduces the chance of clots. | Endocardium, myocardium, epicardium in the correct order ; Endocardium is a smooth lining ; Allows smooth flow of blood or reduces clotting | Reversing the order of the layers |  | Accept pericardium for the outer layer if described as a covering.
+EXAM3#biology-u15-490-e2@2: Explain why the wall of the left ventricle is thicker than the wall of the right ventricle. | 3 | The left ventricle pumps blood around the whole body, which is a long way and needs high pressure. → so it needs a thicker myocardium → so that it makes a stronger contraction. | Pumps blood around the whole body, so needs higher pressure ; Thicker myocardium or more muscle ; Gives a stronger contraction | Saying it holds more blood ; Saying the right ventricle pumps to the heart |  | Do not accept "pumps blood to the body" without a reason linked to pressure or distance.
+EXAM4#biology-u15-490-e3@3: Describe how the heart wall is protected and supplied with oxygen. | 4 | The heart is enclosed in the pericardium, a sac with fluid between its layers. The fluid reduces friction as the heart beats. The outer layer limits over-stretching. The coronary arteries branch from the aorta and carry oxygenated blood to the myocardium. | Pericardium is a sac around the heart ; Fluid reduces friction ; Coronary arteries carry blood to the muscle ; They branch from the aorta | Saying the chambers supply the muscle |  | Any four points.
+EV: established | The heart wall consists of the endocardium, myocardium and epicardium; the myocardium is thickest in the left ventricle and is supplied by the coronary arteries, and the heart is enclosed in a fluid-lubricated pericardium.
+T: Endocardium | The thin, smooth inner lining of the heart chambers and valves
+T: Myocardium | The thick middle layer of the heart wall, made of cardiac muscle
+T: Epicardium | The thin outer layer of the heart wall
+T: Pericardium | The double-layered sac that surrounds the heart and holds lubricating fluid
+T: Cardiac muscle | Branched, striated, myogenic muscle found only in the heart
+T: Coronary artery | An artery that carries oxygenated blood to the heart muscle
+Q: Which layer of the heart wall contains the muscle that contracts? | The myocardium.
+Q: Why is the endocardium smooth? | So blood flows over it easily and is less likely to clot.
+Q: Why is the left ventricle wall thicker than the right? | It must pump blood at higher pressure around the whole body.
+Q: What does the pericardial fluid do? | It lubricates the heart so it moves with little friction.
+Q: How does the myocardium get its oxygen? | From blood in the coronary arteries.
+SUM: The heart wall has an inner endocardium, a middle myocardium and an outer epicardium.
+SUM: The endocardium is a smooth lining that helps blood flow without clotting.
+SUM: The myocardium is thick, branched cardiac muscle, and is thickest in the left ventricle.
+SUM: The pericardium and its fluid reduce friction and stop over-stretching.
+SUM: Coronary arteries deliver oxygenated blood to the myocardium.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, unit 2, section 2.1.2 on the heart | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: OpenStax, Anatomy and Physiology 2e, section 19.1 "Heart Anatomy" | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy
+
 ## Key ideas: molecules, cells and organ systems
 TIER: AI-checked
 S: Biology covers an enormous range of living things, but a few big ideas run through all of it. This lesson pulls together two of them: the shape of a molecule decides what it can do, and living things are built from cells, organised into tissues, organs and systems, with structures adapted to do their jobs well.
@@ -2126,6 +2296,7 @@ O: Describe how the organs of the digestive system work together to digest food 
 O: Describe how body cells take in and use the nutrients absorbed from the gut (assimilation)
 O: Describe egestion, and the roles of the rectum and anus
 O: Describe physical digestion, and use Visking tubing as a model of absorption in the gut
+O: Name the four types of human teeth and match each to its job
 REQ: aqa-gcse-biology:4.2.1.a @1
 REQ: aqa-gcse-biology:4.2.1.b @1
 REQ: aqa-gcse-biology:4.2.1.c @1
@@ -2134,6 +2305,8 @@ REQ: aqa-gcse-biology:4.2.2.1.a @2
 REQ: aqa-gcse-biology:4.2.2.1.i @2
 REQ: cambridge-o-level-biology-5090:8.2.10 @4
 REQ: wjec-gcse-biology:1.3.38 @5
+REQ: cambridge-igcse-biology-9-1-0970:7.3.1.i @6
+REQ: cambridge-igcse-biology-0610:7.3.1.i @6
 PRE: Cell specialisation
 H: Levels of organisation @1
 HOOK: Your stomach, your heart and a leaf are all very different, but each is made of the same kind of building block. What is it, and how do you get from that to a whole organ?
@@ -2202,6 +2375,16 @@ P: This shows why large molecules must be digested into small soluble ones befor
 D: bio-gcse-digestion-absorption
 M1@5: What is one limitation of Visking tubing as a model gut? | It has no blood supply to take glucose away | It lets starch pass straight through its pores | It is too thick for glucose to cross it | It makes its own digestive enzymes | A real gut has a blood flow that keeps concentration gradients steep, which the model lacks.
 K: **Visking tubing** lets small molecules like **glucose** through but not **starch**, modelling absorption, but it lacks **villi**, **blood supply** and **muscle** movement.
+H: Types of teeth @6
+HOOK: Smile in a mirror: your mouth holds four different tools.
+P: An adult mouth has four kinds of tooth, each shaped for a different task:
+- **Incisors** at the front have a flat, sharp edge for biting and cutting.
+- **Canines** are pointed, for gripping and tearing food.
+- **Premolars** and **molars** at the back are broad with raised ridges, for crushing and grinding.
+D: bio-gcse-digestive-system
+P: Chewing is **physical digestion**: it breaks food into smaller pieces without changing the food molecules. Smaller pieces have a larger **surface area**, so enzymes can reach more of the food and chemical digestion is faster.
+M1@6: Which type of tooth is shaped for crushing and grinding food? | Molar | Incisor | Canine | None, because chewing is done by the tongue | The broad, ridged surface of a molar squashes food, while incisors cut and canines tear.
+K: **Incisors** cut, **canines** tear, **premolars** and **molars** crush and grind, giving food a larger **surface area** for enzymes.
 EXAM3#biology-u15-13-e1@1: Describe the difference between a tissue, an organ and an organ system, using an example of each. | 3 | A tissue is a group of cells, similar in structure and function,, such as muscle tissue. An organ is made of several tissues working together to do a particular job, such as the stomach. An organ system is a group of organs working together, such as the digestive system. | Tissue: group of similar cells, e.g. muscle tissue ; Organ: several tissues working together, e.g. stomach ; Organ system: several organs working together, e.g. the digestive system | Calling a tissue a group of different cells ; Giving the stomach as an organ system ; Giving definitions with no examples |  | One mark for each level, defined with a correct example. The commonest slip is to swap organ and organ system.
 EXAM2#biology-u15-13-e2@2: Explain why starch must be digested before it can be absorbed into the blood. | 2 | Starch molecules are large and insoluble, so they can't pass through the wall of the small intestine into the blood. Enzymes break starch down into small soluble sugar molecules, which can be absorbed. | Starch is a large / insoluble molecule (can't be absorbed) ; → Enzymes break it into small soluble sugars that can be absorbed | Saying starch is digested so it can give energy, with no mention of size or solubility ; Saying starch is absorbed in the large intestine ; Saying starch is broken down into amino acids |  | Two linked marks: the problem (large, insoluble) and the solution (small, soluble products that can be absorbed).
 EV: established | Similar cells form tissues; tissues form organs with distinct functions; organs work together as organ systems, which make up the organism.
@@ -2217,6 +2400,9 @@ T: Faeces | Semi-solid waste made of undigested food, water, dead cells and bact
 T: Rectum | The last part of the large intestine, which stores faeces
 T: Physical digestion | Breaking food into smaller pieces without changing its molecules
 T: Visking tubing | A thin tubing with tiny pores used as a model of the gut wall
+T: Incisor | A flat-edged front tooth that bites and cuts food
+T: Canine | A pointed tooth that grips and tears food
+T: Molar | A broad back tooth that crushes and grinds food
 Q: What is a tissue? | A group of cells, similar in structure and function,.
 Q: What is an organ? | Several tissues working together to do a particular job.
 Q: What is an organ system? | A group of organs working together, such as the digestive system.
@@ -2226,6 +2412,7 @@ Q: What does the large intestine mainly absorb? | Water.
 Q: What is assimilation? | Body cells taking in nutrients from the blood and using them, for example to build new proteins.
 Q: What is egestion? | Passing out food that was never digested, as faeces, through the anus.
 Q: Which teeth are used to cut food? | The incisors.
+Q: Why does chewing make digestion faster? | It makes small pieces with more surface area for enzymes to work on.
 SUM: Cells form tissues, tissues form organs, organs form organ systems, and organ systems make up the organism.
 SUM: The digestive system is an organ system: its organs cooperate to digest food and absorb the products.
 SUM: Enzymes break large insoluble molecules into small soluble ones, absorbed into the blood in the small intestine.
@@ -2233,6 +2420,7 @@ SUM: Food passes through the mouth, oesophagus, stomach, small intestine and lar
 SUM: After absorption, cells assimilate nutrients: glucose is respired, amino acids are built into proteins and fatty acids into lipids.
 SUM: The rectum stores faeces and the anus releases them in egestion, which is different from excretion.
 SUM: Teeth break food up physically, and Visking tubing models absorption of small molecules.
+SUM: Different teeth cut, tear and grind food, giving enzymes a bigger surface to act on.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.2.1 "Principles of organisation" and 4.2.2.1 "The human digestive system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 1.2 "Themes and Concepts of Biology": cells form tissues, tissues form organs, organs work together as organ systems | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology
 SRC: OpenStax, Biology 2e, section 34.1 "Digestive Systems": mouth, oesophagus, stomach, small intestine (enzymes from the liver, small intestine and pancreas; villi) and large intestine (water absorbed) | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-1-digestive-systems
@@ -3671,9 +3859,12 @@ S: The immune system normally attacks only things that are foreign. In an autoim
 LV: Level 3 · Cambridge Advanced National in Human Biology and BTEC National in Applied Human Biology
 O: Explain what an autoimmune disease is, using type 1 diabetes, multiple sclerosis, Crohn's disease and rheumatoid arthritis as examples
 O: Explain why some diseases go into remission, how they are managed, and how they might be cured in the future
+O: Describe the causes, symptoms and treatment of immunodeficiency and allergy
 REQ: pearson-btec-national-applied-human-biology-2:unit-1.61 @1
 REQ: pearson-btec-national-applied-human-biology-2:unit-1.242 @1
 REQ: ocr-cambridge-advanced-national-human-biology-h049:2.2.3 @1,2
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.60 @3
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.241 @3
 PRE: Health and disease
 H: When the immune system attacks the body @1
 HOOK: White blood cells are meant to destroy invaders. What happens if they start treating the body's own cells as invaders?
@@ -3701,6 +3892,17 @@ DNEED: Line graph of symptom severity against time (years) for relapsing-remitti
 SA2@2: Explain the difference between remission and cure. | In remission the symptoms reduce or disappear for a time but the disease is still present and can flare up again. A cure removes the disease for good. | Remission: symptoms reduce or disappear for a time ; The disease is still present and can relapse ; A cure removes the disease permanently
 M3@2: Why do immunosuppressant drugs help people with rheumatoid arthritis? | They reduce the immune attack on the joints | They kill bacteria in the joints | They replace damaged cartilage | They increase the production of antibodies | Rheumatoid arthritis is caused by the immune system attacking the joints, so damping down the immune response reduces inflammation.
 K: **Remission** is a period when symptoms ease, not a cure. **Immunosuppressants**, **disease-modifying drugs** and other treatments manage autoimmune diseases; **stem cell** treatments may one day cure some.
+H: Immunodeficiency and allergy @3
+HOOK: A child born with severe combined immunodeficiency can be endangered by an ordinary cold, while another child can be endangered by a single peanut.
+P: **Immunodeficiency** is when part of the immune system is missing or not working, so infections are more frequent, more severe and last longer. It can be **primary**, an inherited fault such as **severe combined immunodeficiency (SCID)**, or **secondary**, caused by something later, such as **HIV** destroying helper T cells, **malnutrition**, **chemotherapy** or **immunosuppressant drugs**.
+P: **Treatment** of immunodeficiency usually treats the infections with antibiotics or antivirals, and replaces what is missing, for example **antibody (immunoglobulin) injections** or a **bone marrow transplant** for SCID. In HIV, **antiretroviral drugs** slow the virus so helper T cell numbers recover.
+P: **Allergy** is the opposite fault: an over-reaction to a harmless antigen, the **allergen**, such as pollen, dust mite or nuts. Antibodies of the **IgE** type attach to **mast cells**; on the next exposure the mast cells release **histamine**, causing itching, swelling, sneezing and a runny nose. A severe whole-body reaction is **anaphylaxis**, when blood pressure falls and the airways narrow.
+- **Mild allergy**: avoid the allergen and take **antihistamines**.
+- **Severe allergy**: carry an **adrenaline auto-injector**; **corticosteroids** reduce inflammation.
+!: "Allergy means a weak immune system." In an allergy the immune system is overactive against something harmless.
+M1@3: Which chemical released from mast cells causes the symptoms of an allergic reaction? | Histamine | Myelin | Adrenaline | Insulin | Allergen exposure makes mast cells release histamine, which causes swelling and itching.
+M2@3: Why does HIV infection lead to secondary immunodeficiency? | It destroys helper T cells | It makes mast cells release histamine | It attacks myelin | It stops antibodies being digested | Without enough helper T cells the immune response is poorly coordinated, so infections become frequent and severe.
+K: **Immunodeficiency**: missing or weak immune response (**primary** inherited, **secondary** acquired, e.g. **HIV**); treated by managing infections and replacing missing parts. **Allergy**: over-reaction to a harmless **allergen** through **IgE**, **mast cells** and **histamine**; treated with avoidance, **antihistamines** and **adrenaline** in severe cases.
 EXAM3#biology-u15-236-e7@1: Explain why type 1 diabetes is described as an autoimmune disease. | 3 | The immune system fails to recognise the body's own beta cells as self. Lymphocytes attack and destroy the beta cells in the pancreas. So little or no insulin is made and blood glucose rises too high. | Immune system attacks the body's own cells / self antigens ; Beta cells in the pancreas are destroyed ; → So no insulin is made and blood glucose rises | Saying it is caused by eating sugar ; Saying the body becomes resistant to insulin ; Not naming the cells attacked |  | Resistance to insulin describes type 2, not type 1.
 EXAM4#biology-u15-236-e8@2: Multiple sclerosis and rheumatoid arthritis can both go into remission. Explain what remission means and why it can happen in these diseases. | 4 | Remission is a time when symptoms ease or disappear but the disease has not been cured. It can happen because the immune attack dies down so inflammation settles, because some damage is repaired, such as myelin being rebuilt in MS, and because drugs that suppress the immune system keep inflammation low. | Symptoms ease or disappear for a time ; The disease is not cured / can relapse ; Immune attack / inflammation settles ; Damage repaired (e.g. myelin) or drugs suppress the immune system | Saying remission is a cure ; Saying antibiotics cause remission ; Describing only symptoms |  | Two marks for the meaning, two for reasons.
 EXAM3#biology-u15-236-e9@1: Describe how rheumatoid arthritis affects the joints. | 3 | The immune system attacks the synovial membrane lining the joint. The joint becomes inflamed, swollen, painful and stiff. Over time the cartilage and bone in the joint are damaged. | Immune system attacks the synovial membrane ; Joints become inflamed / swollen / painful / stiff ; Cartilage and bone damaged over time | Describing osteoarthritis wear and tear ; Saying it is caused by infection ; Saying it affects only one side |  | Do not credit wear and tear of cartilage as the cause.
@@ -3711,13 +3913,18 @@ T: Self antigen | An antigen on the body's own cells, which the immune system no
 T: Remission | A period when the symptoms of a disease ease or disappear, although it is not cured
 T: Relapse | A return or worsening of symptoms after a period of improvement
 T: Myelin sheath | A fatty layer around many neurones that speeds up nerve impulses
+T: Immunodeficiency | A condition in which part of the immune system is missing or not working properly
+T: Allergen | A harmless substance that triggers an allergic reaction
+T: Histamine | A chemical released by mast cells that causes allergy symptoms
 Q: What is an autoimmune disease? | A disease in which the immune system attacks the body's own cells.
 Q: Which cells are destroyed in type 1 diabetes? | The insulin-making beta cells of the pancreas.
 Q: What does the immune system attack in multiple sclerosis? | The myelin sheath around neurones in the brain and spinal cord.
 Q: What does the immune system attack in rheumatoid arthritis? | The synovial membrane lining the joints.
 Q: Does remission mean a disease is cured? | No: symptoms ease for a time, but the disease can relapse.
+Q: What causes the symptoms of an allergic reaction? | Mast cells release histamine after IgE antibodies on them meet an allergen.
 SUM: In autoimmune diseases the immune system attacks self antigens, as in type 1 diabetes, MS, Crohn's disease and rheumatoid arthritis.
 SUM: Remission is a period of reduced symptoms, helped by immune-suppressing treatment; stem cell therapies may one day cure some of these diseases.
+SUM: Immunodeficiency is an immune system that is too weak; allergy is one that over-reacts to harmless substances.
 SRC: Pearson, BTEC Nationals in Applied Human Biology specification, Unit 1 | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
 SRC: NHS, "Rheumatoid arthritis" | guidance | 2026-12-08 | https://www.nhs.uk/conditions/rheumatoid-arthritis/
 
@@ -4560,8 +4767,10 @@ O: Describe the role of the liver in carbohydrate metabolism and maintaining blo
 O: Describe the role of the liver in protein metabolism, including deamination and transamination
 O: Describe the role of the liver in fat metabolism
 O: Describe how the liver detoxifies alcohol, drugs and other harmful substances
+O: Describe how the liver makes bile and breaks down old red blood cells
 REQ: ocr-cambridge-advanced-national-human-biology-h049:3.2.1.30 @1,2,3
 REQ: ocr-cambridge-advanced-national-human-biology-h049:3.2.3.2 @4
+REQ: ocr-cambridge-advanced-national-human-biology-h049:3.2.3.2 @5
 PRE: Metabolism
 H: Carbohydrate metabolism @1
 HOOK: Your blood glucose hardly changes between breakfast and lunch. Where does the glucose come from?
@@ -4603,6 +4812,15 @@ P: The liver **detoxifies** harmful substances, changing them into forms that ar
 - Altered substances are lost in **urine**, or in **bile** and so in the faeces.
 M1@4: Why can liver disease make a normal drug dose harmful? | They are broken down slowly | Drugs are absorbed more quickly in the gut wall | The kidneys make a lot more urea than before | Bile destroys the drug before it works | A damaged liver detoxifies drugs poorly, so they stay in the blood for longer.
 K: The liver **detoxifies alcohol, drugs and ammonia**, making them less harmful and ready for excretion in **urine** or **bile**.
+H: Bile and old red blood cells @5
+P: Besides handling nutrients and toxins, the liver is a processing plant for waste from the blood and a factory for **bile**. The two jobs are linked, because one of the waste products from old blood cells leaves the body in the bile.
+- **Red cell breakdown**: a red blood cell lives for about four months. Worn-out cells are broken up by specialised cells in the liver (and spleen), and the iron they contain is saved so it can be reused.
+- **Bilirubin**: the haem part of haemoglobin is turned into a yellow-brown waste pigment called **bilirubin**. Liver cells take it up from the blood and add chemical groups to it so it can dissolve in water.
+- **Bile production**: liver cells make bile continuously. It is stored in the gall bladder and passes along the bile duct into the small intestine. Bile carries bilirubin and other wastes out of the body in the faeces.
+- **Bile salts**: these break fat into small droplets (**emulsification**), which gives lipase a bigger surface to work on.
+!: "Bile is an enzyme that digests fat." Bile contains no digestive enzyme. Its salts only split fat into droplets so that lipase can digest it faster.
+M1@5: What happens to bilirubin after the liver has processed it? | It leaves the body in the bile | It is stored in the kidney as glycogen | It is turned straight back into red cells | It is changed into urea in the ornithine cycle | Bilirubin is a waste product of haemoglobin breakdown, and the liver passes it into bile, which carries it out in the faeces.
+K: The liver breaks down **old red blood cells**, saves the **iron** and turns the **haem** into **bilirubin**, which leaves in **bile**. Bile, made in the liver and stored in the **gall bladder**, also **emulsifies** fat.
 EXAM4#biology-u15-270-e1@1: Describe how the liver helps to keep blood glucose concentration steady. | 4 | After a meal, insulin stimulates liver cells to convert glucose into glycogen (glycogenesis). When glucose falls, glucagon stimulates the breakdown of glycogen to glucose (glycogenolysis), which is released into the blood. If glycogen runs low, the liver makes glucose from glycerol, lactate or amino acids (gluconeogenesis). | Insulin causes glucose to be stored as glycogen ; Glucagon causes glycogen breakdown to glucose ; Glucose released into the blood ; Gluconeogenesis from non-carbohydrates | Confusing glycogen and glucagon ; Saying insulin breaks down glycogen ; Saying the liver excretes glucose |  | Use the three named processes and the hormones.
 EXAM3#biology-u15-270-e2@2: Explain the difference between deamination and transamination. | 3 | Deamination removes the amino group from an amino acid, forming ammonia, which is converted to urea in the ornithine cycle. Transamination transfers the amino group from one amino acid to a keto acid, so a new amino acid is made. This allows non-essential amino acids to be made. | Deamination removes the amino group as ammonia ; Ammonia converted to urea ; Transamination transfers an amino group to make a different amino acid | Saying deamination makes urea directly from protein ; Saying transamination excretes nitrogen |  | Say what happens to the amino group in each.
 EXAM2#biology-u15-270-e3@3: Suggest why people with liver disease may have problems digesting fat. | 2 | The liver makes bile from cholesterol, so less bile is made. With less bile, fats are not emulsified in the small intestine, so lipase has a smaller surface area to work on. | Less bile made ; Fats less emulsified so less surface area for lipase | Saying the liver makes lipase ; Saying bile digests fat chemically |  | Link the liver to bile and bile to emulsifying fat.
@@ -4616,17 +4834,118 @@ T: Transamination | Transferring an amino group from one amino acid to another c
 T: Lipoprotein | A particle of lipid and protein that carries lipids in the blood
 T: Detoxification | Changing harmful substances into less harmful ones that can be excreted
 T: Cirrhosis | Scarring of the liver, often caused by long-term heavy drinking
+T: Bilirubin | A yellow-brown waste pigment made when haemoglobin is broken down; it leaves the body in bile
+T: Emulsification | Breaking fat into tiny droplets, done by bile salts, to speed up digestion
 Q: What is glycogenolysis? | The breakdown of glycogen to glucose.
 Q: What is ammonia from deamination turned into? | Urea, in the ornithine cycle.
 Q: What does the liver use cholesterol to make? | Bile.
 Q: Name one way the liver helps to remove toxins from the body. | It breaks down alcohol and drugs, or converts ammonia into urea.
+Q: What is bilirubin and how is it removed from the body? | It is a waste pigment from broken-down haemoglobin; the liver puts it into bile, which carries it out in the faeces.
 SUM: The liver keeps blood glucose steady by storing, releasing and making glucose.
 SUM: Deamination turns surplus amino groups into ammonia and then urea; transamination makes new amino acids.
 SUM: The liver breaks down fatty acids, makes cholesterol and bile, and packages lipids as lipoproteins.
 SUM: The liver detoxifies alcohol, drugs and ammonia so they can be excreted.
+SUM: The liver destroys worn-out red cells, turns their haem into bilirubin and excretes it in bile, which also helps fat digestion.
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, 3.2.1 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: OpenStax, Anatomy and Physiology 2e, section 24.4 "Protein Metabolism": amino acids are deaminated or transaminated, and ammonia enters the urea cycle in the liver | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/24-4-protein-metabolism
 SRC: OpenStax, Anatomy and Physiology 2e, section 24.3 "Lipid Metabolism": beta-oxidation of fatty acids, ketone bodies and cholesterol synthesis | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/24-3-lipid-metabolism
+
+## How drugs act in the body
+TIER: AI-checked
+S: Two people can take the same tablet and get very different results. This lesson looks at the properties of drugs that scientists have to understand when developing a new medicine: how the body handles a drug, what the drug does to the body, when it becomes harmful, its unwanted side effects, and how drugs can change each other's effects.
+LV: Level 3 · Cambridge Advanced National
+O: Describe pharmacokinetics and pharmacodynamics, and explain why both matter when developing a drug
+O: Explain toxicity, adverse drug reactions and drug interactions, and why each is considered when developing a new drug
+O: Describe how drugs act on drug targets, including agonists, antagonists and inhibitors
+O: Describe how drugs act through transporters, non-specific effects and changes to gene activity
+REQ: ocr-cambridge-advanced-national-human-biology-h049:1.2.10 @1,2
+REQ: ocr-cambridge-advanced-national-human-biology-h049:1.3.7 @3
+REQ: ocr-cambridge-advanced-national-human-biology-h049:1.3.7 @4
+PRE: Discovering and testing new drugs
+H: Pharmacokinetics and pharmacodynamics @1
+HOOK: Paracetamol works within an hour and wears off after a few. Why does a drug's effect start, peak and fade, and what decides how often you take it?
+P: **Pharmacokinetics** is what the **body does to the drug**: how it is handled from when it is taken to when it is removed. It is often summed up as **ADME**:
+D: bio-gcse-drug-testing
+DNEED: ADME flow diagram: drug absorbed from the gut into the blood, distributed to tissues, metabolised in the liver and excreted by the kidneys in urine
+- **Absorption**: how the drug gets into the blood, e.g. from the gut after a tablet, or directly by injection.
+- **Distribution**: how the blood carries it to tissues, and which tissues it reaches.
+- **Metabolism**: how it is chemically changed, mostly by enzymes in the **liver**.
+- **Excretion**: how it leaves the body, mostly in urine via the **kidneys**.
+P: Pharmacokinetics decides the **route**, the **dose** and **how often** a drug is given. The **half-life** is the time for the concentration in the blood to fall by half; a drug with a short half-life must be taken more often.
+P: **Pharmacodynamics** is what the **drug does to the body**: how it produces its effect. Most drugs bind to a target such as a **receptor** or an **enzyme**. An **agonist** binds to a receptor and activates it; an **antagonist** binds and blocks it. The bigger the dose, the bigger the effect, up to a maximum.
+!: "Pharmacokinetics and pharmacodynamics mean the same thing." Pharmacokinetics is the body acting on the drug (ADME). Pharmacodynamics is the drug acting on the body (its target and effect).
+ALT: analogy | Pharmacokinetics is the journey of a letter: posted, carried, opened and thrown away. Pharmacodynamics is what the letter says and what the reader does after reading it.
+M1@1: Which of these is part of pharmacokinetics? | The liver breaking the drug down | The drug binding to a receptor | The drug blocking an enzyme's active site | The drug relaxing smooth muscle | Pharmacokinetics covers absorption, distribution, metabolism and excretion; breakdown in the liver is metabolism. The others describe the drug's effect, which is pharmacodynamics.
+SA1@1: Explain why a drug with a short half-life is taken several times a day. | Its concentration in the blood falls quickly, so it soon drops below the level needed to work. Taking it more often keeps the concentration high enough. | Concentration in the blood falls quickly ; Repeat doses keep it in the effective range
+K: **Pharmacokinetics**: the body acts on the drug, **ADME** (**absorption**, **distribution**, **metabolism**, **excretion**); sets route, dose and **half-life**. **Pharmacodynamics**: the drug acts on the body via **receptors** or **enzymes** (**agonist**, **antagonist**).
+H: Toxicity, adverse reactions and interactions @2
+DNEED: Graph of blood drug concentration against time after one dose, with a shaded therapeutic window between the minimum effective level and the toxic level, and the half-life marked
+P: **Toxicity** is how harmful a drug is, usually at high doses. Every drug has a dose that works and a higher dose that causes harm. The gap between them is the **therapeutic window**: a wide window makes a drug safer. For example, a paracetamol overdose damages the **liver**. Developers measure toxicity in cells and animals before any human trials.
+P: An **adverse drug reaction** is an unwanted, harmful effect at a **normal dose**:
+- Some are predictable from how the drug works, e.g. stomach bleeding with aspirin.
+- Others are unpredictable, e.g. an **allergic reaction** to penicillin, which can be life-threatening.
+- Rare reactions may only appear once thousands of people use the drug, which is why it is still monitored after it goes on sale.
+P: A **drug interaction** is when one substance changes the effect of another:
+- One drug can **slow or speed up** the breakdown of another in the liver, raising or lowering its level in the blood. **Grapefruit juice** slows the breakdown of some statins, so their level rises.
+- Two drugs with similar effects can **add together**, e.g. warfarin and aspirin both increase the risk of bleeding.
+P: A new drug must be checked for all of these, so doctors know the safe dose, the warnings to give and which drugs it must not be taken with.
+!: "A side effect means the drug was taken wrongly." Adverse drug reactions can happen at the correct dose. That's why they are listed on the leaflet and recorded after a drug is approved.
+M2@2: Grapefruit juice slows the breakdown of a drug in the liver. What happens to the drug? | Its concentration in the blood rises, increasing the risk of toxicity | Its concentration in the blood falls, so it stops working | It is excreted faster by the kidneys | It binds to a different receptor | If the drug is broken down more slowly, it builds up in the blood, which can reach a harmful level.
+MS1@2: Which of these are examples of drug interactions? | Warfarin and aspirin together increasing bleeding ; Grapefruit juice raising the level of a statin | An allergic rash after one dose of penicillin ; Liver damage from a paracetamol overdose | Interactions involve one substance changing another's effect. An allergy is an adverse reaction, and liver damage from an overdose is toxicity.
+K: **Toxicity**: harm at high doses; a wide **therapeutic window** is safer. **Adverse drug reactions**: unwanted effects at **normal doses**, including **allergy**. **Drug interactions**: one substance changes another's level or effect.
+H: Drug targets, agonists and antagonists @3
+HOOK: Morphine eases severe pain, yet a different drug can switch that same effect off in someone who has taken too much. How can two drugs act on the same place in the body and do opposite things?
+P: Most drugs work by attaching to a **drug target**, a molecule in or on a cell, usually a **protein**. A drug binds because its shape fits the target, and the binding changes what the cell does. The general steps are: the drug reaches the target, it **binds**, and a **response** follows.
+- **Receptor activation**: a drug that fits a **receptor** and switches it on is an **agonist**. It copies the body's own signalling molecule, so the cell responds as if the natural signal had arrived.
+- **Receptor blocking**: a drug that fits the receptor but does not switch it on is an **antagonist**. It occupies the site, so the natural molecule cannot bind and the response is reduced.
+P: Targets are not only receptors. A drug may be an **enzyme inhibitor**, which binds an enzyme and slows the reaction it catalyses, or a **transporter inhibitor**, which blocks a carrier protein so a substance is not moved across a membrane. Knowing the target explains both the benefit of a drug and many of its side effects.
+P: The **mechanism of action** of a drug is the chain of events from binding to response. When a receptor is activated, the signal passes into the cell by **signal transduction**, which can end in a change to **gene expression**, so the cell makes more or less of a protein. Some drugs are **non-specific**: they act on several targets, which is one reason they cause side effects.
+!: "An antagonist is simply a weak agonist." An antagonist does not activate the receptor at all; its effect comes from blocking the site so the natural molecule cannot act.
+M1@3: What does an antagonist do at a receptor? | Binds the receptor without activating it, blocking the natural molecule | Binds the receptor and produces the same response as the natural molecule | Speeds up the breakdown of the natural molecule | Carries the natural molecule away from the cell | An antagonist occupies the receptor but does not trigger a response, so the natural signal is blocked.
+K: **Agonists** bind and **activate** a receptor; **antagonists** bind and **block** it. Other drugs act as **enzyme inhibitors** or **transporter inhibitors**.
+H: Other ways drugs act @4
+P: Many drugs bind a receptor or enzyme, but there are other routes to an effect. Drugs can block the proteins that move substances across membranes, act on cells in a general way, or change which genes are switched on.
+- **Transporter inhibition**: a transporter protein moves a substance across a membrane. A drug that blocks it keeps the substance where it is. For example, some antidepressants block the transporter that clears a neurotransmitter from the synapse, so more of it stays in the gap.
+- **Non-specific action**: some drugs have no single target. Antacids neutralise stomach acid by simple chemistry, and anaesthetic gases affect many cell membranes at once.
+- **Gene modulation**: some drugs alter how much of a protein a cell makes by affecting **gene expression**, for example by acting on hormone receptors that switch genes on or off, so the effect builds up more slowly.
+!: "Every drug has to fit one particular receptor." Non-specific drugs work through their general chemical properties, with no single target.
+M1@4: How does a transporter inhibitor increase the amount of a neurotransmitter in a synapse? | It blocks the protein that removes the neurotransmitter | It makes extra receptors on the next neurone | It digests the neurotransmitter | It stops the neurone making any signal | The inhibitor blocks the transporter that would clear the neurotransmitter from the gap, so more of it stays there.
+K: Drugs can **inhibit transporters** (a substance stays where it is), act **non-specifically** (no single target) or **modulate genes** (changing the proteins a cell makes).
+EXAM3#biology-u15-278-e1@1: Describe the four stages of pharmacokinetics. | 3 | Absorption is the drug entering the blood. Distribution is the blood carrying it to the tissues. Metabolism is the drug being chemically changed, mainly by liver enzymes. Excretion is its removal, mainly by the kidneys in urine. | Absorption and distribution described ; Metabolism, mainly in the liver ; Excretion, mainly by the kidneys | Describing the drug's effect on receptors ; Naming the stages with no description |  | Describe means say what happens at each stage. Name and explain all four.
+EXAM2#biology-u15-278-e2@1: Explain the difference between pharmacokinetics and pharmacodynamics. | 2 | Pharmacokinetics is what the body does to the drug: its absorption, distribution, metabolism and excretion. Pharmacodynamics is what the drug does to the body, such as binding to a receptor to produce its effect. | Pharmacokinetics: body acting on drug / ADME ; Pharmacodynamics: drug acting on body / effect on target | Swapping the two definitions ; Defining only one |  | Explain the difference means define both. One mark for each, with a feature.
+EXAM3#biology-u15-278-e3@2: Explain why toxicity, adverse drug reactions and drug interactions must all be considered when developing a new drug. | 3 | Toxicity sets the safe dose range, so patients get a dose that works without harm. Adverse reactions must be identified so doctors and patients can be warned, and the drug monitored. Interactions must be known, to avoid unsafe combinations with drugs that raise its level or add to its effects. | Toxicity, to set a safe dose / therapeutic window ; Adverse reactions, to warn or monitor patients ; Interactions, to avoid unsafe combinations | Saying they decide whether the drug is cheap ; Repeating that the drug must be safe with no detail |  | Explain means give a reason for each. One mark for each property linked to patient safety.
+EV: established | Pharmacokinetics describes the absorption, distribution, metabolism and excretion of a drug, and pharmacodynamics describes the drug's effects on its targets in the body.
+EV: established | New drugs are assessed for toxicity, adverse drug reactions and interactions with other drugs and foods, such as grapefruit juice inhibiting the metabolism of some statins.
+T: Pharmacokinetics | What the body does to a drug: absorption, distribution, metabolism and excretion
+T: Pharmacodynamics | What a drug does to the body, and how it produces its effect
+T: Half-life | The time for the concentration of a drug in the blood to fall by half
+T: Therapeutic window | The range of doses that work without causing harm
+T: Adverse drug reaction | An unwanted, harmful effect of a drug at a normal dose
+T: Drug interaction | When one substance changes the level or effect of another drug
+T: Drug target | A molecule, usually a protein, that a drug binds to in order to change what a cell does
+T: Agonist | A drug that binds a receptor and activates it, copying the natural signalling molecule
+T: Antagonist | A drug that binds a receptor without activating it, blocking the natural molecule
+T: Enzyme inhibition | A drug binding an enzyme so that it catalyses its reaction more slowly
+T: Transporter inhibition | Blocking a membrane protein that moves a substance, so the substance builds up on one side
+T: Non-specific action | An effect that does not depend on one particular receptor or enzyme
+T: Gene modulation | A drug effect that works by changing how much of a protein the cell makes
+Q: What does ADME stand for? | Absorption, distribution, metabolism and excretion.
+Q: What is pharmacodynamics? | What the drug does to the body: how it produces its effect.
+Q: Where are most drugs metabolised? | In the liver.
+Q: What is a therapeutic window? | The range of doses that work without causing harm.
+Q: What is an adverse drug reaction? | An unwanted, harmful effect at a normal dose.
+Q: Give an example of a drug interaction. | Grapefruit juice raising statin levels, or warfarin and aspirin increasing bleeding.
+Q: How does an agonist differ from an antagonist? | An agonist binds a receptor and activates it; an antagonist binds the receptor but only blocks it.
+Q: What is a non-specific drug action? | An effect that works through general properties, not by binding one specific target.
+SUM: Pharmacokinetics is the body acting on a drug: absorption, distribution, metabolism and excretion.
+SUM: Pharmacodynamics is the drug acting on the body, usually by binding to a receptor or enzyme.
+SUM: Toxicity is harm at high doses; a wide therapeutic window makes a drug safer.
+SUM: Adverse drug reactions are unwanted effects at normal doses, including allergies.
+SUM: Drug interactions happen when one substance changes the level or effect of another.
+SUM: Drugs bind targets such as receptors, enzymes and transporters; agonists activate a receptor and antagonists block it.
+SUM: Besides receptors and enzymes, drugs can block transporters, act non-specifically, or change gene activity.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, topic 1.2 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: OpenStax, Microbiology, section 14.4 "Drug Resistance" and 14.1 "History of Chemotherapy and Antimicrobial Discovery": drugs can have toxic effects on the host and side effects, and selective toxicity shapes drug development | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/14-1-history-of-chemotherapy-and-antimicrobial-discovery
 
 ## Transport in plants
 TIER: AI-checked
@@ -5941,8 +6260,10 @@ LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Explain how reagent strips and electronic monitoring devices work
 O: Describe how rating scales are used to assess a long-term disorder
 O: Explain how a glucose biosensor measures blood glucose, and weigh its advantages and disadvantages
+O: Weigh up the advantages and disadvantages of non-invasive glucose monitoring
 REQ: ocr-cambridge-advanced-national-human-biology-h049:4.2.2.4 @1,2
 REQ: ocr-cambridge-advanced-national-human-biology-h049:4.2.3.2 @3
+REQ: ocr-cambridge-advanced-national-human-biology-h049:3.1.2.7 @4
 PRE: Health and disease
 H: Reagent strips and electronic devices @1
 HOOK: A strip of paper dipped in urine can change colour in seconds. How does a strip know what is in the sample?
@@ -5978,9 +6299,17 @@ P: A **biosensor** uses a biological molecule to detect a substance and turns th
 - **Disadvantages**: strips are costly, finger pricks hurt, results can be wrong if the strip is out of date or badly stored, and it shows only one moment in time.
 M1@3: What does the enzyme on a glucose biosensor strip do? | It reacts with glucose | It makes glucose from starch in the blood | It stores insulin until it is needed | It stains the blood a different colour | The current produced is proportional to the glucose concentration.
 K: A **glucose biosensor** uses **glucose oxidase** to produce a **current** that shows blood glucose; it is quick and allows **self-monitoring**, but strips cost money and give one reading at a time.
+H: Non-invasive glucose monitoring @4
+HOOK: Many people with diabetes prick a finger several times a day. Devices that read glucose without drawing blood promise to end that.
+P: A **non-invasive** glucose monitor estimates blood glucose without breaking the skin, for example by shining light through the skin or measuring glucose in sweat or tears.
+- **Advantages**: painless, no test strips, a lower risk of infection, and easy to use often, so patients may test more.
+- **Disadvantages**: usually **less accurate** than a blood test, readings can be affected by sweat, temperature or skin thickness, they need checking against a blood sample, and the devices can be costly.
+- A reading that looks wrong is confirmed with a standard **finger-prick** test before any insulin dose.
+K: **Non-invasive** monitors are **painless** and avoid strips, but are **less accurate** and may need confirming with a **finger-prick** test.
 EXAM3#biology-u15-306-e1@1: Explain how a reagent strip can show that urine contains glucose. | 3 | The pad contains glucose oxidase, which oxidises glucose so hydrogen peroxide is produced. Peroxidase uses this so the dye changes colour, compared with a chart. | Pad contains glucose oxidase ; → Hydrogen peroxide produced ; → Dye changes colour, compared with a chart | Saying glucose itself is coloured ; Not mentioning the colour chart |  | Link the enzyme, its product and the colour change in order.
 EXAM2#biology-u15-306-e2@2: Give one advantage and one disadvantage of using a rating scale to monitor Parkinson's disease. | 2 | Advantage: it is cheap, needs no equipment and tracks change over time. Disadvantage: it is subjective, so scores can vary between clinicians. | Advantage: cheap, no equipment, tracks change over time ; Disadvantage: subjective, scores can vary between clinicians | Saying it measures dopamine ; Giving two advantages |  | Give one clear point for and one clear point against.
 EXAM3#biology-u15-306-e3@1: Explain why a positive reagent strip test for protein in urine is followed up with other tests. | 3 | The strip result is only approximate. False positives can occur, for example from a concentrated or contaminated sample. Lab tests confirm the amount and find the cause, such as kidney disease or pre-eclampsia. | Strip result is only approximate ; False positives can occur ; Lab tests confirm the amount and find the cause | Saying strips are always wrong ; Not giving a reason |  | Say why the strip is limited, then what the follow-up adds.
+EXAM3#biology-u15-306-e4@4: Evaluate the use of a non-invasive glucose monitor instead of finger-prick tests. | 3 | A non-invasive monitor is painless and avoids strips and infection risk, so patients may test more often. However it is often less accurate and can be affected by sweat or temperature, so readings may need checking with a blood test. | Painless or lower infection risk ; Less accurate or affected by conditions ; Needs checking against a blood test | Saying it is always accurate ; Saying it removes the need for insulin |  | Accept inaccurate or unreliable for less accurate.
 EV: established | Urine dipsticks contain reagent pads that change colour to indicate substances such as glucose and protein; results are semi-quantitative.
 EV: established | The MDS-UPDRS is a widely used clinical rating scale scoring non-motor and motor experiences and examination in Parkinson's disease.
 T: Reagent strip | A strip with chemical pads that change colour with particular substances
@@ -5988,14 +6317,17 @@ T: Pulse oximeter | A device that estimates blood oxygen saturation by shining l
 T: Rating scale | A scored set of questions and observations measuring how severe a condition is
 T: Biosensor | A device that uses a biological molecule to detect a substance and gives an electrical signal
 T: Glucose oxidase | The enzyme on a glucose biosensor strip that reacts with glucose
+T: Non-invasive monitoring | Measuring a substance in the body without breaking the skin
 Q: What do reagent strip pads do when they detect a substance? | Change colour.
 Q: How does a pulse oximeter work? | It shines red and infrared light through a finger to estimate blood oxygen saturation.
 Q: What is the UPDRS used for? | Scoring the severity of Parkinson's disease over time.
 Q: Give one advantage of a glucose biosensor. | It gives a quick result from a small blood sample and allows self-monitoring.
+Q: Give one disadvantage of non-invasive glucose monitoring. | It is usually less accurate than a normal blood test.
 SUM: Reagent strips change colour when chemicals on their pads react with substances such as glucose and protein.
 SUM: Glucose meters turn an enzyme reaction into a current; electronic monitors record body signals continuously.
 SUM: Rating scales such as the UPDRS score symptoms to track how severe a disorder is.
 SUM: A glucose biosensor uses an enzyme to turn blood glucose into an electrical signal that a meter reads.
+SUM: Non-invasive glucose monitors are painless but less accurate, so readings may need a blood check.
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Unit F204 topic area 2 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: NHS, "Parkinson's disease": there is no single test for Parkinson's; diagnosis is based on symptoms, medical history and examination by a specialist | secondary | 2026-12-08 | https://www.nhs.uk/conditions/parkinsons-disease/
 
@@ -6230,8 +6562,10 @@ LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe how antenatal appointments and screening monitor the health of mother and foetus
 O: Explain how supplements, vaccinations, lifestyle advice and support protect the health and wellbeing of mother and foetus
 O: Describe how alcohol and smoking in pregnancy affect foetal growth and development
+O: Explain why the need for energy and some nutrients changes during pregnancy
 REQ: ocr-cambridge-advanced-national-human-biology-h049:2.1.29 @1,2
 REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.1.2.7 @3
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.1.2.6 @4
 PRE: Health and disease
 H: Appointments and screening @1
 HOOK: A pregnant woman sees her midwife about ten times before her baby is born. What happens at all those visits?
@@ -6266,6 +6600,19 @@ P: Substances a pregnant woman takes in can cross the **placenta** and reach the
 P: Advice is therefore to stop smoking and avoid alcohol completely, and support services can help.
 M1@3: How does smoking in pregnancy reduce foetal growth? | Carbon monoxide lowers the oxygen that reaches the foetus | It adds extra iron to the blood | It increases the folic acid reaching the foetus | It makes the placenta larger | Carbon monoxide binds haemoglobin and nicotine narrows vessels, so less oxygen and fewer nutrients reach the foetus.
 K: **Smoking**: **carbon monoxide** and **nicotine** reduce **oxygen** and blood flow to the foetus, giving **low birth weight**. **Alcohol** crosses the **placenta** and can slow **growth** and harm the **brain** (**fetal alcohol spectrum disorder**).
+H: Nutrients and energy in pregnancy @4
+HOOK: A pregnant woman is told she is "eating for two", yet the advice is to add only a small snack. Why is the extra so small, and which nutrients matter more than calories?
+P: **Dietary reference values (DRVs)** are the amounts of nutrients a healthy person is advised to eat. In pregnancy some change:
+- **Energy**: only a little extra is needed, and mainly in the last three months, when the foetus grows fastest.
+- **Protein**: more is needed to build foetal tissue, the placenta and the growing uterus.
+- **Calcium**: used to form the foetal bones and teeth. Absorption becomes more efficient, so the advised amount changes little, but it must still be eaten.
+- **Iron**: needed for the foetus's haemoglobin and for the mother's larger blood volume. A shortage causes **anaemia**.
+- **Vitamin C**: helps make collagen and helps the gut absorb iron.
+- **Vitamin A**: needed for growth and vision, but too much (for example from liver) can harm the foetus, so intake is limited.
+- **Folic acid**: more is needed for rapid cell division and to prevent **neural tube defects**.
+!: "A pregnant woman should eat twice as much." Energy needs rise only slightly; the quality of the diet matters more than the quantity.
+M1@4: Which nutrient is needed in more amount in pregnancy to make the foetus's haemoglobin? | Iron | Vitamin A | Calcium | Vitamin C | Iron is built into haemoglobin, and the mother's blood volume also rises, so more iron is needed to avoid anaemia.
+K: In pregnancy **energy** needs rise a little (late on); **protein**, **iron** and **folic acid** needs rise for growth and blood; **calcium** builds bone; **vitamin C** aids iron uptake; too much **vitamin A** is harmful.
 EXAM3#biology-u15-315-e1@2: Explain how vaccinating a pregnant woman against whooping cough protects her baby. | 3 | The mother makes antibodies against whooping cough. The antibodies cross the placenta. The baby is protected early, in the weeks before it can be vaccinated. | Mother makes antibodies ; Antibodies cross placenta ; Baby protected early | Saying the baby makes antibodies |  | Follow the antibodies from the mother to the baby.
 EXAM2#biology-u15-315-e2@2: Give two lifestyle changes advised during pregnancy. | 2 | Stop smoking. Avoid alcohol or certain foods that may carry Listeria. | Stop smoking ; Avoid alcohol or certain foods | Saying stop exercising |  | Give two separate changes that reduce harm to the baby.
 EXAM3#biology-u15-315-e3@1: Explain why blood pressure is checked at every antenatal appointment. | 3 | High BP is a sign of pre-eclampsia. There is a risk to mother and baby, such as fits or poor growth. Early detection allows monitoring or timely delivery. | High BP sign of pre-eclampsia ; Risk to mother and baby ; Early detection | Saying it checks for diabetes |  | Give the sign, the risk and the benefit of finding it early.
@@ -6276,14 +6623,17 @@ T: Antenatal care | Health care for a woman and foetus during pregnancy
 T: Folic acid | A vitamin that reduces the risk of neural tube defects
 T: Neural tube defect | A condition such as spina bifida, where the brain or spinal cord does not form properly
 T: Fetal alcohol spectrum disorder | Lasting physical and learning problems caused by alcohol reaching the foetus
+T: Dietary reference value (DRV) | Estimate of the amount of energy or a nutrient a healthy group of people should eat
 Q: Why take folic acid in pregnancy? | To reduce the risk of neural tube defects.
 Q: Which vaccines are offered in pregnancy? | Whooping cough and flu.
 Q: What is checked at antenatal appointments? | Blood pressure, urine and the baby's growth.
 Q: Why does smoking slow foetal growth? | Carbon monoxide and nicotine reduce the oxygen and blood supply reaching the foetus.
+Q: Why does a pregnant woman need extra iron? | To make haemoglobin for the foetus and a larger maternal blood volume, and so avoid anaemia.
 SUM: Antenatal appointments and screening monitor mother and baby, so problems are found early.
 SUM: Folic acid, vitamin D and vaccinations protect the baby's development and early life.
 SUM: Lifestyle advice and mental health support protect the wellbeing of mother and baby.
 SUM: Smoking cuts oxygen and blood flow to the foetus, and alcohol crosses the placenta, both slowing foetal growth and development.
+SUM: Pregnancy changes the DRVs for energy, protein, iron, calcium, vitamins A and C and folic acid to support foetal growth.
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Unit F202 topic area 1 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: NHS, "Spina bifida": taking folic acid before conception and in early pregnancy lowers the risk of neural tube defects such as spina bifida | secondary | 2026-12-08 | https://www.nhs.uk/conditions/spina-bifida/
 
@@ -6672,7 +7022,11 @@ LV: Level 3 · BTEC National in Applied Human Biology
 O: Describe psychosis and the symptoms, causes and treatment of schizophrenia
 O: Describe the symptoms and treatment of bipolar disorder
 O: Describe the changes in the brain, symptoms and treatment of dementia
+O: Describe the possible side effects and outcomes of treatments for psychological disorders
+O: Link changes in the gross structure of the brain to psychological disorders
 REQ: pearson-btec-national-applied-human-biology-2:unit-5.61 @1,2,3
+REQ: pearson-btec-national-applied-human-biology-2:unit-5.77 @4
+REQ: pearson-btec-national-applied-human-biology-2:unit-5.92 @5
 PRE: Structures of the brain
 H: Psychosis and schizophrenia @1
 HOOK: A young man is sure that voices are commenting on everything he does, though nobody else can hear them. What is happening in his brain?
@@ -6705,6 +7059,28 @@ P: Symptoms worsen over time: **memory loss**, confusion, problems with language
 M3@3: Why do cholinesterase inhibitors help some people with Alzheimer's disease? | They slow the breakdown of acetylcholine | They dissolve the amyloid plaques | They replace the neurones that died | They block the dopamine receptors | Less acetylcholine is made in Alzheimer's, so slowing its breakdown keeps more available at synapses.
 SA1@3: Suggest why the symptoms of dementia get worse over time. | Neurones keep dying, so more of the brain, including memory areas such as the hippocampus, is lost and the brain shrinks. | Progressive loss of neurones ; Memory areas such as the hippocampus are lost
 K: **Dementia**: **progressive** loss of neurones; in **Alzheimer's**, **plaques** and **tangles**, less **acetylcholine** and a shrinking brain. **No cure**; drugs ease symptoms.
+H: Side effects and outcomes of treatment @4
+HOOK: A medicine calms the voices a person hears, but leaves them tired and gaining weight. Is it a success? Doctors have to weigh benefit against cost for each patient.
+P: Treatments for these disorders help, but each has costs:
+- **Antipsychotic drugs** reduce hallucinations and delusions, but can cause drowsiness, weight gain, a dry mouth and movement problems such as tremor.
+- **Lithium** steadies mood in bipolar disorder, but can cause thirst, tremor and nausea, and can harm the kidneys or thyroid, so **blood levels** are checked regularly.
+- **Drugs for dementia** that raise acetylcholine can cause sickness and diarrhoea, and only slow symptoms; they do not stop the disease.
+- **Talking therapies** such as **cognitive behavioural therapy (CBT)** have no drug side effects but take time, need the person's effort and can be upsetting at first.
+- **Outcomes** vary: treatment usually **manages** rather than cures, symptoms can return (**relapse**), and the person must keep taking medicine (**adherence**) for it to work.
+D: bio-gcse-brain-network
+!: "If a drug has side effects, the patient should stop taking it." Stopping suddenly can bring on relapse; side effects are discussed with the doctor, who may change the dose or drug.
+M1@4: Why are blood levels checked in a person taking lithium? | To keep the dose safe but effective | To check that the person has stopped taking it | To measure the person's dopamine | Because lithium has no side effects | Lithium has a narrow safe range, and too much can damage the kidneys and thyroid.
+K: Treatments such as **antipsychotics**, **lithium**, dementia drugs and **CBT** bring benefits and **side effects**; they usually **manage** rather than cure, and **relapse** and **adherence** affect the outcome.
+H: Brain structure and psychological disorders @5
+HOOK: A scan of one brain shows fluid-filled spaces much bigger than normal and a thinned outer layer. Which disorder might the owner have? Structure can give clues, but never the whole answer.
+P: Changes in the gross structure of the brain are linked to some disorders:
+- **Dementia**: in Alzheimer's the **cerebral cortex** and the **hippocampus** shrink, so the **ventricles** look larger. Loss of the hippocampus fits early memory loss.
+- **Schizophrenia**: some scans show enlarged ventricles and a thinner **prefrontal cortex** (the front of the cerebrum), which fits problems with planning and thinking clearly.
+- **Bipolar disorder**: some studies show differences in regions that regulate emotion, but no single structural change is typical.
+D: bio-gcse-brain-mapping
+!: "A scan can diagnose a psychological disorder." Scans show structural changes that fit a disorder; diagnosis also depends on symptoms and history.
+M1@5: Which change in the brain fits early memory loss in Alzheimer's disease? | Shrinkage of the hippocampus | Growth of the cerebellum | A thicker skull | Extra grey matter in the brainstem | The hippocampus is important for forming memories and shrinks early in Alzheimer's.
+K: **Dementia** shows a shrunken **cortex** and **hippocampus** with larger **ventricles**; **schizophrenia** may show a thinner **prefrontal cortex**; scans fit but do not alone diagnose.
 EXAM3#biology-u15-339-e10@1: Describe the symptoms of schizophrenia. | 3 | People hear or see things that are not there (hallucinations), hold false beliefs firmly (delusions), and have disordered thinking and speech. They may also have negative symptoms, such as losing motivation and withdrawing from others. | Hallucinations ; Delusions ; Disordered thinking or negative symptoms | Describing a split personality ; Giving only mood swings |  | Describe means give the features. One mark for each symptom.
 EXAM2#biology-u15-339-e11@2: Explain why bipolar disorder can be described as a psychotic disorder. | 2 | During severe episodes of mania (or depression), a person can have hallucinations or delusions. These mean a loss of contact with reality, which is psychosis. | Severe mania can include hallucinations or delusions ; → This is loss of contact with reality (psychosis) | Saying psychosis means low mood ; Not linking to reality |  | Explain means give the reason. One mark for the symptom, one for linking it to psychosis.
 EXAM4#biology-u15-339-e12@3: Describe the changes in the brain in Alzheimer's disease and explain how they cause memory loss. | 4 | Amyloid plaques form between neurones and tau tangles inside them. Neurones and synapses die, so the brain shrinks, and less acetylcholine is made. The hippocampus, which is needed for memory, is badly affected, so memory is lost. | Amyloid plaques ; Tau tangles ; Neurones die or brain shrinks or less acetylcholine ; → Hippocampus damaged so memory lost | Saying it is a normal part of ageing ; Saying dopamine is lost |  | Describe and explain: say what changes, then link it to memory. One mark for each point.
@@ -6715,6 +7091,8 @@ T: Delusion | A firmly held false belief
 T: Schizophrenia | A long-term psychotic disorder with hallucinations, delusions and disordered thinking
 T: Bipolar disorder | A mood disorder with episodes of mania and depression
 T: Dementia | Progressive loss of memory and thinking caused by the death of neurones
+T: Relapse | Return of symptoms after a period of improvement
+T: Hippocampus | Region of the brain important for forming memories
 Q: What are the two main signs of psychosis? | Hallucinations and delusions.
 Q: Which neurotransmitter is linked to psychotic symptoms? | Dopamine.
 Q: How do antipsychotic drugs work? | They block dopamine receptors.
@@ -6723,10 +7101,12 @@ Q: Name a mood stabiliser. | Lithium.
 Q: What is the commonest cause of dementia? | Alzheimer's disease.
 Q: What builds up in the brain in Alzheimer's? | Amyloid plaques and tau tangles.
 Q: Can dementia be cured? | No; drugs can only ease symptoms for a time.
+Q: Give two things that affect the outcome of treatment for a psychological disorder. | Any two from: side effects, adherence to treatment, relapse, how early treatment starts.
 SUM: Psychosis is a loss of contact with reality, with hallucinations and delusions.
 SUM: Schizophrenia is a long-term psychotic disorder linked to genes, environment and dopamine, treated with antipsychotics.
 SUM: Bipolar disorder brings episodes of mania and depression and is treated with mood stabilisers such as lithium.
 SUM: Dementia is a progressive loss of neurones; in Alzheimer's, plaques and tangles form and acetylcholine falls.
+SUM: Treatments bring benefits and side effects, and brain structure changes can fit, but not alone diagnose, disorders.
 SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 5, content on psychotic disorders | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
 SRC: NHS, "Schizophrenia": symptoms include hallucinations, delusions and disordered thinking, and it is treated with antipsychotics and talking therapy | secondary | 2026-12-08 | https://www.nhs.uk/conditions/schizophrenia/
 SRC: NHS, "Bipolar disorder": episodes of mania and depression, often treated with mood stabilisers such as lithium | secondary | 2026-12-08 | https://www.nhs.uk/conditions/bipolar-disorder/
@@ -7346,10 +7726,12 @@ O: Describe how taking a medical history and carrying out a physical examination
 O: Explain how biopsies are taken and why they are used in diagnosis
 O: Describe the type of analysis carried out in each biomedical science discipline and how each contributes to diagnosis
 O: Describe the tests used to diagnose infertility
+O: Describe how a reproductive-focused medical history is taken
 REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.1 @1
 REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.12 @2
 REQ: ocr-cambridge-advanced-national-human-biology-h049:1.1.2.2 @3
 REQ: pearson-btec-national-applied-human-biology-2:unit-8.47 @4
+REQ: ocr-cambridge-advanced-national-human-biology-h049:3.4.10 @5
 PRE: Monoclonal antibodies and the ELISA test
 H: History and examination @1
 HOOK: Doctors are often taught that the patient's own account points to the diagnosis in most cases, before a single test is ordered.
@@ -7392,6 +7774,16 @@ P: Diagnosing **infertility** usually starts with a history and a **physical exa
 - **Laparoscopy**: a thin camera is inserted through a small cut in the abdomen, so the surgeon can see the reproductive organs and find scarring or **endometriosis**.
 M1@4: Which test uses dye and X-rays to check whether the fallopian tubes are open? | Hysterosalpingogram | Cervical swab | Urine hormone test | Full blood count | An HSG shows dye passing through the uterus and tubes on an X-ray.
 K: Infertility is investigated with **examination**, **urine and blood tests**, **swabs**, **ultrasound**, an **X-ray hysterosalpingogram** for the tubes, and **laparoscopy** to look inside the abdomen.
+H: The reproductive medical history @5
+P: When a couple or patient has a fertility or reproductive problem, the clinician takes a medical history aimed at that system before choosing any tests. It is detailed and personal, so it needs a calm, private setting and good interpersonal skills.
+- **Menstrual and sexual history**: how regular the cycles are, how long the patient has been trying to conceive and how often intercourse happens.
+- **Pregnancy history**: earlier pregnancies, miscarriages or terminations, and any problems in labour.
+- **Past illness and surgery**: sexually transmitted infections, pelvic infection, operations on the abdomen or reproductive organs, and long-term conditions such as diabetes.
+- **Lifestyle and medicines**: smoking, alcohol, drug use, weight, occupation and any current medication, all of which can affect fertility.
+- **Family history**: inherited conditions and earlier fertility problems in relatives.
+!: "Only the person with the symptoms is asked questions." Both partners may be asked, because the cause can lie with either.
+M1@5: Why does the clinician ask about past pelvic infections when taking a reproductive history? | They can scar the reproductive organs and reduce fertility | They show the patient's blood group | They prove the patient has an inherited disease | They replace the need for any examination | Infections can leave scarring that blocks tubes or damages organs, so the history helps the clinician decide which tests to order.
+K: A **reproductive medical history** covers **menstrual and sexual history**, **pregnancies**, **past infections and surgery**, **lifestyle and medicines** and **family history**, asked with **sensitivity** to guide later tests.
 EXAM4#biology-u15-389-e7@1: Describe the stages a clinician follows before ordering laboratory tests. | 4 | The clinician takes a medical history, asking about the symptoms, past illnesses, medicines and family history. Interpersonal skills such as open questions and listening help the patient give full information. A physical examination follows, including vital signs such as pulse and temperature. Together these give a short list of likely causes to test. | Medical history ; Example of information gathered ; Physical examination with an example ; Produces a list of possible causes for testing | Starting with a laboratory test ; Listing only symptoms ; No mention of examination |  | Credit interpersonal skills as an alternative to the second point.
 EXAM3#biology-u15-389-e8@2: Explain why a biopsy may be needed to diagnose a lump. | 3 | A scan or examination can show a lump but not what it is made of. A biopsy removes tissue or cells from the lump, which are examined in the laboratory to show whether the cells are cancerous, confirming the diagnosis and guiding treatment. | Removes a sample of tissue or cells ; Examined in the laboratory or by histopathology ; → Confirms whether cells are cancerous or guides treatment | Saying a biopsy is a scan ; Saying a biopsy is treatment ; No link to laboratory examination |  | Credit a named biopsy method as an alternative to the first point.
 EXAM3#biology-u15-389-e9@3: Describe the type of analysis carried out in three biomedical science disciplines. | 3 | Clinical chemistry measures chemicals such as glucose in blood or urine. Haematology counts and examines blood cells. Histopathology examines stained sections of tissue under a microscope. | Clinical chemistry: chemicals in blood or urine ; Haematology: blood cells or clotting ; Histopathology: tissue sections | Naming disciplines with no analysis ; Mixing up histopathology and haematology ; Describing two analyses for one discipline |  | Credit microbiology (pathogens) or cytology (individual cells) for any one point.
@@ -7405,18 +7797,21 @@ T: Histopathology | The discipline that examines stained sections of tissue for 
 T: Cytology | The study of individual cells, used to detect abnormal cells
 T: Laparoscopy | A procedure in which a thin camera is passed through a small cut to look inside the abdomen
 T: Hysterosalpingogram | An X-ray of the uterus and fallopian tubes taken after dye is injected
+T: Reproductive history | A medical history focused on cycles, pregnancies, infections, surgery, lifestyle and family background
 Q: What are the first two stages of medical diagnosis? | Taking a medical history and carrying out a physical examination.
 Q: Why are interpersonal skills important when taking a history? | They help the patient trust the clinician and share full information.
 Q: What is a biopsy? | A sample of tissue or cells removed for laboratory examination.
 Q: Which discipline would count red blood cells? | Haematology.
 Q: Which discipline examines a cervical screening sample? | Cytology (cytopathology).
 Q: What does a hysterosalpingogram show? | Whether the uterus and fallopian tubes are open and a normal shape.
+Q: Name three areas covered in a reproductive medical history. | Any three of: menstrual and sexual history, pregnancy history, past infections and surgery, lifestyle and medicines, family history.
 SUM: Diagnosis begins with a medical history and a physical examination.
 SUM: Interpersonal skills help patients share the information needed.
 SUM: Biopsies remove tissue or cells to confirm a diagnosis.
 SUM: Each laboratory discipline carries out a different type of analysis.
 SUM: Results from all stages are combined to make the diagnosis.
 SUM: Infertility is diagnosed with a mix of examination, laboratory tests, scans, X-rays and laparoscopy.
+SUM: A reproductive history gathers sensitive details about cycles, pregnancies, illness, lifestyle and family to guide further tests.
 SRC: OCR Cambridge Advanced National in Human Biology (H049) specification, topics 1.1, 4.1 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: NHS, "Biopsy" | secondary | 2026-12-08 | https://www.nhs.uk/conditions/biopsy/
 
@@ -9141,6 +9536,71 @@ SUM: Steroids reduce inflammation and mucus, so they prevent attacks.
 SRC: OCR, A Level Biology B (Advancing Biology) H022/H422 specification, module 3 "Asthma" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
 SRC: Wikipedia, Asthma | secondary | 2026-12-08 | https://en.wikipedia.org/wiki/Asthma
 
+## Artificial organs: advantages and drawbacks
+TIER: AI-checked
+S: When an organ fails, a machine or device can sometimes do its work. This lesson looks at examples of artificial organs and weighs up the advantages and drawbacks of using them instead of a donor organ.
+LV: Level 3 · Cambridge Advanced National
+O: Describe examples of artificial organs and what they replace
+O: Explain the advantages of artificial organs compared with donor organs
+O: Explain the disadvantages and limits of artificial organs, including for the liver
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.1.4.3 @1,2,3
+PRE: Tissue matching and transplant rejection
+H: What artificial organs do @1
+HOOK: A machine can take over the work of a failing organ, but not always all of it.
+P: An **artificial organ** is a device that carries out some or all of the work of a failed organ. Some are worn or fitted inside the body and some work outside it. Examples include:
+DNEED: Diagram of a dialysis machine showing blood leaving the patient, passing through a filter and returning cleaned
+- a **dialysis machine**, which filters waste such as urea from the blood when the kidneys fail;
+- a **ventricular assist device** or **artificial heart**, which helps or replaces the pumping of the heart;
+- a **pacemaker**, which sends small electrical pulses to keep the heart beating at a steady rate;
+- a **liver support device**, which cleans the blood for a short time while a failing liver recovers or a donor is found.
+P: Many of these are used as a **bridge to transplant**, keeping a patient alive until a donor organ is available.
+M1@1: What is a bridge to transplant? | A device that keeps a patient alive until a donor organ is available | A drug that stops rejection of a donor organ after surgery | A permanent replacement that is never changed or removed | A test to match a donor to a recipient before surgery | Artificial organs often buy time for patients on a waiting list.
+K: **Artificial organs** such as **dialysis machines**, **artificial hearts** and **pacemakers** take over the work of a failed organ, often as a **bridge to transplant**.
+H: Advantages @2
+P: Compared with a donor organ, an artificial organ has several advantages:
+DNEED: Table comparing a donor organ and an artificial organ for waiting time, tissue matching and rejection risk
+- There is **no waiting list** for a donor, so a device can be fitted when it is needed.
+- There is **no need for tissue matching** and a much lower risk of the immune system **rejecting** it, so fewer or no **immunosuppressant** drugs are needed.
+- It can be **made in large numbers**, and there is no reliance on someone dying.
+- It avoids the shortage of donors and some of the ethical and religious objections to taking organs.
+- Some devices, like a pacemaker, can be adjusted to suit the patient.
+M2@2: Which is an advantage of an artificial organ over a donor organ? | It does not have to be matched to the patient's tissue type | It always lasts the patient's whole life | It carries out every function of the natural organ | It never needs a power supply | A device has no antigens like those of a donor organ, so tissue matching is not needed and there is usually no rejection of the kind seen in transplants.
+SA3@2: Give three advantages of using an artificial organ rather than a donor organ. | There is no wait for a donor, so it can be fitted quickly. It does not need tissue matching and is less likely to be rejected, so the patient needs fewer immunosuppressant drugs. There are no shortages, as devices can be made. | No waiting for a donor ; No tissue matching or less rejection ; Not limited by donor supply
+K: Artificial organs are available **without a donor**, need **no tissue matching**, carry less **rejection** risk and can be made to order.
+H: Drawbacks and limits @3
+P: Artificial organs also have important disadvantages:
+DNEED: Labelled diagram of an artificial heart device showing the pump, power supply, a blood clot risk point and the skin entry point
+- Most are **expensive** to make, fit and maintain.
+- Many are **bulky** or need an **external power supply**, which limits what the patient can do. Dialysis needs several hours, several times a week.
+- Blood in contact with artificial surfaces tends to **clot**, so patients need **anticoagulants** such as warfarin, which raise the risk of bleeding.
+- Fitting a device needs **surgery** and brings a risk of **infection**, especially where a tube or wire passes through the skin.
+- Parts can **wear out or fail**, so the device may need replacing.
+- No device does everything the natural organ does.
+P: The last point matters most for the **liver**. The liver has hundreds of functions: it removes toxins, makes bile and plasma proteins, stores glycogen and processes fats. A machine can filter the blood for a time, but it cannot yet carry out all of these, so artificial liver support is only short-term and a **transplant** remains the only long-term treatment for liver failure.
+!: "Artificial organs make transplants unnecessary." Most devices only replace part of an organ's work, so many patients still need a transplant in the end.
+M1@3: Why do patients with an artificial heart need anticoagulant drugs? | Blood clots form on the artificial surfaces | The device produces extra blood cells | The drugs prevent tissue rejection | The drugs power the device | Blood tends to clot when it touches artificial materials, and a clot can block a vessel or cause a stroke.
+K: **Drawbacks**: **cost**, power and size, **clotting** and **infection** risk, parts that **wear out**, and no device copies every function, so the **liver** cannot yet be fully replaced.
+EXAM3#biology-u15-492-e1@1: Describe what a dialysis machine does and why it is needed. | 3 | When the kidneys fail they no longer remove urea and other waste from the blood. A dialysis machine filters the patient's blood to remove these wastes, so they do not build up. | Kidneys no longer remove waste ; Machine filters blood ; Removes urea or waste so it does not build up | Saying it replaces the heart |  | Accept "excess water and salts" with waste.
+EXAM3#biology-u15-492-e2@2: Explain why an artificial organ may be a better choice than a donor organ for some patients. | 3 | There is no wait for a donor, so treatment can start sooner. → It does not need tissue matching, so there is less risk of rejection. → It is not limited by the shortage of donors. | No waiting for a donor so treatment is quicker ; No tissue matching or less risk of rejection ; Not limited by the shortage of donors | Saying it lasts for ever |  | Award one mark for each of three different advantages given.
+EXAM4#biology-u15-492-e3@3: Evaluate the use of artificial organs, such as a liver support device, as an alternative to donor organs. | 4 | Advantages include no wait for a donor and less rejection. However, devices can be expensive and may cause clots and infections, so patients need anticoagulants. The liver has many functions that a machine cannot fully replace, so a support device is only a short-term bridge and a transplant is still needed. A reasoned judgement is made. | One advantage ; One drawback such as cost, clots or infection ; Liver has many functions which a device cannot all replace ; Reasoned conclusion that devices are a short-term bridge | Giving a conclusion with no reasons |  | Award the final mark only for a conclusion that follows from the points made.
+EV: established | Artificial organs such as dialysis machines, ventricular assist devices and pacemakers replace or support organ function, avoid tissue matching and donor shortages, but carry risks of clotting, infection and device failure; liver support devices provide only temporary replacement of a few functions.
+T: Artificial organ | A device that carries out some or all of the work of a failed organ
+T: Dialysis | A treatment that filters waste from the blood when the kidneys fail
+T: Pacemaker | A device that sends electrical pulses to keep the heart beating regularly
+T: Bridge to transplant | Use of a device to keep a patient alive until a donor organ is found
+T: Anticoagulant | A drug that makes blood less likely to clot
+Q: Name an artificial organ that replaces kidney function. | A dialysis machine.
+Q: Why does an artificial organ not need tissue matching? | It is not living tissue, so it has no antigens like those of a donor organ.
+Q: Why do patients with artificial hearts take anticoagulants? | Blood clots easily on artificial surfaces.
+Q: Why can a machine not fully replace the liver? | The liver has hundreds of functions that no device yet copies.
+Q: What does bridge to transplant mean? | Keeping a patient alive with a device until a donor organ is available.
+SUM: Artificial organs are devices that take over some or all of the work of a failed organ.
+SUM: They avoid waiting for a donor and the need for tissue matching.
+SUM: Drawbacks include cost, power needs, clotting, infection and wear.
+SUM: The liver does too many jobs to replace fully, so support devices are short-term.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, unit 2, section 2.1.4 on organ replacement | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: NHS, Dialysis | secondary | 2026-12-07 | https://www.nhs.uk/conditions/dialysis/
+
 ## The light-dependent reaction
 TIER: AI-checked
 S: Photosynthesis begins when light strikes chlorophyll in the membranes of a chloroplast. This lesson explains how that light energy is turned into chemical energy: photoionisation of chlorophyll, the making of ATP by chemiosmosis, the reduction of NADP, and the splitting of water that releases oxygen.
@@ -10044,6 +10504,7 @@ O: Explain why nutrients must be recycled, and the role of saprobionts in decomp
 O: Describe the roles of bacteria in the nitrogen cycle
 O: Describe the phosphorus cycle and the role of mycorrhizae in plant uptake of water and ions
 O: Explain why plants need nitrates to build proteins and nucleic acids
+O: Explain how crop rotation helps keep nitrates available to plants
 REQ: aqa-a-level-biology:3.5.4.a @1,2,3
 REQ: aqa-a-level-biology:3.5.4.b.1 @1
 REQ: aqa-a-level-biology:3.5.4.b.2 @3
@@ -10105,6 +10566,15 @@ DNEED: Flow chart from nitrate in soil water, through active transport into a ro
 M3@4: Why does a crop grown in nitrate-poor soil grow poorly? | It cannot make enough amino acids and nucleotides | It cannot absorb any water from the soil at all | Its leaves cannot take in any carbon dioxide | Nitrate is the main energy source for plant cells | Nitrogen from nitrate is needed for amino acids, proteins, nucleotides and DNA.
 SA3@4: Explain why nitrates are needed by plants. | Plants absorb nitrate and use its nitrogen to make amino acids, which are joined into proteins such as enzymes. The nitrogen is also used to make the bases of nucleotides, which build the nucleic acids DNA and RNA, as well as ATP. | Nitrogen used to make amino acids and proteins ; Nitrogen used in bases of nucleotides or nucleic acids ; Also ATP or chlorophyll, needed for growth
 K: Nitrogen from **nitrates** builds **amino acids** (then **proteins**) and the **bases** of **nucleotides** (then **DNA** and **RNA**), plus **ATP** and **chlorophyll**.
+H: Crop rotation and nitrate supply @5
+HOOK: A farmer who grows wheat every year in the same field will see yields fall unless the nitrate is put back somehow.
+P: Crops take **nitrates** from the soil, and harvesting removes the nitrogen they have built into protein. Growing the same crop each year steadily **depletes** the soil. One answer is to add **fertilisers**; another is **crop rotation**, growing different crops in a set order.
+P: **Legumes**, such as clover, peas and beans, have **nitrogen-fixing bacteria** in their **root nodules**. These bacteria turn nitrogen gas into ammonium, which the plant uses. When the legume is ploughed in or dies, **saprobionts** release the remaining nitrogen as ammonium, and **nitrifying bacteria** convert it to nitrate for the next crop.
+- **Rotation** also breaks the life cycles of pests and diseases that favour one crop.
+- **Fertilisers** speed up supply, but excess nitrate **leaches** into water and causes **eutrophication**.
+!: "Plants take nitrogen gas from the air." Plants take up nitrate (and some ammonium) through their roots; only certain bacteria can fix nitrogen gas.
+M1@5: Why is a legume often included in a crop rotation? | Its root bacteria add nitrogen compounds to soil | It absorbs more nitrates from the soil than cereals | It turns nitrates back into nitrogen gas | It kills the saprobionts that decompose waste | Nitrogen-fixing bacteria in root nodules convert nitrogen gas into compounds that later crops can use.
+K: **Crop rotation** includes **legumes** whose **root nodule** bacteria fix nitrogen, so soil **nitrate** is restored with less **fertiliser**.
 EXAM3#biology-u15-209-e1@1: Describe how saprobionts release ions from dead organisms. | 3 | Saprobionts secrete enzymes onto the dead matter, so digestion is extracellular. The soluble products diffuse into the saprobionts. Inorganic ions, such as ammonium and phosphate, are released into the soil. | Secrete enzymes, so digestion is extracellular ; Soluble products diffuse into the saprobionts ; Ammonium and phosphate released into the soil | Saying saprobionts engulf dead matter ; Saying saprobionts photosynthesise |  | Describe means give the steps. One mark for each point.
 EXAM4#biology-u15-209-e2@2: Describe the roles of bacteria in converting nitrogen in dead organisms into nitrate. | 4 | Saprobionts break down proteins and other nitrogen compounds in the dead organisms. They release ammonium ions: ammonification. Nitrifying bacteria oxidise ammonium to nitrite. Nitrite is then oxidised to nitrate: nitrification. | Saprobionts break down nitrogen compounds ; Ammonium ions, ammonification ; Nitrifying bacteria oxidise ammonium to nitrite ; Nitrite to nitrate, nitrification | Saying nitrogen-fixing bacteria make nitrate from dead matter ; Getting nitrite and nitrate in the wrong order |  | Describe means give the steps in order. One mark for each point.
 EXAM3#biology-u15-209-e3@3: Explain how mycorrhizae increase the uptake of phosphate by plants. | 3 | Mycorrhizae are fungi associated with plant roots. Their hyphae spread far into the soil. This increases the surface area for absorbing phosphate. | Fungi associated with plant roots ; Hyphae spread far into the soil ; Increases the surface area | Saying mycorrhizae make phosphate ; Saying mycorrhizae are bacteria |  | Explain means give reasons. One mark for each point.
@@ -10121,6 +10591,7 @@ T: Nitrogen fixation | Conversion of nitrogen gas into ammonia by nitrogen-fixin
 T: Denitrification | Conversion of nitrate to nitrogen gas by bacteria in anaerobic conditions
 T: Mycorrhizae | Associations between fungi and plant roots that increase uptake of water and ions
 T: Root nodule | A swelling on a legume root that houses nitrogen-fixing bacteria
+T: Crop rotation | Growing different crops in a planned order on the same land
 Q: How do saprobionts digest their food? | By secreting enzymes: extracellular digestion.
 Q: What does ammonification produce? | Ammonium ions.
 Q: What are the two steps of nitrification? | Ammonium → nitrite → nitrate.
@@ -10132,12 +10603,14 @@ Q: Where does Rhizobium live? | In root nodules of legumes such as peas, beans a
 Q: Why do nitrifying bacteria need well-aerated soil? | They are aerobic: oxidising ammonium and nitrite needs oxygen.
 Q: How do plants absorb nitrate? | By active transport into root hair cells, using ATP.
 Q: How do animals get the nitrogen they need? | By eating protein from plants or other animals.
+Q: How does growing clover help the next crop? | Its root nodule bacteria fix nitrogen, which is later turned into nitrate.
 SUM: Saprobionts digest dead matter with secreted enzymes, releasing ammonium and phosphate ions.
 SUM: Nitrogen fixation, ammonification, nitrification and denitrification are carried out by bacteria.
 SUM: Phosphate is released from rock by weathering and recycled by saprobionts.
 SUM: Mycorrhizae increase the surface area for absorbing water and inorganic ions.
 SUM: Named bacteria carry out each step: Nitrosomonas and Nitrobacter nitrify, and Rhizobium fixes nitrogen in root nodules.
 SUM: Nitrogen from nitrates builds amino acids, proteins, nucleotides and nucleic acids.
+SUM: Crop rotation uses legumes to restore soil nitrate.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.4 "Nutrient cycles" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 46.3 "Biogeochemical Cycles": the nitrogen and phosphorus cycles | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles
 SRC: OpenStax, Biology 2e, section 31.3 "Nutritional Adaptations of Plants": mycorrhizae and root nodules | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/31-3-nutritional-adaptations-of-plants
@@ -12239,9 +12712,12 @@ LV: A level · AS and A level
 REQ: cambridge-cambridge-a-level-biology-9700:18.3.5.i @1,2
 REQ: cambridge-igcse-biology-9-1-0970:20.4.20 @3
 REQ: cambridge-igcse-biology-0610:20.4.20 @3
+REQ: cambridge-igcse-biology-9-1-0970:20.4.20 @4
+REQ: cambridge-igcse-biology-0610:20.4.20 @4
 O: Explain how habitat loss and degradation threaten species, and why biodiversity is worth maintaining
 O: Outline how zoos, botanic gardens, protected areas, frozen zoos and seed banks conserve endangered species
 O: Describe how artificial insemination and IVF are used in captive breeding
+O: Explain the risks of small populations that have lost genetic diversity
 PRE: Biodiversity and the index of diversity
 H: Losing and damaging habitats @1
 HOOK: An orangutan cannot move to a new forest when its own is cleared for an oil palm plantation; with nowhere suitable to live, the population shrinks.
@@ -12277,6 +12753,17 @@ P: These methods help keep **genetic diversity**, since sperm from distant males
 D: bio-farming-conservation-al
 M1@3: How does artificial insemination help a captive breeding programme? | It lets distant males be used | It makes all the animals genetically identical | It removes the need for any females | It stops inbreeding by making clones | Collected sperm can be sent to females elsewhere, keeping genetic diversity.
 K: **AI** and **IVF** help **captive breeding** by overcoming breeding problems and keeping **genetic diversity**.
+H: Small populations and genetic diversity @4
+HOOK: A species can survive losing most of its members, yet still be doomed.
+P: When a population shrinks, many **alleles** are lost for good, and the survivors carry only a small share of the original **genetic diversity**. A sudden fall in numbers like this is a **genetic bottleneck**.
+P: Small populations face particular risks:
+- **Inbreeding**: close relatives mate, so two copies of a harmful recessive allele are more likely to meet in one offspring, and young survive and breed less well.
+- **Poor adaptability**: with few variants, natural selection has little to act on, so a new disease or a change in climate may wipe the population out.
+- **Isolation**: fragmented habitats stop individuals meeting, so each patch loses diversity further.
+P: Conservation managers fight this with studbooks that pair unrelated animals, by moving animals between sites, and by using **AI**, **IVF** and stored gametes from a **frozen zoo**.
+D: bio-farming-conservation-al
+M1@4: Why is a population with low genetic diversity at greater risk when a new disease appears? | Few variants means it may hold no resistant individuals | Disease only ever affects the very large populations | Low diversity makes every single animal permanently infertile | Small populations always gain far more new mutations | If every individual has similar alleles, one disease can harm all of them, because selection has no resistant variants to favour.
+K: Small populations lose **genetic diversity**, suffer **inbreeding** and adapt poorly, so managers keep alleles by exchanging animals and using **AI** and **IVF**.
 EXAM3#biology-u15-396-e1@1: Explain how clearing a forest for farmland can reduce biodiversity. | 3 | Clearing removes the habitat, so species lose food sources, shelter and breeding sites. Remaining forest is fragmented into small isolated patches, so populations are small and cannot interbreed, reducing genetic diversity. A monoculture crop then supports few species. | Loss of food, shelter or breeding sites ; Fragmentation isolates small populations ; Reduced genetic diversity or inbreeding ; Crop supports few species | Saying animals simply move elsewhere ; Saying farming increases species richness |  | Any three; the point about genetic diversity needs fragmentation or isolation.
 EXAM2#biology-u15-396-e2@2: Suggest why a zoo uses a studbook in a captive breeding programme. | 2 | The studbook records which animals are related, so mates are chosen that are not closely related. This avoids inbreeding and keeps genetic diversity in the captive population. | Records which animals are related ; Avoids inbreeding and keeps genetic diversity | Saying it records feeding times |  | Accept a reference to keeping a family tree of each animal.
 EXAM3#biology-u15-396-e3@2: Give three roles of botanic gardens in conservation. | 3 | Botanic gardens grow and propagate rare plants, keep seed collections, research how to grow and germinate species, reintroduce plants into restored habitats and educate the public. | Grow or propagate rare species ; Store seeds or research germination ; Reintroduce plants to the wild ; Educate the public | Saying they release animals |  | Any three; accept any other valid role such as research.
@@ -12288,17 +12775,22 @@ T: Captive breeding | Breeding endangered animals in zoos to increase their numb
 T: Frozen zoo | A store of frozen gametes and embryos of endangered animals
 T: Seed bank | A store of dried, cold seeds kept to conserve plant species
 T: Artificial insemination | Placing collected sperm into a female without mating
+T: Genetic diversity | The variety of alleles present in a population
+T: Inbreeding | Mating between close relatives
+T: Genetic bottleneck | A sharp fall in numbers that leaves a population with few alleles
 Q: Give two causes of habitat degradation. | Any two: pollution, draining wetlands, overgrazing, invasive species.
 Q: Why does fragmentation reduce genetic diversity? | Small isolated populations cannot interbreed, so inbreeding increases.
 Q: At about what temperature does a frozen zoo store embryos? | About −196 °C, in liquid nitrogen.
 Q: Name two types of protected area used for in situ conservation. | National parks and marine parks.
 Q: Why must seed banks test stored seeds? | To check they can still germinate, and to replace them before they die.
 Q: Why is IVF useful for a rare species? | Embryos can be made and stored or implanted without natural mating.
+Q: Why does inbreeding harm a small population? | Harmful recessive alleles are more likely to be inherited in two copies.
 SUM: Habitat loss, degradation and fragmentation are the main threats to many species.
 SUM: Biodiversity gives ecosystem stability, ecosystem services, medicines and crop genes.
 SUM: National and marine parks conserve species in situ.
 SUM: Zoos, botanic gardens, frozen zoos and seed banks conserve species ex situ.
 SUM: AI and IVF support captive breeding and conserve genetic diversity.
+SUM: Small populations lose alleles and become inbred, which makes extinction more likely.
 SRC: Cambridge International, AS & A Level Biology (9700) specification, topic 18.3 "Conservation" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/664560-2025-2027-syllabus.pdf
 SRC: OpenStax, Biology 2e, section 47.3 "Threats to Biodiversity" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/47-3-threats-to-biodiversity
 SRC: OpenStax, Biology 2e, section 47.4 "Preserving Biodiversity" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/47-4-preserving-biodiversity
@@ -13800,6 +14292,7 @@ S: You can't change your genes, but what you eat, drink and do every day affects
 LV: GCSE · Foundation and Higher
 O: Describe how alcohol and drug misuse affect chemical processes in the body
 O: Explain why the number of people with type 2 diabetes is rising, and the possible consequences
+O: Describe the difference between physical and psychological dependence on a drug
 REQ: wjec-gcse-biology:2.5.17 @1,2
 H: Alcohol, drugs and body chemistry @1
 P: Some conditions are affected by **lifestyle choices**, such as diet, exercise, smoking, drinking alcohol and taking drugs.
@@ -13827,6 +14320,14 @@ M3@2: Which change would most reduce a person's risk of type 2 diabetes? | Losin
 SA2@2: Suggest why the number of people with type 2 diabetes is increasing. | More people are obese, eat sugary or fatty diets and do little exercise, all of which raise the risk of type 2 diabetes. | Increase in obesity ; Poor diet or lack of exercise
 DNEED: A flow diagram from obesity, poor diet and inactivity to cells not responding to insulin, to high blood glucose, branching to heart disease, kidney damage, blindness and amputation
 K: **Type 2 diabetes**: cells **don't respond** to **insulin**. Rising **incidence** linked to **obesity**, poor **diet** and **inactivity**. Risks: **heart disease**, **kidney damage**, **blindness**, **amputation**.
+H: Dependence on drugs @3
+P: Some drugs, including alcohol, nicotine and many illegal drugs, can lead to **dependence**, where a person finds it very hard to stop using them. Dependence comes in two linked forms.
+- **Physical dependence**: the body adapts to the drug and needs it to feel normal. If the person stops, they get **withdrawal symptoms** such as shaking, sweating and sickness.
+- **Psychological dependence**: the person feels a strong craving and believes they need the drug to cope, relax or feel happy. There may be no obvious physical symptoms when they stop.
+- Many people have both, which is one reason it is so hard to give up, and why support and medical help can be needed.
+!: "Psychological dependence isn't real because there are no physical symptoms." The cravings are real and can be just as hard to overcome.
+M1@3: A person who stops a drug feels shaky and sick. Which kind of dependence does this show? | Physical dependence | Psychological dependence only | No dependence | A genetic disease | Withdrawal symptoms in the body show that the body has adapted to the drug and needs it.
+K: **Physical dependence**: the body needs the drug and **withdrawal symptoms** appear. **Psychological dependence**: a strong **craving** and a feeling of needing the drug.
 EXAM3#biology-u15-323-e1@1: Describe the effects of long-term heavy drinking of alcohol on the body. | 3 | Alcohol is broken down in the liver, and heavy drinking over a long time damages liver cells, causing cirrhosis. Alcohol can also damage brain cells. As a depressant it slows reactions and impairs judgement. | Liver damage / cirrhosis ; Brain damage ; Slows reactions / impairs judgement | Saying alcohol is a stimulant ; Saying alcohol is broken down in the kidneys |  | Accept increased risk of some cancers or heart disease.
 EXAM2#biology-u15-323-e2@2: Give two possible consequences of poorly controlled type 2 diabetes. | 2 | Heart disease or stroke; kidney damage; blindness; amputation of a foot or leg. | Any two from: heart disease or stroke ; kidney damage ; blindness ; amputation | Saying 'it causes type 1 diabetes' ; Saying 'weight loss' |  | One mark per consequence.
 EXAM3#biology-u15-323-e3@2: Explain how lifestyle changes can reduce a person's risk of developing type 2 diabetes. | 3 | Eating less sugar and fat and taking more exercise helps a person lose weight. Obesity is a major risk factor, because it makes body cells less responsive to insulin. Losing weight helps cells respond better to insulin, so the risk is lower. | Eating less sugar and fat and more exercise ; Helps lose weight / reduces obesity ; Cells respond better to insulin, so lower risk | Saying exercise cures all diabetes ; Saying eat more sugar |  | The link to insulin response is needed for full marks.
@@ -13835,15 +14336,19 @@ T: Lifestyle choice | A decision about how to live, such as diet, exercise or dr
 T: Cirrhosis | Scarring of the liver, often caused by long-term heavy drinking
 T: Type 2 diabetes | A condition in which body cells no longer respond properly to insulin
 T: Incidence | The number of new cases of a disease in a population over a period of time
+T: Dependence | Being unable to stop using a drug because the body or mind relies on it
+T: Withdrawal symptoms | Unpleasant physical effects that appear when a person stops using a drug they depend on
 Q: Why is alcohol called a depressant? | It slows down activity in the nervous system.
 Q: What are withdrawal symptoms? | Unpleasant effects felt when someone stops taking a drug they are addicted to.
 Q: Which organ breaks down alcohol? | The liver.
 Q: Why is type 2 diabetes becoming more common? | More obesity, poor diet and lack of exercise.
 Q: Give two consequences of type 2 diabetes. | Any two: heart disease, kidney damage, blindness, amputation.
+Q: What is the difference between physical and psychological dependence? | Physical: the body needs the drug and gives withdrawal symptoms. Psychological: a strong craving and feeling the drug is needed.
 SUM: Lifestyle choices affect the risk of many conditions.
 SUM: Alcohol slows synapses and damages the liver and brain; drug abuse alters brain chemicals and can cause addiction.
 SUM: Type 2 diabetes is rising because of obesity, poor diet and inactivity.
 SUM: It can lead to heart disease, kidney damage, blindness and amputation.
+SUM: Drug dependence can be physical, with withdrawal symptoms, or psychological, with cravings, and is often both.
 SRC: WJEC, GCSE Biology specification, section 2.5 "Response and regulation" | standard | 2026-12-08 | https://www.wjec.co.uk/media/m1lm4qb5/wjec-gcse-biology-from-2016-spec.pdf
 SRC: NHS, "Type 2 diabetes" | guidance | 2026-12-08 | https://www.nhs.uk/conditions/type-2-diabetes/
 
@@ -14259,7 +14764,11 @@ LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe how the skull, meninges and cerebrospinal fluid protect the brain
 O: Describe the location and functions of the cerebrum, cerebellum, brainstem and hypothalamus
 O: Explain how photographic and scanned images reveal the location of the different parts of the brain
+O: Explain how the hypothalamic-pituitary-adrenal (HPA) axis links the brain to the body's response to stress
+O: Draw and annotate a low-power plan of the brain from a CT or MRI scan
 REQ: ocr-cambridge-advanced-national-human-biology-h049:1.1.11 @1,2,3
+REQ: ocr-cambridge-advanced-national-human-biology-h049:1.1.11 @4
+REQ: ocr-cambridge-advanced-national-human-biology-h049:1.1.14 @5
 PRE: The brain
 H: Protecting the brain @1
 HOOK: A cyclist's helmet cracks in a fall, but the cyclist walks away. The brain inside already had three layers of protection of its own. What are they?
@@ -14293,6 +14802,28 @@ P: A scan is a **slice**, so it must be read by its plane. A **sagittal** image 
 M3@3: Which plane of image would best show the corpus callosum, cerebellum and brainstem together? | Sagittal | Coronal | Horizontal | Surface photograph | A sagittal slice runs from front to back down the middle, so it shows all three structures at once.
 SA1@3: Suggest why MRI is better than CT for identifying the hypothalamus. | MRI gives more detailed images of soft tissue, so small soft structures like the hypothalamus show clearly; CT is best at showing bone. | MRI gives detailed soft-tissue images ; CT is best for bone, not small soft structures
 K: Brain structures are located using **photographs** of dissected brains, **CT** (good for **bone**) and **MRI** (good for **soft tissue**), read by their **plane**, such as **sagittal** or **coronal**.
+H: The hypothalamus and the stress axis @4
+HOOK: Before an exam your heart pounds and your mouth goes dry, though nothing has touched you. A chain of signals from the brain to a gland above the kidney is behind it. What is the chain?
+P: The **hypothalamus** controls the **pituitary gland** that hangs beneath it, so it links the nervous system to the hormone system. In stress the signals run in a chain called the **HPA axis**:
+- The hypothalamus detects a threat and releases **corticotropin-releasing hormone (CRH)** to the pituitary.
+- The **anterior pituitary** responds by releasing **adrenocorticotropic hormone (ACTH)** into the blood.
+- ACTH reaches the **adrenal cortex**, which releases **cortisol**.
+- Cortisol raises blood glucose and helps the body cope. When cortisol is high it acts back on the hypothalamus and pituitary to cut CRH and ACTH release: **negative feedback**.
+D: bio-gcse-brain
+!: "The hypothalamus makes cortisol." The hypothalamus only starts the chain; the adrenal cortex makes cortisol.
+M1@4: Which hormone is released by the anterior pituitary in the HPA axis? | ACTH | CRH | Cortisol | Insulin | ACTH is released by the anterior pituitary and travels in the blood to the adrenal cortex; CRH comes from the hypothalamus and cortisol from the adrenal cortex.
+K: In the **HPA axis** the **hypothalamus** releases **CRH**, the **pituitary** releases **ACTH**, and the **adrenal cortex** releases **cortisol**, which feeds back to switch the chain down (**negative feedback**).
+H: Drawing brain plans from scans @5
+HOOK: A radiologist and a student look at the same MRI. The radiologist sees where everything is; the student sees grey blur. A good drawing can close that gap. What goes into it?
+P: A **low-power plan** shows where the main regions lie and ignores individual cells. Different types of drawing share information in different ways: a plan shows layout, while an annotated drawing adds explanation. To draw a plan from a computed tomography (CT) or magnetic resonance imaging (MRI) image:
+- Use a sharp pencil and draw **clear, unbroken outlines** of the large regions you can see, such as the cerebrum, cerebellum, brainstem and ventricles. Do not shade or copy fine detail.
+- Write the **type of scan** and the **plane** it shows (for example a side-on slice) beside the drawing, with a **title** and a **scale**.
+- Use **ruled label lines** that touch the structure and never cross each other.
+- **Annotate** with short notes on the function of a region, or on anything unusual, such as a part that looks smaller or darker than expected.
+D: bio-gcse-brain-mapping
+!: "A plan should copy every detail of the scan." A plan keeps outlines only; the annotations carry the extra information.
+M1@5: Which feature belongs on a low-power plan drawn from an MRI scan? | Ruled label lines | Shaded individual cells | Crossing label lines | Every fine detail copied | A plan shows tissue outlines only, labelled with ruled lines that do not cross.
+K: A **low-power plan** from a **CT** or **MRI** scan uses clear **outlines**, a **title**, **scale** and **ruled label lines**, and **annotations** add function or abnormalities.
 EXAM3#biology-u15-337-e4@1: Describe how the brain is protected from damage. | 3 | The skull forms a hard bony case. Three membranes, the meninges, surround the brain. Cerebrospinal fluid between the membranes cushions the brain against knocks. | Skull forms a hard case ; Meninges (dura, arachnoid, pia mater) ; Cerebrospinal fluid cushions the brain | Listing the meninges in the wrong order ; Leaving out the fluid |  | Describe means give the facts. One mark for each layer of protection.
 EXAM4#biology-u15-337-e5@2: Name the cerebellum, medulla and hypothalamus, and give one function of each, and state where the cerebrum's two hemispheres are joined. | 4 | The cerebellum coordinates balance and movement. The medulla controls heart rate and breathing rate. The hypothalamus controls body temperature and water balance. The hemispheres are joined by the corpus callosum. | Cerebellum: balance or coordination ; Medulla: heart rate or breathing ; Hypothalamus: temperature or water balance ; Corpus callosum | Swapping cerebellum and cerebrum ; Saying the hypothalamus controls balance |  | State and give need short answers. One mark for each correct point.
 EXAM2#biology-u15-337-e6@3: Explain why a doctor would order a CT scan rather than MRI for a patient with a suspected skull fracture. | 2 | CT is built from X-ray images, which show bone very clearly. It is also quick, which matters after an injury. | CT (X-rays) shows bone clearly ; → Quick to carry out after injury | Saying MRI uses X-rays ; No reason given |  | Explain means give the reason. One mark for what CT shows, one for a second reason.
@@ -14303,6 +14834,9 @@ T: Cerebrum | The largest part of the brain, two hemispheres controlling thought
 T: Corpus callosum | The band of nerve fibres joining the left and right hemispheres
 T: Brainstem | The midbrain, pons and medulla, linking the brain to the spinal cord
 T: Hypothalamus | A structure deep in the brain that controls temperature and water balance and links to the pituitary
+T: HPA axis | Chain of signals from hypothalamus to pituitary to adrenal cortex that releases cortisol in stress
+T: Cortisol | Hormone from the adrenal cortex that raises blood glucose and helps the body cope with stress
+T: Low-power plan | Outline drawing of the main regions seen in an image, without individual cells
 Q: Name the three meninges, outside to inside. | Dura mater, arachnoid mater, pia mater.
 Q: What does cerebrospinal fluid do? | Cushions the brain and carries nutrients and wastes.
 Q: What joins the two hemispheres? | The corpus callosum.
@@ -14311,11 +14845,13 @@ Q: What does the cerebellum coordinate? | Movement, posture and balance.
 Q: What makes up the brainstem? | Midbrain, pons and medulla oblongata.
 Q: Give two things the hypothalamus controls. | Body temperature and water balance.
 Q: Which scan is best for soft brain tissue? | MRI.
+Q: Name the three structures of the HPA axis in order. | Hypothalamus, pituitary gland, adrenal cortex.
 SUM: The skull, three meninges and cerebrospinal fluid protect the brain.
 SUM: The cerebrum has two hemispheres, joined by the corpus callosum, controlling thought, senses and voluntary movement.
 SUM: The cerebellum coordinates balance and movement; the brainstem controls heart and breathing rate.
 SUM: The hypothalamus controls body temperature and water balance.
 SUM: Photographs of dissected brains, CT and MRI show where each structure lies.
+SUM: The HPA axis links the hypothalamus to cortisol release, and a low-power plan records brain regions from scans.
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 1.1.11 "Brain anatomy/structure and function" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: OpenStax, Biology 2e, section 35.3 "The Central Nervous System": the brain is protected by the skull, meninges and cerebrospinal fluid; the cerebral cortex, cerebellum, brainstem and hypothalamus have distinct functions | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/35-3-the-central-nervous-system
 
@@ -14445,69 +14981,6 @@ SUM: Older people, babies and people with an underactive thyroid are most at ris
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sections 3.1.1 and 3.1.2 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: OpenStax, Anatomy and Physiology 2e, section 18.3 "Erythrocytes": erythropoietin from the kidneys stimulates red blood cell production in response to low oxygen | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes
 SRC: NHS, "Hypothermia": symptoms and who is at risk | secondary | 2026-12-08 | https://www.nhs.uk/conditions/hypothermia/
-
-## Transport in the blood
-TIER: AI-checked
-S: Blood is the body's delivery network. This lesson covers how plasma and red blood cells carry nutrients, hormones, waste products and heat from where they are made or absorbed to where they are used or removed.
-LV: A level
-O: Describe how the blood transports nutrients and hormones
-O: Describe how the blood transports excretory products and distributes heat
-O: Explain why excretory products must be removed from the body
-REQ: eduqas-a-level-biology:section-b.376 @1,2
-REQ: wjec-a-level-biology:section-b.222 @1,2
-REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.3.3.2 @3
-H: Nutrients and hormones @1
-HOOK: A hormone made in your neck can change how fast cells in your toes respire. How does it get there?
-P: **Plasma** is a watery solution. Because water is a good **solvent**, many substances travel dissolved in it.
-- **Nutrients**: glucose, amino acids, vitamins and mineral ions are absorbed from the small intestine and carried, via the liver, to all respiring cells. Lipids travel as lipoproteins.
-- **Hormones**: endocrine glands secrete them into the blood, which carries them to every tissue; only **target cells** with the matching **receptors** respond.
-- **Oxygen** is carried mainly by **haemoglobin** in **red blood cells**, as oxyhaemoglobin.
-DNEED: Outline of the human body and circulation showing the blood carrying glucose from the small intestine, a hormone from a gland to its target cells, urea from the liver to the kidneys and carbon dioxide to the lungs
-DNEED: A hormone molecule in the plasma reaching two cells, one with matching receptors that responds and one without receptors that does not
-!: "Hormones are carried only to their target organs." Blood carries hormones all over the body; only cells with the right receptors respond.
-M1@1: Why can glucose be transported dissolved in the plasma? | Glucose is polar and water is a good solvent | Glucose binds to haemoglobin | Glucose is carried inside white blood cells | Glucose is a lipid | Water is polar, so polar molecules such as glucose dissolve in it and are carried in the plasma.
-SA1@1: Explain why a hormone carried in the blood affects only some cells. | The hormone is carried in the plasma to all tissues, but only target cells have receptors with a complementary shape, so only they respond. | Carried to all tissues ; Only target cells have complementary receptors
-K: **Plasma** carries dissolved **nutrients** and **hormones**; hormones affect only **target cells** with **receptors**. **Haemoglobin** in red blood cells carries **oxygen**.
-H: Excretory products and heat @2
-P: **Excretory products** are carried from where they are made to the organs that remove them:
-- **Carbon dioxide** from respiring cells to the lungs, mostly as **hydrogencarbonate ions** in the plasma, with some dissolved and some bound to haemoglobin.
-- **Urea**, made in the liver from excess amino acids, to the kidneys, where it is filtered into urine.
-P: **Heat**: water has a high specific heat capacity, so blood can absorb a lot of heat from very active organs such as the liver and contracting muscles without a large temperature rise. It carries this heat around the body, keeping temperature fairly even. Changing the blood flow to the skin controls how much heat is lost to the surroundings.
-DNEED: Flow diagram showing heat carried by the blood from the liver and active muscles to the skin and extremities, with heat lost to the surroundings at the skin
-M2@2: In which form is most carbon dioxide carried in the blood? | As hydrogencarbonate ions in the plasma | Bound to haemoglobin | Dissolved as carbon dioxide gas | As urea | Most carbon dioxide is converted to hydrogencarbonate ions, which travel in the plasma to the lungs.
-K: **CO₂** travels to the lungs mostly as **hydrogencarbonate ions**; **urea** goes from the **liver** to the **kidneys**. Blood's high **specific heat capacity** lets it carry **heat** from active organs around the body.
-H: Why waste must be removed @3
-HOOK: Your cells make poisons all day. The blood has to carry them away before they build up.
-P: **Excretion** is the removal of the waste products of metabolism. If they stayed in the body they would cause harm:
-- **Carbon dioxide** dissolves in blood to form acid, which lowers the **pH**. Enzymes work best at a narrow pH range, so reactions in cells would slow down.
-- **Urea** is made from excess amino acids in the liver. It is **toxic** at high concentrations and would disturb the **water balance** of cells.
-P: Blood carries both wastes away from the cells that make them to the **lungs** and **kidneys**, where they are removed.
-!: "Excretion means getting rid of undigested food." Undigested food is egested; excretion removes waste made by the cells.
-M1@3: Why must carbon dioxide be removed from the blood? | It lowers blood pH | It makes the blood too thick for the heart | It stops haemoglobin from forming | It raises the blood sugar too far | Carbon dioxide forms an acid and changes the pH enzymes need.
-K: **Excretory products** such as **carbon dioxide** and **urea** are **toxic** or change **pH**, so they must be removed to keep **enzymes** and cells working.
-EXAM3#biology-u15-343-e1@1: Describe how the blood transports a hormone from an endocrine gland to its target cells. | 3 | The gland secretes the hormone into the blood. The hormone dissolves in the plasma and is carried all around the body. Only target cells with complementary receptors respond to it. | Secreted into the blood ; Carried dissolved in the plasma around the body ; Only cells with specific receptors respond | Saying the blood carries it only to the target organ ; Saying hormones travel along nerves |  | Describe means give the facts in order. One mark per step.
-EXAM2#biology-u15-343-e2@2: Explain how the blood carries urea and why it is carried to the kidneys. | 2 | Urea is made in the liver from excess amino acids and dissolves in the plasma. It is carried to the kidneys, which filter it out of the blood into the urine. | Made in the liver, carried dissolved in the plasma ; Kidneys filter it into urine | Saying urea is made in the kidneys ; Saying urea is carried by red blood cells |  | Explain means give reasons. One mark for how it is carried, one for why it goes to the kidneys.
-EXAM3#biology-u15-343-e3@2: Explain how the properties of water allow blood to distribute heat around the body. | 3 | Water has a high specific heat capacity. So blood absorbs a lot of heat from active organs, such as the liver and muscles, with only a small rise in temperature. It carries this heat to cooler parts of the body, keeping temperature even. | High specific heat capacity ; → Absorbs much heat with little temperature rise ; Carries heat from active organs to other parts of the body | Saying blood makes heat ; Confusing specific heat capacity with latent heat |  | Explain means link the property to what the blood does. One mark for the property, two for the effect.
-EV: established | Most carbon dioxide is transported in the blood as hydrogencarbonate ions in the plasma; urea is made in the liver and excreted by the kidneys.
-T: Plasma | The liquid part of the blood, mostly water with dissolved substances
-T: Hydrogencarbonate ion | The form in which most carbon dioxide is carried in the plasma
-T: Urea | A nitrogen-containing waste made in the liver from excess amino acids
-T: Specific heat capacity | The energy needed to raise the temperature of 1 kg of a substance by 1 °C
-T: Excretion | Removal of the waste products of metabolism from the body
-Q: Name three nutrients carried in the plasma. | Glucose, amino acids and mineral ions (also vitamins).
-Q: Why do only some cells respond to a hormone? | Only target cells have the matching receptors.
-Q: How is most carbon dioxide carried in the blood? | As hydrogencarbonate ions in the plasma.
-Q: Where is urea made, and where is it removed? | Made in the liver; removed by the kidneys.
-Q: Which property of water lets blood carry heat? | Its high specific heat capacity.
-Q: Why is urea removed from the body? | It is toxic at high concentrations.
-SUM: Plasma carries dissolved nutrients and hormones; red blood cells carry oxygen.
-SUM: Hormones reach all tissues but affect only target cells with receptors.
-SUM: Carbon dioxide goes to the lungs mainly as hydrogencarbonate ions; urea goes from the liver to the kidneys.
-SUM: Blood's high specific heat capacity lets it carry heat from active organs around the body.
-SUM: Excretory waste is removed because it is toxic or upsets pH and cell function.
-SRC: Eduqas, A level Biology specification, component 2 section on transport in animals (blood) | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
-SRC: WJEC, A level Biology specification, unit 2 section on transport in animals (blood) | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
-SRC: OpenStax, Anatomy and Physiology 2e, section 18.1 "An Overview of Blood": blood transports nutrients, hormones, wastes and heat | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood
 
 ## Organisation of the mammalian nervous system
 TIER: AI-checked
@@ -15258,9 +15731,11 @@ O: Describe how ghrelin and leptin control appetite
 O: Explain why changes to normal levels of leptin and ghrelin can affect health
 O: Describe the roles of the hypothalamus in hunger, sleep rhythms and hormone secretion
 O: Describe how the hypothalamus controls thirst, body temperature and the body's reactions to emotion
+O: Describe how the hypothalamus influences sexual behaviour
 REQ: ocr-cambridge-advanced-national-human-biology-h049:3.3.1.22 @1
 REQ: pearson-btec-national-applied-human-biology-2:unit-4.58 @3
 REQ: pearson-btec-national-applied-human-biology-2:unit-5.52 @4
+REQ: pearson-btec-national-applied-human-biology-2:unit-5.52 @5
 PRE: The endocrine system
 H: Ghrelin and leptin @1
 HOOK: Your stomach 'rumbles' near lunchtime even if you are busy. Part of the reason is a hormone your stomach releases on a schedule. What is it telling your brain?
@@ -15303,6 +15778,15 @@ P: Besides appetite, the **hypothalamus** monitors and adjusts other conditions:
 - **Emotion**: strong feelings such as fear, rage or pleasure make the hypothalamus activate the **sympathetic nervous system** and **adrenal glands**, giving a faster heart rate, sweating, pale skin and dry mouth.
 M1@4: Which change is triggered by the hypothalamus when the body is too hot? | Sweating | Shivering | Narrowing of skin blood vessels | Release of more ghrelin | Sweating cools the skin by evaporation, and skin blood vessels widen to lose heat.
 K: The **hypothalamus** senses blood concentration (**thirst**, **ADH**) and **temperature** (sweating or shivering), and links **emotion** to physical signs through the **nervous** and **hormone** systems.
+H: The hypothalamus and sexual behaviour @5
+HOOK: The same small region of the brain that tells you when you are thirsty also helps decide when the body prepares for reproduction.
+P: The hypothalamus controls the **sex hormones** indirectly. It releases **gonadotrophin-releasing hormone (GnRH)**, which makes the **anterior pituitary** release **FSH** and **LH**. These act on the **testes** or **ovaries**, which produce **testosterone**, **oestrogen** and **progesterone**.
+P: These sex hormones act back on the brain, including the hypothalamus, and affect **sexual desire** and behaviour. Because the hypothalamus also receives signals from the rest of the brain, **stress**, **emotion** and **sleep** can change the level of sex hormones and so change sexual behaviour.
+- **Brain to pituitary**: the hypothalamus signals, the pituitary releases FSH and LH.
+- **Gonads**: sex hormones are released and feed back to the brain.
+!: "The sex organs alone control sexual behaviour." The hypothalamus and pituitary set the hormone signals that the gonads respond to.
+M1@5: Which hormone from the hypothalamus makes the anterior pituitary release FSH and LH? | GnRH | Leptin | Ghrelin | Melatonin | GnRH is a releasing hormone that controls the pituitary's output of FSH and LH.
+K: The **hypothalamus** releases **GnRH**, so the **anterior pituitary** releases **FSH** and **LH**; the **gonads** make **sex hormones**, which influence **sexual behaviour**.
 EXAM4#biology-u15-358-e19@1: Explain how ghrelin and leptin work together to control appetite. | 4 | Ghrelin is released by the stomach when it is empty and rises before meals. It acts on the hypothalamus to increase hunger. Leptin is released by fat tissue in proportion to fat stores. It acts on the hypothalamus to reduce appetite, so over time food intake is matched to energy stores. | Ghrelin from the stomach ; Ghrelin increases hunger ; Leptin from fat tissue ; Leptin reduces appetite, acting on the hypothalamus | Swapping the effects of the two hormones ; Saying leptin is made by the stomach |  | Explain means say what each hormone does and how. Two marks for each hormone.
 EXAM3#biology-u15-358-e20@2: Suggest why people who regularly sleep for only five hours a night are more likely to gain weight. | 3 | With short sleep, ghrelin rises, so they feel hungrier. Leptin falls, so they feel less full. As a result they tend to eat more than they use, and the extra energy is stored as fat. | Ghrelin rises ; Leptin falls ; Eat more, so energy stored as fat | Saying sleep burns fat ; Only saying they have more time to eat |  | Suggest means apply what you know to a new situation. One mark for each step.
 EXAM3#biology-u15-358-e21@3: Describe three roles of the hypothalamus. | 3 | The hypothalamus controls hunger by responding to ghrelin and leptin. It controls sleep rhythms, acting as a body clock that controls melatonin release. It makes releasing hormones that control the anterior pituitary, and makes ADH and oxytocin. | Controls hunger or appetite ; Controls sleep rhythms or melatonin ; Secretes hormones or controls the pituitary | Saying it releases FSH directly ; Naming roles of other brain areas |  | Describe means say what it does. One mark per role.
@@ -15317,6 +15801,7 @@ T: Melatonin | A hormone from the pineal gland that helps set the sleep–wake c
 T: Releasing hormone | A hormone from the hypothalamus that controls release of hormones by the anterior pituitary
 T: Osmoreceptor | A receptor in the hypothalamus that detects how concentrated the blood is
 T: Thirst | The urge to drink, triggered when the blood becomes too concentrated
+T: GnRH | A hormone from the hypothalamus that makes the pituitary release FSH and LH
 Q: Where is ghrelin made? | Mainly in the stomach.
 Q: What does ghrelin do? | Increases hunger.
 Q: Where is leptin made? | In fat (adipose) tissue.
@@ -15325,11 +15810,13 @@ Q: What is leptin resistance? | The hypothalamus no longer responds well to lept
 Q: How does short sleep affect appetite hormones? | Ghrelin rises and leptin falls.
 Q: Name three things the hypothalamus controls. | For example hunger, sleep rhythms and hormone secretion.
 Q: How does the hypothalamus respond to a fall in body temperature? | It triggers shivering and narrows skin blood vessels to keep heat in.
+Q: How does the hypothalamus affect sexual behaviour? | It releases GnRH, so the pituitary releases FSH and LH, which makes the gonads release sex hormones.
 SUM: Ghrelin from the stomach rises before meals and increases hunger.
 SUM: Leptin from fat tissue reduces appetite, in proportion to fat stores.
 SUM: Leptin resistance, leptin deficiency, short sleep and dieting change these signals and can lead to weight gain.
 SUM: The hypothalamus controls hunger, the sleep–wake cycle and hormone secretion by the pituitary.
 SUM: The hypothalamus also controls thirst and temperature, and produces the physical signs of strong emotion.
+SUM: The hypothalamus starts the hormone chain that controls sexual behaviour.
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, topic 3.3.1.22: role of leptin and ghrelin in hunger and appetite, and effects on health of changed levels | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: Pearson, BTEC Nationals in Applied Human Biology specification, Unit 4, content 4.58 (roles of the hypothalamus) | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
 SRC: OpenStax, Biology 2e, section 37.5 "Endocrine Glands": the hypothalamus, releasing hormones and the posterior pituitary | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/37-5-endocrine-glands
@@ -19039,99 +19526,6 @@ SUM: Most traits depend on both; twin studies help separate them.
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Unit F201 topic area 3 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: OpenStax, Biology 2e, section 11.1 "The Process of Meiosis": crossing over and the random alignment of homologous chromosomes in meiosis produce genetically different gametes | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis
 
-## Treatments, antibiotic misuse and Koch's postulates
-TIER: AI-checked
-S: A broken leg, a tumour and a failing kidney all need very different treatments. This lesson looks at the main ways doctors treat injury and disease, how careless use of antibiotics is making them stop working, and how Robert Koch's postulates show which microbe causes a disease.
-LV: Level 3 · Cambridge Advanced National in Human Biology
-O: Describe how plaster, chemotherapy, dietary programmes, surgery and transplants are used to treat injury and disease
-O: Explain how the misuse of antibiotics can make them ineffective and lead to resistance
-O: Explain how Koch's postulates are used to decide whether a microorganism causes a disease, and their limits
-O: Explain how controls make antibiotic investigations valid
-O: Describe how hospital practice and antibiotic prescription codes reduce hospital-acquired infections
-REQ: ocr-cambridge-advanced-national-human-biology-h049:2.1.5 @1,2,3
-REQ: ocr-cambridge-advanced-national-human-biology-h049:2.1.8.i @4
-REQ: pearson-a-level-biology-a-9bn0:topic-6.25 @5
-PRE: Antibiotic-resistant bacteria
-H: Choosing a treatment @1
-HOOK: There is no single cure-all. Each treatment works by targeting the specific thing that has gone wrong in the body.
-P: Common treatments and what they do:
-- **Plaster**: a plaster (or fibreglass) cast **immobilises** a broken bone so the ends stay lined up while new bone tissue forms and the fracture heals.
-- **Chemotherapy**: **cytotoxic drugs** kill cells that are **dividing rapidly**, such as cancer cells. Healthy fast-dividing cells (hair follicles, gut lining, bone marrow) are also harmed, causing hair loss, nausea and a higher risk of infection.
-- **Dietary programmes**: a planned diet controls a condition, for example cutting sugar and losing weight in type 2 diabetes, avoiding gluten in coeliac disease, or reducing energy intake in obesity.
-- **Surgery**: an operation to remove diseased tissue (such as a tumour), repair damage (such as a torn ligament) or bypass a blocked artery.
-- **Transplants**: a failed organ or tissue (kidney, liver, heart, cornea, bone marrow) is replaced with one from a donor. The donor must be **tissue-matched**, and the patient takes **immunosuppressant drugs** for life to stop **rejection**.
-DNEED: A five-row table matching each treatment (plaster, chemotherapy, dietary programme, surgery, transplant) to the problem it treats, how it works and one drawback
-!: "Chemotherapy only attacks cancer cells." It targets any rapidly dividing cell, which is why it has side effects in healthy tissues.
-M1@1: Why does a patient need immunosuppressant drugs after a kidney transplant? | To stop the immune system rejecting the new organ | To kill any cancer cells in the kidney | To make the new kidney grow larger | To stop bacteria becoming resistant | The donor kidney has foreign antigens, so the patient's immune system would attack it unless it is suppressed.
-SA2@1: Explain why chemotherapy often causes hair loss. | Chemotherapy drugs kill cells that divide rapidly. Hair follicle cells divide rapidly, so they are damaged too. | Kills rapidly dividing cells ; Hair follicle cells divide rapidly so are also killed
-K: **Plaster** immobilises fractures; **chemotherapy** kills **rapidly dividing** cells; **dietary programmes** control conditions such as **type 2 diabetes**; **surgery** removes or repairs tissue; **transplants** replace organs but need **tissue matching** and **immunosuppressants**.
-H: How misuse makes antibiotics fail @2
-P: Every time antibiotics are used, bacteria that happen to carry a **resistance allele** survive while the rest die. Misuse increases this **selection pressure** without any benefit to the patient:
-- **Overprescribing**, including for **viral** infections such as colds, where antibiotics have no effect.
-- **Not completing the course**, or taking leftover or shared antibiotics, so partly resistant bacteria survive.
-- **Routine use in livestock** to prevent disease or speed growth, which selects resistant bacteria that can pass to humans.
-D: bio-gcse-resistance-steps
-P: Resistance genes are often carried on **plasmids**, which bacteria can pass to one another, even between species (**horizontal gene transfer**). So resistance can spread faster than by reproduction alone.
-P: As a result, infections take longer to treat and need stronger drugs, and procedures that rely on antibiotics, such as surgery, chemotherapy and transplants, become riskier.
-M2@2: Why does using antibiotics for a viral infection increase resistance? | It selects resistant bacteria but can't treat the virus | It changes the viruses into bacteria inside the body | It makes the patient's own body cells resistant | It kills only the bacteria that are already resistant | Antibiotics don't affect viruses, but they still kill susceptible bacteria in the body, leaving resistant ones to multiply.
-K: **Misuse** (prescribing for **viruses**, **unfinished courses**, **farm use**) raises **selection pressure**, so resistant bacteria multiply. **Plasmids** spread resistance genes between bacteria.
-H: Koch's postulates @3
-HOOK: In the 1880s, Robert Koch proved which bacterium caused tuberculosis. His method is still the starting point for linking a microbe to a disease.
-P: Koch's postulates are four tests used to show that a particular **microorganism causes** a particular disease:
-1. The microorganism is found in **every case** of the disease, but not in healthy individuals.
-2. It can be **isolated** from a sick host and grown in a **pure culture**.
-3. When the cultured microorganism is put into a **healthy, susceptible host**, that host develops the **same disease**.
-4. The **same microorganism** can be isolated again from the newly infected host.
-P: **Limits** of the postulates:
-- **Viruses** can't be grown on their own in culture; they need living host cells.
-- Some bacteria, such as the one that causes leprosy, have never been grown in a pure culture.
-- **Symptomless carriers** (for example of cholera or typhoid) carry the microbe without the disease, which breaks the first postulate.
-- It would be **unethical** to infect healthy people deliberately to test the third postulate.
-SEQ1@3: Put Koch's postulates in order. | The microbe is found in every case of the disease ; The microbe is isolated and grown in pure culture ; The cultured microbe causes the disease in a healthy host ; The same microbe is isolated again from that host | Each step builds on the one before: find it, grow it, give it, find it again.
-DNEED: A four-step flowchart of Koch's postulates: microbe found in diseased host, grown in pure culture on a Petri dish, injected into a healthy animal that becomes ill, same microbe re-isolated
-K: **Koch's postulates**: found in **every case**; grown in **pure culture**; causes the **same disease** in a **healthy host**; **re-isolated**. Limits: **viruses**, unculturable bacteria, **carriers** and **ethics**.
-H: Controls in antibiotic investigations @4
-HOOK: An antibiotic seems to clear a plate of bacteria. Without a comparison, you cannot know the antibiotic did it.
-P: In a test of an antibiotic on bacteria, a **control** is set up that is treated in the same way but without the antibiotic, for example a disc soaked in sterile water. If bacteria grow up to the control disc but not the antibiotic disc, the antibiotic caused the clear zone. To make the investigation **valid**, keep other variables the same: the bacteria, agar, temperature and disc size.
-!: "A control proves the result is correct." It shows that the effect comes from the factor tested, and does not remove all errors.
-M1@4: What does a control disc without antibiotic show? | Bacteria grow without it | The antibiotic is safe for people | The bacteria are all resistant | The agar was never sterile | Growth around the control shows that clear zones are caused by the antibiotic.
-K: A **control** without the antibiotic shows that any **clear zone** is due to the antibiotic. Keep other **variables** constant for a **valid** test.
-H: Preventing hospital-acquired infections @5
-HOOK: Hospitals hold sick people and powerful antibiotics together, which is the perfect place for resistant bacteria to spread.
-P: Understanding the contributory causes of hospital-acquired infections (spread on hands and equipment, patients with weak immune systems, heavy antibiotic use) has produced codes of practice regarding antibiotic prescription. They bring in to new routines on the wards, for infection prevention. In short, the codes:
-- limit antibiotic prescription so that they are used only when needed, and for the full course
-- require **hand washing**, cleaning of equipment and **isolation** of infected patients
-- involve **screening** and testing patients to find carriers early
-!: "Antibiotics are the best way to stop infection spreading in a ward." Good hygiene and careful prescribing reduce the spread and the selection of resistant bacteria.
-M1@5: Which practice helps prevent hospital-acquired infections? | Hand washing and isolation | Giving antibiotics to every patient | Sharing one set of equipment between patients | Stopping antibiotic courses early | Hygiene and isolation limit the spread of bacteria.
-K: Hospital **codes of practice** control antibiotic **prescription**, require **hand washing** and **isolation**, and use **screening** to cut infections.
-EXAM4#biology-u15-321-e1@1: A patient with kidney failure receives a kidney transplant. Explain why the donor must be tissue-matched and why the patient takes immunosuppressant drugs. | 4 | The donor kidney's cells have antigens on their surface. If these are very different from the patient's, the immune system recognises the kidney as foreign and attacks it, causing rejection. Tissue matching makes the antigens as similar as possible. Immunosuppressant drugs reduce the immune response so that the remaining differences don't lead to rejection. | Donor cells have (foreign) antigens ; The immune system would attack the organ / reject it ; Matching makes antigens as similar as possible ; Immunosuppressants reduce the immune response | Saying the drugs kill bacteria in the kidney ; Saying matching is about blood group only ; Saying the kidney rejects the patient |  | Accept 'tissue type' for antigens.
-EXAM3#biology-u15-321-e2@2: Explain how the routine use of antibiotics in farm animals could lead to infections in humans that are difficult to treat. | 3 | Antibiotics kill the non-resistant bacteria in the animals, but resistant bacteria survive and multiply. These resistant bacteria, or their resistance genes on plasmids, can pass to humans through food or contact. Infections they cause are not killed by the usual antibiotics. | Non-resistant bacteria killed, resistant ones survive and reproduce ; Resistant bacteria or plasmids pass to humans ; The usual antibiotics no longer work on the infection | Saying the animals become resistant ; Saying antibiotics cause the mutation |  | Award the first mark only if selection of already resistant bacteria is clear.
-EXAM3#biology-u15-321-e3@3: Explain why Koch's postulates cannot easily be used to show that a virus causes a disease. | 3 | Koch's postulates need the microorganism to be grown in a pure culture. Viruses can only reproduce inside living host cells, so they can't be grown on their own on a culture medium. Testing the third postulate in humans would also be unethical. | A pure culture is required ; Viruses only reproduce inside living cells ; So they can't be grown on their own in culture | Saying viruses are too small to see ; Saying viruses aren't found in sick people |  | Accept any valid ethical point for the third mark.
-EV: established | Koch's postulates, set out in the 1880s, remain a framework for linking pathogens to disease, though modern versions use molecular evidence such as DNA sequences.
-T: Chemotherapy | Treatment with cytotoxic drugs that kill rapidly dividing cells, such as cancer cells
-T: Immunosuppressant | A drug that reduces the immune response, used to prevent transplant rejection
-T: Plasmid | A small ring of DNA in bacteria that can carry resistance genes and pass between cells
-T: Koch's postulates | Four tests used to show that a particular microorganism causes a disease
-T: Pure culture | A culture containing only one type of microorganism
-T: Control | A comparison treated the same way except for the factor being tested
-T: Hospital-acquired infection | An infection caught by a patient while in hospital
-Q: What does a plaster cast do? | It immobilises a broken bone so it can heal in line.
-Q: Why does chemotherapy have side effects? | It also kills healthy cells that divide rapidly.
-Q: Give three ways antibiotics are misused. | Prescribing for viral infections; not finishing the course; routine use in farm animals.
-Q: What are the four steps of Koch's postulates? | Found in every case; grown in pure culture; causes the disease in a healthy host; isolated again.
-Q: Why can't Koch's postulates be applied easily to viruses? | Viruses can't be grown in pure culture without host cells.
-Q: Why include a control disc in an antibiotic test? | To show that clear zones are caused by the antibiotic.
-Q: Name two ways hospitals reduce infection. | Hand washing and isolating infected patients.
-SUM: Treatments include plaster, chemotherapy, dietary programmes, surgery and transplants.
-SUM: Transplants need tissue matching and immunosuppressant drugs to prevent rejection.
-SUM: Misusing antibiotics increases selection for resistant bacteria, so the drugs stop working.
-SUM: Koch's postulates link a microbe to a disease, but don't work well for viruses, carriers or unculturable microbes.
-SUM: Controls and constant variables make antibiotic tests valid.
-SUM: Careful prescribing and strict hygiene reduce hospital-acquired infections.
-SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 2.1.5 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
-SRC: NHS, "Antibiotic resistance" | guidance | 2026-12-08 | https://www.nhs.uk/conditions/antibiotics/antibiotic-antimicrobial-resistance/
-
 ## Gametes and the histology of the gonads
 TIER: AI-checked
 S: Under a light microscope, sections of testis and ovary show gametes at every stage of being made. This lesson covers the structure of the human reproductive systems, what you see in sections of testis and ovary, and how the egg and sperm are adapted for fertilisation.
@@ -19737,6 +20131,66 @@ SUM: Tissue typing finds a donor whose antigens are closest.
 SUM: Immunosuppressants reduce rejection but raise the risk of infection.
 SRC: WJEC GCSE Biology specification, unit 2 "Maintenance of life", section 2.8 on transplants and tissue typing | standard | 2026-12-08 | https://www.wjec.co.uk/media/m1lm4qb5/wjec-gcse-biology-from-2016-spec.pdf
 SRC: NHS, Kidney transplant | secondary | 2026-12-08 | https://www.nhs.uk/conditions/kidney-transplant/
+
+## Polygenic disorders and complex inheritance
+TIER: AI-checked
+S: Some conditions follow a clear family pattern, but many of the most common diseases do not. This lesson explains what makes a disorder polygenic and why its inheritance is so much harder to predict than that of a single-gene disorder.
+LV: Level 3 · Cambridge Advanced National
+O: Distinguish polygenic disorders from monogenic disorders
+O: Explain why polygenic disorders do not show clear patterns of inheritance
+O: Describe how risk of a complex disorder is estimated and why it is only a probability
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.3.3.1 @1,2,3
+PRE: Model organisms and patterns of inheritance
+H: One gene or many genes @1
+HOOK: Cystic fibrosis can be traced through a family tree, but heart disease usually cannot.
+P: A **monogenic** disorder is caused by a fault in a **single gene**. Because one gene is involved, the condition is passed on in a predictable way: a dominant allele, a recessive allele or an X-linked allele gives familiar ratios and clear family trees.
+DNEED: Side-by-side comparison of a monogenic and a polygenic disorder showing one gene versus many genes plus the environment
+P: A **polygenic** disorder is caused by the combined effect of **many genes**, each with a small effect. Often these genes work together with the **environment**, such as diet, exercise, smoking or infection, so the disorder is also called **multifactorial**. Examples include:
+- **type 2 diabetes**;
+- **coronary heart disease**;
+- some **cancers**;
+- **asthma**.
+P: Each gene has a normal range of alleles, and a person's risk depends on how many risk alleles they have in total, rather than on one faulty copy.
+M1@1: What is a polygenic disorder? | A disorder caused by the combined effect of several genes, often with the environment | A disorder caused by one faulty recessive gene passed on by both parents | A disorder caused only by a chromosome with an extra copy in every cell | A disorder caused only by the environment and never by any gene | Polygenic means many genes. Each contributes a little, and lifestyle usually matters as well.
+K: **Monogenic** disorders involve one gene; **polygenic** disorders involve **many genes** plus the **environment**, so they are **multifactorial**.
+H: Why patterns are unclear @2
+P: With a single gene there are only a few possible genotypes, so offspring fall into clear groups in set ratios. With many genes there are very many possible combinations, so the usual ratios disappear.
+DNEED: Bar chart comparing two groups for a monogenic trait with a bell-shaped curve for a polygenic trait such as height
+- Each gene adds a **small effect**, so the trait is spread across a range rather than falling into two groups, like height or blood pressure.
+- Having risk alleles does not mean a person will get the disorder, because the **environment** may or may not trigger it.
+- Different families may carry **different combinations** of risk alleles for the same disorder.
+- Because the disorder is common, a family can show it without any shared inherited cause.
+P: As a result, the disorder may appear in some relatives but not others, and a family tree gives only a rough guide. Close relatives have a higher chance of the disorder than the general population, but there is no simple ratio.
+M2@2: Why is it hard to predict the inheritance of a polygenic disorder? | Many genes and the environment each contribute, so there are no clear ratios | Only one gene is involved, so its effect is always hidden from view | The alleles involved are always recessive and so never show up | The disorder is not inherited in any way at all | With many genes of small effect and an environmental part, offspring do not fall into simple groups.
+SA3@2: Explain why the inheritance of a polygenic disorder does not show a clear pattern. | Many genes are involved, each with a small effect, so there are many possible combinations of alleles. The environment also affects whether the disorder appears. This means that offspring do not fall into clear groups and there are no simple ratios. | Many genes with small effects giving many combinations ; Environment also affects whether the disorder develops ; No simple ratios or clear groups
+K: Many genes of small effect plus **environmental** factors give many combinations, so there are **no simple ratios** and family trees are hard to read.
+H: Estimating risk @3
+P: Because the pattern is unclear, doctors talk about **risk** rather than certainty. They use a person's **family history**, their **lifestyle** and, increasingly, **genetic testing** for several risk alleles at once. Together these give a **probability** that someone will develop the disorder, not a yes or no answer.
+DNEED: Flow diagram from family history, lifestyle and genetic test results to an estimated risk probability
+P: Knowing the risk lets people change the factors they control, for example by eating well, exercising and stopping smoking. It also raises questions about how far people should be tested, and who should be allowed to see the results.
+!: "If a polygenic disorder runs in my family, I will definitely get it." Family history raises the risk but the outcome depends on the whole combination of genes and the environment.
+M1@3: A person has a high genetic risk score for coronary heart disease. What does this mean? | They have a higher probability of the disease than average | They will certainly develop the disease later in their life | They have a single faulty gene that causes the disease | The disease is not affected by lifestyle choices at all | Polygenic risk is a probability. Lifestyle can raise or lower it.
+K: Risk of a polygenic disorder is a **probability** from **family history**, **lifestyle** and **genetic testing**, not a certainty.
+EXAM2#biology-u15-491-e1@1: Describe the difference between a monogenic and a polygenic disorder. | 2 | A monogenic disorder is caused by a fault in one gene, whereas a polygenic disorder is caused by the combined effect of many genes. | Monogenic is caused by one gene ; Polygenic is caused by many genes | Saying polygenic means many chromosomes |  | Both points are needed for two marks.
+EXAM3#biology-u15-491-e2@2: Explain why polygenic disorders do not show clear patterns of inheritance. | 3 | Many genes are involved, each with a small effect → so there are many possible combinations of alleles and no simple ratios. The environment also affects whether the disorder develops, so people with the same alleles may differ. | Many genes each with a small effect ; Many combinations so no simple ratios ; Environment also affects development of the disorder | Saying only one gene is involved |  | Accept "lifestyle" for environment.
+EXAM4#biology-u15-491-e3@3: Describe how the risk of developing a polygenic disorder can be estimated and explain why the result is not certain. | 4 | Risk can be estimated from family history, from lifestyle and by testing for several risk alleles. These give a probability. The result is not certain because the disorder depends on many genes and on the environment, so someone with a high risk may never develop it. | Uses family history ; Uses lifestyle or genetic testing for several alleles ; Gives a probability ; Not certain because many genes and the environment are involved | Saying the result is a definite diagnosis |  | Any four points.
+EV: established | Polygenic and multifactorial disorders such as type 2 diabetes and coronary heart disease arise from many genes of small effect acting with environmental factors, so they do not follow simple Mendelian ratios.
+T: Monogenic | Caused by a fault in a single gene
+T: Polygenic | Caused by the combined effect of many genes, each with a small effect
+T: Multifactorial | Caused by several factors, such as many genes together with the environment
+T: Risk allele | An allele that raises the chance of developing a disorder but does not guarantee it
+T: Family history | A record of the health conditions that have affected a person's relatives
+Q: How many genes cause a monogenic disorder? | One.
+Q: Name two polygenic disorders. | For example type 2 diabetes and coronary heart disease.
+Q: Why do polygenic disorders not show simple ratios? | Many genes of small effect, plus the environment, give many combinations.
+Q: Does a high genetic risk mean a person will get the disorder? | No, it only means a higher probability.
+Q: What else besides genes affects a multifactorial disorder? | The environment, such as diet, exercise and smoking.
+SUM: Monogenic disorders involve one gene; polygenic disorders involve many genes.
+SUM: Polygenic disorders are multifactorial because the environment also matters.
+SUM: Many genes of small effect give no simple ratios and unclear family patterns.
+SUM: Risk is a probability found from family history, lifestyle and genetic tests.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, unit 2, section 2.3.3 on complex genetic disorders | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: MedlinePlus Genetics, What are complex or multifactorial disorders? | secondary | 2026-12-07 | https://medlineplus.gov/genetics/understanding/mutationsanddisorders/complexdisorders/
 
 ## Sexual and asexual reproduction
 TIER: AI-checked
@@ -20800,6 +21254,7 @@ LV: GCSE · Foundation and Higher
 O: Describe how Darwin developed the theory of evolution by natural selection and summarise its main ideas
 O: Explain why the theory was only accepted gradually
 O: Compare Lamarck's idea of inheritance with Darwin's theory
+O: Explain how scientists check new evidence before it is accepted
 REQ: aqa-gcse-biology:4.6.3.1.a @1
 REQ: aqa-gcse-biology:4.6.3.1.b @1
 REQ: aqa-gcse-biology:4.6.3.1.c @2
@@ -20839,6 +21294,13 @@ P: **Darwin's explanation** of long necks: giraffes already **varied** in neck l
 !: "Lamarck's and Darwin's ideas are the same because both explain change." Lamarck said changes acquired during life are inherited; Darwin said existing variation is selected by the environment.
 M3@3: What was the main idea of Lamarck's theory? | Changes gained in life are inherited | Only the best-suited organisms survive | Variation comes from mutations | New species form when populations split | Lamarck thought characteristics acquired during an organism's life could be passed to its offspring.
 K: **Lamarck**: changes made **during an organism's life** are **inherited**. We now know this almost never happens. **Darwin**: existing **variation** is **selected**.
+H: How new ideas are checked @4
+HOOK: Darwin waited about twenty years before publishing his theory, partly because he knew it would be examined closely.
+P: A new idea is not accepted just because one scientist proposes it. The scientist writes a report and sends it to a **scientific journal**. Other experts in the field then review it: this is **peer review**. They check whether the methods were sound, whether the results support the conclusion, and whether other explanations were considered.
+P: Findings may then be presented at **conferences**, where other scientists question them. Other scientists try to **repeat** the work. If different groups get the same results, confidence in the idea grows, and it may become a widely accepted theory.
+!: "Peer review proves a result is true." It only shows that other experts found no obvious fault; the result still has to be repeated.
+M1@4: Why is a new scientific claim sent for peer review before it is published? | So other experts can check the methods and conclusions | So the claim cannot be repeated | So the scientist can keep the data private | So the results are proved to be true | Experts check the work for flaws before it enters the scientific record.
+K: New evidence is checked by **peer review** in a **journal**, by discussion at **conferences**, and by other scientists **repeating** the work.
 EXAM3#biology-u15-63-e1@3: Compare how Lamarck and Darwin would explain why giraffes have long necks. | 3 | Lamarck would say giraffes stretched their necks to reach food during their lives, and this acquired change was inherited by their young. Darwin would say giraffes already varied in neck length; those with longer necks were more likely to survive and breed, and passed on the alleles for long necks. | Lamarck: necks stretched during life ; Lamarck: the acquired change was inherited ; → Darwin: variation already existed, and longer-necked giraffes survived and passed on their alleles | Saying Darwin thought giraffes stretched their necks ; Saying giraffes chose to grow longer necks ; Describing only one scientist |  | Marks need a point about each scientist; the third mark needs the link to survival and passing on alleles.
 EXAM3#biology-u15-63-e2@2: Give three reasons why Darwin's theory was only gradually accepted. | 3 | It went against the belief that God created every living thing. There was not enough evidence at the time to convince many scientists. How characteristics are inherited was not known until about 50 years later. | It went against the belief that God created every living thing ; Not enough evidence at the time ; How characteristics are inherited was not known | Saying Darwin was not a scientist ; Saying there were no fossils ; Giving the same reason twice |  | One mark for each different reason; accept equivalent wording.
 EV: established | Darwin's voyage on HMS Beagle (1831–1836), and later studies of Galápagos specimens, contributed to his theory, published in On the Origin of Species in 1859.
@@ -20847,6 +21309,7 @@ T: Natural selection | The process by which the individuals best suited to their
 T: Lamarckism | The idea that changes gained during an organism's life can be passed to its offspring
 T: Theory | A well-tested explanation supported by evidence
 T: Peer review | Checking of a scientist's work by other experts before it is published
+T: Scientific journal | A publication in which scientists report their work after it has been checked
 Q: What ship did Darwin sail on? | HMS Beagle, from 1831 to 1836.
 Q: What did Darwin notice about Galápagos finches? | Each island had its own kinds, with beaks suited to different foods.
 Q: Name Darwin's book and its date. | On the Origin of Species, 1859.
@@ -20854,11 +21317,13 @@ Q: Give one reason the theory was slow to be accepted. | It challenged the belie
 Q: How long after the book was the mechanism of inheritance known? | About 50 years.
 Q: What did Lamarck think was inherited? | Changes an organism developed during its life.
 Q: How does peer review help validate new evidence? | Other experts check the methods and conclusions before the work is published.
+Q: Why do other scientists repeat an experiment? | To see whether they get the same results, which makes the finding more reliable.
 SUM: Darwin's voyage, experiments, discussions, geology and fossils led to his theory of natural selection.
 SUM: Individuals vary; the best suited survive and breed; their characteristics are passed on.
 SUM: On the Origin of Species (1859) was controversial.
 SUM: It was accepted slowly: it challenged religious belief, lacked evidence and couldn't explain inheritance.
 SUM: Lamarck thought changes made during life are inherited; this almost never happens.
+SUM: Scientists check new evidence by peer review, discussion and repeating the work.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.3.1 "Theory of evolution" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 18.1 "Understanding Evolution": Darwin, the Galápagos and natural selection | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution
 SRC: Natural History Museum, London, "Charles Darwin: history's most famous biologist" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html
@@ -21233,11 +21698,13 @@ O: Name the seven levels of the Linnaean system, in order
 O: Use the binomial system and other information to show understanding of the Linnaean system
 O: Define a species, describe the five kingdoms, and use and build dichotomous keys
 O: Explain how classification can show how closely organisms are related through evolution
+O: Describe the broad groups of plants and animals, from flowering and non-flowering plants to vertebrates and invertebrates
 REQ: aqa-gcse-biology:4.6.4.a @1
 REQ: aqa-gcse-biology:4.6.4.b @2,3
 REQ: aqa-gcse-biology:4.6.4.c @3
 REQ: cambridge-igcse-biology-9-1-0970:1.2.2 @5
 REQ: cambridge-igcse-biology-0610:1.2.2 @5
+REQ: wjec-gcse-biology:2.1.6 @6
 PRE: Fossils and the evidence for evolution
 H: Sorting life into groups @1
 HOOK: A "robin" in Britain and a "robin" in North America are completely different birds. Without an agreed naming system, scientists in different countries could spend years arguing about animals that turn out not to be the same at all.
@@ -21303,6 +21770,15 @@ P: Sometimes DNA evidence shows that organisms that look similar are not close r
 !: "Organisms that look alike must be closely related." Similar features can evolve separately in different groups living similar lives; DNA gives a better guide to ancestry.
 M2@5: Two species have very similar DNA base sequences. What does this suggest? | They share a recent common ancestor | They must live in the same habitat | They can breed to give fertile offspring | They both evolved from bacteria last year | The more alike the base sequences, the less time since the two species split from a shared ancestor.
 K: Classification aims to show **evolutionary relationships**. Evidence comes from **morphology and anatomy** and from **DNA base sequences**: more similar sequences mean a **more recent common ancestor**.
+H: Broad groups of plants and animals @6
+HOOK: A blue whale, a garden snail, a fern and a sunflower are all living things, yet they look nothing alike. Before the finer levels of the Linnaean system are used, biologists often start with a few big, easy-to-spot groups.
+P: Living organisms come in a huge range of **sizes**, from microscopic bacteria to giant trees, and show very different **features** and levels of **complexity**. A first, simple way to sort them is by obvious features.
+P: **Plants** can be split into **flowering** plants, which make flowers and seeds, and **non-flowering** plants, such as mosses and ferns, which reproduce without flowers.
+P: **Animals** can be split into **vertebrates**, which have a backbone, and **invertebrates**, which do not. Insects, worms and snails are all invertebrates; fish, birds and mammals are vertebrates.
+D: bio-gcse-classify-evidence
+!: "Invertebrates are a small, unusual group." Most animal species on Earth are invertebrates, and insects alone far outnumber the vertebrates.
+M1@6: Which feature separates vertebrates from invertebrates? | Vertebrates have a backbone | Vertebrates can fly | Vertebrates live on land | Vertebrates are larger than invertebrates | A backbone is the feature used to divide these two animal groups; size, flight and habitat do not decide it.
+K: **Plants**: **flowering** or **non-flowering**. **Animals**: **vertebrates** (with a backbone) or **invertebrates** (without).
 EXAM2#biology-u15-69-e1@3: Explain the advantage of using binomial names rather than common names. | 2 | Binomial names are the same in every country and language, whereas common names vary. So scientists everywhere know exactly which organism is meant. | Binomial names are the same in every language or country ; → So there is no confusion about which organism is meant | Saying binomial names are shorter ; Saying common names are in Latin ; Not explaining the benefit |  | Accept an example of a confusing common name as part of the explanation.
 EXAM3#biology-u15-69-e2@2: Name the levels of the Linnaean system between kingdom and genus, in order. | 3 | Phylum, then class, then order, then family. | Phylum then class ; Then order ; Then family | Including species or kingdom ; Putting order before class ; Missing a level |  | Three marks for all four in the correct order; two for one error; one for two errors.
 EV: established | Carl Linnaeus introduced consistent binomial nomenclature in Species Plantarum (1753) and Systema Naturae (10th edition, 1758).
@@ -21315,6 +21791,9 @@ T: Kingdom | The largest group in the Linnaean system
 T: Dichotomous key | An identification key made of a series of questions, each with two possible answers
 T: Fertile offspring | Young that can themselves reproduce
 T: Common ancestor | An earlier species from which two or more later species evolved
+T: Vertebrate | An animal with a backbone
+T: Invertebrate | An animal without a backbone
+T: Flowering plant | A plant that makes flowers in order to reproduce
 Q: Who developed the traditional system of classification? | Carl Linnaeus.
 Q: What did he base groups on? | Structure and characteristics.
 Q: List the seven levels from largest to smallest. | Kingdom, phylum, class, order, family, genus, species.
@@ -21323,6 +21802,7 @@ Q: How is a binomial name written? | Genus with a capital letter, species lower 
 Q: Why are the lion and tiger closely related? | They share the genus Panthera.
 Q: Name the five kingdoms. | Animals, plants, fungi, prokaryotes and protoctists.
 Q: What does it mean if two species have very similar DNA base sequences? | They share a recent common ancestor, so they are closely related.
+Q: What is the difference between a vertebrate and an invertebrate? | A vertebrate has a backbone; an invertebrate does not.
 SUM: Linnaeus classified living things by structure and characteristics.
 SUM: Levels: kingdom, phylum, class, order, family, genus, species.
 SUM: Lower levels contain fewer, more similar organisms.
@@ -21330,6 +21810,7 @@ SUM: Binomial names give genus then species, e.g. Panthera leo.
 SUM: Binomial names are the same worldwide, avoiding confusion.
 SUM: A species breeds to give fertile offspring; all life fits into five kingdoms, and dichotomous keys identify organisms by paired choices.
 SUM: Classification aims to reflect evolutionary relationships, using body structure and DNA base sequences as evidence.
+SUM: Plants are split into flowering and non-flowering; animals into vertebrates and invertebrates.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.6.4 "Classification of living organisms" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 20.1 "Organizing Life on Earth": taxonomic levels and binomial nomenclature | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth
 SRC: Natural History Museum, London, "What is taxonomy?" | secondary | 2026-12-06 | https://www.nhm.ac.uk/discover/what-is-taxonomy.html
@@ -22986,6 +23467,7 @@ O: Describe how to test the effect of antiseptics on bacterial growth with paper
 O: Measure a clear zone, find its mean diameter and calculate its area with πr²
 O: Evaluate the results of the practical, including what a clear zone can and can't tell you
 O: Test plant extracts for antimicrobial effect using the disc method
+O: Explain how concentration, the type of antibiotic and the organism tested change the size of a clear zone
 REQ: aqa-gcse-biology:4.1.1.6.RP2 @1,2,3
 REQ: pearson-gcse-biology-1bi0:topic-5.23 @4
 PRE: Culturing microorganisms
@@ -23048,6 +23530,15 @@ P: Investigate the antimicrobial **properties** of plants: the disc method can a
 P: A disc soaked in a known antiseptic gives something to compare the plant extracts with.
 M1@4: Why is a disc soaked only in the solvent included? | To show the solvent is harmless | To make the clear zone larger | To measure the agar area | To kill bacteria on the plate | If the solvent disc has no clear zone, any zone around another disc is due to the extract.
 K: **Plant extracts**: crush, extract in a **solvent**, soak discs, place on a **bacterial lawn**. Include a **solvent control**, keep **concentration** the same, and compare **clear zones**: bigger means a stronger **antimicrobial** effect.
+H: What changes the size of a clear zone @5
+HOOK: The same antibiotic disc can leave a large clear zone around one species of bacteria and almost none around another.
+P: **Concentration.** A stronger antiseptic or antibiotic usually gives a larger clear zone, because more of the chemical spreads into the agar. The zone stops growing beyond a certain concentration, because the chemical can only spread so far.
+P: **Type of antibiotic.** A **bactericidal** antibiotic **kills** bacteria; a **bacteriostatic** antibiotic only **stops them multiplying**. Both leave a clear zone, so the size of a zone alone does not show which kind it is.
+P: **The organism.** Different species, and different strains of one species, are not equally affected. A resistant strain grows right up to the disc, so the same disc can give a large zone on one plate and almost none on another. An **old** antibiotic that has lost strength also gives a smaller zone.
+- To compare fairly, keep the **organism**, **agar**, **disc size**, **time** and **temperature** the same.
+!: "A bigger clear zone means the bacteria are dead." Bacteriostatic drugs also give clear zones, because the bacteria simply cannot grow.
+M1@5: What does a bacteriostatic antibiotic do? | Stops bacteria multiplying | Bursts the bacterial cells | Makes bacteria resistant | Makes the agar sterile | A bacteriostatic drug prevents growth without necessarily killing the bacteria.
+K: Clear zone size depends on **concentration**, the **type of antibiotic** (**bactericidal** kills, **bacteriostatic** stops growth), the **organism** tested and how **old** the antibiotic is.
 EXAM3#biology-u15-25-e1@1: Describe how a student could compare the effect of three antiseptics on the growth of bacteria. | 4 | Use an agar plate spread evenly with bacteria, with its base divided into sections. Soak paper discs in each antiseptic for the same time and place one disc in each section with sterile forceps, lifting the lid only a little. Tape the lid at a few points and incubate at 25 °C. Measure across each disc's clear zone and calculate its area; the bigger the clear zone, the more effective the antiseptic. | Discs soaked in each antiseptic (for the same time) ; Discs placed on an agar plate spread with bacteria, using sterile forceps ; Incubate at 25 °C (lid taped at a few points) ; Measure the clear zone diameter and calculate its area | Not saying how the clear zone is measured ; Incubating at 37 °C ; Sealing the lid all the way round |  | Describe means give the steps in order. Examiners look for discs soaked in each antiseptic, placed on a plate of bacteria, incubated safely, then the clear zones measured and compared.
 EXAM2#biology-u15-25-e2@1: Explain why one disc in the investigation is soaked in sterile water. | 2 | The sterile water disc is a control. If no clear zone forms around it, this shows that the clear zones around the other discs are caused by the antiseptics, not by the paper disc or by handling. | It is a control disc ; → It shows the clear zones are caused by the antiseptics (not by the disc itself) | Just saying "to make it fair" ; Not linking the control to the antiseptics causing the clear zones |  | Explain means give the reason. One mark for naming it as a control, one for linking it to what it shows: that the antiseptics, not the disc, caused the clear zones.
 EXAM2#biology-u15-25-e3@2: Calculate the area of a clear zone whose diameter measured 20 mm one way and 22 mm at right angles to it. Give your answer to the nearest whole number. | 3 | Mean diameter = (20 + 22) ÷ 2 = 21 mm. Radius = half the mean diameter = 21 ÷ 2 = 10.5 mm. Area = πr² = π × 10.5² = π × 110.25 = 346.4, so the area is 346 mm². | Mean diameter = 21 mm ; Radius = half the mean diameter = 10.5 mm ; Area = πr² = 346 mm² | Using the diameter instead of the radius ; Not finding the mean diameter first ; Squaring π instead of the radius |  | Three steps, a mark each: the mean diameter, the radius, then πr². Halve the diameter before squaring, or the area comes out four times too big.
@@ -23061,6 +23552,8 @@ T: Control disc | A disc soaked in sterile water, to show that clear zones are c
 T: Independent variable | The variable you change in an investigation
 T: Dependent variable | The variable you measure in an investigation
 T: Antimicrobial | Able to kill or stop the growth of microorganisms
+T: Bactericidal | Killing bacteria
+T: Bacteriostatic | Stopping bacteria from multiplying without necessarily killing them
 Q: What is the difference between an antiseptic and a disinfectant? | An antiseptic is safe to use on living tissue such as skin; a disinfectant is used on non-living surfaces.
 Q: Why mark the base of the plate, not the lid? | The lid can turn, so labels on it could end up over the wrong disc.
 Q: What is the independent variable in this practical? | The type of antiseptic.
@@ -23070,12 +23563,14 @@ Q: How do you find the area of a clear zone? | Find the mean diameter, halve it 
 Q: Why might a small clear zone not mean a weak antiseptic? | The antiseptic may not spread easily through the agar.
 Q: Why shouldn't you open the plate after incubation? | It holds millions of bacteria, some of which could be harmful.
 Q: What does a control disc show in a plant extract test? | That the solvent alone does not stop bacteria growing.
+Q: Why might the same antibiotic make different clear zones on two bacterial species? | The species differ in how sensitive they are to it.
 SUM: Discs soaked in different antiseptics are placed on an agar plate spread with bacteria, using aseptic technique, and incubated at 25 °C.
 SUM: A disc soaked in sterile water is the control: it shows the clear zones are caused by the antiseptics.
 SUM: Measure each clear zone's diameter twice at right angles, take the mean, halve it for the radius and calculate the area with πr².
 SUM: A larger clear zone usually means a more effective antiseptic, but zone size also depends on how well the antiseptic spreads through the agar.
 SUM: Repeat with several plates and use mean areas to make the results more repeatable.
 SUM: To test plant extracts, soak discs in each extract, include a solvent control, incubate and compare clear zones.
+SUM: Zone size changes with concentration, antibiotic type and the organism tested.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.6, required practical activity 2 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: AQA, GCSE Biology (8461) Required practical handbook, "Microbiology": method for placing antiseptic-soaked discs on a plate, taping the lid, incubating at 25 °C and measuring clear zones | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 SRC: OpenStax, Microbiology, section 13.1 "Controlling Microbial Growth": antiseptics are used on living skin or tissue, disinfectants on non-living surfaces | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth
@@ -24013,6 +24508,7 @@ O: Describe the portals of entry that pathogens use to get into the body
 O: Describe examples of bacterial diseases, including tuberculosis, meningitis, chlamydia and cholera
 O: Describe fungal and protozoan diseases, ectoparasites such as ticks and mites, and helminths
 O: Describe viruses, prions and parasites as infectious agents, with COVID-19 as an example
+O: Describe aspergillosis and toxoplasmosis as examples of fungal and protozoan infections
 REQ: ocr-cambridge-advanced-national-human-biology-h049:1.3.1.18 @1,3
 REQ: pearson-btec-national-applied-human-biology-2:unit-1.103 @2
 REQ: pearson-btec-national-applied-human-biology-2:unit-1.284 @2
@@ -24021,6 +24517,7 @@ REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.2.11 @4
 REQ: ocr-cambridge-advanced-national-human-biology-h049:1.3.1.2 @4
 REQ: pearson-btec-national-applied-human-biology-2:unit-1.96 @4
 REQ: pearson-btec-national-applied-human-biology-2:unit-1.277 @4
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.2.14 @5
 PRE: Health and disease
 H: How pathogens get in @1
 HOOK: Your skin is a tough, dry, waterproof barrier that few microorganisms can cross. So how do so many pathogens still manage to make us ill?
@@ -24071,6 +24568,12 @@ P: **Ectoparasites**, such as ticks and mites, live on the outside of the host. 
 P: **Toxoplasmosis** is caused by a protozoan, *Toxoplasma*, that lives in cats. It spreads through cat faeces and undercooked meat and is dangerous in pregnancy.
 M1@4: Which is an endoparasite? | A tapeworm | A tick on the skin | A mite on the skin | A flea on the skin | Tapeworms live inside the gut, while the others live on the skin.
 K: **Endoparasites** live inside the host and **ectoparasites** live on it; **toxoplasmosis** is a protozoan disease.
+H: Aspergillosis and toxoplasmosis @5
+HOOK: A mould in the compost heap and a parasite in the cat litter can both cause disease.
+P: **Aspergillosis** is caused by the fungus *Aspergillus*, a common mould in soil, compost and rotting plants. It releases tiny spores into the air, which are breathed in through the **respiratory tract**. Healthy people usually clear them. In people with weak immunity or damaged lungs, the fungus can grow in the lungs and cause coughing, wheezing and breathlessness. *Aspergillus* normally lives as a saprophyte, feeding on dead matter; in people its impact is mainly on the lungs. It is treated with antifungal drugs, not antibiotics.
+P: **Toxoplasmosis** is caused by the protozoan *Toxoplasma gondii*. Cats pass it in their faeces. People are infected by touching contaminated soil or litter, or by eating undercooked meat or unwashed vegetables. It is often mild, but it is dangerous in pregnancy, when it can cross to the baby, and in people with weak immunity.
+M1@5: Why would an antibiotic not cure aspergillosis? | Antibiotics act on bacteria, not fungi | The fungus is too small for any drug to reach it | Antibiotics are only ever designed to work on viruses | Aspergillosis is in fact caused by a prion protein | The cause is a fungus, so a drug that targets bacterial cells has no effect and an antifungal is needed.
+K: **Aspergillosis** is a **fungal** infection of the lungs caught by breathing in **spores**; **toxoplasmosis** is a **protozoan** infection spread by **cat faeces** and undercooked meat.
 EXAM4#biology-u15-235-e4@1: Name four portals of entry for pathogens and give one example of a disease for each. | 4 | Respiratory tract, for example tuberculosis. Gastrointestinal tract, for example cholera. Urinogenital openings, for example chlamydia. Broken skin, for example tetanus. | Respiratory tract with a matching example ; Gastrointestinal tract with a matching example ; Urinogenital openings with a matching example ; Broken skin with a matching example | Giving a route without an example ; Matching a disease to the wrong route ; Saying unbroken skin |  | One mark for each route with a correct example.
 EXAM3#biology-u15-235-e5@2: Compare how tuberculosis and cholera, two bacterial diseases, are spread and how they affect the body. | 3 | TB spreads in droplets breathed in from coughs, whereas cholera spreads through water contaminated with sewage. TB mainly damages the lungs, while cholera's toxin makes the intestine lose water, causing diarrhoea and dehydration. | TB spreads by airborne droplets ; Cholera spreads in contaminated water ; TB damages the lungs whereas cholera causes diarrhoea and dehydration | Saying either is caused by a virus ; Describing only one disease ; Saying cholera is spread by coughing |  | A comparison needs both diseases in each mark point.
 EXAM3#biology-u15-235-e6@3: Explain the differences between ticks and helminths, which are both parasites. | 3 | Ticks are ectoparasites that live on the outside of the body and feed on blood, and they can pass on pathogens such as the bacterium causing Lyme disease. Helminths are parasitic worms that usually live inside the body, such as tapeworms in the gut. | Ticks live on the outside of the body / are ectoparasites ; Ticks feed on blood and can pass on pathogens ; Helminths are worms living inside the body | Calling ticks insects that live inside the body ; Saying helminths are single-celled ; Not giving a difference |  | Credit any correct helminth example.
@@ -24085,6 +24588,8 @@ T: Vector | An organism that carries a pathogen from one host to another
 T: Prion | A misfolded protein that causes disease
 T: Virus | A tiny infectious particle that reproduces only inside host cells
 T: Endoparasite | A parasite that lives inside its host
+T: Aspergillosis | A fungal lung infection caused by breathing in Aspergillus spores
+T: Toxoplasmosis | A protozoan disease spread by cat faeces and undercooked meat
 Q: Name four portals of entry for pathogens. | The respiratory tract, the gastrointestinal tract, the urinogenital openings and any broken skin.
 Q: Which bacterium causes cholera, and how is it spread? | Vibrio cholerae, in water contaminated with sewage.
 Q: Why is chlamydia often not noticed? | It often causes no symptoms.
@@ -24092,10 +24597,12 @@ Q: What type of organism causes histoplasmosis? | A fungus.
 Q: Name a protozoan disease and its vector. | Malaria, carried by Anopheles mosquitoes.
 Q: How are helminths different from protozoa? | Helminths are multicellular worms; protozoa are single-celled.
 Q: Where do ectoparasites live? | On the outside of the host.
+Q: How do people catch aspergillosis? | By breathing in airborne spores of the Aspergillus mould.
 SUM: Pathogens enter through the respiratory tract, gut, urinogenital openings or broken skin.
 SUM: TB, meningitis, chlamydia and cholera are bacterial diseases usually treated with antibiotics.
 SUM: Histoplasmosis is fungal; malaria is protozoan; ticks and mites are ectoparasites; helminths are parasitic worms.
 SUM: Viruses, prions and parasites inside or outside the host are all infectious agents.
+SUM: Aspergillosis is a fungal lung disease and toxoplasmosis is a protozoan disease, each with its own route of entry.
 SRC: OCR, Cambridge Advanced Nationals in Human Biology (H049) specification, sections 1.3.1 and 1.3.2 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: NHS, "Tuberculosis (TB)" | guidance | 2026-12-08 | https://www.nhs.uk/conditions/tuberculosis-tb/
 
@@ -24585,88 +25092,6 @@ SUM: Sanitation, clean water, handwashing, cooking meat and specific drugs preve
 SRC: Pearson, BTEC Level 3 National in Applied Human Biology specification, Unit 1 | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
 SRC: OpenStax, Microbiology, section 25.6 "Protozoan Infections of the Gastrointestinal Tract": giardiasis and amoebiasis spread by the faecal-oral route as cysts | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/25-6-protozoan-infections-of-the-gastrointestinal-tract
 SRC: OpenStax, Microbiology, section 5.2 "Parasitic Helminths": nematodes such as Ascaris and cestodes such as Taenia, with tapeworms attaching by hooks and suckers | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/5-2-parasitic-helminths
-
-## How drugs act in the body
-TIER: AI-checked
-S: Two people can take the same tablet and get very different results. This lesson looks at the properties of drugs that scientists have to understand when developing a new medicine: how the body handles a drug, what the drug does to the body, when it becomes harmful, its unwanted side effects, and how drugs can change each other's effects.
-LV: Level 3 · Cambridge Advanced National
-O: Describe pharmacokinetics and pharmacodynamics, and explain why both matter when developing a drug
-O: Explain toxicity, adverse drug reactions and drug interactions, and why each is considered when developing a new drug
-O: Describe how drugs act on drug targets, including agonists, antagonists and inhibitors
-REQ: ocr-cambridge-advanced-national-human-biology-h049:1.2.10 @1,2
-REQ: ocr-cambridge-advanced-national-human-biology-h049:1.3.7 @3
-PRE: Discovering and testing new drugs
-H: Pharmacokinetics and pharmacodynamics @1
-HOOK: Paracetamol works within an hour and wears off after a few. Why does a drug's effect start, peak and fade, and what decides how often you take it?
-P: **Pharmacokinetics** is what the **body does to the drug**: how it is handled from when it is taken to when it is removed. It is often summed up as **ADME**:
-D: bio-gcse-drug-testing
-DNEED: ADME flow diagram: drug absorbed from the gut into the blood, distributed to tissues, metabolised in the liver and excreted by the kidneys in urine
-- **Absorption**: how the drug gets into the blood, e.g. from the gut after a tablet, or directly by injection.
-- **Distribution**: how the blood carries it to tissues, and which tissues it reaches.
-- **Metabolism**: how it is chemically changed, mostly by enzymes in the **liver**.
-- **Excretion**: how it leaves the body, mostly in urine via the **kidneys**.
-P: Pharmacokinetics decides the **route**, the **dose** and **how often** a drug is given. The **half-life** is the time for the concentration in the blood to fall by half; a drug with a short half-life must be taken more often.
-P: **Pharmacodynamics** is what the **drug does to the body**: how it produces its effect. Most drugs bind to a target such as a **receptor** or an **enzyme**. An **agonist** binds to a receptor and activates it; an **antagonist** binds and blocks it. The bigger the dose, the bigger the effect, up to a maximum.
-!: "Pharmacokinetics and pharmacodynamics mean the same thing." Pharmacokinetics is the body acting on the drug (ADME). Pharmacodynamics is the drug acting on the body (its target and effect).
-ALT: analogy | Pharmacokinetics is the journey of a letter: posted, carried, opened and thrown away. Pharmacodynamics is what the letter says and what the reader does after reading it.
-M1@1: Which of these is part of pharmacokinetics? | The liver breaking the drug down | The drug binding to a receptor | The drug blocking an enzyme's active site | The drug relaxing smooth muscle | Pharmacokinetics covers absorption, distribution, metabolism and excretion; breakdown in the liver is metabolism. The others describe the drug's effect, which is pharmacodynamics.
-SA1@1: Explain why a drug with a short half-life is taken several times a day. | Its concentration in the blood falls quickly, so it soon drops below the level needed to work. Taking it more often keeps the concentration high enough. | Concentration in the blood falls quickly ; Repeat doses keep it in the effective range
-K: **Pharmacokinetics**: the body acts on the drug, **ADME** (**absorption**, **distribution**, **metabolism**, **excretion**); sets route, dose and **half-life**. **Pharmacodynamics**: the drug acts on the body via **receptors** or **enzymes** (**agonist**, **antagonist**).
-H: Toxicity, adverse reactions and interactions @2
-DNEED: Graph of blood drug concentration against time after one dose, with a shaded therapeutic window between the minimum effective level and the toxic level, and the half-life marked
-P: **Toxicity** is how harmful a drug is, usually at high doses. Every drug has a dose that works and a higher dose that causes harm. The gap between them is the **therapeutic window**: a wide window makes a drug safer. For example, a paracetamol overdose damages the **liver**. Developers measure toxicity in cells and animals before any human trials.
-P: An **adverse drug reaction** is an unwanted, harmful effect at a **normal dose**:
-- Some are predictable from how the drug works, e.g. stomach bleeding with aspirin.
-- Others are unpredictable, e.g. an **allergic reaction** to penicillin, which can be life-threatening.
-- Rare reactions may only appear once thousands of people use the drug, which is why it is still monitored after it goes on sale.
-P: A **drug interaction** is when one substance changes the effect of another:
-- One drug can **slow or speed up** the breakdown of another in the liver, raising or lowering its level in the blood. **Grapefruit juice** slows the breakdown of some statins, so their level rises.
-- Two drugs with similar effects can **add together**, e.g. warfarin and aspirin both increase the risk of bleeding.
-P: A new drug must be checked for all of these, so doctors know the safe dose, the warnings to give and which drugs it must not be taken with.
-!: "A side effect means the drug was taken wrongly." Adverse drug reactions can happen at the correct dose. That's why they are listed on the leaflet and recorded after a drug is approved.
-M2@2: Grapefruit juice slows the breakdown of a drug in the liver. What happens to the drug? | Its concentration in the blood rises, increasing the risk of toxicity | Its concentration in the blood falls, so it stops working | It is excreted faster by the kidneys | It binds to a different receptor | If the drug is broken down more slowly, it builds up in the blood, which can reach a harmful level.
-MS1@2: Which of these are examples of drug interactions? | Warfarin and aspirin together increasing bleeding ; Grapefruit juice raising the level of a statin | An allergic rash after one dose of penicillin ; Liver damage from a paracetamol overdose | Interactions involve one substance changing another's effect. An allergy is an adverse reaction, and liver damage from an overdose is toxicity.
-K: **Toxicity**: harm at high doses; a wide **therapeutic window** is safer. **Adverse drug reactions**: unwanted effects at **normal doses**, including **allergy**. **Drug interactions**: one substance changes another's level or effect.
-H: Drug targets, agonists and antagonists @3
-HOOK: Morphine eases severe pain, yet a different drug can switch that same effect off in someone who has taken too much. How can two drugs act on the same place in the body and do opposite things?
-P: Most drugs work by attaching to a **drug target**, a molecule in or on a cell, usually a **protein**. A drug binds because its shape fits the target, and the binding changes what the cell does. The general steps are: the drug reaches the target, it **binds**, and a **response** follows.
-- **Receptor activation**: a drug that fits a **receptor** and switches it on is an **agonist**. It copies the body's own signalling molecule, so the cell responds as if the natural signal had arrived.
-- **Receptor blocking**: a drug that fits the receptor but does not switch it on is an **antagonist**. It occupies the site, so the natural molecule cannot bind and the response is reduced.
-P: Targets are not only receptors. A drug may be an **enzyme inhibitor**, which binds an enzyme and slows the reaction it catalyses, or a **transporter inhibitor**, which blocks a carrier protein so a substance is not moved across a membrane. Knowing the target explains both the benefit of a drug and many of its side effects.
-P: The **mechanism of action** of a drug is the chain of events from binding to response. When a receptor is activated, the signal passes into the cell by **signal transduction**, which can end in a change to **gene expression**, so the cell makes more or less of a protein. Some drugs are **non-specific**: they act on several targets, which is one reason they cause side effects.
-!: "An antagonist is simply a weak agonist." An antagonist does not activate the receptor at all; its effect comes from blocking the site so the natural molecule cannot act.
-M1@3: What does an antagonist do at a receptor? | Binds the receptor without activating it, blocking the natural molecule | Binds the receptor and produces the same response as the natural molecule | Speeds up the breakdown of the natural molecule | Carries the natural molecule away from the cell | An antagonist occupies the receptor but does not trigger a response, so the natural signal is blocked.
-K: **Agonists** bind and **activate** a receptor; **antagonists** bind and **block** it. Other drugs act as **enzyme inhibitors** or **transporter inhibitors**.
-EXAM3#biology-u15-278-e1@1: Describe the four stages of pharmacokinetics. | 3 | Absorption is the drug entering the blood. Distribution is the blood carrying it to the tissues. Metabolism is the drug being chemically changed, mainly by liver enzymes. Excretion is its removal, mainly by the kidneys in urine. | Absorption and distribution described ; Metabolism, mainly in the liver ; Excretion, mainly by the kidneys | Describing the drug's effect on receptors ; Naming the stages with no description |  | Describe means say what happens at each stage. Name and explain all four.
-EXAM2#biology-u15-278-e2@1: Explain the difference between pharmacokinetics and pharmacodynamics. | 2 | Pharmacokinetics is what the body does to the drug: its absorption, distribution, metabolism and excretion. Pharmacodynamics is what the drug does to the body, such as binding to a receptor to produce its effect. | Pharmacokinetics: body acting on drug / ADME ; Pharmacodynamics: drug acting on body / effect on target | Swapping the two definitions ; Defining only one |  | Explain the difference means define both. One mark for each, with a feature.
-EXAM3#biology-u15-278-e3@2: Explain why toxicity, adverse drug reactions and drug interactions must all be considered when developing a new drug. | 3 | Toxicity sets the safe dose range, so patients get a dose that works without harm. Adverse reactions must be identified so doctors and patients can be warned, and the drug monitored. Interactions must be known, to avoid unsafe combinations with drugs that raise its level or add to its effects. | Toxicity, to set a safe dose / therapeutic window ; Adverse reactions, to warn or monitor patients ; Interactions, to avoid unsafe combinations | Saying they decide whether the drug is cheap ; Repeating that the drug must be safe with no detail |  | Explain means give a reason for each. One mark for each property linked to patient safety.
-EV: established | Pharmacokinetics describes the absorption, distribution, metabolism and excretion of a drug, and pharmacodynamics describes the drug's effects on its targets in the body.
-EV: established | New drugs are assessed for toxicity, adverse drug reactions and interactions with other drugs and foods, such as grapefruit juice inhibiting the metabolism of some statins.
-T: Pharmacokinetics | What the body does to a drug: absorption, distribution, metabolism and excretion
-T: Pharmacodynamics | What a drug does to the body, and how it produces its effect
-T: Half-life | The time for the concentration of a drug in the blood to fall by half
-T: Therapeutic window | The range of doses that work without causing harm
-T: Adverse drug reaction | An unwanted, harmful effect of a drug at a normal dose
-T: Drug interaction | When one substance changes the level or effect of another drug
-T: Drug target | A molecule, usually a protein, that a drug binds to in order to change what a cell does
-T: Agonist | A drug that binds a receptor and activates it, copying the natural signalling molecule
-T: Antagonist | A drug that binds a receptor without activating it, blocking the natural molecule
-T: Enzyme inhibition | A drug binding an enzyme so that it catalyses its reaction more slowly
-Q: What does ADME stand for? | Absorption, distribution, metabolism and excretion.
-Q: What is pharmacodynamics? | What the drug does to the body: how it produces its effect.
-Q: Where are most drugs metabolised? | In the liver.
-Q: What is a therapeutic window? | The range of doses that work without causing harm.
-Q: What is an adverse drug reaction? | An unwanted, harmful effect at a normal dose.
-Q: Give an example of a drug interaction. | Grapefruit juice raising statin levels, or warfarin and aspirin increasing bleeding.
-Q: How does an agonist differ from an antagonist? | An agonist binds a receptor and activates it; an antagonist binds the receptor but only blocks it.
-SUM: Pharmacokinetics is the body acting on a drug: absorption, distribution, metabolism and excretion.
-SUM: Pharmacodynamics is the drug acting on the body, usually by binding to a receptor or enzyme.
-SUM: Toxicity is harm at high doses; a wide therapeutic window makes a drug safer.
-SUM: Adverse drug reactions are unwanted effects at normal doses, including allergies.
-SUM: Drug interactions happen when one substance changes the level or effect of another.
-SUM: Drugs bind targets such as receptors, enzymes and transporters; agonists activate a receptor and antagonists block it.
-SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, topic 1.2 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
-SRC: OpenStax, Microbiology, section 14.4 "Drug Resistance" and 14.1 "History of Chemotherapy and Antimicrobial Discovery": drugs can have toxic effects on the host and side effects, and selective toxicity shapes drug development | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/14-1-history-of-chemotherapy-and-antimicrobial-discovery
 
 ## Septate fungal hyphae
 TIER: AI-checked
@@ -28710,10 +29135,12 @@ S: Bone feels like dead stone, but it is living tissue that is broken down and r
 LV: A level · AS and A level
 O: Describe the organic and inorganic components of the matrix of compact bone and what each contributes
 O: Explain the roles of osteoblasts and osteoclasts in the continual remodelling of bone
+O: Describe bone and muscle as organs made of several tissues, and outline how a broken bone repairs
 REQ: eduqas-a-level-biology:section-b.473 @1
 REQ: wjec-a-level-biology:section-b.489 @1
 REQ: eduqas-a-level-biology:section-b.475 @2
 REQ: wjec-a-level-biology:section-b.491 @2
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.1.2.11.i @3
 PRE: Water and inorganic ions
 H: The matrix of compact bone @1
 HOOK: Soak a chicken bone in vinegar for a week and you can tie it in a knot. Bake one in an oven and it crumbles. Each treatment removes one half of the bone's matrix.
@@ -28738,9 +29165,18 @@ DNEED: A bone surface with osteoclasts dissolving a pit and releasing Ca²⁺ an
 M2@2: What is the function of osteoclasts? | They break down bone matrix | They lay down new bone matrix | They secrete collagen | They make red blood cells | Osteoclasts dissolve the mineral and digest the collagen, releasing calcium and phosphate.
 SA2@2: Explain how osteoblasts and osteoclasts keep bone healthy. | Osteoclasts break down old or damaged bone. Osteoblasts lay down new matrix of collagen and calcium phosphate. This constant remodelling repairs damage and adapts bone to the loads on it. | Osteoclasts break down bone ; Osteoblasts lay down new matrix ; Remodelling repairs or adapts bone
 K: **Osteoblasts** lay down new matrix; **osteoclasts** break it down. Bone is constantly **remodelled**; too much breakdown causes **osteoporosis**.
+H: Bone and muscle as organs @3
+HOOK: A broken arm can knit back together in weeks, yet a break is a repair job for a whole organ, not a single kind of cell.
+P: An **organ** is made of several **tissues** working together. **Bone** is both: bone tissue is the hard matrix and its cells, and a whole bone is an organ.
+- A bone organ contains **bone tissue**, **connective tissue** in the covering layer and marrow, and **blood vessels** and **nerves**.
+- A **muscle** is an organ of **muscle tissue** that contracts, **connective tissue** that holds fibres together, and **epithelial tissue** lining its blood vessels.
+- **Tendons** join muscle to bone, so a contraction pulls the bone.
+- After a fracture a blood clot forms, then a soft **callus** grows. **Osteoblasts** make new matrix, and **osteoclasts** later reshape the repaired area.
+K: A **bone** or **muscle** is an **organ** of several **tissues**; **tendons** link muscle to bone. A fracture heals as a **callus** forms and **osteoblasts** and **osteoclasts** remodel it.
 EXAM3#biology-u15-428-e1@1: Describe the components of the matrix of compact bone. | 3 | About 30% of the matrix is organic, mainly collagen. About 70% is inorganic. The main inorganic component is hydroxyapatite, containing calcium and phosphate. | About 30% organic, mainly collagen ; About 70% inorganic ; Hydroxyapatite containing calcium and phosphate | Saying the matrix is mostly organic ; Naming keratin as the protein |  | One mark for each point.
 EXAM2#biology-u15-428-e2@1: Suggest why a bone soaked in acid becomes flexible. | 2 | The acid dissolves the inorganic calcium phosphate (hydroxyapatite). The collagen fibres that remain are flexible. | Acid removes calcium phosphate or hydroxyapatite ; Collagen remains and is flexible | Saying the acid removes the collagen ; Saying the bone cells become flexible |  | Suggest means apply what you know to the new situation.
 EXAM4#biology-u15-428-e3@2: Explain how bone is constantly remodelled, and suggest what happens if the process becomes unbalanced. | 4 | Osteoclasts break down bone matrix, releasing calcium and phosphate. Osteoblasts lay down new matrix, adding collagen and calcium phosphate. If breakdown by osteoclasts is faster than building by osteoblasts, bone mass falls, so bones become weak and break easily, as in osteoporosis. | Osteoclasts break down bone ; Osteoblasts lay down new matrix ; Breakdown faster than building ; Bone mass falls or bones weaken or osteoporosis | Swapping the roles of osteoblasts and osteoclasts ; Saying adult bone is not remodelled |  | Two marks for the process and two for the imbalance.
+EXAM3#biology-u15-428-e4@3: Explain why a muscle is described as an organ. | 3 | A muscle is made of more than one tissue working together. Muscle tissue contracts, connective tissue holds the fibres and attaches tendons, and other tissues such as blood vessels supply it. | More than one tissue ; Muscle tissue contracts ; Connective tissue or blood vessels also present | Saying a muscle is a single cell type ; Saying muscle is only tissue |  | Credit any correct second tissue, such as nervous or epithelial tissue.
 EV: established | Compact bone matrix is partly organic collagen fibres, which give flexibility, and partly inorganic calcium phosphate as hydroxyapatite, which gives hardness; osteoblasts make new bone matrix and become osteocytes when trapped in it; osteoclasts break down bone; remodelling continues throughout life (OpenStax Anatomy and Physiology 2e, 6.3).
 EV: established | When osteoclast activity exceeds osteoblast activity, bone density falls, as in osteoporosis.
 T: Compact bone | The dense outer layer of a bone
@@ -28749,15 +29185,20 @@ T: Hydroxyapatite | Crystals of calcium phosphate that form most of the inorgani
 T: Osteoblast | A bone cell that lays down new bone matrix
 T: Osteoclast | A bone cell that breaks down bone matrix
 T: Remodelling | The continual breakdown and rebuilding of bone
+T: Organ | A structure made of several tissues working together
+T: Tendon | A band of connective tissue joining muscle to bone
+T: Callus | New tissue that forms across a fracture as the bone repairs
 Q: Roughly what percentages of the bone matrix are organic and inorganic? | About 30% organic and 70% inorganic.
 Q: What does collagen give bone? | Flexibility and tensile strength.
 Q: What is the main inorganic component of bone? | Hydroxyapatite, containing calcium and phosphate.
 Q: What do osteoblasts do? | Lay down new bone matrix.
 Q: What do osteoclasts do? | Break down bone matrix.
+Q: What joins a muscle to a bone? | A tendon, a band of connective tissue.
 SUM: The matrix of compact bone is about 30% organic collagen and 70% inorganic hydroxyapatite.
 SUM: Collagen gives flexibility; hydroxyapatite gives hardness.
 SUM: Osteoblasts lay down new matrix and osteoclasts break it down, so bone is constantly remodelled.
 SUM: If breakdown outpaces building, bones weaken, as in osteoporosis.
+SUM: Bone and muscle are organs of several tissues; fractures repair through a callus and remodelling.
 SRC: WJEC Eduqas GCE A level Biology specification, option "Musculoskeletal anatomy", bone structure and remodelling | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 SRC: WJEC GCE AS/A level Biology specification, unit 5 option "Musculoskeletal anatomy", bone structure and remodelling | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 SRC: OpenStax, Anatomy and Physiology 2e, section 6.3 "Bone Structure": compact bone, matrix composition, osteoblasts, osteocytes and osteoclasts | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure
@@ -29079,11 +29520,14 @@ O: Describe how prokaryotic cells differ from eukaryotic cells
 O: Describe the structure of a virus particle and explain why viruses are described as non-living
 O: Describe the features and growth of bacteria, and how viruses and prions reproduce or cause disease
 O: Compare the ultrastructure of a plant cell and a prokaryotic cell as seen with an electron microscope
+O: Describe the origin and main principles of cell theory, and where viruses and some cells do not fit it
 REQ: aqa-a-level-biology:3.2.1.2.a @1
 REQ: aqa-a-level-biology:3.2.1.2.b @1
 REQ: aqa-a-level-biology:3.2.1.2.c @2
 REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.1.1.11 @4
 REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:ii.12 @4
+REQ: eduqas-a-level-biology:section-b.78 @5
+REQ: wjec-a-level-biology:section-b.98 @5
 PRE: Eukaryotic cell structure and organelles
 H: How prokaryotes differ @1
 HOOK: A typical bacterium is about a tenth of the length of a typical animal cell, so roughly a thousand bacteria would fit in the volume of one of your cells.
@@ -29141,6 +29585,19 @@ P: An **electron microscope** shows the **ultrastructure** of cells. A **palisad
 DNEED: A labelled comparison of a palisade mesophyll cell and a bacterial cell side by side, showing nucleus, chloroplasts, vacuole and cellulose wall in the plant cell, and circular DNA, plasmid and murein wall in the bacterium
 M1@4: Which feature is found in a palisade mesophyll cell but NOT in a prokaryotic cell? | A chloroplast | A cell wall | A ribosome | Cytoplasm | Chloroplasts are membrane-bound organelles, which prokaryotes do not have; the other three are found in both.
 K: Plant cell vs prokaryote: both have **membrane**, **cytoplasm**, **ribosomes**, **DNA**, **wall**. Plant: **cellulose** wall, **nucleus**, **linear DNA**, **80S** ribosomes, **chloroplasts**, **mitochondria**, **vacuole**. Prokaryote: **murein** wall, **circular DNA**, **plasmids**, **70S** ribosomes, no membrane-bound organelles.
+H: Cell theory @5
+HOOK: Every living thing you know of is made of cells, yet one group of infectious particles is not. The idea that cells are the unit of life was built up by several scientists over two centuries. How well does it still hold?
+P: **Cell theory** developed as microscopes improved:
+- **Hooke** (1665) saw and named the "cells" in cork.
+- **Schleiden** (plants, 1838) and **Schwann** (animals, 1839) concluded that living things are made of cells.
+- **Virchow** (1855) added that new cells come only from existing cells.
+- The main principles are: living things are made of **one or more cells**, the cell is the **basic unit** of life, and cells arise from **pre-existing cells**.
+- **Exceptions**: **viruses** are acellular, **striated muscle** fibres are multinucleate, and some fungal hyphae have no cross walls.
+- The theory covers **eukaryotes** (animal and plant cells) and **prokaryotes**, which share a membrane, cytoplasm, ribosomes and DNA but differ in internal structure.
+D: bio-prokaryotic-cell
+!: "Viruses are the smallest cells." Viruses are not cells at all, so they sit outside cell theory.
+M1@5: Which observation does not fit cell theory? | Viruses are not made of cells | Plant tissue is made of cells | New cells come from existing cells | Bacteria are single cells | Viruses are acellular, so they are an exception to the idea that all living things are made of cells.
+K: **Cell theory**: living things are made of **cells**, the cell is the **basic unit** of life, and cells come from **pre-existing cells**; **viruses** and multinucleate cells are exceptions.
 EXAM4#biology-u15-106-e1@1: Give four differences between a prokaryotic cell and a eukaryotic cell. | 4 | A prokaryotic cell is much smaller. It has no nucleus; its DNA is circular and not bound to proteins. It has no membrane-bound organelles such as mitochondria. Its ribosomes are smaller. Its cell wall contains murein. | Much smaller ; No nucleus or circular DNA not bound to proteins ; No membrane-bound organelles ; Smaller ribosomes ; Cell wall contains murein | Saying prokaryotes have no DNA ; Saying prokaryotes have no ribosomes ; Saying prokaryotes have no cell wall |  | Any four; each difference must be a comparison or clearly about prokaryotes.
 EXAM2#biology-u15-106-e2@2: Describe the structure of a virus particle. | 2 | It has genetic material, which is DNA or RNA, inside a protein coat called a capsid. Attachment proteins on the surface bind to receptors on host cells. | Genetic material in a capsid ; Attachment proteins | Saying a virus has a cell wall ; Saying a virus has ribosomes ; Saying a virus has a nucleus |  | Credit "protein coat" for capsid.
 EXAM3#biology-u15-106-e3@4: State three differences between the ultrastructure of a palisade mesophyll cell and a bacterial cell. | 3 | The palisade cell has a nucleus, but bacterial DNA is circular and free in the cytoplasm. The palisade cell has a cellulose wall, but the bacterial wall is made of murein. The palisade cell has membrane-bound organelles present, such as chloroplasts, but they are absent in the bacterium. | nucleus versus free circular DNA ; cellulose versus murein wall ; membrane-bound organelles present versus absent | Saying the bacterium has no ribosomes |  | One mark for each correct difference, up to three.
@@ -29158,6 +29615,7 @@ T: Lysogenic cycle | Viral reproduction where viral DNA is inserted into the hos
 T: Prion | A misfolded protein that causes normal proteins to misfold
 T: Ultrastructure | The fine detail of a cell, seen only with an electron microscope
 T: Palisade mesophyll cell | A leaf cell packed with chloroplasts, where most photosynthesis happens
+T: Cell theory | The idea that living things are made of cells, the cell is the unit of life and cells come from existing cells
 Q: How is prokaryotic DNA different from eukaryotic DNA? | It is a single circular molecule, free in the cytoplasm and not associated with proteins.
 Q: How big are prokaryotic ribosomes compared with eukaryotic ones? | Smaller: 70S rather than 80S.
 Q: What is a capsule? | A slimy layer outside the cell wall of some bacteria that protects them.
@@ -29165,6 +29623,7 @@ Q: What three structures does every virus particle have? | Genetic material, a p
 Q: Why are viruses called acellular? | They are not made of cells and have no cytoplasm or organelles.
 Q: Name the four phases of a bacterial growth curve. | Lag, log (exponential), stationary and death.
 Q: What is the cell wall of a plant made from, compared with a bacterium? | Plants: cellulose. Bacteria: murein.
+Q: State the three main principles of cell theory. | Living things are made of cells; the cell is the basic unit of life; cells arise from pre-existing cells.
 SUM: Bacteria and other prokaryotes are far smaller than eukaryotic cells.
 SUM: They have no nucleus or membrane-bound organelles, and smaller ribosomes.
 SUM: Their DNA is circular and not bound to proteins; their wall contains murein.
@@ -29172,6 +29631,7 @@ SUM: Many have plasmids, a capsule and flagella.
 SUM: Viruses are acellular and non-living: genetic material, a capsid and attachment proteins.
 SUM: Bacteria differ by Gram stain and grow in four phases; viruses reproduce by lytic or lysogenic cycles, and prions spread by misfolding proteins.
 SUM: A plant cell has a nucleus, linear DNA, 80S ribosomes, cellulose wall and membrane-bound organelles; a prokaryote has circular DNA, 70S ribosomes, a murein wall and no such organelles.
+SUM: Cell theory grew from the work of Hooke, Schleiden, Schwann and Virchow and has a few exceptions, including viruses.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.1.2 "Structure of prokaryotic cells and of viruses" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 4.2 "Prokaryotic Cells" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells
 SRC: OpenStax, Biology 2e, section 21.1 "Viral Evolution, Morphology, and Classification" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification
@@ -29295,6 +29755,7 @@ LV: A level · AS and A level
 O: Describe the cell cycle, including DNA replication in interphase and the role of mitosis
 O: Describe and explain the behaviour of chromosomes in each stage of mitosis, and cytokinesis
 O: Prepare a root tip squash, calculate a mitotic index and calculate the real size of cells
+O: Distinguish haploid and diploid cells and explain how mitosis keeps the chromosome number constant
 REQ: aqa-a-level-biology:3.2.2.a @1
 REQ: aqa-a-level-biology:3.2.2.b @1
 REQ: aqa-a-level-biology:3.2.2.c @2
@@ -29349,6 +29810,17 @@ X: actual size = size of image ÷ magnification
 NUM3@3: A root tip cell's image is 5.6 mm long in a photograph taken at ×400. Calculate its actual length in µm. | 14 | 0.2 | µm | 5.6 mm = 5600 µm, and actual size = 5600 ÷ 400 = 14 µm
 M3@3: Why is the root tip placed in warm hydrochloric acid? | To separate cells so they squash into one layer | To stain the chromosomes so they can be seen | To stop the cells dividing further | To make the cells absorb the stain by osmosis | The acid breaks down the material that holds plant cells together, so pressing spreads them into a single layer through which light can pass.
 K: **Root tip squash**: cut the tip, warm **hydrochloric acid**, **stain**, **squash** to one cell thick. **Mitotic index** = cells in mitosis ÷ total cells. **Actual size** = image size ÷ magnification.
+H: Haploid and diploid cells @4
+HOOK: A human skin cell holds 46 chromosomes and a sperm cell holds only 23, yet both descend from one fertilised egg.
+P: Chromosomes come in **homologous pairs**, one from each parent. A cell with both chromosomes of every pair is **diploid** (2n); a human body cell has 46. A cell with only one chromosome of each pair is **haploid** (n); a human gamete has 23.
+P: **Mitosis keeps the number the same.** During the S phase of interphase every chromosome is copied, and mitosis shares the copies out equally. A diploid cell therefore produces two diploid daughter cells, which is why body (**somatic**) cells all carry the same full set of chromosomes.
+- **Diploid** cells: most body cells, formed by mitosis.
+- **Haploid** cells: gametes, formed by a different division that halves the number.
+!: "Haploid cells are made by mitosis." Mitosis always keeps the chromosome number the same; halving it needs a different kind of division.
+D: bio-cell-cycle-al
+M1@4: How many chromosomes does each daughter cell have after mitosis of a human body cell? | 46 | 23 | 92 | 44 | Mitosis shares out the copied chromosomes equally, so each daughter cell is diploid like the parent cell.
+M2@4: What describes a cell that has one chromosome from each homologous pair? | Haploid | Diploid | Sister chromatid | Somatic | A haploid cell carries a single set of chromosomes, one of each pair.
+K: **Diploid** cells (2n) have **pairs of homologous chromosomes**; **haploid** cells (n) have one of each pair. **Mitosis** keeps the number constant, so body cells stay **diploid**.
 EXAM4#biology-u15-108-e1@2: Describe the behaviour of chromosomes during mitosis. | 4 | In prophase the chromosomes condense and become visible as two chromatids. In metaphase they line up on the equator, attached to spindle fibres by their centromeres. In anaphase the centromeres divide and the chromatids are pulled to opposite poles. In telophase the chromatids uncoil at each pole. | Prophase: chromosomes condense ; Metaphase: chromosomes line up on the equator ; Anaphase: chromatids pulled to opposite poles ; Telophase: chromatids uncoil | Saying chromosomes replicate in prophase ; Saying homologous pairs separate ; Putting the stages in the wrong order |  | One mark for each stage correctly described.
 EXAM3#biology-u15-108-e2@3: Calculate the mitotic index of a root tip squash in which a student counted 200 cells, 24 of them in mitosis, and explain why the tip, not the older part of the root, was used. | 3 | The mitotic index is 24 ÷ 200 = 0.12. The tip contains the meristem, where cells are dividing. → Older cells further from the tip are specialised and no longer divide, so few would be in mitosis. | Mitotic index 0.12 ; Root tip contains dividing cells (meristem) ; → Older cells have stopped dividing | Giving 12 without a ratio or percentage ; Saying the tip has larger cells ; No reason given |  | Accept 12 per cent for the first mark.
 EV: established | In cultured human cells the cell cycle takes about 24 hours, of which mitosis occupies roughly one hour; DNA is replicated in the S phase of interphase.
@@ -29360,6 +29832,8 @@ T: Centromere | The point where two sister chromatids are joined, and spindle fi
 T: Cytokinesis | Division of the cytoplasm after mitosis
 T: Mitotic index | The proportion of cells in a tissue that are in mitosis
 T: Checkpoint | A control point in the cell cycle where the cell checks conditions before continuing
+T: Diploid | A cell with two sets of chromosomes, one from each parent
+T: Haploid | A cell with a single set of chromosomes
 Q: What happens to DNA in interphase? | It replicates, so each chromosome becomes two identical sister chromatids.
 Q: What happens in metaphase? | Chromosomes line up on the equator, attached to spindle fibres by their centromeres.
 Q: What happens in anaphase? | Centromeres divide and spindle fibres pull the sister chromatids to opposite poles.
@@ -29367,12 +29841,14 @@ Q: What happens in telophase? | Chromatids uncoil at the poles and a nuclear env
 Q: Why is a root tip used to observe mitosis? | It contains the meristem, where many cells are dividing.
 Q: How is the mitotic index calculated? | Divide the number of cells in mitosis by the total number of cells counted.
 Q: What does the G2 checkpoint check? | That all the DNA has been replicated fully and without errors before mitosis.
+Q: What is the difference between a haploid and a diploid cell? | A haploid cell has one chromosome of each pair, a diploid cell has both.
 SUM: Only some cells keep the ability to divide; those that do go through a cell cycle.
 SUM: DNA replicates in interphase; mitosis gives two genetically identical nuclei.
 SUM: Prophase, metaphase, anaphase and telophase: spindle fibres pull chromatids apart by their centromeres.
 SUM: Cytokinesis divides the cytoplasm into two cells.
 SUM: A stained root tip squash shows the stages; mitotic index equals cells in mitosis divided by total cells.
 SUM: Checkpoints at G1, G2 and the spindle keep the cell cycle from producing faulty cells.
+SUM: Mitosis keeps cells diploid; haploid cells have half the chromosome number.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.2 "All cells arise from other cells" and required practical 2 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 10.2 "The Cell Cycle" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle
 SRC: Alberts B. et al., Molecular Biology of the Cell, 4th edition, "An Overview of the Cell Cycle" (NCBI Bookshelf) | secondary | 2002-01-01 | https://www.ncbi.nlm.nih.gov/books/NBK26869/
@@ -30090,11 +30566,14 @@ O: Describe how Mycobacterium tuberculosis infects cells, and compare TB with ot
 O: Compare bacteriostatic and bactericidal antibiotics, and broad and narrow spectrum antibiotics, and explain how hospitals reduce infections
 O: Explain how the ways pathogens evade the immune system support the idea that pathogens and hosts are locked in an evolutionary race
 O: Describe primary and secondary immunodeficiency, including SCID, HIV, chemotherapy and organ transplants
+O: Describe how penicillin and tetracycline act on bacteria, and explain how the Gram-negative cell wall protects against many antibiotics and immune defences
 REQ: aqa-a-level-biology:3.2.4.h @1
 REQ: aqa-a-level-biology:3.2.4.i @2,3
 REQ: pearson-a-level-biology-a-9bn0:topic-6.21 @6
 REQ: pearson-btec-national-applied-human-biology-2:unit-1.62 @7
 REQ: pearson-btec-national-applied-human-biology-2:unit-1.243 @7
+REQ: eduqas-a-level-biology:section-b.455 @8
+REQ: wjec-a-level-biology:section-b.470 @8
 PRE: T cells, B cells and antibodies
 H: The structure of HIV @1
 HOOK: About 40 million people worldwide live with HIV. With modern drugs, someone diagnosed early can expect a near-normal lifespan.
@@ -30176,9 +30655,19 @@ P: Causes of secondary immunodeficiency:
 D: bio-aids-course-al
 M1@7: Which type of immunodeficiency is SCID? | Primary, caused by an inherited faulty gene | Secondary, caused by a virus | Secondary, caused by chemotherapy | Primary, caused by immunosuppressant drugs | SCID is inherited, so it is a primary immunodeficiency.
 K: **Primary immunodeficiency** such as **SCID** is inherited. **Secondary immunodeficiency** is acquired, for example through **HIV**, **chemotherapy** or **immunosuppressants** after an **organ transplant**.
+H: How penicillin and tetracycline act @8
+HOOK: Penicillin and tetracycline are both antibiotics, yet one is useless against some bacteria that the other clears. The difference lies in what each drug attacks and in what the bacterium wears on its outside.
+P: **Penicillin** and **tetracycline** each block a different bacterial process, and the structure of the bacterial wall decides whether a drug can reach its target.
+- **Penicillin**: stops the enzymes that join the strands of the **murein** wall together. New wall is weak, so water enters by osmosis and the cell bursts (**lysis**). It works only on growing cells and is **bactericidal**.
+- **Tetracycline**: enters the cell and binds to the small subunit of the **70S ribosome**. Transfer RNA cannot attach, so no new protein is made and the cell cannot grow. It is **bacteriostatic**.
+- **Gram-positive** bacteria have a thick murein wall on the outside, so penicillin reaches it easily.
+- **Gram-negative** bacteria have a thin murein layer covered by an **outer membrane** containing lipopolysaccharide. This membrane keeps out many drugs, including penicillin, and also blocks some enzymes and other defences of the host.
+- Drugs must cross the outer membrane through narrow protein channels, so Gram-negative infections often need a **broad spectrum** drug or a different antibiotic.
+K: **Penicillin** blocks **murein** wall formation so cells burst; **tetracycline** blocks **ribosome** protein synthesis. The **Gram-negative outer membrane** protects against many drugs and host defences.
 EXAM5#biology-u15-116-e1@1: Describe how HIV is replicated after it infects a helper T cell. | 5 | The attachment protein binds to a CD4 receptor on the helper T cell. The RNA and reverse transcriptase enter the cell. Reverse transcriptase makes DNA from the viral RNA. This viral DNA is inserted into the helper T cell's DNA. The DNA is transcribed and viral proteins are made, and new HIV particles are assembled and released. | Attachment protein binds to a CD4 receptor ; RNA and reverse transcriptase enter ; Reverse transcriptase makes DNA from RNA ; Viral DNA inserted into the host DNA ; Viral proteins made and new particles released | Saying HIV divides by binary fission ; Saying the T cell makes RNA from DNA first ; Missing reverse transcriptase |  | Credit "DNA copy of the RNA" for the third point.
 EXAM3#biology-u15-116-e2@2: Explain how infection with HIV leads to the symptoms of AIDS. | 3 | HIV infects and destroys helper T cells. With fewer helper T cells, B cells and cytotoxic T cells are not stimulated, so the immune system cannot respond to pathogens. → So opportunistic infections develop, which cause the symptoms. | HIV destroys helper T cells ; B cells and cytotoxic T cells are not stimulated ; → So opportunistic infections cause the symptoms | Saying HIV causes the symptoms directly ; Saying HIV destroys all white blood cells ; Saying HIV makes antibodies ineffective |  | The last mark needs the link to opportunistic infections.
 EXAM3#biology-u15-116-e3@7: Explain why a patient who has had an organ transplant is more likely to catch infections. | 3 | Immunosuppressant drugs are given after a transplant. They prevent rejection of the organ. This weakens the immune response so the patient is less able to fight pathogens. | Immunosuppressant drugs are given ; prevent rejection of the organ ; weakens the immune response so less able to fight pathogens | Saying the new organ carries infection ; Saying antibiotics are given instead of immunosuppressants |  | Accept suppress the immune system.
+EXAM3#biology-u15-116-e4@8: Explain why penicillin kills growing bacteria but tetracycline only stops them multiplying. | 3 | Penicillin prevents the murein cell wall being cross-linked, so the weak wall cannot resist water entering by osmosis and the cell bursts, which kills it. Tetracycline binds to the bacterial ribosome and stops protein synthesis, so the cell cannot grow or divide, but it is not burst. | Penicillin stops cross-linking of the murein wall ; Wall weakened so cell bursts by osmosis ; Tetracycline binds to the ribosome and stops protein synthesis | Saying penicillin attacks the ribosome ; Saying tetracycline attacks the cell wall ; Saying penicillin works on viruses |  | Credit "70S ribosome" for the ribosome points.
 EV: established | HIV-1 binds CD4 via its envelope glycoprotein gp120; reverse transcriptase copies the RNA genome into DNA, which integrase inserts into the host genome.
 EV: established | AIDS is defined by a CD4+ T-cell count below 200 cells per µL or an AIDS-defining opportunistic illness.
 T: HIV | Human immunodeficiency virus, a retrovirus that infects helper T cells
@@ -30195,6 +30684,9 @@ T: Antigenic variation | Changes in the antigens a pathogen displays, so the imm
 T: Evolutionary race | Repeated adaptation of hosts and pathogens, each selecting for change in the other
 T: Primary immunodeficiency | An inherited weakness of the immune system present from birth
 T: Secondary immunodeficiency | A weakness of the immune system acquired later, for example through infection or medical treatment
+T: Penicillin | An antibiotic that stops cross-links forming in the murein cell wall, so growing bacteria burst
+T: Tetracycline | An antibiotic that binds to bacterial ribosomes and stops protein synthesis
+T: Gram-negative bacteria | Bacteria with a thin murein wall covered by an outer membrane that blocks many antibiotics
 Q: What is HIV's genetic material? | RNA, two single strands.
 Q: Which receptor does HIV bind to? | CD4, on helper T cells.
 Q: What does reverse transcriptase do? | It makes DNA from the viral RNA.
@@ -30204,6 +30696,7 @@ Q: Where does the TB bacterium survive in the body? | Inside macrophages, often 
 Q: What is the difference between bactericidal and bacteriostatic? | Bactericidal kills bacteria; bacteriostatic only stops them multiplying.
 Q: How do evasion mechanisms support the idea of an evolutionary race between pathogens and hosts? | They are adaptations favoured by selection from host immunity, and host defences in turn are selected to counter them.
 Q: Why does chemotherapy cause secondary immunodeficiency? | It kills rapidly dividing cells, including those that make white blood cells.
+Q: How does tetracycline stop bacteria growing? | It binds to the 70S ribosome and blocks protein synthesis.
 SUM: HIV has RNA, reverse transcriptase, a capsid, matrix, lipid envelope and attachment proteins.
 SUM: It binds CD4 on helper T cells and makes DNA from its RNA using reverse transcriptase.
 SUM: Viral DNA is inserted into the host DNA and new particles bud off.
@@ -30213,6 +30706,7 @@ SUM: TB bacteria hide inside macrophages and become dangerous when immunity is w
 SUM: Antibiotics either kill bacteria or halt their growth, and act on many or few types; careful prescribing and hygiene slow resistance.
 SUM: Pathogens evade immunity by changing antigens, hiding in cells or attacking immune cells, evidence of an evolutionary race with their hosts.
 SUM: Immunodeficiency may be inherited, as in SCID, or acquired through HIV, chemotherapy or transplant drugs.
+SUM: Penicillin stops murein cross-linking; tetracycline blocks the ribosome; the Gram-negative outer membrane shields against many drugs.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.4 "Cell recognition and the immune system" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: UNAIDS, "Global HIV and AIDS statistics: fact sheet" | guidance | 2026-12-07 | https://www.unaids.org/en/resources/fact-sheet
 SRC: OpenStax, Biology 2e, section 42.4 "Disruptions in the Immune System" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/42-4-disruptions-in-the-immune-system
@@ -30374,6 +30868,129 @@ SUM: Centrifugation separates organelles by density, flow cytometry sorts cells,
 SUM: Blotting copies electrophoresis bands onto a membrane so a labelled probe can reveal a chosen fragment.
 SRC: Eduqas, A level Biology specification, component 3 | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
 SRC: WJEC, AS and A level Biology specification, unit 5 | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+
+## Treatments, antibiotic misuse and Koch's postulates
+TIER: AI-checked
+S: A broken leg, a tumour and a failing kidney all need very different treatments. This lesson looks at the main ways doctors treat injury and disease, how careless use of antibiotics is making them stop working, and how Robert Koch's postulates show which microbe causes a disease.
+LV: Level 3 · Cambridge Advanced National in Human Biology
+O: Describe how plaster, chemotherapy, dietary programmes, surgery and transplants are used to treat injury and disease
+O: Explain how the misuse of antibiotics can make them ineffective and lead to resistance
+O: Explain how Koch's postulates are used to decide whether a microorganism causes a disease, and their limits
+O: Explain how controls make antibiotic investigations valid
+O: Describe how hospital practice and antibiotic prescription codes reduce hospital-acquired infections
+O: Explain how a patient's own health affects the choice of curative therapy
+O: Compare vertical and horizontal spread of antibiotic resistance genes
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.1.5 @1,2,3
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.1.8.i @4
+REQ: pearson-a-level-biology-a-9bn0:topic-6.25 @5
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.1.8.i @6
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.111.i @7
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.292.i @7
+PRE: Antibiotic-resistant bacteria
+H: Choosing a treatment @1
+HOOK: There is no single cure-all. Each treatment works by targeting the specific thing that has gone wrong in the body.
+P: Common treatments and what they do:
+- **Plaster**: a plaster (or fibreglass) cast **immobilises** a broken bone so the ends stay lined up while new bone tissue forms and the fracture heals.
+- **Chemotherapy**: **cytotoxic drugs** kill cells that are **dividing rapidly**, such as cancer cells. Healthy fast-dividing cells (hair follicles, gut lining, bone marrow) are also harmed, causing hair loss, nausea and a higher risk of infection.
+- **Dietary programmes**: a planned diet controls a condition, for example cutting sugar and losing weight in type 2 diabetes, avoiding gluten in coeliac disease, or reducing energy intake in obesity.
+- **Surgery**: an operation to remove diseased tissue (such as a tumour), repair damage (such as a torn ligament) or bypass a blocked artery.
+- **Transplants**: a failed organ or tissue (kidney, liver, heart, cornea, bone marrow) is replaced with one from a donor. The donor must be **tissue-matched**, and the patient takes **immunosuppressant drugs** for life to stop **rejection**.
+DNEED: A five-row table matching each treatment (plaster, chemotherapy, dietary programme, surgery, transplant) to the problem it treats, how it works and one drawback
+!: "Chemotherapy only attacks cancer cells." It targets any rapidly dividing cell, which is why it has side effects in healthy tissues.
+M1@1: Why does a patient need immunosuppressant drugs after a kidney transplant? | To stop the immune system rejecting the new organ | To kill any cancer cells in the kidney | To make the new kidney grow larger | To stop bacteria becoming resistant | The donor kidney has foreign antigens, so the patient's immune system would attack it unless it is suppressed.
+SA2@1: Explain why chemotherapy often causes hair loss. | Chemotherapy drugs kill cells that divide rapidly. Hair follicle cells divide rapidly, so they are damaged too. | Kills rapidly dividing cells ; Hair follicle cells divide rapidly so are also killed
+K: **Plaster** immobilises fractures; **chemotherapy** kills **rapidly dividing** cells; **dietary programmes** control conditions such as **type 2 diabetes**; **surgery** removes or repairs tissue; **transplants** replace organs but need **tissue matching** and **immunosuppressants**.
+H: How misuse makes antibiotics fail @2
+P: Every time antibiotics are used, bacteria that happen to carry a **resistance allele** survive while the rest die. Misuse increases this **selection pressure** without any benefit to the patient:
+- **Overprescribing**, including for **viral** infections such as colds, where antibiotics have no effect.
+- **Not completing the course**, or taking leftover or shared antibiotics, so partly resistant bacteria survive.
+- **Routine use in livestock** to prevent disease or speed growth, which selects resistant bacteria that can pass to humans.
+D: bio-gcse-resistance-steps
+P: Resistance genes are often carried on **plasmids**, which bacteria can pass to one another, even between species (**horizontal gene transfer**). So resistance can spread faster than by reproduction alone.
+P: As a result, infections take longer to treat and need stronger drugs, and procedures that rely on antibiotics, such as surgery, chemotherapy and transplants, become riskier.
+M2@2: Why does using antibiotics for a viral infection increase resistance? | It selects resistant bacteria but can't treat the virus | It changes the viruses into bacteria inside the body | It makes the patient's own body cells resistant | It kills only the bacteria that are already resistant | Antibiotics don't affect viruses, but they still kill susceptible bacteria in the body, leaving resistant ones to multiply.
+K: **Misuse** (prescribing for **viruses**, **unfinished courses**, **farm use**) raises **selection pressure**, so resistant bacteria multiply. **Plasmids** spread resistance genes between bacteria.
+H: Koch's postulates @3
+HOOK: In the 1880s, Robert Koch proved which bacterium caused tuberculosis. His method is still the starting point for linking a microbe to a disease.
+P: Koch's postulates are four tests used to show that a particular **microorganism causes** a particular disease:
+1. The microorganism is found in **every case** of the disease, but not in healthy individuals.
+2. It can be **isolated** from a sick host and grown in a **pure culture**.
+3. When the cultured microorganism is put into a **healthy, susceptible host**, that host develops the **same disease**.
+4. The **same microorganism** can be isolated again from the newly infected host.
+P: **Limits** of the postulates:
+- **Viruses** can't be grown on their own in culture; they need living host cells.
+- Some bacteria, such as the one that causes leprosy, have never been grown in a pure culture.
+- **Symptomless carriers** (for example of cholera or typhoid) carry the microbe without the disease, which breaks the first postulate.
+- It would be **unethical** to infect healthy people deliberately to test the third postulate.
+SEQ1@3: Put Koch's postulates in order. | The microbe is found in every case of the disease ; The microbe is isolated and grown in pure culture ; The cultured microbe causes the disease in a healthy host ; The same microbe is isolated again from that host | Each step builds on the one before: find it, grow it, give it, find it again.
+DNEED: A four-step flowchart of Koch's postulates: microbe found in diseased host, grown in pure culture on a Petri dish, injected into a healthy animal that becomes ill, same microbe re-isolated
+K: **Koch's postulates**: found in **every case**; grown in **pure culture**; causes the **same disease** in a **healthy host**; **re-isolated**. Limits: **viruses**, unculturable bacteria, **carriers** and **ethics**.
+H: Controls in antibiotic investigations @4
+HOOK: An antibiotic seems to clear a plate of bacteria. Without a comparison, you cannot know the antibiotic did it.
+P: In a test of an antibiotic on bacteria, a **control** is set up that is treated in the same way but without the antibiotic, for example a disc soaked in sterile water. If bacteria grow up to the control disc but not the antibiotic disc, the antibiotic caused the clear zone. To make the investigation **valid**, keep other variables the same: the bacteria, agar, temperature and disc size.
+!: "A control proves the result is correct." It shows that the effect comes from the factor tested, and does not remove all errors.
+M1@4: What does a control disc without antibiotic show? | Bacteria grow without it | The antibiotic is safe for people | The bacteria are all resistant | The agar was never sterile | Growth around the control shows that clear zones are caused by the antibiotic.
+K: A **control** without the antibiotic shows that any **clear zone** is due to the antibiotic. Keep other **variables** constant for a **valid** test.
+H: Preventing hospital-acquired infections @5
+HOOK: Hospitals hold sick people and powerful antibiotics together, which is the perfect place for resistant bacteria to spread.
+P: Understanding the contributory causes of hospital-acquired infections (spread on hands and equipment, patients with weak immune systems, heavy antibiotic use) has produced codes of practice regarding antibiotic prescription. They bring in to new routines on the wards, for infection prevention. In short, the codes:
+- limit antibiotic prescription so that they are used only when needed, and for the full course
+- require **hand washing**, cleaning of equipment and **isolation** of infected patients
+- involve **screening** and testing patients to find carriers early
+!: "Antibiotics are the best way to stop infection spreading in a ward." Good hygiene and careful prescribing reduce the spread and the selection of resistant bacteria.
+M1@5: Which practice helps prevent hospital-acquired infections? | Hand washing and isolation | Giving antibiotics to every patient | Sharing one set of equipment between patients | Stopping antibiotic courses early | Hygiene and isolation limit the spread of bacteria.
+K: Hospital **codes of practice** control antibiotic **prescription**, require **hand washing** and **isolation**, and use **screening** to cut infections.
+H: Matching the treatment to the patient @6
+HOOK: The best treatment on paper may be the wrong one for the person in the bed.
+P: Doctors weigh the benefits of a therapy against its risks for each patient. Important factors:
+- **Age and fitness**: a frail patient may not survive major surgery or strong chemotherapy.
+- **Other conditions**: kidney or liver disease slows the removal of drugs, so the dose must be lower.
+- **Immune system**: immunosuppressants after a transplant raise the risk of infection, and chemotherapy lowers white blood cell numbers.
+- **Allergies**: a patient allergic to one antibiotic must be given a different one.
+- **Pregnancy**: some drugs can harm a developing baby.
+M1@6: Why might a patient with kidney disease be given a lower dose of a drug? | The drug is cleared slowly so it could build up | Their kidneys make the drug work much faster | The drug cannot enter the blood at all | Kidney disease makes the patient allergic to it | The kidneys help to clear many drugs from the blood, so poor kidney function lets the drug stay and build up.
+K: The best **therapy** depends on the patient's **age**, **other conditions**, **immune state**, **allergies** and **pregnancy**.
+H: Vertical and horizontal gene transfer @7
+HOOK: Bacteria do not need to reproduce to share a useful gene.
+P: **Vertical** transfer passes a resistance gene from a parent cell to its daughter cells when it divides. Resistant bacteria survive the antibiotic, multiply, and the whole population becomes resistant over generations.
+P: **Horizontal** transfer passes a gene, often on a **plasmid**, from one living bacterium to another. In **conjugation** a thin tube joins two cells and a copy of the plasmid moves across. This can happen between different species, so resistance can reach a new species very quickly.
+D: bio-gcse-resistance-steps
+M1@7: Which statement describes horizontal gene transfer? | A plasmid passes between two living, unrelated bacteria | A gene is passed from parent to offspring when a cell divides | A mutation arises in a gene during DNA replication in a cell | A resistant bacterium dies and releases antibiotics around it | In horizontal transfer, genes move sideways between existing cells, unlike vertical transfer from parent to daughter.
+K: **Vertical** transfer passes resistance to **daughter cells**; **horizontal** transfer, such as **conjugation**, moves **plasmids** between existing bacteria, even of different species.
+EXAM4#biology-u15-321-e1@1: A patient with kidney failure receives a kidney transplant. Explain why the donor must be tissue-matched and why the patient takes immunosuppressant drugs. | 4 | The donor kidney's cells have antigens on their surface. If these are very different from the patient's, the immune system recognises the kidney as foreign and attacks it, causing rejection. Tissue matching makes the antigens as similar as possible. Immunosuppressant drugs reduce the immune response so that the remaining differences don't lead to rejection. | Donor cells have (foreign) antigens ; The immune system would attack the organ / reject it ; Matching makes antigens as similar as possible ; Immunosuppressants reduce the immune response | Saying the drugs kill bacteria in the kidney ; Saying matching is about blood group only ; Saying the kidney rejects the patient |  | Accept 'tissue type' for antigens.
+EXAM3#biology-u15-321-e2@2: Explain how the routine use of antibiotics in farm animals could lead to infections in humans that are difficult to treat. | 3 | Antibiotics kill the non-resistant bacteria in the animals, but resistant bacteria survive and multiply. These resistant bacteria, or their resistance genes on plasmids, can pass to humans through food or contact. Infections they cause are not killed by the usual antibiotics. | Non-resistant bacteria killed, resistant ones survive and reproduce ; Resistant bacteria or plasmids pass to humans ; The usual antibiotics no longer work on the infection | Saying the animals become resistant ; Saying antibiotics cause the mutation |  | Award the first mark only if selection of already resistant bacteria is clear.
+EXAM3#biology-u15-321-e3@3: Explain why Koch's postulates cannot easily be used to show that a virus causes a disease. | 3 | Koch's postulates need the microorganism to be grown in a pure culture. Viruses can only reproduce inside living host cells, so they can't be grown on their own on a culture medium. Testing the third postulate in humans would also be unethical. | A pure culture is required ; Viruses only reproduce inside living cells ; So they can't be grown on their own in culture | Saying viruses are too small to see ; Saying viruses aren't found in sick people |  | Accept any valid ethical point for the third mark.
+EV: established | Koch's postulates, set out in the 1880s, remain a framework for linking pathogens to disease, though modern versions use molecular evidence such as DNA sequences.
+T: Chemotherapy | Treatment with cytotoxic drugs that kill rapidly dividing cells, such as cancer cells
+T: Immunosuppressant | A drug that reduces the immune response, used to prevent transplant rejection
+T: Plasmid | A small ring of DNA in bacteria that can carry resistance genes and pass between cells
+T: Koch's postulates | Four tests used to show that a particular microorganism causes a disease
+T: Pure culture | A culture containing only one type of microorganism
+T: Control | A comparison treated the same way except for the factor being tested
+T: Hospital-acquired infection | An infection caught by a patient while in hospital
+T: Contraindication | A reason why a treatment should not be used for a particular patient
+T: Vertical gene transfer | Passing genes from parent to offspring
+T: Horizontal gene transfer | Passing genes between existing organisms that are not parent and offspring
+T: Conjugation | Transfer of a plasmid between bacteria through a joining tube
+Q: What does a plaster cast do? | It immobilises a broken bone so it can heal in line.
+Q: Why does chemotherapy have side effects? | It also kills healthy cells that divide rapidly.
+Q: Give three ways antibiotics are misused. | Prescribing for viral infections; not finishing the course; routine use in farm animals.
+Q: What are the four steps of Koch's postulates? | Found in every case; grown in pure culture; causes the disease in a healthy host; isolated again.
+Q: Why can't Koch's postulates be applied easily to viruses? | Viruses can't be grown in pure culture without host cells.
+Q: Why include a control disc in an antibiotic test? | To show that clear zones are caused by the antibiotic.
+Q: Name two ways hospitals reduce infection. | Hand washing and isolating infected patients.
+Q: Why is a transplant patient at risk of infection? | Immunosuppressant drugs lower the immune response.
+Q: Why can horizontal transfer spread resistance quickly? | Genes can pass between bacteria, even of different species, without reproduction.
+SUM: Treatments include plaster, chemotherapy, dietary programmes, surgery and transplants.
+SUM: Transplants need tissue matching and immunosuppressant drugs to prevent rejection.
+SUM: Misusing antibiotics increases selection for resistant bacteria, so the drugs stop working.
+SUM: Koch's postulates link a microbe to a disease, but don't work well for viruses, carriers or unculturable microbes.
+SUM: Controls and constant variables make antibiotic tests valid.
+SUM: Careful prescribing and strict hygiene reduce hospital-acquired infections.
+SUM: A therapy is chosen by weighing its benefits and risks for each patient's own health.
+SUM: Resistance genes spread down generations by vertical transfer and between cells by horizontal transfer.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 2.1.5 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: NHS, "Antibiotic resistance" | guidance | 2026-12-08 | https://www.nhs.uk/conditions/antibiotics/antibiotic-antimicrobial-resistance/
 
 ## Smooth and rough endoplasmic reticulum
 TIER: AI-checked
@@ -32490,6 +33107,7 @@ O: Describe the gross and microscopic structure of skeletal muscle and the ultra
 O: Compare the structure, location and properties of slow and fast muscle fibres
 O: Compare skeletal, smooth and cardiac muscle, and describe how tendons, ligaments and muscle groups work with the skeleton
 O: Describe practical ways of studying muscle, and the roles of agonists, synergists and fixators
+O: Prepare and record observations of bone and muscle slides, carry out a chicken leg dissection and test how muscle responds to ATP
 REQ: aqa-a-level-biology:3.6.3.a @1
 REQ: aqa-a-level-biology:3.6.3.b @2
 REQ: aqa-a-level-biology:3.6.3.f @3
@@ -32498,6 +33116,10 @@ REQ: wjec-a-level-biology:section-b.483 @5
 REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.1.2.13 @5
 REQ: pearson-btec-national-applied-human-biology-2:unit-4.14 @5
 REQ: pearson-btec-national-applied-human-biology-2:unit-4.78 @5
+REQ: eduqas-a-level-biology:section-b.468 @6
+REQ: wjec-a-level-biology:section-b.483 @6
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.1.2.13 @6
+REQ: pearson-btec-national-applied-human-biology-2:unit-4.78 @6
 PRE: Cholinergic synapses and the neuromuscular junction
 H: Antagonistic pairs @1
 HOOK: A muscle can pull, but it can never push.
@@ -32566,6 +33188,20 @@ P: In an antagonistic pair, the muscle that causes the movement is the **agonist
 D: bio-antagonistic-al
 M1@5: What does a fixator muscle do? | It holds a bone steady for the agonist | It relaxes so the agonist can pull the bone | It pulls the bone in the opposite direction | It stores energy for the agonist to use | Without a fixed base the agonist would move both ends, so a fixator holds one bone still.
 K: The **agonist** causes movement, the **antagonist** opposes it, a **synergist** assists and a **fixator** steadies a bone.
+H: Slides, dissection and ATP tests in detail @6
+HOOK: You cannot see a sarcomere with your bare eyes, so you need a careful method.
+P: A prepared slide is a very thin slice of tissue that has been stained so that light passes through it. Start on low power, find the tissue, then increase the magnification and sharpen the image with the fine focus.
+P: What to look for:
+- **Compact bone** cut across (T.S.): rings of bone around a central canal, with tiny gaps where bone cells sit.
+- **Compact bone** cut along its length (L.S.): the canals run down the slide like long tubes.
+- **Skeletal muscle**: long, striped fibres with several nuclei lying at the edge.
+- **Smooth muscle**: short tapered cells, one nucleus each, no stripes. **Cardiac muscle**: stripes, branching fibres and dark lines where cells join.
+P: Record each view as a pencil drawing with clean, unbroken lines and no shading. Label what you see, and write the magnification beside the drawing.
+D: bio-muscle-structure-al
+P: In a **chicken leg dissection**, place the leg on a board, cut away from your fingers with a sharp scalpel, and wash your hands and clean every surface afterwards, because raw poultry can carry harmful bacteria. Remove the skin, find the shiny white **tendons**, and pull one gently to see the toes move. Then identify the muscles, the **ligaments** at the joint and the bone.
+P: In an **ATP test**, strips of muscle are placed in solutions, usually one with ATP and a control without it. Measure each strip before and after. The strips with ATP shorten, because the myosin heads use the energy to pull on actin.
+M1@6: Why is a strip in a solution with no ATP included in the muscle test? | It shows that any shortening is caused by the ATP and not by something else | It makes sure the muscle is killed before testing | It uses up the myosin so the other strip works better | It gives a second result to double the sample size of the ATP strips | Without a comparison strip you cannot tell whether the ATP, rather than the liquid itself, made the muscle shorten.
+K: Study muscle with **stained slides** (drawn and labelled), a safe **dissection** that shows tendons and ligaments, and **ATP** tests with a **control** strip.
 EXAM3#biology-u15-145-e1@3: Explain why slow muscle fibres can contract for long periods without tiring. | 3 | They have many mitochondria and capillaries, and plenty of myoglobin → so they get and store a lot of oxygen → they respire aerobically, making plenty of ATP without building up lactate. | Many mitochondria, capillaries and myoglobin ; Get and store a lot of oxygen ; Respire aerobically → plenty of ATP without lactate | Saying they respire anaerobically ; Saying they have more glycogen |  | Accept "less lactate build-up" for the final point.
 EXAM2#biology-u15-145-e2@1: Explain why the biceps and triceps are described as an antagonistic pair. | 2 | They pull the forearm in opposite directions → when one contracts the other relaxes, so the biceps flexes the arm and the triceps extends it. | Pull in opposite directions → one bends the arm, the other straightens it ; When one contracts the other relaxes | Saying one muscle pushes ; Saying both contract together |  | Both points needed for two marks.
 EV: established | Skeletal muscle fibres are multinucleate syncytia containing myofibrils of repeating sarcomeres; slow oxidative fibres are rich in mitochondria and myoglobin, while fast glycolytic fibres are glycogen-rich and fatigue quickly.
@@ -32581,12 +33217,14 @@ T: Ligament | A band of tissue that joins one bone to another at a joint
 T: Agonist | The muscle that contracts to cause a movement
 T: Fixator | A muscle that holds a bone steady so another muscle can pull against it
 T: Synergist | A muscle that helps the agonist produce a movement
+T: Transverse section | A slice cut across a structure, at right angles to its length
 Q: Why does a muscle fibre have many nuclei? | It formed from many cells fusing together into one long cell.
 Q: Which filaments make up the I-band? | Thin actin filaments only, with no myosin.
 Q: Why are fast fibres pale? | They contain little myoglobin and have few capillaries.
 Q: Where are slow fibres common? | In muscles used for a long time, such as the calf and back muscles.
 Q: What is the role of a fixator muscle? | To hold a bone still so that the movement made by the agonist is controlled.
 Q: What is the job of a synergist muscle? | It helps the agonist to produce the movement.
+Q: Why do you draw slide observations without shading? | Plain lines keep the labelled structures clear and show only what is really seen.
 SUM: Muscles pull on an incompressible skeleton in antagonistic pairs.
 SUM: A muscle fibre is a long multinucleate cell packed with myofibrils.
 SUM: Myofibrils are made of actin and myosin arranged in sarcomeres.
@@ -32594,6 +33232,7 @@ SUM: Slow fibres are aerobic, red with myoglobin and resist fatigue.
 SUM: Fast fibres are anaerobic, glycogen-rich and powerful but tire quickly.
 SUM: Skeletal, smooth and cardiac muscle differ in control and structure; tendons and ligaments link muscles and bones.
 SUM: Muscle can be studied by slides, dissection and ATP tests, and movement involves agonists, antagonists, synergists and fixators.
+SUM: Muscle and bone are studied with slides, dissection and ATP tests, using careful drawings, safe technique and a control.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.3 "Skeletal muscles are stimulated to contract by nerves and act as effectors" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 38.4 "Muscle Contraction and Locomotion" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/38-4-muscle-contraction-and-locomotion
 
@@ -35145,6 +35784,7 @@ O: Evaluate the ethical, financial and social issues, balancing humanitarian ben
 O: Explain how recombinant DNA technology is used in gene therapy
 O: Compare ex vivo, in vivo and in situ gene therapy and the vectors used to carry the gene
 O: Evaluate gene therapy for treating disease, including silencing genes, immune cell therapy and gene editing
+O: Contrast germ line and somatic gene therapy, and describe how CRISPR-Cas9 edits genes
 REQ: aqa-a-level-biology:3.8.4.1.f @1,2,3
 REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.23 @4,5
 REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.24 @4
@@ -35154,6 +35794,8 @@ REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.21 @5
 REQ: eduqas-a-level-biology:section-b.330 @5
 REQ: wjec-a-level-biology:section-b.453 @5
 REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.1.3.22 @5
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.23 @6
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.2.2.5.i @6
 PRE: Amplifying DNA by PCR and in host cells
 H: Uses @1
 HOOK: Golden Rice, engineered to make beta-carotene, was approved for growing in the Philippines in 2021, twenty years after it was first made.
@@ -35224,6 +35866,17 @@ P: **CRISPR-Cas9** edits a gene where it sits: a guide RNA leads the Cas9 enzyme
 P: Because **somatic** treatment is not inherited, it must be repeated in each patient. Editing **germline** cells (eggs, sperm or early embryos) would pass changes to future children, who cannot consent; some fear it could lead to choosing traits rather than treating disease.
 SA3@5: Evaluate the use of gene therapy to treat Duchenne muscular dystrophy. | It could slow muscle loss in a disease that has no cure. However, the dystrophin gene is too large for most vectors, muscle all over the body has to be reached, the vector may trigger an immune response, and treatment is very expensive. | Could slow muscle loss where there is no cure ; Gene too large or muscle hard to reach throughout body ; Immune response to vector or high cost
 K: Recessive disorders: add an allele; dominant disorders: **silence** the faulty gene. **SCID** shows success, **cystic fibrosis** shows short-lived effects. **CRISPR-Cas9** edits genes directly; germ line editing raises ethical concerns.
+H: Germ line therapy and gene editing @6
+HOOK: Edit one patient, or edit a family line for ever?
+P: **Somatic** therapy changes only the body cells being treated, so it helps the patient but is not passed to children, and it may need repeating as treated cells die. **Germ line** therapy changes eggs, sperm or an early embryo, so every cell and all later generations carry the change. It is permanent, but any error is inherited too and the future children cannot consent. Many countries ban it.
+P: **CRISPR-Cas9** edits a chosen gene:
+- A **guide RNA** matches the target base sequence in the DNA.
+- The **Cas9** enzyme cuts both DNA strands at that point.
+- The cell repairs the cut, which can disable the gene, or copy in a corrected sequence if a template is supplied.
+P: It is cheaper, faster and more precise than older methods, but it can cut the wrong place (an **off-target effect**) and it raises ethical worries about editing embryos to choose traits.
+D: bio-gene-therapy-al
+M1@6: Why is germ line therapy more controversial than somatic therapy? | The change is inherited by future people who cannot consent | It can only ever be used to treat the skin | It always fails to change the target gene | It uses viruses, which somatic therapy never does | Altering eggs, sperm or embryos affects every later generation, so mistakes and ethical concerns are inherited.
+K: **Somatic** edits stay in the patient, **germ line** edits are **inherited**; **CRISPR-Cas9** uses a **guide RNA** to direct a cut but can have **off-target effects**.
 EXAM3#biology-u15-164-e1@3: Explain the difference between somatic and germ line gene therapy. | 3 | Somatic gene therapy alters body cells → so the change is not inherited and may need repeating → germ line therapy alters eggs, sperm or embryos, so every cell carries it and it would be inherited. | Somatic alters body cells → change not inherited ; Somatic may need repeating ; Germ line alters eggs, sperm or embryos → inherited | Saying somatic therapy alters gametes ; Saying germ line therapy is widely used |  | One mark for each point made.
 EXAM3#biology-u15-164-e2@2: Suggest why some people oppose the growing of GM crops in poorer countries. | 3 | Seeds are patented by large companies and may be too expensive → farmers may not be allowed to save seed for next year, increasing dependence → small farmers could be pushed out, and pollen could spread genes to wild relatives. | Patented seeds may be too expensive ; Farmers not allowed to save seed → more dependence ; Small farmers pushed out, or genes spread to wild relatives | Saying GM crops cannot grow there ; Saying GM food is always poisonous |  | Accept other valid financial, social or environmental points.
 EV: established | Recombinant insulin, GM crops such as Bt maize and Golden Rice, and somatic gene therapies (e.g. for some inherited immunodeficiencies) are in use; germ line editing of humans is prohibited in many jurisdictions.
@@ -35236,11 +35889,14 @@ T: Ex vivo gene therapy | Cells are modified outside the body and then returned
 T: In situ gene therapy | The vector is placed directly into the affected tissue
 T: Gene silencing | Stopping a faulty gene's mRNA from being translated
 T: CRISPR-Cas9 | A system that cuts DNA at a sequence chosen by a guide RNA
+T: Guide RNA | A short RNA that leads Cas9 to a matching DNA sequence
+T: Off-target effect | An unintended edit at a different place in the genome
 Q: Why was Golden Rice made? | To provide beta-carotene, which the body turns into vitamin A, preventing deficiency.
 Q: Give one use of GM microorganisms in industry. | Making enzymes for washing powders, food or biofuels.
 Q: What concern do anti-globalisation activists raise? | Large companies own patents on GM seeds, so poor farmers become dependent on them.
 Q: How can gene therapy treat a disorder caused by a dominant allele? | By adding DNA that silences the faulty allele, for example by RNA interference.
 Q: Why must cystic fibrosis gene therapy be repeated? | The treated airway lining cells are constantly replaced.
+Q: What does the guide RNA do in CRISPR-Cas9? | It matches the target DNA sequence so Cas9 cuts in the right place.
 SUM: GM organisms are used in farming, industry and medicine.
 SUM: Benefits include higher yields, cheaper enzymes and human insulin.
 SUM: Concerns include gene spread, harm to wildlife, patents and ethics.
@@ -35248,6 +35904,7 @@ SUM: Gene therapy adds healthy alleles or silences faulty ones, using vectors.
 SUM: Somatic therapy is not inherited; germ line therapy is not allowed in humans.
 SUM: Genes can be delivered ex vivo, in vivo or in situ, by viral vectors or liposomes.
 SUM: Gene therapy can add, silence or edit genes; SCID, cystic fibrosis and muscular dystrophy show its benefits and limits.
+SUM: Germ line changes are inherited while somatic changes are not, and CRISPR-Cas9 edits genes with a guide RNA and a cutting enzyme.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.8.4.1 "Recombinant DNA technology" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
 

@@ -2493,6 +2493,11 @@
      "module": "Organisms exchange substances with their environment"
     },
     {
+     "id": "u15-343",
+     "title": "Transport in the blood",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
      "id": "u15-381",
      "title": "Tissue fluid",
      "module": "Organisms exchange substances with their environment"
@@ -2525,6 +2530,11 @@
     {
      "id": "u15-489",
      "title": "Ruminant digestion and cellulose breakdown",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-490",
+     "title": "Layers of the heart wall",
      "module": "Organisms exchange substances with their environment"
     },
     {
@@ -2690,6 +2700,11 @@
     {
      "id": "u15-270",
      "title": "The liver and metabolism",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-278",
+     "title": "How drugs act in the body",
      "module": "Organisation"
     },
     {
@@ -3063,6 +3078,11 @@
      "module": "Organisation"
     },
     {
+     "id": "u15-492",
+     "title": "Artificial organs: advantages and drawbacks",
+     "module": "Organisation"
+    },
+    {
      "id": "u15-198",
      "title": "The light-dependent reaction",
      "module": "Energy transfers in and between organisms"
@@ -3428,11 +3448,6 @@
      "module": "Homeostasis and response"
     },
     {
-     "id": "u15-343",
-     "title": "Transport in the blood",
-     "module": "Homeostasis and response"
-    },
-    {
      "id": "u15-344",
      "title": "Organisation of the mammalian nervous system",
      "module": "Homeostasis and response"
@@ -3748,11 +3763,6 @@
      "module": "Inheritance, variation and evolution"
     },
     {
-     "id": "u15-321",
-     "title": "Treatments, antibiotic misuse and Koch's postulates",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
      "id": "u15-349",
      "title": "Gametes and the histology of the gonads",
      "module": "Inheritance, variation and evolution"
@@ -3795,6 +3805,11 @@
     {
      "id": "u15-477",
      "title": "Tissue matching and transplant rejection",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-491",
+     "title": "Polygenic disorders and complex inheritance",
      "module": "Inheritance, variation and evolution"
     },
     {
@@ -4085,11 +4100,6 @@
     {
      "id": "u15-277",
      "title": "Parasitic diseases",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-278",
-     "title": "How drugs act in the body",
      "module": "Infection and response"
     },
     {
@@ -4440,6 +4450,11 @@
     {
      "id": "u15-249",
      "title": "Separating biological molecules",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-321",
+     "title": "Treatments, antibiotic misuse and Koch's postulates",
      "module": "Cells"
     },
     {
