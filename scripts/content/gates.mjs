@@ -120,7 +120,7 @@ export function specGate(L, text, reqs) {
     if (!req?.text) { issues.push(issue("SPEC", at, `${r.id}: specification text not imported here, can't check copying`)); continue; }
     const run = longestSharedRun(text, req.text);
     if (run.words >= 8) issues.push(issue("COPY", lineOf(text, new RegExp(esc(run.run.split(" ").slice(0, 3).join(" ")), "i")), `${run.words} words copied from the specification`));
-    const terms = [...new Set(tokens(`${req.title || ""} ${req.text}`))].filter((t) => !SKILL_WORDS.has(t)), missing = terms.filter((t) => !lessonWords.has(t));
+    const terms = [...new Set(tokens(`${req.title || ""} ${req.text}`))].filter((t) => !SKILL_WORDS.has(t) && !/^(hsw|ws|ao|ms|mo|pag|cpac)\d/.test(t)), missing = terms.filter((t) => !lessonWords.has(t));
     // a part teaches some of its requirement, so it needs some of the terms; the whole requirement needs most of them
     if (part ? terms.length && missing.length === terms.length : terms.length && missing.length / terms.length > 0.4) issues.push(issue("COV", at, `${r.id}: specification terms missing: ${missing.slice(0, 6).join(", ")}`));
   }
