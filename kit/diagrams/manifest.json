@@ -111322,7 +111322,13 @@
   ],
   "course": "biology",
   "lesson": "Estimating population size and RP12",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 12: the distribution of a species"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -111335,6 +111341,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 12: the distribution of a species",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -112604,7 +112615,13 @@
   ],
   "course": "biology",
   "lesson": "Estimating population size and RP12",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 12: the distribution of a species"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -112617,6 +112634,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 12: the distribution of a species",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -115846,6 +115868,73 @@
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-point-quadrat-al": {
+  "title": "Using a point quadrat",
+  "caption": "Generate 10 sets of random coordinates before sampling, and lay two tape measures at right angles. Place the point quadrat frame at each pair of coordinates and lower each of its pointers in turn, recording a hit for every dandelion a pointer touches. With 10 placements there are 100 pointer samples, and percentage cover = hits ÷ pointer samples × 100.",
+  "alt": "Four numbered panels: two tape measures at right angles with red dots at random points and the label (6, 7); a frame with ten grey pointers above a green line of grass; the frame with a dandelion under one pointer, circled in red; the words hits ÷ samples × 100 and a red percent sign.",
+  "description": [
+   "Random coordinates, with tapes at right angles.",
+   "Place the point quadrat frame.",
+   "Record a hit for each dandelion touched.",
+   "Percentage cover = hits ÷ pointer samples × 100."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 12: the distribution of a species",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 12: the distribution of a species"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_pointQuadratAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  }

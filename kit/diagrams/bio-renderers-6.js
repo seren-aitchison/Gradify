@@ -1316,5 +1316,17 @@ Object.assign(D, {
   dilutionSeriesAL: ["steps", [["glucose standard", "Start with a 10 mmol dm⁻³ glucose standard.", "standardBottle", "known"], ["graduated pipettes", "Measure the volume of standard: final ÷ 10 × 2 cm³.", "pipetteIcon", "accurate volumes"], ["distilled water", "Make each tube up to 2 cm³ with distilled water.", "waterAdd", "dilute"], ["dilution series", "Six tubes, from 0.0 to 10.0 mmol dm⁻³.", "sixTubes", "known concentrations"]]],
   rp11MethodAL: ["steps", [["Benedict's solution", "Add 2 cm³ of Benedict's solution to every tube, and mix.", "addBenedicts", "all tubes"], ["water bath at 90 °C", "Heat all the tubes together for four minutes, then cool.", "hotBath", "same time"], ["blank", "Zero the colorimeter with the 0.0 mmol dm⁻³ tube.", "blankZero", "zero absorbance"], ["absorbance", "Read the absorbance of each sample in a cuvette.", "readAbs", "colorimeter"]]],
 });
+// ------------------------------------------------------------------ A-level required practical 12
+const dandelion = (x, y, k = 1) => G(x, y, P("M0 0 L-8 -3 L-5 -1 L-10 2 L-3 1 Z M0 0 L8 -3 L5 -1 L10 2 L3 1 Z", { fill: LEAF, op: 0.7, stroke: LEAF, w: 0.8 }) + L(0, 0, 0, -12, LEAF, 1.2) + E(0, -14, 3.5, 3.5, { fill: YELLOW, op: 0.95, stroke: C.ink, w: 0.6 }), k);
+const pinFrame = (x = 0, y = 0) => G(x, y, L(-34, -18, 34, -18, C.ink, 2) + L(-34, -18, -34, 16, C.ink, 2) + L(34, -18, 34, 16, C.ink, 2) + [-27, -21, -15, -9, -3, 3, 9, 15, 21, 27].map((px) => L(px, -24, px, 12, GREY, 1.1)).join(""));
+Object.assign(ICON, {
+  randomGrid: () => L(-30, 20, 30, 20, C.ink, 2) + L(-30, 20, -30, -26, C.ink, 2) + [-18, -6, 6, 18].map((x) => L(x, 18, x, 22, C.ink, 1)).join("") + [8, -4, -16].map((y) => L(-32, y, -28, y, C.ink, 1)).join("") + E(6, -4, 3, 3, { fill: RED, op: 0.85, stroke: "none", w: 0 }) + E(-12, 8, 3, 3, { fill: RED, op: 0.85, stroke: "none", w: 0 }) + TX(16, -14, "(6, 7)", 7, RED),
+  pinFrameIcon: () => pinFrame(0, -2) + L(-36, 14, 36, 14, LEAF, 1.4),
+  pinHit: () => pinFrame(0, -6) + L(-36, 10, 36, 10, LEAF, 1.4) + dandelion(-3, 12, 0.9) + E(-3, -2, 5, 5, { fill: "none", stroke: RED, w: 1.4 }),
+  coverCalc: () => TX(0, -14, "hits ÷ samples", 8, C.ink) + L(-30, -4, 30, -4, C.soft, 0.8) + TX(0, 8, "× 100", 8, C.ink) + TX(0, 26, "%", 10, RED),
+});
+Object.assign(D, {
+  pointQuadratAL: ["steps", [["random coordinates", "Generate 10 sets of random coordinates; lay two tape measures at right angles.", "randomGrid", "avoid bias"], ["point quadrat", "Place the frame at each pair of coordinates.", "pinFrameIcon", "10 pointers"], ["hit", "Lower each pointer; record a hit for each dandelion it touches.", "pinHit", "tally"], ["percentage cover", "Hits ÷ 100 pointer samples × 100.", "coverCalc", "each site"]]],
+});
 for (const [name, [layout, panels]] of Object.entries(D)) T[`pic_${name}`] = picture(layout, panels);
 export const PICTURES = D;

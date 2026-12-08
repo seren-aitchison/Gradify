@@ -14707,6 +14707,79 @@ SUM: Conservation often manages succession, balanced with human needs.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.4 "Populations in ecosystems" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 45.6 "Community Ecology" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/45-6-community-ecology
 
+## Required practical 12: the distribution of a species
+TIER: AI-checked
+S: Does weedkiller really keep dandelions out of a lawn, and by how much? This lesson takes you through AQA's example method for investigating how a named environmental factor affects where a species grows: random sampling with a point quadrat, calculating percentage cover, and choosing a statistical test to analyse the results.
+LV: A level · AS and A level
+O: Use a point quadrat or a square quadrat to estimate percentage cover
+O: Plan random sampling to compare the distribution of a species in two areas fairly
+O: Investigate other environmental factors with transects, and choose a statistical test
+REQ: aqa-a-level-biology:3.7.4.RP12 @1,2,3
+PRE: Estimating population size and RP12
+H: Point quadrats and percentage cover @1
+HOOK: AQA's example practical can be done on a small patch of school lawn, half of which has been treated with weedkiller.
+P: In AQA's example, you compare **dandelions** in a lawn treated with **herbicide** (weedkiller) and in a lawn that has not been treated. The environmental factor is the herbicide.
+P: A **point quadrat** (or pin frame) is a frame holding a row of 10 **pointers** that can be lowered to the ground:
+- Lower each pointer in turn, and record a **hit** in a tally chart for every dandelion it touches.
+- Place the frame 10 times in each lawn, so you take **100 pointer samples** at each site.
+- Calculate the **percentage cover**: divide hits by pointer samples, multiply by 100, and give the answer as a percentage.
+D: bio-point-quadrat-al
+P: For example, if 7 of the 100 pointer samples hit a dandelion in the treated lawn, the percentage cover is 7 ÷ 100 × 100 = **7%**. If 32 hit a dandelion in the untreated lawn, it is **32%**.
+P: You can also use a **square quadrat** divided into **100 small squares**. Count how many small squares contain dandelions, which gives the percentage cover of that quadrat directly.
+!: "Percentage cover is the number of dandelion plants in the lawn." It is the proportion of sample points or small squares where the species is present, so it measures area covered, not a count of plants.
+M1@1: A point quadrat was placed 10 times, with 10 pointers each time. Dandelions were hit 18 times. What is the percentage cover? | 18% | 1.8% | 10% | 180% | 18 hits ÷ 100 pointer samples × 100 = 18%.
+SA1@1: Describe how a point quadrat is used to estimate the percentage cover of dandelions. | Lower each pointer in the frame, and record a hit for each dandelion it touches. Place the frame 10 times, giving 100 pointer samples. Divide the number of hits by the number of pointer samples, then multiply by 100. | Lower each pointer and record a hit ; Place the frame 10 times, giving 100 pointer samples ; Divide hits by pointer samples, multiply by 100
+K: **Point quadrat**: 10 **pointers**; record each **hit**. 10 placements = **100 pointer samples**. **Percentage cover** = hits ÷ pointer samples × 100. A **square quadrat** of **100 small squares** works too.
+H: Random sampling and a fair comparison @2
+P: To avoid **bias**, the position of each quadrat must be chosen at **random**:
+- Before going to the lawn, generate **10 sets of random coordinates**.
+- Lay two **tape measures** at **right angles** along the edges of the area.
+- Place the frame at each pair of coordinates in turn.
+D: bio-random-quadrat-al
+P: To make the comparison fair:
+- Take the **same number** of samples, 100 pointer samples, in each lawn.
+- Make sure you can identify a dandelion by the shape of its leaves.
+- Use lawns that are otherwise similar, such as one small lawn with half of it treated. The herbicide may need to be applied up to **2 weeks** before the investigation, following its instructions, and the groundsperson should be asked first.
+!: "Choose places where there are dandelions, so you get some results." Choosing where to sample is biased; random coordinates make every point equally likely to be sampled.
+M2@2: Why are random coordinates used to place the point quadrat? | To avoid bias in where samples are taken | To make sure every sample contains dandelions | To make the quadrats cover the whole lawn | To reduce the time needed to sample the lawn | Random positions mean the sampler can't choose where to sample.
+SA2@2: Explain why it is important to take the same number of pointer samples in each lawn. | Percentage cover depends on the number of samples. Using the same number in both lawns means the results can be compared fairly. A larger number also makes each estimate more representative. | Percentage cover depends on the number of samples ; Results can be compared fairly ; More representative
+K: **Random coordinates**, generated in advance; **tape measures** at **right angles**. Same **number of samples** at each site; similar lawns; identify the species correctly.
+H: Other factors and statistical tests @3
+P: The same methods work for other environmental factors, for example:
+- **Light intensity**: under trees and in the open, with species such as ivy, nettle or bramble.
+- **Trampling**: near a path and away from it, with species such as plantain, daisy or dandelion. Quadrats are placed along a **transect** at intervals from the path. In AQA's trial, using 1 m intervals, plantain fell rapidly beyond 1 m from the path, where it was out-competed by clover.
+D: bio-belt-transect-al
+P: Choose a statistical test to see whether the difference or trend is **significant**, or could be due to chance:
+- To compare the **means** of two sites, such as treated and untreated lawns, use **Student's t-test**.
+- To see whether abundance changes with a factor measured at each point, such as distance from a path, use a **correlation coefficient**, such as Spearman's rank. Use it when both variables are measured at each point.
+- A **correlation** doesn't prove that the factor causes the change: other factors, such as competition, may also vary.
+!: "A correlation between trampling and plantain cover proves trampling controls plantain." In AQA's trial, competition from clover also changed with distance from the path.
+M3@3: Which statistical test compares the mean percentage cover in two lawns? | Student's t-test | Spearman's rank correlation | The chi-squared test | The Hardy–Weinberg equation | A t-test compares the means of two sets of data.
+SA3@3: Suggest why plantain cover fell away from a path, other than because of less trampling. | Other plants, such as clover, grow better away from the path. They out-compete the plantain. So competition, not only trampling, affects its distribution. | Other plants grow better away from the path ; Out-compete the plantain ; Competition affects its distribution
+K: Other factors: **light intensity**, **trampling** along a **transect**. **Student's t-test** compares two **means**; a **correlation coefficient** tests a trend. **Correlation** doesn't prove cause.
+EXAM4#biology-u15-214-e1@2: Describe how you would compare the percentage cover of dandelions in a lawn treated with herbicide and an untreated lawn. | 4 | Generate random coordinates, and lay tape measures at right angles. Place a point quadrat at each pair of coordinates and record the hits on dandelions. Take 100 pointer samples in each lawn. Calculate the percentage cover for each lawn. | Random coordinates ; Tape measures at right angles ; 100 pointer samples in each lawn ; Calculate the percentage cover | Choosing where to place the quadrat ; Counting only one lawn |  | Describe means give the steps. One mark for each step.
+EXAM2#biology-u15-214-e2@1: Calculate the percentage cover of dandelions if 23 of 100 pointer samples hit a dandelion. | 2 | Divide the hits by the pointer samples, then multiply by 100, and give the answer as a percentage: 23 ÷ 100 × 100 = 23%. | Divide hits by pointer samples, multiply by 100 ; Give the answer as a percentage | Dividing by the number of placements ; Leaving out the percentage |  | One mark for the working, one for the answer.
+EXAM3#biology-u15-214-e3@3: Explain which statistical test you would use to find out whether plantain cover is related to distance from a path. | 3 | A correlation coefficient, such as Spearman's rank. Both variables are measured at each point along the transect. It tests whether the relationship is significant or due to chance. | A correlation coefficient, such as Spearman's rank ; Both variables measured at each point ; Tests whether the relationship is significant | Choosing the t-test ; Saying the test proves cause |  | Explain means give reasons. One mark for each point.
+EV: established | AQA's example method for required practical 12: compare dandelions in a herbicide-treated and an untreated lawn using a point quadrat (pin frame) and two tape measures; generate 10 sets of random coordinates before going to the lawn; lay the tapes at right angles; identify dandelions by leaf shape; record each dandelion hit by a pointer in a tally chart; take 100 pointer samples at each site (10 placements); percentage cover = dandelion plants hit ÷ total pointer samples × 100; a square quadrat split into 100 small squares can be used instead; herbicide may need to be applied up to 2 weeks before, following its instructions, asking the groundsperson first; alternative factors: light intensity (ivy, nettle, bramble, dog's mercury) and trampling (plantain, daisy, dandelion). Sample result: trampling assessed with plantain, quadrats every 1 m from the centre of a path; plantain decreased rapidly after 1 m, as it was out-competed by clover (AQA A-level Biology practical handbook, required practical 12).
+EV: established | Statistical tests that AQA expects students to choose between and use include the chi-squared test, the Student's t-test and the correlation coefficient (AQA A-level Biology specification, mathematical skill MS 1.9).
+T: Point quadrat | A frame holding a row of pointers that are lowered to record which species they touch
+T: Percentage cover | The proportion of an area covered by a species, as a percentage
+T: Random sampling | Choosing sample positions by chance, such as with random coordinates, to avoid bias
+T: Transect | A line across an area along which samples are taken at intervals
+T: Student's t-test | A statistical test that compares the means of two sets of data
+Q: How many pointers does AQA's point quadrat hold? | 10.
+Q: How is percentage cover calculated? | Hits ÷ pointer samples × 100.
+Q: Why use random coordinates? | To avoid bias.
+Q: How far in advance might herbicide be applied? | Up to 2 weeks before.
+Q: Which test compares two means? | Student's t-test.
+Q: Why did plantain fall away from the path in AQA's trial? | It was out-competed by clover.
+SUM: A point quadrat records hits; percentage cover = hits ÷ pointer samples × 100.
+SUM: Random coordinates and tapes at right angles avoid bias; take the same number of samples at each site.
+SUM: Transects test factors such as trampling or light intensity.
+SUM: Use a t-test to compare two means, and a correlation coefficient for a trend; correlation doesn't prove cause.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.7.4 "Populations in ecosystems", required practical 12, and mathematical skill MS 1.9 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 12 (distribution of a species) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
+
 ## Gene mutations and their effects on polypeptides
 TIER: AI-checked
 S: A single changed base can be harmless, or it can wreck a protein. This lesson covers the kinds of gene mutation, what causes them, and how to predict a mutation's effect on the polypeptide it codes for.
