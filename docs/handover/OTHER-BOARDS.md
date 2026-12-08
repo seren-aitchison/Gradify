@@ -49,6 +49,7 @@ only its summary, then push. The table below is what it runs, for running a step
 | 4 | `plan`, then `packets --api` | none | EXTEND a lesson (10 groups a packet) or NEW lessons (3 a packet), ranked by boards × points × priority |
 | 5 | `write-send`, then `write-collect` (repeat until 0 to fix) | Opus, Batch API | collect checks every draft; send resends only refused drafts with their problems (4 rounds at most) |
 | 6 | `ship` | none | merges main, publishes every clean draft, rebuilds once, updates the lesson count, commits, runs `clean-test.sh` and prints only failures |
+| 6b | `merge <duplicate>:<kept>,… --n 91`, write, `ship --only 91` | one writer | two lessons on one topic and level: a patch folds the duplicate's extra content and REQs into the kept lesson; ship retires the duplicate's id (`ids.js` RETIRED) |
 | 7 | push, merge to main | none | |
 | 8 | `match`, `ask`, `send`, `collect`, `apply` again | Opus | only points next to newly written lessons (a few hundred) |
 | 9 | `catalogue`, then `node scripts/curriculum/workbook.mjs data/curriculum/workbook/sheet` | none | each board's page lists Gradify's lessons in its order (`catalogue` refuses while points are open, unless `--partial`) |

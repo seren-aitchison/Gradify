@@ -417,7 +417,8 @@ function packets() {
   }
   // new packets: every earlier draft, fix note and round count goes, except what was shipped
   // (with --only, just those packets: the plan is unchanged, so the numbering is too)
-  for (const f of fs.readdirSync(DIR).filter((f) => /^write-\d+\.(md|ids\.json|draft\.txt|full\.txt|problems\.txt|round)$/.test(f) && (!only || only.split(",").includes(f.slice(6, 8))))) fs.rmSync(path.join(DIR, f));
+  // (a new cycle renumbers from 01: an earlier cycle's .shipped marks go too, as its points already carry x.written)
+  for (const f of fs.readdirSync(DIR).filter((f) => /^write-\d+\.(md|ids\.json|draft\.txt|full\.txt|problems\.txt|round|shipped|retire\.json)$/.test(f) && (!only || only.split(",").includes(f.slice(6, 8))))) fs.rmSync(path.join(DIR, f));
   let chars = 0;
   out.forEach((gs, i) => {
     const n = String(i + 1).padStart(2, "0"); if (only && !only.split(",").includes(n)) return;
@@ -438,6 +439,30 @@ function packets() {
   });
   console.log(`${plan.length} groups → ${out.length} packets, ${Math.round(chars / 4 / 1000)}k tokens to read in all (${path.relative(root, DIR)}/write-NN.md)`);
   console.log(`writer prompt: "Read ${path.relative(root, DIR)}/write-NN.md in one call and follow it exactly."  Then: boards.mjs ship`);
+}
+
+// ---------- merge: fold a duplicate lesson into the one that stays, then retire the duplicate ----------
+// node boards.mjs merge u15-258:u15-198,u15-268:u15-199 [--n 91]: one writer packet of patches; ship publishes them and
+// moves each duplicate's id to RETIRED (ids.js) in the same commit. Its points are re-asked next match (they carry x.written).
+function merge() {
+  const s = load(), pairs = String(args[1] || "").split(",").map((p) => p.split(":"));
+  if (!pairs[0]?.[1]) throw new Error("usage: boards.mjs merge <duplicate>:<lesson that stays>,… [--n 91]");
+  const n = String(opt("n", 91)), parts = [BRIEF(n, path.join(DIR, `write-${n}.draft.txt`), flag("api")), `
+=== MERGES. Each pair: the first lesson stays, the second is a duplicate retired when this ships. Write one patch per
+pair ("+++ <id of the lesson that stays>", rule 1) adding what the duplicate teaches and the kept lesson lacks: objectives,
+sections (with their D: lines and questions), terms, cards, SUM: lines and an EXAM question where it tests something new.
+Reuse the duplicate's own lines (they are Gradify's text, already checked), renumbering @n to the kept lesson's objectives
+and exam ids to #NEW-e1, #NEW-e2…; never repeat what the kept lesson has. Carry over its REQ: lines (ids unchanged, @n
+renumbered) for every statement the patched lesson then teaches, and its SRC: lines for what you carry over.
+The kept lesson's LV: stays; leave out anything above that level and name it in your reply.`];
+  for (const [old, keep] of pairs) {
+    const a = block(s, keep), b = block(s, old); if (!a || !b) throw new Error(`no lesson ${a ? old : keep}`);
+    parts.push(`\n=== MERGE ${old} into ${keep}\n--- ${keep} (stays):\n${a}\n--- ${old} (duplicate, retired):\n${b}`);
+  }
+  fs.writeFileSync(path.join(DIR, `write-${n}.md`), parts.join("\n") + "\n");
+  fs.writeFileSync(path.join(DIR, `write-${n}.ids.json`), "[]");
+  fs.writeFileSync(path.join(DIR, `write-${n}.retire.json`), JSON.stringify(Object.fromEntries(pairs)));
+  console.log(`packet ${n}: ${pairs.length} merges → ${path.relative(root, DIR)}/write-${n}.md. Then: boards.mjs ship --only ${n}`);
 }
 
 /** one spelling of each level, as the published lessons use it: "A level · AS and A level", "Level 3 · BTEC National" */
@@ -651,7 +676,8 @@ async function ship() {
   if (!good.length) return console.log("nothing to ship");
   process.exitCode = 0;
   const { publish, rebuild } = await import("../content/ship-lessons.mjs");
-  const r = await publish(good.map(([, t]) => t).join("\n\n"));
+  const retire = Object.assign({}, ...good.map(([n]) => path.join(DIR, `write-${n}.retire.json`)).filter((f) => fs.existsSync(f)).map((f) => JSON.parse(fs.readFileSync(f, "utf8"))));
+  const r = await publish(good.map(([, t]) => t).join("\n\n"), retire);
   console.log(`published ${r.done.length}: ${r.done.join("; ")}`);
   rebuild();
   // the per-course lesson count the content test pins
@@ -760,6 +786,6 @@ function status() {
   for (const sp of s.specs) console.log(`    ${String(sp.id).padEnd(54)} ${String(sp.bullets).padStart(5)} bullets  (${sp.board}: ${sp.name})`);
 }
 
-const CMDS = { fetch: fetchSheet, check: () => checkDraft(), ship, "write-send": writeSend, "write-collect": writeCollect, auto, legacy, specs: () => boardSpecs(), match, ask, send, collect, apply, plan, packets, lesson, catalogue, status };
+const CMDS = { fetch: fetchSheet, check: () => checkDraft(), ship, "write-send": writeSend, "write-collect": writeCollect, auto, legacy, specs: () => boardSpecs(), match, ask, send, collect, apply, plan, packets, merge, lesson, catalogue, status };
 if (!CMDS[cmd]) { console.error("usage: boards.mjs fetch <sheet id> | match <tab.csv> | specs <tab.csv> | ask | send | collect | apply | plan | packets [--per 8] | auto | write-send | write-collect | check <NN> | ship | lesson <id> | catalogue | status   [--subject biology]"); process.exit(1); }
 await CMDS[cmd]();

@@ -93,12 +93,15 @@ function nearestModule(text, P, texts, self) {
   }
   return best || "Other";
 }
-export async function publish(draftText) {
+/** retire: { duplicate id: id it was merged into }. Its id moves to RETIRED in ids.js (reserved forever) */
+export async function publish(draftText, retire = {}) {
   const { src, P } = await readPublished(), notes = rel(`kit/courses/${subject}/notes/${P.id}.js`);
   const mod = await import(`${pathToFileURL(notes.pathname).href}?t=${Date.now()}`);
   const existing = splitUnit(mod.default), byKey = new Map(Object.entries(P.ids).map(([id, t]) => [titleKey(t), id]));
   const texts = new Map(existing.map((l) => [byKey.get(titleKey(l.title)), l.text]));
-  let next = Math.max(...Object.keys(P.ids).map((id) => Number(id.slice(4)))) + 1;
+  // retired ids are reserved forever, so they count too
+  const retired = Object.keys(JSON.parse(readFileSync(rel(`kit/courses/${subject}/ids.js`), "utf8").match(/export const RETIRED = (\{[\s\S]*?\});\s*$/)?.[1] || "{}"));
+  let next = Math.max(...[...Object.keys(P.ids), ...retired].filter((id) => id.startsWith(`${P.id}-`)).map((id) => Number(id.slice(4)))) + 1;
   const linked = [], done = [];
   for (const l of splitUnit(draftText)) {
     const text = l.text.split("\n").filter((x, i) => i === 0 || !/^\s*TIER:/.test(x));
@@ -109,6 +112,17 @@ export async function publish(draftText) {
     P.ids[id] = l.title; byKey.set(titleKey(l.title), id); texts.set(id, withTier);
     P.lessons[id] = { topic: `${subject}/${titleKey(l.title).replace(/\s+/g, "-")}`, module: placeOf(reqs)?.topic || nearestModule(withTier, P, texts, id), tier: "AI-checked", hash: fp(withTier), reqs, publishedOn: P.lessons[id]?.publishedOn || today() };
     linked.push({ id, reqs, text: withTier, by: "claude-code (agent mode)" }); done.push(`${id} ${l.title}`);
+  }
+  const gone = {};
+  for (const [old, keep] of Object.entries(retire)) {
+    if (!P.ids[old] || !P.ids[keep]) throw new Error(`retire ${old} into ${keep}: no such lesson`);
+    gone[old] = { title: P.ids[old], retired: new Date().toISOString().slice(0, 10), reason: `merged into ${keep}` };
+    delete P.ids[old]; delete P.lessons[old]; texts.delete(old); done.push(`${old} retired (merged into ${keep})`);
+  }
+  if (Object.keys(gone).length) {
+    const f = rel(`kit/courses/${subject}/ids.js`), src = readFileSync(f, "utf8"), m = src.match(/export const RETIRED = (\{[\s\S]*?\});\s*$/);
+    if (!m) throw new Error("ids.js: no RETIRED object");
+    writeFileSync(f, src.replace(m[0], `export const RETIRED = ${JSON.stringify({ ...JSON.parse(m[1]), ...gone }, null, 2)};\n`));
   }
   // modules by level (GCSE before A level), then in specification order (4.1 before 4.2); lessons in id order within each
   const byModule = new Map();
