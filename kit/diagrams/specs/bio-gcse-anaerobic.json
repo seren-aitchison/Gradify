@@ -30,5 +30,12 @@
    "id": "yeastTwoProducts",
    "text": "yeast makes ethanol and carbon dioxide"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Glycolysis and anaerobic respiration"
+  }
  ]
 }

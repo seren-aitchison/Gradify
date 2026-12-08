@@ -10489,6 +10489,707 @@ SRC: OpenStax, Biology 2e, section 39.2 "Gas Exchange across Respiratory Surface
 SRC: OpenStax, Biology 2e, section 39.1 "Systems of Gas Exchange": the effects of cigarette smoke on cilia and mucus | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange
 SRC: AQA, A-level Biology 7402/1 mark scheme, June 2023, question 07.2: evaluating a model used to set a pollutant limit | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74021-MS-JUN23.PDF
 
+## Digestion in mammals
+TIER: AI-checked
+S: The food you eat is mostly large molecules: starch, proteins and fats. They are too big to cross cell membranes, so they must be broken down first. This lesson explains how amylases and membrane-bound disaccharidases digest carbohydrates, how three kinds of peptidase digest proteins, and how lipase and bile salts digest lipids.
+LV: A level · AS and A level
+O: Explain why large biological molecules are hydrolysed during digestion, and describe how carbohydrates are digested
+O: Describe the roles of endopeptidases, exopeptidases and membrane-bound dipeptidases
+O: Explain how lipase and bile salts digest lipids
+REQ: aqa-a-level-biology:3.3.3.a @1
+REQ: aqa-a-level-biology:3.3.3.b.1 @1
+REQ: aqa-a-level-biology:3.3.3.b.3 @2
+REQ: aqa-a-level-biology:3.3.3.b.2 @3
+PRE: Monosaccharides and disaccharides
+H: Hydrolysis and carbohydrates @1
+HOOK: A slice of bread is mostly starch: long chains of thousands of glucose units. Not one of those chains can get into your blood until enzymes have cut it right down to single sugars.
+P: **Digestion** breaks **large biological molecules** into **smaller molecules** that are small enough to be **absorbed** across the cell membranes of the gut lining. Every digestive enzyme catalyses **hydrolysis**: it breaks a bond by adding a molecule of water.
+P: Carbohydrates are digested in two stages:
+- **Amylase** hydrolyses the glycosidic bonds in **starch**, producing the disaccharide **maltose**. Amylase is made by the **salivary glands**, which release it into the mouth, and by the **pancreas**, which releases it into the small intestine.
+- **Membrane-bound disaccharidases** finish the job. They are attached to the cell-surface membranes of the **epithelial cells** lining the ileum, the last part of the small intestine. **Maltase** hydrolyses maltose into **glucose**.
+D: bio-carb-digestion-al
+P: Other disaccharides each have their own disaccharidase, also bound to the epithelial membranes:
+- **sucrase** hydrolyses **sucrose** into glucose and fructose;
+- **lactase** hydrolyses **lactose** into glucose and galactose.
+D: bio-disaccharides-al
+!: "Amylase digests starch all the way to glucose." Amylase produces maltose; the membrane-bound disaccharidase maltase hydrolyses maltose to glucose.
+M1@1: Where is maltase found in the digestive system? | Bound to membranes of ileum epithelial cells | Dissolved in saliva in the mouth | Made and released by the gall bladder | Free in the stomach, working in acid | Maltase is a membrane-bound disaccharidase on the epithelial cells lining the ileum.
+SA1@1: Describe how starch is digested to glucose. | Amylase from the salivary glands and pancreas hydrolyses starch to maltose. Maltase, bound to the membranes of the ileum's epithelial cells, hydrolyses maltose to glucose. | Amylase hydrolyses starch ; To maltose ; Maltase bound to the membranes of epithelial cells ; Hydrolyses maltose to glucose
+K: Digestion **hydrolyses** large molecules into small ones that can be **absorbed**. **Amylase**: starch → **maltose**. Membrane-bound **disaccharidases**: maltose → glucose (**maltase**), sucrose (**sucrase**), lactose (**lactase**).
+H: Digesting proteins @2
+P: Proteins are hydrolysed by **peptidases**, which break **peptide bonds**. Three kinds work together:
+- **Endopeptidases** hydrolyse peptide bonds **inside** a polypeptide chain, splitting it into many shorter chains.
+- **Exopeptidases** hydrolyse peptide bonds at the **ends** of a chain, releasing single amino acids and dipeptides.
+- **Membrane-bound dipeptidases**, on the epithelial cells of the ileum, hydrolyse **dipeptides** into two **amino acids**.
+D: bio-peptidases-al
+P: Endopeptidases make digestion faster. Each cut makes two new ends, so after endopeptidases have acted there are **more ends** for exopeptidases to work on.
+!: "Exopeptidases cut proteins into large pieces, and endopeptidases trim the ends." It's the other way round: endopeptidases cut inside the chain; exopeptidases act at the ends.
+M2@2: Which enzyme hydrolyses peptide bonds inside a polypeptide chain? | Endopeptidase | Exopeptidase | Dipeptidase | Disaccharidase | "Endo" means inside: endopeptidases break internal peptide bonds.
+SA2@2: Explain why endopeptidases increase the rate at which exopeptidases digest a protein. | Endopeptidases hydrolyse peptide bonds inside the chain, making many shorter polypeptides. This gives more ends for exopeptidases to act on. | Hydrolyse peptide bonds inside the chain ; Many shorter polypeptides ; More ends for exopeptidases
+K: **Endopeptidases**: internal peptide bonds. **Exopeptidases**: bonds at the **ends**. Membrane-bound **dipeptidases**: dipeptides → **amino acids**.
+H: Digesting lipids @3
+P: **Lipase**, made by the **pancreas**, hydrolyses the **ester bonds** in triglycerides, producing **monoglycerides** and **fatty acids**. But lipids don't mix with water, so in the gut they form large globules with little surface for lipase to act on.
+P: **Bile** solves this. It is made by the **liver**, stored in the **gall bladder**, and released into the **small intestine**. Bile contains **bile salts**, which have a hydrophobic part that faces the lipid and a hydrophilic part that faces the water.
+D: bio-gcse-bile
+P: Bile salts **emulsify** lipids: they break large globules into many **small droplets**. The droplets have a much larger total **surface area**, so **lipase** can hydrolyse the lipid faster.
+!: "Bile salts digest fats." Bile salts emulsify fats, increasing their surface area; lipase is the enzyme that hydrolyses them.
+M3@3: How do bile salts help the digestion of lipids? | They emulsify lipids, increasing their surface area | They hydrolyse ester bonds in triglycerides | They make lipase molecules bind more tightly | They turn lipids into monosaccharides | Emulsifying lipids into small droplets gives lipase a larger surface to act on.
+SA3@3: Describe the roles of lipase and bile salts in the digestion of lipids. | Lipase hydrolyses ester bonds in triglycerides to give monoglycerides and fatty acids. Bile salts emulsify the lipids into small droplets, increasing the surface area for lipase. | Lipase hydrolyses ester bonds ; Monoglycerides and fatty acids ; Bile salts emulsify lipids ; Increase the surface area for lipase
+K: **Lipase** hydrolyses **ester bonds**: triglycerides → **monoglycerides** + **fatty acids**. **Bile salts** **emulsify** lipids, increasing the **surface area** for lipase.
+EXAM3#biology-u15-189-e1@1: Describe the role of enzymes in the digestion of starch. | 3 | Amylase hydrolyses the glycosidic bonds in starch. This produces maltose. Maltase, a membrane-bound disaccharidase, hydrolyses maltose to glucose. | Amylase hydrolyses glycosidic bonds in starch ; Produces maltose ; Maltase hydrolyses maltose to glucose | Saying amylase produces glucose ; Saying maltase is in saliva |  | Describe means give the steps in order. One mark for each step.
+EXAM3#biology-u15-189-e2@2: Describe the digestion of proteins by peptidases. | 3 | Endopeptidases hydrolyse internal peptide bonds. Exopeptidases hydrolyse terminal peptide bonds at the ends of the chain. Membrane-bound dipeptidases hydrolyse dipeptides into amino acids. | Endopeptidases hydrolyse internal peptide bonds ; Exopeptidases hydrolyse terminal peptide bonds ; Dipeptidases hydrolyse dipeptides into amino acids | Swapping endopeptidases and exopeptidases ; Saying peptidases break glycosidic bonds |  | One mark for each enzyme and its action.
+EXAM2#biology-u15-189-e3@3: Explain how bile salts increase the rate of lipid digestion. | 2 | Bile salts emulsify lipids into small droplets. This increases the surface area for lipase to act on. | Emulsify lipids ; Increase the surface area for lipase | Saying bile salts are enzymes ; Saying bile salts hydrolyse lipids |  | One mark for each point.
+EV: established | Bile is produced in the liver and stored in the gallbladder; the ileum is the last of the three parts of the small intestine (OpenStax 34.1).
+EV: established | Salivary amylase begins breaking starch into maltose; pancreatic amylase continues the breakdown; maltase, sucrase and lactase in the brush border of the small intestine break disaccharides into monosaccharides: maltose to glucose, sucrose to glucose and fructose, lactose to glucose and galactose; carboxypeptidase, dipeptidase and aminopeptidase reduce peptides to amino acids; pancreatic lipase digests most lipid; bile salts are amphipathic and emulsify large lipid globules into small ones, increasing the surface area for lipases; lipases break lipids into fatty acids and glycerides (OpenStax 34.3).
+EV: established | Mark points: peptide bonds hydrolysed; endopeptidases break internal peptide bonds; exopeptidases break terminal peptide bonds; membrane-bound dipeptidases break dipeptides to amino acids (AQA A-level Biology 7402/1 mark scheme, June 2023, question 04.3).
+EV: established | Mark points: exopeptidases hydrolyse peptide bonds at the ends and endopeptidases hydrolyse internal peptide bonds; more ends for exopeptidases (AQA A-level Biology 7402/3 mark scheme, November 2021, question 05.1).
+EV: established | Mark points: lipase breaks ester bonds by adding water; bile salts emulsify lipids and increase the surface area for lipase (AQA AS Biology 7401/2 mark scheme, June 2023, question 06).
+T: Hydrolysis | Breaking a bond by adding a molecule of water
+T: Amylase | An enzyme that hydrolyses starch to maltose
+T: Disaccharidase | A membrane-bound enzyme, such as maltase, that hydrolyses a disaccharide
+T: Endopeptidase | A peptidase that hydrolyses peptide bonds inside a polypeptide chain
+T: Exopeptidase | A peptidase that hydrolyses peptide bonds at the ends of a chain
+T: Emulsification | Breaking lipids into many small droplets, increasing their surface area
+Q: What type of reaction do all digestive enzymes catalyse? | Hydrolysis.
+Q: What does amylase produce from starch? | Maltose.
+Q: Where are disaccharidases found? | Bound to the membranes of the epithelial cells lining the ileum.
+Q: What does lactase produce? | Glucose and galactose.
+Q: Which peptidase acts at the ends of a chain? | Exopeptidase.
+Q: What are the products of lipase action? | Monoglycerides and fatty acids.
+Q: What do bile salts do to lipids? | Emulsify them into small droplets.
+SUM: Digestion hydrolyses large molecules into small molecules that can be absorbed.
+SUM: Amylase hydrolyses starch to maltose; membrane-bound disaccharidases hydrolyse disaccharides.
+SUM: Endopeptidases cut inside chains, exopeptidases at the ends, and dipeptidases split dipeptides.
+SUM: Lipase hydrolyses triglycerides; bile salts emulsify lipids to increase their surface area.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.3 "Digestion and absorption" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 34.3 "Digestive System Processes": digestion of carbohydrates, proteins and lipids; bile salts | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/34-3-digestive-system-processes
+SRC: OpenStax, Biology 2e, section 34.1 "Digestive Systems": bile, the gallbladder and the ileum | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/34-1-digestive-systems
+SRC: AQA, A-level Biology 7402/1 mark scheme, June 2023, question 04.3: peptidases | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74021-MS-JUN23.PDF
+SRC: AQA, A-level Biology 7402/3 mark scheme, November 2021, question 05.1: endopeptidases and exopeptidases | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74023-MS-NOV21.PDF
+SRC: AQA, AS Biology 7401/2 mark scheme, June 2023, question 06: lipase and bile salts | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74012-MS-JUN23.PDF
+
+## Absorption in the ileum
+TIER: AI-checked
+S: Once food has been digested, its products must cross the lining of the ileum into the body. This lesson describes how the ileum is adapted for absorption, how glucose and amino acids are absorbed by co-transport with sodium ions, and how micelles help the products of lipid digestion reach the cells.
+LV: A level · AS and A level
+O: Describe how the villi and microvilli of the ileum are adapted for absorption
+O: Explain how glucose and amino acids are absorbed by co-transport with sodium ions
+O: Explain how micelles help the products of lipid digestion reach the epithelial cells
+REQ: aqa-a-level-biology:3.3.3.c.1 @1,2
+REQ: aqa-a-level-biology:3.3.3.c.2 @3
+PRE: Digestion in mammals
+H: An exchange surface for food @1
+HOOK: If the inside of your small intestine were smooth, you couldn't absorb your food fast enough. Its lining is folded again and again, down to folds on each single cell.
+P: Most absorption happens in the **ileum**. Its lining is adapted as an exchange surface:
+- It is covered in finger-like folds called **villi**, which give a very large surface area.
+- Each epithelial cell on a villus has many tiny projections on its surface called **microvilli**, which increase the surface area further. They form the **brush border**, where the membrane-bound disaccharidases and dipeptidases are found.
+- The wall of each villus is **thin**, a single layer of epithelial cells, so the diffusion distance is short.
+- Each villus has many **capillaries**, and the blood flowing through them carries the absorbed products away, keeping the concentration gradients steep.
+D: bio-gcse-exchange-surfaces
+!: "Villi and microvilli are the same thing." Villi are folds of the whole lining, many cells thick; microvilli are tiny projections on the membrane of each single epithelial cell.
+M1@1: How do microvilli increase the rate of absorption in the ileum? | They increase the membrane surface area | They make the epithelium thicker | They pump glucose into the capillaries | They release bile salts into the lumen | Microvilli are projections of each epithelial cell's membrane, giving more surface for absorption.
+SA1@1: Explain how villi are adapted for absorbing the products of digestion. | Villi give a large surface area. Their wall is thin, a single layer of epithelial cells, so the diffusion distance is short. Many capillaries carry the products away, keeping the concentration gradients steep. | Large surface area ; Thin wall or single layer of cells ; Short diffusion distance ; Capillaries keep concentration gradients steep
+K: **Villi** and **microvilli** give a **large surface area**; a **thin** epithelium gives a **short diffusion distance**; **capillaries** keep the gradients steep.
+H: Co-transport of glucose and amino acids @2
+P: Glucose and amino acids are absorbed by **co-transport** with **sodium ions**. The process depends on a sodium ion gradient set up on the other side of the cell:
+- **Sodium ions** are **actively transported** out of the epithelial cell into the blood, by a **sodium-potassium pump** that uses ATP. It moves three sodium ions out for every two potassium ions in.
+- This keeps the sodium ion concentration **lower inside** the cell than in the lumen of the ileum: a **sodium ion concentration gradient**.
+- Sodium ions **diffuse** into the cell down this gradient, through a **co-transporter protein** in the membrane facing the lumen. They carry **glucose**, or **amino acids**, in with them, even **against** the glucose or amino acid concentration gradient.
+- Glucose and amino acids then move out of the cell into the blood by **facilitated diffusion**, through other carrier proteins.
+D: bio-active-transport-gut
+P: The co-transporter itself doesn't use ATP. The energy comes indirectly from the ATP used by the sodium-potassium pump, which maintains the sodium ion gradient. This is why co-transport is also called **secondary active transport**.
+!: "Glucose is actively pumped into the epithelial cells using ATP." The co-transporter uses the sodium ion gradient; ATP is used by the sodium-potassium pump on the other side of the cell.
+M2@2: What maintains the sodium ion gradient used in co-transport? | Sodium ions actively transported out of the cell | Glucose diffusing out of the cell into the blood | Sodium ions diffusing out of the cell into the blood | Glucose actively transported into the cell | The sodium-potassium pump uses ATP to move sodium ions out, keeping their concentration low inside the cell.
+SA2@2: Describe how glucose is absorbed from the lumen of the ileum into the blood. | Sodium ions are actively transported out of the epithelial cell into the blood. This creates a sodium ion concentration gradient. Sodium ions diffuse into the cell with glucose through a co-transporter protein. Glucose moves into the blood by facilitated diffusion. | Sodium ions actively transported out of the cell ; Sodium ion concentration gradient ; Sodium ions and glucose enter through a co-transporter ; Glucose enters the blood by facilitated diffusion
+K: The **sodium-potassium pump** actively transports **Na⁺** out, creating a **gradient**; Na⁺ diffuses back in through a **co-transporter**, carrying **glucose** or **amino acids**; they leave by **facilitated diffusion**.
+H: Absorbing lipids with micelles @3
+P: Lipase hydrolyses triglycerides into **monoglycerides** and **fatty acids**. These are not soluble in water, so they need help to reach the epithelial cells:
+- **Bile salts** first **emulsify** the fat, giving **lipase** a larger surface to act on.
+- Bile salts then surround the monoglycerides and fatty acids, forming tiny spheres called **micelles**.
+- The micelles carry the monoglycerides and fatty acids through the watery contents of the ileum to the **epithelial cell** surface. There, the monoglycerides and fatty acids **diffuse** out of the micelles and into the cells, because they are **non-polar** and can cross the phospholipid bilayer.
+- Inside the cells they are made back into **triglycerides**, which are coated with proteins to form **chylomicrons**.
+- Chylomicrons leave the cell by **exocytosis** and enter the **lymphatic vessels**, and later the blood.
+D: bio-lipid-absorption-al
+!: "Micelles enter the epithelial cells." The micelles stay in the lumen; only the monoglycerides and fatty acids diffuse into the cells.
+M3@3: What is the role of micelles in lipid absorption? | Carry fatty acids to the epithelial cells | Hydrolyse ester bonds in triglycerides | Carry glucose into the lymphatic vessels | Pump fatty acids into the cells using ATP | Micelles carry monoglycerides and fatty acids to the cell surface, where they diffuse in.
+SA3@3: Describe how micelles help in absorbing the products of lipid digestion. | Bile salts surround monoglycerides and fatty acids to form micelles. The micelles carry them to the epithelial cells, where the monoglycerides and fatty acids diffuse into the cells. | Bile salts form micelles ; Contain monoglycerides and fatty acids ; Carry them to the epithelial cells ; Diffuse into the cells
+K: **Micelles**, made of **bile salts**, carry **monoglycerides** and **fatty acids** to the epithelium, where they **diffuse** in; they are made back into **triglycerides** and leave as **chylomicrons**.
+EXAM3#biology-u15-190-e1@1: Explain how the structure of a villus is adapted for absorption. | 3 | Villi and microvilli give a large surface area. The epithelium is one cell thick, so the diffusion distance is short. Many capillaries carry products away, keeping concentration gradients steep. | Villi and microvilli give a large surface area ; One cell thick so short diffusion distance ; Capillaries maintain concentration gradients | Saying villi are one cell wide ; Saying microvilli are on the outside of the gut |  | Explain means give reasons. One mark for each feature with its reason.
+EXAM3#biology-u15-190-e2@2: Describe the co-transport of amino acids into the cells lining the ileum. | 4 | Sodium ions are actively transported out of the cell into the blood. This creates a sodium ion concentration gradient. Sodium ions diffuse into the cell through a co-transporter protein. Amino acids enter with the sodium ions, against their own concentration gradient. | Sodium ions actively transported out of the cell ; Sodium ion concentration gradient ; Sodium ions enter through a co-transporter protein ; Amino acids enter with the sodium ions | Saying amino acids are pumped using ATP directly ; Saying sodium ions are actively transported into the cell |  | Describe means give the steps in order. One mark for each step.
+EXAM3#biology-u15-190-e3@3: Describe how the products of lipid digestion are absorbed into the cells lining the ileum. | 3 | Bile salts form micelles with the monoglycerides and fatty acids. The micelles carry them to the epithelial cells. The monoglycerides and fatty acids diffuse into the cells, through the phospholipid bilayer. | Micelles form with bile salts ; Carry them to the epithelial cells ; Diffuse into the cells | Saying micelles enter the cells ; Saying triglycerides are absorbed unchanged |  | Describe means give the steps in order. One mark for each step.
+EV: established | Villi are finger-like projections that increase the surface area; each epithelial cell has microvilli on its apical surface; villi and microvilli increase absorption; monosaccharides and amino acids are absorbed into the bloodstream (OpenStax 34.1 and 34.3).
+EV: established | Bile salts surround long-chain fatty acids and monoglycerides to form micelles, which move to the brush border, where the fatty acids and monoglycerides diffuse into the absorptive cells, leaving the micelles in the chyme; they recombine into triglycerides, coated with proteins as chylomicrons, which leave by exocytosis and enter the lymphatic vessels, then the blood (OpenStax 34.3).
+EV: established | The sodium-potassium pump moves three sodium ions out for every two potassium ions in; the energy in the sodium gradient moves glucose against its gradient by co-transport, or secondary active transport, which does not directly use ATP (OpenStax 5.3).
+EV: established | Mark points: co-transport; sodium ions actively transported from the cell to the blood, creating a sodium ion concentration gradient; facilitated diffusion of the amino acid into the blood (AQA AS Biology 7401/1 mark scheme, June 2022, question 01.2). Bile salts form micelles (AQA AS Biology 7401/2 mark scheme, June 2023, question 06.2).
+T: Villus | A finger-like fold of the lining of the small intestine that increases its surface area
+T: Microvilli | Tiny projections of the membrane of each epithelial cell, forming the brush border
+T: Co-transport | Movement of two substances together through one carrier protein, driven by the gradient of one of them
+T: Micelle | A tiny sphere of bile salts carrying monoglycerides and fatty acids to the epithelium
+T: Chylomicron | A droplet of triglycerides coated with proteins, which leaves the epithelial cell by exocytosis
+Q: What increases the surface area of each epithelial cell in the ileum? | Microvilli.
+Q: Which ions are co-transported with glucose? | Sodium ions.
+Q: What uses ATP in the absorption of glucose? | The sodium-potassium pump.
+Q: How does glucose leave the epithelial cell for the blood? | By facilitated diffusion.
+Q: What forms micelles? | Bile salts, with monoglycerides and fatty acids.
+Q: How do chylomicrons leave the epithelial cell? | By exocytosis.
+SUM: Villi and microvilli give the ileum a huge surface area for absorption.
+SUM: The sodium-potassium pump keeps Na⁺ low inside the epithelial cells.
+SUM: Na⁺ diffuses in through co-transporters, carrying glucose or amino acids with it.
+SUM: Micelles carry monoglycerides and fatty acids to the cells; they are re-formed into triglycerides and leave as chylomicrons.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.3 "Digestion and absorption" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 34.1 "Digestive Systems": villi and microvilli | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/34-1-digestive-systems
+SRC: OpenStax, Biology 2e, section 34.3 "Digestive System Processes": absorption of monosaccharides, amino acids and lipids; micelles and chylomicrons | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/34-3-digestive-system-processes
+SRC: OpenStax, Biology 2e, section 5.3 "Active Transport": the sodium-potassium pump and co-transport | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/5-3-active-transport
+SRC: AQA, AS Biology 7401/1 mark scheme, June 2022, question 01.2: co-transport of amino acids | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74011-MS-JUN22.PDF
+SRC: AQA, AS Biology 7401/2 mark scheme, June 2023, question 06.2: micelles | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74012-MS-JUN23.PDF
+
+## Haemoglobin and the transport of oxygen
+TIER: AI-checked
+S: Almost all the oxygen in your blood is carried by one protein, packed inside your red blood cells. This lesson explains the structure of haemoglobin, how it loads oxygen in the lungs and unloads it in respiring tissues, why its dissociation curve is S-shaped, how carbon dioxide shifts the curve, and how different haemoglobins suit different needs.
+LV: A level · AS and A level
+O: Describe the structure of haemoglobin and how red blood cells carry oxygen from the lungs to the tissues
+O: Use the oxyhaemoglobin dissociation curve to explain loading and unloading, including cooperative binding
+O: Explain the Bohr effect and how different haemoglobins suit different conditions
+REQ: aqa-a-level-biology:3.3.4.1.a.1 @1,2,3
+PRE: Amino acids and protein structure
+H: Haemoglobin and red blood cells @1
+HOOK: Only about 1.5% of the oxygen in your blood is simply dissolved. The other 98.5% rides on haemoglobin.
+P: **Haemoglobins** are a family of chemically related proteins, found in many kinds of organism. Human **haemoglobin** is a protein of **four polypeptide chains**, so it has a **quaternary structure**: there are two α chains and two β chains. Each chain holds a **haem group**, which contains an **iron ion**. Each iron ion can bind one oxygen molecule, so one haemoglobin molecule can carry up to **four oxygen molecules**.
+D: bio-haemoglobin-al
+P: **Red blood cells** are packed with haemoglobin. Oxygen binds to haemoglobin to form **oxyhaemoglobin**:
+- **Loading**, or associating: in the lungs, where the partial pressure of oxygen is high, oxygen binds to haemoglobin.
+- **Transport**: the red blood cells carry the oxyhaemoglobin in the blood around the body.
+- **Unloading**, or dissociating: in respiring tissues, where the partial pressure of oxygen is low, oxygen is released from haemoglobin and diffuses into the cells.
+!: "Each haemoglobin molecule carries one oxygen molecule." It has four haem groups, each with an iron ion, so it can carry four oxygen molecules.
+M1@1: How many oxygen molecules can one haemoglobin molecule carry? | Four | One | Two | Eight | Each of the four polypeptide chains has a haem group whose iron binds one oxygen molecule.
+SA1@1: Describe the structure of haemoglobin. | Haemoglobin has a quaternary structure: it is made of four polypeptide chains. Each chain has a haem group containing an iron ion, which binds oxygen. | Quaternary structure ; Four polypeptide chains ; Haem group in each chain ; Iron ion binds oxygen
+K: **Haemoglobin**: **quaternary structure**, **four polypeptide chains**, each with a **haem group** whose **iron** binds O₂. It **loads** O₂ in the lungs and **unloads** it in respiring tissues.
+H: The dissociation curve @2
+P: The **oxyhaemoglobin dissociation curve** shows the percentage saturation of haemoglobin with oxygen at each partial pressure of oxygen. It is **S-shaped** (sigmoid).
+D: bio-oxygen-dissociation
+P: The shape explains how haemoglobin works:
+- In the **lungs**, the partial pressure of oxygen is high, so haemoglobin becomes almost fully saturated: it **loads** oxygen.
+- In **respiring tissue**, the partial pressure is low. Here the curve is **steep**, so a small fall in partial pressure makes haemoglobin **unload** a lot of oxygen.
+P: The S shape comes from **cooperative binding**. The first oxygen molecule binds to haemoglobin with difficulty. Its binding **changes the shape** of the haemoglobin, which makes it **easier** for the second and third oxygen molecules to bind.
+D: bio-cooperative-binding-al
+!: "Haemoglobin binds oxygen most easily when it has no oxygen at all." The first oxygen binds with difficulty; it is the change in shape after that first binding that makes further oxygens bind more easily.
+M2@2: Why is the oxyhaemoglobin dissociation curve steep in the middle? | Binding the first oxygen makes more bind easily | All four oxygens bind with equal difficulty | Haemoglobin is fully saturated in this range | Carbon dioxide has stopped binding to haemoglobin | Cooperative binding: once the first oxygen binds, the shape change makes the next ones bind more easily.
+SA2@2: Explain the cooperative nature of oxygen binding to haemoglobin. | The first oxygen molecule binds with difficulty. Its binding changes the shape of the haemoglobin. This makes it easier for further oxygen molecules to bind. | First oxygen binds with difficulty ; Changes the shape of haemoglobin ; Easier for further oxygens to bind
+K: The curve is **S-shaped** because of **cooperative binding**: the first O₂ changes haemoglobin's **shape**, so more O₂ binds **easily**. High pO₂: **loading**; low pO₂: **unloading**.
+H: The Bohr effect and different haemoglobins @3
+P: **Respiring tissues** make **carbon dioxide**. In the blood, carbon dioxide forms an acid, lowering the pH, and this **reduces haemoglobin's affinity** for oxygen. So at a **higher carbon dioxide concentration**, the dissociation curve shifts to the **right**. This is the **Bohr effect**.
+- At any partial pressure in respiring tissue, haemoglobin is **less saturated**, so it **unloads more oxygen** to the cells that need it most.
+- In the lungs, carbon dioxide diffuses out of the blood, so the affinity rises again and oxygen loads easily.
+P: Different organisms, and different stages of life, have haemoglobins with **different oxygen transport properties**:
+- A curve to the **left** means a **higher affinity**: the haemoglobin loads oxygen at lower partial pressures. **Fetal haemoglobin** has a higher affinity than adult haemoglobin, so it can take oxygen from the mother's blood at the placenta. Haemoglobin with a higher affinity also suits an animal living where oxygen is scarce.
+- A curve to the **right** means a **lower affinity**: the haemoglobin unloads oxygen more readily, which suits tissues that respire quickly.
+!: "A higher carbon dioxide concentration makes haemoglobin hold oxygen more tightly." It lowers the affinity, shifting the curve right, so more oxygen is unloaded.
+M3@3: How does a higher carbon dioxide concentration affect the oxyhaemoglobin dissociation curve? | It shifts the curve to the right | It shifts the curve to the left | It makes the curve a straight line | It raises the curve's top plateau | More carbon dioxide lowers haemoglobin's affinity for oxygen, so the curve moves right: the Bohr effect.
+SA3@3: Explain how the Bohr effect helps supply oxygen to respiring muscle. | Respiring muscle produces carbon dioxide, which lowers haemoglobin's affinity for oxygen. The dissociation curve shifts right, so more oxygen is unloaded to the muscle. | Carbon dioxide produced ; Lowers haemoglobin's affinity for oxygen ; Curve shifts right ; More oxygen unloaded
+K: **Bohr effect**: more **CO₂** → lower **affinity** → curve shifts **right** → more O₂ **unloaded**. Curve **left** = higher affinity, e.g. **fetal haemoglobin**.
+EXAM3#biology-u15-191-e1@1: Describe how red blood cells and their haemoglobin carry oxygen from the lungs to respiring tissues. | 3 | Red blood cells contain haemoglobin. Haemoglobin loads oxygen in the lungs, where the partial pressure of oxygen is high. It unloads oxygen in respiring tissues, where the partial pressure of oxygen is low. | Red blood cells contain haemoglobin ; Loads oxygen where partial pressure is high ; Unloads oxygen where partial pressure is low | Saying haemoglobin is a carbohydrate ; Saying oxygen dissolves in red blood cells without haemoglobin |  | Describe means give the steps. One mark for each point.
+EXAM3#biology-u15-191-e2@2: Explain why the oxyhaemoglobin dissociation curve is S-shaped. | 3 | The first oxygen molecule binds to haemoglobin with difficulty. This changes the shape of the haemoglobin. So it is easier for further oxygen molecules to bind. | First oxygen binds with difficulty ; Changes the shape of haemoglobin ; Easier for further oxygens to bind | Saying the first oxygen binds most easily ; Saying the shape change makes binding harder |  | Explain means give reasons. One mark for each point.
+EXAM2#biology-u15-191-e3@3: Explain the advantage of fetal haemoglobin having a dissociation curve to the left of adult haemoglobin. | 2 | Fetal haemoglobin has a higher affinity for oxygen. So it can load oxygen from the mother's haemoglobin at the placenta, where the partial pressure of oxygen is low. | Higher affinity for oxygen ; Loads oxygen from the mother's blood at the placenta | Saying fetal haemoglobin has a lower affinity ; Saying oxygen diffuses from fetus to mother |  | One mark for each point.
+EV: established | About 98.5 percent of oxygen in the blood is bound to haemoglobin; haemoglobin, in red blood cells, has four subunits, two alpha and two beta, each with a haem group containing iron that binds one oxygen molecule; it is easier to bind the second and third oxygen molecules than the first, because the molecule changes shape as oxygen binds; the oxygen dissociation curve is sigmoidal; more carbon dioxide and lower pH reduce haemoglobin's affinity for oxygen (OpenStax Biology 2e 39.4).
+EV: established | The Bohr effect: a lower, more acidic pH promotes oxygen dissociation from haemoglobin; fetal haemoglobin has a greater affinity for oxygen than adult haemoglobin, because two of its subunits have a different structure (OpenStax Anatomy and Physiology 2e 22.5).
+EV: established | Mark points: haemoglobin with a higher affinity at low partial pressure of oxygen holds more oxygen and unloads less in respiring tissue (AQA A-level Biology 7402/1 mark scheme, June 2023, question 07.1).
+EV: established | Haemoglobins form a family of chemically related proteins found across many organisms, and many animals carry a haemoglobin whose oxygen transport properties suit their environment (paraphrasing AQA specification 3.3.4.1).
+T: Haemoglobin | A protein with a quaternary structure that carries oxygen in red blood cells
+T: Oxyhaemoglobin | Haemoglobin with oxygen bound to it
+T: Affinity | How readily haemoglobin binds oxygen
+T: Cooperative binding | Binding of one oxygen changing haemoglobin's shape so that more oxygen binds easily
+T: Bohr effect | The fall in haemoglobin's affinity for oxygen at higher carbon dioxide concentration, shifting the curve right
+Q: What type of protein structure does haemoglobin have? | Quaternary.
+Q: Which part of the haem group binds oxygen? | The iron ion.
+Q: Where does haemoglobin load oxygen? | In the lungs, where the partial pressure of oxygen is high.
+Q: What shape is the oxyhaemoglobin dissociation curve? | S-shaped (sigmoid).
+Q: Which way does more carbon dioxide shift the curve? | To the right.
+Q: Does fetal haemoglobin have a higher or lower affinity than adult haemoglobin? | Higher.
+SUM: Haemoglobin has a quaternary structure: four chains, each with a haem group whose iron binds oxygen.
+SUM: It loads oxygen at high partial pressure in the lungs and unloads it at low partial pressure in tissues.
+SUM: Cooperative binding gives the dissociation curve its S shape.
+SUM: More carbon dioxide shifts the curve right (the Bohr effect); a curve to the left means a higher affinity.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.4.1 "Mass transport in animals" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 39.4 "Transport of Gases in Human Bodily Fluids": haemoglobin, cooperative binding and the dissociation curve | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/39-4-transport-of-gases-in-human-bodily-fluids
+SRC: OpenStax, Anatomy and Physiology 2e, section 22.5 "Transport of Gases": the Bohr effect and fetal haemoglobin | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases
+SRC: AQA, A-level Biology 7402/1 mark scheme, June 2023, question 07.1: haemoglobin affinity | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74021-MS-JUN23.PDF
+
+## Blood vessels and tissue fluid
+TIER: AI-checked
+S: Blood leaves the heart at high pressure and returns to it at low pressure, and in between it must swap substances with every cell. This lesson relates the structure of arteries, arterioles, veins and capillaries to their jobs, and explains how tissue fluid forms at the capillaries and how it returns to the blood.
+LV: A level · AS and A level
+O: Explain how the structures of arteries, arterioles and veins relate to their functions
+O: Explain why capillaries and capillary beds are efficient exchange surfaces
+O: Explain how tissue fluid forms and how it returns to the circulatory system
+REQ: aqa-a-level-biology:3.3.4.1.b @1
+REQ: aqa-a-level-biology:3.3.4.1.c @2,3
+PRE: Haemoglobin and the transport of oxygen
+H: Arteries, arterioles and veins @1
+HOOK: Cut an artery and blood spurts out in time with your heartbeat; cut a vein and it oozes. The two kinds of vessel are built for very different pressures.
+P: **Arteries** carry blood **away from the heart** at **high pressure**. Arteries branch into smaller **arterioles**, which lead into **capillaries**. Capillaries join into **venules**, which join into **veins** that return blood to the heart.
+D: bio-gcse-blood-vessels
+P: Each **artery** has a structure suited to high pressure:
+- A **thick wall**, with **muscle and elastic fibres**, which withstands the high pressure.
+- The **elastic fibres** stretch as each surge of blood leaves the heart, then **recoil**, which helps maintain the pressure and smooth the flow.
+- A narrow **lumen**, which helps maintain the pressure.
+P: **Arterioles** have walls with **smooth muscle**. When the muscle contracts, the arteriole narrows (**vasoconstriction**) and less blood flows to the capillaries beyond it; when it relaxes, the arteriole widens (**vasodilation**). This controls how much blood each tissue receives.
+P: A **vein** carries blood **back to the heart** at **low pressure**. It has a **thin wall** with little muscle, a **wide lumen**, which offers little resistance to flow, and **valves**, which stop blood flowing backwards.
+!: "Arteries carry oxygenated blood, and veins carry deoxygenated blood." Arteries carry blood away from the heart and veins carry it back; the pulmonary artery carries deoxygenated blood.
+M1@1: Why do artery walls contain elastic fibres? | To stretch and recoil, maintaining pressure | To stop blood from flowing backwards | To let substances diffuse out of the blood | To control blood flow to each capillary | Elastic fibres stretch with each surge of blood and recoil, which keeps the pressure up.
+SA1@1: Explain how arterioles control the flow of blood to tissues. | Arterioles have smooth muscle in their walls. When it contracts, the arteriole narrows and less blood flows to the capillaries; when it relaxes, the arteriole widens and more blood flows. | Smooth muscle in the wall ; Contracts so the arteriole narrows ; Less blood flows to the capillaries ; Relaxes so more blood flows
+K: **Arteries**: thick wall, **muscle and elastic fibres**, narrow lumen, high pressure. **Arterioles**: **smooth muscle** controls flow. **Veins**: thin wall, wide lumen, **valves**, low pressure.
+H: Capillaries and capillary beds @2
+P: **Capillaries** are where substances are exchanged between the blood and the cells. Their structure suits exchange:
+- The **wall** is very thin, often a single layer of flattened **endothelial cells**: **one cell thick**, so the diffusion distance is short.
+- They are **very narrow**, so they can reach between the **cells** of a tissue, and no cell is far from a capillary.
+- Many capillaries branch into a **capillary bed**, which has a **large surface area** for exchange. Blood flows through it slowly, giving more time for exchange.
+D: bio-gcse-vessel-circuit
+P: A capillary bed links an **artery** to a **vein** through a network of **capillaries** that run between the cells. In a capillary bed, the blood doesn't directly touch the cells. Substances pass between the blood and the cells through the fluid around them: **tissue fluid**.
+!: "Blood flows out of the capillaries and around the cells." Blood stays in the capillaries; only part of the plasma leaves, forming tissue fluid, while the cells and large proteins stay in the blood.
+M2@2: How is a capillary wall adapted for exchange? | It is one cell thick, a short diffusion distance | It has thick muscle to push substances out | It has valves to stop backflow | It has elastic fibres that recoil | A wall of a single layer of flattened endothelial cells gives a very short diffusion distance.
+SA2@2: Explain why a capillary bed is an efficient exchange surface. | Its many capillaries give a large surface area. Their walls are one cell thick, so the diffusion distance is short. They run between the cells, so every cell is close to a capillary. | Large surface area ; Walls one cell thick ; Short diffusion distance ; Every cell close to a capillary
+K: **Capillaries**: walls **one cell thick**, very narrow, close to every cell. **Capillary beds** give a **large surface area** for exchange.
+H: Forming and returning tissue fluid @3
+P: **Tissue fluid** is the fluid that bathes the cells. It is formed from blood plasma, and two forces decide whether fluid leaves or enters a capillary:
+- **Hydrostatic pressure**, the pressure of the blood pushing on the capillary wall, forces fluid **out**.
+- The **plasma proteins** stay in the blood, so they give the blood a **lower water potential** than the tissue fluid. This draws water back **in** by **osmosis**: the **osmotic pressure**.
+D: bio-capillary-pressure-al
+P: The two forces change along the capillary:
+- At the **arteriole end**, the hydrostatic pressure is higher than the osmotic pressure, so fluid, with small molecules such as glucose and ions, is **forced out** to form tissue fluid. The cells take what they need from it and release wastes into it.
+- As fluid leaves, the hydrostatic pressure **falls**. At the **venule end**, it is lower than the osmotic pressure, so water **returns** to the blood by **osmosis**, carrying some wastes back with it.
+- More fluid leaves than returns. The **excess** tissue fluid drains into **lymph vessels**, which eventually return it to the blood.
+D: bio-tissue-fluid-al
+!: "Plasma proteins leave the capillaries with the tissue fluid." Plasma proteins are too large to leave, so they stay in the blood, keeping its water potential lower than the tissue fluid's.
+M3@3: Why does water return to the capillary at the venule end? | Plasma proteins lower the blood's water potential | Hydrostatic pressure is highest at the venule end | Red blood cells actively pump water back in | Tissue fluid has a lower water potential | Plasma proteins stay in the blood, so its water potential is lower and water moves in by osmosis.
+SA3@3: Explain how tissue fluid is formed at the arteriole end of a capillary. | The hydrostatic pressure of the blood is higher than the osmotic pressure there. So fluid and small molecules are forced out of the capillary, forming tissue fluid. | Hydrostatic pressure higher than osmotic pressure ; Fluid and small molecules forced out of the capillary ; Forms tissue fluid
+K: **Arteriole end**: high **hydrostatic pressure** forces fluid **out**. **Venule end**: **plasma proteins** lower the water potential, so water **returns by osmosis**. The excess returns to the blood through **lymph vessels**.
+EXAM3#biology-u15-192-e1@1: Explain how the structure of an artery is related to its function. | 3 | The thick wall, with muscle, withstands the high pressure. The elastic fibres stretch and recoil, maintaining the pressure. The narrow lumen also helps maintain the pressure. | Thick wall withstands high pressure ; Elastic fibres stretch and recoil to maintain pressure ; Narrow lumen maintains pressure | Saying arteries have valves ; Saying the elastic fibres pump the blood |  | Explain means link each feature to its function. One mark for each.
+EXAM2#biology-u15-192-e2@2: Explain how the structure of a capillary is adapted for exchange. | 2 | The wall is one cell thick, so the diffusion distance is short. Capillaries are narrow, so they run close to every cell. | One cell thick so short diffusion distance ; Narrow so close to every cell | Saying capillary walls are one cell wide ; Saying capillaries have thick walls |  | One mark for each feature with its reason.
+EXAM3#biology-u15-192-e3@3: Explain how tissue fluid returns to the circulatory system. | 3 | At the venule end, the hydrostatic pressure has fallen. The plasma proteins lower the water potential of the blood, so water returns by osmosis. Excess tissue fluid drains into lymph vessels, which return it to the blood. | Hydrostatic pressure has fallen ; Plasma proteins lower water potential so water returns by osmosis ; Excess drains into lymph vessels | Saying proteins leave the blood ; Saying water is actively transported back |  | Explain means give reasons. One mark for each point.
+EV: established | Arteries and arterioles have thicker walls than veins and venules because they receive blood at far greater pressure; arteries have smaller lumens, which helps maintain pressure; elastic fibres let arteries expand as blood is pumped, then recoil, which helps maintain the pressure gradient; vasoconstriction and vasodilation in the arterioles distribute blood flow; veins have thin walls and large lumens, allowing more blood to flow with less resistance, and many contain valves; a small capillary may be a single layer of endothelial cells; arterioles branch into capillaries, where nutrients and wastes are exchanged, which join into venules (OpenStax Anatomy and Physiology 2e 20.1).
+EV: established | Hydrostatic pressure forces fluid out of the capillary, and osmotic pressure from the plasma proteins draws it back; at the arterial end capillary hydrostatic pressure is about 35 mm Hg against an osmotic pressure of about 25 mm Hg, so fluid leaves; at the venous end hydrostatic pressure has fallen to about 18 mm Hg, so fluid is reabsorbed; more fluid is filtered than reabsorbed, and the excess is picked up by lymphatic capillaries, which drain into veins (OpenStax Anatomy and Physiology 2e 20.3).
+EV: established | The slow rate of travel through the capillary beds, which reach almost every cell, assists exchange (OpenStax Biology 2e 40.4).
+EV: established | Mark points: a lower water potential of tissue fluid means less water returns to the blood by osmosis (AQA A-level Biology 7402/1 mark scheme, June 2023, question 09.6).
+T: Arteriole | A small artery whose smooth muscle controls blood flow into the capillaries
+T: Capillary bed | A network of capillaries between an arteriole and a venule
+T: Tissue fluid | Fluid formed from blood plasma that bathes the cells of a tissue
+T: Hydrostatic pressure | The pressure of the blood pushing on the walls of a vessel
+T: Lymph vessel | A thin-walled vessel that collects excess tissue fluid and returns it to the blood
+Q: Which vessels carry blood away from the heart? | Arteries.
+Q: What controls blood flow through an arteriole? | Smooth muscle in its wall.
+Q: Which vessels contain valves? | Veins.
+Q: How thick is a capillary wall? | One cell thick.
+Q: What forces fluid out at the arteriole end of a capillary? | Hydrostatic pressure.
+Q: Why does water return at the venule end? | Plasma proteins lower the water potential of the blood.
+Q: Where does excess tissue fluid go? | Into lymph vessels, then back to the blood.
+SUM: Arteries have thick, muscular, elastic walls for high pressure; veins have thin walls, wide lumens and valves.
+SUM: Arterioles control blood flow with smooth muscle.
+SUM: Capillaries are one cell thick, and capillary beds give a large surface area for exchange.
+SUM: Hydrostatic pressure forms tissue fluid; osmosis and the lymph vessels return it.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.4.1 "Mass transport in animals" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Anatomy and Physiology 2e, section 20.1 "Structure and Function of Blood Vessels" | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels
+SRC: OpenStax, Anatomy and Physiology 2e, section 20.3 "Capillary Exchange": hydrostatic and osmotic pressure; lymphatic return | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/20-3-capillary-exchange
+SRC: AQA, A-level Biology 7402/1 mark scheme, June 2023, question 09.6: tissue fluid and water potential | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74021-MS-JUN23.PDF
+
+## The heart and the cardiac cycle
+TIER: AI-checked
+S: Your heart beats all your life without your thinking about it, and on each circuit of your body your blood passes through it twice. This lesson describes the general pattern of circulation in a mammal, the structure of the human heart, and how pressure changes and valve movements during the cardiac cycle keep blood flowing one way.
+LV: A level · AS and A level
+O: Describe the pattern of blood circulation in a mammal, naming the main vessels of the heart, lungs and kidneys
+O: Describe the gross structure of the human heart and relate the thickness of its walls to the pressures they produce
+O: Explain how pressure changes open and close the valves during the cardiac cycle, and interpret pressure and volume data
+REQ: aqa-a-level-biology:3.3.4.1.a.2 @1,2,3
+REQ: aqa-a-level-biology:3.3.4.1.d.1 @3
+PRE: Blood vessels and tissue fluid
+H: The pattern of circulation @1
+HOOK: On one complete trip round your body, your blood passes through your heart twice: once on the way to the lungs, and once on the way to everything else.
+P: Mammals have a **double circulation**: blood goes through the heart **twice** in one full trip round the body.
+- The **pulmonary circulation** takes blood from the heart to the **lungs**, where it is oxygenated, and back to the heart.
+- The **systemic circulation** takes oxygenated blood from the heart to the rest of the **body**, and brings deoxygenated blood back.
+D: bio-circulation-al
+P: You need to name the vessels that carry blood into and out of the heart, the lungs and the kidneys, and the coronary arteries:
+- **Heart**: the **vena cava** brings deoxygenated blood from the body into the right atrium; the **aorta** carries oxygenated blood from the left ventricle to the body.
+- **Lungs**: the **pulmonary artery** carries deoxygenated blood from the right ventricle to the lungs; the **pulmonary vein** returns oxygenated blood to the left atrium.
+- **Kidneys**: the **renal artery** brings blood to each kidney; the **renal vein** takes it back towards the vena cava.
+- **Heart muscle**: the **coronary arteries** branch from the aorta and supply the heart muscle itself with oxygenated blood.
+!: "The heart muscle gets its oxygen from the blood inside its chambers." Heart muscle is supplied by its own vessels, the coronary arteries, which branch from the aorta.
+M1@1: Which vessel carries blood from the heart to the lungs? | The pulmonary artery | The pulmonary vein | The aorta | The vena cava | The pulmonary artery leaves the right ventricle, carrying deoxygenated blood to the lungs.
+SA1@1: Explain what is meant by a double circulation. | Blood goes through the heart twice in one full trip round the body. The pulmonary circulation takes blood to the lungs and back, and the systemic circulation takes it to the rest of the body and back. | Goes through the heart twice ; Pulmonary circulation to the lungs ; Systemic circulation to the rest of the body
+K: **Double circulation**: **pulmonary** (heart → lungs → heart) and **systemic** (heart → body → heart). **Vena cava**, **aorta**, **pulmonary artery** and **vein**, **renal artery** and **vein**, **coronary arteries**.
+H: The structure of the heart @2
+P: The heart has **four chambers**. The right side pumps deoxygenated blood to the lungs; the left side pumps oxygenated blood to the body.
+- The two **atria** at the top receive blood from the veins: the **right atrium** from the **vena cava**, the **left atrium** from the **pulmonary vein**.
+- The two **ventricles** below pump blood out into arteries: the **right ventricle** into the **pulmonary artery**, the **left ventricle** into the **aorta**.
+- A wall of muscle, the **septum**, separates the right and left sides, so oxygenated and deoxygenated blood don't mix.
+D: bio-gcse-heart-path
+P: **Valves** stop blood flowing backwards:
+- An **atrioventricular valve** lies between each **atrium** and its **ventricle**.
+- A **semilunar valve** lies at the base of the **aorta** and of the **pulmonary artery**.
+P: The walls differ in thickness because they produce different pressures. The **atria** have thin walls: they only push blood into the ventricles below. The **left ventricle** has a much **thicker** muscular wall than the right ventricle. Both ventricles pump the same volume of blood, but the left must produce a much **higher pressure** to push blood all round the systemic circulation.
+!: "The left ventricle is thicker because it pumps more blood." Both ventricles pump the same volume; the left is thicker because it must produce a higher pressure.
+M2@2: Why does the left ventricle have a thicker wall than the right ventricle? | It must produce a higher pressure | It pumps a larger volume of blood | It receives deoxygenated blood | It pumps blood only to the lungs | The left ventricle pumps blood round the whole systemic circulation, which needs a higher pressure.
+SA2@2: Describe the route blood takes through the right side of the heart. | Deoxygenated blood enters the right atrium from the vena cava. It passes through the atrioventricular valve into the right ventricle. The right ventricle pumps it through a semilunar valve into the pulmonary artery. | Vena cava into the right atrium ; Atrioventricular valve into the right ventricle ; Semilunar valve into the pulmonary artery
+K: **Atria** receive blood; **ventricles** pump it out. **Atrioventricular valves** between atria and ventricles; **semilunar valves** in the aorta and pulmonary artery. The **left ventricle** wall is **thickest**: highest pressure.
+H: The cardiac cycle @3
+P: The **cardiac cycle** is the sequence of events in one heartbeat. Contraction of a chamber is **systole**; relaxation is **diastole**. The **valves** are not moved by muscles: they open and close **passively**, because of **differences in blood pressure** on each side of them.
+- A valve **opens** when the pressure **behind** it is higher than the pressure in front of it.
+- A valve **closes** when the pressure **in front** of it becomes higher, pushing it shut.
+P: The cycle has three stages:
+- **Diastole**: atria and ventricles are relaxed. Blood from the veins fills the atria and flows on through the open **atrioventricular valves** into the ventricles. The **semilunar valves** are closed, because pressure in the arteries is higher than in the ventricles.
+- **Atrial systole**: the atria contract, raising their pressure and pushing the rest of the blood into the ventricles.
+- **Ventricular systole**: the ventricles contract. As ventricular pressure rises **above** atrial pressure, the **atrioventricular valves close**. When it rises **above** the pressure in the aorta and pulmonary artery, the **semilunar valves open** and blood is forced out, so the **volume** of blood in the ventricles falls. When the ventricles relax and their pressure falls **below** arterial pressure, the **semilunar valves close**.
+D: bio-cardiac-cycle-al
+P: To read a pressure graph, find where two lines **cross**: each crossing is a valve opening or closing. The time for one cycle gives the **heart rate**: a cycle of 0.8 s means 60 ÷ 0.8 = **75 beats per minute**. The volume pumped by one ventricle in a minute is the **cardiac output**: **cardiac output = heart rate × stroke volume**, where stroke volume is the volume pumped in one beat.
+!: "Muscles in the heart pull the valves open and shut." The valves move passively: they open and close because of differences in blood pressure.
+M3@3: When do the semilunar valves open? | When ventricular pressure exceeds arterial pressure | When atrial pressure exceeds ventricular pressure | When the ventricles relax | When ventricular pressure falls below atrial pressure | Ventricular pressure must rise above the pressure in the aorta or pulmonary artery to push the valve open.
+SA3@3: Explain how the atrioventricular valves close during the cardiac cycle. | The ventricles contract, so the pressure in the ventricles rises. When ventricular pressure becomes higher than atrial pressure, it pushes the atrioventricular valves shut. This stops blood flowing back into the atria. | Ventricles contract ; Ventricular pressure higher than atrial pressure ; Valves pushed shut ; Stops blood flowing back into the atria
+K: Valves move **passively**: higher pressure **behind** opens, higher pressure **in front** closes. **Ventricular systole**: AV valves **close**, then semilunar valves **open**. **Cardiac output = heart rate × stroke volume**.
+EXAM2#biology-u15-193-e1@1: Name the blood vessels that carry blood into and out of a kidney. | 2 | The renal artery carries blood into the kidney. The renal vein carries blood out of the kidney. | Renal artery carries blood into the kidney ; Renal vein carries blood out of the kidney | Saying the renal artery carries blood out of the kidney ; Naming the hepatic vessels |  | Name means give the names only. One mark for each vessel.
+EXAM2#biology-u15-193-e2@2: Explain why the wall of the left ventricle is thicker than the wall of the right ventricle. | 2 | The left ventricle pumps blood round the whole body. So it must produce a higher pressure, needing more muscle. | Pumps blood round the whole body ; Must produce a higher pressure | Saying the left ventricle pumps a larger volume ; Saying the left ventricle pumps blood to the lungs |  | Explain means give a reason. One mark for each point.
+EXAM3#biology-u15-193-e3@3: Explain how the semilunar valve in the aorta opens and closes during the cardiac cycle. | 3 | The left ventricle contracts and its pressure rises above the pressure in the aorta, so the valve opens. When the ventricle relaxes, its pressure falls below the pressure in the aorta. So the valve closes, stopping blood flowing back into the ventricle. | Ventricle pressure rises above aortic pressure so the valve opens ; Ventricle pressure falls below aortic pressure ; Valve closes, stopping blood flowing back into the ventricle | Saying muscles open and close the valve ; Confusing the semilunar and atrioventricular valves |  | Explain means give reasons. One mark for each point.
+EV: established | Blood flows in two circuits, the pulmonary circulation through the lungs and the systemic circulation through the rest of the body, which is called double circulation; the mammalian circulatory system also has a coronary circuit, served by vessels from the aorta, which supplies the heart (OpenStax Biology 2e 40.1 and 40.3).
+EV: established | The heart has two atria and two ventricles; the left ventricle's muscle is much thicker than the right's, because, although both pump the same amount of blood, the left must produce a much greater pressure to overcome the resistance of the systemic circuit; atrioventricular valves lie between the atria and ventricles, and semilunar valves at the bases of the pulmonary trunk and aorta (OpenStax Anatomy and Physiology 2e 19.1).
+EV: established | In the cardiac cycle, contraction is systole and relaxation diastole; during diastole blood flows into the atria and through the open atrioventricular valves into the ventricles while the semilunar valves are closed; atrial systole pumps blood into the ventricles; in ventricular systole the rise in ventricular pressure closes the atrioventricular valves, and once it exceeds the pressure in the pulmonary trunk and aorta the semilunar valves open and blood is ejected (OpenStax Anatomy and Physiology 2e 19.3).
+EV: established | Cardiac output is the volume of blood pumped by each ventricle in one minute, and equals heart rate multiplied by stroke volume (OpenStax Anatomy and Physiology 2e 19.4).
+T: Double circulation | A circulation in which blood goes through the heart twice in one full trip round the body
+T: Coronary arteries | Arteries branching from the aorta that supply the heart muscle with blood
+T: Atrioventricular valve | A valve between an atrium and a ventricle
+T: Semilunar valve | A valve at the base of the aorta or the pulmonary artery
+T: Systole | Contraction of the heart muscle in a chamber
+T: Diastole | Relaxation of the heart muscle, when the chambers fill with blood
+T: Cardiac output | The volume of blood pumped by one ventricle in one minute: heart rate × stroke volume
+Q: Which vessel brings deoxygenated blood from the body to the heart? | The vena cava.
+Q: Which vessels supply the heart muscle with blood? | The coronary arteries.
+Q: Which chamber has the thickest wall? | The left ventricle.
+Q: Where are the semilunar valves? | At the bases of the aorta and the pulmonary artery.
+Q: What makes the valves open and close? | Differences in blood pressure on each side of them.
+Q: What happens to the AV valves when ventricular pressure rises above atrial pressure? | They close.
+Q: How do you calculate cardiac output? | Heart rate × stroke volume.
+SUM: Mammals have a double circulation: pulmonary and systemic.
+SUM: The atria receive blood and the ventricles pump it; the left ventricle's wall is thickest.
+SUM: Valves open and close passively, because of pressure differences, so blood flows one way.
+SUM: In ventricular systole the AV valves close, then the semilunar valves open; cardiac output = heart rate × stroke volume.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.4.1 "Mass transport in animals" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 40.3 "Mammalian Heart and Blood Vessels": circuits and the coronary circulation | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels
+SRC: OpenStax, Anatomy and Physiology 2e, section 19.1 "Heart Anatomy": chambers, valves and ventricle walls | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy
+SRC: OpenStax, Anatomy and Physiology 2e, section 19.3 "Cardiac Cycle": systole, diastole and valve movements | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle
+SRC: OpenStax, Anatomy and Physiology 2e, section 19.4 "Cardiac Physiology": cardiac output | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology
+
+## Cardiovascular disease and risk factors
+TIER: AI-checked
+S: Diseases of the heart and blood vessels are among the commonest causes of death, and many studies try to find out what raises the risk. This lesson explains how fatty plaques can block the coronary arteries, how to analyse data on risk factors and on how common cardiovascular disease is, and how to weigh studies whose findings disagree.
+LV: A level · AS and A level
+O: Describe how a blocked coronary artery affects the heart muscle, and name risk factors for cardiovascular disease
+O: Analyse and interpret data on risk factors and how common cardiovascular disease is
+O: Evaluate conflicting evidence about a risk factor, telling correlations from causal relationships
+REQ: aqa-a-level-biology:3.3.4.1.d.2 @1,2
+REQ: aqa-a-level-biology:3.3.4.1.d.3 @3
+REQ: aqa-a-level-biology:3.3.4.1.d.4 @3
+PRE: The heart and the cardiac cycle
+H: Blocked arteries and risk factors @1
+HOOK: The heart pumps blood to every organ, but its own muscle depends on two narrow arteries. A blockage in one of them can stop part of the heart working.
+P: **Cardiovascular disease** (CVD) is disease of the heart and blood vessels. Many cases begin with **atherosclerosis**: a build-up of **fatty plaque**, containing cholesterol, white blood cells and connective tissue, in the wall of an artery. The plaque narrows the artery and makes it less flexible.
+D: bio-gcse-coronary-arteries
+P: The **coronary arteries** branch from the **aorta** and supply the **heart muscle** with oxygenated blood. If **fatty material** narrows a coronary artery, the heart muscle beyond it gets too little blood. The **lack of oxygen** can cause chest pain, and a complete blockage causes a **heart attack** (myocardial infarction): part of the heart muscle dies.
+P: A **risk factor** increases the chance of getting a disease. Well-documented risk factors for CVD include:
+- **age** and **family history**;
+- **smoking**;
+- **high blood pressure** (hypertension);
+- high levels of **lipids**, such as **LDL cholesterol**, in the blood;
+- **obesity**, **diabetes**, **lack of exercise** and **high alcohol** consumption.
+!: "If you have a risk factor, you will get cardiovascular disease." A risk factor only raises the chance: many people with one never get CVD, and some people with none do.
+M1@1: Why can a narrowed coronary artery damage the heart? | The heart muscle beyond it gets too little oxygen | The heart chambers fill with fatty plaque | The valves can no longer close properly | Blood flows backwards into the atria | The coronary arteries supply the heart muscle, so a narrowing starves the muscle beyond it of oxygen.
+SA1@1: Explain how atherosclerosis in a coronary artery can cause a heart attack. | Fatty plaque builds up in the artery wall and narrows the artery. Less blood reaches the heart muscle beyond it, so the muscle gets too little oxygen. If the artery is blocked completely, part of the heart muscle dies. | Fatty plaque narrows the artery ; Less blood reaches the heart muscle ; Too little oxygen ; Part of the heart muscle dies
+K: **Atherosclerosis**: **fatty plaque** narrows arteries. A blocked **coronary artery** starves the **heart muscle** of oxygen: a **heart attack**. Risk factors include **age**, **smoking**, **high blood pressure** and high blood **LDL cholesterol**.
+H: Analysing data on risk factors @2
+P: **Incidence** is the number of new cases of a disease in a population over a set time. To compare groups of different sizes, incidence and death rates are usually given **per 100 000 people per year**.
+D: bio-cvd-age-al
+P: When you analyse a graph like this:
+- Describe each **trend**: in both groups, the death rate **rises with age**, so age is a risk factor.
+- **Compare** the groups: at every age the rate is **higher in smokers**, so smoking is also a risk factor.
+- Quote **values**: at 65, about 500 per 100 000 in smokers and about 220 in non-smokers.
+- **Process** the data: 500 ÷ 220 ≈ **2.3**, so in this example the death rate in smokers aged 65 is about 2.3 times greater.
+P: Risk factors often occur together. A smoker may also have high blood pressure, for example. So when two groups are compared, ask whether they differ in **other risk factors** too.
+!: "A death rate per 100 000 means 100 000 people were studied." It is a rate: the number of deaths is scaled to show how many there would be in every 100 000 people.
+M2@2: Why are CVD death rates often given per 100 000 people per year? | So groups of different sizes can be compared | To show that the risk factor causes the deaths | Because every study includes 100 000 people | To remove the effect of age on the results | Converting to a rate lets populations of different sizes be compared fairly.
+SA2@2: Use the graph to explain why age and smoking are both risk factors for coronary heart disease. | In both groups the death rate rises with age. At every age the death rate is higher in smokers than in non-smokers. | Death rate rises with age ; Rises in both groups ; Higher in smokers ; At every age
+K: Compare **rates per 100 000** so group size doesn't matter. Describe the **trend**, **compare** groups, quote **values** and **process** them, e.g. as a ratio. Look for **other risk factors** that differ between groups.
+H: Conflicting evidence, correlation and cause @3
+P: Different studies of the same risk factor sometimes reach **conflicting** conclusions. To decide which to trust, compare how each was done:
+- **Sample size**: a larger sample is more likely to be representative and less affected by chance. With a small sample, the result may be due to chance; and volunteers may not be representative of the whole population.
+- **Matching**: were the groups similar in **age**, **sex** and **other risk factors**, or were these variables controlled?
+- **Data collection**: were measurements taken directly, or did people **report** their own diet or habits, which may be inaccurate?
+- **Duration**: CVD develops over years, so short studies may miss effects.
+- **Statistics**: was a **statistical test** used to show that a difference is significant, not due to chance?
+- **Reliability and bias**: have other scientists **repeated** the study and found the same? Has it been **peer reviewed**? Who **funded** it?
+D: bio-cvd-scatter-al
+P: A **correlation** shows that two variables change together, like blood pressure and CVD deaths here. It is not proof of a **causal relationship**: another variable linked to both could be the real cause, or the link could be chance. Evidence for a cause comes from a known **mechanism** and from studies that **control** other variables. A causal relationship is strongest when several kinds of evidence agree.
+!: "If two studies disagree, the more recent one must be right." Judge each study by its method, such as its sample size, controls and statistics, not by its date.
+M3@3: Which feature makes a study of a risk factor most reliable? | Large sample, matched for other risk factors | A small sample studied in great detail | People reporting their own risk factors | Results that have not yet been repeated | A large, matched sample reduces the effect of chance and of other variables.
+SA3@3: Explain why a correlation between blood pressure and CVD deaths doesn't show that high blood pressure causes CVD. | Another variable, linked to both, could be the real cause. The correlation could also be due to chance. A correlation only shows that the variables change together. | Another variable could be the cause ; Could be due to chance ; Only shows the variables change together
+K: Weigh conflicting studies by **sample size**, **matching** of groups, **data collection**, **duration**, **statistics**, repeats and possible **bias**. A **correlation** isn't a **cause**; a **mechanism** and controlled studies support one.
+EXAM3#biology-u15-194-e1@1: Explain how atherosclerosis can lead to a heart attack. | 3 | Fatty plaque narrows a coronary artery. Less blood reaches the heart muscle, so it gets too little oxygen. If the artery is blocked, part of the heart muscle dies. | Fatty plaque narrows a coronary artery ; Heart muscle gets too little oxygen ; Part of the heart muscle dies | Saying the plaque forms inside the heart chambers ; Saying the heart muscle gets oxygen from blood in its chambers |  | Explain means give the steps with reasons. One mark for each point.
+EXAM2#biology-u15-194-e2@2: Calculate how many times greater the death rate is in smokers than in non-smokers at age 65, if the rates are 500 and 220 per 100 000 per year. | 2 | Divide the rate in smokers by the rate in non-smokers: 500 ÷ 220 = 2.27. So the rate in smokers is about 2.3 times greater. | Divide the rate in smokers by the rate in non-smokers ; About 2.3 times greater | Dividing 220 by 500 ; Subtracting the rates instead of dividing |  | Calculate means work out a value. One mark for the working, one for the answer.
+EXAM3#biology-u15-194-e3@3: Evaluate a claim from a study of 40 volunteers that a food supplement reduces the risk of CVD. | 3 | It is a small sample, so the result may be due to chance. The volunteers may not be representative of the population. Other risk factors may not have been controlled, and no statistical test is mentioned. | Small sample, so result may be due to chance ; Volunteers may not be representative ; Other risk factors not controlled or no statistical test | Saying the study proves the supplement works ; Saying a small sample is always more accurate |  | Evaluate means give points for and against. One mark for each point.
+EV: established | Atherosclerosis is a build-up of plaque, a fatty material including cholesterol, connective tissue, white blood cells and some smooth muscle cells, in the walls of arteries, which obstructs blood flow and decreases the flexibility of the vessels; well-documented risk factors include smoking, family history, hypertension, obesity, diabetes, high alcohol consumption, lack of exercise, stress, and high levels of lipids in the blood (OpenStax Biology 2e 40.3).
+EV: established | Blockage of a coronary artery by atherosclerotic plaque can cause myocardial infarction, the death of cardiac muscle tissue, commonly known as a heart attack; slowed blood flow and oxygen deprivation cause the pain of angina; risk factors include age, smoking, high LDL and low HDL, hypertension, diabetes, obesity, lack of exercise and excessive alcohol (OpenStax Anatomy and Physiology 2e 19.1).
+EV: established | The two graphs use made-up example data, labelled as such, for practice in analysing data; no real incidence figures are quoted.
+T: Cardiovascular disease | Disease of the heart and blood vessels
+T: Atherosclerosis | A build-up of fatty plaque in the wall of an artery, narrowing it
+T: Heart attack | Death of part of the heart muscle when its blood supply is blocked; myocardial infarction
+T: Incidence | The number of new cases of a disease in a population over a set time
+T: Causal relationship | A relationship in which a change in one variable produces a change in another
+Q: What is atherosclerosis? | A build-up of fatty plaque in the wall of an artery.
+Q: Which arteries supply the heart muscle? | The coronary arteries.
+Q: Name three risk factors for CVD. | Any three of: age, family history, smoking, high blood pressure, high blood lipids, obesity, diabetes, lack of exercise, high alcohol.
+Q: Why are rates given per 100 000 people? | To compare groups of different sizes.
+Q: Name two features of a reliable study. | Any two of: large sample, matched groups, controlled variables, a statistical test, repeated results.
+Q: Does a correlation prove a cause? | No: another variable or chance may explain it.
+SUM: Fatty plaque can narrow a coronary artery, starving the heart muscle of oxygen.
+SUM: Risk factors such as age, smoking and high blood pressure raise the chance of CVD.
+SUM: Compare rates per 100 000, describe trends, quote values and process them.
+SUM: Judge conflicting studies by their methods; a correlation alone doesn't prove a cause.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.4.1 "Mass transport in animals" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 40.3 "Mammalian Heart and Blood Vessels": atherosclerosis and its risk factors | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels
+SRC: OpenStax, Anatomy and Physiology 2e, section 19.1 "Heart Anatomy": coronary arteries and myocardial infarction | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy
+
+## Required practical 5: dissecting a heart
+TIER: AI-checked
+S: In this required practical you dissect an organ from a gas exchange or mass transport system. This lesson follows AQA's example, a sheep's heart: how to dissect it safely, what to look for and how to explain what you find, and how to record the dissection with labels and a drawing.
+LV: A level · AS and A level
+O: Dissect a mammalian heart safely, using instruments correctly and disposing of materials properly
+O: Identify the main structures of the heart in a dissection and relate them to their functions
+O: Record a dissection with pin labels, a photograph or a labelled body-plan drawing
+REQ: aqa-a-level-biology:3.3.4.1.RP5 @1,2,3
+PRE: The heart and the cardiac cycle
+H: Dissecting safely @1
+HOOK: The valves in a sheep's heart still work after it has been removed: run water in at the top and you can watch them close.
+P: In AQA's example, each student is given a **sheep's heart**, a dissecting tray and board, **dissecting instruments** (a **scalpel**, scissors and mounted needles), labels and pins, and a beaker of **disinfectant**. A heart from an abattoir is better than one from a butcher's shop, because more of the arteries, veins and atria are likely to be present.
+D: bio-heart-dissection-al
+P: The method follows the order in the diagram:
+- Before cutting, examine the outside and find the **coronary arteries**.
+- Run water into the top of the heart to see the valves in the aorta and pulmonary artery close; squeeze gently so they open and the water comes out.
+- Cut down each side to open the atria and ventricles.
+- Label the parts you can identify with **pin flags**, then photograph or draw the dissection.
+P: Safety and hygiene matter at every step:
+- Wear a **lab coat**, and cover any cuts on your skin with a **waterproof dressing**.
+- Carry a scalpel with the **blade protected** or pointing down, and **cut away from your body**, onto a **hard surface** such as the dissecting board.
+- Afterwards, put instruments in **disinfectant**, put the heart, gloves and paper towels in the disposal bag, disinfect the board and bench, and **wash your hands** thoroughly.
+!: "Wearing gloves is the main safety precaution." The biggest risk is a cut from a sharp instrument: carry and use the scalpel safely, and wash your hands and disinfect instruments and surfaces afterwards.
+M1@1: Which is a safe way to use a scalpel in a dissection? | Cut away from your body, onto the board | Cut towards you, so you can see the blade | Cut while holding the heart in your hand | Carry the scalpel with the blade pointing up | Cutting away from your body, onto a hard surface, keeps the blade away from your hands.
+SA1@1: Give two ways to reduce the risk of infection after a heart dissection. | Put the instruments in disinfectant and disinfect the board and bench. Wash your hands thoroughly afterwards. | Instruments in disinfectant ; Disinfect the board and bench ; Wash your hands
+K: Examine the outside, test the **valves** with water, cut open each side, then **label**. **Scalpel**: blade protected, cut **away from your body** onto the **board**. Afterwards: **disinfect**, dispose of the heart in the bag, **wash your hands**.
+H: What to look for @2
+P: Use your knowledge of the heart to identify what you see. The external view shows the **aorta**, the **pulmonary artery** and the **coronary arteries**. If you push a dissecting needle up behind the atrioventricular valves, you can see that the aorta and pulmonary artery **cross over** as they leave the heart.
+D: bio-gcse-heart-path
+P: Inside, look for:
+- The **atrioventricular valves**: thin flaps held by **tendinous cords**. The cords are strong: you can lift the heart by hanging one over a needle. When the ventricles contract, the cords stop the valve flaps being forced back into the atria.
+- The **ventricle walls**: the **left ventricle** wall is much **thicker** than the **right ventricle** wall, because it must produce a higher pressure to pump blood round the whole body.
+- The **atria**: their walls are much **thinner** than those of the ventricles, because they only need to push blood into the ventricles below.
+- The **semilunar valves** at the bases of the aorta and pulmonary artery, which you saw close when water was run in from above.
+!: "The thickest wall is the right ventricle, because it is on the side nearest the lungs." The left ventricle wall is thickest, because it pumps blood round the whole systemic circulation at a higher pressure.
+M2@2: When water is run into the aorta from above, the valve at its base closes. Which valve is this? | A semilunar valve | An atrioventricular valve | A tendinous cord | A coronary artery | Semilunar valves at the bases of the aorta and pulmonary artery close when the pressure above them is higher.
+SA2@2: Explain why the walls of the atria are thinner than the walls of the ventricles. | The atria only push blood into the ventricles below them, which needs only a low pressure. The ventricles must pump blood out of the heart at a higher pressure. | Atria only push blood into the ventricles ; Low pressure needed ; Ventricles pump blood out at a higher pressure
+K: Outside: **aorta**, **pulmonary artery** (they **cross over**), **coronary arteries**. Inside: thin **AV valves** on **tendinous cords**; **left ventricle** wall thickest; **atria** thin; **semilunar valves** close when water is run in.
+H: Recording the dissection @3
+P: You can record the dissection by labelling the parts with **pin flags**, so that your labels are legible as you look down on it, and taking a **photograph**. Or you can make a **body-plan drawing**: a lifelike drawing of the main parts exposed by the dissection. It is better to draw a small area carefully than the whole heart poorly.
+D: bio-gcse-drawing-rules
+P: AQA's rules for biological drawings:
+- Draw in sharp **pencil**, with clear outlines and **no colouring or shading**.
+- Keep the **relative sizes** of the structures accurate; add a note if any size has been exaggerated.
+- Use label lines that **don't cross** or cover the drawing, with brief notes about functions where needed.
+- Give the drawing a **title**, and show the real size or the **magnification**.
+!: "Shading makes a biological drawing more realistic and better." Biological drawings use clear outlines only, with no shading or colouring.
+M3@3: Which feature should a body-plan drawing of a dissected heart have? | Clear pencil outlines with no shading | Colour to show oxygenated blood | Label lines that cross for compactness | Shading to show the thickness of the walls | AQA's drawing rules call for clear outlines in pencil, with no colouring or shading.
+SA3@3: Give three features of a good body-plan drawing of a dissection. | It is drawn in pencil, with clear outlines and no shading. Its label lines don't cross the drawing. It has a title and shows the real size or magnification. | Pencil with no shading ; Label lines don't cross ; Title ; Real size or magnification
+K: Record with **pin flags** and a **photograph**, or a **body-plan drawing**: **pencil**, no **shading**, accurate relative sizes, label lines that **don't cross**, a **title** and the **magnification** or real size.
+EXAM2#biology-u15-195-e1@1: Describe two precautions when using a scalpel to dissect a heart. | 2 | Cut away from your body, onto a hard surface such as the dissecting board. Carry the scalpel with the blade protected or pointing down. | Cut away from your body onto a hard surface ; Carry with the blade protected | Saying wear gloves without a reason ; Saying take care without saying how |  | One mark for each precaution.
+EXAM2#biology-u15-195-e2@2: Suggest why the atrioventricular valves are attached to tendinous cords. | 2 | When the ventricles contract, the pressure in them rises. The cords stop the valve flaps being forced back into the atria, so blood doesn't flow back into the atria. | Stop the valve flaps being forced back ; So blood doesn't flow back into the atria | Saying the cords open the valves ; Saying the cords pump blood |  | Suggest means apply your knowledge. One mark for each point.
+EXAM3#biology-u15-195-e3@3: Explain how to make a body-plan drawing of a dissected heart. | 3 | Draw in pencil, with clear outlines and no shading, keeping relative sizes accurate. Use label lines that don't cross the drawing. Give it a title and show the real size or magnification. | Pencil with no shading ; Label lines that don't cross ; Title and real size or magnification | Saying colour the parts ; Saying shade to show depth |  | Explain means say what to do and why. One mark for each point.
+EV: established | AQA's example for this practical: a sheep's heart, dissecting tray and board, instruments (scalpel, scissors, mounted needles), labels and pins, disinfectant; examine the outside and find the coronary arteries; run water into the top to see the valves in the aorta and pulmonary arteries close, and squeeze to open them; cut down each side; look for the tendinous cords and lift the heart by one over a needle; the atrioventricular valves are thin; compare the ventricle walls; atrial walls are much thinner; the aorta and pulmonary arteries cross over; label with pin flags and photograph; hearts from an abattoir are better than from a butcher's shop, as more of the vessels and atria are likely to be present; wear lab coats, cover cuts with waterproof dressings, wash hands, put instruments in disinfectant, dispose of the heart in a bag (AQA A-level Biology practical handbook, required practical 5).
+EV: established | AQA's biological drawing guidance: pencil with a sharp point; outlines with no colouring or shading; accurate relative sizes; label lines that do not cross or obscure the drawing; a title and the real size or magnification; a body-plan drawing shows the main dissected parts as they really look, and drawing a small area carefully beats drawing everything poorly (AQA A-level Biology practical handbook).
+EV: established | Mark points for safe use of a scalpel: carry it with the blade protected; cut away from the body; cut onto a hard surface; disinfect or dispose of the used blade as instructed (AQA AS Biology 7401/2 mark scheme, June 2022, question 06.1). Disinfect instruments and surfaces; wash hands; dispose of the organ in a bag (AQA A-level Biology 7402/1 mark scheme, November 2021, question 04.3).
+EV: established | Strong strands of connective tissue, the chordae tendineae, attach each atrioventricular valve flap; if they break, a cusp can be forced backward (prolapse), and the valve fails to close properly (OpenStax Anatomy and Physiology 2e 19.1).
+T: Tendinous cords | Strong strands that hold the atrioventricular valve flaps and stop them being forced back into the atria
+T: Body-plan drawing | A lifelike drawing of the main parts exposed by a dissection
+T: Scalpel | A small, very sharp knife used for dissection
+Q: Which organ is used in AQA's example for this practical? | A sheep's heart.
+Q: What should you find on the outside of the heart before cutting? | The coronary arteries.
+Q: What happens when water is run into the aorta from above? | The semilunar valve closes.
+Q: What holds the atrioventricular valves? | Tendinous cords.
+Q: Which chamber has the thickest wall? | The left ventricle.
+Q: Which direction should you cut with a scalpel? | Away from your body, onto a hard surface.
+Q: Should a biological drawing be shaded? | No: clear pencil outlines only.
+SUM: Dissect a sheep's heart: examine the outside, test the valves with water, then cut open each side.
+SUM: Use a scalpel safely, and disinfect, dispose of the heart and wash your hands afterwards.
+SUM: Identify the valves, tendinous cords and walls, and explain why the left ventricle wall is thickest.
+SUM: Record the dissection with pin flags and a photograph, or a pencil body-plan drawing.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.4.1, required practical 5 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 5 (heart dissection) and "Biological drawing" | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
+SRC: AQA, AS Biology 7401/2 mark scheme, June 2022, question 06.1: safe use of a scalpel | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74012-MS-JUN22.PDF
+SRC: AQA, A-level Biology 7402/1 mark scheme, November 2021, question 04.3: dissection hygiene | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74021-MS-NOV21.PDF
+SRC: OpenStax, Anatomy and Physiology 2e, section 19.1 "Heart Anatomy": chordae tendineae | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy
+
+## Transport in the xylem
+TIER: AI-checked
+S: A tall tree lifts water many metres from its roots to its leaves without a pump and without using ATP. This lesson describes how the structure of xylem suits it for carrying water, explains the cohesion-tension theory, and looks at the evidence for it, including what happens when the water column breaks.
+LV: A level · AS and A level
+O: Describe how the structure of xylem vessels suits them for transporting water in the stem and leaves
+O: Explain how evaporation, tension and cohesion move water up the xylem
+O: Use evidence such as cavitation and potometer readings to evaluate the cohesion-tension theory, telling correlation from cause
+REQ: aqa-a-level-biology:3.3.4.2.a.1 @1,2,3
+REQ: aqa-a-level-biology:3.3.4.2.b.1 @3
+PRE: Gas exchange in leaves and xerophytes
+H: The structure of xylem @1
+HOOK: Water reaches the top leaves of a tall tree through tubes made of cells that are no longer alive.
+P: **Xylem** is the tissue that carries **water** and **mineral ions** up through the stem and into the leaves. Water is carried in **xylem vessels**, made of cells called **vessel elements** joined end to end:
+- The vessel elements are **dead** when mature, with no cytoplasm, so they form **hollow tubes**.
+- There is **no end wall** between them, or only a perforated one, so the vessel is a **continuous tube** and the water forms an **unbroken column**.
+- Their walls are thickened with **lignin**, which strengthens them so they don't collapse under tension, and makes them waterproof.
+- **Pits** in the walls, where the thick secondary wall is missing, let water move sideways between vessels.
+D: bio-xylem-vessel
+!: "Xylem vessels are living cells that pump water upwards." Mature vessel elements are dead, hollow tubes; water is pulled up passively, without ATP.
+M1@1: Why do xylem vessels have no end walls between the vessel elements? | So water forms an unbroken column | So the cells can divide to make more xylem | So sugars can be actively loaded | So the vessel can contract and pump water | Without end walls, the vessel is a continuous tube, so the water column is unbroken.
+SA1@1: Explain how the structure of a xylem vessel suits it for transporting water. | The cells are dead and hollow, with no end walls, forming a continuous tube, so the water column is unbroken. The walls are thickened with lignin, which strengthens them so the vessel doesn't collapse. | Dead and hollow ; No end walls ; Water column is unbroken ; Lignin strengthens the walls
+K: **Xylem vessels**: **dead**, **hollow** vessel elements with **no end walls**, forming an **unbroken column** of water. **Lignin** strengthens and waterproofs the walls; **pits** let water move sideways.
+H: The cohesion-tension theory @2
+P: Water moves through a plant from the soil, up the xylem, and out of the leaves: the **transpiration stream**.
+D: bio-gcse-transpiration-stream
+P: Water enters each **root hair cell** from the soil, travels up the **xylem**, moves into the **mesophyll cells** of the leaf, and leaves as **water vapour** through each **stoma**. The **cohesion-tension theory** explains how water is pulled up:
+- Water **evaporates** from the wet walls of the mesophyll cells, and the vapour diffuses out of the leaf through the stomata: **transpiration**.
+- Water is drawn from the xylem into the mesophyll cells to replace it. This **pulls** on the water in the xylem, putting the column under **tension**.
+- Water molecules are held together by **hydrogen bonds**: **cohesion**. So the whole **column of water** is pulled up as one unbroken column.
+- Water also sticks to the xylem walls by **adhesion**.
+- More water enters the roots from the soil to replace the water that moved up.
+D: bio-cohesion-tension-al
+P: Transpiration is **passive**: the plant doesn't use ATP to move water. The energy comes from the evaporation of water at the leaves.
+!: "Root pressure pushes water to the top of tall trees." In the cohesion-tension theory, water is pulled from above by tension created when water evaporates from the leaves.
+M2@2: What holds the water molecules together in a column in the xylem? | Hydrogen bonds between water molecules | Covalent bonds between water molecules | Lignin in the xylem walls | ATP produced by the xylem cells | Cohesion comes from hydrogen bonds between water molecules, so the column doesn't break.
+SA2@2: Explain how water moves up the xylem by the cohesion-tension theory. | Water evaporates from the leaves. This creates tension in the xylem, pulling water up. Hydrogen bonds between water molecules give cohesion, so water is pulled up as a continuous column. | Water evaporates from the leaves ; Creates tension in the xylem ; Hydrogen bonds give cohesion ; Pulled up as a continuous column
+K: **Evaporation** from the leaves creates **tension** in the xylem. **Cohesion** (hydrogen bonds) pulls water up as a **continuous column**; **adhesion** holds it to the walls. It is **passive**: no ATP.
+H: Evidence for the theory @3
+P: Several observations fit the cohesion-tension theory:
+- If a gas bubble forms in a xylem vessel (**cavitation**), the column of water breaks. The break, an **embolism**, stops water moving through that vessel. This fits the idea that water moves as one continuous column under tension.
+- The **taller** the plant, the **greater** the tension needed to pull water up, and the more cavitation events occur.
+- At night, when the stomata close and transpiration stops, water is held in the stem and leaves by **adhesion** and **cohesion**.
+P: A **potometer** measures how fast a **leafy shoot** takes up water. The shoot is sealed into a **reservoir** of water that leads to a **capillary tube**. As the shoot takes up water, an **air bubble** moves along the capillary tube, and its distance along the **scale** in a set time gives the rate.
+D: bio-gcse-potometer
+P: A potometer measures water **uptake**, not water **loss**: a little of the water taken up is used in the plant, for example in photosynthesis. If uptake rises whenever transpiration rises, that is a **correlation**. It fits the theory, but on its own it doesn't show that transpiration **causes** the uptake; a known **mechanism**, here evaporation creating tension, supports a causal relationship.
+!: "A potometer measures how much water a plant loses." It measures water uptake, which is close to, but not the same as, the rate of water loss.
+M3@3: What happens when a gas bubble forms in a xylem vessel? | The water column breaks and flow stops | The water column moves up much faster | The vessel fills with sucrose solution | The stomata open wider to let water in | Cavitation breaks the continuous column, so water can no longer be pulled up that vessel.
+SA3@3: Explain why an embolism in a xylem vessel supports the cohesion-tension theory. | A gas bubble breaks the column of water, and water stops moving through that vessel. This fits the theory that water is pulled up as a continuous column under tension. | Gas bubble breaks the column ; Water stops moving ; Continuous column under tension
+K: **Cavitation** breaks the column (an **embolism**), stopping flow: evidence for a **continuous column** under **tension**. A **potometer** measures **uptake**, not loss. A **correlation** isn't a **cause**; a **mechanism** supports one.
+EXAM3#biology-u15-196-e1@1: Explain how the structure of xylem vessels is related to their function. | 3 | They have no end walls, so the water column is unbroken. They are dead and hollow, so there is nothing to slow the flow. Lignin strengthens the walls, so the vessels don't collapse under tension. | No end walls so water column unbroken ; Dead and hollow ; Lignin strengthens the walls | Saying xylem cells use ATP to pump water ; Saying lignin lets water through the walls |  | Explain means link each feature to its function. One mark for each.
+EXAM3#biology-u15-196-e2@2: Explain how water moves up the xylem in a tall tree. | 3 | Water evaporates from the leaves, which creates tension in the xylem. Hydrogen bonds between water molecules give cohesion. So water is pulled up as a continuous column. | Evaporation creates tension ; Hydrogen bonds give cohesion ; Pulled up as a continuous column | Saying water is pushed up by root pressure ; Saying the xylem actively transports water |  | Explain means give reasons. One mark for each point.
+EXAM2#biology-u15-196-e3@3: Suggest why the rate of water uptake measured by a potometer is not the same as the rate of transpiration. | 2 | Some of the water taken up is used by the plant, for example in photosynthesis. So a potometer measures uptake, not water loss. | Some water is used by the plant ; Measures uptake, not water loss | Saying a potometer measures water loss directly ; Saying no water is used by the plant |  | Suggest means apply your knowledge. One mark for each point.
+EV: established | Tracheids and vessel elements conduct water and are dead at maturity; their secondary cell walls are thickened with lignin; vessel elements are joined by perforation plates at their end walls; water moves between tracheids through pits, where secondary walls are absent (OpenStax Biology 2e 30.2).
+EV: established | Transpiration is the evaporation of water at the leaf surface, which creates a negative pressure, a tension, that pulls water up from the roots; water evaporates from mesophyll cells into the leaf's internal air space; water is held by adhesion to the xylem walls and cohesion between water molecules, the cohesion-tension theory; transpiration is passive and does not need ATP; gas bubbles (cavitation) interrupt the continuous stream, causing an embolism; the taller the tree, the greater the tension and the more cavitation events (OpenStax Biology 2e 30.5).
+EV: established | Water molecules attract each other by hydrogen bonds, giving water its cohesive properties (OpenStax Biology 2e 2.2).
+EV: established | Mark points: no end walls allow an unbroken water column; cohesion from hydrogen bonds between water molecules; evaporation or transpiration creates tension (AQA A-level Biology 7402/1 mark scheme, June 2023, question 02.3).
+T: Xylem vessel | A tube of dead, hollow vessel elements with no end walls and lignified walls, carrying water
+T: Lignin | A substance that thickens and strengthens xylem walls and makes them waterproof
+T: Cohesion | The attraction between water molecules, due to hydrogen bonds
+T: Tension | A pulling force on the water column in the xylem, caused by evaporation from the leaves
+T: Cavitation | The formation of a gas bubble in a xylem vessel, which breaks the water column
+Q: What does xylem transport? | Water and mineral ions.
+Q: Why don't xylem vessels collapse under tension? | Their walls are strengthened with lignin.
+Q: What creates the tension in the xylem? | Evaporation of water from the leaves.
+Q: What causes cohesion between water molecules? | Hydrogen bonds.
+Q: Does transpiration use ATP? | No: it is passive.
+Q: What does a potometer measure? | The rate of water uptake by a leafy shoot.
+SUM: Xylem vessels are dead, hollow tubes with no end walls and lignified walls.
+SUM: Evaporation from the leaves creates tension that pulls water up the xylem.
+SUM: Cohesion, from hydrogen bonds, keeps the water column continuous.
+SUM: Cavitation breaks the column; a potometer measures uptake, a correlate of transpiration.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.4.2 "Mass transport in plants" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 30.2 "Stems": xylem structure | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/30-2-stems
+SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": cohesion-tension and cavitation | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
+SRC: OpenStax, Biology 2e, section 2.2 "Water": hydrogen bonds and cohesion | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/2-2-water
+SRC: AQA, A-level Biology 7402/1 mark scheme, June 2023, question 02.3: water movement in xylem | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74021-MS-JUN23.PDF
+
+## Translocation in the phloem
+TIER: AI-checked
+S: Sugar made in the leaves must reach roots, growing shoots and developing seeds, sometimes metres away. This lesson describes phloem, explains the mass flow hypothesis for how sugars are moved, and shows how ringing and radioactive tracer experiments are used as evidence, including the evidence for and against mass flow.
+LV: A level · AS and A level
+O: Describe how phloem carries organic substances, and the roles of sieve tube elements and companion cells
+O: Explain the mass flow hypothesis for translocation from source to sink
+O: Interpret ringing and tracer experiments, and evaluate the evidence for and against mass flow
+REQ: aqa-a-level-biology:3.3.4.2.a.2 @1,2,3
+REQ: aqa-a-level-biology:3.3.4.2.b.2 @3
+PRE: Transport in the xylem
+H: Phloem, sources and sinks @1
+HOOK: A potato tuber is full of starch, yet it grows underground in the dark. Every bit of that starch was made from sugar carried down from the leaves.
+P: **Phloem** is the tissue that transports **organic substances**, such as **sucrose** and **amino acids**, around a plant. This movement is called **translocation**. Substances move from a **source**, where they are made, to a **sink**, where they are used or stored:
+- **Sources** include photosynthesising **leaves**.
+- **Sinks** include **roots**, young shoots and developing seeds. Some organs, such as tubers, can be a source or a sink at different times.
+D: bio-phloem-cells
+P: Phloem is made of two main kinds of cell:
+- Each **sieve tube element** is a living cell, joined end to end with others to form a **sieve tube**. It has lost its **nucleus** and most other organelles, leaving room for sap to flow. The end walls are **sieve plates**, with pores that let the sap through.
+- Each **companion cell**, beside a sieve tube element, has a nucleus and many **mitochondria**. It carries out metabolism for the sieve tube element and provides the energy for loading sucrose. They are linked by channels called **plasmodesmata**.
+!: "Phloem only carries sugars downwards." Phloem carries substances from source to sink, which can be up or down the plant.
+M1@1: Which of these is a sink for sucrose in a plant? | A developing seed | A photosynthesising leaf | A xylem vessel | A stoma | Sinks use or store sucrose; a developing seed stores it, while a photosynthesising leaf is a source.
+SA1@1: Describe the roles of sieve tube elements and companion cells in phloem. | Sieve tube elements join end to end to form sieve tubes, through which sap flows; they have no nucleus. Companion cells carry out metabolism for them and provide energy for loading sucrose. | Sieve tube elements form sieve tubes ; No nucleus ; Companion cells carry out metabolism ; Provide energy for loading sucrose
+K: **Phloem** carries **organic substances** such as **sucrose** from **source** to **sink**: **translocation**. **Sieve tube elements** have no nucleus and **sieve plates**; **companion cells** have many **mitochondria** and supply energy.
+H: The mass flow hypothesis @2
+P: The **mass flow hypothesis** explains how sucrose moves through the phloem:
+- At the **source**, **companion cells** **actively transport** sucrose into the sieve tubes, using **ATP**. The sucrose is **co-transported** with **hydrogen ions**.
+- This **lowers the water potential** in the sieve tubes, so **water enters** from the nearby **xylem** by **osmosis**.
+- This raises the **hydrostatic pressure** inside the sieve tubes at the source.
+- At the **sink**, sucrose is **removed**, to be used in **respiration** or **stored**, for example as starch. So the pressure is **lower** at the sink.
+- The difference in pressure pushes the solution through the sieve tubes from source to sink: **mass flow**.
+D: bio-mass-flow-al
+!: "In mass flow, each sucrose molecule diffuses on its own along the phloem." In mass flow the whole solution moves, pushed by a difference in hydrostatic pressure.
+M2@2: Why does water enter the sieve tubes at the source? | Sucrose lowers the water potential there | The sink actively pumps water into them | Sucrose raises the water potential there | Water is pushed in by transpiration | Loading sucrose lowers the water potential of the sieve tubes, so water enters from the xylem by osmosis.
+SA2@2: Explain how the hydrostatic pressure at the source is raised during translocation. | Sucrose is actively transported into the sieve tubes, which lowers the water potential. Water enters from the xylem by osmosis, which raises the hydrostatic pressure. | Sucrose actively transported into the sieve tubes ; Lowers the water potential ; Water enters by osmosis ; Raises the hydrostatic pressure
+K: **Source**: sucrose **actively loaded** (ATP, **co-transport** with H⁺) → **lower water potential** → water enters by **osmosis** → **high pressure**. **Sink**: sucrose removed → **lower pressure**. Solution moves by **mass flow**.
+H: Ringing, tracers and the evidence @3
+P: In a **ringing** experiment, a ring of **bark**, which includes the **phloem**, is cut from the stem, but the **xylem** is left intact:
+- Sugars **accumulate above** the ring, and the stem **swells** there.
+- **Growth below** the ring is interrupted, because sugars no longer reach it.
+- The leaves are still supplied with water through the intact xylem.
+- So the **phloem**, not the xylem, carries sugars down the stem.
+D: bio-ringing-al
+P: In a **tracer** experiment, a plant is given carbon dioxide containing **radioactive carbon**, ¹⁴C. The leaves use it in photosynthesis, so the sugars they make are **labelled**. Detecting where and when the radioactivity appears shows the route and speed of translocation.
+D: bio-tracer-trunk-al
+P: In this example, the radioactivity peaks at the top of the trunk at 10 hours and at the bottom at 40 hours, so the sugars took **30 hours** to travel down. If the trunk is 12 m long, the rate is 12 ÷ 30 = **0.4 m per hour**.
+P: Evidence **for** mass flow includes the build-up of sugar above a ring, and the movement of labelled sugar from source to sink. Evidence that seemed to count **against** it centred on the **sieve plates**: for decades, the key question was whether their pores let solution through freely enough for pressure flow. A 2016 study measured sieve tubes in a climbing plant and found that their conductivity and their pressure both increase greatly with distance between source and sink, giving strong support for mass flow.
+!: "A ringing experiment shows that xylem carries sugars." When the phloem is removed, sugars build up above the ring, while water still moves in the xylem: so sugars travel in the phloem.
+M3@3: What does a swelling above a ring of removed bark show? | Sugars moving down in the phloem build up there | Water moving up in the xylem builds up there | The xylem carries sugars down the stem | The ring has stopped all transpiration | The ring removes the phloem, so sugars from the leaves can't pass and accumulate above it.
+SA3@3: Explain how a radioactive tracer can be used to find the rate of translocation in a tree trunk. | The leaves are given carbon dioxide with radioactive carbon, which is used to make labelled sugars. The time between the peak of radioactivity at the top and the bottom of the trunk is measured. The length of the trunk is divided by this time. | Carbon dioxide with radioactive carbon ; Labelled sugars ; Time between the peak at the top and the bottom ; Length of the trunk divided by this time
+K: **Ringing** removes the **phloem**: sugars **accumulate above** the ring. **Tracers** (¹⁴CO₂) label sugars; **rate = distance ÷ time**. **Sieve plates** were the main question mark over mass flow; new measurements support it.
+EXAM3#biology-u15-197-e1@1: Describe how sucrose is loaded into the phloem at a source. | 3 | Companion cells actively transport sucrose into the sieve tubes. This uses ATP. The sucrose is co-transported with hydrogen ions. | Companion cells actively transport sucrose ; Uses ATP ; Co-transported with hydrogen ions | Saying sucrose diffuses into the phloem ; Saying sucrose is loaded into the xylem |  | Describe means give the steps. One mark for each point.
+EXAM4#biology-u15-197-e2@2: Explain how sucrose moves from a source to a sink by the mass flow hypothesis. | 4 | Sucrose is actively loaded into the sieve tubes, which lowers the water potential. Water enters from the xylem by osmosis. This raises the hydrostatic pressure. At the sink, sucrose is removed, so the pressure is lower, and the solution moves by mass flow from source to sink. | Sucrose lowers the water potential ; Water enters by osmosis ; Raises the hydrostatic pressure ; Mass flow from source to sink | Saying sucrose moves by diffusion alone ; Saying water enters from the sink |  | Explain means give reasons. One mark for each point.
+EXAM2#biology-u15-197-e3@3: Calculate the rate of translocation if labelled sugar takes 30 hours to travel down a trunk 12 m long. | 2 | Rate = distance ÷ time = 12 ÷ 30 = 0.4 m per hour. | Distance ÷ time ; 0.4 m per hour | Dividing time by distance ; Giving no unit |  | Calculate means work out a value. One mark for the working, one for the answer with its unit.
+EV: established | Sieve-tube elements are arranged end to end into sieve tubes, which transport sugars and amino acids through perforated sieve plates; they are alive at maturity but their nucleus and other components have disintegrated; companion cells give them metabolic support (OpenStax Biology 2e 30.2).
+EV: established | Sources such as leaves produce photosynthates; sinks such as roots, young shoots and developing seeds receive them; seeds, tubers and bulbs can be a source or a sink; sucrose is actively transported into the phloem with ATP, by co-transport with hydrogen ions; this lowers the water potential so water moves by osmosis from the xylem into the phloem, raising the pressure and causing bulk flow from source to sink; at the sink, sucrose is used for growth or converted to starch, keeping its concentration low; companion cells provide the sieve-tube elements with energy (OpenStax Biology 2e 30.5).
+EV: established | Mark points: sucrose actively transported or co-transported with H⁺ into the phloem by companion cells; lowers water potential so water enters from the xylem by osmosis; higher hydrostatic pressure, a pressure gradient; mass flow to respiring cells or storage tissue (AQA A-level Biology 7402/1 mark scheme, June 2022, question 09.1). In a ¹⁴C tracer question, the time taken was found as the time between the peaks at the top and bottom of the trunk, and the length of trunk was needed to find the rate (AQA A-level Biology 7402/1 specimen mark scheme, question 09).
+EV: established | Girdling removes a strip of bark, including the phloem; the first visible effect is an increase in stem diameter above the girdle, as soluble sugars and starch accumulate, while growth below it is interrupted; girdling did not affect xylem embolism (López et al. 2015, Frontiers in Plant Science 6:285).
+EV: established | The pressure flow hypothesis of Münch (1930) long faced the challenge of whether sieve tube conductance, including sieve plate pores, is enough for pressure flow; in Ipomoea nil, sieve tube conductivity and turgor increase greatly with distance between source and sink, strongly supporting the hypothesis (Knoblauch et al. 2016, eLife 5:e15341).
+EV: established | The tracer graph and the 12 m trunk use made-up example data.
+T: Translocation | The movement of organic substances such as sucrose through the phloem
+T: Source | A part of a plant where sugars are made or released, such as a leaf
+T: Sink | A part of a plant where sugars are used or stored, such as a root or seed
+T: Mass flow | Movement of a whole solution, driven by a difference in hydrostatic pressure
+T: Ringing experiment | Removing a ring of bark, including the phloem, to see where sugars build up
+T: Tracer | A labelled substance, such as one with radioactive carbon, whose movement can be followed
+Q: What does phloem transport? | Organic substances, such as sucrose and amino acids.
+Q: Which phloem cells have many mitochondria? | Companion cells.
+Q: How is sucrose loaded at the source? | By active transport, co-transported with hydrogen ions.
+Q: How does water enter the sieve tubes? | By osmosis, from the xylem.
+Q: What happens above a ring of removed bark? | Sugars accumulate and the stem swells.
+Q: What is a ¹⁴C tracer used for? | To follow where and how fast labelled sugars move.
+SUM: Phloem translocates organic substances from source to sink.
+SUM: Active loading of sucrose lowers the water potential; water enters and raises the pressure.
+SUM: The pressure difference moves the solution by mass flow.
+SUM: Ringing and tracer experiments show that sugars travel in the phloem, and how fast.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.3.4.2 "Mass transport in plants" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 30.2 "Stems": phloem structure | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/30-2-stems
+SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": translocation from source to sink | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
+SRC: AQA, A-level Biology 7402/1 mark scheme, June 2022, question 09.1: mass flow | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74021-MS-JUN22.PDF
+SRC: AQA, A-level Biology 7402/1 specimen mark scheme, question 09: ¹⁴C tracer in a tree trunk | standard | 2015 | https://filestore.aqa.org.uk/resources/biology/AQA-74021-SMS.PDF
+SRC: López R, Brossa R, et al. (2015) Stem girdling evidences a trade-off between cambial activity and sprouting and dramatically reduces plant transpiration due to feedback inhibition of photosynthesis and hormone signaling. Frontiers in Plant Science 6:285 | primary | 2015 | https://doi.org/10.3389/fpls.2015.00285
+SRC: Knoblauch M, et al. (2016) Testing the Münch hypothesis of long distance phloem transport in plants. eLife 5:e15341 | primary | 2016 | https://doi.org/10.7554/eLife.15341
+
 ## DNA in prokaryotes, eukaryotes and organelles
 TIER: AI-checked
 S: Every cell stores its genes in DNA, but the way that DNA is arranged differs between bacteria, the nucleus of a eukaryotic cell, and the mitochondria and chloroplasts inside it. This lesson compares the three.
@@ -11232,6 +11933,948 @@ SUM: Fewer sequence differences mean a closer evolutionary relationship.
 SUM: Random samples, means and standard deviations describe variation within a species.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.7 "Investigating diversity" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: The Chimpanzee Sequencing and Analysis Consortium (2005) "Initial sequence of the chimpanzee genome and comparison with the human genome", Nature 437 | primary | 2005-09-01 | https://doi.org/10.1038/nature04072
+
+## The light-dependent reaction
+TIER: AI-checked
+S: Photosynthesis begins when light strikes chlorophyll in the membranes of a chloroplast. This lesson explains how that light energy is turned into chemical energy: photoionisation of chlorophyll, the making of ATP by chemiosmosis, the reduction of NADP, and the splitting of water that releases oxygen.
+LV: A level · AS and A level
+O: Describe where the light-dependent reaction happens, and explain photoionisation of chlorophyll
+O: Explain how electron transfer and chemiosmosis produce ATP and reduced NADP in the thylakoid membranes
+O: Describe photolysis of water and the fate of its products
+REQ: aqa-a-level-biology:3.5.1.a @1,2,3
+PRE: ATP: hydrolysis and resynthesis
+H: Light energy and photoionisation @1
+HOOK: Almost every molecule of oxygen you breathe was split from water inside a chloroplast, by light.
+P: Photosynthesis happens in **chloroplasts** in two stages:
+- The **light-dependent reaction** happens in the **thylakoid membranes**. It uses light energy to make **ATP** and **reduced NADP**, and releases **oxygen**.
+- The **light-independent reaction** happens in the **stroma**, the fluid around the thylakoids. It uses the ATP and reduced NADP to turn carbon dioxide into sugars.
+D: bio-photosynthesis-outline
+P: The light-dependent reaction starts with **chlorophyll**, held in **photosystems** in the thylakoid membranes:
+- Chlorophyll **absorbs light**. The energy **excites** electrons in the chlorophyll, raising them to a **higher energy level**.
+- The excited electrons **leave** the chlorophyll. The chlorophyll has lost electrons, so it has become **ionised**. This is **photoionisation**.
+- Some of the energy of these electrons is then **conserved** in two products: **ATP** and **reduced NADP**.
+!: "Light energy is turned straight into ATP." Light first excites electrons in chlorophyll; the energy of those electrons is then used to make ATP and reduced NADP.
+M1@1: What is photoionisation of chlorophyll? | Chlorophyll losing excited electrons after absorbing light | Chlorophyll gaining electrons from carbon dioxide | Chlorophyll splitting into ions in water | Chlorophyll absorbing oxygen released from water | Light excites electrons in chlorophyll, and they leave it, so the chlorophyll is ionised.
+SA1@1: Describe what happens to chlorophyll when it absorbs light. | Light energy excites electrons in the chlorophyll to a higher energy level. The excited electrons leave the chlorophyll, so it is ionised: photoionisation. | Excites electrons ; Higher energy level ; Electrons leave the chlorophyll ; Photoionisation
+K: **Light-dependent reaction**: **thylakoid membranes**; makes **ATP**, **reduced NADP** and **oxygen**. Light **excites** electrons in **chlorophyll**, which **leave** it: **photoionisation**.
+H: Making ATP and reduced NADP @2
+P: The excited electrons pass along an **electron transfer chain**: a series of carrier proteins in the thylakoid membrane.
+- As electrons move from carrier to carrier, they lose energy. Some of this energy is used to move **protons** (H⁺) across the thylakoid membrane, from the stroma **into the thylakoid space**.
+- This builds up a **proton gradient**: a high H⁺ concentration inside the thylakoid, a low one in the stroma.
+- Protons **diffuse back** into the stroma through **ATP synthase**, an enzyme embedded in the membrane. The flow of protons drives ATP synthase to join **ADP and Pi**, making **ATP**.
+- This way of making ATP, using a proton gradient across a membrane, is called **chemiosmosis**: the **chemiosmotic theory**.
+- At the end of the chain, light excites the electrons again in a second photosystem. They are then passed, with a proton, to **NADP**, forming **reduced NADP** in the stroma.
+D: bio-thylakoid-al
+P: The diagram shows each step: **chlorophyll** is photoionised; **photolysis** of water replaces the lost electrons; the **electron transfer chain** sets up the gradient across the **thylakoid membrane**; **ATP synthase** makes ATP; and **reduced NADP** forms in the stroma.
+D: bio-atp-al
+!: "The energy for ATP synthase comes straight from light." ATP synthase is driven by protons diffusing down their gradient; the gradient was set up using energy from excited electrons.
+M2@2: What drives ATP synthase in the thylakoid membrane? | Protons diffusing back into the stroma | Electrons diffusing into the thylakoid space | Oxygen leaving the thylakoid | Light striking the ATP synthase directly | Protons flow down their concentration gradient through ATP synthase, which makes ATP from ADP and Pi.
+SA2@2: Explain how ATP is produced in the light-dependent reaction. | Electrons pass along the electron transfer chain, releasing energy. This energy moves protons into the thylakoid space, making a proton gradient. Protons diffuse back through ATP synthase, which makes ATP. | Electron transfer chain ; Protons moved into the thylakoid space ; Proton gradient ; Protons diffuse back through ATP synthase, which makes ATP
+K: Electrons pass along the **electron transfer chain**; the energy moves **protons** into the **thylakoid space**. Protons diffuse back through **ATP synthase**, making **ATP**: **chemiosmosis**. Electrons finally reduce **NADP**.
+H: Photolysis of water @3
+P: Chlorophyll has lost electrons, so they must be **replaced**. They come from water. In **photolysis**, light energy splits water:
+- 2H₂O → 4H⁺ + 4e⁻ + O₂
+- The **electrons** replace those lost from chlorophyll.
+- The **protons** add to the proton gradient in the thylakoid space, and are used to reduce NADP.
+- The **oxygen** is a by-product. Some is used by the plant in respiration; the rest diffuses out of the leaf.
+!: "The oxygen released in photosynthesis comes from carbon dioxide." It comes from water, split by photolysis in the light-dependent reaction.
+M3@3: Which molecule is the source of the oxygen released by photosynthesis? | Water | Carbon dioxide | Glucose | Reduced NADP | Photolysis splits water into protons, electrons and oxygen.
+SA3@3: Describe photolysis and state what happens to each of its products. | Light energy splits water into protons, electrons and oxygen. The electrons replace those lost by chlorophyll. The protons are used to reduce NADP. The oxygen is used in respiration or diffuses out. | Light splits water ; Electrons replace those lost by chlorophyll ; Protons used to reduce NADP ; Oxygen used in respiration or diffuses out
+K: **Photolysis**: light splits **water** into **protons**, **electrons** and **oxygen**. Electrons **replace** those lost by chlorophyll; protons reduce **NADP**; oxygen is a **by-product**.
+EXAM3#biology-u15-198-e1@1: Describe what happens in photoionisation of chlorophyll, and why it is important. | 3 | Chlorophyll absorbs light, which excites its electrons to a higher energy level. The electrons leave the chlorophyll, so it is ionised. Some energy of these electrons is used to make ATP and reduced NADP. | Light excites electrons ; Electrons leave the chlorophyll ; Energy used to make ATP and reduced NADP | Saying chlorophyll gains electrons ; Saying light makes ATP directly |  | Describe means give the steps. One mark for each point.
+EXAM4#biology-u15-198-e2@2: Explain how the chemiosmotic theory accounts for the production of ATP in the light-dependent reaction. | 4 | Electrons pass along the electron transfer chain in the thylakoid membrane. Energy released moves protons into the thylakoid space, making a proton gradient. Protons diffuse back through ATP synthase. ATP synthase makes ATP from ADP and Pi. | Electrons pass along the electron transfer chain ; Protons moved into the thylakoid space ; Protons diffuse back through ATP synthase ; ATP from ADP and Pi | Saying protons are moved by diffusion into the thylakoid ; Saying ATP synthase is in the stroma |  | Explain means give reasons. One mark for each point.
+EXAM3#biology-u15-198-e3@3: Explain the role of water in the light-dependent reaction. | 3 | Photolysis splits water using light energy. The electrons replace those lost from chlorophyll. The protons are used to reduce NADP, and oxygen is released. | Photolysis splits water ; Electrons replace those lost from chlorophyll ; Protons reduce NADP and oxygen is released | Saying water is split by the light-independent reaction ; Saying the oxygen comes from carbon dioxide |  | Explain means give reasons. One mark for each point.
+EV: established | The light-dependent reactions convert light energy into chemical energy as ATP and NADPH; absorbing a photon excites a chlorophyll electron, which then leaves the reaction centre and must be replaced; electrons travel along an electron transport chain, which moves protons across the thylakoid membrane into the lumen; splitting water adds protons to the lumen and releases electrons and oxygen; ATP synthase uses the electrochemical gradient to make ATP; electrons from photosystem I reduce NADP; about 10 percent of the oxygen is used by mitochondria in the leaf (OpenStax Biology 2e 8.2).
+EV: established | The light-dependent reactions take place in the thylakoid membranes, and the Calvin cycle in the stroma (OpenStax Biology 2e 8.1).
+EV: established | Mark points: less thylakoid membrane or chlorophyll means reduced light absorption, so reduced production of ATP and reduced NADP, and a slower rate of photosynthesis (AQA A-level Biology 7402/1 mark scheme, November 2021, question 05.4).
+T: Photoionisation | Loss of electrons from chlorophyll after they are excited by light
+T: Electron transfer chain | A series of carrier proteins that pass electrons along, releasing energy
+T: Chemiosmosis | Making ATP using a proton gradient across a membrane, as protons diffuse through ATP synthase
+T: ATP synthase | An enzyme in a membrane that makes ATP from ADP and Pi as protons flow through it
+T: Photolysis | The splitting of water by light energy into protons, electrons and oxygen
+Q: Where does the light-dependent reaction happen? | In the thylakoid membranes of the chloroplast.
+Q: What are the products of the light-dependent reaction? | ATP, reduced NADP and oxygen.
+Q: What is photoionisation? | Chlorophyll losing electrons after light excites them.
+Q: Where are protons pumped to in the light-dependent reaction? | Into the thylakoid space.
+Q: What enzyme makes ATP as protons flow through it? | ATP synthase.
+Q: What does photolysis produce? | Protons, electrons and oxygen.
+SUM: Light excites electrons in chlorophyll, which leave it: photoionisation.
+SUM: The electron transfer chain sets up a proton gradient across the thylakoid membrane.
+SUM: Protons flow back through ATP synthase, making ATP; electrons reduce NADP.
+SUM: Photolysis of water replaces the electrons and releases oxygen.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.1 "Photosynthesis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 8.2 "The Light-Dependent Reactions of Photosynthesis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis
+SRC: OpenStax, Biology 2e, section 8.1 "Overview of Photosynthesis": where the two stages happen | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
+SRC: AQA, A-level Biology 7402/1 mark scheme, November 2021, question 05.4: thylakoid membrane, light absorption and ATP | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74021-MS-NOV21.PDF
+
+## The light-independent reaction
+TIER: AI-checked
+S: The ATP and reduced NADP made in the thylakoids are used in the stroma to build sugar from carbon dioxide. This lesson explains how the light-independent reaction uses them, steps through the Calvin cycle from RuBP to triose phosphate and back, and counts the carbon atoms to show how sugars are made.
+LV: A level · AS and A level
+O: Explain the roles of ATP and reduced NADP, made in the thylakoids, in the light-independent reaction
+O: Describe the Calvin cycle: fixing carbon dioxide with RuBP, reducing GP to triose phosphate, and regenerating RuBP
+O: Explain how triose phosphate is used to regenerate RuBP and to make useful organic substances
+REQ: aqa-a-level-biology:3.5.1.b @1
+REQ: aqa-a-level-biology:3.5.1.c @2,3
+PRE: The light-dependent reaction
+H: Using ATP and reduced NADP @1
+HOOK: The light-independent reaction doesn't need light directly, yet it stops within moments in the dark, because its supplies run out.
+P: The **light-independent reaction** happens in the **stroma** of the chloroplast. It turns carbon dioxide into a simple sugar, using two products of the light-dependent reaction:
+- **Reduced NADP** provides the **hydrogen**, and electrons, to **reduce** carbon compounds.
+- The **hydrolysis of ATP** provides the extra **energy** needed.
+D: bio-photosynthesis-outline
+P: So the two stages depend on each other. Without light, no new ATP or reduced NADP is made, and the light-independent reaction soon stops. It is called light-independent because light is not used directly in it.
+!: "The light-independent reaction happens at night." It happens in the light, at the same time as the light-dependent reaction; it simply doesn't use light directly, and stops when ATP and reduced NADP run out.
+M1@1: What does reduced NADP provide in the light-independent reaction? | Hydrogen to reduce glycerate 3-phosphate | Energy from the hydrolysis of ATP | Carbon dioxide to combine with RuBP | Oxygen to oxidise triose phosphate | Reduced NADP is a hydrogen carrier: it donates hydrogen to reduce GP to triose phosphate.
+SA1@1: Explain why the light-independent reaction stops soon after a plant is put in the dark. | No light means no light-dependent reaction. So no ATP or reduced NADP is made. These are needed to reduce GP to triose phosphate and to regenerate RuBP. | No light-dependent reaction ; No ATP or reduced NADP ; Needed to reduce GP ; Needed to regenerate RuBP
+K: In the **stroma**, **reduced NADP** supplies **hydrogen** to reduce carbon compounds, and **ATP hydrolysis** supplies **energy**. No light → no ATP or reduced NADP → the reaction stops.
+H: The Calvin cycle @2
+P: The light-independent reaction is a cycle of reactions, the **Calvin cycle**:
+- **Carbon dioxide** combines with **ribulose bisphosphate** (**RuBP**), a 5-carbon compound. The enzyme **rubisco** catalyses this. This fixes carbon dioxide into an organic compound.
+- The 6-carbon product is unstable and splits at once into **two molecules of glycerate 3-phosphate** (**GP**), each with 3 carbons.
+- GP is **reduced** to **triose phosphate** (TP), another 3-carbon compound. This uses **ATP** and **reduced NADP**.
+- Some triose phosphate is used to **regenerate RuBP**, which also uses **ATP**, so the cycle can continue.
+D: bio-calvin-al
+!: "Rubisco joins carbon dioxide to triose phosphate." Rubisco catalyses the reaction of carbon dioxide with RuBP, which forms two molecules of GP.
+M2@2: What is formed when carbon dioxide reacts with RuBP? | Two molecules of glycerate 3-phosphate | One molecule of triose phosphate | One molecule of glucose | Two molecules of reduced NADP | Rubisco catalyses the reaction of CO₂ with RuBP, forming two molecules of GP.
+SA2@2: Describe the Calvin cycle. | Carbon dioxide combines with RuBP, catalysed by rubisco, forming two molecules of GP. ATP and reduced NADP reduce GP to triose phosphate. Some triose phosphate regenerates RuBP, using ATP. | Carbon dioxide combines with RuBP ; Rubisco ; Two molecules of GP ; Reduce GP to triose phosphate ; Regenerates RuBP
+K: **CO₂ + RuBP** (rubisco) → **2 GP**. **ATP** and **reduced NADP** reduce GP → **triose phosphate**. Triose phosphate **regenerates RuBP**, using **ATP**.
+H: Counting the carbons @3
+P: Each turn of the cycle fixes **one** carbon dioxide molecule. Counting the carbon atoms shows why most of the triose phosphate must go back into the cycle:
+- Three turns: 3 CO₂ (3 carbons) combine with 3 RuBP (15 carbons), forming 6 GP (18 carbons), which are reduced to 6 triose phosphate.
+- **Five** triose phosphate (15 carbons) are used to **regenerate** the 3 RuBP.
+- **One** triose phosphate (3 carbons) leaves the cycle. So it takes **six turns** to make enough for one **glucose** molecule (6 carbons).
+D: bio-calvin-cycle
+P: The triose phosphate that leaves the cycle is converted into **useful organic substances**: sugars such as **glucose** and **sucrose**, and from these, the other organic substances the plant needs.
+!: "Every triose phosphate made in the cycle becomes sugar." Five in every six are used to regenerate RuBP; only one in six leaves the cycle.
+M3@3: How many turns of the Calvin cycle are needed to make one glucose molecule? | Six | Three | One | Twelve | Each turn fixes one carbon, and glucose has six carbons.
+SA3@3: Explain why most of the triose phosphate made in the Calvin cycle is not used to make sugars. | Most triose phosphate is used to regenerate RuBP. RuBP is needed to combine with more carbon dioxide, so the cycle can continue. Only one triose phosphate in six leaves the cycle. | Used to regenerate RuBP ; Needed to combine with more carbon dioxide ; Cycle can continue ; One in six leaves the cycle
+K: Each turn fixes **one CO₂**. Of 6 triose phosphate, **5 regenerate RuBP** and **1 leaves** to make **useful organic substances**. **Six turns** make one **glucose**.
+EXAM2#biology-u15-199-e1@1: Explain the roles of ATP and reduced NADP in the light-independent reaction. | 2 | Reduced NADP provides hydrogen to reduce GP to triose phosphate. ATP hydrolysis provides the energy needed. | Reduced NADP provides hydrogen to reduce GP ; ATP provides the energy | Saying ATP provides hydrogen ; Saying reduced NADP is made in the light-independent reaction |  | One mark for each role.
+EXAM4#biology-u15-199-e2@2: Describe how carbon dioxide is converted to triose phosphate in the light-independent reaction. | 4 | Carbon dioxide combines with RuBP. Rubisco catalyses this reaction. Two molecules of GP are formed. GP is reduced to triose phosphate using ATP and reduced NADP. | Carbon dioxide combines with RuBP ; Rubisco catalyses this reaction ; Two molecules of GP formed ; Reduced to triose phosphate using ATP and reduced NADP | Saying carbon dioxide combines with triose phosphate ; Saying GP is oxidised |  | Describe means give the steps in order. One mark for each step.
+EXAM2#biology-u15-199-e3@3: Explain why a plant needs six turns of the Calvin cycle to produce one glucose molecule. | 2 | Each turn fixes one carbon dioxide molecule, so one carbon. Glucose contains six carbons, so six turns are needed. | Each turn fixes one carbon dioxide molecule ; Glucose contains six carbons | Saying each turn makes one glucose ; Saying each turn fixes three carbons |  | Explain means give reasons. One mark for each point.
+EV: established | The light-independent reactions in the stroma use the ATP and NADPH made in the light-dependent reactions; the enzyme RuBisCO catalyses the reaction between CO₂ and RuBP, a five-carbon molecule with two phosphates, forming two molecules of 3-PGA (glycerate 3-phosphate); ATP and NADPH reduce 3-PGA to G3P (triose phosphate); five of every six G3P regenerate RuBP, using more ATP, and one leaves the cycle; one CO₂ is fixed per turn, so three turns make one G3P and six turns make one glucose; G3P can be converted into glucose, sucrose and other sugars (OpenStax Biology 2e 8.3).
+EV: established | Mark points: faster production of ATP and reduced NADP gives a faster light-independent reaction, producing more sugars (AQA A-level Biology 7402/2 specimen mark scheme).
+T: Light-independent reaction | The stage of photosynthesis in the stroma that makes sugars from carbon dioxide, using ATP and reduced NADP
+T: RuBP | Ribulose bisphosphate: the 5-carbon compound that combines with carbon dioxide
+T: Rubisco | The enzyme that catalyses the reaction of carbon dioxide with RuBP
+T: Glycerate 3-phosphate | GP: the 3-carbon compound formed when carbon dioxide combines with RuBP
+T: Triose phosphate | The 3-carbon compound formed when GP is reduced, used to regenerate RuBP and make sugars
+Q: Where does the light-independent reaction happen? | In the stroma of the chloroplast.
+Q: Which enzyme catalyses the reaction of CO₂ with RuBP? | Rubisco.
+Q: What is GP reduced to? | Triose phosphate.
+Q: What provides the hydrogen to reduce GP? | Reduced NADP.
+Q: Of every six triose phosphate, how many regenerate RuBP? | Five.
+Q: How many turns of the cycle make one glucose? | Six.
+SUM: The light-independent reaction uses reduced NADP and ATP from the light-dependent reaction.
+SUM: Rubisco catalyses CO₂ + RuBP → two GP.
+SUM: GP is reduced to triose phosphate; most triose phosphate regenerates RuBP.
+SUM: The rest is made into useful organic substances; six turns make one glucose.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.1 "Photosynthesis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 8.3 "Using Light Energy to Make Organic Molecules": the Calvin cycle | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules
+SRC: AQA, A-level Biology 7402/2 specimen mark scheme: ATP, reduced NADP and the light-independent reaction | standard | 2015 | https://filestore.aqa.org.uk/resources/biology/AQA-74022-SMS.PDF
+
+## Limiting factors and agricultural practices
+TIER: AI-checked
+S: Light, carbon dioxide and temperature each set an upper limit on how fast a plant can photosynthesise. This lesson explains how each factor acts on the light-dependent or light-independent reaction, how to read limiting-factor graphs, and how to evaluate data on what growers do in greenhouses to raise yields.
+LV: A level · AS and A level
+O: Name the environmental factors that can limit photosynthesis, and explain how each one acts on the two stages
+O: Use graphs to decide which factor is limiting the rate of photosynthesis
+O: Evaluate data on greenhouse practices, such as adding carbon dioxide, heat and light, that raise crop yields
+REQ: aqa-a-level-biology:3.5.1.d @1,2,3
+PRE: The light-independent reaction
+H: Three limiting factors @1
+HOOK: In a sealed greenhouse on a sunny day, a crop can use up so much carbon dioxide that the air inside ends up with less than half the concentration of the air outside.
+P: The rate of photosynthesis depends on several conditions at once. At any moment, the rate is held back by the one that is in shortest supply. This is the **limiting factor**: raising it raises the rate, while raising the others makes no difference. The main environmental limiting factors are:
+- **Light intensity**. Light drives the **light-dependent reaction**. In dim light, little **ATP** and **reduced NADP** are made, so GP is reduced to triose phosphate slowly.
+- **Carbon dioxide concentration**. Carbon dioxide combines with **RuBP** in the **light-independent reaction**. At a low concentration, little GP is made.
+- **Temperature**. The reactions of photosynthesis are catalysed by **enzymes**, such as **rubisco**. At low temperatures the molecules have little kinetic energy, so enzyme-substrate complexes form slowly. Too high a temperature **denatures** the enzymes and the rate falls.
+!: "The factor with the biggest value is the limiting factor." The limiting factor is the one in shortest supply: the one that would raise the rate if you increased it.
+M1@1: Why does the light-independent reaction slow down in dim light? | Less ATP and reduced NADP are made to reduce GP | Rubisco is denatured by the lack of light | Less carbon dioxide diffuses into the leaf | RuBP is broken down faster in the dark | Dim light slows the light-dependent reaction, so less ATP and reduced NADP are available.
+SA1@1: Explain how temperature can limit the rate of photosynthesis. | Photosynthesis involves reactions catalysed by enzymes, such as rubisco. At low temperatures the molecules have little kinetic energy, so enzyme-substrate complexes form slowly. At high temperatures the enzymes denature. | Enzymes ; Rubisco ; Little kinetic energy ; Enzyme-substrate complexes form slowly ; Enzymes denature
+K: The **limiting factor** is the one in shortest supply. **Light intensity** limits ATP and reduced NADP; **carbon dioxide** limits GP formation; **temperature** limits **enzymes** such as **rubisco**.
+H: Reading limiting-factor graphs @2
+P: To find the limiting factor on a graph, look at what happens to the rate when one factor changes:
+- Where the line **rises** as light intensity increases, **light** is the limiting factor.
+- Where the line is **flat**, increasing light has no effect. Another factor, such as carbon dioxide concentration or temperature, is now limiting.
+- If raising carbon dioxide concentration lifts the flat part of the line, then carbon dioxide **was** the limiting factor there.
+D: bio-limiting-factors
+P: You can also reason about what happens inside the Calvin cycle when one factor changes suddenly:
+- If the **light** is turned down, less ATP and reduced NADP are made. GP is still formed from RuBP, but it is reduced to triose phosphate more slowly, so **GP builds up** and **RuBP falls**.
+- If the **carbon dioxide** concentration falls, less RuBP is used to make GP, but RuBP is still regenerated, so **RuBP builds up** and **GP falls**.
+!: "Once a curve levels off, the plant has reached its maximum rate." It has reached the maximum for those conditions; another factor is limiting, and raising that factor can raise the rate further.
+M2@2: A rate of photosynthesis graph against light intensity is flat at high light. What does this show? | A factor other than light is limiting | Light is the limiting factor | The plant's enzymes have been denatured | Photosynthesis has stopped completely | When raising light intensity has no effect, something else, such as carbon dioxide concentration, limits the rate.
+SA2@2: Explain why GP builds up in a chloroplast when the light is turned down. | Less light means less ATP and reduced NADP are made. So GP is reduced to triose phosphate more slowly. GP is still formed from RuBP and carbon dioxide, so it builds up. | Less ATP and reduced NADP ; GP reduced more slowly ; GP still formed from RuBP
+K: A **rising** line: the factor on the x-axis is limiting. A **flat** line: another factor is limiting. Lower **light** → GP **builds up**, RuBP falls. Lower **CO₂** → RuBP **builds up**, GP falls.
+H: Overcoming limiting factors in agriculture @3
+P: Growers use **greenhouses** to control limiting factors and raise yields:
+- **Heating** keeps the temperature near the best for the crop's enzymes.
+- **Artificial lighting** adds light in dull weather or extends the day.
+- **Carbon dioxide enrichment** adds carbon dioxide. A heater that **burns fuel** such as natural gas releases carbon dioxide as well as heat; compressed carbon dioxide can also be piped in.
+D: bio-gcse-greenhouse
+P: Data from greenhouses show why carbon dioxide matters. In a closed greenhouse, the crop takes up carbon dioxide during the day, and the concentration inside the greenhouse can fall to 100 to 250 ppm. The **outside air** is around 350 to 450 ppm, and the best concentration for many crops is about 800 to 1000 ppm. So in the daytime, carbon dioxide is often the limiting factor.
+D: bio-greenhouse-co2-al
+P: When you **evaluate data** on these practices, consider:
+- **How big is the gain?** In one analysis of 73 studies on cucumbers, enriched carbon dioxide raised the rate of photosynthesis by about 56%, but yield by only about 22%.
+- **Do factors interact?** The same analysis found carbon dioxide worked best together with high light intensity and a suitable temperature: raising one factor helps only until another becomes limiting.
+- **Is it worth the cost?** Fuel, lighting and carbon dioxide cost money, and extra carbon dioxide is partly lost to the air outside. A grower adds them only while the extra yield pays for them.
+!: "Adding more carbon dioxide always raises the yield." Above a point, another factor, such as light or temperature, becomes limiting, and extra carbon dioxide costs money without raising yield.
+M3@3: A grower adds carbon dioxide to a greenhouse, but the yield does not rise. What is the most likely reason? | Another factor, such as light, is now limiting | Carbon dioxide is toxic to all crop plants | The plants stop the light-dependent reaction | Rubisco cannot use carbon dioxide from a heater | Once carbon dioxide is no longer the factor in shortest supply, adding more has no effect.
+SA3@3: Suggest why burning natural gas in a greenhouse heater can raise crop yield. | Burning fuel releases heat, so the temperature is nearer the optimum for enzymes. It also releases carbon dioxide, which is often limiting during the day. So the rate of photosynthesis rises. | Releases heat ; Nearer the optimum for enzymes ; Releases carbon dioxide ; Rate of photosynthesis rises
+K: Greenhouses control limiting factors: **heating**, **artificial lighting** and **carbon dioxide enrichment**. When evaluating data, weigh the size of the gain, **interacting factors** and the **cost**.
+EXAM3#biology-u15-200-e1@1: Explain why increasing the carbon dioxide concentration can increase the rate of photosynthesis. | 3 | Carbon dioxide combines with RuBP, catalysed by rubisco. More carbon dioxide means more GP is made. More GP is reduced to triose phosphate, so more sugar is made. | Carbon dioxide combines with RuBP ; More GP is made ; More triose phosphate, so more sugar | Saying carbon dioxide is used in the light-dependent reaction ; Saying carbon dioxide provides energy |  | Explain means give reasons. One mark for each point.
+EXAM2#biology-u15-200-e2@2: Explain why the amount of RuBP in chloroplasts falls when the light is turned off. | 2 | No ATP and reduced NADP were made, so GP was not reduced and RuBP was not regenerated. RuBP was still used up combining with carbon dioxide, so RuBP fell. | RuBP not regenerated ; RuBP still combines with carbon dioxide | Saying RuBP is broken down by light ; Saying carbon dioxide stops entering |  | Explain means give reasons. One mark for each point.
+EXAM4#biology-u15-200-e3@3: A grower is deciding whether to add carbon dioxide to a greenhouse of cucumbers. Evaluate this practice. | 4 | Carbon dioxide is often the limiting factor during the day, as the crop uses it up. Studies show it raises the rate of photosynthesis and yield, but yield rises less than the rate. It works best with high light and a suitable temperature, because another factor can become limiting. Fuel and carbon dioxide cost money, so the extra yield must pay for them. | Carbon dioxide often the limiting factor during the day ; Raises the rate of photosynthesis and yield ; Another factor can become limiting ; Extra yield must pay for the cost | Saying adding more carbon dioxide always raises yield ; Giving only advantages |  | Evaluate means give points for and against, then judge. One mark for each point.
+EV: established | In a closed greenhouse, crop uptake of carbon dioxide can lower the daytime concentration to 100–250 µmol mol⁻¹, below ambient air (350–450) and far below the 800–1000 µmol mol⁻¹ optimal for crop growth; carbon dioxide builds up at night from crop respiration; heating by burning natural gas, coal or biomass supplies carbon dioxide and is widely used; a moderate level of 550–650 is suggested as a balance of cost and environmental protection (Wang et al. 2022, Frontiers in Plant Science 13).
+EV: established | A meta-analysis of 73 studies on cucumbers found elevated carbon dioxide increased net photosynthetic rate by 56.31% and yield by 21.98%, with an optimum of 800–1200 ppm; combining it with high light intensity, a suitable temperature, humidity and fertiliser had a synergistic effect (Liu et al. 2026, Frontiers in Plant Science 17).
+EV: established | Mark points: sucrose in the leaves inhibiting rubisco means less carbon dioxide is fixed into GP, so less light-independent reaction (AQA A-level Biology 7402/3 mark scheme, November 2021, question 06.5).
+T: Limiting factor | The factor in shortest supply, which limits the rate of a process
+T: Carbon dioxide enrichment | Adding carbon dioxide to a greenhouse to raise the rate of photosynthesis
+T: Rubisco | The enzyme that catalyses the reaction of carbon dioxide with RuBP
+Q: What is a limiting factor? | The factor in shortest supply, which holds back the rate.
+Q: Name three environmental factors that limit photosynthesis. | Light intensity, carbon dioxide concentration and temperature.
+Q: On a rate–light graph, what does a flat line show? | A factor other than light is limiting.
+Q: What happens to GP when the light is turned down? | It builds up.
+Q: Give one way a greenhouse heater can raise yield, other than warmth. | Burning fuel releases carbon dioxide.
+Q: Why might adding carbon dioxide not raise yield? | Another factor, such as light, is limiting.
+SUM: The limiting factor is the one in shortest supply.
+SUM: Light limits ATP and reduced NADP; carbon dioxide limits GP formation; temperature limits enzymes.
+SUM: A flat line on a graph means another factor is limiting.
+SUM: Greenhouses add heat, light and carbon dioxide; evaluate the gain, interactions and cost.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.1 "Photosynthesis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: Wang A, Lv J, Wang J and others, "CO2 enrichment in greenhouse production: Towards a sustainable approach", Frontiers in Plant Science 13 (2022), doi:10.3389/fpls.2022.1029901 | secondary | 2022 | https://pmc.ncbi.nlm.nih.gov/articles/PMC9634482/
+SRC: Liu X, Liu X, Xu Y and others, "Optimizing carbon dioxide enrichment with environmental management to improve photosynthesis, water use efficiency and yield in cucumbers: a meta-analysis study", Frontiers in Plant Science 17 (2026), doi:10.3389/fpls.2026.1826536 | primary | 2026 | https://pmc.ncbi.nlm.nih.gov/articles/PMC13254091/
+SRC: AQA, A-level Biology 7402/3 mark scheme, November 2021, question 06.5: rubisco and fixing carbon dioxide | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74023-MS-NOV21.PDF
+
+## Required practical 7: chromatography of leaf pigments
+TIER: AI-checked
+S: A green leaf holds several pigments, not just one. This lesson takes you through AQA's example method for separating them by paper chromatography, how to calculate and compare Rf values, and how to use chromatograms to compare the pigments in different leaves.
+LV: A level · AS and A level
+O: Describe how to separate the pigments in a leaf by paper chromatography, and explain the reason for each step
+O: Calculate Rf values and explain why different pigments travel different distances
+O: Use chromatograms to compare the pigments in leaves from different plants
+REQ: aqa-a-level-biology:3.5.1.RP7 @1,2,3
+PRE: The light-dependent reaction
+H: The method @1
+HOOK: A green leaf looks a single colour, yet a strip of paper and a few drops of solvent can split its colour into several separate spots.
+P: Plants have more than one photosynthetic pigment. There are two main groups: the **chlorophylls**, such as **chlorophyll a** and **chlorophyll b**, and the **carotenoids**, which are yellow, orange or red. **Chromatography** separates them. In AQA's example method:
+- Rule a **pencil** line 2 cm from the bottom of the chromatography paper. This is the **origin**. Pencil is used because it doesn't dissolve and move with the solvent, as ink would.
+- Cut a **leaf disc** with a cork borer, avoiding the veins and midrib. Crush it onto the centre of the origin with a glass rod, leaving a stain.
+- Hang the paper in a boiling tube containing a little **solvent**, with a bung on top. The end of the paper must dip into the solvent, but the **solvent** must stay **below the origin**, or the pigments would dissolve into the solvent instead of moving up the paper.
+- Leave the tube still. Remove the paper just before the solvent reaches the top, and at once draw a pencil line to mark the **solvent front**.
+- Let the **chromatogram** dry, and draw round each coloured spot in pencil. The spots fade quickly, especially in light, so mark them straight away.
+D: bio-chromatography-al
+P: **Safety.** The solvent in AQA's example is a mixture of propanone and petroleum ether. Both are **highly flammable**, and propanone causes serious eye irritation. So wear **eye protection**, work in a well-ventilated room or fume cupboard, keep the tubes stoppered, and have **no naked flames**.
+!: "The origin can be drawn in pen, as long as it is neat." Ink contains dyes that would dissolve and separate along with the pigments; pencil stays put.
+M1@1: Why must the solvent start below the origin? | So pigments travel up the paper, not into the solvent | So the solvent front can be marked more easily at the end | So the leaf disc stays wet while the paper is drying | So the paper doesn't touch the sides of the boiling tube | If the origin were under the solvent, the pigments would dissolve into it rather than travel up the paper.
+SA1@1: Explain why the origin line is drawn in pencil rather than ink. | Ink contains dyes that dissolve in the solvent. They would move up the paper and separate, mixing with the pigment spots. Pencil does not dissolve, so it stays put. | Ink dissolves in the solvent ; Would separate and mix with the pigment spots ; Pencil does not dissolve
+K: **Pencil origin** 2 cm up; crush a **leaf disc** onto it; hang in **solvent** that stays **below the origin**; mark the **solvent front** at once. **Highly flammable** solvent: eye protection, ventilation, no naked flames.
+H: Rf values @2
+P: Each pigment travels a characteristic distance. To compare spots, calculate the **Rf value**:
+- Rf = distance moved by the pigment from the origin to the centre of the spot ÷ distance moved by the solvent from the origin to the solvent front.
+- Rf is always between 0 and 1, and has no units.
+- For example, if a spot's centre is 4.4 cm from the origin and the solvent front is 8.0 cm from the origin, Rf = 4.4 ÷ 8.0 = 0.55.
+D: bio-leaf-chromatogram-al
+P: Pigments travel different distances because they have different **solubilities** in the solvent and different attraction to the paper. A pigment that is very soluble in the solvent moves far up the paper and has a high Rf value. A pigment that is held more strongly by the paper moves less, so it has a low Rf value. In the same solvent, the same pigment always has the same Rf value.
+!: "Measure to the top of each spot." Measure to the centre of the spot, from the origin, and measure the solvent from the origin too, not from the bottom of the paper.
+M2@2: A spot's centre is 2.4 cm from the origin. The solvent front is 8.0 cm from the origin. What is its Rf? | 0.30 | 0.33 | 3.33 | 5.6 | Rf = 2.4 ÷ 8.0 = 0.30. Both distances are measured from the origin.
+SA2@2: Explain why two pigments from the same leaf have different Rf values. | The pigments have different solubilities in the solvent. They are also attracted to the paper by different amounts. So one moves further up the paper than the other. | Different solubilities in the solvent ; Attracted to the paper by different amounts ; One moves further up the paper
+K: **Rf** = distance to the **centre** of the spot ÷ distance to the **solvent front**, both from the **origin**. Different **solubilities** give different Rf values; the same pigment in the same solvent has the same Rf.
+H: Comparing leaves @3
+P: AQA suggests you investigate the pigments isolated from different leaves: leaves of different colours, or a leaf from a **shade-tolerant** plant and one from a **shade-intolerant** plant. In trials, a red-leaved beet and a spinach leaf were used. Run a chromatogram for each leaf in the same way, then compare:
+- Spots with the **same Rf value** and colour in both lanes are the **same pigment**.
+- A spot in one lane with no match in the other is a pigment only that leaf contains.
+- Plants that grow in the shade have adapted to low light by changing the relative amounts of their chlorophyll pigments, so their chromatograms can differ in the size of the chlorophyll spots.
+P: To make the comparison fair, use the same **solvent**, the same size of **leaf disc**, and the same distance to the solvent front. Rf values let you compare chromatograms even when the solvent ran different distances.
+D: chem-paper-chromatography
+!: "Two spots with the same colour must be the same pigment." Several pigments can look alike; compare the Rf values, measured in the same solvent.
+M3@3: Leaf B has a spot at Rf 0.55 that leaf A lacks. What does this show? | Leaf B contains a pigment that leaf A does not | Leaf A contains more chlorophyll than leaf B | The solvent ran further up chromatogram B | Leaf B was crushed more firmly onto the origin | A spot with no match in the other lane is a pigment found only in that leaf.
+SA3@3: Describe how you would use chromatography to find whether two leaves contain the same pigments. | Run a chromatogram of each leaf with the same solvent. Calculate the Rf value of each spot. Spots with the same Rf value are the same pigment. A spot without a match shows a different pigment. | Same solvent ; Calculate the Rf value ; Same Rf value is the same pigment ; Spot without a match shows a different pigment
+K: Compare leaves with the **same solvent** and the **same size of leaf disc**. **Same Rf** = **same pigment**; an unmatched spot = a pigment only one leaf contains.
+EXAM4#biology-u15-201-e1@1: Describe how you would produce a chromatogram of the pigments in a leaf. | 4 | Draw an origin line in pencil near the bottom of the paper. Crush a leaf disc onto the origin. Stand the paper in solvent, keeping the solvent below the origin. Remove the paper before the solvent reaches the top, and mark the solvent front. | Draw an origin line in pencil ; Crush a leaf disc onto the origin ; Solvent below the origin ; Mark the solvent front | Saying the origin should be under the solvent ; Drawing the origin in ink |  | Describe means give the steps. One mark for each step.
+EXAM2#biology-u15-201-e2@2: Explain why calculating Rf values is better than comparing the distances moved by spots. | 2 | Rf values divide by the distance moved by the solvent. So spots can be compared even if the solvent ran different distances on different chromatograms. | Divide by the distance moved by the solvent ; Compared even if the solvent ran different distances | Saying Rf values have units ; Saying Rf values show how much pigment there is |  | Explain means give reasons. One mark for each point.
+EXAM3#biology-u15-201-e3@3: Suggest one hazard in this practical, and how you would reduce the risk. | 3 | The solvent is highly flammable. So keep the tubes stoppered and have no naked flames. Also wear eye protection, because propanone causes eye irritation. | Solvent is highly flammable ; No naked flames ; Wear eye protection | Saying the leaf is hazardous ; Giving a hazard with no way to reduce it |  | Suggest means apply what you know. One mark for each point.
+EV: established | AQA's example method for required practical 7: rule a pencil origin 2 cm from the bottom of the chromatography paper; cut a leaf disc with a cork borer avoiding veins and midrib; crush it onto the origin with a glass rod; dip the paper in 3 cm³ of solvent in a stoppered boiling tube, keeping the solvent below the origin; remove before the solvent reaches the top and mark the solvent front; draw round the spots; calculate Rf values. The solvent is propanone and petroleum ether, 1 to 9, both highly flammable; propanone causes serious eye irritation; use good ventilation, no naked flames and eye protection; chromatograms fade quickly, especially in light; red-leaved beet and spinach were used in trials (AQA A-level Biology practical handbook, required practical 7).
+EV: established | Chlorophylls and carotenoids are the two major classes of photosynthetic pigments; chlorophyll a and b are found in higher plant chloroplasts; plants that commonly grow in the shade have adapted to low light by changing the relative concentrations of their chlorophyll pigments; chromatography separates pigments by their relative affinities to solid and mobile phases (OpenStax Biology 2e 8.2).
+EV: established | Mark points: draw the origin on the paper in pencil; add the pigment to the origin; solvent below the origin; remove before the solvent reaches the end, or mark the solvent front; pigments that separate differently in two solvents have different solubilities in them (AQA A-level Biology 7402/2 mark scheme, June 2023, questions 01.1 and 01.2).
+T: Chromatography | A method that separates the substances in a mixture as a solvent carries them along paper
+T: Origin | The pencil line where the mixture is placed at the start
+T: Solvent front | The furthest point the solvent reaches up the paper
+T: Rf value | Distance moved by a spot ÷ distance moved by the solvent, both from the origin
+T: Carotenoids | Yellow, orange or red photosynthetic pigments, found with the chlorophylls
+Q: Why is the origin drawn in pencil? | Pencil doesn't dissolve in the solvent.
+Q: Where must the solvent start? | Below the origin.
+Q: What is the Rf formula? | Distance moved by the spot ÷ distance moved by the solvent.
+Q: Why do pigments travel different distances? | Different solubilities in the solvent.
+Q: What do two spots with the same Rf show? | They are the same pigment.
+Q: Why must you mark the spots straight away? | They fade quickly, especially in light.
+SUM: A leaf disc is crushed onto a pencil origin, and solvent carries the pigments up the paper.
+SUM: Keep the solvent below the origin, and mark the solvent front at once.
+SUM: Rf = spot distance ÷ solvent distance; it depends on solubility in the solvent.
+SUM: Same Rf in the same solvent means the same pigment.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.1 "Photosynthesis", required practical 7 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 7 (pigments in leaves) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
+SRC: OpenStax, Biology 2e, section 8.2 "The Light-Dependent Reactions of Photosynthesis": photosynthetic pigments | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis
+SRC: AQA, A-level Biology 7402/2 mark scheme, June 2023, questions 01.1 and 01.2: chromatography | standard | 2023-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2023/june/AQA-74022-MS-JUN23.PDF
+
+## Required practical 8: dehydrogenase activity in chloroplasts
+TIER: AI-checked
+S: Chloroplasts taken out of a leaf can still release electrons in the light, and a blue dye can show it happening. This lesson takes you through AQA's example method using DCPIP and a chloroplast suspension, explains the purpose of each control tube, and shows how to test whether a named factor speeds up or slows down dehydrogenase activity.
+LV: A level · AS and A level
+O: Describe how to prepare a chloroplast suspension, and explain why the isolation medium is cold
+O: Explain how DCPIP shows dehydrogenase activity, and the purpose of each control tube
+O: Plan how to test a named factor, and process the results as a rate
+REQ: aqa-a-level-biology:3.5.1.RP8 @1,2,3
+PRE: The light-dependent reaction
+H: Making a chloroplast suspension @1
+HOOK: Blend a few spinach leaves and filter the green liquid: the chloroplasts in it can still release electrons when light shines on them, outside any cell.
+P: In AQA's example method, you first separate chloroplasts from spinach leaves:
+- Tear eight spinach leaves into small pieces, leaving out the midrib and leaf stalk. Put them in about 50 cm³ of cold **isolation medium**.
+- **Blend** for about 15 seconds.
+- **Filter** the mixture through three layers of muslin in a funnel, into a small beaker that stands on **ice**. The green filtrate is the **chloroplast suspension**.
+D: bio-dcpip-method-al
+P: The isolation medium is sucrose and potassium chloride dissolved in a **phosphate buffer**, and everything is kept **cold**. Each feature protects the chloroplasts:
+- **Cold** slows down enzymes that would damage the chloroplasts.
+- The sucrose gives the medium the **same water potential** as the chloroplasts, so they don't gain water by osmosis and burst.
+- The **buffer** keeps the pH constant, so the proteins in the chloroplasts are not denatured.
+P: The leaves are left in the light for a few hours before the practical, but must not get too hot.
+!: "The medium is cold so the chloroplasts don't photosynthesise too fast." It is cold to slow down enzymes that would damage the chloroplasts while they are being separated.
+M1@1: Why is sucrose added to the isolation medium? | So chloroplasts don't gain water by osmosis and burst | So the chloroplasts have sugar to use in respiration | So the enzymes in the chloroplasts are slowed down | So the pH of the suspension stays the same | Sucrose gives the medium the same water potential as the chloroplasts.
+SA1@1: Explain why the chloroplast suspension is kept in a cold, buffered solution. | Cold slows down enzymes that would damage the chloroplasts. The buffer keeps the pH constant. So the proteins in the chloroplasts are not denatured. | Cold slows down enzymes ; Damage the chloroplasts ; Buffer keeps the pH constant ; Proteins not denatured
+K: Blend leaves in **cold isolation medium**, then **filter** on **ice**: the **chloroplast suspension**. **Cold** slows damaging enzymes; **same water potential** stops bursting; **buffer** keeps pH constant.
+H: DCPIP and the control tubes @2
+P: **DCPIP** is a blue dye. It goes from **blue to colourless** when it takes up electrons released by chlorophyll, just as NADP does in the light-dependent reaction. The faster the blue disappears, the higher the rate of **dehydrogenase activity**. Because the suspension is green, the mixture looks **blue-green** at first and turns **green** as the blue goes.
+D: bio-thylakoid-al
+P: In AQA's example, all the tubes stand in ice, about 10 cm from a bright lamp:
+- **tube X**: 5 cm³ DCPIP, 1 cm³ water and 1 cm³ chloroplast suspension, in the light. Time how long it takes for all the blue to disappear.
+- **tube A**: the same as X, but wrapped completely in foil. With **no light**, DCPIP is not reduced. This shows that **light** is needed.
+- **tube B**: isolation medium in place of the suspension. With **no chloroplasts**, DCPIP is not reduced. This shows that **chloroplasts** are needed.
+- **tube C**: suspension and water, but no DCPIP. It is a **colour standard**, showing the colour when the change is complete.
+D: bio-dcpip-tubes-al
+P: In AQA's trial, tube A was still blue-green at the end, tube B was still blue, and tube C was green.
+!: "DCPIP turns green when it is reduced." Reduced DCPIP is colourless; the mixture looks green because of the chlorophyll in the suspension.
+M2@2: Tube A is wrapped in foil. What does it show? | That light is needed for DCPIP to be reduced | That chloroplasts are needed for the reaction | What colour the tube is when the change is done | That DCPIP is not affected by the foil itself | With no light, the DCPIP stays blue-green, so light is needed.
+SA2@2: Explain why tube B contains isolation medium instead of chloroplast suspension. | Tube B is a control. Without chloroplasts, DCPIP is not reduced. This shows that the colour change in tube X is caused by the chloroplasts. | Control ; DCPIP is not reduced ; Colour change caused by the chloroplasts
+K: **DCPIP** goes **blue → colourless** as it takes up electrons from chlorophyll. Controls: **tube A** (no light), **tube B** (no chloroplasts). **Tube C** (no DCPIP) is the **colour standard**.
+H: Testing a named factor @3
+P: The **named factor** in AQA's example is **ammonium hydroxide**, which mimics the effect of a weed killer:
+- **tube Y**: 5 cm³ DCPIP, 1 cm³ ammonium hydroxide and 1 cm³ suspension. Time it as for tube X, stopping at 300 seconds if the blue has not gone.
+- Repeat each of X and Y five times, and record the results in a table.
+- In AQA's trial, tube X took a mean of 185 seconds. For tube Y, no time could be recorded within 300 seconds, so ammonium hydroxide slowed the reaction.
+P: To turn a time into a **rate**, calculate **1 ÷ time**. For example, 1 ÷ 185 s = 0.0054 s⁻¹. A shorter time means a higher rate.
+P: Judging the end point by eye is hard. A **colorimeter** gives better results: zero it using tube C, then measure the **absorbance** of each tube after exactly two minutes. Less blue left means a lower absorbance and a higher rate of dehydrogenase activity.
+P: **Safety:** the lamp is very bright, so don't look directly at it, and keep water away from the electrical connections.
+!: "A longer time means a faster reaction." A longer time to lose the blue means a slower rate; rate = 1 ÷ time.
+M3@3: Tube X took 200 seconds to lose its blue colour. What was the rate? | 0.005 s⁻¹ | 0.05 s⁻¹ | 200 s⁻¹ | 2 s⁻¹ | Rate = 1 ÷ time = 1 ÷ 200 = 0.005 per second.
+SA3@3: Suggest why a colorimeter gives more reliable results than judging the colour change by eye. | Judging the end point by eye is hard and subjective. A colorimeter measures absorbance as a number. Measuring every tube after exactly two minutes makes them easy to compare. | End point by eye is hard ; Measures absorbance as a number ; After exactly two minutes
+K: **Named factor** in AQA's example: **ammonium hydroxide**. Repeat, then **rate = 1 ÷ time**. A **colorimeter**, zeroed with tube C, measures **absorbance** after exactly two minutes.
+EXAM3#biology-u15-202-e1@1: Describe how you would prepare a chloroplast suspension from spinach leaves. | 3 | Tear the leaves into cold isolation medium and blend them. Filter the mixture through muslin. Collect the filtrate in a beaker kept on ice. | Blend in cold isolation medium ; Filter through muslin ; Beaker kept on ice | Saying the medium should be warm ; Leaving out filtering |  | Describe means give the steps. One mark for each step.
+EXAM3#biology-u15-202-e2@2: Explain why the blue colour of DCPIP disappears when it is mixed with chloroplast suspension in the light. | 3 | Light excites electrons in chlorophyll, which are released. DCPIP takes up the electrons. So it is reduced and becomes colourless. | Electrons released by chlorophyll ; DCPIP takes up the electrons ; Reduced and becomes colourless | Saying DCPIP turns green when reduced ; Saying DCPIP takes up oxygen |  | Explain means give reasons. One mark for each point.
+EXAM4#biology-u15-202-e3@3: A student timed how long the blue took to disappear with and without ammonium hydroxide. Explain how they should process and present their results. | 4 | Repeat each condition and calculate the mean time. Convert each mean time to a rate using 1 ÷ time. Present the results in a table with units. Compare the rates: a lower rate shows the factor slowed dehydrogenase activity. | Calculate the mean time ; Rate = 1 ÷ time ; Table with units ; Lower rate shows the factor slowed dehydrogenase activity | Saying a longer time is a faster rate ; Leaving out repeats |  | Explain means give reasons. One mark for each point.
+EV: established | AQA's example method for required practical 8: tear eight spinach leaves into about 50 cm³ of cold isolation medium, avoiding midrib and stalk; blend for about 15 s; filter through three layers of muslin into a small beaker on ice to give the chloroplast suspension; tubes in ice, lamp about 10 cm away; tube A, DCPIP, water and suspension wrapped in foil; tube B, DCPIP, water and isolation medium; tube C, water and suspension as a colour standard; tube X, DCPIP, water and suspension, timed from blue-green to green; tube Y, with ammonium hydroxide, recording the colour if no change within 300 s; repeat five times. DCPIP goes from blue to colourless when it takes up electrons released by chlorophyll. Ammonium hydroxide mimics the effect of weed killer. Isolation medium is sucrose and KCl in phosphate buffer, kept cool; leaves left in the light for a few hours beforehand. A colorimeter, zeroed with tube C and read after exactly two minutes, gives better results. Sample results: tube X mean 185 s; tube Y dark green after five minutes; A blue-green, B blue, C green. Caution not to look directly at the very bright light; take care with water next to electrical connections (AQA A-level Biology practical handbook, required practical 8).
+EV: established | Mark points for isolating chloroplasts: blend the leaves and filter; in a cold solution with the same water potential and controlled pH (isotonic, buffered); centrifuge (AQA A-level Biology 7402/1 mark scheme, November 2021, question 05.1).
+T: Chloroplast suspension | A liquid containing chloroplasts separated from leaf cells
+T: Isolation medium | A cold, buffered solution with the same water potential as the organelles, used to separate them
+T: DCPIP | A blue dye that becomes colourless when it takes up electrons
+T: Dehydrogenase | An enzyme that removes hydrogen, and so electrons, from a substance
+T: Colorimeter | An instrument that measures how much light a solution absorbs
+Q: What colour change shows that DCPIP has been reduced? | Blue to colourless.
+Q: Why does the mixture end up green, not colourless? | The chloroplasts in it are green.
+Q: What does the tube wrapped in foil show? | That light is needed.
+Q: What is tube C for? | It is the colour standard for the end point.
+Q: How do you turn a time into a rate? | Calculate 1 ÷ time.
+Q: Why is the isolation medium cold? | To slow enzymes that damage the chloroplasts.
+SUM: A chloroplast suspension is made by blending leaves in cold isolation medium and filtering on ice.
+SUM: DCPIP turns from blue to colourless when it takes up electrons from chlorophyll.
+SUM: Controls with no light and no chloroplasts show both are needed; tube C is the colour standard.
+SUM: Time the change with and without the named factor, and convert to rate = 1 ÷ time.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.1 "Photosynthesis", required practical 8 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 8 (DCPIP and chloroplasts) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
+SRC: AQA, A-level Biology 7402/1 mark scheme, November 2021, question 05.1: isolating chloroplasts | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74021-MS-NOV21.PDF
+
+## Glycolysis and anaerobic respiration
+TIER: AI-checked
+S: Every cell makes ATP by respiration, and the first stage is the same with or without oxygen. This lesson steps through glycolysis in the cytoplasm, adds up its net gain of ATP and reduced NAD, and explains how cells without oxygen convert pyruvate to lactate or ethanol so that glycolysis can keep going.
+LV: A level · AS and A level
+O: Explain why respiration matters, and where and how glycolysis happens
+O: Calculate the net yield of ATP and reduced NAD from glycolysis
+O: Explain how making lactate or ethanol lets glycolysis continue without oxygen
+REQ: aqa-a-level-biology:3.5.2.a @1
+REQ: aqa-a-level-biology:3.5.2.b @1
+REQ: aqa-a-level-biology:3.5.2.c @1,2
+REQ: aqa-a-level-biology:3.5.2.d @3
+PRE: ATP: hydrolysis and resynthesis
+H: The stages of glycolysis @1
+HOOK: Your red blood cells have no mitochondria at all, so every molecule of ATP they use comes from glycolysis alone.
+P: **Respiration** releases energy from organic molecules such as glucose, and uses it to make **ATP**. Cells use ATP for active transport, muscle contraction and building molecules.
+P: The first stage of respiration is **glycolysis**. It happens in the **cytoplasm**, and it does not need oxygen: it is an **anaerobic** process. It is the first stage of both **aerobic** and **anaerobic respiration**:
+- **Phosphorylation**: glucose, a 6-carbon sugar, has phosphate groups added from **ATP**, forming **glucose phosphate**.
+- **Splitting**: glucose phosphate splits into two 3-carbon molecules of **triose phosphate**.
+- **Oxidation**: each triose phosphate is **oxidised** to **pyruvate**. Hydrogen is removed and taken up by the coenzyme **NAD**, forming **reduced NAD**. ATP is made in this step.
+D: bio-glycolysis-al
+!: "Glycolysis needs oxygen, because it is part of respiration." Glycolysis uses no oxygen; it happens in the cytoplasm of every cell, whether or not oxygen is present.
+M1@1: Where does glycolysis happen? | In the cytoplasm | In the mitochondrial matrix | On the inner mitochondrial membrane | In the stroma of the chloroplast | Glycolysis happens in the cytoplasm, and needs no oxygen.
+SA1@1: Describe the stages of glycolysis. | Glucose is phosphorylated to glucose phosphate, using ATP. It splits into two triose phosphate. Triose phosphate is oxidised to pyruvate, producing ATP and reduced NAD. | Phosphorylated to glucose phosphate ; Using ATP ; Two triose phosphate ; Oxidised to pyruvate ; ATP and reduced NAD
+K: **Glycolysis**: in the **cytoplasm**, **anaerobic**. Glucose → **glucose phosphate** (uses ATP) → 2 **triose phosphate** → oxidised to 2 **pyruvate**, making ATP and **reduced NAD**.
+H: The net yield of glycolysis @2
+P: Count the molecules for one glucose:
+- **2 ATP** are **used** to phosphorylate glucose.
+- **4 ATP** are **made** as the two triose phosphates are oxidised to pyruvate.
+- So the **net gain** is **2 ATP** per glucose.
+- **2 reduced NAD** are also made, and **2 pyruvate**.
+- So three glucose give 6 ATP, and 6 reduced NAD.
+D: bio-atp-al
+P: If oxygen is available, the pyruvate and reduced NAD go on to the mitochondria, where much more ATP is made. If the cell cannot break down pyruvate further, glycolysis is its only source of ATP: just 2 ATP per glucose.
+!: "Glycolysis makes 4 ATP per glucose." It makes 4 but uses 2, so the net gain is 2 ATP.
+M2@2: What is the net gain from glycolysis of one glucose molecule? | 2 ATP and 2 reduced NAD | 4 ATP and 2 reduced NAD | 2 ATP and 4 reduced NAD | 4 ATP and no reduced NAD | 4 ATP are made but 2 are used, so the net gain is 2 ATP, with 2 reduced NAD.
+SA2@2: Explain why glycolysis has a net gain of only two ATP per glucose. | Two ATP are used to phosphorylate glucose. Four ATP are made when triose phosphate is oxidised to pyruvate. So the net gain is 4 − 2 = 2 ATP. | Two ATP used to phosphorylate glucose ; Four ATP made ; Net gain is 2 ATP
+K: Per glucose: **2 ATP used**, **4 ATP made**, net **2 ATP**; plus **2 reduced NAD** and **2 pyruvate**.
+H: Anaerobic respiration @3
+P: Glycolysis needs a supply of **oxidised NAD** to take up hydrogen. Without oxygen, reduced NAD can't be oxidised in the mitochondria, so the cell would soon run out of NAD and glycolysis would stop. Instead, the reduced NAD passes its hydrogen on, and NAD is **regenerated**:
+- In animals and some bacteria, pyruvate is reduced to **lactate**, using reduced NAD.
+- In yeast, pyruvate loses carbon dioxide, and the product is reduced to **ethanol**, using reduced NAD.
+P: Either way, the **oxidised NAD** produced can be used in **further glycolysis**. So the cell can keep making 2 ATP per glucose without oxygen.
+D: bio-anaerobic-al
+P: Lactate is carried away from the muscles in the blood, to the liver. There it can be converted back to pyruvate and broken down further.
+D: bio-gcse-anaerobic
+!: "Anaerobic respiration converts pyruvate to lactate to make more ATP." No extra ATP is made in that step; its role is to regenerate oxidised NAD so that glycolysis can keep making ATP.
+M3@3: Why is pyruvate converted to lactate in anaerobic respiration? | To regenerate oxidised NAD for glycolysis | To make extra ATP from the pyruvate | To release carbon dioxide from the cell | To store energy as a 6-carbon molecule | Reducing pyruvate oxidises reduced NAD, so NAD can be used again in glycolysis.
+SA3@3: Explain why yeast can continue to make ATP when there is no oxygen. | Pyruvate is converted to ethanol and carbon dioxide, using reduced NAD. This regenerates oxidised NAD. The oxidised NAD is used in further glycolysis, which makes ATP. | Ethanol and carbon dioxide ; Using reduced NAD ; Regenerates oxidised NAD ; Further glycolysis, which makes ATP
+K: Without oxygen, reduced NAD reduces pyruvate to **lactate** (animals) or makes **ethanol** and CO₂ (yeast). This **regenerates oxidised NAD** for **further glycolysis**.
+EXAM3#biology-u15-203-e1@1: Describe how glucose is converted to pyruvate in glycolysis. | 3 | Glucose is phosphorylated to glucose phosphate using ATP. Glucose phosphate splits into two triose phosphate. Triose phosphate is oxidised to pyruvate, producing ATP and reduced NAD. | Phosphorylated using ATP ; Splits into two triose phosphate ; Oxidised to pyruvate, producing ATP and reduced NAD | Saying glycolysis happens in the mitochondria ; Saying triose phosphate is reduced |  | Describe means give the steps in order. One mark for each step.
+EXAM2#biology-u15-203-e2@2: Calculate the net gain of ATP from glycolysis of three glucose molecules. Show your working. | 2 | Each glucose: 4 ATP made − 2 ATP used, a net gain of 2 ATP per glucose. So three glucose give 6 ATP. | Net gain of 2 ATP per glucose ; Three glucose give 6 ATP | Answer of 12, from forgetting the ATP used ; Answer of 2, from ignoring the number of glucose |  | One mark for the working, one for the answer.
+EXAM3#biology-u15-203-e3@3: Explain why converting pyruvate to lactate allows a muscle cell to continue to make ATP without oxygen. | 3 | Reduced NAD is used to reduce pyruvate to lactate. This regenerates oxidised NAD. Oxidised NAD is needed to take up hydrogen in glycolysis, so glycolysis continues to make ATP. | Reduced NAD used ; Regenerates oxidised NAD ; Glycolysis continues to make ATP | Saying lactate formation makes ATP ; Saying lactate is made in yeast |  | Explain means give reasons. One mark for each point.
+EV: established | Glycolysis takes place in the cytoplasm; it begins with six-carbon glucose and ends with two three-carbon pyruvate; the first half uses two ATP to phosphorylate glucose, which then splits into two three-carbon molecules; each is oxidised to pyruvate, forming NADH and ATP; glycolysis produces four ATP and two NADH, a net gain of two ATP and two NADH; glycolysis does not use oxygen directly, so is anaerobic; mature mammalian red blood cells have no mitochondria and glycolysis is their sole source of ATP (OpenStax Biology 2e 7.2).
+EV: established | Fermentation regenerates NAD⁺ from NADH using an organic molecule; animals and certain bacteria reduce pyruvate to lactic acid; yeast remove carbon dioxide from pyruvate, and the acetaldehyde is reduced to ethanol; regenerating NAD⁺ allows glycolysis to continue making ATP; lactate is carried to the liver, where it can be reconverted to pyruvate (OpenStax Biology 2e 7.5).
+T: Glycolysis | The first stage of respiration, in the cytoplasm, that splits glucose into two pyruvate
+T: Phosphorylation | Adding a phosphate group to a molecule
+T: Triose phosphate | A 3-carbon sugar phosphate formed when glucose phosphate splits
+T: Pyruvate | The 3-carbon product of glycolysis
+T: NAD | A coenzyme that takes up hydrogen, becoming reduced NAD
+T: Anaerobic respiration | Respiration without oxygen, which makes ATP by glycolysis only
+Q: Where does glycolysis happen? | In the cytoplasm.
+Q: What is glucose phosphorylated to? | Glucose phosphate.
+Q: What is the net ATP gain of glycolysis per glucose? | Two ATP.
+Q: What does triose phosphate become? | Pyruvate.
+Q: What does pyruvate become in animal cells without oxygen? | Lactate.
+Q: Why is NAD regenerated in anaerobic respiration? | So glycolysis can continue.
+SUM: Respiration produces ATP; glycolysis is its first stage, in the cytoplasm, and needs no oxygen.
+SUM: Glucose is phosphorylated, split into two triose phosphate, then oxidised to pyruvate.
+SUM: Net gain per glucose: 2 ATP and 2 reduced NAD.
+SUM: Without oxygen, pyruvate becomes lactate or ethanol, regenerating NAD for further glycolysis.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.2 "Respiration" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 7.2 "Glycolysis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/7-2-glycolysis
+SRC: OpenStax, Biology 2e, section 7.5 "Metabolism without Oxygen": lactic acid and alcohol fermentation | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen
+
+## The link reaction and the Krebs cycle
+TIER: AI-checked
+S: With oxygen present, the pyruvate from glycolysis is broken down completely inside mitochondria. This lesson follows pyruvate into the mitochondrial matrix, through the link reaction to acetylcoenzyme A, and round the Krebs cycle, then shows how fats and proteins can be respired too.
+LV: A level · AS and A level
+O: Describe how pyruvate enters the mitochondrion and is converted to acetylcoenzyme A in the link reaction
+O: Describe the Krebs cycle and its products: reduced coenzymes, ATP and carbon dioxide
+O: Explain how lipids and amino acids can be used as respiratory substrates
+REQ: aqa-a-level-biology:3.5.2.e @1
+REQ: aqa-a-level-biology:3.5.2.f.1 @1
+REQ: aqa-a-level-biology:3.5.2.f.2 @1
+REQ: aqa-a-level-biology:3.5.2.f.3 @2
+REQ: aqa-a-level-biology:3.5.2.f.4 @2
+REQ: aqa-a-level-biology:3.5.2.f.6 @3
+PRE: Glycolysis and anaerobic respiration
+H: The link reaction @1
+HOOK: Hans Krebs worked out the steps of his cycle in the 1930s by studying the flight muscles of pigeons.
+P: If oxygen is available, respiration is **aerobic**. The pyruvate made in glycolysis enters the **mitochondrial matrix**, the fluid inside the inner membrane, by **active transport**. There, the **link reaction** happens:
+- Pyruvate (3 carbons) is **oxidised** to **acetate** (2 carbons). A molecule of **carbon dioxide** is removed, and hydrogen is taken up by NAD, producing **reduced NAD**.
+- Acetate combines with **coenzyme A** to form **acetylcoenzyme A** (acetyl CoA). Coenzyme A carries the acetate into the Krebs cycle.
+D: bio-link-reaction-al
+P: Each glucose gives two pyruvate, so the link reaction happens **twice** per glucose: 2 carbon dioxide, 2 reduced NAD and 2 acetylcoenzyme A. No ATP is made directly in the link reaction.
+!: "Pyruvate diffuses into the mitochondrion." Pyruvate enters the matrix by active transport, which uses ATP.
+M1@1: What is produced when pyruvate is oxidised to acetate in the link reaction? | Carbon dioxide and reduced NAD | ATP and oxidised NAD only | Oxygen and reduced FAD only | Lactate and oxidised NAD | A carbon is lost as carbon dioxide, and hydrogen reduces NAD.
+SA1@1: Describe the link reaction. | Pyruvate enters the mitochondrial matrix by active transport. It is oxidised to acetate, producing carbon dioxide and reduced NAD. Acetate combines with coenzyme A to form acetylcoenzyme A. | Mitochondrial matrix by active transport ; Oxidised to acetate ; Carbon dioxide and reduced NAD ; Combines with coenzyme A ; Acetylcoenzyme A
+K: Pyruvate enters the **mitochondrial matrix** by **active transport**. **Link reaction**: pyruvate **oxidised** to **acetate** (CO₂ and **reduced NAD** made); acetate + **coenzyme A** → **acetylcoenzyme A**.
+H: The Krebs cycle @2
+P: The **Krebs cycle** also happens in the **matrix**:
+- The acetyl group from acetylcoenzyme A joins a **four-carbon molecule**. **Coenzyme A** is released, and a **six-carbon molecule** forms, which enters the cycle.
+- Through several **oxidation-reduction reactions**, the six-carbon molecule is converted back to the four-carbon molecule, which is **regenerated** to accept the next acetyl group.
+- Along the way, two carbons are lost as **carbon dioxide**.
+- Hydrogen is removed and taken up by coenzymes, producing **reduced coenzymes**: **reduced NAD** and **reduced FAD**.
+- One **ATP** is made by **substrate-level phosphorylation**: a phosphate group is transferred directly to ADP from another molecule in the cycle.
+D: bio-krebs-al
+P: Per turn: **2 carbon dioxide**, **3 reduced NAD**, **1 reduced FAD** and **1 ATP**. The cycle turns once for each acetylcoenzyme A, so **twice** per glucose. Most of the energy is now held in the reduced coenzymes; they pass to oxidative phosphorylation, where most ATP is made.
+!: "The Krebs cycle makes most of the ATP in respiration." It makes only one ATP per turn; its main products are reduced coenzymes, which are used to make most ATP in oxidative phosphorylation.
+M2@2: In the Krebs cycle, which molecule does the acetyl group join? | A four-carbon molecule | A six-carbon molecule | A three-carbon molecule | A five-carbon molecule | It joins a 4-carbon molecule, forming a 6-carbon molecule.
+SA2@2: Describe how ATP and reduced coenzymes are made in the Krebs cycle. | The acetyl group joins a four-carbon molecule, making a six-carbon molecule. Oxidation-reduction reactions produce reduced NAD and reduced FAD. ATP is made by substrate-level phosphorylation. | Four-carbon molecule ; Six-carbon molecule ; Oxidation-reduction reactions ; Reduced NAD and reduced FAD ; Substrate-level phosphorylation
+K: **Krebs cycle** (matrix): acetyl group + **4C** → **6C** (CoA released); **oxidation-reduction reactions** regenerate the 4C. Per turn: 2 **CO₂**, 3 **reduced NAD**, 1 **reduced FAD**, 1 **ATP** (**substrate-level phosphorylation**).
+H: Other respiratory substrates @3
+P: Glucose is not the only **respiratory substrate**. Products from breaking down **lipids** and **amino acids** can also enter the Krebs cycle:
+- **Lipids**: triglycerides are hydrolysed to **glycerol** and **fatty acids**. Glycerol is phosphorylated and enters glycolysis. Fatty acids are broken down in the matrix into **2-carbon** acetyl units, which form acetylcoenzyme A.
+- **Amino acids**: these are mostly used to build new proteins. Excess amino acids first have their **amino group removed**, which forms ammonia, and then urea in mammals. Their carbon skeletons can then enter the Krebs cycle.
+D: bio-resp-substrates-al
+!: "Only glucose can be respired." Fatty acids and the carbon skeletons of amino acids also enter the Krebs cycle.
+M3@3: What must happen to an amino acid before it can be respired? | Its amino group must be removed | It must be converted to glycerol | It must be joined to two other amino acids | It must be phosphorylated twice by ATP | The amino group is removed, and the rest of the molecule can enter the Krebs cycle.
+SA3@3: Explain how fatty acids can be used as a respiratory substrate. | Triglycerides are hydrolysed to glycerol and fatty acids. Fatty acids are broken down into 2-carbon acetyl units. These form acetylcoenzyme A, which enters the Krebs cycle. | Hydrolysed to glycerol and fatty acids ; 2-carbon acetyl units ; Acetylcoenzyme A ; Enters the Krebs cycle
+K: **Lipids**: glycerol → glycolysis; **fatty acids** → 2-carbon acetyl units → acetyl CoA. **Amino acids**: **amino group removed**, then carbon skeletons enter the **Krebs cycle**.
+EXAM3#biology-u15-204-e1@1: Describe how pyruvate is converted to acetylcoenzyme A. | 3 | Pyruvate is oxidised to acetate. Carbon dioxide is removed and reduced NAD is produced. Acetate combines with coenzyme A. | Oxidised to acetate ; Carbon dioxide removed and reduced NAD produced ; Combines with coenzyme A | Saying pyruvate is reduced ; Saying ATP is made at this stage |  | Describe means give the steps. One mark for each step.
+EXAM4#biology-u15-204-e2@2: Describe the Krebs cycle. | 4 | The acetyl group joins a four-carbon molecule, making a six-carbon molecule. Oxidation-reduction reactions regenerate the four-carbon molecule, and carbon dioxide is lost. Reduced NAD and reduced FAD are produced. ATP is made by substrate-level phosphorylation. | Joins a four-carbon molecule, making a six-carbon molecule ; Carbon dioxide is lost ; Reduced NAD and reduced FAD ; Substrate-level phosphorylation | Saying the Krebs cycle happens in the cytoplasm ; Saying oxygen is used in the Krebs cycle |  | Describe means give the steps. One mark for each point.
+EXAM2#biology-u15-204-e3@3: Explain how amino acids can be used in respiration. | 2 | The amino group is removed from the amino acid. The carbon skeleton that remains can enter the Krebs cycle. | Amino group is removed ; Carbon skeleton can enter the Krebs cycle | Saying amino acids enter glycolysis unchanged ; Saying amino acids are made into fatty acids first |  | Explain means give reasons. One mark for each point.
+EV: established | On entering the mitochondrial matrix, pyruvate is converted into acetyl CoA: a carboxyl group is removed, releasing carbon dioxide, NAD⁺ is reduced to NADH, and the acetyl group is transferred to coenzyme A; in the citric acid (Krebs) cycle, in the matrix, the 2-carbon acetyl group joins 4-carbon oxaloacetate to form 6-carbon citrate; a series of redox and decarboxylation reactions releases two CO₂ per acetyl group, reduces three NAD⁺ and one FAD, and makes one ATP or GTP by substrate-level phosphorylation; the last step regenerates oxaloacetate; Krebs identified the steps in the 1930s in pigeon flight muscles (OpenStax Biology 2e 7.3).
+EV: established | Glycerol can be phosphorylated and continue through glycolysis; fatty acids are broken down in the mitochondrial matrix into two-carbon acetyl units; amino acids are mostly recycled into new proteins, but excess amino acids have their amino group removed, forming ammonia, and urea in mammals; the carbon skeletons of certain amino acids feed into the citric acid cycle (OpenStax Biology 2e 7.6).
+T: Mitochondrial matrix | The fluid inside the inner membrane of a mitochondrion, where the link reaction and Krebs cycle happen
+T: Link reaction | The oxidation of pyruvate to acetate, which then combines with coenzyme A
+T: Acetylcoenzyme A | Acetate joined to coenzyme A, which enters the Krebs cycle
+T: Krebs cycle | A cycle of oxidation-reduction reactions in the matrix that produces reduced coenzymes, ATP and carbon dioxide
+T: Substrate-level phosphorylation | Making ATP by transferring a phosphate group directly to ADP from another molecule
+T: Respiratory substrate | A molecule that can be broken down in respiration to release energy
+Q: How does pyruvate enter the mitochondrial matrix? | By active transport.
+Q: What is pyruvate oxidised to in the link reaction? | Acetate.
+Q: What does the acetyl group join in the Krebs cycle? | A four-carbon molecule.
+Q: How is ATP made in the Krebs cycle? | By substrate-level phosphorylation.
+Q: How many times does the Krebs cycle turn per glucose? | Twice.
+Q: What must be removed from amino acids before they are respired? | The amino group.
+SUM: Pyruvate enters the mitochondrial matrix by active transport.
+SUM: Link reaction: pyruvate is oxidised to acetate, which joins coenzyme A to form acetylcoenzyme A.
+SUM: Krebs cycle: oxidation-reduction reactions make reduced coenzymes, ATP and carbon dioxide.
+SUM: Lipids and amino acids also feed into the Krebs cycle.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.2 "Respiration" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 7.3 "Oxidation of Pyruvate and the Citric Acid Cycle" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle
+SRC: OpenStax, Biology 2e, section 7.6 "Connections of Carbohydrate, Protein, and Lipid Metabolic Pathways" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways
+
+## Oxidative phosphorylation
+TIER: AI-checked
+S: Most of the ATP from aerobic respiration is made in the last stage, on the inner membrane of the mitochondrion. This lesson explains how reduced coenzymes hand their electrons to the electron transfer chain, how a proton gradient drives ATP synthase, and why oxygen is essential as the final electron acceptor.
+LV: A level · AS and A level
+O: Describe how electrons from reduced coenzymes pass along the electron transfer chain and set up a proton gradient
+O: Explain how ATP synthase makes ATP by chemiosmosis, and the role of oxygen
+O: Use the chemiosmotic theory to explain the effects of poisons and lack of oxygen on respiration
+REQ: aqa-a-level-biology:3.5.2.f.5 @1,2,3
+PRE: The link reaction and the Krebs cycle
+H: The electron transfer chain @1
+HOOK: Cyanide is deadly because it blocks a single protein in the inner membrane of your mitochondria, and the whole chain of ATP production backs up behind it.
+P: Glycolysis, the link reaction and the Krebs cycle produce **reduced NAD** and **reduced FAD**. In **oxidative phosphorylation**, these reduced coenzymes give up their hydrogen, which splits into **protons** (H⁺) and **electrons**:
+- The electrons pass along the **electron transfer chain**: a series of carrier proteins in the **inner mitochondrial membrane**.
+- As the electrons move from carrier to carrier, they release energy. Some carriers use this energy to move **protons** from the **matrix** into the **intermembrane space**, the gap between the inner and outer membranes.
+- This builds up a **proton gradient**: a high concentration of H⁺ in the intermembrane space and a lower one in the matrix.
+D: bio-resp-stages-al
+!: "Protons diffuse into the intermembrane space." They are moved into it against their gradient, using energy released by the electrons; they diffuse back out through ATP synthase.
+M1@1: Where are protons moved to by the electron transfer chain in mitochondria? | Into the intermembrane space | Into the mitochondrial matrix | Into the cytoplasm of the cell | Into the stroma of the chloroplast | Energy from the electrons moves protons from the matrix into the intermembrane space.
+SA1@1: Describe how a proton gradient is set up across the inner mitochondrial membrane. | Reduced coenzymes give electrons to the electron transfer chain. As electrons pass along the carriers, they release energy. This energy moves protons from the matrix into the intermembrane space. | Reduced coenzymes give electrons ; Electron transfer chain ; Release energy ; Moves protons from the matrix into the intermembrane space
+K: **Reduced NAD** and **reduced FAD** give electrons to the **electron transfer chain** in the **inner mitochondrial membrane**. The energy moves **protons** from the **matrix** into the **intermembrane space**: a **proton gradient**.
+H: ATP synthase and oxygen @2
+P: The inner membrane is not permeable to protons, except through channels in **ATP synthase**, an enzyme embedded in the membrane:
+- Protons **diffuse** back into the matrix, down their gradient, through ATP synthase.
+- The flow of protons drives ATP synthase to join **ADP and Pi**, making **ATP**.
+- This is **chemiosmosis**, described by the **chemiosmotic theory**: the same way ATP is made in the thylakoids.
+D: bio-mito-membrane-al
+P: At the end of the chain, **oxygen** is the **final electron acceptor**. It combines with the electrons and with protons from the matrix to form **water**. This keeps electrons flowing along the chain.
+D: bio-atp-al
+!: "Oxygen is used to make carbon dioxide in respiration." The carbon dioxide comes from the link reaction and Krebs cycle; oxygen accepts electrons at the end of the chain and forms water.
+M2@2: What is the role of oxygen in oxidative phosphorylation? | It is the final electron acceptor, forming water | It is the source of the carbon dioxide released | It oxidises pyruvate to acetate in the matrix | It provides the energy to move protons | Oxygen accepts electrons and protons at the end of the chain, forming water.
+SA2@2: Explain how ATP is made by chemiosmosis in mitochondria. | Protons diffuse back into the matrix down their gradient. They pass through ATP synthase. The flow of protons drives ATP synthase to make ATP from ADP and Pi. | Protons diffuse back into the matrix ; Through ATP synthase ; Makes ATP from ADP and Pi
+K: Protons **diffuse** back through **ATP synthase**, which makes **ATP** from **ADP and Pi**: **chemiosmosis**. **Oxygen** is the **final electron acceptor**, forming **water**.
+H: When the chain stops @3
+P: The chemiosmotic theory explains what happens when oxidative phosphorylation is disrupted:
+- **No oxygen**: there is no final electron acceptor, so electrons stop flowing and no proton gradient is kept up. Reduced NAD and reduced FAD can't be oxidised, so the Krebs cycle and link reaction stop too. The cell must rely on glycolysis and anaerobic respiration, making only 2 ATP per glucose.
+- **Cyanide** blocks a carrier near the end of the chain. Electrons stop flowing, protons are no longer moved, and ATP synthesis falls.
+- **Dinitrophenol** (DNP) makes the inner membrane leaky to protons. Protons flow back into the matrix without passing through ATP synthase, so the gradient is lost and less ATP is made, though electrons keep flowing.
+!: "Without oxygen, the Krebs cycle still runs." Without oxygen, reduced coenzymes can't be oxidised, so the NAD and FAD the Krebs cycle needs run out and it stops.
+M3@3: Why does the Krebs cycle stop when there is no oxygen? | Reduced coenzymes are not oxidised, so NAD and FAD run out | Oxygen is needed to combine with acetylcoenzyme A | Carbon dioxide can't be removed without oxygen | Oxygen is the enzyme that catalyses the Krebs cycle | With no final electron acceptor, reduced NAD and reduced FAD can't be oxidised.
+SA3@3: Suggest why DNP, which makes the inner mitochondrial membrane leaky to protons, reduces ATP production. | Protons leak back into the matrix without passing through ATP synthase. So the proton gradient is lost. Fewer protons flow through ATP synthase, so less ATP is made. | Leak back without passing through ATP synthase ; Proton gradient is lost ; Less ATP is made
+K: **No oxygen**: no final electron acceptor, so coenzymes stay reduced and the **Krebs cycle** stops. **Cyanide** blocks the chain. **DNP** makes the membrane leaky, so the **proton gradient** is lost.
+EXAM4#biology-u15-205-e1@1: Describe how the electron transfer chain sets up a proton gradient in a mitochondrion. | 4 | Reduced NAD and reduced FAD give electrons to the electron transfer chain. Electrons pass along carriers in the inner mitochondrial membrane, releasing energy. The energy moves protons from the matrix into the intermembrane space. This gives a higher proton concentration in the intermembrane space. | Reduced NAD and reduced FAD give electrons ; Carriers in the inner mitochondrial membrane ; Moves protons from the matrix into the intermembrane space ; Higher proton concentration in the intermembrane space | Saying protons diffuse into the intermembrane space ; Saying the chain is in the matrix |  | Describe means give the steps. One mark for each point.
+EXAM3#biology-u15-205-e2@2: Explain the importance of oxygen in oxidative phosphorylation. | 3 | Oxygen is the final electron acceptor. It combines with electrons and protons to form water. This keeps electrons flowing along the chain, so protons are moved and ATP is made. | Final electron acceptor ; Combines with electrons and protons to form water ; Keeps electrons flowing, so ATP is made | Saying oxygen forms carbon dioxide ; Saying oxygen drives ATP synthase |  | Explain means give reasons. One mark for each point.
+EXAM3#biology-u15-205-e3@3: Explain why cyanide, which blocks a carrier near the end of the electron transfer chain, reduces ATP production. | 3 | Electrons stop flowing along the chain. So protons are no longer moved into the intermembrane space, and the proton gradient is not maintained. Fewer protons flow through ATP synthase, so less ATP is made. | Electrons stop flowing ; Proton gradient is not maintained ; Fewer protons flow through ATP synthase | Saying cyanide destroys ATP ; Saying cyanide blocks glycolysis |  | Explain means give reasons. One mark for each point.
+EV: established | The electron transport chain is a series of electron transporters embedded in the inner mitochondrial membrane that shuttles electrons from NADH and FADH₂ to molecular oxygen; protons are pumped from the matrix to the intermembrane space, establishing a hydrogen ion gradient; hydrogen ions can only pass back through the inner membrane via ATP synthase, and their flow powers ATP synthase to phosphorylate ADP; oxygen is the final electron acceptor and, with protons, forms water; cyanide inhibits cytochrome c oxidase, a component of the chain; dinitrophenol (DNP) makes the inner membrane leaky to protons (OpenStax Biology 2e 7.4).
+EV: established | Without oxygen, NADH can't be oxidised through the chain; fermentation regenerates NAD⁺ so glycolysis can continue, giving 2 ATP per glucose (OpenStax Biology 2e 7.2, 7.5).
+T: Oxidative phosphorylation | Making ATP using energy from electrons passed along the electron transfer chain, with oxygen as the final acceptor
+T: Electron transfer chain | Carrier proteins in a membrane that pass electrons along, releasing energy
+T: Intermembrane space | The space between the inner and outer membranes of a mitochondrion
+T: Chemiosmosis | Making ATP as protons diffuse through ATP synthase down a gradient across a membrane
+T: Final electron acceptor | The molecule that takes electrons from the end of the chain: oxygen, in aerobic respiration
+Q: Where is the electron transfer chain in a mitochondrion? | In the inner mitochondrial membrane.
+Q: Which coenzymes give electrons to the chain? | Reduced NAD and reduced FAD.
+Q: Where are protons moved to? | Into the intermembrane space.
+Q: What do protons pass through to return to the matrix? | ATP synthase.
+Q: What is the final electron acceptor? | Oxygen, which forms water.
+Q: What happens to the Krebs cycle without oxygen? | It stops.
+SUM: Reduced NAD and reduced FAD give electrons to the electron transfer chain in the inner mitochondrial membrane.
+SUM: Energy from the electrons moves protons into the intermembrane space, making a gradient.
+SUM: Protons diffuse back through ATP synthase, which makes ATP: chemiosmosis.
+SUM: Oxygen is the final electron acceptor; without it the chain, Krebs cycle and link reaction stop.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.2 "Respiration" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 7.4 "Oxidative Phosphorylation" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation
+SRC: OpenStax, Biology 2e, section 7.5 "Metabolism without Oxygen" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen
+
+## Required practical 9: the rate of respiration in yeast
+TIER: AI-checked
+S: Yeast cells respire fast enough to change the colour of a dye within minutes. This lesson takes you through AQA's example method, using methylene blue to compare the rate of respiration of yeast at different temperatures, how to control the other variables, and how to turn decolourisation times into rates.
+LV: A level · AS and A level
+O: Explain how methylene blue shows the rate of respiration in yeast
+O: Describe AQA's example method, including the variables that must be controlled
+O: Process decolourisation times into rates and evaluate the results
+REQ: aqa-a-level-biology:3.5.2.RP9 @1,2,3
+PRE: Oxidative phosphorylation
+H: Methylene blue and respiration @1
+HOOK: A drop of blue dye added to a tube of yeast can turn colourless in about two minutes, because the yeast cells are pulling electrons into it.
+P: **Yeast** is a **single-celled fungus**. It can respire **aerobically** and **anaerobically**.
+P: In aerobic respiration, electrons are transferred along the electron transfer chain, and this is linked to making ATP. **Methylene blue** can take up some of these electrons. When methylene blue is **reduced**, it changes from **blue to colourless**. So the faster the yeast respires, the faster the blue colour disappears.
+D: bio-mito-membrane-al
+!: "Methylene blue turns colourless because the yeast uses it up." Methylene blue is not used up; it is reduced by taking up electrons, and reduced methylene blue is colourless.
+M1@1: Why does methylene blue lose its colour when added to respiring yeast? | It is reduced by taking up electrons | It is broken down by yeast enzymes | It is absorbed into the yeast cells | It reacts with the glucose solution | Methylene blue takes up electrons, and reduced methylene blue is colourless.
+SA1@1: Explain how methylene blue can be used to compare rates of respiration in yeast. | In respiration, electrons are transferred along the electron transfer chain. Methylene blue takes up some of these electrons and is reduced. Reduced methylene blue is colourless. The faster the respiration, the faster the blue disappears. | Electrons are transferred ; Methylene blue takes up electrons and is reduced ; Reduced methylene blue is colourless ; Faster respiration, faster the blue disappears
+K: **Yeast**: a **single-celled fungus**. **Methylene blue** takes up electrons and is **reduced**: **blue → colourless**. Faster **respiration** → faster colour loss.
+H: The method @2
+P: In AQA's example, the named variable is **temperature**:
+- Set up a **water bath** at 35 °C, using a glass beaker so you can see the colour change.
+- Shake the yeast and glucose mixture, then put 2 cm³ into each of five test tubes. Stand them in the water bath until they reach 35 °C.
+- Add 2 cm³ of **methylene blue** to tube 1. Shake it for 10 seconds, put it back in the water bath, and start the timer. Don't shake it again.
+- Record the **decolourisation time**: how long it takes for the blue colour to disappear.
+- Repeat with the other four tubes, then repeat the whole method at **other temperatures**.
+D: bio-yeast-methylene-al
+P: To make it a fair test, control the other variables: the same **volumes** of yeast mixture and methylene blue, the same yeast and glucose mixture (shaken so the yeast is evenly spread), the same **shaking**, and a check with a thermometer that the water bath stays at the set temperature.
+P: The yeast must be **fresh and active**. In AQA's trials, freshly bought dried yeast worked, but older stock did not. If the yeast mixture bubbles, the yeast is active.
+!: "You can add the methylene blue as soon as the tubes go into the water bath." Leave them until the contents reach the water bath's temperature, or you won't know the temperature they were at.
+M2@2: Why are the tubes left in the water bath before the methylene blue is added? | So the contents reach the set temperature | So the yeast has time to use up the glucose | So the methylene blue dissolves fully first | So the yeast cells settle to the bottom of each tube | The yeast mixture must be at the temperature being tested before timing starts.
+SA2@2: Describe how you would make sure the only variable that changes is temperature. | Use the same volumes of yeast mixture and methylene blue. Use the same yeast and glucose mixture, shaken each time. Shake each tube for the same time. Check the water bath temperature with a thermometer. | Same volumes ; Same yeast and glucose mixture ; Shake each tube for the same time ; Check the temperature with a thermometer
+K: Water bath at the chosen **temperature**; 2 cm³ yeast mixture; add 2 cm³ **methylene blue**, shake 10 s once; time the **decolourisation time**. Control **volumes**, **shaking** and the yeast mixture; use **fresh** yeast.
+H: Results and evaluation @3
+P: AQA's trials gave these **mean** decolourisation times: **275 s** at 20 °C, **128 s** at 35 °C and **145 s** at 45 °C. Convert each time to a **rate** with **1 ÷ time**:
+- 20 °C: 1 ÷ 275 = 0.00364 s⁻¹ (3.64 × 10⁻³ s⁻¹).
+- 35 °C: 1 ÷ 128 = 0.00781 s⁻¹.
+- 45 °C: 1 ÷ 145 = 0.00690 s⁻¹.
+- So the rate at 35 °C was 0.00781 ÷ 0.00364 = 2.1 times faster than at 20 °C.
+D: bio-yeast-rate-al
+P: The rate rose from 20 °C to 35 °C, then fell at 45 °C. Respiration is controlled by **enzymes**, so a rise in temperature gives more enzyme-substrate complexes, until enzymes start to denature. With only three temperatures, you can't find the exact **optimum**: it could be anywhere between about 35 °C and 45 °C. Finding it would need more temperatures in that range, but AQA notes that finding the optimum is not the aim of this practical.
+P: Other ways to measure the rate: a **respirometer** can measure the rate of respiration, including anaerobic respiration. **Janus green** can be used in place of methylene blue; it turns pink instead of colourless.
+!: "The optimum temperature for yeast respiration is 35 °C." These results only show the rate was higher at 35 °C than at 20 °C or 45 °C; more temperatures would be needed to find the optimum.
+M3@3: A tube decolourised in 160 seconds. What was the rate? | 0.00625 s⁻¹ | 0.0160 s⁻¹ | 160 s⁻¹ | 6.25 s⁻¹ | Rate = 1 ÷ time, so 1 ÷ 160 = 0.00625 per second.
+SA3@3: Suggest how the method could be changed to find the optimum temperature more precisely. | Use more temperatures. Use smaller intervals between about 35 °C and 45 °C. Repeat at each temperature and calculate a mean. | More temperatures ; Smaller intervals between 35 °C and 45 °C ; Repeat and calculate a mean
+K: **Rate = 1 ÷ time**. AQA trial: fastest of the three at **35 °C**. Three temperatures can't fix the **optimum**: use more, closer temperatures, with repeats.
+EXAM4#biology-u15-206-e1@2: Describe how you would use methylene blue to find out how temperature affects how fast yeast respires. | 4 | Put the same volume of yeast and glucose mixture into tubes in a water bath at a set temperature. Add methylene blue and shake once. Time how long the blue colour takes to disappear. Repeat at other temperatures. | Same volume of yeast and glucose mixture in a water bath ; Add methylene blue ; Time how long the blue colour takes to disappear ; Repeat at other temperatures | Saying methylene blue turns green ; Leaving out the water bath |  | Describe means give the steps. One mark for each step.
+EXAM2#biology-u15-206-e2@1: Explain why methylene blue becomes colourless in a tube of respiring yeast. | 2 | Methylene blue takes up electrons from the electron transfer chain. Reduced methylene blue is colourless. | Takes up electrons ; Reduced methylene blue is colourless | Saying methylene blue is oxidised ; Saying the yeast digests it |  | Explain means give reasons. One mark for each point.
+EXAM3#biology-u15-206-e3@3: Calculate how many times faster the rate was at 35 °C than at 20 °C, if the decolourisation times were 128 s and 275 s. Show your working. | 3 | Rate at 20 °C = 1 ÷ 275 = 0.00364 s⁻¹. Rate at 35 °C = 1 ÷ 128 = 0.00781 s⁻¹. 0.00781 ÷ 0.00364 = 2.1 times faster. | 1 ÷ 275 = 0.00364 ; 1 ÷ 128 = 0.00781 ; 2.1 times faster | Dividing the times the wrong way round ; Giving the difference instead of the ratio |  | One mark for each rate, one for the answer.
+EV: established | AQA's example method for required practical 9: yeast is a single-celled fungus that respires aerobically and anaerobically; in aerobic respiration electron transport is linked to ATP synthesis, and methylene blue takes up these electrons and changes from blue to colourless when reduced; set up a glass-beaker water bath at 35 °C; put 2 cm³ yeast and glucose mixture in each of five tubes and let them reach temperature; add 2 cm³ methylene blue, shake 10 s, do not shake again, and time how long the blue takes to disappear; repeat at other temperatures; use fresh, active yeast (stock yeast gave poor results in trials; bubbling shows activity); Janus green, which turns pink, is an alternative indicator; a respirometer can measure anaerobic respiration; finding the optimum temperature is not the aim. Sample mean decolourisation times: 20 °C 275 s, 35 °C 128 s, 45 °C 145 s (AQA A-level Biology practical handbook, required practical 9).
+T: Methylene blue | A blue dye that becomes colourless when it is reduced by taking up electrons
+T: Decolourisation time | The time taken for the blue colour of the indicator to disappear
+T: Respirometer | Apparatus that measures the rate of respiration
+T: Optimum temperature | The temperature at which a process is fastest
+Q: What type of organism is yeast? | A single-celled fungus.
+Q: What colour is reduced methylene blue? | Colourless.
+Q: What is the named variable in AQA's example? | Temperature.
+Q: How do you turn a decolourisation time into a rate? | Rate = 1 ÷ time.
+Q: In AQA's trial, which temperature gave the fastest rate? | 35 °C.
+Q: Why must the yeast be fresh? | Old yeast is not active enough to give results.
+SUM: Methylene blue takes up electrons from respiration and is reduced, turning colourless.
+SUM: Time how long the blue takes to disappear at each temperature, with repeats.
+SUM: Control volumes, shaking and the yeast mixture; use fresh, active yeast.
+SUM: Rate = 1 ÷ time; more temperatures are needed to find the optimum.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.2 "Respiration", required practical 9 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 9 (respiration in yeast) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
+
+## Biomass and primary production
+TIER: AI-checked
+S: Every food chain starts with the energy that plants store when they photosynthesise. This lesson explains what biomass is and how to measure it, the difference between gross and net primary production, and how to calculate productivity in a given area and time.
+LV: A level · AS and A level
+O: Explain how plants make biomass, and how biomass and its chemical energy store are measured
+O: Define gross and net primary production, and calculate one from the other
+O: Explain what primary and secondary productivity mean, and use their units
+REQ: aqa-a-level-biology:3.5.3.a @1
+REQ: aqa-a-level-biology:3.5.3.b @1
+REQ: aqa-a-level-biology:3.5.3.c @1,2
+REQ: aqa-a-level-biology:3.5.3.d @2
+REQ: aqa-a-level-biology:3.5.3.f @3
+PRE: The light-independent reaction
+H: Biomass @1
+HOOK: In the Silver Springs ecosystem studied by ecologists, plants lost almost two thirds of the energy they captured to their own respiration before any animal took a bite.
+P: In any ecosystem, plants make **organic compounds** from **carbon dioxide**, taken from the air or, in water, dissolved in it. They do this by photosynthesis.
+- **Most** of the sugars a plant makes are used as **respiratory substrates**: the plant respires them to release energy.
+- The **rest** are built into other biological molecules, such as cellulose, lipids and proteins.
+- These molecules make up the **biomass** of the plant.
+P: **Biomass** can be measured as the **mass of carbon**, or as the **dry mass** of tissue, in a given area. Dry mass is used because the amount of water in living tissue varies a lot, so dry mass gives a fairer comparison:
+- Collect the plants from a **known area**.
+- Heat them in an oven, weighing them again and again until the mass stops changing: **constant mass**. All the water has then gone.
+D: bio-biomass-measure-al
+P: You can estimate the **chemical energy store** in dried biomass by **calorimetry**. A known mass of dry biomass is burned in a **calorimeter**, and the temperature rise of a known volume of water shows how much energy was released.
+!: "Biomass is measured as fresh mass." Fresh mass includes water, which varies from hour to hour; biomass is measured as dry mass, or as mass of carbon.
+M1@1: Why is biomass measured as dry mass rather than fresh mass? | The water content of living tissue varies | Dry tissue releases more energy when burned | Fresh tissue can't be weighed accurately | Water is part of the plant's biomass | Water content varies a lot, so dry mass gives a fairer comparison.
+SA1@1: Describe how the chemical energy store in a sample of plant biomass could be estimated. | Dry the sample in an oven until it reaches constant mass. Burn a known mass of the dry biomass in a calorimeter. Measure the temperature rise of a known volume of water. | Dry until constant mass ; Burn a known mass in a calorimeter ; Measure the temperature rise of a known volume of water
+K: Plants make **organic compounds** from **CO₂**. Most sugars are **respiratory substrates**; the rest form **biomass**. Measure as **mass of carbon** or **dry mass** per area; estimate the energy store by **calorimetry**.
+H: Gross and net primary production @2
+P: **Gross primary production** (**GPP**) is the total chemical energy that plants store in their biomass, per area (or per volume, in water). But plants respire, and some of this energy is lost to the environment as heat. What is left is **net primary production** (**NPP**):
+- **NPP = GPP − R**: NPP is GPP minus **R**, the **respiratory losses** to the environment.
+- For example, if GPP is 20 000 kJ m⁻² and R is 12 000 kJ m⁻², then NPP = 20 000 − 12 000 = **8 000 kJ m⁻²**.
+D: bio-primary-production-al
+P: The plant uses NPP for its own **growth and reproduction**. NPP is also the energy that passes on to **other trophic levels**: **herbivores** that eat the plants, and **decomposers** that feed on dead plant material.
+D: bio-energy-pyramid
+!: "Net primary production is the energy plants get from sunlight." That is closer to GPP; NPP is what remains after the plants' own respiratory losses.
+M2@2: GPP is 15 000 kJ m⁻² and respiratory losses are 9 000 kJ m⁻². What is NPP? | 6 000 kJ m⁻² | 24 000 kJ m⁻² | 9 000 kJ m⁻² | 1.67 kJ m⁻² | NPP = GPP − R = 15 000 − 9 000 = 6 000 kJ m⁻².
+SA2@2: Explain the difference between gross primary production and net primary production. | GPP is the total chemical energy plants store in their biomass. NPP is the energy left after respiratory losses to the environment. So NPP is GPP minus R. | GPP is the total chemical energy plants store ; NPP is left after respiratory losses ; NPP is GPP minus R
+K: **GPP**: total chemical energy plants store in their biomass, per area. **NPP = GPP − R**. NPP is available for **growth and reproduction**, and to **herbivores** and **decomposers**.
+H: Productivity @3
+P: **Productivity** is the **rate** of production: the biomass, or energy, produced per unit area per unit of **time**.
+- **Primary productivity** is how fast producers, such as plants, make new biomass.
+- **Secondary productivity** is the rate of secondary production, by consumers.
+- A typical unit is **kJ ha⁻¹ year⁻¹**: kilojoules per hectare per year. A hectare is 10 000 m².
+P: Giving production per area per year lets you compare ecosystems of different sizes, or measured over different lengths of time. For example, 8 000 kJ m⁻² in one year is 8 000 × 10 000 = 80 000 000 kJ ha⁻¹ year⁻¹.
+!: "Productivity and production mean the same thing." Production is an amount; productivity is a rate, so it always includes time.
+M3@3: Which is a suitable unit for primary productivity? | kJ ha⁻¹ year⁻¹ | kJ ha⁻¹ | kg per plant | kJ per gram of dry mass | Productivity is a rate, so it needs area and time.
+SA3@3: Explain why productivity is given per unit area per year. | Productivity is a rate, so it needs a unit of time. Giving it per unit area lets ecosystems of different sizes be compared. Giving it per year also allows for seasonal changes. | Productivity is a rate ; Ecosystems of different sizes compared ; Seasonal changes
+K: **Productivity** = **rate** of production, e.g. **kJ ha⁻¹ year⁻¹**. **Primary** = producers; **secondary** = consumers. Per area per year lets you **compare** ecosystems.
+EXAM2#biology-u15-207-e1@1: Explain why biomass is measured as dry mass. | 2 | The water content of living tissue varies a lot. So dry mass, heated to constant mass, gives a fairer comparison. | Water content varies a lot ; Dry mass gives a fairer comparison | Saying water has energy ; Saying fresh mass is more accurate |  | Explain means give reasons. One mark for each point.
+EXAM2#biology-u15-207-e2@2: Calculate the net primary production when GPP is 21 000 kJ m⁻² year⁻¹ and respiratory losses are 13 000 kJ m⁻² year⁻¹. | 2 | NPP is GPP minus R: 21 000 − 13 000 = 8 000 kJ m⁻² year⁻¹. | NPP is GPP minus R ; 8 000 kJ m⁻² year⁻¹ | Adding instead of subtracting ; Leaving out units |  | One mark for the working, one for the answer with units.
+EXAM3#biology-u15-207-e3@3: Explain why net primary production is important to the other organisms in an ecosystem. | 3 | NPP is the energy left in plant biomass after respiratory losses. It is available to herbivores that eat the plants. It is also available to decomposers that feed on dead plant material. | Energy left after respiratory losses ; Available to herbivores ; Available to decomposers | Saying all of GPP passes to herbivores ; Saying decomposers make NPP |  | Explain means give reasons. One mark for each point.
+EV: established | Biomass is the total mass, in a unit area, of living or previously living organisms within a trophic level; gross primary productivity is the rate at which photosynthetic producers incorporate energy; net primary productivity is the energy remaining after respiration and heat loss, and is available to primary consumers; in the Silver Springs ecosystem, GPP was 20 810 kcal m⁻² yr⁻¹, of which 13 187 were used in respiration or lost as heat (OpenStax Biology 2e 46.2).
+EV: established | Mark points for 3.5.3: plants make organic compounds; most sugars are used in respiration; biomass can be measured as mass of carbon; the chemical energy store is estimated by calorimetry (calorimeter accepted, colorimeter rejected) (AQA A-level Biology 7402/2 mark scheme, June 2022, question 01.1).
+T: Biomass | The mass of living material, measured as mass of carbon or dry mass in a given area
+T: Calorimetry | Estimating the energy in a sample by burning it and measuring the heat released
+T: Gross primary production | The total chemical energy plants store in their biomass, per area
+T: Net primary production | The energy left in plant biomass after the plants' respiratory losses: GPP − R
+T: Productivity | The rate of production, in a given area and time
+Q: What are most of the sugars made by plants used for? | As respiratory substrates.
+Q: How is dry mass found? | Heat the sample until it reaches constant mass.
+Q: How is the energy in dry biomass estimated? | By calorimetry.
+Q: What is the equation for NPP? | NPP = GPP − R.
+Q: Who can use NPP? | The plant, herbivores and decomposers.
+Q: Give a unit of productivity. | kJ ha⁻¹ year⁻¹.
+SUM: Plants make organic compounds from CO₂; most sugars are respired, the rest form biomass.
+SUM: Biomass is measured as mass of carbon or dry mass per area; its energy store by calorimetry.
+SUM: NPP = GPP − R, and is available for growth, reproduction and other trophic levels.
+SUM: Productivity is a rate, such as kJ ha⁻¹ year⁻¹.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.3 "Energy and ecosystems" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 46.2 "Energy Flow through Ecosystems" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems
+SRC: AQA, A-level Biology 7402/2 mark scheme, June 2022, question 01.1: biomass and calorimetry | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74022-MS-JUN22.PDF
+
+## Secondary production and farming practices
+TIER: AI-checked
+S: Only a small part of the energy in an animal's food ends up as new animal tissue. This lesson shows how to calculate the net production of consumers, why so much energy is lost, and how farmers simplify food webs and reduce respiratory losses to get more food from the same land.
+LV: A level · AS and A level
+O: Calculate the net production of consumers using N = I − (F + R)
+O: Calculate the efficiency of energy transfer, and explain why it is low
+O: Explain how farming practices increase the efficiency of energy transfer to humans
+REQ: aqa-a-level-biology:3.5.3.e @1,2
+REQ: aqa-a-level-biology:3.5.3.g @3
+PRE: Biomass and primary production
+H: Net production of consumers @1
+HOOK: Growing beef can cost around nineteen times as much as growing corn or soybeans for the same number of food calories.
+P: Animals get their chemical energy from the food they eat. Not all of it becomes new tissue. The **net production** of a consumer (**N**) is calculated as:
+- **N = I − (F + R)**
+- **I**: the chemical energy store in the food **ingested**.
+- **F**: the energy that leaves the animal in its **faeces and urine**.
+- **R**: the **respiratory losses** to the environment, as heat.
+D: bio-consumer-production-al
+P: For example, a herbivore ingests 2 000 kJ m⁻² year⁻¹. It loses 1 200 kJ m⁻² year⁻¹ in faeces and urine, and 650 kJ m⁻² year⁻¹ in respiration. Subtract the losses from the energy ingested: N = 2 000 − (1 200 + 650) = **150 kJ m⁻² year⁻¹**.
+!: "Energy is used up in respiration." Energy is not used up; it is transferred, and most is lost to the environment as heat.
+M1@1: A consumer ingests 500 kJ. It loses 300 kJ in faeces and urine and 150 kJ in respiration. What is N? | 50 kJ | 350 kJ | 200 kJ | 950 kJ | N = I − (F + R) = 500 − (300 + 150) = 50 kJ.
+SA1@1: State what each letter stands for in N = I − (F + R). | N is the net production of the consumer. I is the chemical energy store in the food ingested. F is the energy lost in faeces and urine. R is the respiratory losses. | N is the net production ; I is the chemical energy store in the food ingested ; F is the energy lost in faeces and urine ; R is the respiratory losses
+K: **N = I − (F + R)**: **I** = energy **ingested**; **F** = lost in **faeces and urine**; **R** = **respiratory losses** as heat.
+H: Efficiency of energy transfer @2
+P: The **efficiency** of energy transfer from one trophic level to the next is:
+- efficiency (%) = energy in the next trophic level ÷ energy in the previous trophic level × 100.
+- For example, if herbivores produce 150 kJ m⁻² year⁻¹ from plants with an NPP of 1 500 kJ m⁻² year⁻¹, the efficiency is 150 ÷ 1 500 × 100 = **10%**.
+D: bio-gcse-biomass-losses
+P: Efficiency is low because energy is lost at each step:
+- Not all of the plant is **eaten**: roots, woody parts and dead material go to decomposers.
+- Some of what is eaten can't be **digested**, and is lost in **faeces**. Some is lost in **urine**.
+- Much is lost as **heat** from **respiration**, used for movement and, in mammals and birds, for keeping warm.
+P: Birds and mammals lose far more energy as heat than animals such as insects and fish. One study found that a caterpillar eating leaves converted about 18% of the energy it assimilated into new biomass, but a squirrel eating acorns only about 1.6%.
+!: "About 90% of the energy is destroyed at each trophic level." Energy is never destroyed; it is transferred to the environment, mostly as heat, or passes to decomposers.
+M2@2: Why do mammals usually have a lower efficiency of energy transfer than insects? | More energy is lost as heat to keep warm | Mammals digest their food more completely | Mammals produce less urine than insects | Mammals respire less of the energy they eat | Mammals use much of their energy to keep their body temperature up.
+SA2@2: Explain why only a small proportion of the energy in plants becomes biomass in herbivores. | Not all of the plant is eaten. Some of what is eaten is not digested and is lost in faeces. Much is lost as heat from respiration. | Not all of the plant is eaten ; Not digested and lost in faeces ; Lost as heat from respiration
+K: **Efficiency** = next ÷ previous × 100. Losses: **not eaten**, **not digested** (faeces), **urine**, and **heat** from **respiration**, highest in mammals and birds.
+H: Farming practices @3
+P: Farming aims to increase the **efficiency of energy transfer** to humans. There are two main ways:
+- **Simplifying food webs**: removing other organisms that take energy from the crop, so less energy goes into **non-human food chains**. **Pesticides** kill insects and other pests that eat crops. **Herbicides** kill weeds that compete with crops for light, water and mineral ions. **Fungicides** kill fungi that cause disease.
+- **Reducing respiratory losses** in a **human food chain**: animals kept indoors in pens move less, and warm sheds mean less energy is used keeping warm. So more of the energy in their food becomes new tissue.
+D: bio-gcse-intensive-farming
+P: These methods raise **production**, but have costs. Some pesticides, such as DDT, build up in food chains and harm other species. Keeping animals indoors raises welfare concerns, disease spreads quickly between crowded animals, and heating sheds uses fuel.
+D: bio-gcse-energy-housing
+!: "Keeping animals in warm sheds makes them eat more." It reduces the energy lost as heat from respiration, so more of the energy they eat goes into growth.
+M3@3: How do herbicides increase the efficiency of energy transfer to humans? | They kill weeds that compete with the crop | They kill insects that eat the crop leaves | They reduce respiration in the crop plants | They add nitrates to the soil for the crop | Removing weeds means more light, water and ions for the crop, so less energy goes to non-human food chains.
+SA3@3: Explain how keeping cattle in warm sheds can increase the efficiency of energy transfer to humans. | The cattle move less, and less energy is used to keep warm. So respiratory losses are reduced. More of the energy in their food is converted to biomass. | Move less ; Less energy used to keep warm ; Respiratory losses reduced ; More energy converted to biomass
+K: **Simplify food webs**: **pesticides**, **herbicides**, **fungicides** reduce losses to **non-human food chains**. **Reduce respiratory losses**: limit **movement**, keep animals **warm**. Weigh against **welfare**, **disease** and wider harm.
+EXAM2#biology-u15-208-e1@1: Calculate the net production of a consumer that ingests 3 500 kJ m⁻² year⁻¹, loses 2 100 kJ m⁻² year⁻¹ in faeces and urine and 1 050 kJ m⁻² year⁻¹ in respiration. | 2 | Subtract the losses from the energy ingested: 3 500 − (2 100 + 1 050) = 350 kJ m⁻² year⁻¹. | Subtract the losses from the energy ingested ; 350 kJ m⁻² year⁻¹ | Subtracting only F or only R ; Adding all three values |  | One mark for the working, one for the answer.
+EXAM3#biology-u15-208-e2@2: Explain why there is a low efficiency of energy transfer between plants and herbivores. | 3 | Not all of the plant is eaten. Some of the food is not digested and is lost in faeces. Much of the energy is lost as heat from respiration. | Not all of the plant is eaten ; Not digested and lost in faeces ; Lost as heat from respiration | Saying energy is used up in respiration ; Saying energy is destroyed |  | Explain means give reasons. One mark for each point.
+EXAM4#biology-u15-208-e3@3: Explain how farmers can increase the efficiency of energy transfer to humans. | 4 | Pesticides kill pests that eat the crops. Herbicides kill weeds that compete with the crops. This simplifies food webs, so less energy goes to non-human food chains. Keeping animals warm and limiting their movement reduces respiratory losses. | Pesticides kill pests ; Herbicides kill weeds ; Less energy goes to non-human food chains ; Reduces respiratory losses | Saying farmers stop the animals respiring ; Saying fertilisers simplify food webs |  | Explain means give reasons. One mark for each point.
+EV: established | Mark points: N = I − (F + R); energy is lost between trophic levels via respiration (as heat), excretion and faeces, food not eaten and not digested, and movement and maintaining body temperature; reject 'energy used in respiration' and 'energy produced' (AQA A-level Biology 7402/2 mark scheme, June 2022, questions 02.1 and 02.4).
+EV: established | Endotherms such as birds and mammals use far more of the energy they obtain for respiration and heat than ectotherms; net production efficiency was measured at 18 percent for a caterpillar eating leaves but may be as low as 1.6 percent for a squirrel eating acorns; it costs about $0.01 to produce 1000 kcal of corn or soybeans but about $0.19 for beef, largely because of the low efficiency of cattle (OpenStax Biology 2e 46.2).
+EV: established | Limiting the movement of farm animals and controlling the temperature of their surroundings reduce the energy they transfer to the environment, making food production more efficient (AQA GCSE Biology specification, section 4.7.5.2).
+T: Net production | The chemical energy store left in a consumer for growth: N = I − (F + R)
+T: Respiratory losses | Energy lost to the environment as heat from respiration
+T: Efficiency of energy transfer | The percentage of energy in one trophic level that passes to the next
+T: Pesticide | A chemical that kills pests, such as insects, that feed on crops
+T: Herbicide | A chemical that kills weeds that compete with crops
+Q: What is the equation for the net production of consumers? | N = I − (F + R).
+Q: What does F stand for? | Energy lost in faeces and urine.
+Q: How is efficiency of energy transfer calculated? | Next level ÷ previous level × 100.
+Q: Why do mammals have low efficiency? | They lose much energy as heat keeping warm.
+Q: How do pesticides help farmers? | They reduce energy lost to pests: non-human food chains.
+Q: How do warm sheds help farmers? | They reduce respiratory losses from animals.
+SUM: N = I − (F + R) gives the net production of consumers.
+SUM: Energy transfer is inefficient: food not eaten, not digested, and heat from respiration.
+SUM: Pesticides, herbicides and fungicides simplify food webs.
+SUM: Limiting movement and keeping animals warm reduce respiratory losses.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.3 "Energy and ecosystems" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, A-level Biology 7402/2 mark scheme, June 2022, questions 02.1 and 02.4: net production and energy losses | standard | 2022-06 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2022/june/AQA-74022-MS-JUN22.PDF
+SRC: OpenStax, Biology 2e, section 46.2 "Energy Flow through Ecosystems": net production efficiency | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.5.2 "Farming techniques" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+
+## Nutrient cycles and microorganisms
+TIER: AI-checked
+S: The nitrogen and phosphorus in your DNA have been used by other organisms many times before. This lesson explains how saprobionts recycle nutrients, follows the bacteria that drive the nitrogen cycle, and shows how the phosphorus cycle and mycorrhizae get phosphate into plants.
+LV: A level · AS and A level
+O: Explain why nutrients must be recycled, and the role of saprobionts in decomposition
+O: Describe the roles of bacteria in the nitrogen cycle
+O: Describe the phosphorus cycle and the role of mycorrhizae in plant uptake of water and ions
+REQ: aqa-a-level-biology:3.5.4.a @1,2,3
+REQ: aqa-a-level-biology:3.5.4.b.1 @1
+REQ: aqa-a-level-biology:3.5.4.b.2 @3
+REQ: aqa-a-level-biology:3.5.4.b.3 @2
+PRE: Biomass and primary production
+H: Saprobionts and decomposition @1
+HOOK: Without decomposers, the nitrogen and phosphate locked in dead leaves and bodies would never return to the soil, and plants would soon run short.
+P: Energy flows through an ecosystem and is lost as heat, but **nutrients** such as nitrogen and phosphorus are **recycled**. Plants take them up from the soil, they pass along food chains, and they return to the soil when organisms die or excrete. **Microorganisms** are vital at every step.
+P: **Saprobionts** are decomposers, such as many bacteria and fungi, that feed on dead organisms and waste. This is **saprobiotic nutrition**:
+- They **secrete enzymes** onto the dead matter, digesting it outside their cells (**extracellular digestion**).
+- The small soluble molecules produced **diffuse** into the saprobionts.
+- As they break down organic molecules, they release inorganic ions, such as **ammonium** and **phosphate**, back into the soil.
+D: bio-gcse-decomposer-enzymes
+!: "Decomposers just make dead things disappear." They recycle nutrients: the nitrogen and phosphorus in dead matter return to the soil as inorganic ions that plants can absorb.
+M1@1: How do saprobionts digest dead matter? | They secrete enzymes and absorb the soluble products | They engulf the dead matter by phagocytosis | They digest it inside a food vacuole after ingesting it | They photosynthesise using the nutrients in it | Saprobionts digest food outside their cells and absorb the small soluble molecules.
+SA1@1: Explain the role of saprobionts in recycling nutrients. | Saprobionts secrete enzymes onto dead organisms and waste. The soluble products diffuse into the saprobionts. They release inorganic ions, such as ammonium and phosphate, which plants can absorb. | Secrete enzymes ; Soluble products diffuse in ; Release inorganic ions ; Plants can absorb
+K: **Nutrients** are **recycled**. **Saprobionts** secrete **enzymes** (**extracellular digestion**), absorb the soluble products, and release **ammonium** and **phosphate** ions.
+H: Bacteria in the nitrogen cycle @2
+P: Plants need nitrogen to make proteins and nucleic acids, but they can't use nitrogen gas (N₂) from the air. Bacteria convert nitrogen between forms:
+- **Nitrogen fixation**: **nitrogen-fixing bacteria** convert nitrogen gas into ammonia, which forms nitrogen compounds. Some live free in the soil; others live in **root nodules** of legumes, such as peas and beans, where the plant gets nitrogen compounds and the bacteria get carbon compounds from photosynthesis.
+- **Ammonification**: **saprobionts** convert nitrogen compounds in dead organisms and waste, such as urea, into **ammonium** ions.
+- **Nitrification**: **nitrifying bacteria** oxidise ammonium to **nitrite**, then nitrite to **nitrate**. Nitrification needs **oxygen**, so it happens in well-aerated soil.
+- **Denitrification**: **denitrifying bacteria** convert nitrate to **nitrogen gas**. They need **anaerobic conditions**, such as waterlogged soil, so they reduce the nitrate available to plants.
+P: Plants absorb **nitrate** from the soil through their roots, and use it to make proteins and nucleic acids. Animals get their nitrogen by eating plants or other animals.
+D: bio-nitrogen-cycle
+!: "Nitrifying bacteria turn nitrogen gas into nitrate." Nitrogen-fixing bacteria act on nitrogen gas; nitrifying bacteria convert ammonium to nitrite and then to nitrate.
+M2@2: Which process converts ammonium ions into nitrate ions? | Nitrification | Ammonification | Denitrification | Nitrogen fixation | Nitrifying bacteria oxidise ammonium to nitrite, then to nitrate.
+SA2@2: Explain why waterlogged soil contains less nitrate. | Waterlogged soil is anaerobic. Nitrifying bacteria need oxygen, so less ammonium is converted to nitrate. Denitrifying bacteria need anaerobic conditions, so more nitrate is converted to nitrogen gas. | Anaerobic ; Nitrifying bacteria need oxygen ; Less ammonium converted to nitrate ; More nitrate converted to nitrogen gas
+K: **Nitrogen fixation**: N₂ → ammonia (free-living and **root nodule** bacteria). **Ammonification**: dead matter → **ammonium** (**saprobionts**). **Nitrification**: ammonium → **nitrite** → **nitrate** (needs **oxygen**). **Denitrification**: nitrate → N₂ (**anaerobic**).
+H: The phosphorus cycle and mycorrhizae @3
+P: Phosphorus is used to make DNA, RNA, ATP and phospholipids. It is found in nature as **phosphate ions** (PO₄³⁻). The cycle runs through rocks, soil, water and living things:
+- **Weathering** of rocks releases phosphate ions into the soil and water.
+- **Plants** absorb phosphate ions through their roots. Animals get phosphate by eating plants or other animals; some is lost in their **excretion**.
+- **Saprobionts** decompose dead organisms and waste, releasing phosphate ions back into the soil.
+- Phosphate washed into the oceans builds up in sediments, from the bodies and wastes of ocean organisms. Over geological time, these can be lifted up to form new rock on land.
+D: bio-phosphorus-cycle-al
+P: **Mycorrhizae** are associations between **fungi** and plant **roots**. They help plants take up **water and inorganic ions**:
+- The thin fungal **hyphae** spread far into the soil, beyond the roots, and into small soil pores.
+- This greatly increases the **surface area** for absorption, so the plant takes up more water and ions, especially **phosphate**.
+- In return, the fungus gets **sugars** from the plant. Both benefit.
+D: bio-mycorrhizae-al
+!: "Mycorrhizae are a disease of roots." They are a beneficial association: the fungus helps the plant absorb water and phosphate, and gets sugars in return.
+M3@3: How do mycorrhizae help plants? | They increase the surface area for absorption | They fix nitrogen gas from the air into ammonia | They photosynthesise and pass sugars to the plant | They convert nitrate to nitrogen gas in the soil | The fungal hyphae spread far into the soil, increasing the surface area for absorption.
+SA3@3: Describe how phosphate ions in dead leaves become available to plants again. | Saprobionts secrete enzymes and decompose the dead leaves. Phosphate ions are released into the soil. Plants absorb the phosphate ions through their roots, helped by mycorrhizae. | Saprobionts decompose the dead leaves ; Phosphate ions released into the soil ; Plants absorb the phosphate ions ; Helped by mycorrhizae
+K: **Phosphorus cycle**: **weathering** of rock → **phosphate ions** → **plants** → animals → **saprobionts** release phosphate. **Mycorrhizae**: **hyphae** increase **surface area** for **water and inorganic ions**; fungus gets **sugars**.
+EXAM3#biology-u15-209-e1@1: Describe how saprobionts release ions from dead organisms. | 3 | Saprobionts secrete enzymes onto the dead matter, so digestion is extracellular. The soluble products diffuse into the saprobionts. Inorganic ions, such as ammonium and phosphate, are released into the soil. | Secrete enzymes, so digestion is extracellular ; Soluble products diffuse into the saprobionts ; Ammonium and phosphate released into the soil | Saying saprobionts engulf dead matter ; Saying saprobionts photosynthesise |  | Describe means give the steps. One mark for each point.
+EXAM4#biology-u15-209-e2@2: Describe the roles of bacteria in converting nitrogen in dead organisms into nitrate. | 4 | Saprobionts break down proteins and other nitrogen compounds in the dead organisms. They release ammonium ions: ammonification. Nitrifying bacteria oxidise ammonium to nitrite. Nitrite is then oxidised to nitrate: nitrification. | Saprobionts break down nitrogen compounds ; Ammonium ions, ammonification ; Nitrifying bacteria oxidise ammonium to nitrite ; Nitrite to nitrate, nitrification | Saying nitrogen-fixing bacteria make nitrate from dead matter ; Getting nitrite and nitrate in the wrong order |  | Describe means give the steps in order. One mark for each point.
+EXAM3#biology-u15-209-e3@3: Explain how mycorrhizae increase the uptake of phosphate by plants. | 3 | Mycorrhizae are fungi associated with plant roots. Their hyphae spread far into the soil. This increases the surface area for absorbing phosphate. | Fungi associated with plant roots ; Hyphae spread far into the soil ; Increases the surface area | Saying mycorrhizae make phosphate ; Saying mycorrhizae are bacteria |  | Explain means give reasons. One mark for each point.
+EV: established | Nitrogen enters the living world through nitrogen fixation by free-living and symbiotic bacteria; Rhizobium lives in root nodules of legumes, where the plant obtains nitrogen compounds and the bacteria obtain carbon compounds from photosynthesis; ammonification by certain bacteria and fungi converts nitrogenous waste and remains into ammonium; nitrifying bacteria convert ammonium to nitrite, then nitrite to nitrate; denitrifying bacteria convert nitrate into nitrogen gas; phosphorus occurs as phosphate ions, released from rock by weathering; ocean sediments form from the bodies and excretions of ocean organisms and are uplifted over geological time (OpenStax Biology 2e 46.3, 31.3).
+EV: established | Mycorrhizae are symbiotic associations of fungi with plant roots; hyphae spread beyond the nutrient depletion zone and into small soil pores, increasing the surface area for water and mineral absorption; the plant obtains mainly phosphate and other minerals, and the fungus obtains sugars from the root (OpenStax Biology 2e 31.3).
+EV: established | Mark points: nitrifying bacteria require oxygen and convert ammonium to nitrite and then nitrate; denitrifying bacteria require anaerobic conditions and convert nitrate to nitrogen gas (AQA A-level Biology 7402/3 mark scheme, November 2021, question 04.2).
+EV: established | Decomposers release enzymes that digest dead material outside their cells, and they take in the small soluble products by diffusion (AQA GCSE Biology specification, section 4.7.4.1, paraphrased).
+T: Saprobiont | An organism that feeds on dead organisms and waste by extracellular digestion
+T: Ammonification | Conversion of nitrogen compounds in dead matter and waste into ammonium ions
+T: Nitrification | Oxidation of ammonium to nitrite and then to nitrate by nitrifying bacteria
+T: Nitrogen fixation | Conversion of nitrogen gas into ammonia by nitrogen-fixing bacteria
+T: Denitrification | Conversion of nitrate to nitrogen gas by bacteria in anaerobic conditions
+T: Mycorrhizae | Associations between fungi and plant roots that increase uptake of water and ions
+Q: How do saprobionts digest their food? | By secreting enzymes: extracellular digestion.
+Q: What does ammonification produce? | Ammonium ions.
+Q: What are the two steps of nitrification? | Ammonium → nitrite → nitrate.
+Q: What conditions do denitrifying bacteria need? | Anaerobic conditions.
+Q: How is phosphate released from rocks? | By weathering.
+Q: What do the fungi in mycorrhizae get from the plant? | Sugars.
+SUM: Saprobionts digest dead matter with secreted enzymes, releasing ammonium and phosphate ions.
+SUM: Nitrogen fixation, ammonification, nitrification and denitrification are carried out by bacteria.
+SUM: Phosphate is released from rock by weathering and recycled by saprobionts.
+SUM: Mycorrhizae increase the surface area for absorbing water and inorganic ions.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.4 "Nutrient cycles" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: OpenStax, Biology 2e, section 46.3 "Biogeochemical Cycles": the nitrogen and phosphorus cycles | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles
+SRC: OpenStax, Biology 2e, section 31.3 "Nutritional Adaptations of Plants": mycorrhizae and root nodules | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/31-3-nutritional-adaptations-of-plants
+SRC: AQA, A-level Biology 7402/3 mark scheme, November 2021, question 04.2: nitrification and denitrification | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74023-MS-NOV21.PDF
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.4.1 "Trophic levels" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+
+## Fertilisers, leaching and eutrophication
+TIER: AI-checked
+S: Every harvest carries nitrogen and phosphorus away from a field. This lesson explains why farmers add fertilisers to replace them, compares natural and artificial fertilisers, and shows how fertilisers washed into rivers and lakes can starve the water of oxygen.
+LV: A level · AS and A level
+O: Explain why fertilisers are needed to replace the nitrates and phosphates removed by farming
+O: Compare natural and artificial fertilisers
+O: Explain how leaching of fertilisers can cause eutrophication
+REQ: aqa-a-level-biology:3.5.4.c @1
+REQ: aqa-a-level-biology:3.5.4.d @2,3
+PRE: Nutrient cycles and microorganisms
+H: Replacing lost nutrients @1
+HOOK: Nutrients washed off farmland help cause a dead zone in the Gulf of Mexico that has been measured at more than 8 000 square miles of sea.
+P: In a natural ecosystem, nitrogen and phosphorus are **recycled**. When plants and animals die, **saprobionts** decompose them and the ions return to the same soil.
+P: Farming breaks this cycle. When **crops are harvested**, or **livestock are removed** to be sold, the nitrogen and phosphorus in their tissues leave the field with them. So the soil loses **nitrates** and **phosphates** every year. Plants need:
+- **nitrates** to make amino acids, proteins and nucleic acids;
+- **phosphates** to make nucleic acids, ATP and phospholipids.
+P: Without these ions, crops grow less and **productivity** falls. Farmers add **fertilisers** to replace the lost ions.
+D: bio-nitrogen-cycle
+!: "Plants get their nitrogen from the air." Most plants can't use nitrogen gas; they absorb nitrate and ammonium ions from the soil.
+M1@1: Why do farmers need to add fertilisers to fields? | Harvesting removes nitrates and phosphates from the field | Crops release nitrates into the air as they grow | Saprobionts in farm soil destroy nitrates and phosphates | Fertilisers kill the weeds that compete with crops | Ions in the harvested crops leave the field, so they are not recycled.
+P: There are two types of fertiliser:
+- **Natural fertilisers** are organic matter, such as **manure** and **compost**. Saprobionts must decompose them first, releasing **ammonium** and **phosphate** ions slowly.
+- **Artificial fertilisers** are inorganic chemicals, mined or made in factories. They contain soluble ions, such as **nitrate** and **phosphate**, in known amounts, so crops can absorb them straight away.
+D: bio-gcse-compost-bin
+P: Planting **legumes**, such as peas, beans or clover, also adds nitrogen to the soil. The **nitrogen-fixing bacteria** in their root nodules make nitrogen compounds, and the roots left in the soil after harvest add them to it.
+!: "Natural fertilisers can't pollute water." Any fertiliser can cause pollution if too much is used, or if it is spread just before heavy rain.
+SA1@1: Describe the differences between natural and artificial fertilisers. | Natural fertilisers are organic, such as manure and compost. They must be decomposed by saprobionts first, so ions are released slowly. Artificial fertilisers are inorganic and contain soluble ions in known amounts. | Natural fertilisers are organic ; Decomposed by saprobionts first ; Artificial fertilisers are inorganic ; Soluble ions in known amounts
+K: **Harvesting** and **removing livestock** take **nitrates** and **phosphates** away; **fertilisers** replace them. **Natural**: organic, e.g. **manure**, **compost**; ions released slowly after **decomposition**. **Artificial**: **inorganic**, **soluble** ions in known amounts.
+H: Leaching @2
+P: **Leaching** is when water washes **soluble** ions, such as **nitrates**, out of the soil, so they drain into **rivers and lakes**. Phosphates can also be washed into the water.
+- Leaching is more likely when fertiliser is spread just before **heavy rain**, or when more is added than the crops can absorb.
+- Artificial fertilisers are more easily leached, because their ions are **soluble** straight away.
+P: So fertilisers raise **environmental issues**, arising when their ions leave the field. Leaching wastes the farmer's money, and the ions that reach the water cause **eutrophication**.
+!: "Leaching only happens with artificial fertilisers." Natural fertilisers can be leached too, especially if too much is spread or heavy rain follows.
+M2@2: Which fertiliser is most likely to be leached? | Artificial fertiliser spread just before heavy rain | Manure spread in dry weather on growing crops | Compost dug into soil in dry weather | Artificial fertiliser spread on dry, growing crops | Soluble ions are washed out of the soil before the crops can absorb them.
+SA2@2: Explain why artificial fertilisers are more likely to be leached than natural fertilisers. | Artificial fertilisers contain soluble ions straight away. Natural fertilisers release ions slowly as saprobionts decompose them. So more soluble ions are in the soil at once, which water can wash out. | Artificial fertilisers contain soluble ions ; Natural fertilisers release ions slowly ; More soluble ions can be washed out at once
+K: **Leaching**: water washes **soluble** ions out of the soil into **rivers and lakes**. Worst with **artificial fertilisers**, **heavy rain**, or too much fertiliser.
+H: Eutrophication @3
+P: **Eutrophication** is what happens when extra nutrients get into water:
+- **Leaching** adds nitrates and phosphates to the water.
+- **Algae** at the surface grow very fast: an **algal bloom**.
+- The bloom **blocks light** from reaching plants below the surface.
+- With little light, these plants can't photosynthesise enough, so the **plants die**.
+- **Saprobiotic bacteria** decompose the dead plants and algae. Their numbers rise, and they **respire aerobically**, using up dissolved oxygen.
+- So the **oxygen falls**, and **fish** and other animals die because they can't respire aerobically.
+D: bio-eutrophication-al
+P: In large areas of sea near river mouths, eutrophication can make **dead zones**, where there is too little oxygen for most animals to survive. One is in the Gulf of Mexico.
+!: "The fish die because the algae use up the oxygen." The main cause is aerobic respiration by the large numbers of saprobiotic bacteria that decompose the dead plants and algae.
+M3@3: In eutrophication, what mainly uses up the dissolved oxygen in the water? | Aerobic respiration by saprobiotic bacteria | Photosynthesis by the algae in the bloom | Nitrates reacting with oxygen in the water | Fish respiring faster in warm water | Saprobionts decomposing the dead plants and algae respire aerobically, using oxygen.
+SA3@3: Explain how the leaching of fertiliser into a lake can cause fish to die. | Nitrates cause an algal bloom. The algae block light, so plants below can't photosynthesise and die. Saprobiotic bacteria decompose the dead plants and respire aerobically. Oxygen in the water falls, so fish can't respire aerobically. | Algal bloom ; Blocks light, so plants die ; Saprobiotic bacteria respire aerobically ; Oxygen falls, so fish die
+K: **Eutrophication**: leaching → **algal bloom** → **blocks light** → **plants die** → **saprobionts** **respire aerobically** → **oxygen falls** → **fish die**.
+EXAM2#biology-u15-210-e1@1: Explain why farmers need to add fertilisers to fields where crops are harvested. | 2 | Harvesting removes the crop, and the nitrates and phosphates in it, from the field. So these ions are not returned to the soil by decomposition. | Harvesting removes nitrates and phosphates ; Not returned to the soil by decomposition | Saying plants use up the soil ; Saying crops release nitrates into the air |  | Explain means give reasons. One mark for each point.
+EXAM3#biology-u15-210-e2@2: Explain why spreading artificial fertiliser just before heavy rain can pollute rivers. | 3 | Artificial fertilisers contain soluble ions. Heavy rain washes the ions out of the soil before the crops can absorb them. The ions drain into rivers. | Soluble ions ; Washed out before crops absorb them ; Drain into rivers | Saying rain dissolves the soil ; Saying fertiliser kills fish directly |  | Explain means give reasons. One mark for each point.
+EXAM5#biology-u15-210-e3@3: Explain how nitrates leached from fields can lead to the death of fish in a lake. | 5 | Nitrates cause rapid growth of algae: an algal bloom. The algae block light from plants below the surface. These plants can't photosynthesise and die. Saprobiotic bacteria decompose them and respire aerobically. Dissolved oxygen falls, so fish can't respire aerobically and die. | Algal bloom ; Blocks light ; Plants can't photosynthesise and die ; Saprobiotic bacteria respire aerobically ; Dissolved oxygen falls | Saying algae use up the oxygen by photosynthesis ; Saying nitrates poison the fish |  | Explain means give reasons. One mark for each point.
+EV: established | Mark points for eutrophication: algal bloom blocks light; reduced photosynthesis so submerged plants die; saprobiotic microorganisms decompose them and respire aerobically; less oxygen is available for fish to respire (AQA A-level Biology 7402/2 mark scheme, November 2021, question 10.3).
+EV: established | Artificial fertilisers are washed into lakes, streams and rivers by surface runoff; the extra nutrients cause excess growth of microorganisms, which depletes dissolved oxygen and kills fauna; dead zones occur in many places, including the Gulf of Mexico, with one measured at over 8 463 square miles; water movement leaches nitrogen and phosphate into rivers, lakes and oceans (OpenStax Biology 2e 46.3).
+EV: established | Legumes and their rhizobia provide a natural source of nitrogen; crop rotation with soybeans adds nitrogen because their roots are left in the soil (OpenStax Biology 2e 31.3).
+EV: established | Gardeners and farmers use the compost from decay of waste plant material as a natural fertiliser (AQA GCSE Biology specification, section 4.7.2.3).
+T: Fertiliser | A substance added to soil to replace mineral ions, such as nitrates and phosphates
+T: Natural fertiliser | Organic matter, such as manure or compost, that releases ions as it is decomposed
+T: Artificial fertiliser | An inorganic fertiliser containing soluble ions in known amounts
+T: Leaching | Water washing soluble ions out of the soil into rivers and lakes
+T: Eutrophication | Extra nutrients in water causing algal blooms, plant death and a fall in dissolved oxygen
+Q: What removes nitrates and phosphates from farmland? | Harvesting crops and removing livestock.
+Q: Give two natural fertilisers. | Manure and compost.
+Q: Why do natural fertilisers act slowly? | Saprobionts must decompose them first.
+Q: What is leaching? | Water washing soluble ions out of the soil.
+Q: Why do plants below an algal bloom die? | The bloom blocks light, so they can't photosynthesise.
+Q: What uses up the oxygen in eutrophication? | Saprobiotic bacteria respiring aerobically.
+SUM: Harvesting and removing livestock take nitrates and phosphates from the soil; fertilisers replace them.
+SUM: Natural fertilisers release ions slowly after decomposition; artificial ones contain soluble ions.
+SUM: Leaching washes soluble ions into rivers and lakes.
+SUM: Eutrophication: algal bloom, plants die, saprobionts respire aerobically, oxygen falls, fish die.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.4 "Nutrient cycles" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, A-level Biology 7402/2 mark scheme, November 2021, question 10.3: eutrophication | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74022-MS-NOV21.PDF
+SRC: OpenStax, Biology 2e, section 46.3 "Biogeochemical Cycles" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles
+SRC: OpenStax, Biology 2e, section 31.3 "Nutritional Adaptations of Plants" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/31-3-nutritional-adaptations-of-plants
+SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.2.3 "Decay" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 
 ## Plant growth factors, IAA and tropisms
 TIER: AI-checked

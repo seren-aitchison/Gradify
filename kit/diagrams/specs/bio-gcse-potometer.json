@@ -27,5 +27,12 @@
    "id": "bubbleToShoot",
    "text": "the bubble moves towards the shoot"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Transport in the xylem"
+  }
  ]
 }

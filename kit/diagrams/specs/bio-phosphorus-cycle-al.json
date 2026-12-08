@@ -1,0 +1,30 @@
+{
+ "id": "bio-phosphorus-cycle-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Nutrient cycles and microorganisms",
+ "title": "The phosphorus cycle",
+ "caption": "Weathering of rocks releases phosphate ions into the soil and water. Plants absorb them and use them to make molecules such as DNA, ATP and phospholipids. Animals get phosphate by eating plants or other animals, and some is lost in excretion. Saprobionts decompose dead organisms and waste, returning phosphate ions to the soil. Over very long times, phosphate in ocean sediments forms new rock.",
+ "alt": "A cycle of four panels: grey rock with orange phosphate dots above it; a plant with an arrow of phosphate dots into its roots; a brown animal eating a plant, with droppings; brown dead matter with grey fungal threads and orange phosphate dots, with an arrow back to the first panel.",
+ "description": [
+  "Weathering releases phosphate ions.",
+  "Plants absorb phosphate ions.",
+  "Animals eat plants; some phosphate is excreted.",
+  "Saprobionts release phosphate ions from dead matter."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_phosphorusCycleAL",
+ "labels": [
+  "phosphate ions",
+  "plants",
+  "animals",
+  "saprobionts"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "closesLoop",
+   "text": "the cycle returns to its start"
+  }
+ ]
+}

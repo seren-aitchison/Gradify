@@ -1,0 +1,120 @@
+{
+ "id": "bio-cvd-scatter-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cardiovascular disease and risk factors",
+ "title": "Blood pressure and cardiovascular disease in ten populations (example data)",
+ "caption": "Made-up example data. Each point is one population. Populations with a higher mean blood pressure tend to have more deaths from cardiovascular disease: a positive correlation. The points scatter around the trend line, so the correlation is not perfect, and on its own it doesn't show that blood pressure causes the deaths.",
+ "alt": "A scatter graph of deaths from cardiovascular disease per 100 000 people per year against mean systolic blood pressure from 110 to 150 mm Hg. Ten points rise from lower left to upper right, scattered around a dashed straight trend line.",
+ "description": [
+  "Each point is one population.",
+  "Higher mean blood pressure goes with more deaths: a positive correlation.",
+  "The points scatter about the line: the correlation is not perfect.",
+  "A correlation alone doesn't show a cause.",
+  "Made-up example data."
+ ],
+ "renderer": "graph",
+ "range": {
+  "x": [
+   110,
+   150
+  ],
+  "y": [
+   0,
+   600
+  ]
+ },
+ "ticks": [
+  [
+   120,
+   130,
+   140,
+   150
+  ],
+  [
+   150,
+   300,
+   450,
+   600
+  ]
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "mean systolic blood pressure / mm Hg",
+  "CVD deaths per 100 000 per year"
+ ],
+ "curves": [
+  {
+   "expr": "12*x-1250",
+   "domain": [
+    115,
+    148
+   ],
+   "colour": "a1",
+   "dash": "7 5",
+   "label": "trend line",
+   "labelAt": [
+    143,
+    560
+   ]
+  }
+ ],
+ "points": [
+  {
+   "x": 116,
+   "y": 140
+  },
+  {
+   "x": 119,
+   "y": 95
+  },
+  {
+   "x": 122,
+   "y": 230
+  },
+  {
+   "x": 125,
+   "y": 170
+  },
+  {
+   "x": 128,
+   "y": 330
+  },
+  {
+   "x": 131,
+   "y": 260
+  },
+  {
+   "x": 134,
+   "y": 390
+  },
+  {
+   "x": 137,
+   "y": 420
+  },
+  {
+   "x": 141,
+   "y": 440
+  },
+  {
+   "x": 145,
+   "y": 510
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "12*x-1250",
+   "x": 130,
+   "between": [
+    300,
+    320
+   ],
+   "name": "trend about 310 at 130 mm Hg"
+  }
+ ]
+}

@@ -27,5 +27,12 @@
    "id": "upwards",
    "text": "water moves upwards from the root to the leaf"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Transport in the xylem"
+  }
  ]
 }
