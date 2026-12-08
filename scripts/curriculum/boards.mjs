@@ -358,13 +358,14 @@ own words, never 8 words in a row from it (the checker refuses it). Match the le
 1. EXTEND groups: write ONLY the new lines, as a patch headed "+++ <lesson id>". Usually one new section: an
    "O: <objective>" line (it becomes the next objective number), then "H: <heading> @<that number>" with its P:,
    bullet, D:, M1@n/MS1@n question and closing K: lines, plus any new T: terms, one Q: card, one SUM: line, and REQ:
-   lines only if a new AQA statement applies. To add lines inside an existing section instead, put "@@ <start of the
+   lines only for a statement the new lines really teach (an AQA one, or a REQ id listed with the point). To add lines inside an existing section instead, put "@@ <start of the
    existing line they follow>" before them. The script places everything; never repeat existing lines.
-2. NEW groups: write one whole lesson per coherent topic, "## <Title>", in exactly the format of the TEMPLATE lesson
+2. NEW groups (only these; an EXTEND point that fits no lesson is left out, rule 0): write one whole lesson per coherent topic, "## <Title>", in exactly the format of the TEMPLATE lesson
    (same line kinds, sections, terms, cards, summary, sources, and three EXAM questions with mark points). If a group
    mixes unrelated points, write a lesson per topic; if a point belongs in the nearest lesson shown, add it there as a
    patch instead (rule 1). Never repeat what the nearest lesson's outline already teaches. A new title must not be any
-   existing lesson's title. REQ: lines from the nearest lesson's that fit best.
+   existing lesson's title. REQ: lines: the nearest lesson's AQA statements it really teaches, else the REQ ids listed
+   with its points (each REQ's terms must appear in the lesson). Never a REQ the lesson doesn't teach.
 3. Exam ids: EXAM<marks>#NEW-e1, #NEW-e2, … (real ids are given on publishing). Diagrams: reuse a D: line shown here.
 ${api ? `4. Reply with the draft only: every patch and lesson, one after another, and nothing else (no preamble, no code fence).
    A checker runs the lesson gates on it and sends back anything to fix.` : `4. One Write call: all patches and lessons, one after another, to ${draft}
@@ -373,7 +374,11 @@ ${api ? `4. Reply with the draft only: every patch and lesson, one after another
 Read no other file. Do not publish.`}`;
 
 function packets() {
-  const s = load(), only = opt("only"), per = { EXTEND: Number(opt("per", 10)), NEW: Number(opt("per-new", 5)) };
+  const sf = path.join(DIR, "sids.json"), sids = fs.existsSync(sf) ? JSON.parse(fs.readFileSync(sf, "utf8")) : {};
+  if (!fs.existsSync(sf)) console.log("no statement ids yet: run boards.mjs specs <tab.csv> first, so new lessons can name the board statements they teach");
+  const s = load(), idea = new Map(s.ideas.map((x) => [x.id, x]));
+  const reqIds = (id) => [...new Set((idea.get(id)?.members || []).map((m) => sids[`${m.spec}|${m.section}|${m.ref}`]).filter(Boolean))];
+  const only = opt("only"), per = { EXTEND: Number(opt("per", 10)), NEW: Number(opt("per-new", 5)) };
   const plan = JSON.parse(fs.readFileSync(path.join(DIR, "plan.json"), "utf8")), out = [];
   // NEW groups together and EXTEND groups together, so a packet needs at most one full template lesson
   const ext = plan.filter((g) => g.kind === "EXTEND"); for (let i = 0; i < ext.length; i += per.EXTEND) out.push(ext.slice(i, i + per.EXTEND));
@@ -385,7 +390,8 @@ function packets() {
     if (pts >= 20 || cur.length >= per.NEW || i === nu.length - 1) { out.push(cur); cur = []; pts = 0; }
   }
   // new packets: every earlier draft, fix note and round count goes, except what was shipped
-  for (const f of fs.readdirSync(DIR).filter((f) => /^write-\d+\.(md|ids\.json|draft\.txt|full\.txt|problems\.txt|round)$/.test(f))) fs.rmSync(path.join(DIR, f));
+  // (with --only, just those packets: the plan is unchanged, so the numbering is too)
+  for (const f of fs.readdirSync(DIR).filter((f) => /^write-\d+\.(md|ids\.json|draft\.txt|full\.txt|problems\.txt|round)$/.test(f) && (!only || only.split(",").includes(f.slice(6, 8))))) fs.rmSync(path.join(DIR, f));
   let chars = 0;
   out.forEach((gs, i) => {
     const n = String(i + 1).padStart(2, "0"); if (only && !only.split(",").includes(n)) return;
@@ -395,7 +401,7 @@ function packets() {
     else parts.push(`\n=== FORMAT: a section and closing lines from ${gs[0].target} (copy the syntax, not the content)\n${sample(s, gs[0].target)}`);
     for (const g of gs) {
       parts.push(`\n=== ${g.kind} ${g.kind === "EXTEND" ? `${g.target} "${g.name}"` : `"${g.name}" (goes after ${g.nearest || "the last lesson"})`}  · boards: ${g.specs.join(", ")}`);
-      for (const x of g.items) parts.push(`- ${x.v}${x.note ? `: ${x.note}` : ""}  | board: ${x.text}`);
+      for (const x of g.items) { const r = reqIds(x.id); parts.push(`- ${x.v}${x.note ? `: ${x.note}` : ""}  | board: ${x.text}${r.length ? `  | REQ ids: ${r.join(" ")}` : ""}`); }
       if (g.kind === "EXTEND") parts.push(`--- outline of ${g.target} (what it already has):\n${outline(s, g.target)}`);
       else if (g.nearest && !outlined.has(g.nearest)) { outlined.add(g.nearest); parts.push(`--- nearest lesson, outline of ${g.nearest} (what it already teaches; patch it with "+++ ${g.nearest}"):\n${outline(s, g.nearest)}`); }
       else if (g.nearest) parts.push(`--- nearest lesson: ${g.nearest} (outline above)`);
@@ -625,6 +631,26 @@ function catalogue() {
   console.log(`${changed} sections updated in kit/curriculum/catalogue-ai/. Then: node scripts/curriculum/workbook.mjs <workbook CSV folder>`);
 }
 
+// ---------- specs: each board's bullets as private specification text, so a lesson can name the statement it teaches ----------
+// AQA's own text is imported from its PDFs (engine.mjs); the other boards' bullets come from the sheet. A statement id is
+// <spec>:<section>.<n>, the n-th bullet of that section in sheet order. Written to data/curriculum/specs (git-ignored).
+const slug = (x) => String(x || "s").toLowerCase().replace(/[()]/g, "").trim().replace(/[^a-z0-9.]+/g, "-").replace(/^-|-$/g, "") || "s";
+function boardSpecs(file = args[1]) {
+  if (!file || !fs.existsSync(file)) throw new Error("usage: boards.mjs specs <the subject tab as CSV> [--subject biology]");
+  const rows = table(file), bySpec = new Map(), sids = {}, n = new Map();
+  for (const [i, r] of rows.entries()) {
+    if (r["Exam board / body"] === "AQA") continue;
+    const spec = specIdOf(r, SUBJECT), text = (r["Specification bullet"] || "").trim(); if (!spec || !text) continue;
+    const sec = slug(r["Section"]), k = `${spec}|${sec}`, ref = `${sec}.${n.set(k, (n.get(k) || 0) + 1).get(k)}`;
+    (bySpec.get(spec) || bySpec.set(spec, []).get(spec)).push({ ref, section: r["Section"] || "", title: "", text, kind: (r["Kind"] || "content").toLowerCase() });
+    sids[`${spec}|${r["Section"] || ""}|${r["Ref"] || `row ${i + 2}`}`] = `${spec}:${ref}`;
+  }
+  const out = path.join(root, "data/curriculum/specs"); fs.mkdirSync(out, { recursive: true });
+  for (const [spec, statements] of bySpec) fs.writeFileSync(path.join(out, `${spec}.json`), JSON.stringify({ spec, source: "the specifications sheet (private)", made: today(), statements }));
+  fs.writeFileSync(path.join(DIR, "sids.json"), JSON.stringify(sids));
+  console.log(`${bySpec.size} board specifications → data/curriculum/specs/ (private), ${Object.keys(sids).length} statement ids`);
+}
+
 // ---------- status ----------
 function status() {
   const s = load(), c = (f) => s.ideas.filter(f).length, bullets = s.specs.reduce((m, x) => m + x.bullets, 0);
@@ -635,6 +661,6 @@ function status() {
   for (const sp of s.specs) console.log(`    ${String(sp.id).padEnd(54)} ${String(sp.bullets).padStart(5)} bullets  (${sp.board}: ${sp.name})`);
 }
 
-const CMDS = { fetch: fetchSheet, check: () => checkDraft(), ship, "write-send": writeSend, "write-collect": writeCollect, auto, legacy, match, ask, send, collect, apply, plan, packets, lesson, catalogue, status };
-if (!CMDS[cmd]) { console.error("usage: boards.mjs fetch <sheet id> | match <tab.csv> | ask | send | collect | apply | plan | packets [--per 8] | auto | write-send | write-collect | check <NN> | ship | lesson <id> | catalogue | status   [--subject biology]"); process.exit(1); }
+const CMDS = { fetch: fetchSheet, check: () => checkDraft(), ship, "write-send": writeSend, "write-collect": writeCollect, auto, legacy, specs: () => boardSpecs(), match, ask, send, collect, apply, plan, packets, lesson, catalogue, status };
+if (!CMDS[cmd]) { console.error("usage: boards.mjs fetch <sheet id> | match <tab.csv> | specs <tab.csv> | ask | send | collect | apply | plan | packets [--per 8] | auto | write-send | write-collect | check <NN> | ship | lesson <id> | catalogue | status   [--subject biology]"); process.exit(1); }
 await CMDS[cmd]();
