@@ -45,8 +45,8 @@ opened once.
 | 4. The daily loop and feel | Morning Door; Restart and the Re-entry Ramp; silent replan; Today's 10-second win to spec; the haptic language; Wind Down, Reset and Quiet Mode; soft mode | `kit/intel/`, `kit/app/main.js` Today, `kit/core/haptics.js`, push | **Done** (push-send needs a redeploy) |
 | 5. The spine and the wallet | Card registry and the Primary Card Stack; the evidence ledger; wallet v0; the Proof page; Seasons and Fallows; Compass | new `kit/cards/`, `kit/wallet/`, a migration | **Done** (needs `20261215120000_evidence_and_proof.sql`) |
 | 6. Support cards | Starter Board habits with XP; Wellbeing (Weather Report, soundscapes, companion); Fitness recovery; Life Admin (the title is the form) | `kit/cards/{habits,wellbeing,fitness,life_admin}/`, `kit/app/support-views.js`, `household.html`, a migration | **Done** (needs `20261216120000_household.sql` and a push-send redeploy; weather-aware reminders wait for D8) |
-| 7. Proof employers trust | Evidence Grade; Open Badges 3.0 signing and the verify page; Qualifications; The Chapter | functions, `kit/wallet/` | Next |
-| 8. Optional surfaces | Visibility modes, props, masks, Gradify ID, circles, Shield, Proof of Day, swipe feeds | community, stream, migrations | |
+| 7. Proof employers trust | Evidence Grade; Open Badges 3.0 signing and the verify page; Qualifications; The Chapter | `kit/wallet/{grade,vc,chapter}.js`, `issue-credential`, `verify.html`, `kit/cards/qualifications/`, a migration | **Done** (needs the signing key, `20261217120000_credentials.sql` and the function deployed; flashcard reviews are now graded self-reported; server-side marking is needed before employer pilots) |
+| 8. Optional surfaces | Visibility modes, props, masks, Gradify ID, circles, Shield, Proof of Day, swipe feeds | community, stream, migrations | Next |
 | 9. Institutions and Career | Admin portal, compliance card, Interview Mirror | new web portal | |
 
 Database migrations and edge-function deploys in any batch still need the owner's approval (`docs/ACTIVATION.md`).

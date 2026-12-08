@@ -8,9 +8,10 @@
 //   growthSpark(...)     weekly accuracy for the sparkline (null weeks have no answers)
 //   weekReview(...)      the Week in Review numbers the Compass reads
 //   proofSnapshot(...)   what a Proof page shows: only the fields the holder picked
-// Grades (the Evidence Grade, shown fully in batch 7): answers checked against a card are "assessment"; a pack the
-// learner made is "self" (making a pack proves nothing about knowing it). Never a ranking, never anyone else.
+// Grades (the Evidence Grade, kit/wallet/grade.js): course questions marked by Gradify are "assessment"; flashcard
+// reviews (the learner rates their own recall) and packs the learner made are "self". Never a ranking, never anyone else.
 import { pastSelf } from "../game/self.js";
+import { gradeOf, assessedSummary } from "./grade.js";
 
 const DAY = 864e5;
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -35,13 +36,13 @@ export function evidenceFrom({ docs = [], cards = [], activity = [], events = []
   for (const a of activity) {
     if (a.kind !== "session" || a.detail?.practice || !(a.detail?.cards > 0)) continue;
     const n = a.detail.cards;
-    out.set(`act:${a.id}`, { at: t(a), card: "learn", type: "drill_completed", grade: "assessment", title: a.detail.topic || "Review session", ref: `act:${a.id}`,
+    out.set(`act:${a.id}`, { at: t(a), card: "learn", type: "drill_completed", grade: "self", title: a.detail.topic || "Review session", ref: `act:${a.id}`,
       metrics: { items: n, accuracy: Math.round((1 - (a.detail.again || 0) / n) * 1000) / 1000 } });
   }
   // ledger rows from other devices (the same ref never counts twice)
   for (const e of events) {
     if (!["pack_completed", "drill_completed", "habit_done"].includes(e.event) || !e.ref || out.has(e.ref)) continue;
-    out.set(e.ref, { at: t(e), card: e.card || "learn", type: e.event, grade: e.grade || "self", title: e.detail?.title || e.detail?.topic || (e.event === "pack_completed" ? "Study pack" : "Review session"), ref: e.ref, metrics: e.metrics || {} });
+    out.set(e.ref, { at: t(e), card: e.card || "learn", type: e.event, grade: gradeOf(e), title: e.detail?.title || e.detail?.topic || (e.event === "pack_completed" ? "Study pack" : "Review session"), ref: e.ref, metrics: e.metrics || {} });
   }
   return [...out.values()].sort((a, b) => b.at - a.at);
 }
@@ -109,6 +110,7 @@ export function weekReview({ ev = [], reviews = [], now = Date.now() } = {}) {
 
 /** The fields a Proof page can show, and what each says. The holder picks; nothing else is ever in the snapshot. */
 export const PROOF_FIELDS = [
+  { id: "assessed", label: "Marked course answers", hint: "Verified by assessment: questions Gradify marked" },
   { id: "profile", label: "What my record shows", hint: "The Living Competency Profile" },
   { id: "growth", label: "Proof of Growth", hint: "How my accuracy changed" },
   { id: "packs", label: "Study packs", hint: "Titles and how many cards were checked" },
@@ -116,14 +118,15 @@ export const PROOF_FIELDS = [
   { id: "latest", label: "Latest", hint: "The most recent thing I did" },
 ];
 /** What a Proof page holds: only the picked fields, plain text and numbers, no ids or account details. */
-export function proofSnapshot({ ev = [], reviews = [], subject = null, now = Date.now() } = {}, fields = []) {
+export function proofSnapshot({ ev = [], reviews = [], attempts = [], names = {}, subject = null, now = Date.now() } = {}, fields = []) {
   const want = new Set(fields), snap = { made: new Date(now).toISOString().slice(0, 10) };
+  if (want.has("assessed")) { const a = assessedSummary(attempts, { names }); snap.assessed = a.all ? { line: a.all.line, subjects: a.subjects.slice(0, 6).map((x) => x.line), grade: "assessment" } : null; }
   if (want.has("profile")) snap.profile = livingProfile({ ev, reviews, subject, now });
   if (want.has("growth")) { const g = proofOfGrowth(reviews, { now }); snap.growth = g ? g.line : null; snap.spark = growthSpark(reviews, { now }).map((x) => (x == null ? null : Math.round(x * 100))); }
   if (want.has("packs")) snap.packs = ev.filter((e) => e.type === "pack_completed").slice(0, 20).map((e) => ({ title: String(e.title).slice(0, 80), items: e.metrics?.items || 0, checked: Boolean(e.metrics?.checked), grade: e.grade }));
   if (want.has("sessions")) {
     const s = ev.filter((e) => e.type === "drill_completed");
-    snap.sessions = s.length ? { n: s.length, answers: s.reduce((a, e) => a + (e.metrics?.items || 0), 0), since: new Date(Math.min(...s.map((e) => e.at))).toISOString().slice(0, 10), grade: "assessment" } : null;
+    snap.sessions = s.length ? { n: s.length, answers: s.reduce((a, e) => a + (e.metrics?.items || 0), 0), since: new Date(Math.min(...s.map((e) => e.at))).toISOString().slice(0, 10), grade: "self" } : null;
   }
   if (want.has("latest")) { const l = latestArtifact(ev); snap.latest = l ? { title: String(l.title).slice(0, 80), type: l.type, day: new Date(l.at).toISOString().slice(0, 10), grade: l.grade } : null; }
   return snap;

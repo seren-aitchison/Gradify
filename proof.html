@@ -44,6 +44,7 @@
   <!-- module-preload: written by scripts/preload-modules.mjs; run it after changing imports -->
   <link rel="modulepreload" href="/gradify.config.js">
   <link rel="modulepreload" href="/kit/wallet/qr.js">
+  <link rel="modulepreload" href="/kit/wallet/grade.js">
   <!-- /module-preload --></head>
 <body>
   <header class="top"><a class="brand" href="/">Gradify</a></header>
@@ -51,6 +52,7 @@
   <script type="module">
     import { SUPABASE_URL, SUPABASE_ANON_KEY } from "/gradify.config.js";
     import { qrSvg } from "/kit/wallet/qr.js";
+    import { gradeLabel, GRADES } from "/kit/wallet/grade.js";
     const root = document.getElementById("proof");
     const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     const day = (d) => new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
@@ -68,18 +70,21 @@
       root.innerHTML = `<div class="empty"><h1>Nothing to show here</h1><p class="sub">${esc(why[r?.reason] || why.missing)}</p></div>`;
     } else {
       const s = r.snapshot || {}, spark = (vals) => { const pts = (vals || []).map((v, i) => (v == null ? null : [i * (100 / Math.max(1, vals.length - 1)), 44 - v * 0.4])).filter(Boolean); return pts.length > 1 ? `<svg class="spark" viewBox="-2 0 104 48" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts.map((p) => p.join(",")).join(" ")}" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>` : ""; };
-      const assessed = `<span class="how">Shown by: answers marked by Gradify</span>`, made = `<span class="how">Shown by: made by the holder</span>`;
+      // the Evidence Grade on every item (kit/wallet/grade.js): how it was proven; self-reported is never shown as verified
+      const graded = (g, extra = "") => `<span class="how">Evidence Grade: <b>${esc(gradeLabel(g))}</b>. ${esc(GRADES[g]?.how || GRADES.self.how)}${extra}</span>`;
+      const assessed = graded("assessment"), made = graded("self", ": the holder made these packs"), rated = graded("self", ": the holder rated their own recall on each flashcard");
       document.title = `${r.title} · Proof of Progress · Gradify`;
       ga("proof_page_open", { fields: (r.fields || []).length });
       root.innerHTML = `
         <div><p class="kicker">Proof of Progress</p><h1>${esc(r.title)}</h1><p class="sub">Shared from a Gradify record on ${day(r.created_at)}. Only what the holder chose to show.</p></div>
-        ${s.profile ? `<section class="box"><h2>What the record shows</h2><p class="big">${esc(s.profile)}</p>${assessed}</section>` : ""}
-        ${s.growth || s.spark ? `<section class="box"><h2>Proof of Growth</h2>${s.growth ? `<p class="big">${esc(s.growth)}</p>` : ""}${spark(s.spark)}<span class="how">Weekly accuracy over 12 weeks, from answers marked by Gradify</span></section>` : ""}
-        ${s.sessions ? `<section class="box"><h2>Review sessions</h2><p class="big">${s.sessions.n} sessions and ${s.sessions.answers} answers since ${day(s.sessions.since)}.</p>${assessed}</section>` : ""}
+        ${s.assessed ? `<section class="box"><h2>Marked course answers</h2><p class="big">${esc(s.assessed.line)}</p>${(s.assessed.subjects || []).length > 1 ? `<ul class="packs">${s.assessed.subjects.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>` : ""}${assessed}</section>` : ""}
+        ${s.profile ? `<section class="box"><h2>What the record shows</h2><p class="big">${esc(s.profile)}</p>${rated}</section>` : ""}
+        ${s.growth || s.spark ? `<section class="box"><h2>Proof of Growth</h2>${s.growth ? `<p class="big">${esc(s.growth)}</p>` : ""}${spark(s.spark)}<span class="how">Weekly flashcard recall over 12 weeks.</span> ${rated}</section>` : ""}
+        ${s.sessions ? `<section class="box"><h2>Flashcard review sessions</h2><p class="big">${s.sessions.n} sessions and ${s.sessions.answers} answers since ${day(s.sessions.since)}.</p>${rated}</section>` : ""}
         ${s.packs?.length ? `<section class="box"><h2>Study packs</h2><ul class="packs">${s.packs.map((p) => `<li><span>${esc(p.title)}</span><span>${p.items} cards${p.checked ? ` · <span class="ok">checked</span>` : ""}</span></li>`).join("")}</ul>${made} <span class="how">· "checked": most cards were matched to the line of the notes they came from</span></section>` : ""}
-        ${s.latest ? `<section class="box"><h2>Latest</h2><p class="big">${esc(s.latest.title)}, ${day(s.latest.day)}</p>${s.latest.grade === "assessment" ? assessed : made}</section>` : ""}
+        ${s.latest ? `<section class="box"><h2>Latest</h2><p class="big">${esc(s.latest.title)}, ${day(s.latest.day)}</p>${graded(s.latest.type === "drill_completed" ? "self" : s.latest.grade || "self")}</section>` : ""}
         <section class="box qr">${qrSvg(location.href, { label: "QR code for this page", size: 132 })}<p class="fine">Scan to open this page on another device. It's available until ${day(r.expires_at)}, and the holder can switch it off at any time.</p></section>
-        <p class="fine">This page isn't digitally signed yet: it shows what the holder's Gradify record says, without their name or account details. <a href="/quality.html">How Gradify checks flashcards</a>.</p>`;
+        <p class="fine">This page isn't a signed credential: it shows what the holder's Gradify record says, without their name or account details. Signed credentials, which anyone can check, are on <a href="/verify.html">getgradify.com/verify.html</a>.</p>`;
     }
   </script>
 </body>

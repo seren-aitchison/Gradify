@@ -11,6 +11,7 @@ import { publishPanelHtml, wirePublishPanel, renderMyLibrary, renderReview } fro
 import { dailyLoopHtml, wireDailyLoop, quietHtml, dayMode } from "./daily-views.js";
 import { spineContext, updateFab, renderCards, renderWallet, compassCardHtml } from "./cards-view.js";
 import { renderHabits, renderWellbeing, renderFitness, renderAdmin, recoveryNow, recoveryCardHtml, sessionSound } from "./support-views.js";
+import { renderQualifications, renderChapter } from "./record-views.js";
 import { compassTime } from "../wallet/compass.js";
 import { savePrefs } from "../core/push.js";
 import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalogue } from "./welcome-view.js";
@@ -234,7 +235,8 @@ const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/
 
 // ---------- Router ----------
 const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
-  habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), fitness: () => renderSupport(renderFitness), admin: () => renderSupport(renderAdmin) };
+  habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), fitness: () => renderSupport(renderFitness), admin: () => renderSupport(renderAdmin),
+  qualifications: () => renderSupport(renderQualifications), chapter: () => renderSupport(renderChapter) };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
 // rainbow line under the one that's open), so each is a short scroll. A pane is an element marked data-pane="id", or
@@ -1266,7 +1268,7 @@ async function renderStudy(arg) {
     const act = await store.logActivity({ site: profile.site, kind: "session", xp: Math.min(xp, 500), detail: { cards: answered, ...results, practice: Boolean(practice), topic: topicName } });
     finished = true; sessionSound(learnerOf(profile), false);
     // the evidence ledger, silently: no "saved" pop-up (the wallet is a mirror, not a reward)
-    if (!practice && answered && act?.id != null) store.logEvidence?.({ event: "drill_completed", site: profile.site, card: "learn", grade: "assessment", ref: `act:${act.id}`, metrics: { items: answered, accuracy: Math.round((1 - results.again / answered) * 1000) / 1000 }, detail: topicName ? { topic: String(topicName).slice(0, 120) } : null });
+    if (!practice && answered && act?.id != null) store.logEvidence?.({ event: "drill_completed", site: profile.site, card: "learn", grade: "self", ref: `act:${act.id}`, metrics: { items: answered, accuracy: Math.round((1 - results.again / answered) * 1000) / 1000 }, detail: topicName ? { topic: String(topicName).slice(0, 120) } : null });
     logEvent({ act: "studied", href: `${location.pathname}${deckId ? `#/deck/${deckId}` : "#/study"}`, title: topicName || "Flashcards", kind: "flashcards", where: practice ? "Flashcards · practice" : "Flashcards", n: answered, unit: "cards" });
     record(store, { event: "session_finished", site: profile.site, concept: topicKey, detail: { answered, ...results } });
     globalThis.gradifyConsent?.event("flashcard_session_complete", { cards: answered, practice: Boolean(practice) });
@@ -1894,22 +1896,25 @@ const spineCtx = (x, extra = {}) => ({ x, store, toast, rerender, reviews: [], .
   setAlter: async (alter) => { const n = intelOf(learnerOf(profile)).notify; if (!n) return; const next = { ...n, alter }; await saveIntel({ notify: next }); if (next.on) await savePrefs(store, next).catch(() => {}); },
   setFallow: async (day) => { const n = intelOf(learnerOf(profile)).notify; if (!n) return; const next = { ...n, fallowUntil: day || null }; await saveIntel({ notify: next }); if (next.on) await savePrefs(store, next).catch(() => {}); } });
 async function spineData() {
-  const [s, m, events, reviews] = await Promise.all([stats(), model({ autoMove: false }).catch(() => null), store.listEvents?.(800).catch(() => []) ?? [], store.listReviews(2000).catch(() => [])]);
-  return { x: spineContext({ s, m, profile, learner: learnerOf(profile), events, reviews }), reviews };
+  const [s, m, events, reviews, attempts, catalogue] = await Promise.all([stats(), model({ autoMove: false }).catch(() => null), store.listEvents?.(800).catch(() => []) ?? [], store.listReviews(2000).catch(() => []),
+    store.listAttempts?.(800).catch(() => []) ?? [], loadCatalogue().catch(() => [])]);
+  // course slugs to names, so the wallet and credentials say "Law", not "law"
+  const names = Object.fromEntries((catalogue || []).map((c) => [c.slug, c.name]));
+  return { x: spineContext({ s, m, profile, learner: learnerOf(profile), events, reviews }), reviews, attempts, names };
 }
 async function renderCardsRoute() {
   const mine = routeSeq, { x, reviews } = await spineData(); if (mine !== routeSeq) return;
   updateFab(x); await renderCards(view, spineCtx(x, { reviews }));
 }
 async function renderWalletRoute() {
-  const mine = routeSeq, { x, reviews } = await spineData(); if (mine !== routeSeq) return;
-  updateFab(x); await renderWallet(view, spineCtx(x, { reviews }));
+  const mine = routeSeq, { x, reviews, attempts, names } = await spineData(); if (mine !== routeSeq) return;
+  updateFab(x); await renderWallet(view, spineCtx(x, { reviews, attempts, names }));
   if (location.hash.endsWith("#seasons")) view.querySelector("#seasons")?.scrollIntoView({ block: "start" });
 }
 // the support cards (kit/app/support-views.js): Habits, Wellbeing, Fitness, Life Admin
 async function renderSupport(draw) {
-  const mine = routeSeq, { x, reviews } = await spineData(); if (mine !== routeSeq) return;
-  updateFab(x); await draw(view, spineCtx(x, { reviews }));
+  const mine = routeSeq, { x, reviews, attempts, names } = await spineData(); if (mine !== routeSeq) return;
+  updateFab(x); await draw(view, spineCtx(x, { reviews, attempts, names }));
 }
 async function renderProgress() {
   const s = await stats();

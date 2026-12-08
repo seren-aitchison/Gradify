@@ -17,9 +17,9 @@ const cards = [...Array.from({ length: 10 }, (_, i) => ({ document_id: "d1", gro
 const activity = [{ id: 7, kind: "session", at: ago(2), detail: { cards: 10, again: 1, topic: "Cells" } }, { id: 8, kind: "session", at: ago(1), detail: { cards: 5, again: 0, practice: true } }, { id: 9, kind: "review", at: ago(1), detail: {} }];
 const reviews = [...Array.from({ length: 20 }, (_, i) => ({ reviewed_at: ago(88 + (i % 5)), rating: i % 2 ? "again" : "good" })), ...Array.from({ length: 30 }, (_, i) => ({ reviewed_at: ago(i % 5), rating: i % 10 ? "good" : "again" }))];
 
-test("evidence: packs (self-made) and real review sessions (assessed), newest first, one per source", () => {
+test("evidence: packs (self-made) and real review sessions (self-rated recall), newest first, one per source", () => {
   const ev = evidenceFrom({ docs, cards, activity, events: [{ event: "drill_completed", ref: "act:7", metrics: {} }, { event: "pack_completed", ref: "doc:zz", grade: "self", detail: { title: "From the phone" }, at: ago(0) }] });
-  assert.deepEqual(ev.map((e) => [e.ref, e.grade]), [["doc:zz", "self"], ["act:7", "assessment"], ["doc:d2", "self"], ["doc:d1", "self"]]);
+  assert.deepEqual(ev.map((e) => [e.ref, e.grade]), [["doc:zz", "self"], ["act:7", "self"], ["doc:d2", "self"], ["doc:d1", "self"]]);
   assert.equal(ev.find((e) => e.ref === "doc:d1").metrics.checked, true, "9 of 10 matched");
   assert.equal(ev.find((e) => e.ref === "doc:d2").metrics.checked, false);
   assert.equal(ev.find((e) => e.ref === "act:7").metrics.accuracy, 0.9);
@@ -102,6 +102,6 @@ test("the QR encoder: right size, finder patterns, deterministic, and refuses wh
 test("the vent box stays private and the Proof page never shows who it belongs to", async () => {
   const page = await readFile(new URL("../proof.html", import.meta.url), "utf8");
   assert.match(page, /<meta name="robots" content="noindex">/);
-  assert.match(page, /isn't digitally signed yet/);
+  assert.match(page, /isn't a signed credential/);
   assert.doesNotMatch(page, /user_id|email/);
 });

@@ -46,7 +46,7 @@ test("back-fill: packs and review sessions become evidence once", async () => {
   assert.equal(await one(as(ANA, "select public.backfill_evidence()")), 2, "one pack, one real session (practice and other kinds skipped)");
   assert.equal(await one(as(ANA, "select public.backfill_evidence()")), 0, "idempotent");
   const rows = await as(ANA, "select event, grade, metrics from public.learning_events order by event");
-  assert.deepEqual(rows.map((r) => [r.event, r.grade]), [["drill_completed", "assessment"], ["pack_completed", "self"]]);
+  assert.deepEqual(rows.map((r) => [r.event, r.grade]), [["drill_completed", "self"], ["pack_completed", "self"]], "flashcard reviews are self-rated (20261217120000_credentials.sql)");
   assert.equal(Number(rows[0].metrics.accuracy), 0.8);
   assert.equal(Number(rows[1].metrics.items), 2);
   assert.equal(await one(as(BEN, "select public.backfill_evidence()")), 0, "only your own");

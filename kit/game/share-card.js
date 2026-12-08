@@ -558,3 +558,37 @@ export async function recordReplay(opts, { seconds = 4, hold = 1.2 } = {}) {
   rec.stop(); await done;
   return { blob: new Blob(parts, { type: type.split(";")[0] }), ext: type.includes("mp4") ? "mp4" : "webm" };
 }
+
+/** wrap a paragraph to a width, returning the lines (at most `max`, the last ending in … if cut) */
+function lines(g, s, width, { size, weight = 700, max = 6 } = {}) {
+  g.font = `${weight} ${size}px ${SANS}`;
+  const out = []; let cur = "";
+  for (const w of String(s).split(/\s+/)) { const t = cur ? `${cur} ${w}` : w; if (g.measureText(t).width > width && cur) { out.push(cur); cur = w; } else cur = t; }
+  if (cur) out.push(cur);
+  if (out.length > max) { out.length = max; out[max - 1] = `${out[max - 1].replace(/\s+\S*$/, "")}…`; }
+  return out;
+}
+/**
+ * The Chapter Card (kit/wallet/chapter.js; strategy minutes §22): "This is what I did this year", not "how I rank".
+ * Only the parts the learner picked (`picks`), and with `priv` (Hide numbers) no figure is drawn at all.
+ */
+export function drawChapter({ ch, theme, format = "story", picks = ["headline"], priv = false }) {
+  const H = FORMATS[format].h, [c, g] = canvas(H), L = 144, R = W - 144, story = format === "story", want = new Set(picks);
+  surface(g, theme, H);
+  let y = story ? 240 : 190;
+  kicker(g, `My ${ch.year} Chapter`, L, y, theme); y += story ? 90 : 70;
+  const para = (s, size, colour, weight = 700, max = 5) => { for (const l of lines(g, String(s), R - L, { size, weight, max })) { text(g, l, L, y, { size, weight, colour }); y += Math.round(size * 1.28); } };
+  if (want.has("headline")) { para(priv ? ch.quiet : ch.headline, story ? 62 : 52, theme.ink, 800, story ? 6 : 4); y += 30; }
+  const section = (title, items) => {
+    if (!items.length || y > H - 320) return;
+    hair(g, theme, L, R, y); y += story ? 70 : 58;
+    kicker(g, title, L, y, theme); y += story ? 62 : 52;
+    for (const it of items) { if (y > H - 260) break; para(it, story ? 38 : 34, theme.ink, 600, 2); y += 10; }
+  };
+  if (want.has("bests") && !priv) section("Personal Bests", ch.bests.map((b) => `${b.label}: ${b.value}`));
+  if (want.has("growth") && !priv) section("Proof of Growth", ch.growth.map((x) => x.line));
+  if (want.has("seasons")) section("Seasons", ch.seasons.map((s) => (priv ? s.name : s.line)));
+  if (want.has("insight") && ch.insight) section("From the Compass", [ch.insight]);
+  mark(g, theme, H);
+  return c;
+}

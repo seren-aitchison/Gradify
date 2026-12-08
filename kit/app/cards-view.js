@@ -18,6 +18,8 @@ import { weatherPattern, wellbeingEarned, todayWord, alterToday } from "../cards
 import { board } from "../cards/habits/starter.js";
 import { adminView } from "../cards/life_admin/index.js";
 import { hoursByDay, fitnessEarned, recovery } from "../cards/fitness/index.js";
+import { evidenceHtml, credentialsHtml, wireCredentials, gradeChip } from "./record-views.js";
+import { gradeOf } from "../wallet/grade.js";
 
 const ev_ = (n, p) => globalThis.gradifyConsent?.event(n, p);
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
@@ -68,6 +70,7 @@ async function faceOf(id, x) {
   if (id === "wellbeing") return mod.todayFace({ word: todayWord(wb), alter });
   if (id === "fitness") return mod.todayFace({ rec: recovery({ today: { hours: x.load?.todayH || 0, drop: null }, examIn: x.load?.examIn ?? null }) });
   if (id === "life_admin") return mod.todayFace({ view: adminView(x.learner.admin || {}) });
+  if (id === "qualifications") return mod.todayFace({ quals: x.learner.quals || [], deadline: x.deadline, offering: academic.offering?.name || null });
   return mod.todayFace({
     top: top ? { title: top.title, mins: top.mins, href: top.href, why: top.why } : null, due: x.s.due?.length || 0, cards: x.s.cards?.length || 0,
     offering: academic.offering?.name || null, deadline: x.deadline,
@@ -165,26 +168,29 @@ export async function renderWallet(view, ctx) {
   const cal = seasonCalendar(x.seasons);
   const links = ctx.store.mode === "cloud" ? await ctx.store.db.from("proof_links").select("token,title,fields,created_at,expires_at,revoked_at,views").order("created_at", { ascending: false }).limit(20).then((r) => r.data || [], () => []) : [];
   const live = links.filter((l) => !l.revoked_at && Date.parse(l.expires_at) > Date.now());
+  const creds = await credentialsHtml(ctx);
   view.innerHTML = `<section class="wallet">
     <span class="kicker lo-kicker">${icon("lock")}Your wallet · private</span>
     <h1>What your record shows</h1>
     <p class="sub">Everything here is worked out from what you've done, and kept private. Nothing is shared unless you make a link.</p>
     <div class="wallet-grid">
       <article class="panel glass w-profile" aria-labelledby="w-prof"><h2 id="w-prof">Living profile</h2>
-        <p class="w-big">${prof ? esc(prof) : "This fills in on its own as you make packs and review them."}</p></article>
+        <p class="w-big">${prof ? esc(prof) : "This fills in on its own as you make packs and review them."}</p>${prof ? `<p>${gradeChip("self")} <span class="small muted">Flashcard recall you rated, and packs you made</span></p>` : ""}</article>
       <article class="panel glass" aria-labelledby="w-pog"><h2 id="w-pog">Proof of Growth</h2>
         ${pog ? `<p class="w-big">${esc(pog.line)}</p>` : `<p class="sub">When your accuracy has clearly gone up against your own past, it shows here. It never shows a drop as a comparison.</p>`}
-        ${sparkSvg(growthSpark(reviews))}</article>
+        ${sparkSvg(growthSpark(reviews))}${pog ? `<p>${gradeChip("self")} <span class="small muted">From flashcard recall you rated</span></p>` : ""}</article>
       <article class="panel glass" aria-labelledby="w-last"><h2 id="w-last">Latest</h2>
-        ${last ? `<p><b>${esc(last.title)}</b><br><span class="small muted">${last.type === "pack_completed" ? `Study pack · ${last.metrics.items} ${last.metrics.items === 1 ? "card" : "cards"}${last.metrics.checked ? " · checked" : ""}` : `Review session · ${last.metrics.items} answers · ${Math.round((last.metrics.accuracy || 0) * 100)}%`} · ${new Date(last.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</span></p>` : `<p class="sub">Your first pack or review session appears here.</p>`}</article>
+        ${last ? `<p><b>${esc(last.title)}</b><br><span class="small muted">${last.type === "pack_completed" ? `Study pack · ${last.metrics.items} ${last.metrics.items === 1 ? "card" : "cards"}${last.metrics.checked ? " · checked" : ""}` : `Review session · ${last.metrics.items} answers · ${Math.round((last.metrics.accuracy || 0) * 100)}%`} · ${new Date(last.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</span></p><p>${gradeChip(gradeOf(last))}</p>` : `<p class="sub">Your first pack or review session appears here.</p>`}</article>
       <article class="panel glass w-compass" aria-labelledby="w-comp"><h2 id="w-comp">${icon("compass") || icon("sparkles")} Compass</h2>
         ${comp ? `<p class="w-big">${esc(comp.line)}</p>` : ""}
         ${q ? `<form class="w-dir" data-dir><label><span>${esc(q)}</span><textarea name="a" rows="2" maxlength="280" placeholder="One sentence is enough. Or ignore it.">${answered ? esc(answered.a) : ""}</textarea></label><div class="pp-actions"><button class="btn btn-ghost pp-btn" type="submit">${answered ? "Update" : "Keep it"}</button></div></form>` : ""}</article>
     </div>
+    ${evidenceHtml(x, ctx.attempts || [], ctx.names || {})}
     ${seasonsHtml(x, cal)}
+    ${creds}
     ${proofHtml(ctx, live)}
   </section>`;
-  wireWallet(view, ctx, { wk, q, live });
+  wireWallet(view, ctx, { wk, q, live }); wireCredentials(view, ctx);
   // a learner who signed in before the ledger existed: their history becomes evidence once (silently)
   if (ctx.store.mode === "cloud") { try { if (!localStorage.getItem("gradify.backfilled")) { await ctx.store.backfillEvidence?.(); localStorage.setItem("gradify.backfilled", "1"); } } catch { /* next time */ } }
 }
@@ -210,9 +216,9 @@ function seasonsHtml(x, cal) {
 function proofHtml(ctx, live) {
   if (ctx.store.mode !== "cloud") return `<article class="panel glass w-proof" aria-labelledby="w-proof-h"><h2 id="w-proof-h">Share my progress</h2><p class="sub">Sign in to make a Proof page: a clean link and QR code showing only what you pick, that you can switch off any time.</p>${link("Sign in", "#/account")}</article>`;
   return `<article class="panel glass w-proof" aria-labelledby="w-proof-h"><h2 id="w-proof-h">Share my progress</h2>
-    <p class="sub">A Proof page is a clean link and QR code, no login needed. You pick what's on it, it expires, and you can switch it off. It isn't signed yet: it shows what your Gradify record says.</p>
+    <p class="sub">A Proof page is a clean link and QR code, no login needed. You pick what's on it, it expires, and you can switch it off. It shows what your Gradify record says, with how each part was proven. For something anyone can check cryptographically, make a signed credential above.</p>
     <form class="w-proof-new" data-proof-new>
-      <fieldset><legend>Show</legend>${PROOF_FIELDS.map((f, i) => `<label class="w-check"><input type="checkbox" name="f" value="${f.id}" ${i < 2 ? "checked" : ""}><span><b>${esc(f.label)}</b><em>${esc(f.hint)}</em></span></label>`).join("")}</fieldset>
+      <fieldset><legend>Show</legend>${PROOF_FIELDS.map((f, i) => `<label class="w-check"><input type="checkbox" name="f" value="${f.id}" ${(f.id === "assessed" ? (ctx.attempts || []).length > 0 : i < 3) ? "checked" : ""}><span><b>${esc(f.label)}</b><em>${esc(f.hint)}</em></span></label>`).join("")}</fieldset>
       <div class="w-season-own"><label><span>Title</span><input name="title" maxlength="120" value="My progress"></label><label><span>Expires after</span><select name="days"><option value="7">1 week</option><option value="30" selected>30 days</option><option value="90">90 days</option></select></label></div>
       <div class="pp-actions"><button class="btn btn-primary pp-btn" type="submit">Make the link</button></div>
     </form>
@@ -242,7 +248,7 @@ function wireWallet(view, ctx, { wk, q }) {
   view.querySelector("[data-proof-new]")?.addEventListener("submit", async (e) => {
     e.preventDefault(); const f = new FormData(e.target), fields = f.getAll("f");
     if (!fields.length) { made.innerHTML = `<p class="small">Pick at least one thing to show.</p>`; return; }
-    const snapshot = proofSnapshot({ ev: x.ev, reviews: ctx.reviews || [], subject: x.learner.welcome?.focus || null }, fields);
+    const snapshot = proofSnapshot({ ev: x.ev, reviews: ctx.reviews || [], attempts: ctx.attempts || [], names: ctx.names || {}, subject: x.learner.welcome?.focus || null }, fields);
     const b = e.target.querySelector("button[type=submit]"); b.disabled = true;
     try {
       const { data, error } = await ctx.store.db.rpc("create_proof", { p_title: String(f.get("title") || ""), p_fields: fields, p_snapshot: snapshot, p_days: Number(f.get("days")) });

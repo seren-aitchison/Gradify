@@ -72,6 +72,35 @@ learner's account; only "Make the link" fails, with a plain message.
 The Alter Ego line in the Morning Door (`alter` in the notification settings) needs the `push-send` function
 redeployed with the updated `_shared/nudges.js`, as for batch 4.
 
+### Batch 7: signed credentials
+
+Three steps, in this order. Until all three are done, the wallet still shows the Evidence Grade on everything and
+"Sign it" fails with a plain message.
+
+1. **The key** (on your own computer, once): `node scripts/credential-keys.mjs`. It writes the public key to
+   `.well-known/did.json` and prints the private key once, as a `supabase secrets set CREDENTIAL_SIGNING_JWK='…'`
+   command. Run that command, then commit and publish `.well-known/did.json`. Keep the private key only in Supabase's
+   secrets (and a password manager if you like). Never commit it or paste it anywhere else. If it's ever exposed,
+   generate a new one, add it to `did.json` as `#key-2` (keep `#key-1` so earlier credentials still verify, or remove
+   it to make them stop verifying), and set the new secret.
+2. **The migration**: `20261217120000_credentials.sql` (after `20261216120000_household.sql`). It adds `credentials`
+   (read own rows only; only the function writes), `credential_view()` (callable without signing in; never returns a
+   user id) and `revoke_credential()`. It also replaces `backfill_evidence()` so flashcard review sessions are graded
+   self-reported (the learner rates their own recall). Rows the earlier version wrote as "assessment" are left as they
+   are; the app reads every review session as self-reported whatever the row says. Rehearse it with
+   `node --test tests/credentials-db.test.mjs`.
+3. **The function**: `supabase functions deploy issue-credential` (it checks the signed-in user itself; keep JWT
+   verification on).
+
+Then check one: make a credential in the wallet, open its verify link, and also paste the downloaded JSON into
+`verify.html`. Both should say "Genuine: signed by Gradify".
+
+**What a credential can and can't claim.** The numbers come from `assessment_attempts`, read on the server with the
+learner's own token: never from the app's request. But those answers are marked in the learner's browser and
+uploaded by it, so a determined learner could forge rows through the API. That's fine for a learner's own record. It
+isn't enough for the employer pilots (plan 4.6): before then, mark at least the questions used for credentials on
+the server, or limit credentials to timed exams marked on the server.
+
 ## 2. Review security and data handling
 
 - **Row-level security:** each new table enables it, and every policy is `user_id = auth.uid()`.
