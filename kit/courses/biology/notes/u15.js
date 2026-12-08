@@ -2,6 +2,848 @@
 // (content/drafts/, content/ledger/biology.json). Each lesson's TIER: line is the label learners see. Edit the draft and
 // run it back through the engine rather than editing here: the next publish replaces this file.
 export default `
+## Diagnosing by sound and X-ray
+TIER: AI-checked
+S: Some of the most useful clues about the inside of the body can be gathered without a single cut. A practitioner with a stethoscope can listen to the heart, lungs and gut, and a low-dose X-ray of the breast can show a tumour long before it can be felt. This lesson looks at how these two techniques work, what they reveal, and where they fall short.
+LV: Level 3 · Applied human biology
+O: Describe how a practitioner uses auscultation to assess the heart, lungs and gut, and what the sounds can reveal
+O: Describe how a mammogram is carried out and what it can show
+O: Evaluate the benefits and drawbacks of auscultation and mammography as diagnostic techniques
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.2 @1,3
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.15 @2,3
+H: Listening to the body @1
+HOOK: The "lub-dub" of your heartbeat is not the sound of muscle squeezing. Before reading on, guess: what is actually making the noise?
+P: **Auscultation** means listening to sounds made inside the body, usually with a **stethoscope**. The chest piece picks up vibrations from the skin and carries them along tubes to the practitioner's ears. A doctor, nurse or paramedic presses it on set places on the chest, back or abdomen, and compares what they hear with what a healthy body sounds like.
+- **Heart:** the first sound ("lub") is the valves between the atria and ventricles snapping shut; the second ("dub") is the valves into the arteries closing. A **murmur**, a whooshing between the sounds, can mean a valve is leaking or narrowed.
+- **Lungs:** healthy air flow makes soft, even sounds. **Crackles** can mean fluid in the air sacs, as in pneumonia or heart failure; a high-pitched **wheeze** suggests narrowed airways, as in asthma.
+- **Gut:** gurgling bowel sounds show the intestines are moving food along; silence or very high-pitched sounds can point to a blockage.
+P: The practitioner also notes the **rate** and **rhythm** of the heartbeat, and whether sounds are the same on both sides of the chest.
+DNEED: Front of a chest outline showing where a stethoscope is placed to listen to each of the four heart valves (aortic, pulmonary, tricuspid, mitral), with a separate panel of the stethoscope labelled: chest piece, tubing, earpieces
+!: "The heart sounds are the muscle contracting." The sounds come from heart valves closing, which is why a faulty valve changes the sound.
+M1@1: A doctor hears a whooshing sound between the "lub" and the "dub" of a patient's heartbeat. What does this most likely suggest? | A heart valve is leaking or narrowed | The patient's airways are narrowed | The patient's intestines are blocked | The heart muscle has stopped contracting | A murmur is caused by blood flowing unevenly through a faulty valve. Wheezes come from airways and bowel sounds from the gut.
+M2@1: A practitioner hears crackles at the base of both lungs. What is the most likely cause? | Fluid in the air sacs | Narrowed airways | A leaking heart valve | A blocked intestine | Crackles come from fluid in the air sacs, as in pneumonia or heart failure. Narrowed airways give a wheeze, and valves and the gut make their own, different sounds.
+K: **Auscultation** is listening to body sounds with a **stethoscope**. Heart sounds come from **valves closing**, and a **murmur** suggests a faulty valve; **crackles** and **wheezes** point to lung problems; bowel sounds show gut movement.
+H: Mammography @2
+P: A **mammogram** is an X-ray picture of the breast. The breast is pressed firmly between two flat plates for a few seconds while a low dose of X-rays passes through. Pressing spreads the tissue thin, which gives a sharper picture with a smaller dose. Usually two pictures are taken of each breast, from above and from the side.
+P: X-rays pass easily through fatty tissue but are absorbed more by dense tissue. A **tumour** shows up as a pale lump, and tiny pale specks called **calcifications** can be an early sign of cancer. A specialist reads the images; anything unusual leads to more tests, such as an ultrasound scan or a **biopsy**, where a small sample of tissue is removed and looked at under a microscope.
+P: In the UK, women aged about 50 to 71 are invited for **screening** every three years, so cancers can be found before there are any symptoms. Mammograms are also used to investigate a lump that someone has already noticed.
+DNEED: Side view of a breast compressed between an upper and a lower plate, an X-ray source above and a detector below, with labels: compression plate, X-ray beam, detector; plus a sketch mammogram with a pale irregular mass and small pale specks labelled tumour and calcifications
+!: "A mammogram shows for certain whether someone has cancer." It shows areas that look abnormal. Only a biopsy can confirm cancer, and many recalled people turn out not to have it.
+M1@2: Why is the breast pressed between two plates during a mammogram? | To spread the tissue thin, so a lower dose gives a clearer image | To push any tumour to the surface where it shows up | To slow blood flow so the tissue absorbs more X-rays | To warm the tissue so that tumours appear brighter | Compression makes the tissue thinner and evenly spread, so fewer X-rays are needed and small details are easier to see.
+K: A **mammogram** is a low-dose **X-ray** of a compressed breast. Dense areas such as **tumours** and **calcifications** show up pale; a **biopsy** is needed to confirm cancer.
+H: Weighing up the techniques @3
+P: Both techniques are **non-invasive**: nothing enters the body. But they differ in cost, risk and how much they can tell you.
+- **Auscultation, benefits:** quick, cheap, painless, needs only a stethoscope, so it can be done anywhere, by many kinds of practitioner.
+- **Auscultation, drawbacks:** it depends on the listener's skill and hearing, so it is **subjective**; it suggests a problem but rarely names the cause, so tests such as an echocardiogram or chest X-ray usually follow.
+- **Mammography, benefits:** finds tumours too small to feel, so treatment can start earlier, when it is more likely to work; it gives an image that can be stored and compared with later ones.
+- **Mammography, drawbacks:** a small dose of **ionising radiation**; it can be uncomfortable; **false positives** cause worry and extra tests; it can find slow cancers that would never have caused harm (**overdiagnosis**); and it works less well in dense breast tissue, common in younger women.
+P: That is why these techniques are usually first steps: they decide who needs further, more specific tests.
+DNEED: Flow chart from symptom or screening invitation, through auscultation or mammogram, to 'normal' or 'abnormal: further tests' (echocardiogram, chest X-ray, ultrasound, biopsy), ending at diagnosis
+MS1@3: Which are drawbacks of mammography? | It uses a small dose of ionising radiation ; It can give false positive results ; It is less clear in dense breast tissue | It is invasive, because a tube enters the body ; It depends entirely on the practitioner's hearing ; It cannot detect lumps that are too small to feel | Mammography uses X-rays, can wrongly flag healthy tissue, and dense tissue hides detail. It is non-invasive, and its big strength is finding lumps too small to feel; hearing matters for auscultation, not imaging.
+M3@2,3: A 40-year-old woman with dense breast tissue can feel a lump, but her mammogram looks clear. What is the best advice? | Have further tests, since dense tissue can hide a tumour | Ignore the lump, because the mammogram was clear | Have auscultation of the breast to listen for the lump | Repeat the same mammogram, as the first one was faulty | Dense tissue is pale on a mammogram, just like a tumour, so a lump can be missed. A clear image does not rule cancer out; an ultrasound or biopsy is the next step.
+SA2@3: Explain why auscultation is usually followed by other tests before a diagnosis is made. | Auscultation shows that something sounds abnormal, such as a murmur or crackles, but several different conditions can make the same sound, and what is heard depends on the practitioner's skill. So it points to where the problem is rather than naming the cause; tests such as an echocardiogram or chest X-ray then show the structure directly and confirm the diagnosis. | Shows an abnormality but not its cause ; Different conditions make similar sounds ; Subjective (depends on skill or hearing) ; Further tests (imaging) show the structure and confirm the diagnosis
+K: Both techniques are **non-invasive** first steps. Auscultation is cheap and quick but **subjective**; mammography finds small tumours early but uses **ionising radiation** and can give **false positives**.
+EXAM3#biology-u15-213-e1@1: Describe how auscultation of the heart can help a practitioner identify a problem with a heart valve. | 3 | The practitioner listens to the heart with a stethoscope placed on the chest. The normal sounds are made by valves closing. A faulty valve, leaking or narrowed, makes blood flow unevenly, which causes a murmur: an extra whooshing sound. | Listens with a stethoscope (on the chest) ; Normal heart sounds are made by valves closing ; A faulty (leaking or narrowed) valve causes a murmur | Saying the sounds are made by the heart muscle ; Describing lung sounds instead of heart sounds |  | Link the sound to the valve: one mark for the stethoscope, one for what makes normal sounds, one for what a faulty valve adds.
+EXAM4#biology-u15-213-e2@2,3: Explain why women aged 50 to 71 are offered mammograms even when they have no symptoms. | 4 | A mammogram can show a tumour that is too small to feel, so cancer can be found before symptoms appear. Treatment can then start earlier, when it is more likely to succeed. The risk of breast cancer rises with age, so screening this group finds more cancers. The benefit is judged to outweigh the small radiation dose and the risk of false positives. | Detects tumours too small to feel (before symptoms) ; → Earlier treatment is more likely to succeed ; Risk of breast cancer is higher in older women ; Benefits judged to outweigh risks (radiation dose, false positives) | Saying a mammogram prevents cancer ; Saying a mammogram confirms cancer without further tests |  | Screening is about finding disease early. Chain the reasons: small tumour found, earlier treatment, better outcome; then show you know there is a trade-off.
+EXAM4#biology-u15-213-e3@3: Evaluate auscultation as a way of diagnosing lung disease. | 4 | Auscultation is quick, cheap and non-invasive, and crackles or wheezes can show that something is wrong with the lungs. However, it is subjective, because it depends on the practitioner's skill and hearing, and several diseases make similar sounds, so it rarely identifies the exact cause. It is best used as a first check, followed by tests such as a chest X-ray. | Quick, cheap or non-invasive ; Crackles or wheezes show an abnormality ; Subjective (depends on skill or hearing) ; Cannot identify the exact cause, so further tests are needed ; Judgement: useful as a first check | Giving only benefits or only drawbacks ; No overall judgement |  | Evaluate needs both sides and a conclusion. A sentence such as "useful as a first check, but not enough on its own" earns the judgement mark.
+EV: established | Heart sounds are produced by the closing of the heart valves, and murmurs are caused by turbulent blood flow, often through a damaged valve.
+EV: established | Mammography detects breast tumours and calcifications before they can be felt, but screening also produces false positives and some overdiagnosis.
+T: Auscultation | Listening to sounds inside the body, usually with a stethoscope, to help diagnose disease
+T: Stethoscope | An instrument that carries sounds from the body surface to the listener's ears
+T: Murmur | An extra whooshing heart sound caused by uneven blood flow, often through a faulty valve
+T: Mammogram | A low-dose X-ray image of the breast, used to look for tumours
+T: Biopsy | Removing a small sample of tissue so it can be examined under a microscope
+T: False positive | A test result suggesting disease in someone who does not have it
+Q: What makes the "lub" and "dub" heart sounds? | The heart valves closing: first the valves between atria and ventricles, then the valves into the arteries.
+Q: What can crackles and wheezes heard in the lungs suggest? | Crackles suggest fluid in the air sacs; a wheeze suggests narrowed airways, as in asthma.
+Q: What does a tumour look like on a mammogram? | A pale area, because dense tissue absorbs more X-rays than the fatty tissue around it.
+Q: Name two drawbacks of mammography. | Any two of: ionising radiation, false positives, overdiagnosis, discomfort, less clear in dense breast tissue.
+SUM: Auscultation uses a stethoscope to listen to the heart, lungs and gut; heart sounds come from valves closing, and murmurs suggest a faulty valve.
+SUM: A mammogram is a low-dose X-ray of a compressed breast that can reveal tumours and calcifications too small to feel.
+SUM: Both are non-invasive first steps: auscultation is cheap but subjective, and mammography finds cancer early but uses radiation and can give false positives.
+SRC: OpenStax, Anatomy and Physiology 2e, section 19.3 "Cardiac Cycle": heart sounds and murmurs | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle
+SRC: NHS, "Breast cancer screening" | secondary | 2026-12-07 | https://www.nhs.uk/conditions/breast-screening-mammogram/
+
+## Joints as levers
+TIER: AI-checked
+S: Every time you nod, stand on tiptoe or lift a cup, your skeleton is working as a set of levers. Bones are the rigid bars, joints are the pivots and muscles supply the pull. Sorting a movement into a first, second or third order lever explains why some movements are strong and others are fast.
+LV: A level
+O: Describe how bones, joints and muscles act together as a lever
+O: Identify first, second and third order levers in the body, with an example of each
+O: Use the principle of moments to explain the trade-off between force and range of movement
+REQ: eduqas-a-level-biology:section-b.494 @1,2
+REQ: wjec-a-level-biology:section-b.510 @1,2
+H: The parts of a lever @1
+HOOK: Your biceps attaches only a few centimetres from your elbow. Guess: to hold a 1 kg bag in your hand, does it pull with less, the same, or far more force than the bag's weight?
+P: A **lever** is a rigid bar that turns about a fixed point. Every lever has three parts:
+- the **fulcrum** (pivot): the point the bar turns about; in the body this is a **joint**
+- the **effort**: the force that moves the bar; in the body this is a **muscle** pulling through its tendon where it attaches to the bone
+- the **load**: the force being moved or resisted, such as the weight of the body part plus anything it holds
+P: The bone is the rigid bar. Muscles can only pull, never push, so each movement in one direction needs a muscle on that side, and an **antagonistic** muscle to move the bone back.
+DNEED: A plain lever bar on a triangular pivot with arrows for effort and load, labelled fulcrum, effort, load, effort arm and load arm, beside the forearm drawn the same way with the elbow, biceps and hand labelled
+M1@1: In the body, which structure acts as the fulcrum of a lever? | A joint | A muscle | A tendon | The load being lifted | The bar turns about the joint, so the joint is the fulcrum. The muscle supplies the effort, through its tendon.
+K: In a body lever, the **bone** is the bar, the **joint** is the **fulcrum**, the **muscle** gives the **effort**, and the **load** is the weight being moved.
+H: Three orders of lever @2
+P: The order of a lever depends on which part sits in the **middle**. A quick way to remember: "**F-L-E**, 1-2-3": in a first order lever the Fulcrum is in the middle, in a second the Load, in a third the Effort.
+- **First order** (fulcrum in the middle): nodding your head. The joint between the skull and the top vertebra is the fulcrum; the weight of the front of the face is the load; neck muscles at the back pull down as the effort.
+- **Second order** (load in the middle): rising onto tiptoe. The ball of the foot is the fulcrum; the body's weight, passing down through the ankle, is the load; the calf muscle pulls up on the heel through the Achilles tendon as the effort.
+- **Third order** (effort in the middle): bending the elbow. The elbow is the fulcrum; the biceps pulls on the forearm just below the elbow as the effort; the weight of the forearm and hand is the load further away.
+P: Third order levers are by far the most common in the body; most limb movements work this way.
+DNEED: Three panels side by side, one per lever order, each showing a body example (head nodding on the neck, rising onto tiptoe, biceps bending the elbow) above a simple bar diagram with F, L and E marked in their positions and the middle part highlighted
+!: "Standing on tiptoe is a first order lever because the ankle is in the middle." The pivot is the ball of the foot, and the body's weight acts between it and the heel, so the load is in the middle: second order.
+M2@2: When the biceps bends the arm at the elbow, which order of lever is working, and why? | Third order: the effort is between the fulcrum and the load | First order: the fulcrum is between the effort and the load | Second order: the load is between the fulcrum and the effort | Third order: the load is between the effort and the fulcrum | The elbow is the fulcrum, the biceps attaches close to it, and the load is in the hand further away, so the effort is in the middle.
+M3@2,3: When you bite, the jaw joint is the fulcrum, the chewing muscles attach between the joint and the teeth, and the food is at the teeth. Which order of lever is this, and how does the force on food at the front teeth compare with the muscle force? | Third order; the force on the food is smaller | Second order; the force on the food is larger | First order; the two forces are equal | Third order; the force on the food is larger | The effort lies between the fulcrum and the load, so it is third order: the effort arm is shorter than the load arm, so the force on the food is less than the muscle force. That is why tough food is chewed with the back teeth, nearer the joint.
+K: **First order**: fulcrum in the middle (nodding). **Second order**: load in the middle (tiptoe). **Third order**: effort in the middle (biceps bending the elbow).
+H: Force against speed @3
+P: A lever balances when the turning effects, or **moments**, on each side are equal. A moment is the force multiplied by its distance from the fulcrum.
+E: effort × effort arm = load × load arm
+DNEED: Forearm held horizontal with the elbow as the fulcrum, biceps attached 4 cm from the elbow pulling up, and a 20 N weight in the hand 32 cm from the elbow, with both distances marked
+P: The **effort arm** is the distance from the fulcrum to where the effort acts; the **load arm** is the distance to the load. Their ratio is the **mechanical advantage**. In a second order lever the effort arm is always longer, so a small muscle force can move a large load. In a third order lever the effort arm is always shorter, so the muscle must pull much harder than the load, but a small shortening of the muscle swings the end of the limb a long way, quickly.
+X: The biceps attaches 4 cm from the elbow. The hand holds a 20 N weight 32 cm from the elbow. Ignoring the forearm's own weight, what force must the biceps produce?
+> effort × 4 cm = 20 N × 32 cm
+> effort = 640 ÷ 4 = 160 N
+> The biceps pulls with 8 times the load's weight: a third order lever trades force for speed and range.
+M2@3: Why are third order levers in the limbs described as giving speed and range of movement rather than strength? | A short effort arm means a small muscle shortening moves the load far | A long effort arm means the muscle needs less force than the load | The fulcrum lies between effort and load, so the forces always balance | The load lies between effort and fulcrum, so the muscle moves further | With the effort close to the joint, the muscle must pull harder than the load, but the far end of the bone moves much further and faster.
+NUM2@3: A calf muscle acts 15 cm from the ball of the foot. The body's weight of 600 N acts 10 cm from the ball of the foot. What force must the calf muscle produce to lift the heel? | 400 | 0 | N | effort × 15 = 600 × 10, so effort = 6000 ÷ 15 = 400 N. The effort arm is longer, so the muscle needs less force than the load: a second order lever.
+SA2@3: Explain why most limb movements use third order levers, even though the muscles must then pull harder than the load. | In a third order lever the muscle attaches close to the joint, so its effort arm is short. A small shortening of the muscle swings the far end of the limb through a large distance, quickly. Speed and range of movement matter for running, throwing and reaching, and muscles can produce large forces, so the body trades force for speed. | Muscle attaches close to the joint (short effort arm) ; → Small muscle shortening moves the end of the limb a long way ; Gives speed or range of movement ; Muscles can produce large forces, so force is traded for speed
+K: effort × effort arm = load × load arm. **Second order** levers give a **mechanical advantage** (strength); **third order** levers need more muscle force but give **speed and range** of movement.
+EXAM3#biology-u15-214-e1@2: Identify the fulcrum, the effort and the load when a person rises onto their toes, and explain why this is a second order lever. | 3 | The fulcrum is the ball of the foot. The effort is the calf muscle pulling on the heel through the Achilles tendon. The load is the body's weight acting through the ankle. The load lies between the fulcrum and the effort, so it is second order. | Fulcrum: ball of the foot ; Effort: calf muscle (via Achilles tendon) and Load: body weight (at the ankle) ; → Load is between the fulcrum and the effort | Naming the ankle as the fulcrum ; Saying the effort is in the middle |  | Name all three parts, then use their positions to justify the order: the order depends on which part is in the middle.
+EXAM2#biology-u15-214-e2@3: Calculate the force the biceps must produce when a student holds a 30 N weight in the hand, 30 cm from the elbow. The biceps attaches 5 cm from the elbow. Ignore the weight of the forearm. | 2 | Correct use of moments: effort × 5 = 30 × 30. So the biceps force = 900 ÷ 5 = 180 N. | Correct use of moments: effort × 5 = 30 × 30 ; Biceps force = 180 N | Multiplying instead of dividing ; Missing unit |  | Write the moments equation first, with both distances in the same unit, then rearrange for the effort.
+EXAM4#biology-u15-214-e3@2,3: Compare first, second and third order levers in the human body, giving an example of each. | 4 | In a first order lever the fulcrum is between the effort and the load, as when the neck muscles nod the head. In a second order lever the load is in the middle, as when the calf raises the body onto the toes; it gives a mechanical advantage. In a third order lever the effort is in the middle, as when the biceps bends the elbow; it needs a large force but gives speed and range. | First order: fulcrum in the middle, with example ; Second order: load in the middle, with example ; Third order: effort in the middle, with example ; Second order gives strength, whereas third order gives speed or range | Examples without saying where each part lies ; Mixing up second and third order |  | Compare means set them side by side: for each order say which part is in the middle, give a body example, and contrast what each lever is good for.
+EV: established | Most joints of the limbs work as third order levers, with muscles inserting close to the joint, which favours speed and range of movement over force.
+EV: established | For a lever in balance, the effort multiplied by its distance from the fulcrum equals the load multiplied by its distance from the fulcrum.
+T: Lever | A rigid bar that turns about a fixed point; in the body, a bone moved by a muscle about a joint
+T: Fulcrum | The fixed point a lever turns about; in the body, a joint
+T: Effort | The force that moves a lever; in the body, the pull of a muscle
+T: Load | The force a lever moves or resists, such as the weight of a body part
+T: Moment | The turning effect of a force: force multiplied by its distance from the fulcrum
+T: Mechanical advantage | The ratio of effort arm to load arm; above 1 means a small effort can move a bigger load
+Q: Which part is in the middle in each order of lever? | First order: fulcrum. Second order: load. Third order: effort.
+Q: Give an example of a third order lever in the body. | The biceps bending the arm at the elbow.
+Q: Give an example of a second order lever in the body. | Rising onto the toes: fulcrum at the ball of the foot, calf muscle as effort.
+Q: Why does the biceps pull with a much larger force than the weight in the hand? | It attaches close to the elbow, so its effort arm is much shorter than the load arm.
+SUM: In a body lever the bone is the bar, the joint the fulcrum, the muscle the effort and the body part's weight the load.
+SUM: The order depends on what sits in the middle: fulcrum (first, nodding), load (second, tiptoe), effort (third, elbow flexion).
+SUM: Using moments, second order levers give strength, while third order levers need large muscle forces but give speed and range.
+SRC: OpenStax, Anatomy and Physiology 2e, section 11.1 "Interactions of Skeletal Muscles, Their Fascicle Arrangement, and Their Lever Systems" | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems
+SRC: OpenStax, College Physics 2e, section 9.6 "Forces and Torques in Muscles and Joints" | secondary | 2026-12-08 | https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints
+
+## Feeding electrons to electron transport chains
+TIER: AI-checked
+S: Chloroplasts and mitochondria both make most of their ATP the same way: electrons pass along a chain of carriers, the energy released pumps protons across a membrane, and the protons flow back through ATP synthase. What differs is where the electrons come from. In chloroplasts, light knocks them out of chlorophyll; in mitochondria, reduced NAD and reduced FAD deliver them.
+LV: A level
+O: Describe non-cyclic photophosphorylation, including photolysis of water and the reduction of NADP
+O: Describe cyclic photophosphorylation and compare it with the non-cyclic pathway
+O: Explain how reduced NAD and reduced FAD supply the hydrogen that drives the electron transport chain in mitochondria
+REQ: eduqas-a-level-biology:section-b.156 @1,2
+REQ: wjec-a-level-biology:section-b.281 @1,2
+REQ: wjec-a-level-biology:section-b.300 @3
+H: Non-cyclic photophosphorylation @1
+HOOK: The oxygen you are breathing came from water, split apart inside a leaf. Before reading on, think: why would a plant need to split water at all?
+P: **Photophosphorylation** is making ATP using energy from light. It happens on the **thylakoid membranes** of the chloroplast, which hold two groups of pigments called **photosystems**: photosystem II (PSII) and photosystem I (PSI).
+- Light excites electrons in the chlorophyll of PSII, raising them to a higher energy level so they leave it.
+- The electrons pass along an **electron transport chain** of carriers to PSI. Energy they release pumps protons into the thylakoid space.
+- Light excites the electrons again at PSI. They are passed on to **NADP**, which takes up a proton too and becomes **reduced NADP**.
+- PSII has now lost electrons. It replaces them by splitting water: **photolysis**, which releases protons and oxygen.
+E: 2H₂O → 4H⁺ + 4e⁻ + O₂
+DNEED: Thylakoid membrane cross-section showing PSII, the electron transport chain, PSI and NADP reductase, with the electron path from water to reduced NADP, protons pumped into the thylakoid space, and ATP synthase letting protons back into the stroma
+P: Protons build up in the thylakoid space and flow back out through **ATP synthase**, which makes ATP from ADP and phosphate: **chemiosmosis**. The electrons go one way, from water to NADP, and never return, which is why the pathway is called non-cyclic. Its products, ATP and reduced NADP, are used in the light-independent reaction.
+!: "The oxygen given off in photosynthesis comes from carbon dioxide." It comes from water, split by photolysis to replace electrons lost from PSII.
+M1@1: In non-cyclic photophosphorylation, what replaces the electrons lost from photosystem II? | Electrons from the photolysis of water | Electrons returned from reduced NADP | Electrons from carbon dioxide | Electrons passed back from photosystem I | Water is split, releasing electrons, protons and oxygen. The electrons fill the gap in PSII; electrons that reach NADP do not come back.
+M2@1: In a chloroplast, where do protons build up before flowing through ATP synthase? | In the thylakoid space | In the stroma | In the intermembrane space | In the matrix | Protons are pumped into the thylakoid space and flow out into the stroma through ATP synthase. The intermembrane space and matrix belong to mitochondria.
+K: In **non-cyclic photophosphorylation**, light-excited electrons travel from **PSII** through an electron transport chain to **PSI** and then to NADP, making **reduced NADP**. **Photolysis** of water replaces them, releasing **oxygen**. ATP is made by **chemiosmosis**.
+H: Cyclic photophosphorylation @2
+P: In **cyclic photophosphorylation**, only PSI is involved. Light excites electrons in PSI, but instead of passing to NADP they are passed back into the electron transport chain and return to PSI. As they flow, they still pump protons, so ATP is still made.
+- **Products:** ATP only; no reduced NADP is made.
+- **No water is split**, because PSI gets its electrons back, so no oxygen is released.
+P: The light-independent reaction needs more ATP than reduced NADP. Cyclic photophosphorylation tops up ATP without making extra reduced NADP, so the chloroplast can match supply to demand.
+DNEED: The same thylakoid membrane showing only PSI, with the electron path looping from PSI back through the electron transport chain to PSI, protons pumped and ATP synthase making ATP, and no water, oxygen or NADP
+MS1@2: Which statements describe cyclic photophosphorylation? | Only photosystem I is involved ; Electrons return to the chlorophyll they left ; ATP is produced | Reduced NADP is produced ; Water is split by photolysis ; Oxygen is released | In the cyclic pathway electrons go round from PSI and back, making ATP only. Reduced NADP, photolysis and oxygen belong to the non-cyclic pathway.
+M3@1,2: A herbicide stops electrons leaving photosystem II. Which process could still go on in the light? | Cyclic photophosphorylation | Photolysis of water by PSII | Reduction of NADP by PSI | Release of oxygen from water | Cyclic photophosphorylation uses PSI alone, so it can still make ATP. Photolysis, oxygen release and NADP reduction all depend on electrons flowing on from PSII.
+K: **Cyclic photophosphorylation** uses **PSI only**; electrons loop back to PSI, making **ATP only**, with no reduced NADP, no photolysis and no oxygen.
+H: Reduced NAD and FAD in respiration @3
+P: In aerobic respiration, the electron source is different. **NAD** and **FAD** are coenzymes that pick up hydrogen atoms as glucose is broken down. Reduced NAD is made in glycolysis, the link reaction and the Krebs cycle; reduced FAD is made in the Krebs cycle.
+P: The reduced coenzymes carry the hydrogen to the **inner mitochondrial membrane**, where it is split into **protons** (H⁺) and **electrons**:
+- the electrons pass along the chain of carriers, releasing energy that pumps protons into the **intermembrane space**
+- the protons flow back into the matrix through ATP synthase, making ATP by chemiosmosis: **oxidative phosphorylation**
+- **oxygen** is the final electron acceptor: it combines with electrons and protons to form **water**
+DNEED: Inner mitochondrial membrane with the chain of carriers; reduced NAD entering at the first complex and reduced FAD entering at a later one, electrons passing to oxygen to form water, protons pumped into the intermembrane space, and ATP synthase making ATP as they return to the matrix
+P: Reduced FAD hands its electrons to a carrier further along the chain than reduced NAD does, so fewer protons are pumped and less ATP is made from each: roughly 1.5 ATP from reduced FAD against about 2.5 from reduced NAD.
+!: "Oxygen supplies the electrons in respiration." Oxygen accepts electrons at the end of the chain. The electrons are supplied by reduced NAD and reduced FAD.
+M2@3: Why does each reduced FAD give less ATP than each reduced NAD? | It joins the chain further along, so fewer protons are pumped | It carries fewer electrons than each reduced NAD | It passes its electrons straight to oxygen instead | It is made in glycolysis, outside the mitochondrion | Reduced FAD joins the chain after the first proton pump, so its electrons drive less proton pumping and less ATP is made.
+SA2@3: Explain why ATP is made in the same way in chloroplasts and mitochondria, even though their electrons come from different sources. | In both, electrons pass along an electron transport chain in a membrane and release energy that pumps protons across it. The protons build up on one side and flow back through ATP synthase, which makes ATP: chemiosmosis. Only the source differs: light-excited chlorophyll in chloroplasts, reduced NAD and reduced FAD in mitochondria. | Electrons pass along an electron transport chain in a membrane ; → Energy released pumps protons across the membrane ; → Protons flow back through ATP synthase, making ATP (chemiosmosis) ; Electron source: chlorophyll excited by light versus reduced NAD and FAD
+K: **Reduced NAD** and **reduced FAD** supply the **protons and electrons** for the mitochondrial electron transport chain; **oxygen** is the final electron acceptor, forming water. Reduced FAD gives less ATP because it enters the chain later.
+EXAM4#biology-u15-215-e1@1: Describe how light energy is used to produce reduced NADP in non-cyclic photophosphorylation. | 4 | Light excites electrons in photosystem II, which leave the chlorophyll. They pass along an electron transport chain to photosystem I, where light excites them again. They are then passed to NADP, which also takes up a proton, forming reduced NADP. The electrons lost from PSII are replaced by photolysis of water. | Light excites electrons (in PSII) ; Electrons pass along an electron transport chain to PSI ; Electrons (re-excited) pass to NADP, with a proton, forming reduced NADP ; Photolysis of water replaces electrons lost from PSII | Saying NADP is reduced by oxygen ; Leaving out where PSII's electrons come from |  | Follow one electron from start to finish, then say what fills the gap it left behind.
+EXAM3#biology-u15-215-e2@2: Give three differences between cyclic and non-cyclic photophosphorylation. | 3 | Cyclic uses PSI only, whereas non-cyclic uses PSI and PSII. Cyclic produces ATP only, whereas non-cyclic produces ATP and reduced NADP. Cyclic involves no photolysis or oxygen, whereas non-cyclic involves photolysis releasing oxygen. In cyclic the electrons return to PSI, whereas in non-cyclic the electrons end on NADP. | PSI only versus PSI and PSII ; ATP only versus ATP and reduced NADP ; No photolysis or oxygen versus photolysis releasing oxygen ; Electrons return to PSI versus electrons end on NADP | Describing only one pathway ; Saying cyclic makes no ATP |  | Each difference needs both sides: use "whereas" so every sentence states the cyclic and the non-cyclic feature.
+EXAM3#biology-u15-215-e3@3: Explain the role of reduced NAD in the production of ATP in a mitochondrion. | 3 | Reduced NAD carries hydrogen to the inner mitochondrial membrane, where it is split into protons and electrons. The electrons pass along the electron transport chain, releasing energy that pumps protons into the intermembrane space. The protons flow back through ATP synthase, making ATP. | Delivers hydrogen (protons and electrons) to the electron transport chain ; → Energy from electrons pumps protons into the intermembrane space ; → Protons flow back through ATP synthase, making ATP | Saying reduced NAD is itself an energy store that becomes ATP ; Leaving out the proton gradient |  | The marks come from the chain of cause and effect: electrons drive the pumps, the pumps build a gradient, the gradient drives ATP synthase.
+EV: established | In non-cyclic photophosphorylation, electrons lost from photosystem II are replaced by the photolysis of water, which releases oxygen; cyclic photophosphorylation involves photosystem I only and produces ATP but no reduced NADP.
+EV: established | Reduced NAD and reduced FAD donate electrons to the mitochondrial electron transport chain, with oxygen as the final electron acceptor; reduced FAD yields less ATP because it enters at a later complex.
+T: Photophosphorylation | Making ATP using energy from light, on the thylakoid membranes of a chloroplast
+T: Photosystem | A group of chlorophyll and other pigments in the thylakoid membrane that absorbs light and releases excited electrons
+T: Photolysis | Splitting water using light energy, releasing protons, electrons and oxygen
+T: Chemiosmosis | Making ATP as protons flow down a gradient through ATP synthase
+T: Reduced NAD | A coenzyme carrying hydrogen from glucose breakdown to the electron transport chain
+T: Oxidative phosphorylation | Making ATP in mitochondria using energy from electrons passed along the electron transport chain
+Q: What are the products of non-cyclic photophosphorylation? | ATP, reduced NADP and oxygen.
+Q: What is the only product of cyclic photophosphorylation? | ATP.
+Q: Where do the electrons for the mitochondrial electron transport chain come from? | Reduced NAD and reduced FAD.
+Q: What is the final electron acceptor in respiration? | Oxygen, which forms water with electrons and protons.
+SUM: In non-cyclic photophosphorylation, light-excited electrons travel from PSII to PSI to NADP, and photolysis of water replaces them, releasing oxygen.
+SUM: Cyclic photophosphorylation uses PSI alone and returns electrons to it, making ATP but no reduced NADP or oxygen.
+SUM: In mitochondria, reduced NAD and reduced FAD supply protons and electrons; the electrons drive proton pumping, and ATP synthase makes ATP.
+SRC: OpenStax, Biology 2e, section 8.2 "The Light-Dependent Reactions of Photosynthesis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis
+SRC: OpenStax, Biology 2e, section 7.4 "Oxidative Phosphorylation" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation
+
+## Identifying bacteria
+TIER: AI-checked
+S: When a patient has an infection, knowing which bacterium is responsible decides which antibiotic will work. Microbiologists narrow it down step by step: the shape of the cells, what their colonies look like, how they take up Gram stain, and which growth media they can live on and change.
+LV: A level and Level 3
+O: Describe how to carry out a Gram stain and explain why Gram-positive and Gram-negative bacteria stain differently
+O: Use cell shape and colony appearance to help identify bacteria
+O: Describe how nutrient media are made, and how selective and differential media help identify bacteria
+O: Describe methods of culturing bacteria, including streak plates to isolate a pure culture for identification
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.2.1.42 @1,2
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.4.5 @4
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.4.7 @1,4
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.122 @3
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.303 @3
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.123 @4
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.304 @4
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.124 @3
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.305 @3
+PRE: Culturing microorganisms
+H: Gram staining @1
+HOOK: Two bacteria on the same slide get exactly the same treatment, yet one ends up purple and the other pink. Before reading on, guess: what part of the cell could make the difference?
+P: The **Gram stain** sorts bacteria into two groups by the structure of their cell walls. A thin smear of bacteria is spread on a slide, dried and heat-fixed, then:
+- **crystal violet** is added, staining every cell purple
+- **iodine** is added; it binds the dye into larger complexes inside the cells
+- **alcohol** (or acetone) washes the slide briefly; this is the deciding step
+- **safranin**, a red counterstain, is added, colouring any cell that has lost the purple
+P: **Gram-positive** bacteria have a thick layer of **peptidoglycan** in their walls that holds the purple dye, so they stay **purple**. **Gram-negative** bacteria have a thin peptidoglycan layer with an outer membrane; alcohol strips the dye out, and they take up the safranin and look **pink-red**.
+P: The result matters for treatment: penicillin attacks peptidoglycan, so it works far better on Gram-positive bacteria, while the outer membrane protects many Gram-negative bacteria from it.
+D: bio-gcse-bacterial-cell
+!: "Gram-negative bacteria have no cell wall." They do have one; its peptidoglycan layer is thin, with an outer membrane around it.
+M1@1: After a Gram stain, a bacterium looks purple. What does this show? | It has a thick peptidoglycan layer that kept the crystal violet | It has an outer membrane that absorbed the safranin | It has no cell wall, so the dye stayed in the cytoplasm | It was not washed with alcohol | Purple means the crystal violet stayed in despite the alcohol wash, which happens in Gram-positive cells with thick peptidoglycan walls.
+K: **Gram stain**: crystal violet, iodine, alcohol wash, safranin. **Gram-positive** (thick peptidoglycan) stay **purple**; **Gram-negative** (thin peptidoglycan, outer membrane) turn **pink-red**.
+H: Cell shape and colonies @2
+P: Under the microscope, the shape and grouping of cells are clues:
+- **cocci** are spheres; in chains they are streptococci, in grape-like clusters staphylococci
+- **bacilli** are rods
+- **spirilla** are spirals
+DNEED: Bacterial cell shapes: single cocci, a chain (streptococci), a grape-like cluster (staphylococci), bacilli (rods) and spirilla, each labelled; plus colony outlines showing round, irregular, smooth-edged and wavy-edged colonies
+P: On an agar plate, each type of bacterium also forms its own kind of **colony**. Microbiologists record its size, colour, shape (round or irregular), edge (smooth or wavy), surface (shiny or dull) and how raised it is. Shape, colony and Gram result together often narrow the possibilities down to a few kinds.
+M1@2: A Gram-positive bacterium is seen as spheres in grape-like clusters. How is it described? | Gram-positive staphylococci | Gram-negative streptococci | Gram-positive bacilli | Gram-negative spirilla | Spheres are cocci, and grape-like clusters are staphylococci; a purple result is Gram-positive.
+M2@2: Which of these describes colony morphology rather than the shape of the cells? | A cream, shiny, round colony with a smooth edge | Rod-shaped cells lying singly on the slide | Spherical cells joined together in long chains | Spiral cells seen at high magnification | Colony morphology is what the whole colony looks like on the plate. Rods, chains of spheres and spirals describe individual cells under the microscope.
+K: Cell **shape** (cocci, bacilli, spirilla), cell grouping and **colony morphology** (size, colour, edge, surface) are clues to a bacterium's identity.
+H: Making media to grow and identify bacteria @3
+P: **Nutrient broth** is a liquid of protein extracts, salt and water. **Nutrient agar** is the same broth set with agar. Both are made up, put in containers and **sterilised in an autoclave** at about 121 °C, which kills any spores. Agar is cooled to about 50 °C before it is poured into sterile dishes, so it is still liquid but less condensation forms.
+P: Special media do more than feed bacteria:
+- **Selective media** contain something that stops unwanted microbes growing. **Mannitol salt agar** is very salty, so few bacteria other than staphylococci grow on it. **Potato dextrose agar** is slightly acidic and sugary, favouring fungi.
+- **Differential media** let different bacteria grow but change colour depending on what the bacteria do. On mannitol salt agar, *Staphylococcus aureus* ferments mannitol and the red indicator turns yellow. On **blood agar**, some bacteria break down red blood cells, leaving a clear ring.
+- **MacConkey agar** is both: bile salts and crystal violet block most Gram-positive bacteria, and lactose-fermenting Gram-negative bacteria form pink colonies.
+- The **ONPG test** detects an enzyme used to digest lactose: bacteria that have it turn the colourless chemical yellow.
+DNEED: Three agar plates side by side: mannitol salt agar with yellow-haloed colonies (S. aureus) and red-background colonies (other staphylococci), MacConkey agar with pink lactose-fermenting and pale non-fermenting colonies, and blood agar with a clear ring around haemolytic colonies
+!: "A selective medium just grows bacteria faster." It works by stopping other microbes growing, so the ones you want can be found.
+MS1@3: Which media are selective? | Mannitol salt agar ; MacConkey agar | Nutrient agar ; Nutrient broth | Mannitol salt agar holds back most bacteria with salt, and MacConkey holds back Gram-positive bacteria with bile salts and crystal violet. Nutrient agar and broth let most bacteria grow.
+M3@1,3: A sample from a urinary infection grows pink colonies on MacConkey agar. Which conclusion fits best? | Gram-negative bacteria that ferment lactose | Gram-positive bacteria that ferment lactose | Gram-negative bacteria that cannot use lactose | Gram-positive staphylococci from the skin | MacConkey agar holds back Gram-positive bacteria, so anything growing is very likely Gram-negative, and pink colonies show lactose fermentation.
+SA2@1: Explain why a doctor may want a Gram stain result before choosing an antibiotic. | The Gram stain shows whether the bacterium has a thick peptidoglycan wall (Gram-positive) or a thin one with an outer membrane (Gram-negative). Some antibiotics, such as penicillin, attack peptidoglycan and cannot easily get past the outer membrane, so they work well on Gram-positive bacteria but poorly on many Gram-negative ones. The result comes within minutes, so a suitable antibiotic can be started before full identification. | Shows the cell wall type (thick peptidoglycan versus thin with outer membrane) ; Some antibiotics (penicillin) attack peptidoglycan ; Outer membrane protects Gram-negative bacteria ; Quick result, so treatment can start early
+K: Nutrient broth and agar are **sterilised in an autoclave**. **Selective media** stop unwanted microbes growing; **differential media** show differences through colour changes, such as mannitol fermentation or lactose fermentation on **MacConkey agar**.
+H: Ways of culturing bacteria @4
+P: A culture can be grown in a liquid or on a solid medium, and the method is chosen to suit the job. Every method uses the same aseptic technique you met earlier.
+- **Broth culture:** bacteria are added to a tube or flask of nutrient broth; the broth turns cloudy as they multiply. Good for growing large numbers.
+- **Streak plate:** a loop spreads bacteria in a zigzag across one part of an agar plate, then the loop is sterilised and drags a few cells into a fresh area, two or three times over. By the last streak the cells are so thinly spread that each one grows into a separate **single colony**.
+- **Pour plate:** a small sample is mixed with cooled, still-liquid agar and poured into a dish, so colonies grow through the agar as well as on top. Counting the colonies estimates how many bacteria were in the sample.
+- **Lawn (spread) plate:** a sterile spreader covers the whole agar surface evenly, giving an even "lawn" of growth; this is the layout used to test antibiotic discs.
+- **Stab culture:** a straight wire pushes bacteria deep into a tube of agar, where little oxygen reaches; useful for storing bacteria or seeing whether they need oxygen.
+- **Slant (slope):** agar set at an angle in a tube gives a large surface in a small, sealed container; used to keep a culture for weeks.
+P: A single colony grew from one cell, so all its cells are the same type: a **pure culture**. That is why streak plates are used to separate one type of bacterium from a mixture. School cultures are incubated at no more than 25 °C; hospital and research labs use 35–37 °C to grow bacteria that live in the human body.
+D: bio-gcse-aseptic-technique
+M1@4: A student wants a pure culture of one type of bacterium from a mixed sample. Which method should they use first? | A streak plate, then pick one single colony | A lawn plate, so the whole surface is covered | A broth culture, as it grows the most cells | A stab culture, deep in a tube of agar | Streaking thins the cells out until single colonies form. Each colony grew from one cell, so picking one gives a pure culture; a lawn or broth keeps the types mixed.
+K: Bacteria are cultured in **broth**, on **streak**, **pour** or **lawn** plates, or in **stab** and **slant** tubes. A **streak plate** spreads cells thinly so that **single colonies** form, giving a pure culture.
+EXAM4#biology-u15-216-e1@1: Describe how to carry out a Gram stain on a sample of bacteria, and how to interpret the result. | 4 | Make a smear on a slide and heat-fix it. Add crystal violet, then iodine. Wash briefly with alcohol, then add safranin. Purple cells are Gram-positive; pink-red cells are Gram-negative. | Smear and heat-fix ; Crystal violet then iodine ; Alcohol wash then safranin ; Purple = Gram-positive and pink-red = Gram-negative | Steps in the wrong order ; Swapping the colours of Gram-positive and Gram-negative |  | Order matters: one mark for each pair of steps, and one for the interpretation.
+EXAM3#biology-u15-216-e2@1: Explain why Gram-negative bacteria appear pink after a Gram stain. | 3 | Gram-negative bacteria have a thin peptidoglycan layer and an outer membrane. The alcohol wash removes the crystal violet from these cells. They then take up the red safranin counterstain. | Thin peptidoglycan layer (and outer membrane) ; → Alcohol removes the crystal violet ; → Cells take up safranin (red counterstain) | Saying they have no cell wall ; Not mentioning the alcohol step |  | Link wall structure, the alcohol step and the counterstain in order.
+EXAM3#biology-u15-216-e3@3: Explain how mannitol salt agar can be used to identify Staphylococcus aureus in a sample. | 3 | The high salt concentration stops most bacteria growing, but staphylococci can tolerate it, so the medium is selective. Staphylococcus aureus ferments mannitol, producing acid. The acid turns the red indicator yellow, which distinguishes it from staphylococci that do not ferment mannitol. | High salt selects for staphylococci ; S. aureus ferments mannitol (producing acid) ; → Indicator turns yellow, distinguishing it | Saying the salt kills only S. aureus ; Not linking the colour change to fermentation |  | It is both selective and differential: one mark for what grows, two for how the colour picks out the species.
+EV: established | Gram-positive bacteria retain crystal violet because of their thick peptidoglycan layer, while Gram-negative bacteria lose it on decolourisation and take up the safranin counterstain.
+EV: established | Mannitol salt agar is selective for staphylococci and differential for mannitol fermentation; MacConkey agar selects against Gram-positive bacteria and shows lactose fermentation.
+T: Gram stain | A staining method that separates bacteria into Gram-positive (purple) and Gram-negative (pink-red) by cell wall structure
+T: Peptidoglycan | The material of bacterial cell walls; thick in Gram-positive and thin in Gram-negative bacteria
+T: Colony morphology | The appearance of a colony: its size, colour, shape, edge and surface
+T: Selective medium | A growth medium containing a substance that stops unwanted microbes growing
+T: Differential medium | A growth medium that shows differences between microbes, often by a colour change
+T: Autoclave | A pressurised steam steriliser, used at about 121 °C to sterilise media and equipment
+T: Streak plate | An agar plate on which a sample is spread in thinner and thinner streaks so that separate single colonies grow
+T: Pour plate | A plate made by mixing a sample with liquid agar before it sets, so colonies grow through it and can be counted
+Q: What colour are Gram-positive bacteria after a Gram stain? | Purple.
+Q: Why are Gram-negative bacteria less affected by penicillin? | Their outer membrane protects their thin peptidoglycan layer, which penicillin attacks.
+Q: What is the difference between a selective and a differential medium? | A selective medium stops unwanted microbes growing; a differential medium shows differences between microbes, usually by colour.
+Q: Name the three basic shapes of bacteria. | Cocci (spheres), bacilli (rods) and spirilla (spirals).
+Q: Why does a streak plate give single colonies? | Each new streak drags fewer cells into a fresh area, so by the last streak cells land far apart and each grows into its own colony.
+SUM: The Gram stain uses crystal violet, iodine, alcohol and safranin; thick-walled Gram-positive bacteria stay purple and Gram-negative bacteria turn pink-red.
+SUM: Cell shape, grouping and colony morphology are further clues to a bacterium's identity.
+SUM: Nutrient media are autoclaved; selective media hold back unwanted microbes and differential media reveal differences by colour.
+SUM: Streak, pour, lawn, stab, slant and broth cultures suit different jobs; a streak plate separates cells so that single colonies give a pure culture.
+SRC: OpenStax, Microbiology, section 2.4 "Staining Microscopic Specimens" | secondary | 2026-12-07 | https://openstax.org/books/microbiology/pages/2-4-staining-microscopic-specimens
+SRC: OpenStax, Microbiology, section 9.5 "Media Used for Bacterial Growth" | secondary | 2026-12-07 | https://openstax.org/books/microbiology/pages/9-5-media-used-for-bacterial-growth
+
+## Starch digestion by germinating seeds
+TIER: AI-checked
+S: A seed is packed with starch, but a growing shoot needs sugar. As a seed germinates it makes amylase to break its store down. You can watch this happen by laying seeds on agar that contains starch: wherever the starch has been digested, the agar stays clear when iodine is added.
+LV: A level
+O: Explain why germinating seeds produce amylase
+O: Describe how to use starch agar and iodine to show starch digestion by germinating seeds, including controls
+REQ: eduqas-a-level-biology:section-b.286 @1,2
+REQ: wjec-a-level-biology:section-b.409 @1,2
+PRE: Culturing microorganisms
+H: Why seeds make amylase @1
+P: The **endosperm** or **cotyledons** of a seed store food as **starch**. Starch molecules are too large to move to the growing embryo, so when the seed takes up water and starts to **germinate**, it releases the enzyme **amylase**.
+P: Amylase breaks starch into **maltose**, which is broken down to glucose. The sugars are soluble, so they can be carried to the embryo, where they are used in respiration and to build new cells.
+DNEED: Cut-open cereal seed labelled seed coat, endosperm (starch store) and embryo, with arrows showing amylase released into the endosperm and sugars moving to the embryo
+M1@1: Why do germinating seeds produce amylase? | To turn stored starch into sugars the embryo can use | To build starch from glucose so it can be stored | To break down the seed coat so water can enter | To digest the proteins stored in the endosperm | Starch cannot move to the embryo. Amylase breaks it into sugars that dissolve and can be transported.
+K: Germinating seeds release **amylase**, which breaks stored **starch** into soluble sugars for the growing embryo.
+H: The starch agar investigation @2
+P: Starch agar is nutrient-free agar with starch mixed in, poured into Petri dishes. Use aseptic technique so microbes don't digest the starch instead.
+- Soak seeds, then cut them in half so the cut face touches the agar.
+- As a control, **boil** some halved seeds first, which **denatures** their enzymes.
+- Place the seed halves cut side down on the agar and incubate, for example 24–48 hours at 25 °C.
+- Remove the seeds and flood the plate with **iodine solution**. Starch turns it **blue-black**; where starch has been digested, the agar stays **clear** or pale.
+DNEED: Two starch agar plates after iodine: blue-black agar with clear pale circles where live seed halves lay, and a second plate with boiled seed halves showing no clear zones, both labelled
+P: A clear zone under a live seed and none under a boiled seed shows the seed released an enzyme that digested starch. Measuring the area of each clear zone lets you compare seeds, for example seeds germinated for different times.
+D: bio-gcse-clear-zones
+!: "The clear zone is where the seed absorbed the iodine." Iodine stays orange-brown where there is no starch to react with; the zone is clear because the starch there was digested.
+M1@2: Why are some seeds boiled before being placed on starch agar? | To denature their enzymes, as a control with no amylase | To soften them so that the amylase can escape | To kill the microbes that make all the amylase | To make the clear zones appear faster on the plate | Boiled seeds are a control: if no clear zone forms under them, the clear zones under live seeds must be caused by an enzyme.
+M2@2: Why are the seeds cut in half before being placed on the starch agar? | So the amylase can reach the agar from the cut face | So the iodine can stain the inside of the seed | So the seed takes up starch from the agar faster | So the seed cannot germinate on the plate | Amylase is released inside the seed. A cut face pressed on the agar lets the enzyme spread into it and digest the starch there.
+NUM2@2: A clear zone around a seed is 12 mm across. Calculate its area, to the nearest whole number. | 113 | 1 | mm² | The radius is half the diameter: 6 mm. Area = πr² = 3.14 × 6² = 113 mm².
+M3@1,2: Seeds soaked for 1, 2 and 3 days give clear zones of 20, 50 and 110 mm². Which conclusion fits best? | Seeds make more amylase the longer they germinate | Older seeds absorb more iodine from the agar | The seeds soaked longest contained the most starch | Amylase is only made after the third day | Bigger clear zones mean more starch was digested, so more amylase was released as germination went on. Iodine is not absorbed, and some starch was digested even on day 1.
+SA2@2: Explain how the starch agar investigation shows that the clear zones are caused by an enzyme from the seeds. | Live seed halves give clear zones, where iodine does not turn blue-black because the starch has been digested. Boiled seed halves, whose enzymes are denatured, give no clear zone. Since boiling only changes whether the enzymes work, the digestion must be caused by an enzyme, amylase, from the seeds. Aseptic technique rules out microbes digesting the starch. | Clear zone means starch digested (no blue-black) ; Boiled seeds give no clear zone ; → Boiling denatures enzymes, so digestion is by an enzyme (amylase) ; Aseptic technique rules out microbes
+K: Seed halves on **starch agar**, then **iodine**: clear zones show where starch was digested. **Boiled seeds** are the control, because their enzymes are denatured.
+EXAM3#biology-u15-217-e1@2: Describe how a student could show that germinating seeds produce an enzyme that digests starch. | 3 | Place halved germinating seeds cut side down on starch agar, with halved boiled seeds on another plate as a control. Incubate, remove the seeds and add iodine solution. Clear zones under the live seeds but not under boiled seeds show starch was digested by an enzyme. | Halved seeds on starch agar ; Boiled seeds as a control ; Add iodine: clear zones where starch was digested | No control ; Saying the clear zone is blue-black |  | Method, control and result each earn a mark.
+EXAM2#biology-u15-217-e2@2: Explain why no clear zone forms under seeds that have been boiled. | 2 | Boiling denatures amylase, so its active site changes shape and starch can no longer bind. So the starch is not digested, and it stains blue-black with iodine. | Amylase denatured (active site changes shape) ; → Starch not digested, so it stains blue-black | Saying the enzyme is killed |  | Enzymes are denatured, not killed; link that to the starch staying put.
+EXAM3#biology-u15-217-e3@1: Explain why germinating seeds need to digest their starch stores. | 3 | Starch is insoluble and its molecules are too large to be transported to the embryo. Amylase breaks it into soluble sugars. These are carried to the embryo and used in respiration and to make new cells for growth. | Starch is insoluble or too large to transport ; Amylase breaks it into soluble sugars (maltose) ; Sugars used for respiration or growth of the embryo | Saying the seed digests starch to make starch ; Leaving out what the sugar is used for |  | Link the problem (starch can't move) to the fix (soluble sugar) and to the use (respiration and growth).
+EV: established | Germinating cereal seeds release amylase, which hydrolyses stored starch to maltose that the embryo uses for growth.
+T: Germination | The start of growth of a seed, once it takes up water
+T: Amylase | An enzyme that breaks starch into maltose
+T: Starch agar | Agar containing starch, used to detect starch digestion with iodine
+Q: What colour does iodine turn with starch? | Blue-black.
+Q: Why does the agar stay clear around a live seed? | The seed's amylase digested the starch there, so the iodine has nothing to stain.
+Q: What is the control in the starch agar investigation? | Boiled seeds, whose enzymes are denatured.
+SUM: Germinating seeds make amylase to turn stored starch into soluble sugars for the embryo.
+SUM: On starch agar flooded with iodine, clear zones show starch digestion; boiled seeds give no clear zone and act as the control.
+SRC: OpenStax, Biology 2e, section 32.2 "Pollination and Fertilization": seed germination and mobilisation of food stores | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization
+SRC: OpenStax, Biology 2e, section 3.2 "Carbohydrates": starch structure and its breakdown | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/3-2-carbohydrates
+
+## Karyotypes and chromosome disorders
+TIER: AI-checked
+S: A karyotype is a photograph of all of a person's chromosomes, sorted into matching pairs. From it a doctor can tell whether a fetus is male or female, and spot whole chromosomes that are missing or extra, which cause conditions such as Down's syndrome, or Klinefelter's and Turner's syndromes, which affect the sex chromosomes.
+LV: A level
+O: Describe how a karyotype is prepared and used to identify the sex of a fetus
+O: Use karyotypes to identify Down's, Klinefelter's and Turner's syndromes, and describe their main features
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.1.2.67 @1,2
+PRE: Mitosis and the cell cycle
+H: Making a karyotype @1
+HOOK: Chromosomes are only easy to see for a few minutes in a cell's life. Before reading on, guess: at what stage of the cell cycle would you photograph them?
+P: A **karyotype** shows the chromosomes of one cell, arranged in pairs by size, the position of the **centromere** and their pattern of stained bands. Humans normally have **46** chromosomes: 22 pairs of **autosomes** and one pair of **sex chromosomes**.
+- Cells are collected; for a fetus, from the fluid around it (**amniocentesis**) or from the placenta (**chorionic villus sampling**).
+- The cells are grown in culture and then treated with a chemical that stops them in **metaphase** of mitosis, when chromosomes are most condensed and easiest to see.
+- The cells are burst open on a slide, stained, photographed, and the chromosomes are matched into numbered pairs.
+P: The sex chromosomes give the fetus's sex: **XX** is female and **XY** is male. The Y chromosome is much smaller than the X.
+DNEED: A human karyotype of 23 numbered pairs arranged by size, with the sex chromosome pair boxed, shown twice: once with XX and once with XY
+D: bio-gcse-cell-cycle
+!: "A karyotype shows which genes a person has." It shows the number and shape of chromosomes. Faults in single genes are far too small to see.
+M1@1: Why are cells stopped in metaphase to prepare a karyotype? | The chromosomes are most condensed, so they are easiest to see and count | The DNA is being copied, so there are twice as many chromosomes | The nucleus is largest at this stage | The chromosomes have separated into two cells | In metaphase the chromosomes are tightly coiled and lined up, so each one is visible and can be matched to its pair.
+M1@1: A fetal karyotype shows 46 chromosomes, including one large X and one much smaller sex chromosome. What is the sex of the fetus? | Male, because the sex chromosomes are XY | Female, because the sex chromosomes are XX | Male, because there are 46 chromosomes | Female, because an X chromosome is present | The small sex chromosome is a Y, so the fetus is XY, male. Every typical karyotype has 46 chromosomes, and males have an X too.
+K: A **karyotype** is an image of a cell's chromosomes in **metaphase**, sorted into pairs. Fetal cells come from **amniocentesis** or **chorionic villus sampling**; **XX** is female and **XY** is male.
+H: Too many or too few chromosomes @2
+P: Sometimes a gamete gets one chromosome too many or too few when it is made. If it is fertilised, every cell of the baby carries the wrong number. A karyotype shows it straight away:
+- **Down's syndrome (47, +21):** three copies of chromosome 21 (**trisomy 21**). Features include learning difficulties, distinctive facial features, a higher risk of heart defects, and short stature. The chance rises with the mother's age.
+- **Klinefelter's syndrome (47, XXY):** a male with an extra X chromosome. Features can include being tall, reduced fertility, less body hair and some breast development; many are diagnosed only as adults.
+- **Turner's syndrome (45, X):** a female with only one X chromosome. Features include short stature, ovaries that don't develop properly, so she is usually infertile, and sometimes heart and kidney problems.
+DNEED: Three partial karyotypes side by side highlighting the key difference: three copies of chromosome 21 (Down's), XXY sex chromosomes (Klinefelter's) and a single X (Turner's), each with the total chromosome number written beneath
+P: Diagnosing these before birth lets parents prepare and make informed choices, and lets doctors plan care. Amniocentesis and chorionic villus sampling carry a small risk of miscarriage, which is weighed against the benefit of knowing.
+!: "Klinefelter's syndrome affects females because it involves extra X chromosomes." A person with a Y chromosome develops as male, so XXY is male.
+M2@2: A karyotype shows 45 chromosomes, with a single X and no Y. Which condition is this? | Turner's syndrome | Klinefelter's syndrome | Down's syndrome | A normal male | One X and no second sex chromosome is 45, X: Turner's syndrome, in a female. Klinefelter's is 47, XXY, and Down's is an extra chromosome 21.
+MS2@2: Which are features of Turner's syndrome? | Short stature ; Ovaries that do not develop properly ; 45 chromosomes | An extra chromosome 21 ; Development as a male ; Sex chromosomes XXY | Turner's syndrome is a female with one X, so 45 chromosomes, short stature and underdeveloped ovaries. An extra 21 is Down's syndrome, and XXY males have Klinefelter's.
+M3@1,2: A karyotype has 47 chromosomes: an X, a Y and three copies of chromosome 21. What does it show? | A male with Down's syndrome | A male with Klinefelter's syndrome | A female with Turner's syndrome | A female with Down's syndrome | Three copies of 21 is Down's syndrome; X and Y make the person male. Klinefelter's needs two X chromosomes as well as a Y.
+SA2@1: Explain why a karyotype can diagnose Down's syndrome but not a disorder caused by a single faulty gene, such as cystic fibrosis. | A karyotype shows the number, size and banding of whole chromosomes. Down's syndrome is caused by a whole extra chromosome 21, which can be seen and counted. A faulty gene is a change in a tiny part of the DNA of one chromosome, far too small to change how the chromosome looks under a microscope, so it needs a DNA test instead. | Karyotype shows whole chromosomes (number, size, banding) ; Down's: extra whole chromosome 21, visible ; A gene mutation is too small to see ; → Needs a DNA test instead
+K: **Down's syndrome**: 47, three copies of chromosome 21. **Klinefelter's syndrome**: 47, **XXY** male. **Turner's syndrome**: 45, **X** female. A karyotype shows the wrong number of chromosomes directly.
+EXAM3#biology-u15-218-e1@1: Describe how a karyotype could be produced from fetal cells to identify the sex of the fetus. | 3 | Collect fetal cells by amniocentesis or chorionic villus sampling and grow them in culture. Stop them in metaphase, then stain and photograph the chromosomes and arrange them into pairs. XX shows a female and XY shows a male. | Cells collected by amniocentesis or CVS (and cultured) ; Stopped in metaphase, stained and arranged in pairs ; XX = female, XY = male | Taking cells from the mother's blood without saying they are fetal ; Stopping cells in interphase |  | One mark each for getting the cells, preparing the karyotype and reading the sex chromosomes.
+EXAM3#biology-u15-218-e2@2: Compare the karyotypes of a person with Klinefelter's syndrome and a person with Turner's syndrome. | 3 | Klinefelter's syndrome has 47 chromosomes, versus 45 chromosomes in Turner's. The sex chromosomes are XXY in Klinefelter's, versus a single X (one sex chromosome) in Turner's. The person with Klinefelter's is male because there is a Y chromosome; the person with Turner's is female. | 47 versus 45 chromosomes ; XXY versus X (one sex chromosome) ; Male (has Y) versus female | Saying both are female ; Giving the number of autosomes wrongly |  | Compare side by side: number, sex chromosomes, sex.
+EXAM3#biology-u15-218-e3@2: Explain how a karyotype can be used to diagnose Down's syndrome. | 3 | The chromosomes are arranged in pairs by size, centromere position and banding. In Down's syndrome there are three copies of chromosome 21 instead of two. So the karyotype has 47 chromosomes in total. | Chromosomes matched into pairs (by size, centromere, bands) ; Three copies of chromosome 21 ; → 47 chromosomes in total | Saying there is an extra sex chromosome ; Saying Down's is caused by a single faulty gene |  | Show that matching the pairs is what reveals the extra chromosome, then name which one.
+EV: established | Down's syndrome is caused by trisomy 21; Klinefelter's syndrome by a 47, XXY karyotype; Turner's syndrome by a 45, X karyotype.
+EV: established | Karyotypes are prepared from cells arrested in metaphase, when chromosomes are most condensed.
+T: Karyotype | An image of all the chromosomes in a cell, sorted into pairs
+T: Autosome | Any chromosome that is not a sex chromosome; humans have 22 pairs
+T: Trisomy | Having three copies of one chromosome instead of two
+T: Amniocentesis | Taking a sample of the fluid around a fetus to collect fetal cells
+T: Chorionic villus sampling | Taking a small sample of the placenta to collect fetal cells
+Q: How many chromosomes does a person with Down's syndrome have? | 47: three copies of chromosome 21.
+Q: What are the sex chromosomes in Klinefelter's syndrome? | XXY, in a male.
+Q: What are the sex chromosomes in Turner's syndrome? | A single X, in a female (45 chromosomes).
+Q: Why are karyotypes made from cells in metaphase? | The chromosomes are most condensed and easiest to see.
+SUM: A karyotype is an image of a cell's chromosomes in metaphase, sorted into pairs; XX is female and XY is male.
+SUM: Fetal cells for a karyotype come from amniocentesis or chorionic villus sampling, which carry a small risk of miscarriage.
+SUM: Down's syndrome is trisomy 21, Klinefelter's is an XXY male and Turner's is a female with a single X.
+SRC: OpenStax, Biology 2e, section 13.2 "Chromosomal Basis of Inherited Disorders" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders
+SRC: NHS, "Amniocentesis" | secondary | 2026-12-08 | https://www.nhs.uk/conditions/amniocentesis/
+
+## Endoparasites and ectoparasites
+TIER: AI-checked
+S: A parasite lives on or in another living thing and feeds from it, doing it harm. Some parasites live deep inside the body, others cling to the outside. This lesson covers what makes an organism a parasite, the difference between endoparasites and ectoparasites, and how a tapeworm and a head louse are built for the lives they lead.
+LV: A level
+O: Describe what a parasite is, and explain the difference between an endoparasite and an ectoparasite
+O: Explain how the pork tapeworm (Taenia) and the head louse (Pediculus) are adapted to a parasitic life
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.2.11 @1
+PRE: Stem cells
+H: Parasites inside and outside the host @1
+HOOK: A tapeworm can live in a person's gut for years, growing several metres long, and the person may hardly notice. Why would a parasite be better off not making its host seriously ill?
+P: A **parasite** is an organism that lives in close contact with another organism, its **host**, and takes its food from the host. The parasite benefits and the host is harmed, although a well-adapted parasite usually doesn't kill its host quickly, because it depends on the host staying alive.
+P: Parasites are grouped by where on the host they live:
+- **Endoparasites** live **inside** the host's body, for example in the gut, the blood or the liver. The pork tapeworm, **Taenia**, lives in the human small intestine.
+- **Ectoparasites** live **on the outside** of the host, on the skin, hair or feathers. The head louse, **Pediculus**, lives on the human scalp and feeds on blood.
+DNEED: Outline of a human host showing a tapeworm inside the small intestine (labelled endoparasite) and head lice on the scalp hair (labelled ectoparasite)
+P: Endoparasitic and ectoparasitic lives bring different problems. An endoparasite is surrounded by food, warmth and moisture, but must survive the host's immune system and, in the gut, digestive enzymes. An ectoparasite has easy access to the outside world, but must hold on, avoid being scratched or groomed off, and get through the host's skin to feed.
+!: "A parasite always kills its host." Most parasites need a living host for food and shelter, so killing it quickly would harm the parasite too. Many cause long-term damage instead.
+!: "Ectoparasites aren't really parasites because they stay outside." They still feed from the host and harm it, so they are parasites; "ecto" just describes where they live.
+M1@1: Which of these is an ectoparasite? | A head louse feeding on blood from the scalp | A tapeworm attached to the wall of the small intestine | A fungus breaking down a dead leaf | A cow digesting grass in its stomach | A head louse lives on the outside of the host, so it is an ectoparasite. The tapeworm lives inside the host (an endoparasite); the fungus and the cow are not parasites at all.
+MATCH2@1: Match each parasite to where it lives. | Tapeworm = Inside the host's small intestine ; Head louse = On the hair and scalp of the host ; Malaria parasite = Inside the host's red blood cells | Endoparasites such as the tapeworm and the malaria parasite live inside the body; ectoparasites such as the head louse live on its surface.
+K: A **parasite** feeds from a living **host** and harms it. **Endoparasites** (such as the tapeworm **Taenia**) live **inside** the host; **ectoparasites** (such as the head louse **Pediculus**) live **on its surface**.
+H: Adaptations of the tapeworm and the head louse @2
+P: The pork tapeworm, **Taenia**, is a flatworm that can grow to several metres inside the human small intestine. Its body suits a life bathed in digested food:
+- **Hooks and suckers** on its head (the scolex) grip the intestine wall, so it isn't swept away as food moves through.
+- It has **no gut** of its own. Its long, thin, flat body gives a **huge surface area** for absorbing food that the host has already digested, straight through its body surface.
+- A thick outer layer, the **tegument**, and substances it releases protect it from the host's **digestive enzymes** and immune system.
+- Each body segment (proglottid) holds **male and female sex organs** and makes thousands of eggs. Ripe segments leave in the host's faeces, which gives the eggs a chance to reach a new host, such as a pig, even though very few succeed.
+DNEED: Labelled drawing of a pork tapeworm: scolex with hooks and suckers, neck and chain of proglottids, with one mature segment enlarged to show male and female organs and eggs
+P: The head louse, **Pediculus**, is a small, wingless insect that spends its whole life on the human head:
+- **Claws** on its legs are shaped to clamp around a single hair, so it can't easily be brushed off.
+- **Piercing, sucking mouthparts** go through the scalp to feed on blood several times a day.
+- It is **flattened** and **small**, so it can move between hairs close to the skin, where it is warm.
+- Females glue their eggs (**nits**) firmly to hairs near the scalp, so the eggs stay at the right temperature to hatch.
+- It has no wings; it spreads by crawling from head to head when people are in close contact.
+DNEED: Labelled drawing of a head louse clamped to a hair: claws, piercing mouthparts and flattened body, with a nit glued to the hair close to the scalp
+!: "A tapeworm has a gut to digest the host's food." It has no gut. The host has already digested the food, so the tapeworm simply absorbs small soluble molecules over its large body surface.
+M3@2: Why doesn't a tapeworm need a digestive system? | It absorbs food the host has already digested across its body surface | It makes its own food by photosynthesis in its outer cells | It sucks the host's blood through the suckers on its head | It only needs to feed once, when it first enters the host | The tapeworm lives in the small intestine, surrounded by food that the host has already broken into small soluble molecules, which it absorbs through its flat body.
+MS3@2: Which of these are adaptations of the head louse to life on the human head? | Claws that grip single hairs ; Mouthparts that pierce skin and suck blood ; Eggs glued firmly to hairs | Hooks and suckers that grip the gut wall ; A thick layer that resists digestive enzymes ; Wings to fly between hosts | Claws, piercing mouthparts and glued eggs all suit life on the hair. Hooks, suckers and enzyme resistance belong to the tapeworm, and head lice have no wings.
+SA3@2: Explain why a tapeworm produces such huge numbers of eggs. | The chance of any one egg reaching a new host is tiny, because the eggs leave in faeces and must be eaten by another animal, such as a pig. Making thousands of eggs means that at least a few are likely to reach a new host and continue the life cycle. | Very few eggs reach a new host / transmission is unlikely ; Large numbers make it likely that some survive to infect a new host
+K: **Taenia** has **hooks and suckers** to grip the gut, **no gut** of its own, a **flat body** with a large surface area for absorbing digested food, a protective **tegument**, and segments full of **eggs**. **Pediculus** has **claws** to grip hairs, **piercing mouthparts** to suck blood, a flat shape, and eggs glued to hairs.
+EXAM2#biology-u15-219-e1@1: Explain the difference between an endoparasite and an ectoparasite. Give one example of each. | 4 | Both are parasites, which feed from a living host and harm it. An endoparasite lives inside the host's body, for example the tapeworm Taenia in the small intestine. An ectoparasite lives on the outside of the host's body, for example the head louse Pediculus on the scalp. | Endoparasite lives inside the host ; Example such as tapeworm / Taenia ; Ectoparasite lives on the outside / surface of the host ; Example such as head louse / Pediculus | Saying ectoparasites don't harm the host ; Giving a non-parasite such as a fungus on dead wood as an example ; Swapping the two examples |  | Two marks for the definitions and two for correct examples. An example must match the right group to score.
+EXAM4#biology-u15-219-e2@2: Describe how the tapeworm Taenia is adapted to living in the human small intestine. | 4 | Taenia has hooks and suckers that attach it to the intestine wall, so it isn't carried away. It has no gut, but its long, flat body has a large surface area for absorbing digested food from the host. A thick tegument protects it from the host's digestive enzymes and immune system. Each segment contains male and female sex organs and produces large numbers of eggs, which raises the chance of reaching a new host. | Hooks / suckers to attach to the gut wall ; Large surface area / flat body to absorb (digested) food ; Tegument / thick outer layer resists digestive enzymes or immune response ; Many eggs / both sex organs in each segment | Saying the tapeworm digests food in its own gut ; Describing the head louse instead ; Listing features without saying what each one does |  | "Describe how ... is adapted" needs each feature linked to its job. A bare list of features earns at most half marks.
+EXAM3#biology-u15-219-e3@2: Explain how each of these features of a head louse, its claws, piercing mouthparts and flattened body, helps it survive as an ectoparasite. | 3 | The claws grip hairs, clamping around single hairs, so the louse is not removed by brushing or scratching. The piercing mouthparts pass through the scalp so it can suck the host's blood as food. The flattened body lets it move between hairs close to the warm skin surface. | Claws grip hairs so it is not removed ; Mouthparts pierce skin to feed on blood ; Flat body moves between hairs / stays close to the scalp | Saying the louse flies between hosts ; Saying it absorbs digested food through its body ; Naming the features without explaining them |  | One mark per feature, and only when the feature is linked to survival on the host.
+EV: established | A parasite lives in or on a host organism and obtains nutrients from it, harming the host; endoparasites live inside the host and ectoparasites on its surface.
+EV: established | Tapeworms attach to the host's intestine with hooks and suckers, have no digestive tract, absorb nutrients across their body surface, and each proglottid contains male and female reproductive organs.
+EV: established | Head lice are wingless insects that live on the human scalp, feed on blood several times a day, grip hairs with claws and glue their eggs to hair shafts.
+T: Parasite | An organism that lives in or on a host and feeds from it, harming the host
+T: Host | The organism that a parasite lives in or on and feeds from
+T: Endoparasite | A parasite that lives inside the host's body
+T: Ectoparasite | A parasite that lives on the outside of the host's body
+T: Scolex | The head of a tapeworm, carrying the hooks and suckers that attach it to the gut wall
+Q: What is the difference between an endoparasite and an ectoparasite? | An endoparasite lives inside the host; an ectoparasite lives on the outside of the host.
+Q: How does a tapeworm stay attached in the gut? | Hooks and suckers on its scolex grip the intestine wall.
+Q: How does a tapeworm get its food? | It absorbs food the host has already digested through its large, flat body surface.
+Q: Give two adaptations of the head louse. | Claws that grip hairs; piercing mouthparts to suck blood (also: flat body, eggs glued to hairs).
+SUM: A parasite feeds from a living host and harms it.
+SUM: Endoparasites live inside the host; ectoparasites live on its surface.
+SUM: The tapeworm Taenia has hooks and suckers, no gut, a large absorbing surface, an enzyme-resistant tegument and huge numbers of eggs.
+SUM: The head louse Pediculus has claws to grip hairs, piercing mouthparts to feed on blood, and eggs glued to hairs.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification | standard | 2026-12-06 | https://www.ocr.org.uk/qualifications/cambridge-advanced-nationals/human-biology-h049/
+SRC: OpenStax, Biology 2e, section 28.3 "Superphylum Lophotrochozoa: Flatworms, Rotifers, and Nemerteans": tapeworm scolex with hooks and suckers, no digestive system, proglottids with male and female organs | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans
+SRC: Centers for Disease Control and Prevention, "Head Lice": head lice live on the scalp, feed on human blood and lay eggs (nits) attached to hair | guidance | 2026-12-06 | https://www.cdc.gov/lice/about/head-lice.html
+
+## Autotrophs and heterotrophs
+TIER: AI-checked
+S: Every organism needs a supply of organic molecules to build its body and release energy. Some make these molecules themselves from simple inorganic substances; others have to take them ready-made from other organisms. This lesson covers autotrophic and heterotrophic nutrition, the two kinds of autotroph, and the three main ways heterotrophs feed.
+LV: A level
+O: Explain the difference between autotrophic and heterotrophic nutrition, and between photoautotrophs and chemoautotrophs
+O: Describe holozoic, saprotrophic and parasitic nutrition, with examples
+REQ: eduqas-a-level-biology:section-b.397 @1
+REQ: wjec-a-level-biology:section-b.243 @1
+REQ: eduqas-a-level-biology:section-b.398 @2
+REQ: wjec-a-level-biology:section-b.244 @2
+PRE: Diffusion and exchange surfaces
+H: Autotrophs: making their own food @1
+HOOK: Deep on the ocean floor, where no light ever reaches, there are thriving communities of worms, clams and crabs around hot volcanic vents. If nothing there can photosynthesise, where does their food come from?
+P: **Autotrophic** nutrition means making complex organic molecules, such as glucose, from simple **inorganic** ones, mainly **carbon dioxide** and water. Organisms that feed this way are **autotrophs**. They need an energy source to drive the process, and there are two kinds:
+- **Photoautotrophs** use **light energy**. Green plants, algae and cyanobacteria do this by photosynthesis.
+- **Chemoautotrophs** use energy released by **chemical reactions**, such as oxidising hydrogen sulfide, ammonia or iron compounds. Only some bacteria and archaea do this, for example the nitrifying bacteria in soil and the bacteria at deep-sea vents.
+DNEED: Two panels side by side: a leaf cell (photoautotroph) using light energy to make glucose from carbon dioxide and water, and a vent bacterium (chemoautotroph) using energy from oxidising hydrogen sulfide to make glucose from carbon dioxide
+P: **Heterotrophic** nutrition means taking in organic molecules that other organisms have already made. All animals and fungi, and most bacteria, are **heterotrophs**. Every heterotroph depends, directly or indirectly, on autotrophs.
+DNEED: Classification tree of nutrition: autotrophic (photoautotrophic, chemoautotrophic) and heterotrophic (holozoic, saprotrophic, parasitic), with one example organism under each
+!: "Only plants are autotrophs." Algae and many bacteria are autotrophs too, and chemoautotrophic bacteria don't need light at all.
+!: "Autotrophs don't need to respire." Autotrophs make their own organic molecules, but they still respire them to release energy, just as heterotrophs do.
+M1@1: Bacteria at a deep-sea vent make glucose from carbon dioxide using energy from oxidising hydrogen sulfide. How do they feed? | Chemoautotrophic | Photoautotrophic | Saprotrophic | Holozoic | They make organic molecules from carbon dioxide, so they are autotrophs, and the energy comes from a chemical reaction rather than light, so they are chemoautotrophs.
+M2@1: Which of these organisms is a heterotroph? | A mushroom growing on a fallen log | A grass plant in a sunny field | Seaweed growing on a rocky shore | Nitrifying bacteria in the soil | The mushroom, a fungus, takes in organic molecules from the dead log. Grass and seaweed are photoautotrophs, and nitrifying bacteria are chemoautotrophs.
+K: **Autotrophs** make organic molecules from **inorganic** ones such as carbon dioxide. **Photoautotrophs** use **light** energy; **chemoautotrophs** use energy from **chemical reactions**. **Heterotrophs** take in organic molecules made by other organisms.
+H: Three ways heterotrophs feed @2
+P: Heterotrophs get their organic molecules in different ways:
+- **Holozoic** nutrition: the organism takes food **into its body**, then digests it, absorbs the products and gets rid of what is left. Most animals, including humans, and single-celled organisms such as Amoeba feed like this.
+- **Saprotrophic** (or **saprobiotic**) nutrition: the organism feeds on **dead** or decaying material. It releases enzymes **onto** the food, digesting it **outside** its body, and then absorbs the small soluble products. Many fungi, such as moulds, and many bacteria are saprotrophs.
+- **Parasitic** nutrition: the organism feeds from a **living host**, harming it. Parasites such as tapeworms and head lice are often highly specialised for this.
+DNEED: A fungal hypha on dead material, with arrows showing enzymes secreted out of the hypha, large molecules digested outside it, and small soluble products absorbed back in
+P: Saprotrophs matter well beyond their own survival. By breaking down dead organisms and waste, they release carbon dioxide and mineral ions, such as nitrates, that plants can use again. Without them, nutrients would stay locked in dead material.
+!: "Saprotrophs digest food inside their bodies, like animals." They secrete enzymes outside their bodies and absorb the products; this is called extracellular digestion.
+M2@2: A mould grows on bread, releasing enzymes onto it and absorbing the products. What type of nutrition is this? | Saprotrophic | Holozoic | Parasitic | Photoautotrophic | The mould feeds on non-living material and digests it outside its body, then absorbs the soluble products: that is saprotrophic nutrition.
+MATCH3@2: Match each organism to its type of nutrition. | Human = Holozoic ; Bread mould = Saprotrophic ; Tapeworm = Parasitic ; Oak tree = Photoautotrophic | Humans ingest and then digest food; moulds digest dead material outside the body; tapeworms feed from a living host; oak trees make their own food using light.
+SA3@2: Explain why saprotrophs are important in an ecosystem. | Saprotrophs break down dead organisms and waste. This releases carbon dioxide and mineral ions, such as nitrates, back into the air and soil, so they can be used again by plants. | Break down / decompose dead material or waste ; Release CO2 or mineral ions / nutrients are recycled for plants
+K: **Holozoic** feeders take food into the body, then digest and absorb it (most animals). **Saprotrophs** digest **dead** material **outside** the body and absorb the products (many fungi and bacteria). **Parasites** feed from a **living host**.
+EXAM3#biology-u15-220-e1@1: Compare photoautotrophic and chemoautotrophic nutrition. | 3 | Both are autotrophic: the organism makes organic molecules from inorganic molecules such as carbon dioxide. Photoautotrophs use light energy to do this, as plants do in photosynthesis. Chemoautotrophs use energy released from chemical reactions, such as the oxidation of ammonia or hydrogen sulfide; only some bacteria and archaea do this. | Both make organic molecules from inorganic ones / CO2 ; Photoautotrophs use light energy ; Chemoautotrophs use energy from (oxidation) chemical reactions | Saying chemoautotrophs feed on dead material ; Saying chemoautotrophs are plants ; Describing only one type |  | "Compare" needs a similarity and a difference. Two separate descriptions with no link score at most two marks.
+EXAM3#biology-u15-220-e2@2: Describe how saprotrophic nutrition differs from holozoic nutrition. | 3 | A holozoic organism takes food into its body and digests it inside, for example in a gut. A saprotroph secretes enzymes onto dead or decaying matter and digests it outside its body, then absorbs the small soluble products. Saprotrophs feed on dead material, while holozoic feeders usually eat living or freshly killed organisms. | Holozoic: food taken in / ingested and digested inside the body ; Saprotrophic: enzymes secreted, extracellular digestion ; Saprotrophs feed on dead / decaying material and absorb the products | Saying saprotrophs feed on living hosts ; Saying holozoic means making food ; Giving examples with no description of the difference |  | One mark per contrast. Each statement should say something about both types, or about one in direct contrast to the other.
+EXAM2#biology-u15-220-e3@2: Explain why a tapeworm is described as heterotrophic. | 2 | A tapeworm can't make its own organic molecules from inorganic ones. It obtains organic molecules ready-made, by absorbing food that its living host has already digested, so it is a heterotroph with parasitic nutrition. | Cannot make its own organic molecules / not autotrophic ; Obtains organic food from another organism / its host | Saying it is saprotrophic ; Saying it photosynthesises ; Saying only "it is a parasite" with no reason |  | Two marks: what it can't do, and where its food comes from instead.
+EV: established | Autotrophs synthesise organic compounds from inorganic carbon; photoautotrophs use light energy and chemoautotrophs use energy from the oxidation of inorganic compounds, a process carried out only by some prokaryotes.
+EV: established | Saprotrophic fungi and bacteria secrete enzymes onto dead organic matter and absorb the products, recycling carbon and mineral nutrients in ecosystems.
+T: Autotroph | An organism that makes its own organic molecules from inorganic ones such as carbon dioxide
+T: Heterotroph | An organism that obtains organic molecules made by other organisms
+T: Photoautotroph | An autotroph that uses light energy
+T: Chemoautotroph | An autotroph that uses energy from chemical reactions
+T: Holozoic | Nutrition in which food is taken into the body, then digested and absorbed
+T: Saprotroph | An organism that feeds on dead material by digesting it outside its body and absorbing the products
+Q: What is the difference between an autotroph and a heterotroph? | An autotroph makes its own organic molecules from inorganic ones; a heterotroph takes in organic molecules made by others.
+Q: Where do chemoautotrophs get their energy? | From chemical reactions, such as oxidising ammonia or hydrogen sulfide.
+Q: How does a saprotroph feed? | It secretes enzymes onto dead material and absorbs the soluble products.
+Q: Name three types of heterotrophic nutrition. | Holozoic, saprotrophic and parasitic.
+SUM: Autotrophs make organic molecules from inorganic ones; heterotrophs take in ready-made organic molecules.
+SUM: Photoautotrophs use light energy; chemoautotrophs use energy from chemical reactions.
+SUM: Holozoic feeders ingest and digest food inside the body; saprotrophs digest dead material outside the body; parasites feed from a living host.
+SRC: WJEC, GCE AS and A Level Biology specification | standard | 2026-12-06 | https://www.wjec.co.uk/qualifications/biology-as-a-level/
+SRC: OpenStax, Biology 2e, section 22.3 "Prokaryotic Metabolism": photoautotrophs, chemoautotrophs and heterotrophs | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/22-3-prokaryotic-metabolism
+SRC: OpenStax, Biology 2e, section 24.1 "Characteristics of Fungi": fungi as heterotrophs that secrete enzymes and absorb nutrients, many acting as saprotrophs | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi
+
+## Language areas of the brain
+TIER: AI-checked
+S: Talking with a friend feels effortless, but your brain is doing two separate jobs: working out what the other person means, and planning the words you say back. This lesson covers the two areas of the cerebrum best known for language, Broca's area and Wernicke's area, and how damage to each one reveals what it does.
+LV: A level
+O: Describe where Broca's area and Wernicke's area are found in the cerebrum, and the role of each in language
+O: Explain how the effects of damage to each area give evidence for its role
+REQ: wjec-a-level-biology:section-b.524 @1,2
+PRE: Cell specialisation
+H: Broca's area and Wernicke's area @1
+HOOK: In the 1860s a doctor examined a man who could understand questions perfectly but could only ever say one word: "tan". When the man died, the doctor looked at his brain. What do you think he found?
+P: The **cerebrum** is the large, folded outer part of the brain. Its surface layer, the **cerebral cortex**, is divided into areas with different jobs. In most people the language areas are in the **left hemisphere**:
+- **Broca's area** is in the **frontal lobe**, near the part of the motor cortex that controls the face, tongue and larynx. It plans **speech production**: putting words in order with correct grammar and coordinating the muscles used to speak.
+- **Wernicke's area** is in the **temporal lobe**, close to the area that receives sound from the ears. It handles **language comprehension**: recognising words and working out their meaning, both spoken and written.
+DNEED: Side view of the left cerebral hemisphere showing the frontal and temporal lobes, the motor cortex, the auditory cortex, Broca's area, Wernicke's area and the arcuate fasciculus linking the two language areas
+P: The two areas are linked by a bundle of nerve fibres, the **arcuate fasciculus**. When you repeat a sentence you have just heard, the words are understood in Wernicke's area, passed along these fibres, and turned into a plan for speech in Broca's area, which sends it to the motor cortex.
+DNEED: Flow diagram for repeating a heard sentence: ear, auditory cortex, Wernicke's area, arcuate fasciculus, Broca's area, motor cortex, muscles of the larynx, tongue and lips
+!: "Broca's area moves the mouth muscles." The motor cortex sends the impulses to the muscles. Broca's area plans the speech and passes that plan on.
+!: "Language is spread evenly across both sides of the brain." In most people, especially right-handed people, the main language areas are in the left hemisphere.
+M1@1: Which area of the cerebrum is mainly involved in understanding spoken words? | Wernicke's area in the temporal lobe | Broca's area in the frontal lobe | The cerebellum | The medulla | Wernicke's area, in the temporal lobe near the hearing area, is where word meaning is worked out. Broca's area plans speech; the cerebellum and medulla are not part of the cerebrum.
+MATCH2@1: Match each structure to its role in language. | Broca's area = Planning speech production ; Wernicke's area = Understanding the meaning of words ; Arcuate fasciculus = Linking the two language areas ; Motor cortex = Sending impulses to the speech muscles | Wernicke's area works out meaning, the arcuate fasciculus carries information on, Broca's area plans the speech, and the motor cortex sends impulses to the muscles.
+K: In most people the language areas are in the **left hemisphere**. **Broca's area** (frontal lobe) plans **speech production**; **Wernicke's area** (temporal lobe) handles **comprehension**. They are linked by nerve fibres.
+H: What damage to each area shows @2
+P: Much of what we know about these areas comes from people whose brains were damaged by a **stroke** or injury. Losing language ability after brain damage is called **aphasia**, and the type depends on which area is affected:
+- **Damage to Broca's area:** the person understands what is said to them, but their own speech is **slow, effortful** and short, with many small grammar words missing. They usually know what they want to say and are frustrated that it won't come out.
+- **Damage to Wernicke's area:** the person speaks **fluently**, at a normal pace, but their speech makes **little sense**, with wrong or invented words. They have **difficulty understanding** others, and often don't realise their own speech is wrong.
+DNEED: Comparison chart of Broca's and Wernicke's aphasia: area damaged, lobe, fluency of speech, understanding of others, a short example of each patient's speech, and awareness of errors
+P: Brain scans such as **fMRI** support this. When a healthy person listens to speech, activity rises in Wernicke's area; when they prepare to speak, activity rises in Broca's area.
+!: "Someone with Broca's aphasia can't understand language." Comprehension is mostly unaffected; the problem is in producing speech.
+M2@2: After a stroke, a patient speaks quickly and fluently but makes little sense, and can't follow simple instructions. Which area is most likely damaged? | Wernicke's area | Broca's area | The motor cortex controlling the legs | The visual cortex | Fluent but meaningless speech, with poor understanding, points to damage to Wernicke's area, which handles comprehension.
+MS3@2: Which of these are typical of damage to Broca's area? | Slow, effortful speech ; Short sentences with grammar words missing ; Understanding of speech mostly intact | Fluent speech that makes little sense ; Poor understanding of what others say ; Loss of all hearing | Broca's area plans speech, so damage makes speaking slow and broken while understanding is mostly kept. The other features are typical of Wernicke's area damage, and hearing itself is not affected.
+SA3@2: A patient understands speech and speaks fluently, but can't repeat a sentence they have just heard. Suggest which structure is damaged, and explain your answer. | The arcuate fasciculus is probably damaged. Wernicke's area still works, so the patient understands, and Broca's area still works, so they speak fluently. But repeating a heard sentence needs the words to pass from Wernicke's area to Broca's area along the arcuate fasciculus, so if it is damaged the link is broken. | Arcuate fasciculus / the fibres linking the two areas ; Both language areas work, but repeating needs information passed from Wernicke's area to Broca's area
+K: Damage to **Broca's area** gives slow, broken speech with understanding kept; damage to **Wernicke's area** gives fluent speech that makes little sense, with poor understanding. Brain scans support these roles.
+EXAM2#biology-u15-221-e1@1: State the location and the role of Broca's area. | 2 | Broca's area is in the frontal lobe of the cerebrum, usually in the left hemisphere. It is involved in producing speech: planning the words and their order and coordinating the muscles used to speak. | Frontal lobe (usually left hemisphere) ; Speech production / planning speech | Saying it is in the temporal lobe ; Saying it is involved in understanding speech ; Saying it is in the cerebellum |  | One mark for the location and one for the role. "Speech" alone is too vague unless it is clear it means producing speech.
+EXAM4#biology-u15-221-e2@2: Two patients have had strokes. Patient A speaks slowly with great effort but understands questions. Patient B speaks fluently but makes little sense and does not understand questions. Explain which area of the brain is likely to be damaged in each patient. | 4 | Patient A probably has damage to Broca's area, in the frontal lobe. This area plans speech production, so speaking is difficult, but understanding, which depends on Wernicke's area, is unaffected. Patient B probably has damage to Wernicke's area, in the temporal lobe. This area handles comprehension, so the patient can't understand others or check the meaning of their own words, although the speech itself still flows. | Patient A: Broca's area ; Broca's area produces / plans speech, comprehension unaffected ; Patient B: Wernicke's area ; Wernicke's area needed for comprehension / understanding meaning | Swapping the two areas ; Naming the area with no explanation ; Saying the stroke damaged the patient's hearing |  | Two marks per patient: one for naming the area and one for linking it to the symptoms.
+EXAM3#biology-u15-221-e3@2: Suggest how brain scans could be used to test the idea that Wernicke's area is involved in understanding language. | 3 | Scan healthy volunteers with fMRI during a language task, for example listening to speech. Compare this with a control, for example rest or meaningless sound, in the same volunteers. If Wernicke's area is involved, expect more activity in Wernicke's area during comprehension than in the control, and repeat with many people so the result is reliable. | Scan (fMRI) during a language task, e.g. listening to speech ; Compare with a control, e.g. rest or meaningless sound ; Expect more activity in Wernicke's area during comprehension / repeat with many people | Suggesting damaging the area on purpose ; Giving no control or comparison ; Measuring activity in Broca's area only |  | Credit any sensible comparison. A plan with no control condition can't show that the activity is caused by understanding, so it is capped at two marks.
+EV: established | In most people, language is lateralised to the left hemisphere; Broca's area in the frontal lobe is associated with speech production and Wernicke's area in the temporal lobe with language comprehension.
+EV: established | Damage to Broca's area typically causes non-fluent aphasia with relatively preserved comprehension, while damage to Wernicke's area causes fluent aphasia with impaired comprehension.
+EV: contested | Modern imaging shows that language depends on wider networks than these two areas alone, so the classic two-area model is a simplification.
+T: Cerebrum | The large, folded outer part of the brain, involved in thought, language and voluntary actions
+T: Broca's area | A region of the frontal lobe, usually on the left, involved in producing speech
+T: Wernicke's area | A region of the temporal lobe, usually on the left, involved in understanding language
+T: Aphasia | Loss of the ability to produce or understand language, caused by brain damage
+Q: Where is Broca's area and what does it do? | In the frontal lobe (usually left); it plans speech production.
+Q: Where is Wernicke's area and what does it do? | In the temporal lobe (usually left); it handles understanding of language.
+Q: What does damage to Broca's area cause? | Slow, effortful speech, with understanding mostly kept.
+Q: What does damage to Wernicke's area cause? | Fluent speech that makes little sense, and poor understanding.
+SUM: In most people, the language areas are in the left hemisphere of the cerebrum.
+SUM: Broca's area in the frontal lobe plans speech; Wernicke's area in the temporal lobe handles comprehension.
+SUM: Damage to Broca's area gives slow, broken speech; damage to Wernicke's area gives fluent but meaningless speech and poor understanding.
+SRC: WJEC, GCE AS and A Level Biology specification | standard | 2026-12-06 | https://www.wjec.co.uk/qualifications/biology-as-a-level/
+SRC: OpenStax, Psychology 2e, section 3.4 "The Brain and Spinal Cord": Broca's area and speech production, Wernicke's area and language comprehension, effects of damage | secondary | 2026-12-06 | https://openstax.org/books/psychology-2e/pages/3-4-the-brain-and-spinal-cord
+
+## Measuring and monitoring health
+TIER: AI-checked
+S: When you go to a doctor, they often start by measuring something: your pulse, your blood pressure, perhaps a trace of your heartbeat. This lesson covers the common measurements used to check the circulatory system, how repeated monitoring, scoring systems and screening help track a patient's health, and how chromosomal tests detect some genetic conditions.
+LV: A level
+O: Describe how pulse, blood pressure, ECG and ultrasound measurements are taken, and what each one tells a doctor
+O: Explain how monitoring, clinical scoring systems and screening improve care, and evaluate their advantages and disadvantages
+O: Describe how chromosomal tests are carried out, and compare amniocentesis and chorionic villus sampling
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.2.2.1 @2
+REQ: ocr-cambridge-advanced-national-human-biology-h049:3.1.2.10 @3
+PRE: Organisation and the digestive system
+H: Measuring the circulatory system @1
+HOOK: High blood pressure usually causes no symptoms at all, yet it raises the risk of a stroke or heart attack. How could anyone find out they have it?
+P: Several quick, painless measurements tell a doctor how well the heart and blood vessels are working:
+- **Radial pulse:** two fingers (not the thumb, which has its own pulse) are pressed lightly on the inside of the wrist, below the thumb. The beats are counted for 30 seconds and doubled, or counted for a full minute, to give **beats per minute**. A resting adult is usually between 60 and 100. The rhythm (regular or not) and strength are noted too.
+- **Blood pressure:** a **sphygmomanometer** has a cuff wrapped round the upper arm and inflated, then slowly let down. It gives two numbers in **mmHg**: the **systolic** pressure, when the ventricles contract, and the **diastolic** pressure, when the heart relaxes, written as, for example, 120/80.
+- **Electrocardiogram (ECG):** sticky **electrodes** on the chest, arms and legs pick up the tiny electrical changes that spread through the heart each beat. The machine draws them as a trace, which shows the heart rate, the rhythm and signs of damage.
+- **Ultrasound:** a probe sends **high-frequency sound** into the body and detects the echoes that bounce back from tissues, building an image. An **echocardiogram** is an ultrasound scan of the heart that shows its valves and chambers working. Ultrasound uses no radiation, so it is also used to check babies in pregnancy.
+DNEED: Patient with a sphygmomanometer cuff on the upper arm and its gauge, and a close-up of two fingers on the radial pulse at the wrist below the thumb
+!: "A normal pulse rate means the heart is healthy." Pulse rate is only one piece of evidence: rhythm, blood pressure and an ECG can reveal problems a normal rate would hide.
+M1@1: What does a sphygmomanometer measure? | Blood pressure | Pulse rate | The electrical activity of the heart | The size of the heart chambers | A sphygmomanometer uses an inflatable cuff to measure systolic and diastolic blood pressure, in mmHg.
+MATCH2@1: Match each measurement to what it shows. | Radial pulse = Heart rate and rhythm ; Sphygmomanometer = Systolic and diastolic pressure ; ECG = Electrical activity of the heart ; Echocardiogram = Image of the heart's chambers and valves | Each method adds different evidence: rate, pressure, electrical activity, or an image of the heart's structure.
+SA3@1: Explain why a doctor might ask for an ECG even though a patient's pulse rate is normal. | A pulse reading gives only the heart rate and a rough idea of the rhythm. An ECG records the electrical activity of each part of the heart, so it can show an abnormal rhythm or signs of damage to the heart muscle that a normal pulse rate would hide. | Pulse gives only rate (and rough rhythm) ; ECG shows electrical activity / rhythm / signs of heart damage not shown by pulse
+K: **Radial pulse** gives heart rate and rhythm; a **sphygmomanometer** gives **systolic/diastolic** blood pressure in mmHg; an **ECG** records the heart's electrical activity; **ultrasound** uses echoes of high-frequency sound to image organs such as the heart.
+H: Monitoring and screening @2
+P: One measurement is a snapshot. **Monitoring** means repeating the relevant measurements over time, so that doctors can see whether a condition is getting better or worse, and whether a treatment is working. For example, a patient with high blood pressure has it re-measured after starting medicine.
+P: In hospital, a **clinical scoring system** turns several measurements into one number. The UK's **National Early Warning Score (NEWS2)** gives points for breathing rate, oxygen level, blood pressure, pulse rate, level of consciousness and temperature. The further each is from normal, the more points; a rising total warns staff that a patient is getting worse, so they act sooner.
+P: **Screening** means testing people who have no symptoms, to find a disease early, when it is easier to treat. Examples include blood pressure checks for adults and scans offered during pregnancy.
+P: Monitoring and screening have advantages and disadvantages:
+- **Advantages:** problems are found **early**, treatment can be adjusted, patients who are worsening are spotted quickly, and early treatment can be cheaper and more successful.
+- **Disadvantages:** tests take **staff time and money**; **false positives** cause worry and further tests; **false negatives** can give false reassurance; and some tests carry small risks or are uncomfortable.
+!: "Screening tells you whether you have the disease." Most screening tests only show who is more likely to have it; a positive result is followed by a diagnostic test.
+M3@2: Why are a patient's measurements repeated during treatment? | To see whether the condition is improving and the treatment is working | Because a single reading of any measurement is always wrong | To make sure the patient has to stay in hospital for longer | To check that the measuring equipment hasn't been stolen | Monitoring compares readings over time, showing whether a condition is improving or worsening and whether treatment needs changing.
+MS3@2: Which of these are disadvantages of screening? | False positives can cause worry and extra tests ; False negatives can give false reassurance ; Screening costs money and staff time | Screening finds disease early ; Screening can lead to quicker treatment ; Screening only tests people who already feel ill | False results and cost are real disadvantages. Early detection and quicker treatment are advantages, and screening tests people without symptoms.
+K: **Monitoring** repeats measurements to track change and judge treatment. **Scoring systems** such as **NEWS2** combine readings so a worsening patient is spotted early. **Screening** tests people without symptoms. Benefits: early detection; drawbacks: cost and **false** results.
+H: Chromosomal tests @3
+P: Some genetic conditions are caused by having the wrong number of chromosomes. In **Down's syndrome**, for example, there are three copies of chromosome 21 instead of two. A **chromosomal test** looks at a person's chromosomes, often by arranging photographs of them in pairs, in order of size, to make a **karyotype**, which shows any extra or missing chromosomes.
+DNEED: Karyotype of a person with Down's syndrome: chromosomes arranged in numbered pairs by size, with the three copies of chromosome 21 highlighted
+P: Before birth, cells from the fetus can be collected in two ways, both usually offered when screening shows a higher chance of a condition:
+- **Amniocentesis:** a fine needle, guided by ultrasound, takes a little of the **amniotic fluid** around the fetus, which contains fetal cells. It is usually done from about **15 weeks** of pregnancy.
+- **Chorionic villus sampling (CVS):** a needle takes a small sample of cells from the **placenta**, which has the same genes as the fetus. It is usually done between about **11 and 14 weeks**, so results come earlier.
+P: The two tests are alike in several ways: both collect fetal cells for chromosomal tests, both use ultrasound guidance, and both carry a **small risk of miscarriage**. The main differences are what is sampled and how early the test can be done.
+DNEED: Side-by-side sections of a pregnant uterus: amniocentesis with a needle into the amniotic fluid, and CVS with a needle into the placenta, both guided by an ultrasound probe
+!: "A karyotype can detect every genetic disorder." It shows changes in chromosome number and large changes in structure; conditions caused by a change in a single gene need different tests.
+M3@3: Which difference between CVS and amniocentesis is correct? | CVS samples placenta cells and can be done earlier in pregnancy | CVS samples amniotic fluid and is done later in pregnancy | Only amniocentesis carries a risk of miscarriage | Only CVS collects cells with the fetus's genes | CVS takes cells from the placenta at about 11 to 14 weeks; amniocentesis takes amniotic fluid from about 15 weeks. Both collect cells with the fetus's genes and both carry a small miscarriage risk.
+K: A **karyotype** shows a person's chromosomes in pairs and reveals extra or missing ones, as in **Down's syndrome**. Fetal cells come from **amniocentesis** (amniotic fluid, from about 15 weeks) or **CVS** (placenta, about 11–14 weeks); both carry a small **miscarriage** risk.
+EXAM3#biology-u15-222-e1@1: Describe how a patient's radial pulse rate is measured. | 3 | Place two fingers, not the thumb, on the inside of the wrist below the base of the thumb, pressing lightly until the pulse is felt. Count the beats for a timed period: 30 s and multiply by two (30 s ×2), or a full 60 s. The result is the pulse rate in beats per minute, taken with the patient at rest. | Fingers (not thumb) on the inside of the wrist / radial artery ; Count beats for a timed period, e.g. 30 s ×2 or 60 s ; Give the result in beats per minute / patient at rest | Using the thumb to feel the pulse ; Counting for 30 s without doubling ; Describing a sphygmomanometer instead |  | Three steps: where, how long, and the unit. A rate given without a time period earns nothing for the second mark.
+EXAM6#biology-u15-222-e2@2: Evaluate the use of clinical scoring systems such as NEWS2 for monitoring patients in hospital. | 6 | NEWS2 combines several routine measurements, such as breathing rate, oxygen level, blood pressure, pulse, consciousness and temperature, into one score. A rising score shows that a patient is getting worse, often before any single reading looks alarming, so staff can act earlier. It is quick, uses simple measurements and gives a shared standard across hospitals. However, the score is only as good as the measurements, which must be taken accurately and regularly, using staff time. Some patients, such as those with long-term lung disease, may score highly without being in danger, so clinical judgement is still needed. Overall, scoring systems help identify deterioration early, but they support rather than replace a doctor's assessment. | Combines several measurements into one score ; Rising score shows deterioration / allows early action ; Quick, simple, standardised across staff or hospitals ; Depends on accurate, regular measurements / takes staff time ; Some patients score high without being unwell / false alarms ; Conclusion: useful but needs clinical judgement | Giving only advantages ; Describing a single measurement as the score ; Saying the score makes the diagnosis |  | Evaluate needs both sides and a conclusion. An answer with no drawbacks is capped at three marks.
+EXAM4#biology-u15-222-e3@3: Compare amniocentesis and chorionic villus sampling (CVS) as ways of obtaining cells for a chromosomal test. | 4 | Both tests collect cells with the same genes as the fetus, so a karyotype can be made, and both use a needle guided by ultrasound. Amniocentesis samples amniotic fluid and is usually done from about 15 weeks, while CVS samples cells from the placenta and can be done earlier, at about 11 to 14 weeks. Both carry a small risk of miscarriage. | Both collect fetal cells / cells with the fetus's genes ; Both carry a small risk of miscarriage / both ultrasound guided ; Amniocentesis samples amniotic fluid, CVS samples placenta ; CVS earlier (about 11–14 weeks) than amniocentesis (about 15 weeks+) | Saying only one carries a miscarriage risk ; Saying CVS samples the fetus's blood ; Describing each test separately with no comparison |  | Credit up to two similarities and two differences. Each point must say something about both tests.
+EV: established | A resting adult pulse rate is usually 60 to 100 beats per minute; blood pressure is recorded as systolic over diastolic in mmHg using a sphygmomanometer.
+EV: established | An ECG records the heart's electrical activity from electrodes on the skin; ultrasound forms images from echoes of high-frequency sound and does not use ionising radiation.
+EV: established | NEWS2 scores six physiological measurements to detect clinical deterioration; amniocentesis (from about 15 weeks) and CVS (about 11 to 14 weeks) obtain fetal cells and carry a small risk of miscarriage.
+T: Sphygmomanometer | An instrument with an inflatable cuff, used to measure blood pressure
+T: Systolic pressure | The highest blood pressure, when the ventricles contract
+T: Diastolic pressure | The lowest blood pressure, when the heart relaxes between beats
+T: Electrocardiogram (ECG) | A trace of the electrical activity of the heart, recorded from electrodes on the skin
+T: Screening | Testing people who have no symptoms, to find a condition early
+T: Karyotype | An image of a person's chromosomes arranged in pairs, in order of size
+Q: What do the two numbers in a blood pressure reading mean? | Systolic pressure (ventricles contracting) over diastolic pressure (heart relaxing), in mmHg.
+Q: How does ultrasound make an image? | A probe sends high-frequency sound into the body and detects the echoes from tissues.
+Q: What does a clinical scoring system such as NEWS2 do? | It combines several measurements into one score, so a patient who is getting worse is spotted early.
+Q: Give one difference between amniocentesis and CVS. | Amniocentesis samples amniotic fluid from about 15 weeks; CVS samples placenta cells at about 11–14 weeks.
+SUM: Pulse, blood pressure, ECG and ultrasound each give different evidence about the heart and circulation.
+SUM: Monitoring and scoring systems track change over time; screening finds disease early, but costs money and can give false results.
+SUM: Chromosomal tests make a karyotype from fetal cells collected by amniocentesis or CVS; both carry a small miscarriage risk.
+SRC: Pearson, BTEC National in Applied Human Biology specification | standard | 2026-12-06 | https://qualifications.pearson.com/en/qualifications/btec-nationals/applied-human-biology-2016.html
+SRC: NHS, "Amniocentesis": sampling amniotic fluid from about 15 weeks, small risk of miscarriage | guidance | 2026-12-06 | https://www.nhs.uk/tests-and-treatments/amniocentesis/
+SRC: NHS, "Chorionic villus sampling": sampling placenta cells between about 11 and 14 weeks, small risk of miscarriage | guidance | 2026-12-06 | https://www.nhs.uk/tests-and-treatments/chorionic-villus-sampling/
+SRC: Royal College of Physicians, "National Early Warning Score (NEWS) 2": scoring of physiological measurements to detect deterioration | guidance | 2026-12-06 | https://www.rcp.ac.uk/improving-care/resources/national-early-warning-score-news-2/
+
+## Reading ECG traces
+TIER: AI-checked
+S: An ECG trace looks like a line of spiky hills, but each bump matches a particular event in the heartbeat. This lesson covers what the P wave, QRS complex and T wave show, how to work out heart rate from a trace, and how the trace changes in tachycardia, bradycardia, fibrillation and ST elevation.
+LV: A level
+O: Describe what the P wave, QRS complex and T wave of a normal ECG show, and calculate heart rate from a trace
+O: Recognise and explain the ECG changes in tachycardia, bradycardia, fibrillation and ST elevation
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.50 @1,2
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.231 @1,2
+PRE: Measuring and monitoring health
+H: The normal ECG trace @1
+HOOK: A paramedic glances at a heart monitor for two seconds and says "this patient is having a heart attack". What could they possibly be seeing in a wiggly line?
+P: Each heartbeat starts with an electrical impulse from the **sinoatrial node** (the pacemaker) in the right atrium. As the impulse spreads, the muscle cells' electrical state changes, and an ECG records this as a repeating pattern:
+- **P wave:** a small bump as the impulse spreads across the **atria** (atrial depolarisation), just before the atria contract.
+- **QRS complex:** a tall, narrow spike as the impulse spreads through the **ventricles** (ventricular depolarisation), just before they contract. It is large because the ventricles have much more muscle.
+- **T wave:** a rounded bump as the **ventricles recover** (repolarise) before the next beat.
+P: The flat part between the end of the QRS complex and the start of the T wave is the **ST segment**. In a healthy heart it sits level with the baseline.
+DNEED: One normal ECG cycle labelled P wave, QRS complex (Q, R and S), ST segment and T wave on a baseline, followed by a second beat with the R–R interval marked
+P: **Heart rate** can be worked out from the time between two R peaks, the tops of neighbouring QRS spikes: heart rate (beats per minute) = 60 ÷ time between R peaks (in seconds). For example, R peaks 0.8 s apart give 60 ÷ 0.8 = **75 beats per minute**.
+!: "The P wave is the atria contracting." The P wave is the electrical change that triggers contraction; the muscle contracts just after it.
+M1@1: Which part of an ECG shows the ventricles depolarising? | The QRS complex | The P wave | The T wave | The ST segment | The QRS complex is the large spike produced as the impulse spreads through the thick ventricle walls, just before they contract.
+M2@1: On an ECG the R peaks are 0.6 s apart. What is the heart rate? | 100 beats per minute | 60 beats per minute | 36 beats per minute | 167 beats per minute | Heart rate = 60 ÷ 0.6 = 100 beats per minute.
+K: **P wave** = atria depolarise; **QRS complex** = ventricles depolarise; **T wave** = ventricles repolarise. The **ST segment** is normally level. Heart rate = **60 ÷ R–R interval** (s).
+H: Abnormal ECG traces @2
+P: Changes to the normal P-QRS-T sequence point to the conditions named below:
+- **Tachycardia:** a resting heart rate **above 100** beats per minute. The waves are normal in shape but **close together**.
+- **Bradycardia:** a resting heart rate **below 60** beats per minute. The waves are **spread out**. It can be normal in very fit athletes, but can also mean a problem with the heart's electrical system.
+- **Atrial fibrillation:** the atria quiver chaotically instead of contracting. There are **no clear P waves**, just a wavy baseline, and the QRS complexes come at **irregular** intervals.
+- **Ventricular fibrillation:** the ventricles quiver and pump no blood. The trace is a **chaotic, irregular** line with no recognisable P, QRS or T waves. This is a cardiac arrest and needs a defibrillator at once.
+- **ST elevation:** the ST segment is **raised above the baseline**. This is a sign that part of the heart muscle is being starved of oxygen, usually because a coronary artery is blocked: a type of **heart attack**.
+DNEED: Stacked ECG strips on the same time scale: normal, tachycardia (beats close together), bradycardia (beats spread out) and atrial fibrillation (no P waves, irregular QRS spacing)
+DNEED: A normal beat beside a beat with a raised ST segment (ST elevation), and a strip of ventricular fibrillation with no recognisable waves
+!: "Bradycardia is always dangerous." A slow resting rate is common in fit people whose hearts pump more blood per beat; it matters when it causes symptoms or comes with other changes.
+M3@2: An ECG shows no clear P waves and QRS complexes at irregular intervals. What is the most likely condition? | Atrial fibrillation | Bradycardia with a slow rate | ST elevation from a heart attack | A normal, healthy rhythm | Missing P waves mean the atria aren't depolarising together, and irregular QRS spacing shows impulses reaching the ventricles at random: the signs of atrial fibrillation.
+MATCH3@2: Match each ECG feature to the condition. | Rate above 100 at rest, normal shape = Tachycardia ; Rate below 60 at rest, waves spread out = Bradycardia ; ST segment raised above baseline = ST elevation / heart attack ; Chaotic line with no clear waves = Ventricular fibrillation | Rate tells you about tachycardia and bradycardia; the shape of the ST segment and the presence of clear waves reveal heart attack and fibrillation.
+SA3@2: A trained runner has a resting heart rate of 48 beats per minute, and her ECG waves have a normal shape. Explain whether this is likely to need treatment. | A rate below 60 beats per minute is bradycardia. But in a very fit person the heart pumps more blood with each beat, so a slow resting rate is common and healthy. As the waves are normal and she has no symptoms, it probably doesn't need treatment. | Below 60 bpm is bradycardia ; Fit athletes' hearts pump more blood per beat / normal waves and no symptoms, so probably no treatment
+K: **Tachycardia**: >100 bpm, waves close together. **Bradycardia**: <60 bpm, waves spread out. **Atrial fibrillation**: no clear P waves, irregular QRS. **Ventricular fibrillation**: chaotic trace. **ST elevation**: raised ST segment, a sign of **heart attack**.
+EXAM3#biology-u15-223-e1@1: Describe what is happening in the heart during the P wave, the QRS complex and the T wave of an ECG. | 3 | During the P wave, the electrical impulse spreads across the atria, which depolarise and then contract. During the QRS complex, the impulse spreads through the ventricles, which depolarise and then contract. During the T wave, the ventricles repolarise, recovering before the next beat. | P wave: atria depolarise / atrial contraction follows ; QRS: ventricles depolarise / ventricular contraction follows ; T wave: ventricles repolarise / recover | Saying the T wave is the atria contracting ; Saying the QRS shows the valves closing ; Mixing up atria and ventricles |  | One mark per wave. Contraction is accepted for P and QRS, but repolarisation is needed for T.
+EXAM3#biology-u15-223-e2@1: Calculate the heart rate of a resting adult whose ECG trace has R peaks 0.5 s apart, and state what condition this suggests. | 3 | Heart rate = 60 ÷ time between R peaks, so divide 60 by 0.5 (60 ÷ 0.5) = 120 beats per minute. This is above 100 beats per minute at rest, so it suggests tachycardia. | Divides 60 by 0.5 (60 ÷ 0.5) ; = 120 beats per minute ; Tachycardia, because above 100 at rest | Dividing 0.5 by 60 ; Calling 120 bpm bradycardia ; Giving no unit |  | Two marks for the calculation, one for the condition with a reason. The correct answer with no working still gets both calculation marks.
+EXAM4#biology-u15-223-e3@2: Explain how an ECG could help a doctor tell the difference between a patient having a heart attack and a patient with atrial fibrillation. | 4 | A heart attack caused by a blocked coronary artery usually shows ST elevation: the ST segment is raised above the baseline because part of the muscle is short of oxygen. In atrial fibrillation the atria quiver instead of contracting, so there are no clear P waves, and the QRS complexes come at irregular intervals. So a raised ST segment points to a heart attack, while missing P waves with irregular QRS spacing points to atrial fibrillation. | Heart attack: ST elevation / raised ST segment ; Caused by heart muscle lacking oxygen / blocked coronary artery ; Atrial fibrillation: no clear P waves ; Irregular QRS / R–R intervals | Saying heart attack shows no QRS complexes ; Describing ventricular fibrillation as atrial fibrillation ; Giving only heart rate as the difference |  | Two marks for each condition: the ECG feature and why it appears.
+EV: established | On an ECG the P wave represents atrial depolarisation, the QRS complex ventricular depolarisation, and the T wave ventricular repolarisation.
+EV: established | Tachycardia is a resting heart rate above 100 beats per minute and bradycardia below 60; atrial fibrillation shows absent P waves with irregular QRS complexes; ST elevation indicates acute myocardial infarction.
+T: P wave | The part of an ECG showing the atria depolarising
+T: QRS complex | The large spike on an ECG showing the ventricles depolarising
+T: T wave | The part of an ECG showing the ventricles repolarising
+T: Tachycardia | A resting heart rate above 100 beats per minute
+T: Bradycardia | A resting heart rate below 60 beats per minute
+T: Fibrillation | Rapid, uncoordinated quivering of heart muscle instead of proper contraction
+Q: What does the QRS complex show? | The ventricles depolarising, just before they contract.
+Q: How do you work out heart rate from an ECG? | 60 ÷ the time between two R peaks, in seconds.
+Q: What does ST elevation suggest? | Heart muscle short of oxygen: a type of heart attack.
+Q: What does atrial fibrillation look like on an ECG? | No clear P waves and irregularly spaced QRS complexes.
+SUM: The P wave shows the atria depolarising, the QRS complex the ventricles depolarising, and the T wave the ventricles repolarising.
+SUM: Heart rate = 60 ÷ the time between R peaks; tachycardia is above 100 and bradycardia below 60 beats per minute at rest.
+SUM: Fibrillation gives missing or chaotic waves; ST elevation is a sign of a heart attack.
+SRC: OCR, A Level Biology B (Advancing Biology) H422 specification | standard | 2026-12-06 | https://www.ocr.org.uk/qualifications/as-and-a-level/biology-b-advancing-biology-h022-h422-from-2015/
+SRC: OpenStax, Anatomy and Physiology 2e, section 19.2 "Cardiac Muscle and Electrical Activity": the P wave, QRS complex and T wave, and abnormal ECGs | secondary | 2026-12-06 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity
+
+## Incomplete dominance and codominance
+TIER: AI-checked
+S: In many crosses one allele is dominant and hides the other. But not every pair of alleles behaves like that. This lesson covers incomplete dominance, where the heterozygote is in between, and codominance, where both alleles show up in full, using Tay-Sachs disease and the ABO blood groups as examples.
+LV: A level
+O: Explain incomplete dominance, using Tay-Sachs disease as an example
+O: Explain codominance, using the ABO blood groups, and use genetic diagrams to predict blood groups
+REQ: pearson-btec-national-applied-human-biology-2:unit-6.62 @1,2
+PRE: Cell differentiation
+H: Incomplete dominance @1
+HOOK: Cross a red snapdragon with a white one and every offspring is pink. Has the red allele been "watered down"?
+P: With full dominance, a heterozygote looks exactly like the dominant homozygote. With **incomplete dominance**, neither allele fully masks the other, so the heterozygote has a phenotype **in between** the two homozygotes. Red snapdragons (RR) crossed with white (WW) give pink flowers (RW), because one red allele makes only enough pigment for pink.
+P: The alleles themselves are not blended or changed. Cross two pink plants and the original colours return: about **1 red : 2 pink : 1 white**.
+DNEED: Genetic diagram of two pink snapdragons (RW × RW): gametes R and W from each parent, a Punnett square giving RR red, RW pink and WW white flowers in a 1:2:1 ratio
+P: **Tay-Sachs disease** shows incomplete dominance at the level of the enzyme. The gene codes for an enzyme, **hexosaminidase A**, that breaks down a fatty substance in nerve cells:
+- Two normal alleles: full enzyme activity.
+- Two faulty alleles: almost no enzyme, so the fatty substance builds up and destroys nerve cells; children with the disease usually die young.
+- One of each (a **carrier**): about **half** the normal enzyme activity, an intermediate level. This is still enough to keep nerve cells healthy, so carriers have no symptoms.
+DNEED: Bar chart of hexosaminidase A activity for the three Tay-Sachs genotypes: two normal alleles (full), carrier (about half), two faulty alleles (almost none)
+!: "Incomplete dominance means the alleles mix together." The alleles stay separate and are passed on unchanged; only the phenotype of the heterozygote is intermediate.
+M1@1: Two pink snapdragons (RW) are crossed. What ratio of offspring is expected? | 1 red : 2 pink : 1 white | All pink, like both parents | 3 red : 1 white | 1 red : 1 pink : 1 white | The cross gives RR, RW, RW and WW in a 1:2:1 ratio; with incomplete dominance each genotype has its own phenotype.
+K: In **incomplete dominance** the heterozygote is **intermediate** between the homozygotes (red × white snapdragons give pink). In **Tay-Sachs**, carriers make about **half** the normal enzyme, an intermediate level, but have no symptoms.
+H: Codominance and the ABO blood groups @2
+P: With **codominance**, **both** alleles are fully expressed in the heterozygote, side by side; neither is hidden and nothing is in between.
+P: The **ABO blood groups** are controlled by one gene with **three alleles**: I^A, I^B and I^O. I^A and I^B are **codominant** with each other, and both are **dominant** to I^O:
+- I^A I^A or I^A I^O: **group A** (antigen A on red blood cells)
+- I^B I^B or I^B I^O: **group B** (antigen B)
+- I^A I^B: **group AB** (both antigens A and B, because both alleles are expressed)
+- I^O I^O: **group O** (neither antigen)
+DNEED: Four red blood cells for groups A, B, AB and O, showing antigen A, antigen B, both, or neither on the surface, with the possible genotypes written under each
+P: Genetic diagrams work as usual. A parent with genotype I^A I^O and a parent with I^B I^O can have children of **all four** groups, each with a probability of **1 in 4**: I^A I^B (AB), I^A I^O (A), I^B I^O (B) and I^O I^O (O).
+!: "Group AB blood is a blend of A and B." Red blood cells in group AB carry both antigen A and antigen B, fully; that is codominance, not blending.
+M2@2: Why is blood group AB an example of codominance? | Both the A and B alleles are fully expressed, so both antigens are made | The A allele is dominant to the B allele | The B allele is recessive to the O allele | The red blood cells carry an antigen halfway between A and B | In a person with I^A I^B, each allele produces its own antigen, so both A and B antigens are on the red blood cells.
+MATCH3@2: Match each genotype to its blood group. | I^A I^O = Group A ; I^B I^B = Group B ; I^A I^B = Group AB ; I^O I^O = Group O | I^A and I^B are codominant, and both are dominant to I^O, which only shows when there is no I^A or I^B allele.
+MS3@2: Which genotypes give blood group A? | I^A I^A ; I^A I^O | I^A I^B ; I^B I^O ; I^O I^O | I^A is dominant to I^O, so both I^A I^A and I^A I^O give group A. I^A I^B gives group AB, I^B I^O gives group B, and I^O I^O gives group O.
+SA3@2: A father has blood group O and a mother has blood group AB. Which blood groups could their children have? Explain your answer. | The father must be I^O I^O, so every child gets I^O from him. The mother is I^A I^B, so each child gets either I^A or I^B from her. Children will be I^A I^O (group A) or I^B I^O (group B), in a 1:1 ratio; none can be group O or AB. | Father I^O I^O and mother I^A I^B ; Children group A or group B (1:1), not O or AB
+K: In **codominance** both alleles are **fully expressed**. ABO blood groups: **I^A** and **I^B** are codominant, both dominant to **I^O**; I^A I^B gives **group AB**, with both antigens.
+EXAM2#biology-u15-225-e1@1: Explain what is meant by incomplete dominance. | 2 | In incomplete dominance neither allele completely masks the other. A heterozygote therefore has a phenotype that is intermediate between the phenotypes of the two homozygotes, for example pink flowers from a red and white snapdragon cross. | Neither allele is fully dominant / masks the other ; Heterozygote has an intermediate phenotype | Saying the alleles blend permanently ; Saying both phenotypes appear fully (codominance) ; Giving an example with no explanation |  | One mark for the alleles, one for the heterozygote phenotype. An example alone earns no marks.
+EXAM3#biology-u15-225-e2@1: Explain why Tay-Sachs carriers, who have about half the normal activity of the enzyme hexosaminidase A but no symptoms, are an example of incomplete dominance. | 3 | A carrier is heterozygous, with one normal and one faulty allele. The enzyme activity is intermediate between that of a person with two normal alleles (full activity) and a person with two faulty alleles (almost none). So neither allele fully masks the other at the level of the enzyme, although half the activity is enough to prevent symptoms. | Carrier is heterozygous ; Enzyme activity intermediate between the two homozygotes ; Neither allele fully dominant at enzyme level (although no symptoms) | Saying carriers have the disease ; Calling it codominance ; Saying carriers have no enzyme |  | The key point is "intermediate". An answer that says the faulty allele is simply recessive earns at most one mark.
+EXAM4#biology-u15-225-e3@2: A man with blood group A and a woman with blood group B have a child with blood group O. Use a genetic diagram to work out the parents' genotypes and the probability that their next child has blood group AB. | 4 | The child is I^O I^O, so it received an I^O allele from each parent. The father must be I^A I^O and the mother I^B I^O. Father's gametes: I^A or I^O; mother's gametes: I^B or I^O. Offspring: I^A I^B (AB), I^A I^O (A), I^B I^O (B), I^O I^O (O). The probability of group AB is 1 in 4 (0.25 or 25%). | Child is I^O I^O, so each parent carries I^O ; Father I^A I^O and mother I^B I^O ; Correct gametes and offspring genotypes in a diagram ; Probability of AB = 1/4 / 25% | Giving the parents homozygous genotypes ; Treating I^O as dominant ; Giving the ratio without a diagram |  | One mark each for the reasoning about the child, the parents' genotypes, a correct diagram, and the probability. Allow other clear notations for the alleles.
+EV: established | In incomplete dominance the heterozygote has an intermediate phenotype; in codominance both alleles are expressed in the heterozygote, as in the AB blood group.
+EV: established | Tay-Sachs carriers have roughly half the normal hexosaminidase A activity, which is sufficient to prevent disease; the disease itself is inherited as an autosomal recessive condition at the level of symptoms.
+T: Incomplete dominance | When neither allele fully masks the other, so the heterozygote has an intermediate phenotype
+T: Codominance | When both alleles are fully expressed in the heterozygote
+T: Multiple alleles | Three or more alleles of the same gene in a population, such as I^A, I^B and I^O
+T: Carrier | A heterozygous person who has one faulty allele but no symptoms
+Q: What is incomplete dominance? | Neither allele fully masks the other, so the heterozygote has an intermediate phenotype.
+Q: What is codominance? | Both alleles are fully expressed in the heterozygote.
+Q: Which genotype gives blood group AB? | I^A I^B.
+Q: Why are Tay-Sachs carriers an example of incomplete dominance? | They have an intermediate (about half) level of the enzyme.
+SUM: In incomplete dominance the heterozygote has an intermediate phenotype; the alleles themselves stay separate.
+SUM: Tay-Sachs carriers have about half the normal enzyme activity: intermediate, but without symptoms.
+SUM: In codominance both alleles are fully expressed; I^A and I^B are codominant and both are dominant to I^O.
+SRC: WJEC, GCSE Biology specification | standard | 2026-12-06 | https://www.wjec.co.uk/qualifications/biology-gcse/
+SRC: OpenStax, Biology 2e, section 12.3 "Laws of Inheritance": incomplete dominance, codominance and multiple alleles, including the ABO blood groups | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance
+
+## The bell jar model of breathing
+TIER: AI-checked
+S: You can't see your lungs working, so biologists use a simple model to show how breathing moves air. This lesson covers how the bell jar model shows breathing in and breathing out, how its parts match the real chest, and where the model falls short.
+LV: GCSE · Foundation and Higher
+O: Describe how the bell jar model shows inspiration and expiration, and which body part each part of the model represents
+O: Explain the limitations of the bell jar model
+REQ: wjec-gcse-biology:1.2.12 @1,2
+PRE: Diffusion and exchange surfaces
+H: How the bell jar model works @1
+HOOK: Pull down the rubber sheet at the bottom of a glass jar, and two balloons inside it blow up, although nobody has blown into them. Where is the air coming from?
+P: In the **bell jar model**, each part stands for part of the chest:
+- the **glass bell jar** represents the **ribcage** and the wall of the chest
+- the **rubber sheet** at the bottom represents the **diaphragm**
+- the **balloons** represent the **lungs**
+- the **Y-shaped tube** represents the **trachea** and the two **bronchi**
+- the air space inside the jar, around the balloons, represents the **pleural cavity**.
+P: **Inspiration (breathing in):** the rubber sheet is pulled **down**. The volume inside the jar **increases**, so the pressure inside it **falls** below the pressure of the air outside. Air is pushed in through the tube, and the balloons **inflate**.
+P: **Expiration (breathing out):** the rubber sheet is released or pushed **up**. The volume inside the jar **decreases**, the pressure **rises** above outside air pressure, and air is pushed out, so the balloons **deflate**.
+P: This matches the real chest: when the diaphragm contracts and flattens, the volume of the thorax increases, the pressure falls, and air flows into the lungs.
+DNEED: The bell jar model in two states side by side: rubber sheet pulled down with balloons inflated (inspiration), and sheet pushed up with balloons deflated (expiration), each part labelled with the body part it represents
+DNEED: The real thorax during inspiration: diaphragm contracting and flattening, ribs moving up and out, and arrows showing air flowing into the lungs
+!: "The balloons inflate and that pulls the sheet down." It is the other way round: pulling the sheet down lowers the pressure, and outside air then flows in and inflates the balloons. In the body, lungs don't suck air in on their own.
+M1@1: In the bell jar model, what happens to the pressure inside the jar when the rubber sheet is pulled down? | It falls, because the volume increases | It rises, because the volume increases | It falls, because the volume decreases | It stays the same | A larger volume means the same air is spread out, so the pressure falls below that outside, and air flows into the balloons.
+MATCH2@1: Match each part of the bell jar model to the part of the body it represents. | Rubber sheet = Diaphragm ; Balloons = Lungs ; Y-shaped tube = Trachea and bronchi ; Bell jar = Ribcage | The model maps each part of the chest onto a simple object, so the link between volume, pressure and air flow can be seen.
+K: Pulling the **rubber sheet** (diaphragm) **down** increases the volume and lowers the pressure in the jar (thorax), so air flows in and the **balloons** (lungs) inflate. Pushing it **up** reverses this.
+H: Limitations of the model @2
+P: A model is useful because it is simpler than the real thing, but that also means it leaves things out or gets them wrong. The bell jar model has several limitations:
+- **The ribcage can't move.** The glass is rigid, but in the body the **intercostal muscles** move the ribs **up and out** in breathing in, which also increases the volume of the thorax.
+- **The diaphragm is pulled, not contracted.** The real diaphragm is a **dome** of muscle that **contracts and flattens**; nothing pulls it from below.
+- **Breathing out isn't modelled properly.** Pushing the sheet up is different from the diaphragm relaxing and the lungs recoiling.
+- **The balloons aren't like lungs.** Lungs are spongy, made of millions of tiny **alveoli** with a huge surface area, not two hollow bags.
+- **The pleural cavity is far too large.** In the body it is a very thin, fluid-filled layer, so the lungs follow the movement of the chest wall closely.
+- **No gas exchange.** The model only shows air moving; nothing diffuses into blood.
+DNEED: Model and body side by side with each limitation marked: rigid jar against moving ribs, pulled sheet against dome-shaped muscle, hollow balloons against alveoli, large air space against thin pleural fluid
+!: "The bell jar model shows exactly how we breathe." It shows only the link between the diaphragm, volume, pressure and air flow; the ribs, alveoli and gas exchange are missing.
+M3@2: Which is a limitation of the bell jar model? | The glass jar can't move, but the real ribcage moves up and out | The balloons have a larger surface area than real lungs | The rubber sheet is a dome that contracts, like the real diaphragm | The model shows oxygen diffusing into the blood | Real ribs move when the intercostal muscles contract, which the rigid jar can't show. The other options are false: balloons have far less surface area than lungs, the sheet is pulled rather than contracting, and the model shows no gas exchange.
+MS3@2: Which features of real breathing are NOT shown by the bell jar model? | Movement of the ribs by the intercostal muscles ; Gas exchange in the alveoli ; The diaphragm contracting and flattening by itself | Air flowing in when pressure in the chest falls ; Lungs inflating as the volume of the chest increases ; Air flowing out when the volume of the chest decreases | The model does show the link between volume, pressure and air flow. It can't show the ribs moving, gas exchange, or the diaphragm contracting under its own power.
+SA3@2: Suggest how the bell jar model could be changed so that it also shows the role of the ribs in breathing in. | Replace the rigid glass jar with a container whose sides can move, such as one with hinged or flexible walls. Pulling the sides outwards would increase the volume inside, as the ribs moving up and out do, so the pressure would fall and the balloons would inflate. | Sides of the jar that can move outwards (flexible / hinged walls) ; Moving them out increases volume / lowers pressure, as the ribs do
+K: Limitations: the **jar is rigid** (no rib or intercostal movement), the **sheet is pulled** rather than contracting, **balloons** lack alveoli, the **pleural cavity** is too big, and there is **no gas exchange**.
+EXAM4#biology-u15-226-e1@1: Describe how the bell jar model shows inspiration. | 4 | The rubber sheet, representing the diaphragm, is pulled down. This increases the volume inside the bell jar, representing the thorax. The pressure inside the jar falls below atmospheric pressure. Air flows in through the Y-tube, representing the trachea and bronchi, so the balloons, representing the lungs, inflate. | Rubber sheet / diaphragm pulled down ; Volume inside jar / thorax increases ; Pressure falls below atmospheric / outside ; Air flows in, balloons / lungs inflate | Saying pressure increases ; Saying the balloons pull air in by themselves ; Describing expiration instead |  | The marks follow the sequence: movement, volume, pressure, air flow. A pressure change in the wrong direction loses that mark and the next.
+EXAM3#biology-u15-226-e2@2: Give three limitations of the bell jar model as a model of breathing. | 3 | The glass jar is rigid, so it can't show the ribs moving up and out when the intercostal muscles contract. The rubber sheet is pulled down, whereas the real diaphragm contracts and flattens from a dome shape. The balloons are not like lungs: they are hollow, with no alveoli, and the model shows no gas exchange. | Rigid jar: ribs / intercostal muscles not shown ; Sheet is pulled, real diaphragm contracts / is dome-shaped ; Balloons not like lungs / no alveoli / no gas exchange / pleural cavity too large | Listing parts of the model without saying what is wrong ; Saying the model is too small ; Repeating the same limitation in different words |  | One mark per different limitation. Each must compare the model with the real body.
+EXAM3#biology-u15-226-e3@1: Explain why air leaves the balloons when the rubber sheet is pushed up. | 3 | Pushing the sheet up decreases the volume inside the jar. This increases the pressure inside the jar above the pressure of the air outside. Air flows from high to low pressure, so it flows out of the balloons through the tube and the balloons deflate. | Volume inside the jar decreases ; Pressure rises above outside / atmospheric pressure ; Air flows from high to low pressure, out of the balloons | Saying volume increases ; Saying the balloons push the air out by themselves ; Not mentioning pressure |  | Three linked steps. Mentioning only volume and air flow, with no pressure change, earns one mark.
+EV: established | During inspiration the diaphragm contracts and flattens and the external intercostal muscles raise the ribs, increasing thoracic volume and lowering pressure so that air flows into the lungs.
+EV: established | The bell jar model represents the diaphragm, lungs and thorax, but cannot show rib movement, the alveolar structure of the lungs, the thin pleural cavity, or gas exchange.
+T: Inspiration | Breathing in: air moves into the lungs as the volume of the thorax increases and the pressure falls
+T: Expiration | Breathing out: air moves out of the lungs as the volume of the thorax decreases and the pressure rises
+T: Diaphragm | A dome-shaped sheet of muscle below the lungs that contracts and flattens during breathing in
+T: Intercostal muscles | Muscles between the ribs that move the ribcage during breathing
+Q: What does the rubber sheet represent in the bell jar model? | The diaphragm.
+Q: What happens to pressure in the jar when the sheet is pulled down? | It falls, because the volume increases, so air flows into the balloons.
+Q: Give two limitations of the bell jar model. | The rigid jar can't show the ribs moving; the balloons have no alveoli and there is no gas exchange.
+SUM: In the bell jar model the jar is the thorax, the rubber sheet the diaphragm, the balloons the lungs and the Y-tube the trachea and bronchi.
+SUM: Pulling the sheet down increases volume and lowers pressure, so air flows in; pushing it up does the reverse.
+SUM: Limitations include a rigid ribcage, a pulled diaphragm, balloons with no alveoli, a large pleural space and no gas exchange.
+SRC: WJEC, GCSE Biology specification | standard | 2026-12-06 | https://www.wjec.co.uk/qualifications/biology-gcse/
+SRC: OpenStax, Anatomy and Physiology 2e, section 22.3 "The Process of Breathing": pressure and volume changes, diaphragm and intercostal muscles | secondary | 2026-12-06 | https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing
+
+## Heavy metals in food chains
+TIER: AI-checked
+S: Some poisons don't break down once they are released, and they don't stay where they were dumped. This lesson covers how heavy metals such as mercury and lead get into food chains, why they build up in animals, and why top predators, including humans, can end up with dangerous amounts.
+LV: GCSE · Foundation and Higher
+O: Explain how heavy metals from industry and pesticides enter food chains and build up in animals' bodies
+O: Explain why heavy metals can reach toxic levels in top predators, and describe their effects, using Minamata as an example
+REQ: wjec-gcse-biology:1.6.18 @1,2
+PRE: Diffusion and exchange surfaces
+H: How heavy metals build up @1
+HOOK: Pregnant women in the UK are advised not to eat shark or swordfish, but tinned sardines are fine. Both are fish from the sea. Why the difference?
+P: **Heavy metals** such as **mercury**, **lead** and **cadmium** can be released in waste from factories and mines, and some older **pesticides** and fungicides contained them. They get washed into rivers and the sea, or settle in the soil.
+P: Once there, they enter **food chains**. Producers, such as algae and plants, take them in from water or soil. Animals that eat the producers take them in with their food, and so on up the chain.
+DNEED: Route of heavy metals into a food chain: factory waste and pesticides, washed into a river and the sea or onto soil, taken in by producers, then passed to consumers
+P: Heavy metals cause a problem because the body **can't break them down** and **excretes them only very slowly**. So they are stored, often in fat or other tissues, and build up over the animal's life. This is **bioaccumulation**.
+P: The concentration also rises at **each trophic level**. A consumer eats a large number of the organisms below it over its lifetime, and keeps most of the metal from all of them. So the concentration in a small fish is higher than in the plankton it eats, and higher again in the large fish that eat many small fish. This increase up the chain is called **biomagnification**.
+DNEED: Aquatic food chain (plankton, small fish, large fish, fish-eating bird) with dots in each organism showing the mercury concentration rising at each trophic level
+!: "If the amount of metal in the water is tiny, it can't be harmful." Even a very low concentration in water can be multiplied many times on its way up a food chain.
+M1@1: Why does the concentration of mercury increase at each trophic level? | Each consumer eats many organisms and stores most of their mercury | Mercury is made by the bodies of predators | Predators drink more water than their prey | Mercury breaks down into more toxic substances in each animal | Because mercury is stored rather than broken down or excreted, a consumer keeps most of the mercury from all the prey it eats, so its concentration is higher.
+MS2@1: Which properties make a substance likely to build up along a food chain? | It isn't broken down in the body ; It is excreted only very slowly ; It is stored in the body's tissues | It is quickly excreted in urine ; It is broken down by liver enzymes ; It is only ever found in plants | A substance builds up when it is taken in faster than it is removed: it isn't broken down, it is excreted slowly, and it stays stored in tissues.
+K: **Heavy metals** (mercury, lead, cadmium) from industrial waste and some pesticides enter food chains. They **can't be broken down** and are excreted slowly, so they **accumulate** in tissues; concentration rises at **each trophic level**.
+H: Effects on top predators @2
+P: **Top predators**, at the end of long food chains, end up with the highest concentrations, sometimes high enough to be **toxic**. Large, long-lived predatory fish such as shark and swordfish contain more mercury than small fish such as sardines, which is why some groups are advised to limit eating them.
+P: Heavy metals mostly harm the **nervous system** and the **kidneys**. Mercury can cause numbness, trembling, poor coordination and damage to the developing brain of an unborn baby. Lead can damage the brain, especially in children.
+P: The clearest example is **Minamata disease**. In the 1950s, a factory at Minamata in Japan released waste containing mercury compounds into the bay. The mercury built up in fish and shellfish, and people who ate a lot of seafood, as well as cats and birds, developed severe nerve damage; many died, and babies were born with brain damage. Since then, laws have limited the release of heavy metals, and many mercury-containing pesticides have been banned.
+DNEED: Sketch of Minamata Bay: factory outflow into the bay, mercury passing into shellfish and fish, which are eaten by local people, cats and birds
+!: "The fish poisoned people because the water itself was toxic to drink." The concentration in the water was low; it was the build-up through the food chain that made the seafood dangerous.
+M2@2: Why do top predators usually have the highest concentrations of heavy metals? | Metal has built up at every level below them | They always live in the most polluted water, near factories | They make heavy metals in their own liver as they grow older | They excrete heavy metals faster than any other animals do | The concentration increases at each trophic level, so animals at the top, which eat many already-contaminated animals, end up with the most.
+M3@2: Which parts of the body do heavy metals such as mercury and lead mostly damage? | The nerves and kidneys | The skin and hair | The lungs and trachea | The bones and teeth | Heavy metals mostly harm the nervous system, including a developing baby's brain, and the kidneys.
+SA3@2: Explain why people who ate a lot of fish at Minamata were poisoned, although the concentration of mercury in the bay's water was low. | Mercury from factory waste was taken in by organisms at the bottom of the food chain. It couldn't be broken down or excreted quickly, so it accumulated in their bodies, and each animal that ate many of them stored even more. By the time it reached large fish and shellfish, the concentration was high, so people who ate a lot of them took in a toxic dose. | Mercury accumulates / not broken down or excreted ; Concentration increases at each trophic level, so fish eaten by people had high levels
+K: **Top predators** have the highest concentrations and can reach **toxic** levels, damaging the **nervous system** and **kidneys**. At **Minamata**, mercury from factory waste built up in seafood and caused severe nerve damage in people who ate it.
+EXAM3#biology-u15-228-e1@1: Explain how a heavy metal released in factory waste can end up in the body of a fish-eating bird. | 3 | The metal is washed into water, where it is taken in by producers such as algae. Small animals eat the algae, small fish eat the animals, and the bird eats the fish, so the metal passes along the food chain. Because it can't be broken down and is excreted only slowly, it is stored in each organism's tissues and the concentration builds up at each level. | Metal taken in by producers / algae from water ; Passed along the food chain through feeding ; Not broken down or excreted, so accumulates / concentration rises at each level | Saying the bird drinks the polluted water as the main route ; Saying the metal is digested ; Naming a food chain with no mention of accumulation |  | The third mark needs the idea that the metal is stored and its concentration increases, not just that it is passed on.
+EXAM2#biology-u15-228-e2@2: Suggest why pregnant women are advised to avoid eating large predatory fish such as swordfish. | 2 | Large predatory fish are at the top of long food chains, so mercury has built up in them to high concentrations. Mercury can damage the developing nervous system of an unborn baby. | Large predatory fish have high mercury concentration (top of the food chain) ; Mercury harms the developing nervous system / brain of the baby | Saying swordfish produce mercury ; Saying the fish carry an infection ; Giving only "it is harmful" with no reason |  | One mark for why the fish contain more mercury and one for the harm.
+EXAM4#biology-u15-228-e3@2: Describe what happened at Minamata in Japan and explain what it shows about heavy metals in food chains. | 4 | A factory released waste containing mercury compounds into Minamata Bay. The mercury entered the marine food chain and built up in fish and shellfish. People and animals that ate a lot of seafood developed severe nerve damage, and some died. It shows that a heavy metal released in small amounts can accumulate up a food chain until it reaches toxic levels in top consumers, including humans. | Factory released mercury waste into the bay ; Mercury accumulated in fish / shellfish ; People eating seafood suffered nerve damage / death ; Shows bioaccumulation up the food chain to toxic levels | Saying people drank contaminated water ; Saying the disease was infectious ; Describing the event with no link to food chains |  | Three marks for the events and one for the lesson it teaches. The final mark needs accumulation up the food chain, not just "pollution is bad".
+EV: established | Mercury and other heavy metals are persistent, are excreted slowly and accumulate in organisms; methylmercury biomagnifies in aquatic food chains, reaching the highest levels in large predatory fish.
+EV: established | Minamata disease was caused by methylmercury in industrial wastewater released into Minamata Bay, Japan, which accumulated in fish and shellfish eaten by local people, causing severe neurological damage.
+T: Heavy metal | A metal such as mercury, lead or cadmium that is toxic even at low concentrations
+T: Bioaccumulation | The build-up of a substance in an organism's body over time, because it is taken in faster than it is broken down or excreted
+T: Biomagnification | The increase in concentration of a substance at each trophic level of a food chain
+Q: Why do heavy metals build up in animals? | They can't be broken down and are excreted only slowly, so they are stored in tissues.
+Q: Which organisms in a food chain have the highest concentration of heavy metals? | The top predators.
+Q: What caused Minamata disease? | Mercury from factory waste that built up in fish and shellfish eaten by people.
+SUM: Heavy metals from industrial waste and some pesticides enter food chains through producers.
+SUM: They can't be broken down and are excreted slowly, so they accumulate and their concentration rises at each trophic level.
+SUM: Top predators can reach toxic levels, damaging the nervous system and kidneys, as at Minamata.
+SRC: Cambridge, IGCSE Biology (0610) syllabus | standard | 2026-12-06 | https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-biology-0610/
+SRC: World Health Organization, "Mercury and health": methylmercury bioaccumulates in fish and shellfish; Minamata disease; effects on the nervous system and the developing brain | guidance | 2026-12-06 | https://www.who.int/news-room/fact-sheets/detail/mercury-and-health
+SRC: NHS, "Foods to avoid in pregnancy": advice to avoid shark, swordfish and marlin because of mercury | guidance | 2026-12-06 | https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/
+
 ## Eukaryotes and prokaryotes
 TIER: AI-checked
 S: Every living thing is built from cells, and cells come in two basic designs. Eukaryotic cells, such as plant and animal cells, keep their DNA inside a nucleus; prokaryotic cells, such as bacteria, have no nucleus and are far smaller. Telling the two apart, and getting a feel for just how small cells are, underpins the rest of cell biology.
@@ -545,6 +1387,7 @@ LV: GCSE · Foundation and Higher (biology only)
 O: Describe how bacteria multiply, and calculate how many bacteria there will be after a given time
 O: Describe how to grow bacteria, and how aseptic technique keeps a culture free of contamination, explaining why each step is done
 O: Calculate the area of a colony or of a clear zone around it, and use it to compare antibiotics or disinfectants
+O: Explain how temperature affects bacterial growth and how this is used to keep food safe, and describe how resazurin dye can show growth
 REQ: aqa-gcse-biology:4.1.1.6.a @1
 REQ: aqa-gcse-biology:4.1.1.6.g @1
 REQ: aqa-gcse-biology:4.1.1.6.h @1
@@ -553,6 +1396,8 @@ REQ: aqa-gcse-biology:4.1.1.6.c @2,3
 REQ: aqa-gcse-biology:4.1.1.6.d @2
 REQ: aqa-gcse-biology:4.1.1.6.e @2
 REQ: aqa-gcse-biology:4.1.1.6.f @3
+REQ: wjec-gcse-biology:2.7.7 @4
+REQ: pearson-gcse-biology-1bi0:topic-5.24 @4
 PRE: Eukaryotes and prokaryotes
 H: How bacteria multiply @1
 HOOK: A single bacterium lands on some food left out in a warm kitchen. If it splits in two every 20 minutes, how many bacteria will there be after 8 hours: about a hundred, a thousand, or more than a million?
@@ -611,6 +1456,18 @@ X: Two disinfectants are tested. Disinfectant A gives a clear zone with a radius
 NUM2@3: The clear zone around an antiseptic disc has a diameter of 18 mm. Calculate its area in mm², to the nearest whole number. | 254 | 1 | mm² | Radius = 18 ÷ 2 = 9 mm. Area = π × 9². Taking π as 3.1416: area = 3.1416 × 81 = 254.47 mm², which rounds to 254 mm².
 M4@3: Why must the bacteria used to test antibiotics come from an uncontaminated culture? | Other microbes would also grow and spoil the results | Contaminated cultures grow too slowly to be measured | Antibiotics only work on bacteria from pure cultures | The clear zones would always be the same size | If other microorganisms were present, they could grow in the clear zone or be killed by the antibiotic as well, so you couldn't tell how the antibiotic affects the bacteria being tested. Some contaminants could also be harmful.
 K: Clear zone area = **πr²**, using the **radius** (half the diameter). A bigger clear zone usually means a more effective antibiotic or disinfectant.
+H: Temperature, food storage and resazurin @4
+P: Bacteria grow faster as they warm up, because their enzymes work faster, up to an **optimum** temperature. Many bacteria that cause food poisoning grow best near body temperature, about 37 °C. Above the optimum their enzymes **denature** and growth stops; high enough temperatures kill them.
+- **Fridge (0–5 °C):** cold slows bacterial enzymes, so bacteria multiply very slowly. They are not killed, so chilled food still goes off in time.
+- **Freezer (about −18 °C):** growth stops, but many bacteria survive and start again when the food thaws.
+- **Cooking, pasteurising and canning:** heat kills most bacteria. Cooked food should be cooled fast, because the band from about 5 °C to 63 °C lets surviving bacteria multiply quickly.
+P: To compare growth at different temperatures, you can use **resazurin**, a blue dye. Actively respiring microbes change it to pink and then to colourless, so the faster the colour change, the faster the microbes are growing and respiring. Set up tubes of the same culture with a set volume of dye, keep each at a different temperature, and time how long each takes to reach a chosen colour, judged against a colour standard.
+X: Tube A turns pink in 40 minutes at 20 °C; tube B turns pink in 10 minutes at 35 °C. Compare the rates.
+> Rate = 1 ÷ time. Tube A: 1 ÷ 40 = 0.025 min^{-1}. Tube B: 1 ÷ 10 = 0.1 min^{-1}.
+> 0.1 ÷ 0.025 = 4, so the microbes at 35 °C were respiring about 4 times as fast.
+!: "Putting food in the fridge kills the bacteria." Cold only slows them down; they start multiplying again once the food warms up.
+M2@4: Why does chilled food keep for longer than food left in a warm kitchen? | Cold slows bacterial enzymes, so bacteria divide more slowly | Cold temperatures kill all the bacteria in the food | Bacteria cannot reproduce at all below about 20 °C | Cold air removes the nutrients that bacteria need to grow | Cooling slows enzyme reactions, so bacteria divide less often. They survive, which is why chilled food still goes off eventually.
+K: Bacteria grow faster as temperature rises to an **optimum**, then their enzymes **denature**. Fridges and freezers slow or stop growth; heating kills bacteria. **Resazurin** changes from blue to pink to colourless faster when microbes respire faster.
 EXAM3#biology-u15-06-e1@2: Describe how to prepare an uncontaminated culture of bacteria on an agar plate, using aseptic technique. | 4 | Sterilise the Petri dish and agar before use. Pass the inoculating loop through a flame until red hot, let it cool, then use it to transfer the bacteria. Lift the lid of the dish only a little while spreading the bacteria. Secure the lid with a few strips of tape, and store the dish upside down at 25 °C. | Sterilise the Petri dish and agar (before use) ; Pass the inoculating loop through a flame (red hot), then let it cool ; Lift the lid only a little (to spread the bacteria) ; Tape the lid at a few points and store upside down at 25 °C | Saying the lid should be sealed all the way round ; Saying the plate should be incubated at 37 °C ; Listing steps in an order that wouldn't work, such as flaming the loop after using it |  | A describe question wants the steps in a sensible order. One mark each for sterilising, flaming the loop, keeping the lid nearly closed and taping and storing the dish properly. The two classic errors are 37 °C and sealing the lid all round.
 EXAM3#biology-u15-06-e2@2: Explain why cultures of bacteria in school laboratories are incubated at 25 °C. | 2 | Bacteria that cause disease in humans (pathogens) grow best at around 37 °C, body temperature. At 25 °C they are much less likely to grow, so the culture is safer to handle. | Human pathogens grow best at about 37 °C (body temperature) ; → So at 25 °C harmful bacteria are less likely to grow | Saying bacteria can't grow at 37 °C ; Saying 25 °C is the temperature at which bacteria grow fastest ; Saying only "for safety" with no reason |  | Two marks for a linked explanation: the fact that pathogens grow best near body temperature, then the link to why a lower temperature is safer. "It is safer" alone earns nothing; say why.
 EXAM2#biology-u15-06-e3@1: Calculate how many bacteria there will be after 3 hours in a culture that starts with 1000 bacteria, if the mean division time is 30 minutes. Give your answer in standard form. | 3 | Number of divisions = 180 minutes ÷ 30 minutes = 6 divisions. Number of bacteria = 1000 × 2^6 = 1000 × 64 = 64000. In standard form, this is 6.4 × 10^4 bacteria. | Number of divisions = 180 ÷ 30 = 6 divisions ; Number of bacteria = 1000 × 2^6 = 64000 ; Standard form: 6.4 × 10^4 bacteria | Using 3 divisions, from 3 hours, without converting to minutes ; Multiplying by 6 instead of doubling 6 times ; Writing 64 × 10^3, which isn't standard form |  | Calculate questions reward each stage of the working. Convert the hours to minutes before dividing, double six times (2^6), and give standard form as one digit before the decimal point.
@@ -625,6 +1482,7 @@ T: Colony | A visible spot on agar made of millions of bacteria that have multip
 T: Aseptic technique | Ways of working that stop unwanted microorganisms contaminating a culture
 T: Inoculating loop | A wire loop used to transfer microorganisms onto agar or into broth
 T: Clear zone | An area around a disc of antibiotic or disinfectant where bacteria have not grown
+T: Resazurin | A blue dye that respiring microbes change to pink and then colourless, used to compare rates of microbial growth
 Q: How do bacteria reproduce? | By binary fission: one cell splits into two identical cells.
 Q: How often can bacteria divide in good conditions? | As often as about once every 20 minutes, with enough nutrients and a suitable temperature.
 Q: How do you calculate the number of bacteria after a given time? | Divide the time by the mean division time to get the number of divisions; then multiply the starting number by 2 to the power of that number.
@@ -633,12 +1491,14 @@ Q: Why is the inoculating loop flamed? | To kill microorganisms on it, so it doe
 Q: Why is the lid taped at a few points, but not sealed? | To stop it coming off and microbes getting in, while letting oxygen in so harmful bacteria that grow without oxygen don't grow.
 Q: Why are cultures incubated at 25 °C in school? | Human pathogens grow best at about 37 °C, so at 25 °C harmful bacteria are much less likely to grow.
 Q: A clear zone has a diameter of 10 mm. What is its area? | r = 5 mm; area = π × 5² = 78.5 mm².
+Q: Why does freezing keep food safe but not sterile? | Freezing stops bacteria multiplying, but many survive and start growing again when the food thaws.
 SUM: Bacteria multiply by binary fission, doubling in number each time, as often as every 20 minutes in good conditions.
 SUM: Number of bacteria = starting number × 2^{number of divisions}, where the number of divisions is the time divided by the mean division time.
 SUM: Bacteria are grown in nutrient broth or as colonies on agar plates; investigations need uncontaminated cultures.
 SUM: Aseptic technique: sterilise dishes, media and loops; lift the lid only a little; tape the lid at a few points; store upside down.
 SUM: School cultures are incubated at 25 °C, because human pathogens grow best near 37 °C.
 SUM: The area of a colony or clear zone is πr², using the radius; a bigger clear zone usually means a more effective substance.
+SUM: Temperature controls bacterial growth through enzymes: cold slows it, heat kills, and resazurin's colour change times how fast microbes are respiring.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.1.1.6 "Culturing microorganisms (biology only)" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Microbiology, section 9.1 "How Microbes Grow": binary fission; E. coli can double in as little as 20 minutes in optimal laboratory conditions; number of cells after n generations | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow
 SRC: OpenStax, Microbiology, section 9.4 "Temperature and Microbial Growth": human pathogens are mesophiles, growing best near body temperature | secondary | 2026-12-06 | https://openstax.org/books/microbiology/pages/9-4-temperature-and-microbial-growth
@@ -1557,12 +2417,14 @@ LV: GCSE · Foundation and Higher
 O: Describe how cells are organised into tissues, organs, organ systems and organisms
 O: Describe how the organs of the digestive system work together to digest food and absorb it into the blood
 O: Describe how body cells take in and use the nutrients absorbed from the gut (assimilation)
+O: Describe egestion, and the roles of the rectum and anus
 REQ: aqa-gcse-biology:4.2.1.a @1
 REQ: aqa-gcse-biology:4.2.1.b @1
 REQ: aqa-gcse-biology:4.2.1.c @1
 REQ: aqa-gcse-biology:4.2.1.d @1
 REQ: aqa-gcse-biology:4.2.2.1.a @2
 REQ: aqa-gcse-biology:4.2.2.1.i @2
+REQ: cambridge-o-level-biology-5090:8.2.10 @4
 PRE: Cell specialisation
 H: Levels of organisation @1
 HOOK: Your stomach, your heart and a leaf are all very different, but each is made of the same kind of building block. What is it, and how do you get from that to a whole organ?
@@ -1602,6 +2464,16 @@ D: bio-gcse-digestion-absorption
 !: "Absorption and assimilation mean the same thing." Absorption is nutrients moving from the gut into the blood. Assimilation comes afterwards: body cells taking those nutrients in and using them.
 M1@3: Which of these is an example of assimilation? | A muscle cell using amino acids to build new protein | Glucose passing through the villi into the blood | Amylase breaking starch into sugars | Water being absorbed in the large intestine | Assimilation is cells taking in nutrients and using them. Passing through the villi is absorption, and amylase breaking down starch is digestion.
 K: **Assimilation** is body cells taking in the absorbed nutrients and using them: glucose for **respiration**, amino acids to build **proteins**, fatty acids and glycerol to make **lipids**.
+H: Egestion @4
+P: Not everything you eat can be digested. Plant fibre, for example, passes through the small intestine without being broken down. In the **large intestine**, most of the water is absorbed from this leftover material, leaving semi-solid **faeces**, which also contain dead cells from the gut lining and bacteria.
+P: The last part of the system gets rid of the faeces:
+- The **rectum** stores faeces until it is a convenient time to release them.
+- The **anus** is the opening at the end of the gut. Rings of muscle called **sphincters** keep it closed, and relax to let faeces out.
+P: Releasing undigested food from the body through the anus is called **egestion**. It is different from **excretion**, which removes waste substances made by the body's own cell reactions, such as carbon dioxide and urea. Undigested fibre was never part of the body's cells, so getting rid of it is egestion, not excretion.
+D: bio-gcse-digestive-system
+!: "Egestion and excretion mean the same thing." Excretion removes waste made by the body's own metabolism; egestion removes food that was never digested or absorbed.
+M1@4: What is the role of the rectum? | It stores faeces until they are released | It digests fibre | It absorbs amino acids into the blood | It makes bile | The rectum holds faeces until they leave through the anus; digestion and most absorption happen earlier in the gut.
+K: The large intestine absorbs water, leaving **faeces**. The **rectum** stores faeces and the **anus**, controlled by **sphincter** muscles, releases them: this is **egestion**, removal of undigested food, which is not the same as **excretion**.
 EXAM3#biology-u15-13-e1@1: Describe the difference between a tissue, an organ and an organ system, using an example of each. | 3 | A tissue is a group of cells, similar in structure and function,, such as muscle tissue. An organ is made of several tissues working together to do a particular job, such as the stomach. An organ system is a group of organs working together, such as the digestive system. | Tissue: group of similar cells, e.g. muscle tissue ; Organ: several tissues working together, e.g. stomach ; Organ system: several organs working together, e.g. the digestive system | Calling a tissue a group of different cells ; Giving the stomach as an organ system ; Giving definitions with no examples |  | One mark for each level, defined with a correct example. The commonest slip is to swap organ and organ system.
 EXAM2#biology-u15-13-e2@2: Explain why starch must be digested before it can be absorbed into the blood. | 2 | Starch molecules are large and insoluble, so they can't pass through the wall of the small intestine into the blood. Enzymes break starch down into small soluble sugar molecules, which can be absorbed. | Starch is a large / insoluble molecule (can't be absorbed) ; → Enzymes break it into small soluble sugars that can be absorbed | Saying starch is digested so it can give energy, with no mention of size or solubility ; Saying starch is absorbed in the large intestine ; Saying starch is broken down into amino acids |  | Two linked marks: the problem (large, insoluble) and the solution (small, soluble products that can be absorbed).
 EV: established | Similar cells form tissues; tissues form organs with distinct functions; organs work together as organ systems, which make up the organism.
@@ -1612,6 +2484,9 @@ T: Organ system | A group of organs working together, such as the digestive syst
 T: Digestion | Breaking large insoluble food molecules down into small soluble ones
 T: Absorption | Small soluble molecules passing from the gut into the blood
 T: Assimilation | Body cells taking in absorbed nutrients and using them, for example to build proteins
+T: Egestion | Passing out food that was never digested, in the form of faeces, through the anus
+T: Faeces | Semi-solid waste made of undigested food, water, dead cells and bacteria
+T: Rectum | The last part of the large intestine, which stores faeces
 Q: What is a tissue? | A group of cells, similar in structure and function,.
 Q: What is an organ? | Several tissues working together to do a particular job.
 Q: What is an organ system? | A group of organs working together, such as the digestive system.
@@ -1619,11 +2494,13 @@ Q: What do digestive enzymes do? | Break large insoluble food molecules into sma
 Q: Where are most products of digestion absorbed? | The small intestine.
 Q: What does the large intestine mainly absorb? | Water.
 Q: What is assimilation? | Body cells taking in nutrients from the blood and using them, for example to build new proteins.
+Q: What is egestion? | Passing out food that was never digested, as faeces, through the anus.
 SUM: Cells form tissues, tissues form organs, organs form organ systems, and organ systems make up the organism.
 SUM: The digestive system is an organ system: its organs cooperate to digest food and absorb the products.
 SUM: Enzymes break large insoluble molecules into small soluble ones, absorbed into the blood in the small intestine.
 SUM: Food passes through the mouth, oesophagus, stomach, small intestine and large intestine; the pancreas and liver add enzymes and bile.
 SUM: After absorption, cells assimilate nutrients: glucose is respired, amino acids are built into proteins and fatty acids into lipids.
+SUM: The rectum stores faeces and the anus releases them in egestion, which is different from excretion.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.2.1 "Principles of organisation" and 4.2.2.1 "The human digestive system" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 1.2 "Themes and Concepts of Biology": cells form tissues, tissues form organs, organs work together as organ systems | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/1-2-themes-and-concepts-of-biology
 SRC: OpenStax, Biology 2e, section 34.1 "Digestive Systems": mouth, oesophagus, stomach, small intestine (enzymes from the liver, small intestine and pancreas; villi) and large intestine (water absorbed) | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-1-digestive-systems
@@ -2547,6 +3424,123 @@ SRC: NHS, "Alcohol-related liver disease (ARLD)": the liver is damaged by drinki
 SRC: NHS, "Foetal alcohol spectrum disorder": alcohol drunk in pregnancy can damage the baby's brain and body | guidance | 2026-12-06 | https://www.nhs.uk/conditions/foetal-alcohol-spectrum-disorder/
 SRC: NHS, "Stop smoking in pregnancy": smoking in pregnancy reduces the oxygen the baby gets and raises the risk of premature birth and low birth weight | guidance | 2026-12-06 | https://www.nhs.uk/pregnancy/keeping-well/stop-smoking/
 SRC: NHS, "Type 2 diabetes": being overweight or obese raises the risk | guidance | 2026-12-06 | https://www.nhs.uk/conditions/type-2-diabetes/
+
+## Hypertension, COPD and digestive disorders
+TIER: AI-checked
+S: Some long-term conditions affect millions of people, and their effects reach far beyond the patient. This lesson covers the symptoms of hypertension and of chronic obstructive pulmonary disease (COPD), two common disorders of the digestive system, and the impacts these conditions have on individuals, their families and society.
+LV: A level
+O: Describe the main symptoms of hypertension and of respiratory disorders such as COPD
+O: Describe two disorders of the digestive system, and explain the impacts of long-term disorders on the individual, the family and society
+REQ: aqa-gcse-biology:4.2.2.1.a @2
+REQ: ocr-cambridge-advanced-national-human-biology-h049:1.2.1.6 @1
+REQ: ocr-cambridge-advanced-national-human-biology-h049:1.2.1.8 @1,2
+PRE: Measuring and monitoring health
+H: Hypertension and COPD @1
+HOOK: Doctors call high blood pressure a "silent killer". How can something so dangerous go unnoticed for years?
+P: **Hypertension** is blood pressure that stays too high, usually taken as **140/90 mmHg or above** when measured in a clinic. It makes the heart work harder and damages artery walls. Most people have **no symptoms**, so it is usually only found by measuring it. Very high blood pressure can occasionally cause headaches, blurred vision or chest pain. Untreated, it raises the risk of **heart attack**, **stroke** and **kidney disease**.
+P: **Chronic obstructive pulmonary disease (COPD)** is a long-term lung disease in which the airways are narrowed and inflamed (**chronic bronchitis**) and the alveoli are damaged (**emphysema**), so less air moves in and out and gas exchange is poorer. It is mainly caused by **smoking**. Its main symptoms are:
+- **breathlessness**, at first only on exertion, later even at rest
+- a **persistent cough** that brings up **phlegm** (mucus)
+- **wheezing** and frequent **chest infections**
+- tiredness, because less oxygen reaches the tissues.
+DNEED: Healthy airway and alveoli beside COPD: an inflamed, narrowed bronchiole with excess mucus, and alveoli merged into a few large air spaces (emphysema)
+P: The damage in COPD can't be reversed, but stopping smoking, inhalers and exercise programmes can slow it down and ease symptoms.
+!: "If you felt fine, your blood pressure must be normal." Hypertension rarely causes symptoms, which is why adults are offered regular checks.
+M1@1: Why is hypertension often not diagnosed for many years? | It usually causes no symptoms | It only affects children | It can only be detected after a stroke | It always causes a cough | Most people with hypertension feel completely well, so it is found only when blood pressure is measured.
+MS2@1: Which of these are main symptoms of COPD? | Breathlessness ; A persistent cough with phlegm ; Frequent chest infections | Very high fever every day ; Yellowing of the skin ; Sudden loss of speech | Breathlessness, a lasting productive cough and repeated chest infections are typical of COPD. The other symptoms belong to different conditions.
+K: **Hypertension** (≥140/90 mmHg) usually has **no symptoms** but raises the risk of heart attack, stroke and kidney disease. **COPD** (bronchitis and emphysema, mostly from smoking) causes **breathlessness**, a **cough with phlegm**, wheezing and chest infections.
+H: Digestive disorders and wider impacts @2
+P: Two long-term disorders of the digestive system:
+- **Coeliac disease:** the immune system reacts to **gluten**, a protein in wheat, barley and rye, and damages the lining of the small intestine, flattening the **villi**. With less surface area, food is poorly absorbed. Symptoms include diarrhoea, bloating, stomach pain, weight loss and tiredness. It is managed with a lifelong **gluten-free diet**.
+- **Crohn's disease:** a type of inflammatory bowel disease in which parts of the gut wall become inflamed. It causes diarrhoea, stomach pain, weight loss and tiredness, often in flare-ups. It is treated with medicines and sometimes surgery.
+DNEED: Healthy small intestine lining with tall villi beside the flattened lining in coeliac disease, showing the smaller surface area
+P: Long-term disorders like these affect more than the patient:
+- **The individual:** pain, tiredness and breathlessness can limit work, exercise and social life; they may need daily medicine, a special diet or frequent appointments, and can feel anxious or low.
+- **The family:** relatives may become **carers**, lose working time, change their own plans, and share the worry and the extra costs.
+- **Society:** health services spend large sums on treatment and hospital stays; people who can't work pay less tax and may need benefits; employers lose working days.
+DNEED: Three nested rings labelled individual, family and society, with examples of the impact of a long-term disorder written in each ring
+!: "Coeliac disease is an allergy that people grow out of." It is a lifelong autoimmune condition; the only treatment is to avoid gluten completely.
+M3@2: In coeliac disease, why is food poorly absorbed? | The villi are damaged, so the small intestine has less surface area | The stomach stops making acid, so no protein can be digested | The large intestine absorbs far too much water from the food | Gluten forms a solid lump that blocks the oesophagus | The immune reaction to gluten flattens the villi, reducing the surface area of the small intestine available for absorption.
+M2@2: Which of these is an impact of a long-term disorder on society, rather than on the individual or family? | Health service spending on treatment and hospital stays | Pain and tiredness that limit exercise | A relative giving up work to become a carer | Having to follow a gluten-free diet for life | Health service costs fall on society as a whole. Pain and diet affect the individual, and caring affects the family.
+SA3@2: Give one impact of COPD on the patient's family and one on society. | Family: relatives may have to care for the patient, losing working time and taking on extra worry and costs. Society: the health service pays for inhalers, hospital admissions and oxygen, and working days are lost. | Family: caring responsibilities / lost income / emotional strain ; Society: cost to the health service / lost working days or productivity
+K: **Coeliac disease** (immune reaction to **gluten** damages the villi) and **Crohn's disease** (inflamed gut wall) cause diarrhoea, pain and weight loss. Long-term disorders affect the **individual** (daily life), the **family** (caring, cost) and **society** (health costs, lost work).
+EXAM3#biology-u15-224-e1@1: Explain why adults are advised to have their blood pressure checked regularly, even if they feel well. | 3 | Hypertension usually causes no symptoms, so a person can have it without knowing. Untreated, it raises the risk of heart attack, stroke and kidney disease. Regular checks give early detection, which allows treatment, with lifestyle changes or medicine, before damage is done. | Hypertension usually has no symptoms ; Raises risk of heart attack / stroke / kidney disease ; → Early detection allows treatment before damage | Saying high blood pressure always causes headaches ; Naming a risk without linking it to hypertension ; Saying checks cure hypertension |  | One mark each for the lack of symptoms, the risk, and the benefit of early detection.
+EXAM4#biology-u15-224-e2@1: Describe the main symptoms of COPD and explain why they occur. | 4 | People with COPD are breathless, because narrowed airways and damaged alveoli reduce the flow of air and the surface area for gas exchange. They have a persistent cough with phlegm, because inflamed airways produce excess mucus. They get frequent chest infections, because mucus builds up and traps microorganisms. They feel tired, because less oxygen reaches the tissues for respiration. | Breathlessness, linked to narrowed airways / damaged alveoli ; Cough with phlegm, linked to excess mucus ; Frequent chest infections, linked to trapped mucus or microorganisms ; Tiredness, linked to less oxygen reaching tissues | Listing symptoms with no explanation ; Saying COPD is caused by a virus ; Confusing COPD symptoms with hypertension |  | Each mark needs the symptom and its cause. A bare list of symptoms earns at most two marks.
+EXAM6#biology-u15-224-e3@2: Discuss the impacts of a long-term digestive disorder, such as coeliac disease or Crohn's disease, on the individual, their family and society. | 6 | The individual may have pain, diarrhoea and tiredness that limit work, school and social life. Someone with coeliac disease must follow a strict gluten-free diet for life, which is costly and makes eating out harder; someone with Crohn's disease may need regular medicine, hospital visits or surgery, and may feel anxious about flare-ups. The family may help with care or meals, take time off work, and share the worry and extra costs. Society bears the cost of diagnosis, treatment and hospital stays, and loses productivity when people can't work. Overall, a disorder that seems to affect one organ system can have wide effects, which is why early diagnosis and support matter. | Individual: symptoms limit daily life, work or social life ; Individual: lifelong diet / medicines / anxiety ; Family: caring role or time off work ; Family: emotional strain or extra cost ; Society: cost to health service ; Society: lost working days / productivity | Covering only the individual ; Describing symptoms with no impact ; Naming a disorder of another body system |  | Up to two marks for each of individual, family and society. An answer that covers only one group is capped at two marks.
+EV: established | Hypertension is usually defined as clinic blood pressure of 140/90 mmHg or higher; it rarely causes symptoms and increases the risk of heart attack, stroke and kidney disease.
+EV: established | COPD includes emphysema and chronic bronchitis, is mainly caused by smoking, and causes breathlessness, a persistent productive cough, wheezing and frequent chest infections.
+EV: established | Coeliac disease is an autoimmune reaction to gluten that damages the small intestine lining; Crohn's disease is a lifelong inflammatory bowel disease.
+T: Hypertension | Blood pressure that stays too high, usually 140/90 mmHg or above
+T: COPD | Chronic obstructive pulmonary disease: long-term lung damage, including bronchitis and emphysema, that narrows the airways
+T: Emphysema | Damage to the alveoli that reduces the surface area for gas exchange
+T: Coeliac disease | An autoimmune reaction to gluten that damages the villi of the small intestine
+Q: Why is hypertension called a "silent" condition? | It usually causes no symptoms, so it is found only by measuring blood pressure.
+Q: Give three main symptoms of COPD. | Breathlessness; a persistent cough with phlegm; frequent chest infections (also wheezing, tiredness).
+Q: What happens to the small intestine in coeliac disease? | The villi are damaged by an immune reaction to gluten, so absorption is reduced.
+Q: Give one impact of a long-term disorder on society. | Cost to the health service, or lost working days.
+SUM: Hypertension usually has no symptoms but raises the risk of heart attack, stroke and kidney disease.
+SUM: COPD causes breathlessness, a persistent cough with phlegm, wheezing and frequent chest infections.
+SUM: Coeliac disease and Crohn's disease damage the gut, causing pain, diarrhoea and weight loss.
+SUM: Long-term disorders affect the individual, their family and society.
+SRC: Pearson, BTEC National in Applied Human Biology specification | standard | 2026-12-06 | https://qualifications.pearson.com/en/qualifications/btec-nationals/applied-human-biology-2016.html
+SRC: NHS, "High blood pressure (hypertension)": usually no symptoms, raises risk of heart attack and stroke | guidance | 2026-12-06 | https://www.nhs.uk/conditions/high-blood-pressure-hypertension/
+SRC: NHS, "Chronic obstructive pulmonary disease (COPD)": breathlessness, persistent chesty cough with phlegm, frequent chest infections, wheezing; mainly caused by smoking | guidance | 2026-12-06 | https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/
+SRC: NHS, "Coeliac disease": immune reaction to gluten that damages the gut lining, treated with a gluten-free diet | guidance | 2026-12-06 | https://www.nhs.uk/conditions/coeliac-disease/
+
+## Sac-like guts and tube guts
+TIER: AI-checked
+S: Animals take in food in very different ways, and their guts range from a simple bag to a long, many-part tube. This lesson covers the sac-like gut of Hydra, the tube guts of animals such as earthworms and humans, and why a one-way tube with specialised regions is a better design for a larger, active animal.
+LV: A level
+O: Describe the sac-like gut of Hydra and the limitations of a gut with one opening
+O: Explain how a tube gut with specialised regions, as in an earthworm or a human, is better adapted for nutrition
+REQ: aqa-gcse-biology:4.2.2.1.a @2
+REQ: eduqas-a-level-biology:section-b.402 @1,2
+REQ: wjec-a-level-biology:section-b.248 @1,2
+PRE: Organisation and the digestive system
+H: A gut with one opening @1
+HOOK: Hydra, a tiny freshwater animal, catches water fleas with its tentacles and pushes them into its body. When it has finished, the leftovers come back out of the same hole they went in. What problems might that cause?
+P: **Hydra** is a small, simple animal related to jellyfish. Its body is a hollow tube with a ring of tentacles round one end, and its gut is a **sac** called the **gastrovascular cavity**, with just **one opening**, which acts as both mouth and anus.
+P: Feeding in Hydra works like this:
+- Tentacles with stinging cells catch small prey and push it through the opening into the cavity.
+- Cells lining the cavity release enzymes, and the food is partly digested in the cavity.
+- Lining cells then take in small pieces of food and finish digesting them **inside the cells**.
+- Anything that can't be digested is pushed back out through the **same opening**.
+DNEED: Cross-section of Hydra: tentacles around the single opening, the gastrovascular cavity, lining cells taking in food particles, and arrows showing food in and waste out by the same route
+P: This simple gut has limits. Food can only be dealt with in **batches**: the next meal can't be taken in until the last has been cleared out. The whole lining is much the same all over, with **little division of labour** between regions, so it can't carry out a sequence of different steps on the same food.
+!: "Hydra has a mouth and an anus." It has a single opening that does both jobs, so food in and waste out share the same route.
+M1@1: Why can Hydra only process food in batches? | It has one opening, so waste must leave first | Its gut is too long for food to pass through quickly | It has no enzymes, so food can't be broken down | It makes its food by photosynthesis, only in daylight | With a single opening, undigested waste must be pushed out the way the food came in, before the next meal can be taken in.
+K: **Hydra** has a **sac-like gut** (gastrovascular cavity) with **one opening** used for food in and waste out. Digestion is partly in the cavity and finished inside lining cells. Food is processed in **batches**, with little specialisation.
+H: Tube guts with specialised regions @2
+P: Most animals, including earthworms and humans, have a **tube gut**: a tube with a **mouth** at one end and an **anus** at the other. Food moves **one way** through it, so the animal can keep eating while earlier meals are still being digested.
+P: Because food passes through in order, different regions can become **specialised** for different jobs, each with the right structure and enzymes:
+- **Earthworm:** the **pharynx** sucks in soil and dead leaves; the **crop** stores food; the muscular **gizzard** grinds it with soil particles; the long **intestine** digests and absorbs it, with a fold called the **typhlosole** that increases the surface area for absorption.
+DNEED: Earthworm gut labelled from mouth to anus: pharynx, crop, gizzard and intestine, with a cross-section of the intestine showing the typhlosole
+- **Human:** the mouth breaks food up and starts digesting starch; the stomach churns food and digests protein in acid conditions; the **small intestine** completes digestion and absorbs the products across villi; the large intestine absorbs water; the rectum and anus remove what is left.
+D: bio-gcse-digestive-system
+P: This brings big advantages for larger, more active animals, which need a lot of food: digestion can be **continuous**, each step happens in the region best suited to it, and the products can be absorbed efficiently over a large surface before the waste leaves at the far end.
+!: "A tube gut is just a longer sac." The key difference is the one-way flow, with a separate mouth and anus, which lets regions specialise.
+M2@2: What is the function of an earthworm's gizzard? | Grinding food into smaller pieces | Storing food until it is needed | Absorbing digested food into the blood | Removing undigested waste | The muscular gizzard grinds food with soil particles, breaking it into smaller pieces with a larger surface area for enzymes.
+MS3@2: Which are advantages of a tube gut over a sac-like gut? | Food moves one way, so feeding can be continuous ; Different regions can specialise for different jobs ; Waste leaves without mixing with new food | Food and waste use the same opening ; Every part of the lining does the same job ; Digestion happens only inside lining cells | One-way flow, specialised regions and a separate exit for waste are the advantages of a tube gut. The other statements describe a sac-like gut such as Hydra's.
+MATCH3@2: Match each part of the earthworm's gut to its job. | Crop = Stores food ; Gizzard = Grinds food ; Intestine = Digests and absorbs food ; Typhlosole = Increases the surface area for absorption | Each region of the tube gut is specialised for one step, in the order food passes through.
+SA3@2: Explain how the typhlosole helps an earthworm get more from its food. | The typhlosole is a fold in the wall of the intestine. It increases the surface area of the intestine lining, so digested food can be absorbed faster and more of it is absorbed before the waste leaves. | Fold increases surface area (of the intestine) ; More / faster absorption of digested food
+K: A **tube gut** has a **mouth** and an **anus**, so food moves **one way** and feeding can be continuous. Regions **specialise**: in the earthworm, crop (storage), gizzard (grinding) and intestine with **typhlosole** (absorption); in humans, mouth, stomach, small intestine, large intestine.
+EXAM3#biology-u15-227-e1@1: Describe how Hydra obtains and digests its food. | 3 | Hydra catches small prey with its tentacles, using stinging cells, and pushes it through its single opening into the gastrovascular cavity. Enzymes released into the cavity partly digest the food, and the lining cells take in small particles and complete digestion inside the cells. Undigested waste leaves through the same opening. | Tentacles / stinging cells catch prey and pass it into the cavity ; Partly digested in the cavity, completed inside lining cells ; Waste leaves through the same (single) opening | Saying Hydra has a separate anus ; Saying all digestion is inside a stomach ; Saying Hydra absorbs food over its outer surface only |  | One mark each for capture, digestion and removal of waste.
+EXAM4#biology-u15-227-e2@2: Explain why a tube gut with specialised regions is better suited to a large, active animal than a sac-like gut with one opening. | 4 | A tube gut has a separate mouth and anus, so food moves in one direction and the animal can keep feeding while earlier food is still being digested, rather than processing it in batches. Because food passes through regions in order, each region can be specialised, for example for storage, grinding, chemical digestion or absorption, with its own enzymes and structures. This makes digestion and absorption more efficient, which a large, active animal needs to meet its high demand for food. | Separate mouth and anus / one-way flow ; Continuous feeding rather than batches ; Regions specialised for different functions, with examples ; More efficient digestion / absorption to meet high demand | Saying a sac-like gut has no enzymes ; Describing human digestion with no comparison ; Saying a tube gut is better only because it is longer |  | The answer must compare the two kinds of gut. A description of one alone is capped at two marks.
+EXAM3#biology-u15-227-e3@2: Describe the functions of the crop, gizzard and intestine of an earthworm. | 3 | The crop stores food that has been taken in. The gizzard is muscular and grinds the food with soil particles into smaller pieces. The intestine digests the food with enzymes and absorbs the products; its typhlosole increases the surface area for absorption. | Crop stores food ; Gizzard grinds food ; Intestine digests and absorbs (typhlosole increases surface area) | Swapping the crop and gizzard ; Saying the gizzard absorbs food ; Saying the crop digests protein |  | One mark per region. The typhlosole is not needed for the mark but is good extra detail.
+EV: established | Cnidarians such as Hydra have a gastrovascular cavity with a single opening; digestion begins extracellularly in the cavity and is completed intracellularly.
+EV: established | Animals with an alimentary canal (tube gut) have a separate mouth and anus, allowing one-way movement of food and regional specialisation; the earthworm gut includes a crop, gizzard and intestine with a typhlosole.
+T: Gastrovascular cavity | A sac-like gut with a single opening, as in Hydra
+T: Tube gut | A gut with a separate mouth and anus, through which food moves one way
+T: Gizzard | A muscular part of the gut that grinds food
+T: Typhlosole | A fold in an earthworm's intestine that increases the surface area for absorption
+Q: How many openings does Hydra's gut have? | One: it acts as both mouth and anus.
+Q: What is the main advantage of a tube gut? | Food moves one way, so feeding can be continuous and regions can specialise.
+Q: What do the crop and gizzard of an earthworm do? | The crop stores food; the gizzard grinds it.
+SUM: Hydra has a sac-like gut with one opening, so food is processed in batches with little specialisation.
+SUM: A tube gut has a mouth and an anus, giving one-way flow and continuous feeding.
+SUM: Regions of a tube gut specialise, such as the earthworm's crop, gizzard and intestine with its typhlosole.
+SRC: Eduqas, A Level Biology specification | standard | 2026-12-06 | https://www.eduqas.co.uk/qualifications/biology-as-a-level/
+SRC: OpenStax, Biology 2e, section 34.1 "Digestive Systems": gastrovascular cavity with a single opening, and alimentary canal with mouth and anus | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-1-digestive-systems
 
 ## Cancer
 TIER: AI-checked

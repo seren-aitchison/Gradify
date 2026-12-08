@@ -2393,6 +2393,76 @@
    "written": true,
    "lessons": [
     {
+     "id": "u15-213",
+     "title": "Diagnosing by sound and X-ray",
+     "module": "Other"
+    },
+    {
+     "id": "u15-214",
+     "title": "Joints as levers",
+     "module": "Other"
+    },
+    {
+     "id": "u15-215",
+     "title": "Feeding electrons to electron transport chains",
+     "module": "Other"
+    },
+    {
+     "id": "u15-216",
+     "title": "Identifying bacteria",
+     "module": "Other"
+    },
+    {
+     "id": "u15-217",
+     "title": "Starch digestion by germinating seeds",
+     "module": "Other"
+    },
+    {
+     "id": "u15-218",
+     "title": "Karyotypes and chromosome disorders",
+     "module": "Other"
+    },
+    {
+     "id": "u15-219",
+     "title": "Endoparasites and ectoparasites",
+     "module": "Other"
+    },
+    {
+     "id": "u15-220",
+     "title": "Autotrophs and heterotrophs",
+     "module": "Other"
+    },
+    {
+     "id": "u15-221",
+     "title": "Language areas of the brain",
+     "module": "Other"
+    },
+    {
+     "id": "u15-222",
+     "title": "Measuring and monitoring health",
+     "module": "Other"
+    },
+    {
+     "id": "u15-223",
+     "title": "Reading ECG traces",
+     "module": "Other"
+    },
+    {
+     "id": "u15-225",
+     "title": "Incomplete dominance and codominance",
+     "module": "Other"
+    },
+    {
+     "id": "u15-226",
+     "title": "The bell jar model of breathing",
+     "module": "Other"
+    },
+    {
+     "id": "u15-228",
+     "title": "Heavy metals in food chains",
+     "module": "Other"
+    },
+    {
      "id": "u15-01",
      "title": "Eukaryotes and prokaryotes",
      "module": "Cell biology"
@@ -2530,6 +2600,16 @@
     {
      "id": "u15-22",
      "title": "Risk factors and non-communicable diseases",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-224",
+     "title": "Hypertension, COPD and digestive disorders",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-227",
+     "title": "Sac-like guts and tube guts",
      "module": "Organisation"
     },
     {

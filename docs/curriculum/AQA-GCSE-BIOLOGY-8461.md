@@ -138,7 +138,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.2.1.b | Principles of organisation | content | 23 | Provisionally mapped — awaiting verification | moderate | u15-13 |
 | 4.2.1.c | Principles of organisation | content | 23 | Provisionally mapped — awaiting verification | moderate | u15-13 |
 | 4.2.1.d | Principles of organisation | content | 23 | Provisionally mapped — awaiting verification | strong | u15-13 |
-| 4.2.2.1.a | The human digestive system | content | 23 | Provisionally mapped — awaiting verification | strong | u15-13 |
+| 4.2.2.1.a | The human digestive system | content | 23 | Provisionally mapped — awaiting verification | strong | u15-13, u15-224, u15-227 |
 | 4.2.2.1.b | The human digestive system | skill | 23 | Provisionally mapped — awaiting verification | moderate | u15-14 |
 | 4.2.2.1.c | The human digestive system | skill | 23 | Provisionally mapped — awaiting verification | strong | u15-14 |
 | 4.2.2.1.d | The human digestive system | skill | 23 | Provisionally mapped — awaiting verification | moderate | u15-14 |
