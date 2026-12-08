@@ -7763,7 +7763,21 @@ LV: A level · AS and A level
 O: Describe where the light-dependent reaction happens, and explain photoionisation of chlorophyll
 O: Explain how electron transfer and chemiosmosis produce ATP and reduced NADP in the thylakoid membranes
 O: Describe photolysis of water and the fate of its products
+O: Describe the structure of a chloroplast and explain how it is adapted for the light-dependent reaction
+O: Explain how photosystems harvest light, and compare cyclic and non-cyclic photophosphorylation
+O: Explain how the Hill reaction with isolated chloroplasts provides evidence for photolysis
 REQ: aqa-a-level-biology:3.5.1.a @1,2,3
+REQ: cambridge-cambridge-a-level-biology-9700:13.1.3 @5
+REQ: cambridge-cambridge-a-level-biology-9700:13.1.6 @5
+REQ: cambridge-cambridge-a-level-biology-9700:13.1.11 @5
+REQ: eduqas-a-level-biology:section-b.153 @5
+REQ: eduqas-a-level-biology:section-b.154 @5
+REQ: wjec-a-level-biology:section-b.279 @5
+REQ: ocr-a-level-biology-a-h020-h420-2:5.2.1.16 @4
+REQ: ocr-a-level-biology-a-h020-h420-2:5.2.1.18 @5,6
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.3.1.20 @5,6
+REQ: pearson-a-level-biology-a-9bn0:topic-5.13 @5,6
+REQ: pearson-a-level-biology-a-9bn0:topic-5.18 @6
 PRE: ATP: hydrolysis and resynthesis
 H: Light energy and photoionisation @1
 HOOK: Almost every molecule of oxygen you breathe was split from water inside a chloroplast, by light.
@@ -7803,31 +7817,84 @@ P: Chlorophyll has lost electrons, so they must be **replaced**. They come from 
 M3@3: Which molecule is the source of the oxygen released by photosynthesis? | Water | Carbon dioxide | Glucose | Reduced NADP | Photolysis splits water into protons, electrons and oxygen.
 SA3@3: Describe photolysis and state what happens to each of its products. | Light energy splits water into protons, electrons and oxygen. The electrons replace those lost by chlorophyll. The protons are used to reduce NADP. The oxygen is used in respiration or diffuses out. | Light splits water ; Electrons replace those lost by chlorophyll ; Protons used to reduce NADP ; Oxygen used in respiration or diffuses out
 K: **Photolysis**: light splits **water** into **protons**, **electrons** and **oxygen**. Electrons **replace** those lost by chlorophyll; protons reduce **NADP**; oxygen is a **by-product**.
+H: Inside the chloroplast @4
+HOOK: A leaf is green because it does not use green light. Before reading on, think about what that tells you about the light a leaf does use.
+P: A chloroplast is built so that each stage of the process of photosynthesis occurs in its own space:
+D: bio-gcse-chloroplast
+- A chloroplast has an **envelope** of two membranes.
+- Inside are flattened membrane sacs called **thylakoids**, stacked into **grana** and linked by **intergranal lamellae**. The thylakoid membranes hold the pigments, electron carriers and **ATP synthase**: they are the site of the **light-dependent reaction**.
+- Around them is the **stroma**, which contains the enzymes of the **Calvin cycle**, such as **rubisco**: it is the site of the **light-independent reaction**.
+- The stroma also holds **starch grains**, lipid droplets, **circular DNA** and **70S ribosomes**, so the chloroplast can make some of its own proteins.
+P: Stacking thylakoids into grana gives a **large surface area** of membrane for pigments and carriers, and the space inside each thylakoid is small, so a high concentration of protons can build up there quickly.
+!: "The light-independent reaction happens in the dark." It doesn't need light directly, but it depends on ATP and reduced NADP from the light-dependent reaction, so in practice it stops soon after the light goes.
+M1@4: Where are the pigments, electron carriers and ATP synthase found in a chloroplast? | In the thylakoid membranes | In the stroma | In the outer membrane of the envelope | In the cytoplasm of the leaf cell | They are all part of the thylakoid membranes, which are the site of the light-dependent reaction.
+K: Chloroplast: two-membrane **envelope**, **thylakoids** stacked in **grana**, and fluid **stroma**. **Light-dependent reaction** on the **thylakoid membranes**; **Calvin cycle** in the **stroma**, which also holds starch, circular DNA and 70S ribosomes.
+H: Harvesting light and the two kinds of photophosphorylation @5
+P: Pigments in the thylakoid membranes are grouped into **photosystems**. Each has a **light-harvesting system** of many pigment molecules: **chlorophyll a**, **chlorophyll b** and **carotenoids**. Different pigments absorb different **wavelengths**, so together they use more of the spectrum. Chlorophylls absorb mainly **red and blue** light and reflect green; carotenoids, the **accessory pigments**, absorb **blue-violet** light.
+P: The harvested energy is passed from pigment to pigment until it reaches a pair of chlorophyll a molecules at the **reaction centre**. There are two types: **photosystem II**, with a reaction centre that absorbs best at 680 nm, and **photosystem I**, at 700 nm. At the reaction centre the energy excites an electron (**photoactivation**, also called photoionisation), which leaves the chlorophyll and is taken up by an **electron acceptor**.
+- In **non-cyclic photophosphorylation**, electrons from photosystem II pass along the electron transfer chain to photosystem I. There they are excited again and passed to **NADP**, which takes up protons as well and becomes **reduced NADP**. ATP and reduced NADP are both made.
+- In **cyclic photophosphorylation**, electrons from photosystem I return to the chain instead of going to NADP. Only ATP is made, with no reduced NADP.
+P: In this way the chloroplast acts as a **transducer**: it changes the energy of light into chemical energy in **ATP** and **reduced NADP**, both of which go to the Calvin cycle.
+ALT: analogy | Chemiosmosis works like a hydroelectric dam. Pumps (the electron transfer chain) push water uphill into a reservoir (the thylakoid space), and as it flows back down through a turbine (ATP synthase) it generates power (ATP).
+MS3@5: Which are products of non-cyclic photophosphorylation? | ATP ; Reduced NADP ; Oxygen | Glucose ; Carbon dioxide | Non-cyclic photophosphorylation makes ATP and reduced NADP, and the splitting of water that supplies its electrons releases oxygen. Glucose is made later, in the Calvin cycle.
+K: **Photosystems** harvest light with **chlorophyll a**, **chlorophyll b** and **carotenoids**, passing energy to the **reaction centre**. Non-cyclic **photophosphorylation** makes ATP and **reduced NADP**; cyclic makes only ATP.
+H: The Hill reaction @6
+P: In 1937 Robert Hill showed that **isolated chloroplasts** release oxygen in light even without carbon dioxide, as long as an electron acceptor is present. This is the **Hill reaction**, and it shows that the oxygen comes from water, not from carbon dioxide. A modern version uses the blue dye **DCPIP**, which turns **colourless** when it is reduced by accepting electrons.
+- Leaves are blended in an **ice-cold**, **buffered**, **isotonic** solution, then filtered and **centrifuged** to collect the chloroplasts. Cold slows enzymes that would damage them, the buffer keeps the pH steady, and an isotonic solution stops the chloroplasts bursting by osmosis.
+- Chloroplasts with DCPIP **in the light** lose their blue colour. Tubes **kept in the dark**, and tubes with **boiled chloroplasts**, stay blue: these are the controls.
+DNEED: Three test tubes of chloroplast suspension with DCPIP: tube A in light turning from blue to colourless, tube B wrapped in foil staying blue, tube C with boiled chloroplasts in light staying blue
+- A **colorimeter** can measure the colour change over time, and the rate can be compared at different light intensities.
+!: "DCPIP loses its colour because it absorbs light." DCPIP is reduced by electrons that come from the chloroplasts splitting water. In the dark or with boiled chloroplasts, no electrons are released and it stays blue.
+M3@6: In the Hill reaction, why does DCPIP turn from blue to colourless? | It accepts electrons released by illuminated chloroplasts | It is broken down by enzymes in the chloroplast stroma | It reacts with the carbon dioxide made in the chloroplasts | It is bleached by the bright light shone on the tubes | Electrons from photolysis reduce DCPIP, which turns it colourless. No change happens in the dark, so it is not the light itself.
+SA1@6: Explain why the oxygen released in photosynthesis is evidence that water is split. | Isolated chloroplasts release oxygen in light even when no carbon dioxide is present, so the oxygen cannot come from carbon dioxide. It comes from photolysis, where light energy splits water into protons, electrons and oxygen. | Oxygen is released without carbon dioxide present ; Oxygen comes from photolysis of water
+NUM2@6: A tube of chloroplasts with DCPIP lost its blue colour in 40 s. Calculate the rate of reaction as 1000 ÷ time. | 25 | 0.1 | s⁻¹ | 1000 ÷ 40 = 25 s⁻¹ (in arbitrary units ×10⁻³). A shorter time gives a higher rate.
+K: The **Hill reaction**: isolated chloroplasts in **cold, buffered, isotonic** solution reduce blue **DCPIP** to colourless **in light only**, showing that the electrons come from splitting water.
 EXAM3#biology-u15-198-e1@1: Describe what happens in photoionisation of chlorophyll, and why it is important. | 3 | Chlorophyll absorbs light, which excites its electrons to a higher energy level. The electrons leave the chlorophyll, so it is ionised. Some energy of these electrons is used to make ATP and reduced NADP. | Light excites electrons ; Electrons leave the chlorophyll ; Energy used to make ATP and reduced NADP | Saying chlorophyll gains electrons ; Saying light makes ATP directly |  | Describe means give the steps. One mark for each point.
 EXAM4#biology-u15-198-e2@2: Explain how the chemiosmotic theory accounts for the production of ATP in the light-dependent reaction. | 4 | Electrons pass along the electron transfer chain in the thylakoid membrane. Energy released moves protons into the thylakoid space, making a proton gradient. Protons diffuse back through ATP synthase. ATP synthase makes ATP from ADP and Pi. | Electrons pass along the electron transfer chain ; Protons moved into the thylakoid space ; Protons diffuse back through ATP synthase ; ATP from ADP and Pi | Saying protons are moved by diffusion into the thylakoid ; Saying ATP synthase is in the stroma |  | Explain means give reasons. One mark for each point.
 EXAM3#biology-u15-198-e3@3: Explain the role of water in the light-dependent reaction. | 3 | Photolysis splits water using light energy. The electrons replace those lost from chlorophyll. The protons are used to reduce NADP, and oxygen is released. | Photolysis splits water ; Electrons replace those lost from chlorophyll ; Protons reduce NADP and oxygen is released | Saying water is split by the light-independent reaction ; Saying the oxygen comes from carbon dioxide |  | Explain means give reasons. One mark for each point.
+EXAM3#biology-u15-198-e4@4: Explain how the structure of a chloroplast is adapted for the light-dependent reaction. | 3 | The thylakoid membranes are stacked into grana, giving a large surface area for the photosystems and electron carriers. The membranes contain ATP synthase, so ATP is made where the protons are. The small thylakoid space allows a steep proton gradient to build up, so ATP is made quickly. | Grana give a large surface area of thylakoid membrane ; Membranes hold photosystems, electron carriers and ATP synthase ; → Small thylakoid space allows a steep proton gradient, so ATP is made quickly | Describing the stroma only ; Naming structures without linking them to the reactions |  | Each feature must be linked to how it helps the light-dependent reaction.
+EXAM3#biology-u15-198-e5@6: Explain these results: chloroplasts were mixed with blue DCPIP; tube A was in the light, tube B in the dark and tube C had boiled chloroplasts in the light, and only tube A turned colourless. | 3 | In tube A, light caused photolysis, and the electrons released reduced DCPIP, so it turned colourless. In tube B there was no light, so no electrons were excited and water was not split. In tube C, boiling denatured the enzymes and proteins needed for photolysis and electron transport. | A: electrons from photolysis (or the light-dependent reaction) reduce DCPIP ; B: no light, so no electrons released ; C: boiling denatures the proteins needed | Saying DCPIP is bleached by light ; Saying carbon dioxide reduces DCPIP |  | Explain each tube; the controls show that both light and working chloroplasts are needed.
 EV: established | The light-dependent reactions convert light energy into chemical energy as ATP and NADPH; absorbing a photon excites a chlorophyll electron, which then leaves the reaction centre and must be replaced; electrons travel along an electron transport chain, which moves protons across the thylakoid membrane into the lumen; splitting water adds protons to the lumen and releases electrons and oxygen; ATP synthase uses the electrochemical gradient to make ATP; electrons from photosystem I reduce NADP; about 10 percent of the oxygen is used by mitochondria in the leaf (OpenStax Biology 2e 8.2).
 EV: established | The light-dependent reactions take place in the thylakoid membranes, and the Calvin cycle in the stroma (OpenStax Biology 2e 8.1).
 EV: established | Mark points: less thylakoid membrane or chlorophyll means reduced light absorption, so reduced production of ATP and reduced NADP, and a slower rate of photosynthesis (AQA A-level Biology 7402/1 mark scheme, November 2021, question 05.4).
+EV: established | Chlorophylls absorb mainly red and blue light, and carotenoids absorb blue-violet light, so the action spectrum of photosynthesis matches the combined absorption of these pigments.
+EV: established | Isolated chloroplasts reduce an artificial electron acceptor and release oxygen when illuminated, even without carbon dioxide, showing that the oxygen comes from splitting water.
 T: Photoionisation | Loss of electrons from chlorophyll after they are excited by light
 T: Electron transfer chain | A series of carrier proteins that pass electrons along, releasing energy
 T: Chemiosmosis | Making ATP using a proton gradient across a membrane, as protons diffuse through ATP synthase
 T: ATP synthase | An enzyme in a membrane that makes ATP from ADP and Pi as protons flow through it
 T: Photolysis | The splitting of water by light energy into protons, electrons and oxygen
+T: Thylakoid | A flattened membrane sac in a chloroplast, the site of the light-dependent reaction
+T: Stroma | The fluid inside a chloroplast, the site of the Calvin cycle
+T: Photosystem | A group of pigments that harvests light and passes the energy to a reaction centre
+T: Accessory pigment | A pigment, such as a carotenoid, that absorbs wavelengths chlorophyll a absorbs poorly
+T: Photophosphorylation | Making ATP using energy from light
+T: DCPIP | A blue dye that turns colourless when it is reduced
 Q: Where does the light-dependent reaction happen? | In the thylakoid membranes of the chloroplast.
 Q: What are the products of the light-dependent reaction? | ATP, reduced NADP and oxygen.
 Q: What is photoionisation? | Chlorophyll losing electrons after light excites them.
 Q: Where are protons pumped to in the light-dependent reaction? | Into the thylakoid space.
 Q: What enzyme makes ATP as protons flow through it? | ATP synthase.
 Q: What does photolysis produce? | Protons, electrons and oxygen.
+Q: Where does the Calvin cycle take place? | In the stroma.
+Q: Why do plants have several pigments? | Each absorbs different wavelengths, so more of the light is used.
+Q: What does cyclic photophosphorylation make? | ATP only.
+Q: Where does the oxygen released in photosynthesis come from? | Water.
+Q: Why are chloroplasts isolated in a cold, isotonic, buffered solution? | Cold slows damaging enzymes, isotonic stops osmotic bursting, buffer keeps pH steady.
 SUM: Light excites electrons in chlorophyll, which leave it: photoionisation.
 SUM: The electron transfer chain sets up a proton gradient across the thylakoid membrane.
 SUM: Protons flow back through ATP synthase, making ATP; electrons reduce NADP.
 SUM: Photolysis of water replaces the electrons and releases oxygen.
+SUM: Thylakoid membranes hold the photosystems and ATP synthase; the Calvin cycle happens in the stroma.
+SUM: Photosystems use several pigments to harvest light and pass its energy to a reaction centre; cyclic photophosphorylation makes only ATP.
+SUM: In the Hill reaction, illuminated isolated chloroplasts reduce blue DCPIP to colourless, showing that they release electrons from water.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.1 "Photosynthesis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 8.2 "The Light-Dependent Reactions of Photosynthesis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis
 SRC: OpenStax, Biology 2e, section 8.1 "Overview of Photosynthesis": where the two stages happen | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
 SRC: AQA, A-level Biology 7402/1 mark scheme, November 2021, question 05.4: thylakoid membrane, light absorption and ATP | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74021-MS-NOV21.PDF
+SRC: OCR, A Level Biology A (H420) specification, module 5.2.1 photosynthesis | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171693-specification-accredited-as-level-gce-biology-a-h020.pdf
+SRC: Pearson Edexcel, A Level Biology A (Salters-Nuffield) (9BN0) specification, topic 5: on the wild side, photosynthesis and the Hill reaction | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930885-gce2015-a-bioa-spec.pdf
+SRC: Cambridge International, AS and A Level Biology (9700) syllabus, topic 13 photosynthesis | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/664560-2025-2027-syllabus.pdf
 
 ## The light-independent reaction
 TIER: AI-checked
@@ -7836,8 +7903,14 @@ LV: A level · AS and A level
 O: Explain the roles of ATP and reduced NADP, made in the thylakoids, in the light-independent reaction
 O: Describe the Calvin cycle: fixing carbon dioxide with RuBP, reducing GP to triose phosphate, and regenerating RuBP
 O: Explain how triose phosphate is used to regenerate RuBP and to make useful organic substances
+O: Describe how Calvin cycle intermediates are used to make carbohydrates, lipids and amino acids, and why plants need nitrate and sulfate ions
 REQ: aqa-a-level-biology:3.5.1.b @1
 REQ: aqa-a-level-biology:3.5.1.c @2,3
+REQ: cambridge-cambridge-a-level-biology-9700:13.1.15 @3,4
+REQ: ocr-a-level-biology-a-h020-h420-2:5.2.1.20 @3,4
+REQ: eduqas-a-level-biology:section-b.161 @4
+REQ: wjec-a-level-biology:section-b.286 @4
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.3.1.24 @4
 PRE: The light-dependent reaction
 H: Using ATP and reduced NADP @1
 HOOK: The light-independent reaction doesn't need light directly, yet it stops within moments in the dark, because its supplies run out.
@@ -7872,29 +7945,58 @@ P: The triose phosphate that leaves the cycle is converted into **useful organic
 M3@3: How many turns of the Calvin cycle are needed to make one glucose molecule? | Six | Three | One | Twelve | Each turn fixes one carbon, and glucose has six carbons.
 SA3@3: Explain why most of the triose phosphate made in the Calvin cycle is not used to make sugars. | Most triose phosphate is used to regenerate RuBP. RuBP is needed to combine with more carbon dioxide, so the cycle can continue. Only one triose phosphate in six leaves the cycle. | Used to regenerate RuBP ; Needed to combine with more carbon dioxide ; Cycle can continue ; One in six leaves the cycle
 K: Each turn fixes **one CO₂**. Of 6 triose phosphate, **5 regenerate RuBP** and **1 leaves** to make **useful organic substances**. **Six turns** make one **glucose**.
+H: Making other molecules @4
+HOOK: Every carbon atom in a plant's starch, oils and proteins was once in a molecule of carbon dioxide fixed in the Calvin cycle.
+P: The intermediates that leave the Calvin cycle are the starting point for almost every organic molecule in the plant:
+- **Carbohydrates**: two TP join to make a hexose such as glucose, which builds **sucrose** for transport, **starch** for storage and **cellulose** for cell walls.
+- **Lipids**: TP is converted to **glycerol**, and GP is converted (via acetyl coenzyme A) into **fatty acids**; these combine to make triglycerides and phospholipids.
+- **Amino acids**: GP and other intermediates provide the carbon skeletons for **amino acids**, which are joined to make proteins.
+D: bio-gcse-glucose-uses
+D: bio-gcse-biomolecules
+P: Carbon, hydrogen and oxygen come from the Calvin cycle, but some molecules need other elements, absorbed from the soil as **mineral ions** by the roots:
+- **Nitrate** ions supply the **nitrogen** in every amino acid (and in nucleotides and chlorophyll).
+- **Sulfate** ions supply the **sulfur** in the amino acids cysteine and methionine.
+- **Phosphate** ions supply the phosphorus in phospholipids, nucleotides and ATP.
+!: "Plants get the nitrogen for proteins from the air." Most plants cannot use nitrogen gas; they absorb nitrate ions from the soil.
+M2@4: A plant is grown in a solution lacking nitrate ions. Which molecules can it not make? | Amino acids | Starch grains | Sucrose for transport | Cellulose for cell walls | Starch, sucrose and cellulose contain only C, H and O, but every amino acid contains nitrogen, which comes from nitrate.
+SA3@4: Explain why a plant short of nitrate ions grows poorly even if it photosynthesises normally. | Photosynthesis supplies carbon skeletons, but every amino acid needs nitrogen, which comes from nitrate ions. Without nitrate the plant cannot make enough amino acids, so it cannot make proteins such as enzymes for growth. | Amino acids need nitrogen from nitrate ; Cannot make enough amino acids ; So cannot make proteins or enzymes for growth
+K: **TP** makes **hexoses**, then **starch**, **sucrose** and **cellulose**; TP and **GP** make **glycerol** and **fatty acids** for **lipids**; GP gives **amino acids**, which need **nitrate** (and **sulfate**) from the soil.
 EXAM2#biology-u15-199-e1@1: Explain the roles of ATP and reduced NADP in the light-independent reaction. | 2 | Reduced NADP provides hydrogen to reduce GP to triose phosphate. ATP hydrolysis provides the energy needed. | Reduced NADP provides hydrogen to reduce GP ; ATP provides the energy | Saying ATP provides hydrogen ; Saying reduced NADP is made in the light-independent reaction |  | One mark for each role.
 EXAM4#biology-u15-199-e2@2: Describe how carbon dioxide is converted to triose phosphate in the light-independent reaction. | 4 | Carbon dioxide combines with RuBP. Rubisco catalyses this reaction. Two molecules of GP are formed. GP is reduced to triose phosphate using ATP and reduced NADP. | Carbon dioxide combines with RuBP ; Rubisco catalyses this reaction ; Two molecules of GP formed ; Reduced to triose phosphate using ATP and reduced NADP | Saying carbon dioxide combines with triose phosphate ; Saying GP is oxidised |  | Describe means give the steps in order. One mark for each step.
 EXAM2#biology-u15-199-e3@3: Explain why a plant needs six turns of the Calvin cycle to produce one glucose molecule. | 2 | Each turn fixes one carbon dioxide molecule, so one carbon. Glucose contains six carbons, so six turns are needed. | Each turn fixes one carbon dioxide molecule ; Glucose contains six carbons | Saying each turn makes one glucose ; Saying each turn fixes three carbons |  | Explain means give reasons. One mark for each point.
+EXAM4#biology-u15-199-e4@4: Describe how intermediates of the Calvin cycle are used to make carbohydrates, lipids and proteins in a plant. | 4 | Two TP combine to form a hexose such as glucose, which is used to make sucrose, starch and cellulose. TP is converted to glycerol and GP to fatty acids, which form lipids. GP is used to make amino acids, which join to form proteins. | TP forms hexose then starch, sucrose or cellulose ; TP forms glycerol ; GP forms fatty acids ; GP forms amino acids which make proteins | Saying lipids are made from amino acids ; Saying RuBP is made into starch ; Leaving out which intermediate gives which product |  | Name the intermediate for each product.
+EXAM2#biology-u15-199-e5@4: Explain why a plant needs both nitrate ions and sulfate ions to make all its proteins. | 2 | All amino acids contain nitrogen, which the plant gets from nitrate ions. Some amino acids, such as cysteine and methionine, contain sulfur, which comes from sulfate ions. | Nitrate supplies nitrogen for all amino acids ; Sulfate supplies sulfur for some amino acids (cysteine or methionine) | Saying nitrogen is taken from the air ; Saying sulfate is needed for starch |  | Link each ion to the element it supplies.
 EV: established | The light-independent reactions in the stroma use the ATP and NADPH made in the light-dependent reactions; the enzyme RuBisCO catalyses the reaction between CO₂ and RuBP, a five-carbon molecule with two phosphates, forming two molecules of 3-PGA (glycerate 3-phosphate); ATP and NADPH reduce 3-PGA to G3P (triose phosphate); five of every six G3P regenerate RuBP, using more ATP, and one leaves the cycle; one CO₂ is fixed per turn, so three turns make one G3P and six turns make one glucose; G3P can be converted into glucose, sucrose and other sugars (OpenStax Biology 2e 8.3).
 EV: established | Mark points: faster production of ATP and reduced NADP gives a faster light-independent reaction, producing more sugars (AQA A-level Biology 7402/2 specimen mark scheme).
+EV: established | Plants obtain nitrogen for amino acids mainly as nitrate ions and sulfur for cysteine and methionine as sulfate ions from the soil.
 T: Light-independent reaction | The stage of photosynthesis in the stroma that makes sugars from carbon dioxide, using ATP and reduced NADP
 T: RuBP | Ribulose bisphosphate: the 5-carbon compound that combines with carbon dioxide
 T: Rubisco | The enzyme that catalyses the reaction of carbon dioxide with RuBP
 T: Glycerate 3-phosphate | GP: the 3-carbon compound formed when carbon dioxide combines with RuBP
 T: Triose phosphate | The 3-carbon compound formed when GP is reduced, used to regenerate RuBP and make sugars
+T: Mineral ion | An inorganic ion, such as nitrate or sulfate, absorbed from the soil by roots
 Q: Where does the light-independent reaction happen? | In the stroma of the chloroplast.
 Q: Which enzyme catalyses the reaction of CO₂ with RuBP? | Rubisco.
 Q: What is GP reduced to? | Triose phosphate.
 Q: What provides the hydrogen to reduce GP? | Reduced NADP.
 Q: Of every six triose phosphate, how many regenerate RuBP? | Five.
 Q: How many turns of the cycle make one glucose? | Six.
+Q: Which intermediate is used to make glycerol? | Triose phosphate.
+Q: Why do plants need nitrate ions? | To supply the nitrogen in amino acids.
 SUM: The light-independent reaction uses reduced NADP and ATP from the light-dependent reaction.
 SUM: Rubisco catalyses CO₂ + RuBP → two GP.
 SUM: GP is reduced to triose phosphate; most triose phosphate regenerates RuBP.
 SUM: The rest is made into useful organic substances; six turns make one glucose.
+SUM: TP and GP are used to make carbohydrates, lipids and amino acids; amino acids also need nitrate and sulfate ions.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.1 "Photosynthesis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 8.3 "Using Light Energy to Make Organic Molecules": the Calvin cycle | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules
 SRC: AQA, A-level Biology 7402/2 specimen mark scheme: ATP, reduced NADP and the light-independent reaction | standard | 2015 | https://filestore.aqa.org.uk/resources/biology/AQA-74022-SMS.PDF
+SRC: Cambridge International, AS & A Level Biology (9700) syllabus, 13.1 | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/664560-2025-2027-syllabus.pdf
+SRC: OCR, A level Biology A (H420) specification, 5.2.1 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171693-specification-accredited-as-level-gce-biology-a-h020.pdf
+SRC: Eduqas, A level Biology specification, section B | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
+SRC: WJEC, A level Biology specification, section B | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+SRC: OCR, A level Biology B (Advancing Biology) (H422) specification, 4.3.1 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
+SRC: OpenStax, Biology 2e, section 31.2 "Nutritional Requirements of Plants": plants take up nitrogen, sulfur and phosphorus as mineral ions from the soil to make proteins, nucleic acids and other molecules | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/31-2-nutritional-requirements-of-plants
 
 ## Limiting factors and agricultural practices
 TIER: AI-checked
@@ -8545,10 +8647,13 @@ LV: A level · AS and A level
 O: Explain why nutrients must be recycled, and the role of saprobionts in decomposition
 O: Describe the roles of bacteria in the nitrogen cycle
 O: Describe the phosphorus cycle and the role of mycorrhizae in plant uptake of water and ions
+O: Explain why plants need nitrates to build proteins and nucleic acids
 REQ: aqa-a-level-biology:3.5.4.a @1,2,3
 REQ: aqa-a-level-biology:3.5.4.b.1 @1
 REQ: aqa-a-level-biology:3.5.4.b.2 @3
 REQ: aqa-a-level-biology:3.5.4.b.3 @2
+REQ: eduqas-a-level-biology:section-b.209 @2,4
+REQ: wjec-a-level-biology:section-b.334 @2,4
 PRE: Biomass and primary production
 H: Saprobionts and decomposition @1
 HOOK: Without decomposers, the nitrogen and phosphate locked in dead leaves and bodies would never return to the soil, and plants would soon run short.
@@ -8570,6 +8675,10 @@ P: Plants need nitrogen to make proteins and nucleic acids, but they can't use n
 - **Denitrification**: **denitrifying bacteria** convert nitrate to **nitrogen gas**. They need **anaerobic conditions**, such as waterlogged soil, so they reduce the nitrate available to plants.
 P: Plants absorb **nitrate** from the soil through their roots, and use it to make proteins and nucleic acids. Animals get their nitrogen by eating plants or other animals.
 D: bio-nitrogen-cycle
+P: The bacteria in each step are named: *Nitrosomonas* oxidises ammonium to nitrite and *Nitrobacter* oxidises nitrite to nitrate. Nitrogen-fixing bacteria have the enzyme **nitrogenase**, which reduces nitrogen gas to ammonium. *Rhizobium* lives in the **root nodules** of legumes, giving the plant nitrogen in exchange for sugars; *Azotobacter* is free-living in the soil.
+DNEED: Cross-section of a legume root nodule showing Rhizobium inside root cells, with arrows for nitrogen gas in, ammonium to the plant and sugars from the plant to the bacteria
+SEQ@2: Put the forms of nitrogen in order as protein in a dead leaf is turned into nitrate. | Protein ; Ammonium ions ; Nitrite ions ; Nitrate ions | Saprobionts release ammonium; nitrifying bacteria then oxidise it to nitrite and then nitrate.
+M2@2: Why does ploughing and draining soil raise its nitrate content? | Oxygen helps nitrifiers and slows denitrifiers | It adds nitrogen gas straight to the soil water | It kills every saprobiont living in the soil | It stops plant roots taking up any nitrate | Nitrifying bacteria need oxygen; denitrifiers thrive where soil lacks it.
 !: "Nitrifying bacteria turn nitrogen gas into nitrate." Nitrogen-fixing bacteria act on nitrogen gas; nitrifying bacteria convert ammonium to nitrite and then to nitrate.
 M2@2: Which process converts ammonium ions into nitrate ions? | Nitrification | Ammonification | Denitrification | Nitrogen fixation | Nitrifying bacteria oxidise ammonium to nitrite, then to nitrate.
 SA2@2: Explain why waterlogged soil contains less nitrate. | Waterlogged soil is anaerobic. Nitrifying bacteria need oxygen, so less ammonium is converted to nitrate. Denitrifying bacteria need anaerobic conditions, so more nitrate is converted to nitrogen gas. | Anaerobic ; Nitrifying bacteria need oxygen ; Less ammonium converted to nitrate ; More nitrate converted to nitrogen gas
@@ -8590,34 +8699,55 @@ D: bio-mycorrhizae-al
 M3@3: How do mycorrhizae help plants? | They increase the surface area for absorption | They fix nitrogen gas from the air into ammonia | They photosynthesise and pass sugars to the plant | They convert nitrate to nitrogen gas in the soil | The fungal hyphae spread far into the soil, increasing the surface area for absorption.
 SA3@3: Describe how phosphate ions in dead leaves become available to plants again. | Saprobionts secrete enzymes and decompose the dead leaves. Phosphate ions are released into the soil. Plants absorb the phosphate ions through their roots, helped by mycorrhizae. | Saprobionts decompose the dead leaves ; Phosphate ions released into the soil ; Plants absorb the phosphate ions ; Helped by mycorrhizae
 K: **Phosphorus cycle**: **weathering** of rock → **phosphate ions** → **plants** → animals → **saprobionts** release phosphate. **Mycorrhizae**: **hyphae** increase **surface area** for **water and inorganic ions**; fungus gets **sugars**.
+H: Why nitrates matter @4
+P: Plants take up **nitrates** from soil water into root hair cells by **active transport**. They use the nitrogen to build:
+- **amino acids**, each with an amine group (–NH₂), which are joined into **proteins** such as enzymes;
+- **nucleotides**, whose nitrogen-containing **bases** form the **nucleic acids** DNA and RNA;
+- other molecules such as **ATP** and **chlorophyll**.
+P: Animals cannot use nitrates directly; they get nitrogen by eating plant or animal protein. A plant short of nitrate makes little protein and few nucleic acids, so it grows slowly and its older leaves turn yellow.
+DNEED: Flow chart from nitrate in soil water, through active transport into a root hair cell, to amino acids then proteins, and to nucleotide bases then DNA and RNA
+M3@4: Why does a crop grown in nitrate-poor soil grow poorly? | It cannot make enough amino acids and nucleotides | It cannot absorb any water from the soil at all | Its leaves cannot take in any carbon dioxide | Nitrate is the main energy source for plant cells | Nitrogen from nitrate is needed for amino acids, proteins, nucleotides and DNA.
+SA3@4: Explain why nitrates are needed by plants. | Plants absorb nitrate and use its nitrogen to make amino acids, which are joined into proteins such as enzymes. The nitrogen is also used to make the bases of nucleotides, which build the nucleic acids DNA and RNA, as well as ATP. | Nitrogen used to make amino acids and proteins ; Nitrogen used in bases of nucleotides or nucleic acids ; Also ATP or chlorophyll, needed for growth
+K: Nitrogen from **nitrates** builds **amino acids** (then **proteins**) and the **bases** of **nucleotides** (then **DNA** and **RNA**), plus **ATP** and **chlorophyll**.
 EXAM3#biology-u15-209-e1@1: Describe how saprobionts release ions from dead organisms. | 3 | Saprobionts secrete enzymes onto the dead matter, so digestion is extracellular. The soluble products diffuse into the saprobionts. Inorganic ions, such as ammonium and phosphate, are released into the soil. | Secrete enzymes, so digestion is extracellular ; Soluble products diffuse into the saprobionts ; Ammonium and phosphate released into the soil | Saying saprobionts engulf dead matter ; Saying saprobionts photosynthesise |  | Describe means give the steps. One mark for each point.
 EXAM4#biology-u15-209-e2@2: Describe the roles of bacteria in converting nitrogen in dead organisms into nitrate. | 4 | Saprobionts break down proteins and other nitrogen compounds in the dead organisms. They release ammonium ions: ammonification. Nitrifying bacteria oxidise ammonium to nitrite. Nitrite is then oxidised to nitrate: nitrification. | Saprobionts break down nitrogen compounds ; Ammonium ions, ammonification ; Nitrifying bacteria oxidise ammonium to nitrite ; Nitrite to nitrate, nitrification | Saying nitrogen-fixing bacteria make nitrate from dead matter ; Getting nitrite and nitrate in the wrong order |  | Describe means give the steps in order. One mark for each point.
 EXAM3#biology-u15-209-e3@3: Explain how mycorrhizae increase the uptake of phosphate by plants. | 3 | Mycorrhizae are fungi associated with plant roots. Their hyphae spread far into the soil. This increases the surface area for absorbing phosphate. | Fungi associated with plant roots ; Hyphae spread far into the soil ; Increases the surface area | Saying mycorrhizae make phosphate ; Saying mycorrhizae are bacteria |  | Explain means give reasons. One mark for each point.
+EXAM2#biology-u15-209-e4@4: Give two biological molecules made using nitrogen from nitrates, and state where the nitrogen is found in each. | 2 | Proteins, where nitrogen is in the amine group of each amino acid. Nucleic acids, where nitrogen is in the bases of the nucleotides. | Proteins or amino acids, in the amine group ; DNA or RNA, in the nitrogenous bases | Saying nitrogen is in the sugar of a nucleotide |  | Accept ATP (in adenine) or chlorophyll for one mark.
 EV: established | Nitrogen enters the living world through nitrogen fixation by free-living and symbiotic bacteria; Rhizobium lives in root nodules of legumes, where the plant obtains nitrogen compounds and the bacteria obtain carbon compounds from photosynthesis; ammonification by certain bacteria and fungi converts nitrogenous waste and remains into ammonium; nitrifying bacteria convert ammonium to nitrite, then nitrite to nitrate; denitrifying bacteria convert nitrate into nitrogen gas; phosphorus occurs as phosphate ions, released from rock by weathering; ocean sediments form from the bodies and excretions of ocean organisms and are uplifted over geological time (OpenStax Biology 2e 46.3, 31.3).
 EV: established | Mycorrhizae are symbiotic associations of fungi with plant roots; hyphae spread beyond the nutrient depletion zone and into small soil pores, increasing the surface area for water and mineral absorption; the plant obtains mainly phosphate and other minerals, and the fungus obtains sugars from the root (OpenStax Biology 2e 31.3).
 EV: established | Mark points: nitrifying bacteria require oxygen and convert ammonium to nitrite and then nitrate; denitrifying bacteria require anaerobic conditions and convert nitrate to nitrogen gas (AQA A-level Biology 7402/3 mark scheme, November 2021, question 04.2).
 EV: established | Decomposers release enzymes that digest dead material outside their cells, and they take in the small soluble products by diffusion (AQA GCSE Biology specification, section 4.7.4.1, paraphrased).
+EV: established | Nitrogen fixation, nitrification, ammonification and denitrification are carried out by bacteria and archaea; plants assimilate nitrate into amino acids and nucleotides.
 T: Saprobiont | An organism that feeds on dead organisms and waste by extracellular digestion
 T: Ammonification | Conversion of nitrogen compounds in dead matter and waste into ammonium ions
 T: Nitrification | Oxidation of ammonium to nitrite and then to nitrate by nitrifying bacteria
 T: Nitrogen fixation | Conversion of nitrogen gas into ammonia by nitrogen-fixing bacteria
 T: Denitrification | Conversion of nitrate to nitrogen gas by bacteria in anaerobic conditions
 T: Mycorrhizae | Associations between fungi and plant roots that increase uptake of water and ions
+T: Root nodule | A swelling on a legume root that houses nitrogen-fixing bacteria
 Q: How do saprobionts digest their food? | By secreting enzymes: extracellular digestion.
 Q: What does ammonification produce? | Ammonium ions.
 Q: What are the two steps of nitrification? | Ammonium → nitrite → nitrate.
 Q: What conditions do denitrifying bacteria need? | Anaerobic conditions.
 Q: How is phosphate released from rocks? | By weathering.
 Q: What do the fungi in mycorrhizae get from the plant? | Sugars.
+Q: Which enzyme lets bacteria fix nitrogen? | Nitrogenase, which reduces N₂ to ammonium.
+Q: Where does Rhizobium live? | In root nodules of legumes such as peas, beans and clover.
+Q: Why do nitrifying bacteria need well-aerated soil? | They are aerobic: oxidising ammonium and nitrite needs oxygen.
+Q: How do plants absorb nitrate? | By active transport into root hair cells, using ATP.
+Q: How do animals get the nitrogen they need? | By eating protein from plants or other animals.
 SUM: Saprobionts digest dead matter with secreted enzymes, releasing ammonium and phosphate ions.
 SUM: Nitrogen fixation, ammonification, nitrification and denitrification are carried out by bacteria.
 SUM: Phosphate is released from rock by weathering and recycled by saprobionts.
 SUM: Mycorrhizae increase the surface area for absorbing water and inorganic ions.
+SUM: Named bacteria carry out each step: Nitrosomonas and Nitrobacter nitrify, and Rhizobium fixes nitrogen in root nodules.
+SUM: Nitrogen from nitrates builds amino acids, proteins, nucleotides and nucleic acids.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.5.4 "Nutrient cycles" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 46.3 "Biogeochemical Cycles": the nitrogen and phosphorus cycles | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles
 SRC: OpenStax, Biology 2e, section 31.3 "Nutritional Adaptations of Plants": mycorrhizae and root nodules | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/31-3-nutritional-adaptations-of-plants
 SRC: AQA, A-level Biology 7402/3 mark scheme, November 2021, question 04.2: nitrification and denitrification | standard | 2021-11 | https://filestore.aqa.org.uk/sample-papers-and-mark-schemes/2021/november/AQA-74023-MS-NOV21.PDF
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.4.1 "Trophic levels" | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
+SRC: WJEC A level Biology specification, "Importance of ecosystems" (nitrogen cycle) | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 
 ## Fertilisers, leaching and eutrophication
 TIER: AI-checked
@@ -9069,101 +9199,6 @@ SUM: Rate = 1 ÷ time, and a colorimeter makes the end point objective.
 SRC: Eduqas, A level Biology specification, specified practical on dehydrogenase activity | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
 SRC: WJEC, AS and A level Biology specification, specified practical on dehydrogenase activity | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 
-## The light-dependent reactions
-TIER: AI-checked
-S: Photosynthesis happens in two stages, and the first one turns light into a form of energy cells can use. This lesson looks inside the chloroplast, follows how pigments harvest light and pass its energy to excited electrons, and shows how those electrons make ATP and reduced NADP while water is split to release oxygen. It ends with the Hill reaction, the classic experiment that shows chloroplasts split water.
-LV: A level · Year 2
-O: Describe the structure of a chloroplast and state where each stage of photosynthesis takes place
-O: Explain how photosystems harvest light and how excited electrons are used to make ATP and reduced NADP by photophosphorylation
-O: Explain photolysis, and how the Hill reaction with isolated chloroplasts provides evidence for it
-REQ: cambridge-cambridge-a-level-biology-9700:13.1.3 @2
-REQ: cambridge-cambridge-a-level-biology-9700:13.1.6 @2
-REQ: cambridge-cambridge-a-level-biology-9700:13.1.11 @2
-REQ: eduqas-a-level-biology:section-b.153 @2
-REQ: eduqas-a-level-biology:section-b.154 @2
-REQ: wjec-a-level-biology:section-b.279 @2
-REQ: ocr-a-level-biology-a-h020-h420-2:5.2.1.16 @1
-REQ: ocr-a-level-biology-a-h020-h420-2:5.2.1.18 @2,3
-REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.3.1.20 @2,3
-REQ: pearson-a-level-biology-a-9bn0:topic-5.11 @3
-REQ: pearson-a-level-biology-a-9bn0:topic-5.13 @2,3
-REQ: pearson-a-level-biology-a-9bn0:topic-5.18 @3
-PRE: Photosynthesis
-H: Inside the chloroplast @1
-HOOK: A leaf is green because it does not use green light. Before reading on, think about what that tells you about the light a leaf does use.
-P: The GCSE equation shows what goes into and comes out of photosynthesis. In fact it happens in two linked stages: the **light-dependent reactions**, which need light, and the **light-independent reactions (the Calvin cycle)**, which use the products of the first stage to fix carbon dioxide.
-D: bio-gcse-chloroplast
-- A chloroplast has an **envelope** of two membranes.
-- Inside are flattened membrane sacs called **thylakoids**, stacked into **grana** and linked by **intergranal lamellae**. The thylakoid membranes hold the pigments, electron carriers and **ATP synthase**: they are the site of the **light-dependent reactions**.
-- Around them is a fluid, the **stroma**, which contains the enzymes of the **Calvin cycle**, such as **rubisco**: it is the site of the **light-independent reactions**.
-- The stroma also holds **starch grains**, lipid droplets, **circular DNA** and **70S ribosomes**, so the chloroplast can make some of its own proteins.
-P: Stacking thylakoids into grana gives a **large surface area** of membrane for pigments and carriers, and the space inside each thylakoid is small, so a high concentration of protons can build up there quickly.
-!: "The light-independent reactions happen in the dark." They don't need light directly, but they depend on ATP and reduced NADP from the light-dependent reactions, so in practice they stop soon after the light goes.
-M1@1: Where do the light-dependent reactions take place? | On the thylakoid membranes | In the stroma of the chloroplast | In the outer membrane of the envelope | In the cytoplasm of the leaf cell | The pigments, electron carriers and ATP synthase are all in the thylakoid membranes.
-K: Chloroplast: two-membrane **envelope**, **thylakoids** stacked in **grana**, and fluid **stroma**. **Light-dependent reactions** on the **thylakoid membranes**; **Calvin cycle** in the **stroma**, which also holds starch, circular DNA and 70S ribosomes.
-H: Harvesting light and making ATP @2
-P: Pigments in the thylakoid membranes are grouped into **photosystems**. Each has a **light-harvesting system** of many pigment molecules: **chlorophyll a**, **chlorophyll b** and **carotenoids**. Different pigments absorb different **wavelengths**, so together they use more of the spectrum. Chlorophylls absorb mainly **red and blue** light and reflect green; carotenoids, the **accessory pigments**, absorb **blue-violet** light.
-P: The harvested energy is passed from pigment to pigment until it reaches a pair of chlorophyll a molecules at the **reaction centre**. There are two types: **photosystem II**, with a reaction centre that absorbs best at 680 nm, and **photosystem I**, at 700 nm.
-P: At the reaction centre the energy **excites an electron**, raising it to a higher energy level so it leaves the chlorophyll. This is **photoactivation** (photoionisation). The electron is taken up by an **electron acceptor**.
-- In **non-cyclic photophosphorylation**, electrons from photosystem II pass along an **electron transport chain** to photosystem I. There they are excited again and passed to **NADP**, which takes up protons as well and becomes **reduced NADP**.
-- As electrons pass along the chain, the energy they release is used to **pump protons (H⁺)** from the stroma **into the thylakoid space**.
-- Protons then flow back into the stroma down their gradient through **ATP synthase**, which uses the flow to join ADP and phosphate into **ATP**. Making ATP from a proton gradient like this is **chemiosmosis**.
-- In **cyclic photophosphorylation**, electrons from photosystem I return to the chain instead of going to NADP. Only ATP is made, with no reduced NADP.
-DNEED: A thylakoid membrane cross-section: photosystem II, electron transport chain, photosystem I and ATP synthase in the membrane; light arrows to both photosystems; water split at photosystem II releasing oxygen; protons pumped from the stroma into the thylakoid space and flowing back through ATP synthase to make ATP; NADP reduced on the stroma side
-P: In this way the chloroplast acts as a **transducer**: it changes the energy of light into chemical energy in **ATP** and **reduced NADP**, both of which go to the Calvin cycle.
-!: "Light energy is used directly to make ATP." Light excites electrons. The energy they release in the electron transport chain builds a proton gradient, and it is the protons flowing through ATP synthase that make ATP.
-ALT: analogy | Chemiosmosis works like a hydroelectric dam. Pumps (the electron transport chain) push water uphill into a reservoir (the thylakoid space), and as it flows back down through a turbine (ATP synthase) it generates power (ATP).
-M2@2: What directly provides the energy for ATP synthase to make ATP in the chloroplast? | Protons flowing from the thylakoid space into the stroma | Light absorbed by the ATP synthase enzyme itself | Electrons passing from water into photosystem II | Reduced NADP being oxidised in the stroma | The electron transport chain pumps protons into the thylakoid space; they flow back through ATP synthase, and this flow drives ATP synthesis.
-MS3@2: Which are products of non-cyclic photophosphorylation? | ATP ; Reduced NADP ; Oxygen | Glucose ; Carbon dioxide | Non-cyclic photophosphorylation makes ATP and reduced NADP, and the splitting of water that supplies its electrons releases oxygen. Glucose is made later, in the Calvin cycle.
-K: **Photosystems** harvest light with **chlorophyll a**, **chlorophyll b** and **carotenoids**, passing energy to the **reaction centre**. **Excited electrons** pass along an **electron transport chain** that **pumps protons** into the **thylakoid space**; their flow through **ATP synthase** makes **ATP** (**chemiosmosis**). Non-cyclic also makes **reduced NADP**; cyclic makes only ATP.
-H: Splitting water and the Hill reaction @3
-P: Photosystem II has lost electrons, and they must be replaced. An enzyme complex uses the light energy absorbed by photosystem II to split water molecules, which is called **photolysis**:
-E: 2H₂O → 4H⁺ + 4e⁻ + O₂
-- The **electrons** replace those lost from photosystem II.
-- The **protons** add to the gradient in the thylakoid space and are later used to reduce NADP.
-- The **oxygen** is a waste product and diffuses out of the leaf, or is used in respiration.
-P: Overall, photosynthesis uses light energy to break the strong bonds in water. The hydrogen is carried by reduced NADP to the Calvin cycle, where it reduces carbon dioxide, so it ends up stored in glucose, an energy-rich fuel. The oxygen in the air comes from water, not from carbon dioxide.
-P: In 1937 Robert Hill showed that **isolated chloroplasts** release oxygen in light even without carbon dioxide, as long as an electron acceptor is present. This is the **Hill reaction**. A modern version uses the blue dye **DCPIP**, which turns **colourless** when it is reduced by accepting electrons.
-- Leaves are blended in an **ice-cold**, **buffered**, **isotonic** solution, then filtered and **centrifuged** to collect the chloroplasts. Cold slows enzymes that would damage them, the buffer keeps the pH steady, and an isotonic solution stops the chloroplasts bursting by osmosis.
-- Chloroplasts with DCPIP **in the light** lose their blue colour. Tubes **kept in the dark**, and tubes with **boiled chloroplasts**, stay blue: these are the controls.
-DNEED: Three test tubes of chloroplast suspension with DCPIP: tube A in light turning from blue to colourless, tube B wrapped in foil staying blue, tube C with boiled chloroplasts in light staying blue
-- A **colorimeter** can measure the colour change over time, and the rate can be compared at different light intensities.
-!: "DCPIP loses its colour because it absorbs light." DCPIP is reduced by electrons that come from the chloroplasts splitting water. In the dark or with boiled chloroplasts, no electrons are released and it stays blue.
-M3@3: In the Hill reaction, why does DCPIP turn from blue to colourless? | It accepts electrons released by illuminated chloroplasts | It is broken down by enzymes in the chloroplast stroma | It reacts with the carbon dioxide made in the chloroplasts | It is bleached by the bright light shone on the tubes | Electrons from photolysis reduce DCPIP, which turns it colourless. No change happens in the dark, so it is not the light itself.
-SA1@3: Explain why the oxygen released in photosynthesis is evidence that water is split. | Isolated chloroplasts release oxygen in light even when no carbon dioxide is present, so the oxygen cannot come from carbon dioxide. It comes from photolysis, where light energy splits water into protons, electrons and oxygen. | Oxygen is released without carbon dioxide present ; Oxygen comes from photolysis of water
-NUM2@3: A tube of chloroplasts with DCPIP lost its blue colour in 40 s. Calculate the rate of reaction as 1000 ÷ time. | 25 | 0.1 | s⁻¹ | 1000 ÷ 40 = 25 s⁻¹ (in arbitrary units ×10⁻³). A shorter time gives a higher rate.
-K: **Photolysis**: 2H₂O → 4H⁺ + 4e⁻ + O₂; electrons replace those lost from **photosystem II**; oxygen is a **by-product**. The **Hill reaction**: isolated chloroplasts in **cold, buffered, isotonic** solution reduce blue **DCPIP** to colourless **in light only**.
-EXAM3#biology-u15-258-e1@1: Explain how the structure of a chloroplast is adapted for the light-dependent reactions. | 3 | The thylakoid membranes are stacked into grana, giving a large surface area for the photosystems and electron carriers. The membranes contain ATP synthase, so ATP is made where the protons are. The small thylakoid space allows a steep proton gradient to build up, so ATP is made quickly. | Grana give a large surface area of thylakoid membrane ; Membranes hold photosystems, electron carriers and ATP synthase ; → Small thylakoid space allows a steep proton gradient, so ATP is made quickly | Describing the stroma only ; Naming structures without linking them to the reactions |  | Each feature must be linked to how it helps the light-dependent reactions.
-EXAM4#biology-u15-258-e2@2: Explain how light energy is used to produce ATP in the light-dependent reactions. | 4 | Light is absorbed by pigments and passed to the reaction centre, where it excites an electron that leaves the chlorophyll. The electron passes along the electron transport chain, releasing energy. This energy pumps protons into the thylakoid space, making a proton gradient. Protons flow back through ATP synthase, which makes ATP from ADP and phosphate. | Light excites electrons in chlorophyll at the reaction centre ; Electrons pass along an electron transport chain releasing energy ; Energy pumps protons into the thylakoid space ; Protons flow through ATP synthase making ATP | Saying light makes ATP directly ; Pumping protons into the stroma |  | Follow the chain of events in order: excitation, electron transport, proton pumping, chemiosmosis.
-EXAM3#biology-u15-258-e3@3: Explain these results: chloroplasts were mixed with blue DCPIP; tube A was in the light, tube B in the dark and tube C had boiled chloroplasts in the light, and only tube A turned colourless. | 3 | In tube A, light caused photolysis, and the electrons released reduced DCPIP, so it turned colourless. In tube B there was no light, so no electrons were excited and water was not split. In tube C, boiling denatured the enzymes and proteins needed for photolysis and electron transport. | A: electrons from photolysis (or the light-dependent reactions) reduce DCPIP ; B: no light, so no electrons released ; C: boiling denatures the proteins needed | Saying DCPIP is bleached by light ; Saying carbon dioxide reduces DCPIP |  | Explain each tube; the controls show that both light and working chloroplasts are needed.
-EV: established | Chlorophylls absorb mainly red and blue light, and carotenoids absorb blue-violet light, so the action spectrum of photosynthesis matches the combined absorption of these pigments.
-EV: established | Isolated chloroplasts reduce an artificial electron acceptor and release oxygen when illuminated, even without carbon dioxide, showing that the oxygen comes from splitting water.
-T: Thylakoid | A flattened membrane sac in a chloroplast, the site of the light-dependent reactions
-T: Stroma | The fluid inside a chloroplast, the site of the Calvin cycle
-T: Photosystem | A group of pigments that harvests light and passes the energy to a reaction centre
-T: Accessory pigment | A pigment, such as a carotenoid, that absorbs wavelengths chlorophyll a absorbs poorly
-T: Photophosphorylation | Making ATP using energy from light
-T: Chemiosmosis | Making ATP as protons flow down their gradient through ATP synthase
-T: Photolysis | The splitting of water using light energy, releasing protons, electrons and oxygen
-T: DCPIP | A blue dye that turns colourless when it is reduced
-Q: Where does the Calvin cycle take place? | In the stroma.
-Q: Why do plants have several pigments? | Each absorbs different wavelengths, so more of the light is used.
-Q: What happens to an electron when light reaches the reaction centre? | It is excited to a higher energy level and leaves the chlorophyll.
-Q: Where are protons pumped in the light-dependent reactions? | From the stroma into the thylakoid space.
-Q: What does cyclic photophosphorylation make? | ATP only.
-Q: Write the equation for photolysis. | 2H₂O → 4H⁺ + 4e⁻ + O₂
-Q: Where does the oxygen released in photosynthesis come from? | Water.
-Q: Why are chloroplasts isolated in a cold, isotonic, buffered solution? | Cold slows damaging enzymes, isotonic stops osmotic bursting, buffer keeps pH steady.
-SUM: Light-dependent reactions happen on the thylakoid membranes; the Calvin cycle happens in the stroma.
-SUM: Photosystems use several pigments to harvest light and pass its energy to a reaction centre, where an electron is excited.
-SUM: Electron flow pumps protons into the thylakoid space, and their flow through ATP synthase makes ATP by chemiosmosis.
-SUM: Non-cyclic photophosphorylation makes ATP and reduced NADP; photolysis of water replaces the electrons and releases oxygen.
-SUM: In the Hill reaction, illuminated isolated chloroplasts reduce blue DCPIP to colourless, showing that they release electrons from water.
-SRC: OCR, A Level Biology A (H420) specification, module 5.2.1 photosynthesis | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171693-specification-accredited-as-level-gce-biology-a-h020.pdf
-SRC: Pearson Edexcel, A Level Biology A (Salters-Nuffield) (9BN0) specification, topic 5: on the wild side, photosynthesis and the Hill reaction | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930885-gce2015-a-bioa-spec.pdf
-SRC: Cambridge International, AS and A Level Biology (9700) syllabus, topic 13 photosynthesis | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/664560-2025-2027-syllabus.pdf
-SRC: OpenStax, Biology 2e, section 8.2 "The Light-Dependent Reactions of Photosynthesis": photosystems, photolysis, electron transport and ATP synthase | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis
-
 ## How respiration makes ATP
 TIER: AI-checked
 S: A cell makes ATP in respiration in two quite different ways. A few molecules are made directly in reactions that hand a phosphate group to ADP, but most are made by chemiosmosis in the mitochondria, the same mechanism chloroplasts use. This lesson explains both, shows why fats release more energy per gram than sugars or proteins, and uses the respiratory quotient to tell which substrate a cell is using.
@@ -9578,67 +9613,6 @@ SRC: Cambridge International, AS & A Level Biology (9700) syllabus, topic 12.2 "
 SRC: OCR, A Level Biology B (Advancing Biology) (H422) specification, module 4.1.1 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
 SRC: OpenStax, Biology 2e, section 7.2 "Glycolysis" and section 7.3 "Oxidation of Pyruvate and the Citric Acid Cycle" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle
 
-## Products of the Calvin cycle
-TIER: AI-checked
-S: Every carbon atom in a plant's starch, oils and proteins was once in a molecule of carbon dioxide fixed in the Calvin cycle. This lesson follows what happens to triose phosphate: how most is recycled to regenerate RuBP, and how the rest becomes carbohydrates, lipids and amino acids, with help from mineral ions.
-LV: A level · Year 2
-O: Explain how RuBP is regenerated from triose phosphate, using ATP
-O: Describe how Calvin cycle intermediates are used to make carbohydrates, lipids and amino acids, and why plants need nitrate and sulfate ions
-REQ: cambridge-cambridge-a-level-biology-9700:13.1.15 @1,2
-REQ: ocr-a-level-biology-a-h020-h420-2:5.2.1.20 @1,2
-REQ: eduqas-a-level-biology:section-b.161 @2
-REQ: wjec-a-level-biology:section-b.286 @2
-REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.3.1.24 @2
-PRE: Photosynthesis
-H: Regenerating RuBP @1
-HOOK: If the Calvin cycle used up its RuBP, how long could a leaf keep fixing carbon dioxide?
-P: In the Calvin cycle, **rubisco** fixes carbon dioxide onto **RuBP** (ribulose bisphosphate, 5C), making two molecules of **GP** (glycerate 3-phosphate, 3C). ATP and reduced NADP from the light-dependent reactions reduce GP to **TP** (triose phosphate, 3C).
-P: For every six turns of the cycle (six CO₂ fixed), twelve TP are made:
-- **Two TP** leave the cycle: together they hold six carbon atoms, enough for one hexose.
-- **Ten TP** (30 carbon atoms) are rearranged into **six RuBP** (30 carbon atoms). This step uses **ATP**, one molecule for each RuBP made.
-DNEED: The Calvin cycle for six CO₂ fixed: 6 RuBP + 6 CO₂ → 12 GP (rubisco) → 12 TP (using 12 ATP and 12 reduced NADP); an arrow taking 2 TP out to make one hexose, and 10 TP returning to form 6 RuBP using 6 ATP
-P: Recycling TP keeps the supply of RuBP steady, so carbon dioxide fixation can carry on.
-!: "Most of the TP made becomes glucose." Five out of every six TP are recycled to regenerate RuBP; only one in six leaves the cycle.
-M1@1: Why does the Calvin cycle need ATP to regenerate RuBP? | It supplies the phosphate and energy | It is broken down to release carbon dioxide | It provides the hydrogen to reduce RuBP | It makes the enzyme rubisco work faster | Turning the 5C sugar phosphate into RuBP adds a phosphate group, supplied by ATP from the light-dependent reactions.
-NUM1@1: How many molecules of TP must be recycled to regenerate 3 molecules of RuBP? | 5 | 0 | molecules | 3 RuBP contain 3 × 5 = 15 carbon atoms. Each TP has 3 carbon atoms, so 15 ÷ 3 = 5 TP.
-K: Five out of six **TP** are recycled to regenerate **RuBP**, using **ATP**; one in six leaves the cycle to make other molecules.
-H: Making other molecules @2
-P: The intermediates that leave the Calvin cycle are the starting point for almost every organic molecule in the plant:
-- **Carbohydrates**: two TP join to make a hexose such as glucose, which builds **sucrose** for transport, **starch** for storage and **cellulose** for cell walls.
-- **Lipids**: TP is converted to **glycerol**, and GP is converted (via acetyl coenzyme A) into **fatty acids**; these combine to make triglycerides and phospholipids.
-- **Amino acids**: GP and other intermediates provide the carbon skeletons for **amino acids**, which are joined to make proteins.
-D: bio-gcse-glucose-uses
-D: bio-gcse-biomolecules
-P: Carbon, hydrogen and oxygen come from the Calvin cycle, but some molecules need other elements, absorbed from the soil as **mineral ions** by the roots:
-- **Nitrate** ions supply the **nitrogen** in every amino acid (and in nucleotides and chlorophyll).
-- **Sulfate** ions supply the **sulfur** in the amino acids cysteine and methionine.
-- **Phosphate** ions supply the phosphorus in phospholipids, nucleotides and ATP.
-!: "Plants get the nitrogen for proteins from the air." Most plants cannot use nitrogen gas; they absorb nitrate ions from the soil.
-M2@2: A plant is grown in a solution lacking nitrate ions. Which molecules can it not make? | Amino acids | Starch grains | Sucrose for transport | Cellulose for cell walls | Starch, sucrose and cellulose contain only C, H and O, but every amino acid contains nitrogen, which comes from nitrate.
-SA3@2: Explain why a plant short of nitrate ions grows poorly even if it photosynthesises normally. | Photosynthesis supplies carbon skeletons, but every amino acid needs nitrogen, which comes from nitrate ions. Without nitrate the plant cannot make enough amino acids, so it cannot make proteins such as enzymes for growth. | Amino acids need nitrogen from nitrate ; Cannot make enough amino acids ; So cannot make proteins or enzymes for growth
-K: **TP** makes **hexoses**, then **starch**, **sucrose** and **cellulose**; TP and **GP** make **glycerol** and **fatty acids** for **lipids**; GP gives **amino acids**, which need **nitrate** (and **sulfate**) from the soil.
-EXAM3#biology-u15-268-e1@1: Explain why most of the triose phosphate made in the Calvin cycle is not used to make glucose. | 3 | For every twelve TP made, ten are needed to regenerate six molecules of RuBP. This uses ATP. Regenerating RuBP means carbon dioxide can keep being fixed, so the cycle continues. Only two TP leave the cycle to make a hexose. | Ten of twelve (five in six) TP used to regenerate RuBP ; ATP used in regeneration ; RuBP needed so carbon dioxide fixation continues | Saying RuBP is made from glucose ; Saying TP is used to make carbon dioxide ; Saying reduced NADP is used to regenerate RuBP |  | Say what the TP is used for and why that matters.
-EXAM4#biology-u15-268-e2@2: Describe how intermediates of the Calvin cycle are used to make carbohydrates, lipids and proteins in a plant. | 4 | Two TP combine to form a hexose such as glucose, which is used to make sucrose, starch and cellulose. TP is converted to glycerol and GP to fatty acids, which form lipids. GP is used to make amino acids, which join to form proteins. | TP forms hexose then starch, sucrose or cellulose ; TP forms glycerol ; GP forms fatty acids ; GP forms amino acids which make proteins | Saying lipids are made from amino acids ; Saying RuBP is made into starch ; Leaving out which intermediate gives which product |  | Name the intermediate for each product.
-EXAM2#biology-u15-268-e3@2: Explain why a plant needs both nitrate ions and sulfate ions to make all its proteins. | 2 | All amino acids contain nitrogen, which the plant gets from nitrate ions. Some amino acids, such as cysteine and methionine, contain sulfur, which comes from sulfate ions. | Nitrate supplies nitrogen for all amino acids ; Sulfate supplies sulfur for some amino acids (cysteine or methionine) | Saying nitrogen is taken from the air ; Saying sulfate is needed for starch |  | Link each ion to the element it supplies.
-EV: established | In the Calvin cycle, most triose phosphate is used to regenerate RuBP, using ATP, while the rest is used to make sugars and other organic molecules.
-EV: established | Plants obtain nitrogen for amino acids mainly as nitrate ions and sulfur for cysteine and methionine as sulfate ions from the soil.
-T: Triose phosphate | A 3-carbon sugar phosphate made in the Calvin cycle (TP)
-T: RuBP | Ribulose bisphosphate: the 5-carbon compound that accepts carbon dioxide in the Calvin cycle
-T: GP | Glycerate 3-phosphate: the 3-carbon compound formed when carbon dioxide is fixed
-T: Mineral ion | An inorganic ion, such as nitrate or sulfate, absorbed from the soil by roots
-Q: How many of every twelve TP are used to regenerate RuBP? | Ten.
-Q: Which intermediate is used to make glycerol? | Triose phosphate.
-Q: Why do plants need nitrate ions? | To supply the nitrogen in amino acids.
-SUM: Ten of every twelve TP are recycled, using ATP, to regenerate RuBP so carbon fixation can continue.
-SUM: TP and GP are used to make carbohydrates, lipids and amino acids; amino acids also need nitrate and sulfate ions.
-SRC: Cambridge International, AS & A Level Biology (9700) syllabus, 13.1 | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/664560-2025-2027-syllabus.pdf
-SRC: OCR, A level Biology A (H420) specification, 5.2.1 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171693-specification-accredited-as-level-gce-biology-a-h020.pdf
-SRC: Eduqas, A level Biology specification, section B | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
-SRC: WJEC, A level Biology specification, section B | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
-SRC: OCR, A level Biology B (Advancing Biology) (H422) specification, 4.3.1 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
-SRC: OpenStax, Biology 2e, section 31.2 "Nutritional Requirements of Plants": plants take up nitrogen, sulfur and phosphorus as mineral ions from the soil to make proteins, nucleic acids and other molecules | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/31-2-nutritional-requirements-of-plants
-SRC: OpenStax, Biology 2e, section 8.3 "Using Light Energy to Make Organic Molecules": the Calvin cycle fixes carbon dioxide, reduces GP and regenerates RuBP | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules
-
 ## Respiratory substrates and energy
 TIER: AI-checked
 S: Gram for gram, butter releases more than twice as much energy as sugar. This lesson compares carbohydrates, lipids and proteins as respiratory substrates and explains why their energy values differ.
@@ -9999,61 +9973,6 @@ SUM: Cyanide stops the gradient forming; uncouplers let it leak away as heat.
 SRC: Eduqas A Level Biology specification, component 1 "Energy for life", ATP and respiration | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
 SRC: WJEC A Level Biology specification, unit 3 "Energy, homeostasis and the environment" | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 SRC: OpenStax, Biology 2e, section 7.4 "Oxidative Phosphorylation" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation
-
-## Bacteria in the nitrogen cycle
-TIER: AI-checked
-S: Every amino acid and every nucleotide contains nitrogen, yet most organisms cannot use the nitrogen gas that makes up most of the air. This lesson describes how bacteria move nitrogen through the nitrogen cycle, and why nitrates are needed to make proteins and nucleic acids.
-LV: A level · AS and A level
-O: Describe the roles of bacteria in the nitrogen cycle
-O: Explain why plants need nitrates to build proteins and nucleic acids
-REQ: eduqas-a-level-biology:section-b.209 @1,2
-REQ: wjec-a-level-biology:section-b.334 @1,2
-PRE: Genome, proteome, mRNA and tRNA
-H: Bacteria in the nitrogen cycle @1
-HOOK: Farmers have long grown clover or beans before a cereal crop; the next crop grows better, thanks to bacteria living in the roots.
-P: Four groups of **bacteria** keep nitrogen moving between the air, the soil and living things:
-- **Ammonification**: **saprobionts** (decomposers) break down proteins, nucleic acids and urea in dead organisms and waste, releasing **ammonium ions** (NH₄⁺).
-- **Nitrification**: aerobic, chemoautotrophic bacteria oxidise ammonium to **nitrite** (*Nitrosomonas*) and then nitrite to **nitrate** (*Nitrobacter*). They need oxygen, so this works best in well-aerated soil.
-- **Nitrogen fixation**: bacteria with the enzyme **nitrogenase** reduce nitrogen gas (N₂) to ammonium. *Rhizobium* lives in **root nodules** of legumes, giving the plant nitrogen in exchange for sugars; *Azotobacter* is free-living in soil.
-- **Denitrification**: anaerobic bacteria in waterlogged soil convert nitrate back to nitrogen gas, so nitrogen is lost from the soil.
-DNEED: Nitrogen cycle: boxes for nitrogen gas, proteins in plants and animals, ammonium, nitrite and nitrate, joined by arrows labelled nitrogen fixation, ammonification, nitrification (two steps) and denitrification, each naming the bacteria
-M1@1: Which process do Nitrosomonas and Nitrobacter carry out? | Nitrification | Nitrogen fixation | Denitrification | Ammonification | They oxidise ammonium to nitrite and nitrite to nitrate, which is nitrification.
-SEQ@1: Put the forms of nitrogen in order as protein in a dead leaf is turned into nitrate. | Protein ; Ammonium ions ; Nitrite ions ; Nitrate ions | Saprobionts release ammonium; nitrifying bacteria then oxidise it to nitrite and then nitrate.
-DNEED: Cross-section of a legume root nodule showing Rhizobium inside root cells, with arrows for nitrogen gas in, ammonium to the plant and sugars from the plant to the bacteria
-M2@1: Why does ploughing and draining soil raise its nitrate content? | Oxygen helps nitrifiers and slows denitrifiers | It adds nitrogen gas straight to the soil water | It kills every saprobiont living in the soil | It stops plant roots taking up any nitrate | Nitrifying bacteria need oxygen; denitrifiers thrive where soil lacks it.
-K: **Saprobionts** release **ammonium**; **nitrifying bacteria** make **nitrite** then **nitrate**; **nitrogen-fixing bacteria** turn **N₂** into ammonium; **denitrifying bacteria** return nitrate to **N₂** in anaerobic soil.
-H: Why nitrates matter @2
-P: Plants take up **nitrates** from soil water into root hair cells by **active transport**. They use the nitrogen to build:
-- **amino acids**, each with an amine group (–NH₂), which are joined into **proteins** such as enzymes;
-- **nucleotides**, whose nitrogen-containing **bases** form the **nucleic acids** DNA and RNA;
-- other molecules such as **ATP** and **chlorophyll**.
-P: Animals cannot use nitrates directly; they get nitrogen by eating plant or animal protein. A plant short of nitrate makes little protein and few nucleic acids, so it grows slowly and its older leaves turn yellow.
-DNEED: Flow chart from nitrate in soil water, through active transport into a root hair cell, to amino acids then proteins, and to nucleotide bases then DNA and RNA
-M3@2: Why does a crop grown in nitrate-poor soil grow poorly? | It cannot make enough amino acids and nucleotides | It cannot absorb any water from the soil at all | Its leaves cannot take in any carbon dioxide | Nitrate is the main energy source for plant cells | Nitrogen from nitrate is needed for amino acids, proteins, nucleotides and DNA.
-SA3@2: Explain why nitrates are needed by plants. | Plants absorb nitrate and use its nitrogen to make amino acids, which are joined into proteins such as enzymes. The nitrogen is also used to make the bases of nucleotides, which build the nucleic acids DNA and RNA, as well as ATP. | Nitrogen used to make amino acids and proteins ; Nitrogen used in bases of nucleotides or nucleic acids ; Also ATP or chlorophyll, needed for growth
-K: Nitrogen from **nitrates** builds **amino acids** (then **proteins**) and the **bases** of **nucleotides** (then **DNA** and **RNA**), plus **ATP** and **chlorophyll**.
-EXAM3#biology-u15-397-e1@1: Explain how nitrogen in the protein of a dead animal becomes available to plants. | 3 | Saprobionts digest the protein and release ammonium ions. Nitrifying bacteria oxidise ammonium to nitrite, and then nitrite to nitrate. Plants absorb the nitrate through their roots. | Saprobionts break down protein to ammonium ; Ammonium oxidised to nitrite then nitrate ; By nitrifying bacteria ; Nitrate absorbed by roots | Saying plants absorb nitrogen gas ; Saying denitrifying bacteria make nitrate |  | Any three; the named bacteria are not required.
-EXAM2#biology-u15-397-e2@1: Explain why waterlogged soil contains less nitrate than well-drained soil. | 2 | Waterlogged soil is anaerobic, so denitrifying bacteria convert nitrate to nitrogen gas. Nitrifying bacteria need oxygen, so less nitrate is made. | Soil is anaerobic, so denitrifying bacteria convert nitrate to nitrogen gas ; Nitrifying bacteria need oxygen, so less nitrate is made | Saying nitrate dissolves away without bacteria |  | Both marks need a reference to oxygen or anaerobic conditions.
-EXAM2#biology-u15-397-e3@2: Give two biological molecules made using nitrogen from nitrates, and state where the nitrogen is found in each. | 2 | Proteins, where nitrogen is in the amine group of each amino acid. Nucleic acids, where nitrogen is in the bases of the nucleotides. | Proteins or amino acids, in the amine group ; DNA or RNA, in the nitrogenous bases | Saying nitrogen is in the sugar of a nucleotide |  | Accept ATP (in adenine) or chlorophyll for one mark.
-EV: established | Nitrogen fixation, nitrification, ammonification and denitrification are carried out by bacteria and archaea; plants assimilate nitrate into amino acids and nucleotides.
-T: Nitrogen fixation | Reduction of nitrogen gas to ammonium by bacteria with nitrogenase
-T: Nitrification | Oxidation of ammonium to nitrite and then nitrate by aerobic bacteria
-T: Denitrification | Conversion of nitrate to nitrogen gas by anaerobic bacteria
-T: Ammonification | Release of ammonium from organic nitrogen by saprobionts
-T: Saprobiont | An organism that feeds on dead material by extracellular digestion
-T: Root nodule | A swelling on a legume root that houses nitrogen-fixing bacteria
-Q: Which enzyme lets bacteria fix nitrogen? | Nitrogenase, which reduces N₂ to ammonium.
-Q: Where does Rhizobium live? | In root nodules of legumes such as peas, beans and clover.
-Q: Why do nitrifying bacteria need well-aerated soil? | They are aerobic: oxidising ammonium and nitrite needs oxygen.
-Q: How do plants absorb nitrate? | By active transport into root hair cells, using ATP.
-Q: How do animals get the nitrogen they need? | By eating protein from plants or other animals.
-SUM: Saprobionts release ammonium from dead material and waste.
-SUM: Nitrifying bacteria turn ammonium into nitrite and then nitrate.
-SUM: Nitrogen-fixing bacteria turn nitrogen gas into ammonium; denitrifying bacteria return nitrate to the air.
-SUM: Nitrogen from nitrates builds amino acids, proteins, nucleotides and nucleic acids.
-SRC: WJEC Eduqas A level Biology specification, "Importance of ecosystems" (nitrogen cycle) | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
-SRC: WJEC A level Biology specification, "Importance of ecosystems" (nitrogen cycle) | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
-SRC: OpenStax, Biology 2e, section 46.3 "Biogeochemical Cycles" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles
 
 ## Trophic levels
 TIER: AI-checked
@@ -12114,59 +12033,6 @@ SUM: At birth progesterone falls, oxytocin causes contractions by positive feedb
 SRC: WJEC, GCE AS and A Level Biology specification, Option: human reproduction, the role of the placenta and its hormonal control | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 SRC: OpenStax, Biology 2e, section 43.7 "Human Pregnancy and Birth": the placenta, hCG, progesterone and the positive feedback of oxytocin in labour | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/43-7-human-pregnancy-and-birth
 
-## Factors affecting fertility
-TIER: AI-checked
-S: Fertility, the ability to conceive a child, varies a lot between people and over a lifetime. This lesson explains the biological and medical factors that lower fertility in women and men, and the lifestyle choices, including contraception, that affect it.
-LV: Level 3 · Cambridge Advanced National in Human Biology
-O: Describe how age, infections and medical conditions affect fertility in women and men
-O: Describe how lifestyle and the use of contraception affect fertility
-REQ: ocr-cambridge-advanced-national-human-biology-h049:3.1.15 @1,2
-PRE: Health and disease
-H: Biological and medical risk factors @1
-HOOK: Some couples conceive in a month; others try for years. What makes the difference?
-P: Conception needs a healthy egg to be released, an open **oviduct** for it to meet sperm, enough healthy **sperm**, and a **uterus** lining ready for implantation. Anything that disrupts one of these steps lowers fertility. Infertility is usually diagnosed when a couple has not conceived after a year of regular unprotected sex, and **male factors** cause or contribute to about half of cases.
-P: Biological and medical factors include:
-- **Age:** a woman is born with all her eggs; their number and quality fall, especially after about 35, so more eggs carry chromosome errors. Sperm quality falls more slowly with age.
-- **Sexually transmitted infections:** untreated **chlamydia** or gonorrhoea can cause pelvic inflammatory disease, scarring and blocking the oviducts.
-- **Hormonal conditions:** **polycystic ovary syndrome** (PCOS) can stop regular ovulation.
-- **Endometriosis:** tissue like the uterus lining grows outside the uterus, causing scarring.
-- **Low sperm count** or poorly moving sperm, and damage from cancer treatment.
-DNEED: The female reproductive system with the places where fertility can fail labelled: ovary (no ovulation, as in PCOS), oviduct (blocked by scarring after chlamydia), uterus lining (endometriosis); and a sperm count comparison showing a normal sample and a low-count sample
-!: "Fertility problems are almost always the woman's." Male factors such as a low sperm count are involved in about half of couples who struggle to conceive.
-M1@1: How can chlamydia reduce a woman's fertility? | It scars and blocks the oviducts | It raises her partner's sperm count | It speeds up her ovulation cycle | It makes her eggs much larger | Untreated infection causes inflammation and scarring that stop eggs reaching the uterus.
-M2@1: Why does a woman's fertility fall after about 35? | Her eggs fall in number and quality | Her uterus stops growing new lining | Her oviducts always become blocked | Her body starts to make sperm | Women are born with all their eggs; with age fewer remain and more have chromosome errors.
-K: Fertility falls with **age**, after **STIs** such as **chlamydia** that block the **oviducts**, with **PCOS** and **endometriosis**, and with a **low sperm count**.
-H: Lifestyle and contraception @2
-P: Lifestyle affects both partners:
-- **Weight:** being very underweight or obese disrupts the hormones that control ovulation and lowers sperm quality.
-- **Smoking** damages eggs and sperm and reduces sperm count; **alcohol** and recreational drugs also lower sperm quality and can disrupt ovulation.
-- **Stress** can upset the menstrual cycle, and heat around the testes can lower sperm production.
-DNEED: A bar chart of the percentage of couples conceiving within a year for groups of women by body mass index (underweight, healthy, overweight, obese), with the healthy group highest
-DNEED: A graph of hormone level against months after the last contraceptive dose, comparing the pill (falling within days) with the injection (falling slowly over months), with a dashed line where ovulation can return
-P: **Contraception** does not usually cause lasting infertility. After stopping the pill or removing an implant or IUD, fertility usually returns within weeks. After the contraceptive **injection**, the hormone lasts for months, so fertility can take up to a year to return.
-P: Struggling to conceive can cause anxiety and strain on relationships, so care meets the psychological and personal needs of each patient, with counselling as well as medical treatments such as IVF.
-M2@2: Which change could improve fertility in an obese woman? | Losing weight to a healthy range | Starting to smoke cigarettes | Drinking more alcohol each day | Using the contraceptive injection | Healthy weight helps the hormones that control ovulation work normally.
-MS3@2: Which can lower male fertility? | Smoking ; Obesity | Moderate exercise ; Eating fresh fruit ; Wearing loose underwear | Smoking and obesity reduce sperm count and quality; heat around the testes also lowers sperm production.
-SA3@2: Explain why a woman who stops the contraceptive injection may take longer to conceive than one who stops the pill. | The injection hormone lasts months in the body, so it takes time to clear. Ovulation returns more slowly than after the pill, which leaves the body within days. | Injection hormone lasts months ; Takes time to clear ; Ovulation returns more slowly than after the pill
-K: **Weight**, **smoking**, **alcohol** and **stress** affect fertility in both partners. Fertility returns quickly after most **contraception**, but more slowly after the **injection**.
-EXAM3#biology-u15-310-e1@2: Explain how lifestyle can affect a couple's fertility. | 3 | Smoking reduces sperm count and damages eggs. Weight affects hormones or ovulation when someone is obese or underweight. Alcohol lowers sperm quality. | Smoking ; Weight affects hormones or ovulation ; Alcohol lowers sperm quality | Mentioning only one partner |  | Give three different factors, each with its effect.
-EXAM2#biology-u15-310-e2@1: Explain why fertility decreases in women over 35. | 2 | There are fewer eggs left in the ovaries. There is lower egg quality, so more eggs carry chromosome errors. | Fewer eggs ; Lower egg quality | Saying women stop ovulating at 35 |  | Mention both the number of eggs and their quality.
-EXAM3#biology-u15-310-e3@2: Explain why a woman who stops the contraceptive injection may take longer to conceive than someone stopping the pill. | 3 | Injection hormone lasts months in the body. It takes time to clear. So ovulation returns more slowly than after the pill. | Injection hormone lasts months ; Takes time to clear ; Ovulation returns more slowly than after the pill | Saying it causes permanent infertility |  | Compare how long the hormone from each method stays in the body.
-EV: established | Female fertility declines with age, particularly after 35; smoking, weight, alcohol and sexually transmitted infections such as chlamydia affect fertility.
-EV: established | Fertility returns quickly after stopping most contraception, but can take up to a year after the contraceptive injection.
-T: Fertility | The ability to conceive a child
-T: Infertility | Not conceiving after a year of regular unprotected sex
-T: Polycystic ovary syndrome | A hormonal condition that can stop regular ovulation
-T: Endometriosis | Growth of uterus-lining tissue outside the uterus
-Q: Name three lifestyle factors that lower fertility. | Smoking, alcohol, and being over- or underweight.
-Q: How does chlamydia affect fertility? | It can scar and block the oviducts.
-Q: Which contraceptive can delay fertility for up to a year? | The contraceptive injection.
-SUM: Age, STIs such as chlamydia, PCOS, endometriosis and low sperm count lower fertility.
-SUM: Weight, smoking, alcohol and stress affect fertility in both partners.
-SUM: Fertility returns quickly after most contraception, more slowly after the injection.
-SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Unit F203 topic area 1 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
-SRC: NHS, "Infertility": causes include age, ovulation problems such as PCOS, endometriosis, poor sperm quality and scarring from sexually transmitted infections; weight, smoking and alcohol also affect fertility | secondary | 2026-12-08 | https://www.nhs.uk/conditions/infertility/
-
 ## Lifestyle, drugs and type 2 diabetes
 TIER: AI-checked
 S: You can't change your genes, but what you eat, drink and do every day affects your health. This lesson looks at how alcohol and drug misuse disrupt the chemistry of the body, and why type 2 diabetes is becoming more common.
@@ -13582,6 +13448,7 @@ LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe the common causes of infertility in women, including blocked or damaged fallopian tubes
 O: Describe the common causes of infertility in men, including a low sperm count
 O: Explain how age, body mass index, diet and other lifestyle factors affect fertility
+O: Describe how contraception and the psychological needs of patients relate to fertility
 REQ: ocr-cambridge-advanced-national-human-biology-h049:3.2.1 @1
 REQ: ocr-cambridge-advanced-national-human-biology-h049:3.2.4 @1
 REQ: ocr-cambridge-advanced-national-human-biology-h049:3.2.9 @2
@@ -13589,6 +13456,7 @@ REQ: ocr-cambridge-advanced-national-human-biology-h049:3.1.9 @3
 REQ: ocr-cambridge-advanced-national-human-biology-h049:3.1.11 @3
 REQ: ocr-cambridge-advanced-national-human-biology-h049:3.3.3 @3
 REQ: ocr-cambridge-advanced-national-human-biology-h049:3.3.4 @3
+REQ: ocr-cambridge-advanced-national-human-biology-h049:3.1.15 @3,4
 PRE: Treating infertility
 H: Causes in women @1
 HOOK: To get pregnant, an egg must be released, meet a sperm in the oviduct and then implant in the uterus. What could stop each step?
@@ -13611,6 +13479,7 @@ DNEED: Side view of the male reproductive system (testis, epididymis, sperm duct
 - A **varicocele**, swollen veins around a testis, can warm the testis and lower sperm production.
 - **Blockages** in the tubes after infection or a **vasectomy** stop sperm leaving.
 - **Hormone problems**: low FSH, LH or testosterone mean the testes are not stimulated to make sperm.
+- **Damage** from cancer treatment or from infection such as gonorrhoea can also lower sperm production or block the tubes.
 !: "Infertility is nearly always a woman's problem." Male causes are found in a large share of couples, often alongside a female cause.
 M2@2: Why can a varicocele lower a man's sperm count? | It raises the temperature of the testis | It blocks the urethra | It stops the prostate making fluid | It lowers the man's body temperature | Sperm are made best a little below body temperature; swollen veins warm the testis and reduce production.
 K: In men: **low sperm count**, **low motility**, **abnormal shape**, **varicocele**, **blockages** and **hormone problems**; male causes are found in many couples.
@@ -13627,10 +13496,20 @@ M3@3: Why does a woman's fertility fall after the age of 35? | She has fewer egg
 NUM1@3: A woman is 1.60 m tall and has a mass of 82 kg. Calculate her BMI, to the nearest whole number. | 32 | 0.5 | kg/m² | BMI = mass ÷ height² = 82 ÷ (1.60 × 1.60) = 82 ÷ 2.56 = 32.0.
 SA2@3: Give two lifestyle changes that could improve a man's fertility. | Stop smoking; cut alcohol to within recommended limits (or reach a healthy BMI, stop using anabolic steroids). | Stop smoking ; Cut down alcohol ; Healthy BMI ; Stop recreational drugs or steroids
 K: Fertility falls with **age**, sharply after **35** in women; a **BMI** over **30** or under **18.5**, **smoking**, **alcohol**, **drugs** and **stress** lower fertility; a balanced **diet** and **folic acid** support conception.
+H: Contraception and the needs of the patient @4
+HOOK: Some couples conceive in a month; others try for years. Does having used contraception for years make a difference?
+P: **Contraception** does not usually cause lasting infertility. After stopping the pill or removing an implant or IUD, fertility usually returns within weeks. After the contraceptive **injection**, the hormone lasts for months, so fertility can take up to a year to return.
+DNEED: A graph of hormone level against months after the last contraceptive dose, comparing the pill (falling within days) with the injection (falling slowly over months), with a dashed line where ovulation can return
+P: Struggling to conceive can cause anxiety and strain on relationships, so care meets the psychological and personal needs of each patient, with counselling as well as medical treatments such as IVF.
+!: "Using contraception for years makes a woman infertile." Fertility usually returns within weeks of stopping most methods; only the injection can delay it, for up to a year.
+SA3@4: Explain why a woman who stops the contraceptive injection may take longer to conceive than one who stops the pill. | The injection hormone lasts months in the body, so it takes time to clear. Ovulation returns more slowly than after the pill, which leaves the body within days. | Injection hormone lasts months ; Takes time to clear ; Ovulation returns more slowly than after the pill
+K: Fertility returns quickly after most **contraception**, but more slowly after the **injection**. Care also meets the **psychological** needs of each patient.
 EXAM2#biology-u15-360-e4@1: Explain how pelvic inflammatory disease can cause infertility in a woman. | 2 | Pelvic inflammatory disease scars and blocks the fallopian tubes. So sperm can't reach the egg to fertilise it. | Scarring or blocking of the fallopian tubes ; → Sperm can't reach the egg, so no fertilisation | Saying it stops ovulation ; Saying it kills sperm |  | Explain means give the damage and its result. One mark each.
 EXAM3#biology-u15-360-e5@2: Describe three causes of infertility in men. | 3 | A low sperm count means too few sperm reach the egg. Low motility or abnormal shape means sperm can't reach or enter the egg. A blockage in the tubes, for example after infection, stops sperm leaving the body. | Low sperm count: too few sperm ; Low motility or abnormal shape: can't reach or enter egg ; Blockage in the tubes stops sperm leaving the body | Naming female causes ; Naming causes without their effect |  | Describe means name the cause and say what it does. One mark for each cause.
 EXAM4#biology-u15-360-e6@3: A couple want to conceive. The woman is 38 with a BMI of 33 and smokes. Evaluate how these factors may affect her fertility and what advice a doctor could give. | 4 | At 38 her fertility is lower because she has fewer eggs and more have chromosome errors; this can't be changed. A BMI of 33 is above 30, which can upset ovulation, so losing weight could help. Smoking damages eggs, so she should stop. Because of her age, she should make these changes quickly and be referred for investigation without long delay. | Age 38 lowers fertility, fewer or poorer eggs, not changeable ; BMI over 30 upsets ovulation, advise weight loss ; Smoking damages eggs, advise stopping ; Judgement: act quickly because of age | Only describing one factor ; Saying age can be changed ; No advice given |  | Evaluate means weigh each factor and reach a judgement. Up to three marks for factors, one for the conclusion.
+EXAM3#biology-u15-360-e7@4: Explain why a woman who stops the contraceptive injection may take longer to conceive than someone stopping the pill. | 3 | Injection hormone lasts months in the body. It takes time to clear. So ovulation returns more slowly than after the pill. | Injection hormone lasts months ; Takes time to clear ; Ovulation returns more slowly than after the pill | Saying it causes permanent infertility |  | Compare how long the hormone from each method stays in the body.
 EV: established | Infertility is diagnosed after a year of regular unprotected sex. Common female causes are ovulation disorders such as PCOS, tubal damage after pelvic inflammatory disease or surgery, endometriosis and fibroids; male causes include poor semen quality, varicocele, blockages and hormone problems. About 94% of women aged 35 and 77% aged 38 conceive within 3 years; obesity, smoking, excess alcohol and drugs lower fertility; 400 micrograms of folic acid daily is advised when trying to conceive.
+EV: established | Fertility returns quickly after stopping most contraception, but can take up to a year after the contraceptive injection.
 T: Infertility | Not conceiving after a year of regular sex without contraception
 T: Ovulation disorder | A condition in which eggs are not released regularly
 T: Polycystic ovary syndrome | A common hormone condition that can stop ovulation
@@ -13639,6 +13518,7 @@ T: Endometriosis | Tissue like the uterus lining growing outside the uterus
 T: Laparoscopy | Looking inside the abdomen with a small camera through a cut
 T: Varicocele | Swollen veins around a testis that warm it
 T: Body mass index | Mass in kg divided by height in metres squared
+T: Fertility | The ability to conceive a child
 Q: How long without conceiving before infertility is usually diagnosed? | A year.
 Q: Name a condition that stops ovulation. | Polycystic ovary syndrome (PCOS).
 Q: Which infection often damages the fallopian tubes? | Chlamydia.
@@ -13647,13 +13527,16 @@ Q: Why does a varicocele lower sperm production? | It warms the testis.
 Q: After what age does a woman's fertility fall more sharply? | 35.
 Q: Which BMI values can upset ovulation? | Over 30 or under 18.5.
 Q: How much folic acid should a woman trying to conceive take daily? | 400 micrograms.
+Q: Which contraceptive can delay fertility for up to a year? | The contraceptive injection.
 SUM: Infertility is not conceiving after a year of regular unprotected sex.
 SUM: Female causes include ovulation disorders, blocked or damaged fallopian tubes, endometriosis and fibroids.
 SUM: Male causes include a low sperm count, low motility, abnormal shape, varicocele and blockages.
 SUM: Fertility falls with age, especially in women after 35.
 SUM: High or low BMI, smoking, alcohol, drugs and stress lower fertility; a balanced diet and folic acid help.
+SUM: Fertility returns quickly after most contraception, more slowly after the injection.
 SRC: OCR, Cambridge Advanced Nationals in Human Biology (H049) specification, sections 3.1 and 3.2, causes of infertility | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: NHS, Infertility: causes | secondary | 2026-12-08 | https://www.nhs.uk/conditions/infertility/causes/
+SRC: NHS, "Infertility": causes include age, ovulation problems such as PCOS, endometriosis, poor sperm quality and scarring from sexually transmitted infections; weight, smoking and alcohol also affect fertility | secondary | 2026-12-08 | https://www.nhs.uk/conditions/infertility/
 
 ## Investigating infertility
 TIER: AI-checked
@@ -21365,63 +21248,6 @@ SUM: Histoplasmosis is fungal; malaria is protozoan; ticks and mites are ectopar
 SRC: OCR, Cambridge Advanced Nationals in Human Biology (H049) specification, sections 1.3.1 and 1.3.2 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: NHS, "Tuberculosis (TB)" | guidance | 2026-12-08 | https://www.nhs.uk/conditions/tuberculosis-tb/
 
-## Detecting plant diseases
-TIER: AI-checked
-S: Plants get diseases too, and growers need to know quickly what is wrong. This lesson shows how plant diseases are spotted in the field by their signs, and how they are identified for certain in the lab using microscopes, antibody testing kits and DNA tests.
-LV: GCSE · Foundation and Higher
-O: Describe how plant diseases can be detected in the field by observation
-O: Describe how plant pathogens can be identified in the lab, including by microscopy
-REQ: ocr-gcse-biology-a-gateway-science-j247:b6.3.20 @1,2
-REQ: ocr-gcse-biology-a-gateway-science-j247:b6.3.75 @2
-PRE: Health and disease
-H: Spotting disease in the field @1
-HOOK: A farmer notices yellow, blotchy leaves on some of her tomato plants. Is it a virus, a fungus, a pest, or just a lack of minerals in the soil?
-P: In the **field** (where the plants grow), a grower first **observes** the plant for signs of disease:
-- **stunted growth**: the plant is much smaller than it should be;
-- **spots** or patches on leaves, such as the black spots of rose black spot (a **fungus**);
-- a yellow and green **mosaic** pattern on leaves, caused by tobacco mosaic virus;
-- areas of **decay** or rot, and abnormal **growths**, such as the lumps (galls) caused by crown gall bacteria;
-- leaves or stems that are **malformed** or discoloured;
-- **pests**, such as aphids, which can carry pathogens.
-DNEED: Four labelled leaf sketches showing signs of plant disease: black spots (rose black spot), yellow-green mosaic (tobacco mosaic virus), a lumpy gall on a stem (crown gall) and a stunted plant beside a healthy one.
-P: The pattern matters too. If only plants in one wet patch are ill, the soil may be the cause; if ill plants are spread through the crop, a pathogen carried by wind or insects is more likely. Signs can then be compared with a gardening manual or website.
-P: Observation alone isn't always enough. A **mineral deficiency** can look like disease: too little **nitrate** gives stunted growth, and too little **magnesium** makes leaves yellow (**chlorosis**).
-DNEED: Side-by-side leaves comparing magnesium deficiency (yellowing between the veins) with a fungal leaf spot, labelled to show why a lab test may be needed.
-!: "Yellow leaves always mean a pathogen." Yellowing can come from magnesium deficiency, so a sample may need testing in a lab to be sure.
-M1@1: A plant's leaves show a yellow and green mosaic pattern. Which pathogen is most likely? | Tobacco mosaic virus | Rose black spot fungus | Crown gall bacteria | Aphids | A mosaic pattern of discoloured leaf is the classic sign of tobacco mosaic virus.
-MATCH2@1: Match each sign to its likely cause. | Black spots on leaves = Rose black spot ; Mosaic pattern on leaves = Tobacco mosaic virus ; Lumpy growths on the stem = Crown gall ; Yellow leaves with no pathogen found = Magnesium deficiency | Different pathogens and deficiencies give different signs, which help to narrow down the cause.
-K: In the **field**, growers look for **stunted growth**, **spots**, **mosaic** patterns, **decay**, **growths**, **malformed** parts and **pests**, but a **mineral deficiency** can look similar.
-H: Identifying the pathogen in the lab @2
-P: To be certain, a sample of the diseased plant is sent to a **lab**. There, the **pathogen** that causes the disease can be identified:
-- **Microscopy:** a thin section of leaf or stem is examined with a **light microscope**. Fungal threads (**hyphae**) and spores can be seen, and so can bacteria. Viruses are too small; they need an **electron microscope**.
-- **Antibody testing kits:** these contain **monoclonal antibodies** that bind only to one pathogen's antigens. A coloured line shows a match. Simple kits can even be used in the field.
-- **DNA analysis:** the pathogen's DNA is compared with known pathogens. This is very accurate and can find a pathogen before symptoms appear.
-DNEED: A flow chart of identifying a plant pathogen: signs seen in the field, sample sent to lab, then three branches (light microscope for hyphae, spores and bacteria; monoclonal antibody kit with a coloured line; DNA analysis).
-P: Identifying the exact pathogen lets the grower choose the right treatment: a **fungicide** for a fungus, removing and destroying infected plants for a virus, or controlling the insects that spread it.
-!: "You can see viruses with a school microscope." Viruses are far too small for a light microscope; they are identified with antibodies, DNA tests or an electron microscope.
-M2@2: Why might a lab use a testing kit containing monoclonal antibodies on a plant sample? | They bind only to one pathogen, so they identify it | They kill the pathogen and so cure the plant | They make the infected plant grow much faster | They add the missing magnesium to the leaves | Each monoclonal antibody binds to one specific antigen, so a positive result identifies the pathogen.
-SA3@2: Explain why a light microscope can identify a fungal disease but not a viral one. | Fungal hyphae and spores are large enough to see with a light microscope, but viruses are much smaller than the resolution of a light microscope. | Fungal hyphae or spores are large enough to see ; Viruses are too small to see with a light microscope ; Viruses need an electron microscope, antibodies or DNA tests
-K: In the **lab**, **pathogens** are identified by **microscopy** (fungi and bacteria), **monoclonal antibody** kits and **DNA analysis**. Knowing the pathogen helps choose the right treatment.
-EXAM2#biology-u15-242-e1@1: Give two signs a gardener might see on a plant that suggest it has a disease. | 2 | The plant has stunted growth, and its leaves have spots. | Stunted growth ; Spots on leaves ; Areas of decay or rot ; Growths ; Malformed stems or leaves ; Discolouration or mosaic pattern ; Presence of pests | Naming a pathogen instead of a sign ; Giving "dying" with no detail |  | One mark for each different sign.
-EXAM4#biology-u15-242-e2@2: A grower thinks her crop has a disease. Describe how the cause could be detected and identified, in the field and in the lab. | 4 | In the field she looks for signs such as spots, stunted growth or decay, and checks them against a manual. She sends a sample to a lab. There it can be looked at under a microscope to see fungal hyphae or spores, tested with monoclonal antibodies that bind to one pathogen, or have its DNA analysed. | Observe signs in the field (e.g. spots, stunted growth, decay) ; Compare with a manual or website, or use a field testing kit ; Microscopy in the lab to see hyphae, spores or bacteria ; Monoclonal antibody tests or DNA analysis | Describing only the field or only the lab ; Saying viruses can be seen with a light microscope |  | Best answers cover both the field and the lab.
-EXAM3#biology-u15-242-e3@1: Explain why a grower who sees yellow leaves on a plant cannot be sure from this sign alone that a pathogen is the cause. | 3 | Yellow leaves can be caused by magnesium deficiency as well as by pathogens. Different causes can give the same sign. So lab tests are needed to confirm whether a pathogen is present, for example with antibodies or DNA analysis. | Yellowing can be caused by magnesium deficiency ; → The same sign can have different causes ; → Lab tests needed to confirm a pathogen | Saying yellow leaves are always a virus ; Not giving another cause |  | The answer must name another cause and say how to check.
-EV: established | Plant diseases are detected from symptoms such as stunted growth, spots, decay, growths and malformation, and identified using microscopy, monoclonal antibody kits and DNA analysis.
-EV: established | Mineral deficiencies such as nitrate and magnesium deficiency cause symptoms (stunted growth, chlorosis) that can resemble disease.
-T: Field diagnosis | Working out what is wrong with a plant from signs seen where it grows
-T: Stunted growth | Growth that is much less than normal
-T: Hyphae | The thin threads that make up the body of a fungus
-T: Monoclonal antibody | An antibody that binds to only one specific antigen
-T: Chlorosis | Yellowing of leaves because too little chlorophyll is made
-Q: Give three signs of disease in a plant. | Stunted growth, spots on leaves, areas of decay.
-Q: Which mineral deficiency causes chlorosis? | Magnesium deficiency.
-Q: What can be seen with a light microscope in a fungal infection? | Hyphae and spores.
-Q: How do antibody testing kits identify a pathogen? | Monoclonal antibodies bind only to that pathogen's antigens.
-Q: Why can't viruses be seen with a light microscope? | They are too small.
-SUM: In the field, plant diseases are detected by signs such as stunted growth, spots, decay, growths and pests.
-SUM: In the lab, pathogens are identified by microscopy, monoclonal antibody kits and DNA analysis.
-SRC: OCR, GCSE (9-1) Gateway Science Biology A (J247) specification, topic B6.3 "Monitoring and maintaining health" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/234594-specification-accredited-gcse-gateway-science-suite-biology-a-j247.pdf
-SRC: Royal Horticultural Society, "Rose black spot": a fungal disease causing black spots on leaves | guidance | 2026-12-08 | https://www.rhs.org.uk/disease/rose-black-spot
-
 ## Biodiversity as a source of medicines
 TIER: AI-checked
 S: Many of the medicines in a hospital pharmacy were first found in a mould, a soil bacterium or a forest plant. This lesson gives examples of medicines from microorganisms and plants, explains why this is a reason to keep biodiversity, and introduces personalised medicine.
@@ -23571,10 +23397,13 @@ LV: GCSE · Higher (biology only)
 O: Describe the signs that show a plant may be diseased
 O: Describe how a plant disease can be identified, and name the types of pathogen and pest that attack plants
 O: Explain how nitrate and magnesium deficiencies damage plants
+O: Describe how a pathogen can be identified in the laboratory by microscopy and DNA analysis, and why knowing the pathogen matters
 REQ: aqa-gcse-biology:4.3.3.1.a @1
 REQ: aqa-gcse-biology:4.3.3.1.b @2
 REQ: aqa-gcse-biology:4.3.3.1.c @2
 REQ: aqa-gcse-biology:4.3.3.1.d @3
+REQ: ocr-gcse-biology-a-gateway-science-j247:b6.3.20 @1,4
+REQ: ocr-gcse-biology-a-gateway-science-j247:b6.3.75 @2,4
 PRE: Viral diseases
 PRE: Fungal and protist diseases
 PRE: Monoclonal antibodies
@@ -23590,6 +23419,8 @@ D: bio-gcse-plant-signs-2
 - **Malformed** stems or leaves: they grow the wrong shape.
 - **Discolouration**: leaves change colour, like the mosaic pattern caused by tobacco mosaic virus.
 - **Pests**, such as insects, on the plant.
+P: The pattern of the signs matters too. If only plants in one wet patch are ill, the soil may be the cause; if ill plants are spread through the crop, a pathogen carried by wind or insects is more likely. Examples include the lumps (galls) caused by crown gall bacteria, and the black spots of rose black spot, a fungus.
+MATCH2@1: Match each sign to its likely cause. | Black spots on leaves = Rose black spot ; Mosaic pattern on leaves = Tobacco mosaic virus ; Lumpy growths on the stem = Crown gall ; Yellow leaves with no pathogen found = Magnesium deficiency | Different pathogens and deficiencies give different signs, which help to narrow down the cause.
 !: "If a plant has yellow leaves, it must have a disease." Yellow leaves can also be caused by a shortage of mineral ions in the soil. Signs show something is wrong; you then need to identify the cause.
 M1@1: Which of these is a sign that a plant may be diseased? | Malformed leaves | Flowers opening in the morning | Leaves bending towards the light | Roots growing downwards | Malformed (wrongly shaped) stems or leaves are a sign of disease. The others are normal plant responses.
 MS2@1: Which of these are signs of plant disease? | Stunted growth ; Areas of rot ; Spots on leaves | Leaves facing the sun ; New shoots in spring ; Seeds forming after flowering | Stunted growth, rot and spots on leaves are signs of disease. The others are normal parts of a plant's growth and life cycle.
@@ -23615,16 +23446,32 @@ P: Because these signs look like disease, a gardener may need to rule out defici
 M3@3: A plant has stunted growth but no spots, rot or pests. Which ion is it most likely to be short of? | Nitrate | Magnesium | Sodium | Chloride | Plants use nitrate ions to make proteins for growth, so a shortage of nitrate causes stunted growth.
 SA2@3: Explain why a plant short of nitrate ions shows stunted growth. | Plants use nitrate ions to make proteins. Without enough nitrate, the plant can't make enough protein for growth, so its growth is stunted. | Nitrate is used to make proteins ; Not enough protein for growth
 K: **Nitrate deficiency**: not enough **protein**, so **stunted growth**. **Magnesium deficiency**: leaves turn yellow, called **chlorosis**.
+H: Identifying the pathogen in the lab @4
+P: To be certain, a sample of the diseased plant is sent to a **lab**. There, the **pathogen** that causes the disease can be identified:
+- **Microscopy:** a thin section of leaf or stem is examined with a **light microscope**. Fungal threads (**hyphae**) and spores can be seen, and so can bacteria. Viruses are too small; they need an **electron microscope**.
+- **Antibody testing kits:** these contain **monoclonal antibodies** that bind only to one pathogen's antigens. A coloured line shows a match. Simple kits can even be used in the field.
+- **DNA analysis:** the pathogen's DNA is compared with known pathogens. This is very accurate and can find a pathogen before symptoms appear.
+DNEED: A flow chart of identifying a plant pathogen: signs seen in the field, sample sent to lab, then three branches (light microscope for hyphae, spores and bacteria; monoclonal antibody kit with a coloured line; DNA analysis).
+P: Identifying the exact pathogen lets the grower choose the right treatment: a **fungicide** for a fungus, removing and destroying infected plants for a virus, or controlling the insects that spread it.
+!: "You can see viruses with a school microscope." Viruses are far too small for a light microscope; they are identified with antibodies, DNA tests or an electron microscope.
+SA3@4: Explain why a light microscope can identify a fungal disease but not a viral one. | Fungal hyphae and spores are large enough to see with a light microscope, but viruses are much smaller than the resolution of a light microscope. | Fungal hyphae or spores are large enough to see ; Viruses are too small to see with a light microscope ; Viruses need an electron microscope, antibodies or DNA tests
+K: In the **lab**, **pathogens** are identified by **microscopy** (fungi and bacteria), **monoclonal antibody** kits and **DNA analysis**. Knowing the pathogen helps choose the right treatment.
 EXAM3#biology-u15-45-e1@1: Describe three signs that a plant may be diseased. | 3 | Spots on the leaves. Stunted growth, where the plant is smaller than it should be. Areas of decay or rot. | Spots on leaves ; Stunted growth ; Areas of decay or rot (or growths, malformed stems or leaves, discolouration, pests) | Giving normal responses such as bending towards light ; Repeating the same sign |  | Describe means give the facts. One mark for each sign.
 EXAM2#biology-u15-45-e2@3: Explain why a plant growing in soil short of nitrate ions has stunted growth. | 2 | Plants use nitrate ions to make proteins. With too little nitrate, the plant can't make enough protein for growth, so its growth is stunted. | Nitrate is needed to make proteins ; → Not enough protein, so growth is stunted | Saying nitrate is needed for chlorophyll ; Saying it is caused by a pathogen |  | Explain means give the reason. One mark for what nitrate is used for, one for linking that to growth.
 EXAM2#biology-u15-45-e3@2: Suggest why a testing kit using monoclonal antibodies is useful for identifying plant disease. | 2 | Each monoclonal antibody binds to one specific antigen, found only on one pathogen. So the kit shows exactly which pathogen is present. | Monoclonal antibodies bind to one specific antigen ; → So the kit shows which pathogen is present | Saying the antibodies kill the pathogen ; Not linking binding to identification |  | Suggest means apply what you know. One mark for how the antibodies bind, one for what that tells you.
+EXAM4#biology-u15-45-e4@4: A grower thinks her crop has a disease. Describe how the cause could be detected and identified, in the field and in the lab. | 4 | In the field she looks for signs such as spots, stunted growth or decay, and checks them against a manual. She sends a sample to a lab. There it can be looked at under a microscope to see fungal hyphae or spores, tested with monoclonal antibodies that bind to one pathogen, or have its DNA analysed. | Observe signs in the field (e.g. spots, stunted growth, decay) ; Compare with a manual or website, or use a field testing kit ; Microscopy in the lab to see hyphae, spores or bacteria ; Monoclonal antibody tests or DNA analysis | Describing only the field or only the lab ; Saying viruses can be seen with a light microscope |  | Best answers cover both the field and the lab.
+EXAM3#biology-u15-45-e5@1: Explain why a grower who sees yellow leaves on a plant cannot be sure from this sign alone that a pathogen is the cause. | 3 | Yellow leaves can be caused by magnesium deficiency as well as by pathogens. Different causes can give the same sign. So lab tests are needed to confirm whether a pathogen is present, for example with antibodies or DNA analysis. | Yellowing can be caused by magnesium deficiency ; → The same sign can have different causes ; → Lab tests needed to confirm a pathogen | Saying yellow leaves are always a virus ; Not giving another cause |  | The answer must name another cause and say how to check.
 EV: established | Plant diseases are detected by signs such as stunted growth, leaf spots, rot, growths, malformation, discolouration and pests, and identified using reference guides, laboratory tests or monoclonal-antibody test kits.
 EV: established | Nitrogen is part of proteins; a shortage of a nutrient can cause stunted growth or chlorosis (yellowing of the leaves), and magnesium deficiency causes chlorosis.
+EV: established | Plant diseases are detected from symptoms such as stunted growth, spots, decay, growths and malformation, and identified using microscopy, monoclonal antibody kits and DNA analysis.
 T: Stunted growth | Growth that is much less than normal
 T: Discolouration | A change from the normal colour, such as yellowing leaves
 T: Deficiency | A shortage of something a living thing needs, such as a mineral ion
 T: Nitrate ion | A mineral ion plants use to make proteins
 T: Chlorosis | Yellowing of leaves, for example caused by magnesium deficiency
+T: Field diagnosis | Working out what is wrong with a plant from signs seen where it grows
+T: Hyphae | The thin threads that make up the body of a fungus
+T: Monoclonal antibody | An antibody that binds to only one specific antigen
 Q: Give three signs of plant disease. | For example: stunted growth, spots on leaves, rot.
 Q: What types of pathogen infect plants? | Viruses, bacteria and fungi.
 Q: What else attacks plants? | Insects.
@@ -23633,13 +23480,19 @@ Q: What do plants use nitrate ions for? | Making proteins.
 Q: What does nitrate deficiency cause? | Stunted growth.
 Q: What does magnesium deficiency cause? | Chlorosis: yellow leaves.
 Q: Can ion deficiencies spread between plants? | No: they are caused by a shortage of ions in the soil.
+Q: What can be seen with a light microscope in a fungal infection? | Hyphae and spores.
+Q: How do antibody testing kits identify a pathogen? | Monoclonal antibodies bind only to that pathogen's antigens.
+Q: Why can't viruses be seen with a light microscope? | They are too small.
 SUM: Signs of disease include stunted growth, leaf spots, rot, growths, malformed stems or leaves, discolouration and pests.
 SUM: Plants are infected by viruses, bacteria and fungi, and attacked by insects.
 SUM: Diseases are identified using a gardening manual or website, a laboratory, or monoclonal-antibody testing kits.
 SUM: Nitrate deficiency causes stunted growth, because nitrate is needed to make proteins.
 SUM: Magnesium deficiency causes chlorosis: yellow leaves.
+SUM: In the lab, pathogens are identified by microscopy, monoclonal antibody kits and DNA analysis.
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.3.3.1 "Detection and identification of plant diseases" (biology only, Higher Tier) and 4.4.1.3 (plants use nitrate ions to make proteins) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 31.1 "Nutritional Requirements of Plants": nitrogen is part of proteins; nutrient shortages can cause stunted growth or chlorosis; inadequate magnesium leads to chlorosis | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants
+SRC: OCR, GCSE (9-1) Gateway Science Biology A (J247) specification, topic B6.3 "Monitoring and maintaining health" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/234594-specification-accredited-gcse-gateway-science-suite-biology-a-j247.pdf
+SRC: Royal Horticultural Society, "Rose black spot": a fungal disease causing black spots on leaves | guidance | 2026-12-08 | https://www.rhs.org.uk/disease/rose-black-spot
 
 ## Plant defences
 TIER: AI-checked
