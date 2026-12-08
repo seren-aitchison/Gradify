@@ -1,0 +1,28 @@
+{
+ "id": "bio-resp-substrates-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The link reaction and the Krebs cycle",
+ "title": "Other respiratory substrates",
+ "caption": "Glucose isn't the only respiratory substrate. Triglycerides are hydrolysed to glycerol, which enters glycolysis, and fatty acids, which are broken down into 2-carbon acetyl units that join coenzyme A. Amino acids have their amino group removed, and their carbon skeletons can then enter the Krebs cycle.",
+ "alt": "A wide panel of two blue circles joined to a purple box marked CoA, linked to two panels below: a yellow oval with three lines, marked glycerol and fatty acids; three green circles with the label minus NH₂.",
+ "description": [
+  "Several substrates feed into the Krebs cycle.",
+  "Lipids: glycerol and fatty acids.",
+  "Amino acids: after the amino group is removed."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_substratesAL",
+ "labels": [
+  "acetylcoenzyme A",
+  "lipids",
+  "amino acids"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every panel is linked to the top one"
+  }
+ ]
+}

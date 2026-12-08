@@ -36,5 +36,12 @@
    "id": "lignified",
    "text": "the walls are lignified"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Transport in the xylem"
+  }
  ]
 }

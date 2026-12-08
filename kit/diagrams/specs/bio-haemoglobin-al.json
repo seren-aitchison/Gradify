@@ -1,0 +1,30 @@
+{
+ "id": "bio-haemoglobin-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Haemoglobin and the transport of oxygen",
+ "title": "Haemoglobin and red blood cells",
+ "caption": "Haemoglobin is a protein with a quaternary structure: four polypeptide chains, two α and two β. Each chain holds a haem group whose iron ion binds one oxygen molecule, so one haemoglobin can carry four. Red blood cells are packed with haemoglobin.",
+ "alt": "A picture of a four-part haemoglobin molecule and a red blood cell at the top, linked to pictures of: the four chains marked α and β; a red diamond marked Fe binding O₂; several red blood cells.",
+ "description": [
+  "Haemoglobin: a protein with a quaternary structure.",
+  "Four polypeptide chains: two α and two β.",
+  "Haem group: its iron ion binds one oxygen molecule.",
+  "Red blood cells: packed with haemoglobin."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_haemoglobinAL",
+ "labels": [
+  "haemoglobin",
+  "four polypeptide chains",
+  "haem group",
+  "red blood cells"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every panel is linked to the top one"
+  }
+ ]
+}

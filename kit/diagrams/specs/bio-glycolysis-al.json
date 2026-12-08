@@ -1,0 +1,30 @@
+{
+ "id": "bio-glycolysis-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Glycolysis and anaerobic respiration",
+ "title": "Glycolysis",
+ "caption": "Glycolysis happens in the cytoplasm and does not need oxygen. Glucose is phosphorylated, using 2 ATP, to glucose phosphate, which splits into two molecules of triose phosphate. Each triose phosphate is oxidised to pyruvate, making ATP and reduced NAD. Per glucose: 4 ATP made, 2 used, so a net gain of 2 ATP and 2 reduced NAD.",
+ "alt": "Four numbered panels: a row of six orange circles; the same row with a yellow phosphate dot at each end and the words uses 2 ATP; two rows of three orange circles each with a phosphate; two rows of three blue circles with the labels plus 4 ATP, plus 2 reduced NAD and net 2 ATP.",
+ "description": [
+  "Glucose: 6 carbons.",
+  "Phosphorylated to glucose phosphate, using ATP.",
+  "Split into two triose phosphates.",
+  "Each oxidised to pyruvate: net 2 ATP and 2 reduced NAD per glucose."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_glycolysisAL",
+ "labels": [
+  "glucose",
+  "glucose phosphate",
+  "triose phosphate",
+  "pyruvate"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

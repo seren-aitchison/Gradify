@@ -3093,6 +3093,51 @@
      "module": "Organisms exchange substances with their environment"
     },
     {
+     "id": "u15-189",
+     "title": "Digestion in mammals",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-190",
+     "title": "Absorption in the ileum",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-191",
+     "title": "Haemoglobin and the transport of oxygen",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-192",
+     "title": "Blood vessels and tissue fluid",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-193",
+     "title": "The heart and the cardiac cycle",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-194",
+     "title": "Cardiovascular disease and risk factors",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-195",
+     "title": "Required practical 5: dissecting a heart",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-196",
+     "title": "Transport in the xylem",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-197",
+     "title": "Translocation in the phloem",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
      "id": "u15-121",
      "title": "DNA in prokaryotes, eukaryotes and organelles",
      "module": "Genetic information, variation and relationships between organisms"
@@ -3151,6 +3196,71 @@
      "id": "u15-132",
      "title": "Investigating genetic diversity",
      "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-198",
+     "title": "The light-dependent reaction",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
+     "id": "u15-199",
+     "title": "The light-independent reaction",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
+     "id": "u15-200",
+     "title": "Limiting factors and agricultural practices",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
+     "id": "u15-201",
+     "title": "Required practical 7: chromatography of leaf pigments",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
+     "id": "u15-202",
+     "title": "Required practical 8: dehydrogenase activity in chloroplasts",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
+     "id": "u15-203",
+     "title": "Glycolysis and anaerobic respiration",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
+     "id": "u15-204",
+     "title": "The link reaction and the Krebs cycle",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
+     "id": "u15-205",
+     "title": "Oxidative phosphorylation",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
+     "id": "u15-206",
+     "title": "Required practical 9: the rate of respiration in yeast",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
+     "id": "u15-207",
+     "title": "Biomass and primary production",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
+     "id": "u15-208",
+     "title": "Secondary production and farming practices",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
+     "id": "u15-209",
+     "title": "Nutrient cycles and microorganisms",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
+     "id": "u15-210",
+     "title": "Fertilisers, leaching and eutrophication",
+     "module": "Energy transfers in and between organisms"
     },
     {
      "id": "u15-137",

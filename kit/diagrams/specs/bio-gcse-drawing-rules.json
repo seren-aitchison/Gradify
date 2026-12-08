@@ -29,5 +29,12 @@
    "id": "goodHasTitleAndMag",
    "text": "the good drawing has a title and magnification"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Required practical 5: dissecting a heart"
+  }
  ]
 }

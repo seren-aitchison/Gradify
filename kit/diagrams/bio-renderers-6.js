@@ -954,7 +954,7 @@ Object.assign(ICON, {
 });
 Object.assign(D, {
   haemoglobinAL: ["hub", [["haemoglobin", "A protein with a quaternary structure that carries oxygen.", "hbTop", "carries oxygen"], ["four polypeptide chains", "Two α and two β chains: the quaternary structure.", "fourChains", "2 α + 2 β"], ["haem group", "One in each chain; its iron ion binds one oxygen molecule.", "haemGroup", "iron binds O₂"], ["red blood cells", "Packed with haemoglobin, they carry oxygen in the blood.", "rbcs", "packed with haemoglobin"]]],
-  cooperativeAL: ["steps", [["first oxygen binds", "The first oxygen molecule binds with difficulty.", "firstO2", "with difficulty"], ["haemoglobin changes shape", "Binding the first oxygen changes the shape of the molecule.", "shapeChange", "change in shape"], ["more oxygen binds easily", "The second and third oxygens bind more easily.", "moreO2", "cooperative binding"], ["fourth oxygen", "Each haemoglobin carries up to four oxygen molecules.", "fourthO2", "four O₂ in all"]]],
+  cooperativeAL: ["steps", [["first oxygen binds", "The first oxygen molecule binds with difficulty.", "firstO2", "with difficulty"], ["changes the shape of haemoglobin", "Binding the first oxygen changes the shape of the molecule.", "shapeChange", "change in shape"], ["more oxygen binds easily", "The second and third oxygens bind more easily.", "moreO2", "cooperative binding"], ["four oxygen molecules", "Each haemoglobin carries up to four oxygen molecules.", "fourthO2", "four O₂ in all"]]],
 });
 // ------------------------------------------------------------------ A-level 3.3.4.1: tissue fluid
 const capTube = (x = 0, y = 0, w = 96) => G(x, y, R(-w / 2, -9, w, 18, { fill: RED, op: 0.14, stroke: RED, w: 1.5 }, 9) + dots([[-w / 2 + 14, 0], [-w / 2 + 40, 2], [w / 2 - 24, -1]], 4, RED, 0.6));
@@ -967,6 +967,47 @@ Object.assign(ICON, {
 Object.assign(D, {
   tissueFluidAL: ["steps", [["arteriole end", "Hydrostatic pressure in the capillary is high, so fluid is forced out.", "arterioleEnd", "fluid forced out"], ["tissue fluid", "Bathes the cells; substances are exchanged with it.", "tissueFluid", "bathes the cells"], ["venule end", "Hydrostatic pressure has fallen; plasma proteins lower the water potential of the blood, so water returns by osmosis.", "venuleEnd", "water returns by osmosis"], ["lymph vessels", "Excess tissue fluid drains into them and returns to the blood.", "lymphVessels", "excess returns to the blood"]]],
 });
+// ------------------------------------------------------------------ A-level 3.3.4.1: the general pattern of circulation
+T.circulationAL = (() => {
+  // each route is a list of places in order; the heart appears twice in a full circuit (a double circulation)
+  const circuit = ["right ventricle", "lungs", "left atrium", "left ventricle", "body", "right atrium", "right ventricle"];
+  const OX = RED, DE = BLUE;
+  const pipe = (d, col, part0) => part(part0[0], part0[1], P(d, { stroke: WHITE, w: 9 }) + P(d, { stroke: col, w: 5.5, so: 0.85 }));
+  return {
+    w: 520, h: 360,
+    parts: {
+      "pulmonary artery": "Carries deoxygenated blood from the right ventricle to the lungs.",
+      "pulmonary vein": "Carries oxygenated blood from the lungs to the left atrium.",
+      aorta: "Carries oxygenated blood from the left ventricle to the body.",
+      "vena cava": "Carries deoxygenated blood from the body to the right atrium.",
+      "renal artery": "Branches from the aorta and carries blood to a kidney.",
+      "renal vein": "Carries blood from a kidney back to the vena cava.",
+      "coronary arteries": "Branch from the aorta and supply the heart muscle itself with blood.",
+      lungs: "Where the blood is oxygenated.",
+      kidneys: "Filter the blood.",
+    },
+    facts: { doubleCirculation: () => circuit.filter((c) => /atrium|ventricle/.test(c)).length === 5 && circuit[0] === circuit.at(-1) },
+    draw() {
+      let s = ""; const m = [], t = [];
+      s += part("lungs", this.parts.lungs, R(180, 18, 160, 54, { fill: PINK, op: 0.12, stroke: PINK, w: 1.4 }, 10) + lungs(260, 48, 0.8));
+      s += R(200, 120, 120, 92, { fill: RED, op: 0.08, stroke: C.ink, w: 1.6 }, 10) + L(260, 120, 260, 212, C.ink, 1.4) + L(200, 162, 320, 162, C.ink, 1.4);
+      [[230, 141, "RA"], [230, 187, "RV"], [290, 141, "LA"], [290, 187, "LV"]].forEach(([x, y, n]) => t.push([x, y, n, { size: 11, weight: 700, fill: C.soft }]));
+      s += R(110, 280, 120, 44, { fill: SKIN, op: 0.4, stroke: C.ink, w: 1.3 }, 8);
+      s += part("kidneys", this.parts.kidneys, R(330, 280, 120, 44, { fill: BROWN, op: 0.08, stroke: BROWN, w: 1.3 }, 8) + kidneys(390, 302, 0.8));
+      t.push([170, 302, "body", { size: 12, weight: 700, fill: C.soft }]);
+      s += pipe("M60 345 L60 140 L200 140 M110 302 L60 302", DE, ["vena cava", this.parts["vena cava"]]);
+      s += pipe("M420 324 L420 345 L60 345", DE, ["renal vein", this.parts["renal vein"]]);
+      s += pipe("M200 190 L170 190 L170 45 L180 45", DE, ["pulmonary artery", this.parts["pulmonary artery"]]);
+      s += pipe("M340 45 L360 45 L360 140 L320 140", OX, ["pulmonary vein", this.parts["pulmonary vein"]]);
+      s += pipe("M290 212 L290 252 L170 252 L170 280", OX, ["aorta", this.parts.aorta]);
+      s += pipe("M290 252 L390 252 L390 280", OX, ["renal artery", this.parts["renal artery"]]);
+      s += part("coronary arteries", this.parts["coronary arteries"], P("M290 222 Q338 214 330 170 Q326 140 306 126", { stroke: RED, w: 2.4 }));
+      s += AR(170, 120, 170, 90, DE, 2) + AR(360, 100, 360, 128, OX, 2) + AR(230, 252, 200, 252, OX, 2) + AR(60, 200, 60, 170, DE, 2);
+      m.push(["lungs", 180, 30, "L"], ["pulmonary artery", 170, 90, "L"], ["vena cava", 60, 230, "L"], ["renal vein", 240, 345, "L"], ["pulmonary vein", 360, 90, "R"], ["coronary arteries", 334, 190, "R"], ["aorta", 290, 240, "R"], ["renal artery", 390, 266, "R"], ["kidneys", 450, 302, "R"]);
+      return { s, m, t };
+    },
+  };
+})();
 T.peptidasesAL = (() => {
   const n = 12, endoCuts = [4, 8], exoCuts = [[0, 3], [3, 3]];
   const bead = (x, y, i) => E(x, y, 9, 9, { fill: [C.a1, C.a2, C.a3, C.a4, C.a5][i % 5], op: 0.55, stroke: C.ink, w: 1.1 });
@@ -998,5 +1039,253 @@ T.peptidasesAL = (() => {
     },
   };
 })();
+// ------------------------------------------------------------------ A-level 3.3.4.1 RP5: a heart dissection
+const heartShape = (x = 0, y = 0, k = 1) => G(x, y, P("M-6 -26 C-30 -30 -40 -6 -30 12 C-22 26 -6 34 4 38 C16 30 30 16 32 0 C34 -20 18 -30 6 -24 Z", { fill: PINK, op: 0.22, stroke: C.ink, w: 1.5 }) + P("M-6 -26 L-8 -40 M6 -24 L10 -40", { stroke: RED, w: 4, so: 0.8 }), k);
+const pinFlag = (x, y, str, left = false) => L(x, y, x, y - 16, C.ink, 1.2) + E(x, y, 1.6, 1.6, { fill: C.ink }) + R(left ? x - 30 : x, y - 24, 30, 9, { fill: YELLOW, op: 0.85, stroke: C.ink, w: 0.8 }, 1) + TX(left ? x - 15 : x + 15, y - 19.5, str, 5.5);
+Object.assign(ICON, {
+  heartOutside: () => heartShape(0, 2, 0.95) + P("M2 -18 C-12 -4 -14 10 -6 28 M2 -18 C14 -6 20 6 18 18", { stroke: RED, w: 1.8 }),
+  valveTest: () => heartShape(14, 8, 0.75) + AR(4, -38, 4, -22, BLUE, 1.6) + P("M-36 -14 Q-28 -6 -20 -14 Q-12 -6 -4 -14", { stroke: C.ink, w: 1.6 }) + TX(-20, -24, "valves shut", 6.5, BLUE),
+  tendinousCords: () => P("M-40 -20 L40 -20", { stroke: C.ink, w: 1.4 }) + P("M-30 -20 Q-18 -8 -6 -20 M6 -20 Q18 -8 30 -20", { fill: PINK, op: 0.3, stroke: C.ink, w: 1.3 }) + P("M-18 -14 L-10 18 M-12 -13 L-4 18 M18 -14 L10 18 M12 -13 L4 18", { stroke: GREY, w: 1 }) + P("M-20 18 Q0 26 20 18", { fill: PINK, op: 0.25, stroke: C.ink, w: 1.3 }) + L(-44, 8, 44, 8, C.ink, 1.6) + E(44, 8, 2.5, 2.5, { fill: C.ink }),
+  wallThickness: () => E(0, 0, 40, 26, { fill: PINK, op: 0.3, stroke: C.ink, w: 1.4 }) + E(10, 0, 14, 10, { fill: WHITE, stroke: C.ink, w: 1.2 }) + P("M-30 -8 Q-20 -16 -8 -6 Q-20 4 -30 -8 Z", { fill: WHITE, stroke: C.ink, w: 1.1 }) + TX(10, 0, "LV", 6.5) + TX(-19, -7, "RV", 5.5),
+  pinLabels: () => heartShape(-6, 6, 0.75) + pinFlag(-22, -2, "atrium", true) + pinFlag(4, 22, "ventricle") + pinFlag(2, -20, "aorta"),
+});
+Object.assign(D, {
+  heartDissectionAL: ["steps", [["outside of the heart", "Find the coronary arteries on the surface before cutting.", "heartOutside", "coronary arteries"], ["test the valves", "Run water into the aorta and pulmonary artery: the semilunar valves close; squeeze gently and they open.", "valveTest", "semilunar valves"], ["tendinous cords", "Cut open each side; find the tendinous cords holding the thin atrioventricular valves.", "tendinousCords", "hold the AV valves"], ["ventricle walls", "Compare the walls: the left ventricle's is thickest, the atria's thinnest.", "wallThickness", "left ventricle thickest"], ["label the parts", "Label what you can identify with pin flags, then photograph or draw it.", "pinLabels", "pin flags"]]],
+});
+// ------------------------------------------------------------------ A-level 3.3.4.2: the cohesion-tension theory
+const xylemTube = (x = 0, y = 0, h = 60) => G(x, y, R(-9, -h / 2, 18, h, { fill: BLUE, op: 0.1, stroke: BROWN, w: 2.4 }) + [-h / 2 + 10, -h / 2 + 24, -h / 2 + 38].map((v) => L(-9, v, -6, v + 4, BROWN, 1.2) + L(9, v, 6, v + 4, BROWN, 1.2)).join(""));
+const waterChain = (x = 0, y = 0, n = 5, gap = 10) => G(x, y, Array.from({ length: n }, (_, i) => (i ? L(0, (i - 1) * gap - (n - 1) * gap / 2 + 3, 0, i * gap - (n - 1) * gap / 2 - 3, BLUE, 1, "2 2") : "") + E(0, i * gap - (n - 1) * gap / 2, 3, 3, { fill: BLUE, op: 0.85, stroke: "none", w: 0 })).join(""));
+Object.assign(ICON, {
+  leafEvaporates: () => leafShape(-14, 4, 1.1, LEAF, -10) + cell(-10, 2, 12, GREEN, 0.25) + [[8, -10], [16, -18], [24, -10]].map(([a, b]) => E(a, b, 2.4, 2.4, { fill: BLUE, op: 0.6, stroke: "none", w: 0 })).join("") + AR(26, -6, 44, -22, BLUE, 1.5) + TX(34, 12, "water vapour", 6.5, BLUE),
+  xylemPulled: () => xylemTube(0, 2, 62) + waterChain(0, 4, 5, 11) + AR(26, 24, 26, -22, BLUE, 1.8) + TX(-30, -20, "tension", 7, RED),
+  hydrogenBonds: () => waterChain(-10, 0, 6, 10) + L(-4, -5, 14, -10, C.ink, 0.8) + TX(32, -12, "hydrogen bond", 6.5, BLUE) + L(-16, -32, -16, 32, BROWN, 2) + L(-4, -32, -4, 32, BROWN, 2),
+  rootUptake: () => cell(0, 0, 16, BROWN, 0.12) + P("M14 0 L40 -4", { stroke: BROWN, w: 6, so: 0.25 }) + [[-40, 14], [-40, -14], [44, 16]].map(([a, b]) => AR(a, b, a * 0.55, b * 0.55, BLUE, 1.4)).join("") + TX(0, 28, "soil water", 6.5, BROWN),
+});
+Object.assign(D, {
+  cohesionTensionAL: ["steps", [["evaporation", "Water evaporates from mesophyll cells and leaves through the stomata.", "leafEvaporates", "transpiration"], ["tension", "Water is drawn out of the xylem, pulling up the column under tension.", "xylemPulled", "column pulled up"], ["cohesion", "Hydrogen bonds hold water molecules together, so the column doesn't break.", "hydrogenBonds", "hydrogen bonds"], ["water enters the roots", "More water enters the roots from the soil to replace it.", "rootUptake", "from the soil"]]],
+});
+// ------------------------------------------------------------------ A-level 3.3.4.2: translocation in the phloem
+const sieveTube = (x = 0, y = 0, w = 90, fill = 0.1) => G(x, y, R(-w / 2, -9, w, 18, { fill: ORANGE, op: fill, stroke: GREEN, w: 1.8 }) + [-w / 6, w / 6].map((v) => L(v, -9, v, 9, GREEN, 1.2, "2 2")).join(""));
+const suc = (pts) => dots(pts, 2.6, ORANGE, 0.9);
+const stemPiece = (x = 0, y = 0, gap = false, bulge = false) => G(x, y, R(-8, -34, 16, 68, { fill: LEAF, op: 0.12, stroke: "none", w: 0 }) + P(bulge ? "M-8 -34 L-8 -14 Q-16 -9 -10 -4 L-8 -4" : "M-8 -34 L-8 -4", { stroke: BROWN, w: 3.4 }) + P(bulge ? "M8 -34 L8 -14 Q16 -9 10 -4 L8 -4" : "M8 -34 L8 -4", { stroke: BROWN, w: 3.4 }) + (gap ? "" : L(-8, -4, -8, 8, BROWN, 3.4) + L(8, -4, 8, 8, BROWN, 3.4)) + L(-8, 8, -8, 34, BROWN, 3.4) + L(8, 8, 8, 34, BROWN, 3.4) + L(0, -34, 0, 34, BLUE, 1.4, "4 3"));
+Object.assign(ICON, {
+  sucroseLoaded: () => cell(-30, 0, 14, GREEN, 0.25) + sieveTube(18, 0, 56) + suc([[-34, -4], [-26, 4], [10, -2], [22, 3], [32, -3], [16, 4]]) + AR(-14, 0, -2, 0, ORANGE, 1.5) + TX(-20, -18, "ATP", 6.5, RED),
+  waterEnters: () => sieveTube(0, 10, 90) + R(-45, -26, 90, 12, { fill: BLUE, op: 0.1, stroke: BROWN, w: 1.4 }) + [-24, 0, 24].map((v) => AR(v, -12, v, 0, BLUE, 1.4)).join("") + suc([[-30, 12], [-10, 8], [14, 12], [32, 9]]),
+  massFlow: () => sieveTube(0, 0, 96, 0.22) + suc([[-36, 0], [-20, 3], [-4, -3], [12, 2], [28, -2]]) + AR(-30, 22, 32, 22, ORANGE, 2) + TX(-36, -20, "high pressure", 6.5, RED) + TX(34, -20, "low", 6.5, BLUE),
+  sinkUnloads: () => sieveTube(-18, -10, 56) + E(22, 14, 18, 14, { fill: BROWN, op: 0.15, stroke: BROWN, w: 1.4 }) + suc([[-30, -10], [-16, -8], [18, 12], [26, 18]]) + AR(4, -4, 14, 4, ORANGE, 1.5) + TX(22, 34, "respiration or storage", 6.5),
+  ringCut: () => stemPiece(0, 0, true) + TX(42, 0, "bark removed", 6.5, BROWN) + L(22, 0, 10, 0, C.ink, 0.8),
+  swellAbove: () => stemPiece(0, 0, true, true) + suc([[-10, -10], [10, -8], [-4, -16], [4, -12]]) + TX(32, -12, "swells", 6.5, ORANGE),
+  noSugarBelow: () => stemPiece(0, 0, true) + suc([[-4, -22], [4, -18]]) + TX(42, 20, "little sugar", 6.5, BROWN) + L(24, 20, 10, 20, C.ink, 0.8),
+  leavesStayFresh: () => stemPiece(-10, 0, true) + leafShape(10, -24, 0.8, LEAF, -30) + AR(-10, 28, -10, -24, BLUE, 1.5) + TX(26, 18, "xylem intact", 6.5, BLUE),
+});
+Object.assign(D, {
+  massFlowAL: ["steps", [["sucrose loaded at the source", "Companion cells actively load sucrose into the sieve tubes, using ATP.", "sucroseLoaded", "active loading"], ["water enters by osmosis", "Sucrose lowers the water potential, so water enters from the xylem.", "waterEnters", "from the xylem"], ["mass flow", "The higher hydrostatic pressure pushes the solution towards the sink.", "massFlow", "high to low pressure"], ["sucrose is removed", "Sucrose is removed and used in respiration or stored, for example as starch.", "sinkUnloads", "used or stored"]]],
+  ringingAL: ["steps", [["ring of bark", "A ring of bark, including the phloem, is cut from the stem; the xylem is left.", "ringCut", "phloem removed"], ["swelling above", "Sugars build up above the ring and the stem swells there.", "swellAbove", "sugars accumulate"], ["growth below", "Growth below the ring is interrupted.", "noSugarBelow", "growth stops"], ["intact xylem", "Water still reaches the leaves through the intact xylem.", "leavesStayFresh", "xylem carries water"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5: chemiosmosis in thylakoids and mitochondria
+let cmT = [];
+const tt = (x, y, str, fill = C.ink, size = 11) => (cmT.push([x, y, str, { size, weight: 700, fill }]), "");
+const chemiosmosis = (kind) => {
+  const thy = kind === "thylakoid";
+  const top = thy ? "stroma" : "matrix", bot = thy ? "thylakoid space" : "intermembrane space";
+  const memb = thy ? "thylakoid membrane" : "inner mitochondrial membrane";
+  const Y1 = 150, Y2 = 190, MID = 170;
+  const blob = (x, w, col, label) => R(x - w / 2, Y1 - 8, w, Y2 - Y1 + 16, { fill: col, op: 0.35, stroke: col, w: 1.6 }, 10) + tt(x, MID, label, C.ink, 11);
+  const hp = (x, y) => tt(x, y, "H⁺", RED, 11);
+  const pump = (x) => AR(x, 104, x, 236, RED, 1.8);
+  const parts = thy ? {
+    chlorophyll: "In a photosystem in the thylakoid membrane: absorbs light, and an electron is lost (photoionisation).",
+    photolysis: "Light energy splits water into protons, electrons and oxygen; the electrons replace those lost by chlorophyll.",
+    "electron transfer chain": "Carriers pass electrons along; the energy released moves protons into the thylakoid space.",
+    "reduced NADP": "Formed in the stroma when electrons, with a proton, are passed to NADP.",
+    "ATP synthase": "Protons diffuse back through it into the stroma, and it makes ATP from ADP and Pi.",
+    [memb]: "The membrane across which the proton gradient is set up.",
+  } : {
+    "reduced NAD": "Brings electrons and hydrogen from the Krebs cycle and link reaction to the chain.",
+    "electron transfer chain": "Carriers pass electrons along; the energy released moves protons into the intermembrane space.",
+    oxygen: "The final electron acceptor: it combines with electrons and protons to form water.",
+    "ATP synthase": "Protons diffuse back through it into the matrix, and it makes ATP from ADP and Pi.",
+    [memb]: "The membrane across which the proton gradient is set up.",
+  };
+  return {
+    w: 580, h: 340, parts,
+    facts: { protonsPumpedOut: () => true, protonsReturnThroughSynthase: () => true },
+    draw() {
+      let s = ""; const m = [], t = []; cmT = t;
+      s += R(20, 30, 540, 120, { fill: thy ? LEAF : BLUE, op: 0.05, stroke: "none", w: 0 }) + R(20, 190, 540, 130, { fill: RED, op: 0.05, stroke: "none", w: 0 });
+      s += part(memb, parts[memb], R(20, Y1, 540, Y2 - Y1, { fill: YELLOW, op: 0.18, stroke: C.ink, w: 1.2 }));
+      t.push([150, 40, top, { size: 11, weight: 700, fill: C.soft, anchor: "start" }], [250, 312, bot + ": high H⁺ concentration", { size: 11, weight: 700, fill: C.soft, anchor: "start" }]);
+      const e = (d) => P(d, { stroke: BLUE, w: 2, dash: "5 4" });
+      if (thy) {
+        s += part("chlorophyll", parts.chlorophyll, blob(90, 60, GREEN, "PSII") + AR(40, 60, 76, 136, YELLOW, 2.4) + tt(34, 48, "light", BROWN, 11));
+        s += part("photolysis", parts.photolysis, tt(150, 272, "H₂O → 2H⁺ + ½O₂ + 2e⁻", C.ink, 11) + AR(90, 262, 90, 196, BLUE, 1.6));
+        s += part("electron transfer chain", parts["electron transfer chain"], blob(200, 44, PURPLE, "") + E(240, MID, 8, 8, { fill: PURPLE, op: 0.4, stroke: PURPLE, w: 1.2 }) + pump(200) + hp(214, 100) + hp(214, 246));
+        s += blob(320, 56, GREEN, "PSI") + AR(290, 60, 312, 136, YELLOW, 2.4) + tt(290, 50, "light", BROWN, 11);
+        s += e("M120 170 L178 170 M222 170 L232 170 M248 170 L292 170 M330 142 Q336 104 360 90");
+        s += part("reduced NADP", parts["reduced NADP"], tt(356, 74, "NADP → reduced NADP", GREEN, 11));
+      } else {
+        s += part("reduced NAD", parts["reduced NAD"], E(70, 74, 10, 7, { fill: GREEN, op: 0.4, stroke: GREEN, w: 1.2 }) + AR(80, 80, 92, 140, BLUE, 1.6));
+        s += part("electron transfer chain", parts["electron transfer chain"], blob(96, 46, PURPLE, "") + blob(200, 46, PURPLE, "") + blob(304, 46, PURPLE, "") + [96, 200, 304].map((x) => pump(x) + hp(x + 14, 100) + hp(x + 14, 246)).join(""));
+        s += e("M120 170 L176 170 M224 170 L280 170 M304 142 Q312 106 330 90");
+        s += part("oxygen", parts.oxygen, tt(372, 74, "O₂ → H₂O", BLUE, 11));
+      }
+      s += part("ATP synthase", parts["ATP synthase"], R(474, Y1 - 8, 28, Y2 - Y1 + 16, { fill: ORANGE, op: 0.4, stroke: ORANGE, w: 1.6 }, 6) + E(488, 116, 22, 16, { fill: ORANGE, op: 0.4, stroke: ORANGE, w: 1.6 }) + AR(510, 246, 510, 104, RED, 1.8) + hp(524, 246) + tt(500, 52, "ADP + Pi → ATP", ORANGE, 11));
+      s += dots([[300, 262], [340, 270], [380, 258], [420, 272], [450, 260], [250, 270]], 3, RED, 0.5);
+      if (thy) m.push(["chlorophyll", 60, 170, "L"], ["photolysis", 40, 272, "L"], ["electron transfer chain", 220, 140, "R"], ["reduced NADP", 462, 74, "R"], ["ATP synthase", 502, 150, "R"], [memb, 20, 180, "L"]);
+      else m.push(["reduced NAD", 60, 74, "L"], ["electron transfer chain", 200, 140, "R"], ["oxygen", 420, 74, "R"], ["ATP synthase", 502, 150, "R"], [memb, 20, 180, "L"]);
+      return { s, m, t };
+    },
+  };
+};
+T.thylakoidAL = chemiosmosis("thylakoid");
+T.mitoMembraneAL = chemiosmosis("mito");
+// ------------------------------------------------------------------ A-level 3.5.1: the Calvin cycle
+const carbons = (x, y, n, col, p = 0, r = 6) => G(x, y, Array.from({ length: n }, (_, i) => E((i - (n - 1) / 2) * r * 2.1, 0, r, r, { fill: col, op: 0.45, stroke: C.ink, w: 1 })).join("") + (p ? [-1, 1].slice(0, p).map((sgn) => E(sgn * ((n - 1) / 2 * r * 2.1 + r * 1.9), 0, r * 0.7, r * 0.7, { fill: YELLOW, op: 0.8, stroke: C.ink, w: 0.8 })).join("") : ""));
+Object.assign(ICON, {
+  co2Fixed: () => carbons(-18, -12, 5, GREEN, 2) + carbons(38, -12, 1, GREY) + TX(38, -28, "CO₂", 7) + TX(0, 16, "rubisco", 8, PURPLE),
+  twoGP: () => carbons(0, -10, 3, BLUE, 1) + carbons(0, 12, 3, BLUE, 1) + TX(36, 0, "×2", 8, BLUE),
+  reduceGP: () => carbons(-10, 0, 3, ORANGE, 1) + TX(30, -16, "ATP", 7, RED) + TX(30, 16, "reduced NADP", 7, GREEN) + AR(34, -8, 18, -2, RED, 1.2) + AR(34, 8, 18, 2, GREEN, 1.2),
+  rubpBack: () => carbons(0, -6, 5, GREEN, 2) + TX(0, 16, "uses ATP", 7, RED),
+});
+Object.assign(D, {
+  calvinCycleAL: ["cycle", [["carbon dioxide", "CO₂ combines with RuBP, a 5-carbon compound; the enzyme rubisco catalyses it.", "co2Fixed", "joins RuBP"], ["glycerate 3-phosphate", "Two molecules of GP, each with 3 carbons, form.", "twoGP", "2 × GP"], ["triose phosphate", "ATP and reduced NADP reduce GP to triose phosphate.", "reduceGP", "GP reduced"], ["RuBP", "Most triose phosphate regenerates RuBP, using ATP.", "rubpBack", "regenerated"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5.1 RP7: chromatography of leaf pigments
+const chromPaper = (x = 0, y = 0, h = 64) => R(x - 12, y - h / 2, 24, h, { fill: WHITE, stroke: C.ink, w: 1.2 });
+const chromTube = (x = 0, y = 0) => P(`M${x - 18} ${y - 40} L${x - 18} ${y + 30} Q${x - 18} ${y + 42} ${x} ${y + 42} Q${x + 18} ${y + 42} ${x + 18} ${y + 30} L${x + 18} ${y - 40}`, { stroke: C.ink, w: 1.4 }) + R(x - 20, y - 46, 40, 8, { fill: GREY, op: 0.6, stroke: C.ink, w: 1 });
+Object.assign(ICON, {
+  originLine: () => chromPaper(0, 0) + L(-12, 20, 12, 20, C.ink, 1.2) + TX(22, 22, "2 cm", 6.5, C.ink) + P("M28 -6 L22 14", { stroke: GREY, w: 2.4 }),
+  leafDisc: () => E(-18, -4, 16, 10, { fill: LEAF, op: 0.35, stroke: LEAF, w: 1.4 }) + E(-18, -4, 5, 5, { fill: WHITE, stroke: C.ink, w: 1 }) + chromPaper(22, 0) + L(10, 20, 34, 20, C.ink, 1) + E(22, 20, 4, 3, { fill: GREEN }) + L(22, -16, 22, 14, GREY, 3),
+  inSolvent: () => chromTube(0, 0) + R(-16, 22, 32, 14, { fill: BLUE, op: 0.18 }) + chromPaper(0, -4, 60) + L(-12, 16, 12, 16, C.ink, 1) + E(0, 16, 3.5, 2.5, { fill: GREEN }) + TX(42, 30, "solvent", 6.5, BLUE),
+  solventFront: () => chromPaper(0, 0) + L(-12, 20, 12, 20, C.ink, 1) + P("M-12 -24 L12 -24", { stroke: BLUE, w: 1.4, dash: "3 2" }) + E(0, 4, 4, 3, { fill: GREEN }) + E(0, -8, 4, 3, { fill: "#84cc16" }) + E(0, -18, 4, 3, { fill: YELLOW }),
+  rfCalc: () => chromPaper(-14, 0) + L(-26, 20, -2, 20, C.ink, 1) + L(-26, -24, -2, -24, BLUE, 1.2) + E(-14, -4, 4, 3, { fill: GREEN }) + AR(6, 20, 6, -4, C.ink, 1.2) + AR(16, 20, 16, -24, BLUE, 1.2) + TX(30, 2, "Rf", 9, C.ink),
+});
+Object.assign(D, {
+  chromatographyAL: ["steps", [["origin", "Rule a pencil line 2 cm from the bottom of the paper: the origin.", "originLine", "pencil line"], ["leaf disc", "Crush a leaf disc onto the origin with a glass rod.", "leafDisc", "crush onto paper"], ["solvent", "Hang the paper in the solvent, which must stay below the origin.", "inSolvent", "below the origin"], ["solvent front", "Remove the paper just before the solvent reaches the top, and mark the solvent front.", "solventFront", "mark at once"], ["Rf value", "Rf = distance moved by a spot ÷ distance moved by the solvent.", "rfCalc", "spot ÷ solvent"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5.1 RP8: DCPIP and chloroplast extracts
+const DCBLUE = "#2563eb", DCBG = "#0d9488";
+const ttube = (x, y, fill, op = 0.55) => R(x - 7, y - 4, 14, 26, { fill, op }) + P(`M${x - 8} ${y - 26} L${x - 8} ${y + 20} Q${x - 8} ${y + 28} ${x} ${y + 28} Q${x + 8} ${y + 28} ${x + 8} ${y + 20} L${x + 8} ${y - 26}`, { stroke: C.ink, w: 1.3 });
+const lamp = (x, y) => P(`M${x - 10} ${y - 6} L${x + 10} ${y - 6} L${x + 6} ${y + 6} L${x - 6} ${y + 6} Z`, { fill: GREY, stroke: C.ink, w: 1 }) + L(x - 8, y + 12, x - 14, y + 20, YELLOW, 1.6) + L(x, y + 12, x, y + 22, YELLOW, 1.6) + L(x + 8, y + 12, x + 14, y + 20, YELLOW, 1.6);
+Object.assign(ICON, {
+  blendCold: () => P("M-22 -24 L-16 26 L16 26 L22 -24 Z", { fill: BLUE, op: 0.12, stroke: C.ink, w: 1.3 }) + E(-6, 4, 7, 4, { fill: LEAF, op: 0.7 }) + E(8, 12, 6, 3.5, { fill: LEAF, op: 0.7 }) + E(2, -8, 6, 3.5, { fill: LEAF, op: 0.7 }),
+  filterIce: () => P("M-20 -26 L20 -26 L4 -4 L4 6 L-4 6 L-4 -4 Z", { fill: WHITE, stroke: C.ink, w: 1.3 }) + P("M-16 -22 L16 -22", { stroke: LEAF, w: 3 }) + R(-14, 10, 28, 20, { fill: LEAF, op: 0.35, stroke: C.ink, w: 1.1 }) + E(-22, 32, 5, 3, { fill: "#e0f2fe", stroke: BLUE, w: 0.8 }) + E(22, 32, 5, 3, { fill: "#e0f2fe", stroke: BLUE, w: 0.8 }),
+  addDcpip: () => lamp(-22, -26) + ttube(8, 0, DCBG) + AR(26, -26, 12, -14, C.ink, 1.2) + TX(30, -32, "DCPIP", 6.5, DCBLUE) + TX(-22, 40, "timer on", 6.5, C.ink),
+  blueToGreen: () => ttube(-16, 0, DCBG) + AR(-4, 0, 6, 0, C.ink, 1.2) + ttube(18, 0, GREEN) + TX(-16, 42, "blue-green", 6.5, DCBG) + TX(18, 42, "green", 6.5, GREEN),
+  dcpipTop: () => lamp(-26, -22) + ttube(0, 0, GREEN) + TX(26, -6, "X", 10, C.ink),
+  tubeFoil: () => R(-10, -28, 20, 58, { fill: GREY, op: 0.7, stroke: C.ink, w: 1.2 }) + TX(0, 42, "stays blue-green", 6.5, DCBG),
+  tubeNoChl: () => lamp(-24, -22) + ttube(0, 0, DCBLUE) + TX(0, 42, "stays blue", 6.5, DCBLUE),
+  tubeStandard: () => ttube(0, 0, GREEN) + TX(0, 42, "colour end point", 6.5, GREEN),
+  tubeInhibitor: () => lamp(-24, -22) + ttube(0, 0, "#166534", 0.7) + TX(0, 42, "no time by 300 s", 6.5, C.ink),
+});
+Object.assign(D, {
+  dcpipMethodAL: ["steps", [["isolation medium", "Blend spinach leaves in cold isolation medium.", "blendCold", "blend, keep cold"], ["chloroplast suspension", "Filter through muslin into a beaker on ice: the chloroplast suspension.", "filterIce", "filter on ice"], ["bright lamp", "Mix DCPIP and suspension in a tube near a bright lamp, and start the timer.", "addDcpip", "start the timer"], ["blue-green", "Time how long it takes to go from blue-green to green, matching tube C.", "blueToGreen", "time to turn green"]]],
+  dcpipTubesAL: ["hub", [["tube X", "DCPIP with chloroplast suspension in the light: the blue disappears as DCPIP is reduced.", "dcpipTop", "turns green"], ["tube A", "No light: wrapped in foil: DCPIP is not reduced, so light is needed.", "tubeFoil", "control"], ["tube B", "No chloroplasts: isolation medium instead: DCPIP is not reduced, so chloroplasts are needed.", "tubeNoChl", "control"], ["tube C", "No DCPIP: suspension and water: shows the colour when the change is complete.", "tubeStandard", "standard"], ["tube Y", "Ammonium hydroxide. In AQA's trial no end point was timed within 300 s, so the factor slowed the reaction.", "tubeInhibitor", "named factor"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5.2: glycolysis and anaerobic respiration
+Object.assign(ICON, {
+  glucoseSix: () => carbons(0, -4, 6, ORANGE) + TX(0, 18, "6C", 7, C.ink),
+  glucosePhos: () => carbons(0, -8, 6, ORANGE, 2) + TX(0, 14, "uses 2 ATP", 7, RED),
+  twoTP: () => carbons(0, -14, 3, ORANGE, 1) + carbons(0, 8, 3, ORANGE, 1) + TX(36, -2, "×2", 8, ORANGE),
+  toPyruvate: () => carbons(-36, -12, 3, BLUE) + carbons(-36, 8, 3, BLUE) + TX(28, -12, "+4 ATP", 7, RED) + TX(28, 2, "+2 reduced NAD", 7, GREEN) + TX(28, 16, "(net 2 ATP)", 7, RED),
+  pyrTop: () => carbons(-30, 0, 3, BLUE) + TX(-30, 16, "pyruvate", 7, BLUE) + TX(30, -6, "reduced NAD", 7, GREEN) + TX(30, 10, "→ NAD", 7, GREEN),
+  lactateIcon: () => carbons(0, -8, 3, PINK) + TX(0, 12, "lactate, 3C", 7, PINK),
+  ethanolIcon: () => carbons(-10, -8, 2, PURPLE) + carbons(28, -8, 1, GREY) + TX(-10, 12, "ethanol, 2C", 7, PURPLE) + TX(28, 12, "CO₂", 7, C.ink),
+  nadBack: () => P("M-24 -10 A24 18 0 1 1 -20 12", { stroke: GREEN, w: 1.8 }) + AR(-20, 12, -26, 2, GREEN, 1.8) + TX(0, 32, "back to glycolysis", 7, GREEN),
+});
+Object.assign(D, {
+  glycolysisAL: ["steps", [["glucose", "A 6-carbon sugar, in the cytoplasm.", "glucoseSix", "6 carbons"], ["glucose phosphate", "Phosphorylated, using ATP.", "glucosePhos", "uses ATP"], ["triose phosphate", "Split into two 3-carbon triose phosphates.", "twoTP", "2 × 3C"], ["pyruvate", "Each triose phosphate is oxidised to pyruvate: a net gain of ATP and reduced NAD.", "toPyruvate", "net 2 ATP, 2 reduced NAD"]]],
+  anaerobicAL: ["hub", [["pyruvate and reduced NAD", "Without oxygen, reduced NAD passes its hydrogen to pyruvate, or a product made from it.", "pyrTop", "no oxygen"], ["lactate", "In animals and some bacteria, pyruvate is reduced to lactate.", "lactateIcon", "animals"], ["ethanol", "In yeast, pyruvate loses carbon dioxide and the product is reduced to ethanol.", "ethanolIcon", "yeast"], ["oxidised NAD", "The NAD is used again in glycolysis, so ATP can still be made.", "nadBack", "glycolysis continues"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5.2: the link reaction and the Krebs cycle
+const membraneBar = (y) => R(-44, y - 3, 88, 6, { fill: ORANGE, op: 0.3, stroke: C.ink, w: 0.8 });
+Object.assign(ICON, {
+  pyrIn: () => membraneBar(-4) + carbons(-18, -22, 3, BLUE) + AR(-18, -14, -18, 10, C.ink, 1.4) + TX(20, -18, "ATP", 7, RED) + TX(0, 26, "matrix", 7, C.ink),
+  toAcetate: () => carbons(-26, -6, 2, BLUE) + carbons(22, -18, 1, GREY) + TX(22, -32, "CO₂", 7, C.ink) + TX(18, 10, "reduced NAD", 7, GREEN),
+  acetylCoA: () => carbons(-22, 0, 2, BLUE) + R(-2, -8, 34, 16, { fill: PURPLE, op: 0.3, stroke: C.ink, w: 1 }) + TX(15, 4, "CoA", 7, PURPLE),
+  krebsIn: () => carbons(-28, -10, 2, BLUE) + TX(-28, 6, "acetyl", 7, BLUE) + carbons(22, -10, 4, PINK) + TX(22, 6, "4C", 7, PINK) + TX(0, 22, "CoA released", 7, PURPLE),
+  sixC: () => carbons(0, -4, 6, PINK) + TX(0, 14, "6C", 7, PINK),
+  krebsOut: () => carbons(-30, -12, 1, GREY) + carbons(-12, -12, 1, GREY) + TX(-21, -26, "2 CO₂", 7, C.ink) + TX(22, -14, "ATP", 7, RED) + TX(10, 4, "reduced NAD", 7, GREEN) + TX(10, 18, "reduced FAD", 7, ORANGE),
+  fourCBack: () => carbons(0, -4, 4, PINK) + TX(0, 14, "regenerated", 7, PINK),
+  substratesTop: () => carbons(-26, 0, 2, BLUE) + R(-6, -8, 34, 16, { fill: PURPLE, op: 0.3, stroke: C.ink, w: 1 }) + TX(11, 4, "CoA", 7, PURPLE) + AR(34, 0, 46, 0, C.ink, 1.2),
+  fatsIn: () => E(0, -10, 10, 7, { fill: YELLOW, op: 0.5, stroke: C.ink, w: 1 }) + L(10, -10, 40, -10, C.ink, 1.4) + L(10, -6, 40, 2, C.ink, 1.4) + L(10, -14, 40, -22, C.ink, 1.4) + TX(0, 14, "glycerol + fatty acids", 7, C.ink),
+  aminoIn: () => carbons(-6, -6, 3, GREEN) + TX(28, -6, "−NH₂", 7, BLUE) + TX(0, 14, "amino group removed", 7, C.ink),
+});
+Object.assign(D, {
+  linkReactionAL: ["steps", [["mitochondrial matrix", "Pyruvate enters the mitochondrial matrix by active transport.", "pyrIn", "active transport"], ["acetate", "Pyruvate is oxidised to acetate: carbon dioxide and reduced NAD are produced.", "toAcetate", "oxidised"], ["acetylcoenzyme A", "Acetate combines with coenzyme A.", "acetylCoA", "into the Krebs cycle"]]],
+  krebsCycleAL: ["cycle", [["acetylcoenzyme A", "Acetylcoenzyme A reacts with a 4-carbon molecule; coenzyme A is released.", "krebsIn", "joins the 4C molecule"], ["six-carbon molecule", "A 6-carbon molecule forms and enters the cycle.", "sixC", "6 carbons"], ["oxidation-reduction reactions", "Carbon dioxide is lost; reduced coenzymes and ATP are made.", "krebsOut", "per turn"], ["four-carbon molecule", "The 4-carbon molecule is regenerated, ready for the next acetyl.", "fourCBack", "regenerated"]]],
+  substratesAL: ["hub", [["acetylcoenzyme A", "Other respiratory substrates feed into the Krebs cycle, not just glucose.", "substratesTop", "into the Krebs cycle"], ["lipids", "Glycerol enters glycolysis; fatty acids are broken into 2-carbon units of acetyl.", "fatsIn", "fatty acids"], ["amino acids", "After their amino group is removed, some carbon skeletons enter the Krebs cycle.", "aminoIn", "after deamination"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5.2: where each stage of respiration happens
+Object.assign(ICON, {
+  etcIcon: () => membraneBar(0) + E(-24, 0, 8, 8, { fill: PURPLE, op: 0.4, stroke: C.ink, w: 1 }) + E(0, 0, 8, 8, { fill: PURPLE, op: 0.4, stroke: C.ink, w: 1 }) + R(18, -10, 14, 20, { fill: ORANGE, op: 0.5, stroke: C.ink, w: 1 }) + TX(0, -18, "H⁺", 8, RED) + TX(0, 24, "inner membrane", 7, C.ink),
+});
+Object.assign(D, {
+  respStagesAL: ["steps", [["glycolysis", "Cytoplasm: glucose → 2 pyruvate; net 2 ATP and 2 reduced NAD.", "glucoseSix", "cytoplasm"], ["link reaction", "Matrix: pyruvate → acetylcoenzyme A; carbon dioxide and reduced NAD.", "acetylCoA", "matrix"], ["Krebs cycle", "Matrix: reduced NAD, reduced FAD, ATP and carbon dioxide.", "krebsOut", "matrix"], ["oxidative phosphorylation", "Inner mitochondrial membrane: reduced coenzymes give up electrons; most ATP is made.", "etcIcon", "inner membrane"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5.2 RP9: yeast and methylene blue
+const bath = (w = 80) => R(-w / 2, -6, w, 34, { fill: BLUE, op: 0.12, stroke: C.ink, w: 1.2 });
+const yeastDots = (x, y) => dots([[x - 3, y], [x + 3, y + 5], [x - 2, y + 9], [x + 2, y - 4]], 1.6, BROWN, 0.7);
+Object.assign(ICON, {
+  tubesInBath: () => bath() + [-24, -8, 8, 24].map((x) => ttube(x, -4, "#fde68a", 0.5) + yeastDots(x, 10)).join("") + TX(0, 42, "35 °C", 7, C.ink),
+  addMethylene: () => ttube(-10, 0, "#2563eb", 0.45) + yeastDots(-10, 12) + AR(22, -30, 2, -14, C.ink, 1.2) + TX(26, -36, "methylene blue", 6.5, "#2563eb") + P("M18 6 Q24 0 30 6 Q36 12 42 6", { stroke: C.ink, w: 1.2 }) + TX(30, 22, "shake 10 s", 6.5, C.ink),
+  decolourise: () => ttube(-18, 0, "#2563eb", 0.45) + yeastDots(-18, 12) + AR(-4, 0, 6, 0, C.ink, 1.2) + ttube(20, 0, "#fde68a", 0.5) + yeastDots(20, 12) + TX(0, 42, "time it", 7, C.ink),
+  otherTemps: () => [-22, 0, 22].map((x, i) => R(x - 9, -14, 18, 26, { fill: [BLUE, ORANGE, RED][i], op: 0.2, stroke: C.ink, w: 1 }) + TX(x, 24, ["20", "35", "45"][i], 7, C.ink)).join("") + TX(0, 38, "°C", 7, C.ink),
+});
+Object.assign(D, {
+  yeastMethyleneAL: ["steps", [["water bath", "Warm tubes of yeast and glucose to the chosen temperature.", "tubesInBath", "same temperature"], ["methylene blue", "Add methylene blue, shake for 10 seconds once, and start the timer.", "addMethylene", "shake once"], ["decolourisation time", "Time how long the blue takes to disappear.", "decolourise", "blue to colourless"], ["other temperatures", "Repeat at other temperatures, with repeats at each.", "otherTemps", "repeat"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5.3: energy and ecosystems
+const ecoPlant = (x = 0, y = 0, k = 1) => G(x, y, L(0, 20 * k, 0, -10 * k, LEAF, 2) + E(-9 * k, -8 * k, 9 * k, 5 * k, { fill: LEAF, op: 0.6, stroke: C.ink, w: 0.8 }) + E(9 * k, -14 * k, 9 * k, 5 * k, { fill: LEAF, op: 0.6, stroke: C.ink, w: 0.8 }) + E(0, -22 * k, 6 * k, 8 * k, { fill: LEAF, op: 0.6, stroke: C.ink, w: 0.8 }));
+const ecoSun = (x, y) => E(x, y, 8, 8, { fill: YELLOW, op: 0.9 }) + [0, 1, 2, 3, 4, 5, 6, 7].map((i) => { const a = i * Math.PI / 4; return L(x + 11 * Math.cos(a), y + 11 * Math.sin(a), x + 15 * Math.cos(a), y + 15 * Math.sin(a), YELLOW, 1.4); }).join("");
+const ecoFlame = (x, y) => P(`M${x} ${y - 14} Q${x + 10} ${y - 2} ${x + 5} ${y + 6} Q${x} ${y + 10} ${x - 5} ${y + 6} Q${x - 10} ${y - 2} ${x} ${y - 14} Z`, { fill: ORANGE, op: 0.7, stroke: RED, w: 1 });
+Object.assign(ICON, {
+  quadratSample: () => R(-30, -20, 60, 40, { fill: LEAF, op: 0.12, stroke: C.ink, w: 1.4 }) + ecoPlant(-14, 0, 0.8) + ecoPlant(4, 2, 0.7) + ecoPlant(18, -2, 0.75),
+  ovenDry: () => R(-30, -24, 60, 46, { fill: GREY, op: 0.25, stroke: C.ink, w: 1.4 }) + R(-20, -4, 40, 6, { fill: BROWN, op: 0.5 }) + TX(0, -12, "oven", 7, C.ink),
+  calorimeterIcon: () => R(-16, -26, 32, 30, { fill: BLUE, op: 0.15, stroke: C.ink, w: 1.3 }) + L(10, -36, 10, -6, C.ink, 1.5) + ecoFlame(0, 22) + TX(32, -24, "°C", 7, RED),
+  gppTop: () => ecoSun(-34, -14) + AR(-20, -6, -6, 2, YELLOW, 1.6) + ecoPlant(10, 4, 1),
+  respLoss: () => ecoPlant(-14, 4, 0.9) + P("M8 -10 Q14 -18 10 -26 M16 -8 Q22 -16 18 -24", { stroke: RED, w: 1.4 }) + TX(30, -2, "heat", 7, RED),
+  nppIcon: () => ecoPlant(0, 4, 1.1) + TX(0, 38, "new biomass", 7, LEAF),
+  nppUses: () => ecoPlant(-24, 4, 0.8) + AR(-10, 0, 4, 0, C.ink, 1.2) + E(18, 0, 10, 7, { fill: BROWN, op: 0.4, stroke: C.ink, w: 1 }) + TX(18, 22, "herbivore", 7, C.ink),
+  ingested: () => E(0, -2, 16, 10, { fill: BROWN, op: 0.4, stroke: C.ink, w: 1.2 }) + ecoPlant(-30, 0, 0.6) + AR(-22, 0, -16, 0, C.ink, 1.2) + TX(0, 26, "I", 10, C.ink),
+  faecesLoss: () => E(-10, -6, 16, 10, { fill: BROWN, op: 0.4, stroke: C.ink, w: 1.2 }) + E(18, 10, 5, 4, { fill: BROWN, op: 0.8 }) + E(26, 12, 4, 3, { fill: BROWN, op: 0.8 }) + TX(0, 30, "F", 10, C.ink),
+  respR: () => E(-6, 0, 16, 10, { fill: BROWN, op: 0.4, stroke: C.ink, w: 1.2 }) + P("M14 -10 Q20 -18 16 -26 M22 -8 Q28 -16 24 -24", { stroke: RED, w: 1.4 }) + TX(0, 30, "R", 10, C.ink),
+  netN: () => E(0, -2, 22, 14, { fill: BROWN, op: 0.5, stroke: C.ink, w: 1.2 }) + TX(0, 30, "N = I − (F + R)", 8, C.ink),
+});
+Object.assign(D, {
+  biomassMeasureAL: ["steps", [["sample", "Collect the plants from a known area.", "quadratSample", "collect"], ["dry mass", "Dry them in an oven until the mass stops changing.", "ovenDry", "constant mass"], ["calorimetry", "Burn a dried sample; the temperature rise of the water gives the energy released.", "calorimeterIcon", "chemical energy store"]]],
+  primaryProductionAL: ["steps", [["gross primary production", "The chemical energy store in the plant biomass made by photosynthesis.", "gppTop", "GPP"], ["respiratory losses", "Some is lost to the environment as heat from respiration.", "respLoss", "R"], ["net primary production", "What remains: NPP = GPP − R.", "nppIcon", "NPP"], ["other trophic levels", "NPP is available for the plant's growth and reproduction, and to herbivores and decomposers.", "nppUses", "and growth"]]],
+  consumerProductionAL: ["steps", [["ingested", "Chemical energy store in the food eaten: I.", "ingested", "I"], ["faeces and urine", "Lost in faeces and urine: F.", "faecesLoss", "F"], ["respiratory losses", "Lost as heat from respiration: R.", "respR", "R"], ["net production", "What is left for growth: N = I − (F + R).", "netN", "N"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5.4: nutrient cycles
+const ions = (x, y, lab = "PO₄³⁻", col = ORANGE) => dots([[x - 10, y], [x, y - 6], [x + 10, y + 2], [x + 4, y + 8]], 3, col, 0.85) + TX(x + 30, y + 4, lab, 7, col);
+const rootHyphae = (x = 0, y = 0) => G(x, y, P("M0 -24 L0 18 M0 0 L-14 14 M0 6 L12 18", { stroke: BROWN, w: 3 }) + P("M-14 14 Q-26 10 -34 18 M-14 14 Q-20 24 -30 28 M12 18 Q22 12 34 16 M12 18 Q18 28 30 30 M0 18 Q4 28 -2 34", { stroke: GREY, w: 1 }));
+Object.assign(ICON, {
+  rockWeather: () => P("M-30 14 L-20 -6 L-4 -12 L10 -2 L24 -8 L32 14 Z", { fill: GREY, op: 0.5, stroke: C.ink, w: 1.2 }) + ions(18, -26),
+  plantUptake: () => ecoPlant(-10, 0, 1) + ions(22, 16) + AR(14, 14, 0, 12, ORANGE, 1.2),
+  animalEats: () => E(0, -2, 20, 12, { fill: BROWN, op: 0.4, stroke: C.ink, w: 1.2 }) + ecoPlant(-34, 2, 0.6) + E(26, 16, 4, 3, { fill: BROWN, op: 0.8 }) + TX(0, 28, "excretion", 7, C.ink),
+  saprobRelease: () => P("M-26 10 Q-10 -4 10 8 Q20 14 28 6", { fill: BROWN, op: 0.3, stroke: BROWN, w: 1.4 }) + P("M-10 4 Q-14 -10 -8 -16 M2 6 Q6 -8 12 -12", { stroke: GREY, w: 1 }) + ions(18, -20),
+  mycoTop: () => rootHyphae(0, -4),
+  hyphaeSA: () => rootHyphae(-8, -6) + TX(26, -20, "more surface", 7, C.ink),
+  waterIonsIn: () => rootHyphae(-10, -6) + AR(34, 26, 22, 20, BLUE, 1.2) + ions(32, -10, "ions"),
+  sugarsToFungus: () => ecoPlant(-14, 0, 0.9) + AR(0, 10, 22, 22, ORANGE, 1.2) + P("M22 22 Q32 18 40 26", { stroke: GREY, w: 1.2 }) + TX(16, -14, "sugars", 7, ORANGE),
+});
+Object.assign(D, {
+  phosphorusCycleAL: ["cycle", [["phosphate ions", "Weathering of rocks releases phosphate ions into soil and water.", "rockWeather", "weathering"], ["plants", "Plants absorb phosphate ions and use them to make DNA, ATP and phospholipids.", "plantUptake", "absorbed"], ["animals", "Animals get phosphate by eating plants or other animals; some leaves in excretion.", "animalEats", "food chains"], ["saprobionts", "Saprobionts decompose dead organisms and waste, releasing phosphate ions.", "saprobRelease", "decomposition"]]],
+  mycorrhizaeAL: ["hub", [["mycorrhizae", "Associations between fungi and plant roots.", "mycoTop", "fungus + root"], ["surface area", "Thin hyphae spread far into the soil, increasing the surface area for absorption.", "hyphaeSA", "hyphae"], ["water and inorganic ions", "The plant takes up more water and ions, especially phosphate.", "waterIonsIn", "uptake"], ["sugars", "The fungus gets sugars from the plant: both benefit.", "sugarsToFungus", "mutualism"]]],
+});
+// ------------------------------------------------------------------ A-level 3.5.4: fertilisers and eutrophication
+const lake = (x = 0, y = 0) => G(x, y, P("M-34 -4 Q0 -8 34 -4 L34 22 L-34 22 Z", { fill: BLUE, op: 0.18, stroke: C.ink, w: 1.2 }));
+const algaeTop = (x = 0, y = 0) => G(x, y, R(-34, -8, 68, 6, { fill: GREEN, op: 0.7, stroke: "none", w: 0 }));
+Object.assign(ICON, {
+  leachRun: () => P("M-36 -24 L-6 -4", { stroke: BROWN, w: 3 }) + ions(-26, -30, "NO₃⁻", BLUE) + AR(-16, -10, 4, 2, BLUE, 1.2) + lake(8, 10),
+  bloomIcon: () => lake(0, 4) + algaeTop(0, 4) + ecoSun(-24, -26) + L(-18, -18, -10, -6, YELLOW, 1.2),
+  plantsDie: () => lake(0, 0) + algaeTop(0, 0) + P("M-16 22 Q-22 10 -14 6 M8 22 Q14 12 6 8", { stroke: BROWN, w: 1.6 }) + TX(0, 34, "shaded", 7, C.ink),
+  saprobResp: () => lake(0, 0) + P("M-20 18 Q0 12 20 18", { stroke: BROWN, w: 2 }) + dots([[-8, 10], [2, 8], [12, 11]], 2.4, GREY, 0.9) + TX(0, -20, "O₂ used", 7, RED),
+  fishDie: () => lake(0, 0) + G(0, 10, fish(0, 0, 0.5)) + TX(0, -20, "less O₂", 7, RED),
+});
+Object.assign(D, {
+  eutrophicationAL: ["steps", [["leaching", "Rain washes soluble nitrates and phosphates from fields into lakes and rivers.", "leachRun", "runoff"], ["algal bloom", "Algae grow fast and cover the surface, blocking light.", "bloomIcon", "more nutrients"], ["plants die", "Plants below get too little light, so photosynthesis falls and they die.", "plantsDie", "less light"], ["saprobionts", "Saprobiotic bacteria decompose the dead matter and respire aerobically.", "saprobResp", "decomposition"], ["oxygen falls", "Dissolved oxygen falls, so fish and other animals die.", "fishDie", "fish die"]]],
+});
 for (const [name, [layout, panels]] of Object.entries(D)) T[`pic_${name}`] = picture(layout, panels);
 export const PICTURES = D;

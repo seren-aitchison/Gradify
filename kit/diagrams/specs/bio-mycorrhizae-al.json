@@ -1,0 +1,30 @@
+{
+ "id": "bio-mycorrhizae-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Nutrient cycles and microorganisms",
+ "title": "Mycorrhizae",
+ "caption": "Mycorrhizae are associations between fungi and plant roots. The thin fungal hyphae spread far into the soil, increasing the surface area for absorption, so the plant takes up more water and inorganic ions, especially phosphate. In return the fungus obtains sugars from the plant, so both benefit.",
+ "alt": "A wide panel of a brown branching root with fine grey threads spreading out, linked to three panels below: the root and threads with the words more surface; the root and threads with a blue arrow of water and orange ion dots; a plant with an orange arrow of sugars to grey threads.",
+ "description": [
+  "Mycorrhizae: fungi associated with plant roots.",
+  "Hyphae increase the surface area for absorption.",
+  "More water and inorganic ions, especially phosphate, are taken up.",
+  "The fungus obtains sugars from the plant."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_mycorrhizaeAL",
+ "labels": [
+  "mycorrhizae",
+  "surface area",
+  "water and inorganic ions",
+  "sugars"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every panel is linked to the top one"
+  }
+ ]
+}

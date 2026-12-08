@@ -358,3 +358,10 @@
 .st-tchip { max-width: 100%; } .st-tadd { white-space: nowrap; min-width: 0; } .st-tname { overflow: hidden; text-overflow: ellipsis; min-width: 0; } .st-tchip .st-tsearch { flex: none; }
 .st-duo0 { flex-wrap: nowrap; } .st-duo0t { flex: 1 1 0; } .st-duo0b { flex: none; }
 .st-bhead .st-preset { margin-left: auto; } .st-preset ~ .st-psum, .st-preset ~ .st-pseg { margin-left: 0; }
+/* reach: on touch screens, the small stream controls get at least a 40px target (8px+ apart) */
+@media (pointer: coarse) {
+  .st-lfold, .st-unp, .st-x { width: 40px; height: 40px; }
+  .st-psum, .st-preset, .st-pseg .chip, .st-vseg .chip, .st-cheer, .st-tadd, .st-tchip .st-tsearch, .st-lpill { min-height: 40px; }
+  .st-tchip .st-tsearch { width: 42px; }
+  .st-pseg, .st-vseg, .st-titles { gap: 8px; }
+}

@@ -1,0 +1,105 @@
+{
+ "id": "bio-yeast-rate-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 9: the rate of respiration in yeast",
+ "title": "Temperature and the rate of respiration in yeast (AQA trial data)",
+ "caption": "AQA's sample results, converted to rates. Mean decolourisation times were 275 s at 20 °C, 128 s at 35 °C and 145 s at 45 °C, so the rates (1 ÷ time) were about 3.6, 7.8 and 6.9 × 10⁻³ s⁻¹. The rate rose from 20 °C to 35 °C, then fell at 45 °C. Three temperatures can't pin down the optimum: it may lie anywhere between about 35 °C and 45 °C.",
+ "alt": "A graph of rate of respiration, as 1 ÷ time in units of 10⁻³ per second, against temperature from 15 to 50 °C. Three points, joined by straight lines: about 3.6 at 20 °C, about 7.8 at 35 °C and about 6.9 at 45 °C.",
+ "description": [
+  "20 °C: 275 s, rate about 3.6 × 10⁻³ s⁻¹.",
+  "35 °C: 128 s, rate about 7.8 × 10⁻³ s⁻¹.",
+  "45 °C: 145 s, rate about 6.9 × 10⁻³ s⁻¹.",
+  "Rate = 1 ÷ mean decolourisation time."
+ ],
+ "renderer": "graph",
+ "range": {
+  "x": [
+   15,
+   50
+  ],
+  "y": [
+   0,
+   10
+  ]
+ },
+ "ticks": [
+  [
+   20,
+   30,
+   40,
+   50
+  ],
+  [
+   2,
+   4,
+   6,
+   8,
+   10
+  ]
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "temperature / °C",
+  "rate / 10⁻³ s⁻¹"
+ ],
+ "points": [
+  {
+   "x": 20,
+   "y": 3.64
+  },
+  {
+   "x": 35,
+   "y": 7.81
+  },
+  {
+   "x": 45,
+   "y": 6.9
+  }
+ ],
+ "curves": [
+  {
+   "expr": "3.64+(x-20)*0.278",
+   "domain": [
+    20,
+    35
+   ],
+   "colour": "a1"
+  },
+  {
+   "expr": "7.81-(x-35)*0.091",
+   "domain": [
+    35,
+    45
+   ],
+   "colour": "a1"
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "3.64+(x-20)*0.278",
+   "x": 20,
+   "y": 3.64,
+   "name": "20 °C: 1 ÷ 275 s ≈ 3.6 × 10⁻³ s⁻¹"
+  },
+  {
+   "type": "point",
+   "expr": "3.64+(x-20)*0.278",
+   "x": 35,
+   "y": 7.81,
+   "name": "35 °C: 1 ÷ 128 s ≈ 7.8 × 10⁻³ s⁻¹"
+  },
+  {
+   "type": "point",
+   "expr": "7.81-(x-35)*0.091",
+   "x": 45,
+   "y": 6.9,
+   "name": "45 °C: 1 ÷ 145 s ≈ 6.9 × 10⁻³ s⁻¹"
+  }
+ ]
+}
