@@ -17,6 +17,7 @@ export const ORG = {
   url: `${ORIGIN}/`, logo: `${ORIGIN}/assets/icons/icon-512.png`, email: "hello@getgradify.com",
   // Gradify's own profiles elsewhere, so search engines know which "Gradify" this is (add each new one here and on index.html)
   sameAs: ["https://www.tiktok.com/@gradify7"],
+  founder: { "@id": `${ORIGIN}/#founder` },
   description: "Gradify turns your notes into flashcards and mind maps checked against what you wrote, and schedules revision with spaced repetition. Free courses across 30+ subjects.",
 };
 

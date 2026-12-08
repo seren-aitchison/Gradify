@@ -275,13 +275,14 @@ export function sigFigs({ value, sf }) {
   const [mant, exp] = v.toExponential(n - 1).split("e");
   return { rounded: Number(v.toPrecision(n)).toLocaleString("en-GB", { maximumSignificantDigits: n, minimumSignificantDigits: n, useGrouping: false }), standard: `${mant} × 10^${Number(exp)}`, n };
 }
-// ---------- UCAS Tariff points (UCAS Tariff tables, for qualifications taken from 2017) ----------
+// ---------- UCAS Tariff points (UCAS 2027 Tariff tables, tariff-may-2027_cycle v1.1.4.1, checked 8 December 2026) ----------
 export const UCAS = {
   "A level": { "A*": 56, A: 48, B: 40, C: 32, D: 24, E: 16 },
   "AS level": { A: 20, B: 16, C: 12, D: 10, E: 6 },
   "EPQ": { "A*": 28, A: 24, B: 20, C: 16, D: 12, E: 8 },
   "Scottish Higher": { A: 33, B: 27, C: 21, D: 15 },
   "Scottish Advanced Higher": { A: 56, B: 48, C: 40, D: 32 },
+  "T Level": { "Distinction*": 168, Distinction: 144, Merit: 120, "Pass (core A* to C)": 96, "Pass (core D or E)": 72 },
   "BTEC Extended Diploma": { "D*D*D*": 168, "D*D*D": 160, "D*DD": 152, DDD: 144, DDM: 128, DMM: 112, MMM: 96, MMP: 80, MPP: 64, PPP: 48 },
 };
 /** total UCAS points for a list of "Qualification|Grade" picks (blank picks ignored) */

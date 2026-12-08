@@ -673,7 +673,7 @@
  ],
  "scigradify/biology/index.html": [
   "Free Biology Course Online: Notes and Flashcards",
-  "Free online Biology course for science students: 394 lessons with revision notes, flashcards, practice questions and practice exams."
+  "Free online Biology course for science students: 601 lessons with revision notes, flashcards, practice questions and practice exams."
  ],
  "scigradify/chemistry/index.html": [
   "Free Chemistry Course Online: Notes and Flashcards",
@@ -783,6 +783,10 @@
   "Dissertation Word Count Breakdown by Chapter (Calculator)",
   "Split a 10,000-word dissertation into chapter word counts (abstract, introduction, literature review, methods, results, discussion) and a daily target."
  ],
+ "tools/drug-calculation-practice/index.html": [
+  "Drug Calculations for Nurses",
+  "Practise nursing drug calculations: tablets, oral liquids, IV pump rates, drip rates and weight-based doses, with mg, g and microgram conversions, worked…"
+ ],
  "tools/empirical-formula-calculator/index.html": [
   "Empirical Formula Calculator: Step-by-Step Working",
   "Free empirical formula calculator: enter the mass or percentage of each element to get the empirical formula, and the molecular formula when you know the…"
@@ -829,7 +833,7 @@
  ],
  "tools/index.html": [
   "Free Study Tools, Planners and Grade Calculators · Gradify",
-  "60 free tools for students: grade and degree calculators, cram and deadline planners, a study timer, citation helper and more. No account."
+  "61 free tools for students: grade and degree calculators, cram and deadline planners, a study timer, citation helper and more. No account."
  ],
  "tools/lincoln-index-calculator/index.html": [
   "Lincoln Index Calculator: Mark-Release-Recapture",
@@ -960,8 +964,8 @@
   "List up to 10 topics with how much they're worth and how confident you are. Get them sorted: urgent and high-yield first, build confidence next, polish…"
  ],
  "tools/ucas-points-calculator/index.html": [
-  "UCAS Points Calculator: A Level, EPQ, BTEC and Highers",
-  "Free UCAS points calculator: pick your A level, AS, EPQ, Scottish Higher or BTEC grades and get your UCAS Tariff points total, grade by grade."
+  "UCAS Points Calculator 2027: A Level, T Level, BTEC, Highers",
+  "Free UCAS points calculator using the 2027 Tariff tables: pick A level, AS, EPQ, T Level, Scottish Higher or BTEC grades and get your total."
  ],
  "tools/uni-finals-countdown/index.html": [
   "Uni Finals Countdown 2027: Days Until Your Exams",
