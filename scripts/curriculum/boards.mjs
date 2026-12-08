@@ -331,6 +331,7 @@ function lessonOf(s, id) {
   PUB ??= (() => { try { return JSON.parse(fs.readFileSync(path.join(root, "kit/courses", s.subject, "published.js"), "utf8").match(/export const PUBLISHED = (\{[\s\S]*\});\s*$/m)[1]); } catch { return null; } })();
   return PUB?.ids?.[id] ? { t: PUB.ids[id], u: PUB.id } : null;
 }
+function allTitles(s) { lessonOf(s, "-"); return Object.entries({ ...Object.fromEntries(Object.entries(s.lessons).map(([k, v]) => [k, v.t])), ...(PUB?.ids || {}) }); }
 function block(s, id) {
   const l = lessonOf(s, id); if (!l) return null;
   const f = path.join(root, "kit/courses", s.subject, "notes", `${l.u}.js`);
@@ -473,8 +474,12 @@ function assemble(s, draftText) {
   const out = [], problems = [];
   for (const chunk of draftText.split(/\n(?=\+\+\+ |## )/).map((c) => c.trim()).filter(Boolean)) {
     if (chunk.startsWith("## ")) {
-      const t = chunk.split("\n")[0].slice(3).trim(), used = Object.entries(s.lessons).find(([, l]) => l.t.toLowerCase() === t.toLowerCase());
+      const t = chunk.split("\n")[0].slice(3).trim(), used = allTitles(s).find(([, x]) => x.toLowerCase() === t.toLowerCase());
       if (used) problems.push(`"${t}" is already lesson ${used[0]}'s title: publishing would replace it. Choose a new title, or patch ${used[0]}`);
+      // a near-identical title is usually the same topic written twice ("The light-dependent reaction" / "…reactions")
+      const key = (x) => new Set(tokens(x)), mine = key(t);
+      const near = !used && allTitles(s).find(([, x]) => { const k = key(x); let n = 0; for (const w of mine) if (k.has(w)) n++; return n && n / (mine.size + k.size - n) >= 0.6; });
+      if (near) problems.push(`"${t}" looks like lesson ${near[0]} "${near[1]}": if it is the same topic, patch ${near[0]} ("+++ ${near[0]}") instead`);
       out.push(chunk); continue;
     }
     const id = chunk.match(/^\+\+\+\s*(\S+)/)?.[1], base = id && block(s, id);
