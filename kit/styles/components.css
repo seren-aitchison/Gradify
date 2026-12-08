@@ -1687,3 +1687,16 @@ dialog.plus-prompt::backdrop { background: rgba(var(--sink-rgb), .6); -webkit-ba
 .vx-full .gx-mark.gx-mark.gx-mark { color: rgba(21, 24, 38, .72); opacity: 1; }
 :root[data-a-contrast="high"] .gx-mark.gx-mark.gx-mark { opacity: 1; }
 :root[data-a-contrast="high"] .vx.vx.vx.vx.vx .gx-mark, :root[data-a-contrast="high"] .vx-full .gx-mark.gx-mark.gx-mark { color: rgba(21, 24, 38, .8); }
+
+/* Notes Studio: what Gradify Pro builds from a fresh pack (kit/notes/studio.js packProHtml) */
+.pack-pro { display: grid; gap: 10px; padding: 16px; border-radius: 12px; background: rgba(var(--ink-rgb, 255, 255, 255), .03); border: 1px solid var(--line); }
+.pp-top { display: flex; align-items: center; gap: 8px; }
+.pp-top h3 { margin: 0; font-size: 15px; flex: 1; }
+.pp-badge { padding: 2px 9px; border-radius: 999px; font: 700 11px var(--sans); letter-spacing: .04em; color: #7b74ff; color: light-dark(#4641ff, #a29dff); background: color-mix(in srgb, currentColor 14%, transparent); }
+.pp-x { width: 40px; height: 40px; border: 0; border-radius: 12px; background: none; color: var(--mute); font-size: 20px; cursor: pointer; }
+.pp-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.pp-list li { display: grid; gap: 2px; font-size: 14px; }
+.pp-list li span { color: var(--mute); }
+.pp-act { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.pp-go { display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 12px; font: 600 14px var(--sans); text-decoration: none; color: var(--invert-fg, #fff); background: var(--invert-bg, #4641ff); }
+.pp-later { min-height: 40px; padding: 0 14px; border-radius: 12px; font: 500 14px var(--sans); color: var(--mute); background: none; border: 1px solid var(--line); cursor: pointer; }
