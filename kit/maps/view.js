@@ -8,6 +8,7 @@
 // Export: the map's laid-out shapes (branch paths and node boxes, read from the rendered map) are drawn again as a
 // standalone SVG, and onto a 3840 × 2160 canvas for a 4K PNG, at full resolution, never a screenshot scaled up.
 import { mapsFor, MAPS, plain } from "./build.js";
+import { blindSpots } from "../learning/blindspots.js";
 import { loadSet, pickIcon, glassIcon } from "../core/glass-icons.js";
 import { diagramForNode, glassDiagram } from "../core/glass-diagrams.js";
 import { gate } from "../data/limits.js";
@@ -38,13 +39,16 @@ function previewSvg(m, i) {
 /** The Mind maps section for a lesson page. */
 export function mapsSectionHtml(L, o = {}) {
   const r = mapsFor(L, o);
+  // blind spots: the ideas the learner's missed questions and overdue cards point at (kit/learning/blindspots.js)
+  const spots = r.maps.map((m) => blindSpots(m, o.blind).length), most = spots.indexOf(Math.max(...spots)), any = spots[most] > 0;
   return `<section class="mm-section" aria-labelledby="mm-h">
-    <div class="mm-head"><h3 id="mm-h">Mind maps</h3><p class="sub">Five ways to see this lesson, made from its notes. ${Math.round(r.coverage.share * 100)}% of the lesson is mapped.</p></div>
-    <div class="mm-grid">${r.maps.map((m, i) => `<button type="button" class="mm-card" data-open-map="${i}" aria-label="Open map ${m.n}: ${esc(m.title)}">
+    <div class="mm-head"><h3 id="mm-h">Mind maps</h3><p class="sub">Five ways to see this lesson, made from its notes. ${Math.round(r.coverage.share * 100)}% of the lesson is mapped.</p>
+      ${any ? `<div class="mm-blind"><span class="mm-bpill">${spots[most]} blind spot${spots[most] === 1 ? "" : "s"}</span><span class="mm-bsub">Tinted from questions you missed and cards that are due</span><button type="button" class="mm-drill" data-drill-map="${most}">Drill weak nodes</button></div>` : ""}</div>
+    <div class="mm-grid">${r.maps.map((m, i) => `<button type="button" class="mm-card${spots[i] ? " has-blind" : ""}" data-open-map="${i}" aria-label="Open map ${m.n}: ${esc(m.title)}${spots[i] ? `, ${spots[i]} blind spot${spots[i] === 1 ? "" : "s"}` : ""}">
       ${previewSvg(m, i)}
       <span class="mm-cicon" data-g3d="${esc(`${m.title} ${m.root.children.map((c) => c.topic).join(" ")}`)}" data-g3d-size="42" data-g3d-unique></span>
       <span class="mm-n">Map ${m.n}</span><b>${esc(m.title)}</b><span class="mm-purpose">${esc(m.purpose)}</span>
-      <span class="mm-scope">${m.limited ? "Little of this in the lesson" : `${m.nodes - 1} ideas · ${m.root.children.length} branches`}</span>
+      <span class="mm-scope">${m.limited ? "Little of this in the lesson" : `${m.nodes - 1} ideas · ${m.root.children.length} branches`}</span>${spots[i] ? `<span class="mm-bdot" aria-hidden="true">${spots[i]} to drill</span>` : ""}
     </button>`).join("")}</div>
   </section>`;
 }
@@ -53,7 +57,8 @@ export function mapsSectionHtml(L, o = {}) {
  *  warmed as the pointer reaches a preview. (openMap below, the Mind Elixir viewer, stays for Tools.) */
 export function wireMaps(root, L, o = {}) {
   const spider = () => import("./spider.js");
-  const go = (i) => spider().then((s) => s.openLessonMap(L, i, o)).catch((e) => console.error("mind map", e));
+  const go = (i, x = {}) => spider().then((s) => s.openLessonMap(L, i, { ...o, ...x })).catch((e) => console.error("mind map", e));
+  root.querySelector("[data-drill-map]")?.addEventListener("click", (e) => go(+e.currentTarget.dataset.drillMap, { drill: true }));
   root.querySelectorAll("[data-open-map]").forEach((b) => {
     b.addEventListener("click", () => go(+b.dataset.openMap));
     b.addEventListener("pointerenter", () => spider().then((s) => s.warmLessonMaps()).catch(() => {}), { once: true });

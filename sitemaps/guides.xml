@@ -106,16 +106,19 @@
   <url><loc>https://getgradify.com/gcse/chemistry/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://getgradify.com/gcse/computer-science/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://getgradify.com/gcse/english-literature/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://getgradify.com/gcse/grade-boundaries/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://getgradify.com/gcse/history/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://getgradify.com/gcse/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://getgradify.com/gcse/maths/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://getgradify.com/gcse/physics/equations/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://getgradify.com/gcse/physics/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://getgradify.com/gcse/psychology/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://getgradify.com/gcse/results-day/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://getgradify.com/gcse/sociology/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://getgradify.com/a-level/biology/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://getgradify.com/a-level/business/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://getgradify.com/a-level/chemistry/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://getgradify.com/a-level/clearing/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://getgradify.com/a-level/computer-science/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://getgradify.com/a-level/english-literature/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://getgradify.com/a-level/history/</loc><lastmod>2026-12-07</lastmod></url>
@@ -125,6 +128,7 @@
   <url><loc>https://getgradify.com/a-level/physics/constants-and-equations/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://getgradify.com/a-level/physics/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://getgradify.com/a-level/psychology/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://getgradify.com/a-level/results-day/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://getgradify.com/a-level/sociology/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://getgradify.com/set-texts/a-christmas-carol/quotes/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://getgradify.com/set-texts/</loc><lastmod>2026-12-07</lastmod></url>
@@ -158,5 +162,29 @@
   <url><loc>https://getgradify.com/how-to-revise/gcse-psychology/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://getgradify.com/how-to-revise/gcse-sociology/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://getgradify.com/how-to-revise/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://getgradify.com/ap/biology/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/ap/calculus-ab/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/ap/chemistry/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/ap/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/ap/physics-1/equations/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/ap/physics-1/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/ap/psychology/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/ap/score-calculator/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/ap/statistics/formulas/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/ap/statistics/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/test-prep/act/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/test-prep/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/test-prep/mcat/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/test-prep/nclex/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/test-prep/sat/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/test-prep/teas/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/times-tables/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/times-tables/multiplication-tables-check/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/ks2/arithmetic-practice/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/ks2/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/ks2/sats-papers/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/worksheets/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/worksheets/math-worksheet-generator/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://getgradify.com/worksheets/spelling-practice-sheet/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://getgradify.com/research/</loc><lastmod>2026-11-23</lastmod></url>
 </urlset>

@@ -357,5 +357,14 @@
   "field": "title and description",
   "reason": "workstream 2: lead the title with the question searched (\"what do I need on my final\") and say the page answers for each letter grade, which the tool now shows",
   "evidence": "data/growth/tracking/baseline-2026-12-05.csv: \"what do i need on my final\" US, 5 impressions, 0 clicks, average position 30.8; \"final grade calculator\" US, no impressions"
+ },
+ {
+  "date": "2026-12-08",
+  "pages": [
+   "tools/ucas-points-calculator/index.html"
+  ],
+  "field": "title and description",
+  "reason": "workstream 13: the calculator now uses UCAS's 2027 Tariff tables and adds T Levels, so the title and description say 2027 and name T Levels",
+  "evidence": "data/growth/tracking/baseline-2026-12-05.csv: \"ucas points calculator\" UK, 0 impressions (q189), confirmed in autocomplete"
  }
 ]

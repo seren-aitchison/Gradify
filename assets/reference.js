@@ -68,6 +68,24 @@ function mt(root) {
   fromInputs();
 }
 
-const MODS = { pt, uc, z, mt };
+
+// AP composite estimate: published section weights only; no 1–5 cut points (College Board doesn't publish them)
+export function apComposite(mcqCorrect, mcqTotal, frqPct, w) {
+  const m = Math.min(Math.max(mcqCorrect, 0), mcqTotal) / mcqTotal, f = Math.min(Math.max(frqPct, 0), 100) / 100;
+  return 100 * (m * w[0] + f * w[1]);
+}
+function ap(root) {
+  const c = $("[data-c]", root), m = $("[data-m]", root), f = $("[data-f]", root), out = $("[data-out]", root);
+  const run = () => {
+    const o = c.selectedOptions[0], total = Number(o.dataset.mcq), w = o.dataset.w.split(",").map(Number);
+    m.max = total; const mv = Number(m.value), fv = Number(f.value);
+    if (m.value === "" || f.value === "" || !Number.isFinite(mv) || !Number.isFinite(fv)) { out.textContent = ""; return; }
+    const v = apComposite(mv, total, fv, w);
+    out.innerHTML = `<p>Estimated composite: <b>${v.toFixed(1)}%</b> (multiple choice ${Math.min(mv, total)}/${total} × ${Math.round(w[0] * 100)}% + free response ${Math.min(fv, 100)}% × ${Math.round(w[1] * 100)}%).</p><p class="small">An estimate from published weights. College Board doesn't publish the composite needed for each score, and it varies by year.</p>`;
+  };
+  for (const el of [c, m, f]) el.addEventListener("input", run); c.addEventListener("change", run); run();
+}
+
+const MODS = { pt, uc, z, mt, ap };
 export function mount() { for (const el of $$("[data-ref]")) MODS[el.dataset.ref]?.(el); }
 if (typeof document !== "undefined") mount();

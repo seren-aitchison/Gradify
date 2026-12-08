@@ -8,7 +8,7 @@
 // pages and base styles; everything else (scripts, the PDF reader, the 3D engine, each course's data, the labs, the
 // search index) follows right after the page loads, six files at a time, and not at all on Data Saver or a 2G
 // connection, where it's cached as it's used instead.
-const CACHE = "gradify-v125";
+const CACHE = "gradify-v128";
 const SHELL = [
   "./", "index.html", "app.html", "manifest.webmanifest", "gradify.config.js",
   // homepage

@@ -58,7 +58,7 @@ const SHORTCUTS = [["Drag", "Pan the map, or move a node and its arm"], ["Ctrl/�
   ["/", "Find a term"], ["+  −  0", "Zoom in, out, fit"], ["E  C", "Expand or collapse every arm"], ["Space · 1 · 2", "Reveal, knew it, not yet (while practising)"], ["?", "These shortcuts"], ["Esc", "Close, clear or stop"]];
 
 export function mountMindMap(el, { pack = null, tree = null, learnt = new Set(), questions = [], esc = (s) => String(s), onLearn = () => {}, onPractised = () => {}, toast = () => {},
-  title = null, kicker = "Spidermap", barExtra = "", onHead = null, menuItems = [], onClose = null, storeKey = null }) {
+  title = null, kicker = "Spidermap", barExtra = "", onHead = null, menuItems = [], onClose = null, storeKey = null, weak = null, drill = false }) {
   loadMindMapCss();
   const key = DEFAULTS.storageKey + (storeKey || mapKey(pack));
   const build = (edits) => (tree ? buildTreeMap(tree, { learnt, edits }) : buildMap(pack, { learnt, edits }));
@@ -91,6 +91,7 @@ export function mountMindMap(el, { pack = null, tree = null, learnt = new Set(),
       <div class="smap-find"><label class="smap-search">${ico("search")}<input type="search" placeholder="Find a term" aria-label="Find a term on the map" autocomplete="off" aria-controls="smap-results"><kbd>/</kbd></label>
         <ul class="smap-results smap-glass" id="smap-results" role="listbox" aria-label="Matches" hidden></ul></div>
       <div class="smap-tools">
+        ${weak?.size ? `<button type="button" class="smap-tool smap-drill" data-act="walk-weak" title="Practise the ideas your missed questions and due cards point at">${ico("target")}<span>Drill weak nodes</span><em>${weak.size}</em></button>` : ""}
         <button type="button" class="smap-tool" data-act="recall" title="Hide definitions to test yourself"></button>
         <button type="button" class="smap-tool" data-act="lens" title="Colour each term by how well you remember it">${ico("brain")}<span>Memory</span></button>
         <button type="button" class="smap-tool" data-act="links" title="Show the links Gradify Intelligence found between terms">${ico("link")}<span>Links</span></button>
@@ -224,7 +225,7 @@ export function mountMindMap(el, { pack = null, tree = null, learnt = new Set(),
   }
   function nodeHtml(n) {
     const c = `#${colourOf(n)}`, m = mem.terms.get(n.id), known = intel.known(n.id), fresh = n.id === justAdded;
-    const cls = `smap-node sm-${n.type}${known ? " learnt" : ""}${n.custom ? " custom" : ""}${m ? ` s-${m.state}` : ""}${m?.due ? " due" : ""}${fresh ? " fresh" : ""}${n.gap ? " gap" : ""}${n.lk ? ` lk-${n.lk}` : ""}`;
+    const cls = `smap-node sm-${n.type}${known ? " learnt" : ""}${n.custom ? " custom" : ""}${m ? ` s-${m.state}` : ""}${m?.due ? " due" : ""}${fresh ? " fresh" : ""}${n.gap ? " gap" : ""}${n.lk ? ` lk-${n.lk}` : ""}${weak?.has(n.id) ? " blind" : ""}`;
     const attrs = `class="${cls}" data-id="${esc(n.id)}" role="button" tabindex="0" style="--c:${c};--d:${(introOrder.get(n.id) ?? 0) * 0.03}s"`;
     if (n.type === "root") {
       const p = intel.total ? Math.round((intel.learnt / intel.total) * 100) : 0;
@@ -762,6 +763,16 @@ export function mountMindMap(el, { pack = null, tree = null, learnt = new Set(),
       onPractised({ knew: w.got.size, total: w.ids.length, missed: S.focus.map((x) => map.byId.get(x)?.fact?.term).filter(Boolean) });
     }
   }
+  // blind spots first: open every arm they sit in, then practise them in the map's own order
+  function drillWeak() {
+    const ids = intel.order.filter((id) => weak?.has(id) && !map.byId.get(id)?.gap);
+    for (const id of [...weak || []]) if (!ids.includes(id) && map.byId.has(id)) ids.push(id);
+    if (!ids.length) return;
+    let open = false;
+    for (const id of ids) for (let p = map.byId.get(id)?.parent; p; p = map.byId.get(p)?.parent) if (S.collapsed.delete(p)) open = true;
+    if (open) { persist(); rebuild(); }
+    startWalk(ids);
+  }
   function stopWalk() { S.walk = null; S.focus = null; renderAll(); }
 
   // ---------- pointer: pan, drag, pinch ----------
@@ -971,6 +982,7 @@ export function mountMindMap(el, { pack = null, tree = null, learnt = new Set(),
       case "link": if (n) startLink(n.id); break;
       case "ask-clear": S.asked = null; S.focus = null; renderPanel(); highlight(); break;
       case "walk": startWalk(); break;
+      case "walk-weak": drillWeak(); break;
       case "walk-topic": if (n) startWalk(walkOrder(new Set(kidsOf(n.id).map((x) => x.id)))); break;
       case "walk-show": S.walk.shown = true; renderNodes(); renderPanel(); break;
       case "walk-got": walkNext(true); break;
@@ -1097,6 +1109,7 @@ export function mountMindMap(el, { pack = null, tree = null, learnt = new Set(),
   fit(null, false);
   setTimeout(() => root.classList.remove("intro"), 2200);
   (window.requestIdleCallback || ((f) => setTimeout(f, 250)))(sync, { timeout: 1200 });
+  if (drill && weak?.size) setTimeout(() => alive && drillWeak(), 400);
 
   return Object.assign(api, {
     refresh() { refreshAll(); sync(); },
