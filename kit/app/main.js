@@ -33,7 +33,8 @@ import { generate, regenerateCard, generateQuestions } from "../notes/engine.js"
 import { reviewCard } from "../notes/pack.js";
 import { gradeTyped, VERDICT_TEXT } from "../learning/typed.js";
 import { focusFromProfiles } from "../learning/focus.js";
-import { access, plusPanelHtml, promptPlus, deviceStatus, switchDevice, readOnly } from "../data/plan.js";
+import { access, forgetAccess, plusPanelHtml, promptPlus, deviceStatus, switchDevice, readOnly } from "../data/plan.js";
+import { packOffer, packPlan, packExam, packPreviewHtml, examSeason, examSeasonHtml, trialLine, wireProPreview } from "./pro-preview.js";
 import { schedule, preview, isDue, isLearned, fmtInterval, RATINGS } from "../learning/srs.js";
 import { topicProfiles, practiceOrder, LEVELS } from "../learning/mastery.js";
 import { sixHtml, calibrationHtml, HOW } from "../learning/mastery-view.js";
@@ -43,7 +44,7 @@ import { mountJourney, journeySummary } from "../game/journey.js";
 import { momentum } from "../game/self.js";
 import { AREAS, METRICS, PERIODS, HABIT_MODES, validateGoal, goalProgress, focusGoals } from "../learning/goals.js";
 import { goalData } from "../learning/goal-data.js";
-import { PLUS_ON_SALE, TRIAL_DAYS } from "../data/billing.js";
+import { PLUS_ON_SALE } from "../data/billing.js";
 import { cockpitHtml, wireCockpit, welcomeHtml } from "./cockpit.js";
 import { hydrate as glassIcons } from "../core/glass-icons.js";
 import { haptic, hapticsOn, setHaptics, hapticsSupported } from "../core/haptics.js";
@@ -787,29 +788,27 @@ const GROUNDED = {
   no: ["bad", "Couldn't find this in your notes. Check it"],
   bonus: ["info", "Extra from Gradify AI, not in your notes"],
 };
-// The moment of value: a study pack has just been made. Learners on Free see what Gradify Pro would do with it, once a
-// week at most (a "Not now" hides it for 7 days). Only when Pro is on sale and plans are enforced for this learner.
-const UPSELL_KEY = "gradify.upsell.deck";
-function deckUpgradeHtml(n, title = "this pack") {
-  if (store.mode !== "cloud" || !PLUS_ON_SALE || !ACCESS.enforced || ACCESS.plan !== "free" || n < 3) return "";
-  const hidden = Number(readJsonSafe(UPSELL_KEY, 0)) || 0;
-  if (Date.now() - hidden < 7 * 864e5) return "";
-  // the outcome, in the context of what they've just made; the price, the free plan and the confirmation step all said plainly
-  return actionCard({ cls: "deck-upgrade", kicker: "Take your revision further", title: `Turn these ${n} cards into a revision schedule`, iconSvg: icon("calendar"),
-    why: `You've made “${String(title).slice(0, 60)}”. Gradify Pro schedules when to revise it around your exam, shows the topics that need more practice, tracks your progress across subjects, and lets you make unlimited study packs. £${PLAN_PRICES.plus.month / 100}/month, cancel anytime. The free plan stays available, and no subscription starts until you confirm it at checkout.`,
-    actions: [{ label: TRIAL_DAYS > 0 ? `Try Pro free for ${TRIAL_DAYS} days` : "Get Gradify Pro", icon: "sparkles", attrs: "data-upgrade" }, { label: "Not now", soft: true, attrs: "data-upgrade-later" }] });
+// The moment of value: a study pack has just been made. Learners on Free see what Gradify Pro would do with this pack
+// (kit/app/pro-preview.js): its Smart Plan dates, readiness and a timed test, with the reverse trial if they haven't
+// had it. "Not now" rests it for 7 days. Only when Pro is on sale and plans are enforced for this learner.
+const UPSELL_KEY = "gradify.upsell.deck", SEASON_KEY = "gradify.upsell.season";
+function deckUpgradeHtml(n, title = "this pack", packs = 1) {
+  const offer = packOffer({ onSale: PLUS_ON_SALE, enforced: ACCESS.enforced, plan: ACCESS.plan, cloud: store.mode === "cloud", cards: n, trialUsed: ACCESS.trialUsed, restedAt: Number(readJsonSafe(UPSELL_KEY, 0)) || 0 });
+  if (!offer) return "";
+  return packPreviewHtml({ n, title, offer, first: packs <= 1, plan: packPlan(n, { examDate: profile.exam_date, minutes: profile.daily_minutes || 25 }), exam: packExam(n) }, { icon, esc, price: `£${PLAN_PRICES.plus.month / 100}/month` });
 }
-function wireDeckUpgrade() {
-  const card = view.querySelector(".deck-upgrade"); if (!card) return;
-  card.querySelector("[data-upgrade]")?.addEventListener("click", async (e) => {
-    const b = e.currentTarget, label = b.querySelector("span"), was = label.textContent;
-    globalThis.gradifyConsent?.event("upgrade_prompt_click", { where: "deck" });
-    b.disabled = true; label.textContent = "Opening Stripe…";
-    try { await startCheckout(store, "plus", "month", "/pricing.html"); }
-    catch (err) { b.disabled = false; label.textContent = was; toast(esc(err.message)); }
-  });
-  card.querySelector("[data-upgrade-later]")?.addEventListener("click", () => { try { localStorage.setItem(UPSELL_KEY, JSON.stringify(Date.now())); } catch { /* private mode */ } card.remove(); });
+const proDeps = (where, restKey) => ({ store, toast, esc, startCheckout, forgetAccess, where, restKey, onStarted: async () => { ACCESS = await access(store, { fresh: true }); route(); } });
+// Today, while the reverse trial runs: how long is left, said once, calmly (no countdown to a sale)
+function trialBannerHtml() {
+  const t = ACCESS.plan === "plus" ? trialLine(ACCESS.trialEnds) : null;
+  return t ? `<p class="sub pp-trial" role="status">${icon("sparkles")}${esc(t.line)}${t.days <= 2 ? ` <a href="/pricing.html" data-cta="trial-keep">Keep Pro</a>` : ""}</p>` : "";
 }
+// Today, with an exam 1 day to 6 weeks away: what Pro's timed mocks and readiness forecast are for (kit/app/pro-preview.js)
+function examSeasonCardHtml() {
+  const e = examSeason({ onSale: PLUS_ON_SALE, enforced: ACCESS.enforced, plan: ACCESS.plan, cloud: store.mode === "cloud", examDate: profile.exam_date, trialUsed: ACCESS.trialUsed, restedAt: Number(readJsonSafe(SEASON_KEY, 0)) || 0 });
+  return e ? examSeasonHtml(e, { icon, esc }) : "";
+}
+function wireDeckUpgrade() { wireProPreview(view, proDeps("deck", UPSELL_KEY)); }
 async function renderDeck(id) {
   const docs = await store.listDocuments();
   const doc = docs.find((d) => d.id === id);
@@ -833,7 +832,7 @@ async function renderDeck(id) {
       <div class="${flagged.length ? "warn" : ""}"><b>${flagged.length}</b><span>to check</span></div>
       <div><b>${cards.filter(isLearned).length}</b><span>learned</span></div>
     </div>
-    ${deckUpgradeHtml(cards.length, doc.title)}
+    ${deckUpgradeHtml(cards.length, doc.title, docs.length)}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it schedules these cards and your next ones around it. About a minute.") : ""}
     ${store.mode !== "cloud" && cloudConfigured() ? savePanel(`Save these ${cards.length} cards to your free account`, "Keep this pack on every device, and let Gradify plan your revision around your exam.") : ""}
     ${cards.length ? packShareHtml(cards.length) : sharePanel()}
@@ -1491,6 +1490,8 @@ async function renderToday() {
     <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
     ${microHtml(s)}
     ${setupCardHtml(learnerOf(profile).welcome, welcomeCourse, { icon, esc })}
+    ${trialBannerHtml()}
+    ${examSeasonCardHtml()}
     ${offerCardHtml()}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it plans your study around them. About a minute, whenever you like.") : ""}
     <div id="ctx-ask"></div><div id="drafts-slot"></div><div id="paths-slot"></div>
@@ -1506,6 +1507,7 @@ async function renderToday() {
   contextAskInto(view.querySelector("#ctx-ask")).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
   wireOffer(view);
+  wireProPreview(view.querySelector(".pp-season")?.parentElement, proDeps("today", SEASON_KEY));
   view.querySelector("[data-wb-close]")?.addEventListener("click", (e) => { try { localStorage.setItem(WB_KEY, dayKey(Date.now())); } catch { /* this visit only */ } e.target.closest(".welcome-back")?.remove(); });
   wireCockpit(view, cockpitCtx);
   wirePlanner(view, M);

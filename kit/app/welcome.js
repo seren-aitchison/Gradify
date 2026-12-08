@@ -1,20 +1,33 @@
-// The preference-led welcome (#/welcome, kit/app/welcome-view.js): what each screen asks, what each answer changes,
-// and the study space the answers build. Pure, so tests check that every answer changes something real.
+// The one-thing welcome (#/welcome, kit/app/welcome-view.js): one screen, one decision, then a first win.
+// Pure, so tests check every answer changes something real and nothing personal reaches Analytics.
 //
-//   1  How do you like to learn?          style (multi), session length, guided plan or choose yourself
-//   2  What level are you studying at?     GCSE, A level, university, something else
-//   3  Which subjects?                     up to six, each described only as coverage allows
-//   4  What are you working towards?       exam prep (with an optional date), catching up, improving
-//   5  What would make studying easier?    up to six, and they reorder the dashboard (studySetup below)
-//   6  Your study space                    a preview built from the answers, with a real recall question
-//   7  Save it                              a free account, said plainly (no card, no subscription)
-//   8  First win                           one real action in under a minute, then what Pro adds
+//   1  What's the one thing you want to make progress on this week?   a subject, or in their own words
+//   2  When do you want it done by?                                   a date (exam or deadline), this week, or no date
+//   3  Your first card                                                one real recall question, then Today's 10-second win
+//   4  Save it                                                        a free account, said plainly, only after the win
 //
-// Coverage: a subject is described only as strongly as kit/curriculum/coverage.js allows. Nothing here says a course
-// covers an exam board or a specification unless coverage.js marks it verified (none are yet).
+// No tour and no preferences quiz (docs/STRATEGY-BUILD-PLAN.md 1.5): the study set-up starts from sensible defaults
+// and learns from what the learner does. The older preference answers (styles, session, planning, easier) are still
+// read when a learner has them, so nobody's set-up changes under them.
+//
+// Coverage: a subject is described only as strongly as kit/curriculum/coverage.js allows.
 import { coverageOf, QUALIFICATIONS, STATUS } from "../curriculum/coverage.js";
 
-export const STEPS = ["prefs", "level", "subjects", "aim", "easier", "preview", "account", "first"];
+export const STEPS = ["one", "when", "first", "account"];
+export const WHEN = [["date", "A date I'm working to", "An exam, a test or a deadline", "calendar"], ["week", "This week", "No fixed date, just real progress", "flame"], ["none", "No date", "Steady progress, my own pace", "route"]];
+export const FOCUS_MAX = 80;
+// the subjects offered as one-tap answers on the first screen (any level): the ones most learners pick
+export const ONE_PICKS = ["maths", "biology", "chemistry", "physics", "psychology", "law", "nursing", "medicine", "business", "history", "computing", "literature"];
+
+/** The course a learner's own words name, if any: "Biology paper 1" → biology. Whole words only, longest name first. */
+export function matchCourse(text, catalogue = []) {
+  const t = ` ${String(text || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()} `;
+  if (t.trim().length < 3) return null;
+  const alias = { maths: ["maths", "math", "mathematics"], literature: ["english literature", "english lit", "literature"], computing: ["computer science", "computing"], gcse: [] };
+  const names = catalogue.flatMap((c) => (alias[c.slug] || [c.name.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(), c.slug]).map((n) => [n, c]));
+  names.sort((a, b) => b[0].length - a[0].length);
+  return names.find(([n]) => n && t.includes(` ${n} `))?.[1] || null;
+}
 
 export const STYLES = [
   ["visual", "Visual", "Diagrams, maps and pictures", "palette"],
@@ -102,6 +115,9 @@ export function cleanAnswers(raw = {}) {
     aim: ok(AIMS, raw.aim) ? raw.aim : null,
     examDate: /^\d{4}-\d{2}-\d{2}$/.test(raw.examDate || "") ? raw.examDate : null,
     easier: (Array.isArray(raw.easier) ? raw.easier : []).filter((v) => EASIER.some(([id]) => id === v)),
+    // the learner's own words: kept on their profile, shown back to them, never sent to Analytics
+    focus: String(raw.focus ?? "").replace(/[<>]/g, "").replace(/\s+/g, " ").trim().slice(0, FOCUS_MAX),
+    when: ok(WHEN, raw.when) ? raw.when : null,
   };
 }
 
@@ -141,9 +157,9 @@ export function studySetup(raw, course = null) {
 /** The profile fields the answers set (the columns the rest of Gradify already reads). */
 export function profilePatch(raw, course = null) {
   const a = cleanAnswers(raw), uni = a.level === "university";
-  const level = a.level === "gcse" || a.level === "a-level" ? "school" : uni ? "undergraduate" : "professional";
+  const level = a.level === "gcse" || a.level === "a-level" ? "school" : uni ? "undergraduate" : a.level === "other" ? "professional" : null;
   const goal = a.aim === "exam" || a.examDate ? "exam" : uni ? "course" : "curious";
-  const patch = { goal, level, exam_date: a.examDate || null, daily_minutes: studySetup(a).minutes };
+  const patch = { goal, ...(level ? { level } : {}), exam_date: a.examDate || null, daily_minutes: studySetup(a).minutes };
   if (course?.site) patch.site = course.site;
   return patch;
 }
@@ -156,5 +172,8 @@ export function answerEvent(step, raw) {
   if (step === "subjects") return { step, level: a.level || "none", subjects: a.subjects.length, first: a.subjects[0] || "none" };
   if (step === "aim") return { step, aim: a.aim || "none", has_date: a.examDate ? 1 : 0 };
   if (step === "easier") return { step, easier: a.easier.join("+") || "none" };
+  // the one thing: which course it named (a slug from the catalogue) and whether they typed it, never the words
+  if (step === "one") return { step, subject: a.subjects[0] || "none", typed: a.focus ? 1 : 0 };
+  if (step === "when") return { step, when: a.when || "none", has_date: a.examDate ? 1 : 0 };
   return { step };
 }

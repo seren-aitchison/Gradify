@@ -32,6 +32,13 @@ The newest applied version should be `20261113120000` or earlier. The three new 
 2. `20261113140000_learning_events.sql`: the ledger. Append-only and owner-only: read, add and delete own rows, no updates. Unneeded privileges are revoked.
 3. `20261113150000_push_subscriptions.sql`: owner-only device rows.
 
+### Batch 3: the reverse trial
+
+`20261211120000_reverse_trial.sql` (after the dots migrations): the `plan_trials` table (read own row only; written only
+by `start_trial()`), `start_trial()`, and new versions of `plan_of()` and `my_plan()` that count a running trial as Pro.
+Rehearse it with `node --test tests/reverse-trial-db.test.mjs`. It changes nothing for anyone until a learner on Free
+with a study pack presses "Try 7 days free" (docs/BILLING.md, "Reverse trial").
+
 ## 2. Review security and data handling
 
 - **Row-level security:** each new table enables it, and every policy is `user_id = auth.uid()`.

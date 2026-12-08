@@ -2295,3 +2295,25 @@ a.onb-card.wel-first { text-decoration: none; color: var(--fg); }
 /* the way back to where a topic was tapped (the stream's club tab) */
 .back-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; margin: 0 0 12px; padding: 0 12px; border-radius: 12px; font-size: 13.5px; font-weight: 600; color: inherit; text-decoration: none; background: color-mix(in srgb, currentColor 6%, transparent); }
 .back-chip:hover { background: color-mix(in srgb, currentColor 10%, transparent); }
+
+/* What Gradify Pro would do with this pack, the exam-season card and the trial line (kit/app/pro-preview.js).
+   Buttons: 44px tap targets, 15px text, 12px corners. */
+.pro-preview { display: grid; gap: 12px; }
+.pro-preview h2 { margin: 0; font-size: clamp(18px, 2.4vw, 22px); line-height: 1.25; }
+.pp-rows { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.pp-rows li { display: grid; grid-template-columns: 36px 1fr; gap: 10px; align-items: start; }
+.pp-rows li > span:last-child { display: grid; gap: 2px; font-size: 14px; line-height: 1.45; }
+.pp-rows b { font-size: 15px; }
+.pp-ic { width: 36px; height: 36px; border-radius: 12px; display: grid; place-items: center; background: var(--inset, rgba(127, 127, 127, .12)); }
+.pp-ic svg { width: 18px; height: 18px; }
+.pp-fine { margin: 0; font-size: 14px; }
+.pp-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.pp-btn { min-height: 44px; padding: 0 18px; font-size: 15px; border-radius: 12px; }
+.pp-trial { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 14px; }
+.pp-trial svg { width: 16px; height: 16px; flex: none; }
+.wel-own input { width: 100%; }
+.wel-win-box { display: grid; gap: 4px; }
+.wel-win-box .sub { margin: 0; font-size: 14px; }
+.wel-when { display: flex; align-items: center; gap: 6px; margin: 0 0 8px; font-size: 14px; }
+.wel-when svg { width: 16px; height: 16px; }
+.wel-rate .btn { min-height: 44px; border-radius: 12px; font-size: 15px; }
