@@ -1065,6 +1065,16 @@
       3
      ],
      "published": true
+    },
+    {
+     "id": "u15-211",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2,
+      3
+     ],
+     "published": true
     }
    ]
   },
@@ -1619,6 +1629,16 @@
      "id": "u15-138",
      "coverage": "full",
      "objectives": [
+      3
+     ],
+     "published": true
+    },
+    {
+     "id": "u15-212",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2,
       3
      ],
      "published": true
@@ -2255,6 +2275,16 @@
      "id": "u15-149",
      "coverage": "full",
      "objectives": [
+      3
+     ],
+     "published": true
+    },
+    {
+     "id": "u15-213",
+     "coverage": "full",
+     "objectives": [
+      1,
+      2,
       3
      ],
      "published": true

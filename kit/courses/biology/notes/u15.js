@@ -11934,6 +11934,80 @@ SUM: Random samples, means and standard deviations describe variation within a s
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.7 "Investigating diversity" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: The Chimpanzee Sequencing and Analysis Consortium (2005) "Initial sequence of the chimpanzee genome and comparison with the human genome", Nature 437 | primary | 2005-09-01 | https://doi.org/10.1038/nature04072
 
+## Required practical 6: antimicrobial substances
+TIER: AI-checked
+S: How do you test whether a disinfectant or an antibiotic stops bacteria growing, without contaminating yourself or the culture? This lesson takes you through AQA's example method: aseptic technique, lawn plates and zones of inhibition, then serial dilution and colony counts to measure the effect on a bacterial population.
+LV: A level · AS and A level
+O: Describe and explain the aseptic techniques used when culturing bacteria
+O: Compare antimicrobial substances using zones of inhibition on a lawn plate
+O: Use serial dilution and colony counts to estimate the population density of a culture
+REQ: aqa-a-level-biology:3.4.4.RP6 @1,2,3
+PRE: Directional and stabilising selection
+H: Aseptic technique @1
+HOOK: A single colony on an agar plate grew from one bacterium, so counting colonies lets you count bacteria you can't see.
+P: **Aseptic technique** stops unwanted microorganisms getting into the culture, and stops the culture escaping to you or the room. In AQA's example, bacteria such as *E. coli* K12, which are not considered hazardous for people with normal immunity, are grown in a **broth culture**:
+- Work on a plastic sheet that has been soaked in **disinfectant**, and wash your hands before you start.
+- Work close to a **Bunsen burner** flame.
+- When you open the culture bottle, pass its neck quickly through the flame, without putting the lid down. This helps to stop microorganisms from the air getting in. Flame the neck again before replacing the lid.
+- Use a **sterile pipette** and **sterile spreader**, unwrapped only when needed, and put each one straight into the **discard pot** of disinfectant after use.
+- Lift the lid of the agar plate only at an angle, facing the Bunsen, and close it again quickly.
+D: bio-gcse-aseptic-technique
+P: The lid is fastened with two pieces of tape, and the plate must not be opened after it has been incubated. Plates are incubated **upside down** at **25–30 °C**, because the bacteria chosen grow well without temperatures above 30 °C.
+!: "The plate is sealed all the way round with tape." It is fastened with two pieces of tape so that it can't be opened, but not sealed all round.
+M1@1: Why is the neck of the culture bottle passed through a Bunsen flame? | To kill microorganisms on the neck so they don't enter | To warm the broth so the bacteria grow faster | To sterilise the bacteria in the broth culture | To dry the neck so the lid fits more tightly | Flaming the neck kills microorganisms that could get into the culture.
+SA1@1: Explain two ways in which aseptic technique prevents contamination of a culture. | Flame the neck of the culture bottle, which helps to stop microorganisms from the air getting in. Lift the lid of the plate only at an angle and close it quickly, so fewer microorganisms from the air reach the agar. | Flame the neck of the culture bottle ; Stops microorganisms from the air getting in ; Lift the lid only at an angle ; Close it quickly
+K: **Aseptic technique**: disinfected bench, **Bunsen burner**, flame the bottle neck, **sterile pipette** and **spreader**, **discard pot**, lift the lid at an angle. Incubate **upside down** at **25–30 °C**.
+H: Zones of inhibition @2
+P: In **Part A**, you compare antimicrobial substances on a **lawn plate**: a layer of bacteria spread evenly over the agar.
+- Drop 2–3 drops of broth culture onto sterile nutrient agar and spread them evenly with a sterile spreader. Leave it for 5–10 minutes so the broth is absorbed.
+- Label sections on the base of the plate, one for each substance.
+- Dip **filter paper discs** in each test solution using forceps, shake off drops, and place each disc in its section. Ready-made antibiotic discs can be used too.
+- Tape the lid, and incubate for 24–72 hours.
+D: bio-rp6-al
+P: Each substance diffuses into the agar. Where it stops the bacteria growing, a clear **zone of inhibition** forms around the disc. The **diameter** of the zone shows how effective the substance is. To compare zones, you can work out the **area**: halve the diameter to find the radius, then the area is π times the radius squared (πr²). For example, a zone 14 mm across has a radius of 7 mm, so its area is π × 7² = **154 mm²**.
+P: A wider zone doesn't always mean a more potent substance. Some substances **diffuse** through the agar faster than others, or react with it. That's why AQA's method has a Part B.
+!: "The clear zone is where all the bacteria have been killed." It shows where growth was inhibited; some substances stop bacteria growing without killing them.
+M2@2: A zone of inhibition is 10 mm in diameter. What is its area? | 79 mm² | 31 mm² | 314 mm² | 100 mm² | The radius is 5 mm, so area = π × 5² = 79 mm².
+SA2@2: Suggest why the substance with the largest zone of inhibition might not be the most effective antimicrobial. | Substances diffuse through the agar at different rates. Some react with the agar. So the zone size depends on diffusion as well as how effective the substance is. | Diffuse at different rates ; Some react with the agar ; Zone size depends on diffusion
+K: **Lawn plate** + **filter paper discs**. A clear **zone of inhibition** shows the substance stopped growth; compare **diameter** or **area** = πr². Zones also depend on how fast the substance **diffuses**.
+H: Serial dilution and colony counts @3
+P: In **Part B**, a broth culture is treated with an antimicrobial substance, such as 50% Dettol, and incubated. You then estimate how many bacteria are in it:
+- **Serial dilution**: use a sterile pipette to move 1 cm³ of the culture into 9 cm³ of sterile broth: a 1/10 dilution. Shake gently, then move 1 cm³ of that into the next tube: 1/100. Carry on to 1/100 000.
+- Make a **lawn plate** from each dilution, and incubate.
+- Choose a plate with about **20–100 separate colonies**, and count them. Each colony grew from **one bacterium**, by binary fission.
+D: bio-serial-dilution-al
+P: Then scale up: divide the colony count by the volume plated, then multiply by the dilution factor, and give the answer per cm³. For example, if 0.1 cm³ of the 1/1000 dilution grew **45 colonies**:
+- bacteria per cm³ of the dilution = 45 ÷ 0.1 = 450.
+- bacteria per cm³ of the original culture = 450 × 1 000 = **450 000**, or 4.5 × 10⁵. This is the **population density**.
+P: Do the same for an untreated culture. Comparing the two shows how much the antimicrobial substance reduced the population.
+!: "Count the plate with the most colonies." Colonies on a crowded plate overlap and merge, so they can't be counted accurately; choose a plate with separate colonies.
+M3@3: 0.1 cm³ of a 1/100 dilution grew 30 colonies. How many bacteria per cm³ were in the original culture? | 30 000 | 3 000 | 300 | 300 000 | 30 ÷ 0.1 = 300 per cm³ in the dilution; × 100 = 30 000 in the original.
+SA3@3: Explain why serial dilution is needed before counting colonies. | The original culture has so many bacteria that the colonies would overlap. Diluting it gives a plate with separate colonies. Each colony grew from one bacterium, so they can be counted and scaled up. | So many bacteria that colonies would overlap ; Separate colonies ; Each colony grew from one bacterium
+K: **Serial dilution**: 1 cm³ into 9 cm³ = 1/10 each step. Count a plate with **20–100 separate colonies**; each grew from **one bacterium**. Colonies ÷ volume × dilution factor = **population density**.
+EXAM4#biology-u15-211-e1@1: Describe how you would use aseptic technique to make a lawn plate from a broth culture. | 4 | Work close to a Bunsen burner on a disinfected surface. Flame the neck of the culture bottle when opening and closing it. Use a sterile pipette to put a few drops on the agar, lifting the lid only at an angle. Spread with a sterile spreader, and put the pipette and spreader in disinfectant. | Close to a Bunsen burner ; Flame the neck of the bottle ; Sterile pipette, lifting the lid only at an angle ; Sterile spreader, then into disinfectant | Opening the plate fully on the bench ; Incubating at 37 °C |  | Describe means give the steps. One mark for each step.
+EXAM2#biology-u15-211-e2@2: Calculate the area of a zone of inhibition with a diameter of 18 mm. | 2 | Halve the diameter to find the radius: 9 mm. The area is π times the radius squared: π × 9² = 254 mm². | Halve the diameter to find the radius ; The area is π times the radius squared | Using the diameter in πr² ; Forgetting to square the radius |  | One mark for the radius, one for the answer.
+EXAM3#biology-u15-211-e3@3: Calculate the population density of a culture if 0.1 cm³ of a 1/10 000 dilution grew 52 colonies. Show your working. | 3 | Divide the colony count by the volume plated: 52 ÷ 0.1 = 520. Multiply by the dilution factor: 520 × 10 000 = 5 200 000. Give the answer per cm³: 5.2 × 10⁶ per cm³. | Divide the colony count by the volume plated ; Multiply by the dilution factor ; Give the answer per cm³ | Dividing by the dilution factor ; Forgetting the volume plated |  | One mark for each step.
+EV: established | AQA's example method for required practical 6: work on a plastic sheet soaked in disinfectant (Virkon); use a broth culture of bacteria such as E. coli K12, not considered hazardous for people with normal immunity and not needing incubation above 30 °C; flame the neck of the culture bottle on opening and closing; use sterile pipettes and spreaders and discard them into disinfectant; lift the lid of the plate at an angle facing the Bunsen; put 2–3 drops of culture on the agar, spread it and leave 5–10 minutes; place filter paper discs dipped in test solutions with forceps; fasten the lid with two pieces of tape; incubate upside down at 25–30 °C for 24–72 hours; the diameter of the zone of inhibition indicates the potency of each chemical; differences in zones may be due to interaction with the agar or different rates of diffusion, so Part B follows; in Part B a culture treated with an antimicrobial (eg 50% Dettol) is serially diluted, 1 cm³ into 9 cm³ of sterile broth to 1/100 000; plates with about 20–100 non-overlapping colonies are counted; each colony formed from one bacterium; plates must not be opened after incubation (AQA A-level Biology practical handbook, required practical 6).
+EV: established | Antimicrobial drugs selectively kill or inhibit the growth of microbial targets; some, such as tetracyclines and macrolides, are bacteriostatic, inhibiting growth, while others, such as aminoglycosides, are bactericidal (OpenStax Microbiology 14.3).
+T: Aseptic technique | Methods that stop unwanted microorganisms contaminating a culture, and stop the culture escaping
+T: Lawn plate | An agar plate with bacteria spread evenly over the whole surface
+T: Zone of inhibition | The clear area around a disc where an antimicrobial substance has stopped bacteria growing
+T: Serial dilution | Diluting a culture by the same factor, again and again, such as 1 cm³ into 9 cm³ each time
+T: Population density | The number of bacteria per cm³ of the original culture
+Q: Why is the neck of the culture bottle flamed? | To help stop microorganisms from the air getting in.
+Q: At what temperature are AQA's plates incubated? | 25–30 °C, upside down.
+Q: What does a zone of inhibition show? | Where the substance has stopped bacteria growing.
+Q: How is the area of a zone calculated? | πr², using the radius.
+Q: How is a 1/10 dilution made? | 1 cm³ of culture into 9 cm³ of sterile broth.
+Q: How many colonies should the plate you count have? | About 20–100 separate colonies.
+SUM: Aseptic technique: Bunsen, flamed bottle neck, sterile pipettes and spreaders, discard into disinfectant.
+SUM: Zones of inhibition around discs compare antimicrobial substances; area = πr².
+SUM: Zone size also depends on how fast substances diffuse through the agar.
+SUM: Serial dilution and colony counts give the population density of a culture.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.4 "Genetic diversity and adaptation", required practical 6 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 6 (antimicrobial substances) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
+SRC: OpenStax, Microbiology, section 14.3 "Mechanisms of Antibacterial Drugs": bacteriostatic and bactericidal drugs | secondary | 2026-12-08 | https://openstax.org/books/microbiology/pages/14-3-mechanisms-of-antibacterial-drugs
+
 ## The light-dependent reaction
 TIER: AI-checked
 S: Photosynthesis begins when light strikes chlorophyll in the membranes of a chloroplast. This lesson explains how that light energy is turned into chemical energy: photoionisation of chlorophyll, the making of ATP by chemiosmosis, the reduction of NADP, and the splitting of water that releases oxygen.
@@ -13819,6 +13893,151 @@ SUM: Water is reabsorbed from the distal tubule and collecting duct by osmosis.
 SUM: ADH from the posterior pituitary adds aquaporins, increasing water reabsorption.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.4.3 "Control of blood water potential" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 41.2 "The Kidneys and Osmoregulatory Organs" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/41-2-the-kidneys-and-osmoregulatory-organs
+
+## Required practical 10: choice chambers and mazes
+TIER: AI-checked
+S: Do woodlice really prefer the dark, or did they just happen to end up there? This lesson takes you through AQA's example methods for investigating how an environmental variable affects the movement of an animal, using a choice chamber or a maze, and shows how a chi-squared test tells you whether the results could be due to chance.
+LV: A level · AS and A level
+O: Describe how to use a choice chamber to investigate the effect of light or humidity on the movement of an animal
+O: Describe a maze method, and how to treat the animals safely and ethically
+O: Use a chi-squared test to decide whether results differ from chance
+REQ: aqa-a-level-biology:3.6.1.1.RP10 @1,2,3
+PRE: Taxes, kineses and simple reflexes
+H: The choice chamber @1
+HOOK: In AQA's trials, 11 out of 12 woodlice ended up on the humid side of a choice chamber within four minutes.
+P: A **choice chamber** is a round dish divided into sections, with a **gauze** floor that the animals walk on. Small invertebrates such as **woodlice** or **maggots** are used. AQA's example method:
+- **Control**: set up the chamber with nothing in the base. Put **12** animals in through the central hole with a teaspoon, wait **four minutes**, then count how many are in each half.
+- **Light**: cover half the chamber with **black paper** to make it dark. Put 12 animals in, wait four minutes, and count the animals in the dark and light halves.
+- **Humidity**: put damp paper towel in one half, and a drying agent, such as **silica gel**, in the other half. Use **cobalt chloride paper**, blue when dry and pink when moist, to check there is a humidity gradient. Wait five minutes, then add 12 animals, wait four minutes and count.
+D: bio-rp10-method-al
+P: If the variable has no effect, you would expect **6** animals in each half. The control checks that the chamber itself doesn't make animals go to one side. Keep other variables the same, such as the number of animals, the time, and the temperature.
+D: bio-choice-chamber-al
+!: "If 7 woodlice are on the dark side and 5 on the light side, woodlice prefer the dark." A small difference like this could easily be due to chance; you need a statistical test.
+M1@1: Why is a control set up with nothing in the base of the choice chamber? | To check the chamber itself has no effect | To let the woodlice get used to the light first | To measure how fast the woodlice walk | To check the cobalt chloride paper works | If the halves are the same, any uneven spread must be due to chance or the chamber.
+SA1@1: Describe how you would use a choice chamber to find out whether humidity affects where woodlice move. | Put damp paper towel in one half and silica gel in the other. Check the humidity gradient with cobalt chloride paper. Put 12 woodlice in through the central hole. After four minutes, count the woodlice in each half. | Damp paper towel in one half, silica gel in the other ; Check with cobalt chloride paper ; Put 12 woodlice in through the central hole ; Count after four minutes
+K: **Choice chamber**: **control** first; **black paper** for dark; damp paper and **silica gel** for humid and dry, checked with **cobalt chloride paper**. **12** animals, **four minutes**, count each half; expect **6** each if no effect.
+H: Mazes, safety and ethics @2
+P: A **maze** is a simple alternative. In AQA's example, a maze made of card has a T-shaped **junction**:
+- Place a maggot at the start, and record whether it turns **left** or **right** at the junction.
+- Remove it, and wipe the inside of the maze with a cotton wool bud, then test the next maggot. Repeat until you have results for 10 maggots.
+- With no other variable, equal numbers should turn each way. You can then test a variable, such as light, by covering one side of the maze with black paper, then the other side.
+P: The same maze can test **turn alternation**: an animal forced to turn one way is more likely to turn the other way at the next junction.
+P: Treat the animals **ethically**: handle them gently with a teaspoon, keep the time in the chamber short, and return woodlice to the tank they came from afterwards. For **safety**, use **forceps** to handle cobalt chloride paper, because cobalt chloride can cause skin sensitisation.
+!: "You don't need to wipe the maze between maggots." Wiping it removes any trail the last maggot may have left, which could affect the next one.
+M2@2: Why should cobalt chloride paper be handled with forceps? | Cobalt chloride can cause skin sensitisation | The paper would turn pink from moisture on your fingers only | It stops the woodlice from being harmed | It keeps the paper at the right temperature | Cobalt chloride is a hazard to skin, so it isn't touched directly.
+SA2@2: Suggest why the maze is wiped with a cotton wool bud between maggots. | A maggot may leave a trail or scent in the maze. The next maggot could follow it. So wiping makes each trial independent. | May leave a trail or scent ; Next maggot could follow it ; Each trial independent
+K: **Maze**: record **left** or **right** at the **junction**; wipe between animals; cover one side with black paper to test light. Treat animals **ethically**; handle cobalt chloride with **forceps**.
+H: Is it due to chance? @3
+P: Animals don't always split evenly, even when nothing is affecting them. A **chi-squared (χ²) test** tells you whether a difference between **observed** and **expected** numbers is likely to be due to chance:
+- **Null hypothesis**: the variable has no effect on where the animals go.
+- χ² = Σ (O − E)² ÷ E, where E is 6 for each half.
+- There are 2 categories, so there is **1 degree of freedom**. At a probability of 0.05, the **critical value** is **3.84**.
+- If χ² is **greater** than 3.84, the difference is **significant**: reject the null hypothesis.
+P: AQA's trial results with 12 woodlice:
+- **Control**: 8 and 4. χ² = (8 − 6)² ÷ 6 + (4 − 6)² ÷ 6 = **1.33**, less than 3.84: due to chance.
+- **Light**: 2 on the light side, 10 on the dark side. χ² = 16 ÷ 6 + 16 ÷ 6 = **5.33**, greater than 3.84: woodlice move to the dark.
+- **Humidity**: 1 on the dry side, 11 on the humid side. χ² = 25 ÷ 6 + 25 ÷ 6 = **8.33**: woodlice move to humid conditions.
+D: bio-chi-decision-al
+P: With only 12 animals, chance has a big effect, so **repeats** make the results more reliable.
+!: "χ² proves that light causes the woodlice to move." It only tells you the difference is unlikely to be due to chance; other variables, such as temperature under the black paper, must also be controlled.
+M3@3: 12 maggots split 9 and 3 in a choice chamber. What is χ²? | 3.0 | 1.5 | 6.0 | 0.5 | (9 − 6)² ÷ 6 + (3 − 6)² ÷ 6 = 1.5 + 1.5 = 3.0.
+SA3@3: In a choice chamber, 9 woodlice moved to the dark side and 3 to the light side. χ² is 3.0. Explain what you can conclude. | The critical value at 1 degree of freedom and 0.05 is 3.84. 3.0 is less than 3.84. So the difference is not significant and could be due to chance: accept the null hypothesis. | Critical value 3.84 ; 3.0 is less than 3.84 ; Could be due to chance: accept the null hypothesis
+K: **χ²** = Σ (O − E)² ÷ E, E = 6 per half. **1 degree of freedom**; **critical value 3.84** at 0.05. Greater: **significant**. AQA trials: light **5.33**, humidity **8.33**, control **1.33**.
+EXAM4#biology-u15-212-e1@1: Describe how you would use a choice chamber to investigate whether light affects the movement of maggots. | 4 | Set up a control with nothing in the chamber. Cover half of the chamber with black paper. Put 12 maggots in through the central hole. After four minutes, count the maggots in the dark and light halves, and repeat. | Control with nothing in the chamber ; Cover half with black paper ; Put 12 maggots in the centre ; Count each half after a set time | Leaving out a set time ; Counting only one half |  | Describe means give the steps. One mark for each step.
+EXAM3#biology-u15-212-e2@2: Explain how a student could make sure that woodlice are treated ethically in this practical. | 3 | Handle them gently, with a teaspoon. Keep them in the chamber for only a short time. Return them to the tank they came from afterwards. | Handle them gently ; Short time in the chamber ; Return them afterwards | Saying the woodlice should be kept in the dark ; Saying ethics doesn't apply to invertebrates |  | Explain means give reasons. One mark for each point.
+EXAM3#biology-u15-212-e3@3: Calculate χ² for 12 woodlice that split 10 on the humid side and 2 on the dry side, and state whether the difference is significant. | 3 | E = 6 for each side. χ² = (10 − 6)² ÷ 6 + (2 − 6)² ÷ 6 = 5.33. This is greater than the critical value of 3.84, so the difference is significant. | E = 6 for each side ; χ² = 5.33 ; Greater than 3.84, so significant | Using 12 as the expected number ; Comparing with the wrong critical value |  | One mark for E, one for χ², one for the conclusion.
+EV: established | AQA's example method for required practical 10: a choice chamber with nylon mesh; maggots or woodlice; a control with nothing in the base, 12 animals added through the central hole with a teaspoon, counted in each half after four minutes, with six expected in each half if there is no effect and a statistical test used to find the probability of the results occurring by chance; black paper over half for light; damp paper towel and silica gel for humidity, checked with cobalt chloride paper (blue when dry, pink when moist) placed with forceps, leaving five minutes before adding animals; a card maze where maggots are recorded turning left or right at a junction, the maze wiped with a cotton wool bud between maggots, 10 maggots tested; turn alternation; cobalt chloride causes skin sensitisation so students use forceps. Trial results with 12 woodlice: control 8 and 4; light 2 and dark 10; dry 1 and humid 11 (AQA A-level Biology practical handbook, required practical 10).
+EV: established | The critical value of χ² at 1 degree of freedom and a probability of 0.05 is 3.84 (the square of 1.96, the two-tailed 5% point of the normal distribution).
+T: Choice chamber | A divided dish with a gauze floor, used to see which conditions small animals move to
+T: Maze | A set of paths with junctions, used to record which way an animal turns
+T: Null hypothesis | The idea that the variable has no effect, so any difference is due to chance
+T: Critical value | The value of χ² that the result must exceed to be significant
+T: Degrees of freedom | The number of categories minus one
+Q: How many woodlice are expected in each half if light has no effect? | 6, out of 12.
+Q: What is cobalt chloride paper used for? | To check the humidity: blue when dry, pink when moist.
+Q: Why is a control set up? | To check the chamber itself doesn't affect where animals go.
+Q: Why wipe the maze between maggots? | To remove any trail the last maggot may have left.
+Q: What is the critical value of χ² at 1 degree of freedom? | 3.84, at a probability of 0.05.
+Q: What did AQA's light trial show? | 10 woodlice in the dark; χ² = 5.33, significant.
+SUM: Choice chambers test light (black paper) or humidity (damp paper and silica gel).
+SUM: Use 12 animals, wait four minutes, count each half; run a control.
+SUM: Mazes record left or right turns; treat animals ethically and handle cobalt chloride with forceps.
+SUM: χ² with 1 degree of freedom: above 3.84 means a significant difference.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.1.1 "Survival and response", required practical 10 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 10 (choice chambers and mazes) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
+
+## Required practical 11: a glucose calibration curve
+TIER: AI-checked
+S: Glucose in the urine is one of the first signs of diabetes, but Benedict's test on its own only gives a rough colour. This lesson takes you through AQA's example method: making a dilution series of glucose, using a colorimeter to make a calibration curve, and reading off the glucose concentration of unknown "urine" samples.
+LV: A level · AS and A level
+O: Dilute a glucose standard to make solutions of known concentration, and calculate the volumes
+O: Describe how a colorimeter is used to measure the colour after Benedict's test
+O: Draw and use a calibration curve, and evaluate the results
+REQ: aqa-a-level-biology:3.6.4.2.RP11 @1,2,3
+PRE: Diabetes and measuring glucose concentration
+H: The dilution series @1
+HOOK: In AQA's trials, a "urine" sample made up at 8 mmol dm⁻³ glucose was read from the calibration curve as only about 7.
+P: To find an unknown concentration, you first need samples of **known** concentration. These are made by diluting a **glucose standard**, here 10 mmol dm⁻³, with **distilled water**. In AQA's example each tube holds **2 cm³** in total:
+- 0.0 mmol dm⁻³: 0.0 cm³ glucose standard + 2.0 cm³ water.
+- 2.0 mmol dm⁻³: 0.4 cm³ glucose standard + 1.6 cm³ water.
+- 4.0 mmol dm⁻³: 0.8 cm³ + 1.2 cm³.
+- 6.0 mmol dm⁻³: 1.2 cm³ + 0.8 cm³.
+- 8.0 mmol dm⁻³: 1.6 cm³ + 0.4 cm³.
+- 10.0 mmol dm⁻³: 2.0 cm³ + 0.0 cm³.
+P: To work out the volume of standard, divide the final concentration by the concentration of the standard, then multiply by the total volume. For 6.0 mmol dm⁻³: 6.0 ÷ 10 × 2 = **1.2 cm³**, made up to 2 cm³ with 0.8 cm³ of water. Measure the volumes with **graduated pipettes** or syringes.
+D: bio-dilution-series-al
+!: "To make 6 mmol dm⁻³, add 6 cm³ of standard." The volume of standard is the fraction of the final concentration, 6 ÷ 10, times the total volume, 2 cm³: 1.2 cm³.
+M1@1: How much 10 mmol dm⁻³ glucose standard is needed to make 2 cm³ of a 3.0 mmol dm⁻³ solution? | 0.6 cm³ | 0.3 cm³ | 1.4 cm³ | 3.0 cm³ | 3.0 ÷ 10 × 2 = 0.6 cm³, made up to 2 cm³ with 1.4 cm³ of water.
+SA1@1: Describe how you would make 2 cm³ of a 4.0 mmol dm⁻³ glucose solution from a 10 mmol dm⁻³ standard. | Divide the final concentration by the concentration of the standard, then multiply by 2 cm³: 4.0 ÷ 10 × 2 = 0.8 cm³. Measure 0.8 cm³ of standard with a graduated pipette. Add 1.2 cm³ of distilled water and mix. | Divide the final concentration by the concentration of the standard ; Measure with a graduated pipette ; Add 1.2 cm³ of distilled water
+K: **Dilution series**: known concentrations from a **glucose standard** and **distilled water**. Volume of standard = final ÷ standard × total volume. Measure with **graduated pipettes**.
+H: Benedict's test and the colorimeter @2
+P: Next, each tube is tested with **Benedict's solution**, and so is each unknown sample:
+- Put 2 cm³ of each "urine" sample in a labelled tube.
+- Add **2 cm³ of Benedict's solution** to every tube, and mix.
+- Put all the tubes in a **water bath at 90 °C** together, for **four minutes**, then let them cool.
+- Wear **eye protection** when using Benedict's solution.
+D: bio-rp11-method-al
+P: A **colorimeter** shines light through a sample in a **cuvette** and measures how much is absorbed: the **absorbance**. The more glucose, the more the blue colour changes, so the absorbance changes.
+- Use the 0.0 mmol dm⁻³ tube, heated with Benedict's, as a **blank**: set the colorimeter to zero absorbance with it.
+- Then read the absorbance of each of the other samples. With ordinary (qualitative) Benedict's solution, AQA used a wavelength of **600 nm**.
+!: "Use distilled water as the blank." The blank should be the 0.0 mmol dm⁻³ tube heated with Benedict's, so that the colour of the Benedict's solution itself is zeroed.
+M2@2: Why is the 0.0 mmol dm⁻³ tube heated with Benedict's used as a blank? | So Benedict's colour alone reads zero absorbance | So the colorimeter can warm up before it is used | Because it contains the most glucose of all the tubes | Because distilled water would damage the cuvette | Zeroing with this tube means the readings only show the effect of glucose.
+SA2@2: Explain why all the tubes are put in the water bath at the same time and for the same length of time. | The colour change depends on how long the tubes are heated. Heating them together for the same time keeps this variable the same. So differences in absorbance are only due to glucose concentration. | Colour change depends on heating time ; Same time keeps it controlled ; Differences only due to glucose concentration
+K: Add **2 cm³ Benedict's**, heat at **90 °C** for **four minutes**, cool. **Colorimeter**: zero with the **0.0 mmol dm⁻³ blank**, then read **absorbance** (600 nm for qualitative Benedict's).
+H: The calibration curve @3
+P: Plot **absorbance** against the **known glucose concentrations**, and draw a smooth curve or line through the points: the **calibration curve**. AQA's sample results:
+- 0.0 mmol dm⁻³: 0.00. 2.0: 0.76. 4.0: 1.00. 6.0: 1.15. 8.0: 1.22. 10.0: 1.39.
+D: bio-glucose-calibration-al
+P: To find an unknown concentration, read across from its absorbance to the curve, then down to the concentration. For example, "Harry" had an absorbance of 1.19. That falls between 1.15 (6.0 mmol dm⁻³) and 1.22 (8.0 mmol dm⁻³), at about **7 mmol dm⁻³**.
+P: Evaluating the results:
+- Harry's sample was actually made at **8 mmol dm⁻³**. The curve is flat at high concentrations, so a small error in absorbance gives a big error in concentration.
+- An unknown can only be read **within the range** of the standards. If a sample is more concentrated than the highest standard, dilute it first.
+- AQA notes that **quantitative Benedict's solution** gives more reliable results. It forms a white precipitate instead of a red one, and the loss of the blue colour is measured, at 680 nm.
+!: "You can read any absorbance off the calibration curve." Only absorbances within the range of your standards can be read reliably; beyond it, the curve is a guess.
+M3@3: On AQA's calibration curve, which glucose concentration gives an absorbance of 1.00? | 4.0 mmol dm⁻³ | 2.0 mmol dm⁻³ | 6.0 mmol dm⁻³ | 10.0 mmol dm⁻³ | AQA's results show an absorbance of 1.00 for the 4.0 mmol dm⁻³ standard.
+SA3@3: Suggest why the glucose concentration of samples at high concentrations is hard to find accurately from AQA's calibration curve. | The curve is flatter at high concentrations. Absorbance changes only a little as concentration rises. So a small error in absorbance gives a large error in concentration. | Curve is flatter at high concentrations ; Absorbance changes only a little ; Small error in absorbance, large error in concentration
+K: **Calibration curve**: absorbance against known concentration. Read the unknown **across and down**. Only read **within the range**; the curve is **flat** at high concentrations, so errors there are larger.
+EXAM3#biology-u15-213-e1@1: Calculate the volumes of 10 mmol dm⁻³ glucose standard and distilled water needed to make 2 cm³ of 8.0 mmol dm⁻³ glucose solution. | 3 | Divide the final concentration by the concentration of the standard, then multiply by the total volume: 8.0 ÷ 10 × 2 = 1.6 cm³ of standard. Volume of water = 2 − 1.6 = 0.4 cm³. | Divide the final concentration by the concentration of the standard ; 1.6 cm³ of standard ; 0.4 cm³ of water | Using 8 cm³ of standard ; Adding 2 cm³ of water |  | One mark for the working, one for each volume.
+EXAM4#biology-u15-213-e2@2: Describe how you would use Benedict's solution and a colorimeter to measure the absorbance of a set of glucose solutions. | 4 | Add the same volume of Benedict's solution to each tube. Heat all the tubes in a water bath at 90 °C for the same time, then cool. Set the colorimeter to zero with the 0.0 mmol dm⁻³ tube. Read the absorbance of each sample in a cuvette. | Same volume of Benedict's solution ; Heat all tubes at 90 °C for the same time ; Zero with the 0.0 mmol dm⁻³ tube ; Read the absorbance of each sample | Zeroing with an empty cuvette ; Leaving out the heating step |  | Describe means give the steps. One mark for each step.
+EXAM2#biology-u15-213-e3@3: Explain why a sample with a higher absorbance than the 10.0 mmol dm⁻³ standard should be diluted before it is tested again. | 2 | Its absorbance is outside the range of the calibration curve. Diluting it brings it within the range, so its concentration can be read off. | Outside the range of the calibration curve ; Diluting brings it within the range | Saying the colorimeter can't read it ; Saying dilution increases accuracy without reason |  | Explain means give reasons. One mark for each point.
+EV: established | AQA's example method for required practical 11: glucose in urine is one of the first indications of diabetes; dilute a 10 mmol dm⁻³ glucose standard with water to give 0.0, 2.0, 4.0, 6.0, 8.0 and 10.0 mmol dm⁻³, with 2.0 cm³ of water in the 0.0 tube; add 2 cm³ urine sample or glucose solution and 2 cm³ Benedict's solution to each tube; heat all the tubes in a 90 °C water bath for four minutes, then cool; use the 0.0 mmol dm⁻³ tube heated with Benedict's as a blank to set zero absorbance; plot absorbance against known concentration and read off the unknowns; eye protection should be worn; quantitative Benedict's gives more reliable results, measures the loss of blue colour, and uses 680 nm; 600 nm is used for qualitative Benedict's. Sample results at 600 nm: 0.0, 0.00; 2.0, 0.76; 4.0, 1.00; 6.0, 1.15; 8.0, 1.22; 10.0, 1.39; "Harry", made at 8 mmol dm⁻³, had an absorbance of 1.19, equated to 7.00 mmol dm⁻³ (AQA A-level Biology practical handbook, required practical 11).
+T: Dilution series | A set of solutions of known concentration made by diluting a stock solution
+T: Colorimeter | An instrument that measures how much light a coloured solution absorbs
+T: Absorbance | How much light is absorbed by a sample in a colorimeter
+T: Blank | A sample used to set the colorimeter to zero absorbance
+T: Calibration curve | A graph of readings for known concentrations, used to find unknown concentrations
+Q: What concentration is AQA's glucose standard? | 10 mmol dm⁻³.
+Q: How do you work out the volume of standard needed? | Final ÷ standard concentration × total volume.
+Q: At what temperature are the tubes heated? | 90 °C, for four minutes.
+Q: What is used as the blank? | The 0.0 mmol dm⁻³ tube heated with Benedict's.
+Q: What does a calibration curve plot? | Absorbance against known glucose concentration.
+Q: Why should unknowns be within the range of the standards? | Readings outside the range can't be read reliably.
+SUM: Make a dilution series from a glucose standard and distilled water.
+SUM: Heat each with Benedict's at 90 °C, then read the absorbance with a colorimeter, zeroed with the blank.
+SUM: Plot a calibration curve and read the unknowns across and down.
+SUM: Read only within the range; the curve is flat at high concentrations.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.4.2 "Control of blood glucose concentration", required practical 11 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 11 (glucose calibration curve) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
 
 ## Genotype, phenotype and monohybrid inheritance
 TIER: AI-checked
