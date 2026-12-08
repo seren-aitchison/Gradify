@@ -57,7 +57,7 @@ Deno.serve(async (req) => {
     // the dots board's morning brief (quietly none before the migration: the query just errors)
     const extra: { kind: string; title: string; body: string; url: string; tag: string }[] = [];
     // the brief the learner asked for stands in for the Morning Door, only when nothing else goes today
-    if (!nudges.length && !kinds.length && !quiet && p.restDay !== day && p.quietDay !== day && minute >= p.digestHour * 60 && minute < p.digestHour * 60 + 120) {
+    if (!nudges.length && !kinds.length && !quiet && p.restDay !== day && p.quietDay !== day && !(p.fallowUntil && day < p.fallowUntil) && minute >= p.digestHour * 60 && minute < p.digestHour * 60 + 120) {
       const { data: brief } = await db.from("dot_briefs").select("body, for_day, sent_day").eq("user_id", userId).maybeSingle();
       if (brief && brief.for_day === day && brief.sent_day !== day) {
         extra.push({ kind: "brief", title: "Good morning", body: brief.body, url: "journey.html#dots", tag: "brief" });

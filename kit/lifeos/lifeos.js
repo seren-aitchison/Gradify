@@ -12,6 +12,9 @@ import { initCommunity } from "./community.js";
 import { initStudy } from "./study.js";
 import { initCalendar } from "./calendar.js";
 import { applyPrefs } from "../data/profile.js";
+// Signed in: the learner's own home is the Primary Card Stack (docs/STRATEGY-BUILD-PLAN.md batch 5), not this tour of a
+// made-up learner. ?tour keeps the tour for anyone who wants to see it.
+try { if (!new URLSearchParams(location.search).has("tour") && Object.keys(localStorage).some((k) => /^sb-[\w-]+-auth-token$/.test(k) && localStorage.getItem(k))) location.replace("app.html#/cards"); } catch { /* storage blocked: the tour */ }
 import { trackView } from "../core/analytics.js";
 applyPrefs();
 trackView("Gradify LifeOS");

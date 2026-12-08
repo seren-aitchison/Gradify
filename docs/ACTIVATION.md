@@ -39,6 +39,22 @@ by `start_trial()`), `start_trial()`, and new versions of `plan_of()` and `my_pl
 Rehearse it with `node --test tests/reverse-trial-db.test.mjs`. It changes nothing for anyone until a learner on Free
 with a study pack presses "Try 7 days free" (docs/BILLING.md, "Reverse trial").
 
+### Batch 5: the evidence ledger and Proof links
+
+`20261215120000_evidence_and_proof.sql` (after `20261211120000_reverse_trial.sql`; needs the ledger, step 2 above, and
+`20261124170000_learning_outcomes_and_visuals.sql`, whose event list it keeps):
+
+- `learning_events` gains `card`, `grade` (assessment, project, partner, self), `metrics`, `ref`, and `visibility`
+  (always `private`: sharing never changes a row). A unique `(user_id, ref)` index stops duplicates.
+- `backfill_evidence()` turns a learner's own study packs and review sessions into ledger rows once. The wallet calls it
+  the first time a signed-in learner opens it on a device. It is idempotent.
+- `proof_links` (read own rows only) with `create_proof()`, `revoke_proof()` and `proof_view()`. Only `proof_view()`
+  is callable without signing in, and it returns only the snapshot the holder picked, never a user id. Links last 1 to
+  90 days, and there are at most 20 live links each.
+
+Rehearse it with `node --test tests/evidence-db.test.mjs`. Until it's applied, the wallet still works (it reads packs and
+sessions directly). Making a Proof link fails with a plain message.
+
 ## 2. Review security and data handling
 
 - **Row-level security:** each new table enables it, and every policy is `user_id = auth.uid()`.

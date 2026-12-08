@@ -2351,3 +2351,78 @@ a.onb-card.wel-first { text-decoration: none; color: var(--fg); }
 .quiet-box h1 { margin: 0; }
 .quiet-line { font-size: 19px; margin: 0; }
 .replan-ask p { margin: 4px 0 10px; }
+
+/* The spine (kit/app/cards-view.js): the Primary Card Stack, the card selector and the wallet.
+   Buttons are .pp-btn: 44px tap targets, 15px text, 12px corners. */
+:root:has(.cstack) .tabbar { display: none; }   /* the stack is the navigation */
+.cstack { display: grid; gap: 14px; min-height: calc(100dvh - 140px); align-content: start; touch-action: pan-y; }
+.pcard { position: relative; display: grid; gap: 12px; align-content: end; min-height: min(68dvh, 620px); padding: clamp(22px, 4vw, 36px); border-radius: 24px; color: var(--fg);
+  border: 1px solid color-mix(in srgb, var(--card) 35%, var(--line));
+  background: radial-gradient(120% 90% at 0% 0%, color-mix(in srgb, var(--card) 30%, var(--panel)), color-mix(in srgb, var(--card) 8%, var(--panel)) 75%); }
+.pcard h1 { margin: 0; font-size: clamp(26px, 5vw, 42px); line-height: 1.12; letter-spacing: -.02em; text-wrap: balance; }
+.pcard-kicker { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 650; }
+.pcard-kicker svg { width: 18px; height: 18px; color: var(--card); }
+.pcard-why { margin: 0; font-size: 16px; color: var(--mute); max-width: 40rem; }
+.pcard-offer { margin: 0; font-size: 15px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.pcard-wallet { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; margin-top: 6px; padding: 8px 12px; border-radius: 12px; background: color-mix(in srgb, var(--card) 10%, var(--panel)); border: 1px solid var(--line); color: inherit; text-decoration: none; font-size: 14px; }
+.pcard-wallet > span:first-child { display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
+.pcard-wallet svg { width: 16px; height: 16px; flex: none; }
+.mini-spark { display: inline-flex; gap: 2px; align-items: flex-end; height: 16px; flex: none; }
+.mini-spark i { width: 4px; height: 6px; border-radius: 2px; background: var(--line-strong); }
+.mini-spark i.on { height: 16px; background: var(--card); }
+.pcard.fallow { background: var(--panel); border: 1px solid var(--line); }
+.cstack-handle { justify-self: center; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 18px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); font-size: 15px; cursor: pointer; }
+.cstack[data-open="true"] .cstack-handle { transform: rotate(0); }
+.cstack-list { display: grid; gap: 10px; }
+.scard { display: grid; gap: 10px; padding: 16px 18px; border-radius: 16px; border: 1px solid var(--line); background: linear-gradient(135deg, color-mix(in srgb, var(--card) 16%, var(--panel)), var(--panel)); transition: opacity .2s, transform .2s; }
+.scard.dim { opacity: .4; transform: scale(.985); }
+.scard.dim:focus-within, .scard.dim:hover { opacity: .85; }
+.scard-top { display: flex; align-items: center; gap: 10px; }
+.scard-top h2 { margin: 0; font-size: 18px; flex: 1; }
+.scard-ic { width: 36px; height: 36px; border-radius: 12px; display: grid; place-items: center; background: color-mix(in srgb, var(--card) 28%, transparent); }
+.scard-ic svg { width: 18px; height: 18px; }
+.scard-st { font-size: 13px; color: var(--mute); }
+.scard p { margin: 0; font-size: 15px; }
+.scard-wait { display: flex; flex-wrap: wrap; gap: 8px; }
+.scard-wait input { min-height: 44px; border-radius: 12px; padding: 0 12px; font-size: 15px; min-width: 14rem; }
+.cstack-note { text-align: center; margin: 4px 0 0; }
+.card-fab { position: fixed; right: calc(18px + env(safe-area-inset-right, 0px)); bottom: calc(78px + env(safe-area-inset-bottom, 0px)); z-index: 119; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center;
+  background: rgba(var(--surface-rgb), .94); border: 1px solid var(--line-strong); color: var(--fg); box-shadow: 0 14px 34px -14px rgba(0, 0, 0, .55); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.card-fab-card { width: 26px; height: 20px; border-radius: 5px; display: grid; place-items: center; border: 1.5px solid currentColor; }
+.card-fab-card svg { width: 13px; height: 13px; }
+.card-fab-dot { position: absolute; top: 6px; right: 6px; width: 9px; height: 9px; border-radius: 50%; background: var(--accent, #6c5ce7); box-shadow: 0 0 0 2px var(--bg); }
+.card-fab-badge { position: absolute; right: 54px; white-space: nowrap; padding: 4px 10px; border-radius: 12px; font-size: 13px; background: var(--panel); border: 1px solid var(--line); }
+@media (max-width: 1099px) { .card-fab { right: 12px; bottom: calc(152px + env(safe-area-inset-bottom, 0px)); } }
+:root:has(.sess-top) .card-fab, :root:has(.cstack) .card-fab, :root:has(.quiet-day) .card-fab { display: none; }
+.wallet { display: grid; gap: 16px; }
+.wallet h1 { margin: 4px 0 0; }
+.wallet-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.wallet h2 { margin: 0 0 8px; font-size: 17px; display: flex; align-items: center; gap: 8px; }
+.wallet h2 svg { width: 18px; height: 18px; }
+.w-big { font-size: 18px; line-height: 1.45; margin: 0 0 8px; }
+.pog-spark { width: 100%; height: 44px; color: #22c55e; }
+.w-dir label { display: grid; gap: 6px; font-size: 15px; }
+.w-dir textarea, .w-season-own input, .w-season-own select { width: 100%; border-radius: 12px; padding: 10px 12px; font: inherit; font-size: 15px; min-height: 44px; }
+.w-dir .pp-actions { margin-top: 8px; }
+.w-season-new { display: grid; gap: 12px; }
+.w-season-own { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
+.w-season-own label { display: grid; gap: 4px; font-size: 14px; flex: 1 1 10rem; }
+.season-cal { position: relative; display: grid; grid-template-columns: repeat(12, 1fr); margin-top: 14px; font-size: 12px; color: var(--mute); }
+.season-cal > span { padding-bottom: 4px; border-left: 1px solid var(--line); padding-left: 4px; }
+.season-bar { grid-column: 1 / -1; position: relative; height: 18px; border-radius: 9px; background: var(--inset, rgba(127, 127, 127, .1)); }
+.season-bar i { position: absolute; top: 0; bottom: 0; border-radius: 9px; background: var(--accent, #6c5ce7); }
+.season-bar i.fallow { background: repeating-linear-gradient(45deg, rgba(127, 127, 127, .35) 0 4px, transparent 4px 8px); }
+.w-proof fieldset { border: 0; padding: 0; margin: 0 0 10px; display: grid; gap: 8px; }
+.w-proof legend { font-weight: 650; margin-bottom: 6px; }
+.w-check { display: flex; gap: 10px; align-items: flex-start; min-height: 44px; font-size: 15px; }
+.w-check input { width: 20px; height: 20px; margin-top: 2px; }
+.w-check span { display: grid; } .w-check em { font-style: normal; font-size: 13px; color: var(--mute); }
+.w-qr { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 12px; }
+.w-qr svg { border-radius: 12px; }
+.w-sub { font-size: 15px; margin: 16px 0 8px; }
+.w-links { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.w-links li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; align-items: center; }
+.w-links li > span:first-child { display: grid; }
+.compass-card { display: grid; grid-template-columns: 36px 1fr auto; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 12px; background: var(--inset, rgba(127, 127, 127, .08)); margin: 0 0 16px; }
+.compass-card > div { display: grid; gap: 2px; }
+@media (max-width: 520px) { .compass-card { grid-template-columns: 36px 1fr; } .compass-card > .pp-btn { grid-column: 1 / -1; } }

@@ -109,6 +109,13 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `daily_mode` | `kit/app/daily-views.js`, Rest today and Quiet Mode | `mode` (`rest`, `quiet`, `off`) |
 | `reset_choice` | `kit/app/daily-views.js`, the Reset panel (what's typed to vent is never sent) | `choice` (`breathe`, `vent`, `nothing`) |
 | `replan_answered` | `kit/app/intel-views.js`, a missed session that would make a day longer | `choice` (`do`, `later`) |
+| `primary_card_start` | `kit/app/cards-view.js`, Start on the primary card | `card` |
+| `card_added`, `primary_card_set` | `kit/app/cards-view.js`, the card stack | `card` |
+| `card_waitlist` | `kit/app/cards-view.js`, a coming-soon card's "Tell me" (the email goes to the waitlist table, never to analytics) | `card` |
+| `season_started`, `season_ended`, `fallow_ended` | `kit/app/cards-view.js`, Seasons in the wallet | `preset` (`exam`, `job`, `energy`, `own`) on start |
+| `direction_answered` | `kit/app/cards-view.js`, the Compass's Direction question (what's typed is never sent) | none |
+| `proof_link_created`, `proof_link_revoked` | `kit/app/cards-view.js`, Share my progress | `fields`, `days` on create |
+| `proof_page_open` | `proof.html` | `fields` (how many) |
 
 Pricing page visits are `page_view`s of `/pricing.html`.
 

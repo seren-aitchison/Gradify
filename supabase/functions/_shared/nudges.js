@@ -19,7 +19,7 @@ export const KINDS = {
 };
 // doorMinute: a time the learner chose (minutes since midnight), or null to learn it. restDay / quietDay: a day (YYYY-MM-DD)
 // they chose "rest today" or turned on Quiet Mode: nothing at all is sent that day.
-export const DEFAULT_PREFS = { on: false, digestHour: 8, doorMinute: null, quietFrom: 21 * 60 + 30, quietTo: 8 * 60, cap: 1, restDay: null, quietDay: null, kinds: { digest: true, fading: true, deadline: true, session: true } };
+export const DEFAULT_PREFS = { on: false, digestHour: 8, doorMinute: null, quietFrom: 21 * 60 + 30, quietTo: 8 * 60, cap: 1, restDay: null, quietDay: null, fallowUntil: null, kinds: { digest: true, fading: true, deadline: true, session: true } };
 // one a day, whatever an older setting said
 export const prefsOf = (p) => ({ ...DEFAULT_PREFS, ...(p || {}), cap: 1, kinds: { ...DEFAULT_PREFS.kinds, ...(p?.kinds || {}) } });
 
@@ -65,7 +65,8 @@ export function decideNudges(s, { now = Date.now(), tz = "Europe/London", prefs,
   const p = prefsOf(prefs);
   if (!p.on) return [];
   const { minute, day } = localClock(now, tz);
-  if (inQuiet(minute, p) || p.restDay === day || p.quietDay === day) return [];
+  // a Fallow after a Season (kit/wallet/seasons.js) pauses the daily loop until the day it ends
+  if (inQuiet(minute, p) || p.restDay === day || p.quietDay === day || (p.fallowUntil && day < p.fallowUntil)) return [];
   const already = sent && sent.day === day ? sent.kinds : [];
   const left = Math.max(0, p.cap - already.length);
   if (!left) return [];

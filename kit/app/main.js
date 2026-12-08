@@ -9,6 +9,9 @@ import { shareLink, cardsFrom, PENDING as PENDING_PACK } from "../data/share-pac
 import { claimIfReferred, myCode, myStats, linkFor, REWARDS_ON } from "../data/referrals.js";
 import { publishPanelHtml, wirePublishPanel, renderMyLibrary, renderReview } from "./library-views.js";
 import { dailyLoopHtml, wireDailyLoop, quietHtml, dayMode } from "./daily-views.js";
+import { spineContext, updateFab, renderCards, renderWallet, compassCardHtml } from "./cards-view.js";
+import { compassTime } from "../wallet/compass.js";
+import { savePrefs } from "../core/push.js";
 import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalogue } from "./welcome-view.js";
 import { actionCard } from "../core/action-card.js";
 import { tile, ink } from "../core/colour.js";
@@ -229,7 +232,7 @@ mountQuickKeys({ app: location.pathname, store: async () => store });
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
 
 // ---------- Router ----------
-const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute };
+const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
 // rainbow line under the one that's open), so each is a short scroll. A pane is an element marked data-pane="id", or
@@ -774,6 +777,7 @@ async function renderNew(arg) {
       complete("Study pack ready", { sub: `${out.cards.length} cards from ${doc.title}` });
       if (out.notice) toast(esc(out.notice));
       record(store, { event: "pack_made", site: profile.site, concept: doc.id, source: out.engine, detail: { cards: out.cards.length, title: doc.title.slice(0, 120) } });
+      store.logEvidence?.({ event: "pack_completed", site: profile.site, card: "learn", grade: "self", ref: `doc:${doc.id}`, metrics: { items: out.cards.length }, detail: { title: doc.title.slice(0, 120) } });
       setTimeout(() => offerInstall({ reason: "Revise this pack anywhere: get the Gradify app for iPhone, iPad and Mac." }), 2600);
       logEvent({ act: "created", href: `${location.pathname}#/deck/${doc.id}`, title: doc.title, kind: "pack", where: `Study pack · ${out.cards.length} flashcards` });
       notesDraft.clear();
@@ -1256,8 +1260,10 @@ async function renderStudy(arg) {
     removeEventListener("keydown", keys);
     const answered = Object.values(results).reduce((a, b) => a + b, 0);
     xp += 10;
-    await store.logActivity({ site: profile.site, kind: "session", xp: Math.min(xp, 500), detail: { cards: answered, ...results, practice: Boolean(practice), topic: topicName } });
+    const act = await store.logActivity({ site: profile.site, kind: "session", xp: Math.min(xp, 500), detail: { cards: answered, ...results, practice: Boolean(practice), topic: topicName } });
     finished = true;
+    // the evidence ledger, silently: no "saved" pop-up (the wallet is a mirror, not a reward)
+    if (!practice && answered && act?.id != null) store.logEvidence?.({ event: "drill_completed", site: profile.site, card: "learn", grade: "assessment", ref: `act:${act.id}`, metrics: { items: answered, accuracy: Math.round((1 - results.again / answered) * 1000) / 1000 }, detail: topicName ? { topic: String(topicName).slice(0, 120) } : null });
     logEvent({ act: "studied", href: `${location.pathname}${deckId ? `#/deck/${deckId}` : "#/study"}`, title: topicName || "Flashcards", kind: "flashcards", where: practice ? "Flashcards · practice" : "Flashcards", n: answered, unit: "cards" });
     record(store, { event: "session_finished", site: profile.site, concept: topicKey, detail: { answered, ...results } });
     globalThis.gradifyConsent?.event("flashcard_session_complete", { cards: answered, practice: Boolean(practice) });
@@ -1499,6 +1505,10 @@ async function renderToday() {
   // the welcome's answers put their actions first (kit/app/welcome.js studySetup), with the first chosen course
   const wel = learnerOf(profile).welcome, welcomeCourse = wel?.subjects?.length ? (await loadCatalogue()).find((c) => c.slug === wel.subjects[0]) || null : null;
   if (mine !== routeSeq) return;
+  const X = spineContext({ s, m: M, profile, learner: learnerOf(profile) });
+  updateFab(X);
+  // a Fallow after a Season: the daily loop rests and the wallet is the main surface (kit/wallet/seasons.js)
+  if (X.sn.kind === "fallow") { await renderCards(view, spineCtx(X, { reviews })); return; }
   view.innerHTML = `<section class="today">
     <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
@@ -1506,6 +1516,7 @@ async function renderToday() {
       ${heroArt(firstRun ? "path" : mo.n ? "streak" : "cards", { cls: "today-art" })}</div>
     <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
     ${firstRun ? "" : dailyLoopHtml({ s, m: M, ahead, missedCards: missedLately(s.cards, reviews), accuracy: accuracyOf(reviews) })}
+    ${!firstRun && compassTime() ? compassCardHtml(X, reviews) : ""}
     ${microHtml(s)}
     ${setupCardHtml(learnerOf(profile).welcome, welcomeCourse, { icon, esc })}
     ${trialBannerHtml()}
@@ -1870,6 +1881,24 @@ async function renderTopic(arg) {
 }
 
 // ---------- Progress ----------
+// ---------- the spine: the Primary Card Stack, the wallet, Seasons (kit/app/cards-view.js) ----------
+const spineCtx = (x, extra = {}) => ({ x, store, toast, rerender, reviews: [], ...extra,
+  saveLearner: async (patch) => { await saveLearner(store, patch); profile = await store.getProfile(); },
+  // a Fallow pauses the daily loop, notifications included (kit/intel/nudges.js fallowUntil)
+  setFallow: async (day) => { const n = intelOf(learnerOf(profile)).notify; if (!n) return; const next = { ...n, fallowUntil: day || null }; await saveIntel({ notify: next }); if (next.on) await savePrefs(store, next).catch(() => {}); } });
+async function spineData() {
+  const [s, m, events, reviews] = await Promise.all([stats(), model({ autoMove: false }).catch(() => null), store.listEvents?.(800).catch(() => []) ?? [], store.listReviews(2000).catch(() => [])]);
+  return { x: spineContext({ s, m, profile, learner: learnerOf(profile), events }), reviews };
+}
+async function renderCardsRoute() {
+  const mine = routeSeq, { x, reviews } = await spineData(); if (mine !== routeSeq) return;
+  updateFab(x); await renderCards(view, spineCtx(x, { reviews }));
+}
+async function renderWalletRoute() {
+  const mine = routeSeq, { x, reviews } = await spineData(); if (mine !== routeSeq) return;
+  updateFab(x); await renderWallet(view, spineCtx(x, { reviews }));
+  if (location.hash.endsWith("#seasons")) view.querySelector("#seasons")?.scrollIntoView({ block: "start" });
+}
 async function renderProgress() {
   const s = await stats();
   const docs = s.docs;

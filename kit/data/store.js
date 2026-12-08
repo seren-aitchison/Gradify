@@ -98,6 +98,7 @@ export class LocalStore {
   async logAttempt(a) { (this.mem.attempts ||= []).push(a); if (this.mem.attempts.length > 5000) this.mem.attempts.splice(0, this.mem.attempts.length - 5000); this.save(); return a; }
   async listAttempts(sinceDays = 400) { const t = Date.now() - sinceDays * 864e5; return (this.mem.attempts || []).filter((a) => Date.parse(a.at) >= t); }
   // the learning event ledger (supabase/migrations/20261113140000_learning_events.sql): append-only, newest kept
+  async logEvidence() { return null; }   // on this device the wallet reads packs and sessions directly (kit/wallet/evidence.js)
   async logEvent(e) { const row = { id: uid(), at: now(), ...e }; (this.mem.events ||= []).push(row); if (this.mem.events.length > 3000) this.mem.events.splice(0, this.mem.events.length - 3000); this.save(); return row; }
   async listEvents(limit = 500) { return [...(this.mem.events || [])].reverse().slice(0, limit); }
   async listActivity(sinceDays = 400) { const t = Date.now() - sinceDays * 864e5; return this.mem.activity.filter((a) => Date.parse(a.at) >= t); }
@@ -327,6 +328,10 @@ export class CloudStore {
     try { const [row] = await this.q(this.db.from("learning_events").insert(e).select()); return row; }
     catch (err) { if (/learning_events|does not exist|schema cache/i.test(err.message || "")) { this._noLedger = true; return this._local().logEvent(e); } throw err; }
   }
+  // an evidence row (supabase/migrations/20261215120000_evidence_and_proof.sql). Best effort: before that migration, or if
+  // it fails, backfill_evidence() makes the same row later from the pack or session (same ref), so nothing is lost
+  async logEvidence(e) { try { await this.q(this.db.from("learning_events").insert(e)); } catch { /* back-filled later */ } }
+  async backfillEvidence() { try { return await this.q(this.db.rpc("backfill_evidence")); } catch { return null; } }
   async listEvents(limit = 500) {
     if (this._noLedger) return this._local().listEvents(limit);
     try { return await this.q(this.db.from("learning_events").select("*").order("at", { ascending: false }).limit(limit)); }
