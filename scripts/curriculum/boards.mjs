@@ -619,7 +619,15 @@ async function ship() {
   const ns = (opt("only") ? opt("only").split(",") : fs.readdirSync(DIR).map((f) => f.match(/^write-(\d+)\.draft\.txt$/)?.[1]).filter(Boolean))
     .filter((n) => !fs.existsSync(path.join(DIR, `write-${n}.shipped`)));
   const good = [];
-  for (const n of ns) { const r = await checkDraft(n, true); (r.ok ? good : []).push([n, r.full]); if (!r.ok) console.log(`packet ${n}: not clean, skipped (boards.mjs check ${n})`); }
+  const titles = new Map();
+  for (const n of ns) {
+    const r = await checkDraft(n, true); if (!r.ok) { console.log(`packet ${n}: not clean, skipped (boards.mjs check ${n})`); continue; }
+    // two packets written in parallel can both write a lesson with one title: publishing would merge them into one id
+    const twice = [...r.full.matchAll(/^## (.+)$/gm)].map((m) => m[1].trim().toLowerCase()).filter((t) => titles.has(t) && titles.get(t) !== n);
+    if (twice.length) { console.log(`packet ${n}: "${twice[0]}" is also in packet ${titles.get(twice[0])}, skipped (drop or rename one, then ship again)`); continue; }
+    for (const m of r.full.matchAll(/^## (.+)$/gm)) titles.set(m[1].trim().toLowerCase(), n);
+    good.push([n, r.full]);
+  }
   if (!good.length) return console.log("nothing to ship");
   process.exitCode = 0;
   const { publish, rebuild } = await import("../content/ship-lessons.mjs");
