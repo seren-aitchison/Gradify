@@ -280,7 +280,8 @@ function plan() {
   for (const x of work) {
     // only a point the model said a lesson partly teaches extends that lesson; a not-taught point joins a new topic (a
     // shared word or two put ECG traces in a fossils lesson)
-    const near = x.verdict.v === "P" ? x.verdict.lesson : null;
+    // a lesson a writer already had this point for, and left it out of (wrong topic or level): plan it as its own topic
+    const near = x.verdict.v === "P" && !(x.offered || []).includes(x.verdict.lesson) ? x.verdict.lesson : null;
     if (!near) { loose.push(x); continue; }
     const g = groups.get(near) || groups.set(near, { target: near, items: [] }).get(near); g.items.push(x);
   }
@@ -687,7 +688,9 @@ async function ship() {
   for (const [n] of good) fs.writeFileSync(path.join(DIR, `write-${n}.shipped`), new Date().toISOString());
   // the next match asks these points again, so the lessons just written get the credit (and what a writer left out is planned again)
   const st = load(), done = new Set(good.flatMap(([n]) => JSON.parse(fs.readFileSync(path.join(DIR, `write-${n}.ids.json`), "utf8"))));
-  for (const x of st.ideas) if (done.has(x.id)) x.written = today(); save(st);
+  const tgt = new Map(JSON.parse(fs.readFileSync(path.join(DIR, "plan.json"), "utf8")).filter((g) => g.kind === "EXTEND").flatMap((g) => g.items.map((x) => [x.id, g.target])));
+  for (const x of st.ideas) if (done.has(x.id)) { x.written = today(); if (tgt.has(x.id)) x.offered = [...new Set([...(x.offered || []), tgt.get(x.id)])]; }
+  save(st);
   // commit, then test the commit the way CI does (clean-test.sh runs the whole suite too); print only what failed
   sh("git add -A"); sh(`git commit -q -m "Other boards (${SUBJECT}): ${r.done.filter((x) => !/ retired /.test(x)).length} lessons${Object.keys(retire).length ? `, ${Object.keys(retire).length} duplicates retired` : ""} from packets ${good.map(([n]) => n).join(", ")}"`);
   try { sh("bash scripts/content/clean-test.sh"); console.log("✓ clean-test (CI checks) passed → push, then merge to main"); }
