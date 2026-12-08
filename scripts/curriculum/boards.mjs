@@ -432,6 +432,8 @@ function assemble(s, draftText) {
     };
     for (const x of lines) {
       if (x.startsWith("@@ ")) { flush(); after = x.slice(3).trim(); continue; }
+      // "--- <exact existing line>" removes it (a wrong REQ link, say); never content the lesson still needs
+      if (x.startsWith("--- ")) { const at = L.indexOf(x.slice(4)); if (at < 0) problems.push(`${id}: no line "${x.slice(4, 60)}" to remove`); else L.splice(at, 1); continue; }
       const k = kindOf(x);
       if (HEAD.test(x) || TAIL.test(x)) { const at = last(new RegExp(`^${k}\\d*[:#@]`)); L.splice(at < 0 ? (HEAD.test(x) ? last(HEAD) + 1 : L.length) : at + 1, 0, x); }
       else if (/^H:/.test(x)) { flush(); after = null; section.push(x); }
@@ -453,7 +455,12 @@ async function checkDraft(n = String(args[1] || "").padStart(2, "0"), quiet = fa
   const { check } = await import("../content/ship-lessons.mjs"), { longestSharedRun } = await import("../knowledge/lib.mjs");
   const s = load(), text = fs.readFileSync(draft, "utf8"), a = assemble(s, text), problems = [...a.problems];
   fs.writeFileSync(full, a.text + "\n");
-  problems.push(...(await check(a.text)).problems);
+  // a patched lesson is held to "no new problems": what its published version already fails (often a coverage flag that
+  // only filler wording would clear) is not the writer's to fix, and is listed by `boards.mjs legacy` instead
+  const norm = (p) => p.replace(/\bL\d+\b/g, "L").replace(/\s+/g, " ");
+  const patched = [...text.matchAll(/^\+\+\+\s*(\S+)/gm)].map((m) => m[1]).filter((id) => block(s, id));
+  const before = new Set(patched.length ? (await check(patched.map((id) => block(s, id)).join("\n\n"))).problems.map(norm) : []);
+  problems.push(...(await check(a.text)).problems.filter((p) => !before.has(norm(p))));
   const want = new Set(fs.existsSync(ids) ? JSON.parse(fs.readFileSync(ids, "utf8")) : []);
   for (const x of s.ideas.filter((i) => want.has(i.id))) { const run = longestSharedRun(text, x.text); if (run.words >= 8) problems.push(`copies ${run.words} words of a board ("${run.run}"): reword it`); }
   if (!quiet) console.log(problems.length ? `${problems.map((p) => `✗ ${p}`).join("\n")}\npacket ${n}: fix the above` : `packet ${n}: clean`);
@@ -534,6 +541,14 @@ async function auto() {
   }
   const answered = run("status"); if (/open 0\b/.test(answered)) { say("catalogue", run("catalogue")); console.log("then: node scripts/curriculum/workbook.mjs data/curriculum/workbook/sheet, commit, push"); }
   else say("status", answered, /verdicts:.*/);
+}
+
+// ---------- legacy: published lessons that fail today's gates (written before a gate or a spec import existed) ----------
+async function legacy() {
+  const s = load(), { check } = await import("../content/ship-lessons.mjs"), out = [];
+  for (const id of Object.keys(s.lessons)) { const b = block(s, id); if (!b) continue; const r = await check(b); if (r.problems.length) out.push(`${id} ${s.lessons[id].t}\n${r.problems.map((p) => `  ${p}`).join("\n")}`); }
+  fs.writeFileSync(path.join(DIR, "legacy.txt"), out.join("\n") + "\n");
+  console.log(`${out.length} of ${Object.keys(s.lessons).length} published lessons fail a current gate → ${path.relative(root, path.join(DIR, "legacy.txt"))}`);
 }
 
 // ---------- ship: every clean draft, on the latest main, in one publish and one rebuild ----------
@@ -620,6 +635,6 @@ function status() {
   for (const sp of s.specs) console.log(`    ${String(sp.id).padEnd(54)} ${String(sp.bullets).padStart(5)} bullets  (${sp.board}: ${sp.name})`);
 }
 
-const CMDS = { fetch: fetchSheet, check: () => checkDraft(), ship, "write-send": writeSend, "write-collect": writeCollect, auto, match, ask, send, collect, apply, plan, packets, lesson, catalogue, status };
+const CMDS = { fetch: fetchSheet, check: () => checkDraft(), ship, "write-send": writeSend, "write-collect": writeCollect, auto, legacy, match, ask, send, collect, apply, plan, packets, lesson, catalogue, status };
 if (!CMDS[cmd]) { console.error("usage: boards.mjs fetch <sheet id> | match <tab.csv> | ask | send | collect | apply | plan | packets [--per 8] | auto | write-send | write-collect | check <NN> | ship | lesson <id> | catalogue | status   [--subject biology]"); process.exit(1); }
 await CMDS[cmd]();

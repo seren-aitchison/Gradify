@@ -128,7 +128,8 @@ export function specGate(L, text, reqs) {
 }
 
 // ---------- 5. every calculation recomputes; every DIA spec renders and is legible ----------
-const NUMRE = /[-−]?\d[\d,]*(?:\.\d+)?(?:\s*[×x*]\s*10\^\{?[-−]?\d+\}?)?/;
+// thousands may be grouped with commas or spaces ("48 000")
+const NUMRE = /[-−]?\d[\d,]*(?:[ \u2009\u202f]\d{3}(?![\d.]))*(?:\.\d+)?(?:\s*[×x*]\s*10\^\{?[-−]?\d+\}?)?/;
 const toNum = (s) => { const t = s.replace(/−/g, "-").replace(/,(?=\d{3}\b)/g, "").replace(/\s/g, ""); const m = t.match(/^(-?\d+(?:\.\d+)?)(?:[×x*]10\^\{?(-?\d+)\}?)?/); return m ? Number(m[1]) * 10 ** Number(m[2] || 0) : NaN; };
 /** evaluate "25 mm ÷ 500" (units dropped); null if it isn't an arithmetic expression of two or more numbers */
 export function evalExpr(s) {
