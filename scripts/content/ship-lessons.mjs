@@ -145,6 +145,7 @@ export const REBUILD = [
   "git add -A -N",   // new pages (terms/<new>/) must be tracked, or seo-audit (git ls-files) leaves them out of the inventory
   "node scripts/seo-audit.mjs",
   "node scripts/sync-kit.mjs",   // again, for anything the steps above wrote
+  "node scripts/build-seo.mjs",   // again: its pages read files the steps above rewrote (stale pages were the commonest CI failure)
   "node scripts/build-api.mjs",
 ];
 export function rebuild() {
