@@ -216,10 +216,10 @@ export const PUBLISHED = {
   "u15-208": "Secondary production and farming practices",
   "u15-209": "Nutrient cycles and microorganisms",
   "u15-210": "Fertilisers, leaching and eutrophication",
-  "u15-211": "Measuring the energy in food",
-  "u15-212": "A balanced diet",
-  "u15-213": "Diagnosing by sound and X-ray",
-  "u15-214": "Joints as levers",
+  "u15-298": "Measuring the energy in food",
+  "u15-299": "A balanced diet",
+  "u15-300": "Diagnosing by sound and X-ray",
+  "u15-301": "Joints as levers",
   "u15-215": "Feeding electrons to electron transport chains",
   "u15-216": "Identifying bacteria",
   "u15-217": "Starch digestion by germinating seeds",
@@ -3003,7 +3003,7 @@ export const PUBLISHED = {
    ],
    "publishedOn": "2026-12-07"
   },
-  "u15-211": {
+  "u15-298": {
    "topic": "biology/measuring-the-energy-in-food",
    "module": "Organisation",
    "tier": "AI-checked",
@@ -3013,7 +3013,7 @@ export const PUBLISHED = {
    ],
    "publishedOn": "2026-12-08"
   },
-  "u15-212": {
+  "u15-299": {
    "topic": "biology/a-balanced-diet",
    "module": "Organisation",
    "tier": "AI-checked",
@@ -3023,7 +3023,7 @@ export const PUBLISHED = {
    ],
    "publishedOn": "2026-12-08"
   },
-  "u15-213": {
+  "u15-300": {
    "topic": "biology/diagnosing-by-sound-and-x-ray",
    "module": "Organisation",
    "tier": "AI-checked",
@@ -3034,7 +3034,7 @@ export const PUBLISHED = {
    ],
    "publishedOn": "2026-12-08"
   },
-  "u15-214": {
+  "u15-301": {
    "topic": "biology/joints-as-levers",
    "module": "Organisation",
    "tier": "AI-checked",

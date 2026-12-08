@@ -150,7 +150,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.2.2.1.j | The human digestive system | content | 24 | Provisionally mapped — awaiting verification | none | u15-15 |
 | 4.2.2.1.k | The human digestive system | content | 24 | Provisionally mapped — awaiting verification | moderate | u15-15 |
 | 4.2.2.1.l | The human digestive system | content | 24 | Provisionally mapped — awaiting verification | strong | u15-15 |
-| 4.2.2.1.m | The human digestive system | content | 24 | Provisionally mapped — awaiting verification | strong | u15-15, u15-211, u15-212 |
+| 4.2.2.1.m | The human digestive system | content | 24 | Provisionally mapped — awaiting verification | strong | u15-15, u15-298, u15-299 |
 | 4.2.2.1.n | The human digestive system | content | 24 | Provisionally mapped — awaiting verification | none | u15-15 |
 | 4.2.2.1.RP4 | The human digestive system | practical | 24 | Provisionally mapped — awaiting verification | none | u15-16 |
 | 4.2.2.1.RP5 | The human digestive system | practical | 24 | Provisionally mapped — awaiting verification | none | u15-30, u15-14 |

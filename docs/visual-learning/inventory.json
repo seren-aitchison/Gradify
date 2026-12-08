@@ -3612,10 +3612,10 @@
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },
-      {"id":"u15-211","title":"Measuring the energy in food","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-212","title":"A balanced diet","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-213","title":"Diagnosing by sound and X-ray","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-214","title":"Joints as levers","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-298","title":"Measuring the energy in food","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-299","title":"A balanced diet","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-300","title":"Diagnosing by sound and X-ray","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-301","title":"Joints as levers","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-217","title":"Starch digestion by germinating seeds","written":true,"diagrams":[{"id":"bio-gcse-clear-zones","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {
        "id": "u15-22",
