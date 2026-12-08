@@ -17,8 +17,11 @@ export const ORG = {
   url: `${ORIGIN}/`, logo: `${ORIGIN}/assets/icons/icon-512.png`, email: "hello@getgradify.com",
   // Gradify's own profiles elsewhere, so search engines know which "Gradify" this is (add each new one here and on index.html)
   sameAs: ["https://www.tiktok.com/@gradify7"],
+  founder: { "@id": `${ORIGIN}/#founder` },
   description: "Gradify turns your notes into flashcards and mind maps checked against what you wrote, and schedules revision with spaced repetition. Free courses across 30+ subjects.",
 };
+// the founder as one entity every page can point at (described in full on the home and About pages)
+export const FOUNDER_LD = { "@type": "Person", "@id": `${ORIGIN}/#founder`, name: "Seren Aitchison", worksFor: { "@id": `${ORIGIN}/#org` } };
 
 // ---------- internal links: the key terms a page mentions, linked to their pages ----------
 // Guides, tools, comparisons and checklists name terms that have their own pages (the study-technique glossary and
@@ -115,7 +118,12 @@ export function page({ path, title: rawTitle, description: rawDesc, crumbs = [],
   const crumbLd = crumbs.length ? { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: trail.map(([n, p], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: url(p) })) } : null;
   // Speakable: on guides, topics, comparisons and key terms, the heading and the answer-first summary are the parts a
   // voice assistant should read out
-  const speak = /class="answer"/.test(body) && /^(guides|topics|vs|terms)\/./.test(path) ? { "@context": "https://schema.org", "@type": "WebPage", url: canonical, name: title, speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", ".answer"] } } : null;
+  // every page says which site it belongs to and who publishes it, by @id, so "Gradify" here is never confused with
+  // another Gradify; on guides, topics, comparisons and key terms the heading and answer-first summary are speakable
+  const speakable = /class="answer"/.test(body) && /^(guides|topics|vs|terms)\/./.test(path);
+  const speak = schema.some((s) => s?.["@type"] === "WebPage") ? null : { "@context": "https://schema.org", "@type": "WebPage", "@id": `${canonical}#webpage`, url: canonical, name: title, inLanguage: lang,
+    isPartOf: { "@id": `${ORIGIN}/#site` }, publisher: { "@id": `${ORIGIN}/#org` },
+    ...(speakable ? { speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", ".answer"] } } : {}) };
   // the page's preview image on its main structured data, so search engines can show it as the result's thumbnail
   const IMAGED = new Set(["Article", "LearningResource", "Course", "HowTo", "WebPage", "CollectionPage", "DefinedTerm", "Quiz", "SoftwareApplication", "WebApplication"]);
   const graph = [crumbLd, speak, ...schema.map((s) => ({ "@context": "https://schema.org", ...s, ...(IMAGED.has(s["@type"]) && !s.image ? { image: ogFor(path) } : {}) }))].filter(Boolean);

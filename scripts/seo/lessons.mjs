@@ -6,7 +6,7 @@
 // button into the lesson in the course (which keeps all its interactive parts). Only the units in PILOT are built: the
 // rest wait until the pilot has been inspected and indexed. Thin pages are noindexed (MIN_WORDS).
 import { readFile } from "node:fs/promises";
-import { esc, related, fitDesc } from "./shell.mjs";
+import { esc, related, fitDesc, flashcardQuiz } from "./shell.mjs";
 import { notation } from "./coursepages.mjs";
 import { qualPhrase, firstFit, contents, titleCase, caseName } from "./serp.mjs";
 import { parseNotes, lessonHtml, lessonFrame, lessonText, inline } from "../../kit/course/notes.js";
@@ -115,7 +115,9 @@ export async function lessonPages() {
           title: lessonTitle(meta.title, api, counts),
           description: lessonDesc(meta.title, lead, slug, api, counts),
           crumbs: [["Subjects", "subjects/"], [api.name, `topics/${slug}/`], [unit.title, `topics/${slug}/${uid}/`], [meta.title, `lessons/${slug}/${meta.id}/`]],
-          schema: [{ "@type": "LearningResource", name: meta.title, description: lead, learningResourceType: "Lesson", keywords: [...new Set([meta.title, ...L.terms.map(([t]) => plain(t)), ...counts.cases].filter(Boolean))].join(", ") || undefined, educationalLevel: L.level || undefined, inLanguage: "en-GB", isAccessibleForFree: true, teaches: L.objectives.map(plain), url: `https://getgradify.com/lessons/${slug}/${meta.id}/`, isPartOf: { "@type": "Course", name: api.name, url: `https://getgradify.com${c.page}` }, provider: { "@id": "https://getgradify.com/#org" } }],
+          schema: [{ "@type": "LearningResource", name: meta.title, description: lead, learningResourceType: "Lesson", keywords: [...new Set([meta.title, ...L.terms.map(([t]) => plain(t)), ...counts.cases].filter(Boolean))].join(", ") || undefined, educationalLevel: L.level || undefined, inLanguage: "en-GB", isAccessibleForFree: true, teaches: L.objectives.map(plain), url: `https://getgradify.com/lessons/${slug}/${meta.id}/`, isPartOf: { "@type": "Course", name: api.name, url: `https://getgradify.com${c.page}` }, provider: { "@id": "https://getgradify.com/#org" } },
+            // the "Questions this page answers" pairs are shown on the page as flashcards: Education Q&A markup for them
+            ...(qa.length >= 2 ? [flashcardQuiz(`${meta.title} flashcards`, meta.title, qa.map(([q, a]) => [plain(q), plain(a)]), L.level || undefined)].filter(Boolean) : [])],
           body: `<article class="lesson-page">
     <p class="lesson-kicker">${esc(api.name)} revision notes · ${esc(U)} ${unit.n}: ${esc(unit.title)}${meta.module ? ` · ${esc(meta.module)}` : ""}${L.level ? ` · ${esc(L.level)}` : ""}</p>
     <h1>${esc(meta.title)}</h1>
