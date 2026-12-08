@@ -1695,7 +1695,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Alt text: A short text alternative for an image, read by screen readers and shown if the image fails to load (https://getgradify.com/terms/alt-text/)
 - Alveoli: Tiny air sacs in the lungs, where gas exchange takes place (https://getgradify.com/terms/alveoli/)
 - Anachronism: Placing something in the wrong period, or judging the past by later assumptions (https://getgradify.com/terms/anachronism/)
-- Anaemia: A lower than normal concentration of haemoglobin in the blood (https://getgradify.com/terms/anaemia/)
+- Anaemia: A shortage of red blood cells or haemoglobin, for example from too little iron (https://getgradify.com/terms/anaemia/)
 - Analogy: A mapping of the structure of a known situation onto a new problem (https://getgradify.com/terms/analogy/)
 - Anaphylaxis: A severe, whole-body type I reaction (https://getgradify.com/terms/anaphylaxis/)
 - Anchoring: The tendency for an initial figure to influence later judgements (https://getgradify.com/terms/anchoring/)

@@ -466,7 +466,8 @@ async function checkDraft(n = String(args[1] || "").padStart(2, "0"), quiet = fa
   const norm = (p) => p.replace(/\bL\d+\b/g, "L").replace(/\s+/g, " ");
   const patched = [...text.matchAll(/^\+\+\+\s*(\S+)/gm)].map((m) => m[1]).filter((id) => block(s, id));
   const before = new Set(patched.length ? (await check(patched.map((id) => block(s, id)).join("\n\n"))).problems.map(norm) : []);
-  problems.push(...(await check(a.text)).problems.filter((p) => !before.has(norm(p))));
+  // a new lesson's #NEW-eN exam ids get real ids on publishing; checked as real ones, so its exam questions are checked too
+  problems.push(...(await check(a.text.replace(/#NEW-e(\d+)/g, `#${SUBJECT}-new-e$1`))).problems.filter((p) => !before.has(norm(p))));
   const want = new Set(fs.existsSync(ids) ? JSON.parse(fs.readFileSync(ids, "utf8")) : []);
   for (const x of s.ideas.filter((i) => want.has(i.id))) { const run = longestSharedRun(text, x.text); if (run.words >= 8) problems.push(`copies ${run.words} words of a board ("${run.run}"): reword it`); }
   if (!quiet) console.log(problems.length ? `${problems.map((p) => `✗ ${p}`).join("\n")}\npacket ${n}: fix the above` : `packet ${n}: clean`);

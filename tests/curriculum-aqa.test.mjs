@@ -130,7 +130,8 @@ test("the proposed map: a link for every statement, all proposed, none counted a
   for (const [ref, l] of Object.entries(map.links)) {
     // nothing is verified by a person yet; AI decisions name their lesson, objectives and who made them
     assert.ok(["proposed", "ai-confirmed", "rejected"].includes(l.status), `${ref}: ${l.status}`);
-    if (l.status === "ai-confirmed") { assert.equal(l.lessons.length, 1); assert.ok(l.lessons[0].objectives.length && l.by && l.on, `${ref}: an AI confirmation records its evidence`); continue; }
+    // a published lesson joins an AI-checked link beside the lesson it had (mapstore.linkPublished)
+    if (l.status === "ai-confirmed") { assert.ok(l.lessons.length >= 1 && new Set(l.lessons.map((x) => x.id)).size === l.lessons.length); assert.ok(l.lessons.every((x) => x.objectives.length) && l.by && l.on, `${ref}: an AI confirmation records its evidence`); continue; }
     if (l.status === "rejected") { assert.ok(l.missing?.length && l.by && l.on, `${ref}: a rejection says what's missing`); assert.equal(l.lessons.length, 0); continue; }
     assert.ok(l.lessons.every((x) => x.coverage === "partial"), `${ref}: a proposal never says "full"`);
     assert.equal(new Set(l.lessons.map((x) => x.id)).size, l.lessons.length, `${ref}: no lesson proposed twice`);

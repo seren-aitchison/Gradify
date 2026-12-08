@@ -121,6 +121,7 @@ export const REBUILD = [
   "node scripts/ix-manifest.mjs",
   `node scripts/diagrams/build.mjs ${subject === "biology" ? "bio-gcse-" : ""}`,   // all specs need rdkit (chemistry); a subset merges into the manifest
   `node scripts/curriculum/engine.mjs refresh aqa-gcse-${subject}`,
+  ...(existsSync(new URL(`kit/curriculum/maps/aqa-a-level-${subject}.json`, ROOT)) ? [`node scripts/curriculum/engine.mjs refresh aqa-a-level-${subject}`] : []),
   `node scripts/curriculum/engine.mjs report ${subject}`,
   "node scripts/visual/inventory.mjs",
   "node scripts/build-search-index.mjs",
