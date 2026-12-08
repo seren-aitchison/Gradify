@@ -169,7 +169,7 @@ export function page({ path, title: rawTitle, description: rawDesc, crumbs = [],
     ${keyTermLinks(path, body)}
     ${cite ? citeBlock(cite, canonical, updated || "2026-11-23") : ""}
     ${share ? `<p class="share-row"><button type="button" class="share-btn" data-share>Share with your study group</button><span class="share-msg" role="status" aria-live="polite"></span></p>` : ""}
-    ${cta ? CTA : ""}
+    ${cta === true ? CTA : cta ? nextStep(cta) : ""}
   </main>
   <div class="wrap hub-bottom">
     ${hubFooter()}
@@ -178,6 +178,9 @@ export function page({ path, title: rawTitle, description: rawDesc, crumbs = [],
 </html>
 `.replace(/\n\s*\n/g, "\n");
 }
+
+/** a page's own next step, in the same box as CTA: { title, why, actions: [{ label, icon, href, soft }] } */
+export const nextStep = (c) => actionCard({ tag: "aside", heading: "h2", cls: "cta-box", kicker: "Your next step", ...c });
 
 export const CTA = actionCard({
   tag: "aside", heading: "h2", cls: "cta-box", kicker: "Your next step",

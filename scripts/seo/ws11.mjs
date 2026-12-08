@@ -137,4 +137,19 @@ function indexes() {
   return [ks2, ws];
 }
 
-export const ws11Pages = () => [...indexes(), timesTables(), mtc(), arithmetic(), satsPapers(), mathWorksheet(), spelling()];
+// The next step on these pages is only more free practice: no account, no sign-up, nothing for children to join.
+const more = (title, why, a, b) => ({ title, why, actions: [{ label: a[1], icon: a[2], href: a[0] }, { label: b[1], icon: b[2], href: b[0], soft: true }] });
+const TT = ["/times-tables/", "Play the times tables game", "grid"], MTC = ["/times-tables/multiplication-tables-check/", "Try the 6-second check", "clock"];
+const ARITH = ["/ks2/arithmetic-practice/", "KS2 arithmetic practice", "pencil"], CHART = ["/reference/multiplication-chart/", "Multiplication chart", "grid"];
+const MATH = ["/worksheets/math-worksheet-generator/", "Make a math worksheet", "print"], SPELL = ["/worksheets/spelling-practice-sheet/", "Make a spelling sheet", "pencil"];
+export const PRACTICE = {
+  "times-tables/index.html": more("Ready for the real thing?", "Try 25 questions with 6 seconds each, like the year 4 multiplication tables check. Free, with nothing to sign up for.", MTC, CHART),
+  "times-tables/multiplication-tables-check/index.html": more("Practise the ones you missed", "Pick just the tables you found hard and practise them without a timer. Free, with nothing to sign up for.", TT, ARITH),
+  "ks2/index.html": more("Start practising", "New arithmetic questions every time, with answers. Free, with nothing to sign up for.", ARITH, TT),
+  "ks2/arithmetic-practice/index.html": more("Keep times tables sharp", "Quick recall of times tables makes every arithmetic question faster. Free, with nothing to sign up for.", TT, ["/ks2/sats-papers/", "Official SATs papers", "book"]),
+  "ks2/sats-papers/index.html": more("Practise between papers", "Fresh arithmetic questions with answers, so you're not repeating the same paper. Free, with nothing to sign up for.", ARITH, MTC),
+  "worksheets/index.html": more("Make a sheet", "Print a new sheet with an answer key in seconds. Free, with nothing to sign up for.", MATH, SPELL),
+  "worksheets/math-worksheet-generator/index.html": more("Practice multiplication facts", "Play the times tables game, or print a spelling sheet for this week's list. Free, with nothing to sign up for.", TT, SPELL),
+  "worksheets/spelling-practice-sheet/index.html": more("Add some math practice", "Print a math worksheet with an answer key. Free, with nothing to sign up for.", MATH, TT),
+};
+export const ws11Pages = () => [...indexes(), timesTables(), mtc(), arithmetic(), satsPapers(), mathWorksheet(), spelling()].map((p) => ({ ...p, cta: PRACTICE[p.path] }));

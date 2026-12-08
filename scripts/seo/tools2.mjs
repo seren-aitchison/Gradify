@@ -234,7 +234,9 @@ export const TOOLS2 = [
     example: { f: { g1: "A level|A*", g2: "A level|A", g3: "A level|B", g4: "EPQ|A", g5: "" } },
     worked: "A*AB at A level is 56 + 48 + 40 = 144 points. Add an A in the EPQ (24) and the total is 168. BBB is 120 points and CCC is 96.",
     faq: [["How many UCAS points is an A* at A level?", "56. An A is 48, a B 40, a C 32, a D 24 and an E 16."], ["How many UCAS points is AAA?", "144: three A grades at 48 points each."], ["Do universities ask for UCAS points or grades?", "Many ask for grades (for example AAB), some for points, and some accept either. Check each course's entry requirements, as points-based offers often say which qualifications count."], ["How many UCAS points is the EPQ worth?", "Up to 28: A* is 28, A 24, B 20, C 16, D 12 and E 8."], ["How many UCAS points is a T Level?", "A full T Level is 168 points at Distinction*, 144 at Distinction, 120 at Merit, 96 at Pass with a core grade of A* to C, and 72 at Pass with a core grade of D or E."], ["Where do these points come from?", "From the <a href=\"https://www.ucas.com/applying/before-you-apply/what-and-where-to-study/entry-requirements/ucas-tariff-points\" rel=\"noopener\">UCAS Tariff tables for 2027</a>, checked 8 December 2026. For a qualification not listed here, use UCAS's own Tariff calculator."]],
-    next: [["tools/a-level-exam-countdown/", "A level exam countdown"], ["tools/grade-boundaries/", "Grade boundaries"], ["tools/study-hours-calculator/", "Study hours calculator"]] },
+    next: [["a-level/clearing/", "UCAS Clearing 2027"], ["a-level/results-day/", "A level results day 2027"], ["tools/a-level-exam-countdown/", "A level exam countdown"], ["tools/grade-boundaries/", "Grade boundaries"]],
+    cta: { title: "Know your points? Know your options", why: "If your grades come in different from your offer, UCAS lists the courses that still have places. See the 2027 Clearing dates and how to add a Clearing choice.",
+      actions: [{ label: "Clearing 2027 explained", icon: "route", href: "/a-level/clearing/" }, { label: "A level results day", icon: "calendar", href: "/a-level/results-day/", soft: true }] } },
   { slug: "relative-formula-mass-calculator", updated: "2026-12-02", cat: "science", mod: "tools-plan", tool: "mr", name: "Relative formula mass (Mr) calculator", line: "Type a formula, get its Mr and each element's share.", best: "Best for GCSE and A level chemistry calculations",
     title: "Relative Formula Mass Calculator (Mr) With Working", description: "Free relative formula mass calculator: type a formula such as H2O, Ca(OH)2 or CuSO4.5H2O to get its Mr, molar mass and percentage by mass of each element.",
     answer: "Type the formula using element symbols, with brackets and water of crystallisation if needed (Ca(OH)2, CuSO4.5H2O). The calculator multiplies each element's relative atomic mass (Ar) by how many atoms there are and adds them up, using the rounded values on GCSE and A level data sheets, such as Cl = 35.5.",
@@ -466,6 +468,7 @@ export function toolPage(t, all) {
   const nextLinks = (t.next || []).map(([h, l]) => (h.includes("/") ? [h, l] : [`tools/${h}/`, l]));
   const sameCat = all.filter((x) => x.cat === t.cat && x.slug !== t.slug).slice(0, 4).map((x) => [`tools/${x.slug}/`, x.name, x.line]);
   return {
+    ...(t.cta ? { cta: t.cta } : {}),
     path: `tools/${t.slug}/index.html`, title: t.title, description: t.description, updated: t.updated || U, crumbs: [["Free study tools", "tools/"], [t.name, `tools/${t.slug}/`]],
     schema: [APP(t.name, t.slug), f.schema],
     body: `<h1>${esc(t.name)}</h1><p class="answer">${t.answer}</p>

@@ -171,6 +171,8 @@ The comparison between questions 3 and 4 is the story: what students do against 
 
 ## 6. About page: a sourcing paragraph (draft)
 
+**Status:** added to the about page on 8 December 2026, with the owner's go-ahead. The live wording also names JCQ and UCAS, and says "last updated", which is the date the pages show.
+
 The about page explains how flashcards and lessons are checked. It doesn't yet say how the reference and exam pages are sourced, which is what a teacher or journalist checks before linking. Proposed addition, under "How lessons and cards are checked":
 
 > **Exam and reference pages.** Exam dates, paper formats and formula sheets come from the exam boards, Ofqual, GOV.UK and the College Board. Each page links to the document it uses and shows when it was last checked. Science data, such as atomic weights, comes from IUPAC's CIAAW and PubChem. Where a board's own document is the only reliable source, we link to it rather than copy it. If you find an error, email hello@getgradify.com and we'll correct it.
