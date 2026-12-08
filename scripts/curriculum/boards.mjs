@@ -324,8 +324,15 @@ function plan() {
 
 // ---------- lesson: one lesson's source, without reading its whole unit (u15 is about 2 MB) ----------
 const unitSrc = new Map();
+// lessons published since the last match aren't in the state: their title and unit come from the course's published list
+let PUB;
+function lessonOf(s, id) {
+  if (s.lessons[id]) return s.lessons[id];
+  PUB ??= (() => { try { return JSON.parse(fs.readFileSync(path.join(root, "kit/courses", s.subject, "published.js"), "utf8").match(/export const PUBLISHED = (\{[\s\S]*\});\s*$/m)[1]); } catch { return null; } })();
+  return PUB?.ids?.[id] ? { t: PUB.ids[id], u: PUB.id } : null;
+}
 function block(s, id) {
-  const l = s.lessons[id]; if (!l) return null;
+  const l = lessonOf(s, id); if (!l) return null;
   const f = path.join(root, "kit/courses", s.subject, "notes", `${l.u}.js`);
   if (!unitSrc.has(f)) unitSrc.set(f, fs.readFileSync(f, "utf8"));
   const src = unitSrc.get(f), at = src.indexOf(`\n## ${l.t}\n`); if (at < 0) return null;
@@ -389,7 +396,13 @@ function packets() {
   const sf = path.join(DIR, "sids.json"), sids = fs.existsSync(sf) ? JSON.parse(fs.readFileSync(sf, "utf8")) : {};
   if (!fs.existsSync(sf)) console.log("no statement ids yet: run boards.mjs specs <tab.csv> first, so new lessons can name the board statements they teach");
   const s = load(), idea = new Map(s.ideas.map((x) => [x.id, x]));
-  const reqIds = (id) => [...new Set((idea.get(id)?.members || []).map((m) => sids[`${m.spec}|${m.section}|${m.ref}`]).filter(Boolean))];
+  const stText = new Map(), textOf = (sid) => {
+    const [spec, ref] = [sid.slice(0, sid.indexOf(":")), sid.slice(sid.indexOf(":") + 1).replace(/\.i$/, "")];
+    if (!stText.has(spec)) { const f = path.join(root, "data/curriculum/board-specs", `${spec}.json`); stText.set(spec, new Map(fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")).statements.map((x) => [x.ref, x.text]) : [])); }
+    return stText.get(spec).get(ref) || "";
+  };
+  const pick = (list, text) => { if (!Array.isArray(list)) return list; if (list.length === 1) return list[0]; const w = new Set(tokens(text)); return list.map((x) => [x, tokens(textOf(x)).filter((t) => w.has(t)).length]).sort((a, b) => b[1] - a[1])[0][0]; };
+  const reqIds = (id) => { const x = idea.get(id); return [...new Set((x?.members || []).map((m) => pick(sids[`${m.spec}|${m.section}|${m.ref}`], x.text)).filter(Boolean))]; };
   const only = opt("only"), per = { EXTEND: Number(opt("per", 10)), NEW: Number(opt("per-new", 5)) };
   const plan = JSON.parse(fs.readFileSync(path.join(DIR, "plan.json"), "utf8")), out = [];
   // NEW groups together and EXTEND groups together, so a packet needs at most one full template lesson
@@ -513,7 +526,9 @@ async function checkDraft(n = String(args[1] || "").padStart(2, "0"), quiet = fa
   // a new lesson's #NEW-eN exam ids get real ids on publishing; checked as real ones, so its exam questions are checked too
   problems.push(...(await check(a.text.replace(/#NEW-e(\d+)/g, `#${SUBJECT}-new-e$1`))).problems.filter((p) => !before.has(norm(p))));
   const want = new Set(fs.existsSync(ids) ? JSON.parse(fs.readFileSync(ids, "utf8")) : []);
-  for (const x of s.ideas.filter((i) => want.has(i.id))) { const run = longestSharedRun(text, x.text); if (run.words >= 8) problems.push(`copies ${run.words} words of a board ("${run.run}"): reword it`); }
+  // a citation naming the board's own document isn't copying its wording
+  const prose = text.split("\n").filter((l) => !/^(SRC|REQ|LV):/.test(l)).join("\n");
+  for (const x of s.ideas.filter((i) => want.has(i.id))) { const run = longestSharedRun(prose, x.text); if (run.words >= 8) problems.push(`copies ${run.words} words of a board ("${run.run}"): reword it`); }
   if (!quiet) console.log(problems.length ? `${problems.map((p) => `✗ ${p}`).join("\n")}\npacket ${n}: fix the above` : `packet ${n}: clean`);
   if (problems.length) process.exitCode = 1;
   return { ok: !problems.length, full: a.text, problems };
@@ -715,8 +730,11 @@ function boardSpecs(file = args[1]) {
     const sec = slug(r["Section"]), k = `${spec}|${sec}`, ref = `${sec}.${n.set(k, (n.get(k) || 0) + 1).get(k)}`;
     // numbered by the raw bullet (so ids never move), checked against it without page headers and footers
     (bySpec.get(spec) || bySpec.set(spec, []).get(spec)).push({ ref, section: r["Section"] || "", title: "", text: clean.all(r, text) || text, kind: (r["Kind"] || "content").toLowerCase() });
-    // a bullet longer than a few sentences is a table or page scraped whole: no lesson can be checked against it, so it is no REQ id
-    if (text.length <= 600) sids[`${spec}|${r["Section"] || ""}|${r["Ref"] || `row ${i + 2}`}`] = `${spec}:${ref}`;
+    // a bullet longer than a few sentences is several outcomes run together (a table or columns scraped whole): a lesson
+    // teaches part of it, so it is offered as a part, "<id>.i", which needs some of its terms rather than most
+    // two rows can share a section and ref (a qualification's AS and A level parts): keep both, the point's words choose
+    const key = `${spec}|${r["Section"] || ""}|${r["Ref"] || `row ${i + 2}`}`;
+    (sids[key] ||= []).push(`${spec}:${ref}${text.length > 600 ? ".i" : ""}`);
     // the document a source line cites: its real name, version and link from the sheet, read on the sheet's date
     if (!srcs[spec] && r["Source document"]) srcs[spec] = { board: r["Exam board / body"], cite: `${r["Exam board / body"]}, ${r["Specification"]}${r["Code"] && !r["Specification"].toLowerCase().includes(r["Code"].split(/[;,]/)[0].trim().toLowerCase()) ? ` (${r["Code"]})` : ""} specification${r["Version"] ? `, ${r["Version"]}` : ""}`, url: r["Source document"] };
   }
