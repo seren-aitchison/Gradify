@@ -70,3 +70,16 @@ test("miss records merge across devices: the more recently changed copy wins", (
   assert.ok(m.miss.k1.card);
   assert.deepEqual(Object.keys(m.miss).sort(), ["k1", "k2", "k3"]);
 });
+
+test("drillKeys: unfixed misses, by tag, newest first, five at most", async () => {
+  const { drillKeys, reasonLabel } = await import("../kit/learning/blindspots.js");
+  const miss = { a: { at: 1, why: "slip" }, b: { at: 5, why: "slip" }, c: { at: 3, why: "trap" }, d: { at: 9, why: "slip", fixed: 10 }, e: { at: 7 } };
+  assert.deepEqual(drillKeys(miss, "slip"), ["b", "a"]);
+  assert.deepEqual(drillKeys(miss), ["e", "b", "c", "a"]);
+  assert.deepEqual(drillKeys(miss, null, { limit: 2 }), ["e", "b"]);
+  const many = Object.fromEntries([...Array(9)].map((_, i) => [`k${i}`, { at: i, why: "trap" }]));
+  assert.equal(drillKeys(many, "trap").length, 5);
+  assert.deepEqual(drillKeys({}, "slip"), []);
+  assert.equal(reasonLabel("trap"), "Trap option");
+  assert.equal(reasonLabel("nope"), null);
+});
