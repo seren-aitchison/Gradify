@@ -2513,6 +2513,21 @@
      "module": "Organisms exchange substances with their environment"
     },
     {
+     "id": "u15-440",
+     "title": "Herbivore and carnivore adaptations for feeding",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-468",
+     "title": "First aid for heart attack and cardiac arrest",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-489",
+     "title": "Ruminant digestion and cellulose breakdown",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
      "id": "u15-118",
      "title": "Key ideas: molecules, cells and organ systems",
      "module": "Organisation"
@@ -2973,6 +2988,81 @@
      "module": "Organisation"
     },
     {
+     "id": "u15-438",
+     "title": "Perceived and actual health risks",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-439",
+     "title": "Public health initiatives and lifestyle-related disease",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-448",
+     "title": "Automated titration",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-455",
+     "title": "Bones and the skeleton",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-461",
+     "title": "Measuring peak expiratory flow",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-464",
+     "title": "Disorders affecting posture",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-466",
+     "title": "Why metabolic rates vary",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-467",
+     "title": "The liver as a store",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-469",
+     "title": "Primary germ layers",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-474",
+     "title": "Stomach ulcers and stomach cancer",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-475",
+     "title": "Bone marrow failure",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-480",
+     "title": "Where bacteria normally live and taking swabs",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-482",
+     "title": "Infection risks from donated blood",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-483",
+     "title": "Blood donation and stored blood products",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-485",
+     "title": "How inhalers treat asthma",
+     "module": "Organisation"
+    },
+    {
      "id": "u15-198",
      "title": "The light-dependent reaction",
      "module": "Energy transfers in and between organisms"
@@ -3128,6 +3218,11 @@
      "module": "Energy transfers in and between organisms"
     },
     {
+     "id": "u15-463",
+     "title": "Stages of sewage treatment",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
      "id": "u15-100",
      "title": "Trophic levels",
      "module": "Ecology"
@@ -3185,6 +3280,26 @@
     {
      "id": "u15-431",
      "title": "Estimating time of death",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-442",
+     "title": "Climate change models and their limits",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-447",
+     "title": "Enzymes in biological washing powders",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-449",
+     "title": "Conservation agreements and ecotourism",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-450",
+     "title": "Pectinase and fruit juice",
      "module": "Ecology"
     },
     {
@@ -3468,6 +3583,31 @@
      "module": "Homeostasis and response"
     },
     {
+     "id": "u15-445",
+     "title": "Routine eye tests",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-446",
+     "title": "The amygdala",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-451",
+     "title": "Somatostatin",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-457",
+     "title": "The MAO gene, behaviour and psychological disorders",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-476",
+     "title": "Menopause: causes and effects",
+     "module": "Homeostasis and response"
+    },
+    {
      "id": "u15-48",
      "title": "Measuring reaction time",
      "module": "Homeostasis and response"
@@ -3630,6 +3770,31 @@
     {
      "id": "u15-374",
      "title": "The five vertebrate classes",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-456",
+     "title": "Genes controlling the development of body plans",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-470",
+     "title": "Classifying ferns and flowering plants",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-471",
+     "title": "Apoptosis: programmed cell death",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-472",
+     "title": "Seed and fruit structure in broad bean and maize",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-477",
+     "title": "Tissue matching and transplant rejection",
      "module": "Inheritance, variation and evolution"
     },
     {
@@ -3873,6 +4038,16 @@
      "module": "Cell biology"
     },
     {
+     "id": "u15-452",
+     "title": "Social behaviour in primates and insects",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-478",
+     "title": "Inside a dicotyledon root",
+     "module": "Cell biology"
+    },
+    {
      "id": "u15-235",
      "title": "Pathogens, parasites and portals of entry",
      "module": "Infection and response"
@@ -4038,6 +4213,11 @@
      "module": "Infection and response"
     },
     {
+     "id": "u15-462",
+     "title": "Liver fluke infection",
+     "module": "Infection and response"
+    },
+    {
      "id": "u15-119",
      "title": "Key ideas: energy and the cycling of matter",
      "module": "Bioenergetics"
@@ -4173,6 +4353,26 @@
      "module": "Biological molecules"
     },
     {
+     "id": "u15-443",
+     "title": "Temperature and the development of organisms",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-458",
+     "title": "Investigating the effect of caffeine on Daphnia heart rate",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-459",
+     "title": "Cofactors and coenzymes in enzyme reactions",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-465",
+     "title": "Bone as a tissue and an organ",
+     "module": "Biological molecules"
+    },
+    {
      "id": "u15-105",
      "title": "Eukaryotic cell structure and organelles",
      "module": "Cells"
@@ -4250,6 +4450,46 @@
     {
      "id": "u15-412",
      "title": "Structure of the hepatocyte",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-444",
+     "title": "Centrioles and microtubule organisation",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-453",
+     "title": "Structure and function of cilia and flagella",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-454",
+     "title": "Epithelial tissue, basement membrane and muscle tissue",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-460",
+     "title": "Southern blotting to detect specific DNA sequences",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-473",
+     "title": "The cytoskeleton: strength, transport and movement",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-481",
+     "title": "Seeing cells with fluorescence microscopy",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-487",
+     "title": "Virus structure and bacteriophages",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-488",
+     "title": "Classifying viruses",
      "module": "Cells"
     },
     {
@@ -4413,6 +4653,16 @@
      "module": "Organisms respond to changes in their internal and external environments"
     },
     {
+     "id": "u15-479",
+     "title": "Dissecting the kidney and viewing its sections",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-484",
+     "title": "Loop of Henle adaptations in different habitats",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
      "id": "u15-171",
      "title": "Genotype, phenotype and monohybrid inheritance",
      "module": "Genetics, populations, evolution and ecosystems"
@@ -4475,6 +4725,11 @@
     {
      "id": "u15-225",
      "title": "Incomplete dominance and codominance",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-441",
+     "title": "Model organisms and patterns of inheritance",
      "module": "Genetics, populations, evolution and ecosystems"
     },
     {
@@ -4550,6 +4805,11 @@
     {
      "id": "u15-426",
      "title": "DNA barcoding with organelle genes",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-486",
+     "title": "Genetic testing methods and uses",
      "module": "The control of gene expression"
     }
    ]

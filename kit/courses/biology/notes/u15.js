@@ -1866,6 +1866,174 @@ SUM: Children and babies get 5 rescue breaths first; babies have mouth and nose 
 SRC: OCR, AS and A Level Biology B (Advancing Biology) H022/H422 specification, section 2.2.3 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
 SRC: NHS, "CPR" first aid guidance for adults, children and babies | secondary | 2026-12-08 | https://www.nhs.uk/conditions/first-aid/cpr/
 
+## Herbivore and carnivore adaptations for feeding
+TIER: AI-checked
+S: A cow chews grass for hours and a lion gulps down meat in minutes, yet both get all they need from their food. This lesson compares the teeth, jaws and guts of herbivores, especially ruminants, with those of carnivores, and shows how to link a skull to a diet.
+LV: A level · Eduqas and WJEC Biology
+O: Describe the teeth and jaws of herbivores and carnivores and explain how they suit each diet
+O: Explain how the gut of a ruminant is adapted to digest a diet high in cellulose
+O: Explain how the carnivore gut suits a high-protein diet, and use skulls to deduce diet
+REQ: eduqas-a-level-biology:section-b.405 @1,2,3
+REQ: wjec-a-level-biology:section-b.251 @1,2,3
+PRE: Plant defences
+H: Teeth and jaws @1
+HOOK: Look at a sheep's skull and a dog's skull side by side. The teeth give away what each animal eats.
+P: **Dentition** means the number, type and arrangement of an animal's teeth. In mammals it is linked closely to diet.
+- **Herbivores** such as sheep and cattle have a hard **dental pad** in place of upper incisors; the lower incisors press against it to **nip** grass. They have a gap, the **diastema**, and broad, flat **molars and premolars** with ridges of hard enamel. The jaw moves **sideways** as well as up and down, so the ridged surfaces **grind** tough plant cell walls. The teeth keep growing or wear slowly because grinding wears them down.
+- **Carnivores** such as dogs and cats have small **incisors** for scraping meat from bone, large pointed **canines** for gripping and killing prey, and **carnassial** teeth (the last upper premolar and first lower molar) that slide past each other like scissors to **shear** flesh. The jaw hinge allows mainly **up and down** movement, giving a strong bite, and the jaw muscles are large.
+DNEED: Side-by-side skulls of a sheep and a dog in side view, with dental pad, diastema, molars, canines and carnassials labelled
+!: "Carnivores chew their food thoroughly." Most gulp meat in chunks; their teeth cut and tear rather than grind.
+M1@1: Which feature of a herbivore skull helps to grind plant material? | Broad, flat molars with sideways jaw movement | Large pointed canines used for gripping prey | Carnassial teeth that slide past to shear | A jaw that moves only up and down | Ridged molars and sideways movement grind cellulose-rich plant tissue.
+K: **Herbivores** have a **dental pad**, a **diastema** and broad ridged **molars** with **sideways** jaw movement to **grind**; **carnivores** have large **canines** and **carnassials** that **shear**, with **up-and-down** jaw movement.
+H: The ruminant gut and cellulose @2
+P: Plant cell walls are made of **cellulose**, which is hard to digest because animals do not make the enzyme **cellulase**. **Ruminants**, such as cattle, sheep and deer, rely on **mutualistic microorganisms** (bacteria and protoctists) that do make it.
+- The stomach has **four chambers**. Swallowed food enters the **rumen**, a large fermentation chamber where microorganisms release cellulase and break cellulose into sugars and other products, while producing fatty acids that the animal absorbs.
+- The animal **regurgitates** the food (the **cud**) and chews it again, which breaks the walls down further and gives the microorganisms a bigger surface area.
+- Food then passes to the reticulum, omasum and **abomasum**, which is the true stomach that secretes acid and enzymes. The microorganisms themselves are digested and supply **protein**.
+- The **small intestine** and **caecum** are long, giving time for digestion and absorption of this low-energy diet.
+P: Cellulose is a poor source of energy and protein, so herbivores need to eat large amounts, and many spend much of the day feeding.
+DNEED: Four-chambered ruminant stomach in section: oesophagus, rumen, reticulum, omasum and abomasum, with arrows for the path of food and the cud returning to the mouth
+!: "Cows make cellulase themselves." Cows do not; their gut microorganisms make it, and in return are given food and a warm, stable home.
+M2@2: Why do ruminants have microorganisms in the rumen? | They make cellulase to digest cellulose | They make acid for the true stomach | They produce bile to digest the fats | They grind the food between flat teeth | Animals cannot make cellulase, so ruminants rely on microorganisms that do.
+SA2@2: Explain why a cow regurgitates and chews the cud. | Chewing again breaks down tough cellulose cell walls and gives microorganisms a larger surface area to act on. | Breaks down cell walls ; Larger surface area for microorganisms
+K: **Ruminants** have a **four-chambered stomach**; **mutualistic microorganisms** in the **rumen** make **cellulase**; food is **regurgitated** as **cud** and chewed again; long intestines allow time for **digestion**.
+H: The carnivore gut and reading skulls @3
+P: Meat is rich in **protein** and easy to digest, and contains no cellulose. Carnivores therefore have a **short, simple gut**: a single-chambered stomach that produces strong acid and **protease** enzymes, a short small intestine and a small or absent caecum. Food passes through quickly. Carnivores may eat large meals at intervals, and the stomach stretches to store them.
+P: To deduce diet from a skull, look at:
+- the **incisors and canines**: large canines suggest a carnivore; a dental pad and absence of upper incisors suggest a ruminant;
+- the **molars**: broad and ridged suggests grinding; sharp and blade-like suggests shearing;
+- the **jaw joint and muscles**: a deep jaw and large muscle attachments suggest a strong bite, while a jaw that can move sideways suggests grinding;
+- the **diastema**, present in herbivores, absent in most carnivores.
+P: Note that not all animals fit neatly: **omnivores** such as humans and pigs have a mixture of tooth types.
+DNEED: Digestive systems of a cow and a cat side by side at the same scale, showing the much longer gut and caecum of the cow
+!: "A longer gut means more food is digested per hour." A longer gut gives more time and area for a diet that is hard to digest, which is why ruminants have one.
+M3@3: A skull has large canines, no diastema and blade-like cheek teeth. What is the likely diet? | Carnivore | Ruminant herbivore | Grass-eating herbivore | Omnivore that mostly eats seeds | Canines and shearing teeth point to a diet of meat.
+K: Carnivores have a **short, simple gut** with a **protease**-secreting stomach for **protein**. Deduce diet from **canines**, **molars**, **diastema**, **jaw joint** and **muscle** size.
+EXAM4#biology-u15-440-e1@2: Explain how the digestive system of a ruminant is adapted to a diet high in cellulose. | 4 | Ruminants have a rumen containing mutualistic microorganisms that make cellulase, which breaks down the cellulose that the animal cannot digest itself. The food is regurgitated as cud and chewed again, which breaks open cell walls and increases the surface area. It then passes through more chambers, including the abomasum, which secretes acid and enzymes. The long intestine gives plenty of time to absorb the products from a diet low in energy. | Microorganisms in the rumen make cellulase ; Cud is regurgitated and chewed again ; Several stomach chambers, with the abomasum as true stomach ; Long gut gives time for digestion and absorption | Saying the cow makes cellulase ; Saying microorganisms are digested only by acid ; Not linking to cellulose |  | Link each feature to cellulose digestion.
+EXAM3#biology-u15-440-e2@1: Describe how the teeth and jaws of a carnivore differ from those of a herbivore. | 3 | A carnivore has large pointed canines for gripping and killing, and carnassial teeth that shear flesh. Its jaw moves mainly up and down. A herbivore has broad ridged molars and a dental pad, a gap called the diastema, and a jaw that moves sideways to grind plant material. | Carnivore canines and carnassials ; Its jaw moves mainly up and down ; Herbivore grinding teeth and sideways movement | Saying carnivores have no teeth for cutting ; Saying herbivores have canines for grinding ; Describing diet only |  | Give a contrast for both teeth and jaw movement.
+EXAM2#biology-u15-440-e3@3: Explain why a carnivore has a shorter gut than a herbivore. | 2 | Meat is rich in protein and is easier to digest, because it has no cellulose. So less time and surface area are needed for digestion and absorption. | Meat contains no cellulose or is easier to digest ; Less time or area needed | Saying carnivores eat less food ; Saying they do not digest protein ; Giving no reason |  | Link gut length to the food's digestibility.
+EV: established | Ruminants rely on cellulase-producing microorganisms in the rumen to digest cellulose; carnivores have canines and carnassial teeth for gripping and shearing meat.
+T: Dentition | The number, type and arrangement of an animal's teeth
+T: Ruminant | A herbivore with a four-chambered stomach that digests cellulose using microorganisms
+T: Cellulase | An enzyme that breaks down cellulose
+T: Diastema | The gap between the front and cheek teeth of many herbivores
+T: Carnassial | A cheek tooth in carnivores that shears flesh like scissors
+Q: What does a ruminant use to digest cellulose? | Mutualistic microorganisms in the rumen that make cellulase.
+Q: What is the cud? | Food that a ruminant regurgitates to chew again.
+Q: What is the diastema? | The gap between the front teeth and cheek teeth in many herbivores.
+Q: What do carnassial teeth do? | They slide past each other to shear meat.
+Q: Why is a carnivore gut short? | Meat is rich in protein and easy to digest.
+SUM: Herbivores grind plant food with broad molars and sideways jaw movement; carnivores grip and shear with canines and carnassials.
+SUM: Ruminants use microorganisms with cellulase in a four-chambered stomach, and chew the cud.
+SUM: Carnivores have a short gut with a protease-rich stomach, and a skull shows diet.
+SRC: Eduqas, A level Biology specification, Component 2 section on digestive adaptations of herbivores and carnivores | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
+SRC: WJEC, A level Biology specification, section on digestive adaptations of herbivores and carnivores | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+SRC: OpenStax, Biology 2e, section 34.1 "Digestive Systems": herbivore, carnivore and ruminant digestion | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/34-1-digestive-systems
+
+## First aid for heart attack and cardiac arrest
+TIER: AI-checked
+S: Minutes matter when a heart stops working properly. This lesson describes the emergency treatment for a suspected heart attack and a cardiac arrest.
+LV: A level · Year 1 and 2
+O: Describe emergency treatment for a suspected heart attack
+O: Describe emergency treatment for cardiac arrest
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.2.1.11 @1,2
+H: Suspected heart attack @1
+P: In a **heart attack** blood flow to part of the heart is blocked. First aid: call **emergency services**, keep the person **sitting down** and calm, and give **aspirin** to chew if they are not allergic.
+DNEED: A casualty sitting down with an upright posture while aspirin is given and emergency services are called
+DNEED: Hand position and depth of chest compressions in CPR
+!: "Give a heart attack casualty a drink and let them walk." They should rest.
+M1@1: What drug is given to chew in a suspected heart attack? | Aspirin | Antibiotics | Insulin | Paracetamol | Aspirin reduces clotting, so it helps limit the blockage.
+SA1@1: Describe first aid for a heart attack. | Call emergency services. Keep the person sitting down. Give aspirin to chew. | Call emergency services ; Sit down ; Aspirin
+K: Heart attack: **call 999**, **rest**, **aspirin**.
+H: Cardiac arrest @2
+P: In **cardiac arrest** the heart stops pumping. Call emergency services, start **CPR** (chest compressions, with rescue breaths if trained), and use an **AED** (defibrillator) as soon as one is available.
+DNEED: A public defibrillator with pads placed on the chest
+!: "A defibrillator should only be used by doctors." Public AEDs give spoken instructions.
+M2@2: What device may restart a normal heart rhythm? | AED | Pacemaker | Stent | Ventilator | An AED, or defibrillator, shocks the heart to restore a rhythm.
+SA2@2: Describe first aid for cardiac arrest. | Call emergency services. Start CPR. Use a defibrillator. | Call ; CPR ; Defibrillator
+K: Cardiac arrest: **call 999**, **CPR**, **AED**.
+EXAM2#biology-u15-468-e1@1: State two first aid actions for a suspected heart attack. | 2 | Call emergency services. Give aspirin. | Call ; Aspirin | Give food |  | State means give the facts.
+EXAM2#biology-u15-468-e2@2: State two actions for a person in cardiac arrest. | 2 | Start CPR with chest compressions. Use a defibrillator. | Chest compressions ; Defibrillator | Give aspirin only |  | State means give the facts.
+EXAM3#biology-u15-468-e3@2: Explain why a defibrillator is used in cardiac arrest. | 3 | The heart is not beating properly. A shock is delivered. This can restore a normal rhythm. | Not beating properly ; Shock ; Restores rhythm | Saying it restarts breathing only |  | Explain means give reasons.
+EV: established | For a suspected heart attack call emergency services and give aspirin if not allergic; for cardiac arrest start CPR and use a defibrillator (NHS, Heart attack and Cardiac arrest).
+T: Heart attack | Blockage of blood flow to part of the heart muscle
+T: Cardiac arrest | The heart stops pumping effectively
+T: CPR | Chest compressions given to keep blood moving
+T: AED | A defibrillator that shocks the heart to restore a rhythm
+Q: What drug is given in a heart attack? | Aspirin.
+Q: What does CPR stand for? | Cardiopulmonary resuscitation.
+Q: What does an AED do? | Shocks the heart to restore its rhythm.
+SUM: Call emergency services first.
+SUM: Heart attack: rest and aspirin.
+SUM: Cardiac arrest: CPR and a defibrillator.
+SRC: OCR, A Level Biology B (Advancing Biology) (H022, H422) specification, section 2.2.1 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
+SRC: NHS, Heart attack | secondary | 2026-12-07 | https://www.nhs.uk/conditions/heart-attack/
+
+## Ruminant digestion and cellulose breakdown
+TIER: AI-checked
+S: Cattle and sheep can live on grass because of microorganisms in their gut. This lesson looks at the ruminant digestive system as an ecosystem, how microbes break down cellulose, and how ruminants fit into the human food chain.
+LV: A level · OCR B Advancing Biology
+O: Describe the structure of the ruminant digestive system and the microorganisms within it
+O: Explain how microorganisms break down cellulose and how the animal uses the products
+O: Discuss how ruminants fit into the human food chain
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.3.1.14 @1
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.3.1.31 @3
+PRE: Classifying viruses
+H: The ruminant gut as an ecosystem @1
+HOOK: A cow eats only grass, yet no cow makes an enzyme that digests cellulose. How does it grow?
+P: The first part of a ruminant's stomach is a large fermentation chamber that is home to a dense community of microorganisms.
+DNEED: A labelled diagram of the four-chambered ruminant stomach (rumen, reticulum, omasum, abomasum) with the oesophagus and small intestine, showing food moving through.
+- **Rumen**: a large, warm, oxygen-poor chamber holding bacteria, protozoa and fungi; it is an ecosystem in which the microorganisms and the animal both benefit.
+- **Reticulum, omasum, abomasum**: the reticulum and rumen pass food back as cud to be chewed again; the omasum absorbs water; the abomasum is the true stomach with acid and protease enzymes.
+- **Rechewing**: the animal regurgitates cud and chews it again, which breaks the plant material into smaller pieces and gives microbes a larger surface area.
+- **Mutualism**: the animal supplies food, warmth and a stable pH; the microorganisms supply the ability to digest cellulose.
+!: "Ruminants make their own cellulase." Almost no animals do; the cellulase comes from microorganisms in the rumen.
+M1@1: Which chamber of the ruminant stomach contains most of the cellulose-digesting microorganisms? | Rumen | Abomasum | Omasum | Small intestine | The rumen is the fermentation chamber that holds the microbial community.
+SA1@1: Explain why ruminants rechew their cud. | Chewing breaks the plant material into smaller pieces, giving the microorganisms a larger surface area to act on, so digestion of cellulose is faster. | Smaller pieces ; Larger surface area
+K: The **rumen** is an oxygen-poor **ecosystem** of microbes; the animal rechews **cud**, and the abomasum is the true stomach.
+H: Microbial breakdown of cellulose @2
+P: Microorganisms turn cellulose into products the ruminant can absorb and use.
+DNEED: A flow diagram of cellulose in the rumen being broken by cellulase to glucose, then fermented to volatile fatty acids and gases, with the fatty acids absorbed and the microbes later digested in the abomasum.
+- **Cellulase**: microbial enzymes break the beta-glycosidic bonds in cellulose to release glucose.
+- **Fermentation**: because the rumen has little oxygen, the microbes ferment the glucose, producing volatile fatty acids, carbon dioxide and methane.
+- **Absorption**: the fatty acids are absorbed through the rumen wall and used by the animal as its main energy source.
+- **Microbes as food**: microorganisms pass on into the abomasum and small intestine, where they are digested, providing the animal with protein.
+- **Gas release**: the carbon dioxide and methane are belched out; methane is a greenhouse gas.
+!: "The animal absorbs the glucose from cellulose." Most glucose is fermented by the microbes first, so the animal mainly absorbs fatty acids.
+M2@2: What are the main products of microbial fermentation in the rumen that the animal uses for energy? | Fatty acids | Starch | Lactose | Cellulose | Volatile fatty acids (fatty acids) are absorbed and used for energy.
+SA2@2: Explain how ruminants obtain protein from a diet of grass. | Microorganisms in the rumen use nitrogen to make their own protein and multiply; they then pass to the abomasum and small intestine, where they are digested, so the animal absorbs amino acids. | Microbes make protein ; Digested later
+K: Microbial **cellulase** frees glucose, which is **fermented** to **volatile fatty acids**; the animal absorbs these and digests the microbes for protein.
+H: Ruminants as human food @3
+P: Ruminants turn plant material that humans cannot digest into milk and meat.
+DNEED: A food chain diagram from grass to cattle to humans with an energy loss at each step, and a note on methane release.
+- **Role**: grazing animals convert cellulose-rich grass, which humans cannot digest, into protein-rich milk and meat, and they can use land that is not suitable for crops.
+- **Energy transfer**: only a small part of the energy in grass reaches humans, because much is lost in respiration, heat and waste at each step.
+- **Environmental cost**: ruminants release methane, a greenhouse gas, and need large areas of land.
+- **Balancing the issues**: they supply food from poor land, but the methane and land use must be weighed against that benefit.
+!: "Ruminants are inefficient only because they eat grass." Energy is lost at every trophic level; the added concern is methane from fermentation.
+M3@3: Which gas released by rumen microorganisms contributes to climate change? | Methane | Oxygen | Nitrogen | Hydrogen peroxide | Methane from fermentation is a greenhouse gas.
+SA3@3: Suggest one benefit and one problem of using ruminants as a food source. | Benefit: they turn grass that humans cannot digest into protein-rich food and can use poor land. Problem: they release methane, a greenhouse gas. | Valid benefit ; Methane problem
+K: Ruminants convert **cellulose** into milk and meat for humans but release **methane**.
+EXAM3#biology-u15-489-e13@1: Describe the structure and role of the rumen in a ruminant. | 3 | The rumen is a large chamber at the start of the stomach with little oxygen and a warm, stable pH. It contains microorganisms, namely bacteria, protozoa and fungi, that digest cellulose by fermentation. The animal gains energy and protein from the products. | Large chamber with little oxygen ; Contains microorganisms ; Digest cellulose and animal benefits | Saying the animal makes cellulase ; Confusing it with the abomasum |  | Describe means give features and roles. One mark each.
+EXAM4#biology-u15-489-e14@2: Explain how the digestion of cellulose by microorganisms provides a ruminant with energy and protein. | 4 | Microbial cellulase breaks cellulose into glucose. The microorganisms ferment the glucose, producing volatile fatty acids that the animal absorbs through the rumen wall and uses for energy. The microorganisms multiply and pass to the abomasum and small intestine, where they are digested. This gives the animal amino acids for protein. | Cellulase makes glucose ; Fermentation gives fatty acids ; Fatty acids absorbed for energy ; Microbes digested for protein | Saying the animal produces cellulase ; Saying glucose is the main absorbed product |  | Four linked points. One mark each.
+EXAM3#biology-u15-489-e15@3: Discuss how ruminants fit into the human food chain. | 3 | Ruminants turn cellulose in grass, which humans cannot digest, into milk and meat, and can use land unsuitable for crops. However, only a small proportion of energy is transferred along the food chain, and they release methane, which contributes to climate change. | Convert grass to food for humans ; Low energy transfer ; Methane release | One-sided answer ; Saying humans can digest cellulose |  | Discuss needs both sides. One mark each.
+EV: established | Ruminants rely on microorganisms in the rumen to digest cellulose, producing volatile fatty acids and methane.
+T: Ruminant | A grazing mammal with a multi-chambered stomach in which microorganisms digest cellulose
+T: Rumen | The first large stomach chamber where microorganisms ferment plant material
+T: Cellulase | An enzyme that breaks down cellulose into glucose
+T: Volatile fatty acid | A product of fermentation absorbed by a ruminant as its main energy source
+T: Cud | Partly digested food returned to the mouth to be chewed again
+Q: Which chamber is the fermentation chamber of a ruminant? | The rumen.
+Q: Where does the cellulase in a ruminant come from? | Microorganisms in the rumen.
+Q: What do ruminants absorb as their main energy source? | Volatile fatty acids.
+Q: Why do ruminants rechew cud? | To give a larger surface area for microbes.
+Q: Which greenhouse gas do ruminants release? | Methane.
+SUM: The rumen is an oxygen-poor ecosystem of microorganisms that digest cellulose for the ruminant.
+SUM: Microbial fermentation gives volatile fatty acids for energy, and digested microbes give protein.
+SUM: Ruminants make human food from grass but release methane.
+SRC: OCR, A Level Biology B (Advancing Biology) H022/H422 specification, module 4 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
+SRC: OCR, A Level Biology B (Advancing Biology) H022/H422 specification, section 4.3 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
+
 ## Key ideas: molecules, cells and organ systems
 TIER: AI-checked
 S: Biology covers an enormous range of living things, but a few big ideas run through all of it. This lesson pulls together two of them: the shape of a molecule decides what it can do, and living things are built from cells, organised into tissues, organs and systems, with structures adapted to do their jobs well.
@@ -8255,6 +8423,724 @@ SUM: Contamination, delay, dilution, timing, diet, drugs and menstruation can al
 SRC: Pearson BTEC Level 3 National in Applied Human Biology specification, Unit 7, urine analysis: key indicators, normal ranges and test methods | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
 SRC: OpenStax, Anatomy and Physiology 2e, section 25.2 "Physical Characteristics of Urine": colour, pH, specific gravity and urinalysis | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-physical-characteristics-of-urine
 
+## Perceived and actual health risks
+TIER: AI-checked
+S: Many people fear flying more than driving, and worry about rare food scares while eating a diet that quietly raises their chance of heart disease. This lesson explains how the risk a person feels can differ from the risk the data show, why diet and other lifestyle risks are often underestimated, and how to compare risks fairly.
+LV: A level · Pearson Biology A (9BN0)
+O: Distinguish perceived risk from actual risk, and say how actual risk is measured
+O: Explain why people underestimate some lifestyle risks and overestimate others
+O: Compare risks using absolute and relative figures, and judge how risk information is presented
+REQ: pearson-a-level-biology-a-9bn0:topic-1.15 @1,2,3
+REQ: pearson-a-level-biology-a-as-8bn0:topic-1.15 @1,2,3
+PRE: Risk factors and non-communicable diseases
+H: Perceived and actual risk @1
+HOOK: Which is more likely to kill you this year: a shark, or a diet high in salt and processed meat? Most people guess wrongly.
+P: The **actual risk** of a harmful event is worked out from data: how many people in a large group suffer it over a set time, for example cases per 100 000 people per year. The **perceived risk** is how likely and how serious a person *feels* it to be. The two often differ.
+P: A person can **underestimate** a risk, treating it as smaller than the data show, or **overestimate** it, treating it as larger. Both mistakes change behaviour: someone who underestimates the harm from a poor diet has little reason to change it, while someone who overestimates a rare danger may avoid a harmless activity or spend effort on the wrong problem.
+DNEED: Bar chart of annual deaths in the UK from smoking, poor diet, road accidents, shark attacks and flying, drawn to the same scale to show how actual risk differs from what people fear
+!: "Perceived risk is just ignorance." Even well-informed people misjudge risk, because feelings, habits and how a risk is described all shape judgement as well as facts.
+M1@1: What is meant by the actual risk of a disease? | The chance of getting it, from data on large groups | How worried people feel about getting it | The chance of getting it, as guessed by one doctor | How severe the symptoms of the disease are | Actual risk comes from data, such as cases per 100 000 people per year, not from how people feel.
+K: **Actual risk** is measured from **data** on large groups; **perceived risk** is how likely and serious a person **feels** a danger is. People may **underestimate** or **overestimate** risks.
+H: Why perceptions differ from the data @2
+P: Several things push people to **underestimate** the risks of diet and other lifestyle factors:
+- the harm is **slow and cumulative**: a high-fat diet or lack of exercise has no obvious effect on any one day, and disease appears years later;
+- the risk is **voluntary and familiar**: people feel in control of what they eat, and everyone around them eats the same way;
+- the risk is **probabilistic**: many people with a risk factor stay healthy, so a person can point to a relative who smoked and lived to ninety;
+- people tend to believe bad outcomes will happen to *other* people (**optimism bias**).
+P: Other risks are **overestimated**. Events that are **sudden, dramatic, rare or out of the person's control** feel more dangerous than their numbers justify. Heavy **media coverage** of a food scare or a rare infection makes it easy to recall, and risks that are easy to recall feel more likely. Unfamiliar or "unnatural" risks, such as additives, are often feared more than familiar ones with a far higher actual risk.
+P: Individuals also weigh **benefits** and costs: the pleasure and convenience of fast food, or the cost of healthier food, may outweigh a risk the person knows about. So the gap between perceived and actual risk is one reason public health campaigns on diet, smoking and exercise often struggle to change behaviour.
+DNEED: Flow diagram of how slow, familiar, voluntary risks lead to underestimating and how dramatic, rare, widely reported risks lead to overestimating
+!: "People who take a risk don't understand it." Some do understand and accept it, because they value the benefit more than the small increase in chance.
+M2@2: Which risk is a person most likely to underestimate? | Slow harm from years of a poor diet | A rare disease reported in the news every day | A sudden accident involving a crowded aircraft | A new additive described as unnatural | Slow, familiar, voluntary risks with delayed harm tend to be underestimated; dramatic, widely reported ones tend to be overestimated.
+SA2@2: Suggest why people may overestimate the risk from a rare disease that is widely reported in the news. | Frequent coverage makes examples easy to recall, so the disease seems more common than it is. Dramatic, unfamiliar risks also feel more serious. | Coverage makes it easy to recall ; Seems more common than data show
+K: Slow, familiar, **voluntary** risks such as diet are often **underestimated**; dramatic, rare, **uncontrollable** or heavily reported risks are often **overestimated**. **Optimism bias** and weighing **benefits** also matter.
+H: Comparing and communicating risk @3
+P: A risk can be described in two ways. The **absolute risk** is the actual chance of the outcome in a group, such as 2 cases per 1000 people. The **relative risk** compares two groups, for example how many times more likely the outcome is in people with a risk factor than in people without it. A headline that says a food "doubles your risk" sounds frightening, but if the absolute risk rises from 1 in 10 000 to 2 in 10 000 the change is tiny.
+X: In a study, 3 in 1000 non-smokers and 12 in 1000 smokers develop a disease. Give the relative risk for smokers and the increase in absolute risk.
+> Relative risk = 12 ÷ 3 = 4, so smokers are 4 times as likely to get it.
+> Absolute increase = 12 − 3 = 9 extra cases per 1000 people.
+P: When judging a claim about risk, ask: was the sample large and chosen at random? Were other factors controlled? Is the figure absolute or relative? Who paid for the study, and could they gain from the result? Clear, balanced information helps people judge risks more accurately.
+DNEED: Two grids of 10 000 people, one with 1 shaded person and one with 2 shaded people, showing a doubled relative risk but a tiny absolute risk
+!: "A large relative risk always means a large danger." If the absolute risk to begin with is very small, even a large relative increase may add few real cases.
+M3@3: A report says a food additive increases the risk of a disease by 50%. What extra information is most useful for judging the danger? | The risk of the disease without the additive | The colour of the additive packaging used | The name of the newspaper that printed it | The price of the food in the shops | A 50% rise from a very low starting risk may be tiny, so the absolute risk is needed.
+K: **Absolute risk** is the actual chance in a group; **relative risk** compares groups. Always ask for the **absolute** figure, the **sample**, and whether other factors were **controlled**.
+EXAM4#biology-u15-438-e1@2: Explain why people may underestimate the risks of a diet high in saturated fat but overestimate the risk of a rare food scare. | 4 | The harm from a high-fat diet is slow and builds up over many years, so nothing obvious happens at the time. The risk is familiar and voluntary, so people feel in control, and many people with the same diet stay healthy, so the risk is underestimated. A food scare is dramatic and widely reported, so examples are easy to recall and it seems more likely than it is. It is also outside the person's control, which makes it feel worse. | Harm from diet is slow or cumulative ; Familiar or voluntary risk, so people feel in control ; Media coverage makes the scare easy to recall ; Rare or uncontrollable events feel more dangerous | Saying people are simply stupid ; Saying the diet risk is zero ; Giving only one of the two risks |  | Give a reason for each direction of error.
+EXAM3#biology-u15-438-e2@3: Explain what extra information you would need to judge a news article's claim that a certain food "doubles the risk" of a disease. | 3 | I would need the absolute risk of the disease in people who do not eat the food, because doubling a very small risk adds few cases. I would need to know whether the sample was large and random. I would also need to know whether other factors, such as smoking or age, were controlled. | Absolute risk without the food ; Whether the sample was large and random ; Other factors controlled | Saying a doubled risk is always serious ; Saying only the relative figure matters ; Naming no specific information |  | Name the missing figure, then the quality of the study.
+EXAM3#biology-u15-438-e3@2: Describe the difference between perceived risk and actual risk, and give one way a person's perceived risk could affect their health. | 3 | Actual risk is the chance of harm worked out from data on large groups, while perceived risk is how likely and serious a person feels the harm to be. This affects their behaviour: if someone underestimates the risk of a poor diet, they may not change it, so their chance of disease stays higher. | Actual risk comes from data ; Perceived risk is a personal judgement of how likely or serious ; This affects their behaviour | Saying the two are always the same ; Defining risk as a certainty ; Giving no effect on health |  | Define both terms, then link perception to behaviour.
+EV: established | People tend to underestimate slow, familiar, voluntary risks and overestimate dramatic, rare or uncontrollable ones, and media coverage influences how likely a risk feels.
+EV: established | Relative risk and absolute risk describe the same data differently; a large relative increase from a small starting risk can mean few extra cases.
+T: Actual risk | The chance of harm worked out from data on large groups
+T: Perceived risk | How likely and how serious a person feels a danger to be
+T: Absolute risk | The actual chance of an outcome in a group, such as cases per 1000 people
+T: Relative risk | How many times more likely an outcome is in one group than in another
+T: Optimism bias | The belief that bad outcomes are more likely to happen to other people
+Q: What is actual risk? | The chance of harm worked out from data on large groups.
+Q: What is perceived risk? | How likely and how serious a person feels a danger to be.
+Q: Why is the risk from diet often underestimated? | The harm is slow, familiar and voluntary, and many people with the risk factor stay healthy.
+Q: Why are rare, dramatic risks often overestimated? | They are easy to recall from media coverage and feel out of a person's control.
+Q: Why do you need the absolute risk as well as the relative risk? | A big relative rise from a tiny starting risk can add very few cases.
+SUM: Actual risk comes from data on large groups; perceived risk is how a person feels about it.
+SUM: Slow, familiar, voluntary risks such as diet are underestimated; dramatic or unfamiliar ones are overestimated.
+SUM: Compare risks using absolute and relative figures and check the quality of the study.
+SRC: Pearson, GCE A Level Biology A (9BN0) specification, Topic 1 section 1.15 on perceived and actual risks | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930885-gce2015-a-bioa-spec.pdf
+SRC: Pearson, GCE AS Level Biology A (8BN0) specification, Topic 1 section 1.15 on perceived and actual risks | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930908_GCE2015_AS_BioA_spec.pdf
+
+## Public health initiatives and lifestyle-related disease
+TIER: AI-checked
+S: Smoking is banned in pubs, sugary drinks carry a levy, and adults over 40 are invited for a health check. These are public health initiatives: organised action to prevent disease across a whole population. This lesson looks at how such initiatives tackle lifestyle-related conditions and how to judge whether they work.
+LV: Level 3 · BTEC National Applied Human Biology
+O: Describe the aims and main types of public health initiative
+O: Explain initiatives aimed at cardiovascular and respiratory disease, obesity, smoking, alcohol and substance misuse, and the ageing population
+O: Explain initiatives aimed at sexually transmitted infections, and evaluate how well initiatives work
+REQ: pearson-btec-national-applied-human-biology-2:unit-3.15 @1,2,3
+PRE: Risk factors and non-communicable diseases
+H: Aims and types of initiative @1
+HOOK: A cigarette packet now carries a photograph of diseased lungs. Why would a government choose to do that?
+P: A **public health initiative** is an organised action, usually led by government, the NHS or a charity, to improve the health of a population rather than treat one patient. Most aim to **prevent** disease, by changing behaviour or the environment, or to find disease **early**, when treatment works best. The main types are:
+- **education and campaigns**, such as health warnings and advertising;
+- **laws and taxes**, such as bans on smoking in enclosed public places or a levy on sugary drinks;
+- **screening and checks**, which look for early signs of disease in people who feel well;
+- **vaccination** and **services** such as stop-smoking clinics and sexual health clinics.
+DNEED: Diagram of a population pyramid-style box showing prevention across a whole population versus treatment of one patient, with campaigns, laws, screening and vaccination labelled
+!: "Public health is about treating sick people." It is mostly about preventing illness in large groups, and finding it early.
+M1@1: Which is an example of a public health initiative? | A smoking ban in enclosed public places | Surgery carried out on one single patient | A prescription of antibiotics for an infection | A hospital bed for one patient overnight | A law that changes behaviour across a whole population is a public health initiative.
+K: **Public health initiatives** act on whole **populations** to **prevent** disease or find it **early**: **campaigns**, **laws and taxes**, **screening**, **vaccination** and **services**.
+H: Cardiovascular, respiratory and lifestyle initiatives @2
+P: Examples of initiatives in the UK include:
+- **Cardiovascular disease:** the **NHS Health Check** invites adults aged 40 to 74 for a check of blood pressure, cholesterol and risk of heart disease and diabetes, with advice on diet and exercise; "5 A Day" campaigns encourage fruit and vegetables, and food labelling helps people choose less salt, fat and sugar.
+- **Respiratory disease and smoking:** bans on smoking in enclosed public places, graphic health warnings, plain packaging, taxes on tobacco, and **stop-smoking services** with nicotine replacement all lower the number of smokers and so the rates of lung cancer, bronchitis and emphysema.
+- **Obesity:** a levy on sugary drinks, calorie information on menus, school food standards and campaigns encouraging exercise aim to reduce energy intake or raise energy use.
+- **Alcohol and substance misuse:** age limits, tax and licensing laws, drink-driving limits, advice and treatment services, and campaigns on the risks of drugs.
+- **Ageing population:** more older people means more long-term conditions. Initiatives include **flu vaccination** and screening programmes for older adults, falls-prevention and exercise schemes, and support to keep people active and independent at home.
+P: Initiatives work at different levels: a national law reaches everyone, while a local scheme such as a walking group reaches a smaller group but can be matched to its needs.
+DNEED: Table-style diagram matching initiatives (smoking ban, NHS Health Check, sugar levy, licensing laws, flu vaccination) to the condition each targets
+!: "A ban or tax removes the risk completely." These measures lower the number of people exposed or the amount used, but rates fall gradually and only if people comply.
+M2@2: Which initiative mainly targets obesity? | A levy on sugary drinks | A ban on smoking in pubs | Flu vaccination for older adults | A drink-driving limit | The levy aims to cut sugar intake, so it targets obesity.
+MATCH2@2: Match each initiative to the condition it mainly targets. | Smoking ban in public places = Respiratory disease ; NHS Health Check = Cardiovascular disease ; Drink-driving limit = Alcohol misuse ; Flu vaccination for over 65s = Ageing population | Each initiative changes the risk factor for one condition.
+K: Initiatives include the **NHS Health Check** (cardiovascular), **smoking bans** and stop-smoking services (respiratory), a **sugar levy** (obesity), **licensing** and limits (alcohol), and **vaccination** and falls prevention (**ageing population**).
+H: Sexually transmitted infections and evaluating initiatives @3
+P: **Sexually transmitted infections (STIs)**, such as chlamydia, gonorrhoea, HIV and human papillomavirus (HPV), are spread through sexual contact. Initiatives include:
+- **education** in schools and campaigns on safer sex and the use of **condoms**, which reduce the spread of most STIs;
+- **screening**, such as the National Chlamydia Screening Programme offered to young adults, because many infections cause no symptoms;
+- **free, confidential sexual health clinics**, with testing, treatment and contact tracing so that partners can be treated;
+- **vaccination**, such as the HPV vaccine given to young people, which prevents infection with the viruses that cause most cervical cancers.
+P: To **evaluate** an initiative, compare health data before and after it, for example the number of smokers or of new cases, and ask: how many people did it **reach**? Did behaviour or disease rates really change, and could something else explain it? What did it **cost** compared with the cases prevented? Are there effects on **equality**, such as people who cannot afford healthy food?
+DNEED: Flow diagram of STI control: education and condoms, screening, clinic testing and treatment, contact tracing, and HPV vaccination, with arrows showing where each breaks the spread
+!: "If rates fall after a campaign, the campaign must have caused it." Other changes may have happened at the same time, so evidence from a control group or many years of data is stronger.
+M3@3: Why is screening for chlamydia offered to people who have no symptoms? | Many infections have no symptoms but still spread | Chlamydia always causes severe obvious symptoms | Screening cures the infection by itself | The vaccine only works if people are tested first | Finding symptom-free infections early allows treatment and stops spread.
+SA2@3: Explain why the HPV vaccine is offered to young people. | It prevents infection with the viruses that cause most cervical cancers, and it works best before a person is exposed through sexual contact. | Prevents infection with the viruses ; Given before exposure
+K: STI initiatives: **education**, **condoms**, **screening**, **sexual health clinics** with **contact tracing**, and the **HPV vaccine**. **Evaluate** by **reach**, change in **disease rates**, **cost** and other possible causes.
+EXAM4#biology-u15-439-e1@2: Describe how public health initiatives have been used to reduce the number of people who smoke and the harm smoking causes. | 4 | Laws ban smoking in enclosed public places, which lowers exposure to smoke and makes smoking less normal. Tobacco is taxed and sold in plain packaging with graphic health warnings, which discourage people from starting. Stop-smoking services offer advice and nicotine replacement to help people quit. Fewer smokers should mean fewer cases of lung cancer, bronchitis and heart disease. | Ban on smoking in public places ; Tax, plain packaging or graphic warnings ; Stop-smoking services or nicotine replacement ; Link to lower rates of lung and heart disease | Saying smoking is banned everywhere ; Saying campaigns remove all risk ; Naming initiatives with no effect |  | Name at least three measures and link them to disease.
+EXAM3#biology-u15-439-e2@3: Explain why screening and vaccination are both used in the control of sexually transmitted infections. | 3 | Many STIs cause no symptoms, so screening finds infected people who could pass the infection on, and they can be treated and their partners traced. Vaccination, such as the HPV vaccine, prevents infection in the first place, so fewer people become infected. Together they lower the spread and the harm caused. | Screening finds symptom-free infections ; They can be treated and their partners traced ; Vaccination prevents infection | Saying a vaccine treats existing infection ; Saying all STIs have a vaccine ; Mentioning only condoms |  | Say what each measure does that the other does not.
+EXAM3#biology-u15-439-e3@3: Describe three pieces of evidence you could use to evaluate whether a scheme to cut obesity in a town worked. | 3 | I could compare the number of people with obesity, or their average BMI, before and after the scheme. I could find out how many people took part, to see how far it reached. I could compare the cost of the scheme with the savings from fewer cases of related disease, and check whether other changes might explain the result. | Rates or BMI before and after ; Number of people reached ; Compare the cost of the scheme with the savings | Saying it worked if people liked it ; Giving no data ; Using one person's story |  | Use data that could be measured, not opinions.
+EV: established | Public health measures on smoking include bans in enclosed public places, taxes, warnings and stop-smoking services; the HPV vaccine is offered to young people to prevent cervical cancer.
+T: Public health initiative | An organised action to improve the health of a whole population
+T: Screening | Testing people who feel well for early signs of disease or infection
+T: Contact tracing | Finding and treating the partners of a person with an infection
+T: Levy | A tax placed on a product, such as sugary drinks
+Q: What is a public health initiative? | An organised action to improve the health of a population, usually by preventing disease.
+Q: Name two types of initiative. | Campaigns, laws and taxes, screening, vaccination or services.
+Q: What does the NHS Health Check look for? | Risk of heart disease, such as blood pressure and cholesterol.
+Q: Why is screening used for chlamydia? | Many infections cause no symptoms but can still be passed on.
+Q: How can you evaluate an initiative? | Compare disease rates before and after, and consider reach, cost and other causes.
+SUM: Public health initiatives work on whole populations to prevent disease or find it early.
+SUM: Different measures target heart disease, lung disease, obesity, alcohol and an ageing population.
+SUM: STI initiatives use education, condoms, screening, clinics and vaccination, and all initiatives should be evaluated.
+SRC: Pearson, BTEC National Applied Human Biology specification, Unit 3 section on health and lifestyle initiatives | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: NHS, "NHS Health Check": adults aged 40 to 74 are invited for a check of heart and circulation health | guidance | 2026-12-08 | https://www.nhs.uk/conditions/nhs-health-check/
+
+## Automated titration
+TIER: AI-checked
+S: Measuring how much of a biological molecule is in a sample is often done by titration. A person can do it with a burette and a colour change, but a machine can do it faster and more consistently. This lesson explains how an autotitrator works and compares it with other ways of finding concentration, including their sensitivity.
+LV: Level 3 · Cambridge Advanced National
+O: Describe how a manual titration finds the concentration of a biological molecule
+O: Explain how an autotitrator finds the end point and why this is an advantage
+O: Compare autotitrators with other methods of finding concentration, including sensitivity
+REQ: ocr-cambridge-advanced-national-human-biology-h049:3.5.1.7 @2,3
+H: Titration by hand @1
+HOOK: Vitamin C in a drink can be measured by adding a blue dye drop by drop until it just turns colourless. How sure can you be of the exact drop?
+P: In a **titration**, a solution of known concentration is added from a **burette** to a measured volume of the sample until the reaction is complete. This point is the **end point**. The volume added is used to calculate the concentration of the biological molecule.
+DNEED: A burette above a conical flask with a colour change at the end point, labelled sample, titrant and end point.
+P: By hand, the end point is judged by eye, for example when the blue dye **DCPIP** turns colourless as it is reduced by **vitamin C**. This depends on the person's judgement, and the colour change is hard to see in cloudy or coloured samples such as fruit juices.
+M1@1: What is the end point of a titration? | The point at which the reaction is just complete | The point at which the burette is empty | The first drop added | The point at which the sample is diluted | The end point marks the volume of titrant that exactly completes the reaction.
+K: **Titration** finds a concentration from the **volume** needed to reach the **end point**; by hand the end point is judged by eye.
+H: How an autotitrator works @2
+P: An **autotitrator** is a machine that adds the titrant from a burette automatically and monitors the reaction with an **electrode** (such as a pH electrode), not a human eye. As the titrant is added in small steps, the electrode records a **titration curve**. Software finds the steepest point of the curve, which is the end point, and calculates the concentration.
+DNEED: An autotitrator: a burette feeding a sample beaker with a pH electrode and stirrer linked to a computer, beside the titration curve with its steepest point marked as the end point.
+- **Advantages**: results are more **precise** and **reproducible** because there is no judging of a colour; coloured or cloudy samples can be used; many samples can be run in a row; the volume is recorded automatically.
+- **Disadvantages**: the machine is **expensive**; the electrode must be **calibrated** and looked after; the sample must suit the electrode and the reaction used.
+!: "An autotitrator is more accurate because it is a machine, whatever the sample." It removes the human judgement error, but poor calibration or an unsuitable reaction will still give wrong answers.
+M2@2: Why does an autotitrator give more reproducible results than a hand titration? | It finds the end point from electrode readings | It uses a more concentrated titrant solution | It does not need any calibration at all | It always uses much less of the sample | The end point is found from the titration curve, so it does not depend on human judgement.
+SA1@2: State one disadvantage of an autotitrator. | It is expensive and needs the electrode to be calibrated and maintained. | Expensive ; Needs calibration or maintenance
+K: An **autotitrator** adds titrant automatically and finds the **end point** from an **electrode**: more **precise** and **reproducible**, but **costly** and needs **calibration**.
+H: Comparing methods and sensitivity @3
+P: **Sensitivity** is how small a change in concentration a method can detect. Other methods can be used to find the concentration of biological molecules:
+DNEED: A comparison chart of colorimetry, biosensor and Benedict's test showing a sensitivity scale from low to high.
+- **Colorimetry** measures how much light a coloured solution absorbs, which is compared with a calibration curve. It can detect low concentrations and is quick, but the sample must be clear and the reagents must give a colour.
+- **Biosensors** use an enzyme on an electrode to give a signal for one molecule, such as glucose. They are fast, specific and small, but they are costly to produce and work only for one molecule.
+- **Benedict's test** only gives a rough, **semi-quantitative** estimate from the colour, so it is not very sensitive.
+P: The best method depends on the sample, the concentration expected, the sensitivity needed, the cost and how many samples there are.
+M1@3: Which method gives only a rough estimate of concentration? | Benedict's test by colour comparison | Colorimetry with a calibration curve | An autotitrator | A biosensor | Comparing a colour by eye is semi-quantitative and has low sensitivity.
+MS2@3: Which are advantages of a biosensor? | It is quick ; It responds to one particular molecule | It needs no electrode ; It works for every molecule | A biosensor uses an enzyme that matches one molecule, so it is quick and specific.
+K: **Sensitivity** is the smallest change detected; compare **colorimetry**, **biosensors** and **autotitration** on sensitivity, speed, cost and the sample.
+EXAM3#biology-u15-448-e1@2: Explain how an autotitrator finds the end point and why this is an advantage over judging a colour change. | 3 | The titrant is added in small steps and an electrode records the changes in the solution. Software finds the steepest part of the titration curve as the end point. This removes human judgement, so results are more reproducible and it works for coloured samples. | Electrode records changes as titrant is added ; End point found from the titration curve by software ; → No human judgement, so more reproducible or suitable for coloured samples | Saying a person watches for the colour ; Saying it needs no calibration |  | Explain means give the reason. One mark each.
+EXAM2#biology-u15-448-e2@2: State two disadvantages of using an autotitrator. | 2 | It is expensive. The electrode must be calibrated and maintained. | Expensive ; Needs calibrating or maintaining | Saying it is less accurate than a person |  | State means give a short answer. One mark each.
+EXAM3#biology-u15-448-e3@3: Compare the sensitivity and use of colorimetry with Benedict's test for finding the concentration of a sugar. | 3 | Colorimetry measures absorbance, so it can detect small changes and give a numerical value from a calibration curve. Benedict's test gives only a rough estimate from colour, so it is less sensitive. Colorimetry needs a clear sample and a colorimeter. | Colorimetry gives numerical results from a calibration curve ; Benedict's test only gives a rough estimate from colour ; → Colorimetry is more sensitive | Saying Benedict's test is more precise |  | Compare means give similarities or differences. One mark each.
+EV: established | Autotitrators detect the end point of a titration with an electrode and software, and can give more precise and reproducible results than a visual end point, at higher cost.
+T: Titration | Adding a solution of known concentration to a sample until the reaction is just complete
+T: End point | The point at which the reaction in a titration is complete
+T: Autotitrator | A machine that carries out a titration automatically and finds the end point with an electrode
+T: Sensitivity | The smallest change in concentration that a method can detect
+T: Calibration | Checking a measuring device against known values
+Q: What is the end point of a titration? | The point at which the reaction is just complete.
+Q: What does an autotitrator use to find the end point? | An electrode and software, not the human eye.
+Q: State one advantage of an autotitrator. | More precise and reproducible results.
+Q: State one disadvantage of an autotitrator. | It is expensive and needs calibrating.
+Q: What is sensitivity? | The smallest change in concentration a method can detect.
+SUM: A titration finds a concentration from the volume needed to reach the end point.
+SUM: An autotitrator adds titrant automatically and finds the end point from electrode readings.
+SUM: It is more precise and reproducible, but costly and needs calibration.
+SUM: Methods are compared on sensitivity, speed, cost and the type of sample.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, unit 3 section 3.5.1 (measuring biological molecules) | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: OpenStax, Chemistry 2e, section 4.5 "Quantitative chemical analysis" | secondary | 2026-12-08 | https://openstax.org/books/chemistry-2e/pages/4-5-quantitative-chemical-analysis
+
+## Bones and the skeleton
+TIER: AI-checked
+S: Your skeleton does far more than hold you up. This lesson describes the types of bone, the structure of a long bone and the functions of the skeletal system.
+LV: Level 3 · BTEC National
+O: Describe the types of bone and the structure of a typical long bone
+O: Describe the functions of the skeletal system
+REQ: pearson-btec-national-applied-human-biology-2:unit-4.19 @1
+REQ: pearson-btec-national-applied-human-biology-2:unit-4.20 @2
+PRE: Epithelial tissue, basement membrane and muscle tissue
+H: Types of bone and structure of a long bone @1
+HOOK: The smallest bones in the body are in the ear, and the longest is the thigh bone, yet both are built from the same living tissue.
+P: Bones are grouped by shape: **long bones** (femur, humerus), **short bones** (carpals), **flat bones** (skull, ribs), **irregular bones** (vertebrae) and **sesamoid bones** (the patella, which sits within a tendon).
+P: A typical **long bone** has:
+- a shaft, the **diaphysis**, of dense **compact bone** around a hollow **medullary cavity** holding **bone marrow**;
+- two ends, the **epiphyses**, filled with light **spongy bone**;
+- a covering of **articular cartilage** at the joint ends to reduce friction;
+- an outer layer, the **periosteum**, that supplies blood and nerves.
+M1@1: Which part of a long bone covers its ends to reduce friction at joints? | Articular cartilage | Periosteum | Medullary cavity | Compact bone | Articular cartilage forms a smooth surface where bones meet.
+K: Bones are **long**, **short**, **flat**, **irregular** or **sesamoid**; a long bone has a **diaphysis**, **epiphyses**, **compact** and **spongy** bone, **marrow** and **articular cartilage**.
+H: Functions of the skeleton @2
+P: The **skeletal system** has five main functions.
+- **Protection** of organs, for example the skull around the brain and the ribs around the heart and lungs.
+- **Support** for the body and its soft tissues.
+- **Movement**: bones act as levers and give **attachment** for skeletal muscle.
+- **Blood cell production** in the red bone marrow.
+- **Storage of minerals** such as calcium and phosphate.
+M1@2: Where are blood cells produced? | Red bone marrow | Articular cartilage | Periosteum | Compact bone | Red marrow in bones is the site of blood cell production.
+SA3@2: Describe the functions of the skeletal system. | The skeleton protects organs such as the brain. It supports the body. Bones give attachment to muscles for movement. Red marrow makes blood cells and bone stores minerals. | Protects organs such as the brain ; Supports the body ; Gives attachment to muscles for movement
+K: The skeleton gives **protection**, **support**, **movement**, **blood cell production** and **mineral storage**.
+EXAM2#biology-u15-455-e1@1: Name two parts of a long bone and state the function of the articular cartilage. | 2 | The diaphysis and the epiphysis. The articular cartilage reduces friction at the joint. | The diaphysis and the epiphysis ; The articular cartilage reduces friction at the joint | Naming the same part twice |  | Accept periosteum or medullary cavity as a named part.
+EXAM2#biology-u15-455-e2@2: State two functions of the skeleton. | 2 | Protection of organs. Production of blood cells in red marrow. | Protection of organs ; Production of blood cells in red marrow | Saying it makes hormones |  | Accept support, movement or mineral storage as alternatives.
+EXAM3#biology-u15-455-e3@2: Explain how the skeleton helps the body to move. | 3 | Skeletal muscles attach to bones by tendons. When muscles contract they pull on the bones. The bones act as levers at the joints. | Skeletal muscles attach to bones ; Contraction pulls on the bones ; The bones act as levers at the joints | Saying bones contract |  | Accept ligaments only if they are linked to joints.
+EV: established | Long bones have compact and spongy bone, a marrow cavity and cartilage at the ends, and red bone marrow produces blood cells.
+T: Long bone | A bone that is longer than it is wide, such as the femur
+T: Sesamoid bone | A bone that develops within a tendon, such as the patella
+T: Articular cartilage | Smooth cartilage covering the ends of bones at a joint
+T: Bone marrow | Tissue inside bones that makes blood cells
+Q: Which type of bone is the patella? | A sesamoid bone.
+Q: Where is spongy bone found in a long bone? | In the ends, the epiphyses.
+Q: Name three functions of the skeleton. | Protection, support and movement.
+SUM: Bones are long, short, flat, irregular or sesamoid.
+SUM: A long bone has a compact shaft, spongy ends, marrow and articular cartilage.
+SUM: The skeleton protects, supports, helps movement, makes blood cells and stores minerals.
+SRC: Pearson, BTEC National in Applied Human Biology specification, unit 4 "Skeletal system" | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: OpenStax, Anatomy and Physiology 2e, section 6.3 "Bone Structure" | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure
+DNEED: A labelled long bone in section showing diaphysis, epiphysis, compact bone, spongy bone, medullary cavity and articular cartilage
+DNEED: A set of five bone shapes labelled long, short, flat, irregular and sesamoid with an example of each
+DNEED: An outline skeleton showing where protection, support and blood cell production occur
+
+## Measuring peak expiratory flow
+TIER: AI-checked
+S: A person with asthma may feel fine one hour and struggle to breathe the next. A peak flow meter gives a number that shows how open the airways are. This lesson explains how the measurement is made and how readings are used.
+LV: Level 3 · Cambridge Advanced National Human Biology
+O: Describe how peak expiratory flow is measured
+O: Interpret peak flow readings
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.10 @1,2
+H: Taking a measurement @1
+P: **Peak expiratory flow** (PEF) is the **fastest rate** at which a person can breathe out. It is measured in **dm³ per minute** with a **peak flow meter**:
+- The person stands, takes a **deep breath in**, seals their lips round the mouthpiece, and blows out as **hard and fast** as possible.
+- The pointer on the meter shows the value.
+- Three readings are taken and the **highest** is recorded.
+DNEED: A person using a peak flow meter, showing deep breath in then a hard fast blow out
+DNEED: A peak flow meter with a pointer on a scale in dm3 per minute
+!: "Peak flow is the volume of air in the lungs." It is the maximum rate of breathing out, not a volume.
+M1@1: Which reading is recorded for peak flow? | The highest of three | The lowest of three | The first one | The average of ten | The best of three attempts is recorded, because it shows the true maximum.
+SA1@1: Describe how peak expiratory flow is measured. | The person breathes in deeply, then blows into the meter as hard and fast as possible. The pointer shows the reading. Three readings are taken and the highest is used. | Deep breath in ; Blow out hard and fast ; Highest of three readings
+K: **Peak flow** meter: deep breath in, blow out **hard and fast**; the **highest of three** readings is recorded, in **dm³ per minute**.
+H: Interpreting readings @2
+P: A reading is compared with the **predicted value** for the person's **age, height and sex**, and with their **own best** reading:
+- A **low reading** shows narrowed airways, as in an **asthma** attack.
+- Readings taken **regularly** show whether treatment is working or whether the condition is getting worse.
+DNEED: A chart of daily peak flow readings with the predicted value, showing a fall during an asthma attack
+!: "A single low reading proves a diagnosis." It shows airway narrowing, but trends over time and other tests are needed.
+M2@2: What does a lower than usual peak flow suggest? | Narrowed airways | Wider airways | Stronger lungs | Faster heartbeat | Air cannot leave as fast, so the airways must be narrower.
+SA2@2: Explain how peak flow readings are used. | Readings are compared with predicted values for age, height and sex. A low reading shows narrowed airways. Regular readings show whether the condition is changing. | Compared with predicted values ; Low shows narrowed airways ; Regular readings show changes
+K: Compare **PEF** with the **predicted value** (age, height, sex). A **low** value means **narrowed airways**; **regular readings** show the trend.
+EXAM3#biology-u15-461-e1@1: Describe how a peak flow reading is taken. | 3 | Take a deep breath in. Blow out as hard and fast as possible into the meter. Repeat and record the highest reading. | Deep breath in ; Blow out hard and fast ; Highest reading recorded | Saying the person breathes in through the meter |  | Describe means give the steps. One mark for each step.
+EXAM2#biology-u15-461-e2@2: Explain what a fall in a person's peak flow readings may show. | 2 | The airways are narrowing. The condition, such as asthma, may be getting worse. | Airways narrowing ; Condition getting worse | Saying the lungs have grown |  | Explain means give reasons. One mark for each point.
+EXAM2#biology-u15-461-e3@2: Suggest why peak flow is compared with a predicted value. | 2 | Normal values depend on age, height and sex. This allows judgement for the person. | Values depend on age, height and sex ; Allows judgement for the person | Saying everyone has the same value |  | Suggest means apply your knowledge. One mark for each point.
+EV: established | Peak expiratory flow is the maximum speed of expiration, measured with a peak flow meter, and low or falling values indicate airway obstruction, as in asthma (NHS, Peak flow test).
+T: Peak expiratory flow | The fastest rate at which a person can breathe out
+T: Peak flow meter | A device that measures the maximum rate of breathing out
+T: Predicted value | The expected peak flow for a person of a given age, height and sex
+Q: What does peak expiratory flow measure? | The fastest rate of breathing out.
+Q: Which of three readings is recorded? | The highest.
+Q: What does a low reading suggest? | Narrowed airways.
+SUM: Peak flow is the maximum rate of breathing out.
+SUM: The highest of three readings is recorded.
+SUM: Low or falling readings suggest narrowing airways.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 4.1 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: NHS, Asthma | secondary | 2026-12-07 | https://www.nhs.uk/conditions/asthma/
+
+## Disorders affecting posture
+TIER: AI-checked
+S: A healthy spine curves gently, but some conditions bend it too far or in the wrong direction. This lesson names common posture disorders, what causes them and how they are treated.
+LV: A level · Year 1 and 2
+O: Describe disorders that affect posture and their causes
+O: Describe how posture disorders are treated
+REQ: eduqas-a-level-biology:section-b.488 @1,2
+REQ: wjec-a-level-biology:section-b.504 @1,2
+H: Disorders and causes @1
+P: Three posture disorders affect the **spine**:
+- **Scoliosis**: a sideways curve, often with a cause that is unknown, or from uneven growth or muscle weakness.
+- **Kyphosis**: an exaggerated outward curve of the upper back, caused by poor posture, weakened bones or disease.
+- **Lordosis**: an exaggerated inward curve of the lower back, linked to obesity, pregnancy or weak muscles.
+DNEED: A side view of the spine showing normal curves, kyphosis and lordosis
+DNEED: A back view of the spine showing scoliosis as a sideways curve
+!: "Posture disorders only affect old people." Scoliosis often appears in adolescence.
+M1@1: Which disorder is a sideways curve of the spine? | Scoliosis | Kyphosis | Lordosis | Osteoporosis | Scoliosis is the name for a lateral, sideways curvature of the spine.
+SA1@1: Describe two disorders that affect posture. | Scoliosis is a sideways curve of the spine. Kyphosis is an exaggerated outward curve of the upper back. | Scoliosis sideways curve ; Kyphosis outward curve of upper back
+K: **Scoliosis**: sideways curve. **Kyphosis**: exaggerated outward upper-back curve. **Lordosis**: exaggerated inward lower-back curve.
+H: Treatment @2
+P: Mild cases may need only **monitoring** and **exercise** or **physiotherapy**. A **brace** can stop a curve getting worse while the person grows. Severe curves may be treated by **surgery** that fuses vertebrae. Pain is eased with **painkillers**.
+DNEED: A spinal brace worn on the torso to hold a curved spine
+!: "A brace cures a posture disorder." It limits progress; it does not reverse a curve.
+M2@2: Which treatment may be used for a severe spinal curve? | Surgery | Antibiotics | Vaccination | Rehydration | Surgery can straighten and fuse vertebrae.
+SA2@2: Describe how posture disorders are treated. | Mild cases are treated with exercise or physiotherapy. A brace may limit the curve. Severe cases may need surgery. | Exercise or physiotherapy ; Brace ; Surgery
+K: Treatment: **physiotherapy**, **brace**, **surgery** for severe curves, plus pain relief.
+EXAM2#biology-u15-464-e1@1: Name two disorders that affect posture. | 2 | Scoliosis. Kyphosis (or lordosis). | Scoliosis ; Kyphosis or lordosis | Saying osteoporosis |  | Name means give the term. One mark for each.
+EXAM3#biology-u15-464-e2@1: Describe the difference between kyphosis and lordosis. | 3 | Kyphosis is an exaggerated outward curve. It affects the upper back. Lordosis is an exaggerated inward curve of the lower back. | Kyphosis outward curve ; Upper back ; Lordosis inward curve of lower back | Saying both are sideways curves |  | Describe the difference means say how they differ. One mark per point.
+EXAM2#biology-u15-464-e3@2: Describe two treatments for scoliosis. | 2 | Physiotherapy or exercise. Brace or surgery. | Physiotherapy ; Brace or surgery | Saying antibiotics |  | Describe means give details. One mark for each.
+EV: established | Scoliosis is a sideways curvature of the spine, kyphosis an exaggerated forward rounding of the upper back and lordosis an exaggerated inward curve of the lower back; treatments include monitoring, physiotherapy, bracing and surgery (NHS, Scoliosis).
+T: Scoliosis | A sideways curve of the spine
+T: Kyphosis | An exaggerated outward curve of the upper back
+T: Lordosis | An exaggerated inward curve of the lower back
+Q: What is scoliosis? | A sideways curve of the spine.
+Q: What is kyphosis? | An exaggerated outward curve of the upper back.
+Q: What may stop a curve getting worse during growth? | A brace.
+SUM: Posture disorders affect the curvature of the spine.
+SUM: Causes include poor posture, weak muscles or bones, and unknown factors.
+SUM: Treatments include physiotherapy, braces and surgery.
+SRC: Eduqas and WJEC A level Biology specification, section B | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
+SRC: NHS, Scoliosis | secondary | 2026-12-07 | https://www.nhs.uk/conditions/scoliosis/
+
+## Why metabolic rates vary
+TIER: AI-checked
+S: Two people of the same weight can need very different amounts of energy. This lesson looks at the factors that change metabolic rate and how it can be calculated.
+LV: Level 3 · Cambridge Advanced National Human Biology
+O: Explain why individuals have different metabolic rates
+O: Describe how metabolic rate can be calculated
+REQ: ocr-cambridge-advanced-national-human-biology-h049:3.1.2.13 @1,2
+H: Factors affecting metabolic rate @1
+P: **Metabolic rate** is the amount of energy used by the body in a given time. Differences arise from:
+- **Body size and muscle mass**: more **muscle** needs more energy.
+- **Age**: children and teenagers use more energy for growth.
+- **Sex** and **hormones**, such as thyroxine.
+- **Activity level** and **temperature**.
+DNEED: Bar chart comparing metabolic rates of people with different muscle mass and age
+DNEED: A spirometer or oxygen-uptake setup measuring volume of oxygen used over time
+!: "Metabolic rate depends only on weight." Muscle mass, age and hormones matter too.
+M1@1: Which hormone raises metabolic rate? | Thyroxine | Insulin | Glucagon | Oxytocin | Thyroxine increases the rate of metabolism.
+SA1@1: Give reasons why metabolic rates differ. | People differ in muscle mass. Age affects growth. Hormones such as thyroxine alter rate. | Muscle mass ; Age ; Hormones
+K: Metabolic rate varies with **muscle mass**, **age**, **sex**, **hormones** and **activity**.
+H: Calculating metabolic rate @2
+P: Metabolic rate can be calculated from **oxygen uptake** (dm³ per minute), because more oxygen is used when more energy is released, or from **heat output**. Rate = oxygen used ÷ time. Rates are compared per kilogram of body mass, which allows a fair comparison between people.
+DNEED: A graph of oxygen volume against time with its gradient giving the metabolic rate
+!: "Metabolic rate is measured in grams." It is measured as energy or oxygen per unit time.
+M2@2: A person uses 3.0 dm³ of oxygen in 10 minutes. What is the rate? | 0.3 dm³ per minute | 30 dm³ per minute | 3.3 dm³ per minute | 13 dm³ per minute | Rate is volume divided by time, so 3.0 ÷ 10 = 0.3 dm³ per minute.
+SA2@2: Describe how metabolic rate can be calculated. | Measure the oxygen used. Divide by the time taken. Compare per kilogram of body mass. | Measure oxygen used ; Divide by time ; Per kilogram
+K: **Rate** = **oxygen used ÷ time**, often per kg body mass.
+EXAM2#biology-u15-466-e1@1: State two factors that affect metabolic rate. | 2 | Muscle mass. Age of the person. | Muscle mass ; Age of the person | Saying hair colour |  | State means give the facts. One mark each.
+EXAM2#biology-u15-466-e2@2: Calculate the rate of oxygen use of a person who uses 4.5 dm³ of oxygen in 15 minutes. | 2 | Divide 4.5 by 15 to give 0.3 dm³ per minute. | Divide 4.5 by 15 ; 0.3 dm³ per minute | Giving the answer without units |  | Show working. One mark each.
+EXAM3#biology-u15-466-e3@1: Explain why a teenager may have a higher metabolic rate than an adult. | 3 | Teenagers are growing. Growth needs energy. So they use more energy per kilogram. | Growing ; Needs energy ; Use more energy per kilogram | Saying teenagers are bigger |  | Explain means give reasons. One mark each.
+EV: established | Basal metabolic rate depends on body size, muscle mass, age, sex and hormones, and metabolic rate can be estimated from oxygen consumption or heat production (OpenStax Anatomy and Physiology 2e 24.3).
+T: Metabolic rate | The amount of energy used by the body in a given time
+T: Oxygen uptake | The volume of oxygen taken in per minute, used to estimate metabolic rate
+Q: What is metabolic rate? | Energy used by the body per unit time.
+Q: Which hormone raises it? | Thyroxine.
+Q: How can it be calculated? | Oxygen used divided by time.
+SUM: Metabolic rate is the energy used per unit time.
+SUM: It varies with muscle mass, age, sex and hormones.
+SUM: It can be calculated from oxygen uptake.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 3.1 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: Wikipedia, Basal metabolic rate | secondary | 2026-12-07 | https://en.wikipedia.org/wiki/Basal_metabolic_rate
+
+## The liver as a store
+TIER: AI-checked
+S: After a meal, the liver acts like a warehouse, holding supplies until the body needs them. This lesson describes what the liver stores and why.
+LV: Level 3 · Cambridge Advanced National Human Biology
+O: Describe the carbohydrate store in the liver
+O: Describe how the liver stores fat-soluble vitamins and minerals
+REQ: ocr-cambridge-advanced-national-human-biology-h049:3.2.2.10 @1,2
+H: Glycogen @1
+P: Excess glucose is converted to **glycogen** in the liver, a branched carbohydrate store. When blood glucose falls, **glucagon** causes glycogen to be broken down to **glucose**, which is released to the blood.
+DNEED: The liver converting excess glucose to glycogen and back to glucose when glucagon rises
+DNEED: A liver cell with glycogen granules
+!: "The liver stores glucose as glucose." It is stored as glycogen.
+M1@1: In what form is carbohydrate stored in the liver? | Glycogen | Glucose | Starch | Cellulose | Glycogen is the branched carbohydrate store used by animals.
+SA1@1: Describe the liver as a carbohydrate store. | Excess glucose is converted to glycogen. Glucagon triggers breakdown to glucose when blood levels fall. | Glycogen stored ; Broken down to glucose when needed
+K: Liver stores **glucose** as **glycogen**; **glucagon** triggers its breakdown.
+H: Vitamins and minerals @2
+P: The liver stores **fat-soluble vitamins**, such as **vitamin A**, and the mineral **iron**. These stores supply the body when the diet is short of them.
+DNEED: A diagram of the liver as a store labelled with glycogen, vitamin A and iron
+!: "All vitamins are stored in the liver." Water-soluble vitamins are mostly lost in urine.
+M2@2: Which vitamin is stored in the liver? | Vitamin A | Vitamin C | Vitamin B | Folic acid | Vitamin A is fat-soluble, so it can be stored in the liver.
+SA2@2: Describe what the liver stores besides glycogen. | Fat-soluble vitamins such as vitamin A. Minerals such as iron. | Vitamin A ; Iron
+K: Liver also stores **vitamin A** and **iron**.
+EXAM2#biology-u15-467-e1@1: Name the carbohydrate stored in the liver and the hormone that triggers its breakdown. | 2 | Glycogen. Glucagon triggers its breakdown. | Glycogen ; Glucagon | Starch ; Insulin |  | Name means give the term.
+EXAM2#biology-u15-467-e2@2: Name a vitamin and a mineral stored in the liver. | 2 | Vitamin A. Iron. | Vitamin A ; Iron | Vitamin C |  | Name means give the term.
+EXAM3#biology-u15-467-e3@1: Describe what happens to glycogen when blood glucose falls. | 3 | Glucagon is released. Glycogen is broken down. Glucose is released to the blood. | Glucagon ; Glycogen broken down ; Glucose released | Insulin |  | Describe means give the steps.
+EV: established | The liver stores glucose as glycogen and also stores fat-soluble vitamins such as A, D, E and K, and iron (OpenStax Anatomy and Physiology 2e 23.1).
+T: Glycogen | A branched carbohydrate used to store glucose in animals
+T: Fat-soluble vitamin | A vitamin that dissolves in fat and can be stored, such as vitamin A
+Q: Where is glycogen stored? | The liver.
+Q: Name a fat-soluble vitamin. | Vitamin A.
+Q: Name a stored mineral. | Iron.
+SUM: The liver stores glucose as glycogen.
+SUM: It stores fat-soluble vitamins and iron.
+SUM: Stores are released when needed.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 3.2 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: Wikipedia, Liver | secondary | 2026-12-07 | https://en.wikipedia.org/wiki/Liver
+
+## Primary germ layers
+TIER: AI-checked
+S: Every tissue in the body begins from just three layers of cells in the early embryo. This lesson names the layers and what each becomes.
+LV: Level 3 · Pearson BTEC National Applied Human Biology
+O: Name the three primary germ layers
+O: State the tissues each layer forms
+REQ: pearson-btec-national-applied-human-biology-2:unit-8.78 @1,2
+H: The three layers @1
+P: Early embryo cells form three **primary germ layers**: the **ectoderm** (outer), **mesoderm** (middle) and **endoderm** (inner).
+DNEED: Cross section of an early embryo showing ectoderm, mesoderm and endoderm layers
+DNEED: A table-style diagram linking each germ layer to the tissues it forms
+!: "Germ layers are formed in the adult." They form in the early embryo.
+M1@1: Which germ layer is in the middle? | Mesoderm | Ectoderm | Endoderm | Placenta | Mesoderm is the middle layer, between ectoderm and endoderm.
+SA1@1: Name the three germ layers. | Ectoderm. Mesoderm. Endoderm. | Ectoderm ; Mesoderm ; Endoderm
+K: **Ectoderm** (outer), **mesoderm** (middle), **endoderm** (inner).
+H: What each forms @2
+P: **Ectoderm** forms the **skin** and **nervous system**. **Mesoderm** forms **muscle**, **bone** and the **heart**. **Endoderm** forms the lining of the **gut** and **lungs**.
+DNEED: A body outline showing where skin, muscle and gut lining come from
+!: "Muscle comes from ectoderm." Muscle comes from mesoderm.
+M2@2: Which layer forms the nervous system? | Ectoderm | Mesoderm | Endoderm | None | Ectoderm, the outer layer, forms the skin and nervous tissue.
+SA2@2: State what each germ layer forms. | Ectoderm forms skin and nerves. Mesoderm forms muscle and bone. Endoderm forms gut and lung linings. | Ectoderm ; Mesoderm ; Endoderm
+K: Ectoderm → skin, nerves. Mesoderm → muscle, bone, heart. Endoderm → gut and lung linings.
+EXAM3#biology-u15-469-e1@1: Name the three primary germ layers. | 3 | Ectoderm. Mesoderm. Endoderm. | Ectoderm ; Mesoderm ; Endoderm | Placenta |  | Name means give the term.
+EXAM2#biology-u15-469-e2@2: State two tissues formed from mesoderm. | 2 | Muscle. Bone. | Muscle ; Bone | Skin |  | State means give the facts.
+EXAM2#biology-u15-469-e3@2: State two structures formed from ectoderm. | 2 | Skin. Nervous system. | Skin ; Nervous system | Gut lining |  | State means give the facts.
+EV: established | The three primary germ layers are ectoderm, which forms skin and the nervous system, mesoderm, which forms muscle, bone and the heart, and endoderm, which forms the lining of the gut and lungs (OpenStax Biology 2e 43.5).
+T: Germ layer | One of three layers of cells in the early embryo
+T: Ectoderm | The outer germ layer
+T: Mesoderm | The middle germ layer
+T: Endoderm | The inner germ layer
+Q: Which layer forms skin? | Ectoderm.
+Q: Which layer forms muscle? | Mesoderm.
+Q: Which layer forms gut lining? | Endoderm.
+SUM: The embryo has three germ layers.
+SUM: Each layer forms particular tissues.
+SUM: Ectoderm, mesoderm and endoderm.
+SRC: Pearson, BTEC National Applied Human Biology specification, Unit 8 | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: Wikipedia, Germ layer | secondary | 2026-12-07 | https://en.wikipedia.org/wiki/Germ_layer
+
+## Stomach ulcers and stomach cancer
+TIER: AI-checked
+S: A burning pain in the upper abdomen was once blamed on stress and spicy food. This lesson covers what really causes stomach ulcers, how the same causes can contribute to stomach cancer, and how both are diagnosed and treated.
+LV: Level 3 · Cambridge Advanced National in Human Biology
+O: Describe the causes, symptoms and treatment of stomach ulcers
+O: Describe the risk factors and features of stomach cancer
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.1.3.9 @1,2
+H: Stomach ulcers @1
+HOOK: For decades doctors blamed stress for stomach ulcers. Then two Australian scientists showed that a bacterium was the main cause.
+P: A **stomach ulcer** is a sore in the lining of the stomach, where the protective **mucus layer** has been worn away and **acid** and **pepsin** damage the tissue. The main causes are:
+- Infection with the bacterium ***Helicobacter pylori***, which weakens the mucus layer.
+- Long-term use of **NSAIDs** such as aspirin and ibuprofen, which reduce the mucus.
+P: **Symptoms** include burning pain in the upper abdomen, indigestion and nausea. A bleeding ulcer can cause black stools and vomiting blood.
+P: **Treatment** combines **antibiotics** to kill *H. pylori* with a **proton pump inhibitor**, which lowers acid production so the ulcer can heal.
+DNEED: A cross section of the stomach wall showing the mucus layer, H. pylori bacteria and an ulcer
+DNEED: A flowchart of H. pylori treatment: antibiotics kill bacteria, a proton pump inhibitor lowers acid, the lining heals
+!: "Stress and spicy food cause ulcers." They can make symptoms worse, but most ulcers come from H. pylori or NSAIDs.
+M1@1: What is the main infectious cause of stomach ulcers? | Helicobacter pylori | A rhinovirus | Salmonella enterica | A yeast fungus | H. pylori damages the mucus layer, which lets acid reach the stomach lining.
+MS2@1: Which are causes of a stomach ulcer? | H. pylori infection ; Long-term NSAID use | Eating too much fibre ; Drinking water | H. pylori and NSAIDs both weaken the protective mucus.
+SA1@1: Explain why antibiotics and a proton pump inhibitor are given together to treat an ulcer. | The antibiotics kill H. pylori, which is the cause. The proton pump inhibitor reduces acid so that the lining can heal. | Antibiotics kill H. pylori ; PPI lowers acid so it heals
+K: **Stomach ulcers** form when the **mucus layer** is damaged, usually by ***H. pylori*** or **NSAIDs**; treatment is **antibiotics** and a **proton pump inhibitor**.
+H: Stomach cancer @2
+P: **Stomach cancer** begins when mutations make cells in the stomach lining divide out of control and form a **tumour**. Risk factors include:
+- Long-term *H. pylori* infection, which causes chronic inflammation.
+- **Smoking**, and a diet high in salted and processed food and low in fruit and vegetables.
+- **Age** and a **family history** of the disease.
+P: Early stomach cancer may cause no symptoms, so it is often found late. Symptoms include weight loss, vomiting and difficulty swallowing. It is diagnosed by **endoscopy** with a **biopsy**, and treated with **surgery**, **chemotherapy** or both.
+DNEED: A stomach cross section showing a tumour growing in the lining
+!: "Everyone with an ulcer gets stomach cancer." Most people with an ulcer don't. Long-term infection only raises the risk.
+M2@2: How is stomach cancer confirmed? | By endoscopy with a biopsy | By a blood glucose test | By measuring pulse | By an X-ray of the arm | A camera examines the lining and a tissue sample is checked for cancer cells.
+SA2@2: Suggest why stomach cancer is often found late. | Early stomach cancer may cause few or no symptoms, so people do not seek help until it has grown or spread. | Few early symptoms ; Found after growth or spread
+K: **Stomach cancer** is linked to **H. pylori**, **smoking** and **diet**; it is diagnosed by **endoscopy** and **biopsy**.
+EXAM3#biology-u15-474-e1@1: Explain how Helicobacter pylori causes a stomach ulcer. | 3 | The bacterium damages the mucus layer that protects the stomach lining. Acid and pepsin then reach the lining. They damage the tissue and form an ulcer. | Damages the mucus layer ; Acid and pepsin reach the lining ; Tissue damaged to form an ulcer | Saying stress makes acid ; Saying it is a virus |  | Explain means give a cause and the steps from it.
+EXAM2#biology-u15-474-e2@1: Describe how a stomach ulcer caused by H. pylori is treated. | 2 | Antibiotics kill the bacteria. A proton pump inhibitor reduces acid so the ulcer heals. | Antibiotics ; Proton pump inhibitor (reduces acid) | Surgery on every patient ; Cutting out spicy food only |  | One mark for each part of the treatment.
+EXAM3#biology-u15-474-e3@2: Give three risk factors for stomach cancer. | 3 | Long-term H. pylori infection. Smoking. A diet high in salted and processed food. | H. pylori infection ; Smoking ; Salted or processed food diet (or family history or age) | Drinking water ; Exercise |  | One mark for each risk factor.
+EV: established | Helicobacter pylori infection and long-term NSAID use are the main causes of peptic ulcers, and H. pylori infection raises the risk of stomach cancer.
+T: Stomach ulcer | A sore in the stomach lining where the protective mucus has been worn away
+T: Helicobacter pylori | A bacterium that infects the stomach lining and causes ulcers
+T: NSAID | A painkiller such as aspirin or ibuprofen that can reduce stomach mucus
+T: Proton pump inhibitor | A drug that reduces stomach acid production
+T: Endoscopy | Examining the inside of the stomach with a camera on a flexible tube
+Q: What bacterium commonly causes stomach ulcers? | Helicobacter pylori.
+Q: What protects the stomach lining? | A layer of mucus.
+Q: Name a drug type that causes ulcers with long use. | NSAIDs.
+Q: Why give a proton pump inhibitor? | It lowers acid so the ulcer heals.
+Q: Give one risk factor for stomach cancer. | H. pylori infection, smoking or a salty processed diet.
+Q: How is stomach cancer diagnosed? | Endoscopy with a biopsy.
+SUM: Stomach ulcers form when the mucus layer is damaged and acid reaches the lining.
+SUM: The main causes are H. pylori and long-term NSAID use.
+SUM: Treatment is antibiotics plus a proton pump inhibitor.
+SUM: Stomach cancer is linked to H. pylori, smoking and diet, and is diagnosed by endoscopy and biopsy.
+SRC: OCR Cambridge Advanced National in Human Biology (H049) specification, unit 2 "Human health", section 2.1.3 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: NHS, Stomach ulcer | secondary | 2026-12-08 | https://www.nhs.uk/conditions/stomach-ulcer/
+
+## Bone marrow failure
+TIER: AI-checked
+S: Bone marrow makes all of the body's blood cells, so when it fails, the whole body is affected. This lesson covers the causes of bone marrow failure, the effects of having too few red cells, white cells and platelets, and how it is treated.
+LV: Level 3 · BTEC National in Applied Human Biology
+O: Describe the causes of bone marrow failure
+O: Explain the effects of bone marrow failure on the body
+REQ: pearson-btec-national-applied-human-biology-2:unit-7.19 @1,2
+H: Causes @1
+HOOK: A patient feels exhausted, catches every infection and bruises at a touch. All three problems point to the same organ: the bone marrow.
+P: **Bone marrow** is the soft tissue inside bones where **stem cells** divide to make **red cells**, **white cells** and **platelets**. **Bone marrow failure** means it makes too few of these cells. Causes include:
+- **Aplastic anaemia**, in which the immune system attacks the stem cells.
+- **Chemotherapy** and **radiation**, which kill rapidly dividing cells.
+- **Toxins**, such as benzene, and some drugs and **viral infections**.
+- **Cancers** such as leukaemia, which crowd out the healthy marrow, and inherited conditions.
+DNEED: A cross section of a bone showing marrow stem cells dividing into red cells, white cells and platelets
+!: "Bone marrow is just fat inside the bone." It is where blood cells are made.
+M1@1: Which treatment can cause bone marrow failure? | Chemotherapy | Antibiotics | Vaccination | A plaster cast | Chemotherapy kills rapidly dividing cells, including marrow stem cells.
+SA1@1: Explain why chemotherapy can damage bone marrow. | Chemotherapy kills rapidly dividing cells, and the marrow stem cells divide quickly to make blood cells, so they are damaged too. | Kills rapidly dividing cells ; Marrow stem cells divide quickly
+K: **Bone marrow failure** is too few blood cells, caused by **aplastic anaemia**, **chemotherapy**, **radiation**, **toxins**, **viruses** or **cancer**.
+H: Effects and treatment @2
+P: Each type of missing cell has its own effect:
+- Too few **red cells** causes **anaemia**: tiredness, pale skin and breathlessness, as less oxygen is carried.
+- Too few **white cells** means frequent and serious **infections**.
+- Too few **platelets** causes easy **bruising** and **bleeding**, because blood clots slowly.
+P: **Treatment** includes **blood transfusions** and drugs that boost production. A **stem cell (bone marrow) transplant** can replace the failed marrow if a matched donor is found.
+DNEED: A table linking each blood cell type to the symptom of its shortage
+DNEED: A drawing of a blood smear with red cells, white cells and platelets labelled
+!: "Only red blood cells come from bone marrow." White cells and platelets are made there too.
+M2@2: Which symptom results from too few platelets? | Easy bruising | Pale skin | Frequent infections | Fever | Platelets help blood to clot, so too few cause bruising and bleeding.
+MS2@2: Which are effects of bone marrow failure? | Anaemia ; Frequent infections | Faster clotting ; Fewer infections | Too few red cells leads to anaemia and too few white cells leads to infection.
+K: Marrow failure causes **anaemia** (red cells), **infections** (white cells) and **bleeding** (platelets); a **stem cell transplant** can replace the marrow.
+EXAM3#biology-u15-475-e1@1: Describe three causes of bone marrow failure. | 3 | Aplastic anaemia, in which the immune system attacks stem cells. Chemotherapy or radiation. Toxins, viruses or cancer. | Aplastic anaemia ; Chemotherapy or radiation ; Toxins, viruses or cancer | Saying lack of exercise ; Saying too much sleep |  | One mark for each cause.
+EXAM3#biology-u15-475-e2@2: Explain why a person with bone marrow failure bruises easily and gets frequent infections. | 3 | The marrow makes too few platelets, so blood clots slowly and bruising and bleeding occur. It also makes too few white cells. This means the body cannot fight pathogens. | Too few platelets ; Slow clotting so bruising ; Too few white cells so infections | Saying too few red cells cause bruising ; Saying platelets fight infection |  | One mark for each link of cause and effect.
+EXAM2#biology-u15-475-e3@2: State two ways bone marrow failure can be treated. | 2 | Blood transfusions. A stem cell transplant from a matched donor. | Blood transfusion ; Stem cell (bone marrow) transplant | Antibiotics only ; A plaster cast |  | One mark for each treatment.
+EV: established | The bone marrow makes red cells, white cells and platelets, so its failure leads to anaemia, infection and bleeding.
+T: Bone marrow | The tissue inside bones where blood cells are made
+T: Aplastic anaemia | A condition in which the marrow stops making enough blood cells
+T: Anaemia | Too few red blood cells, so less oxygen is carried
+T: Platelet | A cell fragment that helps blood to clot
+T: Stem cell transplant | Replacing failed marrow with healthy stem cells from a donor
+Q: Where are blood cells made? | In the bone marrow.
+Q: Name one cause of bone marrow failure. | Chemotherapy, radiation, toxins, viruses or aplastic anaemia.
+Q: What does a shortage of red cells cause? | Anaemia.
+Q: What does a shortage of white cells cause? | Frequent infections.
+Q: What does a shortage of platelets cause? | Easy bruising and bleeding.
+Q: How can failed marrow be replaced? | A stem cell transplant.
+SUM: Bone marrow makes red cells, white cells and platelets.
+SUM: Failure can be caused by autoimmune attack, chemotherapy, radiation, toxins, viruses or cancer.
+SUM: It causes anaemia, infections and bleeding.
+SUM: Treatment includes transfusions and a stem cell transplant.
+SRC: Pearson BTEC Level 3 National in Applied Human Biology specification, unit 7 on disease and treatment | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: NHS, Aplastic anaemia | secondary | 2026-12-08 | https://www.nhs.uk/conditions/aplastic-anaemia/
+
+## Where bacteria normally live and taking swabs
+TIER: AI-checked
+S: Your body carries trillions of bacteria, and most of them do no harm. This lesson covers where bacteria normally live on and in the human body, and how a swab is taken with aseptic technique so a sample can be grown and studied.
+LV: Level 3 · Cambridge Advanced National in Human Biology
+O: Describe the places in the human body where bacteria normally live
+O: Describe how to collect a sample with a swab using aseptic technique, and state the strengths and limits of the method
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.3.1 @1,2
+H: Normal bacteria in the body @1
+P: The main **locations** of bacteria are the parts of the body that meet the **external environment**. These are home to **normal flora**, bacteria that live there without causing disease.
+- The **skin**, especially the armpits and groin, carries bacteria such as *Staphylococcus epidermidis*.
+- The **nose** and **throat** carry bacteria including *Staphylococcus aureus* in many healthy people.
+- The **mouth** has a large, varied population, including those that form **plaque** on teeth.
+- The **large intestine** holds the greatest numbers, including *Escherichia coli*, and helps with digestion.
+- The **vagina** has *Lactobacillus*, which makes acid that keeps harmful microbes in check.
+P: Normal flora compete with disease-causing microbes for space and food, so they protect us. They can cause infection if they reach a part of the body where they do not belong.
+M2@1: Which part of the body contains the largest number of normal bacteria? | The large intestine | The blood stream | The urinary bladder | The deep lungs | The large intestine is a warm, nutrient-rich place that supports a very large bacterial population.
+DNEED: A body outline marking the skin, nose and throat, mouth, large intestine and vagina, each labelled with a typical bacterium
+K: **Normal flora** live on the **skin**, **nose** and **throat**, **mouth**, **large intestine** and **vagina**; they **compete** with pathogens and are mostly harmless.
+H: Taking a swab using aseptic technique @2
+P: A **swab** is a sterile cotton or synthetic bud on a stick, used to collect bacteria from a surface such as the throat, nose, skin or a wound.
+- Wash hands, wear **gloves** and open the **sterile** swab packaging only when ready, without touching the tip.
+- Rub the swab over the site, rotating it. A dry swab may be moistened with sterile saline.
+- Spread the sample on **agar** in a **Petri dish**, or put the swab in a transport tube, keeping everything covered so that no other microbes get in.
+- Label the sample, then **incubate** the plate and dispose of the swab and gloves as clinical waste.
+P: **Aseptic technique** protects both the sample, from contamination, and the person taking it, from infection. The **advantages** of swabs are that they are quick, cheap and **non-invasive**. The **disadvantages** are that they sample only the surface and give no count of how many bacteria were present.
+DNEED: A step-by-step sequence of drawings showing a sterile swab rubbed over a throat, spread on an agar plate, the dish taped shut and then incubated
+M1@2: Why must the tip of a sterile swab not be touched before use? | It would contaminate the sample | It would make the swab too wet | It would kill bacteria on the agar | It would change the agar colour | Touching the tip adds other microbes, so the results would not show the bacteria at the site.
+SA3@2: Describe how you would use aseptic technique to take a throat swab. | Wash hands and wear gloves. Open a sterile swab without touching the tip, rub it over the throat, then spread it on agar, keeping the dish lid mostly closed. Label the dish and dispose of the swab as clinical waste. | Gloves and sterile swab, tip not touched ; Rub swab over site and spread on agar ; Label and dispose safely
+DNEED: A labelled drawing of an agar plate with a streaked swab sample, a taped lid and an incubator label
+K: **Aseptic technique**: hands washed, **sterile** swab, tip untouched, sample spread on **agar**, labelled, then **incubated**. Swabs are quick and **non-invasive** but sample the **surface** only.
+EXAM2#biology-u15-480-e1@1: State two places in the body where bacteria normally live, and one benefit of such bacteria. | 2 | Bacteria normally live on the skin, in the mouth, in the nose or in the large intestine. They protect us by competing with disease-causing microbes for space and food. | Bacteria normally live on the skin, in the mouth, in the nose or in the large intestine ; They protect us by competing with disease-causing microbes for space and food | Naming the blood as a normal site |  | Accept any two places from the lesson.
+EXAM3#biology-u15-480-e2@2: Describe how aseptic technique reduces the risk of a swab sample being contaminated. | 3 | The swab is sterile and the tip is not touched, so no other microbes are added. Hands are washed and gloves worn so bacteria from the collector are not transferred. Containers are kept covered so airborne microbes cannot enter. | The swab is sterile and the tip is not touched ; Hands are washed and gloves worn ; Containers are kept covered | Saying the swab kills all bacteria |  | Accept any three of these points, if clearly described.
+EXAM3#biology-u15-480-e3@2: Evaluate the use of a swab to find which bacteria are causing a throat infection. | 3 | A swab is quick, cheap and non-invasive, and the bacteria can be grown on agar and identified. However, a throat has normal flora, so the harmful bacteria may be hard to separate from harmless ones. The swab also samples only the surface, so it does not show how many bacteria are present. | A swab is quick, cheap and non-invasive ; A throat has normal flora, so the harmful bacteria may be hard to separate ; The swab samples only the surface and does not show how many bacteria are present | Saying a swab is painful |  | Needs a strength and a limitation for full marks.
+EV: established | The human microbiome has been mapped by sampling and sequencing, and normal flora at these sites are well documented.
+T: Normal flora | The bacteria that live on or in the body without usually causing disease
+T: Swab | A sterile bud on a stick used to collect a sample from a body site
+T: Aseptic technique | Working in ways that stop unwanted microbes contaminating the sample or the person
+T: Agar | A jelly-like growth medium on which bacteria are cultured
+Q: Where are the most normal bacteria found in the body? | In the large intestine, in huge numbers.
+Q: How do normal flora protect us? | They compete with pathogens for space and food.
+Q: Why is a swab tip kept sterile? | So no extra microbes contaminate the sample.
+Q: Give one limit of swab sampling. | It samples only the surface and gives no count.
+SUM: Normal flora live on the skin, in the nose, mouth, gut and vagina and are mostly helpful.
+SUM: Swabs taken with aseptic technique can be grown on agar, but they sample only the surface.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, unit 4 "Microbiology" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: Wikipedia, Human microbiome | secondary | 2026-12-08 | https://en.wikipedia.org/wiki/Human_microbiome
+
+## Infection risks from donated blood
+TIER: AI-checked
+S: A blood transfusion can save a life, but blood that carries a virus or bacterium can also pass infection to the person who receives it. This lesson explains how blood products become contaminated and how the risk is reduced.
+LV: Level 3 · Cambridge Advanced National in Human Biology
+O: Describe the infections that can be spread through contaminated blood products
+O: Explain the steps used to reduce the risk of infection from blood products
+REQ: ocr-cambridge-advanced-national-human-biology-h049:1.3.1.13 @1,2
+H: Infections carried in blood @1
+P: A **blood product** such as whole blood, red cells, platelets or plasma comes from donors. If a donor is infected, the **pathogen** can travel to the **recipient**.
+- **HIV**, a virus that causes AIDS by damaging helper T cells.
+- **Hepatitis B** and **hepatitis C**, viruses that infect the liver.
+- Bacteria, which can grow in stored products, especially **platelets** because they are kept at room temperature.
+- Rare infections such as **variant CJD**, caused by prions, have been linked to transfusion.
+P: In the 1980s, many people with **haemophilia** were infected with HIV and hepatitis C through **clotting factor** made from pooled plasma. This led to much stricter safety measures.
+M2@1: Why are stored platelets at higher risk of bacterial contamination than red cells? | They are stored warm, so bacteria grow | They contain a large nucleus inside | They are always kept frozen solid | They contain much more haemoglobin | Platelets are stored warmer than red cells, so bacteria that get in can multiply.
+DNEED: A flow diagram of an infected donor, a blood bag, a transfusion and a recipient, with the pathogen shown at each stage
+DNEED: A labelled drawing of a platelet bag on an agitator at room temperature with bacteria multiplying inside
+K: **Contaminated blood products** can pass **HIV**, **hepatitis B** and **C**, bacteria and **vCJD**; stored **platelets** are at risk of **bacterial growth**.
+H: Reducing the risk @2
+P: Several layers of protection are used:
+- Donors answer a **questionnaire** and are excluded if they are at higher risk of carrying infection.
+- Every donation is **screened** for HIV, hepatitis B and C and other infections, and positive units are discarded.
+- Products made from pooled plasma are **heat treated** or treated with chemicals to inactivate viruses.
+- Blood is taken with **aseptic technique** and stored carefully, and some products are **leucodepleted** (white cells removed).
+P: Screening cannot be perfect. In the **window period** soon after infection, a donor may carry a virus that tests cannot yet detect.
+M1@2: Why can an infected donation sometimes pass screening? | It came in the window period | Screening kills the virus slowly | The donor's blood group is rare | The blood was stored too cold | In early infection the level of virus or antibody is too low for tests to detect.
+SA3@2: Explain how the risk of infection from a donated blood product is reduced. | Donors are questioned and excluded if at risk, each donation is tested for viruses such as HIV, and positive units are discarded. Pooled plasma products are heat treated to inactivate viruses. | Donor questionnaire / exclusion ; Screening tests, positive units discarded ; Heat treatment of plasma products
+DNEED: A layered diagram of safety steps: donor questionnaire, screening test, heat treatment, then safe product, with the window period marked
+K: Risk is cut by **donor selection**, **screening**, **heat treatment** and aseptic collection, but the **window period** means the risk is never zero.
+EXAM3#biology-u15-482-e1@1: Describe how an infection could be passed from a donor to a person receiving a blood transfusion. | 3 | If the donor carries a pathogen such as HIV or hepatitis C in the blood, the donation contains the pathogen. The infected blood product is given to the recipient by transfusion. The pathogen enters the recipient's blood and can then infect their cells. | The donation contains the pathogen ; The infected blood product is given to the recipient ; The pathogen enters the recipient's blood and infects their cells | Saying infection is airborne |  | Accept bacteria as a pathogen.
+EXAM2#biology-u15-482-e2@2: State two ways in which the risk of infection from plasma products is reduced. | 2 | Donations are screened for viruses and any positive donation is thrown away. Pooled plasma products are heat treated to inactivate viruses. | Donations are screened for viruses ; Pooled plasma products are heat treated to inactivate viruses | Giving antibiotics to donors |  | Accept donor questioning.
+EXAM4#biology-u15-482-e3@2: Explain why some infected blood may still be given to patients even though all donations are screened. | 4 | Tests detect either the virus or the antibodies made against it. Soon after infection there is a window period when the level is too low to detect. A donor in this period may feel well and pass the questionnaire. The donation passes the tests and is used. | Tests look for virus or antibodies ; Window period with undetectable levels ; Donor appears well / passes questionnaire ; Donation passes and is used | Saying tests never work |  | Accept 'early infection'.
+EV: established | Screening and heat treatment have greatly reduced transfusion-spread infection in the UK since the 1980s.
+T: Blood product | A part of donated blood, such as red cells, platelets or plasma, that is given to a patient
+T: Window period | The time after infection when tests cannot yet detect the pathogen
+T: Screening | Testing donations for infections before use
+T: Haemophilia | An inherited disorder in which blood does not clot properly because a clotting factor is missing
+Q: Name two viruses spread by contaminated blood. | HIV and hepatitis B or C.
+Q: Why are platelets at risk from bacteria? | They are stored at room temperature.
+Q: How is pooled plasma made safer? | By heat treatment to inactivate viruses.
+Q: What is the window period? | The time after infection when tests cannot yet detect it.
+SUM: Contaminated blood products can spread viruses, bacteria and prions.
+SUM: Donor selection, screening and heat treatment reduce, but cannot remove, the risk.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, unit 1 "Blood products" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: Wikipedia, Blood transfusion | secondary | 2026-12-08 | https://en.wikipedia.org/wiki/Blood_transfusion
+
+## Blood donation and stored blood products
+TIER: AI-checked
+S: One donation of blood can help several patients, because it is split into parts that are stored in different ways. This lesson covers how blood is donated, the main stored blood products and what each is used for.
+LV: A level
+O: Describe how blood is donated and processed into different products
+O: Describe the storage and medical uses of red cells, platelets and plasma
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.1.3.9 @1,2
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:ii.34 @1,2
+H: Donating and separating blood @1
+P: A healthy adult can give a **donation** of about 470 cm³ of blood every few months. Before donating, the donor answers questions and has a small blood test for **haemoglobin** to check they will not become **anaemic**.
+- The blood is collected into a sterile bag using **aseptic technique** and mixed with an **anticoagulant**.
+- Each donation is typed for **ABO blood group** and **rhesus** status and tested for infections.
+- It is spun in a **centrifuge** to separate **red cells**, **platelets** and **plasma**, which are then stored as separate products.
+DNEED: A flow diagram of a blood bag donation going into a centrifuge and separating into red cells, a thin layer of platelets and white cells, and plasma
+M2@1: Why is an anticoagulant added to donated blood? | To stop the blood clotting in the bag | To kill pathogens in the blood | To change the blood group | To make red cells larger | Without it the blood would clot, and it could not be separated or transfused.
+DNEED: A labelled drawing of a donor giving blood into a sterile collection bag with an anticoagulant
+K: **Donation**: haemoglobin check, sterile collection with **anticoagulant**, typing and testing, then **centrifuge** to separate **red cells**, **platelets** and **plasma**.
+H: Storage and uses of the products @2
+P: Each product has its own storage and use:
+- **Red cells** are kept refrigerated at about 4 °C, for up to about 35 days. They treat heavy **blood loss** in surgery or injury and severe **anaemia**.
+- **Platelets** are kept at room temperature and gently agitated, and last only about 7 days. They treat patients whose platelet count is low, for example after **chemotherapy** for leukaemia.
+- **Plasma** is **frozen** for long storage. It is given to replace clotting factors in clotting disorders, and large volumes help in severe burns. Parts of plasma are used to make clotting factors for **haemophilia**.
+P: Splitting blood means one donation can help up to three patients, and patients receive only the part they need.
+M1@2: Why must stored platelets be agitated gently? | To stop them clumping together | To keep them cold enough | To kill any bacteria | To separate them from plasma | Agitation keeps the platelets mixed and stops them forming clumps while they are stored.
+SA3@2: A patient is bleeding heavily after a car accident. Name the blood product they would be given and explain why. | They would be given red cells, which carry oxygen because they contain haemoglobin. Heavy bleeding removes red cells, so the tissues would not get enough oxygen. Replacing them restores oxygen transport. | Red cells given ; Haemoglobin carries oxygen ; Replaces cells lost so tissues get oxygen
+DNEED: A table-style drawing of three storage bags labelled red cells (fridge, 35 days), platelets (room temperature on an agitator, 7 days) and plasma (freezer), with a use written under each
+K: **Red cells**: cold, about **35 days**, for **blood loss** and **anaemia**. **Platelets**: room temperature, agitated, about **7 days**, for low platelet count. **Plasma**: **frozen**, for **clotting factors** and burns.
+EXAM3#biology-u15-483-e1@1: Describe how a donation of whole blood is processed into different blood products. | 3 | The blood is collected into a sterile bag containing an anticoagulant. It is tested for blood group and for infections. It is spun in a centrifuge so that the red cells, platelets and plasma separate, and each is stored on its own. | Collected into a sterile bag with an anticoagulant ; Tested for blood group and for infections ; Spun in a centrifuge so red cells, platelets and plasma separate | Saying the blood is filtered |  | Accept 'spun at high speed'.
+EXAM3#biology-u15-483-e2@2: Name the blood product needed by a patient with a very low platelet count after chemotherapy, state how it is stored and explain why. | 3 | They need platelets. Platelets are stored at room temperature with gentle agitation, and only for a few days. Platelets are needed for blood clotting, so a low count causes bleeding that can be treated by transfusion. | They need platelets ; Platelets are stored at room temperature with gentle agitation ; Platelets are needed for blood clotting | Giving red cells only |  | Accept 'about 7 days'.
+EXAM2#biology-u15-483-e3@2: Explain one advantage of separating blood into products rather than giving whole blood. | 2 | Each patient receives only the component they need. A single donation can then treat several patients, and each component can be stored in the best conditions for it. | Each patient receives only the component they need ; One donation can treat several patients | Saying whole blood cannot be stored |  | Accept any one advantage explained.
+EV: established | Blood component separation and storage times are set by national blood services.
+T: Anticoagulant | A substance that stops blood clotting
+T: Centrifuge | A machine that spins samples to separate components by density
+T: Platelet | A cell fragment in the blood that helps it to clot
+T: Plasma | The liquid part of the blood
+Q: Why is an anticoagulant added? | To prevent clotting in the bag.
+Q: How are red cells stored? | Refrigerated at about 4 °C for up to about 35 days.
+Q: How are platelets stored? | At room temperature, gently agitated, for about 7 days.
+Q: What is plasma used for? | Replacing clotting factors and treating burns.
+SUM: Donated blood is tested and separated in a centrifuge into red cells, platelets and plasma.
+SUM: Each product is stored differently and used for a different condition.
+SRC: OCR, A Level Biology B (Advancing Biology) H022/H422 specification, module 2 "Blood donation and stored blood products" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
+SRC: Wikipedia, Blood donation | secondary | 2026-12-08 | https://en.wikipedia.org/wiki/Blood_donation
+
+## How inhalers treat asthma
+TIER: AI-checked
+S: An asthma attack makes the airways narrow so that breathing becomes hard. Two kinds of drug are breathed in through inhalers, one to open the airways fast and another to calm them over the long term. This lesson explains how beta agonists and steroids work.
+LV: A level
+O: Explain how a beta agonist reliever inhaler opens the airways
+O: Explain how a steroid preventer inhaler reduces asthma symptoms
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.3.2.5 @1,2
+H: Beta agonists as relievers @1
+P: In **asthma** the airways are inflamed and over-sensitive. A trigger such as pollen makes the **smooth muscle** in the bronchiole walls contract, narrowing the airway and causing wheezing and breathlessness.
+- A **beta agonist** such as **salbutamol** is a drug that binds to **beta-2 receptors** on the smooth muscle cells.
+- This makes the muscle **relax**, so the airway widens (**bronchodilation**) within minutes.
+- It is used as a **reliever** during an attack, and is breathed in so that it reaches the lungs directly.
+DNEED: A cross-section of a bronchiole during an attack with contracted muscle and narrow lumen, beside the same airway after a beta agonist with relaxed muscle and wide lumen
+M2@1: What does salbutamol do to the airways? | It relaxes smooth muscle so the airway widens | It kills bacteria in the airway wall | It stops mucus being made for good | It makes the smooth muscle contract | By binding to beta-2 receptors it relaxes the muscle in the bronchioles, a process called bronchodilation.
+DNEED: A diagram of a salbutamol molecule binding to a beta-2 receptor on a smooth muscle cell, causing relaxation
+K: **Beta agonist** (**salbutamol**) binds **beta-2 receptors**, relaxes **smooth muscle**, causes **bronchodilation**; a fast-acting **reliever**.
+H: Steroids as preventers @2
+P: A **steroid** inhaler, such as one containing **beclometasone**, is a **preventer** used every day.
+- Steroids reduce **inflammation** of the airway lining and the amount of **mucus**, so the airways are less swollen and less sensitive to triggers.
+- They work slowly, so they do not help during an attack, but they reduce how often attacks happen.
+P: Breathing the drug in means a small dose is enough, so there are fewer side effects than with tablets. Possible side effects are a sore mouth or throat, which is lowered by rinsing the mouth.
+M1@2: Why is a steroid inhaler not used to stop an attack that is already happening? | It reduces inflammation slowly | It makes the airways narrower | It only works on the heart | It is destroyed in the lungs | Steroids take days to reduce inflammation, so they prevent attacks and a reliever is needed during one.
+SA3@2: Explain why people with asthma often use both a reliever and a preventer inhaler. | The reliever, a beta agonist, relaxes the smooth muscle quickly during an attack. The preventer, a steroid, reduces inflammation and mucus over time so there are fewer attacks. Each does a different job. | Reliever acts quickly on muscle ; Preventer reduces inflammation over time ; Different jobs
+DNEED: A labelled drawing of an inflamed bronchiole with excess mucus, beside a calmer airway after steroid treatment
+K: **Steroid** **preventer** reduces **inflammation** and **mucus** slowly, taken **daily**; **beta agonist** **reliever** is used in an **attack**.
+EXAM3#biology-u15-485-e1@1: Describe how a beta agonist inhaler helps a person during an asthma attack. | 3 | The drug binds to beta-2 receptors on the smooth muscle of the bronchioles. The muscle relaxes, so the airways widen. This increases air flow and relieves wheezing and breathlessness. | The drug binds to beta-2 receptors on the smooth muscle ; The muscle relaxes so the airways widen ; This increases air flow | Saying it kills the trigger |  | Accept salbutamol as an example of the drug named.
+EXAM3#biology-u15-485-e2@2: Explain how a steroid inhaler reduces the number of asthma attacks. | 3 | Steroids reduce inflammation in the lining of the airways. They also reduce mucus production, so the airways are less swollen and narrow. The airways become less sensitive to triggers, so attacks happen less often. | Steroids reduce inflammation in the lining of the airways ; They also reduce mucus production so the airways are less swollen ; The airways become less sensitive to triggers | Saying steroids relax muscle |  | Accept the word 'preventer' for a steroid inhaler.
+EXAM2#biology-u15-485-e3@2: Suggest why asthma drugs are given by inhaler rather than as tablets. | 2 | The drug is delivered straight to the airways, where it is needed. Only a small dose is needed, so there are fewer side effects elsewhere in the body. | The drug is delivered straight to the airways ; Only a small dose is needed so there are fewer side effects | Saying tablets cannot be swallowed |  | Accept 'acts faster'.
+EV: established | Beta agonist relievers and steroid preventers are standard asthma treatments.
+T: Asthma | A condition in which the airways become inflamed and narrow in response to triggers
+T: Beta agonist | A drug that binds to beta receptors, relaxing the smooth muscle of the airways
+T: Bronchodilation | The widening of the bronchioles
+T: Steroid | A drug that reduces inflammation
+Q: What type of drug is salbutamol? | A beta agonist, used as a reliever.
+Q: What does a reliever inhaler do? | Quickly widens the airways by relaxing smooth muscle.
+Q: What does a steroid preventer do? | Reduces inflammation and mucus over time.
+Q: Why are inhalers used? | The drug reaches the lungs directly, at a low dose.
+SUM: Beta agonists relax airway smooth muscle and quickly widen the bronchioles.
+SUM: Steroids reduce inflammation and mucus, so they prevent attacks.
+SRC: OCR, A Level Biology B (Advancing Biology) H022/H422 specification, module 3 "Asthma" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
+SRC: Wikipedia, Asthma | secondary | 2026-12-08 | https://en.wikipedia.org/wiki/Asthma
+
 ## The light-dependent reaction
 TIER: AI-checked
 S: Photosynthesis begins when light strikes chlorophyll in the membranes of a chloroplast. This lesson explains how that light energy is turned into chemical energy: photoionisation of chlorophyll, the making of ATP by chemiosmosis, the reduction of NADP, and the splitting of water that releases oxygen.
@@ -10518,6 +11404,50 @@ SRC: Eduqas A Level Biology specification, component 1 "Energy for life", ATP an
 SRC: WJEC A Level Biology specification, unit 3 "Energy, homeostasis and the environment" | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 SRC: OpenStax, Biology 2e, section 7.4 "Oxidative Phosphorylation" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation
 
+## Stages of sewage treatment
+TIER: AI-checked
+S: Every flush sends waste water on a journey to a treatment works, where the water is cleaned before it returns to rivers. This lesson follows the stages and explains why each is needed to prevent disease.
+LV: GCSE · Cambridge IGCSE
+O: Describe the stages of sewage treatment
+O: Explain why sewage must be treated before release
+REQ: cambridge-igcse-biology-9-1-0970:10.1.21 @1,2
+REQ: cambridge-igcse-biology-0610:10.1.21 @1,2
+H: The stages @1
+P: **Sewage** is waste water containing faeces, urine and other waste. At the treatment works:
+- **Screening** removes large solid objects.
+- **Sedimentation**: in tanks, solids settle to form **sludge**, leaving liquid **effluent**.
+- **Sludge** is digested by **anaerobic bacteria**, which release **methane**.
+- Effluent is treated with **aerobic bacteria**, which break down organic matter, and is then often **disinfected**.
+DNEED: Flow diagram of sewage treatment from screening to sedimentation, sludge digestion and aerobic treatment of effluent
+DNEED: A sedimentation tank showing sludge at the bottom and effluent drawn off from the top
+!: "Sewage is released untreated if it is diluted." Untreated sewage carries pathogens and uses up oxygen.
+M1@1: What happens during sedimentation? | Solids settle out | Large objects are removed | Methane is burnt | Effluent is boiled | Solids sink to the bottom of the tank to form sludge.
+SA1@1: Describe the main stages of sewage treatment. | Large objects are screened out. Solids settle as sludge. Sludge is digested anaerobically. Effluent is treated by aerobic bacteria. | Screening ; Sedimentation ; Anaerobic digestion of sludge ; Aerobic treatment of effluent
+K: **Screening**, **sedimentation** (sludge and effluent), **anaerobic** digestion of sludge, **aerobic** treatment of effluent.
+H: Why treat sewage @2
+P: Untreated sewage spreads **pathogens**, such as the cholera bacterium. Its organic matter feeds bacteria that use up the **oxygen** in rivers, so fish die. Treatment protects **health** and the **environment**.
+DNEED: A river showing the oxygen level falling downstream from a point where untreated sewage enters
+!: "Bacteria in sewage treatment are harmful." Many are useful decomposers.
+M3@2: Untreated sewage enters a river. Why does the oxygen concentration fall downstream? | Bacteria feeding on the waste use up oxygen | Sewage releases methane that displaces oxygen in the river | Fish respire more because the water is much warmer | Pathogens in the sewage absorb oxygen directly from water | Bacteria decompose the organic matter and use oxygen in aerobic respiration.
+M2@2: Why is sewage treated? | To remove pathogens and waste | To add oxygen to the sludge | To make effluent saltier | To keep solids in | Treatment removes pathogens and organic matter, protecting health and river life.
+SA2@2: Explain why untreated sewage is harmful. | It contains pathogens that spread disease. Its organic matter feeds bacteria that use up oxygen in water. | Contains pathogens ; Feeds bacteria that use up oxygen
+K: Treatment removes **pathogens** and **organic matter** that would reduce river **oxygen**.
+EXAM4#biology-u15-463-e1@1: Describe how sewage is treated. | 4 | Large objects are screened out. Solids settle as sludge. Sludge is digested by anaerobic bacteria. Effluent is treated by aerobic bacteria. | Screening ; Settling ; Anaerobic digestion ; Aerobic treatment | Saying chemicals are the only step |  | Describe means give the steps. One mark for each step.
+EXAM2#biology-u15-463-e2@1: State what is produced when sludge is digested anaerobically. | 2 | Methane. A gas that can be used as fuel. | Methane ; Fuel | Saying oxygen |  | State means give the facts. One mark for each point.
+EXAM2#biology-u15-463-e3@2: Explain why untreated sewage can kill fish. | 2 | Bacteria feed on the organic matter. They use up the oxygen in the water. | Bacteria feed on organic matter ; Use up oxygen | Saying sewage poisons the fish directly |  | Explain means give reasons. One mark for each point.
+EV: established | Sewage treatment uses screening, settlement of solids as sludge and biological treatment by microorganisms, with anaerobic digestion of sludge producing methane (Cambridge IGCSE Biology syllabus 0970, section 10.1).
+T: Sewage | Waste water containing faeces, urine and other waste
+T: Sedimentation | Settling of solids to the bottom of a tank to form sludge
+T: Effluent | The liquid left after solids have settled out
+Q: What is sludge? | Solids that settle in sewage tanks.
+Q: What gas is made by anaerobic digestion? | Methane.
+Q: Which bacteria treat the effluent? | Aerobic bacteria.
+SUM: Sewage is screened and left to settle.
+SUM: Sludge is digested anaerobically; effluent is treated aerobically.
+SUM: Treatment protects health and river oxygen.
+SRC: Cambridge IGCSE Biology (0970 and 0610) syllabus, section 10 "Human influences on ecosystems" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697234-2026-2028-syllabus.pdf
+SRC: Wikipedia, Sewage treatment | secondary | 2026-12-07 | https://en.wikipedia.org/wiki/Sewage_treatment
+
 ## Trophic levels
 TIER: AI-checked
 S: Ecologists number the steps in a food chain to show how far each organism is from the sun's energy. This lesson sets out the four trophic levels, explains what makes an apex predator, and shows how decomposers feed by digesting their food outside their cells.
@@ -11431,6 +12361,218 @@ SUM: The extent of decomposition and the insects present show longer times since
 SUM: The stage of succession on a body helps estimate time over weeks; all methods depend on temperature.
 SRC: Pearson Edexcel A level Biology A (Salters-Nuffield) specification, topic 6 "Immunity, infection and forensics", statement 6.5 | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930885-gce2015-a-bioa-spec.pdf
 SRC: OpenStax, Anatomy and Physiology 2e, section 10.3 "Muscle Fiber Contraction and Relaxation": ATP, cross-bridge release and rigor mortis | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation
+
+## Climate change models and their limits
+TIER: AI-checked
+S: Forecasts say the world will warm by a certain amount by 2100, but they come with a range, not a single number. This lesson explains how scientists model the climate, why such models have limits, and how to judge how far to trust them.
+LV: A level · Pearson Biology A (9BN0)
+O: Describe what a climate model is and how it is built and tested
+O: Explain the sources of uncertainty and limitation in climate models
+O: Evaluate predictions made by models and how they are communicated
+REQ: pearson-a-level-biology-a-9bn0:topic-5.26 @1,2,3
+PRE: Perceived and actual health risks
+H: What a climate model is @1
+HOOK: Weather forecasts are often wrong a week ahead. How can anyone predict the climate in a hundred years?
+P: A **climate model** is a computer program that uses mathematical equations to represent how the atmosphere, oceans, land, ice and living things interact. Scientists feed in data, such as the concentration of **greenhouse gases**, solar energy and ice cover, and the model predicts quantities such as global temperature and sea level.
+P: Models are tested by **hindcasting**: running them with data from the past and checking whether they reproduce the climate that was actually recorded. A model that matches past climate is more likely to predict well, though this is not a guarantee. Weather describes conditions over a short time at one place, while climate is the average pattern over decades, which is easier to predict.
+DNEED: Diagram of a globe divided into a grid of squares in the atmosphere, ocean and land layers, with inputs (greenhouse gases, solar energy, ice cover) and outputs (temperature, sea level)
+!: "A model is just a guess." Models are built on physics and tested against data, but they simplify reality and so give ranges rather than certain answers.
+M1@1: How are climate models tested? | Running them on past data and comparing | Asking a panel of people to guess the climate | Running them once only in the far future | Removing all the greenhouse gas data first | Hindcasting compares the model's output with the climate that really occurred.
+K: A **climate model** uses **equations** and **data** to predict global temperature and sea level; it is checked by **hindcasting** against past records.
+H: Why models have limits @2
+P: Models have limits for several reasons:
+- **Incomplete data:** records of the oceans, ice and the distant past are patchy, and measurements have errors.
+- **Simplification:** the climate is extremely complex, so features such as clouds, small-scale ocean currents and living things have to be simplified. The model divides the globe into **grid squares**, and processes smaller than a square are approximated.
+- **Feedback loops:** warming may trigger changes that increase warming (for example, melting ice exposes darker surfaces that absorb more heat, and thawing permafrost releases methane) or reduce it. Some feedbacks are poorly understood, and **tipping points** are hard to predict.
+- **Unknown human behaviour:** future greenhouse gas emissions depend on population, technology and political decisions that nobody can predict, so scientists run models with several **scenarios**.
+- **Natural variation:** volcanic eruptions and changes in solar output affect the climate in ways that cannot be forecast.
+P: Because of these limits, predictions are given as a **range** with a level of **confidence**, not a single value, and small changes in the starting data can alter the results.
+DNEED: Line graph of hindcasting: recorded global temperature with a model's output laid over it, and a forecast fan with a range of scenarios beyond the present
+!: "If models are uncertain, climate change isn't happening." Uncertainty is mostly about how large and how fast; observed warming, rising seas and shrinking ice are measured data, not model outputs.
+M2@2: Why do climate models predict a range of future temperatures rather than one value? | Future emissions and feedbacks are uncertain | Models are never tested against any data | Scientists want to hide the true result | The Sun's output never changes at all | Unknown emissions and imperfectly understood feedbacks create uncertainty.
+SA2@2: Explain why feedback loops make climate models harder to build. | A change can trigger further changes that alter the original effect, and some of these are poorly understood, so they are hard to include accurately. | Changes trigger further changes ; Some are poorly understood
+K: Limits include **incomplete data**, **simplification** and **grid squares**, **feedback loops**, **tipping points**, unknown **human behaviour** and **natural variation**; predictions are **ranges** with **scenarios**.
+H: Judging models and predictions @3
+P: To judge a prediction, ask: does the model reproduce past climate? Do **several independent models** give similar results? Are the **assumptions** and **scenarios** stated? Is the data open to checking by other scientists, through **peer review**? Is the claim about a short or a long term? Agreement between many different models raises confidence even though each is imperfect.
+P: Reports usually state the **likelihood** of a result and the evidence supporting it. Media or campaign groups may pick the highest or lowest value from a range, so check that the full range is shown, and who gains from a particular message.
+P: Despite the limits, models are the best tool available for testing "what if" questions, such as how much warming is avoided if emissions fall, which cannot be tested by experiment on the real Earth.
+DNEED: Feedback loop diagram: warming melts ice, less sunlight is reflected, more heat is absorbed, more warming
+!: "A better computer will remove all uncertainty." More computing power gives finer grids, but unpredictable human choices and incomplete knowledge remain.
+M3@3: Which finding would most increase confidence in a climate model? | Independent models give similar predictions | One model matches a single year only | The model uses no past data at all | The model ignores every feedback loop | Agreement between independent models, and with past data, raises confidence.
+K: Judge a model by **hindcasting**, **agreement** between models, stated **assumptions**, **peer review** and whether the full **range** is shown. Models remain useful for testing **scenarios**.
+EXAM4#biology-u15-442-e1@2: Explain why climate models have limitations. | 4 | The climate is very complex, so models have to simplify processes such as clouds and ocean currents. Data from the oceans, ice and past are incomplete. Feedback loops, such as melting ice reducing reflection and warming further, are not all well understood. Future greenhouse gas emissions depend on human decisions that cannot be predicted. | Simplification of a complex system ; Incomplete data ; Feedback loops poorly understood ; Future emissions unknown | Saying models are random ; Saying scientists do not use data ; Naming no cause |  | Give four different reasons.
+EXAM3#biology-u15-442-e2@3: Describe how scientists could decide how far to trust a climate model. | 3 | They could run the model with past data and see whether it reproduces the recorded climate. They could compare it with other independent models to see whether they agree. Its assumptions and data should be published and checked by other scientists through peer review. | Run the model with past data ; Agreement with other models ; Peer review or stated assumptions | Saying trust it if it is expensive ; Saying one prediction is enough ; Giving no method |  | Name a check that can be carried out.
+EXAM3#biology-u15-442-e3@3: Explain why it might be misleading for a campaign group to quote only the highest predicted temperature rise from a model. | 3 | Models give a range with a level of confidence, and the highest value is only one possible outcome. Quoting it alone hides the other results and may suggest a certainty that is not there. The group might also benefit from a more extreme message. | Models give a range ; One value hides the rest ; The group might also benefit | Saying the highest value is always wrong ; Saying models give one answer ; Not mentioning the range |  | Refer to the range and to possible bias.
+EV: established | Climate models are tested against past climate, include scenarios for future emissions, and give predictions as ranges because of uncertainties such as feedbacks and human behaviour.
+T: Climate model | A computer program using equations and data to predict future climate
+T: Hindcasting | Testing a model by checking it reproduces known past climate
+T: Feedback loop | A change that causes further changes that increase or reduce the original effect
+T: Tipping point | A threshold beyond which a change becomes rapid or hard to reverse
+Q: What is a climate model? | A computer program using equations and data to predict climate.
+Q: How is a model tested? | By hindcasting: checking that it reproduces past climate.
+Q: Name two limits of models. | Incomplete data, simplification, feedbacks or unknown human behaviour.
+Q: Why use scenarios? | Future emissions depend on human choices that cannot be predicted.
+Q: Why do predictions come as ranges? | Because of uncertainty in data, feedbacks and emissions.
+SUM: Climate models use equations and data and are tested by hindcasting.
+SUM: Limits include incomplete data, simplification, feedbacks and unknown human behaviour.
+SUM: Judge predictions by agreement between models, stated assumptions, peer review and the full range.
+SRC: Pearson, GCE A Level Biology A (9BN0) specification, Topic 5 section 5.26 on limitations of climate models | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930885-gce2015-a-bioa-spec.pdf
+SRC: Pearson, GCE A Level Biology A (9BN0) specification, Topic 5 introduction on climate change | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930885-gce2015-a-bioa-spec.pdf
+
+## Enzymes in biological washing powders
+TIER: AI-checked
+S: Egg yolk, grass and chocolate stains come out of clothes at 30 degrees Celsius if the powder is biological. The reason is a mixture of enzymes. This lesson explains which enzymes are used, what they break down and why they allow washing at low temperatures.
+LV: GCSE · Foundation and Higher
+O: State the enzymes used in biological washing powders and the stains each one breaks down
+O: Explain why biological washing powders work well at low temperatures
+O: Plan an investigation into how well a biological washing powder removes a stain
+REQ: cambridge-o-level-biology-5090:18.1.4 @1,2
+H: Enzymes in biological washing powders @1
+HOOK: Two people wash the same muddy, egg-stained shirt, one with a biological powder and one with a non-biological powder. Why is the first shirt cleaner at a low temperature?
+P: A **biological washing powder** contains **enzymes** that digest the substances in stains into small, soluble molecules that wash away in water. Each enzyme matches one type of stain:
+DNEED: A table-style diagram showing protease, lipase and amylase each cutting its substrate (protein, fat, starch) into products, with stain examples beside each.
+- **Protease** breaks **proteins** (blood, egg, grass) into **amino acids**.
+- **Lipase** breaks **fats and oils** (grease, butter) into **fatty acids** and **glycerol**.
+- **Amylase** breaks **starch** (potato, pasta, gravy) into **sugars**.
+P: The enzymes are usually made by **bacteria** or fungi grown in fermenters and are then added to the powder in tiny capsules.
+!: "Enzymes in the powder are alive and use up the stain as food." Enzymes are protein catalysts, not living things. They speed up the breakdown of the stain and are not used up.
+M1@1: Which enzyme in a biological washing powder removes a stain made of fat? | Lipase | Protease | Amylase | Pectinase | Lipase digests fats and oils into fatty acids and glycerol.
+MS2@1: Which stains would a powder containing protease remove? | Blood ; Egg | Butter ; Potato starch | Protease digests protein, which is found in blood and egg. Butter is a fat and potato is mostly starch.
+K: **Protease** digests **proteins** to amino acids, **lipase** digests **fats** to fatty acids and glycerol, **amylase** digests **starch** to sugars.
+H: Why use enzymes for low temperature washing @2
+P: Non-biological powders need hot water to shift protein and fat stains, which uses a lot of energy and can damage delicate fabrics and fade colours. Enzymes work well at **30 to 40 degrees Celsius**, so a lower temperature saves energy and money.
+DNEED: Graph of enzyme activity against temperature with an optimum near 40 degrees Celsius, a rise before it and a sharp fall after it labelled denatured.
+P: Enzymes have an **optimum temperature**. If the water is too hot the **active site** changes shape and the enzyme is **denatured**, so the stain is not digested. Many washing enzymes also work best in slightly alkaline conditions, like the detergent solution.
+M2@2: Why is a biological powder used at 40 degrees rather than 90 degrees? | Hot water would denature the enzymes | Cold water makes enzymes more active | Enzymes need a very high temperature to start | Hot water makes the stain insoluble | High temperatures change the shape of the active site, so the enzymes stop working.
+SA1@2: State one advantage of using enzymes in washing powders. | They work at low temperatures, which saves energy and protects clothes. | Work at low temperature ; Saves energy or protects fabrics
+K: Enzymes work at **low temperatures**, saving **energy**; too hot and they **denature**.
+H: Testing a washing powder @3
+P: To test a powder, apply the same stain to pieces of cloth and wash them in solutions of **biological** and **non-biological** powder at the same temperature and for the same time. Compare how clean each piece looks, or record the time a stained film or gelatin takes to clear. Control the **variables**: amount of stain, volume and concentration of the powder, time, and temperature.
+DNEED: Apparatus: stained cloth pieces in beakers of biological and non-biological powder solution in a water bath with a thermometer.
+M1@3: In a test of a washing powder, which variable should stay the same? | The amount of stain on each cloth | The type of powder | The enzymes in the powder | The cleanliness of the cloth afterwards | Only the type of powder is changed. Everything else must be controlled.
+K: Test **biological** against **non-biological** powder, **controlling** stain, volume, time and temperature.
+EXAM3#biology-u15-447-e1@1: Name three enzymes in a biological washing powder and state what each digests. | 3 | Protease digests proteins. Lipase digests fats. Amylase digests starch. | Protease digests proteins ; Lipase digests fats and oils ; Amylase digests starch | Saying the enzymes are living ; Naming pectinase |  | Name means give the enzyme and its substrate. One mark each.
+EXAM3#biology-u15-447-e2@2: Explain why biological washing powders are suitable for washing at 30 degrees Celsius. | 3 | The enzymes work well at low temperatures, so stains are digested without hot water. This saves energy or protects fabrics. At higher temperatures the enzymes would be denatured. | Enzymes work well at low temperatures ; Saves energy or protects fabrics ; → High temperatures denature the enzymes | Saying enzymes are killed ; Saying cold water digests stains |  | Explain means give the reason. One mark each.
+EXAM2#biology-u15-447-e3@3: Describe two variables to control when comparing two washing powders. | 2 | Keep the amount of stain the same. Keep the temperature the same. | Amount of stain the same ; Temperature the same | Saying the type of powder |  | Describe means give the facts. One mark each.
+EV: established | Biological detergents contain proteases, lipases and amylases that break down protein, fat and starch stains and work at relatively low washing temperatures.
+T: Biological washing powder | A washing powder that contains enzymes to digest stains
+T: Protease | An enzyme that digests proteins into amino acids
+T: Lipase | An enzyme that digests fats into fatty acids and glycerol
+T: Amylase | An enzyme that digests starch into sugars
+T: Denature | To change the shape of an enzyme's active site so that it no longer works
+Q: What does protease digest? | Proteins, into amino acids.
+Q: What does lipase digest? | Fats, into fatty acids and glycerol.
+Q: What does amylase digest? | Starch, into sugars.
+Q: Why can biological powders be used at 40 degrees Celsius? | The enzymes work well at low temperatures.
+Q: What happens to enzymes in very hot water? | They are denatured.
+SUM: Biological washing powders contain protease, lipase and amylase.
+SUM: The enzymes digest protein, fat and starch stains into small soluble molecules.
+SUM: They work at low temperatures, saving energy, but are denatured if the water is too hot.
+SRC: Cambridge, O Level Biology (5090) syllabus, section 18.1 (biotechnology and enzymes in washing powders) | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697330-2026-2028-syllabus.pdf
+SRC: OpenStax, Biology 2e, section 6.5 "Enzymes" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
+
+## Conservation agreements and ecotourism
+TIER: AI-checked
+S: Animals and plants do not stop at country borders, so protecting them takes agreements between governments, local people and businesses. This lesson explains why those agreements are hard to reach and to monitor, and weighs up the benefits and problems of ecotourism.
+LV: GCSE · Foundation and Higher
+O: Explain why it is difficult to gain agreements on local and global conservation schemes
+O: Describe why monitoring biodiversity and conservation schemes is a challenge
+O: Evaluate the benefits and drawbacks of ecotourism
+REQ: ocr-gcse-biology-a-gateway-science-j247:b6.1.14 @1,2,3
+PRE: Maintaining biodiversity
+H: Why agreements are hard to reach @1
+HOOK: A rare animal lives in forest in three different countries. Only one of them wants to stop logging. Can the animal be protected?
+P: **Conservation** schemes that protect **biodiversity** can be local (a nature reserve) or global (an international treaty such as **CITES**, which controls trade in endangered species). **Agreements** are hard to gain and keep for several reasons:
+D: bio-gcse-conservation-programmes
+- Countries and groups have different **priorities**. A poor country may need land for farms, mining or logging to feed people.
+- Local people may lose their income, for example from hunting or farming, so they may not support the scheme.
+- Protecting species costs money for **staff, equipment and compensation**, and richer countries may not pay enough.
+- Laws are hard to **enforce** across wide areas, so illegal hunting and trade can continue.
+!: "If countries sign an agreement, biodiversity is protected." An agreement works only if it is enforced and paid for, and local people support it.
+M1@1: Why might a local community oppose a new nature reserve? | They may lose land or income from farming or hunting | Reserves increase the number of tourists | Reserves reduce pollution | Reserves are cheap to run | People who rely on the land for their livelihood can lose out when it is protected.
+SA1@1: Give two reasons why it is difficult to get countries to agree on a conservation scheme. | They have different priorities, such as the need for farmland or jobs. Conservation costs money and the rules are hard to enforce. | Different priorities or needs ; Cost or difficulty of enforcement
+K: Agreements are hard because of different **priorities**, loss of **income**, **cost** and **enforcement**.
+H: Monitoring biodiversity @2
+P: Once schemes are in place, they must be **monitored** to see whether they work. This means counting species and checking habitats over many years, using **surveys**, **camera traps**, satellite images and records from the public (**citizen science**). Monitoring is a challenge because it needs **trained people, money and time**, areas are huge and remote, many species are hard to find, and different countries may record data in different ways, so results are hard to compare globally.
+DNEED: A map-style diagram of a reserve spanning two country borders with camera traps, survey lines and a satellite image used for monitoring.
+M1@2: Why is monitoring global biodiversity difficult? | Areas are large and need staff and funding | There are too few species to count | Satellites cannot see any forests | All countries record data in the same way | Large remote areas, costs and different methods make global monitoring hard.
+K: Monitoring needs **time, money and trained people**, and results from different countries can be hard to **compare**.
+H: Ecotourism @3
+P: **Ecotourism** is tourism that aims to cause little damage to the environment and to support conservation and local people.
+DNEED: A two-column balance diagram of ecotourism benefits (income, jobs, education) and drawbacks (disturbance, litter, profit leaving).
+- **Benefits**: it brings income and jobs to local people, which gives them a reason to protect wildlife; money can pay for reserves and rangers; visitors learn about wildlife.
+- **Drawbacks**: too many visitors can disturb animals, damage habitats and leave litter; travel by air adds CO₂; much of the money may go to outside companies, not to local people.
+M2@3: Which is a benefit of ecotourism? | Local people can earn money from wildlife | It removes the need for any monitoring | It reduces the number of all visitors | It stops all disturbance to animals | Income from visitors can give local people a reason to protect habitats.
+SA2@3: Evaluate ecotourism as a way of protecting biodiversity. | It gives local people jobs and pays for conservation, but too many tourists can damage the habitat and the profits may not reach the community. | Benefit such as income or jobs for conservation ; Drawback such as damage or disturbance ; Conclusion that it depends on how it is managed
+K: **Ecotourism** brings **income** and **education**, but visitors can **damage** habitats and profits may not reach local people.
+EXAM3#biology-u15-449-e1@1: Explain why it can be difficult to gain agreement on a global conservation scheme. | 3 | Countries have different priorities, such as using land for farming or industry. Conservation costs money and not every country can or will pay. Rules are also hard to enforce, so illegal hunting continues. | Different priorities between countries ; Cost of conservation ; Difficulty of enforcing the rules | Saying there are no benefits to biodiversity |  | Explain means give the reasons. One mark each.
+EXAM2#biology-u15-449-e2@2: Describe two challenges of monitoring conservation schemes. | 2 | It costs money and needs trained people over many years. Areas are large and remote, so it is hard to count species. | It costs money and needs trained people ; Areas are large and remote | Saying it is not needed |  | Describe means give the facts. One mark each.
+EXAM4#biology-u15-449-e3@3: Evaluate the benefits and drawbacks of ecotourism for a rainforest reserve. | 4 | Benefits: local people earn money from guiding and accommodation, so they have a reason to protect the forest, and visitors fund rangers and learn about wildlife. Drawbacks: visitors can disturb animals, damage paths and leave litter, and the profits may go to companies away from the area. A judgement is that it can help if the number of visitors is controlled and local people share the income. | Income or jobs for local people ; Money for conservation or education ; Damage or disturbance from visitors, or profit leaving the area ; Reasoned judgement | Saying it has only benefits |  | Evaluate means weigh up. Two marks for benefits, one for drawbacks, one for a judgement.
+EV: established | International agreements such as CITES and local reserves support conservation but need funding, enforcement and monitoring, and ecotourism can provide income and awareness while also causing damage if poorly managed.
+T: Conservation agreement | A deal between governments or groups to protect species and habitats
+T: CITES | An international agreement that controls trade in endangered species
+T: Monitoring | Repeated checking to see whether a scheme is working
+T: Citizen science | Records of wildlife collected by members of the public
+T: Ecotourism | Tourism that causes little damage and supports conservation and local people
+Q: Why do conservation agreements fail to be agreed? | Different priorities, costs and difficulty of enforcement.
+Q: What does CITES control? | Trade in endangered species.
+Q: Why is monitoring difficult? | It needs time, money and trained people, and areas are large.
+Q: What is ecotourism? | Tourism that causes little harm and supports conservation and local people.
+Q: Give one drawback of ecotourism. | Visitors can disturb animals or damage habitats.
+SUM: Agreements are hard to gain because countries and communities have different needs, costs and enforcement problems.
+SUM: Schemes must be monitored, which needs money, time and people.
+SUM: Ecotourism brings income and awareness but can cause damage if it is not managed.
+SRC: OCR, GCSE (9-1) Biology A (Gateway Science) J247 specification, topic B6.1 (conservation and biodiversity) | standard | 2026-12-08 | https://www.ocr.org.uk/Images/234594-specification-accredited-gcse-gateway-science-suite-biology-a-j247.pdf
+SRC: OpenStax, Biology 2e, section 47.4 "Preserving biodiversity" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/47-4-preserving-biodiversity
+
+## Pectinase and fruit juice
+TIER: AI-checked
+S: Squeezing apples gives some juice, but adding an enzyme to the pulp gives more and makes it clearer. This lesson explains what pectinase digests, why that helps juice makers and how to test the effect in a school laboratory.
+LV: GCSE · Foundation and Higher
+O: Explain how pectinase is used in the production of fruit juice
+O: Explain why the juice yield and clarity increase
+O: Plan an investigation into the effect of pectinase on juice volume
+REQ: cambridge-o-level-biology-5090:18.1.5 @1,2
+H: What pectinase does @1
+HOOK: Why does a carton of apple juice look clear while juice squeezed at home is cloudy and thick?
+P: Plant cell walls are held together by **pectin**, a sticky carbohydrate that acts like glue between cells and makes fruit pulp thick. **Pectinase** is an enzyme that breaks pectin down into smaller, soluble molecules. It is made by fungi and by bacteria.
+DNEED: Plant cells glued together by pectin in the cell walls, then pectinase cutting the pectin so the cells separate and release juice.
+P: When pectinase is added to crushed fruit, the pectin is broken down. The cell walls fall apart more easily and the pulp becomes thinner and less sticky.
+!: "Pectinase adds sugar to the juice." It does not add anything. It breaks down the pectin that is already in the fruit.
+M1@1: What does pectinase digest? | Pectin | Starch | Protein | Fat | Pectinase breaks down pectin in plant cell walls.
+K: **Pectinase** digests **pectin**, the glue-like substance in plant **cell walls**, so the pulp becomes thinner.
+H: Using pectinase to make juice @2
+P: In juice production, fruit is crushed to a pulp, **pectinase** is added and the mixture is kept warm, around **40 to 50 degrees Celsius**, which is near the enzyme's **optimum temperature**. The pulp is then **pressed** or filtered.
+DNEED: Flow chart: crush fruit, add pectinase, warm at 40 to 50 degrees Celsius, press and filter, collect juice.
+- **Higher yield**: breaking down the walls releases more juice from the cells.
+- **Clearer juice**: less pectin is left to make the juice cloudy.
+- **Faster filtering**: the juice is less thick, so it flows through the filter more quickly.
+P: If the mixture is too hot, the pectinase is **denatured** and stops working.
+M2@2: Why does adding pectinase increase the volume of juice collected? | It breaks down walls, so more juice is released | It adds extra water to the pulp | It makes the fruit taste much sweeter | It kills all the bacteria in the fruit | Breaking down pectin makes the walls fall apart so more juice drains out.
+SA1@2: State two advantages of using pectinase in making fruit juice. | More juice is collected and the juice is clearer. | Higher yield ; Clearer juice or faster filtering
+K: Pectinase gives a **higher yield**, **clearer** juice and **faster** filtering; keep it warm but not hot enough to **denature** it.
+H: Investigating pectinase @3
+P: To test pectinase, crush equal masses of fruit and add the **same volume** of water or pectinase solution to each, leaving them for the same time at the same temperature. Filter each through a funnel and measure the volume of juice in a **measuring cylinder**. The **control** has no pectinase. Repeat and calculate a **mean**.
+DNEED: Two funnels with filter paper over measuring cylinders, one with pectinase and one control, showing a larger juice volume with pectinase.
+M1@3: Which should be the control in an investigation of pectinase? | Fruit with water instead of pectinase | Fruit with double the pectinase | Fruit at a higher temperature | Fruit with a different mass | The control is treated in the same way, but without the pectinase.
+K: Compare juice **volume** with and without pectinase, keeping **mass of fruit**, **time** and **temperature** the same.
+EXAM3#biology-u15-450-e1@2: Explain how pectinase is used to increase the yield of fruit juice. | 3 | Pectinase is added to the crushed fruit. It breaks down pectin in the cell walls. So the cells separate and more juice is released. | Pectinase added to crushed fruit ; Breaks down pectin in the cell walls ; → More juice released | Saying pectinase digests starch |  | Explain means give the steps. One mark each.
+EXAM2#biology-u15-450-e2@2: State two other ways in which pectinase improves fruit juice. | 2 | It gives clearer juice and faster filtering. | Clearer juice ; Faster filtering | Saying it makes juice sweeter |  | State means give short answers. One mark each.
+EXAM3#biology-u15-450-e3@3: Describe how you would investigate the effect of pectinase on the volume of apple juice. | 3 | Mash equal masses of apple. Add pectinase to one sample and water to the other, and keep them at the same temperature for the same time. Filter each and measure the volume of juice with a measuring cylinder. | Equal masses of apple with pectinase and with water (control) ; Same time and temperature ; Filter and measure the volume of juice | Saying different masses of apple |  | Describe means give the method. One mark each.
+EV: established | Pectinase breaks down pectin in plant cell walls and is used in the juice industry to raise yield, clarify juice and make filtering easier.
+T: Pectin | A carbohydrate that holds plant cells together in the cell wall
+T: Pectinase | An enzyme that digests pectin
+T: Yield | The amount of product obtained
+T: Optimum temperature | The temperature at which an enzyme works fastest
+Q: What does pectinase digest? | Pectin.
+Q: Where is pectin found? | In plant cell walls, holding cells together.
+Q: Give two effects of pectinase on fruit juice. | More juice and clearer juice.
+Q: Why not use pectinase at 90 degrees Celsius? | It would be denatured.
+SUM: Pectinase digests pectin in plant cell walls.
+SUM: It gives a higher yield of clearer juice that filters faster.
+SUM: It works best warm but is denatured if too hot.
+SRC: Cambridge, O Level Biology (5090) syllabus, section 18.1 (biotechnology and enzymes in fruit juice) | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697330-2026-2028-syllabus.pdf
+SRC: OpenStax, Biology 2e, section 6.5 "Enzymes" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
 
 ## Sampling with quadrats and transects
 TIER: AI-checked
@@ -15451,6 +16593,256 @@ SRC: OCR, AS and A Level Biology B (Advancing Biology) H022/H422 specification, 
 SRC: NHS, "Tuberculosis (TB)" | secondary | 2026-12-08 | https://www.nhs.uk/conditions/tuberculosis-tb/
 SRC: NHS, "HIV and AIDS" | secondary | 2026-12-08 | https://www.nhs.uk/conditions/hiv-and-aids/
 
+## Routine eye tests
+TIER: AI-checked
+S: A routine eye test takes about half an hour, yet it checks several different kinds of receptor activity in your eyes. This lesson explains what each common test measures, how the results link to the rods and cones of the retina, and what a poor result can tell an optician.
+LV: A level · Biology B (Advancing Biology)
+O: Explain how a visual acuity test and a colour vision test assess receptor activity in the retina
+O: Explain how a visual field test and a pupil reflex test show whether the retina, optic nerve and brain are working
+O: Describe how looking inside the eye and measuring eye pressure help detect disease
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.2.2.5 @1,2,3
+PRE: The eye
+H: Testing sharpness and colour @1
+HOOK: An optician asks you to read the smallest line of letters you can, then to spot a number hidden in a pattern of coloured dots. What is each test really checking?
+P: **Routine eye tests** check how well receptors are working, and the key place to start is the **retina**. Receptors there are not spread evenly. **Cones** are packed most densely at the **fovea**, the small central pit, while **rods** are found mainly towards the edges of the retina.
+D: bio-gcse-eye
+P: A **visual acuity** test uses a **Snellen chart**, rows of letters that get smaller. You read down the chart from a fixed distance. The smallest row you read correctly shows how well the **fovea** and the **lens** work together to give a sharp image. Because the fovea has many cones, each with its own route to the brain, it gives the finest detail.
+P: A **colour vision** test, such as the **Ishihara plates**, shows numbers made of dots in one colour on a background of dots in another. A person with normal cones sees the number. Colour blindness usually comes from a missing or faulty type of **cone** (there are three types, sensitive to different wavelengths), so the number is not seen or a different one is read.
+!: "Rods let you see colour in the dark." Rods contain a single pigment and give only black, white and grey. Colour needs cones, which is why colours fade in dim light.
+M1@1: Which receptors does an Ishihara colour test assess? | Cones | Rods | Ciliary muscles | Optic nerve fibres | Ishihara plates test whether the three types of cone respond normally to different wavelengths of light.
+MS2@1: Which statements about the fovea are correct? | It has the highest density of cones ; It gives the sharpest vision | It has the most rods ; It is where the optic nerve leaves the eye | The fovea is packed with cones, which is why it gives the finest detail. The optic nerve leaves at the blind spot, which has no receptors.
+SA1@1: Explain why a person reads the smaller lines of a Snellen chart more easily when looking straight at them. | Light from the letter falls on the fovea, which has a high density of cones, each with its own connection to the brain, so fine detail is detected. | Fovea has a high density of cones ; Each cone has its own pathway to the brain, giving fine detail
+K: **Visual acuity** (Snellen chart) tests sharpness, which depends on the **fovea**'s dense **cones**; **colour vision** tests (Ishihara) check that all three **cone** types work.
+H: Testing the field of view and the pupil reflex @2
+P: A **visual field** test, called **perimetry**, checks how much you can see without moving your eyes. You look at a fixed point while small lights flash in different places, and you press a button each time you see one. A blank patch in the field shows that receptors in that part of the retina, or the pathway behind them, are not sending signals. The edge of the field depends mostly on rods, so loss there is often an early sign of damage to the retina or the optic nerve.
+DNEED: A visual field map: a circle with a central fixation point, small marks where flashes were seen and a shaded blank patch where none were seen, with a label for the blind spot.
+P: The **pupil reflex** test uses a pen torch. Shining light into one eye should make both pupils get smaller. The receptors detect the light, the optic nerve carries impulses to the brain, and the iris muscles respond. A pupil that fails to react suggests a fault along the pathway, so the test checks the receptors, the nerve and the reflex arc together.
+!: "A normal eye test means the eyes are perfect." Each test checks one feature. A person can read the chart well and still have a field defect or raised eye pressure.
+M1@2: What does perimetry assess? | The area in which flashes are seen | How well the lens changes its shape | The strength of the iris muscles | The thickness of the front of the cornea | Perimetry maps where the person can and cannot detect light, which reflects receptor and pathway function across the retina.
+SA2@2: Explain what it shows if both pupils fail to get smaller when light is shone into one eye. | The pathway from the retina along the optic nerve to the brain, or the response of the iris, is not working. The reflex relies on receptors detecting light. | Fault in the receptors, optic nerve or brain ; Reflex relies on the light being detected and a signal reaching the iris muscles
+K: **Perimetry** maps the **visual field**; the **pupil reflex** checks receptors, **optic nerve** and response together.
+H: Looking inside the eye and measuring pressure @3
+P: With an **ophthalmoscope**, or a camera that photographs the back of the eye, the optician can see the **retina**, its blood vessels and the **optic disc**, where the optic nerve leaves. Damage to vessels, or a pale or cupped disc, can point to diseases such as diabetes or **glaucoma**.
+DNEED: Cross-section of the eye with an ophthalmoscope light entering and the retina, optic disc and blood vessels labelled, plus a second small diagram of an air-puff tonometer on the cornea.
+P: **Tonometry** measures the pressure of the fluid inside the eye. Puffing air on the cornea, or touching it lightly with a probe, shows how much the surface flattens. High pressure can squeeze the optic nerve fibres and slowly damage them, causing glaucoma, so the test finds disease before a person notices any loss of vision.
+M1@3: Which test would show raised pressure inside the eye? | Tonometry | Snellen chart | Ishihara plates | Pupil reflex test | Tonometry measures eye pressure, which is raised in glaucoma.
+K: **Ophthalmoscopy** shows the **retina** and **optic disc**; **tonometry** measures eye pressure to find **glaucoma** early.
+EXAM3#biology-u15-445-e1@1: Explain how a Snellen chart and Ishihara plates assess receptor activity in the retina. | 3 | The Snellen chart tests acuity: the fovea contains densely packed cones, so the smallest line read shows how well it detects fine detail. Ishihara plates show whether the cones for each wavelength respond normally. A faulty or missing cone type means the number is not seen. | Snellen chart tests acuity, which depends on the densely packed cones of the fovea ; Ishihara plates test colour vision ; → A faulty or missing cone type means the number is not seen | Saying rods detect colour ; Saying the lens contains the receptors |  | Explain means give the reason. One mark for each test linked to the receptors it assesses.
+EXAM3#biology-u15-445-e2@2: Describe how a visual field test is carried out and what a blank area in the results shows. | 3 | The person looks at a fixed point while small lights flash in different places and presses a button when one is seen. A blank area shows that receptors in that part of the retina, or the nerve pathway from them, are not sending signals. | Look at a fixed point as lights flash around the field ; Press a button each time a light is seen ; Blank area means receptors or pathway in that part are not working | Saying the lens is damaged ; Saying the person cannot focus |  | Describe means give the facts. Two marks for the method and one for the meaning.
+EXAM2#biology-u15-445-e3@3: Explain why tonometry is a useful routine test. | 2 | It measures the pressure inside the eye, and raised pressure can damage the optic nerve fibres. So glaucoma can be found early, before vision is lost. | Measures eye pressure, which damages the optic nerve when raised ; → Finds glaucoma early, before sight is lost | Saying it tests colour vision ; Saying it measures the field of view |  | Explain means give the reason. One mark for what it measures, one for why that matters.
+EV: established | Visual acuity, colour vision, visual field, pupil reflex, eye pressure and retinal examination are standard parts of an eye examination and assess different parts of the visual pathway.
+T: Visual acuity | How sharp your vision is, measured with a Snellen chart
+T: Fovea | The central pit of the retina, packed with cones, giving the sharpest vision
+T: Cone | A receptor in the retina that detects colour in bright light
+T: Rod | A receptor in the retina that detects dim light and gives black and white vision
+T: Perimetry | A test that maps the visual field
+T: Pupil reflex | The automatic narrowing of the pupils when light enters the eye
+T: Tonometry | A test that measures the pressure of fluid inside the eye
+T: Glaucoma | Disease in which raised eye pressure damages the optic nerve
+Q: What does a Snellen chart measure? | Visual acuity, or sharpness of vision.
+Q: Which receptors do Ishihara plates test? | The cones.
+Q: Where are cones most densely packed? | In the fovea.
+Q: What does perimetry map? | The visual field.
+Q: What should happen to both pupils when light is shone in one eye? | Both get smaller.
+Q: What does tonometry measure? | The pressure inside the eye.
+Q: Which disease can raised eye pressure cause? | Glaucoma.
+SUM: Routine eye tests assess receptor activity and the pathway to the brain.
+SUM: A Snellen chart tests acuity, which depends on the cones of the fovea.
+SUM: Ishihara plates test colour vision by checking the three types of cone.
+SUM: Perimetry maps the visual field; the pupil reflex tests the receptors, nerve and reflex response.
+SUM: Ophthalmoscopy and tonometry look for damage at the back of the eye and raised eye pressure.
+SRC: OCR, A Level Biology B (Advancing Biology) H022 and H422 specification, section 5.2.2 (receptors and eye tests) | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
+SRC: NHS, Colour vision deficiency (colour blindness) | secondary | 2026-12-08 | https://www.nhs.uk/conditions/colour-vision-deficiency/
+
+## The amygdala
+TIER: AI-checked
+S: A shadow moves at the edge of your vision and your heart is pounding before you know what it was. A small region deep in the brain, the amygdala, reacts to possible danger faster than conscious thought. This lesson explains where the amygdala is, how it recognises threats and how it triggers the fight or flight response.
+LV: Level 3 · BTEC National Applied Human Biology
+O: Describe the position of the amygdala and its role in processing emotions
+O: Explain how the amygdala recognises threats and triggers the fight or flight response
+O: Describe what can happen to emotion and memory when the amygdala is damaged or overactive
+REQ: pearson-btec-national-applied-human-biology-2:unit-5.49 @1,2
+PRE: The nervous system and reflexes
+PRE: Adrenaline and thyroxine
+H: Where the amygdala is and what it does @1
+HOOK: Why do you jump at a rope on the path before you have worked out whether it is a snake?
+P: The **amygdala** is a pair of almond-shaped clusters of neurones, one deep in each **temporal lobe** of the brain. It is part of the **limbic system**, a group of structures involved in **emotions**, motivation and memory.
+DNEED: Side view of the brain labelling the temporal lobe, amygdala, hippocampus, thalamus, hypothalamus and cortex.
+P: The amygdala receives information from the senses and from the cerebral cortex. It gives that information an emotional value, such as fear, anger or pleasure. It works closely with the nearby **hippocampus**, which stores memories, so emotional events are remembered well.
+!: "The amygdala only deals with fear." Fear is its best-known job, but it also processes other emotions, such as anger and pleasure, and helps attach feeling to memories.
+M1@1: In which part of the brain is the amygdala found? | The temporal lobe, in the limbic system | The cerebellum, at the back of the head | The spinal cord, in the neck | The pituitary gland, below the brain | The amygdala is a pair of almond-shaped clusters in the temporal lobes, within the limbic system.
+SA1@1: State two functions of the amygdala. | It processes emotions such as fear. It helps tie emotion to memories. | Processes emotions ; Helps form emotional memories
+K: The **amygdala** is in each **temporal lobe**, part of the **limbic system**; it processes **emotions** and helps store emotional memories.
+H: Recognising threats and fight or flight @2
+P: Sensory information reaches the amygdala by two routes. A fast, rough route comes straight from the **thalamus**, and a slower, more detailed one passes through the cortex. The fast route lets the amygdala **recognise a threat** in a fraction of a second, before the cortex has worked out exactly what the stimulus is.
+DNEED: Flow chart: stimulus to thalamus, then a fast route to the amygdala and a slower route through the cortex; amygdala to hypothalamus to sympathetic nervous system to adrenal glands to adrenaline to fight or flight.
+P: When the amygdala detects a threat, it signals the **hypothalamus**. The hypothalamus activates the **sympathetic nervous system**, and the **adrenal glands** release **adrenaline**. This is the **fight or flight** response: heart rate and breathing rate increase, blood is diverted to muscles, and the pupils widen. Once the cortex decides the danger is not real, the response is switched off.
+!: "The amygdala makes adrenaline." It does not. It sends signals along neurones, and the adrenal glands release the hormone.
+M2@2: What happens straight after the amygdala detects a threat? | It signals the hypothalamus to start the response | It makes the pancreas release more insulin | It stops all signals coming from the senses | It lowers the heart rate and breathing | The amygdala passes the alarm to the hypothalamus, which activates the sympathetic nervous system and adrenaline release.
+SA2@2: Explain why a person may jump away from a snake-shaped object before they know whether it is a snake. | The amygdala receives a fast, rough signal direct from the thalamus, so it triggers fight or flight before the cortex has identified the object. | Fast route from thalamus to amygdala ; Response triggered before the cortex identifies the stimulus
+K: A fast route to the **amygdala** recognises **threats**; it signals the **hypothalamus**, the **sympathetic nervous system** and **adrenaline** release: **fight or flight**.
+H: When the amygdala does not work normally @3
+P: People with **damage** to the amygdala may show less fear and find it hard to recognise fear in other people's faces. An **overactive** amygdala is linked to **anxiety** disorders and to a strong reaction to harmless situations. Brain scans show greater amygdala activity when people look at frightening pictures, which supports its role in processing fear.
+D: bio-gcse-adrenaline-effects
+M1@3: What is an overactive amygdala linked to? | Anxiety | Poor colour vision | Raised eye pressure | A lack of insulin | An overactive amygdala is associated with exaggerated fear and anxiety responses.
+K: **Damage** reduces **fear** responses; an **overactive** amygdala is linked to **anxiety**.
+EXAM3#biology-u15-446-e1@2: Explain how the amygdala brings about the fight or flight response. | 3 | The amygdala recognises a threat and sends a signal to the hypothalamus. The hypothalamus activates the sympathetic nervous system. The adrenal glands then release adrenaline, so heart rate and breathing rate increase. | Amygdala detects the threat and signals the hypothalamus ; Sympathetic nervous system activated ; → Adrenal glands release adrenaline, increasing heart and breathing rate | Saying the amygdala releases adrenaline ; Saying the pituitary controls the response |  | Explain means give the steps. One mark for each stage.
+EXAM2#biology-u15-446-e2@1: Describe the position and one function of the amygdala. | 2 | It is a pair of almond-shaped clusters deep in the temporal lobes, in the limbic system. It processes emotions such as fear. | Deep in the temporal lobes (limbic system) ; Processes emotions such as fear | Saying it is in the cerebellum ; Saying it makes hormones |  | Describe means give the facts. One mark for position, one for function.
+EXAM2#biology-u15-446-e3@3: Suggest what might happen to a person's fear response if the amygdala is damaged. | 2 | The fear response is reduced. They may not recognise fear in others, or may not avoid danger. | Fear response reduced ; Difficulty recognising fear or avoiding danger | Saying the person loses all emotion ; Saying the heart rate stops rising |  | Suggest means apply what you know. One mark each.
+EV: established | The amygdala processes emotions, especially fear, and detects threats, activating the hypothalamus and the sympathetic response; damage reduces fear responses.
+T: Amygdala | A pair of almond-shaped clusters of neurones in the temporal lobes that process emotions and detect threats
+T: Limbic system | A group of brain structures involved in emotion, motivation and memory
+T: Hippocampus | The brain region that helps form and store memories
+T: Hypothalamus | The brain region that links the nervous system to the hormone system
+T: Fight or flight | The body's rapid response to danger, with raised heart rate and breathing rate
+Q: What is the amygdala? | A pair of almond-shaped clusters of neurones in the temporal lobes.
+Q: Which system is the amygdala part of? | The limbic system.
+Q: Which emotion is the amygdala best known for processing? | Fear.
+Q: Which brain region does the amygdala signal when it detects a threat? | The hypothalamus.
+Q: Which hormone do the adrenal glands release in fight or flight? | Adrenaline.
+Q: Why can the amygdala react before the cortex has identified a threat? | A fast route sends signals directly from the thalamus.
+SUM: The amygdala sits in the temporal lobes, in the limbic system, and processes emotions.
+SUM: A fast route from the thalamus lets it recognise threats quickly.
+SUM: It signals the hypothalamus, which activates the sympathetic nervous system and adrenaline release.
+SUM: Damage reduces fear; overactivity is linked to anxiety.
+SRC: Pearson, BTEC National Applied Human Biology specification, unit 5 (amygdala, emotions and threat recognition) | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: OpenStax, Biology 2e, section 35.3 "The central nervous system" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/35-3-the-central-nervous-system
+
+## Somatostatin
+TIER: AI-checked
+S: Insulin and glucagon get most of the attention in blood sugar control, but a third pancreatic hormone helps to keep them in balance. Somatostatin is made in several places and acts mostly to slow things down. This lesson explains where somatostatin is produced and what it does.
+LV: Level 3 · Cambridge Advanced National
+O: State where somatostatin is produced
+O: Explain the role of somatostatin in the pancreas
+O: Describe the effects of somatostatin on growth hormone and digestion
+REQ: ocr-cambridge-advanced-national-human-biology-h049:3.1.1.4 @1,2
+PRE: The endocrine system
+H: Where somatostatin is produced @1
+HOOK: If insulin lowers blood glucose and glucagon raises it, what stops both from overshooting?
+P: **Somatostatin** is a peptide hormone. In the pancreas, it is produced by the **delta cells** of the **islets of Langerhans**, which lie among the alpha cells (producing glucagon) and the beta cells (producing insulin). It is also produced by the **hypothalamus** and by cells in the lining of the **gut**.
+DNEED: Section through an islet of Langerhans with alpha, beta and delta cells labelled and arrows showing somatostatin from delta cells inhibiting insulin and glucagon release.
+!: "Somatostatin is made only in the pancreas." It is also made in the hypothalamus and the gut, and its job depends on where it acts.
+M1@1: Which cells in the pancreas produce somatostatin? | Delta cells in the islets | Beta cells in the islets | Alpha cells in the islets | Acinar cells in the pancreas | Delta cells make somatostatin. Beta cells make insulin and alpha cells make glucagon.
+K: **Somatostatin** is produced by the **delta cells** of the **islets of Langerhans**, and also by the **hypothalamus** and the **gut**.
+H: The role of somatostatin @2
+P: In the islets, somatostatin acts on neighbouring cells to **inhibit** the release of both **insulin** and **glucagon**. This helps to stop blood glucose from swinging too far in either direction.
+DNEED: Diagram of the hypothalamus, anterior pituitary and gut with arrows showing somatostatin inhibiting growth hormone, TSH and digestive hormones.
+P: From the hypothalamus, somatostatin travels to the **anterior pituitary gland** and **inhibits** the release of **growth hormone** and thyroid-stimulating hormone. In the gut, it slows down the release of digestive hormones and the emptying of the stomach, so food is absorbed more slowly.
+M2@2: What is the effect of somatostatin on insulin release? | It inhibits it | It stimulates it | It has no effect | It destroys insulin | Somatostatin inhibits secretion of both insulin and glucagon.
+SA1@2: Describe the roles of somatostatin in the pancreas and the pituitary gland. | In the pancreas it inhibits release of insulin and glucagon. In the anterior pituitary it inhibits release of growth hormone. | Inhibits insulin and glucagon release ; Inhibits growth hormone release
+K: **Somatostatin** **inhibits** **insulin**, **glucagon**, **growth hormone** and digestive hormone release.
+H: Somatostatin in medicine @3
+P: Synthetic versions of somatostatin, such as **octreotide**, are used to treat conditions where too much growth hormone or other hormones are produced, such as **acromegaly**, and some tumours of hormone-producing cells.
+DNEED: A graph of a person's growth hormone level against time before and after octreotide treatment.
+M1@3: Why is a synthetic version of somatostatin used to treat acromegaly? | It reduces the release of growth hormone | It increases the release of insulin | It raises blood glucose | It stimulates digestion | Acromegaly is caused by too much growth hormone, and somatostatin inhibits its release.
+K: Synthetic **somatostatin** (octreotide) treats **acromegaly** by reducing **growth hormone**.
+EXAM2#biology-u15-451-e1@1: State where somatostatin is produced in the pancreas and in the brain. | 2 | In the pancreas it is produced by the delta cells of the islets of Langerhans. In the brain it is produced by the hypothalamus. | Delta cells of the islets of Langerhans ; Hypothalamus | Saying beta cells ; Saying the pituitary makes it |  | State means give short answers. One mark each.
+EXAM3#biology-u15-451-e2@2: Explain how somatostatin helps to control blood glucose. | 3 | It is released by the delta cells in the islets of Langerhans. It inhibits the release of insulin and of glucagon. So it prevents large changes in glucose concentration. | Released by delta cells ; Inhibits insulin and glucagon release ; → Prevents large changes in glucose concentration | Saying it increases insulin release |  | Explain means give the steps. One mark each.
+EXAM2#biology-u15-451-e3@2: Describe two other effects of somatostatin. | 2 | It inhibits the release of growth hormone from the anterior pituitary. It slows digestion and the release of gut hormones. | Inhibits growth hormone release ; Slows digestion or gut hormones | Saying it stimulates growth |  | Describe means give the facts. One mark each.
+EV: established | Somatostatin is produced by delta cells in the pancreatic islets, the hypothalamus and the gut, and inhibits release of insulin, glucagon, growth hormone and several digestive hormones.
+T: Somatostatin | A hormone that inhibits the release of other hormones
+T: Delta cell | A cell in the islets of Langerhans that produces somatostatin
+T: Islets of Langerhans | Groups of hormone-producing cells in the pancreas
+T: Growth hormone | A pituitary hormone that stimulates growth
+Q: Which cells produce somatostatin in the pancreas? | Delta cells of the islets of Langerhans.
+Q: Which two hormones does somatostatin inhibit in the pancreas? | Insulin and glucagon.
+Q: Which pituitary hormone does somatostatin inhibit? | Growth hormone.
+Q: Which part of the brain also produces somatostatin? | The hypothalamus.
+SUM: Somatostatin is produced by delta cells in the pancreatic islets, the hypothalamus and the gut.
+SUM: It inhibits release of insulin and glucagon, helping to keep blood glucose steady.
+SUM: It inhibits growth hormone from the pituitary and slows digestion.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, unit 3 section 3.1.1 (hormones and the endocrine system) | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: OpenStax, Biology 2e, section 37.5 "Endocrine glands" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/37-5-endocrine-glands
+
+## The MAO gene, behaviour and psychological disorders
+TIER: AI-checked
+S: Genes do not fix behaviour, but they can change how likely it is. This lesson looks at monoamine oxidase (MAO), the gene that codes for it, and the links with impulsivity, aggression and psychological disorders.
+LV: Level 3 · BTEC National
+O: Describe the role of monoamine oxidase and the gene that codes for it
+O: Explain the link between MAO gene variants and impulsivity, aggression and disorders, and why it is not simple
+REQ: pearson-btec-national-applied-human-biology-2:unit-5.71 @1,2
+PRE: Gene mutations and their effects on polypeptides
+H: What MAO does @1
+P: **Monoamine oxidase (MAO)** is an enzyme that breaks down **monoamine neurotransmitters** such as serotonin, dopamine and noradrenaline after they have acted at a synapse. This removes them, so the signal ends and levels in the brain are kept in balance.
+P: The **MAO gene** (for example *MAOA*) carries the code for this enzyme. People differ in the version of the gene they inherit, and some variants make **less enzyme** or enzyme that works poorly.
+M1@1: What does monoamine oxidase do? | It breaks down neurotransmitters such as serotonin | It makes new neurotransmitters in the synapse | It carries messages along the length of a neurone | It stores calcium ions in the nerve ending | The enzyme removes monoamines after they have acted at a synapse.
+K: **MAO** is an enzyme that breaks down **monoamine neurotransmitters**; the **MAO gene** has variants that differ in activity.
+H: Genes, behaviour and psychological disorders @2
+P: Studies link low-activity MAO variants with greater **impulsivity** and **aggression**, and with a higher risk of some **psychological disorders**. If monoamines are not broken down properly, their levels can be disturbed, which changes signalling in the brain.
+P: The link is only a **risk**. Many people with the variant are not aggressive, and the effect often depends on the **environment**; for example, the risk is raised mainly in people who were maltreated as children. Behaviour is shaped by many genes together with experience.
+!: "There is a gene for aggression." A MAO variant changes the likelihood of a behaviour only, and works together with the environment.
+M1@2: What is the best description of the link between MAO gene variants and aggression? | A variant raises the chance of aggression, depending on the environment | A variant always causes aggression in everyone who has it | A variant has no effect on the working of the brain | A variant is found only in people who are aggressive | The link is a risk and not a certainty, as the environment also has an effect.
+SA3@2: Explain why a low-activity MAO variant does not always lead to aggression. | The variant only raises the risk. The environment, such as childhood maltreatment, affects whether it has an effect. Many other genes also influence behaviour. | The variant only raises the risk ; The environment affects the outcome ; Other genes also influence behaviour
+K: Low-activity **MAO** variants are linked with **impulsivity**, **aggression** and some **disorders**, but only as a **risk** that depends on the environment.
+EXAM2#biology-u15-457-e1@1: Describe the role of monoamine oxidase in the brain. | 2 | It is an enzyme. It breaks down monoamine neurotransmitters such as serotonin after they have acted. | It is an enzyme ; It breaks down monoamine neurotransmitters | Saying it makes neurotransmitters |  | Accept dopamine or noradrenaline as the example of a monoamine.
+EXAM3#biology-u15-457-e2@2: Explain why a low-activity MAO gene variant may be linked to aggression. | 3 | Less active enzyme breaks down fewer monoamines. → neurotransmitter levels are disturbed, which alters signalling. → this raises the risk of impulsive, aggressive behaviour. | Less active enzyme breaks down fewer monoamines ; → neurotransmitter levels are disturbed ; → this raises the risk of impulsive, aggressive behaviour | Saying the variant causes aggression every time |  | The answer must say "risk" or "more likely", not certainty.
+EXAM2#biology-u15-457-e3@2: Suggest why not everyone with a low-activity MAO variant is aggressive. | 2 | The environment affects whether the variant has an effect, for example childhood maltreatment. Other genes also influence behaviour. | The environment affects whether the variant has an effect ; Other genes also influence behaviour | Saying the variant is not inherited |  | Accept "upbringing" in place of "environment" in the first point.
+EV: established | Variants of the MAOA gene have been linked with aggression and impulsivity, with the effect depending on environmental factors such as childhood maltreatment.
+T: Monoamine oxidase | An enzyme that breaks down monoamine neurotransmitters
+T: Monoamine | A neurotransmitter such as serotonin, dopamine or noradrenaline
+T: Impulsivity | Acting quickly without thinking about the consequences
+Q: What does MAO break down? | Monoamine neurotransmitters such as serotonin.
+Q: Does a low-activity MAO variant always cause aggression? | No, it only raises the risk, and the environment matters.
+SUM: MAO breaks down monoamine neurotransmitters.
+SUM: Variants of the MAO gene are linked with impulsivity, aggression and some disorders.
+SUM: The link is a risk that depends on environment and other genes.
+SRC: Pearson, BTEC National in Applied Human Biology specification, unit 5 "Genetics and genetic engineering" | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+DNEED: A synapse diagram showing MAO breaking down serotonin after release
+DNEED: A flow diagram from low-activity MAO variant to raised monoamine levels to a higher risk of aggression
+DNEED: A diagram of a gene and the environment both feeding into behaviour
+SRC: Wikipedia, Monoamine oxidase A | secondary | 2026-12-08 | https://en.wikipedia.org/wiki/Monoamine_oxidase_A
+
+## Menopause: causes and effects
+TIER: AI-checked
+S: Around the age of 50, a woman's reproductive cycle stops. This lesson covers what causes the menopause, how the change in hormones affects the body, and how the symptoms can be managed.
+LV: Level 3 · BTEC National in Applied Human Biology
+O: Describe the cause of the menopause
+O: Explain the effects of the menopause on the female body
+REQ: pearson-btec-national-applied-human-biology-2:unit-8.13 @1,2
+H: What causes the menopause @1
+HOOK: Between the ages of about 45 and 55, a woman's periods become irregular and then stop. What changes in her body?
+P: The **menopause** is the end of a woman's reproductive years. As a woman ages, the ovaries contain fewer **follicles** and stop releasing eggs. They make less **oestrogen** and **progesterone**, so the **menstrual cycle** stops. The menopause is confirmed after twelve months with no period.
+P: The menopause usually occurs between 45 and 55, but it can occur early, for example after surgery to remove the ovaries or after chemotherapy.
+DNEED: A graph of oestrogen levels in a woman across her life, falling steeply around the menopause
+!: "The menopause is a disease." It is a natural change, not an illness.
+M1@1: What causes the menopause? | Ovaries stop releasing eggs and make less oestrogen | The uterus starts making a lot more oestrogen | The pituitary gland stops working fully | A shortage of calcium in the diet | Ovarian follicles run out and the ovaries produce less oestrogen and progesterone.
+SA1@1: Explain why periods stop at the menopause. | The ovaries make less oestrogen and progesterone, so the uterus lining no longer builds up and eggs are no longer released. | Less oestrogen and progesterone ; No egg release or lining build-up
+K: At the **menopause** the **ovaries** stop releasing eggs and make less **oestrogen** and **progesterone**, so the **menstrual cycle** stops.
+H: Effects on the body @2
+P: Falling hormone levels cause:
+- **Hot flushes** and **night sweats**, and sleep problems.
+- **Vaginal dryness** and thinning of the lining of the urinary and reproductive tract.
+- **Mood changes**.
+- **Loss of bone density**, which raises the risk of **osteoporosis** and fractures, because oestrogen helps to keep bone strong.
+P: Symptoms may be managed with **hormone replacement therapy (HRT)**, which replaces the missing oestrogen, and by weight-bearing exercise and calcium and vitamin D in the diet.
+DNEED: A bone cross section comparing normal bone and bone thinned by osteoporosis after the menopause
+DNEED: A timeline of the female cycle: regular cycles, irregular cycles, then no period for twelve months
+!: "A woman can still get pregnant for years after the periods start to stop." Pregnancy is unlikely once the periods stop, but contraception is advised until twelve months with no period.
+M2@2: Why does the menopause increase the risk of osteoporosis? | Oestrogen levels fall | Progesterone levels rise | Calcium rises | The bones grow | Oestrogen helps to keep bones strong, so bone density drops when it falls.
+MS2@2: Which are effects of the menopause? | Hot flushes ; Loss of bone density | Rising oestrogen ; Increased fertility | Hot flushes and thinning bones result from the fall in oestrogen.
+K: Falling hormones cause **hot flushes**, **mood changes** and **loss of bone density**; **HRT** replaces oestrogen.
+EXAM3#biology-u15-476-e1@1: Explain what causes the menopause. | 3 | The ovaries have fewer follicles and stop releasing eggs. They make less oestrogen and progesterone. The menstrual cycle then stops. | Fewer follicles and no eggs released ; Less oestrogen and progesterone ; Cycle stops | Saying the uterus stops working ; Saying the pituitary makes eggs |  | One mark for each step.
+EXAM3#biology-u15-476-e2@2: Describe three effects of the menopause on the female body. | 3 | Hot flushes and night sweats. Loss of bone density, leading to osteoporosis. Vaginal dryness and mood changes. | Hot flushes (or night sweats) ; Bone density loss (osteoporosis) ; Vaginal dryness (or mood changes) | Increased fertility ; Heavier periods |  | One mark for each effect.
+EXAM2#biology-u15-476-e3@2: Suggest how hormone replacement therapy can reduce the effects of the menopause. | 2 | HRT replaces the oestrogen that the ovaries no longer make. This reduces symptoms such as flushes or bone loss. | Replaces oestrogen ; Reduces symptoms (such as flushes or bone loss) | Saying it restores fertility ; Saying it stops ageing |  | One mark for the action, one for the benefit.
+EV: established | The menopause is caused by the loss of ovarian follicles and falling oestrogen and progesterone, and it increases the risk of osteoporosis.
+T: Menopause | The end of a woman's reproductive years, when periods stop
+T: Oestrogen | A hormone from the ovaries that falls at the menopause
+T: Osteoporosis | A condition in which bones lose density and fracture more easily
+T: Hot flush | A sudden feeling of heat, a common menopause symptom
+T: Hormone replacement therapy | Treatment that replaces the oestrogen no longer made
+Q: What causes the menopause? | The ovaries stop releasing eggs and make less oestrogen.
+Q: At what age does it usually happen? | Around 45 to 55.
+Q: Name a symptom of the menopause. | Hot flushes, night sweats, vaginal dryness or mood changes.
+Q: What condition can follow loss of bone density? | Osteoporosis.
+Q: What does HRT replace? | The missing oestrogen.
+Q: When is the menopause confirmed? | After twelve months with no period.
+SUM: The menopause is the end of reproductive years, caused by the ovaries making less oestrogen and progesterone.
+SUM: Effects include hot flushes, mood changes and loss of bone density.
+SUM: Osteoporosis is a risk because oestrogen helps to keep bones strong.
+SUM: HRT, exercise and calcium can reduce the effects.
+SRC: Pearson BTEC Level 3 National in Applied Human Biology specification, unit 8 on reproduction and development | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: NHS, Menopause | secondary | 2026-12-08 | https://www.nhs.uk/conditions/menopause/
+
 ## Measuring reaction time
 TIER: AI-checked
 S: This is the seventh required practical in GCSE Biology: planning and doing your own investigation of something that changes human reaction time. You measure reaction time with a simple ruler drop test, change one factor, such as practice or a distraction, and see whether the reaction time changes. This lesson covers the nervous pathway behind a reaction, how to plan a fair test, how to process the results, and how to evaluate an investigation where the subjects are people.
@@ -18055,6 +19447,296 @@ SUM: Amphibians have moist skin and lay eggs in water; reptiles have dry scales 
 SUM: Birds have feathers, wings and beaks; mammals have hair and feed young on milk.
 SRC: Cambridge O Level Biology (5090) syllabus, section 2.2 "Classification", statement 2.2.2 | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697330-2026-2028-syllabus.pdf
 SRC: OpenStax, Biology 2e, section 29.1 "Chordates" | secondary | 2018-03-28 | https://openstax.org/books/biology-2e/pages/29-1-chordates
+
+## Genes controlling the development of body plans
+TIER: AI-checked
+S: Animals as different as flies and humans are built to a layout with a head end and a tail end. This lesson explains how a small set of genes controls the development of body plans and why they are so alike in different organisms.
+LV: A level · AS and A level
+O: Explain how homeobox genes control the development of a body plan
+O: Explain the roles of mitosis and apoptosis in shaping a body
+REQ: ocr-a-level-biology-a-h020-h420-2:6.1.1.6 @1,2
+PRE: Totipotent, pluripotent and induced stem cells
+H: Hox genes and the body plan @1
+HOOK: A mutation in a fruit fly can make a leg grow where an antenna should be, because one switch decides what each body segment becomes.
+P: A **body plan** is the basic layout of an organism: its head, tail, segments and limbs. The **genetic control** of **development** is by **homeobox genes**, which contain a short sequence of about 180 base pairs, the **homeobox**.
+P: The homeobox codes for part of a protein that binds to DNA and switches other genes on or off. In animals, the homeobox genes called **Hox genes** are arranged in clusters, in the same order as the body regions they control.
+P: The homeobox sequence is highly similar (**conserved**) in animals, plants and fungi, so the control of body plans is based on the same mechanism in very different organisms.
+M1@1: What do homeobox genes do? | They make proteins that switch other genes on or off | They make the enzymes that digest food in the gut | They make a cell divide again and again without a stop | They repair damaged DNA during the cell cycle | Homeobox proteins bind DNA and regulate genes that set the body plan.
+K: **Homeobox** genes, including **Hox** genes, switch other genes on or off to control the **body plan**; the sequence is **conserved** between organisms.
+H: Mitosis and apoptosis in development @2
+P: Hox genes control how fast cells divide by **mitosis** and where **apoptosis** (programmed cell death) happens.
+- Mitosis produces new cells for growth.
+- Apoptosis removes cells that are no longer needed. In a human embryo it removes the tissue between the fingers, so they separate.
+P: Together, controlled mitosis and apoptosis shape limbs and organs, so the correct structures form in the correct places.
+M1@2: What does apoptosis do during development? | It removes unwanted cells in a controlled way | It makes new cells so that the embryo can grow | It copies the DNA before the cell divides | It makes the embryo larger by adding tissue | Programmed cell death shapes structures such as separated fingers.
+SA3@2: Explain how Hox genes help to shape a limb. | Hox genes switch other genes on or off. They control where mitosis adds cells and where apoptosis removes cells. So the limb forms the correct shape. | Hox genes switch other genes on or off ; Control mitosis and apoptosis ; So the limb forms the correct shape
+K: **Mitosis** adds cells and **apoptosis** removes them, under the control of **Hox** genes, to shape the body.
+EXAM2#biology-u15-456-e1@1: Explain what is meant by a homeobox gene. | 2 | A gene containing a short sequence that codes for part of a protein. The protein switches other genes on or off, so it controls body plan development. | Contains a short conserved sequence ; The protein switches other genes on or off | Saying it codes for an enzyme in respiration |  | Accept "regulatory" in place of "switches genes on or off".
+EXAM2#biology-u15-456-e2@1: Suggest why the homeobox sequence is similar in many different organisms. | 2 | The genes were inherited from a common ancestor. → changes are harmful so selected against, so the sequence stays the same. | Inherited from a common ancestor ; → changes are harmful so selected against | Saying all organisms have the same body plan |  | Accept "evolutionary conservation" for the idea of staying the same.
+EXAM3#biology-u15-456-e3@2: Explain how apoptosis helps to form the fingers of a human embryo. | 3 | The hand starts as a paddle with tissue between the digits. Hox genes control apoptosis of cells in this tissue. → so the fingers separate. | Hand begins with tissue between digits ; Apoptosis removes those cells ; → fingers separate | Saying mitosis removes the cells |  | Apoptosis must be named.
+EV: established | Homeobox genes control body plans in animals, plants and fungi, and the homeobox sequence is highly conserved.
+T: Body plan | The basic layout of an organism, such as its head, tail and limbs
+T: Homeobox gene | A gene containing a conserved sequence coding for a protein that controls other genes
+T: Hox gene | A homeobox gene in animals that controls body regions
+T: Apoptosis | Programmed cell death
+Q: What is a body plan? | The basic layout of an organism, such as head, tail and limbs.
+Q: What do Hox genes do? | They switch other genes on or off to control which body parts develop where.
+Q: Give an example of apoptosis in development. | Removal of tissue between the fingers.
+SUM: Homeobox genes control the development of body plans.
+SUM: The homeobox sequence is conserved in many organisms.
+SUM: Mitosis and apoptosis, controlled by Hox genes, shape the body.
+SRC: OCR, A Level Biology A (H020, H420) specification, module 6 section 6.1.1 "Cellular control" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171693-specification-accredited-as-level-gce-biology-a-h020.pdf
+SRC: Wikipedia, Hox gene | secondary | 2026-12-08 | https://en.wikipedia.org/wiki/Hox_gene
+DNEED: A fruit fly showing Hox gene clusters matched to head, thorax and abdomen segments
+DNEED: A flow diagram of a Hox protein binding DNA to switch target genes on or off
+DNEED: A human hand paddle with apoptosis between the digits then separated fingers
+
+## Classifying ferns and flowering plants
+TIER: AI-checked
+S: Plants are not all alike, even though they are all green and make their own food. This lesson covers the features that mark out ferns, the features that mark out flowering plants, and how to use those features to decide which group a plant belongs to.
+LV: GCSE · Cambridge IGCSE
+O: Describe the features used to classify ferns
+O: Describe the features used to classify flowering plants
+O: Use these features to place a plant in the right group
+REQ: cambridge-igcse-biology-9-1-0970:1.3.8 @3
+REQ: cambridge-igcse-biology-0610:1.3.8 @3
+REQ: cambridge-igcse-biology-9-1-0970:1.3.10 @1,2
+REQ: cambridge-igcse-biology-0610:1.3.10 @1,2
+H: Ferns @1
+HOOK: A bracken plant grows in a woodland but never produces a flower or a seed. How does it make new plants?
+P: A **fern** is a plant with these features:
+- It has **roots**, **stems** and **leaves**, and the leaves are called **fronds**.
+- It does **not make flowers**.
+- It reproduces using **spores**, which form in small patches on the underside of the fronds, and not by seeds.
+DNEED: A labelled drawing of a fern frond showing the leaflets and the spore patches on the underside
+!: "Ferns make seeds like other plants." Ferns never make seeds or flowers. They release tiny spores that grow into new plants.
+M1@1: How do ferns reproduce? | By spores | By seeds | By flowers | By fruits | Ferns release spores from the underside of their fronds. They do not make flowers or seeds.
+MS2@1: Which of these are features of a fern? | Has fronds ; Makes spores | Makes flowers ; Makes seeds | A fern has fronds and makes spores. Flowers and seeds belong to flowering plants.
+K: **Ferns** have roots, stems and **fronds**, make **no flowers**, and reproduce by **spores**.
+H: Flowering plants @2
+P: A **flowering plant** has these features:
+- It has **roots**, **stems** and **leaves**, and it makes **flowers**.
+- Its flowers produce **seeds**, and the seeds are held inside a **fruit**.
+- It has **veins** (vascular bundles) in the leaves and stems that carry water and food.
+P: Flowering plants split into two groups. A **monocotyledon** (monocot) has one seed leaf, leaves with parallel veins and narrow blades, such as grass. A **dicotyledon** (dicot) has two seed leaves and leaves with a branching network of veins, such as a rose.
+DNEED: Side-by-side leaf drawings of a grass leaf with parallel veins and a rose leaf with branching veins, each labelled
+!: "Flowers are only for decoration." A flower is the plant's reproductive organ, and it is how a flowering plant makes seeds.
+M2@2: A plant has flowers, and its seeds develop inside fruits. What is it? | A flowering plant | A fern plant | A moss plant | An algal plant | Flowers that make seeds inside fruits are the defining feature of flowering plants.
+SA1@2: Give two differences between a monocot and a dicot. | A monocot has one seed leaf but a dicot has two. A monocot has parallel leaf veins but a dicot has a network of branching veins. | Monocot one seed leaf, dicot two ; Monocot parallel veins, dicot branching veins
+K: **Flowering plants** make **flowers**, **seeds** and **fruits**. **Monocots** have one seed leaf and parallel veins; **dicots** have two seed leaves and branching veins.
+H: Placing a plant in a group @3
+P: To classify a plant, look for features you can see and compare them with each list:
+- **Flowers or fruits** present: a flowering plant.
+- **Fronds with spore patches** but no flowers: a fern.
+- Then, for a flowering plant, check the leaf veins to separate a monocot from a dicot.
+DNEED: A dichotomous key flowchart: "flowers?" yes to flowering plant; no to "fronds with spores underneath?" yes to fern
+P: Use more than one feature. A plant that is not in flower may still be a flowering plant, so look for fruits or seeds too.
+!: "A plant with no flowers is a fern." Flowering plants have no flowers at some times of year. Look for spores to identify a fern.
+M3@3: A plant has fronds with brown patches underneath and no flowers. What group is it in? | Ferns | Flowering plants | Arachnids | Crustaceans | Fronds carrying spore patches are the sign of a fern.
+SA2@3: A student says a plant with no flowers today must be a fern. Suggest why this may be wrong. | Flowering plants only flower for part of the year, so it may still be a flowering plant. The student should look for seeds or fruits, or for spores under the fronds. | Flowering plants not always in flower ; Check for fruits or seeds, or spores on fronds
+K: Classify a plant by **observable features**: flowers and fruits for a **flowering plant**, fronds and spores for a **fern**.
+EXAM3#biology-u15-470-e1@1: Describe three features of a fern. | 3 | A fern has roots, stems and leaves called fronds. It does not make flowers. It reproduces using spores. | Has fronds (or roots, stems and leaves) ; Makes no flowers ; Reproduces by spores | Saying ferns make seeds ; Saying ferns have flowers |  | Describe means give the facts. One mark for each feature.
+EXAM2#biology-u15-470-e2@2: State two features of a flowering plant. | 2 | It makes flowers. It makes seeds inside fruits. | Makes flowers ; Seeds in fruits (or roots, stems and leaves) | Spores ; Fronds |  | State means give the answer only. One mark for each feature.
+EXAM3#biology-u15-470-e3@3: Identify the group of a plant that has fronds, makes no flowers and releases spores, and explain how you know. | 3 | It is a fern. It makes spores and not seeds. It has no flowers, which flowering plants do have. | Fern ; Makes spores (or fronds) ; No flowers | Saying flowering plant ; Naming the group with no reason |  | Identify means name it, then support it with features. One mark for the group, two for the reasons.
+EV: established | Ferns have roots, stems and leaves, produce spores and make no flowers or seeds.
+EV: established | Flowering plants produce flowers, and seeds held inside fruits; they are divided into monocotyledons and dicotyledons.
+T: Fern | A plant with fronds that reproduces by spores and makes no flowers
+T: Frond | The leaf of a fern
+T: Spore | A tiny reproductive cell that can grow into a new plant without being fertilised
+T: Flowering plant | A plant that makes flowers, and seeds inside fruits
+T: Monocotyledon | A flowering plant with one seed leaf and parallel leaf veins
+T: Dicotyledon | A flowering plant with two seed leaves and branching leaf veins
+Q: How do ferns reproduce? | By spores.
+Q: What is the leaf of a fern called? | A frond.
+Q: Do ferns make flowers? | No.
+Q: Where are seeds of a flowering plant held? | Inside a fruit.
+Q: How many seed leaves does a monocot have? | One.
+Q: What leaf veins does a dicot have? | A branching network.
+SUM: Ferns have fronds, make spores and have no flowers or seeds.
+SUM: Flowering plants make flowers, and seeds inside fruits.
+SUM: Monocots have one seed leaf and parallel veins; dicots have two seed leaves and branching veins.
+SUM: To classify a plant, look for flowers, fruits, fronds and spores.
+SRC: Cambridge IGCSE Biology (0610) syllabus, section 1.3 "Features of organisms" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf
+SRC: Cambridge IGCSE (9-1) Biology (0970) syllabus, section 1.3 "Features of organisms" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697234-2026-2028-syllabus.pdf
+
+## Apoptosis: programmed cell death
+TIER: AI-checked
+S: Cells don't only die from injury: many die on purpose, in a controlled sequence that makes sure no damage is done to neighbours. This lesson covers the stages of apoptosis, what it does for an organism, and how it differs from necrosis.
+LV: A level · OCR Biology B (Advancing Biology)
+O: Describe the principal stages of apoptosis
+O: Explain the roles of apoptosis in development and in removing damaged cells
+O: Distinguish apoptosis from necrosis
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.1.1.4 @1,2,3
+H: Stages of apoptosis @1
+HOOK: A tadpole loses its tail and a human embryo loses the webbing between its fingers. In neither case is any tissue damaged. What removes the cells?
+P: **Apoptosis** is **programmed cell death**. A signal, from inside the cell or from other cells, starts a sequence of events controlled by enzymes called **caspases**:
+- The enzymes break down the **cytoskeleton**, so the cell **shrinks** and rounds up.
+- The **chromatin condenses** and the **nuclear envelope** breaks, then the **DNA is cut into fragments**.
+- The **cell surface membrane** forms bulges (**blebs**), and the cell breaks into membrane-bound **vesicles**.
+- **Phagocytes** engulf the vesicles and digest them.
+DNEED: A four-stage diagram of apoptosis: shrinking cell, condensed chromatin and fragmented DNA, blebbing into vesicles, a phagocyte engulfing them
+!: "Apoptosis makes the cell burst open." The cell stays enclosed in membrane, so its contents never leak out.
+M1@1: Which event happens during apoptosis? | The DNA is cut into fragments | The cell swells and bursts | The cell divides by mitosis | Contents spill into the tissue | In apoptosis the chromatin condenses and the DNA is broken up, and the cell breaks into vesicles.
+MS2@1: Which are stages of apoptosis? | Chromatin condenses ; Phagocytes engulf the vesicles | The cell swells ; Contents leak out | Apoptosis is a tidy sequence that ends with phagocytosis of vesicles.
+K: **Apoptosis** is controlled by **caspases**: the cell **shrinks**, **chromatin condenses**, **DNA fragments**, the cell forms **vesicles**, and **phagocytes** engulf them.
+H: Why apoptosis matters @2
+P: Apoptosis is part of normal life. It:
+- **Shapes tissues** in development, such as separating the fingers and toes, and removing a tadpole's tail.
+- **Removes damaged cells** or cells with DNA damage that might become cancerous.
+- Removes **old cells** and keeps cell numbers steady.
+P: If apoptosis fails, too many cells survive, which can lead to **cancer**. If it happens too often, tissue is lost, as in some **degenerative diseases**.
+DNEED: A graph of cell number in a developing hand, showing the web of cells between the fingers being lost
+!: "Cell death is always harmful." Apoptosis is a healthy and needed process.
+M2@2: What is one role of apoptosis in development? | Separating the fingers | Making new tissue | Causing infection | Starting mitosis | Cells between the fingers die by apoptosis and the digits separate.
+SA1@2: Explain how a failure of apoptosis could lead to cancer. | Damaged cells that should die survive and keep dividing, so a tumour can form. | Damaged cells not removed ; Survive and divide to form a tumour
+K: Apoptosis **shapes tissues**, **removes damaged cells** and balances **cell numbers**; failure can lead to **cancer**.
+H: Apoptosis and necrosis @3
+P: **Necrosis** is cell death caused by injury, such as a burn or toxin. The cell swells and bursts, and its contents spill out and cause **inflammation**. In apoptosis the contents stay in vesicles, so there is **no inflammation**.
+DNEED: A two-column comparison of necrosis and apoptosis with a cell diagram for each
+!: "Apoptosis and necrosis are the same." Apoptosis is controlled and tidy; necrosis is uncontrolled and damages the tissue.
+M3@3: Which causes inflammation? | Necrosis | Apoptosis | Both equally | Neither | Necrosis releases cell contents into the tissue, which triggers inflammation.
+SA2@3: Explain why apoptosis does not cause inflammation. | The cell breaks into vesicles that stay enclosed by membrane, so the contents are not released. Phagocytes remove the vesicles. | Contents stay in vesicles ; Phagocytes remove them
+K: **Necrosis** is uncontrolled and causes **inflammation**; **apoptosis** is controlled, with contents kept in **vesicles**.
+EXAM4#biology-u15-471-e1@1: Describe the principal stages of apoptosis. | 4 | The cytoskeleton is broken down so the cell shrinks. The chromatin condenses and the DNA is cut up. The cell breaks into membrane-bound vesicles. Phagocytes engulf and digest them. | Cell shrinks ; Chromatin condenses and DNA fragments ; Breaks into vesicles ; Phagocytes engulf | Saying the cell bursts ; Saying the cell divides |  | Describe means give the stages in order. One mark for each stage.
+EXAM2#biology-u15-471-e2@2: Give two roles of apoptosis in a healthy organism. | 2 | It separates the fingers and toes in the embryo, which shapes tissue in development. It removes cells that have damaged DNA. | Separates the fingers and toes (shapes tissue in development) ; Removes damaged (or old) cells | Killing bacteria ; Causing inflammation |  | One mark for each role.
+EXAM3#biology-u15-471-e3@3: Compare apoptosis with necrosis. | 3 | Apoptosis is controlled, but necrosis is a response to injury, so necrosis is uncontrolled. In apoptosis contents stay in vesicles, but in necrosis the cell bursts. Necrosis causes inflammation, but apoptosis does not. | Apoptosis is controlled but necrosis is a response to injury ; Vesicles against bursting ; Inflammation in necrosis only | Describing only one process ; Saying both burst |  | Compare needs both sides in each point.
+EV: established | Apoptosis is a programmed, caspase-controlled form of cell death in which the cell breaks into vesicles that phagocytes remove.
+T: Apoptosis | Programmed cell death carried out in a controlled sequence
+T: Caspase | An enzyme that breaks down cell components during apoptosis
+T: Necrosis | Uncontrolled cell death caused by injury, with leakage of contents
+T: Phagocyte | A cell that engulfs and digests debris or cells
+T: Bleb | A bulge that forms on the cell surface membrane
+Q: What is apoptosis? | Programmed cell death.
+Q: What enzymes control apoptosis? | Caspases.
+Q: What engulfs the vesicles? | Phagocytes.
+Q: Give one use of apoptosis in development. | Separating the fingers and toes.
+Q: Does apoptosis cause inflammation? | No.
+Q: What can happen if apoptosis fails? | Damaged cells survive and may form a cancer.
+SUM: Apoptosis is a controlled sequence of cell death run by caspases.
+SUM: The cell shrinks, the chromatin condenses, the DNA fragments and vesicles form.
+SUM: Phagocytes remove the vesicles without inflammation.
+SUM: Apoptosis shapes tissues and removes damaged cells; necrosis is uncontrolled.
+SRC: OCR A level Biology B (Advancing Biology) H022 and H422 specification, module 3 "Biodiversity, evolution and disease", section 3.1.1 on cell division and cell death | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
+SRC: OCR A level Biology B (H022, H422) specification, learning outcome 3.1.1.4 on apoptosis | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
+
+## Seed and fruit structure in broad bean and maize
+TIER: AI-checked
+S: A broad bean and a grain of maize are both seeds, but they are built differently. This lesson follows how a flower's parts become a seed and a fruit, then compares the structure of a bean, a dicot, with a maize grain, a monocot.
+LV: A level · Eduqas and WJEC Biology
+O: Describe how the parts of a flower become a seed and a fruit
+O: Describe the structure of a broad bean seed
+O: Describe the structure of a maize grain and compare it with the bean
+REQ: eduqas-a-level-biology:section-b.283 @1,2,3
+REQ: wjec-a-level-biology:section-b.406 @1,2,3
+PRE: Fertilisation in flowering plants
+H: From flower to fruit @1
+HOOK: A bean pod holds several seeds, but a maize cob grain is a seed and a fruit at once. How can both be true?
+P: After **fertilisation** the flower's parts change:
+- The **ovule** becomes the **seed**.
+- The **zygote** divides to become the **embryo**.
+- The **integuments** (outer layers of the ovule) harden into the **testa**.
+- The **ovary** wall becomes the **fruit** wall (**pericarp**), which protects the seeds and helps to spread them.
+P: The **micropyle** remains as a tiny pore in the testa through which water enters when the seed germinates.
+DNEED: A flower section with arrows to a fruit and seed showing ovule to seed, integuments to testa, ovary wall to pericarp
+!: "The fruit is the same as the seed." The seed develops from the ovule, and the fruit develops from the ovary around it.
+M1@1: Which part of the flower develops into the testa? | The integuments | The ovary wall | The stigma | The petal | The ovule's outer layers, the integuments, harden to form the testa.
+SA1@1: State what the ovary wall becomes after fertilisation. | It becomes the wall of the fruit (the pericarp). | Fruit wall ; Pericarp
+K: The **ovule** becomes the **seed**, the **integuments** become the **testa**, and the **ovary wall** becomes the **fruit** wall (**pericarp**).
+H: The broad bean (a dicot) @2
+P: A **broad bean** seed is a **dicot** seed. Its parts are:
+- The **testa**, a tough coat with a scar called the **hilum** where it was attached, and the **micropyle** beside it.
+- Two large **cotyledons**, which store food (starch and protein) for the growing embryo.
+- The **plumule**, which grows into the shoot, and the **radicle**, which grows into the root.
+P: The broad bean has no separate food store: the food is held in the cotyledons. The fruit is the **pod**.
+DNEED: A labelled cut-open broad bean showing testa, hilum, micropyle, two cotyledons, plumule and radicle
+!: "The cotyledons are the first leaves of the plant." Cotyledons store food in the bean. The plumule makes the first true leaves.
+M2@2: Which part of a broad bean grows into the root? | The radicle | The plumule | The cotyledon | The testa | The radicle is the embryo root. The plumule becomes the shoot.
+MS2@2: Which are parts of a broad bean seed? | Testa ; Cotyledon ; Radicle | Pericarp ; Endosperm ; Coleoptile | The bean has a testa, two cotyledons, plumule and radicle. Endosperm and coleoptile are found in maize.
+K: The **broad bean** has a **testa**, two **cotyledons** that store food, a **plumule** (shoot) and a **radicle** (root).
+H: The maize grain (a monocot) @3
+P: A **maize grain** is a **fruit** and seed in one: the fruit wall (**pericarp**) is fused with the **testa**, so it cannot be peeled off. Inside:
+- The **endosperm** is the main food store, mostly starch. It forms from a **triploid** nucleus created in a second fertilisation event.
+- The **embryo** has **one cotyledon**, the **scutellum**, which passes digested food to the embryo.
+- The **plumule** is protected by a sheath, the **coleoptile**, and the **radicle** by the **coleorhiza**.
+DNEED: A labelled section of a maize grain showing pericarp fused with testa, endosperm, scutellum, plumule with coleoptile, radicle with coleorhiza
+P: The two seeds store food in different places. The **bean** stores it in the **cotyledons**. The **maize** stores most in the **endosperm**, with one cotyledon.
+!: "Monocots store no food." Maize stores starch in its endosperm.
+M3@3: Where is most of the food stored in a maize grain? | The endosperm | Two cotyledons | The testa | The micropyle | Maize stores most of its food in the endosperm. A bean stores its food in the cotyledons.
+SA2@3: Give two differences between a broad bean seed and a maize grain. | The bean has two cotyledons but maize has one. The bean stores food in its cotyledons but maize stores it in the endosperm. | Two cotyledons against one ; Food in cotyledons against endosperm (or separate testa against fused fruit wall)
+K: **Maize** has **one cotyledon** (scutellum), a food-rich **endosperm**, and a **pericarp fused with the testa**; the **bean** has **two cotyledons** that store food.
+EXAM3#biology-u15-472-e1@1: State what each of these parts of the flower becomes after fertilisation: ovule, integuments, ovary wall. | 3 | The ovule becomes the seed. The integuments become the testa. The ovary wall becomes the fruit wall (pericarp). | Ovule to seed ; Integuments to testa ; Ovary wall to fruit wall (pericarp) | Saying the ovule becomes the fruit ; Saying the stigma becomes the testa |  | State means give the answer only. One mark for each part.
+EXAM3#biology-u15-472-e2@2: Describe the structure of a broad bean seed. | 3 | It has a testa with a micropyle and a hilum. Inside are two cotyledons which store food. The plumule and radicle form the embryo shoot and root. | Testa with micropyle (and hilum) ; Two cotyledons store food ; Plumule and radicle | Mentioning endosperm ; Mentioning coleoptile |  | One mark for each group of features.
+EXAM4#biology-u15-472-e3@3: Compare the structure of a maize grain with a broad bean seed. | 4 | Maize has one cotyledon but the bean has two. Maize has an endosperm that stores food, but the bean stores food in its cotyledons. In maize the fruit wall is fused with the testa, but the bean's testa is separate from the pod. Maize has a coleoptile protecting the plumule, which the bean lacks. | One cotyledon against two ; Endosperm against food in cotyledons ; Fruit wall fused with testa against separate ; Coleoptile (and coleorhiza) only in maize | Describing only one seed ; Saying monocots store no food |  | Compare means give similarities or differences for both. One mark for each pair.
+EV: established | In flowering plants the ovule becomes the seed and the ovary becomes the fruit; broad bean is a dicot with food in two cotyledons and maize is a monocot with food in its endosperm.
+T: Testa | The hard seed coat formed from the integuments
+T: Cotyledon | A seed leaf of the embryo, which in some seeds stores food
+T: Plumule | The part of the embryo that grows into the shoot
+T: Radicle | The part of the embryo that grows into the root
+T: Endosperm | A food store of starch in a maize grain, formed from a triploid nucleus
+T: Pericarp | The wall of the fruit, formed from the ovary wall
+T: Coleoptile | The sheath that protects the plumule in a maize grain
+Q: What does the ovule become? | The seed.
+Q: What does the ovary wall become? | The fruit wall (pericarp).
+Q: How many cotyledons does a broad bean have? | Two.
+Q: How many cotyledons does maize have? | One.
+Q: Where does maize store most food? | In the endosperm.
+Q: What does the radicle become? | The root.
+SUM: After fertilisation the ovule becomes the seed and the ovary becomes the fruit.
+SUM: A broad bean has a testa, two food-storing cotyledons, a plumule and a radicle.
+SUM: A maize grain has fused pericarp and testa, an endosperm, one cotyledon, and a coleoptile and coleorhiza.
+SUM: Bean and maize store food in different places.
+SRC: Eduqas A level Biology specification, section B on structure and function of flowering plants | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
+SRC: WJEC A level Biology specification, section B on structure and function of flowering plants | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+
+## Tissue matching and transplant rejection
+TIER: AI-checked
+S: A kidney from a stranger can save a life, but the recipient's body may attack it. This lesson covers why the immune system rejects transplanted organs, how tissue typing finds a good match, and how drugs reduce rejection.
+LV: GCSE · WJEC
+O: Explain why a transplanted organ can be rejected
+O: Describe how tissue typing is used to choose a donor
+O: Describe how rejection is reduced
+REQ: wjec-gcse-biology:2.8.24 @1,2,3
+H: Why organs are rejected @1
+HOOK: A transplanted kidney is healthy, yet in some patients the body destroys it within days. What does the body detect?
+P: Every cell has **antigens**, which are proteins on its surface. The immune system learns to recognise the body's own antigens as **self**. A donated organ has different antigens, and the recipient's **white blood cells** see them as **foreign** and attack, so the organ is **rejected**.
+DNEED: A diagram of white blood cells attacking a transplanted organ, with antigens on the surface of its cells
+!: "Rejection happens because the organ is damaged." Rejection is an immune response to different antigens.
+M1@1: Why is a transplanted organ rejected? | It carries foreign antigens | It is always much too big | It never gets a blood supply | It has no living cells | The recipient's immune system attacks cells with antigens that are different from its own.
+SA1@1: Explain why a donated kidney can be attacked by the recipient's immune system. | The kidney cells have antigens that differ from the recipient's, so white blood cells recognise them as foreign and attack. | Different antigens ; White blood cells attack
+K: **Rejection** happens because the **antigens** on a donor organ are recognised as **foreign** by the recipient's **white blood cells**.
+H: Tissue typing @2
+P: **Tissue typing** compares the antigens of the donor and recipient before an operation. The closer the match, the less likely the organ is to be rejected. **Blood groups** must also be compatible. A close relative, and an **identical twin** especially, is more likely to be a good match.
+DNEED: A table comparing the antigens of a recipient with three possible donors, with the best match highlighted
+!: "Any donor with the right blood group is a perfect match." Blood group is only one factor, and the tissue antigens must be matched too.
+M2@2: Which donor is the most likely to be a good tissue match? | An identical twin | A stranger | A different species | A person of another age | An identical twin has the same antigens, so rejection is very unlikely.
+MS2@2: Which are checked when matching a donor? | Tissue antigens ; Blood group | Hair colour ; Height | The antigens and blood group affect whether the immune system attacks.
+K: **Tissue typing** matches the **antigens** of donor and recipient, and blood groups too; **close relatives** are more likely to match.
+H: Reducing rejection @3
+P: Even a good match is not perfect, so recipients take **immunosuppressant drugs** for life, which lower the activity of the immune system. A downside is that they have a greater risk of **infection**.
+DNEED: A flowchart: tissue match, transplant, immunosuppressant drugs, reduced rejection, increased risk of infection
+!: "Immunosuppressants cure rejection." They reduce the immune response but do not remove it, so patients still need monitoring.
+M3@3: What is a side effect of taking immunosuppressant drugs? | Greater risk of infection | Stronger immune system | Faster healing | Fewer antigens | Suppressing the immune system makes it harder to fight pathogens.
+SA2@3: Explain why a transplant patient takes immunosuppressant drugs. | The drugs lower the immune response, so white blood cells are less likely to attack the new organ. | Lower immune response ; Organ less likely to be attacked
+K: **Immunosuppressant drugs** reduce rejection, but raise the risk of **infection**.
+EXAM3#biology-u15-477-e1@1: Explain why a transplanted kidney may be rejected. | 3 | The donor kidney has different antigens on its cells. The recipient's white blood cells recognise them as foreign. They attack the organ. | Different antigens ; Recognised as foreign by white blood cells ; Attack the organ | Saying the kidney is infected ; Saying it is too large |  | One mark for each step.
+EXAM2#biology-u15-477-e2@2: Describe how tissue typing helps a transplant to succeed. | 2 | The antigens of the donor and recipient are compared. A close match makes rejection less likely. | Compare antigens (tissue types) ; Close match reduces rejection | Choosing the oldest donor ; Matching only height |  | One mark for the method, one for the benefit.
+EXAM3#biology-u15-477-e3@3: Explain why a transplant patient takes immunosuppressants and why this causes a problem. | 3 | They lower the immune response so the organ is not attacked. The patient's immune system is weaker. This increases the risk of infection. | Lower immune response ; Organ not attacked ; Greater risk of infection | Saying they remove antigens ; Saying they kill bacteria |  | One mark for each point.
+EV: established | Transplant rejection occurs because the recipient's immune system detects foreign antigens; matching tissue types and giving immunosuppressant drugs reduce it.
+T: Antigen | A protein on a cell surface that the immune system can recognise
+T: Rejection | An immune attack on a transplanted organ
+T: Tissue typing | Comparing the antigens of donor and recipient
+T: Immunosuppressant | A drug that lowers the activity of the immune system
+Q: What is an antigen? | A protein on the surface of a cell.
+Q: Why does the body reject an organ? | Its antigens are seen as foreign.
+Q: What does tissue typing compare? | The antigens of donor and recipient.
+Q: Which donor is most likely to match? | An identical twin.
+Q: What do immunosuppressants do? | Lower the immune response.
+Q: What is a downside of immunosuppressants? | Greater risk of infection.
+SUM: A transplanted organ is rejected because its antigens are foreign.
+SUM: Tissue typing finds a donor whose antigens are closest.
+SUM: Immunosuppressants reduce rejection but raise the risk of infection.
+SRC: WJEC GCSE Biology specification, unit 2 "Maintenance of life", section 2.8 on transplants and tissue typing | standard | 2026-12-08 | https://www.wjec.co.uk/media/m1lm4qb5/wjec-gcse-biology-from-2016-spec.pdf
+SRC: NHS, Kidney transplant | secondary | 2026-12-08 | https://www.nhs.uk/conditions/kidney-transplant/
 
 ## Sexual and asexual reproduction
 TIER: AI-checked
@@ -22210,6 +23892,119 @@ SUM: Risks include rejection, infection and tumours, weighed against the benefit
 SRC: OCR GCSE (9–1) Biology B Twenty First Century Science (J257) specification, topic B4.7 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/234595-specification-accredited-gcse-twenty-first-century-science-suite-biology-b-j257.pdf
 SRC: NHS, "Stem cell and bone marrow transplants" | secondary | 2026-12-07 | https://www.nhs.uk/conditions/stem-cell-transplant/
 
+## Social behaviour in primates and insects
+TIER: AI-checked
+S: Some animals live in groups with complex rules. This lesson looks at how primates, including humans, learn from each other by imitation and insight, and how insect societies are built from castes that communicate with innate behaviours.
+LV: A level · AS and A level
+O: Describe the complex societies of primates and how imitation helps young animals learn
+O: Explain what insight learning is, with an example
+O: Describe the caste system of a social insect colony
+O: Explain how insects communicate using innate behaviours
+REQ: eduqas-a-level-biology:section-b.518 @1,2
+REQ: wjec-a-level-biology:section-b.534 @1,2
+REQ: eduqas-a-level-biology:section-b.520 @3,4
+REQ: wjec-a-level-biology:section-b.536 @3,4
+PRE: Species, courtship and phylogenetic classification
+H: Primate societies and imitation @1
+HOOK: A young chimpanzee watches an adult poke a stick into a termite mound, then copies it and gets a meal that it could not have worked out alone.
+P: **Primates**, including humans, live in groups with a very **complex social structure**. Individuals have different ranks, form alliances, groom each other to keep bonds strong and share the care of young.
+P: **Imitation** is learning by watching and copying the behaviour of another individual. It lets young primates pick up skills such as using tools or finding food without having to find them out by trial and error.
+- Because the behaviour is passed on by watching, it can spread quickly through a group.
+- It can be handed on from one generation to the next, so different groups can develop different habits.
+M1@1: What is imitation? | Learning a behaviour by watching and copying another individual | Carrying out a behaviour correctly without any earlier experience | Working out the answer to a new problem by reasoning alone | Responding to a signal with a fixed pattern of actions | Imitation is learning that comes from watching and copying what other individuals do.
+K: **Primates** live in complex **societies** and learn by **imitation**, copying the behaviour of others.
+H: Insight learning @2
+P: **Insight learning** is solving a new problem by using past experience to work out a solution, without trial and error. The animal seems to think the problem through, and then acts.
+P: A chimpanzee, shown bananas hung out of reach, may stack boxes beneath them or join sticks together to reach them. It does this after a pause rather than by trying actions at random.
+P: Insight is more flexible than an innate response because the animal can deal with a situation it has never met before.
+M1@2: Which is an example of insight learning? | A chimpanzee stacks boxes to reach food after a pause | A chick pecks at a red spot on its parent's beak | A moth flies towards a bright light during the night | A bird sings the song it was born able to sing | The animal solves a new problem by reasoning, without trial and error.
+K: **Insight learning** uses past experience to solve a **new problem** without **trial and error**.
+H: Castes in insect societies @3
+P: Some insects, such as honeybees, ants and termites, live in colonies with a **social structure** built on a **caste system**. A **caste** is a group of individuals that carry out one role, and often looks different from other castes.
+- The **queen** lays the eggs.
+- **Workers** (infertile females) gather food, build and clean the nest, feed the larvae and defend the colony.
+- **Drones** (males, in bees) mate with the queen.
+P: Dividing the work like this means each job is done efficiently, and the colony works almost like a single organism.
+M1@3: What is a caste? | A group of insects that carry out one particular role in a colony | A group of unrelated insects living in the same habitat | A kind of nest built by the workers of a colony | A stage in the life cycle between larva and adult | Each caste has its own job, such as egg laying or foraging.
+K: A **caste system** divides the work of a colony between the **queen**, **workers** and **drones**.
+H: Innate communication in insects @4
+P: Individuals in an insect society communicate using **innate** behaviour. This is inherited, not learned, so every individual performs it correctly without any practice.
+P: A honeybee that has found a good food source returns to the hive and performs a **waggle dance**. The angle of the waggle run shows the direction of the food relative to the sun, and the length of the run shows its distance. Other workers read the dance and fly straight to the food.
+P: Ants lay **chemical trails** (pheromones) that other workers follow.
+M1@4: Why is the waggle dance an innate behaviour? | It is inherited, so bees perform it without learning it | It is learned by each bee through trial and error | It is invented by each bee in turn at the hive | It is only ever performed by the queen of the hive | Innate behaviour is inherited and is performed correctly the first time.
+SA3@1: Describe how a young chimpanzee could learn to use a stick to get termites. | It watches an adult use the stick. It copies the action. This is imitation, so it gains the skill without trial and error. | Watches an adult use the stick ; Copies the action ; This is imitation, avoiding trial and error
+K: Insects communicate by **innate** behaviours such as the **waggle dance** and **pheromone trails**.
+EXAM2#biology-u15-452-e1@1: Explain how imitation helps a young primate to survive. | 2 | It learns skills such as finding food by watching and copying adults. → it avoids trial and error and gains the skill quickly. | Learns by watching and copying adults ; → it avoids trial and error and gains the skill quickly | Saying the behaviour is inherited |  | Accept any sensible skill, such as using a tool, as the example.
+EXAM3#biology-u15-452-e2@3: Describe the caste system in a colony of honeybees. | 3 | The queen lays the eggs. Workers collect food, clean and defend the hive and feed the larvae. Drones mate with the queen. | The queen lays the eggs ; Workers collect food, clean and defend the hive and feed the larvae ; Drones mate with the queen | Saying workers lay the eggs |  | Each role must be linked to its caste, one mark per caste.
+EXAM3#biology-u15-452-e3@4: Explain how the waggle dance of a honeybee is an example of innate communication. | 3 | It is inherited, so a bee performs it without having to learn it. The angle of the dance shows direction and the length shows distance. → other bees find the food. | Inherited, not learned ; Angle shows direction and the length shows distance ; → other bees find the food | Saying bees learn the dance from others |  | Accept "instinctive" for innate; the answer must say the dance is not learned.
+EV: established | Primates such as chimpanzees have been observed using tools and copying techniques from other group members, and problem-solving by insight has been demonstrated in captive experiments.
+EV: established | Honeybee waggle dances encode the direction and distance of food, and social insect colonies have a caste system with specialised roles.
+T: Imitation | Learning by watching and copying the behaviour of another individual
+T: Insight learning | Solving a new problem by using past experience, without trial and error
+T: Caste | A group of insects in a colony that carry out one particular role
+T: Innate behaviour | Inherited behaviour that is performed without having to be learned
+T: Waggle dance | A honeybee dance that tells other workers the direction and distance of food
+Q: What is imitation? | Learning a behaviour by watching and copying another individual.
+Q: What is insight learning? | Solving a new problem from past experience without trial and error.
+Q: Name three castes in a honeybee colony. | Queen, workers and drones.
+Q: What does the length of a waggle run show? | The distance to the food source.
+SUM: Primates live in complex societies and learn by imitation.
+SUM: Insight learning solves new problems without trial and error.
+SUM: Insect colonies divide work between castes such as queen, workers and drones.
+SUM: Insects communicate with innate behaviours such as the waggle dance.
+SRC: WJEC Eduqas, A level Biology specification, Section B (Behaviour and social organisation) | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+DNEED: A labelled sketch of a honeybee waggle dance showing the angle to the sun for direction
+DNEED: A diagram of a honeybee colony showing the queen, workers and drones with the role of each
+DNEED: A drawing of a chimpanzee stacking boxes to reach hanging food to show insight learning
+SRC: OpenStax, Biology 2e, section 45.5 "Behavioral Biology: Proximate and Ultimate Causes of Behavior" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/45-5-behavioral-biology-proximate-and-ultimate-causes-of-behavior
+
+## Inside a dicotyledon root
+TIER: AI-checked
+S: A thin slice of a buttercup or bean root, stained and put under a microscope, shows neat rings of different tissues. This lesson explains the transverse section structure of a dicotyledon root and how each layer helps the root take in water and move it to the shoot.
+LV: A level
+O: Describe the tissues seen in a transverse section of a dicotyledon root and where they lie
+O: Relate the structure of the root to water uptake, and explain how to prepare and record a root section
+REQ: eduqas-a-level-biology:section-b.378 @1,2
+REQ: wjec-a-level-biology:section-b.224 @1,2
+H: Layers from the outside to the centre @1
+P: A **transverse section** (T.S.) of a **dicotyledon root** shows a round outline with the **vascular tissue** in the middle, not in separate bundles around the edge as in the stem. From outside to inside you see:
+- The **epidermis**, a single layer, some cells of which grow long **root hairs**.
+- A wide **cortex** of loosely packed **parenchyma** cells with air spaces, often containing starch grains.
+- The **endodermis**, a ring of tightly fitting cells. Each has a waterproof **Casparian strip** in its side walls.
+- The **pericycle**, a layer of small cells just inside the endodermis, from which side roots grow.
+- A central **vascular bundle**: the **xylem** forms an X or star shape, and **phloem** sits between its arms.
+DNEED: A labelled plan drawing of a dicotyledon root T.S. showing epidermis with root hairs, cortex, endodermis with Casparian strip, pericycle, star-shaped xylem and phloem between the arms
+M2@1: Which tissue forms an X or star shape at the centre of a dicotyledon root? | Xylem | Phloem | Cortex | Pericycle | The xylem vessels are arranged in a star, with phloem filling the spaces between its arms.
+K: T.S. **dicotyledon root**: **epidermis** with **root hairs**, **cortex** (parenchyma), **endodermis** (**Casparian strip**), **pericycle**, central **xylem** (X-shaped) with **phloem** between the arms.
+H: Structure and water uptake, and looking at a slide @2
+P: The structure suits the job of the root:
+- **Root hairs** greatly increase the **surface area** of the epidermis for absorbing water and mineral ions.
+- Water crosses the cortex through cell walls and cytoplasm. At the endodermis the Casparian strip blocks the wall route, so water must pass through the cell **membrane**. This lets the plant control which ions enter the xylem.
+- The solid central xylem gives **strength** against being pulled, which suits a root anchored in soil.
+P: To examine a prepared slide, focus first on **low power** and make a **plan drawing** that shows tissues as outlines only, with no individual cells. Then use **high power** to draw a small area in detail. Label each structure and add a **scale** or magnification. Stains such as **toluidine blue** show the xylem walls in blue-green because they contain lignin.
+DNEED: Two diagrams side by side: a low-power plan of a root T.S. drawn as outlines, and a high-power drawing of a few cells with a scale bar
+M1@2: Why does the Casparian strip make water pass through cell membranes? | It is waterproof and blocks the wall route | It is made of xylem vessels that carry water | It makes the cell walls much thinner | It stores starch grains for the cortex | The strip seals the walls, so water has to cross the membrane and the plant can control what enters.
+SA3@2: Explain how the structure of the root helps it take in water. | Root hairs give a large surface area for absorbing water. Water crosses the cortex and, at the endodermis, the Casparian strip forces it through the membrane, giving control over entry. It then enters the central xylem, which carries it upwards. | Root hairs increase surface area ; Casparian strip forces water through membrane ; Water enters xylem to be carried up the plant
+DNEED: A close-up drawing of a root hair cell extending from the epidermis into soil particles, with arrows showing water entering
+K: **Root hairs** raise **surface area**; the **Casparian strip** forces water through **membranes**. In drawings use a **plan** at **low power**, then detail at **high power** with a **scale**.
+EXAM3#biology-u15-478-e1@1: Describe the position and arrangement of the xylem and phloem in a transverse section of a dicotyledon root. | 3 | Xylem and phloem lie in the centre of the root, not in bundles near the edge. The xylem forms an X or star shape. The phloem is found between the arms of the xylem. | Xylem and phloem lie in the centre of the root ; The xylem forms an X or star shape ; The phloem is found between the arms of the xylem | Saying phloem is in the cortex |  | Accept 'in the middle' for centre.
+EXAM2#biology-u15-478-e2@2: Explain the function of the endodermis in a root. | 2 | The Casparian strip in the endodermis cell walls blocks the movement of water through the cell walls. Water must therefore pass through the cell membrane, which lets the plant control which substances reach the xylem. | Casparian strip blocks the wall route ; Water enters through membranes so entry is controlled | Saying the endodermis absorbs water from soil |  | Accept 'waterproof band'.
+EXAM3#biology-u15-478-e3@2: State three features of a good biological drawing of a stained root section seen under a microscope. | 3 | The drawing is made with clear, continuous pencil lines and no shading. Structures are labelled with straight label lines. A scale or magnification is given, and the drawing is large enough to show the proportions of the tissues. | Clear continuous pencil lines and no shading ; Structures are labelled with straight label lines ; A scale or magnification is given and the drawing shows the proportions of the tissues | Colouring in the drawing |  | Accept any three of these points, if clearly described.
+EV: established | Root tissue layers are visible in any prepared root slide and have been described since the nineteenth century.
+T: Dicotyledon | A flowering plant whose seed has two seed leaves, with vascular tissue in the root arranged in a central star
+T: Casparian strip | A waterproof band in the walls of endodermis cells that forces water through the cell membrane
+T: Endodermis | The ring of cells around the vascular tissue of a root
+T: Pericycle | The layer of cells inside the endodermis from which side roots grow
+Q: Where is the vascular tissue in a dicotyledon root? | In the centre, with an X-shaped xylem.
+Q: What do root hairs do? | They give a large surface area for water and mineral absorption.
+Q: What does the Casparian strip do? | It blocks the cell wall route so water must cross the membrane.
+Q: Which layer of a root produces side roots? | The pericycle, just inside the endodermis.
+Q: Why make a low-power plan drawing? | To show the position and proportions of tissues without drawing cells.
+SUM: A dicotyledon root has epidermis, cortex, endodermis, pericycle and central vascular tissue.
+SUM: Root hairs and the Casparian strip help the root absorb water and control ion entry.
+SRC: Eduqas, A Level Biology specification, section "Transport and excretion" | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
+SRC: WJEC, A Level Biology specification, section "Transport and excretion" | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+
 ## Pathogens, parasites and portals of entry
 TIER: AI-checked
 S: To cause disease, a pathogen first has to get into the body. This lesson looks at the routes pathogens use to get in, then at examples of bacterial diseases, a fungal disease (histoplasmosis), protozoan diseases, and parasites that live on or inside us, such as ticks, mites and worms.
@@ -24694,6 +26489,48 @@ SUM: Once infected, plants deposit callose and make extra chemicals to limit the
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.3.3.2 "Plant defence responses" (biology only) | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: OpenStax, Biology 2e, section 30.6 "Plant Sensory Systems and Responses", "Defense Responses against Herbivores and Pathogens": bark and the waxy cuticle protect plants; thorns deter animals; many metabolites are toxic | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses
 
+## Liver fluke infection
+TIER: AI-checked
+S: A parasite the size of a leaf can live in the bile ducts of sheep, cattle and sometimes people. This lesson describes the liver fluke and the disease it causes, fasciolosis, and how it is spread.
+LV: Level 3 · Cambridge Advanced National Human Biology
+O: Describe the liver fluke and how it is transmitted
+O: Describe the effects of fasciolosis
+REQ: ocr-cambridge-advanced-national-human-biology-h049:1.3.2.11 @1,2
+H: The parasite and its life cycle @1
+P: **Fasciolosis** is caused by the **liver fluke**, a flatworm **parasite**:
+- The adult lives in the **bile ducts** of a **host** such as a sheep, cow or human.
+- Eggs pass out in the host's **faeces**. In water an egg releases a larva that infects a **water snail**, the **intermediate host**.
+- Larvae leave the snail and form cysts on **water plants** such as watercress.
+- A new host is infected when it eats the plants, so spread is by **contaminated water and food**.
+DNEED: Life cycle of the liver fluke from egg in faeces to water snail, cysts on a water plant and the new host
+DNEED: The liver with the bile ducts, showing adult flukes inside
+!: "Liver flukes spread directly from person to person." They need a snail as an intermediate host.
+M1@1: What is the intermediate host of the liver fluke? | A water snail | A sheep | A human | Watercress | The larvae develop inside water snails before they infect plants.
+SA1@1: Describe how the liver fluke is transmitted. | Eggs leave the host in faeces. A larva infects a water snail. Cysts form on water plants and are eaten by a new host. | Eggs in faeces ; Larva infects water snail ; Cysts on plants eaten
+K: **Liver fluke**: adult in **bile ducts**; eggs in **faeces** → **water snail** → cysts on **plants** → eaten by new **host**.
+H: Effects of fasciolosis @2
+P: Young flukes tunnel through the **liver tissue**, causing damage. Adults in the bile ducts cause **inflammation** and blockage. Symptoms include **fever**, **abdominal pain** and **liver damage**. Treatment is with **drugs**, and prevention is by controlling snails and not eating raw water plants from risky areas.
+DNEED: A liver fluke adult flatworm labelled with oral sucker and ventral sucker
+!: "Fasciolosis is caused by a bacterium." It is a parasitic flatworm.
+M2@2: Where do adult liver flukes live? | The bile ducts | The lungs | The stomach | The blood | The adults live in the bile ducts of the host's liver.
+SA2@2: Describe the effects of liver fluke infection. | Young flukes damage the liver tissue. Adults block and inflame the bile ducts. This causes fever, pain and liver damage. | Damage liver tissue ; Block and inflame bile ducts ; Fever, pain, liver damage
+K: Fasciolosis: **liver damage** and **bile duct** inflammation; treat with **drugs**, prevent by controlling **snails** and washing plants.
+EXAM3#biology-u15-462-e1@1: Describe the life cycle of the liver fluke. | 3 | Eggs pass out in faeces. A larva infects a water snail. Cysts form on plants, which are eaten by the host. | Eggs in faeces ; Infects snail ; Cysts eaten on plants | Saying the fluke is spread by air |  | Describe means give the steps. One mark for each step.
+EXAM2#biology-u15-462-e2@2: State two effects of liver fluke infection. | 2 | Liver damage. Bile duct inflammation or blockage. | Liver damage ; Bile duct inflammation | Saying lung damage |  | State means give the facts. One mark for each point.
+EXAM2#biology-u15-462-e3@1: Suggest why washing watercress reduces the risk of fasciolosis. | 2 | Cysts of the fluke are on the plant. Washing removes them so they cannot infect the host. | Cysts on the plant ; Washing removes them | Saying the washing kills snails |  | Suggest means apply your knowledge. One mark for each point.
+EV: established | Fasciola hepatica is a parasitic flatworm; its eggs pass in faeces, a freshwater snail is the intermediate host, and infective cysts on water plants are eaten by the mammalian host, in which adults live in the bile ducts (CDC, Fascioliasis).
+T: Parasite | An organism that lives in or on a host and harms it
+T: Intermediate host | A host in which a parasite develops but does not reach adulthood
+T: Fasciolosis | A disease caused by the liver fluke
+Q: What causes fasciolosis? | The liver fluke, a parasitic flatworm.
+Q: What is the intermediate host? | A water snail.
+Q: Where do adult flukes live? | In the bile ducts.
+SUM: The liver fluke is a parasitic flatworm.
+SUM: It spreads through a snail and plant cysts.
+SUM: It damages the liver and bile ducts.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 1.3 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: CDC, DPDx Fascioliasis | secondary | 2026-12-07 | https://www.cdc.gov/dpdx/fascioliasis/index.html
+
 ## Key ideas: energy and the cycling of matter
 TIER: AI-checked
 S: Almost every living thing depends, in the end, on energy from the Sun. This lesson links three key ideas: photosynthesis traps light energy to make glucose, respiration transfers that energy for life processes, and the chemicals involved keep cycling between living things and their surroundings.
@@ -26925,6 +28762,211 @@ SRC: WJEC Eduqas GCE A level Biology specification, option "Musculoskeletal anat
 SRC: WJEC GCE AS/A level Biology specification, unit 5 option "Musculoskeletal anatomy", bone structure and remodelling | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 SRC: OpenStax, Anatomy and Physiology 2e, section 6.3 "Bone Structure": compact bone, matrix composition, osteoblasts, osteocytes and osteoclasts | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure
 
+## Temperature and the development of organisms
+TIER: AI-checked
+S: Seeds sown in a cold spring grow slowly, and brine shrimp eggs hatch faster in a warm tank. This lesson explains why temperature affects development, how to plan a valid investigation using seedlings or brine shrimp, and how to analyse the results.
+LV: A level · Pearson Biology A (9BN0)
+O: Explain how temperature affects the rate of development of organisms
+O: Plan an investigation of the effect of temperature on seedling growth or hatching of brine shrimp, controlling other variables
+O: Process results, including the temperature coefficient, and evaluate the method
+REQ: pearson-a-level-biology-a-9bn0:topic-5.36 @1,2,3
+PRE: Genetic inheritance
+H: How temperature affects development @1
+HOOK: Frogspawn in a warm pond hatches in days, but in a cold one it may take weeks. What does temperature change inside the egg?
+P: Development depends on thousands of **enzyme-controlled reactions**, such as respiration, protein synthesis and cell division. Temperature affects their **rate**:
+- as temperature rises, molecules have more **kinetic energy**, collide more often and with more energy, so reactions speed up and development is faster;
+- at the **optimum** temperature the rate is highest;
+- above the optimum, the **shape of enzymes** changes, the active site no longer fits the substrate (**denaturation**), and the rate falls sharply; development may stop and the organism may die;
+- at low temperatures reactions are slow, so growth and hatching are slow or fail.
+P: Organisms such as brine shrimp (*Artemia*), seedlings and many animals without a constant body temperature have a body temperature that follows their surroundings, so the effect is large.
+DNEED: Graph of rate of development against temperature: a curve rising to an optimum and then falling as enzymes denature, with the regions labelled
+!: "Warmer is always better for growth." Rate increases only up to the optimum; beyond it enzymes denature.
+M1@1: Why does a rise in temperature, below the optimum, speed up development? | Molecules gain energy, so reactions are faster | Enzymes are replaced by newly made molecules | Substrate molecules get smaller and fit better | Cells stop dividing so they save energy | More energetic collisions between enzymes and substrates increase the rate.
+K: Rising **temperature** gives molecules more **kinetic energy**, so **enzyme reactions** and **development** speed up to an **optimum**; above it enzymes **denature** and the rate falls.
+H: Planning the investigation @2
+P: The **independent variable** is temperature, set with **water baths** or incubators, for example 10, 20, 30, 40 and 50 °C. The **dependent variable** is:
+- for **seedlings**, the length of the shoot or root (radicle) after a set number of days, or the time to germinate;
+- for **brine shrimp**, the **percentage of eggs that hatch** after a set time (for example 24 or 48 hours), counted under a hand lens or microscope.
+P: Control all other variables: the **same number** of eggs or seeds, the same species and source, the same volume of **salt solution** (brine shrimp need salt water of a set concentration), the same **light** and the same oxygen supply. Use **repeats** at each temperature and calculate a **mean**, so that chance variation is reduced.
+P: Safety and ethics: wash hands, keep water away from electrical equipment, and treat the living organisms with care; brine shrimp are animals, so use small numbers and dispose of them humanly.
+DNEED: Experimental set-up of five water baths at different temperatures, each holding a tube of brine shrimp eggs in salt solution with a thermometer
+!: "More eggs at the warmer temperature makes the test fair." The number must be the same in every group, or the comparison is not valid.
+M2@2: Which variable must be kept the same when comparing hatching of brine shrimp at different temperatures? | The concentration of the salt solution | The temperature of the water bath used | The percentage of eggs that hatched | The time taken for the eggs to hatch | The salt concentration is a control variable; temperature is the one changed.
+SA2@2: Explain why repeats are used at each temperature. | Repeating gives a mean, which reduces the effect of chance variation and anomalies and makes the result more reliable. | Calculate a mean ; Reduce chance variation
+K: **Independent variable**: **temperature** (water baths). **Dependent**: **shoot length** or **percentage hatched**. **Control**: number, salt concentration, light. Use **repeats** and a **mean**.
+H: Processing and evaluating results @3
+P: The **temperature coefficient** (**Q10**) shows how much a rate changes for a 10 °C rise: Q10 = rate at (T + 10) ÷ rate at T. A value of about 2 means the rate doubles for a 10 °C rise, as is common for enzyme-controlled processes below the optimum.
+X: At 20 °C, 30 out of 100 eggs hatch in 24 hours; at 30 °C, 66 hatch. Calculate Q10.
+> Q10 = 66 ÷ 30 = 2.2.
+> So the hatching rate rose by about 2.2 times for a 10 °C rise.
+P: Plot a **graph** of the dependent variable against temperature. Expect a curve that rises, reaches a peak at the optimum and falls. Check **anomalies**, use **error bars** or the range to show variation, and use a statistical test to see if differences are significant.
+P: Evaluate: temperature steps may be too far apart to find the optimum accurately, the temperature may drift in the water bath, and counting eggs is hard to do exactly. Using narrower steps, a thermometer in each tank and larger samples improves reliability.
+DNEED: Enzyme and substrate diagram showing the active site fitting at the optimum temperature and the distorted, denatured active site at high temperature
+!: "Q10 is only valid at any temperature." Q10 applies to the range below the optimum, where the rate rises smoothly.
+NUM2@3: The rate of seedling growth is 4.0 mm per day at 15 °C and 8.4 mm per day at 25 °C. What is Q10 to one decimal place? | 2.1 | 0.1 | none | Q10 = 8.4 ÷ 4.0 = 2.1, the rate at 25 °C divided by the rate at 15 °C.
+M3@3: What shape of graph is expected for percentage hatched against temperature? | Rises to a peak, then falls | A straight line that always rises | A flat line with no change at all | Falls first and then rises again | Enzymes work faster up to the optimum then denature, so the rate peaks and falls.
+K: **Q10** = rate at **(T + 10)** ÷ rate at **T**, about **2** for enzyme reactions. Plot a graph with a **peak** at the **optimum**; improve with **narrower steps**, **repeats** and **steady temperatures**.
+EXAM4#biology-u15-443-e1@2: Describe how you would investigate the effect of temperature on the hatching of brine shrimp eggs. | 4 | Set up water baths at a range of temperatures, such as 10 to 50 °C. Put the same number of eggs in the same volume of salt solution of the same concentration in each bath, with the same light. Leave for a set time, such as 24 hours, and count the number hatched to find a percentage. Repeat at each temperature and calculate a mean. | Range of temperatures in water baths ; Same number of eggs and salt solution volume or concentration ; Count percentage hatched after a set time ; Repeats and mean | Changing more than one variable ; Not stating how to measure hatching ; No repeats |  | Give independent, dependent and control variables.
+EXAM3#biology-u15-443-e2@1: Explain why the percentage of eggs hatching falls at very high temperatures. | 3 | At high temperatures the enzymes involved in development denature, because their shape changes. The active site no longer fits the substrate, so reactions slow or stop. So fewer eggs develop and hatch. | Enzymes denature ; Active site shape changes ; Fewer eggs develop | Saying enzymes are killed ; Saying the eggs melt ; Describing only the low temperature |  | Use the word denature and explain it.
+EXAM2#biology-u15-443-e3@3: Calculate Q10 for a seedling that grows 3 mm per day at 15 °C and 7.5 mm per day at 25 °C. | 2 | Divide the rate at 25 °C by the rate at 15 °C, which gives 7.5 ÷ 3 = 2.5. So the answer is 2.5. | Divide the rate at 25 °C by the rate at 15 °C ; The answer is 2.5 | Dividing the other way round ; Subtracting the rates ; Giving no working |  | Put the higher temperature on top.
+EV: established | Enzyme-controlled reactions speed up with temperature to an optimum and then fall as enzymes denature; Q10 is often about 2 below the optimum.
+T: Optimum temperature | The temperature at which a process, such as an enzyme reaction, is fastest
+T: Denaturation | A change in the shape of an enzyme, so it no longer works
+T: Temperature coefficient (Q10) | The factor by which a rate changes for a 10 °C rise in temperature
+T: Control variable | A factor kept the same so that only the independent variable affects the result
+Q: Why does warming speed up development? | Molecules move faster, so enzyme reactions happen faster.
+Q: What happens above the optimum? | Enzymes denature and the rate falls.
+Q: Name two control variables in a brine shrimp test. | Number of eggs, salt concentration, volume or light.
+Q: What is Q10? | Rate at T + 10 divided by rate at T.
+Q: How do repeats help? | They give a mean and reduce the effect of chance variation.
+SUM: Temperature changes the rate of enzyme-controlled reactions, so it affects development up to an optimum.
+SUM: A valid investigation changes temperature only and controls number, solution and light.
+SUM: Use Q10 and a graph to analyse results, and improve reliability with repeats and narrower steps.
+SRC: Pearson, GCE A Level Biology A (9BN0) specification, Topic 5 section 5.36 on temperature and development | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930885-gce2015-a-bioa-spec.pdf
+SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": the effect of temperature on enzyme activity | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
+
+## Investigating the effect of caffeine on Daphnia heart rate
+TIER: AI-checked
+S: Daphnia are see-through water fleas, so you can watch their hearts beat under a microscope. This practical lesson explains how to test the effect of caffeine on heart rate, how to control variables and how to treat the animals fairly.
+LV: A level · AS and A level
+O: Describe a method for measuring the effect of caffeine concentration on Daphnia heart rate
+O: Explain how to control variables and use the animals ethically
+O: Process and interpret the results
+REQ: pearson-a-level-biology-a-9bn0:topic-1.27 @1,2,3
+REQ: pearson-a-level-biology-a-as-8bn0:topic-1.27 @1,2,3
+PRE: The heart and the cardiac cycle
+H: Method @1
+HOOK: Under a microscope you can see a Daphnia heart as a tiny pulsing patch just behind its head.
+P: **Caffeine** is a stimulant, and the independent variable is its **concentration**. The dependent variable is **heart rate**, in beats per minute.
+- Make up a **dilution series** of caffeine solutions (for example 0, 0.1, 0.2, 0.4 and 0.8 %) in pond water.
+- Place one Daphnia in a cavity slide with a few drops of its own solution, and add a little cotton wool to restrict movement.
+- Leave it for a set time, such as 5 minutes, so the caffeine can take effect.
+- Count heartbeats under a **microscope** for a fixed time, such as 20 seconds, and multiply to give beats per minute.
+- Use a **fresh Daphnia** for each concentration and **repeat** several times.
+M1@1: Why is a Daphnia heart suitable for this experiment? | The body is transparent, so the heart can be seen | The heart is large enough to see with the naked eye | The heart beats so slowly that it is easy to count | Daphnia have no heart, so no other organ interferes | Daphnia are see-through, so heartbeats can be counted under a microscope.
+K: Measure **heart rate** in Daphnia in a **dilution series** of caffeine, counting beats for a fixed time and repeating the investigation.
+H: Variables and ethics @2
+P: Control the other variables so only caffeine changes:
+- the **temperature**, which affects heart rate, for example by using a water bath or recording the room temperature;
+- the **time in solution**, **volume** of solution and size or age of the Daphnia;
+- the **lighting** and the time each animal is observed.
+P: Daphnia are living animals, so treat them with care. Keep the time on the slide short, avoid harming them, keep cotton wool damp and return them to fresh pond water afterwards.
+M1@2: Why is temperature controlled in this investigation? | It affects heart rate, so it could change the results | It changes the concentration of the caffeine solution | It stops the Daphnia moving about on the slide | It makes the heart much easier to see | Temperature changes the rate of metabolism, so it must be kept constant.
+K: Control **temperature** and **time in solution**, and treat the **Daphnia** with care.
+H: Processing results @3
+P: Calculate the **mean** heart rate for each concentration, then plot a graph with concentration on the x axis and mean heart rate on the y axis. Caffeine usually raises heart rate, so a rise with concentration supports this, although at high concentrations the rate may fall again.
+P: Comment on **reliability**: **repeats** that give close values make the means more trustworthy, and anomalous values should be noted.
+M1@3: What would a rise in mean heart rate as caffeine concentration increases suggest? | Caffeine increases heart rate | Caffeine lowers heart rate | Caffeine has no effect | Caffeine kills the Daphnia | A positive relationship shows caffeine speeds the heart.
+SA3@3: Describe how you would process the results of the investigation. | Calculate the mean heart rate for each concentration. Plot a graph of mean heart rate against caffeine concentration. Describe the trend and comment on repeats. | Calculate the mean heart rate for each concentration ; Plot a graph of mean heart rate against concentration ; Describe the trend
+K: Plot **mean heart rate** against **concentration** and use **repeats** to judge reliability.
+EXAM3#biology-u15-458-e1@1: Describe how you would measure the heart rate of a Daphnia. | 3 | Place the Daphnia in a cavity slide in solution and view under a microscope. Count the heartbeats in a fixed time, such as 20 seconds. Multiply to give beats per minute. | Daphnia viewed under a microscope ; Count beats in a fixed time ; Convert to beats per minute | Saying the animal is killed first |  | Accept a stopwatch for timing.
+EXAM2#biology-u15-458-e2@2: Give two variables that should be controlled in this investigation. | 2 | Temperature of the solution. Time the Daphnia is left in the solution. | Temperature of the solution ; Time the Daphnia is left in the solution | Saying the caffeine concentration |  | Accept volume of solution or Daphnia size as alternatives.
+EXAM3#biology-u15-458-e3@3: Suggest how a student who found that heart rate rose with caffeine concentration could make the conclusion more reliable. | 3 | Repeat the investigation with new Daphnia. Calculate a mean for each concentration. → anomalous results have less effect on the trend. | Repeat the investigation with new Daphnia ; Calculate a mean for each concentration ; → anomalous results have less effect on the trend | Saying use fewer concentrations |  | Accept "more repeats" for the first point.
+EV: established | Caffeine increases heart rate in Daphnia at low concentrations, and the transparent body allows the heart to be observed directly.
+T: Daphnia | A small transparent freshwater crustacean often used to study heart rate
+T: Dilution series | A set of solutions made in steps of decreasing concentration
+T: Independent variable | The variable that you change
+T: Dependent variable | The variable that you measure
+Q: Why is Daphnia used to study heart rate? | Its body is transparent, so the heart can be seen.
+Q: Why use a fresh Daphnia for each concentration? | So earlier solutions do not affect the result.
+Q: Name one variable to control. | Temperature.
+SUM: Daphnia hearts can be counted under a microscope.
+SUM: Caffeine concentration is the independent variable and heart rate the dependent variable.
+SUM: Control variables, treat the animals carefully and repeat to improve reliability.
+SRC: Pearson, Edexcel A level Biology A (9BN0) and AS (8BN0) specifications, Topic 1 core practical "Effect of caffeine on Daphnia heart rate" | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930885-gce2015-a-bioa-spec.pdf
+DNEED: A labelled set-up of a Daphnia in a cavity slide under a microscope
+DNEED: A table template for caffeine concentration and heartbeats in 20 seconds with repeats
+DNEED: A line graph of mean heart rate against caffeine concentration
+SRC: Wikipedia, Daphnia | secondary | 2026-12-08 | https://en.wikipedia.org/wiki/Daphnia
+
+## Cofactors and coenzymes in enzyme reactions
+TIER: AI-checked
+S: Many enzymes cannot work on their own. They need a small helper molecule or ion to be present before the substrate can be turned into product. This lesson explains what cofactors and coenzymes are, how they help enzymes, and why a shortage of certain vitamins can disrupt metabolism.
+LV: A level · AS and A level
+O: Explain why some enzyme-controlled reactions need a cofactor
+O: Describe coenzymes as organic cofactors that carry chemical groups between reactions
+REQ: ocr-a-level-biology-a-h020-h420-2:ii.10 @1,2
+REQ: ocr-a-level-biology-a-h020-h420-2:2.1.4.18 @1,2
+PRE: The link reaction and the Krebs cycle
+H: Cofactors @1
+HOOK: Chloride ions are needed to activate the enzyme that starts starch digestion in your saliva, yet the ions are never used up.
+P: Some enzymes are made only of protein, but many need a non-protein helper to work properly. A **cofactor** is a non-protein substance that must be present for an enzyme-controlled reaction to happen at the normal rate:
+- Some cofactors are **inorganic ions**, such as chloride, zinc or magnesium ions. They can help the substrate bind, or hold the **active site** in the right shape.
+- Some cofactors are **prosthetic groups**: they are bound tightly and permanently to the enzyme as part of its structure.
+- Without its cofactor, the enzyme is inactive or very slow, even if substrate is plentiful.
+P: A cofactor is not used up in the reaction, so only a small amount is needed.
+DNEED: An enzyme with its active site, showing a substrate failing to bind until an inorganic ion cofactor is added
+DNEED: An enzyme shape with a prosthetic group bound permanently inside it
+!: "A cofactor is another enzyme." Cofactors are not proteins; they are ions or small organic molecules that help an enzyme work.
+M1@1: Why might an enzyme-controlled reaction fail even when substrate is present? | The enzyme's cofactor is missing | The substrate is too small | The cofactor has become a product | The active site is too large | Without the cofactor the enzyme is inactive or very slow.
+SA1@1: Explain why some enzymes need a cofactor. | A cofactor is a non-protein substance. It may help the substrate bind or help the active site keep its shape. Without it the enzyme is inactive or slow. | Non-protein substance ; Helps substrate bind or keeps active site shape ; Enzyme inactive or slow without it
+K: A **cofactor** is a **non-protein** helper needed for some enzymes to work. It may be an **inorganic ion** or a **prosthetic group**, and it is **not used up**.
+H: Coenzymes @2
+P: A **coenzyme** is a cofactor that is a small **organic molecule**. It is not a permanent part of the enzyme. Instead it moves between enzymes:
+- Coenzymes often **carry** chemical groups, such as hydrogen or a phosphate group, from one reaction to another.
+- **NAD** carries hydrogen in respiration and **coenzyme A** carries acetate into the Krebs cycle.
+- Many coenzymes are made from **vitamins**. A diet short of the vitamin can make the coenzyme in short supply, so some metabolic reactions slow down.
+P: Like other cofactors, coenzymes are changed during the reaction but can be recycled afterwards.
+DNEED: A coenzyme such as NAD moving hydrogen from one enzyme reaction to a second reaction and being recycled
+!: "Coenzymes are enzymes." A coenzyme is an organic molecule that helps an enzyme; it is not a protein catalyst.
+M2@2: Which of these is a coenzyme? | NAD | Magnesium ion | Amylase | Zinc ion | NAD is an organic molecule that carries hydrogen between reactions.
+SA2@2: Describe the role of coenzymes in metabolism. | Coenzymes are small organic cofactors. They carry chemical groups such as hydrogen between reactions. Many are made from vitamins. | Small organic cofactors ; Carry chemical groups between reactions ; Made from vitamins
+K: A **coenzyme** is an **organic cofactor** that **carries** chemical groups between reactions (for example **NAD**, **coenzyme A**). Many are made from **vitamins**.
+EXAM2#biology-u15-459-e1@1: State what is meant by a cofactor. | 2 | A non-protein substance that is needed for an enzyme to work. It is not used up in the reaction. | Non-protein substance needed for enzyme to work ; Not used up | Saying a cofactor is an enzyme |  | State means give the facts. One mark for each point.
+EXAM3#biology-u15-459-e2@2: Describe the role of a coenzyme in an enzyme-controlled reaction. | 3 | A coenzyme is a small organic molecule that helps the enzyme. It carries a chemical group, such as hydrogen, from one reaction to another. It can be recycled. | Small organic molecule that helps the enzyme ; Carries a chemical group between reactions ; Recycled | Saying a coenzyme is a protein ; Saying the coenzyme is used up |  | Describe means give the main features. One mark for each point.
+EXAM3#biology-u15-459-e3@2: Explain why a diet low in a vitamin can affect metabolism. | 3 | Some coenzymes are made from vitamins. With too little vitamin there is less coenzyme available. The enzymes that need it work more slowly, so reactions slow down. | Coenzymes made from vitamins ; Less coenzyme available ; Enzymes work more slowly | Saying vitamins are enzymes |  | Explain means give reasons. One mark for each step of the argument.
+EV: established | A cofactor is a non-protein chemical needed for an enzyme's normal activity; cofactors can be inorganic ions, or organic molecules called coenzymes, which are often derived from vitamins (OpenStax Biology 2e 6.5).
+T: Cofactor | A non-protein substance that must be present for an enzyme-controlled reaction to happen
+T: Coenzyme | A small organic cofactor that carries chemical groups between reactions
+T: Prosthetic group | A cofactor bound permanently to an enzyme as part of its structure
+Q: What is a cofactor? | A non-protein substance an enzyme needs to work.
+Q: Name a cofactor that is an inorganic ion. | Chloride ion (or zinc or magnesium ion).
+Q: What is a coenzyme? | A small organic cofactor that carries chemical groups.
+Q: Which substances are many coenzymes made from? | Vitamins.
+SUM: A cofactor is a non-protein substance needed by some enzymes.
+SUM: Cofactors may be inorganic ions or prosthetic groups.
+SUM: Coenzymes are organic cofactors that carry chemical groups and are made from vitamins.
+SRC: OCR, A Level Biology A (H020, H420) specification, section 2.1.4 "Enzymes" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171693-specification-accredited-as-level-gce-biology-a-h020.pdf
+SRC: OpenStax, Biology 2e, section 6.5 "Enzymes" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
+
+## Bone as a tissue and an organ
+TIER: AI-checked
+S: A bone is not just a stiff rod. It is living material that can heal itself. This lesson explains how bone is both a tissue and an organ, and how a broken bone repairs.
+LV: Level 3 · Cambridge Advanced National Human Biology
+O: Explain why bone is both a tissue and an organ
+O: Describe how a fractured bone is repaired
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.1.2.11.i @1,2
+H: Tissue and organ @1
+P: **Bone tissue** is a group of **bone cells** and the hard matrix they make, containing **collagen** and **calcium** salts. A whole bone is an **organ** because it contains several tissues working together: bone, **cartilage** at joints, **blood** vessels, **nerves** and **marrow**.
+DNEED: A section of a long bone showing compact bone, spongy bone, marrow, cartilage, blood vessel and nerve
+DNEED: Bone tissue showing bone cells in a hard matrix of collagen and calcium salts
+!: "Bone is dead once formed." Bone is living, with a blood supply, and it can repair.
+M1@1: Why is a bone an organ? | It contains several tissues | It is made of one cell type | It has no blood supply | It is only calcium | An organ has different tissues working together.
+SA1@1: Explain why bone is both a tissue and an organ. | Bone tissue is cells and a matrix. A whole bone contains bone, cartilage, blood and nerve tissue. Several tissues make it an organ. | Bone tissue is cells and matrix ; Contains several tissues ; So an organ
+K: **Bone tissue** = cells + hard **matrix**; a **bone** = organ (bone, **cartilage**, blood, nerve, **marrow**).
+H: Bone repair @2
+P: When a bone breaks, a **blood clot** forms. A soft **callus** of cartilage grows across the gap. Bone cells replace it with hard **bone**, and the bone is **remodelled** to its original shape.
+DNEED: Four stages of fracture repair: clot, cartilage callus, new bone, remodelled bone
+!: "Broken bones are glued together by new bone only." A clot and cartilage callus come first.
+M2@2: What forms first when a bone breaks? | A blood clot | Hard bone | Marrow | New collagen | A clot forms first at the fracture, before any callus or new bone.
+SA2@2: Describe how a broken bone repairs. | A blood clot forms. A cartilage callus bridges the gap. It is replaced by bone and remodelled. | Blood clot ; Cartilage callus ; Replaced by bone and remodelled
+K: Repair: **clot** → **callus** → new **bone** → **remodelling**.
+EXAM2#biology-u15-465-e1@1: State why a bone is called an organ. | 2 | It contains several tissues. They work together. | Several tissues ; Work together | Saying it has only bone cells |  | State means give the facts. One mark each.
+EXAM3#biology-u15-465-e2@2: Describe how a fractured bone repairs. | 3 | A blood clot forms. A callus of cartilage forms. It is replaced by bone. | Clot ; Callus ; Replaced by bone | Saying the bone is glued |  | Describe means give the steps. One mark each.
+EXAM2#biology-u15-465-e3@1: Name two tissues found in a bone other than bone tissue. | 2 | Cartilage. Blood (or nerve) tissue. | Cartilage ; Blood or nerve | Saying muscle only |  | Name means give the term. One mark each.
+EV: established | Bone is a living connective tissue made of cells and a mineralised matrix, and a fracture heals through clot, cartilage callus, new bone and remodelling (OpenStax Anatomy and Physiology 2e 6.6).
+T: Bone tissue | Bone cells and the hard matrix they produce
+T: Callus | A soft cartilage bridge that forms across a fracture
+T: Remodelling | Reshaping of new bone to its original form
+Q: Why is bone an organ? | It contains several tissues.
+Q: What forms across a fracture first? | A blood clot.
+Q: What is a callus? | A cartilage bridge across the break.
+SUM: Bone is a tissue and the whole bone is an organ.
+SUM: A fracture heals by clot, callus and new bone.
+SUM: New bone is remodelled to its original shape.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 2.1.2 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: OpenStax, Anatomy and Physiology 2e, section 6.6 "Fractures: Bone Repair" | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/6-6-fractures-bone-repair
+
 ## Eukaryotic cell structure and organelles
 TIER: AI-checked
 S: Every animal, plant, fungus and protist is built from eukaryotic cells, each divided into membrane-bound compartments with separate jobs. This lesson goes organelle by organelle, then shows how cells specialise and are organised into tissues, organs and systems.
@@ -28426,6 +30468,417 @@ SUM: Hepatocytes form plates beside sinusoids, with microvilli for exchange and 
 SUM: Many mitochondria, rough and smooth ER, Golgi and glycogen suit hepatocytes to secretion, detoxification and storage.
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 1.1.1 "Cell structure" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: OpenStax, Anatomy and Physiology 2e, section 23.6 "Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder" | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder
+
+## Centrioles and microtubule organisation
+TIER: AI-checked
+S: When a cell divides, its chromosomes must be pulled to opposite ends in an orderly way. Tiny structures called centrioles help to organise the fibres that do the pulling. This lesson describes what centrioles are, how they work as a microtubule-organising centre, and what happens to them during cell division.
+LV: Level 3 · BTEC National Applied Human Biology
+O: Describe the structure and position of centrioles and microtubules
+O: Explain the role of centrioles as a microtubule-organising centre in cell division
+O: Describe other roles of microtubule-organising structures, including cilia and flagella
+REQ: pearson-btec-national-applied-human-biology-2:unit-6.45 @1,2,3
+PRE: Genetic engineering
+H: Structure and position @1
+HOOK: Animal cells have two tiny barrels near the nucleus that you cannot see without an electron microscope. What are they for?
+P: A **microtubule** is a hollow protein tube made from the protein **tubulin**. Microtubules form part of the **cytoskeleton**, which gives the cell shape and provides tracks for moving structures.
+P: A **centriole** is a small cylinder made of **nine triplets** of microtubules arranged in a ring. In animal cells a pair of centrioles lies at **right angles** to each other, close to the **nucleus**, in a region called the **centrosome**. The centrosome is the cell's main **microtubule-organising centre (MTOC)**: a site from which microtubules grow outwards. Higher plant cells and fungi have MTOCs without centrioles.
+DNEED: Centriole in cross section showing nine triplets of microtubules in a ring, and a pair at right angles beside the nucleus in the centrosome
+!: "Centrioles are surrounded by a membrane." They are not membrane-bound organelles; they are made of protein tubes.
+M1@1: What is a microtubule made from? | The protein tubulin | Cellulose fibres like cell walls | Strands of coiled DNA molecules | Layers of phospholipid molecules | Microtubules are hollow tubes built from tubulin.
+K: A **centriole** is a cylinder of **nine triplets** of **microtubules** made of **tubulin**. A pair lies near the **nucleus** in the **centrosome**, the main **microtubule-organising centre (MTOC)**.
+H: Centrioles in cell division @2
+P: Before a cell divides, its centrioles **replicate**, so that each new cell can have a pair. During division:
+- the two pairs of centrioles move to **opposite poles** of the cell;
+- microtubules grow out from each centrosome to form the **spindle**;
+- spindle fibres attach to the **centromeres** of the chromosomes, which line up at the **equator**;
+- the fibres shorten and pull the chromosomes or **chromatids** to opposite poles, so each daughter cell gets a full set;
+- after division, each daughter cell has one pair of centrioles.
+P: If the spindle does not form properly, chromosomes may be shared unequally between the cells, which can cause cell death or abnormal cells. Some cancer drugs act on microtubules to stop the spindle working in rapidly dividing cells.
+DNEED: Four stages of an animal cell dividing: centrioles moving to opposite poles, the spindle forming, spindle fibres attaching to centromeres and chromatids being pulled apart
+!: "Centrioles pull the chromosomes." The shortening spindle fibres, which grow from the MTOC, pull them.
+M2@2: What is the role of the centrioles in mitosis? | They organise growth of spindle fibres | They make a copy of the DNA | They produce the ATP the cell needs | They break down the nuclear envelope | The centrosome is the site from which spindle microtubules grow.
+SA2@2: Describe what happens to the centrioles before and during division. | They replicate, then each pair moves to an opposite pole of the cell, and spindle fibres grow from them. | Replicate before division ; Move to opposite poles
+K: Centrioles **replicate** then move to **opposite poles**; the **spindle** grows from them and attaches to **centromeres** to pull **chromatids** apart so each cell gets a full set.
+H: Other roles: cilia and flagella @3
+P: Structures called **basal bodies**, which have the same nine-triplet structure as centrioles, form the base of **cilia** and **flagella**. They act as the MTOC from which the microtubules of the cilium or flagellum grow. The microtubules slide past each other to make the structure move.
+- **Cilia** are short and numerous. In the airways they sweep mucus and trapped dirt upwards, and in the oviduct they move the egg along.
+- A **flagellum** is longer and usually single, as in a sperm cell, which uses it to swim.
+P: Microtubules also act as tracks along which vesicles and organelles are moved within the cell, helping to organise its contents.
+DNEED: Longitudinal section of a cilium or sperm flagellum with the basal body at its base and the microtubules inside
+!: "Cilia and flagella are the same as centrioles." They share a similar structure at the base, but cilia and flagella are projections of the cell surface used for movement.
+M3@3: Which structure forms the base of a sperm tail? | A basal body, like a centriole | The nucleolus at the centre of the nucleus | A ribosome on rough endoplasmic reticulum | A lysosome full of digestive enzymes | Basal bodies have the structure of centrioles and act as an MTOC for flagella.
+K: **Basal bodies** share the **centriole** structure and organise the **microtubules** of **cilia** and **flagella**, which move **mucus**, eggs and sperm; microtubules also act as **tracks** inside cells.
+EXAM4#biology-u15-444-e1@2: Describe the role of centrioles during mitosis. | 4 | The centrioles replicate before mitosis. During division the pairs move to opposite poles of the cell. Spindle fibres, which are microtubules, grow from the centrosomes and attach to the centromeres of the chromosomes. The fibres shorten and pull the chromatids to opposite poles, so each daughter cell receives a full set. | Centrioles replicate ; Move to opposite poles ; Spindle fibres grow and attach to centromeres ; Chromatids pulled apart | Saying centrioles copy DNA ; Saying centrioles pull chromosomes themselves ; Describing only the stages of mitosis |  | Link the centrioles to the spindle.
+EXAM3#biology-u15-444-e2@1: Describe the structure of a centriole and where it is found in an animal cell. | 3 | A centriole is a cylinder made of nine triplets of microtubules. A pair lies at right angles to each other. They are found close to the nucleus, in the centrosome. | Cylinder of nine microtubule triplets ; Pair at right angles ; Near nucleus or in centrosome | Saying it has a membrane ; Saying there are two microtubules ; Putting it inside the nucleus |  | Give the number, arrangement and position.
+EXAM2#biology-u15-444-e3@3: Explain how a flagellum is related to centrioles. | 2 | A flagellum grows from a basal body, which has the same structure as a centriole, so it acts as a microtubule-organising centre for the microtubules in the flagellum. | Basal body has the centriole structure ; Organises microtubules of the flagellum | Saying flagella are centrioles ; Saying flagella contain DNA ; Not mentioning microtubules |  | Name the basal body and say what it organises.
+EV: established | Centrioles are made of nine triplets of microtubules, lie in the centrosome near the nucleus of animal cells, and help organise the spindle in cell division.
+T: Microtubule | A hollow protein tube made of tubulin that forms part of the cytoskeleton
+T: Centriole | A cylinder of nine microtubule triplets found near the nucleus of animal cells
+T: Centrosome | The region near the nucleus containing a pair of centrioles
+T: Microtubule-organising centre | A site from which microtubules grow
+T: Spindle | The structure of microtubules that moves chromosomes during cell division
+T: Basal body | The structure at the base of a cilium or flagellum that has the structure of a centriole
+Q: What are microtubules made of? | The protein tubulin.
+Q: What is the structure of a centriole? | A cylinder of nine triplets of microtubules.
+Q: Where are centrioles found? | In the centrosome, near the nucleus of animal cells.
+Q: What do centrioles do in cell division? | Organise the spindle that pulls chromatids to opposite poles.
+Q: What is a basal body? | The base of a cilium or flagellum, with centriole structure.
+SUM: Centrioles are cylinders of nine microtubule triplets in the centrosome, the main microtubule-organising centre.
+SUM: In division they replicate, move to opposite poles and organise the spindle.
+SUM: Basal bodies organise the microtubules of cilia and flagella.
+SRC: Pearson, BTEC National Applied Human Biology specification, Unit 6 section on centrioles and microtubule-organising centres | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: OpenStax, Biology 2e, section 4.3 "Eukaryotic Cells": centrosomes, centrioles and microtubules | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells
+
+## Structure and function of cilia and flagella
+TIER: AI-checked
+S: Many cells have tiny moving projections. This lesson describes the structure of cilia and flagella and explains how each is used to move fluids or whole cells.
+LV: Level 3 · Cambridge Advanced National
+O: Describe the structure of a cilium and a flagellum
+O: Explain the functions of cilia and flagella in the body
+REQ: ocr-cambridge-advanced-national-human-biology-h049:1.1.1.14 @1,2
+PRE: Species, courtship and phylogenetic classification
+H: Structure of cilia and flagella @1
+HOOK: Each cell lining your airways has hundreds of tiny hairs beating together, moving mucus and trapped dust upwards, away from your lungs.
+P: A **cilium** (plural cilia) and a **flagellum** (plural flagella) are thin projections from the surface of a cell. Both are covered by the cell surface membrane, and both contain a ring of **microtubules** that slide past each other to make them bend.
+- **Cilia** are short and occur in large numbers on one cell. They beat together in waves.
+- A **flagellum** is long and a cell usually has only one, which moves with a whip-like action.
+P: Each is anchored to the cell by a **basal body**, made of microtubules, just under the cell surface membrane. Energy for the movement comes from **ATP**, supplied by mitochondria near the base.
+M1@1: How does a flagellum differ from a cilium? | It is longer and a cell normally has only one | It is shorter and there are many on a cell | It has no microtubules | It is not covered by the cell membrane | Flagella are long and single; cilia are short and numerous.
+K: **Cilia** are short and numerous; a **flagellum** is long and single. Both contain **microtubules**, are anchored by a **basal body** and use **ATP**.
+H: Functions of cilia and flagella @2
+P: Cilia and flagella move either the cell itself or the fluid around it.
+- **Ciliated epithelium** in the airways beats to sweep **mucus** with trapped dust and microbes towards the throat.
+- Cilia in the **oviduct** wave an egg cell towards the uterus.
+- The **flagellum** of a **sperm cell** drives the sperm along the female reproductive tract.
+M1@2: Which cell uses a flagellum to move? | A sperm cell | A goblet cell | A red blood cell | A ciliated epithelial cell | Sperm have a single long flagellum that propels them.
+SA3@2: Describe the functions of cilia and flagella in the human body. | Cilia in the airways beat to sweep mucus and trapped dust away from the lungs. Cilia in the oviduct move the egg along. A flagellum propels a sperm cell. | Cilia sweep mucus in the airways ; Cilia move the egg along the oviduct ; A flagellum propels a sperm cell
+K: **Cilia** move fluid or mucus across a surface; a **flagellum** propels a cell such as a **sperm**.
+EXAM2#biology-u15-453-e1@1: Describe the structure of a cilium. | 2 | A thin projection from the cell surface covered by the cell membrane. It contains microtubules and is anchored by a basal body. | Thin projection covered by cell membrane ; Contains microtubules and is anchored by a basal body | Saying cilia are long and single |  | Accept "hair-like" for projection, but a basal body is required.
+EXAM2#biology-u15-453-e2@2: Explain the function of cilia in the airways. | 2 | They beat together to move mucus upwards. → dust and microbes trapped in the mucus are removed from the lungs. | They beat together to move mucus ; → dust and microbes trapped in the mucus are removed | Saying cilia filter air by themselves |  | The answer must link movement of mucus to protecting the lungs.
+EXAM3#biology-u15-453-e3@2: Explain why a sperm cell has a flagellum and many mitochondria. | 3 | The flagellum propels the sperm along the reproductive tract. Mitochondria produce ATP by respiration. → energy for movement of the flagellum. | Flagellum propels the sperm ; Mitochondria produce ATP ; → energy for movement | Saying the flagellum stores energy |  | Accept "swim" for propel; the ATP link must be stated.
+EV: established | Cilia and flagella share a common internal structure of microtubules and are powered by ATP.
+T: Cilium | A short surface projection containing microtubules that beats to move fluid
+T: Flagellum | A long whip-like projection that propels a cell
+T: Microtubule | A protein tube that slides to make cilia and flagella bend
+T: Basal body | The structure that anchors a cilium or flagellum to the cell
+Q: How many flagella does a sperm cell have? | One.
+Q: What anchors a cilium to the cell? | A basal body.
+Q: What does ciliated epithelium do in the airways? | It sweeps mucus and trapped dust away from the lungs.
+SUM: Cilia and flagella are surface projections containing microtubules.
+SUM: Cilia are short and numerous; a flagellum is long and single.
+SUM: Cilia move fluids; flagella propel cells such as sperm.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, unit 1 section 1.1.1 "Cell structure" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: OpenStax, Biology 2e, section 4.5 "The Cytoskeleton" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/4-5-the-cytoskeleton
+DNEED: A labelled cross-section of a cilium showing the ring of microtubules, the cell surface membrane and the basal body
+DNEED: A side-by-side drawing of a ciliated cell with many short cilia and a sperm with one long flagellum
+DNEED: A diagram of ciliated epithelium in the airway, with arrows showing mucus moved upwards
+
+## Epithelial tissue, basement membrane and muscle tissue
+TIER: AI-checked
+S: Cells are grouped into tissues with shapes suited to their jobs. This lesson links the structure of squamous, cuboidal and ciliated epithelium to function, explains the basement membrane, and describes the three muscle tissues.
+LV: Level 3 · Cambridge Advanced National
+O: Explain how the structure of squamous, cuboidal and ciliated epithelium suits its function
+O: Explain how the basement membrane helps epithelium stay whole and be replaced
+O: Describe the structure and function of the three types of muscle tissue
+REQ: ocr-cambridge-advanced-national-human-biology-h049:1.2.2.1.i @1,2,3
+PRE: Structure and function of cilia and flagella
+H: Types of epithelium @1
+P: **Epithelial tissue** covers surfaces and lines tubes and cavities. Its structure fits its job.
+- **Squamous epithelium** is a single layer of thin, flat cells. Substances have a short distance to diffuse, so it is found in the walls of **alveoli** and capillaries.
+- **Cuboidal epithelium** has cube-shaped cells with many mitochondria and often microvilli. It lines kidney tubules and glands, where it absorbs or secretes substances.
+- **Ciliated epithelium** has cells with cilia, and **goblet cells** that release mucus. It lines the airways and moves mucus along.
+M1@1: Why is squamous epithelium found in alveoli? | It is thin, so gases diffuse across a short distance | It has cilia that sweep mucus out of the lungs | It is thick, to protect the lungs from damage | It makes enzymes that digest food in the alveoli | A single flat cell layer gives a short diffusion path for gases.
+K: **Squamous** epithelium is thin for diffusion, **cuboidal** is for absorption and secretion, and **ciliated** moves mucus.
+H: The basement membrane @2
+P: Epithelial cells sit on a thin layer of protein fibres called the **basement membrane**. It:
+- anchors the epithelium to the tissue underneath, keeping it **intact** under stress;
+- acts as a scaffold, so new cells made by **stem cells** can grow in the right place when old cells are lost.
+M1@2: What is one advantage of the basement membrane? | It anchors the epithelium and provides a scaffold for replacement cells | It makes the mucus that coats the surface of the tissue | It carries nerve impulses to the cells of the tissue | It contracts to move the tissue along the tube | It holds the epithelium in place and guides new cells into position.
+K: The **basement membrane** anchors epithelium and acts as a scaffold for **replacement** cells.
+H: Muscle tissue @3
+P: There are three types of **muscle tissue**.
+- **Skeletal muscle**: long, striped fibres under voluntary control; it moves the skeleton.
+- **Smooth muscle**: spindle-shaped cells with no stripes, under involuntary control; it is found in the walls of the gut and blood vessels.
+- **Cardiac muscle**: branched, striped fibres that contract without nerve stimulation, found only in the heart.
+M1@3: Which muscle is found only in the heart? | Cardiac muscle | Skeletal muscle | Smooth muscle | Voluntary muscle | Cardiac muscle contracts rhythmically in the heart wall.
+SA3@3: Describe the structure of epithelial tissue and the basement membrane. | Epithelial cells form a sheet that covers a surface. The cells sit on a basement membrane of protein fibres. This anchors the sheet and acts as a scaffold for replacement cells. | Cells form a sheet covering a surface ; Cells sit on a basement membrane of protein fibres ; Anchors the sheet and is a scaffold for replacement cells
+K: **Skeletal** muscle is voluntary, **smooth** muscle is involuntary in organ walls, and **cardiac** muscle is found only in the heart.
+EXAM2#biology-u15-454-e1@1: Explain how the structure of squamous epithelium suits its function in the alveoli. | 2 | It is made of thin, flat cells in a single layer. → so gases have a short diffusion distance. | Thin flat cells in a single layer ; → gases have a short diffusion distance | Saying it has cilia |  | Accept "thin walls" for a single layer of thin cells.
+EXAM2#biology-u15-454-e2@2: Give two ways the basement membrane helps epithelial tissue. | 2 | It anchors the epithelium to underlying tissue so it stays intact. It provides a scaffold so replacement cells grow in the correct place. | Anchors the epithelium so it stays intact ; Provides a scaffold so replacement cells grow in the correct place | Saying it makes mucus |  | Any two of the points above are accepted for full marks.
+EXAM3#biology-u15-454-e3@3: Describe how skeletal, smooth and cardiac muscle differ. | 3 | Skeletal muscle is striped and voluntary. Smooth muscle is not striped and is involuntary. Cardiac muscle is striped, branched and found only in the heart. | Skeletal muscle is striped and voluntary ; Smooth muscle is not striped and is involuntary ; Cardiac muscle is striped, branched and found only in the heart | Saying smooth muscle is voluntary |  | One mark for each muscle type described correctly.
+EV: established | Epithelial tissues rest on a basement membrane, and the three muscle tissues differ in structure and control.
+T: Epithelium | A tissue made of cells that cover surfaces or line tubes and cavities
+T: Basement membrane | A thin layer of protein fibres on which epithelial cells sit
+T: Squamous epithelium | A single layer of thin, flat cells
+T: Cuboidal epithelium | Cube-shaped cells that absorb or secrete substances
+T: Cardiac muscle | Branched, striped muscle found only in the heart
+Q: Where is cuboidal epithelium found? | In kidney tubules and in glands, where it absorbs or secretes substances.
+Q: What does the basement membrane do for epithelium? | It anchors the epithelium and acts as a scaffold for new cells.
+Q: Which muscle type is under voluntary control? | Skeletal muscle, which moves the bones of the skeleton.
+SUM: Squamous, cuboidal and ciliated epithelium each have a structure fitted to their function.
+SUM: The basement membrane anchors epithelium and supports its replacement.
+SUM: Muscle tissue is skeletal, smooth or cardiac.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, unit 1 section 1.2.2 "Tissues" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+DNEED: Labelled drawings of squamous, cuboidal and ciliated epithelial cells
+DNEED: A cross-section of epithelium on a basement membrane showing the scaffold for replacement cells
+DNEED: Three drawings of skeletal, smooth and cardiac muscle fibres showing stripes and branching
+SRC: OpenStax, Anatomy and Physiology 2e, section 4.2 "Epithelial Tissue" | secondary | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue
+
+## Southern blotting to detect specific DNA sequences
+TIER: AI-checked
+S: A genome has millions of base pairs, so how can you find one particular gene in a sample? Southern blotting separates DNA fragments by size and then uses a labelled probe to pick out the sequence you want. This lesson follows the steps and explains what the result shows.
+LV: Level 3 · Cambridge Advanced National Human Biology
+O: Describe how DNA fragments are separated and transferred during Southern blotting
+O: Explain how a labelled probe detects a specific DNA sequence
+REQ: ocr-cambridge-advanced-national-human-biology-h049:3.4.7 @1,2
+H: Separating and transferring the DNA @1
+HOOK: The technique is named after its inventor, Edwin Southern, and not after a direction on a map.
+P: **Southern blotting** finds one DNA sequence among many fragments:
+- DNA is cut into fragments by **restriction enzymes**.
+- The fragments are separated by size using **gel electrophoresis**. DNA is negatively charged, so it moves toward the positive electrode; small fragments move further.
+- The gel is treated so the DNA becomes **single-stranded**, then the fragments are **blotted** onto a nylon membrane, keeping the same pattern.
+DNEED: Gel electrophoresis showing DNA fragments of different sizes, small ones travelling furthest toward the positive electrode
+DNEED: Transfer of fragments from the gel onto a nylon membrane, keeping the same band pattern
+!: "Southern blotting separates proteins." It is used for DNA; the separation is by fragment size.
+M1@1: Why do small DNA fragments travel further in a gel? | They move through the gel more easily | They have a larger positive charge | They are attracted to the negative electrode | They are single-stranded | Smaller fragments meet less resistance in the gel.
+SA1@1: Describe how DNA fragments are prepared for detection in Southern blotting. | DNA is cut with restriction enzymes. Fragments are separated by size by gel electrophoresis. The single-stranded fragments are transferred onto a membrane. | Cut with restriction enzymes ; Separated by size by gel electrophoresis ; Transferred to a membrane
+K: **Southern blotting**: cut DNA with **restriction enzymes**, separate by size with **gel electrophoresis**, make fragments single-stranded and **blot** onto a **membrane**.
+H: Finding the sequence with a probe @2
+P: A **probe** is a short piece of single-stranded DNA with a **complementary base sequence** to the target and a **label**, such as a radioactive or fluorescent marker:
+- The membrane is bathed in the probe. It sticks, by **complementary base pairing**, only to the target fragment.
+- Unbound probe is washed off.
+- The label is detected, for example by an X-ray film or a fluorescence scanner. A band shows where the target sequence is, and its position shows the fragment size.
+DNEED: A labelled single-stranded probe base-pairing with the complementary target fragment on the membrane
+!: "The probe binds to every fragment." It binds only to fragments with a complementary sequence.
+M2@2: What makes a probe bind to its target? | Complementary base pairing | Its negative charge | Its size | The enzyme used to cut the DNA | Only complementary sequences bind the probe.
+SA2@2: Explain how a Southern blot shows the presence of a specific sequence. | A labelled single-stranded probe is added to the membrane. It binds to the complementary sequence by base pairing. The label is detected as a band. | Labelled probe added ; Binds to complementary sequence ; Label detected as a band
+K: A labelled single-stranded **probe** binds by **complementary base pairing** to the target only. The **label** shows a **band** whose position gives fragment size.
+EXAM3#biology-u15-460-e1@1: Describe how DNA fragments are separated in gel electrophoresis. | 3 | DNA is negatively charged. When a current is applied the fragments move toward the positive electrode. Smaller fragments travel further. | Negatively charged ; Move toward positive electrode ; Smaller fragments travel further | Saying fragments are separated by their colour |  | Describe means give the main features. One mark for each point.
+EXAM3#biology-u15-460-e2@2: Explain why a probe is labelled. | 3 | The label can be detected. The probe binds only to the target sequence. So the label shows where the target is. | Label can be detected ; Probe binds only to target ; Shows where the target is | Saying the label makes the probe bind |  | Explain means give reasons. One mark for each point.
+EXAM2#biology-u15-460-e3@2: State why the probe must have a base sequence complementary to the target. | 2 | So it binds by complementary base pairing. So it binds only to the target sequence. | Binds by base pairing ; Only to the target | Saying it cuts the DNA |  | State means give the facts. One mark for each point.
+EV: established | In a Southern blot, DNA fragments separated by gel electrophoresis are transferred to a membrane and a labelled single-stranded probe complementary to the target sequence is hybridised to it, so that only the target fragment is detected (OpenStax Biology 2e 17.1).
+T: Southern blotting | A technique that detects a specific DNA sequence using a labelled probe after the fragments are separated and transferred to a membrane
+T: Probe | A labelled single-stranded piece of DNA complementary to the target sequence
+T: Gel electrophoresis | A method that separates DNA fragments by size using an electric current
+T: Restriction enzyme | An enzyme that cuts DNA at a specific base sequence
+Q: What does Southern blotting detect? | A specific DNA sequence.
+Q: What separates the fragments in the gel? | Size, using an electric current.
+Q: Why does the probe bind only to the target? | Complementary base pairing.
+Q: What shows where the probe has bound? | Its label.
+SUM: DNA is cut, separated by size and blotted onto a membrane.
+SUM: A labelled probe binds to the complementary sequence only.
+SUM: The label gives a band showing the target and its size.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 3.4 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
+
+## The cytoskeleton: strength, transport and movement
+TIER: AI-checked
+S: Cells aren't bags of liquid. A network of protein fibres inside them holds their shape, carries cargo and drives movement. This lesson covers the three types of fibre and how they give a cell mechanical strength, help transport inside it, and let it move.
+LV: A level · OCR Biology A
+O: Describe the structure of the main components of the cytoskeleton
+O: Explain how the cytoskeleton provides mechanical strength and aids transport within cells
+O: Explain how the cytoskeleton enables movement of cells and cell parts
+REQ: ocr-a-level-biology-a-h020-h420-2:2.1.1.15 @1,2,3
+H: The fibres of the cytoskeleton @1
+HOOK: A skin cell resists being stretched, yet a white blood cell squeezes between the cells of a blood vessel wall. Both rely on the same internal framework.
+P: The **cytoskeleton** is a network of **protein fibres** throughout the cytoplasm. It has three main parts:
+- **Microfilaments**: thin fibres of the protein **actin**.
+- **Intermediate filaments**: rope-like fibres made of several kinds of protein.
+- **Microtubules**: hollow tubes made of the protein **tubulin**.
+DNEED: A cell diagram showing microfilaments under the membrane, intermediate filaments around the nucleus and microtubules radiating from near the nucleus
+!: "The cytoskeleton is a fixed skeleton like bone." It is constantly assembled and broken down, so it can change shape.
+M1@1: Which protein forms microtubules? | Tubulin | Actin | Keratin | Haemoglobin | Microtubules are hollow tubes of tubulin. Actin forms microfilaments.
+MS2@1: Which are parts of the cytoskeleton? | Microfilaments ; Microtubules | Ribosomes ; Lysosomes | Microfilaments and microtubules are two of its three fibre types, along with intermediate filaments.
+K: The **cytoskeleton** is made of **microfilaments** (actin), **intermediate filaments** and **microtubules** (tubulin).
+H: Strength and transport @2
+P: **Mechanical strength**: **intermediate filaments** are tough and hold organelles such as the nucleus in position, and resist stretching, so cells keep their shape when pulled. Microfilaments and microtubules also help the cell resist being deformed.
+P: **Transport inside cells**: **microtubules** act as tracks. **Motor proteins** such as **kinesin** and **dynein** carry **vesicles** and organelles along them, using energy from **ATP**.
+DNEED: A microtubule track with a motor protein carrying a vesicle, labelled with ATP
+!: "Vesicles drift to where they are needed." They are carried along microtubules by motor proteins that use ATP.
+M2@2: What moves a vesicle along a microtubule? | A motor protein using ATP | Diffusion | The nuclear envelope | A ribosome | Motor proteins such as kinesin walk along the track using energy from ATP.
+SA1@2: Explain how the cytoskeleton helps to move a vesicle through the cell. | Microtubules act as tracks. A motor protein attached to the vesicle moves along the tube, using energy from ATP. | Microtubules are tracks ; Motor protein uses ATP
+K: **Intermediate filaments** give **mechanical strength**; **microtubules** are **tracks** for **motor proteins** that carry vesicles using **ATP**.
+H: Movement @3
+P: The cytoskeleton also moves whole cells and parts of cells:
+- **Microfilaments** push the membrane forward in a **crawling cell** such as a white blood cell, and in **muscle** they slide past myosin.
+- **Microtubules** form the core of **cilia** and **flagella**, which beat to move the cell or fluid.
+- **Spindle fibres** of microtubules pull chromosomes apart during mitosis.
+DNEED: A crawling cell with actin pushing the front edge, and a cross section of a cilium with a ring of microtubules
+!: "Cells only move when they have a flagellum." Many cells crawl by rebuilding their microfilaments.
+M3@3: Which cell part pulls chromosomes apart in mitosis? | Spindle fibres made of microtubules | Intermediate filaments of keratin | The nucleolus inside the nucleus | Ribosomes on the rough ER | Spindle fibres are microtubules, and they move chromosomes towards the poles.
+SA2@3: Describe how the cytoskeleton lets a white blood cell move. | Microfilaments are built up at the front of the cell, which pushes the cell membrane forward. The cell crawls forward as the rear fibres are broken down. | Actin pushes membrane forward ; Cell crawls
+K: The cytoskeleton moves cells by **actin** crawling, **cilia** and **flagella** beating, and **spindle fibres** in **mitosis**.
+EXAM3#biology-u15-473-e1@2: Describe how the cytoskeleton helps to transport vesicles within a cell. | 3 | Microtubules form tracks through the cell. Motor proteins attach to the vesicle. They move along the track using energy from ATP. | Microtubules are tracks ; Motor proteins bind the vesicle ; Use ATP to move along | Saying vesicles diffuse ; Saying the nucleus moves them |  | Describe means give the facts. One mark for each point.
+EXAM2#biology-u15-473-e2@2: Explain how intermediate filaments give a cell mechanical strength. | 2 | They are tough rope-like fibres that resist stretching. They hold organelles such as the nucleus in position. | Tough fibres resist stretching ; Hold organelles in place | Saying they make ATP ; Saying they make proteins |  | Explain needs a reason. One mark for each point.
+EXAM4#biology-u15-473-e3@3: Describe three ways in which the cytoskeleton enables movement, giving a different structure for each. | 3 | Microfilaments push the front of a crawling cell forward. Microtubules in cilia and flagella beat to move fluid or the cell. Spindle fibres pull chromosomes apart in mitosis. | Actin in a crawling cell ; Microtubules in cilia or flagella ; Spindle fibres in mitosis | Naming only the structure with no movement ; Mentioning ribosomes |  | One mark for each movement.
+EV: established | The cytoskeleton contains microfilaments, intermediate filaments and microtubules, which give strength, act as tracks for motor proteins, and drive cell movement.
+T: Cytoskeleton | A network of protein fibres in the cytoplasm that supports and moves the cell
+T: Microtubule | A hollow tube of tubulin that forms tracks and spindle fibres
+T: Microfilament | A thin fibre of actin involved in cell shape and movement
+T: Intermediate filament | A rope-like protein fibre that gives mechanical strength
+T: Motor protein | A protein that moves along a fibre using ATP, carrying cargo
+Q: Name the three parts of the cytoskeleton. | Microfilaments, intermediate filaments, microtubules.
+Q: Which protein forms microtubules? | Tubulin.
+Q: Which fibres give mechanical strength? | Intermediate filaments.
+Q: What moves vesicles along microtubules? | Motor proteins using ATP.
+Q: What forms the core of a cilium? | Microtubules.
+Q: What pulls chromosomes apart in mitosis? | Spindle fibres.
+SUM: The cytoskeleton is a network of microfilaments, intermediate filaments and microtubules.
+SUM: Intermediate filaments give strength and hold organelles in place.
+SUM: Motor proteins carry vesicles along microtubules using ATP.
+SUM: The cytoskeleton enables crawling, beating of cilia, and chromosome movement.
+SRC: OCR A level Biology A (H020, H420) specification, module 2 "Foundations in biology", section 2.1.1 on cell structure | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171693-specification-accredited-as-level-gce-biology-a-h020.pdf
+SRC: OpenStax, Biology 2e, section 4.5 "The Cytoskeleton" | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/4-5-the-cytoskeleton
+
+## Seeing cells with fluorescence microscopy
+TIER: AI-checked
+S: Under an ordinary light microscope a cell is mostly grey and clear. Add a fluorescent dye and one part, such as the nucleus or one protein, glows brightly against a dark background. This lesson explains how fluorescence microscopy works and what it is used for.
+LV: Level 3 · Cambridge Advanced National in Human Biology
+O: Explain how fluorescence microscopy produces an image
+O: Evaluate the advantages and disadvantages of fluorescence microscopy and describe its uses
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.1.13 @1,2
+H: How the image is made @1
+P: In **fluorescence microscopy** the specimen is treated with a **fluorophore**, a dye or label that takes in light of one **wavelength** and then gives out light of a longer wavelength.
+- A powerful light source shines through a filter so that only the **excitation** wavelength reaches the specimen.
+- The dye **fluoresces**, giving out light of a different colour.
+- A second filter blocks the original light, so only the emitted light reaches the eye or camera.
+- The result is bright coloured structures on a dark background, giving high **contrast**.
+P: Dyes can be attached to **antibodies**, which stick only to one chosen protein, so that structure alone is labelled.
+DNEED: A diagram of a fluorescence microscope showing the light source, excitation filter, specimen, emission filter and detector, with the light path labelled by colour
+M2@1: What is the job of the second filter in a fluorescence microscope? | To block the exciting light | To make the specimen much thinner | To stain the specimen a new colour | To magnify the image further | Blocking the original light means only the glowing fluorophore is seen, which gives a high-contrast image.
+DNEED: A paired drawing of a cell in ordinary light (pale, low contrast) and the same cell with a glowing labelled nucleus on a dark background
+K: **Fluorescence microscopy**: a **fluorophore** takes in light of one **wavelength** and emits another; **filters** let only the emitted light through, giving **bright structures** on **dark background**. **Antibodies** carry labels to chosen targets.
+H: Advantages, disadvantages and uses @2
+P: **Advantages** of fluorescence microscopy compared with ordinary light microscopy:
+- High **contrast** and **specific** labelling, so one structure or protein can be picked out.
+- Different colours label different structures at once.
+- Some dyes work in **living** cells, so changes over time can be followed.
+P: **Disadvantages**:
+- **Photobleaching**: the dye fades with exposure to light.
+- Some dyes or the intense light can damage or kill cells.
+- Resolution is still limited by light, and labelling and equipment are expensive.
+P: **Uses** include finding where a protein sits in a cell, spotting bacteria such as the one that causes tuberculosis in a sample, and checking for abnormal cells.
+M1@2: What is photobleaching? | Fading of a fluorescent dye after light exposure | The staining of bacteria with a pink dye | The heating of a specimen by the lamp | The absorption of light by the filter | A fluorophore loses its ability to glow after long exposure, which limits how long a sample can be imaged.
+SA3@2: Give two advantages and one disadvantage of fluorescence microscopy. | It labels specific structures with high contrast and can use several colours at once. It is limited because the dye fades through photobleaching. | Specific labelling / high contrast ; Several colours at once / works on living cells ; Photobleaching or cell damage
+DNEED: A graph-style sketch of fluorescence brightness falling over time to show photobleaching
+K: Fluorescence gives **specific**, **high-contrast** labelling and can follow **living** cells, but **photobleaching**, cell damage and cost are drawbacks.
+EXAM3#biology-u15-481-e1@1: Describe how an image is formed in a fluorescence microscope. | 3 | The specimen is labelled with a fluorescent dye. A filter allows only the excitation wavelength of light to reach it. The dye emits light of a different wavelength, which passes through a second filter to the detector, giving bright structures on a dark background. | The specimen is labelled with a fluorescent dye ; A filter allows only the excitation wavelength to reach it ; Dye emits a different wavelength which passes a second filter to the detector | Saying the dye absorbs all light |  | Accept 'barrier filter' for the second filter.
+EXAM2#biology-u15-481-e2@1: Explain how antibodies can be used to label one protein in a cell. | 2 | An antibody is made that binds only to the chosen protein. A fluorescent dye is attached to the antibody, so only structures containing that protein glow. | An antibody is made that binds only to the chosen protein ; A fluorescent dye is attached to the antibody | Saying antibodies are the dye |  | Accept 'binds specifically' as the idea of the first mark.
+EXAM4#biology-u15-481-e3@2: Evaluate the use of fluorescence microscopy for studying the movement of a protein in living cells. | 4 | The method labels a specific protein with high contrast, so its movement can be seen clearly. It can be used on living cells over time, with different colours for different proteins. However, photobleaching makes the dye fade, so the observation time is limited. The light and dye may damage the cells, so the movement seen may not be normal. | Specific, high-contrast labelling ; Works with living cells / colours ; Photobleaching limits time ; Possible cell damage | Saying it needs dead cells |  | Credit a balanced conclusion.
+EV: established | Fluorescence microscopy is a long-standing, widely used laboratory technique.
+T: Fluorescence | The giving out of light of one colour by a substance that has taken in light of another
+T: Fluorophore | A dye or label that fluoresces
+T: Photobleaching | The fading of a fluorescent dye after exposure to light
+T: Contrast | The difference in brightness between a structure and its background
+Q: What is a fluorophore? | A dye that takes in light and gives out light of a longer wavelength.
+Q: Why is the image bright on a dark background? | Filters allow only emitted light to reach the detector.
+Q: How can one protein be labelled? | With an antibody carrying a fluorescent dye.
+Q: Name one disadvantage of fluorescence microscopy. | Photobleaching, or damage to the cells.
+SUM: A fluorophore absorbs one wavelength and emits another, and filters give a high-contrast image.
+SUM: Fluorescence microscopy labels specific structures but suffers photobleaching and cell damage.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, unit 2 "Fluorescence microscopy" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: Wikipedia, Fluorescence microscope | secondary | 2026-12-08 | https://en.wikipedia.org/wiki/Fluorescence_microscope
+
+## Virus structure and bacteriophages
+TIER: AI-checked
+S: Viruses are not cells. They are simple particles that can only reproduce inside a host cell. This lesson covers the parts of a virus and the structure of a bacteriophage, which infects bacteria.
+LV: Level 3 · Cambridge Advanced National
+O: Describe the general structure of a virus
+O: Describe the structure of a bacteriophage, including its protein coat
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.5.2 @1
+PRE: The spinal cord
+H: The structure of a virus @1
+HOOK: A virus is far smaller than a bacterium and has no cytoplasm or ribosomes. Is it alive?
+P: A virus is a particle made of genetic material inside a protective coat, with no cell structure of its own.
+DNEED: A labelled diagram of a generic virus: a core of nucleic acid, a protein coat (capsid) around it and, in some viruses, an outer envelope with attachment proteins.
+DNEED: A size comparison of a virus, a bacterium and an animal cell on a log scale, showing a virus is far smaller than a cell.
+- **Genetic material**: the core holds either DNA or RNA, never both, and it may be single- or double-stranded.
+- **Capsid**: a coat made of repeating protein units that protects the nucleic acid.
+- **Envelope**: some viruses have an extra outer layer taken from the host cell membrane.
+- **Attachment proteins**: protein molecules on the surface bind to specific receptors on a host cell, which is why a virus infects only certain cell types.
+- **Not cells**: viruses have no cytoplasm, ribosomes or metabolism, so they can only make new particles by using a host cell's machinery.
+!: "Viruses are tiny bacteria." Bacteria are living cells; viruses are non-cellular particles and antibiotics do not work on them.
+M1@1: What forms the capsid of a virus? | Protein | Cellulose | Phospholipid only | Starch | The capsid is a protein coat around the nucleic acid.
+SA1@1: Explain why a virus can only infect certain cells. | Proteins on its surface bind only to matching receptors on particular host cells, so other cells are not infected. | Attachment proteins ; Specific receptors on host
+K: A virus has a **nucleic acid** core in a protein **capsid**, sometimes with an **envelope**; **attachment proteins** decide the host cells it infects.
+H: Bacteriophage structure @2
+P: A bacteriophage is a virus that infects bacteria, and its shape is built for injecting its DNA.
+DNEED: A labelled diagram of a bacteriophage: head with a protein coat enclosing DNA, a tail sheath, a base plate and tail fibres.
+- **Head**: a protein coat shaped like a many-sided box that encloses the phage's DNA.
+- **Tail**: a protein tube, with a sheath that contracts, through which the DNA is injected into the bacterium.
+- **Base plate and tail fibres**: these protein structures attach to the surface of a bacterial cell.
+- **Infection**: after attachment the phage injects its DNA and leaves the empty protein coat outside; the bacterium then makes new phages.
+!: "The whole phage enters the bacterium." Only the DNA is injected; the protein coat stays outside.
+M2@2: Which part of a bacteriophage contains its genetic material? | The head | The tail fibres | The base plate | The sheath only | The DNA is enclosed in the protein coat of the head.
+SA2@2: Describe how a bacteriophage attaches to a bacterium and infects it. | Tail fibres attach to the bacterial surface, the sheath contracts and the DNA is injected through the tail, leaving the protein coat outside. | Tail fibres attach ; DNA injected ; Coat stays outside
+K: A **bacteriophage** has a protein head holding DNA, a tail and tail fibres; it attaches and **injects its DNA**, leaving the coat outside.
+EXAM3#biology-u15-487-e7@1: Describe the structure of a virus. | 3 | A virus has a core of genetic material, either DNA or RNA, surrounded by a protein coat called a capsid. Some also have an outer envelope, and attachment proteins on the surface bind to host cells. It has no cytoplasm or ribosomes. | Genetic material core ; Protein capsid ; Attachment proteins or envelope | Saying a virus has a nucleus and cytoplasm ; Saying a virus has both DNA and RNA |  | Describe means give features. One mark each.
+EXAM3#biology-u15-487-e8@2: Describe the structure of a bacteriophage and the function of its protein coat. | 3 | A bacteriophage has a head made of a protein coat that surrounds and protects its DNA. It also has a tail and tail fibres that attach to a bacterium and inject the DNA. | Protein coat around DNA in head ; Protects the DNA ; Tail and fibres attach and inject | Saying the coat enters the bacterium ; Saying the phage has cytoplasm |  | Describe means give features and roles. One mark per point.
+EXAM3#biology-u15-487-e9@2: Explain why antibiotics are not used to treat viral infections. | 3 | Antibiotics work by interfering with bacterial structures or processes, such as cell walls. Viruses are not cells and have none of these, and they use the host cell's own machinery to reproduce. So antibiotics have no target in a virus. | Antibiotics target bacterial structures ; Viruses have no cell structure ; Viruses use host machinery | Saying viruses are bacteria ; Saying antibiotics kill all microorganisms |  | Explain means give reasons. One mark each.
+EV: established | A virus has a nucleic acid core inside a protein coat, and a bacteriophage injects its DNA into a bacterium.
+T: Capsid | The protein coat of a virus
+T: Envelope | An outer layer of membrane around some viruses, taken from the host cell
+T: Attachment protein | A surface protein on a virus that binds to a receptor on a host cell
+T: Bacteriophage | A virus that infects bacteria
+Q: What is the protein coat of a virus called? | The capsid.
+Q: What type of nucleic acid does a virus contain? | DNA or RNA, not both.
+Q: Why do viruses infect only certain cells? | Their attachment proteins bind specific receptors.
+Q: What is a bacteriophage? | A virus that infects bacteria.
+Q: What does a phage inject into a bacterium? | Its DNA.
+SUM: A virus is a nucleic acid core inside a protein capsid, with no cell structure of its own.
+SUM: A bacteriophage has a protein head, a tail and tail fibres, and it injects its DNA into a bacterium.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 4.1.5 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 4.1 on microorganisms | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+
+## Classifying viruses
+TIER: AI-checked
+S: There are thousands of viruses, so biologists sort them into groups. This lesson covers classification by the type of nucleic acid and the way the virus replicates (the Baltimore system), and by other features such as size, host and capsule structure.
+LV: Level 3 · BTEC National
+O: Describe how viruses are classified using nucleic acid and replication
+O: Describe other methods of classifying viruses
+REQ: pearson-btec-national-applied-human-biology-2:unit-2.29 @1
+REQ: pearson-btec-national-applied-human-biology-2:unit-2.60 @2
+PRE: Virus structure and bacteriophages
+H: Baltimore classification @1
+HOOK: A virus with RNA and one with DNA both infect your cells. How could they be put in different groups?
+P: The Baltimore system sorts viruses by the kind of nucleic acid they carry and how they make messenger RNA (mRNA) to build new viruses.
+DNEED: A table of the Baltimore groups: the genetic material (double-stranded DNA, single-stranded DNA, double-stranded RNA, single-stranded RNA of either sense, and RNA that makes DNA) with an example of each.
+DNEED: A simple key showing how to place a virus in a group: first DNA or RNA, then single- or double-stranded, then replication route.
+- **Basis**: the group depends on whether the genome is DNA or RNA, whether it is single- or double-stranded, and how it is copied to make mRNA.
+- **Double-stranded DNA viruses**: for example herpesviruses and the human papillomavirus.
+- **Single-stranded RNA viruses**: for example influenza, polio and the coronaviruses.
+- **Retroviruses**: RNA viruses, such as HIV, that use reverse transcriptase to make DNA copies of their RNA.
+- **Why it helps**: the group shows how the virus replicates, which helps in choosing ways to treat it.
+!: "All viruses use DNA." Many, including HIV and influenza, have RNA as their genetic material.
+M1@1: Which virus uses reverse transcriptase to make DNA from RNA? | HIV | Herpesvirus | Bacteriophage T4 | Papillomavirus | HIV is a retrovirus and copies its RNA into DNA.
+SA1@1: State two features used in the Baltimore classification of viruses. | The type of nucleic acid (DNA or RNA, single- or double-stranded) and the way the virus replicates to make mRNA. | Type of nucleic acid ; Mode of replication
+K: **Baltimore classification** groups viruses by **nucleic acid** type and **replication** method; **retroviruses** make DNA from RNA.
+H: Other classification methods @2
+P: Viruses can also be grouped by features that are easier to see or measure.
+DNEED: A diagram comparing virus shapes and sizes: a helical rod, a many-sided icosahedral particle, an enveloped sphere and a bacteriophage, with a size scale.
+- **Size**: viruses are measured in nanometres, and range from small particles to larger ones.
+- **Host organism**: viruses are grouped by what they infect, such as animal, plant or bacterial (bacteriophage) viruses.
+- **Capsule structure**: the capsid may be helical, many-sided (icosahedral) or complex, and may or may not have an envelope.
+- **Using several methods**: no single feature is enough, so biologists combine them to place a virus in a group.
+!: "Viruses are classified like animals into species by their cells." They have no cells, so they are grouped by genome, structure and replication.
+M2@2: Which is a method of classifying viruses by their host? | Its host | Whether it has a nucleus | Whether it makes ATP | Whether it has chloroplasts | Host organism (animal, plant or bacterial) is one way to group viruses.
+SA2@2: Describe two features, other than nucleic acid, used to classify viruses. | Size; host organism; capsid shape or whether an envelope is present. | Any two valid features
+K: Viruses are also grouped by **size**, **host organism** and **capsid** structure, often together.
+EXAM2#biology-u15-488-e10@1: State what the Baltimore classification of viruses is based on. | 2 | It is based on the type of nucleic acid in the virus, such as single- or double-stranded DNA or RNA, and on how the virus replicates to make mRNA. | Type of nucleic acid ; How it replicates | Saying it is based on cell structure |  | State means give briefly. One mark each.
+EXAM3#biology-u15-488-e11@1: Describe how a retrovirus such as HIV differs from a double-stranded DNA virus in its genetic material and replication. | 3 | A retrovirus has RNA as its genetic material, while a double-stranded DNA virus has DNA, so it is RNA versus DNA. A retrovirus uses reverse transcriptase to make a DNA copy of its RNA before replicating. A DNA virus can use the DNA directly as a template. | RNA versus DNA ; Reverse transcriptase makes DNA from RNA ; DNA virus uses DNA directly | Saying both have the same genome |  | Describe means give differences. One mark per point.
+EXAM3#biology-u15-488-e12@2: Describe three ways other than nucleic acid in which viruses can be classified. | 3 | By size, since viruses vary in size; by host organism, such as plant, animal or bacterial viruses; and by capsid structure, such as helical or many-sided, with or without an envelope. | Size ; Host organism ; Capsid or envelope structure | Using cell structure ; Repeating the same feature |  | Describe means give features. One mark each.
+EV: established | Viruses are classified by nucleic acid type and replication method in the Baltimore system, and also by size, host and capsid structure.
+T: Baltimore classification | A system that groups viruses by their nucleic acid and how they make mRNA
+T: Retrovirus | An RNA virus that uses reverse transcriptase to make DNA from its RNA
+T: Reverse transcriptase | An enzyme that makes DNA from an RNA template
+Q: What does the Baltimore system classify? | Viruses.
+Q: Name a retrovirus. | HIV.
+Q: What does reverse transcriptase do? | Makes DNA from RNA.
+Q: Give one non-genetic way to classify viruses. | By size, host or capsid structure.
+SUM: Baltimore classification groups viruses by nucleic acid type and replication method.
+SUM: Viruses can also be grouped by size, host organism and capsid structure.
+SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 2 | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 2 learning aim on microorganisms | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
 
 ## DNA in prokaryotes, eukaryotes and organelles
 TIER: AI-checked
@@ -30225,12 +32678,14 @@ O: Explain why blood glucose concentration must be kept stable
 O: Explain how negative feedback works and why separate mechanisms give better control
 O: Interpret information about negative and positive feedback
 O: Describe how the hypothalamus detects temperature changes and controls the responses that warm or cool the body
+O: Explain why a fasting period is needed before a glucose tolerance test
 REQ: aqa-a-level-biology:3.6.4.1.a @1
 REQ: aqa-a-level-biology:3.6.4.1.b @1
 REQ: aqa-a-level-biology:3.6.4.1.c @2
 REQ: aqa-a-level-biology:3.6.4.1.d @3
 REQ: aqa-a-level-biology:3.6.4.1.e @3
 REQ: aqa-a-level-biology:3.6.4.1.f @4
+REQ: ocr-cambridge-advanced-national-human-biology-h049:3.1.2.6 @6
 PRE: Myogenic heartbeat and control of heart rate
 H: Keeping conditions steady @1
 HOOK: Whether you are in a sauna at 80 °C or out in the snow, your core temperature stays within about a degree of 37 °C.
@@ -30278,6 +32733,15 @@ D: bio-separate-mechanisms-al
 !: "Blood vessels move nearer to the skin surface." The arterioles widen or narrow; the vessels themselves do not move.
 M1@5: What do thermoreceptors in the skin detect? | The external temperature | The temperature of the blood | The blood glucose concentration | The blood pH | Skin receptors detect the temperature outside the body; receptors in the hypothalamus detect blood temperature.
 K: The **hypothalamus** detects **blood temperature** and receives signals from **skin thermoreceptors**. It triggers **sweating** and **vasodilation** to cool, or **shivering** and **vasoconstriction** to warm.
+H: Why people fast before a glucose tolerance test @6
+P: A **glucose tolerance test** shows how well the body copes with a sudden load of sugar. The person drinks a measured glucose solution, and blood glucose concentration is measured at intervals afterwards.
+P: The person must first go without food for several hours, a **fasting period**, because:
+- food eaten earlier is still being digested and absorbed, so it would raise blood glucose and hide the person's true **baseline** (starting) concentration;
+- a fasting blood sample gives a fair starting value to compare with later samples;
+- any rise afterwards can then be put down to the glucose drink alone, and the speed of the return towards the baseline shows how well **insulin** and **negative feedback** are working;
+- it makes results comparable between people, because everyone starts from the same state.
+M1@6: Why must a person fast before a glucose tolerance test? | So the starting blood glucose is not raised by recent food | So the glucose drink can be absorbed much more slowly | So that the pancreas stops making insulin for the test | So that the body cells no longer need any glucose | Recent food would raise blood glucose, so the true baseline and the effect of the glucose drink could not be told apart.
+K: A **fasting period** gives a true **baseline** blood glucose, so changes after the glucose drink show how well the body regulates glucose.
 EXAM3#biology-u15-147-e1@1: Explain why a large rise in core temperature reduces the rate of enzyme-controlled reactions. | 3 | Hydrogen bonds in the enzyme break → the active site changes shape → so fewer enzyme–substrate complexes form because the substrate no longer fits (the enzyme is denatured). | Hydrogen bonds in the enzyme break ; The active site changes shape ; Fewer enzyme–substrate complexes form | Saying the enzyme is killed ; Saying the substrate is denatured |  | Accept "denatured" for the second point if linked to the active site.
 EXAM2#biology-u15-147-e2@3: Explain the advantage of having separate negative feedback mechanisms for a rise and a fall in a factor. | 2 | Each departure can be actively corrected → giving a greater degree of control, so the factor stays closer to the set point. | Each departure can be actively corrected ; Greater control → factor stays closer to the set point | Saying it stops the factor ever changing ; Describing positive feedback |  | Accept "faster response" for the first point.
 EV: established | Mammalian homeostasis relies largely on negative feedback with antagonistic effector mechanisms; examples of positive feedback include oxytocin release during labour and voltage-gated Na⁺ channel opening.
@@ -30288,17 +32752,20 @@ T: Set point | The level that a homeostatic system tries to maintain
 T: Denatured | Describes an enzyme whose active site has permanently changed shape
 T: Thermoreceptor | A receptor that detects temperature
 T: Vasodilation | Widening of arterioles, which increases blood flow through them
+T: Glucose tolerance test | A test in which blood glucose is measured at intervals after a measured glucose drink
 Q: Why does a change in pH affect enzymes? | It alters the charges on amino acids in the active site, changing its shape.
 Q: Why must blood glucose not fall too low? | Cells need glucose as a respiratory substrate to make ATP.
 Q: Name one warming mechanism. | Shivering, vasoconstriction of skin arterioles or hair erection.
 Q: Which hormone is involved in positive feedback during childbirth? | Oxytocin, released from the posterior pituitary.
 Q: Where are the two sets of thermoreceptors that send information to the hypothalamus? | In the hypothalamus itself (detecting blood temperature) and in the skin (detecting external temperature).
+Q: Why is a person fasted before a glucose tolerance test? | So the starting blood glucose is a true baseline, not raised by recent food.
 SUM: Homeostasis keeps the internal environment within narrow limits.
 SUM: Stable temperature and pH keep enzymes near their optimum.
 SUM: Stable glucose supplies respiratory substrate and keeps blood water potential steady.
 SUM: Negative feedback reverses changes; separate mechanisms for each direction give tighter control.
 SUM: Positive feedback amplifies a change, as in childbirth.
 SUM: The hypothalamus uses blood and skin thermoreceptors to control sweating, shivering and blood flow to the skin.
+SUM: Fasting before a glucose tolerance test gives a true baseline for comparison.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.6.4.1 "Principles of homeostasis and negative feedback" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 33.3 "Homeostasis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/33-3-homeostasis
 
@@ -30889,6 +33356,102 @@ SUM: Cnidarians have a slow, unspecialised nerve net with no CNS.
 SUM: Cortex area reflects innervation, shown by the sensory and motor homunculus.
 SRC: Eduqas, A Level Biology specification, option "Neurobiology and behaviour" | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
 SRC: WJEC, A Level Biology specification, option "Neurobiology and behaviour" | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+
+## Dissecting the kidney and viewing its sections
+TIER: AI-checked
+S: A pig or sheep kidney from a butcher looks like a smooth bean, but cut it open and you can see the cortex, medulla and pelvis. This lesson covers how to dissect a kidney safely, what you see under the microscope in a prepared section, and what electron micrographs show.
+LV: A level
+O: Describe how to dissect a kidney safely and identify the structures you can see
+O: Identify structures in prepared sections of kidney under a light microscope
+O: Interpret electron micrographs of kidney tissue
+REQ: eduqas-a-level-biology:section-b.408 @1,2,3
+REQ: wjec-a-level-biology:section-b.349 @1,2,3
+H: Safe dissection of a kidney @1
+P: Dissecting a mammalian **kidney** needs care because the instruments are sharp and the tissue is raw.
+- Work on a **dissecting board**, wear **gloves** and a lab coat, and cut away from your hands with a **scalpel** or scissors.
+- Wash hands, and **disinfect** the board and tools afterwards. Dispose of the tissue as instructed.
+- Cut the kidney lengthways so that the inside is exposed.
+P: In the cut surface you can see the dark outer **cortex**, the paler inner **medulla** with its triangular **pyramids**, and the hollow **renal pelvis** that drains into the **ureter**. The **renal artery** and **renal vein** enter at the notch.
+DNEED: A labelled drawing of a kidney cut lengthways showing cortex, medulla with pyramids, renal pelvis, ureter, renal artery and renal vein
+M2@1: Which region of a dissected kidney collects urine before it enters the ureter? | The renal pelvis | The cortex | The medulla pyramid | The renal vein | The pelvis is the hollow funnel that gathers urine and drains into the ureter.
+K: **Dissect** safely: **gloves**, board, cut away from hands, **disinfect**. Cut section shows **cortex**, **medulla**, **renal pelvis**, **ureter**, **renal artery** and **vein**.
+H: Prepared sections under the light microscope @2
+P: A prepared slide is a very thin stained slice, so you observe it at **low power** first, then **high power**. A section through the **cortex** shows:
+- Round **glomeruli**, knots of capillaries, each inside a cup-shaped **Bowman's capsule**.
+- Many cut tubes, the **proximal** and **distal convoluted tubules**. Proximal tubule cells look thick and stain darkly.
+P: A section through the **medulla** instead shows long tubes cut along or across, the **loops of Henle** and **collecting ducts**, and no glomeruli. This is how you tell cortex from medulla.
+M1@2: Which structure is seen in a section of the cortex but not the medulla? | Glomeruli | Collecting ducts | Loops of Henle | Blood vessels | Glomeruli and Bowman's capsules are found only in the cortex.
+DNEED: A labelled low-power drawing of a kidney cortex section showing a glomerulus inside Bowman's capsule with convoluted tubules cut around it
+K: Light microscope: **cortex** has **glomeruli**, **Bowman's capsules** and **convoluted tubules**; **medulla** has **loops of Henle** and **collecting ducts**. Start at **low power**.
+H: Electron micrographs of the kidney @3
+P: An **electron micrograph** shows detail far finer than a light microscope, in black and white and at high **magnification**.
+- Cells of the **proximal convoluted tubule** have a brush border of **microvilli** and many **mitochondria**, which fits their role in **reabsorption** by active transport.
+- The wall of a **glomerulus** capillary shows gaps, a **basement membrane** and the foot-like processes of **podocytes**, which together act as a filter.
+DNEED: An electron micrograph style drawing of a proximal tubule cell with microvilli and mitochondria, beside a glomerular capillary wall with basement membrane and podocytes
+M2@3: What does a large number of mitochondria in a proximal tubule cell suggest? | A high demand for ATP for active transport | That the cell makes a lot of urea | That the cell stores a lot of glycogen | That the cell is dividing very quickly | Mitochondria supply ATP, needed for active reabsorption of substances from the filtrate.
+SA3@3: Explain how an electron micrograph of a proximal tubule cell shows it is adapted for reabsorption. | Microvilli on the surface give a large surface area to absorb substances from the filtrate. Many mitochondria provide ATP for active transport of substances back into the blood. | Microvilli increase surface area ; Many mitochondria ; ATP for active transport
+K: **Electron micrographs** show **microvilli** and **mitochondria** in the **proximal tubule** (reabsorption) and **podocytes** with a **basement membrane** in the glomerulus (filtration).
+EXAM3#biology-u15-479-e1@1: Describe how you would dissect a kidney safely and show its internal structure. | 3 | Wear gloves and work on a dissecting board. Use a sharp scalpel and cut away from your hands, slicing the kidney lengthways. Wash hands and disinfect the equipment afterwards. | Gloves and board ; Cut away from hands with a sharp blade, cut lengthways ; Disinfect equipment / wash hands | Dissecting without protection |  | Accept any sensible safety precaution.
+EXAM2#biology-u15-479-e2@2: Describe how a section of the cortex differs in appearance from a section of the medulla. | 2 | The cortex contains glomeruli inside Bowman's capsules and many convoluted tubules. The medulla has no glomeruli and shows long loops of Henle and collecting ducts. | Cortex has glomeruli / Bowman's capsules ; Medulla has loops of Henle / collecting ducts and no glomeruli | Saying the medulla has no tubes |  | Each mark needs a contrast.
+EXAM3#biology-u15-479-e3@3: Explain the role of the basement membrane and podocytes seen in an electron micrograph of a glomerulus. | 3 | Together the capillary wall, basement membrane and podocytes form a filter. Small molecules such as water, glucose and urea pass through the gaps. Large molecules such as proteins and blood cells are held back by the basement membrane. | Act as a filter ; Small molecules pass through ; Large molecules / proteins held back by basement membrane | Saying all of the plasma is filtered |  | Accept 'ultrafiltration'.
+EV: established | Kidney structure is well established from dissection and microscopy.
+T: Cortex | The outer region of the kidney, containing glomeruli and convoluted tubules
+T: Medulla | The inner region of the kidney, containing loops of Henle and collecting ducts
+T: Glomerulus | A knot of capillaries in Bowman's capsule where blood is filtered
+T: Podocyte | A cell of Bowman's capsule with foot-like processes that wraps around glomerular capillaries
+T: Electron micrograph | An image made with a beam of electrons that shows very fine detail
+Q: Which way is a kidney cut for dissection? | Lengthways, to expose the inside.
+Q: What part of the kidney collects urine? | The renal pelvis, which drains to the ureter.
+Q: Where are glomeruli seen? | In the cortex only, not the medulla.
+Q: What tubes are seen in the medulla? | Loops of Henle and collecting ducts.
+Q: What do microvilli in the proximal tubule do? | Increase surface area for reabsorption.
+SUM: A dissected kidney shows cortex, medulla, pelvis, ureter and blood vessels, and needs careful, safe technique.
+SUM: Sections show glomeruli in the cortex and loops and ducts in the medulla.
+SUM: Electron micrographs show microvilli, mitochondria and the filtration barrier.
+SRC: Eduqas, A Level Biology specification, section "Transport and excretion" | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
+SRC: WJEC, A Level Biology specification, section "Transport and excretion" | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+
+## Loop of Henle adaptations in different habitats
+TIER: AI-checked
+S: A kangaroo rat can live its whole life in the desert without drinking, while a beaver has water all around it. Their kidneys differ, and the difference lies largely in the loop of Henle. This lesson links excretory products and loop length to habitat.
+LV: A level
+O: Explain why different animals excrete different nitrogenous waste products
+O: Explain how the length of the loop of Henle is adapted to the environment
+REQ: eduqas-a-level-biology:section-b.421 @1,2
+H: Different excretory products @1
+P: Animals must remove **nitrogenous waste** from the breakdown of amino acids. The product depends on how much **water** is available and how costly it is to make.
+- **Ammonia** is very soluble and toxic, so it needs a lot of water to dilute it. Freshwater **fish** can lose it straight into the surrounding water.
+- **Urea** is less toxic, so it can be stored in more concentrated form. **Mammals** make it in the liver, at an energy cost.
+- **Uric acid** is almost insoluble and non-toxic, so it leaves as a paste with very little water. **Birds**, **insects** and many **reptiles** make it, which saves water and suits eggs with a shell.
+M2@1: Why do birds excrete uric acid instead of ammonia? | It needs little water to remove | It is more soluble than urea | It needs less energy to make | It is made in the kidney from water | Uric acid is almost insoluble, so it removes nitrogen with very little water loss.
+DNEED: A table-style drawing comparing ammonia, urea and uric acid with an animal example, water needed and toxicity for each
+K: **Ammonia** (fish; needs much water), **urea** (mammals; moderate water), **uric acid** (birds, insects, reptiles; saves water but costs **energy**).
+H: Loop length and habitat @2
+P: In the mammalian kidney, the **loop of Henle** builds a high **solute** concentration in the **medulla** through a **countercurrent multiplier**. This lets water leave the collecting duct by **osmosis**, giving concentrated urine.
+- A **longer loop** builds a steeper concentration gradient, so more water is reabsorbed and urine is more concentrated. This suits **desert** animals such as the kangaroo rat, which have a thick medulla.
+- A **shorter loop** gives a smaller gradient and dilute urine. This suits animals such as the **beaver** that live where fresh water is plentiful.
+P: Humans have loops of intermediate length. Birds have some loops, and so can make urine somewhat more concentrated than their blood, but far less than a desert rodent.
+DNEED: Two kidney diagrams side by side: a desert mammal with long loops of Henle reaching deep into a thick medulla and a freshwater mammal with short loops, with arrows showing the concentration gradient
+M1@2: Which animal is likely to have the longest loops of Henle relative to its body size? | A desert-living kangaroo rat | A beaver | A freshwater fish | An earthworm in wet soil | Long loops produce very concentrated urine, saving water in dry habitats.
+SA3@2: Explain how long loops of Henle help a desert mammal to survive with little water. | Long loops build a steep solute gradient in the medulla, so more water leaves the collecting duct by osmosis and goes back to the blood. The animal makes small volumes of concentrated urine and loses little water. | Long loop gives steep gradient in medulla ; More water reabsorbed by osmosis ; Small volume of concentrated urine
+DNEED: A drawing of one nephron with the loop of Henle reaching into the medulla and a colour gradient of rising concentration
+K: **Longer loop** of Henle gives a steeper **gradient**, more **water reabsorbed** and **concentrated urine** (desert); a **shorter loop** gives **dilute urine** (water plentiful).
+EXAM2#biology-u15-484-e1@1: Explain why freshwater fish can excrete ammonia but land birds excrete uric acid. | 2 | Ammonia is toxic and needs a lot of water to dilute it, which freshwater fish have all around them. Birds need to save water, and uric acid can be excreted as a paste with little water. | Ammonia is toxic, needs much water ; Uric acid is insoluble and saves water | Saying birds do not make nitrogenous waste |  | Accept 'little water loss'.
+EXAM3#biology-u15-484-e2@2: Explain how the thicker medulla of a desert rodent, compared with a beaver, helps it to conserve water. | 3 | A thicker medulla has longer loops of Henle. Longer loops build a higher solute concentration in the medulla, so a steeper water potential gradient forms. More water leaves the collecting duct by osmosis, producing small volumes of concentrated urine. | Longer loops of Henle ; Higher solute concentration in medulla / steeper gradient ; More water reabsorbed from collecting duct by osmosis | Saying water is made in the kidney |  | Accept 'lower water potential'.
+EXAM3#biology-u15-484-e3@2: Suggest why a beaver produces urine that is less concentrated than the urine of a kangaroo rat. | 3 | The beaver lives where water is plentiful, so it does not need to save water. It has short loops of Henle, which build a small concentration gradient. Little water is reabsorbed, so the urine stays dilute. | Water plentiful ; Short loops / small gradient ; Less water reabsorbed | Saying the beaver has no kidney |  | Accept 'shorter loops'.
+EV: established | Kidney concentrating ability across species is well documented in comparative physiology.
+T: Nitrogenous waste | Waste substances containing nitrogen, made when amino acids are broken down
+T: Uric acid | An almost insoluble nitrogenous waste that is excreted with little water
+T: Loop of Henle | The part of the nephron that builds a high solute concentration in the medulla
+T: Countercurrent multiplier | A system in which flows in opposite directions build up a steep concentration gradient
+Q: Which waste do birds excrete? | Uric acid, a paste needing little water.
+Q: Why does ammonia need much water? | It is very toxic and soluble, so it must be diluted.
+Q: Why do desert mammals have long loops of Henle? | To make concentrated urine and save water.
+Q: What does a short loop of Henle produce? | Dilute urine, in larger volume.
+SUM: Ammonia, urea and uric acid suit habitats with different amounts of water.
+SUM: Long loops of Henle give concentrated urine in dry habitats; short loops suit wet ones.
+SRC: Eduqas, A Level Biology specification, section "Transport and excretion" | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
+SRC: WJEC, A Level Biology specification, section "Transport and excretion" | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 
 ## Genotype, phenotype and monohybrid inheritance
 TIER: AI-checked
@@ -31826,6 +34389,72 @@ SUM: Tay-Sachs carriers have about half the normal enzyme activity: intermediate
 SUM: In codominance both alleles are fully expressed; I^A and I^B are codominant and both are dominant to I^O.
 SRC: WJEC, GCSE Biology specification | standard | 2026-12-06 | https://www.wjec.co.uk/qualifications/biology-gcse/
 SRC: OpenStax, Biology 2e, section 12.3 "Laws of Inheritance": incomplete dominance, codominance and multiple alleles, including the ABO blood groups | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance
+
+## Model organisms and patterns of inheritance
+TIER: AI-checked
+S: Gregor Mendel used peas, and Thomas Morgan used fruit flies. Biologists still choose a few species to answer big questions about genes. This lesson explains what makes a good model organism, how crosses reveal patterns of inheritance, and what the limits of the method are.
+LV: A level · OCR Biology B and Pearson Biology A
+O: Explain why certain species are used as model organisms in genetics
+O: Describe how breeding crosses in a model organism reveal patterns of inheritance
+O: Evaluate the strengths, limits and ethics of model organisms
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.1.1.7 @1,2,3
+PRE: Genetic inheritance
+H: Why use a model organism @1
+HOOK: A mouse generation takes about ten weeks and a human one takes twenty years. Which would you choose to study how a gene is passed on?
+P: A **model organism** is a species studied in detail because its biology helps answer questions about other species. For inheritance, common examples are the fruit fly *Drosophila melanogaster*, the nematode worm *Caenorhabditis elegans*, the plant *Arabidopsis thaliana*, the mouse, the yeast *Saccharomyces cerevisiae* and, historically, the pea plant.
+P: A good model organism usually has:
+- a **short generation time**, so many generations can be followed;
+- **many offspring**, giving large numbers for reliable ratios;
+- a **small size** and a simple, cheap life cycle, so many can be kept in a laboratory;
+- a **known genome** and tools to study and change its genes;
+- **easily seen** characteristics, such as eye colour or wing shape;
+- **conserved genes**: many genes work in much the same way as in humans or other species.
+DNEED: Row of four model organisms (Drosophila, C. elegans, Arabidopsis, mouse) with generation time and number of offspring beside each
+!: "A model organism is the best species for everything." It is chosen because it is practical, not because it is the most important species.
+M1@1: Why is the fruit fly useful for studying inheritance? | Short generation time and many offspring | It lives for a very long time as an adult | It produces only one offspring at a time | It has a very large and complex genome | Fast breeding and large numbers allow patterns to be seen in a short time.
+K: **Model organisms** such as *Drosophila*, *C. elegans*, *Arabidopsis*, yeast and mice have a **short generation time**, **many offspring**, a **known genome**, and genes that are **conserved**.
+H: Crosses and patterns of inheritance @2
+P: To investigate a pattern of inheritance, researchers set up **controlled crosses**. They start with **true-breeding** (pure) lines that differ in a characteristic, cross them, and count the characteristics of the offspring over several generations. The **ratios** reveal the pattern.
+- **Monohybrid cross:** crossing two true-breeding lines gives an F1 generation; crossing F1 with each other gives an F2 ratio of 3 dominant : 1 recessive if one gene with two alleles is involved.
+- **Test cross:** crossing an individual that shows the dominant characteristic with a homozygous recessive. A 1 : 1 ratio shows the individual was heterozygous.
+- **Dihybrid cross:** following two genes. A 9 : 3 : 3 : 1 ratio in F2 shows the genes are on different chromosomes and assort independently; a ratio with too many parental types shows the genes are **linked**.
+- **Sex linkage:** Morgan found that white eyes in *Drosophila* appeared mainly in males, which showed that the gene is on the X chromosome.
+P: Observed numbers rarely match a predicted ratio exactly, so a **chi-squared test** is used to decide whether the difference is due to chance or shows that the expected pattern is wrong.
+X: A cross gives 290 dominant and 110 recessive offspring. What ratio is this, to the nearest whole number?
+> Total = 400, so expected 3 : 1 gives 300 : 100.
+> 290 : 110 is close to 3 : 1, so it fits a monohybrid ratio.
+DNEED: Cross diagram: true-breeding parents, F1 and F2 generations, with the 3 : 1 ratio, and a test cross giving 1 : 1
+!: "A 3 : 1 ratio will come out exactly." Chance means the numbers vary, which is why a statistical test is used.
+M2@2: A test cross gives equal numbers of dominant and recessive offspring. What does this show? | The dominant parent is heterozygous | The dominant parent is homozygous dominant | The gene is carried on the sex chromosome | The two genes are inherited together by linkage | A 1 : 1 ratio shows the dominant parent carried a recessive allele.
+SA2@2: Explain why a chi-squared test is used on the results of a genetic cross. | The numbers seldom match the expected ratio exactly, so the test shows if the difference is just chance or a sign that the expected pattern is wrong. | Results rarely match exactly ; Tests whether the difference is due to chance
+K: Use **true-breeding** lines and count offspring over generations. **Monohybrid** F2 gives **3 : 1**, a **test cross** gives **1 : 1**, **dihybrid** gives **9 : 3 : 3 : 1**; **linkage** and **sex linkage** change ratios. Use a **chi-squared test**.
+H: Strengths, limits and ethics @3
+P: Model organisms let scientists control mating, use huge numbers, and study genes that cannot be studied in humans for ethical and practical reasons. Because many genes are **conserved**, findings often apply to other species, including humans: for example, genes that control early development were found first in *Drosophila*.
+P: There are **limits**. A gene can work differently in another species, so results might not carry over. A laboratory, with a stable environment, can hide effects that appear in the wild. Some human characteristics cannot be modelled in simple organisms.
+P: There are **ethical** questions, especially for vertebrates such as mice: scientists must justify the use of animals, use as few as possible and reduce suffering. Invertebrates and plants cause fewer ethical objections, which is another reason for their use.
+DNEED: Punnett-style grid for a dihybrid cross showing the 9 : 3 : 3 : 1 ratio, beside a grid with too many parental types showing linkage
+!: "If a gene does something in a fly, it does the same in humans." Conservation is common but not certain, so results must be checked.
+M3@3: Which is a limitation of using a model organism to study human inheritance? | A gene may work differently in humans | Model organisms cannot be bred in a laboratory | Model organisms are known to have no genes | Their genomes are never sequenced or known | Results from one species may not carry over exactly to another.
+K: Model organisms allow **controlled crosses** with **large numbers** and give results that often apply elsewhere because genes are **conserved**, but results may **not transfer** and there are **ethical** issues, especially with **vertebrates**.
+EXAM4#biology-u15-441-e1@1: Explain why *Drosophila melanogaster* is a good model organism for studying inheritance. | 4 | It has a short generation time, so many generations can be studied quickly. It produces large numbers of offspring, so ratios are reliable. It is small and cheap to keep in the laboratory, and its genome is known. It has easily seen characteristics such as eye colour, so offspring can be sorted and counted. | Short generation time ; Many offspring give reliable ratios ; Small, cheap and genome known ; Easily seen characteristics | Saying flies are similar to humans in every way ; Saying they live a long time ; Giving features with no link to inheritance |  | Pair each feature with its advantage.
+EXAM3#biology-u15-441-e2@2: Describe how a test cross could show whether a tall pea plant is homozygous or heterozygous. | 3 | Cross the tall plant with a homozygous recessive (short) plant. If all the offspring are tall, the tall plant was homozygous. If about half the offspring are short, the tall plant was heterozygous. | Cross with a homozygous recessive ; All tall means homozygous ; About half the offspring are short | Crossing two tall plants ; Saying 3 : 1 shows heterozygous ; Not stating the expected ratio |  | State both possible results.
+EXAM3#biology-u15-441-e3@3: Evaluate the use of mice as a model organism for studying human inheritance. | 3 | Mice are mammals, so many of their genes and body systems are like those in humans, and their genome is known, so results often apply. They breed quickly and in numbers that allow controlled crosses. However, a gene may not work in exactly the same way in humans, and using animals raises ethical concerns. | Similar genes and body systems ; Quick breeding, controlled crosses ; Limitations or ethical concerns | Saying mice are identical to humans ; Saying there are no ethical issues ; Giving only benefits |  | Give a benefit and a limit before judging.
+EV: established | Model organisms such as Drosophila, Arabidopsis, C. elegans, yeast and mice are used to study genes because they breed quickly, are small, and many of their genes are shared with other species.
+T: Model organism | A species studied in detail to answer questions about biology that apply to other species
+T: True-breeding | A line that always produces offspring with the same characteristic
+T: Test cross | A cross between an individual of unknown genotype and a homozygous recessive
+T: Linkage | Genes on the same chromosome that tend to be inherited together
+T: Chi-squared test | A statistical test of whether observed results differ from expected results by more than chance
+Q: Name three model organisms. | Drosophila, C. elegans, Arabidopsis, yeast, mouse or pea.
+Q: Why is a short generation time useful? | Many generations can be studied quickly.
+Q: What F2 ratio shows a monohybrid cross? | 3 dominant to 1 recessive.
+Q: What does a test cross show? | Whether an individual with the dominant phenotype is homozygous or heterozygous.
+Q: What is a limit of model organisms? | Genes may work differently in other species, so results may not transfer.
+SUM: Model organisms have short generation times, many offspring and known genomes, so crosses give clear ratios.
+SUM: Crosses reveal dominance, linkage and sex linkage, and a chi-squared test checks the results.
+SUM: Results may not transfer to other species and some uses raise ethical issues.
+SRC: OCR, A level Biology B (Advancing Biology) H022 and H422 specification, module 5.1.1 section on inheritance and model organisms | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
+SRC: OpenStax, Biology 2e, section 12.1 "Mendel's Experiments and the Laws of Probability": monohybrid crosses, test crosses and ratios | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability
 
 ## Gene mutations and their effects on polypeptides
 TIER: AI-checked
@@ -33023,4 +35652,76 @@ SUM: Plants are barcoded with chloroplast genes such as rbcL and matK.
 SUM: Barcoding helps classification and reveals cryptic species, but has limits.
 SRC: OCR, A Level Biology B (Advancing Biology) (H422) specification, section 3.1.3 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
 SRC: OpenStax, Biology 2e, section 20.2 "Determining Evolutionary Relationships" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships
+
+## Genetic testing methods and uses
+TIER: AI-checked
+S: Genetic tests read a person's DNA to find faults, risks or family links. This lesson covers the molecular techniques behind the tests, the main kinds of test offered to adults, and how ancestry tests work and differ from medical ones.
+LV: Level 3 · Cambridge Advanced National
+O: Describe molecular genetic tests and the key features of each
+O: Describe the types of genetic test used on adults and how they differ
+O: Describe ancestry DNA tests and compare the types of genetic test
+REQ: ocr-cambridge-advanced-national-human-biology-h049:3.1.2.9 @1
+REQ: ocr-cambridge-advanced-national-human-biology-h049:3.2.1.5 @2
+REQ: ocr-cambridge-advanced-national-human-biology-h049:3.2.1.8 @3
+PRE: Complications of pregnancy
+H: Molecular genetic tests @1
+HOOK: A lab has a drop of blood and needs to know whether one gene carries a harmful change. What can it do?
+P: Molecular tests work directly on DNA, looking for the exact base changes that cause or raise the risk of a condition.
+DNEED: A flow diagram of a molecular test: DNA extracted from a cheek swab, copied by PCR, then analysed by gel electrophoresis or sequencing, with a result read from the pattern of bands or bases.
+- **PCR (polymerase chain reaction)**: makes millions of copies of a chosen section of DNA from a tiny sample, so there is enough to analyse.
+- **Gel electrophoresis**: DNA fragments are pulled through a gel by an electric current; shorter pieces travel further, so the pattern of bands can show a missing or extra section.
+- **DNA sequencing**: reads the order of bases in a gene, so it finds even a single base change.
+- **DNA microarray**: a chip holding thousands of short DNA probes; the sample's DNA sticks only to matching probes, so many genes are checked at once.
+!: "A genetic test needs a lot of DNA." PCR copies a small sample, so a cheek swab or drop of blood is enough.
+M1@1: Which technique makes many copies of a chosen section of DNA? | PCR | Gel electrophoresis | A microarray | A blood glucose test | PCR copies a target section so there is enough DNA to analyse.
+SA1@1: Describe how DNA sequencing differs from gel electrophoresis. | Sequencing reads the exact order of bases, so it finds a single base change, whereas electrophoresis only separates fragments by length. | Reads order of bases ; Finds single base change ; Electrophoresis separates by size
+K: **PCR** copies DNA; **electrophoresis** separates fragments by size; **sequencing** reads the bases; a **microarray** checks many genes at once.
+H: Genetic testing of adults @2
+P: Adults may be tested for different reasons, and each type of test answers a different question.
+DNEED: A comparison table of carrier, predictive, diagnostic and pharmacogenetic tests: the question each answers, who is tested and an example.
+- **Diagnostic testing**: confirms or rules out a condition in a person who already has symptoms.
+- **Carrier testing**: finds whether a healthy person carries one copy of a recessive allele, such as the cystic fibrosis allele, which they could pass to a child.
+- **Predictive testing**: shows whether a person without symptoms will probably develop a condition later, such as Huntington's disease or an inherited raised risk of breast cancer from a BRCA gene change.
+- **Pharmacogenetic testing**: shows how a person's genes affect their response to a drug, so the choice or dose can be matched to them.
+- **Key difference**: a diagnostic test gives a near-certain answer about the present; a predictive test gives a risk or probability about the future.
+!: "A predictive test says you will definitely get the disease." For many conditions it gives only a raised chance, because lifestyle and other genes also matter.
+M2@2: Which test finds out whether a healthy person could pass on a recessive allele? | Carrier testing | Diagnostic testing | Pharmacogenetic testing | Ancestry testing | Carrier testing detects one copy of a recessive allele in a person without the disease.
+SA2@2: Distinguish between a diagnostic test and a predictive test. | A diagnostic test confirms a condition in someone with symptoms now; a predictive test is done before symptoms and shows the chance of developing the condition later. | Diagnostic: symptoms present ; Predictive: before symptoms, future risk
+K: **Diagnostic** confirms a condition now; **carrier** finds a hidden recessive allele; **predictive** shows later risk; **pharmacogenetic** guides drug choice.
+H: Ancestry tests and comparing test types @3
+P: Ancestry tests use the same DNA methods as medical tests, but they answer questions about origins, not health.
+DNEED: A diagram of a person's DNA with marked variable positions, compared against reference groups, with a result shown as percentages of regional ancestry, beside a short table comparing ancestry and medical tests.
+- **How they work**: a saliva sample is run on a microarray that reads thousands of **single nucleotide polymorphisms** (SNPs), single-base differences that vary between people.
+- **Results**: the pattern of SNPs is compared with reference groups from different regions, giving an estimate of ancestry as percentages and a list of possible relatives who share DNA.
+- **Special lines of descent**: mitochondrial DNA follows the maternal line and Y-chromosome DNA follows the paternal line in males.
+- **Limits**: results are estimates that depend on the size and make-up of the reference groups, so they can change as databases grow.
+- **Comparing tests**: medical tests look for particular disease-related changes and are checked and explained by clinicians; ancestry tests look at general variation, are sold directly to the public and carry no diagnosis.
+!: "An ancestry result is an exact record of where your family came from." It is a statistical estimate based on comparison with reference groups.
+M3@3: What do most ancestry tests read to estimate origins? | SNPs | Blood glucose levels | Chromosome counts | Protein shape | Ancestry tests compare single nucleotide polymorphism (SNP) patterns with reference populations.
+SA3@3: Explain why an ancestry test result may change over time. | The result is an estimate from comparison with reference groups; as more people are added to the databases, the comparison improves and the percentages can change. | Estimate not exact ; Reference groups grow
+K: **Ancestry tests** compare **SNPs** with reference groups to estimate origins; they differ from medical tests, which look for disease-related changes.
+EXAM3#biology-u15-486-e1@1: Describe how PCR and gel electrophoresis can be used together in a genetic test. | 3 | PCR copies the chosen section of DNA from a small sample so there is enough to study. The copied DNA fragments are then placed on a gel and separated by an electric current. Shorter fragments travel further, and the pattern of bands is compared with a normal sample. | PCR copies a section of DNA ; Electric current separates fragments in gel ; Shorter pieces travel further and bands are compared | Saying PCR separates fragments ; Saying PCR reads the bases |  | Describe means give the steps. One mark each.
+EXAM4#biology-u15-486-e2@2: Compare carrier testing and predictive testing in adults. | 4 | Both test an adult's DNA for a particular allele. Carrier testing is done on a healthy person to find a hidden recessive allele they could pass to a child, for example cystic fibrosis. Predictive testing shows whether a person with no symptoms is likely to develop a condition later, for example Huntington's disease. Carrier results affect children; predictive results affect the person's own future. | Both look at DNA for an allele ; Carrier finds recessive allele that could be passed on ; Predictive shows later risk of developing the condition ; Valid example of each | Saying either test is a diagnosis of current illness ; Describing only one test |  | Compare means similarities and differences. One mark per point.
+EXAM3#biology-u15-486-e3@3: Explain how an ancestry test differs from a diagnostic genetic test. | 3 | An ancestry test reads SNPs across the genome and compares them with reference groups to estimate origins, so it gives an estimate only. A diagnostic test looks for a specific change linked to a condition in a person with symptoms, and confirms whether they have it. | Ancestry compares SNPs with reference groups ; Gives an estimate ; Diagnostic looks for a specific change linked to a condition | Saying ancestry tests diagnose disease ; Vague answers with no method |  | Explain means give a reason. One mark per point.
+EV: established | PCR copies DNA, gel electrophoresis separates fragments by size and sequencing reads the order of bases.
+EV: established | Carrier, predictive, diagnostic and pharmacogenetic tests answer different questions, and ancestry tests estimate origins by comparing SNPs with reference groups.
+T: PCR | A method that makes many copies of a chosen section of DNA
+T: Gel electrophoresis | Separating DNA fragments by size using an electric current through a gel
+T: DNA sequencing | Reading the order of bases in DNA
+T: DNA microarray | A chip with many DNA probes used to test for many genes at once
+T: Carrier testing | A test that finds whether a healthy person carries one copy of a recessive allele
+T: Predictive testing | A test that shows the chance of developing a condition later in life
+T: Pharmacogenetic testing | A test showing how genes affect a person's response to a drug
+T: Single nucleotide polymorphism | A difference in a single base that varies between people
+Q: Which technique copies a chosen section of DNA? | PCR.
+Q: What does a DNA microarray allow? | Many genes to be tested at once.
+Q: What does a carrier test find? | One copy of a recessive allele in a healthy person.
+Q: How does a predictive test differ from a diagnostic test? | It shows later risk, before symptoms.
+Q: What do ancestry tests compare? | SNP patterns with reference groups.
+Q: Why are ancestry results only estimates? | They depend on the reference groups used.
+SUM: Molecular tests use PCR, gel electrophoresis, sequencing and microarrays to find changes in DNA.
+SUM: Adult tests include diagnostic, carrier, predictive and pharmacogenetic testing, each answering a different question.
+SUM: Ancestry tests compare SNPs with reference groups to give estimates of origins, not diagnoses.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, sections 3.1.2.9, 3.2.1.5 and 3.2.1.8 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 3.2 on genetic testing | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 `;
