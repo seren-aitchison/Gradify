@@ -97,3 +97,18 @@ export function blindSpots(map, words, { max = 8 } = {}) {
   walk(map.root);
   return hits.sort((a, b) => b.s - a.s).slice(0, max).map((h) => h.id);
 }
+
+/**
+ * A tight drill set: the questions still missed (not yet answered right since), those tagged `reason` when one is
+ * given, newest first, at most `limit`. Keys only; the course looks the questions up in its notes.
+ * @returns {string[]}
+ */
+export function drillKeys(miss = {}, reason = null, { limit = 5 } = {}) {
+  return Object.entries(miss)
+    .filter(([, m]) => m && !m.fixed && (!reason || m.why === reason))
+    .sort((a, b) => (b[1].at || 0) - (a[1].at || 0))
+    .slice(0, limit).map(([k]) => k);
+}
+
+/** The label of a reason id, or null. */
+export const reasonLabel = (id) => LABEL[id] || null;
