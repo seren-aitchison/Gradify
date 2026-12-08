@@ -2393,74 +2393,184 @@
    "written": true,
    "lessons": [
     {
-     "id": "u15-213",
-     "title": "Diagnosing by sound and X-ray",
-     "module": "Other"
+     "id": "u15-182",
+     "title": "Surface area to volume ratio and exchange",
+     "module": "Organisms exchange substances with their environment"
     },
     {
-     "id": "u15-214",
-     "title": "Joints as levers",
-     "module": "Other"
+     "id": "u15-183",
+     "title": "Gas exchange in single-celled organisms and insects",
+     "module": "Organisms exchange substances with their environment"
     },
     {
-     "id": "u15-215",
-     "title": "Feeding electrons to electron transport chains",
-     "module": "Other"
+     "id": "u15-184",
+     "title": "Gas exchange in fish",
+     "module": "Organisms exchange substances with their environment"
     },
     {
-     "id": "u15-216",
-     "title": "Identifying bacteria",
-     "module": "Other"
+     "id": "u15-185",
+     "title": "Gas exchange in leaves and xerophytes",
+     "module": "Organisms exchange substances with their environment"
     },
     {
-     "id": "u15-217",
-     "title": "Starch digestion by germinating seeds",
-     "module": "Other"
+     "id": "u15-186",
+     "title": "The human gas exchange system",
+     "module": "Organisms exchange substances with their environment"
     },
     {
-     "id": "u15-218",
-     "title": "Karyotypes and chromosome disorders",
-     "module": "Other"
+     "id": "u15-187",
+     "title": "Ventilation of the lungs",
+     "module": "Organisms exchange substances with their environment"
     },
     {
-     "id": "u15-219",
-     "title": "Endoparasites and ectoparasites",
-     "module": "Other"
+     "id": "u15-188",
+     "title": "Lung disease and risk factors",
+     "module": "Organisms exchange substances with their environment"
     },
     {
-     "id": "u15-220",
-     "title": "Autotrophs and heterotrophs",
-     "module": "Other"
+     "id": "u15-189",
+     "title": "Digestion in mammals",
+     "module": "Organisms exchange substances with their environment"
     },
     {
-     "id": "u15-221",
-     "title": "Language areas of the brain",
-     "module": "Other"
+     "id": "u15-190",
+     "title": "Absorption in the ileum",
+     "module": "Organisms exchange substances with their environment"
     },
     {
-     "id": "u15-222",
-     "title": "Measuring and monitoring health",
-     "module": "Other"
+     "id": "u15-191",
+     "title": "Haemoglobin and the transport of oxygen",
+     "module": "Organisms exchange substances with their environment"
     },
     {
-     "id": "u15-223",
-     "title": "Reading ECG traces",
-     "module": "Other"
+     "id": "u15-192",
+     "title": "Blood vessels and tissue fluid",
+     "module": "Organisms exchange substances with their environment"
     },
     {
-     "id": "u15-225",
-     "title": "Incomplete dominance and codominance",
-     "module": "Other"
+     "id": "u15-193",
+     "title": "The heart and the cardiac cycle",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-194",
+     "title": "Cardiovascular disease and risk factors",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-195",
+     "title": "Required practical 5: dissecting a heart",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-196",
+     "title": "Transport in the xylem",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-197",
+     "title": "Translocation in the phloem",
+     "module": "Organisms exchange substances with their environment"
     },
     {
      "id": "u15-226",
      "title": "The bell jar model of breathing",
-     "module": "Other"
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-100",
+     "title": "Trophic levels",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-101",
+     "title": "Pyramids of biomass",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-102",
+     "title": "Food security",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-103",
+     "title": "Farming and fisheries",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-104",
+     "title": "Biotechnology and food",
+     "module": "Ecology"
     },
     {
      "id": "u15-228",
      "title": "Heavy metals in food chains",
-     "module": "Other"
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-50",
+     "title": "Sampling with quadrats and transects",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-51",
+     "title": "Temperature and the decay of milk",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-89",
+     "title": "Ecosystems and interdependence",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-90",
+     "title": "Abiotic and biotic factors",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-91",
+     "title": "Adaptations",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-92",
+     "title": "Food chains and predator–prey cycles",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-93",
+     "title": "The carbon and water cycles",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-94",
+     "title": "Decomposition",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-95",
+     "title": "Environmental change and distribution",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-96",
+     "title": "Biodiversity and pollution",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-97",
+     "title": "Land use and deforestation",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-98",
+     "title": "Global warming",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-99",
+     "title": "Maintaining biodiversity",
+     "module": "Ecology"
     },
     {
      "id": "u15-01",
@@ -2520,6 +2630,16 @@
     {
      "id": "u15-12",
      "title": "Active transport",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-216",
+     "title": "Identifying bacteria",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-219",
+     "title": "Endoparasites and ectoparasites",
      "module": "Cell biology"
     },
     {
@@ -2598,8 +2718,33 @@
      "module": "Organisation"
     },
     {
+     "id": "u15-213",
+     "title": "Diagnosing by sound and X-ray",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-214",
+     "title": "Joints as levers",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-217",
+     "title": "Starch digestion by germinating seeds",
+     "module": "Organisation"
+    },
+    {
      "id": "u15-22",
      "title": "Risk factors and non-communicable diseases",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-222",
+     "title": "Measuring and monitoring health",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-223",
+     "title": "Reading ECG traces",
      "module": "Organisation"
     },
     {
@@ -2726,6 +2871,11 @@
      "id": "u15-47",
      "title": "Light intensity and photosynthesis",
      "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-221",
+     "title": "Language areas of the brain",
+     "module": "Homeostasis and response"
     },
     {
      "id": "u15-48",
@@ -2928,96 +3078,6 @@
      "module": "Inheritance, variation and evolution"
     },
     {
-     "id": "u15-100",
-     "title": "Trophic levels",
-     "module": "Ecology"
-    },
-    {
-     "id": "u15-101",
-     "title": "Pyramids of biomass",
-     "module": "Ecology"
-    },
-    {
-     "id": "u15-102",
-     "title": "Food security",
-     "module": "Ecology"
-    },
-    {
-     "id": "u15-103",
-     "title": "Farming and fisheries",
-     "module": "Ecology"
-    },
-    {
-     "id": "u15-104",
-     "title": "Biotechnology and food",
-     "module": "Ecology"
-    },
-    {
-     "id": "u15-50",
-     "title": "Sampling with quadrats and transects",
-     "module": "Ecology"
-    },
-    {
-     "id": "u15-51",
-     "title": "Temperature and the decay of milk",
-     "module": "Ecology"
-    },
-    {
-     "id": "u15-89",
-     "title": "Ecosystems and interdependence",
-     "module": "Ecology"
-    },
-    {
-     "id": "u15-90",
-     "title": "Abiotic and biotic factors",
-     "module": "Ecology"
-    },
-    {
-     "id": "u15-91",
-     "title": "Adaptations",
-     "module": "Ecology"
-    },
-    {
-     "id": "u15-92",
-     "title": "Food chains and predator–prey cycles",
-     "module": "Ecology"
-    },
-    {
-     "id": "u15-93",
-     "title": "The carbon and water cycles",
-     "module": "Ecology"
-    },
-    {
-     "id": "u15-94",
-     "title": "Decomposition",
-     "module": "Ecology"
-    },
-    {
-     "id": "u15-95",
-     "title": "Environmental change and distribution",
-     "module": "Ecology"
-    },
-    {
-     "id": "u15-96",
-     "title": "Biodiversity and pollution",
-     "module": "Ecology"
-    },
-    {
-     "id": "u15-97",
-     "title": "Land use and deforestation",
-     "module": "Ecology"
-    },
-    {
-     "id": "u15-98",
-     "title": "Global warming",
-     "module": "Ecology"
-    },
-    {
-     "id": "u15-99",
-     "title": "Maintaining biodiversity",
-     "module": "Ecology"
-    },
-    {
      "id": "u15-133",
      "title": "Monomers, polymers, condensation and hydrolysis",
      "module": "Biological molecules"
@@ -3148,86 +3208,6 @@
      "module": "Cells"
     },
     {
-     "id": "u15-182",
-     "title": "Surface area to volume ratio and exchange",
-     "module": "Organisms exchange substances with their environment"
-    },
-    {
-     "id": "u15-183",
-     "title": "Gas exchange in single-celled organisms and insects",
-     "module": "Organisms exchange substances with their environment"
-    },
-    {
-     "id": "u15-184",
-     "title": "Gas exchange in fish",
-     "module": "Organisms exchange substances with their environment"
-    },
-    {
-     "id": "u15-185",
-     "title": "Gas exchange in leaves and xerophytes",
-     "module": "Organisms exchange substances with their environment"
-    },
-    {
-     "id": "u15-186",
-     "title": "The human gas exchange system",
-     "module": "Organisms exchange substances with their environment"
-    },
-    {
-     "id": "u15-187",
-     "title": "Ventilation of the lungs",
-     "module": "Organisms exchange substances with their environment"
-    },
-    {
-     "id": "u15-188",
-     "title": "Lung disease and risk factors",
-     "module": "Organisms exchange substances with their environment"
-    },
-    {
-     "id": "u15-189",
-     "title": "Digestion in mammals",
-     "module": "Organisms exchange substances with their environment"
-    },
-    {
-     "id": "u15-190",
-     "title": "Absorption in the ileum",
-     "module": "Organisms exchange substances with their environment"
-    },
-    {
-     "id": "u15-191",
-     "title": "Haemoglobin and the transport of oxygen",
-     "module": "Organisms exchange substances with their environment"
-    },
-    {
-     "id": "u15-192",
-     "title": "Blood vessels and tissue fluid",
-     "module": "Organisms exchange substances with their environment"
-    },
-    {
-     "id": "u15-193",
-     "title": "The heart and the cardiac cycle",
-     "module": "Organisms exchange substances with their environment"
-    },
-    {
-     "id": "u15-194",
-     "title": "Cardiovascular disease and risk factors",
-     "module": "Organisms exchange substances with their environment"
-    },
-    {
-     "id": "u15-195",
-     "title": "Required practical 5: dissecting a heart",
-     "module": "Organisms exchange substances with their environment"
-    },
-    {
-     "id": "u15-196",
-     "title": "Transport in the xylem",
-     "module": "Organisms exchange substances with their environment"
-    },
-    {
-     "id": "u15-197",
-     "title": "Translocation in the phloem",
-     "module": "Organisms exchange substances with their environment"
-    },
-    {
      "id": "u15-121",
      "title": "DNA in prokaryotes, eukaryotes and organelles",
      "module": "Genetic information, variation and relationships between organisms"
@@ -3285,6 +3265,11 @@
     {
      "id": "u15-132",
      "title": "Investigating genetic diversity",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-218",
+     "title": "Karyotypes and chromosome disorders",
      "module": "Genetic information, variation and relationships between organisms"
     },
     {
@@ -3350,6 +3335,16 @@
     {
      "id": "u15-210",
      "title": "Fertilisers, leaching and eutrophication",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
+     "id": "u15-215",
+     "title": "Feeding electrons to electron transport chains",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
+     "id": "u15-220",
+     "title": "Autotrophs and heterotrophs",
      "module": "Energy transfers in and between organisms"
     },
     {
@@ -3475,6 +3470,11 @@
     {
      "id": "u15-181",
      "title": "Succession and the conservation of habitats",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-225",
+     "title": "Incomplete dominance and codominance",
      "module": "Genetics, populations, evolution and ecosystems"
     },
     {

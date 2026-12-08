@@ -81,6 +81,18 @@ async function readPublished() {
   return { src, P: JSON.parse(src.match(/export const PUBLISHED = (\{[\s\S]*\});\s*$/m)[1]) };
 }
 
+// a lesson whose statements aren't AQA's (another board's) has no AQA place: it joins the module of the published lesson
+// that shares the most of its words, so it never lands in a module of its own
+function nearestModule(text, P, texts, self) {
+  const words = (t) => new Set(String(t).toLowerCase().match(/[a-z]{4,}/g) || []), me = words(text);
+  let best = null, bs = 0;
+  for (const [id, t] of texts) {
+    if (!id || id === self || !P.lessons[id]?.module || P.lessons[id].module === "Other") continue;
+    const w = words(t); let n = 0; for (const x of me) if (w.has(x)) n++;
+    const sc = n / Math.sqrt(w.size || 1); if (sc > bs) { bs = sc; best = P.lessons[id].module; }
+  }
+  return best || "Other";
+}
 export async function publish(draftText) {
   const { src, P } = await readPublished(), notes = rel(`kit/courses/${subject}/notes/${P.id}.js`);
   const mod = await import(`${pathToFileURL(notes.pathname).href}?t=${Date.now()}`);
@@ -95,7 +107,7 @@ export async function publish(draftText) {
     const withTier = [text[0], "TIER: AI-checked", ...text.slice(1)].join("\n").replace(/#NEW-e(\d+)/g, `#${subject}-${id}-e$1`);
     const reqs = [...withTier.matchAll(/^REQ:\s*(\S+)/gm)].map((m) => m[1]);
     P.ids[id] = l.title; byKey.set(titleKey(l.title), id); texts.set(id, withTier);
-    P.lessons[id] = { topic: `${subject}/${titleKey(l.title).replace(/\s+/g, "-")}`, module: placeOf(reqs)?.topic || "Other", tier: "AI-checked", hash: fp(withTier), reqs, publishedOn: P.lessons[id]?.publishedOn || today() };
+    P.lessons[id] = { topic: `${subject}/${titleKey(l.title).replace(/\s+/g, "-")}`, module: placeOf(reqs)?.topic || nearestModule(withTier, P, texts, id), tier: "AI-checked", hash: fp(withTier), reqs, publishedOn: P.lessons[id]?.publishedOn || today() };
     linked.push({ id, reqs, text: withTier, by: "claude-code (agent mode)" }); done.push(`${id} ${l.title}`);
   }
   // modules by level (GCSE before A level), then in specification order (4.1 before 4.2); lessons in id order within each
