@@ -80,6 +80,12 @@
 .engine-badge.ai { color: var(--fg); border-color: rgba(240, 85, 221, .5); }
 .engine-badge .ico { width: 13px; height: 13px; }
 .deck-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+/* the Pro preview under a new pack: what Pro does with these cards, worked out from the pack (kit/data/pack-preview.js) */
+.deck-upgrade .g-kicker { display: inline-flex; width: fit-content; padding: 2px 10px; border-radius: 9999px; color: var(--g-accent); background: color-mix(in srgb, var(--g-accent) 13%, transparent); }
+.deck-upgrade-points { margin: 8px 0 0; padding-left: 1.15em; display: grid; gap: 6px; line-height: 1.45; }
+.deck-upgrade-price { margin: 8px 0 0; font-size: 13px; opacity: .8; }
+.deck-upgrade .g-action-buttons { gap: 8px; }
+.deck-upgrade .g-act { min-height: 40px; }
 .deck-stats > div { display: flex; flex-direction: column; padding: 14px 16px; border-radius: 12px; background: var(--inset); border: 1px solid rgba(var(--ink-rgb), .05); }
 .deck-stats b { font-size: 24px; letter-spacing: -.02em; }
 .deck-stats span { font-size: 12px; color: var(--faint); display: inline-flex; gap: 4px; align-items: center; }
