@@ -103,6 +103,12 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `save_prompt_signup` | `kit/data/store.js`, with `sign_up`, when this browser saw a save prompt in the last 30 days | `where`, `landing`, `days` (since the prompt) |
 | `begin_checkout` | `kit/data/billing.js` | `plan`, `billing_interval`, `currency` |
 | `purchase` | `pricing.html`, once per tab after Stripe returns | `plan`, `value` (monthly price, GBP), `currency` |
+| `morning_door_open` | `kit/app/daily-views.js`, the Morning Door card on Today | `choice` (`start`, `explore`) |
+| `restart_choice` | `kit/app/daily-views.js`, the Restart card after 3+ days away | `choice` (`pick`, `new`) |
+| `ten_second_win` | `kit/app/daily-views.js`, Today's 10-second win | `kind` (`missed`, `card`, `node`) |
+| `daily_mode` | `kit/app/daily-views.js`, Rest today and Quiet Mode | `mode` (`rest`, `quiet`, `off`) |
+| `reset_choice` | `kit/app/daily-views.js`, the Reset panel (what's typed to vent is never sent) | `choice` (`breathe`, `vent`, `nothing`) |
+| `replan_answered` | `kit/app/intel-views.js`, a missed session that would make a day longer | `choice` (`do`, `later`) |
 
 Pricing page visits are `page_view`s of `/pricing.html`.
 

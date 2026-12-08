@@ -55,7 +55,7 @@
   var FONTS = { hyperlegible: "Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400", lexend: "Lexend:wght@400;500;700" };
   function prefs() { try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { return {}; } }
   function apply() {
-    var p = prefs(), names = ["size", "font", "spacing", "lines", "measure", "tint", "contrast", "motion", "links", "focus", "readaloud", "density", "game", "social", "tips", "sound"];
+    var p = prefs(), names = ["size", "font", "spacing", "lines", "measure", "tint", "contrast", "motion", "links", "focus", "readaloud", "density", "game", "social", "tips", "sound", "soft"];
     for (var i = 0; i < names.length; i++) { var v = p[names[i]]; if (v && v !== "default") root.setAttribute("data-a-" + names[i], v); else root.removeAttribute("data-a-" + names[i]); }
     if (p.font && FONTS[p.font] && !document.getElementById("a-font-" + p.font)) {
       var l = document.createElement("link"); l.rel = "stylesheet"; l.id = "a-font-" + p.font;

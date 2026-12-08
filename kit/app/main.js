@@ -8,6 +8,7 @@ import { ONB_LEVELS, WEEK, levelFor, onboardingPatch } from "./onboarding.js";
 import { shareLink, cardsFrom, PENDING as PENDING_PACK } from "../data/share-pack.js";
 import { claimIfReferred, myCode, myStats, linkFor, REWARDS_ON } from "../data/referrals.js";
 import { publishPanelHtml, wirePublishPanel, renderMyLibrary, renderReview } from "./library-views.js";
+import { dailyLoopHtml, wireDailyLoop, quietHtml, dayMode } from "./daily-views.js";
 import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalogue } from "./welcome-view.js";
 import { actionCard } from "../core/action-card.js";
 import { tile, ink } from "../core/colour.js";
@@ -47,7 +48,7 @@ import { goalData } from "../learning/goal-data.js";
 import { PLUS_ON_SALE } from "../data/billing.js";
 import { cockpitHtml, wireCockpit, welcomeHtml } from "./cockpit.js";
 import { hydrate as glassIcons } from "../core/glass-icons.js";
-import { haptic, hapticsOn, setHaptics, hapticsSupported } from "../core/haptics.js";
+import { haptic, hapticsOn, setHaptics, hapticsSupported, hapticProfile, setHapticProfile } from "../core/haptics.js";
 import { complete } from "../core/complete.js";
 import { offerInstall, countVisit } from "../core/install.js";
 import { loadModel } from "../intel/model.js";
@@ -288,6 +289,11 @@ async function model({ autoMove = true } = {}) {
     const made = await runAutopilot(m, apctx()).catch((e) => { console.warn("Autopilot", e); return []; });
     if (made.length) { profile = await store.getProfile(); m = await loadModel(store, profile, { courseNext, courses: L?.courses || [] }); }
     m.made = made;
+  } else if (autoMove && ACCESS.has("intelligence") && m.missed.moves.length) {
+    // Co-pilot too: a missed session that fits without making any day longer is moved silently (strategy minutes §17);
+    // only a move that would add time is asked (rescheduleHtml)
+    await applyMoves(m, store).catch(() => {});
+    m = await loadModel(store, profile, { courseNext, courses: L?.courses || [] });
   }
   m.L = L;
   m.storeMode = store.mode;
@@ -1136,14 +1142,18 @@ async function renderStudy(arg) {
   const kbSpec = arg?.startsWith("kb:") ? decodeURIComponent(arg.slice(3)) : null;
   // #/study/min:<n>: a micro-session, the due cards that fit in n minutes (2, 5, 10…), for when there's only a moment
   const minSpec = arg?.startsWith("min:") ? Math.max(1, Math.min(60, Number(arg.slice(4)) || 5)) : null;
-  if (minSpec) arg = null;
+  // #/study/card:<id>: just one card (Today's 10-second win, kit/intel/daily.js tenSecondWin)
+  const oneCard = arg?.startsWith("card:") ? decodeURIComponent(arg.slice(5)) : null;
+  if (minSpec || oneCard) arg = null;
   const deckId = kbSpec ? null : topicKey ? topicKey.split("|")[0] : arg;
   // Free: 5 flashcard sets in all (kit/data/limits.js), once Pro is on sale
   const { gate, lockedHtml } = await import("../data/limits.js");
   if (!(await gate("flashcards", deckId || (kbSpec ? "notes" : "due"), { store, pricing: PRICING }))) { view.innerHTML = lockedHtml("flashcards", { pricing: PRICING }); return; }
   const all = await store.listCards(deckId ? { documentId: deckId } : {});
   let queue, practice = false, topicName = null, kb = null;
-  if (kbSpec) {
+  if (oneCard) {
+    queue = all.filter((c) => String(c.id) === oneCard); practice = true;
+  } else if (kbSpec) {
     kb = await (await import("../notes/kb/view-study.js")).studyQueue(kbSpec, all);
     ({ queue, practice } = kb); topicName = kb.label;
   } else if (topicKey) {
@@ -1224,7 +1234,7 @@ async function renderStudy(arg) {
     glassIcons(view, profile.site || "Gradify").catch(() => {});
   };
   const rate = async (r) => {
-    haptic(r === "again" ? "warn" : r === "easy" ? "success" : "select");
+    haptic(r === "again" ? "incorrect" : "correct");
     const c = queue[i];
     // in a topic session, cards that aren't due yet only move if you've forgotten them
     const reschedule = !practice && (!topicKey || !c.reps || isDue(c) || r === "again");
@@ -1341,11 +1351,8 @@ export function microHtml(s, now = Date.now()) {
   const away = last ? Math.floor((new Date(dayKey(now)) - new Date(last)) / DAY) : 0;
   let dismissed = ""; try { dismissed = localStorage.getItem(WB_KEY) || ""; } catch { /* none */ }
   const fits = (m) => Math.min(s.due.length, Math.max(3, Math.round((m * 60) / SEC_PER_CARD)));
-  if (away >= 3 && dismissed !== dayKey(now)) {
-    return `<article class="panel glass micro welcome-back" aria-labelledby="wb-h"><h2 id="wb-h">Welcome back</h2>
-      <p>Good to see you. There's nothing to catch up on in one go: each session only takes what fits, and the rest waits for another day.${s.due.length ? " A few minutes is a good start." : ""}</p>
-      <div class="row-actions">${s.due.length ? `<a class="btn btn-primary" href="#/study/min:5"><span>Start with 5 minutes</span></a>` : ""}<button type="button" class="cp-pill" data-wb-close>Just look around</button></div></article>`;
-  }
+  // after 3+ days away, Today's Restart card speaks (kit/app/daily-views.js); the minutes row waits for another day
+  if (away >= 3 && dismissed !== dayKey(now)) return "";
   if (!s.due.length) return "";
   return `<div class="micro micro-row" role="group" aria-labelledby="micro-h"><span id="micro-h" class="micro-k">Got a few minutes?</span>
     ${[2, 5, 10].map((m) => `<a class="cp-pill" href="#/study/min:${m}">${m} min <small>${fits(m)} ${fits(m) === 1 ? "card" : "cards"}</small></a>`).join("")}</div>`;
@@ -1429,8 +1436,18 @@ function lastLessonCtx() {
   const u = new URL(r.href, location.href), lesson = u.hash.match(/#\/lesson\/([\w-]+)/)[1];
   return { coursePath: u.pathname, lesson, lessonTitle: r.title || r.course || "your last lesson", course: r.course, site: r.site, app: location.pathname, back: r.href, rid: `lesson:${u.pathname}${lesson}`, tests: encodeTest({ minutes: 5, scope: "lessons", lessons: [lesson] }) };
 }
+// the questions missed in the last week (latest answer "again"), newest first: for Today's 10-second win
+function missedLately(cards, reviews, now = Date.now()) {
+  const last = new Map();
+  for (const r of reviews) { const t = Date.parse(r.at || r.created_at); if (now - t < 7 * DAY && (!last.has(r.card_id) || t > last.get(r.card_id).t)) last.set(r.card_id, { t, again: r.rating === "again" }); }
+  const byId = new Map(cards.map((c) => [c.id, c]));
+  return [...last].filter(([, v]) => v.again).sort((a, b) => b[1].t - a[1].t).map(([id]) => byId.get(id)).filter((c) => c && !c.suspended);
+}
+const accuracyOf = (reviews) => (reviews.length >= 10 ? reviews.filter((r) => r.rating !== "again").length / reviews.length : null);
 async function renderToday() {
   const mine = routeSeq;   // the route() call that asked for Today (or fell back to it for an unknown route)
+  // Quiet Mode: nothing is expected today, so Today is just that (kit/app/daily-views.js)
+  if (dayMode(intelOf(learnerOf(profile))) === "quiet") { view.innerHTML = quietHtml(); wireDailyLoop(view, apctx()); return; }
   const [s, L, sub, G, GO] = await Promise.all([stats(), learnerAcross(), store.mode === "cloud" ? mySubscription(store).catch(() => null) : null, journeySummary({ store }).catch(() => null), loadGoals().catch(() => ({ goals: [], progress: {}, unavailable: "x" }))]);
   const blocks = (await ensureReviewBlock(s)).sort((a, b) => a.start_min - b.start_min);
   const [reviews, ahead] = await Promise.all([store.listReviews(400).catch(() => []), store.listBlocks(today(), dayKey(Date.now() + 14 * DAY)).catch(() => [])]);
@@ -1488,6 +1505,7 @@ async function renderToday() {
       <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${mo.n ? `<span class="g-pts"> · ${mo.n} of the last ${mo.of} days</span>` : ""}.` : "Nice to have you here."}</p></div>
       ${heroArt(firstRun ? "path" : mo.n ? "streak" : "cards", { cls: "today-art" })}</div>
     <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
+    ${firstRun ? "" : dailyLoopHtml({ s, m: M, ahead, missedCards: missedLately(s.cards, reviews), accuracy: accuracyOf(reviews) })}
     ${microHtml(s)}
     ${setupCardHtml(learnerOf(profile).welcome, welcomeCourse, { icon, esc })}
     ${trialBannerHtml()}
@@ -1507,6 +1525,7 @@ async function renderToday() {
   contextAskInto(view.querySelector("#ctx-ask")).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
   wireOffer(view);
+  wireDailyLoop(view, apctx()); haptic("home");
   wireProPreview(view.querySelector(".pp-season")?.parentElement, proDeps("today", SEASON_KEY));
   view.querySelector("[data-wb-close]")?.addEventListener("click", (e) => { try { localStorage.setItem(WB_KEY, dayKey(Date.now())); } catch { /* this visit only */ } e.target.closest(".welcome-back")?.remove(); });
   wireCockpit(view, cockpitCtx);
@@ -2103,7 +2122,8 @@ async function renderAccount() {
       <div class="row-actions" data-form-actions><span id="pf-state" class="gx-fstate"></span></div>
     </form>
     <article class="panel glass" data-pane="prefs"><div class="panel-head"><div><h3>Reading and accessibility</h3><p class="sub">Page size, font, spacing, line length, background tint, contrast, motion, focus mode, read aloud and how long your study blocks are. Each one separately, on every Gradify page.</p></div><button type="button" class="btn btn-light lg btn-sm" id="open-access"><span>Change</span></button></div></article>
-    ${hapticsSupported() ? `<article class="panel glass"><div class="panel-head"><div><h3>Haptics</h3><p class="sub">A light buzz when you rate a card, shuffle a pile or plan your day.</p></div><label class="switch"><input type="checkbox" id="haptics" role="switch" ${hapticsOn() ? "checked" : ""}><span class="sw-track lg" aria-hidden="true"><span class="sw-knob"></span></span></label></div></article>` : ""}
+    ${hapticsSupported() ? `<article class="panel glass"><div class="panel-head"><div><h3>Haptics</h3><p class="sub">One pattern for each moment: a light rising tap for a right answer, a soft thud for a wrong one, three beats when a session is done. Choose how strong.</p></div><label class="switch"><input type="checkbox" id="haptics" role="switch" ${hapticsOn() ? "checked" : ""}><span class="sw-track lg" aria-hidden="true"><span class="sw-knob"></span></span></label></div>
+      <div class="pp-actions" role="radiogroup" aria-label="Haptic strength">${[["soft", "Soft"], ["crisp", "Crisp"], ["warm", "Warm"], ["silent", "Silent"]].map(([v, t]) => `<button type="button" class="btn ${hapticProfile() === v ? "btn-primary" : "btn-ghost"} pp-btn" role="radio" aria-checked="${hapticProfile() === v}" data-hprofile="${v}"><span>${t}</span></button>`).join("")}</div></article>` : ""}
     <div id="notify-slot"></div>
     <article class="panel glass"><h3>Your data</h3><p class="sub">${SITE ? `It's yours. Download or delete everything you've added on ${esc(SITE)}. Your notes on other Gradify sites stay as they are.` : "It's yours. Download everything, or delete it."}</p>
       <div class="row-actions"><button type="button" class="btn btn-light lg btn-sm" id="export"><span>Download my data</span></button><button type="button" class="btn btn-ghost lg btn-sm danger" id="wipe"><span>Delete all my data</span></button></div></article>
@@ -2142,7 +2162,12 @@ async function renderAccount() {
     form.addEventListener("submit", (e) => { e.preventDefault(); clearTimeout(t); saveInOrder(); });
   }
   $("#open-access")?.addEventListener("click", (e) => window.gradifyAccess?.open(e.currentTarget));
-  $("#haptics")?.addEventListener("change", (e) => { setHaptics(e.target.checked); haptic("success"); });
+  $("#haptics")?.addEventListener("change", (e) => { setHaptics(e.target.checked); haptic("complete"); });
+  view.querySelectorAll("[data-hprofile]").forEach((b) => b.addEventListener("click", () => {
+    setHapticProfile(b.dataset.hprofile);
+    view.querySelectorAll("[data-hprofile]").forEach((x) => { const on = x === b; x.classList.toggle("btn-primary", on); x.classList.toggle("btn-ghost", !on); x.setAttribute("aria-checked", String(on)); });
+    haptic("complete");
+  }));
   { const nm = { intel: intelOf(learnerOf(profile)), storeMode: store.mode }; const slot = $("#notify-slot"); if (slot) { slot.outerHTML = notifyPanelHtml(nm); wireNotify(view, nm, apctx()); } }
   wireConsent(view, store, toast);
   wireWorkspaceData();

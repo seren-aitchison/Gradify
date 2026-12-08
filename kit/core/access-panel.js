@@ -21,6 +21,7 @@ export const SETTINGS = [
   { k: "measure", label: "Line length", why: "Shorter lines in lessons and notes, so your eyes travel less.", opts: [["default", "Full width"], ["short", "Shorter lines"]] },
   { k: "tint", label: "Background tint", why: "A coloured tint, like reading through a coloured overlay. Some people find it reduces glare and visual stress.", opts: [["default", "None"], ["cream", "Cream"], ["blue", "Blue"], ["green", "Green"], ["rose", "Rose"], ["grey", "Grey"]] },
   { k: "contrast", label: "Contrast", why: "Solid backgrounds instead of glass, stronger text and borders.", opts: [["default", "Standard"], ["high", "High contrast"]] },
+  { k: "soft", label: "Soft mode", why: "Low stimulation: quieter colours, no background glow, no celebrations or bouncing, and gentler haptics.", opts: [["default", "Off"], ["on", "Soft mode"]] },
   { k: "motion", label: "Motion", why: "Stops animations, floating icons and smooth scrolling.", opts: [["default", "Follow my device"], ["reduce", "Reduce motion"]] },
   { k: "links", label: "Links", why: "Underlines every link, so they don't rely on colour.", opts: [["default", "As designed"], ["underline", "Always underline"]] },
   { k: "focus", label: "Focus mode", why: "Hides decoration and moving backgrounds and makes the next thing to do stand out. Useful when attention drifts.", opts: [["default", "Off"], ["on", "On"]] },

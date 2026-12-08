@@ -2317,3 +2317,37 @@ a.onb-card.wel-first { text-decoration: none; color: var(--fg); }
 .wel-when { display: flex; align-items: center; gap: 6px; margin: 0 0 8px; font-size: 14px; }
 .wel-when svg { width: 16px; height: 16px; }
 .wel-rate .btn { min-height: 44px; border-radius: 12px; font-size: 15px; }
+
+/* The daily loop on Today (kit/app/daily-views.js): Morning Door, Restart, the 10-second win, Wind Down, Quiet Mode
+   and Reset. Buttons are .pp-btn: 44px tap targets, 15px text, 12px corners. */
+.daily-loop { display: grid; gap: 12px; margin: 0 0 16px; }
+.daily h2 { margin: 4px 0 6px; font-size: clamp(18px, 2.4vw, 22px); line-height: 1.3; }
+.daily p { margin: 0 0 10px; }
+.daily .kicker { display: inline-flex; align-items: center; gap: 6px; }
+.daily .kicker svg, .daily-tools svg, .daily-rest svg { width: 16px; height: 16px; flex: none; }
+.daily-tools { display: flex; flex-wrap: wrap; gap: 8px; }
+.daily-tools .pp-btn { display: inline-flex; align-items: center; gap: 6px; }
+.daily-rest { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 15px; }
+.ten-win { display: grid; grid-template-columns: 36px 1fr auto; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 12px; background: var(--inset, rgba(127, 127, 127, .08)); }
+.ten-win > div { display: grid; gap: 2px; min-width: 0; }
+.ten-win b { font-size: 15px; }
+.ten-win-ico { width: 36px; height: 36px; border-radius: 12px; display: grid; place-items: center; background: var(--inset, rgba(127, 127, 127, .12)); }
+.ten-win-ico svg { width: 18px; height: 18px; }
+@media (max-width: 520px) { .ten-win { grid-template-columns: 36px 1fr; } .ten-win > .pp-btn { grid-column: 1 / -1; } }
+.reset-panel { display: grid; gap: 10px; }
+.reset-h { margin: 0; font-size: 18px; }
+.reset-body textarea { width: 100%; margin-top: 6px; border-radius: 12px; font: inherit; font-size: 15px; padding: 10px 12px; }
+.vent > span { font-size: 15px; }
+.reset-nothing { font-size: 17px; margin: 0; }
+.breathe { display: grid; justify-items: center; gap: 10px; padding: 8px 0; }
+.breathe-dot { width: 64px; height: 64px; border-radius: 50%; background: color-mix(in srgb, var(--accent, #6c5ce7) 35%, transparent); transform: scale(.7); transition: transform 4s ease-in-out; }
+.breathe.in .breathe-dot { transform: scale(1.15); }
+.breathe.out .breathe-dot { transform: scale(.7); transition-duration: 6s; }
+.breathe-say { margin: 0; font-size: 17px; font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { .breathe-dot { transition: none; } }
+.quiet-day { min-height: 60vh; display: grid; place-items: center; text-align: center; }
+.quiet-box { display: grid; justify-items: center; gap: 8px; max-width: 34rem; padding: 24px; }
+.quiet-moon svg { width: 40px; height: 40px; opacity: .7; }
+.quiet-box h1 { margin: 0; }
+.quiet-line { font-size: 19px; margin: 0; }
+.replan-ask p { margin: 4px 0 10px; }
