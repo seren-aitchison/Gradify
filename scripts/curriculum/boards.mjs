@@ -689,7 +689,7 @@ async function ship() {
   const st = load(), done = new Set(good.flatMap(([n]) => JSON.parse(fs.readFileSync(path.join(DIR, `write-${n}.ids.json`), "utf8"))));
   for (const x of st.ideas) if (done.has(x.id)) x.written = today(); save(st);
   // commit, then test the commit the way CI does (clean-test.sh runs the whole suite too); print only what failed
-  sh("git add -A"); sh(`git commit -q -m "Other boards (${SUBJECT}): ${r.done.length} lessons from packets ${good.map(([n]) => n).join(", ")}"`);
+  sh("git add -A"); sh(`git commit -q -m "Other boards (${SUBJECT}): ${r.done.filter((x) => !/ retired /.test(x)).length} lessons${Object.keys(retire).length ? `, ${Object.keys(retire).length} duplicates retired` : ""} from packets ${good.map(([n]) => n).join(", ")}"`);
   try { sh("bash scripts/content/clean-test.sh"); console.log("✓ clean-test (CI checks) passed → push, then merge to main"); }
   catch {
     // derived pages sometimes read a file a later step rewrites (after a merge from main most of all): rebuild once more
