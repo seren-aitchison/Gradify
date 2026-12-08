@@ -2498,6 +2498,21 @@
      "module": "Organisms exchange substances with their environment"
     },
     {
+     "id": "u15-414",
+     "title": "Epithelial cells of the kidney tubule",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-433",
+     "title": "Inhaled and exhaled air",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
+     "id": "u15-435",
+     "title": "Expired air resuscitation",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
      "id": "u15-118",
      "title": "Key ideas: molecules, cells and organ systems",
      "module": "Organisation"
@@ -2863,6 +2878,96 @@
      "module": "Organisation"
     },
     {
+     "id": "u15-389",
+     "title": "Medical diagnosis and the biomedical laboratory",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-390",
+     "title": "Blood, tissue and urine analysis",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-393",
+     "title": "Health checks before and during pregnancy",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-395",
+     "title": "Biological causes of mental ill health",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-400",
+     "title": "Calculating BMI and using growth charts",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-401",
+     "title": "Percentile charts and growth",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-403",
+     "title": "Staining and microscopy of cytology samples",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-406",
+     "title": "Collecting urine samples for urinalysis",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-407",
+     "title": "The axial and appendicular skeleton",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-408",
+     "title": "Muscular disorders",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-409",
+     "title": "Clinical blood tests and blood typing",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-410",
+     "title": "Types of joints in the human skeleton",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-411",
+     "title": "Cell injury and necrosis",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-413",
+     "title": "Vaginal candidiasis",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-415",
+     "title": "Managing kidney disease",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-421",
+     "title": "Diagnosing and treating mental health problems",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-429",
+     "title": "Interpreting BMI charts",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-430",
+     "title": "Urine tests and what they show",
+     "module": "Organisation"
+    },
+    {
      "id": "u15-198",
      "title": "The light-dependent reaction",
      "module": "Energy transfers in and between organisms"
@@ -3023,6 +3128,16 @@
      "module": "Energy transfers in and between organisms"
     },
     {
+     "id": "u15-388",
+     "title": "Chemiosmosis and ATP synthase",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
+     "id": "u15-397",
+     "title": "Bacteria in the nitrogen cycle",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
      "id": "u15-100",
      "title": "Trophic levels",
      "module": "Ecology"
@@ -3070,6 +3185,16 @@
     {
      "id": "u15-369",
      "title": "Phytochrome and the timing of flowering",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-396",
+     "title": "Habitat loss and conserving endangered species",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-431",
+     "title": "Estimating time of death",
      "module": "Ecology"
     },
     {
@@ -3305,6 +3430,46 @@
     {
      "id": "u15-385",
      "title": "Organ systems in health and disease",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-387",
+     "title": "Cell signalling with signal molecules",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-405",
+     "title": "Oocyte morphology and ovulation disorders",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-419",
+     "title": "Supportive therapies for long-term conditions",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-422",
+     "title": "Hormone replacement therapy",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-427",
+     "title": "Blood glucose regulation and diabetes",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-434",
+     "title": "How the placenta supports the fetus",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-436",
+     "title": "Weather, hypothermia and hyperthermia",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-437",
+     "title": "Epidemiological data on HIV and TB",
      "module": "Homeostasis and response"
     },
     {
@@ -3688,6 +3853,31 @@
      "module": "Cell biology"
     },
     {
+     "id": "u15-398",
+     "title": "Learned behaviour: habituation, imprinting and conditioning",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-399",
+     "title": "Dominance hierarchies and social structure",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-402",
+     "title": "Fick's law and the rate of diffusion",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-404",
+     "title": "Blood tests: cell counts, films and typing",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-423",
+     "title": "Cell therapy: uses and risks",
+     "module": "Cell biology"
+    },
+    {
      "id": "u15-235",
      "title": "Pathogens, parasites and portals of entry",
      "module": "Infection and response"
@@ -3808,6 +3998,11 @@
      "module": "Infection and response"
     },
     {
+     "id": "u15-394",
+     "title": "Targeted cancer therapies",
+     "module": "Infection and response"
+    },
+    {
      "id": "u15-40",
      "title": "Human defence systems",
      "module": "Infection and response"
@@ -3815,6 +4010,16 @@
     {
      "id": "u15-41",
      "title": "Vaccination",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-417",
+     "title": "The chain of infection",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-418",
+     "title": "How antimicrobial drugs work",
      "module": "Infection and response"
     },
     {
@@ -3885,6 +4090,21 @@
     {
      "id": "u15-35",
      "title": "Metabolism",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-391",
+     "title": "Urine tests in diagnosis and sport",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-416",
+     "title": "Hyperplasia, hypertrophy, atrophy and metaplasia",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-432",
+     "title": "Cardiac output",
      "module": "Bioenergetics"
     },
     {
@@ -3963,6 +4183,16 @@
      "module": "Biological molecules"
     },
     {
+     "id": "u15-392",
+     "title": "Enzymes and inhibitors in medicine",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-428",
+     "title": "Compact bone and bone remodelling",
+     "module": "Biological molecules"
+    },
+    {
      "id": "u15-105",
      "title": "Eukaryotic cell structure and organelles",
      "module": "Cells"
@@ -4035,6 +4265,11 @@
     {
      "id": "u15-378",
      "title": "Smooth and rough endoplasmic reticulum",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-412",
+     "title": "Structure of the hepatocyte",
      "module": "Cells"
     },
     {
@@ -4320,6 +4555,26 @@
     {
      "id": "u15-166",
      "title": "Genetic fingerprinting and gel electrophoresis",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-420",
+     "title": "Ethics of DNA databases",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-424",
+     "title": "Health screening for different groups",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-425",
+     "title": "Acute and chronic diseases",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-426",
+     "title": "DNA barcoding with organelle genes",
      "module": "The control of gene expression"
     }
    ]

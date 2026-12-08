@@ -1952,7 +1952,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Eutrophication: Nutrient enrichment of water causing algal blooms (https://getgradify.com/terms/eutrophication/)
 - Evaluation: Judging the significance or effectiveness of a point (https://getgradify.com/terms/evaluation/)
 - Evaporation: Escape of particles from a liquid surface (https://getgradify.com/terms/evaporation/)
-- Evidence-based practice: Integrating research evidence, clinical expertise and the person's preferences (https://getgradify.com/terms/evidence-based-practice/)
+- Evidence-based practice: Choosing care using the best research evidence, clinical experience and the patient's wishes (https://getgradify.com/terms/evidence-based-practice/)
 - Evolution: Change in the inherited characteristics of populations over generations (https://getgradify.com/terms/evolution/)
 - Exchange interaction: A consequence of the Pauli principle and Coulomb repulsion that makes neighbouring spins align. (https://getgradify.com/terms/exchange-interaction/)
 - Executor: The person responsible for dealing with someone's estate after their death (https://getgradify.com/terms/executor/)
