@@ -65,7 +65,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 
 
-500 of 605 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+581 of 692 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -125,7 +125,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.1.3.1.g | Diffusion | skill | 21 | Provisionally mapped — awaiting verification | strong | u15-10 |
 | 4.1.3.1.h | Diffusion | skill | 21 | Provisionally mapped — awaiting verification | strong | u15-10 |
 | 4.1.3.1.i | Diffusion | skill | 21 | Provisionally mapped — awaiting verification | moderate | u15-10 |
-| 4.1.3.1.j | Diffusion | content | 21 | Provisionally mapped — awaiting verification | moderate | u15-10 |
+| 4.1.3.1.j | Diffusion | content | 21 | Provisionally mapped — awaiting verification | moderate | u15-10, u15-118 |
 | 4.1.3.2.a | Osmosis | content | 22 | Provisionally mapped — awaiting verification | strong | u15-11 |
 | 4.1.3.2.b | Osmosis | skill | 22 | Provisionally mapped — awaiting verification | none | u15-11 |
 | 4.1.3.2.c | Osmosis | skill | 22 | Provisionally mapped — awaiting verification | strong | u15-11 |
@@ -134,15 +134,15 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.1.3.3.b | Active transport | content | 22 | Provisionally mapped — awaiting verification | strong | u15-12 |
 | 4.1.3.3.c | Active transport | content | 22 | Provisionally mapped — awaiting verification | moderate | u15-12 |
 | 4.1.3.3.d | Active transport | skill | 22 | Provisionally mapped — awaiting verification | strong | u15-12 |
-| 4.2.1.a | Principles of organisation | content | 23 | Provisionally mapped — awaiting verification | moderate | u15-13 |
-| 4.2.1.b | Principles of organisation | content | 23 | Provisionally mapped — awaiting verification | moderate | u15-13 |
-| 4.2.1.c | Principles of organisation | content | 23 | Provisionally mapped — awaiting verification | moderate | u15-13 |
-| 4.2.1.d | Principles of organisation | content | 23 | Provisionally mapped — awaiting verification | strong | u15-13 |
+| 4.2.1.a | Principles of organisation | content | 23 | Provisionally mapped — awaiting verification | moderate | u15-13, u15-118 |
+| 4.2.1.b | Principles of organisation | content | 23 | Provisionally mapped — awaiting verification | moderate | u15-13, u15-118 |
+| 4.2.1.c | Principles of organisation | content | 23 | Provisionally mapped — awaiting verification | moderate | u15-13, u15-118 |
+| 4.2.1.d | Principles of organisation | content | 23 | Provisionally mapped — awaiting verification | strong | u15-13, u15-118 |
 | 4.2.2.1.a | The human digestive system | content | 23 | Provisionally mapped — awaiting verification | strong | u15-13, u15-224, u15-227 |
 | 4.2.2.1.b | The human digestive system | skill | 23 | Provisionally mapped — awaiting verification | moderate | u15-14 |
 | 4.2.2.1.c | The human digestive system | skill | 23 | Provisionally mapped — awaiting verification | strong | u15-14 |
 | 4.2.2.1.d | The human digestive system | skill | 23 | Provisionally mapped — awaiting verification | moderate | u15-14 |
-| 4.2.2.1.e | The human digestive system | content | 23 | Provisionally mapped — awaiting verification | moderate | u15-14 |
+| 4.2.2.1.e | The human digestive system | content | 23 | Provisionally mapped — awaiting verification | moderate | u15-14, u15-118 |
 | 4.2.2.1.f | The human digestive system | skill | 24 | Provisionally mapped — awaiting verification | strong | u15-14 |
 | 4.2.2.1.g | The human digestive system | skill | 24 | Provisionally mapped — awaiting verification | moderate | u15-15 |
 | 4.2.2.1.h | The human digestive system | skill | 24 | Provisionally mapped — awaiting verification | moderate | u15-15 |
@@ -369,8 +369,8 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.6.1.3.d | Advantages and disadvantages of sexual and asexual reproduction | content; bio only | 51 | Provisionally mapped — awaiting verification | strong | u15-52 |
 | 4.6.1.4.a | DNA and the genome | skill | 52 | Provisionally mapped — awaiting verification | strong | u15-54 |
 | 4.6.1.4.b | DNA and the genome | content | 52 | Provisionally mapped — awaiting verification | moderate | u15-54 |
-| 4.6.1.4.c | DNA and the genome | content | 52 | Provisionally mapped — awaiting verification | moderate | u15-54 |
-| 4.6.1.4.d | DNA and the genome | content | 52 | Provisionally mapped — awaiting verification | moderate | u15-54 |
+| 4.6.1.4.c | DNA and the genome | content | 52 | Provisionally mapped — awaiting verification | moderate | u15-54, u15-118 |
+| 4.6.1.4.d | DNA and the genome | content | 52 | Provisionally mapped — awaiting verification | moderate | u15-54, u15-120 |
 | 4.6.1.4.e | DNA and the genome | skill | 52 | Provisionally mapped — awaiting verification | moderate | u15-54 |
 | 4.6.1.5.a | DNA structure | skill; bio only | 52 | Provisionally mapped — awaiting verification | moderate | u15-54 |
 | 4.6.1.5.b | DNA structure | content; bio only | 52 | Provisionally mapped — awaiting verification | moderate | u15-54 |
@@ -401,13 +401,13 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.6.1.8.b | Sex determination | content | 55 | Provisionally mapped — awaiting verification | strong | u15-57 |
 | 4.6.1.8.c | Sex determination | skill | 55 | Provisionally mapped — awaiting verification | strong | u15-57 |
 | 4.6.1.8.d | Sex determination | skill | 55 | Provisionally mapped — awaiting verification | strong | u15-57 |
-| 4.6.2.1.a | Variation | skill | 56 | Provisionally mapped — awaiting verification | moderate | u15-58 |
+| 4.6.2.1.a | Variation | skill | 56 | Provisionally mapped — awaiting verification | moderate | u15-58, u15-120 |
 | 4.6.2.1.b | Variation | content | 56 | Provisionally mapped — awaiting verification | moderate | u15-58 |
 | 4.6.2.1.c | Variation | skill | 56 | Provisionally mapped — awaiting verification | moderate | u15-58 |
 | 4.6.2.1.d | Variation | content | 56 | Provisionally mapped — awaiting verification | none | u15-58 |
-| 4.6.2.2.a | Evolution | skill | 56 | Provisionally mapped — awaiting verification | strong | u15-59 |
-| 4.6.2.2.b | Evolution | content | 56 | Provisionally mapped — awaiting verification | strong | u15-59 |
-| 4.6.2.2.c | Evolution | skill | 56 | Provisionally mapped — awaiting verification | moderate | u15-59 |
+| 4.6.2.2.a | Evolution | skill | 56 | Provisionally mapped — awaiting verification | strong | u15-59, u15-120 |
+| 4.6.2.2.b | Evolution | content | 56 | Provisionally mapped — awaiting verification | strong | u15-59, u15-120 |
+| 4.6.2.2.c | Evolution | skill | 56 | Provisionally mapped — awaiting verification | moderate | u15-59, u15-120 |
 | 4.6.2.2.d | Evolution | content | 56 | Provisionally mapped — awaiting verification | moderate | u15-59 |
 | 4.6.2.3.a | Selective breeding | skill | 57 | Provisionally mapped — awaiting verification | moderate | u15-60 |
 | 4.6.2.3.b | Selective breeding | content | 57 | Provisionally mapped — awaiting verification | moderate | u15-60 |
@@ -464,7 +464,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 4.6.4.d | Classification of living organisms | skill | 64 | Provisionally mapped — awaiting verification | moderate | u15-70 |
 | 4.6.4.e | Classification of living organisms | content | 64 | Provisionally mapped — awaiting verification | none | u15-70 |
 | 4.6.4.f | Classification of living organisms | content | 64 | Provisionally mapped — awaiting verification | moderate | u15-70 |
-| 4.6.4.g | Classification of living organisms | content | 64 | Provisionally mapped — awaiting verification | moderate | u15-70 |
+| 4.6.4.g | Classification of living organisms | content | 64 | Provisionally mapped — awaiting verification | moderate | u15-70, u15-120 |
 | 4.7.1.1.a | Communities | skill | 65 | Provisionally mapped — awaiting verification | strong | u15-89 |
 | 4.7.1.1.b | Communities | skill | 65 | Provisionally mapped — awaiting verification | none | u15-89 |
 | 4.7.1.1.c | Communities | content | 65 | Provisionally mapped — awaiting verification | strong | u15-89 |
