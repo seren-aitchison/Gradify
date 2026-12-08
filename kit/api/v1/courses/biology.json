@@ -2673,6 +2673,11 @@
      "module": "Organisation"
     },
     {
+     "id": "u15-270",
+     "title": "The liver and metabolism",
+     "module": "Organisation"
+    },
+    {
      "id": "u15-28",
      "title": "Transport in plants",
      "module": "Organisation"
@@ -3268,6 +3273,11 @@
      "module": "Homeostasis and response"
     },
     {
+     "id": "u15-327",
+     "title": "Divisions of the nervous system",
+     "module": "Homeostasis and response"
+    },
+    {
      "id": "u15-330",
      "title": "The placenta and umbilical cord",
      "module": "Homeostasis and response"
@@ -3300,6 +3310,11 @@
     {
      "id": "u15-342",
      "title": "Erythropoietin and failures of temperature control",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-343",
+     "title": "Transport in the blood",
      "module": "Homeostasis and response"
     },
     {
@@ -4038,11 +4053,6 @@
      "module": "Bioenergetics"
     },
     {
-     "id": "u15-270",
-     "title": "The liver and metabolism",
-     "module": "Bioenergetics"
-    },
-    {
      "id": "u15-31",
      "title": "Photosynthesis",
      "module": "Bioenergetics"
@@ -4150,11 +4160,6 @@
     {
      "id": "u15-170",
      "title": "Water and inorganic ions",
-     "module": "Biological molecules"
-    },
-    {
-     "id": "u15-343",
-     "title": "Transport in the blood",
      "module": "Biological molecules"
     },
     {
@@ -4405,11 +4410,6 @@
     {
      "id": "u15-325",
      "title": "Spinal cord, nerve nets and the homunculus",
-     "module": "Organisms respond to changes in their internal and external environments"
-    },
-    {
-     "id": "u15-327",
-     "title": "Divisions of the nervous system",
      "module": "Organisms respond to changes in their internal and external environments"
     },
     {
