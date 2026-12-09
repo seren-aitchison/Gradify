@@ -22,7 +22,7 @@ const EXT = ["external", "away", "allday", "ext-exam", "ext-deadline"];
 export const STAGES = [["seen", "Seen"], ["understood", "Understood"], ["retained", "Retained"], ["applied", "Applied"]];
 const TAG_TONE = { "High priority": "hot", "Repeated mistake": "hot", "Deadline priority": "amber", Fading: "amber", "Due today": "blue", "New material": "green", Stretch: "violet" };
 // "Why this first?": the parts of an item's ranking, as bars with the evidence behind each
-export const factorsHtml = (x) => (x?.factors ? `<details class="i-why"><summary>Why this ${x.rank === 0 ? "first" : "here"}?</summary><ul>${x.factors.map((f) => `<li><span>${f.label}</span><span class="i-why-bar"><i class="f-${f.key}" style="width:${Math.round(f.value * 100)}%"></i></span><em>${esc(f.note)}</em></li>`).join("")}</ul></details>` : "");
+export const factorsHtml = (x) => (x?.factors || x?.because ? `<details class="i-why"><summary>Why this ${x.rank === 0 ? "first" : "here"}?</summary>${x.because ? `<p class="i-because">${icon("check")}<span><b>Recommended because</b> ${esc(x.because)}</span></p>` : ""}<ul>${(x.factors || []).map((f) => `<li><span>${f.label}</span><span class="i-why-bar"><i class="f-${f.key}" style="width:${Math.round(f.value * 100)}%"></i></span><em>${esc(f.note)}</em></li>`).join("")}</ul></details>` : "");
 const tag = (t) => (t ? `<span class="i-tag ${TAG_TONE[t] || ""}">${esc(t)}</span>` : "");
 
 // ---------- the Command Centre ----------
@@ -53,7 +53,6 @@ export function nextHtml(m) {
       ${tag(first.tag)}
       <h2>${esc(first.title)}</h2>
       <p class="sub">${esc(first.why)}</p>
-      ${first.because ? `<p class="i-because">${icon("check")}<span><b>Recommended because</b> ${esc(first.because)}</span></p>` : ""}
       ${factorsHtml({ ...first, rank: 0 })}
       <div class="row-actions"><a class="cp-pill dark i-go" href="${esc(first.href)}" data-haptic="success" data-rec="0">Start · ${first.mins} min</a><a class="i-link" href="#/revise">See everything, in order →</a></div>
     </div>
@@ -78,16 +77,20 @@ export function upcomingHtml(m) {
   </article>`;
 }
 
+// Missed sessions (strategy minutes §17): a move that keeps every day within the learner's time happens silently (Today
+// applies it, nothing is announced); one that would make a day longer is asked, with the numbers, never decided for
+// them. "Leave it for later" changes nothing and isn't asked again today.
+export const ASK_KEY = "gradify.replan.left";
+const leftToday = (today) => { try { const v = JSON.parse(localStorage.getItem(ASK_KEY) || "{}"); return v.day === today ? v.ids || [] : []; } catch { return []; } };
+export function leaveAsk(id, today) { const ids = [...leftToday(today), id]; try { localStorage.setItem(ASK_KEY, JSON.stringify({ day: today, ids })); } catch { /* this visit only */ } }
 export function rescheduleHtml(m) {
-  const { moves, unplaced } = m.missed;
-  if (!moves.length && !unplaced.length) return "";
-  const auto = modeOf(m.intel) !== "copilot";
-  return `<article class="i-resched" data-resched>
+  const asks = (m.missed.asks || []).filter((a) => !leftToday(m.today).includes(a.id)).slice(0, 1);
+  if (!asks.length) return "";
+  const a = asks[0];
+  return `<article class="i-resched replan-ask" data-ask="${esc(a.id)}" aria-labelledby="ask-h">
     <span class="i-resched-ico" aria-hidden="true">${icon("route")}</span>
-    <div><b>${moves.length + unplaced.length} missed ${moves.length + unplaced.length === 1 ? "session" : "sessions"}${auto ? ", rearranged" : ""}</b>
-      <ul>${moves.map((x) => `<li>${esc(x.title)}: ${dateLabel(x.from.day, { weekday: "short" })} → ${x.to.day === m.today ? "today" : dateLabel(x.to.day, { weekday: "long" })} ${hhmm(x.to.start_min)}</li>`).join("")}${unplaced.map((x) => `<li>${esc(x.title)}: ${esc(x.why)}</li>`).join("")}</ul>
-      <p class="small muted">Moved to free time that keeps each day within your ${m.dailyMinutes} minutes, so nothing gets crammed. Your own blocks and appointments are never moved.</p></div>
-    ${auto ? "" : moves.length ? `<button type="button" class="cp-pill" data-apply-resched>Move them</button>` : ""}
+    <div><b id="ask-h">${esc(a.title)}</b><p>${esc(a.line)}</p>
+      <div class="row-actions"><button type="button" class="btn btn-primary pp-btn" data-ask-do>Do it</button><button type="button" class="btn btn-ghost pp-btn" data-ask-later>Leave it for later</button></div></div>
   </article>`;
 }
 
@@ -146,7 +149,17 @@ export function wireIntel(view, m, ctx) {
     for (const b of m.plan.blocks.filter((x) => x.kind !== "break" && x.kind !== "wrap")) await ctx.store.saveBlock({ day: b.day, start_min: b.start_min, end_min: b.end_min, title: b.title, cal: "study", auto: true });
     complete("Added to today", { sub: "Missed one? Gradify moves it for you." }); ctx.rerender();
   });
-  view.querySelector("[data-apply-resched]")?.addEventListener("click", async (e) => { e.target.disabled = true; await applyMoves(m, ctx.store); complete("Rescheduled", { sub: "Each day stays within your study time." }); ctx.rerender(); });
+  view.querySelector("[data-ask-do]")?.addEventListener("click", async (e) => {
+    const card = e.target.closest("[data-ask]"), a = m.missed.asks.find((x) => String(x.id) === card.dataset.ask), b = a && m.blocks.find((x) => x.id === a.id);
+    e.target.disabled = true; haptic("saved");
+    if (b) await ctx.store.saveBlock({ ...b, ...a.to, done: false });
+    globalThis.gradifyConsent?.event("replan_answered", { choice: "do" });
+    ctx.rerender();
+  });
+  view.querySelector("[data-ask-later]")?.addEventListener("click", (e) => {
+    const card = e.target.closest("[data-ask]"); leaveAsk(card.dataset.ask, m.today); haptic("swipe");
+    globalThis.gradifyConsent?.event("replan_answered", { choice: "later" }); card.remove();
+  });
   view.querySelectorAll("[data-haptic]").forEach((a) => a.addEventListener("click", () => haptic(a.dataset.haptic)));
   // following a recommendation is evidence about how good Gradify's recommendations are
   view.querySelectorAll("[data-rec]").forEach((a) => a.addEventListener("click", () => { const ix = Number(a.dataset.rec), x = m.prio.items[ix]; if (x) record(ctx.store, { event: "recommendation_followed", source: x.kind, concept: x.id.split(":").slice(1).join(":") || null, detail: { rank: ix + 1, title: x.title.slice(0, 120) } }); }));
@@ -257,7 +270,7 @@ export function renderRevisePage(view, m, arg) {
     <h1>Everything worth doing, best first</h1>
     <p class="sub">Cards, lessons, deadlines and stretch questions from every Gradify site, ranked by how much each will move your learning. About ${total} min in all.</p>
     <div class="seg-chips">${kinds.map(([k, l]) => `<a class="chip" href="#/revise/${k}"${k === pick ? ' aria-current="page"' : ""}>${l} <small>${k === "all" ? m.prio.items.length : m.prio.items.filter((x) => of(x) === k).length}</small></a>`).join("")}</div>
-    ${list.length ? `<ol class="r-list">${list.map((x, ix) => `<li><a href="${esc(x.href)}" data-haptic="tap"><span class="r-n">${ix + 1}</span><span class="r-main">${tag(x.tag)}<b>${esc(x.title)}</b><span>${esc(x.why)}</span>${x.because ? `<em>${esc(x.because)}</em>` : ""}</span><span class="r-min">${x.mins} min</span></a>${factorsHtml({ ...x, rank: ix })}</li>`).join("")}</ol>` : `<article class="panel glass"><p class="sub">Nothing here right now.</p></article>`}
+    ${list.length ? `<ol class="r-list">${list.map((x, ix) => `<li><a href="${esc(x.href)}" data-haptic="tap"><span class="r-n">${ix + 1}</span><span class="r-main">${tag(x.tag)}<b>${esc(x.title)}</b><span>${esc(x.why)}</span></span><span class="r-min">${x.mins} min</span></a>${factorsHtml({ ...x, rank: ix })}</li>`).join("")}</ol>` : `<article class="panel glass"><p class="sub">Nothing here right now.</p></article>`}
     ${m.prio.stop.length ? `<article class="panel glass" data-pane="ease"><div class="panel-head"><h3>You can ease off these</h3><span class="pill-dark">${m.prio.stop.length}</span></div><p class="sub">Strong and lasting. Gradify brings each back before you'd forget, so time is better spent elsewhere.</p><div class="i-chips">${m.prio.stop.map((c) => `<span class="i-chip static">${esc(c.name)}</span>`).join("")}</div></article>` : ""}
   </section>`;
   view.querySelectorAll("[data-haptic]").forEach((a) => a.addEventListener("click", () => haptic(a.dataset.haptic)));

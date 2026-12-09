@@ -29,5 +29,12 @@
    "id": "thinWall",
    "text": "the wall is one cell thick"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Absorption in the ileum"
+  }
  ]
 }

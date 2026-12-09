@@ -39,7 +39,7 @@ const words = (s) => norm(s).split(" ").filter((w) => w.length > 3 && !COMMON.ha
 const EVERYDAY = new Set("am an as at be by do go he if in is it me my no of on or so to up us we".split(" "));
 // the instruction in an objective ("Describe…", "Explain…") says what to do, not what about: never a shared word
 const ASK = new Set("describe describes explain explains evaluate identify calculate compare distinguish state define outline discuss analyse analyze apply interpret recognise recognize understand list name give show predict justify assess summarise summarize construct select write convert relate examine illustrate determine estimate demonstrate consider".split(" "));
-const keyWords = (s) => {
+export const keyWords = (s) => {
   const short = (plain(s).match(/[\p{L}\p{N}⁺⁻₀-₉]+/gu) || []).filter((t) => t.length >= 2 && t.length <= 3 && (/\p{N}/u.test(t) || /^.\p{Lu}/u.test(t) || /^\p{Lu}{2,}$/u.test(t) || (/^\p{Lu}\p{Ll}$/u.test(t) && !EVERYDAY.has(t.toLowerCase()))));
   return [...new Set([...words(s).filter((w) => !ASK.has(w)), ...short.map((t) => t.toLowerCase())])];
 };

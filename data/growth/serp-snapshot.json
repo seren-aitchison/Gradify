@@ -191,9 +191,9 @@
   "Flashcard Feed: Scroll Your Revision | Gradify",
   "The flashcard feed is an endless scroll of flashcards from your decks and the subjects you choose, with bonus facts and study hacks mixed in. Free."
  ],
- "features/friends-and-school-leaderboards/index.html": [
-  "Study Leaderboards for Friends and Schools | Gradify",
-  "Follow your friends with their friend code and compare progress on friends' and school leaderboards in Gradify. Free."
+ "features/friends-and-your-circle/index.html": [
+  "Study With Friends, Without Leaderboards | Gradify",
+  "Follow your friends with their friend code and see one shared total for the week: what you all did together, and your own part of it. Free."
  ],
  "features/gradify-tree/index.html": [
   "Gradify Tree: See Your Learning Grow | Gradify",
@@ -205,7 +205,7 @@
  ],
  "features/heatmap/index.html": [
   "Study Heatmap: Every Day of Learning | Gradify",
-  "The heatmap shows every day you've learned across every Gradify site, in one calendar grid, so gaps and streaks are easy to see. Free."
+  "The heatmap shows every day you've learned across every Gradify site, in one calendar grid, so gaps and good runs are easy to see. Free."
  ],
  "features/index.html": [
   "Every Gradify Feature: 39 Study Tools | Gradify",
@@ -226,6 +226,10 @@
  "features/key-terms-sheets/index.html": [
   "Printable Key Terms Sheets for Revision | Gradify",
   "Key-terms sheets give you a printable sheet of every key term in a lesson, with or without the definitions."
+ ],
+ "features/momentum/index.html": [
+  "Momentum: Study Consistency Without Streaks | Gradify",
+  "Gradify shows Momentum instead of a streak: how many of the last 14 days you learned something, compared with your own 3-month average. Free."
  ],
  "features/notebook/index.html": [
   "Linked Notes App with Built-In Flashcards | Gradify",
@@ -262,10 +266,6 @@
  "features/story-posters/index.html": [
   "Revision Story Posters with Cloze Mode | Gradify",
   "Story posters tell a topic as a picture story, one panel at a time. Free: use it 5 times on the free plan, then Gradify Pro (£10 a month) for unlimited…"
- ],
- "features/streaks/index.html": [
-  "Study Streaks That Build a Daily Habit | Gradify",
-  "Gradify counts two kinds of streak: a daily streak for every day in a row you learn something, and a streak of correct answers in a row. Free."
  ],
  "features/student-mentors/index.html": [
   "Student Mentors: Advice from Students Ahead | Gradify",
@@ -673,7 +673,7 @@
  ],
  "scigradify/biology/index.html": [
   "Free Biology Course Online: Notes and Flashcards",
-  "Free online Biology course for science students: 394 lessons with revision notes, flashcards, practice questions and practice exams."
+  "Free online Biology course for science students: 604 lessons with revision notes, flashcards, practice questions and practice exams."
  ],
  "scigradify/chemistry/index.html": [
   "Free Chemistry Course Online: Notes and Flashcards",
@@ -751,6 +751,10 @@
   "60-Second Exam Stress Reset: Breathe, Then One Task",
   "Frozen before an exam? One minute of paced breathing (in 4, hold 4, out 6), then pick one 10-minute task: three quiz questions or a single flashcard deck."
  ],
+ "tools/check-a-flashcard/index.html": [
+  "Check a Flashcard Against Your Notes: Free Accuracy Checker",
+  "Paste a flashcard and the notes it should come from. See whether your notes support the answer, the line it came from, and how to make the card better."
+ ],
  "tools/chemical-equation-balancer/index.html": [
   "Chemical Equation Balancer: Balance Equations Free",
   "Free chemical equation balancer: type an unbalanced equation such as Fe + O2 -> Fe2O3 and get the balanced equation with the atoms counted on each side."
@@ -782,6 +786,10 @@
  "tools/dissertation-word-count/index.html": [
   "Dissertation Word Count Breakdown by Chapter (Calculator)",
   "Split a 10,000-word dissertation into chapter word counts (abstract, introduction, literature review, methods, results, discussion) and a daily target."
+ ],
+ "tools/drug-calculation-practice/index.html": [
+  "Drug Calculations for Nurses",
+  "Practise nursing drug calculations: tablets, oral liquids, IV pump rates, drip rates and weight-based doses, with mg, g and microgram conversions, worked…"
  ],
  "tools/empirical-formula-calculator/index.html": [
   "Empirical Formula Calculator: Step-by-Step Working",
@@ -829,7 +837,7 @@
  ],
  "tools/index.html": [
   "Free Study Tools, Planners and Grade Calculators · Gradify",
-  "60 free tools for students: grade and degree calculators, cram and deadline planners, a study timer, citation helper and more. No account."
+  "62 free tools for students: grade and degree calculators, cram and deadline planners, a study timer, citation helper and more. No account."
  ],
  "tools/lincoln-index-calculator/index.html": [
   "Lincoln Index Calculator: Mark-Release-Recapture",
@@ -960,8 +968,8 @@
   "List up to 10 topics with how much they're worth and how confident you are. Get them sorted: urgent and high-yield first, build confidence next, polish…"
  ],
  "tools/ucas-points-calculator/index.html": [
-  "UCAS Points Calculator: A Level, EPQ, BTEC and Highers",
-  "Free UCAS points calculator: pick your A level, AS, EPQ, Scottish Higher or BTEC grades and get your UCAS Tariff points total, grade by grade."
+  "UCAS Points Calculator 2027: A Level, T Level, BTEC, Highers",
+  "Free UCAS points calculator using the 2027 Tariff tables: pick A level, AS, EPQ, T Level, Scottish Higher or BTEC grades and get your total."
  ],
  "tools/uni-finals-countdown/index.html": [
   "Uni Finals Countdown 2027: Days Until Your Exams",

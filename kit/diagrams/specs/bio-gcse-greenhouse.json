@@ -27,5 +27,12 @@
    "id": "threeFactors",
    "text": "the greenhouse controls light, temperature and carbon dioxide"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Limiting factors and agricultural practices"
+  }
  ]
 }

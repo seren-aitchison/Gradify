@@ -27,6 +27,8 @@ counts().then((m) => m?.trackView("Gradify"));
 // start fetching the drag-up sheet now, in parallel with the tool's own code, so it's ready the moment the tool is
 if (document.querySelector("[data-sheet]")) import("/assets/sheet.js").catch(() => {});
 if (document.querySelector("[data-handoff]")) import("/assets/handoff-drop.js").catch(() => {});
+if (document.querySelector("[data-ref]")) import("/assets/reference.js").catch(() => {});
+if (document.querySelector("[data-primary]")) import("/assets/primary.js").catch(() => {});
 // ---------- revision-note lessons (/lessons/…): less open at once ----------
 // The page is written in full (search engines and no-script readers get everything); here the goals, the "Questions
 // this page answers" flashcards, the summary and key terms, and the sources fold into grouped accordions, styled in
@@ -153,6 +155,20 @@ for (const f of $$("[data-optin]")) f.addEventListener("submit", async (e) => {
     const { joinWaitlist } = await import("/kit/data/waitlist.js");
     await joinWaitlist(email, "Study tips");
     msg.innerHTML = 'You\'re on the list. Your plan is ready now: <a href="/templates/7-day-exam-plan/">open the 7-day exam plan</a>.';
+    f.querySelector("button").disabled = true;
+  } catch (err) { msg.textContent = err?.invalid ? err.message : "That didn't send. Try again in a moment."; }
+});
+
+// ---------- the Verified waitlist (getgradify.com/verified/): one list per subject and role ----------
+for (const f of $$("[data-verified-join]")) f.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const msg = f.querySelector(".optin-msg"), email = f.querySelector("input[type=email]").value, subject = f.querySelector("[name=subject]").value, role = f.querySelector("[name=role]").value;
+  if (!subject) { msg.textContent = "Choose a subject first."; return; }
+  msg.textContent = "Sending…";
+  try {
+    const { joinWaitlist } = await import("/kit/data/waitlist.js");
+    await joinWaitlist(email, `Verified: ${subject} (${role === "teacher" ? "teacher" : role === "reviewer" ? "reviewer" : "student"})`);
+    msg.textContent = role === "reviewer" ? `Thank you. We'll email you about reviewing ${subject}.` : `You're on the list. We'll email you once, when ${subject} is Verified.`;
     f.querySelector("button").disabled = true;
   } catch (err) { msg.textContent = err?.invalid ? err.message : "That didn't send. Try again in a moment."; }
 });

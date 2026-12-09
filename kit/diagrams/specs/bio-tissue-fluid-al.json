@@ -1,0 +1,30 @@
+{
+ "id": "bio-tissue-fluid-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Blood vessels and tissue fluid",
+ "title": "Forming tissue fluid and returning it",
+ "caption": "At the arteriole end of a capillary, hydrostatic pressure forces fluid out into the spaces between the cells: tissue fluid. Plasma proteins stay in the blood, so its water potential is lower than the tissue fluid's. At the venule end, hydrostatic pressure has fallen, and water returns by osmosis. The excess drains into lymph vessels and back to the blood.",
+ "alt": "Four numbered panels: a capillary with arrows pointing out; cells surrounded by fluid; a capillary with arrows pointing in and protein dots inside; a green lymph vessel collecting fluid.",
+ "description": [
+  "Arteriole end: high hydrostatic pressure forces fluid out.",
+  "Tissue fluid bathes the cells.",
+  "Venule end: water returns by osmosis.",
+  "Lymph vessels return the excess to the blood."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_tissueFluidAL",
+ "labels": [
+  "arteriole end",
+  "tissue fluid",
+  "venule end",
+  "lymph vessels"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

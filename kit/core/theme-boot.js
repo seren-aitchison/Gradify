@@ -45,6 +45,24 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount); else mount();
 })();
 
+// The Studio's palette (kit/studio/: a theme, or a palette made from one colour). Saved on this device as ready-made CSS
+// variables for light and dark, each already checked for contrast, and set on <html> before first paint. Nothing saved means
+// nothing set: Gradify looks as it always did. Re-applied whenever the theme changes.
+(function () {
+  var KEY = "gradify.studio", root = document.documentElement, set = [];
+  function apply() {
+    var i; for (i = 0; i < set.length; i++) root.style.removeProperty(set[i]);
+    set = [];
+    var s; try { s = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) { s = null; }
+    var v = s && s.vars && s.vars[root.dataset.theme === "dark" ? "dark" : "light"]; if (!v) return;
+    for (var k in v) if (/^--[a-z0-9-]+$/.test(k) && /^[#0-9a-z, .()%-]+$/i.test(String(v[k]))) { root.style.setProperty(k, String(v[k])); set.push(k); }
+  }
+  apply();
+  document.addEventListener("gradify:theme", apply);
+  window.addEventListener("storage", function (e) { if (e.key === KEY) apply(); });
+  window.gradifyStudioApply = apply;
+})();
+
 // Reading and accessibility settings (kit/core/access-panel.js has the panel and the details). Each setting is chosen
 // on its own, never bundled by diagnosis, and applied here before the first paint as attributes on <html>, which
 // kit/styles/base.css styles: data-a-size, data-a-font, data-a-spacing, data-a-lines, data-a-measure, data-a-tint,
@@ -55,7 +73,7 @@
   var FONTS = { hyperlegible: "Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400", lexend: "Lexend:wght@400;500;700" };
   function prefs() { try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { return {}; } }
   function apply() {
-    var p = prefs(), names = ["size", "font", "spacing", "lines", "measure", "tint", "contrast", "motion", "links", "focus", "readaloud", "density", "game", "social", "tips", "sound"];
+    var p = prefs(), names = ["size", "font", "spacing", "lines", "measure", "tint", "contrast", "motion", "links", "focus", "readaloud", "density", "game", "social", "tips", "sound", "soft"];
     for (var i = 0; i < names.length; i++) { var v = p[names[i]]; if (v && v !== "default") root.setAttribute("data-a-" + names[i], v); else root.removeAttribute("data-a-" + names[i]); }
     if (p.font && FONTS[p.font] && !document.getElementById("a-font-" + p.font)) {
       var l = document.createElement("link"); l.rel = "stylesheet"; l.id = "a-font-" + p.font;
@@ -147,6 +165,18 @@ document.addEventListener("click", function (e) {
   window.gradifyConsent = { stub: true, q: q, event: function (n, p) { if (q.length < 50) q.push([n, p]); } };
   var s = document.createElement("script"); s.src = src.replace(/theme-boot\.js(\?.*)?$/, "consent.js"); s.async = true;
   document.head.appendChild(s);
+})();
+
+// The Studio's colour (kit/game/studio.js paletteFrom, kit/app/studio-views.js applyLook): localStorage "gradify.studio"
+// holds the solids for light and dark pages, already checked for contrast. Set before the first paint; no choice, no change.
+(function () {
+  var v = null; try { v = JSON.parse(localStorage.getItem("gradify.studio") || "null"); } catch (e) { /* storage blocked */ }
+  if (!v || !v.pal || !v.pal.l || !v.pal.d) return;
+  var ok = /^#[0-9a-f]{6}$/i, r = document.documentElement, p = v.pal;
+  if (![p.l[0], p.l[1], p.d[0], p.d[1]].every(function (c) { return ok.test(c || ""); })) return;
+  r.setAttribute("data-studio", "on");
+  r.style.setProperty("--studio-l", p.l[0]); r.style.setProperty("--studio-l-on", p.l[1]);
+  r.style.setProperty("--studio-d", p.d[0]); r.style.setProperty("--studio-d-on", p.d[1]);
 })();
 
 // The app icon a learner picked on the dots board (kit/game/app-icons.js, localStorage "gradify.appicon"): the tab icon

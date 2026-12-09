@@ -11,6 +11,8 @@ import { faq, esc, ORG, flashcardQuiz } from "./shell.mjs";
 
 const U = "2026-12-07";
 const DFE_SINGLE = ["https://www.gov.uk/government/publications/gcse-single-science", "DfE: GCSE single science subject content (updated May 2019), Appendix 1"];
+const OFQUAL_SHEETS = ["https://www.gov.uk/government/consultations/proposed-changes-to-the-assessment-of-mathematics-physics-and-combined-science-gcses-in-2025-2026-and-2027", "Ofqual: formulae and equation sheets for GCSE maths, physics and combined science in 2025, 2026 and 2027 (decision, November 2024)"];
+const OFQUAL_SHEETS_LATER = ["https://www.gov.uk/government/consultations/proposed-changes-to-the-assessment-of-mathematics-physics-and-combined-science-gcses", "Ofqual: the sheets continue for the lifetime of the current GCSE specifications (decision, May 2026)"];
 const DFE_COMBINED = ["https://www.gov.uk/government/publications/gcse-combined-science", "DfE: GCSE combined science subject content (updated May 2019), Appendix 1"];
 const DFE_MATHS = ["https://www.gov.uk/government/publications/gce-as-and-a-level-mathematics", "DfE: GCE AS and A level subject content for mathematics, Appendix B (Open Government Licence v3.0)"];
 const NIST = ["https://physics.nist.gov/cuu/Constants/", "NIST: CODATA recommended values of the fundamental physical constants"];
@@ -57,8 +59,8 @@ function gcsePhysics() {
   const table = (rows) => `<ol class="eq-list">${rows.map(card).join("")}</ol>`;
   const recall = PHY.filter((e) => e[6]), select = PHY.filter((e) => !e[6]);
   const qs = [
-    ["Which GCSE physics equations do I need to learn?", `The ${recall.length} in the first table: the DfE requires students to recall them, so they aren't given in the exam. The other ${select.length} are given on an equation sheet, and you choose the right one. Higher tier students need the ones marked Higher only too.`],
-    ["Is there an equation sheet in the GCSE physics exam?", "Yes, for the equations in the second table: you're given them and must pick the right one. The first table's equations are not given, whatever your board."],
+    ["Which GCSE physics equations do I need to learn for 2027?", `In a normal year, the ${recall.length} in the first table, which the DfE expects you to recall. But for exams in 2025, 2026 and 2027, Ofqual requires exam boards to give you a revised equation sheet that sets out the equations you'd normally have to memorise as well, and in May 2026 it decided the sheets continue for the rest of the current specifications. So in 2027 the skill is choosing the right equation and using it quickly. Knowing them well still saves time.`],
+    ["Is there an equation sheet in the GCSE physics exam?", "Yes. In 2027 you're given a revised equation sheet with your exam paper, listing the equations you'd normally have to memorise as well as the usual ones. Your board publishes it in advance so you can practise with it: use your own board's sheet when you do past papers."],
     ["Are the equations the same for AQA, Edexcel and OCR?", "These are the Department for Education's equations, which every board in England must include. Boards can add more, so check your own specification's list too."],
     ["What's different for combined science?", "Combined science leaves out five: moment of a force, pressure, gas pressure × volume, the transformer turns equation, and pressure in a liquid column. Everything else is the same."],
     ["How do I learn the physics equations quickly?", `Learn them as words and as symbols, then test yourself from both directions: say the equation from its name, and name what each letter means with its unit. Five a day with <a href="/how-to-take-notes/">active recall</a> covers the list in under a week. <a href="/pdf-to-flashcards/">Turn this page into flashcards</a>.`],
@@ -67,20 +69,21 @@ function gcsePhysics() {
   const cards = PHY.map(([w, sym]) => [`GCSE physics equation: ${w.split(" = ")[0]}`, strip(sym)]);
   return {
     path: "gcse/physics/equations/index.html", title: "GCSE Physics Equations: Full List With Examples", updated: U,
-    description: "Every GCSE physics equation from the official DfE list: the 19 to learn and the 9 on the equation sheet, with units, worked examples and tiers.",
+    description: "Every GCSE physics equation from the DfE list with units, worked examples and tiers, and what the 2027 equation sheet gives you.",
     crumbs: [["GCSE", "gcse/"], ["Physics", "gcse/physics/"], ["Equations", "gcse/physics/equations/"]],
     body: `<h1>GCSE physics equations</h1>
-    <p class="answer">GCSE physics has ${PHY.length} equations, set by the Department for Education for every exam board in England. You must <b>learn ${recall.length}</b> of them; the other <b>${select.length}</b> are given on an equation sheet. ${PHY.filter((e) => e[4]).length} are higher tier only, and combined science leaves out ${PHY.filter((e) => !e[5]).length}. Each one below has its symbols, units and a worked example.</p>
-    <h2 id="learn">The ${recall.length} equations to learn</h2>
+    <p class="answer">GCSE physics has ${PHY.length} equations, set by the Department for Education for every exam board in England. In a normal year you'd <b>learn ${recall.length}</b> of them and be given the other <b>${select.length}</b>. <b>For 2027 exams you're given a revised equation sheet that includes the ones you'd normally learn</b> (an Ofqual decision that runs for the rest of the current specifications), so practise picking the right one and using it. ${PHY.filter((e) => e[4]).length} are higher tier only, and combined science leaves out ${PHY.filter((e) => !e[5]).length}. Each one below has its symbols, units and a worked example.</p>
+    <h2 id="learn">The ${recall.length} equations you'd normally learn</h2>
+    <p>For 2027 exams these are on the revised equation sheet too. Knowing them still saves time in the exam.</p>
     ${table(recall)}
-    <h2 id="sheet">The ${select.length} equations on the equation sheet</h2>
-    <p>You're given these in the exam, but you have to pick the right one and use it.</p>
+    <h2 id="sheet">The ${select.length} equations always on the equation sheet</h2>
+    <p>These are always given in the exam, but you have to pick the right one and use it.</p>
     ${table(select)}
     <h2 id="tips">Getting the marks</h2>
     <ul><li><b>Convert units first.</b> Grams to kilograms, centimetres to metres, kilojoules to joules, minutes to seconds.</li><li><b>Write the equation, substitute, then calculate.</b> Each step can earn a mark even if the final answer is wrong.</li><li><b>Give the unit</b> with your answer, and round to the significant figures the question uses. <a href="/tools/significant-figures-calculator/">Significant figures calculator</a>.</li><li><b>Rearranging:</b> for x = y × z, y = x ÷ z and z = x ÷ y.</li></ul>
     ${f.html}
     <p>Also: <a href="/gcse/physics/">GCSE Physics: specifications, past papers and 2027 exam dates</a> · <a href="/gcse/chemistry/equations/">GCSE chemistry equations</a> · <a href="/a-level/physics/constants-and-equations/">A level physics constants and equations</a></p>
-    ${sources([DFE_SINGLE, DFE_COMBINED])}`,
+    ${sources([DFE_SINGLE, DFE_COMBINED, OFQUAL_SHEETS, OFQUAL_SHEETS_LATER])}`,
     schema: [article("GCSE physics equations", "Every GCSE physics equation with units and worked examples."), f.schema, flashcardQuiz("GCSE physics equations", "GCSE physics", cards, "GCSE")],
   };
 }
@@ -227,5 +230,9 @@ export const SHEETS = {
   "a-level/maths": [["/a-level/maths/formulae/", "A level maths formulae you must learn"]],
   "a-level/physics": [["/a-level/physics/constants-and-equations/", "A level physics constants and equations"]],
 };
-export const ws6Pages = () => [gcsePhysics(), gcseChemistry(), alevelMaths(), alevelPhysics()];
+/** the next step on every formula sheet: learn the list with flashcards (pdf-to-flashcards takes pasted text) */
+export const learnCta = (what, practise = "practise") => ({ title: `Learn these ${what} with flashcards`, why: `Paste the ${what} you need to learn, or your own notes, and get flashcards checked against what you pasted, then ${practise} them a little every day. Free, and no account needed to try it.`,
+  actions: [{ label: "Make flashcards", icon: "upload", href: "/pdf-to-flashcards/" }, { label: "Plan your revision", icon: "calendar", href: "/tools/revision-timetable-generator/", soft: true }] });
+const WHAT = { "gcse/physics/equations/index.html": "equations", "gcse/chemistry/equations/index.html": "equations", "a-level/maths/formulae/index.html": "formulae", "a-level/physics/constants-and-equations/index.html": "equations" };
+export const ws6Pages = () => [gcsePhysics(), gcseChemistry(), alevelMaths(), alevelPhysics()].map((p) => ({ ...p, cta: learnCta(WHAT[p.path]) }));
 export const WS6 = { PHY, CHEM, MATHS, CONST };

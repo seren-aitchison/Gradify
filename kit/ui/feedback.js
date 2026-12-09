@@ -47,6 +47,9 @@ export function evictFrom(kids, added) {
   return kids.length > 5 ? kids.find((x) => !x._sticky && x !== added) || kids[0] : null;
 }
 
+/** a stand-in for a screen's own status line (convention 346: one toast). Whatever is written to its textContent
+ *  shows in the one toast instead, as plain text; writing "" (clearing it) shows nothing. */
+export const toastLine = () => ({ set textContent(v) { if (v) toast(String(v)); }, get textContent() { return ""; } });
 export function toast(message, opts = {}) {
   if (typeof document === "undefined") return { close() {} };
   const box = regionEl();

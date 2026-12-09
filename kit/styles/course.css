@@ -57,7 +57,7 @@
 .co-goal > div { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
 .co-goal b { font-size: 18px; }
 .co-goal select { margin-top: 4px; padding: 4px 8px; border-radius: 12px; background: rgba(var(--ink-rgb), .06); color: var(--fg); border: 1px solid var(--line); font: 12.5px var(--sans); }
-.co-streak { display: inline-flex; align-items: center; gap: 4px; } .co-streak .co-ic { width: 14px; height: 14px; color: #ff7a2f; }
+.co-streak { display: inline-flex; align-items: center; gap: 4px; } .co-streak .co-ic { width: 14px; height: 14px; }
 .co-ring { width: 76px; height: 76px; flex: none; transform: rotate(-90deg); }
 .co-ring circle { fill: none; stroke-width: 8; stroke-linecap: round; }
 .co-ring .bg { stroke: rgba(var(--ink-rgb), .08); } .co-ring .fg { stroke: #40d4b1; transition: stroke-dashoffset .6s; filter: drop-shadow(0 0 6px rgba(64, 212, 177, .6)); }
@@ -245,14 +245,11 @@
 .co-pmeta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 8px 4px; font-size: 12.5px; color: var(--mute); }
 .co-pmeta a { color: var(--mute); } .co-pmeta .d1 { color: #40d4b1; } .co-pmeta .d2 { color: #ffb35c; color: light-dark(#b86200, #ffb35c); } .co-pmeta .d3 { color: #ff3d6e; color: light-dark(#b8002e, #ff3d6e); }
 .co-pmeta .ok { display: inline-flex; align-items: center; gap: 4px; color: #40d4b1; } .co-pmeta .ok .co-ic { width: 14px; height: 14px; }
-.co-league { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; max-width: 640px; }
-.co-league li { display: flex; align-items: center; gap: 14px; padding: 12px 16px; border-radius: 12px; background: rgba(var(--ink-rgb), .03); border: 1px solid var(--line); }
-.co-league li > b { width: 22px; color: var(--mute); }
-.co-league .av { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; font-weight: 700; background: hsl(var(--h) 60% 40%); }
-.co-league li > span:nth-child(3) { flex: 1; }
-.co-league .xp { margin-left: auto; font-weight: 600; }
-.co-league li.up > b { color: #40d4b1; } .co-league li.down > b { color: #ff3d6e; color: light-dark(#b8002e, #ff3d6e); }
-.co-league li.me { background: linear-gradient(90deg, rgba(240, 85, 221, .18), rgba(255, 86, 0, .1)); border-color: rgba(240, 85, 221, .5); }
+.co-mo { display: inline-flex; gap: 2px; align-items: flex-end; height: 14px; } .co-mo i { width: 3px; height: 6px; border-radius: 2px; background: rgba(var(--ink-rgb), .18); } .co-mo i.on { height: 12px; background: #40d4b1; }
+.co-bests { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; max-width: 880px; }
+.co-bests li { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 12px; background: rgba(var(--ink-rgb), .03); border: 1px solid var(--line); }
+.co-bests li b { font-size: 1.5rem; } .co-bests li small { color: var(--mute); }
+.cx-pastself { max-width: 880px; margin-bottom: 12px; } .cx-psline { font-size: 1.15rem; margin: 4px 0 0; }
 .co-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-bottom: 16px; }
 .co-tiles div { padding: 14px 16px; border-radius: 12px; background: rgba(var(--ink-rgb), .04); border: 1px solid var(--line); }
 .co-tiles small { display: block; font-size: 12px; color: var(--mute); } .co-tiles b { font-size: 26px; letter-spacing: -.02em; }
@@ -3844,3 +3841,53 @@ body:has(.co.co-reading) :is(.g-motifs, .aurora) { display: none !important; }
   .qx-topic summary { grid-template-columns: 34px minmax(0, 1fr); } .qx-n { width: 34px; height: 34px; }
   .qx-meta { grid-column: 2; white-space: normal; } .qx-lessons { padding-left: 12px; } .qx-topic .co-empty { padding-left: 16px; }
 }
+
+/* ---------- blind spots (kit/learning/blindspots.js): what tricked you, and where it sits in the mind maps ---------- */
+.cx-miss { --blind: #f5b14c; --blind: light-dark(#a1560a, #f5b14c); }
+.cx-miss h3 { margin: 0 0 4px; }
+.cx-misssub { margin: 0 0 12px; color: var(--mute); font-size: 14px; }
+.cx-misspat { margin: 0 0 12px; padding: 10px 14px; border-radius: 12px; font-size: 14px; color: var(--fg); background: color-mix(in srgb, var(--blind) 12%, transparent); border: 1px solid color-mix(in srgb, var(--blind) 30%, transparent); }
+.cx-misslist { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.cx-misslist > li { display: grid; gap: 8px; padding: 14px; border-radius: 12px; border: 1px solid var(--line); background: rgba(var(--ink-rgb), .02); }
+.cx-misslist p { margin: 0; line-height: 1.45; }
+.cx-mq { font-weight: 600; }
+.cx-ma, .cx-mtrap { font-size: 14px; color: var(--mute); }
+.cx-mtrap b { color: var(--blind); }
+.cx-mact { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.cx-mcard { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 12px; font: 600 13.5px var(--sans); color: var(--fg); cursor: pointer; background: var(--panel, transparent); border: 1px solid var(--line-strong); }
+.cx-mcard svg { width: 16px; height: 16px; }
+.cx-mcard[aria-pressed="true"] { color: #13a37a; color: light-dark(#0b7a5a, #3ed3a3); border-color: color-mix(in srgb, currentColor 40%, transparent); background: color-mix(in srgb, currentColor 10%, transparent); }
+.cx-msrc { font-size: 13px; color: var(--mute); }
+.cx-why { display: flex; flex-wrap: wrap; gap: 8px; }
+.cx-chip { min-height: 32px; padding: 0 12px; border-radius: 999px; font: 500 12.5px var(--sans); color: var(--mute); cursor: pointer; background: none; border: 1px solid var(--line-strong); }
+.cx-chip[aria-pressed="true"] { color: var(--fg); border-color: color-mix(in srgb, var(--blind) 55%, transparent); background: color-mix(in srgb, var(--blind) 16%, transparent); }
+.mm-section { --blind: #f5b14c; --blind: light-dark(#a1560a, #f5b14c); }
+.mm-blind { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: -4px 0 14px; }
+.mm-bpill, .mm-bdot { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; font: 600 12px var(--sans); color: var(--blind); background: color-mix(in srgb, var(--blind) 14%, transparent); }
+.mm-bdot { justify-self: start; margin-top: 4px; }
+.mm-bsub { font-size: 13px; color: var(--mute); }
+.mm-drill { min-height: 40px; padding: 0 14px; border-radius: 12px; font: 600 13.5px var(--sans); color: var(--fg); cursor: pointer; background: none; border: 1px solid var(--line-strong); margin-left: auto; }
+.mm-drill:hover { border-color: var(--blind); }
+.mm-card.has-blind { border-color: color-mix(in srgb, var(--blind) 40%, var(--line)); }
+@media (pointer: coarse) {
+  .cx-chip { min-height: 40px; }
+  .mm-drill { margin-left: 0; }
+}
+/* Drill this mistake: from the repeating tag, and the drill itself */
+.cx-misspat p { margin: 0; }
+.cx-mdrill { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; margin-top: 8px; padding: 0 14px; border-radius: 12px; font: 600 13.5px var(--sans); color: var(--fg); text-decoration: none; background: var(--panel, transparent); border: 1px solid color-mix(in srgb, var(--blind) 50%, var(--line-strong)); }
+.cx-mdrill svg { width: 16px; height: 16px; color: var(--blind); }
+.cx-drill .cx-tag { padding: 2px 10px; border-radius: 999px; font: 600 12px var(--sans); color: #f5b14c; color: light-dark(#a1560a, #f5b14c); background: color-mix(in srgb, currentColor 14%, transparent); }
+.cx-drilldone { margin-top: 16px; }
+
+/* Today's 10-second win (viewHome winHtml): one calm starter above everything else on Home */
+.cx-win { display: flex; align-items: center; gap: 8px 12px; flex-wrap: wrap; margin: 0 0 16px; padding: 10px 10px 10px 14px; border-radius: 12px; color: var(--fg); text-decoration: none; background: rgba(var(--ink-rgb), .035); border: 1px solid var(--line); }
+.cx-win:hover { border-color: var(--line-strong); }
+.cx-win:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.cx-wink { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; font: 600 12px var(--sans); color: var(--mute); background: rgba(var(--ink-rgb), .05); }
+.cx-wink svg { width: 14px; height: 14px; }
+.cx-wint { display: flex; flex-direction: column; min-width: 0; flex: 1 1 200px; }
+.cx-wint small { font-size: 12px; color: var(--mute); }
+.cx-wint b { font-weight: 600; font-size: 14.5px; overflow-wrap: anywhere; }
+.cx-wingo { display: inline-flex; align-items: center; gap: 4px; min-height: 40px; padding: 0 14px; border-radius: 12px; font: 600 13.5px var(--sans); color: var(--bg); background: var(--fg); }
+.cx-wingo svg { width: 16px; height: 16px; }

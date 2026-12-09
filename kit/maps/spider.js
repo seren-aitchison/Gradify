@@ -5,6 +5,7 @@
 // switcher, deep links (#/lesson/<id>/map/3), the 4K PNG, SVG, Markdown and OPML exports, an outline view and full screen.
 import { esc } from "../core/text.js";
 import { mapsFor, plain } from "./build.js";
+import { blindSpots } from "../learning/blindspots.js";
 import { gate } from "../data/limits.js";
 const slug = (x) => String(x).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 let open = null;   // { overlay, host, view, L, o, r, i, prevHash, onKey }
@@ -60,6 +61,7 @@ function show(i, { sp, mv }) {
   const exportName = (ext) => `${slug(plain(L.title))}-map-${m.n}-${slug(m.title)}${ext === "png" ? "-4k" : ""}.${ext}`;
   const lessonTitle = plain(L.title);
   open.view = sp.mountMindMap(open.host, {
+    weak: new Set(blindSpots(m, o.blind)), drill: !!o.drill,
     tree: m, esc, storeKey: `lesson:${o.id || slug(lessonTitle)}:${m.key}`,
     title: lessonTitle, kicker: `${o.kicker || "Mind maps"} · Map ${m.n}`,
     barExtra: `<div class="smap-seg smap-maps" role="radiogroup" aria-label="Choose a map">${r.maps.map((x, k) => `<button type="button" role="radio" aria-checked="${k === i}" data-lesson-map="${k}" title="${esc(x.title)}"><b>${x.n}</b><span>${esc(x.title)}</span></button>`).join("")}</div>`,
@@ -74,6 +76,7 @@ function show(i, { sp, mv }) {
     ],
     onClose: close,
   });
+  open.o = { ...o, drill: false };
   open.overlay.dataset.links = String(m.links.length);   // for scripts/check-mindmaps.cjs
   open.overlay.querySelector(`[data-lesson-map="${i}"]`)?.focus({ preventScroll: true });
 }

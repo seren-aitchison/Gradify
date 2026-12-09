@@ -17,7 +17,8 @@ function* files(dir, ext = ".js") {
   }
 }
 // code without its comments, so a rule may be described in prose
-const code = (src) => src.replace(/\/\*[\s\S]*?\*\//g, "").split("\n").map((l) => l.replace(/(^|[^:"'`\\])\/\/.*$/, "$1")).join("\n");
+const code = (src) => src.replace(/(^|[\s;{}(),])\/\*[\s\S]*?\*\//g, "$1")   // a block comment, not "image/*" in a string
+  .split("\n").map((l) => l.replace(/(^|[^:"'`\\])\/\/.*$/, "$1")).join("\n");
 
 test("one way to ask (331, 334, 338): no confirm(), prompt() or alert(), anywhere", () => {
   const bad = [];
@@ -41,13 +42,15 @@ test("one toast (331, 346): no tool keeps its own toast region", () => {
 test("one way to draw a screen (336, 341): every app screen draws through its route's own view", () => {
   const src = readFileSync("kit/app/main.js", "utf8");
   // the screens named in the route table, and the ones added to it later
-  const table = src.match(/^const routes = \{(.*)\};$/m)[1];
+  const table = src.match(/^const routes = \{([\s\S]*?)\};$/m)[1];   // the whole table, over as many lines as it takes
   const named = [...table.matchAll(/:\s*(render\w+)/g), ...src.matchAll(/^routes\.\w+ = (render\w+);/gm)].map((m) => m[1]);
   assert.ok(named.length > 15, "found the app's screens");
   for (const n of new Set(named)) {
     const at = src.search(new RegExp(`^(async )?function ${n}\\(`, "m"));
     assert.ok(at >= 0, `${n} is defined`);
     const head = src.slice(at, src.indexOf("\n", at)), firstLine = src.slice(src.indexOf("\n", at) + 1).split("\n")[0];
+    // a one-line screen that never touches the page (a redirect, say) has nothing to draw
+    if (/\}\s*$/.test(head) && !/\bview\b|[^.\w$]\$\(/.test(head)) continue;
     // its route's own view: taken as its first line, or as a parameter defaulting to it (for a screen another hands on to)
     assert.ok(/const view = routeStage;/.test(firstLine) || /\bview = routeStage\b/.test(head), `${n} starts by taking its route's own view (a slow screen then can't draw over a later one)`);
     // and looks things up only in that view, so an opening a newer one replaced never wires the newer one's controls
@@ -58,7 +61,9 @@ test("one way to draw a screen (336, 341): every app screen draws through its ro
   }
   // the routes written in place, in the table or added to it, take it as their third argument
   for (const m of src.matchAll(/^routes\.(\w+) = (async )?\(([^)]*)\) =>/gm)) assert.match(m[3], /\bview\b/, `routes.${m[1]} takes its route's view`);
-  for (const m of table.matchAll(/(\w+):\s*(async )?\(([^)]*)\) =>/g)) assert.match(m[3], /\bview\b/, `routes.${m[1]} takes its route's view and passes it on`);
+  // (or hand over to renderSupport, which takes the route's own view itself, before it loads anything)
+  for (const m of table.matchAll(/([\w-]+"?):\s*(async )?\(([^)]*)\) =>\s*(\w+)/g)) if (m[4] !== "renderSupport") assert.match(m[3], /\bview\b/, `routes.${m[1]} takes its route's view and passes it on`);
+  if (/=>\s*renderSupport\(/.test(table)) assert.match(src, /async function renderSupport\(draw\) \{\n\s+const view = routeStage;/, "renderSupport takes its route's own view");
 });
 
 test("errors (343): what went wrong, why, and always a way on", () => {

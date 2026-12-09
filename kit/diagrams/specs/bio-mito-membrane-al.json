@@ -1,0 +1,43 @@
+{
+ "id": "bio-mito-membrane-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Oxidative phosphorylation",
+ "title": "Oxidative phosphorylation on the inner mitochondrial membrane",
+ "caption": "Reduced NAD and reduced FAD give up electrons to the electron transfer chain in the inner mitochondrial membrane. As electrons pass along the carriers, the energy released moves protons from the matrix into the intermembrane space. Protons diffuse back into the matrix through ATP synthase, which makes ATP from ADP and Pi: chemiosmosis. At the end of the chain, oxygen accepts the electrons and combines with protons to form water.",
+ "alt": "A horizontal membrane between the matrix above and the intermembrane space below. From left: reduced NAD giving electrons to purple carriers; red arrows carrying H⁺ down across the membrane; oxygen joining electrons and H⁺ to form water; an orange ATP synthase with a red arrow carrying H⁺ up and ADP + Pi becoming ATP. Red dots of H⁺ crowd the intermembrane space.",
+ "description": [
+  "Reduced NAD and reduced FAD give electrons to the chain.",
+  "Energy from the electrons moves protons into the intermembrane space.",
+  "Oxygen is the final electron acceptor, forming water.",
+  "Protons diffuse back through ATP synthase, which makes ATP."
+ ],
+ "renderer": "anatomy",
+ "template": "mitoMembraneAL",
+ "labels": [
+  "reduced NAD",
+  "electron transfer chain",
+  "oxygen",
+  "ATP synthase",
+  "inner mitochondrial membrane"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "protonsPumpedOut",
+   "text": "the electron transfer chain moves protons into the intermembrane space"
+  },
+  {
+   "type": "fact",
+   "id": "protonsReturnThroughSynthase",
+   "text": "protons return through ATP synthase"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Required practical 9: the rate of respiration in yeast"
+  }
+ ]
+}

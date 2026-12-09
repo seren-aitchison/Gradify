@@ -84,7 +84,7 @@ test("the matcher finds the right Biology lessons for test statements, and propo
     { ref: "T3", title: "Osmosis", text: "Movement of water across a partially permeable membrane down a water potential gradient." },
   ];
   const p = propose(st, lessons);
-  assert.deepEqual(p.map((x) => x.candidates[0].id), ["u04-03", "u05-03", "u02-21"]);
+  assert.deepEqual(p.map((x) => x.candidates[0].id), ["u15-168", "u05-03", "u02-21"]);
   const m = mergeProposals({ spec: "test-spec", specVersion: "1.0", links: { T3: { status: "verified", reviewer: "r", reviewedOn: "2026-12-01", lessons: [{ id: "u02-21", coverage: "full" }] } } }, p);
   assert.equal(m.links.T1.status, "proposed"); assert.equal(m.links.T3.status, "verified", "verified links are never overwritten");
   assert.equal(coverageReport({ spec: "test-spec", version: "1.0", statements: st }, m).totals.awaiting, 2);

@@ -35,7 +35,7 @@ test("XP is the sum of every course's own log plus paid game rewards, with no se
   assert.equal(eventsOf([a]).every((e) => e.course === "maths"), true);
 });
 
-test("streaks: rest days are earned and cover missed days; a long break ends the streak quietly, the record stays", () => {
+test("the stored run (rest days, breaks, record) still works, and Momentum is what the learner is shown: a trend that a miss only nudges", () => {
   const ev = (days) => days.map((d) => ({ t: at(d), xp: 10, k: "lesson" }));
   // 7 active days earn a rest day, which covers one missed day
   assert.equal(habits(ev([9, 8, 7, 6, 5, 4, 3, 1, 0]), { now: NOW }).streak, 9);
@@ -48,6 +48,12 @@ test("streaks: rest days are earned and cover missed days; a long break ends the
   // an empty today doesn't break yesterday's streak
   assert.equal(habits(ev([2, 1]), { now: NOW }).streak, 2);
   assert.equal(REST_EVERY, 7);
+  // Momentum: days learned in the last 14. A missed day lowers it by one; a long break lowers it, nothing resets it
+  assert.equal(habits(ev([9, 8, 7, 6, 5, 4, 3, 1, 0]), { now: NOW }).momentum.n, 9);
+  assert.equal(habits(ev([9, 8, 7, 6, 5, 4, 3, 1, 0]), { now: NOW }).momentum.line.startsWith("9 of the last 14 days"), true);
+  assert.equal(habits(ev([3, 1, 0]), { now: NOW }).momentum.n, 3, "the missed day costs one, not the lot");
+  assert.equal(h.momentum.n, 0); assert.doesNotMatch(h.momentum.line, /\b0 (of|days)/, "after a long break there is no 0-days message");
+  assert.equal(habits(ev([2, 1]), { now: NOW }).momentum.n, 2, "an empty today changes nothing");
 });
 
 test("daily and weekly goals, the calendar and personal records", () => {

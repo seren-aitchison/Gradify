@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Proof of Progress · Gradify</title>
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="A learner's progress, shared from their Gradify record: only what they chose to show, for as long as they chose.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gradify">
+  <meta property="og:title" content="Proof of Progress on Gradify">
+  <meta property="og:description" content="Progress shared from a Gradify record: only what the learner chose to show.">
+  <meta property="og:image" content="https://getgradify.com/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/icons/favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/kit/styles/base.css">
+  <script src="/kit/core/theme-boot.js"></script>
+  <style>
+    body { background: var(--bg); }
+    .top { max-width: 760px; margin: 0 auto; padding: 18px 16px 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .brand { font-weight: 800; font-size: 19px; color: var(--fg); text-decoration: none; letter-spacing: -.01em; }
+    main { max-width: 760px; margin: 0 auto; padding: 28px 16px 80px; display: grid; gap: 18px; }
+    .kicker { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); margin: 0; }
+    h1 { font-size: clamp(28px, 5vw, 40px); letter-spacing: -.02em; line-height: 1.1; margin: 6px 0; text-wrap: balance; }
+    h2 { font-size: 17px; margin: 0 0 6px; }
+    .sub, .fine { color: var(--mute); margin: 0; }
+    .fine { font-size: 13px; }
+    .box { border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 18px 20px; }
+    .big { font-size: 19px; line-height: 1.45; margin: 0; }
+    .how { display: inline-block; margin-top: 6px; font-size: 13px; color: var(--mute); }
+    ul.packs { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+    ul.packs li { display: flex; justify-content: space-between; gap: 12px; }
+    .ok { color: #15803d; font-weight: 650; }
+    @media (prefers-color-scheme: dark) { .ok { color: #4ade80; } }
+    .spark { width: 100%; height: 48px; color: #22c55e; }
+    .qr { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+    .qr svg { border-radius: 12px; }
+    .empty { text-align: center; padding: 40px 0; }
+  </style>
+
+  <!-- module-preload: written by scripts/preload-modules.mjs; run it after changing imports -->
+  <link rel="modulepreload" href="/gradify.config.js">
+  <link rel="modulepreload" href="/kit/wallet/qr.js">
+  <link rel="modulepreload" href="/kit/wallet/grade.js">
+  <link rel="modulepreload" href="/kit/wallet/verifier.js">
+  <link rel="modulepreload" href="/kit/wallet/vc.js">
+  <!-- /module-preload --></head>
+<body>
+  <header class="top"><a class="brand" href="/">Gradify</a></header>
+  <main id="proof" aria-live="polite"><p class="sub">Opening…</p></main>
+  <script type="module">
+    import { SUPABASE_URL, SUPABASE_ANON_KEY } from "/gradify.config.js";
+    import { qrSvg } from "/kit/wallet/qr.js";
+    import { gradeLabel, GRADES } from "/kit/wallet/grade.js";
+    import { trustLines } from "/kit/wallet/verifier.js";
+    import { ISSUER } from "/kit/wallet/vc.js";
+    const root = document.getElementById("proof");
+    const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const day = (d) => new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+    const ga = (n, p = {}) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
+    const token = new URLSearchParams(location.hash.slice(1)).get("t");
+    const why = { missing: "This link doesn't open a Proof page. It may have been cut short when it was copied.", revoked: "The person who shared this has switched the link off.", expired: "This link has expired. Ask the person who shared it for a new one." };
+    let r = null;
+    if (token && /^[\w-]{8,64}$/.test(token) && SUPABASE_URL) {
+      try {
+        const res = await fetch(`${SUPABASE_URL}/rest/v1/rpc/proof_view`, { method: "POST", headers: { apikey: SUPABASE_ANON_KEY, Authorization: `Bearer ${SUPABASE_ANON_KEY}`, "Content-Type": "application/json" }, body: JSON.stringify({ p_token: token }) });
+        r = res.ok ? await res.json() : null;
+      } catch { r = null; }
+    }
+    if (!r?.ok) {
+      root.innerHTML = `<div class="empty"><h1>Nothing to show here</h1><p class="sub">${esc(why[r?.reason] || why.missing)}</p></div>`;
+    } else {
+      const s = r.snapshot || {}, spark = (vals) => { const pts = (vals || []).map((v, i) => (v == null ? null : [i * (100 / Math.max(1, vals.length - 1)), 44 - v * 0.4])).filter(Boolean); return pts.length > 1 ? `<svg class="spark" viewBox="-2 0 104 48" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts.map((p) => p.join(",")).join(" ")}" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>` : ""; };
+      // the Evidence Grade on every item (kit/wallet/grade.js): how it was proven; self-reported is never shown as verified
+      const graded = (g, extra = "") => `<span class="how">Evidence Grade: <b>${esc(gradeLabel(g))}</b>. ${esc(GRADES[g]?.how || GRADES.self.how)}${extra}</span>`;
+      const assessed = graded("assessment"), made = graded("self", ": the holder made these packs"), rated = graded("self", ": the holder rated their own recall on each flashcard");
+      // the Verifier Trust Signal (P25): who the holder approved to see this, and when. Each verifier's signed request
+      // is checked again here, in this browser, so "verified" never rests on the server's word alone
+      let shared = [];
+      try {
+        const t = await fetch(`${SUPABASE_URL}/rest/v1/rpc/share_trust`, { method: "POST", headers: { apikey: SUPABASE_ANON_KEY, Authorization: `Bearer ${SUPABASE_ANON_KEY}`, "Content-Type": "application/json" }, body: JSON.stringify({ p_kind: "proof", p_ref: token }) });
+        const fetchDid = async (url, did) => { const x = await fetch(did === ISSUER.id ? "/.well-known/did.json" : url); if (!x.ok) throw new Error("no key"); return x.json(); };
+        shared = t.ok ? await trustLines(await t.json(), { fetchDid }) : [];
+      } catch { shared = []; }
+      document.title = `${r.title} · Proof of Progress · Gradify`;
+      ga("proof_page_open", { fields: (r.fields || []).length, shared: shared.length });
+      root.innerHTML = `
+        <div><p class="kicker">Proof of Progress</p><h1>${esc(r.title)}</h1><p class="sub">Shared from a Gradify record on ${day(r.created_at)}. Only what the holder chose to show.</p></div>
+        ${shared.length ? `<section class="box"><h2>Who this is shared with</h2><ul class="packs">${shared.map((x) => `<li>${x.verified ? '<span class="ok">✓</span> ' : ""}${esc(x.line)}</li>`).join("")}</ul><span class="how">"Verified" means the request to see this was signed with a key published on that website, checked in this browser. If you're not one of these, the holder didn't share it with you.</span></section>` : ""}
+        ${s.assessed ? `<section class="box"><h2>Marked course answers</h2><p class="big">${esc(s.assessed.line)}</p>${(s.assessed.subjects || []).length > 1 ? `<ul class="packs">${s.assessed.subjects.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>` : ""}${assessed}</section>` : ""}
+        ${s.profile ? `<section class="box"><h2>What the record shows</h2><p class="big">${esc(s.profile)}</p>${rated}</section>` : ""}
+        ${s.growth || s.spark ? `<section class="box"><h2>Proof of Growth</h2>${s.growth ? `<p class="big">${esc(s.growth)}</p>` : ""}${spark(s.spark)}<span class="how">Weekly flashcard recall over 12 weeks.</span> ${rated}</section>` : ""}
+        ${s.sessions ? `<section class="box"><h2>Flashcard review sessions</h2><p class="big">${s.sessions.n} sessions and ${s.sessions.answers} answers since ${day(s.sessions.since)}.</p>${rated}</section>` : ""}
+        ${s.packs?.length ? `<section class="box"><h2>Study packs</h2><ul class="packs">${s.packs.map((p) => `<li><span>${esc(p.title)}</span><span>${p.items} cards${p.checked ? ` · <span class="ok">checked</span>` : ""}</span></li>`).join("")}</ul>${made} <span class="how">· "checked": most cards were matched to the line of the notes they came from</span></section>` : ""}
+        ${s.career ? `<section class="box"><h2>Shared for ${esc(s.career.role)} at ${esc(s.career.employer)}</h2>${s.career.verified_employer ? `<p class="fine">${esc(s.career.employer)} is a verified employer on Gradify. The holder chose to share this on ${day(r.created_at)}, and only the items below.</p>` : ""}<ul class="packs">${(s.career.items || []).map((i) => `<li><span><b>${esc(i.skill)}</b><br>${esc(i.line)}</span></li><li class="fine">${graded(i.grade === "self" ? "self" : i.grade)}</li>`).join("")}</ul></section>` : ""}
+        ${s.latest ? `<section class="box"><h2>Latest</h2><p class="big">${esc(s.latest.title)}, ${day(s.latest.day)}</p>${graded(s.latest.type === "drill_completed" ? "self" : s.latest.grade || "self")}</section>` : ""}
+        <section class="box qr">${qrSvg(location.href, { label: "QR code for this page", size: 132 })}<p class="fine">Scan to open this page on another device. It's available until ${day(r.expires_at)}, and the holder can switch it off at any time.</p></section>
+        <p class="fine">This page isn't a signed credential: it shows what the holder's Gradify record says, without their name or account details. Signed credentials, which anyone can check, are on <a href="/verify.html">getgradify.com/verify.html</a>.</p>`;
+    }
+  </script>
+</body>
+</html>

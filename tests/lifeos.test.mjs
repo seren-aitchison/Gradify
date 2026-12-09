@@ -263,7 +263,7 @@ test("overview: focus volume, area paths, insight days, the day's pulse", () => 
   const ctx = { [k(3)]: ["poorsleep"], [k(5)]: ["poorsleep"] }, vals = new Map([[k(2), 1]]);
   const d = L.insightDays({ lead: "poorsleep", ctx, values: vals, now }); assert.deepEqual([...d.after].sort(), [k(4), k(2)].sort()); assert.deepEqual([...d.hit], [k(2)]);
   const sl = new Map([[k(1), 8.5], [k(2), 6]]); assert.deepEqual([...L.insightDays({ lead: "sleep8", sleep: sl, values: new Map([[k(1), 1]]), now }).hit], [k(1)]);
-  assert.match(L.dayPulse({ hour: 8, done: 0, total: 3, left: ["Study hours"], streak: 12 }), /keeps your 12-day streak\. Start with study hours/);
+  assert.match(L.dayPulse({ hour: 8, done: 0, total: 3, left: ["Study hours"] }), /3 to go, start with study hours/); assert.doesNotMatch(L.dayPulse({ hour: 20, done: 0, total: 3 }), /streak|keep/);
   assert.match(L.dayPulse({ hour: 20, done: 1, total: 3, todayIn: true }), /2 left/); assert.match(L.dayPulse({ perfect: true, total: 3, done: 3 }), /All 3 in/); assert.equal(L.dayPulse({ total: 0 }), "");
 });
 

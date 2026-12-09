@@ -1,0 +1,36 @@
+// AQA A level Mathematics (7357): the learning track a student enrols in (docs/architecture/QUALIFICATION-TRACKS.md).
+// The topics are the specification's own sections (kit/curriculum/specs/aqa-a-level-maths.json, 3.1–3.21, A to S).
+// Lessons come from kit/courses/maths/reqs.js, never copied into the track.
+export default {
+  id: "aqa-a-level-maths-7357",
+  course: "maths",
+  framework: "aqa-a-level-maths",
+  spec: "aqa-a-level-mathematics-7357",
+  group: "a-level", board: "AQA", code: "7357", level: "A level",
+  title: "AQA A level Mathematics (7357)",
+  short: "AQA A level Maths",
+  sub: "A level Mathematics as AQA examines it: pure, statistics and mechanics.",
+  topics: [
+    { ref: "3.1", title: "Overarching themes" },
+    { ref: "3.2", title: "A: Proof" },
+    { ref: "3.3", title: "B: Algebra and functions" },
+    { ref: "3.4", title: "C: Coordinate geometry in the (x, y) plane" },
+    { ref: "3.5", title: "D: Sequences and series" },
+    { ref: "3.6", title: "E: Trigonometry" },
+    { ref: "3.7", title: "F: Exponentials and logarithms" },
+    { ref: "3.8", title: "G: Differentiation" },
+    { ref: "3.9", title: "H: Integration" },
+    { ref: "3.10", title: "I: Numerical methods" },
+    { ref: "3.11", title: "J: Vectors" },
+    { ref: "3.12", title: "K: Statistical sampling" },
+    { ref: "3.13", title: "L: Data presentation and interpretation" },
+    { ref: "3.14", title: "M: Probability" },
+    { ref: "3.15", title: "N: Statistical distributions" },
+    { ref: "3.16", title: "O: Statistical hypothesis testing" },
+    { ref: "3.17", title: "P: Quantities and units in mechanics" },
+    { ref: "3.18", title: "Q: Kinematics" },
+    { ref: "3.19", title: "R: Forces and Newton’s laws" },
+    { ref: "3.20", title: "S: Moments" },
+    { ref: "3.21", title: "Use of data in statistics" },
+  ],
+};

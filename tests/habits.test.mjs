@@ -19,7 +19,7 @@ test("learning habits fill themselves in from course events; own habits from che
   assert.equal(LEARNING.length, 4);
 });
 
-test("a daily streak counts back from today, or from yesterday while today isn't done", () => {
+test("met14 is a trend; the old daily run is still counted for records, back from today, or from yesterday while today isn't done", () => {
   assert.equal(habitStats(counts([0, 1, 2]), { now: NOW }).streak, 3);
   const s = habitStats(counts([1, 2, 3, 4]), { now: NOW });
   assert.equal(s.streak, 4); assert.equal(s.todayMet, false);
@@ -55,12 +55,18 @@ test("the weekday that keeps slipping is named, with the numbers; not from too l
   assert.deepEqual(weekdayPattern(counts(all), { now: NOW }), { even: true }, "every day done: nothing slips");
 });
 
-test("coaching: a streak ending tonight first, then a slipping weekday", () => {
+test("coaching: never a streak ending tonight; a slipping weekday instead", () => {
   const h = (id, stats, pattern = null) => ({ id, name: id, stats, pattern, need: "one lesson", act: { label: "Do it", href: "#" } });
   const risky = h("learn", { perWeek: 7, todayMet: false, streak: 6, checkins: 20 });
   const pat = h("recall", { perWeek: 7, todayMet: true, streak: 2, checkins: 20 }, { weakest: "Fridays", weakHits: 1, of: 8, strongest: "Mondays", strongHits: 8 });
-  assert.equal(coach([pat, risky], { now: NOW }).kind, "risk");
-  assert.match(coach([pat, risky], { now: NOW }).title, /6-day/);
+  assert.equal(coach([pat, risky], { now: NOW }).kind, "pattern");
+  assert.equal(coach([risky], { now: NOW }), null, "no loss-framed 'ends at midnight' line");
   assert.equal(coach([pat], { now: NOW }).kind, "pattern");
   assert.equal(coach([h("x", { perWeek: 7, todayMet: true, streak: 9, checkins: 9 })], { now: NOW }), null);
+});
+
+test("met14: days done in the last fortnight, today counted only once it's done", () => {
+  assert.equal(habitStats(counts([0, 1, 2]), { now: NOW }).met14, 3);
+  assert.equal(habitStats(counts([1, 2, 5]), { now: NOW }).met14, 3, "an empty today isn't a miss");
+  assert.equal(habitStats(counts([1, 3, 20]), { now: NOW }).met14, 2);
 });

@@ -10,6 +10,7 @@
   <url><loc>https://getgradify.com/terms/accommodation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/accountability/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/acoustic-impedance/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/acrosome/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/activation-energy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/active-listening/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/active-site/</loc><lastmod>2026-11-23</lastmod></url>
@@ -27,8 +28,14 @@
   <url><loc>https://getgradify.com/terms/agent/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/agonist/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/aliasing/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/alloy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/alt-text/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/alveoli/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/amino-acid/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/ammonification/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/amniocentesis/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/amphoteric/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/amplitude/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/anachronism/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/anaemia/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/analogy/</loc><lastmod>2026-11-23</lastmod></url>
@@ -43,6 +50,7 @@
   <url><loc>https://getgradify.com/terms/anonymity/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/anorexia-nervosa/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/antagonist/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/antibiotic/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/antibody/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/anticholinergic-burden/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/anticipatory-medicines/</loc><lastmod>2026-11-23</lastmod></url>
@@ -50,39 +58,54 @@
   <url><loc>https://getgradify.com/terms/antigen/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/antimicrobial-resistance/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/antimicrobial-stewardship/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/antiseptic/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/apoptosis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/appraisal/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/argument/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/arrhenius-equation/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/aseptic-technique/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/assent/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/asset-turnover/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/assonance/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/asymptote/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/atherosclerosis/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/atom-economy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/atomic-number/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/atp-synthase/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/atp/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/attrition/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/automaticity/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/autonomic-nervous-system/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/autonomy/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/balanced-diet/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/barrier-to-entry/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/basal-metabolic-rate/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/base/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/baseline/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/battery/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/behavioural-activation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/beneficence/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/best-interests/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/beta/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/bias/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/bibliography/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/binary-fission/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/bioaccumulation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/bioavailability/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/biodiversity/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/biofuel/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/biomagnification/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/biome/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/biopsy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/biopsychosocial-model/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/biosecurity/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/biotic-factor/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/blood-smear/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/body-mass-index/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/bohr-effect/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/boiling-point/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/bolam-test/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/bond-enthalpy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/boolean-operators/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/born-rule/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/boundary-layer/</loc><lastmod>2026-11-23</lastmod></url>
@@ -92,20 +115,26 @@
   <url><loc>https://getgradify.com/terms/buckingham-theorem/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/buffer/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/burnout/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/by-product/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/caldicott-guardian/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/calibration-curve/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/calibration/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/calorimeter/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/canon/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/capacity-factor/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/capacity/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/capillary-refill-time/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/carbon-budget/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/carboxylic-acid/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/cardiac-output/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/carrier/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/carrying-capacity/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/case-study/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/casparian-strip/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/catalyst/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/cell-theory/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/cellulitis/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/cellulose/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/census/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/centile/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/central-limit-theorem/</loc><lastmod>2026-11-23</lastmod></url>
@@ -113,16 +142,26 @@
   <url><loc>https://getgradify.com/terms/centre-of-mass/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/chain-of-infection/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/characteristic-equation/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/checkpoint/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/chemical-potential/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/chemiosmosis/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/chi-squared-test/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/chitin/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/cholera/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/chromatography/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/chronic-kidney-disease/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/cilia/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/circadian-rhythm/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/circular-economy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/cirrhosis/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/citizen-science/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/client-money/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/clinical-audit/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/clinical-governance/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/clone/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/close-reading/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/closed-system/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/co-transport/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/code-of-conduct/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/coefficient-of-determination/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/coefficient-of-restitution/</loc><lastmod>2026-11-23</lastmod></url>
@@ -134,17 +173,25 @@
   <url><loc>https://getgradify.com/terms/cohesion/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/cohort-effect/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/collectivism/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/collision-theory/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/collision/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/collusion/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/colorimeter/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/com-b/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/command-word/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/commensalism/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/community/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/compartment-syndrome/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/compensation/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/competitive-inhibitor/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/complementarity/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/component/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/composite/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/concentration/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/condensation-reaction/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/condition-number/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/conditional-probability/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/conductor/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/confidence-interval/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/confidentiality/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/confirmation-bias/</loc><lastmod>2026-11-23</lastmod></url>
@@ -153,6 +200,7 @@
   <url><loc>https://getgradify.com/terms/confounding-variable/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/confounding/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/conjugate-base/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/conjugation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/conservation-law/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/conservative-force/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/constraint/</loc><lastmod>2026-11-23</lastmod></url>
@@ -161,13 +209,19 @@
   <url><loc>https://getgradify.com/terms/context/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/contingency-table/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/continuity-equation/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/continuous-variation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/contraction/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/control-variable/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/control-volume/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/control/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/convergent-evolution/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/cooperative-binding/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/coordinate-bond/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/coordination-number/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/copd/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/copyright/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/corporate-governance/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/corpus-luteum/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/correlation-coefficient/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/correlation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/cortisol/</loc><lastmod>2026-11-23</lastmod></url>
@@ -177,26 +231,37 @@
   <url><loc>https://getgradify.com/terms/coverage/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/cracking/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/critical-path/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/critical-value/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/crohns-disease/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/cross-product/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/crystalloid/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/cultural-capital/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/culture/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/current-ratio/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/cytology/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/damping-ratio/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/dcpip/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/de-morgans-laws/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/deamination/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/debrief/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/deception/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/decibel/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/decoherence/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/decolonisation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/decomposer/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/deficiency/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/degrees-of-freedom/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/dehydration/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/delegation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/delirium/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/delocalised-electron/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/delocalised-electrons/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/demandcontrol-model/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/dementia/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/denatured/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/denitrification/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/density/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/dependence/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/dependent-variable/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/deprescribing/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/depth/</loc><lastmod>2026-11-23</lastmod></url>
@@ -206,19 +271,24 @@
   <url><loc>https://getgradify.com/terms/desirable-difficulty/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/devolution/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/diabetic-ketoacidosis/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/dialysis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/diaphragm/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/diastolic-pressure/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/differentiation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/diffusion/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/digital-exclusion/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/dilution-series/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/discourse/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/dispersion/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/displacement-current/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/displacement-reaction/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/displacement/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/diversification/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/dna-methylation/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/dna/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/domain/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/double-blind/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/double-helix/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/dramatic-irony/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/drift/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/duty-of-candour/</loc><lastmod>2026-11-23</lastmod></url>
@@ -228,6 +298,8 @@
   <url><loc>https://getgradify.com/terms/eccentricity/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/ecological-validity/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/ecosystem/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/ectoparasite/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/ectopic-pregnancy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/effect-size/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/efficacy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/efficiency/</loc><lastmod>2026-11-23</lastmod></url>
@@ -235,19 +307,26 @@
   <url><loc>https://getgradify.com/terms/ehc-plan/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/electrolysis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/electrolyte/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/electron/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/electronegativity/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/elimination/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/embolus/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/emergence/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/emotion-focused-coping/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/empirical-formula/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/emulsification/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/end-point/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/endothermic/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/english-as-an-additional-language/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/enthalpy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/entropy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/envelope/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/enzyme/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/epidemiology/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/epigenetics/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/equilibrium/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/equity/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/erythropoietin/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/essential-amino-acid/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/estimate/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/ethnocentrism/</loc><lastmod>2026-11-23</lastmod></url>
@@ -260,17 +339,27 @@
   <url><loc>https://getgradify.com/terms/evolution/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/exchange-interaction/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/executor/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/exocytosis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/exothermic/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/expected-value/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/expression/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/extinction/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/extrinsic-motivation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/exudate/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/faecal-oral-route/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/falls-prevention/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/false-positive/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/falsifiable/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/feedback-loop/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/feedback/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/fermentation/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/fertiliser/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/ficks-law/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/field-experiment/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/fight-or-flight/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/financial-accounting/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/fingertip-unit/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/first-ionisation-energy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/first-pass-metabolism/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/fitness-to-practise/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/flourishing/</loc><lastmod>2026-11-23</lastmod></url>
@@ -282,25 +371,33 @@
   <url><loc>https://getgradify.com/terms/forest-plot/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/forgetting-curve/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/formative-assessment/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/formulation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/forward-contract/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/fourier-series/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/fractional-distillation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/fragility-fracture/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/frailty/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/frame-narrative/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/free-body-diagram/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/free-cash-flow/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/frequency/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/full-blood-count/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/function/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/functional-fixedness/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/functional-group/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/functional-unit/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/functionalism/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/gearing/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/gel-electrophoresis/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/gene-expression/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/gene/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/general-adaptation-syndrome/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/generalisability/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/generalised-anxiety-disorder/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/generative-ai/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/genome/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/genus/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/germination/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/giant-covalent-structure/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/gibbs-free-energy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/gillick-competence/</loc><lastmod>2026-11-23</lastmod></url>
@@ -311,6 +408,7 @@
   <url><loc>https://getgradify.com/terms/glomerular-filtration-rate/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/glucagon/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/glycogen/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/glycolysis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/goal-setting-theory/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/golden-ratio/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/goodwill/</loc><lastmod>2026-11-23</lastmod></url>
@@ -318,27 +416,33 @@
   <url><loc>https://getgradify.com/terms/gradient/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/gram-stain/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/gratitude/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/greenhouse-gas/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/greens-function/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/greenwashing/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/grey-literature/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/group-velocity/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/group/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/habit/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/habituation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/habitus/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hadley-cell/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/haemoglobin/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/half-equation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/half-life/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/halide-ion/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hallucination/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hamartia/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/handover/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hawthorne-effect/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hazard/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hba1c/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/hcg/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/health-inequalities/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/health-literacy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/health-promotion/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/healthcare-associated-infection/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/healthy-life-expectancy/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/heart-failure/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hegemony/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hepatic-encephalopathy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/herd-immunity/</loc><lastmod>2026-11-23</lastmod></url>
@@ -346,25 +450,32 @@
   <url><loc>https://getgradify.com/terms/heterogeneity/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/heuristic/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hidden-curriculum/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/histamine/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/histogram/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/home-front/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/homeostasis/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/homologous-series/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/homolytic-fission/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hormone/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hpa-axis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hse-management-standards/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/human-factors/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/hydrocarbon/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hydrogen-bond/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hydrolysis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hyperkalaemia/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hyperosmolar-hyperglycaemic-state/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/hypha/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hypoglycaemia/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hyponatraemia/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/hypothalamus/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hypothermia/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hypothesis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/hysteresis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/ice/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/identity/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/imagery/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/immunotherapy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/impairment/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/impedance/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/implementation-intention/</loc><lastmod>2026-11-23</lastmod></url>
@@ -374,19 +485,24 @@
   <url><loc>https://getgradify.com/terms/impulse/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/in-group/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/incidence/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/incomplete-combustion/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/incorporation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/independent-prescriber/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/independent-variable/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/</loc></url>
   <url><loc>https://getgradify.com/terms/index/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/indicator-species/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/indicator/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/indirect-discrimination/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/individualism/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/induced-pluripotent-stem-cell/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/induction/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/inertia/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/inference/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/inflammation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/inflation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/informed-consent/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/initial-rate/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/inr/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/insight/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/insomnia/</loc><lastmod>2026-11-23</lastmod></url>
@@ -394,6 +510,7 @@
   <url><loc>https://getgradify.com/terms/integrated-care-board/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/integrated-care-system/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/integration/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/intermediate/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/internal-energy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/internal-rate-of-return/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/internal-validity/</loc><lastmod>2026-11-23</lastmod></url>
@@ -407,9 +524,13 @@
   <url><loc>https://getgradify.com/terms/invariant/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/inverse-care-law/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/inversion/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/ion/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/islets-of-langerhans/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/isotope/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/isotopes/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/iteration/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/just-culture/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/karyotype/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/kelvin/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/kernel/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/key/</loc><lastmod>2026-11-23</lastmod></url>
@@ -422,21 +543,31 @@
   <url><loc>https://getgradify.com/terms/lasting-power-of-attorney/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/latency/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/latent-condition/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/le-chateliers-principle/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/leaching/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/leading-question/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/learning-styles/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/lever/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/liberal-feminism/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/life-cycle-assessment/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/ligament/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/ligand/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/lignin/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/likert-scale/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/limewater/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/limit-cycle/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/limited-liability/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/limiting-factor/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/line-spectrum/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/linearisation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/logistic-growth/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/london-forces/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/lone-pair/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/long-lie/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/long-term-memory/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/longitudinal-wave/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/loss-aversion/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/lumen/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/lyapunov-function/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/magnification/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/making-every-contact-count/</loc><lastmod>2026-11-23</lastmod></url>
@@ -448,14 +579,17 @@
   <url><loc>https://getgradify.com/terms/margin-of-error/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/mark-scheme/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/mark-up/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/masking/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/material-deprivation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/material-risk/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/materiality/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/matrix/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/maxwellboltzmann-distribution/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/maxwells-equations/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/mbct/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/mean-free-path/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/mean/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/mechanical-advantage/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/mechanism/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/median/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/medicines-optimisation/</loc><lastmod>2026-11-23</lastmod></url>
@@ -463,6 +597,8 @@
   <url><loc>https://getgradify.com/terms/medium/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/melatonin/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/memory-cell/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/meninges/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/menopause/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/mental-state-examination/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/meristem/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/meritocracy/</loc><lastmod>2026-11-23</lastmod></url>
@@ -470,22 +606,32 @@
   <url><loc>https://getgradify.com/terms/metadata/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/metastasis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/methodology/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/microtubule/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/microvilli/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/mind-map/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/mindfulness/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/mixed-methods/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/mixture/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/mobile-phase/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/mode/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/model/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/modelling/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/modernism/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/modulation/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/mole/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/molecular-ion/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/moment/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/momentum/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/monomer/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/motif/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/multidisciplinary-team/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/multimorbidity/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/multistage-fitness-test/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/mutualism/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/mycelium/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/mycorrhiza/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/myelin-sheath/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/myoglobin/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/nash-equilibrium/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/natural-experiment/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/natural-frequency/</loc><lastmod>2026-11-23</lastmod></url>
@@ -498,18 +644,24 @@
   <url><loc>https://getgradify.com/terms/nephron/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/net-present-value/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/net-zero/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/neural-tube-defect/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/neurotransmitter/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/neutral-axis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/neutral-zone/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/neutralisation/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/neutrophil/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/never-event/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/news2/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/niche/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/nitrification/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/node/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/non-invasive-ventilation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/non-maleficence/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/non-refoulement/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/normal-distribution/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/notifiable-disease/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/nucleophile/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/nucleotide/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/nucleus/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/nudge/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/null-hypothesis/</loc><lastmod>2026-11-23</lastmod></url>
@@ -519,7 +671,11 @@
   <url><loc>https://getgradify.com/terms/odds-ratio/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/oligopoly/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/oncogene/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/oncotic-pressure/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/one-health/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/operationalisation/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/opsonin/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/optimum-temperature/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/order-of-magnitude/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/order/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/ordinal-data/</loc><lastmod>2026-11-23</lastmod></url>
@@ -529,12 +685,17 @@
   <url><loc>https://getgradify.com/terms/osteoblast/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/osteoclast/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/osteoporosis/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/outbreak/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/overdiagnosis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/overfitting/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/overjustification-effect/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/overtrading/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/oxidation-state/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/oxidation/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/oxidative-phosphorylation/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/oxidising-agent/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/oxygen-saturation/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/oxytocin/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/p-hacking/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/p-value/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/pack-year/</loc><lastmod>2026-11-23</lastmod></url>
@@ -554,7 +715,9 @@
   <url><loc>https://getgradify.com/terms/payback-period/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/pe-ratio/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/peer-review/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/peptidoglycan/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/percentage-change/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/percentage-yield/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/period/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/peristalsis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/person-centred-care/</loc><lastmod>2026-11-23</lastmod></url>
@@ -564,10 +727,14 @@
   <url><loc>https://getgradify.com/terms/pharmacokinetics/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/phase/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/phenomenology/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/phloem/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/photoelectric-effect/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/photolysis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/photorespiration/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/photosynthesis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/pico/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/pivot/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/placenta/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/plagiarism/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/planetary-boundaries/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/plaque/</loc><lastmod>2026-11-23</lastmod></url>
@@ -575,10 +742,13 @@
   <url><loc>https://getgradify.com/terms/plasma/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/plasmid/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/pluralistic-ignorance/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/pluripotent/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/polarisation/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/polymer/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/polypharmacy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/population-inversion/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/population/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/position-of-equilibrium/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/positive-feedback/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/positive-psychology/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/positive-reinforcement/</loc><lastmod>2026-11-23</lastmod></url>
@@ -588,6 +758,8 @@
   <url><loc>https://getgradify.com/terms/power-analysis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/power/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/pre-eclampsia/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/precipitate/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/precipitation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/precision/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/predatory-journal/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/prediction/</loc><lastmod>2026-11-23</lastmod></url>
@@ -603,6 +775,7 @@
   <url><loc>https://getgradify.com/terms/prevention-paradox/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/price-elasticity-of-demand/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/primary-source/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/prion/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/probe/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/problem-focused-coping/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/process-capability/</loc><lastmod>2026-11-23</lastmod></url>
@@ -614,6 +787,7 @@
   <url><loc>https://getgradify.com/terms/protective-factor/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/prototype/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/psychological-safety/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/public-health/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/publication-bias/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/pulmonary-rehabilitation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/pupil-premium/</loc><lastmod>2026-11-23</lastmod></url>
@@ -622,13 +796,16 @@
   <url><loc>https://getgradify.com/terms/qualitative-data/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/quantitative-data/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/quantitative-easing/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/racemic-mixture/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/radian/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/radiative-forcing/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/radical-feminism/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/radical/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/random-sampling/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/randomisation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/randomised-controlled-trial/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/range/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/rate-of-reaction/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/ratio/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/reactivity-series/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/reasonable-adjustment/</loc><lastmod>2026-11-23</lastmod></url>
@@ -636,9 +813,13 @@
   <url><loc>https://getgradify.com/terms/recession/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/reciprocal-altruism/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/record/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/recycling/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/red-flag/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/reduced-mass/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/reducing-agent/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/reduction/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/refeeding-syndrome/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/reference-intake/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/reflection-on-action/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/reflective-practice/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/reflex-arc/</loc><lastmod>2026-11-23</lastmod></url>
@@ -646,16 +827,24 @@
   <url><loc>https://getgradify.com/terms/refractory-period/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/register/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/registered-report/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/reinforcement/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/rejection/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/relapse/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/relative-atomic-mass/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/relative-formula-mass/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/relative-risk/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/reliability/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/rem-sleep/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/remission/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/replicability/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/representation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/reproducibility/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/research-ethics-committee/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/research-question/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/reservoir/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/residence-nil-rate-band/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/residual/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/residue/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/resilience/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/resolution/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/resolving-power/</loc><lastmod>2026-11-23</lastmod></url>
@@ -663,8 +852,10 @@
   <url><loc>https://getgradify.com/terms/respect/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/resting-potential/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/resultant-force/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/retention-time/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/retrieval-practice/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/revalidation/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/reversible-reaction/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/reynolds-number/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/rf-value/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/ribosome/</loc><lastmod>2026-11-23</lastmod></url>
@@ -673,10 +864,12 @@
   <url><loc>https://getgradify.com/terms/risk-assessment/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/risk-factor/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/risk-register/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/risk/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/roce/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/rolling-without-slipping/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/romanticism/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/safeguarding/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/salt/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/saltatory-conduction/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/sampling-distribution/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/sarcopenia/</loc><lastmod>2026-11-23</lastmod></url>
@@ -707,8 +900,11 @@
   <url><loc>https://getgradify.com/terms/separation-of-variables/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/sepsis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/septic-shock/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/serial-dilution/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/series/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/serotonin-syndrome/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/shared-decision-making/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/shielding/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/shift-work/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/shock/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/si-units/</loc><lastmod>2026-11-23</lastmod></url>
@@ -739,16 +935,24 @@
   <url><loc>https://getgradify.com/terms/sole-trader/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/soliloquy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/soliton/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/somatic-nervous-system/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/source/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/spaced-practice/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/special-category-data/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/species-richness/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/specific-heat-capacity/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/specificity/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/spectator-ion/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/spectrum/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/spore/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/square-planar/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/stain/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/stakeholder/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/standard-deviation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/standard-error/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/standard-form/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/state-symbol/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/stationary-phase/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/stationary-point/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/statistical-power/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/status-epilepticus/</loc><lastmod>2026-11-23</lastmod></url>
@@ -770,13 +974,16 @@
   <url><loc>https://getgradify.com/terms/subject/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/sublime/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/substitution/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/substrate/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/subtext/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/succession/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/summative-assessment/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/superposition/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/supplementary-prescriber/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/supply-chain/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/surface-area-to-volume-ratio/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/surfactant/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/surveillance/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/sustainable-development/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/swiss-cheese-model/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/sympathetic-nervous-system/</loc><lastmod>2026-11-23</lastmod></url>
@@ -791,20 +998,26 @@
   <url><loc>https://getgradify.com/terms/systolic-pressure/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/tangent/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/teach-back/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/tendon/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/teratogen/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/tessitura/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/test-cross/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/testretest-reliability/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/theory/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/therapeutic-index/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/thesis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/threshold/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/thrombolysis/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/thylakoid/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/timbre/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/time-constant/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/time-value-of-money/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/tissue/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/titration/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/titre/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/token-economy/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/tolerance/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/tollens-reagent/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/tone/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/topic-sentence/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/torque/</loc><lastmod>2026-11-23</lastmod></url>
@@ -817,23 +1030,30 @@
   <url><loc>https://getgradify.com/terms/transition-period/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/transition/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/translation/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/translocation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/transmission-based-precautions/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/transpiration/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/transverse-section/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/treatment-burden/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/triangulation/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/triglyceride/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/triple-bottom-line/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/triplet/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/trophic-level/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/troponin/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/troposphere/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/truncation-error/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/tuberculosis/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/tumour-suppressor-gene/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/turgor-pressure/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/turing-machine/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/turning-point/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/two-factor-theory/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/type-2-diabetes/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/type-2-respiratory-failure/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/type-i-error/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/type-ii-error/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/ukmec/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/ultraviolet-catastrophe/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/unconditional-positive-regard/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/unit-cell/</loc><lastmod>2026-11-23</lastmod></url>
@@ -845,15 +1065,18 @@
   <url><loc>https://getgradify.com/terms/validation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/validity/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/variable/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/variation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/vasoconstriction/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/vasodilation/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/vector/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/velocity/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/verification/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/version-control/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/villi/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/volume-of-distribution/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/wacc/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/waste-hierarchy/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/weak-acid/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/weak-form/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/weathering/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/weight/</loc><lastmod>2026-11-23</lastmod></url>
@@ -865,6 +1088,7 @@
   <url><loc>https://getgradify.com/terms/written-statement-of-particulars/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/wrongful-trading/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/xerophyte/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://getgradify.com/terms/xylem/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/yellow-card-scheme/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/yerkesdodson-law/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://getgradify.com/terms/yield-to-maturity/</loc><lastmod>2026-11-23</lastmod></url>

@@ -1,0 +1,30 @@
+{
+ "id": "bio-yeast-methylene-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 9: the rate of respiration in yeast",
+ "title": "Measuring respiration in yeast with methylene blue",
+ "caption": "AQA's example method: warm tubes of yeast and glucose mixture in a water bath; add methylene blue to one tube, shake it once for 10 seconds, and time how long the blue colour takes to disappear as the methylene blue is reduced; repeat with the other tubes, then at other temperatures.",
+ "alt": "Four numbered panels: four test tubes of pale yellow yeast suspension standing in a blue water bath labelled 35 °C; a blue tube with methylene blue being added and the words shake 10 s; a blue tube with an arrow to a pale yellow tube and the words time it; three coloured beakers labelled 20, 35 and 45 °C.",
+ "description": [
+  "Warm the yeast and glucose mixture in a water bath.",
+  "Add methylene blue and shake once for 10 seconds.",
+  "Time how long the blue takes to disappear.",
+  "Repeat at other temperatures."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_yeastMethyleneAL",
+ "labels": [
+  "water bath",
+  "methylene blue",
+  "decolourisation time",
+  "other temperatures"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

@@ -4,7 +4,7 @@
 //   Life happens     exam weeks, travel, illness, rest: days set aside become neutral paused dots, never misses
 //   Anchor chains    "after X, I do Y": Y sits under X on Today, and doing both is a combo
 //   Burnout guard    fourteen days at full tilt on everything gets a gentle "take a rest dot?"
-//   Rescue prompts   one dot from a quest (or the shield a cleared week brings): said plainly, once
+//   Rescue prompts   one dot from a quest (or from clearing the week): said plainly, once
 const DAY = 864e5;
 const dayKey = (t) => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
 const at = (d) => new Date(`${d}T12:00:00`).getTime();
@@ -72,13 +72,13 @@ export function burnout(list = [], { now = Date.now(), days = 14 } = {}) {
 
 // ---------- rescue prompts ----------
 /** one line when a weekly quest is a single step away and today can take it: the quest, and whether finishing it
- *  clears the week (which earns a streak shield). quests: weekQuests(...).quests; today: has today counted toward it */
-export function rescueLine({ quests = [], left = 0, todayDone = new Set(), shieldRoom = true, nameOf = () => "" } = {}) {
+ *  clears the week. quests: weekQuests(...).quests; today: has today counted toward it */
+export function rescueLine({ quests = [], left = 0, todayDone = new Set(), nameOf = () => "" } = {}) {
   const open = quests.filter((q) => !q.done);
   for (const q of open) {
     const gap = q.goal - q.have;
     if (!(gap > 0 && gap <= 1) || todayDone.has(q.id)) continue;
-    const clears = open.length === 1, tail = clears ? (shieldRoom ? " clears the week and earns a streak shield" : " clears the week") : ` finishes "${q.title}"`;
+    const clears = open.length === 1, tail = clears ? " clears the week" : ` finishes "${q.title}"`;
     const what = q.id === "hours" ? `${gap === 1 ? "One more hour" : "A little more study"} today`
       : q.id === "checkin" ? "One check-in today" : q.id === "perfect" ? "A perfect day today" : q.id === "lessons" ? "One lesson today"
       : q.id.startsWith("t:") ? `One ${nameOf(q.id.slice(2)) || "more"} today` : "One more today";

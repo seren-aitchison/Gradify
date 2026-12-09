@@ -1,0 +1,8380 @@
+{
+ "spec": "aqa-gcse-food-preparation-and-nutrition",
+ "specVersion": "1.1",
+ "proposedBy": "matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section)",
+ "proposedOn": "2026-12-09",
+ "links": {
+  "3.1.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.08,
+     "share": 0.06,
+     "matched": [
+      "group",
+      "work"
+     ]
+    },
+    {
+     "id": "u04-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.92,
+     "share": 0.11,
+     "matched": [
+      "schem",
+      "work",
+      "activity"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "twelve",
+    "throughout",
+    "specification",
+    "content",
+    "taught",
+    "intended",
+    "separately",
+    "indicated"
+   ]
+  },
+  "3.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.51,
+     "share": 0.08,
+     "matched": [
+      "combined",
+      "specific"
+     ]
+    },
+    {
+     "id": "u01-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.32,
+     "share": 0.08,
+     "matched": [
+      "combined",
+      "choice"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "preparation",
+    "applied",
+    "achieve",
+    "recip",
+    "exemplify",
+    "discretion",
+    "college",
+    "although"
+   ]
+  },
+  "3.1.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.11,
+     "share": 0.21,
+     "matched": [
+      "solid",
+      "practical",
+      "food"
+     ]
+    },
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.83,
+     "share": 0.08,
+     "matched": [
+      "techniqu"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "preparation",
+    "liquid"
+   ]
+  },
+  "3.1.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.81,
+     "share": 0.14,
+     "matched": [
+      "ingredient",
+      "product",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.05,
+     "share": 0.15,
+     "matched": [
+      "attention",
+      "product",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "equipment",
+    "grease",
+    "oil",
+    "line",
+    "flour",
+    "evenly",
+    "finished"
+   ]
+  },
+  "3.1.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 25.62,
+     "share": 0.16,
+     "matched": [
+      "select",
+      "ingredient",
+      "techniqu"
+     ]
+    }
+   ]
+  },
+  "3.1.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.78,
+     "share": 0.07,
+     "matched": [
+      "check",
+      "test"
+     ]
+    },
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.62,
+     "share": 0.05,
+     "matched": [
+      "ingredient"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "probe",
+    "knife",
+    "skewer",
+    "finger",
+    "poke",
+    "bite",
+    "visual",
+    "colour"
+   ]
+  },
+  "3.1.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.16,
+     "share": 0.08,
+     "matched": [
+      "judge"
+     ]
+    },
+    {
+     "id": "u06-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.01,
+     "share": 0.09,
+     "matched": [
+      "proces"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "modify",
+    "sensory",
+    "property",
+    "taste",
+    "season",
+    "cooking"
+   ]
+  },
+  "3.1.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.75,
+     "share": 0.09,
+     "matched": [
+      "reduction"
+     ]
+    },
+    {
+     "id": "u07-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.99,
+     "share": 0.09,
+     "matched": [
+      "reduction"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "taste",
+    "aroma",
+    "infusion",
+    "herb",
+    "spic",
+    "paste",
+    "jus"
+   ]
+  },
+  "3.1.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.4,
+     "share": 0.06,
+     "matched": [
+      "add"
+     ]
+    },
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.72,
+     "share": 0.06,
+     "matched": [
+      "add"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "texture",
+    "flavour",
+    "browning",
+    "dextrinisation",
+    "caramelisation",
+    "glazing",
+    "crust",
+    "crisp"
+   ]
+  },
+  "3.1.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.83,
+     "share": 0.06,
+     "matched": [
+      "techniqu"
+     ]
+    },
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.27,
+     "share": 0.1,
+     "matched": [
+      "improve",
+      "quality"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "styling",
+    "garnish",
+    "decorative",
+    "aesthetic",
+    "demonstrate",
+    "portioning",
+    "presenting",
+    "finishing"
+   ]
+  },
+  "3.1.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.04,
+     "share": 0.12,
+     "matched": [
+      "fruit",
+      "vegetabl",
+      "food"
+     ]
+    },
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.83,
+     "share": 0.04,
+     "matched": [
+      "techniqu"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "knife",
+    "preparation",
+    "claw",
+    "grip",
+    "peel",
+    "slice",
+    "dice",
+    "piec"
+   ]
+  },
+  "3.1.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 20.56,
+     "share": 0.13,
+     "matched": [
+      "portion",
+      "fish",
+      "fat"
+     ]
+    },
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 19.86,
+     "share": 0.09,
+     "matched": [
+      "meat",
+      "fish",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "fillet",
+    "chicken",
+    "rind",
+    "slice",
+    "evenly",
+    "accurately",
+    "raw",
+    "cooked"
+   ]
+  },
+  "3.1.m": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 31.27,
+     "share": 0.07,
+     "matched": [
+      "fruit",
+      "vegetabl",
+      "meat",
+      "fish",
+      "food"
+     ]
+    },
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.83,
+     "share": 0.01,
+     "matched": [
+      "techniqu"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "preparation",
+    "mash",
+    "shred",
+    "scissor",
+    "snip",
+    "scoop",
+    "crush",
+    "grate"
+   ]
+  },
+  "3.1.n": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.5,
+     "share": 0,
+     "matched": [
+      "skill"
+     ]
+    },
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.22,
+     "share": 0,
+     "matched": [
+      "skill"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "oven",
+    "baking",
+    "roasting",
+    "casserol",
+    "tagin",
+    "braising"
+   ]
+  },
+  "3.1.o": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.83,
+     "share": 0.06,
+     "matched": [
+      "techniqu"
+     ]
+    },
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.63,
+     "share": 0.04,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "equipment",
+    "preparation",
+    "blender",
+    "processor",
+    "mixer",
+    "pasta",
+    "machine",
+    "microwave"
+   ]
+  },
+  "3.1.p": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.83,
+     "share": 0.06,
+     "matched": [
+      "techniqu"
+     ]
+    },
+    {
+     "id": "u03-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.15,
+     "share": 0.06,
+     "matched": [
+      "water"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "cooking",
+    "preparation",
+    "hob",
+    "steaming",
+    "boiling",
+    "simmering",
+    "blanching",
+    "poaching"
+   ]
+  },
+  "3.1.q": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 21.87,
+     "share": 0.06,
+     "matched": [
+      "meat",
+      "fish",
+      "food"
+     ]
+    },
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 19.81,
+     "share": 0.04,
+     "matched": [
+      "techniqu",
+      "combine"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "dry",
+    "frying",
+    "shallow",
+    "stir",
+    "hob",
+    "preparation",
+    "roll",
+    "wrap"
+   ]
+  },
+  "3.1.r": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.83,
+     "share": 0.05,
+     "matched": [
+      "techniqu"
+     ]
+    },
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.26,
+     "share": 0.1,
+     "matched": [
+      "starch",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "sauce",
+    "preparation",
+    "demonstrating",
+    "gelatinisation",
+    "roux",
+    "blended",
+    "infused",
+    "velout"
+   ]
+  },
+  "3.1.s": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.02,
+     "share": 0.24,
+     "matched": [
+      "starch",
+      "food"
+     ]
+    },
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.89,
+     "share": 0.17,
+     "matched": [
+      "ratio"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "liquid",
+    "viscosity"
+   ]
+  },
+  "3.1.t": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.07,
+     "share": 0.07,
+     "matched": [
+      "meat",
+      "food"
+     ]
+    },
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.83,
+     "share": 0.04,
+     "matched": [
+      "techniqu"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "preparation",
+    "sauce",
+    "evaporation",
+    "concentrat",
+    "flavour",
+    "tomato",
+    "pasta",
+    "curry"
+   ]
+  },
+  "3.1.u": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.55,
+     "share": 0.1,
+     "matched": [
+      "understanding"
+     ]
+    },
+    {
+     "id": "u08-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.97,
+     "share": 0.1,
+     "matched": [
+      "understanding"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "emulsion",
+    "sauce",
+    "salad",
+    "dressing",
+    "demonstrating",
+    "stabilise"
+   ]
+  },
+  "3.1.v": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.83,
+     "share": 0.1,
+     "matched": [
+      "techniqu"
+     ]
+    },
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.78,
+     "share": 0.18,
+     "matched": [
+      "protein",
+      "acid"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "tenderise",
+    "marinate",
+    "preparation",
+    "denature"
+   ]
+  },
+  "3.1.w": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.57,
+     "share": 0.31,
+     "matched": [
+      "vegetabl",
+      "meat",
+      "fish",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.1.x": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.83,
+     "share": 0.05,
+     "matched": [
+      "techniqu"
+     ]
+    },
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.63,
+     "share": 0.04,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "dough",
+    "preparation",
+    "bread",
+    "pastry",
+    "pasta",
+    "technical",
+    "shortening",
+    "gluten"
+   ]
+  },
+  "3.1.y": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.73,
+     "share": 0.03,
+     "matched": [
+      "layer"
+     ]
+    },
+    {
+     "id": "u08-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.46,
+     "share": 0.04,
+     "matched": [
+      "create"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "shaping",
+    "finishing",
+    "roll",
+    "pastry",
+    "pasta",
+    "machine",
+    "line",
+    "flan"
+   ]
+  },
+  "3.1.z": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.83,
+     "share": 0.05,
+     "matched": [
+      "techniqu"
+     ]
+    },
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.63,
+     "share": 0.03,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "raising",
+    "agent",
+    "preparation",
+    "egg",
+    "gas-in-liquid",
+    "foam",
+    "whisking",
+    "whit"
+   ]
+  },
+  "3.1.aa": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.61,
+     "share": 0.09,
+     "matched": [
+      "chemical",
+      "food"
+     ]
+    },
+    {
+     "id": "u02-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.41,
+     "share": 0.09,
+     "matched": [
+      "chemical"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "raising",
+    "agent",
+    "flour",
+    "baking",
+    "powder",
+    "bicarbonate",
+    "soda"
+   ]
+  },
+  "3.1.ab": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.5,
+     "share": 0,
+     "matched": [
+      "skill"
+     ]
+    },
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.22,
+     "share": 0,
+     "matched": [
+      "skill"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "steam",
+    "raising",
+    "agent",
+    "mixture",
+    "choux",
+    "pastry",
+    "batter"
+   ]
+  },
+  "3.1.ac": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 20.08,
+     "share": 0.04,
+     "matched": [
+      "setting",
+      "techniqu"
+     ]
+    },
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.06,
+     "share": 0.04,
+     "matched": [
+      "heat",
+      "set"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "raising",
+    "agent",
+    "yeast",
+    "breadmaking",
+    "dpb",
+    "cood",
+    "mreparation",
+    "kutrition"
+   ]
+  },
+  "3.1.ad": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.63,
+     "share": 0.11,
+     "matched": [
+      "protein"
+     ]
+    },
+    {
+     "id": "u01-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.87,
+     "share": 0.07,
+     "matched": [
+      "set"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "mixture",
+    "heating",
+    "denatured",
+    "coagulated",
+    "egg"
+   ]
+  },
+  "3.2.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.87,
+     "share": 0.12,
+     "matched": [
+      "following",
+      "nutrition",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.2.1.1.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.31,
+     "share": 0.13,
+     "matched": [
+      "skill"
+     ]
+    },
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.99,
+     "share": 0.09,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation"
+   ]
+  },
+  "3.2.1.1.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.94,
+     "share": 0.25,
+     "matched": [
+      "protein",
+      "sourc",
+      "function"
+     ]
+    },
+    {
+     "id": "u03-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.14,
+     "share": 0.28,
+     "matched": [
+      "vegetarian",
+      "diet",
+      "sourc"
+     ]
+    }
+   ]
+  },
+  "3.2.1.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.24,
+     "share": 0.28,
+     "matched": [
+      "complementation",
+      "protein"
+     ]
+    }
+   ]
+  },
+  "3.2.1.1.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 28.6,
+     "share": 0.12,
+     "matched": [
+      "reference",
+      "protein",
+      "acid"
+     ]
+    }
+   ]
+  },
+  "3.2.1.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.42,
+     "share": 0.09,
+     "matched": [
+      "fat",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.88,
+     "share": 0.09,
+     "matched": [
+      "fat",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation"
+   ]
+  },
+  "3.2.1.2.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.65,
+     "share": 0.39,
+     "matched": [
+      "saturated",
+      "fat"
+     ]
+    },
+    {
+     "id": "u03-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.99,
+     "share": 0.39,
+     "matched": [
+      "saturated",
+      "fat"
+     ]
+    }
+   ]
+  },
+  "3.2.1.2.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.89,
+     "share": 0.29,
+     "matched": [
+      "unsaturated",
+      "fat"
+     ]
+    }
+   ]
+  },
+  "3.2.1.2.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.65,
+     "share": 0.29,
+     "matched": [
+      "monounsaturated",
+      "polyunsaturated",
+      "fat"
+     ]
+    }
+   ]
+  },
+  "3.2.1.2.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.42,
+     "share": 0.06,
+     "matched": [
+      "fat"
+     ]
+    },
+    {
+     "id": "u03-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.06,
+     "share": 0.13,
+     "matched": [
+      "dietary",
+      "fat"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "cooking",
+    "grilling",
+    "instead",
+    "frying",
+    "baking",
+    "roasting"
+   ]
+  },
+  "3.2.1.2.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.42,
+     "share": 0.18,
+     "matched": [
+      "fat"
+     ]
+    }
+   ]
+  },
+  "3.2.1.3.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.34,
+     "share": 0.09,
+     "matched": [
+      "carbohydrat",
+      "food"
+     ]
+    },
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.25,
+     "share": 0.13,
+     "matched": [
+      "skill"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation"
+   ]
+  },
+  "3.2.1.3.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.25,
+     "share": 0.31,
+     "matched": [
+      "starch",
+      "carbohydrat"
+     ]
+    }
+   ]
+  },
+  "3.2.1.3.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.02,
+     "share": 0.2,
+     "matched": [
+      "carbohydrat",
+      "sugar"
+     ]
+    }
+   ]
+  },
+  "3.2.1.3.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.38,
+     "share": 0.09,
+     "matched": [
+      "deficiency"
+     ]
+    },
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.17,
+     "share": 0.09,
+     "matched": [
+      "deficiency"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "monosaccharid",
+    "demonstrate",
+    "proving",
+    "disaccharid",
+    "bread",
+    "roll"
+   ]
+  },
+  "3.2.1.3.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.06,
+     "share": 0.2,
+     "matched": [
+      "carbohydrat",
+      "dietary",
+      "fibre"
+     ]
+    }
+   ]
+  },
+  "3.2.2.1.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.17,
+     "share": 0.12,
+     "matched": [
+      "fish",
+      "fat",
+      "vitamin"
+     ]
+    },
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.37,
+     "share": 0.04,
+     "matched": [
+      "vitamin",
+      "function"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation",
+    "soluble",
+    "knife",
+    "fillet",
+    "slice"
+   ]
+  },
+  "3.2.2.1.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.9,
+     "share": 0.23,
+     "matched": [
+      "vitamin",
+      "sourc"
+     ]
+    },
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.32,
+     "share": 0.77,
+     "matched": [
+      "fruit",
+      "vegetabl"
+     ]
+    }
+   ]
+  },
+  "3.2.2.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.13,
+     "share": 1,
+     "matched": [
+      "vitamin"
+     ]
+    }
+   ]
+  },
+  "3.2.2.1.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.17,
+     "share": 1,
+     "matched": [
+      "deficiency",
+      "vitamin"
+     ]
+    }
+   ]
+  },
+  "3.2.2.1.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.13,
+     "share": 0.39,
+     "matched": [
+      "vitamin"
+     ]
+    }
+   ]
+  },
+  "3.2.2.1.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.13,
+     "share": 1,
+     "matched": [
+      "vitamin"
+     ]
+    }
+   ]
+  },
+  "3.2.2.1.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.07,
+     "share": 0.52,
+     "matched": [
+      "reference"
+     ]
+    }
+   ]
+  },
+  "3.2.2.1.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.13,
+     "share": 0.42,
+     "matched": [
+      "vitamin"
+     ]
+    }
+   ]
+  },
+  "3.2.2.1.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.91,
+     "share": 0.3,
+     "matched": [
+      "water",
+      "function"
+     ]
+    }
+   ]
+  },
+  "3.2.2.1.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.9,
+     "share": 0.21,
+     "matched": [
+      "vitamin",
+      "sourc"
+     ]
+    }
+   ]
+  },
+  "3.2.2.1.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.52,
+     "share": 0.3,
+     "matched": [
+      "vitamin",
+      "group"
+     ]
+    }
+   ]
+  },
+  "3.2.2.1.l": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 28.4,
+     "share": 0.2,
+     "matched": [
+      "deficiency",
+      "folic",
+      "acid",
+      "vitamin"
+     ]
+    }
+   ]
+  },
+  "3.2.2.1.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.07,
+     "share": 0.52,
+     "matched": [
+      "reference"
+     ]
+    }
+   ]
+  },
+  "3.2.2.1.n": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.27,
+     "share": 0.18,
+     "matched": [
+      "acid",
+      "vitamin"
+     ]
+    }
+   ]
+  },
+  "3.2.2.1.o": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.59,
+     "share": 0.08,
+     "matched": [
+      "vitamin",
+      "group"
+     ]
+    },
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.54,
+     "share": 0.14,
+     "matched": [
+      "vegetabl",
+      "food",
+      "group"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "soluble",
+    "cooking",
+    "preparation",
+    "piec",
+    "baton",
+    "julienne",
+    "property"
+   ]
+  },
+  "3.2.2.1.p": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.56,
+     "share": 0.21,
+     "matched": [
+      "damage",
+      "cell",
+      "function",
+      "body"
+     ]
+    },
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.44,
+     "share": 0.1,
+     "matched": [
+      "vitamin",
+      "function"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "antioxidant",
+    "salad",
+    "inclusive",
+    "nut"
+   ]
+  },
+  "3.2.2.1.q": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.13,
+     "share": 0.16,
+     "matched": [
+      "vitamin"
+     ]
+    }
+   ]
+  },
+  "3.2.2.1.r": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.13,
+     "share": 1,
+     "matched": [
+      "vitamin"
+     ]
+    }
+   ]
+  },
+  "3.2.2.1.s": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.13,
+     "share": 0.04,
+     "matched": [
+      "vitamin"
+     ]
+    },
+    {
+     "id": "u03-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.46,
+     "share": 0.04,
+     "matched": [
+      "vitamin"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "dpb",
+    "cood",
+    "mreparation",
+    "kutrition",
+    "ururk",
+    "exam",
+    "gune",
+    "omnu"
+   ]
+  },
+  "3.2.2.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.17,
+     "share": 0.13,
+     "matched": [
+      "skill"
+     ]
+    },
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.61,
+     "share": 0.13,
+     "matched": [
+      "skill"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation"
+   ]
+  },
+  "3.2.2.2.b": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.1,
+     "share": 0.4,
+     "matched": [
+      "mineral",
+      "calcium",
+      "function"
+     ]
+    }
+   ]
+  },
+  "3.2.2.2.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.76,
+     "share": 0.4,
+     "matched": [
+      "mineral",
+      "iron",
+      "sourc"
+     ]
+    }
+   ]
+  },
+  "3.2.2.2.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 30.68,
+     "share": 0.76,
+     "matched": [
+      "sodium",
+      "mineral",
+      "deficiency",
+      "iron"
+     ]
+    }
+   ]
+  },
+  "3.2.2.2.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.98,
+     "share": 0.45,
+     "matched": [
+      "exces"
+     ]
+    },
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.24,
+     "share": 0,
+     "matched": [
+      "mineral"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "fluoride"
+   ]
+  },
+  "3.2.2.2.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.08,
+     "share": 0.24,
+     "matched": [
+      "iodine",
+      "mineral",
+      "calcium"
+     ]
+    }
+   ]
+  },
+  "3.2.2.2.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.27,
+     "share": 0.27,
+     "matched": [
+      "white"
+     ]
+    },
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.02,
+     "share": 0.27,
+     "matched": [
+      "white"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "phosphoru",
+    "sauce"
+   ]
+  },
+  "3.2.2.2.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.29,
+     "share": 0.09,
+     "matched": [
+      "salt"
+     ]
+    },
+    {
+     "id": "u04-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.22,
+     "share": 0.1,
+     "matched": [
+      "reducing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "recip",
+    "tasting",
+    "seasoning",
+    "herb",
+    "spic"
+   ]
+  },
+  "3.2.2.3.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 29.04,
+     "share": 0.1,
+     "matched": [
+      "hydration",
+      "water",
+      "function",
+      "body"
+     ]
+    },
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 22.02,
+     "share": 0.12,
+     "matched": [
+      "fruit",
+      "vegetabl",
+      "diet",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation",
+    "eliminate",
+    "waste",
+    "soup",
+    "cooling"
+   ]
+  },
+  "3.2.2.3.b": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.25,
+     "share": 0.58,
+     "matched": [
+      "water",
+      "body"
+     ]
+    }
+   ]
+  },
+  "3.2.2.3.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.76,
+     "share": 0.78,
+     "matched": [
+      "water",
+      "fluid",
+      "day"
+     ]
+    },
+    {
+     "id": "u02-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.56,
+     "share": 0.78,
+     "matched": [
+      "water",
+      "fluid",
+      "day"
+     ]
+    }
+   ]
+  },
+  "3.2.2.3.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.16,
+     "share": 0.22,
+     "matched": [
+      "fluid",
+      "water"
+     ]
+    }
+   ]
+  },
+  "3.2.3.1.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.22,
+     "share": 0.09,
+     "matched": [
+      "balanced",
+      "diet",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.58,
+     "share": 0.09,
+     "matched": [
+      "balanced",
+      "diet",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation"
+   ]
+  },
+  "3.2.3.1.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.96,
+     "share": 0.37,
+     "matched": [
+      "eatwell",
+      "balanced",
+      "diet",
+      "healthy"
+     ]
+    },
+    {
+     "id": "u03-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.78,
+     "share": 0.19,
+     "matched": [
+      "balanced",
+      "diet",
+      "healthy"
+     ]
+    }
+   ]
+  },
+  "3.2.3.1.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.22,
+     "share": 0.05,
+     "matched": [
+      "balanced",
+      "diet",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.83,
+     "share": 0.13,
+     "matched": [
+      "nutritional",
+      "diet",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "costing",
+    "plate",
+    "meal",
+    "selecting",
+    "recip"
+   ]
+  },
+  "3.2.3.1.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.36,
+     "share": 0.15,
+     "matched": [
+      "balanced",
+      "plan",
+      "diet"
+     ]
+    }
+   ]
+  },
+  "3.2.3.1.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 26.35,
+     "share": 0.2,
+     "matched": [
+      "vegetarian",
+      "balanced",
+      "plan",
+      "diet"
+     ]
+    }
+   ]
+  },
+  "3.2.3.1.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 26.82,
+     "share": 0.15,
+     "matched": [
+      "vegan",
+      "balanced",
+      "diet",
+      "healthy"
+     ]
+    }
+   ]
+  },
+  "3.2.3.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.16,
+     "share": 0.09,
+     "matched": [
+      "energy",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.69,
+     "share": 0.09,
+     "matched": [
+      "energy",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation"
+   ]
+  },
+  "3.2.3.2.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 51.16,
+     "share": 0.3,
+     "matched": [
+      "basal",
+      "metabolic",
+      "bmr",
+      "pal",
+      "balance",
+      "energy",
+      "activity",
+      "physical"
+     ]
+    }
+   ]
+  },
+  "3.2.3.2.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 43.29,
+     "share": 0.16,
+     "matched": [
+      "starch",
+      "carbohydrate",
+      "carbohydrat",
+      "sugar",
+      "free",
+      "energy"
+     ]
+    },
+    {
+     "id": "u03-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 29.64,
+     "share": 0.13,
+     "matched": [
+      "fat",
+      "sugar",
+      "free",
+      "nutrient",
+      "sourc",
+      "energy"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "percentage",
+    "lactose",
+    "maximum",
+    "dpb",
+    "cood",
+    "mreparation",
+    "kutrition",
+    "ururk"
+   ]
+  },
+  "3.2.3.3.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 26.78,
+     "share": 0.15,
+     "matched": [
+      "nutritional",
+      "diet",
+      "data",
+      "energy",
+      "food",
+      "healthy"
+     ]
+    }
+   ]
+  },
+  "3.2.3.4.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.03,
+     "share": 0.09,
+     "matched": [
+      "nutrition",
+      "diet",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.37,
+     "share": 0.09,
+     "matched": [
+      "nutrition",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation"
+   ]
+  },
+  "3.2.3.4.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.91,
+     "share": 0.14,
+     "matched": [
+      "nutrition",
+      "diet"
+     ]
+    }
+   ]
+  },
+  "3.2.3.4.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.38,
+     "share": 0.16,
+     "matched": [
+      "nutrition",
+      "diet",
+      "major",
+      "risk"
+     ]
+    },
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.88,
+     "share": 0.25,
+     "matched": [
+      "meat",
+      "diet",
+      "group",
+      "health"
+     ]
+    }
+   ]
+  },
+  "3.2.3.4.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.12,
+     "share": 0.2,
+     "matched": [
+      "obesity",
+      "nutrition",
+      "diet"
+     ]
+    },
+    {
+     "id": "u03-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.21,
+     "share": 0.19,
+     "matched": [
+      "fat",
+      "diet",
+      "health"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "fry",
+    "content"
+   ]
+  },
+  "3.2.3.4.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.1,
+     "share": 0.21,
+     "matched": [
+      "cardiovascular",
+      "nutrition",
+      "diet",
+      "disease",
+      "risk"
+     ]
+    },
+    {
+     "id": "u03-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.64,
+     "share": 0.36,
+     "matched": [
+      "saturated",
+      "fat",
+      "heart",
+      "disease"
+     ]
+    },
+    {
+     "id": "u03-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.45,
+     "share": 0.26,
+     "matched": [
+      "saturated",
+      "fat",
+      "diet",
+      "health"
+     ]
+    }
+   ]
+  },
+  "3.2.3.4.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.13,
+     "share": 0.47,
+     "matched": [
+      "pressure",
+      "blood",
+      "health"
+     ]
+    },
+    {
+     "id": "u08-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.87,
+     "share": 0.47,
+     "matched": [
+      "pressure",
+      "blood"
+     ]
+    }
+   ]
+  },
+  "3.2.3.4.g": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-17",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.21,
+     "share": 0.6,
+     "matched": [
+      "osteoporosi",
+      "bone",
+      "nutrition",
+      "diet"
+     ]
+    }
+   ]
+  },
+  "3.2.3.4.h": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-17",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.98,
+     "share": 0.88,
+     "matched": [
+      "dental",
+      "nutrition",
+      "diet"
+     ]
+    }
+   ]
+  },
+  "3.2.3.4.i": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.66,
+     "share": 1,
+     "matched": [
+      "anaemia",
+      "deficiency",
+      "iron"
+     ]
+    },
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.16,
+     "share": 0.63,
+     "matched": [
+      "deficiency",
+      "iron"
+     ]
+    }
+   ]
+  },
+  "3.2.3.4.j": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-17",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.09,
+     "share": 1,
+     "matched": [
+      "nutrition",
+      "diabet",
+      "diet"
+     ]
+    }
+   ]
+  },
+  "3.3.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14,
+     "share": 0.12,
+     "matched": [
+      "following",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.3.1.1.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.01,
+     "share": 0.09,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.57,
+     "share": 0.13,
+     "matched": [
+      "skill"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation"
+   ]
+  },
+  "3.3.1.1.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.01,
+     "share": 0.13,
+     "matched": [
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.3.1.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.01,
+     "share": 0.17,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.8,
+     "share": 0.44,
+     "matched": [
+      "eat",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.3.1.1.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.44,
+     "share": 0.32,
+     "matched": [
+      "method",
+      "work"
+     ]
+    },
+    {
+     "id": "u09-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.13,
+     "share": 0.19,
+     "matched": [
+      "method"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "convection",
+    "cook"
+   ]
+  },
+  "3.3.1.1.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.76,
+     "share": 0.17,
+     "matched": [
+      "heat"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.48,
+     "share": 0.14,
+     "matched": [
+      "develop"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "flavour",
+    "transfer",
+    "sauce"
+   ]
+  },
+  "3.3.1.1.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.32,
+     "share": 0.37,
+     "matched": [
+      "improve",
+      "food"
+     ]
+    },
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.02,
+     "share": 0.37,
+     "matched": [
+      "improve"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "texture"
+   ]
+  },
+  "3.3.1.1.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.32,
+     "share": 0.2,
+     "matched": [
+      "improve",
+      "food"
+     ]
+    },
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.11,
+     "share": 0.32,
+     "matched": [
+      "improve",
+      "life"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "shelf",
+    "agitation"
+   ]
+  },
+  "3.3.1.1.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 33.93,
+     "share": 0.14,
+     "matched": [
+      "vegetabl",
+      "meat",
+      "fish",
+      "diet",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.3.1.1.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.8,
+     "share": 1,
+     "matched": [
+      "conduction"
+     ]
+    },
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.99,
+     "share": 0,
+     "matched": [
+      "heat"
+     ]
+    }
+   ]
+  },
+  "3.3.1.1.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.99,
+     "share": 0,
+     "matched": [
+      "heat"
+     ]
+    },
+    {
+     "id": "u09-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.49,
+     "share": 0,
+     "matched": [
+      "heat",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "convection"
+   ]
+  },
+  "3.3.1.1.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.99,
+     "share": 0,
+     "matched": [
+      "heat"
+     ]
+    },
+    {
+     "id": "u09-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.49,
+     "share": 0,
+     "matched": [
+      "heat",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "radiation",
+    "dpb",
+    "cood",
+    "mreparation",
+    "kutrition",
+    "ururk",
+    "exam",
+    "gune"
+   ]
+  },
+  "3.3.1.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.31,
+     "share": 0.05,
+     "matched": [
+      "selection",
+      "method"
+     ]
+    },
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.07,
+     "share": 0.04,
+     "matched": [
+      "fat",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation",
+    "oven",
+    "baking",
+    "cooking",
+    "roasting"
+   ]
+  },
+  "3.3.1.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.91,
+     "share": 0.05,
+     "matched": [
+      "heat"
+     ]
+    },
+    {
+     "id": "u03-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.37,
+     "share": 0.05,
+     "matched": [
+      "water"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "frying",
+    "shallow",
+    "steaming",
+    "boiling",
+    "stir",
+    "simmering",
+    "microwave",
+    "oven"
+   ]
+  },
+  "3.3.1.2.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.63,
+     "share": 0.05,
+     "matched": [
+      "method"
+     ]
+    },
+    {
+     "id": "u10-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.27,
+     "share": 0.06,
+     "matched": [
+      "value"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "dry",
+    "baking",
+    "cooking",
+    "roasting",
+    "grilling",
+    "hob",
+    "conserve",
+    "frying"
+   ]
+  },
+  "3.3.1.2.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.27,
+     "share": 0.09,
+     "matched": [
+      "fat"
+     ]
+    },
+    {
+     "id": "u03-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.11,
+     "share": 0.09,
+     "matched": [
+      "fat"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "shallow",
+    "stir",
+    "frying",
+    "fry"
+   ]
+  },
+  "3.3.1.2.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.98,
+     "share": 0.03,
+     "matched": [
+      "protein"
+     ]
+    },
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.01,
+     "share": 0.02,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "preparation",
+    "modify",
+    "sensory",
+    "cooking",
+    "property",
+    "awarenes",
+    "appearance",
+    "colour"
+   ]
+  },
+  "3.3.1.2.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.04,
+     "share": 0.13,
+     "matched": [
+      "improve",
+      "quality"
+     ]
+    },
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.01,
+     "share": 0.05,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "browning",
+    "glazing",
+    "texture",
+    "flavour",
+    "aesthetic",
+    "garnishing",
+    "decorating"
+   ]
+  },
+  "3.3.1.2.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.44,
+     "share": 0.18,
+     "matched": [
+      "meat"
+     ]
+    }
+   ]
+  },
+  "3.3.1.2.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.7,
+     "share": 0.21,
+     "matched": [
+      "vegetabl"
+     ]
+    }
+   ]
+  },
+  "3.3.2.1.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.01,
+     "share": 0.09,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.81,
+     "share": 0.13,
+     "matched": [
+      "skill"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation"
+   ]
+  },
+  "3.3.2.1.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.29,
+     "share": 0.26,
+     "matched": [
+      "protein",
+      "acid"
+     ]
+    }
+   ]
+  },
+  "3.3.2.1.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.14,
+     "share": 0.18,
+     "matched": [
+      "protein"
+     ]
+    },
+    {
+     "id": "u02-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.32,
+     "share": 0.18,
+     "matched": [
+      "protein"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "coagulation",
+    "underlying",
+    "denature"
+   ]
+  },
+  "3.3.2.1.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.48,
+     "share": 0.14,
+     "matched": [
+      "add"
+     ]
+    },
+    {
+     "id": "u07-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.97,
+     "share": 0.17,
+     "matched": [
+      "formation"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "gluten",
+    "marinad",
+    "flavour"
+   ]
+  },
+  "3.3.2.1.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.71,
+     "share": 0.22,
+     "matched": [
+      "vegetabl",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.3.2.1.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.24,
+     "share": 0.13,
+     "matched": [
+      "meat",
+      "fish"
+     ]
+    }
+   ]
+  },
+  "3.3.2.1.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.97,
+     "share": 0.13,
+     "matched": [
+      "formation"
+     ]
+    },
+    {
+     "id": "u02-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.02,
+     "share": 0.13,
+     "matched": [
+      "formation"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "gluten",
+    "pasta",
+    "machine",
+    "bread",
+    "s10"
+   ]
+  },
+  "3.3.2.1.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.44,
+     "share": 0.18,
+     "matched": [
+      "meat"
+     ]
+    }
+   ]
+  },
+  "3.3.2.1.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.53,
+     "share": 0.04,
+     "matched": [
+      "produce"
+     ]
+    },
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.93,
+     "share": 0,
+     "matched": [
+      "protein"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "whisking",
+    "egg",
+    "gas-in-liquid",
+    "foam",
+    "whisked",
+    "sponge",
+    "dpb",
+    "cood"
+   ]
+  },
+  "3.3.2.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.34,
+     "share": 0.09,
+     "matched": [
+      "carbohydrat",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.98,
+     "share": 0.09,
+     "matched": [
+      "carbohydrat",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation"
+   ]
+  },
+  "3.3.2.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.23,
+     "share": 0.17,
+     "matched": [
+      "white"
+     ]
+    },
+    {
+     "id": "u10-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.91,
+     "share": 0.11,
+     "matched": [
+      "principl"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "gelatinisation",
+    "scientific",
+    "blended"
+   ]
+  },
+  "3.3.2.2.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.25,
+     "share": 0.17,
+     "matched": [
+      "starch",
+      "carbohydrat"
+     ]
+    }
+   ]
+  },
+  "3.3.2.2.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.34,
+     "share": 0.05,
+     "matched": [
+      "carbohydrat",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.98,
+     "share": 0.05,
+     "matched": [
+      "carbohydrat",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "caramelisation",
+    "gelatinisation",
+    "cooking",
+    "roux",
+    "all-in-one",
+    "blended",
+    "sauce",
+    "infused"
+   ]
+  },
+  "3.3.2.2.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.11,
+     "share": 0.13,
+     "matched": [
+      "starch",
+      "carbohydrat"
+     ]
+    }
+   ]
+  },
+  "3.3.2.2.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.23,
+     "share": 0.06,
+     "matched": [
+      "work"
+     ]
+    },
+    {
+     "id": "u05-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.2,
+     "share": 0.06,
+     "matched": [
+      "work"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "demonstrate",
+    "convection",
+    "cook",
+    "sauce",
+    "agitation"
+   ]
+  },
+  "3.3.2.2.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.67,
+     "share": 0.45,
+     "matched": [
+      "vegetabl",
+      "carbohydrat"
+     ]
+    }
+   ]
+  },
+  "3.3.2.2.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.86,
+     "share": 0,
+     "matched": [
+      "carbohydrat"
+     ]
+    },
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.1,
+     "share": 0,
+     "matched": [
+      "carbohydrat"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "dextrinisation",
+    "browning",
+    "bread",
+    "baking"
+   ]
+  },
+  "3.3.2.3.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.98,
+     "share": 0.09,
+     "matched": [
+      "fat",
+      "food"
+     ]
+    },
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.03,
+     "share": 0.13,
+     "matched": [
+      "skill"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation"
+   ]
+  },
+  "3.3.2.3.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.46,
+     "share": 0.15,
+     "matched": [
+      "fat"
+     ]
+    }
+   ]
+  },
+  "3.3.2.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.71,
+     "share": 0,
+     "matched": [
+      "fat"
+     ]
+    },
+    {
+     "id": "u03-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.33,
+     "share": 0,
+     "matched": [
+      "fat"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "aeration",
+    "underlying",
+    "demonstrate"
+   ]
+  },
+  "3.3.2.3.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.71,
+     "share": 0,
+     "matched": [
+      "fat"
+     ]
+    },
+    {
+     "id": "u03-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.33,
+     "share": 0,
+     "matched": [
+      "fat"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "plasticity"
+   ]
+  },
+  "3.3.2.3.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.27,
+     "share": 0.18,
+     "matched": [
+      "emulsification",
+      "fat",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.3.2.3.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.33,
+     "share": 0.15,
+     "matched": [
+      "chemical",
+      "fat",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.3.2.3.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.71,
+     "share": 0,
+     "matched": [
+      "fat"
+     ]
+    },
+    {
+     "id": "u03-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.33,
+     "share": 0,
+     "matched": [
+      "fat"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "emulsion",
+    "sauce",
+    "salad",
+    "dressing",
+    "mayonnaise",
+    "hollandaise"
+   ]
+  },
+  "3.3.2.4.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.71,
+     "share": 0.09,
+     "matched": [
+      "fruit",
+      "vegetabl",
+      "food"
+     ]
+    },
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.15,
+     "share": 0.13,
+     "matched": [
+      "skill"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation"
+   ]
+  },
+  "3.3.2.4.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.3,
+     "share": 0.09,
+     "matched": [
+      "principl"
+     ]
+    },
+    {
+     "id": "u09-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.11,
+     "share": 0.15,
+     "matched": [
+      "preparing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "enzymic",
+    "browning",
+    "scientific",
+    "fresh"
+   ]
+  },
+  "3.3.2.4.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 19.06,
+     "share": 0.11,
+     "matched": [
+      "fruit",
+      "vegetabl",
+      "food"
+     ]
+    },
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.93,
+     "share": 0.06,
+     "matched": [
+      "preventing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "oxidation",
+    "underlying",
+    "appl",
+    "cooking",
+    "pear",
+    "enzymic",
+    "browning",
+    "lemon"
+   ]
+  },
+  "3.3.2.4.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.05,
+     "share": 0.11,
+     "matched": [
+      "vegetabl",
+      "fruit"
+     ]
+    },
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.6,
+     "share": 0.17,
+     "matched": [
+      "preventing",
+      "vitamin"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "oxidation",
+    "soluble",
+    "cooking"
+   ]
+  },
+  "3.3.2.5.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.16,
+     "share": 0.09,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.09,
+     "share": 0.13,
+     "matched": [
+      "skill"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation"
+   ]
+  },
+  "3.3.2.5.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.99,
+     "share": 0.09,
+     "matched": [
+      "carbon",
+      "dioxide"
+     ]
+    },
+    {
+     "id": "u02-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.54,
+     "share": 0.04,
+     "matched": [
+      "chemical"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "baking",
+    "powder",
+    "scientific",
+    "raising",
+    "bicarbonate",
+    "soda",
+    "self-",
+    "underlying"
+   ]
+  },
+  "3.3.2.5.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.46,
+     "share": 0.08,
+     "matched": [
+      "mechanical",
+      "food"
+     ]
+    },
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.5,
+     "share": 0.05,
+     "matched": [
+      "functional"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "whisking",
+    "steam",
+    "mixture",
+    "beating",
+    "folding",
+    "sieving",
+    "choux",
+    "pastry"
+   ]
+  },
+  "3.3.2.5.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.54,
+     "share": 0.1,
+     "matched": [
+      "chemical"
+     ]
+    },
+    {
+     "id": "u02-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.35,
+     "share": 0.09,
+     "matched": [
+      "air"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "incorporate",
+    "property",
+    "egg",
+    "raising",
+    "mixture",
+    "agent"
+   ]
+  },
+  "3.3.2.5.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.35,
+     "share": 0.06,
+     "matched": [
+      "moist"
+     ]
+    },
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.2,
+     "share": 0.1,
+     "matched": [
+      "produced",
+      "point"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "steam",
+    "gas-in-liquid",
+    "foam",
+    "mixture",
+    "boiling",
+    "whisk",
+    "egg",
+    "whit"
+   ]
+  },
+  "3.3.2.5.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.76,
+     "share": 0.27,
+     "matched": [
+      "biological"
+     ]
+    },
+    {
+     "id": "u06-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.78,
+     "share": 0.27,
+     "matched": [
+      "biological"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "yeast",
+    "roulade"
+   ]
+  },
+  "3.3.2.5.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [],
+   "notInGradify": [
+    "yeast",
+    "bread"
+   ]
+  },
+  "3.4.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14,
+     "share": 0.04,
+     "matched": [
+      "following",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-19",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.66,
+     "share": 0.04,
+     "matched": [
+      "following",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "section",
+    "demonstrate",
+    "subject",
+    "content",
+    "dpb",
+    "cood",
+    "mreparation",
+    "kutrition"
+   ]
+  },
+  "3.4.1.1.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.09,
+     "share": 0.09,
+     "matched": [
+      "enzym",
+      "food"
+     ]
+    },
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.96,
+     "share": 0.13,
+     "matched": [
+      "skill"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation"
+   ]
+  },
+  "3.4.1.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.21,
+     "share": 0.09,
+     "matched": [
+      "temperature",
+      "control"
+     ]
+    },
+    {
+     "id": "u02-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.46,
+     "share": 0.13,
+     "matched": [
+      "enzym",
+      "food",
+      "condition"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "bread",
+    "microorganism",
+    "s10",
+    "moisture",
+    "spoilage",
+    "hob",
+    "blanching"
+   ]
+  },
+  "3.4.1.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.71,
+     "share": 0.14,
+     "matched": [
+      "enzym",
+      "growth"
+     ]
+    }
+   ]
+  },
+  "3.4.1.1.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.09,
+     "share": 0.26,
+     "matched": [
+      "enzym",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.05,
+     "share": 0.41,
+     "matched": [
+      "food",
+      "risk"
+     ]
+    },
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.34,
+     "share": 0.15,
+     "matched": [
+      "risk"
+     ]
+    }
+   ]
+  },
+  "3.4.1.1.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 22.57,
+     "share": 0.1,
+     "matched": [
+      "enzym",
+      "protein",
+      "growth"
+     ]
+    },
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 20.53,
+     "share": 0.08,
+     "matched": [
+      "heat",
+      "los",
+      "risk"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "ready",
+    "oxidation",
+    "catalyst",
+    "soluble",
+    "easily",
+    "cooking",
+    "pathogenic",
+    "bacteria"
+   ]
+  },
+  "3.4.1.1.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.44,
+     "share": 0.08,
+     "matched": [
+      "enzym",
+      "acid"
+     ]
+    },
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.01,
+     "share": 0.06,
+     "matched": [
+      "control"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "enzymic",
+    "blanching",
+    "freezing",
+    "browning"
+   ]
+  },
+  "3.4.1.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-19",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.88,
+     "share": 0.09,
+     "matched": [
+      "sign",
+      "food"
+     ]
+    },
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.25,
+     "share": 0.13,
+     "matched": [
+      "skill"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation"
+   ]
+  },
+  "3.4.1.2.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.93,
+     "share": 0.2,
+     "matched": [
+      "fruit",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.4.1.2.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.93,
+     "share": 0.16,
+     "matched": [
+      "vegetabl",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.4.1.2.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.93,
+     "share": 0.15,
+     "matched": [
+      "fruit",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.4.1.2.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.64,
+     "share": 0.18,
+     "matched": [
+      "fruit",
+      "vegetabl",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.09,
+     "share": 0.12,
+     "matched": [
+      "recognise",
+      "sign",
+      "food"
+     ]
+    },
+    {
+     "id": "u08-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.35,
+     "share": 0.12,
+     "matched": [
+      "recognise",
+      "sign",
+      "control"
+     ]
+    }
+   ]
+  },
+  "3.4.1.2.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.63,
+     "share": 0.15,
+     "matched": [
+      "fruit",
+      "vegetabl",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.4.1.2.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-19",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.71,
+     "share": 0.11,
+     "matched": [
+      "following",
+      "sign",
+      "food"
+     ]
+    },
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.47,
+     "share": 0.1,
+     "matched": [
+      "techniqu"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "demonstrate",
+    "de-",
+    "seed",
+    "de-skin",
+    "tomato"
+   ]
+  },
+  "3.4.1.3.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.99,
+     "share": 0.05,
+     "matched": [
+      "skill"
+     ]
+    },
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.22,
+     "share": 0.05,
+     "matched": [
+      "skill"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation",
+    "microorganism",
+    "bread",
+    "dough",
+    "finish"
+   ]
+  },
+  "3.4.1.3.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.05,
+     "share": 0.11,
+     "matched": [
+      "raise"
+     ]
+    },
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.1,
+     "share": 0.11,
+     "matched": [
+      "raise"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "yeast",
+    "bread",
+    "flat",
+    "pizza",
+    "calzone"
+   ]
+  },
+  "3.4.1.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.74,
+     "share": 0.15,
+     "matched": [
+      "production"
+     ]
+    },
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.75,
+     "share": 0.18,
+     "matched": [
+      "cheese"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "bacteria",
+    "yoghurt",
+    "s10"
+   ]
+  },
+  "3.4.1.4.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.01,
+     "share": 0.09,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11,
+     "share": 0.09,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation"
+   ]
+  },
+  "3.4.1.4.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.8,
+     "share": 0.19,
+     "matched": [
+      "sourc"
+     ]
+    },
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.29,
+     "share": 0.19,
+     "matched": [
+      "sourc"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "contamination",
+    "bacterial"
+   ]
+  },
+  "3.4.1.4.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.01,
+     "share": 0.3,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11,
+     "share": 0.3,
+     "matched": [
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.4.1.4.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.45,
+     "share": 0.15,
+     "matched": [
+      "meat",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.03,
+     "share": 0.14,
+     "matched": [
+      "following",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.4.1.4.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.71,
+     "share": 0.17,
+     "matched": [
+      "vegetabl",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.4.1.4.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [],
+   "notInGradify": [
+    "cooking"
+   ]
+  },
+  "3.4.1.4.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.45,
+     "share": 0.53,
+     "matched": [
+      "general"
+     ]
+    },
+    {
+     "id": "u11-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.06,
+     "share": 0.47,
+     "matched": [
+      "symptom"
+     ]
+    }
+   ]
+  },
+  "3.4.1.4.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.01,
+     "share": 0.19,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11,
+     "share": 0.19,
+     "matched": [
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.4.1.4.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.01,
+     "share": 0.18,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11,
+     "share": 0.18,
+     "matched": [
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.4.1.4.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [],
+   "notInGradify": [
+    "campylobacter"
+   ]
+  },
+  "3.4.1.4.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [],
+   "notInGradify": [
+    "e-coli"
+   ]
+  },
+  "3.4.1.4.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [],
+   "notInGradify": [
+    "salmonella"
+   ]
+  },
+  "3.4.1.4.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.35,
+     "share": 1,
+     "matched": [
+      "listeria"
+     ]
+    }
+   ]
+  },
+  "3.4.1.4.n": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [],
+   "notInGradify": [
+    "staphylococcu",
+    "aureu"
+   ]
+  },
+  "3.4.2.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.11,
+     "share": 0.18,
+     "matched": [
+      "current",
+      "standard"
+     ]
+    }
+   ]
+  },
+  "3.4.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.59,
+     "share": 0.05,
+     "matched": [
+      "guidelin"
+     ]
+    },
+    {
+     "id": "u07-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.31,
+     "share": 0.05,
+     "matched": [
+      "guidelin"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "dpb",
+    "cood",
+    "mreparation",
+    "kutrition",
+    "ururk",
+    "exam",
+    "gune",
+    "omnu"
+   ]
+  },
+  "3.4.2.1.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.66,
+     "share": 0.08,
+     "matched": [
+      "safety",
+      "food"
+     ]
+    },
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.46,
+     "share": 0.09,
+     "matched": [
+      "temperature",
+      "control"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation",
+    "buying",
+    "storing",
+    "freezing"
+   ]
+  },
+  "3.4.2.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.64,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.47,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "chilling",
+    "storing",
+    "cooking"
+   ]
+  },
+  "3.4.2.1.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.65,
+     "share": 0.45,
+     "matched": [
+      "danger"
+     ]
+    },
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.64,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "zone"
+   ]
+  },
+  "3.4.2.1.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.64,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.47,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "cooking"
+   ]
+  },
+  "3.4.2.1.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.64,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.47,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "reheating"
+   ]
+  },
+  "3.4.2.1.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.72,
+     "share": 0.45,
+     "matched": [
+      "storage"
+     ]
+    },
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.64,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "ambient"
+   ]
+  },
+  "3.4.2.1.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.85,
+     "share": 0.6,
+     "matched": [
+      "danger",
+      "temperature"
+     ]
+    }
+   ]
+  },
+  "3.4.2.1.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.64,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.47,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "correct",
+    "domestic",
+    "fridg",
+    "freezer"
+   ]
+  },
+  "3.4.2.1.i": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 25.95,
+     "share": 1,
+     "matched": [
+      "date",
+      "mark",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.4.2.1.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.87,
+     "share": 0.29,
+     "matched": [
+      "dat",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.4.2.1.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.65,
+     "share": 0.3,
+     "matched": [
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.4.2.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.71,
+     "share": 0.06,
+     "matched": [
+      "vegetabl",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.47,
+     "share": 0.04,
+     "matched": [
+      "safety",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation",
+    "knife",
+    "cooking",
+    "clean",
+    "surfac"
+   ]
+  },
+  "3.4.2.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.01,
+     "share": 0.11,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.46,
+     "share": 0.11,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "correct",
+    "cooking"
+   ]
+  },
+  "3.4.2.2.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.71,
+     "share": 0.1,
+     "matched": [
+      "fruit",
+      "food"
+     ]
+    },
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.45,
+     "share": 0.13,
+     "matched": [
+      "temperature",
+      "control"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "blender",
+    "couli",
+    "defrosting",
+    "reheating",
+    "decoration",
+    "focusing"
+   ]
+  },
+  "3.4.2.2.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.71,
+     "share": 0.17,
+     "matched": [
+      "fruit",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.4.2.2.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.01,
+     "share": 0.11,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.89,
+     "share": 0.16,
+     "matched": [
+      "temperature"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "correct",
+    "equipment",
+    "prob"
+   ]
+  },
+  "3.4.2.2.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.81,
+     "share": 0.07,
+     "matched": [
+      "fish",
+      "food"
+     ]
+    },
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.63,
+     "share": 0.04,
+     "matched": [
+      "preventing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "shaping",
+    "wet",
+    "mixtur",
+    "falafel",
+    "cak",
+    "meatball",
+    "whilst",
+    "demonstrating"
+   ]
+  },
+  "3.4.2.2.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.13,
+     "share": 0.06,
+     "matched": [
+      "check",
+      "test"
+     ]
+    },
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.79,
+     "share": 0.06,
+     "matched": [
+      "check",
+      "test"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "probe",
+    "knife",
+    "skewer",
+    "finger",
+    "poke",
+    "bite",
+    "visual",
+    "colour"
+   ]
+  },
+  "3.5.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14,
+     "share": 0.04,
+     "matched": [
+      "following",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-19",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.66,
+     "share": 0.04,
+     "matched": [
+      "following",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "section",
+    "demonstrate",
+    "subject",
+    "content",
+    "dpb",
+    "cood",
+    "mreparation",
+    "kutrition"
+   ]
+  },
+  "3.5.1.1.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.47,
+     "share": 0.05,
+     "matched": [
+      "choice"
+     ]
+    },
+    {
+     "id": "u03-19",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.16,
+     "share": 0.09,
+     "matched": [
+      "following",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation",
+    "relation",
+    "selecting",
+    "recip",
+    "influence"
+   ]
+  },
+  "3.5.1.1.b": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-07",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.03,
+     "share": 1,
+     "matched": [
+      "choice",
+      "activity",
+      "physical"
+     ]
+    },
+    {
+     "id": "u03-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.62,
+     "share": 0.53,
+     "matched": [
+      "food",
+      "activity",
+      "physical"
+     ]
+    },
+    {
+     "id": "u04-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.21,
+     "share": 0.53,
+     "matched": [
+      "activity",
+      "physical"
+     ]
+    }
+   ]
+  },
+  "3.5.1.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.05,
+     "share": 1,
+     "matched": [
+      "pal",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.5.1.1.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.19,
+     "share": 0.45,
+     "matched": [
+      "preparing"
+     ]
+    },
+    {
+     "id": "u07-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.7,
+     "share": 0,
+     "matched": [
+      "choice"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "recip"
+   ]
+  },
+  "3.5.1.1.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.55,
+     "share": 0.19,
+     "matched": [
+      "consider"
+     ]
+    },
+    {
+     "id": "u10-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.71,
+     "share": 0.19,
+     "matched": [
+      "consider"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "celebration",
+    "occasion",
+    "meal"
+   ]
+  },
+  "3.5.1.1.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.97,
+     "share": 0.39,
+     "matched": [
+      "choice",
+      "lifestyle"
+     ]
+    }
+   ]
+  },
+  "3.5.1.1.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.7,
+     "share": 0,
+     "matched": [
+      "choice"
+     ]
+    },
+    {
+     "id": "u01-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.74,
+     "share": 0,
+     "matched": [
+      "choice"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "preferenc",
+    "etc"
+   ]
+  },
+  "3.5.1.1.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.86,
+     "share": 0.23,
+     "matched": [
+      "planning"
+     ]
+    },
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.48,
+     "share": 0.23,
+     "matched": [
+      "planning"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "enjoyment",
+    "recip"
+   ]
+  },
+  "3.5.1.1.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-19",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.1,
+     "share": 0.14,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u03-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.71,
+     "share": 0.14,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "availability",
+    "dish"
+   ]
+  },
+  "3.5.1.1.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-19",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.05,
+     "share": 0.23,
+     "matched": [
+      "eating",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.04,
+     "share": 0.23,
+     "matched": [
+      "eating"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "costing",
+    "dish"
+   ]
+  },
+  "3.5.1.1.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.7,
+     "share": 0,
+     "matched": [
+      "choice"
+     ]
+    },
+    {
+     "id": "u01-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.74,
+     "share": 0,
+     "matched": [
+      "choice"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "income"
+   ]
+  },
+  "3.5.1.1.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.7,
+     "share": 0,
+     "matched": [
+      "choice"
+     ]
+    },
+    {
+     "id": "u01-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.74,
+     "share": 0,
+     "matched": [
+      "choice"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "lifestyl"
+   ]
+  },
+  "3.5.1.1.m": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.7,
+     "share": 0,
+     "matched": [
+      "choice"
+     ]
+    },
+    {
+     "id": "u01-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.74,
+     "share": 0,
+     "matched": [
+      "choice"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "seasonality"
+   ]
+  },
+  "3.5.1.1.n": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.83,
+     "share": 1,
+     "matched": [
+      "day",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.5.1.1.o": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.24,
+     "share": 0.3,
+     "matched": [
+      "prepare"
+     ]
+    }
+   ]
+  },
+  "3.5.1.1.p": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.22,
+     "share": 0.23,
+     "matched": [
+      "cost"
+     ]
+    },
+    {
+     "id": "u06-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.42,
+     "share": 0.23,
+     "matched": [
+      "cost"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "recip",
+    "modification"
+   ]
+  },
+  "3.5.1.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-19",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.2,
+     "share": 0.1,
+     "matched": [
+      "following",
+      "medical",
+      "food",
+      "condition"
+     ]
+    },
+    {
+     "id": "u07-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.3,
+     "share": 0.03,
+     "matched": [
+      "choice",
+      "choic"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation",
+    "religion",
+    "selecting",
+    "moral",
+    "recip"
+   ]
+  },
+  "3.5.1.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.87,
+     "share": 0.09,
+     "matched": [
+      "select"
+     ]
+    },
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.77,
+     "share": 0,
+     "matched": [
+      "choic",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "islam",
+    "judaism",
+    "modify",
+    "rastafarianism",
+    "recip",
+    "sikhism",
+    "religion",
+    "cultur"
+   ]
+  },
+  "3.5.1.2.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.1,
+     "share": 0.13,
+     "matched": [
+      "dietary",
+      "food",
+      "group"
+     ]
+    },
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.91,
+     "share": 0.07,
+     "matched": [
+      "food",
+      "group"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "moral",
+    "welfare",
+    "fairtrade",
+    "genetically",
+    "modified"
+   ]
+  },
+  "3.5.1.2.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.81,
+     "share": 0.1,
+     "matched": [
+      "fish",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.76,
+     "share": 0.15,
+     "matched": [
+      "milk",
+      "linked",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "intoleranc",
+    "gluten",
+    "lactose",
+    "nut",
+    "egg",
+    "wheat",
+    "shellfish"
+   ]
+  },
+  "3.5.1.3.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.59,
+     "share": 0.13,
+     "matched": [
+      "skill"
+     ]
+    },
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.27,
+     "share": 0.09,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation"
+   ]
+  },
+  "3.5.1.3.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.74,
+     "share": 0.08,
+     "matched": [
+      "current",
+      "standard"
+     ]
+    },
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.81,
+     "share": 0.08,
+     "matched": [
+      "mandatory",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "included",
+    "consumer",
+    "accordance",
+    "labelling",
+    "marketing",
+    "european",
+    "union",
+    "fsa"
+   ]
+  },
+  "3.5.1.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.64,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.47,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "non-mandatory",
+    "provenance",
+    "serving",
+    "suggestion"
+   ]
+  },
+  "3.5.1.3.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.9,
+     "share": 0.42,
+     "matched": [
+      "nutritional",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.57,
+     "share": 0.42,
+     "matched": [
+      "nutritional"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "labelling"
+   ]
+  },
+  "3.5.1.3.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 20.16,
+     "share": 0.05,
+     "matched": [
+      "point",
+      "free"
+     ]
+    },
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.44,
+     "share": 0.04,
+     "matched": [
+      "free",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "marketing",
+    "influence",
+    "buy",
+    "offer",
+    "meal",
+    "deal",
+    "advertising",
+    "sal"
+   ]
+  },
+  "3.5.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.98,
+     "share": 0.06,
+     "matched": [
+      "product",
+      "food"
+     ]
+    },
+    {
+     "id": "u07-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.22,
+     "share": 0.07,
+     "matched": [
+      "product",
+      "opportunity"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation",
+    "british",
+    "distinctive",
+    "tradition",
+    "characteristic"
+   ]
+  },
+  "3.5.2.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.17,
+     "share": 0.26,
+     "matched": [
+      "select"
+     ]
+    }
+   ]
+  },
+  "3.5.2.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.16,
+     "share": 0.13,
+     "matched": [
+      "method"
+     ]
+    },
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.73,
+     "share": 0.19,
+     "matched": [
+      "presentation"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "styl",
+    "equipment",
+    "cooking"
+   ]
+  },
+  "3.5.2.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 27.42,
+     "share": 0.09,
+     "matched": [
+      "ingredient",
+      "specific",
+      "techniqu",
+      "group"
+     ]
+    },
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.4,
+     "share": 0.05,
+     "matched": [
+      "style",
+      "skill"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "traditional",
+    "cuisine",
+    "demonstrated",
+    "recip",
+    "characteristic",
+    "relevant",
+    "task",
+    "region"
+   ]
+  },
+  "3.5.3.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.33,
+     "share": 0.09,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.14,
+     "share": 0.13,
+     "matched": [
+      "skill"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation"
+   ]
+  },
+  "3.5.3.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.93,
+     "share": 0.26,
+     "matched": [
+      "testing",
+      "method"
+     ]
+    }
+   ]
+  },
+  "3.5.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 19.33,
+     "share": 0.08,
+     "matched": [
+      "hedonic",
+      "judge"
+     ]
+    },
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.22,
+     "share": 0.05,
+     "matched": [
+      "choic",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "taste",
+    "sight",
+    "manipulate",
+    "olfactory",
+    "touch",
+    "aroma",
+    "sensory",
+    "property"
+   ]
+  },
+  "3.5.3.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.83,
+     "share": 0.14,
+     "matched": [
+      "discrimination"
+     ]
+    },
+    {
+     "id": "u04-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.84,
+     "share": 0.08,
+     "matched": [
+      "test"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "triangle",
+    "taste",
+    "aroma",
+    "infusion"
+   ]
+  },
+  "3.5.3.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.39,
+     "share": 0.07,
+     "matched": [
+      "reduction"
+     ]
+    },
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9,
+     "share": 0.09,
+     "matched": [
+      "rating"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "grading",
+    "ranking",
+    "herb",
+    "spic",
+    "paste",
+    "profiling",
+    "jus"
+   ]
+  },
+  "3.5.3.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6,
+     "share": 0.3,
+     "matched": [
+      "set"
+     ]
+    },
+    {
+     "id": "u05-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.1,
+     "share": 0.3,
+     "matched": [
+      "set"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "taste"
+   ]
+  },
+  "3.5.3.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.48,
+     "share": 0.22,
+     "matched": [
+      "quality",
+      "food"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.42,
+     "share": 0.13,
+     "matched": [
+      "quality"
+     ]
+    }
+   ]
+  },
+  "3.5.3.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.31,
+     "share": 0.58,
+     "matched": [
+      "controlled"
+     ]
+    }
+   ]
+  },
+  "3.5.3.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.3,
+     "share": 0.42,
+     "matched": [
+      "testing"
+     ]
+    }
+   ]
+  },
+  "3.5.3.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.79,
+     "share": 0.25,
+     "matched": [
+      "guide"
+     ]
+    }
+   ]
+  },
+  "3.5.3.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.99,
+     "share": 0.25,
+     "matched": [
+      "ingredient",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.5.3.l": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.48,
+     "share": 0.22,
+     "matched": [
+      "quality",
+      "food"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.42,
+     "share": 0.13,
+     "matched": [
+      "quality"
+     ]
+    }
+   ]
+  },
+  "3.6.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14,
+     "share": 0.04,
+     "matched": [
+      "following",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-19",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.66,
+     "share": 0.04,
+     "matched": [
+      "following",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "section",
+    "demonstrate",
+    "subject",
+    "content",
+    "dpb",
+    "cood",
+    "mreparation",
+    "kutrition"
+   ]
+  },
+  "3.6.1.1.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 34.65,
+     "share": 0.25,
+     "matched": [
+      "fruit",
+      "vegetabl",
+      "meat",
+      "fish",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.6.1.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.41,
+     "share": 0.29,
+     "matched": [
+      "organic",
+      "sourc"
+     ]
+    },
+    {
+     "id": "u03-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.08,
+     "share": 0,
+     "matched": [
+      "sourc",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "conventional",
+    "farming"
+   ]
+  },
+  "3.6.1.1.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.75,
+     "share": 0.47,
+     "matched": [
+      "free",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.38,
+     "share": 0.47,
+     "matched": [
+      "free",
+      "sourc",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.6.1.1.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.08,
+     "share": 0,
+     "matched": [
+      "sourc",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.64,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "intensive",
+    "farming"
+   ]
+  },
+  "3.6.1.1.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.7,
+     "share": 0.45,
+     "matched": [
+      "sustainable"
+     ]
+    },
+    {
+     "id": "u03-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.08,
+     "share": 0,
+     "matched": [
+      "sourc",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "fishing"
+   ]
+  },
+  "3.6.1.1.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.01,
+     "share": 0.07,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.86,
+     "share": 0.07,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "advantag",
+    "disadvantag",
+    "seasonal",
+    "genetically",
+    "modified"
+   ]
+  },
+  "3.6.1.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.81,
+     "share": 0.08,
+     "matched": [
+      "fish",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.64,
+     "share": 0.08,
+     "matched": [
+      "ingredient",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation",
+    "seasonal",
+    "season",
+    "sustainability",
+    "selecting"
+   ]
+  },
+  "3.6.1.2.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.71,
+     "share": 0.45,
+     "matched": [
+      "fruit",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.6.1.2.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.71,
+     "share": 0.61,
+     "matched": [
+      "vegetabl",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.6.1.2.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.08,
+     "share": 0.11,
+     "matched": [
+      "avoid",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.01,
+     "share": 0.05,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "reason",
+    "buying",
+    "locally",
+    "wastage",
+    "whilst",
+    "considering",
+    "waste"
+   ]
+  },
+  "3.6.1.2.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.01,
+     "share": 0.11,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.98,
+     "share": 0.11,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "waste",
+    "retailer"
+   ]
+  },
+  "3.6.1.2.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.2,
+     "share": 0.28,
+     "matched": [
+      "environment"
+     ]
+    },
+    {
+     "id": "u04-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.2,
+     "share": 0.28,
+     "matched": [
+      "environment"
+     ]
+    }
+   ]
+  },
+  "3.6.1.2.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.17,
+     "share": 0.42,
+     "matched": [
+      "carbon"
+     ]
+    },
+    {
+     "id": "u02-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.13,
+     "share": 0.42,
+     "matched": [
+      "carbon"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "footprint"
+   ]
+  },
+  "3.6.1.3.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 29.77,
+     "share": 0.17,
+     "matched": [
+      "security",
+      "nutritiou",
+      "affordable",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.6.1.3.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.64,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.47,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "awarenes"
+   ]
+  },
+  "3.6.1.3.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.03,
+     "share": 1,
+     "matched": [
+      "climate",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.6.1.3.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.64,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.47,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "warming"
+   ]
+  },
+  "3.6.1.3.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.29,
+     "share": 0.23,
+     "matched": [
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.6.1.3.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.29,
+     "share": 0.13,
+     "matched": [
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.6.1.3.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.29,
+     "share": 0.3,
+     "matched": [
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.6.1.3.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.64,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.47,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "fairtrade"
+   ]
+  },
+  "3.6.1.3.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.62,
+     "share": 0.16,
+     "matched": [
+      "problem"
+     ]
+    },
+    {
+     "id": "u08-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.59,
+     "share": 0.16,
+     "matched": [
+      "problem"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "drought",
+    "flooding"
+   ]
+  },
+  "3.6.1.3.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.29,
+     "share": 0.18,
+     "matched": [
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.6.1.3.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.29,
+     "share": 0.03,
+     "matched": [
+      "food"
+     ]
+    },
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.36,
+     "share": 0.03,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "waste",
+    "dpb",
+    "cood",
+    "mreparation",
+    "kutrition",
+    "ururk",
+    "exam",
+    "gune"
+   ]
+  },
+  "3.6.2.1.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.98,
+     "share": 0.04,
+     "matched": [
+      "heat",
+      "production"
+     ]
+    },
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.53,
+     "share": 0.03,
+     "matched": [
+      "secondary",
+      "primary"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "content",
+    "suggested",
+    "application",
+    "preparation",
+    "dough",
+    "pasta",
+    "rearing",
+    "finish"
+   ]
+  },
+  "3.6.2.1.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.36,
+     "share": 0.14,
+     "matched": [
+      "fruit",
+      "processed",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.67,
+     "share": 0.13,
+     "matched": [
+      "ingredient",
+      "product",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.6.2.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.38,
+     "share": 0.19,
+     "matched": [
+      "production",
+      "los"
+     ]
+    }
+   ]
+  },
+  "3.6.2.1.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.31,
+     "share": 0.17,
+     "matched": [
+      "milk",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.64,
+     "share": 0,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "heating",
+    "drying",
+    "sensory",
+    "characteristic"
+   ]
+  },
+  "3.6.2.2.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 32.7,
+     "share": 0.15,
+     "matched": [
+      "fortified",
+      "product",
+      "calcium",
+      "iron",
+      "food",
+      "benefit",
+      "health"
+     ]
+    }
+   ]
+  },
+  "3.6.2.2.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.16,
+     "share": 0.26,
+     "matched": [
+      "folic",
+      "acid",
+      "health"
+     ]
+    },
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.12,
+     "share": 0.26,
+     "matched": [
+      "folic",
+      "acid",
+      "development",
+      "food"
+     ]
+    },
+    {
+     "id": "u03-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.57,
+     "share": 0.12,
+     "matched": [
+      "iron",
+      "food",
+      "health"
+     ]
+    }
+   ]
+  },
+  "3.6.2.2.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.45,
+     "share": 0.41,
+     "matched": [
+      "fat",
+      "vitamin"
+     ]
+    },
+    {
+     "id": "u03-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.15,
+     "share": 0.19,
+     "matched": [
+      "vitamin",
+      "food",
+      "health"
+     ]
+    }
+   ]
+  },
+  "3.6.2.2.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.4,
+     "share": 0.14,
+     "matched": [
+      "positive",
+      "negative",
+      "health"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.81,
+     "share": 0.14,
+     "matched": [
+      "positive",
+      "negative",
+      "health"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "additiv",
+    "colouring",
+    "emulsifier",
+    "stabiliser",
+    "flavouring",
+    "preservativ"
+   ]
+  },
+  "3.6.2.2.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.4,
+     "share": 0.25,
+     "matched": [
+      "positive",
+      "negative",
+      "health"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.81,
+     "share": 0.25,
+     "matched": [
+      "positive",
+      "negative",
+      "health"
+     ]
+    }
+   ]
+  },
+  "3.7.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.61,
+     "share": 0.08,
+     "matched": [
+      "techniqu"
+     ]
+    },
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.65,
+     "share": 0.05,
+     "matched": [
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "preparation",
+    "cooking",
+    "non-exam",
+    "nea",
+    "specification"
+   ]
+  },
+  "3.7.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.91,
+     "share": 0,
+     "matched": [
+      "techniqu"
+     ]
+    },
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.34,
+     "share": 0,
+     "matched": [
+      "techniqu"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "taught"
+   ]
+  },
+  "3.7.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.04,
+     "share": 0.18,
+     "matched": [
+      "choice",
+      "lifestyle"
+     ]
+    }
+   ]
+  },
+  "3.7.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.2,
+     "share": 0.18,
+     "matched": [
+      "ingredient",
+      "choic",
+      "food"
+     ]
+    }
+   ]
+  },
+  "3.7.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.99,
+     "share": 0.08,
+     "matched": [
+      "ingredient",
+      "food"
+     ]
+    },
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.31,
+     "share": 0.08,
+     "matched": [
+      "ingredient",
+      "techniqu"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "recip",
+    "amending",
+    "cooking",
+    "siz"
+   ]
+  },
+  "3.7.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.74,
+     "share": 0.21,
+     "matched": [
+      "manage",
+      "techniqu"
+     ]
+    },
+    {
+     "id": "u06-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.72,
+     "share": 0.18,
+     "matched": [
+      "cost"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "recip",
+    "effectively"
+   ]
+  },
+  "3.7.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.84,
+     "share": 0.06,
+     "matched": [
+      "needed"
+     ]
+    },
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.71,
+     "share": 0.07,
+     "matched": [
+      "improve",
+      "food"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "sensory",
+    "adjusting",
+    "recipe",
+    "preparation",
+    "cooking"
+   ]
+  },
+  "3.7.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.31,
+     "share": 0.19,
+     "matched": [
+      "present"
+     ]
+    }
+   ]
+  },
+  "3.7.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.7,
+     "share": 0.03,
+     "matched": [
+      "nutrition",
+      "food"
+     ]
+    },
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.59,
+     "share": 0.04,
+     "matched": [
+      "techniqu",
+      "combine"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "culinary",
+    "tradition",
+    "cooking",
+    "preparation",
+    "content",
+    "order",
+    "achieve",
+    "intended"
+   ]
+  }
+ }
+}

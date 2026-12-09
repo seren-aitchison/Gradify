@@ -31,5 +31,22 @@
    "sub": "two phosphate groups",
    "formula": "C10H15N5O10P2"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "The light-dependent reaction"
+  },
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Glycolysis and anaerobic respiration"
+  },
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Oxidative phosphorylation"
+  }
  ]
 }

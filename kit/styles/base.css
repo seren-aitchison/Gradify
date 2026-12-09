@@ -420,6 +420,10 @@ header.bar.glass, header.sub-nav.glass {
 :root[data-a-contrast="high"] { --mute: var(--fg); --faint: var(--fg); --line: rgba(var(--ink-rgb), .55); --line-strong: rgba(var(--ink-rgb), .85); --panel: var(--bg); --panel-strong: var(--bg); }
 :root[data-a-contrast="high"] :is(.glass, .panel, .bar, .lo-side, .tabbar) { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; background: var(--bg) !important; border: 1px solid var(--line-strong) !important; }
 :root[data-a-contrast="high"] .aurora { display: none; }
+:root[data-a-soft="on"] { --accent: color-mix(in oklab, var(--accent, #6a5cff) 55%, var(--mute, #888)); filter: saturate(.72); }
+:root[data-a-soft="on"] :is(.aurora, .g-action-art, .today-art, .confetti, .g-gleam) { display: none !important; }
+:root[data-a-soft="on"] *, :root[data-a-soft="on"] *::before, :root[data-a-soft="on"] *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .12s !important; }
+:root[data-a-soft="on"] :is(.glass, .panel) { box-shadow: none !important; }
 :root[data-a-motion="reduce"] { scroll-behavior: auto; }
 :root[data-a-motion="reduce"] *, :root[data-a-motion="reduce"] *::before, :root[data-a-motion="reduce"] *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
 :root[data-a-links="underline"] a:not(.btn):not(.chip):not(.brand) { text-decoration: underline !important; text-underline-offset: .18em; }
@@ -432,7 +436,7 @@ header.bar.glass, header.sub-nav.glass {
    "pick up where you left off", what to do next and the plan */
 :root[data-a-focus="on"] :is(.today .board, .today .offer-card, .today .plus-lock, .g-hero-art, .today .wave, .gx-pins) { display: none !important; }
 
-/* distraction controls, each on its own: points, levels and streaks; the community; Gradify's suggestion panels */
+/* distraction controls, each on its own: points, levels and Momentum; the community; Gradify's suggestion panels */
 :root[data-a-game="hide"] :is([data-w="s-streak"], [data-w="s-goal"], [data-w="s-level"], .gj-badge, .gj-xp, a[href$="journey.html"], .lo-streak, .xp-chip, .g-pts) { display: none !important; }
 :root[data-a-social="hide"] :is(a[href*="#/community"], a[href*="community.html"], .community-route, [data-w="w-social"]) { display: none !important; }
 :root[data-a-tips="hide"] :is(.today .board, .offer-card, .today .plus-lock, .wd-tip, .setup-nudge, #ctx-ask, .g-hero-art) { display: none !important; }
@@ -923,3 +927,8 @@ body.ds { font-family: var(--ds-font-text); }
    one main action (Explore's "Your specification") rather than being it */
 :root .g-action.quiet::before, :root .g-action.quiet::after { content: none; animation: none; }
 :root .g-action.quiet { border: 1px solid var(--line-strong, var(--line)); }
+
+/* ---------- The Studio's colour (kit/core/theme-boot.js, kit/game/studio.js) ----------
+   One base colour the learner picked: the main action and the accent take its solid for this theme, checked to 4.5:1. */
+:root[data-studio="on"] { --calm-solid: var(--studio-l); --calm-on-solid: var(--studio-l-on); --g-accent: var(--studio-l); --g-btn: var(--studio-l); }
+:root[data-studio="on"][data-theme="dark"] { --calm-solid: var(--studio-d); --calm-on-solid: var(--studio-d-on); --g-accent: var(--studio-d); --g-btn: var(--studio-d); }

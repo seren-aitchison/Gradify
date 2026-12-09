@@ -10,6 +10,7 @@
 // POST { mode: "director", subject, course, summary, candidates }                        → { message, steps }
 // POST { mode: "coach", subject, question, profile, turns? }                            → { answer, actions }
 // POST { mode: "degree", question, degree, turns? }                                     → { answer, facts, estimates, action }
+// POST { mode: "interview", role?, evidence: [{ id, line, grade }], turns, conversationId? } → { feedback, used, next }
 // Every reply also carries { usage: { feature, plan, used, allowance, resetsAt, counted } }; a refusal carries
 // { error, reason, feature, plan, used, allowance, resetsAt, upgrade } (docs/APP-API.md). The website and the iOS app
 // call this same function, so a learner's allowance is shared across them.

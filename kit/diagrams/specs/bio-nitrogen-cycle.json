@@ -97,5 +97,17 @@
    "process": "death and excretion",
    "colour": "a2"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Nutrient cycles and microorganisms"
+  },
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Fertilisers, leaching and eutrophication"
+  }
  ]
 }
