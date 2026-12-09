@@ -389,7 +389,8 @@ own words, never 8 words in a row from it (the checker refuses it). Match the le
    with its points (each REQ's terms must appear in the lesson). Never a REQ the lesson doesn't teach.
 3. LV: "GCSE · …", "A level · …" or "Level 3 · <course>" (BTEC National, Cambridge Advanced National), spelt as in
    the lessons shown. A board specification's SRC: line: name the document and section; its link and date are filled in for you.
-   Other SRC: lines: only a page you know exists at that exact link (an OpenStax section, an NHS page…); never guess a URL.
+   Other SRC: lines: only a page you know exists at that exact link (an OpenStax section, an NHS page…); never guess a URL,
+   and never cite another course's or level's specification (an AQA GCSE section in an A level lesson) to make up the count.
    Exam ids: EXAM<marks>#NEW-e1, #NEW-e2, … (real ids are given on publishing). Diagrams: reuse a D: line shown here.
 ${api ? `4. Reply with the draft only: every patch and lesson, one after another, and nothing else (no preamble, no code fence).
    A checker runs the lesson gates on it and sends back anything to fix.` : `4. One Write call: all patches and lessons, one after another, to ${draft}
