@@ -6,6 +6,8 @@ import { WRITING } from "./writing.js";
 import { INTERACTIVES } from "./interactives.js";
 import { EVIDENCE, EXPLORATION } from "./evidence.js";
 import { CONCEPTS } from "./concepts.js";
+import { REQS } from "./reqs.js";
+import { tracksFor, QUALIFICATIONS } from "../../tracks/index.js";
 import { defineCourse } from "../../subjects/define.js";
 import maths from "../../subjects/maths.js";
 // the maths adapter (kit/subjects/maths.js) gives the unit word, difficulty levels, Explore label, tutor note and
@@ -13,6 +15,8 @@ import maths from "../../subjects/maths.js";
 export default defineCourse(maths, {
   site: "MathGradify", slug: "maths", name: "Mathematics",
   units: UNITS, tracks: TRACKS, paths: PATHS,
+  // qualification tracks (kit/tracks/): the existing lessons regrouped under AQA's topics by their requirement links
+  qualifications: { tracks: tracksFor("maths"), groups: QUALIFICATIONS.maths, meta: REQS },
   // curriculum mapping to the DfE GCSE and A level subject content (map.js)
   map: MAP, frameworks: FRAMEWORKS,
   // quality record per school (docs/CURRICULUM_QA.md); published while review continues, with what still

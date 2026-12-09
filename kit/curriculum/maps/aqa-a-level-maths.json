@@ -1,0 +1,3421 @@
+{
+ "spec": "aqa-a-level-maths",
+ "specVersion": "1.3",
+ "proposedBy": "matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section)",
+ "proposedOn": "2026-12-09",
+ "links": {
+  "3.1.1.OT1.1": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u26-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 33.05,
+     "share": 0.22,
+     "matched": [
+      "symbol",
+      "present",
+      "precise",
+      "argument",
+      "proof",
+      "mathematical"
+     ]
+    },
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 28.28,
+     "share": 0.14,
+     "matched": [
+      "statement",
+      "identity",
+      "expression",
+      "equation"
+     ]
+    }
+   ]
+  },
+  "3.1.1.OT1.2": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u27-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.66,
+     "share": 0.63,
+     "matched": [
+      "syntax",
+      "language",
+      "mathematical"
+     ]
+    },
+    {
+     "id": "u16-20",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.87,
+     "share": 0.42,
+     "matched": [
+      "syntax",
+      "proof",
+      "mathematical"
+     ]
+    },
+    {
+     "id": "u26-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.59,
+     "share": 0.16,
+     "matched": [
+      "argument",
+      "proof",
+      "mathematical"
+     ]
+    }
+   ]
+  },
+  "3.1.1.OT1.3": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u26-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.97,
+     "share": 0.14,
+     "matched": [
+      "symbol",
+      "argument",
+      "proof",
+      "mathematical"
+     ]
+    }
+   ]
+  },
+  "3.1.1.OT1.4": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u26-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.98,
+     "share": 0.38,
+     "matched": [
+      "argument",
+      "definition",
+      "proof",
+      "mathematical"
+     ]
+    },
+    {
+     "id": "u03-23",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.51,
+     "share": 0.43,
+     "matched": [
+      "argument",
+      "domain"
+     ]
+    },
+    {
+     "id": "u26-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.43,
+     "share": 0.38,
+     "matched": [
+      "argument",
+      "definition",
+      "proof",
+      "mathematical"
+     ]
+    }
+   ]
+  },
+  "3.1.1.OT1.5": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u26-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.23,
+     "share": 0.23,
+     "matched": [
+      "argument",
+      "proof",
+      "mathematical"
+     ]
+    }
+   ]
+  },
+  "3.1.2.OT2.1": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u26-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.91,
+     "share": 0.26,
+     "matched": [
+      "situation",
+      "abstract",
+      "structure"
+     ]
+    },
+    {
+     "id": "u20-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.28,
+     "share": 0.28,
+     "matched": [
+      "situation",
+      "simplify",
+      "mathematical",
+      "problem"
+     ]
+    }
+   ]
+  },
+  "3.1.2.OT2.2": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.46,
+     "share": 0.22,
+     "matched": [
+      "extended",
+      "solve"
+     ]
+    },
+    {
+     "id": "u07-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.46,
+     "share": 0.24,
+     "matched": [
+      "context",
+      "solve",
+      "problem"
+     ]
+    }
+   ]
+  },
+  "3.1.2.OT2.3": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-33",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.75,
+     "share": 0.24,
+     "matched": [
+      "solution",
+      "problem"
+     ]
+    },
+    {
+     "id": "u26-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.14,
+     "share": 0.28,
+     "matched": [
+      "communicate",
+      "mathematical"
+     ]
+    }
+   ]
+  },
+  "3.1.2.OT2.4": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-33",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 32.06,
+     "share": 0.4,
+     "matched": [
+      "solved",
+      "accuracy",
+      "numerical",
+      "solution",
+      "problem",
+      "method"
+     ]
+    },
+    {
+     "id": "u19-24",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 28.86,
+     "share": 0.4,
+     "matched": [
+      "solved",
+      "accuracy",
+      "numerical",
+      "solution",
+      "problem",
+      "method"
+     ]
+    },
+    {
+     "id": "u19-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.95,
+     "share": 0.25,
+     "matched": [
+      "accuracy",
+      "numerical",
+      "problem",
+      "method"
+     ]
+    }
+   ]
+  },
+  "3.1.2.OT2.5": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-33",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.23,
+     "share": 0.32,
+     "matched": [
+      "accuracy",
+      "numerical",
+      "solution",
+      "problem",
+      "method"
+     ]
+    },
+    {
+     "id": "u19-24",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.44,
+     "share": 0.32,
+     "matched": [
+      "accuracy",
+      "numerical",
+      "solution",
+      "problem",
+      "method"
+     ]
+    },
+    {
+     "id": "u19-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.64,
+     "share": 0.25,
+     "matched": [
+      "accuracy",
+      "numerical",
+      "problem",
+      "method"
+     ]
+    }
+   ]
+  },
+  "3.1.2.OT2.6": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u20-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.05,
+     "share": 0.18,
+     "matched": [
+      "cycle",
+      "mathematical",
+      "problem"
+     ]
+    }
+   ]
+  },
+  "3.1.2.OT2.7": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-44",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.47,
+     "share": 0.42,
+     "matched": [
+      "diagram",
+      "mechanic",
+      "solve"
+     ]
+    },
+    {
+     "id": "u28-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.29,
+     "share": 0.34,
+     "matched": [
+      "diagram",
+      "solve",
+      "problem"
+     ]
+    },
+    {
+     "id": "u28-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.85,
+     "share": 0.34,
+     "matched": [
+      "diagram",
+      "solve",
+      "problem"
+     ]
+    }
+   ]
+  },
+  "3.1.3.OT3.1": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u20-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.77,
+     "share": 0.47,
+     "matched": [
+      "situation",
+      "assumption",
+      "modelling",
+      "mathematical",
+      "model"
+     ]
+    },
+    {
+     "id": "u12-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.3,
+     "share": 0.37,
+     "matched": [
+      "situation",
+      "assumption",
+      "modelling",
+      "model"
+     ]
+    }
+   ]
+  },
+  "3.1.3.OT3.2": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u20-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.45,
+     "share": 0.21,
+     "matched": [
+      "situation",
+      "modelling",
+      "mathematical",
+      "model"
+     ]
+    },
+    {
+     "id": "u12-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.79,
+     "share": 0.15,
+     "matched": [
+      "situation",
+      "modelling",
+      "model"
+     ]
+    }
+   ]
+  },
+  "3.1.3.OT3.3": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u20-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.45,
+     "share": 0.26,
+     "matched": [
+      "situation",
+      "modelling",
+      "mathematical",
+      "model"
+     ]
+    },
+    {
+     "id": "u12-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.79,
+     "share": 0.18,
+     "matched": [
+      "situation",
+      "modelling",
+      "model"
+     ]
+    }
+   ]
+  },
+  "3.1.3.OT3.4": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u20-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.72,
+     "share": 0.23,
+     "matched": [
+      "assumption",
+      "modelling",
+      "mathematical",
+      "model"
+     ]
+    },
+    {
+     "id": "u12-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.92,
+     "share": 0.15,
+     "matched": [
+      "assumption",
+      "modelling",
+      "model"
+     ]
+    }
+   ]
+  },
+  "3.1.3.OT3.5": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u20-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.04,
+     "share": 1,
+     "matched": [
+      "assumption",
+      "modelling",
+      "mathematical"
+     ]
+    },
+    {
+     "id": "u12-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.92,
+     "share": 1,
+     "matched": [
+      "assumption",
+      "modelling"
+     ]
+    }
+   ]
+  },
+  "3.2.A1": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u16-30",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 33.02,
+     "share": 0.19,
+     "matched": [
+      "conclusion",
+      "assumption",
+      "step",
+      "proof",
+      "structure",
+      "method"
+     ]
+    },
+    {
+     "id": "u26-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 31.75,
+     "share": 0.17,
+     "matched": [
+      "conclusion",
+      "step",
+      "proof",
+      "mathematical",
+      "structure"
+     ]
+    },
+    {
+     "id": "u16-32",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 31.36,
+     "share": 0.16,
+     "matched": [
+      "contradiction",
+      "prim",
+      "proof",
+      "structure"
+     ]
+    }
+   ]
+  },
+  "3.3.B1": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-20",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.14,
+     "share": 0.76,
+     "matched": [
+      "indic",
+      "exponent",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.3.B2": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-20",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 30.78,
+     "share": 0.75,
+     "matched": [
+      "rationalising",
+      "surd",
+      "denominator"
+     ]
+    }
+   ]
+  },
+  "3.3.B3": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 54.4,
+     "share": 0.66,
+     "matched": [
+      "completing",
+      "square",
+      "unknown",
+      "quadratic",
+      "root",
+      "real",
+      "solving",
+      "graph"
+     ]
+    }
+   ]
+  },
+  "3.3.B4": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-10",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 43.87,
+     "share": 0.77,
+     "matched": [
+      "simultaneou",
+      "elimination",
+      "substitution",
+      "linear",
+      "solve",
+      "equation"
+     ]
+    }
+   ]
+  },
+  "3.3.B5": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-16",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 46.97,
+     "share": 0.53,
+     "matched": [
+      "single",
+      "inequality",
+      "notation",
+      "represent",
+      "quadratic",
+      "solution",
+      "linear",
+      "set"
+     ]
+    }
+   ]
+  },
+  "3.3.B6": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 39.67,
+     "share": 0.35,
+     "matched": [
+      "expanding",
+      "bracket",
+      "factorisation",
+      "factorising",
+      "expression",
+      "algebraic"
+     ]
+    },
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 35.68,
+     "share": 0.28,
+     "matched": [
+      "collecting",
+      "expression",
+      "simplify",
+      "algebraic",
+      "like"
+     ]
+    },
+    {
+     "id": "u03-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 34.35,
+     "share": 0.3,
+     "matched": [
+      "cancelling",
+      "factorising",
+      "expression",
+      "simplify",
+      "algebraic"
+     ]
+    }
+   ]
+  },
+  "3.3.B7": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-48",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 30.39,
+     "share": 0.26,
+     "matched": [
+      "intersection",
+      "defined",
+      "algebraic",
+      "polynomial",
+      "algebra",
+      "solution",
+      "equation"
+     ]
+    },
+    {
+     "id": "u06-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 28.08,
+     "share": 0.28,
+     "matched": [
+      "horizontal",
+      "asymptot",
+      "sketch",
+      "solve",
+      "equation",
+      "function"
+     ]
+    }
+   ]
+  },
+  "3.3.B8": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-36",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.76,
+     "share": 0.62,
+     "matched": [
+      "inverse",
+      "graph",
+      "function"
+     ]
+    },
+    {
+     "id": "u03-35",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.15,
+     "share": 0.51,
+     "matched": [
+      "composite",
+      "function"
+     ]
+    },
+    {
+     "id": "u10-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.42,
+     "share": 0.42,
+     "matched": [
+      "inverse",
+      "algebra",
+      "function"
+     ]
+    }
+   ]
+  },
+  "3.3.B9": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-37",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.94,
+     "share": 0.29,
+     "matched": [
+      "transformation",
+      "graph",
+      "function"
+     ]
+    },
+    {
+     "id": "u07-25",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.88,
+     "share": 0.25,
+     "matched": [
+      "sketching",
+      "algebra",
+      "function"
+     ]
+    },
+    {
+     "id": "u06-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.03,
+     "share": 0.29,
+     "matched": [
+      "transformation",
+      "graph"
+     ]
+    }
+   ]
+  },
+  "3.3.B10": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-32",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 40.38,
+     "share": 0.57,
+     "matched": [
+      "decompose",
+      "complicated",
+      "rational",
+      "partial",
+      "fraction",
+      "linear",
+      "function"
+     ]
+    }
+   ]
+  },
+  "3.3.B11": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-30",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.18,
+     "share": 0.27,
+     "matched": [
+      "limitation",
+      "function"
+     ]
+    }
+   ]
+  },
+  "3.4.C1": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 34.2,
+     "share": 0.48,
+     "matched": [
+      "perpendicular",
+      "parallel",
+      "lin",
+      "line",
+      "gradient"
+     ]
+    },
+    {
+     "id": "u05-27",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 32.43,
+     "share": 0.42,
+     "matched": [
+      "coordinate",
+      "straight",
+      "lin",
+      "line",
+      "gradient",
+      "geometry",
+      "equation"
+     ]
+    },
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 26.24,
+     "share": 0.25,
+     "matched": [
+      "coordinate",
+      "perpendicular",
+      "lin",
+      "geometry",
+      "equation"
+     ]
+    }
+   ]
+  },
+  "3.4.C2": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 78.61,
+     "share": 0.59,
+     "matched": [
+      "bisect",
+      "chord",
+      "centre",
+      "coordinate",
+      "radiu",
+      "perpendicular",
+      "circle",
+      "tangent"
+     ]
+    }
+   ]
+  },
+  "3.4.C3": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-39",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 28.42,
+     "share": 0.76,
+     "matched": [
+      "cartesian",
+      "parametric",
+      "curv",
+      "equation"
+     ]
+    },
+    {
+     "id": "u07-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.58,
+     "share": 0.76,
+     "matched": [
+      "cartesian",
+      "parametric",
+      "curv",
+      "equation"
+     ]
+    }
+   ]
+  },
+  "3.4.C4": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-17",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.52,
+     "share": 0.61,
+     "matched": [
+      "variety",
+      "context",
+      "equation"
+     ]
+    },
+    {
+     "id": "u05-48",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.98,
+     "share": 0.39,
+     "matched": [
+      "variety",
+      "geometry",
+      "equation"
+     ]
+    }
+   ]
+  },
+  "3.5.D1": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-43",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 37.59,
+     "share": 0.39,
+     "matched": [
+      "expansion",
+      "binomial",
+      "positive",
+      "extend",
+      "integer",
+      "sery",
+      "proof"
+     ]
+    },
+    {
+     "id": "u02-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 26.43,
+     "share": 0.26,
+     "matched": [
+      "expansion",
+      "rational",
+      "approximation",
+      "integer"
+     ]
+    }
+   ]
+  },
+  "3.5.D2": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-39",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.26,
+     "share": 0.18,
+     "matched": [
+      "sequenc",
+      "sery",
+      "formula"
+     ]
+    },
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.44,
+     "share": 0.34,
+     "matched": [
+      "decreasing",
+      "increasing"
+     ]
+    },
+    {
+     "id": "u06-29",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.24,
+     "share": 0.31,
+     "matched": [
+      "increasing",
+      "periodic",
+      "sery"
+     ]
+    }
+   ]
+  },
+  "3.5.D3": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-39",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 40.73,
+     "share": 1,
+     "matched": [
+      "sigma",
+      "sequenc",
+      "notation",
+      "sery",
+      "sum"
+     ]
+    }
+   ]
+  },
+  "3.5.D4": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-39",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 32.84,
+     "share": 0.63,
+     "matched": [
+      "sequenc",
+      "arithmetic",
+      "sery",
+      "sum"
+     ]
+    }
+   ]
+  },
+  "3.5.D5": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-40",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 39.9,
+     "share": 0.52,
+     "matched": [
+      "convergent",
+      "infinity",
+      "geometric",
+      "finite",
+      "sery",
+      "sum"
+     ]
+    },
+    {
+     "id": "u07-39",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 39.67,
+     "share": 0.39,
+     "matched": [
+      "sequenc",
+      "notation",
+      "geometric",
+      "sery",
+      "sum"
+     ]
+    }
+   ]
+  },
+  "3.5.D6": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-39",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.81,
+     "share": 0.72,
+     "matched": [
+      "sequenc",
+      "sery"
+     ]
+    }
+   ]
+  },
+  "3.6.E1": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 40.17,
+     "share": 0.32,
+     "matched": [
+      "sector",
+      "radian",
+      "arc",
+      "length"
+     ]
+    },
+    {
+     "id": "u06-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 33.64,
+     "share": 0.27,
+     "matched": [
+      "radian",
+      "arc",
+      "length",
+      "measure"
+     ]
+    }
+   ]
+  },
+  "3.6.E2": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 45.91,
+     "share": 0.71,
+     "matched": [
+      "tan",
+      "cosine",
+      "cos",
+      "sine",
+      "tangent",
+      "sin",
+      "angle"
+     ]
+    },
+    {
+     "id": "u06-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 41.54,
+     "share": 0.71,
+     "matched": [
+      "tan",
+      "cosine",
+      "cos",
+      "sine",
+      "tangent",
+      "sin",
+      "angle"
+     ]
+    }
+   ]
+  },
+  "3.6.E3": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 47.9,
+     "share": 0.54,
+     "matched": [
+      "tan",
+      "cosine",
+      "cos",
+      "sine",
+      "tangent",
+      "sin",
+      "exact",
+      "valu"
+     ]
+    },
+    {
+     "id": "u06-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 43.38,
+     "share": 0.47,
+     "matched": [
+      "tan",
+      "cosine",
+      "cos",
+      "sine",
+      "tangent",
+      "sin",
+      "function"
+     ]
+    },
+    {
+     "id": "u06-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 35.83,
+     "share": 0.48,
+     "matched": [
+      "tan",
+      "cosine",
+      "cos",
+      "sine",
+      "tangent",
+      "sin",
+      "graph"
+     ]
+    }
+   ]
+  },
+  "3.6.E4": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-18",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 53.07,
+     "share": 0.44,
+     "matched": [
+      "arcsin",
+      "arcco",
+      "arctan",
+      "sine",
+      "rang",
+      "domain"
+     ]
+    }
+   ]
+  },
+  "3.6.E5": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-16",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 39.12,
+     "share": 0.44,
+     "matched": [
+      "sec2",
+      "tan2",
+      "tan",
+      "cos"
+     ]
+    },
+    {
+     "id": "u06-17",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 32.34,
+     "share": 0.42,
+     "matched": [
+      "cosec2",
+      "cot2",
+      "cos",
+      "sin"
+     ]
+    },
+    {
+     "id": "u06-23",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 28.99,
+     "share": 0.49,
+     "matched": [
+      "sin2",
+      "cos2",
+      "tan",
+      "cos",
+      "sin"
+     ]
+    }
+   ]
+  },
+  "3.6.E6": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 31.84,
+     "share": 0.28,
+     "matched": [
+      "tan",
+      "cos",
+      "double",
+      "sin",
+      "angle"
+     ]
+    }
+   ]
+  },
+  "3.6.E7": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 35.8,
+     "share": 0.46,
+     "matched": [
+      "tan",
+      "cos",
+      "trigonometric",
+      "sin",
+      "angle"
+     ]
+    },
+    {
+     "id": "u06-25",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 32.92,
+     "share": 0.44,
+     "matched": [
+      "involving",
+      "trigonometric",
+      "angle",
+      "interval",
+      "solve",
+      "equation"
+     ]
+    },
+    {
+     "id": "u06-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 32.48,
+     "share": 0.45,
+     "matched": [
+      "tan",
+      "cos",
+      "sin",
+      "angle",
+      "solve",
+      "equation"
+     ]
+    }
+   ]
+  },
+  "3.6.E8": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-25",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 25.1,
+     "share": 0.68,
+     "matched": [
+      "involving",
+      "trigonometric",
+      "identity",
+      "function"
+     ]
+    },
+    {
+     "id": "u07-34",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.2,
+     "share": 0.46,
+     "matched": [
+      "trigonometric",
+      "identity",
+      "function"
+     ]
+    },
+    {
+     "id": "u06-17",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.55,
+     "share": 0.46,
+     "matched": [
+      "trigonometric",
+      "identity",
+      "function"
+     ]
+    }
+   ]
+  },
+  "3.6.E9": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-25",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.95,
+     "share": 0.4,
+     "matched": [
+      "involving",
+      "trigonometric",
+      "solve",
+      "function"
+     ]
+    },
+    {
+     "id": "u06-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.12,
+     "share": 0.26,
+     "matched": [
+      "trigonometric",
+      "trigonometry",
+      "solve",
+      "problem"
+     ]
+    },
+    {
+     "id": "u28-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.79,
+     "share": 0.33,
+     "matched": [
+      "kinematic",
+      "forc"
+     ]
+    }
+   ]
+  },
+  "3.7.F1": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-23",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.29,
+     "share": 0.46,
+     "matched": [
+      "logarithm",
+      "positive",
+      "exponential"
+     ]
+    }
+   ]
+  },
+  "3.7.F2": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.52,
+     "share": 0.26,
+     "matched": [
+      "logarithm",
+      "exponential",
+      "equal"
+     ]
+    },
+    {
+     "id": "u03-21",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.96,
+     "share": 0.14,
+     "matched": [
+      "logarithm",
+      "exponential"
+     ]
+    }
+   ]
+  },
+  "3.7.F3": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-21",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.56,
+     "share": 0.32,
+     "matched": [
+      "logarithm",
+      "inverse",
+      "exponential",
+      "definition"
+     ]
+    },
+    {
+     "id": "u03-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.29,
+     "share": 0.16,
+     "matched": [
+      "logarithm",
+      "positive",
+      "exponential"
+     ]
+    }
+   ]
+  },
+  "3.7.F4": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-21",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.65,
+     "share": 0.49,
+     "matched": [
+      "logarithm",
+      "exponential",
+      "law"
+     ]
+    },
+    {
+     "id": "u03-23",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.58,
+     "share": 0.49,
+     "matched": [
+      "logarithm",
+      "exponential",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.7.F5": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-21",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.77,
+     "share": 1,
+     "matched": [
+      "logarithm",
+      "exponential",
+      "solve",
+      "equation"
+     ]
+    },
+    {
+     "id": "u03-23",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.65,
+     "share": 1,
+     "matched": [
+      "logarithm",
+      "exponential",
+      "solve",
+      "equation"
+     ]
+    },
+    {
+     "id": "u03-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.63,
+     "share": 1,
+     "matched": [
+      "logarithm",
+      "exponential",
+      "solve",
+      "equation"
+     ]
+    }
+   ]
+  },
+  "3.7.F6": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.36,
+     "share": 0.25,
+     "matched": [
+      "logarithmic",
+      "logarithm",
+      "exponential"
+     ]
+    },
+    {
+     "id": "u03-21",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.64,
+     "share": 0.25,
+     "matched": [
+      "logarithmic",
+      "logarithm",
+      "exponential"
+     ]
+    }
+   ]
+  },
+  "3.7.F7": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u21-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 32.91,
+     "share": 0.27,
+     "matched": [
+      "compound",
+      "growth",
+      "exponential",
+      "interest",
+      "continuou"
+     ]
+    },
+    {
+     "id": "u12-32",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 28.06,
+     "share": 0.26,
+     "matched": [
+      "limitation",
+      "decay",
+      "exponential",
+      "continuou",
+      "model"
+     ]
+    }
+   ]
+  },
+  "3.8.G1": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 44.94,
+     "share": 0.25,
+     "matched": [
+      "differentiation",
+      "tangent",
+      "derivative",
+      "curv",
+      "curve",
+      "gradient",
+      "point"
+     ]
+    },
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 42.8,
+     "share": 0.26,
+     "matched": [
+      "differentiation",
+      "principl",
+      "derivative",
+      "derivativ",
+      "gradient",
+      "limit",
+      "power",
+      "function"
+     ]
+    },
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 39.67,
+     "share": 0.22,
+     "matched": [
+      "tangent",
+      "derivative",
+      "curve",
+      "derivativ",
+      "gradient",
+      "point",
+      "function"
+     ]
+    }
+   ]
+  },
+  "3.8.G2": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 26.54,
+     "share": 0.38,
+     "matched": [
+      "tan",
+      "differentiate",
+      "rational",
+      "derivative"
+     ]
+    },
+    {
+     "id": "u06-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 25.2,
+     "share": 0.36,
+     "matched": [
+      "tan",
+      "cos",
+      "sin",
+      "valu"
+     ]
+    },
+    {
+     "id": "u06-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.38,
+     "share": 0.3,
+     "matched": [
+      "tan",
+      "cos",
+      "sin"
+     ]
+    }
+   ]
+  },
+  "3.8.G3": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 57.05,
+     "share": 0.63,
+     "matched": [
+      "decreasing",
+      "increasing",
+      "stationary",
+      "tangent",
+      "normal",
+      "gradient",
+      "point",
+      "function"
+     ]
+    },
+    {
+     "id": "u07-19",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 43.42,
+     "share": 0.51,
+     "matched": [
+      "inflection",
+      "minima",
+      "maxima",
+      "stationary",
+      "gradient",
+      "point",
+      "find"
+     ]
+    },
+    {
+     "id": "u07-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 43.21,
+     "share": 0.44,
+     "matched": [
+      "stationary",
+      "differentiation",
+      "tangent",
+      "normal",
+      "gradient",
+      "point",
+      "find"
+     ]
+    }
+   ]
+  },
+  "3.8.G4": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 34.35,
+     "share": 0.53,
+     "matched": [
+      "quotient",
+      "differentiate",
+      "chain",
+      "product",
+      "rule",
+      "function"
+     ]
+    },
+    {
+     "id": "u07-17",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 28.69,
+     "share": 0.42,
+     "matched": [
+      "connected",
+      "chain",
+      "rat",
+      "rule",
+      "problem"
+     ]
+    },
+    {
+     "id": "u07-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 25.21,
+     "share": 0.29,
+     "matched": [
+      "differentiate",
+      "differentiation",
+      "chain",
+      "rule"
+     ]
+    }
+   ]
+  },
+  "3.8.G5": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.22,
+     "share": 0.47,
+     "matched": [
+      "implicitly",
+      "differentiate",
+      "differentiation",
+      "defined"
+     ]
+    },
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.8,
+     "share": 0.46,
+     "matched": [
+      "differentiate",
+      "differentiation",
+      "defined",
+      "derivative",
+      "function"
+     ]
+    },
+    {
+     "id": "u07-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.57,
+     "share": 0.34,
+     "matched": [
+      "parametrically",
+      "differentiation",
+      "derivative"
+     ]
+    }
+   ]
+  },
+  "3.8.G6": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.12,
+     "share": 0.26,
+     "matched": [
+      "growth",
+      "population",
+      "differential",
+      "equation"
+     ]
+    }
+   ]
+  },
+  "3.9.H1": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-30",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 28.26,
+     "share": 1,
+     "matched": [
+      "fundamental",
+      "integration",
+      "calculu",
+      "theorem"
+     ]
+    }
+   ]
+  },
+  "3.9.H2": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-34",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.42,
+     "share": 0.36,
+     "matched": [
+      "integrate",
+      "cos",
+      "sin",
+      "integration"
+     ]
+    }
+   ]
+  },
+  "3.9.H3": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-29",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 40.92,
+     "share": 1,
+     "matched": [
+      "definite",
+      "integration",
+      "curv",
+      "curve",
+      "area",
+      "integral",
+      "find"
+     ]
+    }
+   ]
+  },
+  "3.9.H4": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-30",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.35,
+     "share": 1,
+     "matched": [
+      "integration",
+      "sum",
+      "limit"
+     ]
+    },
+    {
+     "id": "u07-28",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.22,
+     "share": 1,
+     "matched": [
+      "integration",
+      "sum",
+      "limit"
+     ]
+    },
+    {
+     "id": "u07-31",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.69,
+     "share": 0.69,
+     "matched": [
+      "integration",
+      "limit"
+     ]
+    }
+   ]
+  },
+  "3.9.H5": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-31",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 28.73,
+     "share": 0.16,
+     "matched": [
+      "substitution",
+      "integration",
+      "chain",
+      "method"
+     ]
+    },
+    {
+     "id": "u07-34",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 28.19,
+     "share": 0.2,
+     "matched": [
+      "substitution",
+      "integration",
+      "chain",
+      "product",
+      "function"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "respectively",
+    "exclud"
+   ]
+  },
+  "3.9.H6": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-33",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 29.39,
+     "share": 0.63,
+     "matched": [
+      "integrate",
+      "partial",
+      "integration",
+      "fraction"
+     ]
+    }
+   ]
+  },
+  "3.9.H7": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 31.05,
+     "share": 0.31,
+     "matched": [
+      "separable",
+      "differential",
+      "variabl",
+      "solution",
+      "equation"
+     ]
+    },
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.57,
+     "share": 0.31,
+     "matched": [
+      "particular",
+      "order",
+      "differential",
+      "solution",
+      "equation"
+     ]
+    },
+    {
+     "id": "u10-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.92,
+     "share": 0.31,
+     "matched": [
+      "particular",
+      "order",
+      "differential",
+      "solution",
+      "equation"
+     ]
+    }
+   ]
+  },
+  "3.9.H8": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.07,
+     "share": 0.26,
+     "matched": [
+      "differential",
+      "solving",
+      "solution",
+      "equation"
+     ]
+    },
+    {
+     "id": "u27-41",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.26,
+     "share": 0.36,
+     "matched": [
+      "context",
+      "differential",
+      "solving",
+      "solution",
+      "equation"
+     ]
+    }
+   ]
+  },
+  "3.10.I1": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 31.1,
+     "share": 0.35,
+     "matched": [
+      "locate",
+      "sign",
+      "root",
+      "chang"
+     ]
+    }
+   ]
+  },
+  "3.10.I2": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-41",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 23.15,
+     "share": 0.14,
+     "matched": [
+      "recurrence",
+      "relation"
+     ]
+    },
+    {
+     "id": "u16-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 20.48,
+     "share": 0.19,
+     "matched": [
+      "draw",
+      "diagram",
+      "relation"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "cobweb",
+    "newton-raphson"
+   ]
+  },
+  "3.10.I3": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-36",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 37.26,
+     "share": 0.38,
+     "matched": [
+      "trapezium",
+      "integration",
+      "numerical",
+      "rule",
+      "method"
+     ]
+    }
+   ]
+  },
+  "3.10.I4": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-36",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.51,
+     "share": 0.38,
+     "matched": [
+      "numerical",
+      "method"
+     ]
+    },
+    {
+     "id": "u19-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.7,
+     "share": 0.52,
+     "matched": [
+      "numerical",
+      "problem",
+      "method"
+     ]
+    },
+    {
+     "id": "u10-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.94,
+     "share": 0.69,
+     "matched": [
+      "numerical",
+      "solve",
+      "problem",
+      "method"
+     ]
+    }
+   ]
+  },
+  "3.11.J1": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.92,
+     "share": 0.45,
+     "matched": [
+      "vector"
+     ]
+    },
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.04,
+     "share": 1,
+     "matched": [
+      "dimension",
+      "vector"
+     ]
+    },
+    {
+     "id": "u13-49",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.04,
+     "share": 1,
+     "matched": [
+      "dimension",
+      "vector"
+     ]
+    }
+   ]
+  },
+  "3.11.J2": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 32.75,
+     "share": 0.81,
+     "matched": [
+      "magnitude",
+      "component",
+      "direction",
+      "vector"
+     ]
+    }
+   ]
+  },
+  "3.11.J3": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 33.35,
+     "share": 0.42,
+     "matched": [
+      "scalar",
+      "perform",
+      "addition",
+      "multiplication",
+      "operation"
+     ]
+    },
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 28.95,
+     "share": 0.36,
+     "matched": [
+      "scalar",
+      "algebraic",
+      "operation",
+      "add",
+      "vector"
+     ]
+    }
+   ]
+  },
+  "3.11.J4": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-29",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.83,
+     "share": 0.46,
+     "matched": [
+      "position",
+      "vector",
+      "point"
+     ]
+    },
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.92,
+     "share": 0.14,
+     "matched": [
+      "vector"
+     ]
+    }
+   ]
+  },
+  "3.11.J5": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u28-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.62,
+     "share": 0.46,
+     "matched": [
+      "kinematic",
+      "forc",
+      "mathematic"
+     ]
+    }
+   ]
+  },
+  "3.12.K1": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 35.26,
+     "share": 0.26,
+     "matched": [
+      "conclusion",
+      "sampl",
+      "sampling",
+      "population",
+      "sample"
+     ]
+    }
+   ]
+  },
+  "3.13.L1": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u28-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.26,
+     "share": 0.16,
+     "matched": [
+      "presentation",
+      "distribution",
+      "probability",
+      "data"
+     ]
+    }
+   ]
+  },
+  "3.13.L2": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u28-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.68,
+     "share": 0.06,
+     "matched": [
+      "presentation",
+      "calculation",
+      "data"
+     ]
+    },
+    {
+     "id": "u12-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.48,
+     "share": 0.1,
+     "matched": [
+      "imply",
+      "correlation"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "recognition",
+    "informal"
+   ]
+  },
+  "3.13.L3": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.74,
+     "share": 0.27,
+     "matched": [
+      "summary",
+      "statistic",
+      "measur",
+      "data"
+     ]
+    },
+    {
+     "id": "u13-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.03,
+     "share": 0.32,
+     "matched": [
+      "variation",
+      "statistic",
+      "measur",
+      "standard"
+     ]
+    },
+    {
+     "id": "u12-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.13,
+     "share": 0.35,
+     "matched": [
+      "variation",
+      "central",
+      "statistic",
+      "measur"
+     ]
+    }
+   ]
+  },
+  "3.13.L4": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u28-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 33.61,
+     "share": 0.33,
+     "matched": [
+      "critique",
+      "presentation",
+      "context",
+      "statistical",
+      "set",
+      "data"
+     ]
+    },
+    {
+     "id": "u27-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.05,
+     "share": 0.25,
+     "matched": [
+      "select",
+      "clean",
+      "missing",
+      "data"
+     ]
+    }
+   ]
+  },
+  "3.14.M1": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u12-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 33.61,
+     "share": 0.57,
+     "matched": [
+      "exclusive",
+      "mutually",
+      "event",
+      "independent",
+      "probability"
+     ]
+    },
+    {
+     "id": "u28-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.82,
+     "share": 0.36,
+     "matched": [
+      "exclusive",
+      "mutually",
+      "probability"
+     ]
+    }
+   ]
+  },
+  "3.14.M2": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u28-20",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 46.92,
+     "share": 0.93,
+     "matched": [
+      "venn",
+      "two-way",
+      "tree",
+      "diagram",
+      "conditional",
+      "tabl",
+      "probability"
+     ]
+    }
+   ]
+  },
+  "3.14.M3": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.04,
+     "share": 0.32,
+     "matched": [
+      "assumption",
+      "modelling",
+      "probability"
+     ]
+    },
+    {
+     "id": "u12-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13,
+     "share": 0.27,
+     "matched": [
+      "likely",
+      "probability"
+     ]
+    }
+   ]
+  },
+  "3.15.N1": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u12-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 32.31,
+     "share": 0.44,
+     "matched": [
+      "discrete",
+      "random",
+      "variabl",
+      "distribution",
+      "probability"
+     ]
+    },
+    {
+     "id": "u12-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 27.95,
+     "share": 0.43,
+     "matched": [
+      "binomial",
+      "variance",
+      "distribution",
+      "probability",
+      "model"
+     ]
+    },
+    {
+     "id": "u28-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 27.73,
+     "share": 0.44,
+     "matched": [
+      "binomial",
+      "statistical",
+      "calculation",
+      "distribution",
+      "probability",
+      "model"
+     ]
+    }
+   ]
+  },
+  "3.15.N2": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u12-31",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 32.11,
+     "share": 0.42,
+     "matched": [
+      "deviation",
+      "normal",
+      "distribution",
+      "probability",
+      "standard",
+      "find"
+     ]
+    },
+    {
+     "id": "u28-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 30.3,
+     "share": 0.35,
+     "matched": [
+      "binomial",
+      "statistical",
+      "normal",
+      "distribution",
+      "probability",
+      "model"
+     ]
+    },
+    {
+     "id": "u12-30",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 26.25,
+     "share": 0.38,
+     "matched": [
+      "deviation",
+      "normal",
+      "distribution",
+      "probability",
+      "standard"
+     ]
+    }
+   ]
+  },
+  "3.15.N3": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u28-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 38.68,
+     "share": 0.69,
+     "matched": [
+      "reasoning",
+      "binomial",
+      "context",
+      "statistical",
+      "normal",
+      "distribution",
+      "probability",
+      "model"
+     ]
+    }
+   ]
+  },
+  "3.16.O1": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 61.02,
+     "share": 0.32,
+     "matched": [
+      "significance",
+      "null",
+      "critical",
+      "hypothesi",
+      "region",
+      "testing",
+      "language",
+      "measur"
+     ]
+    },
+    {
+     "id": "u28-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 46.12,
+     "share": 0.25,
+     "matched": [
+      "hypothesi",
+      "binomial",
+      "statistical",
+      "testing",
+      "calculation",
+      "statistic",
+      "test",
+      "data"
+     ]
+    }
+   ]
+  },
+  "3.16.O2": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 47.03,
+     "share": 0.31,
+     "matched": [
+      "significance",
+      "null",
+      "hypothesi",
+      "context",
+      "testing",
+      "population",
+      "test"
+     ]
+    },
+    {
+     "id": "u28-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 39.87,
+     "share": 0.31,
+     "matched": [
+      "hypothesi",
+      "binomial",
+      "context",
+      "statistical",
+      "testing",
+      "distribution",
+      "probability",
+      "test"
+     ]
+    }
+   ]
+  },
+  "3.16.O3": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u28-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 35.88,
+     "share": 0.5,
+     "matched": [
+      "hypothesi",
+      "context",
+      "statistical",
+      "testing",
+      "normal",
+      "distribution",
+      "test"
+     ]
+    },
+    {
+     "id": "u13-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 28.45,
+     "share": 0.26,
+     "matched": [
+      "hypothesi",
+      "context",
+      "testing",
+      "test"
+     ]
+    }
+   ]
+  },
+  "3.17.P1": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u28-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.68,
+     "share": 0.21,
+     "matched": [
+      "acceleration",
+      "moment",
+      "mechanic"
+     ]
+    },
+    {
+     "id": "u29-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.76,
+     "share": 0.27,
+     "matched": [
+      "mas",
+      "length",
+      "unit",
+      "quantity"
+     ]
+    },
+    {
+     "id": "u08-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.59,
+     "share": 0.32,
+     "matched": [
+      "force",
+      "fundamental",
+      "mas",
+      "quantity"
+     ]
+    }
+   ]
+  },
+  "3.18.Q1": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u28-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.38,
+     "share": 0.25,
+     "matched": [
+      "kinematic",
+      "acceleration"
+     ]
+    }
+   ]
+  },
+  "3.18.Q2": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u28-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 28.62,
+     "share": 0.29,
+     "matched": [
+      "interpretation",
+      "area",
+      "gradient",
+      "graph"
+     ]
+    },
+    {
+     "id": "u07-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.98,
+     "share": 0.3,
+     "matched": [
+      "motion",
+      "interpretation",
+      "gradient",
+      "graph"
+     ]
+    },
+    {
+     "id": "u28-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.18,
+     "share": 0.21,
+     "matched": [
+      "kinematic",
+      "motion"
+     ]
+    }
+   ]
+  },
+  "3.18.Q3": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u28-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 28.48,
+     "share": 0.33,
+     "matched": [
+      "acceleration",
+      "kinematic",
+      "motion",
+      "constant"
+     ]
+    },
+    {
+     "id": "u05-30",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.51,
+     "share": 0.33,
+     "matched": [
+      "extend",
+      "line",
+      "dimension",
+      "vector"
+     ]
+    }
+   ]
+  },
+  "3.18.Q4": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-30",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.51,
+     "share": 0.44,
+     "matched": [
+      "extend",
+      "line",
+      "dimension",
+      "vector"
+     ]
+    },
+    {
+     "id": "u28-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.18,
+     "share": 0.31,
+     "matched": [
+      "kinematic",
+      "motion"
+     ]
+    },
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.41,
+     "share": 0.31,
+     "matched": [
+      "dimension",
+      "calculu",
+      "vector"
+     ]
+    }
+   ]
+  },
+  "3.18.Q5": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u28-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.72,
+     "share": 0.18,
+     "matched": [
+      "kinematic",
+      "motion",
+      "model"
+     ]
+    }
+   ]
+  },
+  "3.19.R1": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u28-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.93,
+     "share": 0.39,
+     "matched": [
+      "forc",
+      "newton",
+      "law"
+     ]
+    },
+    {
+     "id": "u20-29",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.49,
+     "share": 0.39,
+     "matched": [
+      "forc",
+      "newton",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.19.R2": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u28-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 37.28,
+     "share": 0.31,
+     "matched": [
+      "forc",
+      "newton",
+      "motion",
+      "direction",
+      "law"
+     ]
+    },
+    {
+     "id": "u20-29",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 28.84,
+     "share": 0.25,
+     "matched": [
+      "forc",
+      "newton",
+      "motion",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.19.R3": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u28-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 36.18,
+     "share": 0.16,
+     "matched": [
+      "acceleration",
+      "forc",
+      "newton",
+      "motion",
+      "constant",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.19.R4": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u28-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 37.28,
+     "share": 0.18,
+     "matched": [
+      "forc",
+      "newton",
+      "motion",
+      "direction",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.19.R5": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u28-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 28.08,
+     "share": 0.33,
+     "matched": [
+      "forc",
+      "newton",
+      "motion",
+      "law"
+     ]
+    },
+    {
+     "id": "u20-29",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.46,
+     "share": 0.33,
+     "matched": [
+      "forc",
+      "newton",
+      "motion",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.19.R6": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u28-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 25.29,
+     "share": 0.13,
+     "matched": [
+      "forc",
+      "newton",
+      "motion",
+      "law",
+      "model"
+     ]
+    },
+    {
+     "id": "u10-45",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.23,
+     "share": 0.26,
+     "matched": [
+      "rough",
+      "motion",
+      "model"
+     ]
+    }
+   ]
+  },
+  "3.20.S1": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.97,
+     "share": 0.34,
+     "matched": [
+      "moment"
+     ]
+    },
+    {
+     "id": "u12-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.74,
+     "share": 0.34,
+     "matched": [
+      "moment"
+     ]
+    },
+    {
+     "id": "u28-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.58,
+     "share": 0.34,
+     "matched": [
+      "moment"
+     ]
+    }
+   ]
+  }
+ }
+}
