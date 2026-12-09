@@ -13,6 +13,8 @@ import { spineContext, updateFab, renderCards, renderWallet, compassCardHtml } f
 import { renderHabits, renderWellbeing, renderFitness, renderAdmin, recoveryNow, recoveryCardHtml, sessionSound } from "./support-views.js";
 import { renderQualifications, renderChapter } from "./record-views.js";
 import { compassTime } from "../wallet/compass.js";
+import { todayWord, alterToday } from "../cards/wellbeing/index.js";
+import { microProgress } from "../intel/pace.js";
 import { savePrefs } from "../core/push.js";
 import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalogue } from "./welcome-view.js";
 import { actionCard } from "../core/action-card.js";
@@ -68,6 +70,10 @@ import { mountIntel3 } from "./intel3-views.js";
 import { plannerHtml, wirePlanner, renderSession, sessionPill } from "./session-views.js";
 import { consent, consentPanelHtml, wireConsent } from "../data/outcomes.js";
 import { orderCards } from "../intel/order.js";
+import { agreedMinutes, signalsOf } from "../intel/signals.js";
+import { adaptivePace } from "../intel/pace.js";
+import { sessionsOf } from "../intel/offers.js";
+import { signalsHtml, oneThingHtml, microGoalHtml, wireSignals } from "./signals-views.js";
 import { weightedGraph, usable } from "../intel/graph.js";
 import { dependencyGraph } from "../intel/debt.js";
 import { renderAcademic, academicPanelHtml, wireAcademicPanel } from "./academic-views.js";
@@ -1174,7 +1180,8 @@ async function renderStudy(arg) {
     if (practice) queue = [...all].sort(() => Math.random() - 0.5);
   }
   // a session fits the learner's daily time, or the few minutes they chose (a micro-session: at least 3 cards)
-  const cap = minSpec ? Math.max(3, Math.round((minSpec * 60) / SEC_PER_CARD)) : Math.max(10, Math.round(((profile.daily_minutes || 20) * 60) / SEC_PER_CARD));
+  const dayMin = agreedMinutes(profile.daily_minutes || 20, intelOf(learnerOf(profile)).signals || {});   // what the learner agreed to (a lighter day, a tried dose)
+  const cap = minSpec ? Math.max(3, Math.round((minSpec * 60) / SEC_PER_CARD)) : Math.max(10, Math.round((dayMin * 60) / SEC_PER_CARD));
   // Intelligence 3.0 card order (kit/intel/order.js): fading and important cards first, foundations before what
   // builds on them, sure-but-wrong cards early, new cards capped, topics interleaved, fitted to the learner's minutes.
   // Practice and topic sessions keep their own order.
@@ -1183,7 +1190,7 @@ async function renderStudy(arg) {
     try {
       const reviews = await store.listReviews(400), concepts = learnerMemory({ cards: all, reviews, examDate: profile.exam_date || null });
       const edges = usable(weightedGraph({ noteEdges: dependencyGraph(all), concepts }));
-      const fitted = orderCards(queue, { concepts, edges, reviews, examDate: profile.exam_date || null, minutes: minSpec || profile.daily_minutes || 20 }).queue;
+      const fitted = orderCards(queue, { concepts, edges, reviews, examDate: profile.exam_date || null, minutes: minSpec || dayMin, newShare: adaptivePace({ sessions: sessionsOf(reviews), planned: dayMin }).newShare }).queue;
       // a slow learner's two minutes can fit no card by the estimate: then it's still the due cards, a few of them,
       // not "all caught up"
       if (fitted.length) { queue = fitted; ordered = true; }
@@ -1226,6 +1233,7 @@ async function renderStudy(arg) {
       <div class="sess-top"><a href="${kb ? kb.back : topicKey ? `#/topic/${encodeURIComponent(topicKey)}` : deckId ? `#/deck/${deckId}` : "#/today"}" class="back">✕ End</a><span class="goal-bar"><i style="width:${(i / total) * 100}%"></i></span><span class="sub">${Math.min(i + 1, total)} / ${total}${practice ? " · practice" : ""}${topicName ? ` · ${esc(topicName)}` : ""}${ordered ? ` · <span title="Fading and important cards first, foundations before what builds on them, topics mixed">ordered by Gradify</span>` : ""}</span></div>
       <article class="flash-card ${shown ? "shown" : ""}" aria-live="polite">
         <span class="fc-icon" data-g3d="${esc(`${c.topic || ""} ${c.front}`)}" data-g3d-size="58"></span>
+        ${intelOf(learnerOf(profile)).signals?.careful && !shown ? `<span class="small muted">Read it all the way through first.</span>` : ""}
         <span class="kicker">${deep ? `<b class="kind-tag ${c.kind}">${c.kind === "why" ? "Explain" : "Apply"}</b>` : ""}${esc(c.topic || "")}${c.reps ? "" : " · new"}</span>
         ${c._front ? `<div class="fc-front fc-img">${shown ? c._back : c._front}</div>` : `<p class="fc-front">${esc(c.front)}</p>`}
         ${!deep && !shown ? `<label class="fc-type"><span class="sr-only">Type your answer (optional)</span><input id="typed" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="Type your answer, or just think it" value="${esc(attempt)}"></label>` : ""}
@@ -1514,6 +1522,16 @@ async function renderToday() {
   updateFab(X);
   // a Fallow after a Season: the daily loop rests and the wallet is the main surface (kit/wallet/seasons.js)
   if (X.sn.kind === "fallow") { await renderCards(view, spineCtx(X, { reviews })); return; }
+  // the rest of Gradify Intelligence (kit/intel/signals.js): at most one quiet offer; what the learner told us wins
+  const LR = learnerOf(profile), sg = signalsOf({ cards: s.cards, reviews, activity: s.acts || [], blocks: ahead, ledger: M.ledger, concepts: M.concepts, docs: s.docs, profile, learner: LR, intel: M.intel,
+    ramp: M.ramp, season: X.sn.kind === "season" ? X.sn.season : null, states: X.states, primary: X.primary, word: todayWord(LR.wellbeing || {}), alter: alterToday(LR.wellbeing || {})?.id || null,
+    labels: { [profile.site]: siteOf(profile.site).n }, dailyMinutes: M.dailyMinutes, ai: false });
+  const sgCtx = { sg, minutes: M.dailyMinutes };
+  // the One Thing Filter: today is one priority, and everything else waits (the learner can turn it off)
+  if (sg.oneThing) {
+    view.innerHTML = `<section class="today"><div class="today-head"><div><h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""}</h1></div></div>${oneThingHtml(M.prio?.items?.[0] || null)}</section>`;
+    wireSignals(view, { ...sgCtx, ...apctx(), intel: () => intelOf(learnerOf(profile)) }); haptic("home"); return;
+  }
   view.innerHTML = `<section class="today">
     <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
@@ -1521,6 +1539,8 @@ async function renderToday() {
       ${heroArt(firstRun ? "path" : mo.n ? "streak" : "cards", { cls: "today-art" })}</div>
     <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
     ${firstRun ? "" : dailyLoopHtml({ s, m: M, ahead, missedCards: missedLately(s.cards, reviews), accuracy: accuracyOf(reviews) })}
+    ${firstRun ? "" : signalsHtml(sg)}
+    ${firstRun ? "" : microGoalHtml(sg.microGoal, microProgress(sg.microGoal, sessionsOf(reviews)))}
     ${!firstRun && compassTime() ? compassCardHtml(X, reviews) : ""}
     ${firstRun ? "" : recoveryCardHtml(recoveryNow(X, reviews))}
     ${microHtml(s)}
@@ -1542,7 +1562,7 @@ async function renderToday() {
   contextAskInto(view.querySelector("#ctx-ask")).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
   wireOffer(view);
-  wireDailyLoop(view, apctx()); haptic("home");
+  wireDailyLoop(view, apctx()); wireSignals(view, { ...sgCtx, ...apctx(), intel: () => intelOf(learnerOf(profile)) }); haptic("home");
   wireProPreview(view.querySelector(".pp-season")?.parentElement, proDeps("today", SEASON_KEY));
   view.querySelector("[data-wb-close]")?.addEventListener("click", (e) => { try { localStorage.setItem(WB_KEY, dayKey(Date.now())); } catch { /* this visit only */ } e.target.closest(".welcome-back")?.remove(); });
   wireCockpit(view, cockpitCtx);

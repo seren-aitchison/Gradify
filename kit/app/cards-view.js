@@ -31,8 +31,11 @@ export function spineContext({ s, m = null, profile, learner, events = [], revie
   const sessions = (s.acts || []).filter((a) => a.kind === "session" && !a.detail?.practice && a.detail?.cards > 0).length;
   const c = learner.cards || {}, seasons = learner.seasons || [];
   const load = loadSignals({ s, profile, reviews });
+  const paused = learner.intel?.signals?.paused || {}, today = dk(Date.now());
   const states = cardStates({ sessions, added: c.added || [], assigned: c.assigned || [], course: learner.welcome?.focus || null,
-    load: { fitness: fitnessEarned(load), wellbeing: wellbeingEarned(load) }, using: (learner.admin?.tasks || []).length ? ["life_admin"] : [] });
+    load: { fitness: fitnessEarned(load), wellbeing: wellbeingEarned(load) }, using: (learner.admin?.tasks || []).length ? ["life_admin"] : [] })
+    // Load Balance (kit/intel/load.js): a card the learner agreed to pause rests until its day; nothing in it is removed
+    .map((st) => (st.status === "active" && st.id !== "learn" && paused[st.id] >= today ? { ...st, status: "paused", until: paused[st.id] } : st));
   const sn = seasonNow(seasons);
   const primary = primaryOf(states, { chosen: c.primary || null, season: sn.kind === "season" ? sn.season.card : null });
   const ev = evidenceFrom({ docs: s.docs || [], cards: s.cards || [], activity: s.acts || [], events });
@@ -104,9 +107,10 @@ export async function renderCards(view, ctx) {
     const m = cardById(c.id), dim = c.untouched || c.status === "coming_soon" || c.status === "locked";
     const body = c.status === "active" ? `<div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/cards" data-face="${c.id}">Open</a>${btn("Make primary", `data-primary="${c.id}"`)}</div>`
       : c.status === "available" ? `<p>${esc(c.prompt || "")}</p><div class="pp-actions">${btn("Add card", `data-add="${c.id}"`, true)}</div>`
+      : c.status === "paused" ? `<p class="small muted">Paused until ${fmtDay(c.until)}. Nothing is lost.</p><div class="pp-actions">${btn("Resume", `data-resume="${c.id}"`)}</div>`
       : c.status === "coming_soon" ? `<form class="scard-wait" data-wait="${c.id}"><label><span class="sr-only">Email for ${esc(c.name)}</span><input type="email" name="e" placeholder="Email me when it opens" autocomplete="email" required></label>${`<button class="btn btn-ghost pp-btn" type="submit">Tell me</button>`}</form>`
       : `<p class="small muted">Opens after ${m.trigger.count || 5} review sessions.</p>`;
-    return `<article class="scard ${dim ? "dim" : ""} st-${c.status}" style="--card:${c.colour}" aria-labelledby="sc-${c.id}"><div class="scard-top"><span class="scard-ic" aria-hidden="true">${icon(c.icon)}</span><h2 id="sc-${c.id}">${esc(c.name)}</h2><span class="scard-st">${{ active: "", available: "New", coming_soon: "Coming soon", locked: "Locked" }[c.status]}</span></div>${body}</article>`;
+    return `<article class="scard ${dim ? "dim" : ""} st-${c.status}" style="--card:${c.colour}" aria-labelledby="sc-${c.id}"><div class="scard-top"><span class="scard-ic" aria-hidden="true">${icon(c.icon)}</span><h2 id="sc-${c.id}">${esc(c.name)}</h2><span class="scard-st">${{ active: "", paused: "Paused", available: "New", coming_soon: "Coming soon", locked: "Locked" }[c.status]}</span></div>${body}</article>`;
   }).join("");
   view.innerHTML = `<section class="cstack" data-open="false">
     ${primaryHtml}
@@ -135,6 +139,7 @@ function wireCards(view, ctx) {
     else if (t.matches("[data-face]")) { e.preventDefault(); const f = await faceOf(t.dataset.face, ctx.x); await saveCards({ lastUsed: { ...ctx.x.lastUsed, [t.dataset.face]: Date.now() } }); location.href = f.href; }
     else if (t.matches("[data-exam-season]")) { const o = examSuggestion({ examDate: ctx.x.profile.exam_date, seasons: ctx.x.seasons }); if (o) { if (ctx.x.primary !== "learn") await saveCards({ primary: "learn" }); haptic("milestone"); await ctx.saveLearner({ seasons: [...ctx.x.seasons, o.season] }); ev_("season_started", { preset: "exam" }); ctx.rerender(); } }
     else if (t.matches("[data-ready]")) { await readyAgain(ctx); }
+    else if (t.matches("[data-resume]")) { haptic("saved"); const it = ctx.x.learner.intel || {}, sg = it.signals || {}, { [t.dataset.resume]: _, ...rest } = sg.paused || {}; await ctx.saveLearner({ intel: { ...it, signals: { ...sg, paused: rest } } }); ctx.rerender(); }
   });
   root.querySelectorAll("[data-wait]").forEach((form) => form.addEventListener("submit", async (e) => {
     e.preventDefault(); const id = form.dataset.wait, email = form.querySelector("input").value;

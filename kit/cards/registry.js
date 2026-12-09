@@ -83,7 +83,7 @@ export function primaryOf(states, { chosen = null, season = null } = {}) {
  * @param {{ primary: string, deadlines?: Record<string, number>, lastUsed?: Record<string, number> }} o
  */
 export function stackOrder(states, { primary = "learn", deadlines = {}, lastUsed = {} } = {}) {
-  const rank = { active: 0, available: 1, coming_soon: 2, locked: 3 };
+  const rank = { active: 0, paused: 0.5, available: 1, coming_soon: 2, locked: 3 };
   return states.filter((s) => s.status !== "hidden").map((s) => ({ ...s, primary: s.id === primary, untouched: s.status === "active" && s.id !== primary && !lastUsed[s.id] && deadlines[s.id] == null }))
     .sort((a, b) => (b.primary - a.primary) || (rank[a.status] - rank[b.status])
       || ((a.untouched - b.untouched))
