@@ -134,6 +134,9 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `proof_posted` | `kit/app/social-views.js`, Proof of Day; never the caption or photo | `card`, `photo` (true or false) |
 | `shield_used` | `kit/app/social-views.js`, every social surface | `kind` (`person`, `prop`, `post`, `circle`) |
 | `swipe_started`, `swipe_deeper`, `swipe_finished` | `kit/app/social-views.js`, the Learn swipe feed | `source` (`course`, `packs`); `items`, `deeper`, `minutes` on finish |
+| `skill_check_asked`, `skill_check_confirmed` | `kit/app/skills-views.js`, Practical skills (`#/skills`, behind `FLAGS.skillChecks`); never the skill, a link, a name or a token | `route` (`video`, `project`, `in_person`), `items`, `fingerprint` on ask; `all`, `items` on confirm |
+| `teach_suggestion_dismissed` | `kit/app/skills-views.js`, `kit/app/community.js` (tutors tab); never the skill or subject | none |
+| `planner_printed` | `kit/app/print-views.js`, printable inserts (`#/print`); never the plan or topics | `insert` (`week`, `topic`, `momentum`), `paper` |
 
 Pricing page visits are `page_view`s of `/pricing.html`.
 

@@ -62,3 +62,10 @@ export const FEATURES = [
 
 /** a feature's page address: "Notes Studio" → "notes-studio" */
 export const featureSlug = (f) => (typeof f === "string" ? f : f.n).toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+// Switches for things that wait on an owner decision (docs/strategy/BACKWARDS.md). Each starts off.
+//   skillChecks      practical-skill checks by a named peer or assessor (roadmap P60, #/skills); needs the
+//                    20261225120000_skill_checks.sql migration, and the owner's sign-off on the liability line (R15)
+//   europassExport   the wallet's unsigned Europass (ELM) copy of a signed credential, beside Open Badges 3.0 (§31);
+//                    waits on a check against Europass's own validator
+export const FLAGS = { skillChecks: false, europassExport: false };

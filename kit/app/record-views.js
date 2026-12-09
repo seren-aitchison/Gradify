@@ -10,6 +10,7 @@ import { haptic } from "../core/haptics.js";
 import { qrSvg } from "../wallet/qr.js";
 import { GRADES, gradeOf, gradeLabel, assessedSummary, credentialReady, CREDENTIAL_MIN } from "../wallet/grade.js";
 import { chapter, chapterYear, chapterReady, CARD_PICKS } from "../wallet/chapter.js";
+import { FLAGS } from "../data/features.js";
 import { KINDS, STATUSES, ucasPoints, tariff, newQual, expiring, sorted, backing } from "../cards/qualifications/record.js";
 
 const ev_ = (n, p) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
@@ -115,13 +116,13 @@ export async function renderChapter(view, c) {
 // ---------- in the wallet: the Evidence Grade on every item ----------
 export function evidenceHtml(x, attempts = [], names = {}) {
   const a = assessedSummary(attempts, { names }), recent = x.ev.slice(0, 8);
-  const what = (e) => (e.type === "pack_completed" ? `Study pack · ${e.metrics?.items || 0} cards${e.metrics?.checked ? " · checked" : ""}` : e.type === "drill_completed" ? `Flashcard reviews · ${e.metrics?.items || 0} answers` : e.type === "habit_done" ? "Habit" : "Record");
+  const what = (e) => (e.type === "pack_completed" ? `Study pack · ${e.metrics?.items || 0} cards${e.metrics?.checked ? " · checked" : ""}` : e.type === "drill_completed" ? `Flashcard reviews · ${e.metrics?.items || 0} answers` : e.type === "habit_done" ? "Habit" : e.type === "skill_checked" ? `Practical skill · ${e.metrics?.items || 0} items${e.metrics?.checker ? ` · checked by ${e.metrics.checker === "assessor" ? "an assessor" : "a peer"}` : ""}` : "Record");
   return `<article class="panel glass w-evidence" aria-labelledby="w-ev"><h2 id="w-ev">How it was proven</h2>
     <p class="sub">Every item says how it was proven. Only answers Gradify marked count as verified; anything you rated or made yourself is self-reported.</p>
     ${a.all ? `<div class="w-assessed"><p class="w-big">${esc(a.all.line)}</p>${gradeChip("assessment")}${a.subjects.length > 1 ? `<ul class="ch-list">${a.subjects.slice(0, 6).map((s) => `<li>${esc(s.line)}</li>`).join("")}</ul>` : ""}</div>`
       : `<p class="sub">Course questions you answer in Gradify's courses are marked as you go, and show here as ${gradeChip("assessment")}.</p>`}
     ${recent.length ? `<ul class="w-ev-list">${recent.map((e) => `<li><span><b>${esc(e.title)}</b><span class="small muted">${esc(what(e))} · ${new Date(e.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</span></span>${gradeChip(gradeOf(e))}</li>`).join("")}</ul>` : ""}
-    <div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/chapter">${icon("book")}<span>Your ${chapterYear()} Chapter</span></a><a class="btn btn-ghost pp-btn" href="#/qualifications">${icon("badge")}<span>Qualifications</span></a><a class="btn btn-ghost pp-btn" href="#/social">${icon("lock")}<span>Visibility</span></a></div>
+    <div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/chapter">${icon("book")}<span>Your ${chapterYear()} Chapter</span></a><a class="btn btn-ghost pp-btn" href="#/qualifications">${icon("badge")}<span>Qualifications</span></a>${FLAGS.skillChecks ? `<a class="btn btn-ghost pp-btn" href="#/skills">${icon("check")}<span>Practical skills</span></a>` : ""}<a class="btn btn-ghost pp-btn" href="#/social">${icon("lock")}<span>Visibility</span></a></div>
   </article>`;
 }
 
