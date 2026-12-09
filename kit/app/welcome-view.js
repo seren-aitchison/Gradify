@@ -2,6 +2,7 @@
 // It reuses the set-up screen's look (.onb-* in kit/app/app.css). Every screen can be skipped; nothing is hidden:
 // the account screen says plainly that it creates a free account, and comes only after the first win. Pro isn't
 // offered here at all: it's offered after a first study pack, about that pack (kit/app/pro-preview.js).
+import { passwordFormHtml, wirePasswordForm } from "./password-form.js";
 import { EXPERIMENTS, assign } from "../core/experiments.js";
 import { STEPS, WHEN, ONE_PICKS, FOCUS_MAX, matchCourse, recallFor, cleanAnswers, studySetup, profilePatch, answerEvent } from "./welcome.js";
 
@@ -80,8 +81,9 @@ export async function renderWelcome(stepArg, d) {
       `<div class="panel glass wel-account">
         <form id="wel-signin" class="signin"><label class="sr-only" for="wel-email">Email</label><input id="wel-email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg" type="submit"><span>Create my free account</span></button></form>
         <button type="button" class="btn btn-light lg" id="wel-google"><span>Continue with Google</span></button>
+        ${passwordFormHtml("wel", { esc })}
         <ul class="wel-fine">
-          <li>${icon("check")}This creates a free Gradify account. We email you a sign-in link, so there's no password.</li>
+          <li>${icon("check")}This creates a free Gradify account. Use the email link, Google, or an email and password: that's all we ask.</li>
           <li>${icon("check")}No card, and it doesn't start a subscription.</li>
           <li>${icon("check")}What you've done here moves into your account. Delete it any time from Account.</li>
         </ul></div>`],
@@ -167,6 +169,10 @@ export async function renderWelcome(stepArg, d) {
       view.querySelector(".wel-account").innerHTML = `<h3>Check your email</h3><p class="sub">We've sent a sign-in link to ${esc(email)}. Open it on this device to finish creating your account. Your progress is saved here meanwhile.</p><a class="btn btn-light lg" href="#/today"><span>Go to Today</span></a>`;
     } catch (err) { btn.disabled = false; d.toast(esc(err.message)); }
   });
+  const wp = view.querySelector(".wel-account");
+  if (wp) wirePasswordForm(wp, { store, toast: d.toast,
+    onStart: () => { try { localStorage.setItem(RESUME, String(at("first"))); } catch { /* storage blocked */ } ga("welcome_account", { method: "password" }); },
+    onConfirm: (email) => { wp.innerHTML = `<h3>Check your email</h3><p class="sub">We've sent a message to ${esc(email)}. Open it on this device to confirm your account, then sign in. Your study space is saved here meanwhile.</p><a class="btn btn-light lg" href="#/welcome/${at("first")}"><span>Carry on while I wait</span></a>`; } });
   view.querySelector("#wel-google")?.addEventListener("click", () => {
     ga("welcome_account", { method: "google" });
     store.signInWithGoogle().catch((err) => d.toast(esc(err.message)));

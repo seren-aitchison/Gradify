@@ -2,6 +2,8 @@
 // Every other exam board's specification for a subject, covered from the lessons Gradify already has (built for AQA),
 // with new writing only where nothing teaches a point. The handover is docs/handover/OTHER-BOARDS.md.
 //
+//   Every command takes --subject (default biology); each subject has its own private folder, so subjects run side by side.
+//   node scripts/curriculum/boards.mjs fetch <sheet id> [--tabs Biology,Sources|all]   workbook tabs → data/curriculum/workbook/sheet/ (private)
 //   node scripts/curriculum/boards.mjs match <tab.csv> [--subject biology] [--units u15] [--all]
 //        reads one subject tab of the private specification workbook, merges bullets that say the same thing across
 //        boards (one idea, many boards), runs the lesson matcher (engine.mjs `propose`) on each idea against every
@@ -10,6 +12,14 @@
 //        couldn't settle, near-identical ones merged, each with its candidate lessons' titles and objectives
 //   node scripts/curriculum/boards.mjs send [--model claude-opus-5-5] / collect   the ask files through the Batch API
 //        (needs ANTHROPIC_API_KEY), or answer them with subagents instead (docs/handover/OTHER-BOARDS.md)
+//   node scripts/curriculum/boards.mjs packets [--per 8] [--only 01,02]   one self-contained file per writer: the brief, the
+//        points, an outline of each lesson to extend (writers add a patch of new lines only), a template for new lessons
+//   node scripts/curriculum/boards.mjs packets --api, then write-send / write-collect   the writers through the Batch API:
+//        each round checks every reply and resends only the refused drafts with their problems (at most 4 rounds)
+//   node scripts/curriculum/boards.mjs auto [--cycles 2] [--csv <tab.csv>]   the whole loop unattended on the Batch API: one
+//        line per step to the console, full output to auto.log; run it in the background
+//   node scripts/curriculum/boards.mjs check <NN>        merge a writer's patches, then the lesson gates and no 8 words from any board
+//   node scripts/curriculum/boards.mjs ship [--only 01]  every clean, unshipped draft on the latest main: one publish, one rebuild
 //   node scripts/curriculum/boards.mjs lesson <id>        one lesson's source, to extend it without reading its unit
 //   node scripts/curriculum/boards.mjs apply               read the model's replies (ask-NN.out.txt)
 //   node scripts/curriculum/boards.mjs plan                what to write: extend a lesson, or a new one, ranked by
@@ -29,8 +39,14 @@ import { lessonsOf } from "../growth/lesson-readiness.mjs";
 import { SPEC_ROWS } from "../../kit/curriculum/catalogue.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
-const DIR = path.join(root, "data/curriculum/workbook/boards"), STATE = path.join(DIR, "state.json");
 const args = process.argv.slice(2), cmd = args[0], opt = (k, d = null) => { const i = args.indexOf(`--${k}`); return i >= 0 ? args[i + 1] : d; }, flag = (k) => args.includes(`--${k}`);
+// one private folder per subject, so subjects can run side by side (biology's state from before moves into its own)
+const BASE = path.join(root, "data/curriculum/workbook/boards"), SUBJECT = opt("subject", "biology");
+const DIR = path.join(BASE, SUBJECT), STATE = path.join(DIR, "state.json");
+if (SUBJECT === "biology" && fs.existsSync(path.join(BASE, "state.json")) && !fs.existsSync(STATE)) {
+  fs.mkdirSync(DIR, { recursive: true });
+  for (const f of fs.readdirSync(BASE)) if (fs.statSync(path.join(BASE, f)).isFile()) fs.renameSync(path.join(BASE, f), path.join(DIR, f));
+}
 const today = () => new Date().toISOString().slice(0, 10);
 const load = () => { if (!fs.existsSync(STATE)) { console.log("no state yet: run `match <Biology tab CSV>` first (docs/handover/OTHER-BOARDS.md)"); process.exit(1); } return JSON.parse(fs.readFileSync(STATE, "utf8")); };
 const save = (s) => { fs.mkdirSync(DIR, { recursive: true }); fs.writeFileSync(STATE, JSON.stringify(s)); };
@@ -116,8 +132,10 @@ async function match() {
     idea.members.push({ spec: spec.id, ref: r["Ref"] || `row ${n + 2}`, section: r["Section"] || "", title: r["Section title"] || "" });
     ideas.set(k, idea);
   }
-  // school boards are taught from the exam course (u15: AQA GCSE and A level), not the SciGradify university units
-  const units = String(opt("units", "u15")).split(",");
+  // school boards are taught from the subject's exam course (its published unit: biology u15, chemistry u21), not the
+  // SciGradify university units (chemistry's own u15 is university analytical chemistry)
+  const pub = await import(`../../kit/courses/${subject}/published.js`).then((m) => m.PUBLISHED.id).catch(() => null);
+  const units = String(opt("units", pub || "u15")).split(",");
   const lessons = (await lessonsOf([subject])).filter((x) => x.L?.objectives?.length && units.includes(x.u.id));
   const list = [...ideas.values()].map((x, i) => ({ id: `I${String(i + 1).padStart(5, "0")}`, ...x }));
   const res = propose(list.map((x) => ({ ref: x.id, text: x.text, section: `${x.members[0].spec} ${x.members[0].section}`, title: x.members[0].title })), lessons, { context: (s) => s.title || "" });
@@ -136,11 +154,14 @@ async function match() {
   }
   // a re-run keeps every answer already paid for (by the point's words), except a partly/not-taught point whose best
   // candidate is a lesson written since: that one is asked again, so the new lesson gets the credit
-  const prev = fs.existsSync(STATE) ? load() : null, old = new Map((prev?.ideas || []).filter((x) => x.verdict?.by === "model").map((x) => [x.key, x.verdict]));
+  const prev = fs.existsSync(STATE) ? load() : null, old = new Map((prev?.ideas || []).filter((x) => x.verdict?.by === "model").map((x) => [x.key, x.verdict])),
+    written = new Set((prev?.ideas || []).filter((x) => x.written).map((x) => x.key));
   let kept = 0;
   for (const x of list) {
     const v = old.get(x.key); if (!v || x.status === "auto" || x.status === "rule") continue;
     if (/[PN]/.test(v.v) && x.cands[0] && !prev.lessons[x.cands[0].id]) continue;
+    // written for since (ship marks a packet's points): ask again, against the extended or new lessons
+    if (/[PN]/.test(v.v) && written.has(x.key)) continue;
     x.verdict = v; kept++;
   }
   if (prev) console.log(`kept ${kept} earlier answers`);
@@ -187,6 +208,10 @@ function ask() {
     });
   }
   for (const f of fs.readdirSync(DIR).filter((f) => /^ask-\d+\.req\.txt$/.test(f))) fs.rmSync(path.join(DIR, f));
+  // earlier answers are already in state (apply, then match keeps them): archive their files, or send would take the new
+  // questions as answered and apply would read old item ids against the new numbering
+  const old = fs.readdirSync(DIR).filter((f) => /^ask-\d+\.out\.txt$/.test(f)), arch = path.join(DIR, "answered", new Date().toISOString().replace(/[:.]/g, "-"));
+  if (old.length) { fs.mkdirSync(arch, { recursive: true }); for (const f of old) fs.renameSync(path.join(DIR, f), path.join(arch, f)); }
   let lines = 0;
   for (let n = 1; n <= nb; n++) {
     const batch = todo.filter((x, i) => at[i] === n - 1), ids = [...new Set(batch.flatMap(two))].sort((a, b) => num(a) - num(b));
@@ -243,9 +268,12 @@ async function collect() {
 // serves every board that needs it.
 const PRIORITY = { pearson: 3, ocr: 3, cambridge: 3, eduqas: 2, wjec: 2, ccea: 2, sqa: 2, ib: 1 };
 function plan() {
-  const s = load(), work = s.ideas.filter((x) => x.verdict && /[PN]/.test(x.verdict.v)), groups = new Map(), loose = [];
+  // a point already written for (ship marks it) waits for match/ask to judge it against the new text: never planned twice
+  const s = load(), work = s.ideas.filter((x) => x.verdict && /[PN]/.test(x.verdict.v) && !x.written), groups = new Map(), loose = [];
   for (const x of work) {
-    const near = x.verdict.lesson || (x.cands[0]?.share >= 0.15 ? x.cands[0].id : null);
+    // only a point the model said a lesson partly teaches extends that lesson; a not-taught point joins a new topic (a
+    // shared word or two put ECG traces in a fossils lesson)
+    const near = x.verdict.v === "P" ? x.verdict.lesson : null;
     if (!near) { loose.push(x); continue; }
     const g = groups.get(near) || groups.set(near, { target: near, items: [] }).get(near); g.items.push(x);
   }
@@ -254,7 +282,8 @@ function plan() {
   const clusters = [];
   for (const x of loose) {
     const b = bag(x); let best = null, bs = 0.2;
-    for (const c of clusters) { let n = 0; for (const t of b) if (c.bag.has(t)) n++; const sc = n / Math.min(b.size, c.seed.size || 1); if (sc > bs) { bs = sc; best = c; } }
+    // against the cluster's first point only, and at most 12 a cluster: a growing word bag swallowed unrelated points
+    for (const c of clusters) { if (c.items.length >= 12) continue; let n = 0; for (const t of b) if (c.seed.has(t)) n++; const sc = n / Math.min(b.size, c.seed.size || 1); if (sc > bs) { bs = sc; best = c; } }
     if (best) { best.items.push(x); for (const t of b) best.bag.add(t); } else clusters.push({ seed: b, bag: new Set(b), items: [x] });
   }
   for (const c of clusters) { const name = c.items.find((x) => x.verdict.note)?.verdict.note || c.items[0].text.slice(0, 60); groups.set(`new: ${name}`, { target: `new: ${name}`, items: c.items }); }
@@ -277,16 +306,302 @@ function plan() {
     lines.push("");
   }
   fs.writeFileSync(path.join(DIR, "plan.md"), lines.join("\n"));
+  fs.writeFileSync(path.join(DIR, "plan.json"), JSON.stringify(ranked.map((g) => {
+    const L = s.lessons[g.target], near = g.items.map((x) => x.cands[0]?.id).filter(Boolean);
+    return { kind: !L || g.items.filter((x) => x.verdict.v === "N").length > 6 ? "NEW" : "EXTEND", target: L ? g.target : null, name: L ? L.t : g.target.replace(/^new: /, ""),
+      nearest: L ? g.target : near.sort((a, b) => near.filter((v) => v === b).length - near.filter((v) => v === a).length)[0] || null, specs: [...g.specs], weight: g.weight,
+      items: g.items.map((x) => ({ id: x.id, v: x.verdict.v, note: x.verdict.note || "", text: x.text.replace(/\s+/g, " ").slice(0, 200), boards: [...new Set(x.members.map((m) => m.spec.split("-")[0]))] })) };
+  })));
   console.log(`${work.length} points to write in ${ranked.length} groups: ${ranked.filter((g) => s.lessons[g.target]).length} lessons to extend, ${ranked.filter((g) => !s.lessons[g.target]).length} new topics. Plan: ${path.relative(root, path.join(DIR, "plan.md"))}`);
 }
 
 // ---------- lesson: one lesson's source, without reading its whole unit (u15 is about 2 MB) ----------
-function lesson() {
-  const s = load(), id = args[1], l = s.lessons[id]; if (!l) throw new Error(`usage: boards.mjs lesson <id> (unknown ${id})`);
-  const src = fs.readFileSync(path.join(root, "kit/courses", s.subject, "notes", `${l.u}.js`), "utf8");
-  const at = src.indexOf(`\n## ${l.t}\n`); if (at < 0) throw new Error(`"${l.t}" not found in ${l.u}.js`);
+const unitSrc = new Map();
+function block(s, id) {
+  const l = s.lessons[id]; if (!l) return null;
+  const f = path.join(root, "kit/courses", s.subject, "notes", `${l.u}.js`);
+  if (!unitSrc.has(f)) unitSrc.set(f, fs.readFileSync(f, "utf8"));
+  const src = unitSrc.get(f), at = src.indexOf(`\n## ${l.t}\n`); if (at < 0) return null;
   const end = src.indexOf("\n## ", at + 4);
-  console.log(`# ${id} in kit/courses/${s.subject}/notes/${l.u}.js (republish the edited block under the same title)\n${src.slice(at + 1, end < 0 ? src.lastIndexOf("`") : end)}`);
+  // the notes file is a template literal: publish escapes \\, ` and ${ (ship-lessons.mjs), so undo exactly that, or a
+  // republished lesson would be escaped twice
+  return src.slice(at + 1, end < 0 ? src.lastIndexOf("`") : end).replace(/\\([\\`$])/g, "$1").trimEnd();
+}
+function lesson() {
+  const s = load(), id = args[1], b = block(s, id); if (!b) throw new Error(`usage: boards.mjs lesson <id> (unknown ${id})`);
+  console.log(`# ${id} (republish the edited block under the same title)\n${b}`);
+}
+
+// ---------- packets / check / ship: writers write only what is new ----------
+// An EXTEND writer sees a lesson's outline (not its ~4k-token source) and writes a patch of only the new lines; `check`
+// merges the patch into the current lesson, so nothing existing can be dropped or retyped. A NEW lesson is written whole.
+const HEAD = /^(TIER|S|LV|O|REQ|PRE):/, TAIL = /^(EXAM\d*|EV|T|Q|SUM|SRC)[:#@\d]/, kindOf = (x) => x.match(/^([A-Z!]+)\d*[:#@]/)?.[1] || null;
+function outline(s, id) {
+  const b = block(s, id); if (!b) return null; let o = 0;
+  return b.split("\n").flatMap((x) => {
+    if (/^O:/.test(x)) return [`O${++o}: ${x.slice(2).trim()}`];
+    if (/^(## |S:|LV:|REQ:|PRE:|H:|K:|D:)/.test(x)) return [x.length > 160 ? `${x.slice(0, 160)}…` : x];
+    if (/^T:/.test(x)) return [`T: ${x.slice(2).split("|")[0].trim()} | …`];
+    if (/^EXAM/.test(x)) return [`${x.split(":")[0]}: ${x.split(":")[1].split("|")[0].trim().slice(0, 70)}…`];
+    return [];
+  }).join("\n");
+}
+/** the format a patch needs, from a real lesson: one whole section, then one line of each closing kind */
+function sample(s, id) {
+  const L = block(s, id).split("\n"), h = L.findIndex((x) => /^H:/.test(x)), end = L.findIndex((x, i) => i > h && (/^H:/.test(x) || TAIL.test(x)));
+  return [...L.slice(h, end), ...["EXAM", "T", "Q", "SUM", "SRC"].map((k) => L.find((x) => new RegExp(`^${k}\\d*[:#@]`).test(x))).filter(Boolean)].join("\n");
+}
+const BRIEF = (n, draft, api = false) => `Gradify writer packet ${n}. The "board" text is the exam boards' copyright, for reference only: write in Gradify's
+own words, never 8 words in a row from it (the checker refuses it). Match the level and voice of the lessons shown.
+
+0. Fit comes first: add a point to a lesson only if it belongs in that lesson's topic AND level (its LV: line; A-level
+   detail never goes into a GCSE lesson). A point that doesn't fit: leave it out and name it in your reply; it is
+   planned again as its own lesson. Never add a sentence only to satisfy the checker: improve the real content.
+1. EXTEND groups: write ONLY the new lines, as a patch headed "+++ <lesson id>". Usually one new section: an
+   "O: <objective>" line (it becomes the next objective number), then "H: <heading> @<that number>" with its P:,
+   bullet, D:, M1@n/MS1@n question and closing K: lines, plus any new T: terms, one Q: card, one SUM: line, and REQ:
+   lines only if a new AQA statement applies. To add lines inside an existing section instead, put "@@ <start of the
+   existing line they follow>" before them. The script places everything; never repeat existing lines.
+2. NEW groups: write one whole lesson per coherent topic, "## <Title>", in exactly the format of the TEMPLATE lesson
+   (same line kinds, sections, terms, cards, summary, sources, and three EXAM questions with mark points). If a group
+   mixes unrelated points, write a lesson per topic; if a point belongs in the nearest lesson shown, add it there as a
+   patch instead (rule 1). Never repeat what the nearest lesson's outline already teaches. A new title must not be any
+   existing lesson's title. REQ: lines from the nearest lesson's that fit best.
+3. Exam ids: EXAM<marks>#NEW-e1, #NEW-e2, … (real ids are given on publishing). Diagrams: reuse a D: line shown here.
+${api ? `4. Reply with the draft only: every patch and lesson, one after another, and nothing else (no preamble, no code fence).
+   A checker runs the lesson gates on it and sends back anything to fix.` : `4. One Write call: all patches and lessons, one after another, to ${draft}
+5. Run: node scripts/curriculum/boards.mjs check ${n} --subject ${SUBJECT}
+   Fix what it reports with Edit and re-run, at most 4 rounds. Reply with one line: "packet ${n}: clean" or what is left.
+Read no other file. Do not publish.`}`;
+
+function packets() {
+  const s = load(), only = opt("only"), per = { EXTEND: Number(opt("per", 10)), NEW: Number(opt("per-new", 5)) };
+  const plan = JSON.parse(fs.readFileSync(path.join(DIR, "plan.json"), "utf8")), out = [];
+  // NEW groups together and EXTEND groups together, so a packet needs at most one full template lesson
+  const ext = plan.filter((g) => g.kind === "EXTEND"); for (let i = 0; i < ext.length; i += per.EXTEND) out.push(ext.slice(i, i + per.EXTEND));
+  // new topics sorted by their nearest lesson, so related ones reach the same writer (no two lessons on one topic),
+  // packed by points: up to 20 points, at most --per-new groups
+  const nu = plan.filter((g) => g.kind === "NEW").sort((a, b) => (a.nearest || "~").localeCompare(b.nearest || "~", undefined, { numeric: true }));
+  for (let cur = [], pts = 0, i = 0; i < nu.length; i++) {
+    cur.push(nu[i]); pts += nu[i].items.length;
+    if (pts >= 20 || cur.length >= per.NEW || i === nu.length - 1) { out.push(cur); cur = []; pts = 0; }
+  }
+  // new packets: the last generation's files (drafts, fix notes, rounds, shipped markers) move to an archive. Shipped points
+  // are marked in state; a marker left behind would make the new packet with that number look shipped and be skipped
+  const prevGen = fs.readdirSync(DIR).filter((f) => /^write-\d+\./.test(f)), arch = path.join(DIR, "packets-done", new Date().toISOString().replace(/[:.]/g, "-"));
+  if (prevGen.length) { fs.mkdirSync(arch, { recursive: true }); for (const f of prevGen) fs.renameSync(path.join(DIR, f), path.join(arch, f)); }
+  let chars = 0;
+  out.forEach((gs, i) => {
+    const n = String(i + 1).padStart(2, "0"); if (only && !only.split(",").includes(n)) return;
+    const parts = [BRIEF(n, path.join(DIR, `write-${n}.draft.txt`), flag("api"))], outlined = new Set();
+    const tpl = gs.find((g) => g.kind === "NEW" && g.nearest)?.nearest || (gs[0].kind === "NEW" ? Object.keys(s.lessons).find((id) => block(s, id)) : null);
+    if (tpl) parts.push(`\n=== TEMPLATE lesson (the format to follow): ${tpl}\n${block(s, tpl)}`);
+    else parts.push(`\n=== FORMAT: a section and closing lines from ${gs[0].target} (copy the syntax, not the content)\n${sample(s, gs[0].target)}`);
+    for (const g of gs) {
+      parts.push(`\n=== ${g.kind} ${g.kind === "EXTEND" ? `${g.target} "${g.name}"` : `"${g.name}" (goes after ${g.nearest || "the last lesson"})`}  · boards: ${g.specs.join(", ")}`);
+      for (const x of g.items) parts.push(`- ${x.v}${x.note ? `: ${x.note}` : ""}  | board: ${x.text}`);
+      if (g.kind === "EXTEND") parts.push(`--- outline of ${g.target} (what it already has):\n${outline(s, g.target)}`);
+      else if (g.nearest && !outlined.has(g.nearest)) { outlined.add(g.nearest); parts.push(`--- nearest lesson, outline of ${g.nearest} (what it already teaches; patch it with "+++ ${g.nearest}"):\n${outline(s, g.nearest)}`); }
+      else if (g.nearest) parts.push(`--- nearest lesson: ${g.nearest} (outline above)`);
+    }
+    const text = parts.join("\n"); chars += text.length;
+    fs.writeFileSync(path.join(DIR, `write-${n}.md`), text + "\n");
+    fs.writeFileSync(path.join(DIR, `write-${n}.ids.json`), JSON.stringify(gs.flatMap((g) => g.items.map((x) => x.id))));
+    const shown = [...new Set(gs.flatMap((g) => [g.kind === "EXTEND" ? g.target : g.nearest]).filter(Boolean))];
+    fs.writeFileSync(path.join(DIR, `write-${n}.base.json`), JSON.stringify(Object.fromEntries(shown.map((id) => [id, (block(s, id) || "").split("\n").filter((x) => /^O:/.test(x)).length]))));
+  });
+  console.log(`${plan.length} groups → ${out.length} packets, ${Math.round(chars / 4 / 1000)}k tokens to read in all (${path.relative(root, DIR)}/write-NN.md)`);
+  console.log(`writer prompt: "Read ${path.relative(root, DIR)}/write-NN.md in one call and follow it exactly."  Then: boards.mjs ship`);
+}
+
+/** a draft (patches and whole lessons) → whole lessons, each patch merged into the lesson's current source */
+function assemble(s, draftText, carry = new Map(), base = {}) {
+  const out = new Map(), problems = [], put = (title, text) => out.set(title.toLowerCase(), text);
+  for (const chunk of draftText.split(/\n(?=\+\+\+ |## )/).map((c) => c.trim()).filter(Boolean)) {
+    if (chunk.startsWith("## ")) {
+      const t = chunk.split("\n")[0].slice(3).trim(), used = Object.entries(s.lessons).find(([, l]) => l.t.toLowerCase() === t.toLowerCase());
+      if (used) problems.push(`"${t}" is already lesson ${used[0]}'s title: publishing would replace it. Choose a new title, or patch ${used[0]}`);
+      put(t, chunk); continue;
+    }
+    const id = chunk.match(/^\+\+\+\s*(\S+)/)?.[1], cur = id && (carry.get(id) ?? block(s, id));
+    if (!cur) { problems.push(`patch "${chunk.split("\n")[0]}": no such lesson`); continue; }
+    const L = cur.split("\n"), last = (re) => L.reduce((m, x, i) => (re.test(x) ? i : m), -1);
+    const nObj = L.filter((x) => /^O:/.test(x)).length, nExam = Math.max(0, ...L.map((x) => +(x.match(/#[\w-]+-e(\d+)/)?.[1] || 0)));
+    // the writer numbered new objectives from the outline it was shown; objectives added since (another packet, an earlier
+    // ship) shift its @n references by as many
+    const saw = base[id] ?? nObj, shift = Math.max(0, nObj - saw), renum = (x) => (shift && !x.startsWith("@@ ") ? x.replace(/@(\d+(?:,\d+)*)/g, (_, r) => `@${r.split(",").map((k) => (+k > saw ? +k + shift : +k)).join(",")}`) : x);
+    const lines = chunk.split("\n").slice(1).map((x) => renum(x.replace(/#NEW-e(\d+)/, (_, k) => `#${s.subject}-${id}-e${nExam + +k}`)));
+    let section = [], after = null;
+    const flush = () => {
+      if (!section.length) return;
+      const at = after ? L.findIndex((x) => x.startsWith(after)) : L.findIndex((x, i) => i > last(/^H:/) && TAIL.test(x));
+      if (after && at < 0) problems.push(`${id}: no line starts with "${after}"`);
+      else L.splice(at < 0 ? L.length : after ? at + 1 : at, 0, ...section);
+      section = [];
+    };
+    for (const x of lines) {
+      if (x.startsWith("@@ ")) { flush(); after = x.slice(3).trim(); continue; }
+      const k = kindOf(x);
+      if (HEAD.test(x) || TAIL.test(x)) { const at = last(new RegExp(`^${k}\\d*[:#@]`)); L.splice(at < 0 ? (HEAD.test(x) ? last(HEAD) + 1 : L.length) : at + 1, 0, x); }
+      else if (/^H:/.test(x)) { flush(); after = null; section.push(x); }
+      else if (x.trim()) section.push(x);
+    }
+    flush();
+    if (L.filter((x) => /^O:/.test(x)).length !== nObj + lines.filter((x) => /^O:/.test(x)).length) problems.push(`${id}: objectives lost`);
+    carry.set(id, L.join("\n")); put(L[0].slice(3).trim(), L.join("\n"));
+  }
+  return { text: [...out.values()].join("\n\n"), lessons: [...out.values()], problems };
+}
+
+// ---------- check: a writer's draft passes the lesson gates and copies no board's wording ----------
+// ship-lessons.mjs only compares with AQA's text (REQ lines); the boards' bullets are private, so that copy check runs
+// here, on the writer's new text against the full text of every point in the packet.
+async function checkDraft(n = String(args[1] || "").padStart(2, "0"), quiet = false, carry = new Map()) {
+  const draft = path.join(DIR, `write-${n}.draft.txt`), full = path.join(DIR, `write-${n}.full.txt`), ids = path.join(DIR, `write-${n}.ids.json`);
+  if (!fs.existsSync(draft)) throw new Error(`no draft ${path.relative(root, draft)}`);
+  const { check } = await import("../content/ship-lessons.mjs"), { longestSharedRun } = await import("../knowledge/lib.mjs");
+  const baseF = path.join(DIR, `write-${n}.base.json`), local = new Map(carry);
+  const s = load(), text = fs.readFileSync(draft, "utf8"), a = assemble(s, text, local, fs.existsSync(baseF) ? JSON.parse(fs.readFileSync(baseF, "utf8")) : {}), problems = [...a.problems];
+  fs.writeFileSync(full, a.text + "\n");
+  problems.push(...(await check(a.text)).problems);
+  const want = new Set(fs.existsSync(ids) ? JSON.parse(fs.readFileSync(ids, "utf8")) : []);
+  for (const x of s.ideas.filter((i) => want.has(i.id))) { const run = longestSharedRun(text, x.text); if (run.words >= 8) problems.push(`copies ${run.words} words of a board ("${run.run}"): reword it`); }
+  if (!quiet) console.log(problems.length ? `${problems.map((p) => `✗ ${p}`).join("\n")}\npacket ${n}: fix the above` : `packet ${n}: clean`);
+  if (problems.length) process.exitCode = 1;
+  return { ok: !problems.length, full: a.text, lessons: a.lessons, carry: local, problems };
+}
+
+// ---------- write-send / write-collect: the writers through the Batch API (half price, no agent overhead) ----------
+// Packets made with `packets --api`. Round 1 sends each packet; each later round sends only the drafts the checker refused,
+// with the packet, the draft and the problems, for a whole corrected draft. After 4 rounds a packet is left to a subagent.
+const WBATCH = path.join(DIR, "batch-write.json"), wf = (n, ext) => path.join(DIR, `write-${n}.${ext}`);
+async function writeSend() {
+  const model = opt("model", "claude-opus-5-5"), requests = [], left = [];
+  for (const n of fs.readdirSync(DIR).map((f) => f.match(/^write-(\d+)\.md$/)?.[1]).filter(Boolean)) {
+    if (fs.existsSync(wf(n, "shipped")) || (fs.existsSync(wf(n, "draft.txt")) && !fs.existsSync(wf(n, "problems.txt")))) continue;
+    const round = fs.existsSync(wf(n, "round")) ? +fs.readFileSync(wf(n, "round"), "utf8") : 0;
+    if (round >= 4) { left.push(n); continue; }
+    const content = [{ type: "text", text: fs.readFileSync(wf(n, "md"), "utf8") }];
+    if (round) content.push({ type: "text", text: `${fs.existsSync(wf(n, "draft.txt")) ? `Your draft:\n${fs.readFileSync(wf(n, "draft.txt"), "utf8")}\n\n` : ""}The checker reported:\n${fs.readFileSync(wf(n, "problems.txt"), "utf8")}\nReply with the whole corrected draft only.` });
+    requests.push({ custom_id: `write-${n}`, params: { model, max_tokens: 64000, output_config: { effort: "high" }, messages: [{ role: "user", content }] } });
+    requests.at(-1).round = round + 1;
+  }
+  if (left.length) console.log(`after 4 rounds, give these to a subagent (agent packets: packets --only ${left.join(",")}): ${left.join(", ")}`);
+  if (!requests.length) return console.log("nothing to send");
+  // a batch request is custom_id and params only: the round is kept on disk, so the 4-round cap counts
+  const b = await (await client()).messages.batches.create({ requests: requests.map(({ round, ...r }) => r) });
+  for (const r of requests) fs.writeFileSync(wf(r.custom_id.replace("write-", ""), "round"), String(r.round));
+  fs.writeFileSync(WBATCH, JSON.stringify({ id: b.id, model }, null, 2));
+  console.log(`batch ${b.id}: ${requests.length} packets on ${model}. Then: boards.mjs write-collect`);
+}
+async function writeCollect() {
+  const st = JSON.parse(fs.readFileSync(WBATCH, "utf8")), c = await client();
+  let b; while ((b = await c.messages.batches.retrieve(st.id)).processing_status !== "ended") await new Promise((r) => setTimeout(r, 60_000));
+  const clean = [], fix = [];
+  for await (const r of await c.messages.batches.results(st.id)) {
+    const n = r.custom_id.replace("write-", ""), msg = r.result.type === "succeeded" ? r.result.message : null;
+    if (!msg || msg.stop_reason !== "end_turn") { fs.writeFileSync(wf(n, "problems.txt"), `the reply was cut off (${msg?.stop_reason || r.result.type}): reply with a complete draft`); fix.push(n); continue; }
+    fs.writeFileSync(wf(n, "draft.txt"), msg.content.filter((x) => x.type === "text").map((x) => x.text).join("").replace(/^```\w*\n|\n```\s*$/g, "").trim() + "\n");
+  }
+  for (const n of fs.readdirSync(DIR).map((f) => f.match(/^write-(\d+)\.draft\.txt$/)?.[1]).filter((n) => n && !fs.existsSync(wf(n, "shipped")))) {
+    if (fix.includes(n)) continue;
+    const r = await checkDraft(n, true);
+    if (r.ok) { clean.push(n); fs.rmSync(wf(n, "problems.txt"), { force: true }); } else { fix.push(n); fs.writeFileSync(wf(n, "problems.txt"), r.problems.join("\n")); }
+  }
+  process.exitCode = 0;
+  console.log(`clean: ${clean.length} · to fix: ${fix.length}${fix.length ? " → write-send again (only those go)" : " → ship"}`);
+}
+
+// ---------- auto: the whole loop for one subject, unattended (Batch API) ----------
+// Every step's full output goes to auto.log (private); the console gets one line per step, so the session that runs it
+// reads a few dozen lines instead of every command's output. Stops at the first step that needs a person.
+async function auto() {
+  const { execFileSync } = await import("node:child_process"), log = path.join(DIR, "auto.log"), self = fileURLToPath(import.meta.url);
+  const csv = opt("csv", path.join(root, `data/curriculum/workbook/sheet/${SUBJECT[0].toUpperCase()}${SUBJECT.slice(1)}.csv`)), cycles = Number(opt("cycles", 2));
+  fs.mkdirSync(DIR, { recursive: true });
+  const run = (...a) => {
+    let out; try { out = execFileSync("node", [self, ...a, "--subject", SUBJECT], { cwd: root, encoding: "utf8", maxBuffer: 256e6, stdio: ["ignore", "pipe", "pipe"] }); }
+    catch (e) { out = `${e.stdout || ""}${e.stderr || ""}`; fs.appendFileSync(log, `\n$ ${a.join(" ")}\n${out}`); const why = out.split("\n").find((l) => /^\w*Error\b|error:/i.test(l.trim())) || out.trim().split("\n").at(-1);
+      console.log(`✗ ${a[0]} stopped: ${why.trim().slice(0, 300)}\n  full output: ${path.relative(root, log)}`); process.exit(1); }
+    fs.appendFileSync(log, `\n$ ${a.join(" ")}\n${out}`); return out;
+  };
+  const say = (step, out, re) => console.log(`${step}: ${(re ? out.match(re)?.[0] : null) || out.trim().split("\n").at(-1)}`);
+  for (let cycle = 1; cycle <= cycles; cycle++) {
+    console.log(`— cycle ${cycle}`);
+    say("match", run("match", csv), /verdicts:.*/);
+    say("ask", run("ask"), /^\d+ items in \d+ batch files/m);
+    const sent = run("send"); say("send", sent);
+    if (!/nothing to send/.test(sent)) { say("collect", run("collect")); say("apply", run("apply"), /verdicts:.*/); }
+    const planned = run("plan"); say("plan", planned, /^\d+ points to write in \d+ groups.*/m);
+    if (/^0 points to write/m.test(planned)) break;
+    say("packets", run("packets", "--api"));
+    for (let round = 1; round <= 5; round++) {
+      const w = run("write-send"); if (/nothing to send/.test(w)) break;
+      say(`write round ${round}`, run("write-collect"));
+    }
+    const left = fs.readdirSync(DIR).filter((f) => /^write-\d+\.problems\.txt$/.test(f)).map((f) => f.slice(6, -13));
+    if (left.length) console.log(`still refused after 4 rounds, for subagents: packets ${left.join(", ")}`);
+    const shipped = run("ship"); console.log(shipped.trim().split("\n").filter((l) => /^(published|✓|✗|nothing|packet)/.test(l)).join("\n"));
+    if (/✗/.test(shipped)) return;
+  }
+  const answered = run("status"); if (/open 0\b/.test(answered)) { say("catalogue", run("catalogue")); console.log("then: node scripts/curriculum/workbook.mjs data/curriculum/workbook/sheet, commit, push"); }
+  else say("status", answered, /verdicts:.*/);
+}
+
+// ---------- ship: every clean draft, on the latest main, in one publish and one rebuild ----------
+async function ship() {
+  const { execSync } = await import("node:child_process"), sh = (c) => execSync(c, { cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], maxBuffer: 256e6 });
+  sh("git fetch -q origin main"); sh("git merge -q --no-edit origin/main");   // fails loudly on a conflict: resolve, then ship again
+  unitSrc.clear();
+  const ns = (opt("only") ? opt("only").split(",") : fs.readdirSync(DIR).map((f) => f.match(/^write-(\d+)\.draft\.txt$/)?.[1]).filter(Boolean))
+    .filter((n) => !fs.existsSync(path.join(DIR, `write-${n}.shipped`)));
+  // packets are checked in order, each on top of the lessons the earlier clean ones patched, so two packets extending one
+  // lesson both land (publish keeps one text per title: the last). A new title two packets both use is refused the second time
+  const good = [], final = new Map(), newTitles = new Set(Object.values(load().lessons).map((l) => l.t.toLowerCase()));
+  let carry = new Map();
+  for (const n of ns) {
+    const r = await checkDraft(n, true, carry), fresh = r.ok ? r.lessons.map((t) => t.split("\n")[0].slice(3).trim().toLowerCase()).filter((t) => !newTitles.has(t)) : [];
+    const twice = fresh.filter((t) => final.has(t));
+    if (!r.ok || twice.length) { console.log(`packet ${n}: not clean, skipped (${twice.length ? `another packet already writes "${twice[0]}"` : `boards.mjs check ${n}`})`); continue; }
+    carry = r.carry; for (const t of r.lessons) final.set(t.split("\n")[0].slice(3).trim().toLowerCase(), t); good.push([n, r.full]);
+  }
+  if (!good.length) return console.log("nothing to ship");
+  process.exitCode = 0;
+  const { publish, rebuild } = await import("../content/ship-lessons.mjs");
+  const r = await publish([...final.values()].join("\n\n"));
+  console.log(`published ${r.done.length}: ${r.done.join("; ")}`);
+  rebuild();
+  // the per-course lesson count the content test pins
+  const { measure } = await import("../content/standards.mjs"), m = await measure({ courses: [SUBJECT] }), tf = path.join(root, "tests/content.test.mjs");
+  const t = fs.readFileSync(tf, "utf8"), re = /assert\.equal\(m\.rows\[0\]\.lessons, \d+\); assert\.equal\(m\.lessons\.length, \d+\)/;
+  if (SUBJECT === "biology" && re.test(t)) fs.writeFileSync(tf, t.replace(re, `assert.equal(m.rows[0].lessons, ${m.rows[0].lessons}); assert.equal(m.lessons.length, ${m.lessons.length})`));
+  for (const [n] of good) fs.writeFileSync(path.join(DIR, `write-${n}.shipped`), new Date().toISOString());
+  // the next match asks these points again, so the lessons just written get the credit (and what a writer left out is planned again)
+  const st = load(), done = new Set(good.flatMap(([n]) => JSON.parse(fs.readFileSync(path.join(DIR, `write-${n}.ids.json`), "utf8"))));
+  for (const x of st.ideas) if (done.has(x.id)) x.written = today(); save(st);
+  // commit, then test the commit the way CI does (clean-test.sh runs the whole suite too); print only what failed
+  sh("git add -A"); sh(`git commit -q -m "Other boards (${SUBJECT}): ${r.done.length} lessons from packets ${good.map(([n]) => n).join(", ")}"`);
+  try { sh("bash scripts/content/clean-test.sh"); console.log("✓ clean-test (CI checks) passed → push, then merge to main"); }
+  catch (e) { process.exitCode = 1; console.log(`✗ clean-test failed (the commit stays, fix and amend):\n${`${e.stdout || ""}${e.stderr || ""}`.split("\n").filter((l) => /^not ok|✗|Error|fail/i.test(l)).slice(0, 30).join("\n")}`); }
+}
+
+// ---------- fetch: the workbook's tabs straight from the sheet (private: saved outside git) ----------
+// node scripts/curriculum/boards.mjs fetch <sheet id> [--tabs Biology,Sources]. The sheet must be shared "anyone with the
+// link" and docs.google.com allowed by the environment's network. The id is not stored anywhere in the repository.
+async function fetchSheet() {
+  const id = args[1] && !args[1].startsWith("--") ? args[1] : process.env.GRADIFY_SHEET; if (!id) throw new Error("usage: boards.mjs fetch <sheet id> [--tabs Biology,Sources]");
+  const want = opt("tabs", "Biology,Sources"), dir = path.join(root, "data/curriculum/workbook/sheet"); fs.mkdirSync(dir, { recursive: true });
+  // curl, not Node's fetch: Node doesn't use the cloud container's HTTPS proxy, so its lookups fail there
+  const { execFileSync } = await import("node:child_process"), get = (u) => execFileSync("curl", ["-sSfL", u], { encoding: "utf8", maxBuffer: 256e6 });
+  const html = get(`https://docs.google.com/spreadsheets/d/${id}/htmlview`);
+  const gid = new Map([...html.matchAll(/\{name: "([^"]*)"[^}]*?gid: "(\d+)"/g)].map((m) => [m[1], m[2]]));
+  // "all" for workbook.mjs, which rebuilds the whole public catalogue from every subject tab
+  const tabs = want === "all" ? [...gid.keys()] : want.split(",");
+  for (const t of tabs) {
+    const g = gid.get(t) || [...gid].find(([k]) => k.startsWith(t))?.[1]; if (!g) { console.log(`no tab "${t}" (tabs: ${[...gid.keys()].join(", ")})`); continue; }
+    const csv = get(`https://docs.google.com/spreadsheets/d/${id}/gviz/tq?tqx=out:csv&gid=${g}`);
+    const f = path.join(dir, `${t.replace(/[ /,]/g, "_")}.csv`); fs.writeFileSync(f, csv); console.log(`${t}: ${Math.round(csv.length / 1024)} KB → ${path.relative(root, f)}`);
+  }
 }
 
 // ---------- catalogue: each board's sections with the lessons that teach them ----------
@@ -327,6 +642,6 @@ function status() {
   for (const sp of s.specs) console.log(`    ${String(sp.id).padEnd(54)} ${String(sp.bullets).padStart(5)} bullets  (${sp.board}: ${sp.name})`);
 }
 
-const CMDS = { match, ask, send, collect, apply, plan, lesson, catalogue, status };
-if (!CMDS[cmd]) { console.error("usage: boards.mjs match <tab.csv> | ask | send | collect | apply | plan | lesson <id> | catalogue | status"); process.exit(1); }
+const CMDS = { fetch: fetchSheet, check: () => checkDraft(), ship, "write-send": writeSend, "write-collect": writeCollect, auto, match, ask, send, collect, apply, plan, packets, lesson, catalogue, status };
+if (!CMDS[cmd]) { console.error("usage: boards.mjs fetch <sheet id> | match <tab.csv> | ask | send | collect | apply | plan | packets [--per 8] | auto | write-send | write-collect | check <NN> | ship | lesson <id> | catalogue | status   [--subject biology]"); process.exit(1); }
 await CMDS[cmd]();

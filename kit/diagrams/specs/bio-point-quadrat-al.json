@@ -1,0 +1,30 @@
+{
+ "id": "bio-point-quadrat-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 12: the distribution of a species",
+ "title": "Using a point quadrat",
+ "caption": "Generate 10 sets of random coordinates before sampling, and lay two tape measures at right angles. Place the point quadrat frame at each pair of coordinates and lower each of its pointers in turn, recording a hit for every dandelion a pointer touches. With 10 placements there are 100 pointer samples, and percentage cover = hits ÷ pointer samples × 100.",
+ "alt": "Four numbered panels: two tape measures at right angles with red dots at random points and the label (6, 7); a frame with ten grey pointers above a green line of grass; the frame with a dandelion under one pointer, circled in red; the words hits ÷ samples × 100 and a red percent sign.",
+ "description": [
+  "Random coordinates, with tapes at right angles.",
+  "Place the point quadrat frame.",
+  "Record a hit for each dandelion touched.",
+  "Percentage cover = hits ÷ pointer samples × 100."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_pointQuadratAL",
+ "labels": [
+  "random coordinates",
+  "point quadrat",
+  "hit",
+  "percentage cover"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

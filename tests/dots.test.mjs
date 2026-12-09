@@ -308,8 +308,8 @@ test("month in review: the finished month for the first week, then this one so f
   assert.equal(monthReview([], [], { year: 2026, month: 10, now: NOW }).studied, 0);
 });
 
-test("the game: a perfect day leaves private trackers out, the streak survives an open today, levels climb", async () => {
-  const { checkIn, checkInStreak, trackerLevel, LEVELS } = await import("../kit/game/dots.js");
+test("the game: a perfect day leaves private trackers out, Momentum is shown while the stored run survives an open today, levels climb", async () => {
+  const { checkIn, checkInStreak, checkInMomentum, trackerLevel, LEVELS } = await import("../kit/game/dots.js");
   const day = "2026-12-05", list = [
     { tracker: TRACKERS.water, values: new Map([[day, 6]]) },
     { tracker: TRACKERS.period, values: new Map() },
@@ -324,7 +324,10 @@ test("the game: a perfect day leaves private trackers out, the streak survives a
   assert.deepEqual(s, { run: 4, best: 4, today: false });
   m.set(day, 1); assert.deepEqual(checkInStreak([{ tracker: TRACKERS.workout, values: m }], { now: NOW }), { run: 5, best: 5, today: true });
   m.delete(day); m.delete("2026-12-04");
-  assert.equal(checkInStreak([{ tracker: TRACKERS.workout, values: m }], { now: NOW }).run, 0, "a missed yesterday ends it");
+  assert.equal(checkInStreak([{ tracker: TRACKERS.workout, values: m }], { now: NOW }).run, 0, "a missed yesterday ends the stored run");
+  // what's shown is Momentum: the same missed yesterday only nudges it, and it never reads as a broken chain
+  const mo = checkInMomentum([{ tracker: TRACKERS.workout, values: m }], { now: NOW });
+  assert.deepEqual([mo.days, mo.of], [3, 14]); assert.equal(mo.line, "3 of the last 14 days, up from 2"); assert.doesNotMatch(JSON.stringify(mo), /streak/i);
   assert.deepEqual(trackerLevel(0), { level: 1, days: 0, from: 0, to: 3, need: 3, pct: 0 });
   assert.equal(trackerLevel(3).level, 2); assert.equal(trackerLevel(29).level, 4); assert.equal(trackerLevel(29).need, 1);
   assert.equal(trackerLevel(365).level, LEVELS.length); assert.equal(trackerLevel(400).to, null); assert.equal(trackerLevel(400).pct, 1);

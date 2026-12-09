@@ -66,7 +66,7 @@ A lesson proposed for many statements is either central to the specification or 
 |---|---|---|---|
 
 
-498 of 604 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
+498 of 605 Biology lessons aren't proposed for any statement: mostly university content beyond GCSE (biochemistry, bioinformatics, research methods).
 
 ## Statement by statement
 
@@ -300,7 +300,7 @@ A lesson proposed for many statements is either central to the specification or 
 | 3.7.4.e | Populations in ecosystems | content | 52 | Awaiting verification | undefined | u15-181 |
 | 3.7.4.f | Populations in ecosystems | content | 52 | Awaiting verification | undefined | u15-181 |
 | 3.7.4.g | Populations in ecosystems | skill | 52 | Awaiting verification | undefined | u15-180, u15-181 |
-| 3.7.4.RP12 | Populations in ecosystems | practical | 53 | Awaiting verification | undefined | u15-180 |
+| 3.7.4.RP12 | Populations in ecosystems | practical | 53 | Awaiting verification | undefined | u15-180, u15-214 |
 | 3.8.1.a | Alteration of the sequence of bases in DNA can alter the structure of proteins | content | 53 | Awaiting verification | undefined | u15-156 |
 | 3.8.1.b | Alteration of the sequence of bases in DNA can alter the structure of proteins | content | 53 | Awaiting verification | undefined | u15-156 |
 | 3.8.1.c | Alteration of the sequence of bases in DNA can alter the structure of proteins | skill | 53 | Awaiting verification | undefined | u15-156 |

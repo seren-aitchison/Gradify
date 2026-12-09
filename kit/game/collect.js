@@ -1,7 +1,7 @@
 // The dots board as a collection: the pure parts (no DOM, no network), all from what's on this device.
 //   archetype      a name for the shape of the last 90 days (Polymath, Deep craftsperson, Steady anchor, Explorer),
 //                  or "Warming up" until there's enough to go on
-//   restState      a habit left for a while gathers a little dust (never more than 38% faded) instead of a broken streak
+//   restState      a habit left for a while gathers a little dust (never more than 38% faded) instead of a broken chain
 //   comebacksOf    how often a habit was picked back up after two or more days away
 //   rarityOf       a trophy's rarity
 //   ghost windows  race the last 7 or 30 days against any window of your own: last month, your best week, a range
@@ -37,7 +37,7 @@ export function archetype(list, { now = Date.now(), days = 90 } = {}) {
   return { key, ...ARCHETYPES[key], ...base };
 }
 
-// ---------- dust, not a broken streak ----------
+// ---------- dust, not a broken chain ----------
 export const REST_AFTER = 2, REST_MAX = 0.38, REST_FULL = 6;   // dust from 2 missed days, at its most after 6
 /** { gap: missed days since the last dot (today doesn't count until it's over), fade: 0 … 0.38, last } */
 export function restState(values, { now = Date.now(), lookback = 400 } = {}) {

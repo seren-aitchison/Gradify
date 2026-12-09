@@ -134,6 +134,8 @@ const toNum = (s) => { const t = s.replace(/−/g, "-").replace(/,(?=\d{3}\b)/g,
 export function evalExpr(s) {
   let e = String(s).replace(/−/g, "-").replace(/(\d),(?=\d{3}\b)/g, "$1").replace(/(\d)\s*[×x]\s*10\^\{?(-?\d+)\}?/g, "$1~$2").replace(/10\^\{?(-?\d+)\}?/g, "1~$1")
     .replace(/[×]/g, "*").replace(/÷/g, "/").replace(/(\d)\s*x\s*(?=[\d(])/g, "$1*").replace(/%/g, "").replace(/\^/g, "**").replace(/\{|\}/g, "");
+  // a square or cube straight after a number or bracket is a power, "(108 − 104)²" (after a unit, "cm²", it is the unit's)
+  e = e.replace(/([\d)])\s*²/g, "$1**2").replace(/([\d)])\s*³/g, "$1**3");
   // units and words; "~" holds a scientific-notation exponent so stripping letters can't eat its "e"
   e = e.replace(/[A-Za-zµμΩ°£$€³²]+/g, " ").replace(/~/g, "e");
   const m = e.match(/[\d.\s+\-*/()e]+$/); if (!m) return null;
@@ -154,6 +156,9 @@ export function checkArithmetic(line) {
   for (let i = 0; i < parts.length - 1; i++) {
     const v = evalExpr(parts[i]), rhs = parts[i + 1].trim().match(NUMRE)?.[0];
     if (v == null || !rhs || !/^\s*[-−]?\d/.test(parts[i + 1])) continue;
+    // a chain, "(90 − 100)² ÷ 100 = 100 ÷ 100 = 1": the next step is an expression, so compare with its value
+    const next = i + 2 < parts.length && /^[\s\d.−\-+×x÷*/()²³^]+$/.test(parts[i + 1].trim()) ? evalExpr(parts[i + 1]) : null;
+    if (next != null) { if (Math.abs(v - next) > Math.abs(next) * 0.005 + 1e-9) bad.push(`${parts[i].trim().slice(-40)} = ${parts[i + 1].trim().slice(0, 30)} (recomputes to ${+v.toPrecision(6)})`); continue; }
     // a fraction shown as the result ("2 ÷ 50 = 1/25") is compared as its value, not as its numerator
     const frac = parts[i + 1].match(/^\s*([-−]?\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)(?![\d.])/);
     if (frac) { const f = toNum(frac[1]) / Number(frac[2]); if (Math.abs(v - f) > Math.abs(f) * 0.005 + 1e-12) bad.push(`${parts[i].trim().slice(-40)} = ${frac[1]}/${frac[2]} (recomputes to ${+v.toPrecision(6)})`); continue; }

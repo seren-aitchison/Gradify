@@ -137,6 +137,7 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Exam stress calm reset](https://getgradify.com/tools/calm-reset/): 60 seconds of paced breathing, then one small task.
 - [Mistake log (error log)](https://getgradify.com/tools/mistake-log/): Log what you got wrong and why; see your pattern.
 - [Syllabus coverage checker](https://getgradify.com/tools/syllabus-checker/): Paste the spec and your notes: see what's missing.
+- [Audit a lesson](https://getgradify.com/tools/audit-a-lesson/): Paste a lesson plan: a score on nine dimensions, flags in plain words, fixes.
 - [Check a flashcard](https://getgradify.com/tools/check-a-flashcard/): Is the answer really in your notes? Paste the card and the notes.
 - [Mark scheme checker](https://getgradify.com/tools/mark-scheme-checker/): Which mark-scheme points your answer mentions.
 - [Citation and reference formatter](https://getgradify.com/tools/citation-helper/): Harvard, APA 7, MLA 9, Chicago, Vancouver and IEEE, with the in-text form.

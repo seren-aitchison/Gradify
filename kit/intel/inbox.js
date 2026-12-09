@@ -43,7 +43,7 @@ const dl = (d) => new Date(`${d}T12:00:00`).toLocaleDateString("en-GB", { weekda
 // ---------- live items, from the learner's state ----------
 /**
  * s: { today, nowMin, deadlines: [{ day, title, kind, daysLeft, planned }], missed: [{ id, title, day }],
- *      nextSession: { id, title, start_min } | null, dueCards, fading: [{ name, key }], streak, studiedToday,
+ *      nextSession: { id, title, start_min } | null, dueCards, fading: [{ name, key }], studiedToday,
  *      sync: { state, waiting, since } }
  * Returns items: { key, kind, title, body, href, at, actions: [ids], group, ref }
  */
@@ -81,6 +81,7 @@ export function visible(rec = {}, live = [], settings, now = Date.now()) {
   const liveKeys = new Set(live.map((x) => x.key));
   const events = Object.values(items).filter((x) => x.event && !liveKeys.has(x.key));
   return [...live.map(withState), ...events.map((x) => ({ ...x, cat: catOf(x) }))]
+    .filter((x) => x.kind !== "streak")   // retired (P18): a streak item saved by an older version is never shown
     .filter((x) => !x.dismissed && !(x.snoozed && x.snoozed > now) && st.show[x.cat] !== false && st.kinds[x.kind] !== false)
     .filter((x) => !x.event || now - x.at < EVENT_LIFE || (x.cat === "important" && !x.read))
     .sort((a, b) => rank(a) - rank(b) || b.at - a.at);

@@ -65,6 +65,17 @@ const addDays = (t, n) => { const d = new Date(t); d.setDate(d.getDate() + n); r
 // weeks start on Monday
 export const weekStart = (t) => { const d = new Date(dayStart(t)); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return d.getTime(); };
 
+// Momentum from a "was there activity on this day key" test, for callers that hold a per-day test rather than a list
+// of days (the flashcard home, the check-in panel). Same window and meaning as kit/game/self.js momentum().
+export const MOMENTUM_DAYS = 14;
+export function momentumOf(has, { now = Date.now(), span = MOMENTUM_DAYS } = {}) {
+  const today = dayStart(now); let days = 0, prev = 0;
+  for (let i = 0; i < span; i++) { if (has(dayKey(addDays(today, -i)))) days++; if (has(dayKey(addDays(today, -i - span)))) prev++; }
+  const line = !days ? "" : days === span ? `Every one of the last ${span} days` : `${days} of the last ${span} days`;
+  const trend = !days ? "" : days > prev && prev ? `, up from ${prev}` : days === prev && prev ? ", holding steady" : "";
+  return { days, of: span, prev, line: line + trend, trend: days > prev ? "up" : days < prev ? "down" : "steady" };
+}
+
 // ---------- habits and Momentum ----------
 // A day counts when the learner earns any XP. What learners see is Momentum (kit/game/self.js): how many of the last
 // 14 days they showed up, against their own average. A miss nudges the line; nothing resets to zero, and nothing
