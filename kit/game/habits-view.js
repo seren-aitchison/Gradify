@@ -46,7 +46,7 @@ export function mountHabits(el, { events = [], goal = 30, actFor = () => null, n
   const card = (h) => `<article class="hb-card${h.stats.todayMet ? " met" : ""}" style="--h:${h.colour}" data-h="${esc(h.id)}">
       <button type="button" class="hb-head" data-open="${esc(h.id)}" aria-label="${esc(`${h.name}: open its details`)}"><span class="hb-ic" ${h.kind === "learning" ? `title="Fills itself in from your courses"` : ""}>${icon(h.icon) || icon("sparkles")}</span><b>${esc(h.name)}</b></button>
       <div class="hb-grid" style="--w:10" role="img" aria-label="${esc(`${h.name}, last 10 weeks: done on ${h.stats.checkins ? h.stats.checkins : "no"} days`)}">${cellsHtml(h, 10)}</div>
-      <p class="hb-meta">${h.stats.streak ? `${icon("flame")} ${plural(h.stats.streak, h.stats.unit)}` : "No streak yet"}<span>${h.stats.todayMet ? `${Math.round(h.stats.rate30 * 100)}% · 30 days` : `${esc(h.need)} today`}</span></p>
+      <p class="hb-meta">${h.stats.momentum ? `${icon("flame")} ${h.stats.momentum} of the last 14 days` : "Fresh start"}<span>${h.stats.todayMet ? `${Math.round(h.stats.rate30 * 100)}% · 30 days` : `${esc(h.need)} today`}</span></p>
       ${foot(h)}</article>`;
 
   // the coach line: the green-to-violet glass (.glass-coach), one thing worth knowing, with what to do about it
@@ -85,12 +85,12 @@ export function mountHabits(el, { events = [], goal = 30, actFor = () => null, n
         <div class="hb-big" style="--w:26">${cellsHtml(h, 26, h.kind === "own")}</div>
         ${h.kind === "own" ? `<p class="hb-note">Tap a day in the last week to correct it.</p>` : `<p class="hb-note">Filled in from your courses: ${esc(h.why)}</p>`}
         <div class="hb-tiles">
-          <div><small>${icon("flame")} Streak</small><b>${s.streak}</b><em>${s.unit}s · best ${s.best}</em></div>
+          <div><small>${icon("flame")} Momentum</small><b>${s.momentum}</b><em>of the last 14 days</em></div>
           <div><small>${icon("check")} Days done</small><b>${s.checkins}</b><em>in total</em></div>
           <div><small>${icon("trend")} Last 30 days</small><b>${Math.round(s.rate30 * 100)}%</b><em>${wk ? `this week ${wk}` : "of days"}</em></div>
           <div><small>${icon("calendar")} Pattern</small><b class="sm">${!h.pattern ? "–" : h.pattern.even ? "Even" : esc(h.pattern.strongest)}</b><em>${!h.pattern ? "needs a few weeks" : h.pattern.even ? "no day of the week slips" : `best day · ${esc(h.pattern.weakest.toLowerCase())} slip`}</em></div></div>
         <label class="hb-freq"><span>Target</span><select data-freq>${FREQ.map(([n, l]) => `<option value="${n}" ${n === h.perWeek ? "selected" : ""}>${l}</option>`).join("")}</select></label>
-        <p class="hb-note">${h.perWeek < 7 ? "A weekly target: rest days don't break the streak, weeks do." : "Every day: miss one and the streak starts again. A weekly target is kinder when life is busy."}</p>
+        <p class="hb-note">${h.perWeek < 7 ? "A weekly target: rest days are part of the plan." : "Every day is the most ambitious target. A weekly target is kinder when life is busy."}</p>
         <div class="hb-shacts">${h.kind === "own" ? `<button type="button" class="gc-chip danger" data-del>Delete habit</button>` : `<button type="button" class="gc-chip" data-hide>Hide this habit</button>`}<button type="button" class="hb-btn" data-close>Done</button></div>`;
       box.querySelector("[data-freq]").addEventListener("change", (e) => {
         const n = Number(e.target.value);

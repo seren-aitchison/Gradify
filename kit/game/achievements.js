@@ -50,7 +50,7 @@ const flag = (key) => (s) => ({ n: s[key] ? 1 : 0, of: 1 });
   ["scholar", "Scholar", "Complete every lesson in a school.", n("unitsDone", 1), 50, "cap", "silver", "Learning"],
   ["polymath", "Polymath", "Earn XP in two different subjects.", n("subjects", 2), 40, "layers", "silver", "Learning"],
   ["centurion", "Centurion", "Complete 100 lessons.", n("lessons", 100), 150, "book", "gold", "Learning"],
-  ["consistency", "Consistency", "Reach a seven-day learning streak.", n("best", 7), 50, "flame", "silver", "Habits"],
+  ["consistency", "Consistency", "Learn on seven days in a row.", n("best", 7), 50, "flame", "silver", "Habits"],
   ["steady-month", "Steady Month", "Have four weeks with study on three or more days.", n("consistentWeeks", 4), 80, "calendar", "gold", "Habits"],
   ["deep-focus", "Deep Focus", "Earn 60 XP inside one hour.", n("focus", 60), 30, "clock", "bronze", "Habits"],
   ["perfectionist", "Perfectionist", "Score full marks in a quiz.", flag("perfect"), 40, "star", "silver", "Mastery"],
@@ -65,8 +65,8 @@ const flag = (key) => (s) => ({ n: s[key] ? 1 : 0, of: 1 });
   // the reward scheme: milestones that pay XP
   ["answers-100", "Hundred Club", "Answer 100 questions.", n("answers", 100), 50, "checklist", "bronze", "Milestones"],
   ["answers-1000", "Thousand Club", "Answer 1,000 questions.", n("answers", 1000), 250, "trophy", "gold", "Milestones"],
-  ["streak-30", "Month Strong", "Reach a 30-day learning streak.", n("best", 30), 150, "flame", "gold", "Milestones"],
-  ["streak-100", "Unstoppable", "Reach a 100-day learning streak.", n("best", 100), 500, "flame", "gold", "Milestones"],
+  ["streak-30", "Month Strong", "Learn on thirty days in a row.", n("best", 30), 150, "flame", "gold", "Milestones"],
+  ["streak-100", "Unstoppable", "Learn on a hundred days in a row.", n("best", 100), 500, "flame", "gold", "Milestones"],
   ["xp-25000", "25,000 XP", "Earn 25,000 XP across Gradify.", n("xp", 25000), 0, "bolt", "gold", "Milestones"],
 ].forEach(([id, name, d, progress, xp, icon, tier, group]) => registerAchievement({ id, name, d, progress, xp, icon, tier, group }));
 

@@ -5,7 +5,7 @@ import { readFile } from "node:fs/promises";
 
 const at = (h, m = 0) => Date.UTC(2026, 10, 13, h, m);   // London is UTC in November
 const prefs = { on: true };
-const s = { dueCards: 12, top: { title: "Fix the root: Preload", mins: 10 }, todayBlocks: [{ title: "Review", start_min: 18 * 60 }], fading: [{ name: "Systole", key: "d1|Systole" }], deadlinesTomorrow: [], studiedToday: false, streak: 4 };
+const s = { dueCards: 12, top: { title: "Fix the root: Preload", mins: 10 }, todayBlocks: [{ title: "Review", start_min: 18 * 60 }], fading: [{ name: "Systole", key: "d1|Systole" }], deadlinesTomorrow: [], studiedToday: false, streak: 4 };   // a saved streak count is ignored: nothing nudges on it
 
 test("nothing is sent unless notifications are on, or in quiet hours", () => {
   assert.deepEqual(decideNudges(s, { now: at(8, 30), prefs: { on: false } }), []);
@@ -24,11 +24,12 @@ test("the morning digest leads with the most valuable thing", () => {
 
 test("a daily cap, and never the same kind twice in a day", () => {
   const evening = decideNudges(s, { now: at(19, 30), prefs });
-  assert.deepEqual(evening.map((n) => n.kind), ["fading", "streak"]);
+  assert.deepEqual(evening.map((n) => n.kind), ["fading"], "in the evening only what is slipping, never a streak warning");
   const after = decideNudges(s, { now: at(20), prefs, sent: { day: "2026-11-13", kinds: ["fading"] } });
-  assert.deepEqual(after.map((n) => n.kind), ["streak"]);
-  assert.deepEqual(decideNudges(s, { now: at(20), prefs, sent: { day: "2026-11-13", kinds: ["fading", "streak"] } }), []);
-  assert.equal(decideNudges(s, { now: at(20), prefs: { on: true, kinds: { fading: false, streak: false } } }).length, 0, "kinds can be turned off");
+  assert.deepEqual(after, [], "nothing else to say: ignoring it costs nothing");
+  assert.deepEqual(decideNudges(s, { now: at(20), prefs, sent: { day: "2026-11-13", kinds: ["fading", "digest"] } }), []);
+  assert.equal(decideNudges(s, { now: at(20), prefs: { on: true, kinds: { fading: false } } }).length, 0, "kinds can be turned off");
+  for (const h of [12, 19, 20, 21]) assert.equal(decideNudges({ ...s, streak: 30 }, { now: at(h), prefs: { on: true, cap: 9, kinds: { streak: true } } }).some((n) => /streak/i.test(`${n.kind} ${n.title} ${n.body} ${n.url}`)), false, `no streak nudge at ${h}:00`);
 });
 
 test("a session starting in the next ten minutes, and tomorrow's deadline", () => {
@@ -48,7 +49,8 @@ test("the server's summary comes straight from database rows, in the learner's t
   assert.equal(sum.fading[0].name, "T");
   assert.equal(sum.nextSession.title, "Review");
   assert.equal(sum.deadlinesTomorrow[0].title, "Essay");
-  assert.deepEqual([sum.streak, sum.studiedToday], [2, false]);
+  assert.equal(sum.studiedToday, false);
+  assert.equal("streak" in sum, false, "the server no longer works out a streak");
   assert.equal(localClock(at(23, 30), "Asia/Tokyo").day, "2026-11-14");
 });
 

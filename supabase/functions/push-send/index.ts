@@ -1,7 +1,7 @@
 // Supabase Edge Function: push-send
 // Runs on a schedule (every 15 minutes; see docs/NOTIFICATIONS.md) and sends each learner the few notifications worth
 // sending now, by the same rules as the app (kit/intel/nudges.js, copied to _shared by `npm run sync`):
-// a morning plan digest, topics about to slip, tomorrow's deadlines, a session about to start, a streak at risk.
+// a morning plan digest, topics about to slip, tomorrow's deadlines, a session about to start.
 // At most the learner's daily cap, never in their quiet hours, never the same kind twice in a day.
 // Two more from the dots board (supabase/migrations/20261209120000_dots_rivals.sql), outside the cap: a ripple from
 // an accountability partner (sent once, within three hours, never in quiet hours) and the morning brief the learner

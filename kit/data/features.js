@@ -48,7 +48,7 @@ export const FEATURES = [
   { n: "Challenges", cat: "progress", i: "trophy", where: "app", d: "Daily and weekly challenges across your Gradify sites.", try: "view-community", size: 1, live: true, href: "app.html#/progress" },
   { n: "Reward scheme", cat: "progress", i: "award", where: "both", d: "Rewards for milestones like 1,000 questions answered or a 100-day streak.", size: 2, live: true, href: "app.html#/progress" },
   { n: "Projects for XP", cat: "progress", i: "briefcase", where: "web", d: "Real projects to complete for XP and your portfolio.", size: 1, live: true, href: "app.html#/tools/projects" },
-  { n: "Smart reminders", plan: "plus", cat: "progress", i: "bell", where: "app", d: "Reminders that know your deadlines and your streak.", try: "view-settings", size: 1, live: true, href: "app.html#/account" },
+  { n: "Smart reminders", plan: "plus", cat: "progress", i: "bell", where: "app", d: "Reminders that know your deadlines and what you're about to forget.", try: "view-settings", size: 1, live: true, href: "app.html#/account" },
   { n: "Time blocking", cat: "progress", i: "calendar", where: "both", d: "Plan your week in blocks, and let Gradify auto-plan your revision.", try: "plan-cal", size: 3, live: true, href: "app.html#/plan" },
   // people
   { n: "Gradify AI", plan: "pro", cat: "people", i: "sparkles", where: "both", d: "An AI chat in the corner of every page, that knows your progress on every site.", try: "ai", size: 3, live: true, href: "app.html#/ai" },

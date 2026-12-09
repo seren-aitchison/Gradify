@@ -14,10 +14,9 @@ export function summaryOf(m) {
   const nowMin = new Date().getHours() * 60 + new Date().getMinutes(), tomorrow = dayKey(Date.now() + DAY);
   const todayBlocks = m.blocks.filter((b) => b.day === m.today && !b.done && (b.cal || "study") === "study");
   const studiedToday = m.events.some((e) => (e.event === "flashcard_answered" || e.event === "study_session") && dayKey(Date.parse(e.at)) === m.today);
-  let streak = 0; for (let k = 1; k < 400; k++) { const d = dayKey(Date.now() - k * DAY); if (m.events.some((e) => dayKey(Date.parse(e.at)) === d && /answered|session|block_done/.test(e.event))) streak++; else break; }
   return { dueCards: m.preds.dueCards, top: m.prio.items[0] ? { title: m.prio.items[0].title, mins: m.prio.items[0].mins } : null, todayBlocks,
     nextSession: todayBlocks.filter((b) => b.start_min >= nowMin).sort((a, b) => a.start_min - b.start_min)[0] || null,
-    fading: m.preds.forgetting.filter((f) => f.days <= 1).map((f) => ({ name: f.name, key: f.key })), studiedToday, streak: streak + (studiedToday ? 1 : 0),
+    fading: m.preds.forgetting.filter((f) => f.days <= 1).map((f) => ({ name: f.name, key: f.key })), studiedToday,
     deadlinesTomorrow: m.blocks.filter((b) => b.day === tomorrow && ["exam", "deadline", "ext-exam", "ext-deadline"].includes(b.cal)) };
 }
 export function startReminders(getModel, prefs) { startLocalReminders(async () => summaryOf(await getModel()), prefs); }

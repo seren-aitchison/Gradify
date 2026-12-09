@@ -3,15 +3,15 @@
 // they always agree. `npm run sync` copies this file to supabase/functions/_shared/nudges.js; it imports nothing.
 //
 // Principles: few and useful. At most `cap` a day (2 by default), never in quiet hours, never the same kind twice in
-// a day, and only when there's something to do. Every nudge opens the exact screen it's about.
+// a day, and only when there's something to do. Every nudge opens the exact screen it's about. Never loss-framed:
+// there is no streak nudge (retired, P18); a saved `kinds.streak` preference is simply ignored.
 export const KINDS = {
   digest: { label: "Daily plan", what: "Each morning: what's planned today and the one thing that matters most." },
   fading: { label: "About to forget", what: "When a topic you'd learned is about to slip below 70% recall." },
   deadline: { label: "Deadlines", what: "The day before an exam or deadline." },
   session: { label: "Session starting", what: "A few minutes before a planned study session (while Gradify is open, or installed)." },
-  streak: { label: "Streak at risk", what: "In the evening, if you haven't studied today and have a streak going." },
 };
-export const DEFAULT_PREFS = { on: false, digestHour: 8, quietFrom: 21 * 60 + 30, quietTo: 8 * 60, cap: 2, kinds: { digest: true, fading: true, deadline: true, session: true, streak: true } };
+export const DEFAULT_PREFS = { on: false, digestHour: 8, quietFrom: 21 * 60 + 30, quietTo: 8 * 60, cap: 2, kinds: { digest: true, fading: true, deadline: true, session: true } };
 export const prefsOf = (p) => ({ ...DEFAULT_PREFS, ...(p || {}), kinds: { ...DEFAULT_PREFS.kinds, ...(p?.kinds || {}) } });
 
 // minutes since midnight in the learner's own time zone (the server runs in UTC)
@@ -26,7 +26,7 @@ export const inQuiet = (minute, p) => (p.quietFrom > p.quietTo ? minute >= p.qui
 
 /**
  * @param {{ dueCards: number, top?: {title, mins, href}|null, todayBlocks?: {title, start_min}[], fading?: {name, key}[],
- *           deadlinesTomorrow?: {title}[], studiedToday?: boolean, streak?: number, nextSession?: {title, start_min}|null }} s
+ *           deadlinesTomorrow?: {title}[], studiedToday?: boolean, nextSession?: {title, start_min}|null }} s
  * @param {{ now: number, tz: string, prefs: object, sent?: {day: string, kinds: string[]} }} o
  * @returns {{ kind, title, body, url, tag }[]} at most what the cap still allows, best first
  */
@@ -52,8 +52,6 @@ export function decideNudges(s, { now = Date.now(), tz = "Europe/London", prefs,
   }
   if (want("fading") && s.fading?.length && minute >= 12 * 60)
     out.push({ kind: "fading", title: `${s.fading[0].name} is slipping`, body: `${s.fading.length > 1 ? `And ${s.fading.length - 1} more topics. ` : ""}A 3-minute review now saves relearning it later.`, url: `app.html#/study/t:${encodeURIComponent(s.fading[0].key || "")}?n=fading`, tag: "fading" });
-  if (want("streak") && !s.studiedToday && (s.streak || 0) >= 2 && minute >= 19 * 60)
-    out.push({ kind: "streak", title: `Keep your ${s.streak}-day streak`, body: s.dueCards ? `${Math.min(s.dueCards, 10)} quick cards are enough.` : "Any lesson or review counts.", url: "app.html#/study?n=streak", tag: "streak" });
   return out.slice(0, left);
 }
 
@@ -69,7 +67,6 @@ export function summaryFromRows({ cards = [], blocks = [], activity = [], now = 
   const todayBlocks = blocks.filter((b) => b.day === day && !b.done && (b.cal || "study") === "study");
   const next = todayBlocks.filter((b) => b.start_min >= minute).sort((a, b) => a.start_min - b.start_min)[0] || null;
   const days = new Set(activity.map((a) => localClock(Date.parse(a.at), tz).day));
-  let streak = 0; for (let k = 1; k < 400; k++) { if (days.has(localClock(now - k * 864e5, tz).day)) streak++; else break; }
-  return { dueCards, todayBlocks, nextSession: next, fading: [...slipping.values()].sort((a, b) => b.n - a.n), studiedToday: days.has(day), streak: streak + (days.has(day) ? 1 : 0),
+  return { dueCards, todayBlocks, nextSession: next, fading: [...slipping.values()].sort((a, b) => b.n - a.n), studiedToday: days.has(day),
     deadlinesTomorrow: blocks.filter((b) => b.day === tomorrow && ["exam", "deadline", "ext-exam", "ext-deadline"].includes(b.cal)), top: null };
 }
