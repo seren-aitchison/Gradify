@@ -20,7 +20,7 @@ const reply = { model: "claude-opus-5-5", stop_reason: "end_turn", content: [{ t
 // the real ledger (every migration, or every one but the chemistry migration) in a temporary PostgreSQL
 async function realLedger({ withChemistry }) {
   const d = await tempDb(), dir = new URL("../supabase/migrations/", import.meta.url);
-  for (const f of (await readdir(dir)).filter((x) => x.endsWith(".sql") && (withChemistry || x !== CHEM_MIGRATION)).sort()) await d.sql(await readFile(new URL(f, dir), "utf8"));
+  for (const f of (await readdir(dir)).filter((x) => x.endsWith(".sql") && (withChemistry || (x !== CHEM_MIGRATION && x !== "20261230120000_interview_mode.sql"))).sort()) await d.sql(await readFile(new URL(f, dir), "utf8"));
   await d.sql(`grant usage on schema public to anon, authenticated, service_role;
     grant all on all tables in schema public to anon, authenticated, service_role;
     insert into auth.users (id, email) values ('${U}', 'c@x') on conflict do nothing;

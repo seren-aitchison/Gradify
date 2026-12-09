@@ -12,6 +12,7 @@ import { dailyLoopHtml, wireDailyLoop, quietHtml, dayMode } from "./daily-views.
 import { spineContext, updateFab, renderCards, renderWallet, compassCardHtml } from "./cards-view.js";
 import { renderHabits, renderWellbeing, renderFitness, renderAdmin, recoveryNow, recoveryCardHtml, sessionSound } from "./support-views.js";
 import { renderQualifications, renderChapter } from "./record-views.js";
+import { renderCareer } from "./career-views.js";
 import { compassTime } from "../wallet/compass.js";
 import { savePrefs } from "../core/push.js";
 import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalogue } from "./welcome-view.js";
@@ -236,7 +237,7 @@ const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/
 // ---------- Router ----------
 const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
   habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), fitness: () => renderSupport(renderFitness), admin: () => renderSupport(renderAdmin),
-  qualifications: () => renderSupport(renderQualifications), chapter: () => renderSupport(renderChapter) };
+  qualifications: () => renderSupport(renderQualifications), chapter: () => renderSupport(renderChapter), career: () => renderSupport(renderCareer) };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
 // rainbow line under the one that's open), so each is a short scroll. A pane is an element marked data-pane="id", or

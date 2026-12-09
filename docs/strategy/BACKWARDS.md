@@ -1,0 +1,63 @@
+# Built from the end backwards
+
+Status notes for features built from the end of the strategy minutes backwards, while `docs/STRATEGY-BUILD-PLAN.md` is
+worked front to back. One section per task: what's built, what's flagged off, what the owner must do.
+
+## Career card (minutes §10, §14, §32 Phase 4, §35; build plan Phase 6)
+
+**In one sentence** (the D4 test): Qualifications is the record of what you've earned; Career is the next move and the
+practice for saying it.
+
+### Built
+- **The card** (`kit/cards/career/`, registry entry in `kit/cards/registry.js`). Earned by qualification data
+  (`trigger: { kind: "record", signal: "qualifications" }`, a new trigger kind the registry now understands), requires
+  Learn, added by the learner and never auto-added. Screen: `#/career` (`kit/app/career-views.js`).
+- **The "earned second card" prompt, Learn to Career** (`careerPrompt`): "You're revising for A-level Biology and you've
+  added what you've earned. Want to turn that into answers you can give in an interview?" Offered in state 3 of the card
+  selector as a dot, never a number.
+- **The one next step** (the Transition Engine's "one next step", §35): `nextStep()` returns one thing, never a list: a
+  deadline within 14 days, else add what you've earned, else a first answer, else the shortest path to a gap in a
+  published role, else the least-practised prompt. The Transition Engine itself (detect a transition, build a 3-5
+  milestone plan, archive it) was overruled by the founder (Gradify is a daily app) and is not built.
+- **Articulation practice** (`articulate.js`): "tell me about a time you…" prompts built from real evidence records: marked
+  course answers by subject, study packs, review sessions, Proof of Growth and qualifications the learner typed in. Each
+  carries its Evidence Grade. A 60-second timer, a situation / what you did / what changed shape with only the record's
+  own facts filled in, and answers kept on the learner's own record (`learner.career.stories`, no new table). Works with
+  no AI.
+- **AI Interview Mirror** (`mirror.js`, `kit/assess/tutor.js` mode `interview`, copied to `supabase/functions/_shared/`):
+  adaptive questions and feedback on articulation from only the evidence the learner ticks (nothing sent by default).
+  Practice, not selection. A reply naming a figure that isn't in the evidence, the question or the answer is withheld, and
+  it can only point at evidence ids it was sent. Behind the Gradify AI switch: while `ai_settings.enabled` is false the
+  server answers `ai_off` and the screen says so.
+- **Reverse Verification** (`employer.js`, migration `20261230130000_reverse_verification.sql`): an employer registers,
+  writes a skills profile about a role (never a candidate) and publishes it once the owner has verified them. A learner
+  sees, in their own browser, which of their evidence matches each skill (met, self-reported only, not there yet), and
+  "This role needs X, Y and Z. You have X and Y. Shortest path to Z: …". They tick exactly which items to share; nothing is
+  shared by default; they confirm with a consent line; the share is a Proof page (the wallet's existing `proof_links`),
+  with the role and verified employer's name taken from the database, not the browser, that they can switch off and that
+  expires (7, 30 or 90 days). `proof.html` shows it with each item's Evidence Grade and "verified employer" (the
+  verifier signal).
+
+### Flagged off
+- `CAREER_LIVE = false` in `kit/cards/career/flags.js`: the card shows as "Coming soon" in the stack and `#/career`
+  says it isn't open. The minutes (§9) say Career only after 100+ weekly active users have completed a pack, and D4 says
+  to add it only if learners can tell it from Qualifications in one sentence.
+- `EMPLOYER_FLOW_LIVE = false` in the same file: the employer side and the roles list are hidden.
+- The Interview Mirror is off by the existing Gradify AI switch.
+
+### The owner must
+1. Decide when to set `CAREER_LIVE` (the 100-weekly-active-users gate, and the one-sentence test with real learners).
+2. Apply `20261230120000_interview_mode.sql` (adds the `interview` mode to the usage table and counts it as tutor use) and
+   redeploy `course-tutor`; switch Gradify AI on (`ai_settings.enabled`) and accept the cost (`docs/AI-COSTS.md`) before the
+   Mirror answers anything.
+3. Apply `20261230130000_reverse_verification.sql` before setting `EMPLOYER_FLOW_LIVE`. Verify each real employer by hand
+   (`update public.employers set verified_at = now() where id = '…';`): nobody is shown as verified until you do. Get the
+   employer terms legally reviewed, and check how the Mirror and sharing are described in the privacy policy.
+4. Check the minutes' figures before quoting them anywhere (e.g. the IEEE and SK AX numbers); none is used in the app.
+
+### Not built (and why)
+- Recording and transcribing a 60-second answer: the learner types what they said. Audio would need consent and storage
+  decisions.
+- Open Badges signing of the shared evidence: the shared page says it isn't a signed credential, as Proof pages do.
+- Skills taxonomy matching (ESCO): matching is by the words an employer lists, and can miss; an employer's profile says
+  which words show a skill.

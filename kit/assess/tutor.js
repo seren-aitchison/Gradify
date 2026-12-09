@@ -21,6 +21,9 @@
 //             (kit/labs/chemistry/reactions: a prediction, a mechanism check or a synthesis route), at the authority
 //             that verdict has (reviewed, provisional, disputed or declined). It teaches from the engine and never
 //             changes, extends or overrules it (chemistryRequest below)
+//   interview the Career card's AI Interview Mirror: one practice interview question at a time, built only from evidence
+//             the learner chose to send from their own wallet, and feedback on how they put an answer (never on whether
+//             they'd be hired). Practice, not selection (interviewRequest below)
 //   degree    answers a question about the learner's degree from the degree tracker's own results
 //             (assets/study-tools.js degreeBrief). It explains those numbers and never calculates: every figure in
 //             the reply must already be in the brief or the question (checkReply), or the reply is withheld
@@ -32,7 +35,7 @@
 
 export const MODEL = "claude-opus-5-5";
 // requests per learner per rolling 24 hours, by mode
-export const DAILY = { mark: 20, roleplay: 150, debrief: 10, explain: 40, diagnose: 40, socratic: 120, challenge: 15, connect: 20, examiner: 100, director: 6, coach: 30, degree: 30, chemistry: 80 };
+export const DAILY = { mark: 20, roleplay: 150, debrief: 10, explain: 40, diagnose: 40, socratic: 120, challenge: 15, connect: 20, examiner: 100, director: 6, coach: 30, degree: 30, chemistry: 80, interview: 40 };
 // modes whose reply is rubric feedback (returned as { feedback }); the rest return their fields directly
 export const FEEDBACK_MODES = ["mark", "debrief"];
 const CAP = { lab: 2000, answer: 8000, lesson: 30000, question: 1000, turn: 1500, turns: 40, field: 4000, candidates: 400, title: 200 };
@@ -135,6 +138,7 @@ export function buildRequest(body) {
   if (mode === "coach") return coachRequest(body, rules);
   if (mode === "chemistry") return chemistryRequest(body);
   if (mode === "degree") return degreeRequest(body, rules);
+  if (mode === "interview") return interviewRequest(body);
 
   if (mode === "mark") {
     checkTask(body.task);
@@ -318,6 +322,39 @@ QUESTION: ${q}`;
   return { mode: "coach", system, messages: [{ role: "user", content: user }], schema: COACH_SCHEMA, effort: "medium", maxTokens: 1500 };
 }
 
+// ---------- interview: the Career card's AI Interview Mirror ----------
+// Adaptive practice questions from the learner's own wallet evidence (kit/cards/career/mirror.js sends it: titles, the
+// plain-words line and the Evidence Grade of each item the learner chose to include). Claude never sees anything else
+// about them, never invents a fact about them, and never judges the person: it asks, and it gives feedback on how an
+// answer is put. A reply naming a figure that isn't in the evidence, the question or the answer is withheld.
+export const INTERVIEW_ASK_SCHEMA = {
+  type: "object", additionalProperties: false, required: ["question", "evidenceId", "why"],
+  properties: { question: { type: "string" }, evidenceId: { type: "string" }, why: { type: "string" } },
+};
+export const INTERVIEW_FEEDBACK_SCHEMA = {
+  type: "object", additionalProperties: false, required: ["worked", "tighten", "followUp"],
+  properties: { worked: { type: "array", items: { type: "string" } }, tighten: { type: "array", items: { type: "string" } }, followUp: { type: "string" } },
+};
+const evidenceOf = (body) => (Array.isArray(body.evidence) ? body.evidence : []).slice(0, 12).map((e) => ({ id: cut(e?.id, 80), title: cut(e?.title, 120), line: cut(e?.line, 300), grade: ["assessment", "project", "partner", "self"].includes(e?.grade) ? e.grade : "self" })).filter((e) => e.id && e.line);
+const evidenceText = (ev) => ev.map((e) => `${e.id}: ${e.title ? `${e.title}. ` : ""}${e.line} [${e.grade === "self" ? "self-reported" : "verified: " + e.grade}]`).join("\n");
+function interviewRequest(body) {
+  const ev = evidenceOf(body), step = body.step === "feedback" ? "feedback" : "ask";
+  if (!ev.length) throw bad("Add some evidence to practise from first.");
+  const role = cut(body.role, 80).replace(/[<>]/g, "").trim();
+  const asked = (Array.isArray(body.asked) ? body.asked : []).slice(-10).map((q) => cut(q, 300));
+  const base = `You are the practice interviewer in Gradify's Career card, the AI Interview Mirror. It is practice for the learner, not selection: nothing here is seen by an employer and you never say whether someone would be hired. Use only the EVIDENCE below, which is the learner's own record. Never invent a fact, figure, project, job or employer about them, and never describe self-reported evidence as verified. Plain British English, calm and specific; never "I noticed", never praise for its own sake.`;
+  if (step === "ask") {
+    const system = `${base} Ask ONE interview question of the "Tell me about a time you…" kind, built on one item of EVIDENCE (put its id in "evidenceId"). Prefer an item the learner has least practised, and probe weak spots honestly: self-reported evidence, a small number of answers, or a gap between two items. Don't repeat a question already asked. "question" is one or two sentences, and may quote the evidence's own figures. "why" is one sentence saying which evidence the question draws on, for the learner's eyes.`;
+    const user = `${role ? `ROLE THEY ARE PRACTISING FOR: ${role}\n` : ""}EVIDENCE\n${evidenceText(ev)}\n${asked.length ? `\nALREADY ASKED\n${asked.map((q) => `- ${q}`).join("\n")}\n` : ""}\nAsk the next question.`;
+    return { mode: "interview", system, messages: [{ role: "user", content: user }], schema: INTERVIEW_ASK_SCHEMA, effort: "medium", maxTokens: 700 };
+  }
+  const question = cut(body.question, 400).trim(), answer = cut(body.answer, CAP.answer).trim();
+  if (!question || !answer) throw bad("Add the question and your answer.");
+  const system = `${base} Give feedback on how the learner put their ANSWER to the QUESTION, using the usual shape of a short answer: the situation, what they did, and the result. "worked" is up to three specific things the answer did well. "tighten" is up to three specific changes, each one sentence, such as a missing result, a vague claim with no number, or a part that doesn't answer the question. Only mention a figure that is in the EVIDENCE, the QUESTION or the ANSWER, and say if the answer claims something the EVIDENCE doesn't show. "followUp" is one probing follow-up question an interviewer might ask next. Judge the articulation, never the person.`;
+  const user = `${role ? `ROLE: ${role}\n` : ""}EVIDENCE\n${evidenceText(ev)}\n\nQUESTION: ${question}\nANSWER (typed or from a recording they transcribed):\n${answer}`;
+  return { mode: "interview", system, messages: [{ role: "user", content: user }], schema: INTERVIEW_FEEDBACK_SCHEMA, effort: "medium", maxTokens: 1000 };
+}
+
 export const DEGREE_SCHEMA = {
   type: "object", additionalProperties: false, required: ["answer", "facts", "estimates", "action"],
   properties: {
@@ -380,6 +417,18 @@ export function checkReply(mode, data, body) {
     if (unknown.length) throw Object.assign(new Error("Gradify AI gave a figure that isn't in your tracker, so the answer was held back. Please ask again."), { unverified: unknown });
     const ok = new Set((Array.isArray(body.degree?.actions) ? body.degree.actions : []).map((a) => cut(a?.id, 40)));
     return { ...out, action: ok.has(data.action?.id) ? { id: data.action.id, why: String(data.action.why || "").slice(0, 300) } : null };
+  }
+  if (mode === "interview") {
+    const ev = evidenceOf(body), ids = new Set(ev.map((e) => e.id));
+    const allowed = numbersIn(`${evidenceText(ev)} ${cut(body.question, 400)} ${cut(body.answer, CAP.answer)} ${cut(body.role, 80)}`);
+    const clip = (xs, n) => (Array.isArray(xs) ? xs : []).map((x) => String(x).slice(0, 300)).slice(0, n);
+    const out = body.step === "feedback"
+      ? { worked: clip(data.worked, 3), tighten: clip(data.tighten, 3), followUp: String(data.followUp || "").slice(0, 400) }
+      : { question: String(data.question || "").slice(0, 500), evidenceId: ids.has(data.evidenceId) ? data.evidenceId : null, why: String(data.why || "").slice(0, 300) };
+    const unknown = [...numbersIn(Object.values(out).flat().join(" "))].filter((n) => !allowed.has(n) && !(Number(n) <= 10 && Number.isInteger(Number(n))));
+    if (unknown.length) throw Object.assign(new Error("Gradify AI gave a figure that isn't in your evidence, so the answer was held back. Please try again."), { unverified: unknown });
+    if (body.step !== "feedback" && !out.question) throw bad("Gradify AI didn't give a question. Please try again.");
+    return out;
   }
   if (mode === "coach") {
     const ok = new Set((Array.isArray(body.profile?.actions) ? body.profile.actions : []).map((a) => cut(a.id, 120)));

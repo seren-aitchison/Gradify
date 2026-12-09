@@ -20,6 +20,7 @@ import { adminView } from "../cards/life_admin/index.js";
 import { hoursByDay, fitnessEarned, recovery } from "../cards/fitness/index.js";
 import { evidenceHtml, credentialsHtml, wireCredentials, gradeChip } from "./record-views.js";
 import { gradeOf } from "../wallet/grade.js";
+import { careerContext } from "./career-views.js";
 
 const ev_ = (n, p) => globalThis.gradifyConsent?.event(n, p);
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
@@ -32,7 +33,7 @@ export function spineContext({ s, m = null, profile, learner, events = [], revie
   const c = learner.cards || {}, seasons = learner.seasons || [];
   const load = loadSignals({ s, profile, reviews });
   const states = cardStates({ sessions, added: c.added || [], assigned: c.assigned || [], course: learner.welcome?.focus || null,
-    load: { fitness: fitnessEarned(load), wellbeing: wellbeingEarned(load) }, using: (learner.admin?.tasks || []).length ? ["life_admin"] : [] });
+    load: { fitness: fitnessEarned(load), wellbeing: wellbeingEarned(load) }, record: { qualifications: (learner.quals || []).length > 0 }, using: (learner.admin?.tasks || []).length ? ["life_admin"] : [] });
   const sn = seasonNow(seasons);
   const primary = primaryOf(states, { chosen: c.primary || null, season: sn.kind === "season" ? sn.season.card : null });
   const ev = evidenceFrom({ docs: s.docs || [], cards: s.cards || [], activity: s.acts || [], events });
@@ -70,6 +71,7 @@ async function faceOf(id, x) {
   if (id === "wellbeing") return mod.todayFace({ word: todayWord(wb), alter });
   if (id === "fitness") return mod.todayFace({ rec: recovery({ today: { hours: x.load?.todayH || 0, drop: null }, examIn: x.load?.examIn ?? null }) });
   if (id === "life_admin") return mod.todayFace({ view: adminView(x.learner.admin || {}) });
+  if (id === "career") return mod.todayFace(await careerContext(x));
   if (id === "qualifications") return mod.todayFace({ quals: x.learner.quals || [], deadline: x.deadline, offering: academic.offering?.name || null });
   return mod.todayFace({
     top: top ? { title: top.title, mins: top.mins, href: top.href, why: top.why } : null, due: x.s.due?.length || 0, cards: x.s.cards?.length || 0,
@@ -105,7 +107,7 @@ export async function renderCards(view, ctx) {
     const body = c.status === "active" ? `<div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/cards" data-face="${c.id}">Open</a>${btn("Make primary", `data-primary="${c.id}"`)}</div>`
       : c.status === "available" ? `<p>${esc(c.prompt || "")}</p><div class="pp-actions">${btn("Add card", `data-add="${c.id}"`, true)}</div>`
       : c.status === "coming_soon" ? `<form class="scard-wait" data-wait="${c.id}"><label><span class="sr-only">Email for ${esc(c.name)}</span><input type="email" name="e" placeholder="Email me when it opens" autocomplete="email" required></label>${`<button class="btn btn-ghost pp-btn" type="submit">Tell me</button>`}</form>`
-      : `<p class="small muted">Opens after ${m.trigger.count || 5} review sessions.</p>`;
+      : `<p class="small muted">${m.trigger.kind === "record" ? "Opens once you've added a qualification." : `Opens after ${m.trigger.count || 5} review sessions.`}</p>`;
     return `<article class="scard ${dim ? "dim" : ""} st-${c.status}" style="--card:${c.colour}" aria-labelledby="sc-${c.id}"><div class="scard-top"><span class="scard-ic" aria-hidden="true">${icon(c.icon)}</span><h2 id="sc-${c.id}">${esc(c.name)}</h2><span class="scard-st">${{ active: "", available: "New", coming_soon: "Coming soon", locked: "Locked" }[c.status]}</span></div>${body}</article>`;
   }).join("");
   view.innerHTML = `<section class="cstack" data-open="false">

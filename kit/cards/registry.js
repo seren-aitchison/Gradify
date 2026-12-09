@@ -9,6 +9,11 @@
 //                 (a Life Admin task) is active.
 //   requires      cards that must be active first
 //   prompt        the one-line contextual offer when it's earned (state 3 of the selector)
+//   a { kind: "record", signal } trigger is earned by something in the learner's own record (ctx.record[signal]): Career
+//   waits for qualification data to exist (minutes §10)
+
+import { CAREER_LIVE } from "./career/flags.js";
+import { careerPrompt } from "./career/index.js";
 
 export const CARDS = [
   { id: "learn", name: "Learn", icon: "book", colour: "#6c5ce7", status: "active", trigger: { kind: "always" }, requires: [],
@@ -20,7 +25,10 @@ export const CARDS = [
   { id: "habits", name: "Habits", icon: "check", colour: "#10b981", status: "available", trigger: { kind: "sessions", count: 5 }, requires: ["learn"],
     evidence: ["habit_done"], shareable: false, owner: "self", widgets: ["habit_grid"], module: () => import("./habits/index.js"),
     prompt: () => "Five sessions in. Want to track the small habits around them too?" },
-  { id: "career", name: "Career", icon: "briefcase", colour: "#f59e0b", status: "coming_soon", trigger: { kind: "none" }, requires: ["learn"], evidence: [], shareable: true, owner: "self", widgets: [] },
+  // Career is built but off (kit/cards/career/flags.js CAREER_LIVE): it stays "coming soon" until the owner switches it on.
+  { id: "career", name: "Career", icon: "briefcase", colour: "#f59e0b", status: CAREER_LIVE ? "available" : "coming_soon", trigger: { kind: "record", signal: "qualifications" }, requires: ["learn"],
+    evidence: ["qualification_added", "pack_completed", "drill_completed"], shareable: true, owner: "self", widgets: ["next_step"], module: () => import("./career/index.js"),
+    prompt: careerPrompt },
   { id: "fitness", name: "Fitness", icon: "dumbbell", colour: "#ef4444", status: "available", trigger: { kind: "load", signal: "fitness" }, requires: ["learn"],
     evidence: ["habit_done"], shareable: false, owner: "self", widgets: ["recovery_trend"], module: () => import("./fitness/index.js"),
     prompt: () => "Long study days and an exam coming up. Want a card that tells you when a 10-minute walk would help more than another hour?" },
@@ -36,7 +44,7 @@ export const cardById = (id) => CARDS.find((c) => c.id === id) || null;
 
 /**
  * Each card's status for this learner.
- * @param {{ sessions?: number, added?: string[], assigned?: string[], load?: { fitness?: boolean, wellbeing?: boolean }, using?: string[] }} ctx
+ * @param {{ sessions?: number, added?: string[], assigned?: string[], load?: { fitness?: boolean, wellbeing?: boolean }, using?: string[], record?: { qualifications?: boolean } }} ctx
  * @returns {{ id, name, icon, colour, status: "active"|"available"|"locked"|"coming_soon"|"hidden", prompt?: string }[]}
  */
 export function cardStates(ctx = {}, cards = CARDS) {
@@ -48,7 +56,7 @@ export function cardStates(ctx = {}, cards = CARDS) {
     else if (c.trigger.kind === "assigned") status = assigned.has(c.id) ? "active" : "hidden";
     else if (c.trigger.kind === "always") status = "active";
     else {
-      const earned = c.trigger.kind === "sessions" ? sessions >= c.trigger.count : c.trigger.kind === "load" ? Boolean(load[c.trigger.signal]) : false;
+      const earned = c.trigger.kind === "sessions" ? sessions >= c.trigger.count : c.trigger.kind === "load" ? Boolean(load[c.trigger.signal]) : c.trigger.kind === "record" ? Boolean(ctx.record?.[c.trigger.signal]) : false;
       const met = (earned || (ctx.using || []).includes(c.id)) && c.requires.every((r) => out.get(r)?.status === "active");
       status = !met ? "locked" : added.has(c.id) ? "active" : "available";
     }
