@@ -148,6 +148,10 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `verifier_request_made` | `verify.html`, "Asking someone for their proof?"; never the organisation | `signed` (always false from the page) |
 | `credentials_imported` | `kit/app/career-views.js`, Bring in a credential; never the credential or issuer | `n`, `gradify`, `issuer`, `unverified`, `skipped` (counts) |
 
+| `institution_joined`, `institution_left` | `kit/app/work-views.js`, the Work card; never the institution, name or code | `kind` (`school`, `college`, `university`, `employer`, `other`) on join |
+| `work_card_accepted`, `work_card_declined`, `work_card_done`, `work_artifact_shared` | `kit/app/work-views.js`, the Work card; never the card or what was submitted | `submitted` on done; `on` on share |
+| `institution_created`, `institution_invite_made`, `institution_template_created`, `institution_card_assigned`, `institution_member_removed` | `kit/institution/admin.js`, Gradify Admin (`institution.html`); never a name, code or member | `kind` on create and template; `n` (how many people) on assign |
+
 Pricing page visits are `page_view`s of `/pricing.html`.
 
 ## Which revision hub brings paying students?

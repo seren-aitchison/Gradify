@@ -35,7 +35,9 @@ export const CARDS = [
   { id: "life_admin", name: "Life Admin", icon: "checklist", colour: "#14b8a6", status: "available", trigger: { kind: "sessions", count: 5 }, requires: ["learn"],
     evidence: ["habit_done"], shareable: true, owner: "self", widgets: ["tasks_due"], module: () => import("./life_admin/index.js"),
     prompt: () => "Got life admin piling up? Type one thing and Gradify fills in the rest." },
-  { id: "compliance", name: "Work training", icon: "shield", colour: "#64748b", status: "locked", trigger: { kind: "assigned" }, requires: [], evidence: ["lesson_completed"], shareable: false, owner: "institution", widgets: [] },
+  // the Work card: assigned by a school, college or employer the learner joined (kit/cards/compliance/), tagged "Work"
+  { id: "compliance", name: "Work", tag: "Work", icon: "shield", colour: "#64748b", status: "locked", trigger: { kind: "assigned" }, requires: [], evidence: ["lesson_completed"], shareable: false, owner: "institution",
+    widgets: ["next_renewal"], module: () => import("./compliance/index.js") },
 ];
 export const cardById = (id) => CARDS.find((c) => c.id === id) || null;
 

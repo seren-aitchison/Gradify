@@ -14,6 +14,7 @@ import { spineContext, updateFab, renderCards, renderWallet, compassCardHtml } f
 import { todayOffer, offerHtml, wireOffer as wireIntelOffer, insightFor, wireInsight } from "./state-views.js";
 import { renderHabits, renderWellbeing, renderFitness, renderAdmin, recoveryNow, recoveryCardHtml, sessionSound } from "./support-views.js";
 import { renderQualifications, renderChapter } from "./record-views.js";
+import { renderWork } from "./work-views.js";
 import { renderSocial, renderId, renderConnect, renderPeople, renderCircles, renderProofOfDay, renderSwipe } from "./social-views.js";
 import { renderSkills, renderSkillCheck } from "./skills-views.js";
 import { renderPrint } from "./print-views.js";
@@ -249,7 +250,9 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   swipe: (a) => renderSupport((v, c) => renderSwipe(v, c, a)),
   print: () => renderSupport(renderPrint),
   skills: (a, more) => renderSupport((v, c) => (a === "check" ? renderSkillCheck(v, c, more?.[0]) : renderSkills(v, c))),
-  career: (a, more) => renderSupport((v, c) => renderCareer(v, c, a, more)), request: (a) => renderSupport((v, c) => renderRequest(v, c, a)), bring: () => renderSupport(renderBridge) };
+  career: (a, more) => renderSupport((v, c) => renderCareer(v, c, a, more)), request: (a) => renderSupport((v, c) => renderRequest(v, c, a)), bring: () => renderSupport(renderBridge),
+  // the Work card: cards from a school, college or employer the learner joined (kit/app/work-views.js)
+  work: (a) => renderSupport((v, c) => renderWork(v, c, a)) };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
 // rainbow line under the one that's open), so each is a short scroll. A pane is an element marked data-pane="id", or

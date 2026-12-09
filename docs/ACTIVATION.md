@@ -179,6 +179,30 @@ instead of Gradify AI. Bringing in credentials (`#/bring`) needs nothing new.
 3. **Career itself stays off** until you decide R05 (docs/strategy/BACKWARDS.md): set `CAREER_ON = true` in
    `kit/cards/career/index.js`.
 
+### Batch 9: institutions and the Work card (P38, P39)
+
+One migration: `20261221120000_institutions.sql` (after `20261218120000_social_layer.sql`). Until it's applied,
+`institution.html` and the app's `#/work` screen answer with "That didn't work just now", and nothing else changes.
+
+- New tables (`institutions`, `institution_admins`, `institution_invites`, `institution_members`, `card_templates`,
+  `work_cards`) have row-level security on and **every grant revoked**. Everything goes through security-definer
+  functions; none returns a user id or an email to an admin (members are shown by a membership id and the name they
+  chose when joining).
+- **What an admin sees** (`institution_dashboard`): per member, the chosen name; per card, the title, status, a
+  timestamp, a "valid until" date for compliance training, and the artifact only if the learner chose to submit it.
+  Nothing from any other card, study data or evidence. A learner sees no other members.
+- Membership needs a one-time code (one person, 14 days) and an explicit yes; each card is then accepted or not by
+  the learner. JuniorGradify accounts (`profiles.site = 'JuniorGradify'`) are refused, and the screens are hidden there.
+- Leaving (`institution_leave`) or being removed (`institution_remove`) ends the institution's access at once: the
+  learner keeps every card they accepted or finished (`work_cards` is theirs; deleting an institution keeps it too).
+- Anyone signed in can create an institution (at most 5 each) for the free pilot. Before telling schools or employers
+  about it, decide the items in `docs/strategy/BACKWARDS.md` (batch 9): contracts, billing and a data processing
+  agreement are off (`kit/institution/rules.js` `CONTRACTS_ON = false`).
+- Renewal reminders for compliance training are in the app only (the Work card and `#/work`), once in each band
+  (60, 30 and 7 days before). They are not sent as push notifications yet.
+
+Rehearse it with `node --test tests/institutions-db.test.mjs`.
+
 ## 2. Review security and data handling
 
 - **Row-level security:** each new table enables it, and every policy is `user_id = auth.uid()`.

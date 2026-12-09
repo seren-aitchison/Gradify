@@ -4,10 +4,7 @@
 // marked answers back them: then the backing is shown next to it, graded "Verified by assessment".
 // State: profiles.learner.quals = [{ id, kind, subject, grade, status, awarded, expires, issuer }]
 import { face } from "../shared/face.js";
-
-const DAY = 864e5;
-const key = (t) => { const x = new Date(t); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`; };
-const between = (a, b) => Math.round((Date.parse(`${b}T12:00`) - Date.parse(`${a}T12:00`)) / DAY);
+import { expiringItems } from "../shared/expiry.js";
 
 // UCAS Tariff points (the tariff introduced for entry from 2017). Check against UCAS's published tables before quoting
 // them anywhere outside the app; universities may make offers in grades rather than points.
@@ -46,9 +43,7 @@ export function newQual(f = {}, now = Date.now()) {
 }
 /** Expired, or expiring within EXPIRY_WARN days, soonest first. */
 export function expiring(quals = [], { now = Date.now(), within = EXPIRY_WARN } = {}) {
-  const today = key(now);
-  return quals.filter((q) => q.expires).map((q) => ({ ...q, days: between(today, q.expires) })).filter((q) => q.days <= within)
-    .sort((a, b) => a.days - b.days).map((q) => ({ ...q, line: q.days < 0 ? `${q.subject} expired ${-q.days === 1 ? "yesterday" : `${-q.days} days ago`}` : q.days === 0 ? `${q.subject} expires today` : `${q.subject} expires in ${q.days} ${q.days === 1 ? "day" : "days"}` }));
+  return expiringItems(quals, { now, within, field: "expires", name: "subject" });
 }
 /** The record sorted for show: achieved (newest first), then predicted, then working towards. */
 export function sorted(quals = []) {
