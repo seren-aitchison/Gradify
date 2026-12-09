@@ -1,5 +1,5 @@
 // Supabase Edge Function: billing-checkout
-// POST { plan: "plus" | "pro", interval: "month" | "year", promo?: "GRADIFY48" }  (signed in)  → { url, trialDays }  a Stripe Checkout page for that plan
+// POST { plan: "plus" | "pro", interval: "month" | "year", promo?: "<a Stripe promotion code>" }  (signed in)  → { url, trialDays }  a Stripe Checkout page for that plan
 // With a promo, checkout opens with that promotion code applied; if Stripe won't apply it for this learner (not a
 // first-time customer, expired, used up), checkout opens with Stripe's "Add promotion code" field instead.
 // Learners already on a paid plan get the billing portal instead (to switch plan), so nobody can subscribe twice.
