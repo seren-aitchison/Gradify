@@ -36,7 +36,7 @@ test("Momentum is a trend: a miss adjusts the line, it never resets it to zero",
 test("the engine reports Momentum next to the stored run", () => {
   const ev = [9, 8, 7, 6, 5, 4, 3, 1, 0].map((d) => ({ t: NOW - d * DAY, xp: 10, k: "lesson" }));
   const h = habits(ev, { now: NOW });
-  assert.equal(h.momentum.days, 9);
+  assert.equal(h.momentum.n, 9);
   assert.equal(h.momentum.of, 14);
   assert.equal(h.streak, 9, "the stored run still works, so old badges keep their meaning");
 });
@@ -70,7 +70,7 @@ test("the Momentum widget, in place of Streak (its id is kept so saved boards st
   assert.ok(w, "saved boards that include it still resolve");
   assert.equal(w.name, "Momentum");
   assert.match(w.what, /last 14 days/);
-  const d = { w, m: { today: dayKey(NOW) }, s: { byDay: { [dayKey(NOW)]: 3 } }, momentum: momentumOf((k) => keys([0, 1, 2]).has(k), { now: NOW }) };
+  const d = { w, m: { today: dayKey(NOW) }, s: { byDay: { [dayKey(NOW)]: 3 } }, mo: { ...momentumOf((k) => keys([0, 1, 2]).has(k), { now: NOW }), spark: [] } };
   const html = drawWidget(w, d);
   assert.match(html, /Momentum/);
   assert.match(html, /3<small> of 14 days/);
