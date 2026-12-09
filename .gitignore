@@ -29,3 +29,6 @@ content/inbox/
 content/queue/**/*.req.txt
 # content engine: templates for an external model quote specification text (gradify template); never committed
 content/templates/
+
+# per-board spec text derived from the private workbook: local only
+data/curriculum/board-specs/
