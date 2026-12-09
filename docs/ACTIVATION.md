@@ -141,7 +141,6 @@ Rehearse it with `node --test tests/social-db.test.mjs`.
 
 ### Last phases: practical skills, printable inserts, going global
 
-One migration: `20261225120000_skill_checks.sql` (after `20261218130000_social_layer.sql`). It backs Practical skills
 (`#/skills`, roadmap P60), which stays hidden behind `FLAGS.skillChecks` in `kit/data/features.js` until the owner
 switches it on (see `docs/strategy/BACKWARDS.md`).
 

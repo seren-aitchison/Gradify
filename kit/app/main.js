@@ -18,7 +18,6 @@ import { renderHabits, renderWellbeing, renderFitness, renderAdmin, recoveryNow,
 import { renderQualifications, renderChapter } from "./record-views.js";
 import { renderWork } from "./work-views.js";
 import { renderSocial, renderId, renderConnect, renderPeople, renderCircles, renderProofOfDay, renderSwipe } from "./social-views.js";
-import { renderSkills, renderSkillCheck } from "./skills-views.js";
 import { renderPrint } from "./print-views.js";
 import { renderStudio, renderVision, firstMinute } from "./studio-views.js";
 import { renderCareer } from "./career-views.js";
@@ -253,7 +252,6 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   people: () => renderSupport(renderPeople), circles: (a) => renderSupport((v, c) => renderCircles(v, c, a)), "proof-of-day": () => renderSupport(renderProofOfDay),
   swipe: (a) => renderSupport((v, c) => renderSwipe(v, c, a)),
   print: () => renderSupport(renderPrint),
-  skills: (a, more) => renderSupport((v, c) => (a === "check" ? renderSkillCheck(v, c, more?.[0]) : renderSkills(v, c))),
   // the Work card: cards from a school, college or employer the learner joined (kit/app/work-views.js)
   work: (a) => renderSupport((v, c) => renderWork(v, c, a)),
   // the Studio, the small things and vision boards (kit/app/studio-views.js)
