@@ -1,0 +1,894 @@
+{
+ "spec": "aqa-gcse-english-literature",
+ "specVersion": "1.3",
+ "proposedBy": "matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section)",
+ "proposedOn": "2026-12-09",
+ "links": {
+  "3.1.1.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.92,
+     "share": 0.32,
+     "matched": [
+      "shakespeare",
+      "set",
+      "play",
+      "text"
+     ]
+    },
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.27,
+     "share": 0.12,
+     "matched": [
+      "shakespeare",
+      "play"
+     ]
+    },
+    {
+     "id": "u08-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.62,
+     "share": 0.24,
+     "matched": [
+      "set",
+      "play"
+     ]
+    }
+   ]
+  },
+  "3.1.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-20",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.58,
+     "share": 1,
+     "matched": [
+      "choose"
+     ]
+    },
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.05,
+     "share": 1,
+     "matched": [
+      "choose"
+     ]
+    }
+   ]
+  },
+  "3.1.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.92,
+     "share": 1,
+     "matched": [
+      "macbeth",
+      "shakespeare"
+     ]
+    },
+    {
+     "id": "u08-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.06,
+     "share": 1,
+     "matched": [
+      "macbeth"
+     ]
+    },
+    {
+     "id": "u08-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.09,
+     "share": 1,
+     "matched": [
+      "macbeth"
+     ]
+    }
+   ]
+  },
+  "3.1.1.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.45,
+     "share": 0,
+     "matched": [
+      "shakespeare"
+     ]
+    },
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.39,
+     "share": 0,
+     "matched": [
+      "shakespeare"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "romeo",
+    "juliet"
+   ]
+  },
+  "3.1.1.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.24,
+     "share": 1,
+     "matched": [
+      "tempest",
+      "shakespeare"
+     ]
+    }
+   ]
+  },
+  "3.1.1.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.45,
+     "share": 0,
+     "matched": [
+      "shakespeare"
+     ]
+    },
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.39,
+     "share": 0,
+     "matched": [
+      "shakespeare"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "merchant",
+    "venice"
+   ]
+  },
+  "3.1.1.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.45,
+     "share": 0,
+     "matched": [
+      "shakespeare"
+     ]
+    },
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.39,
+     "share": 0,
+     "matched": [
+      "shakespeare"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "ado",
+    "nothing"
+   ]
+  },
+  "3.1.1.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.45,
+     "share": 0,
+     "matched": [
+      "shakespeare"
+     ]
+    },
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.39,
+     "share": 0,
+     "matched": [
+      "shakespeare"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "juliu",
+    "caesar"
+   ]
+  },
+  "3.1.2.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.47,
+     "share": 0.12,
+     "matched": [
+      "set"
+     ]
+    }
+   ]
+  },
+  "3.1.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.76,
+     "share": 1,
+     "matched": [
+      "choose",
+      "novel"
+     ]
+    },
+    {
+     "id": "u02-20",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.11,
+     "share": 1,
+     "matched": [
+      "choose"
+     ]
+    }
+   ]
+  },
+  "3.1.2.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 42.12,
+     "share": 0.21,
+     "matched": [
+      "loui",
+      "strange",
+      "case",
+      "stevenson",
+      "robert",
+      "jekyll",
+      "hyde"
+     ]
+    }
+   ]
+  },
+  "3.2.1.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.15,
+     "share": 0.34,
+     "matched": [
+      "fiction",
+      "prose",
+      "drama",
+      "text"
+     ]
+    },
+    {
+     "id": "u01-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.41,
+     "share": 0.16,
+     "matched": [
+      "set",
+      "text"
+     ]
+    }
+   ]
+  },
+  "3.2.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-20",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.34,
+     "share": 1,
+     "matched": [
+      "choose"
+     ]
+    },
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.51,
+     "share": 1,
+     "matched": [
+      "choose"
+     ]
+    }
+   ]
+  },
+  "3.2.1.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 20.17,
+     "share": 0.03,
+     "matched": [
+      "exam",
+      "anthology",
+      "english",
+      "text"
+     ]
+    },
+    {
+     "id": "u08-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 19.43,
+     "share": 0.03,
+     "matched": [
+      "blood",
+      "prose",
+      "play"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "title",
+    "priestley",
+    "inspector",
+    "call",
+    "willy",
+    "russell",
+    "brother",
+    "version"
+   ]
+  },
+  "3.2.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.29,
+     "share": 0.1,
+     "matched": [
+      "past",
+      "poetry"
+     ]
+    },
+    {
+     "id": "u09-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.59,
+     "share": 0.14,
+     "matched": [
+      "day",
+      "poetry",
+      "poem"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "taken",
+    "aqa",
+    "containing",
+    "thematically"
+   ]
+  },
+  "3.2.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.61,
+     "share": 0.5,
+     "matched": [
+      "cluster"
+     ]
+    },
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.93,
+     "share": 0.5,
+     "matched": [
+      "titl"
+     ]
+    }
+   ]
+  },
+  "3.2.2.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.16,
+     "share": 0.51,
+     "matched": [
+      "love",
+      "poetry"
+     ]
+    }
+   ]
+  },
+  "3.2.2.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.56,
+     "share": 0.59,
+     "matched": [
+      "conflict",
+      "poetry"
+     ]
+    }
+   ]
+  },
+  "3.2.2.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.97,
+     "share": 0.11,
+     "matched": [
+      "world",
+      "write",
+      "poetry"
+     ]
+    },
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.5,
+     "share": 0.1,
+     "matched": [
+      "world",
+      "poetry",
+      "poem"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "liv",
+    "teaching",
+    "chosen",
+    "prepared",
+    "examination"
+   ]
+  },
+  "3.2.3.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 25.8,
+     "share": 0.19,
+     "matched": [
+      "ability",
+      "unseen",
+      "structure",
+      "language",
+      "analyse"
+     ]
+    },
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.55,
+     "share": 0.16,
+     "matched": [
+      "unseen",
+      "structure",
+      "poetry",
+      "poem",
+      "language"
+     ]
+    }
+   ]
+  },
+  "3.3.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.85,
+     "share": 0.13,
+     "matched": [
+      "develop"
+     ]
+    }
+   ]
+  },
+  "3.3.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.36,
+     "share": 0.12,
+     "matched": [
+      "reading"
+     ]
+    },
+    {
+     "id": "u02-19",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.97,
+     "share": 0.12,
+     "matched": [
+      "reading"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "comprehension",
+    "critically"
+   ]
+  },
+  "3.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 20.12,
+     "share": 0.11,
+     "matched": [
+      "characterisation",
+      "sentence",
+      "word",
+      "context"
+     ]
+    },
+    {
+     "id": "u10-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 19.07,
+     "share": 0.1,
+     "matched": [
+      "exploring",
+      "sentence",
+      "word"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "inferential",
+    "comprehension",
+    "phrase",
+    "aspect",
+    "distinguishing",
+    "stated",
+    "motivation"
+   ]
+  },
+  "3.3.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 24.33,
+     "share": 0.08,
+     "matched": [
+      "evidence",
+      "point",
+      "analysi"
+     ]
+    },
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.81,
+     "share": 0.1,
+     "matched": [
+      "historical",
+      "social",
+      "analysi",
+      "context",
+      "text"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "identifying",
+    "distinguishing",
+    "supporting",
+    "referring",
+    "recognising",
+    "possibility",
+    "evaluating",
+    "inform"
+   ]
+  },
+  "3.3.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 23.3,
+     "share": 0.17,
+     "matched": [
+      "terminology",
+      "writer",
+      "structure",
+      "literary",
+      "language"
+     ]
+    },
+    {
+     "id": "u02-19",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.35,
+     "share": 0.13,
+     "matched": [
+      "analysing",
+      "structure",
+      "featur",
+      "language"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "grammatical",
+    "evaluating",
+    "impact"
+   ]
+  },
+  "3.3.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 23.17,
+     "share": 0.18,
+     "matched": [
+      "relevant",
+      "writing",
+      "context",
+      "literary",
+      "text"
+     ]
+    },
+    {
+     "id": "u02-20",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 19.92,
+     "share": 0.17,
+     "matched": [
+      "theme",
+      "comparing",
+      "writing",
+      "context"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "contrasting",
+    "studied",
+    "referring",
+    "known",
+    "critically",
+    "respect"
+   ]
+  },
+  "3.3.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 25.03,
+     "share": 0.16,
+     "matched": [
+      "selecting",
+      "effectively",
+      "quotation",
+      "literature",
+      "analyse"
+     ]
+    },
+    {
+     "id": "u10-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 21.2,
+     "share": 0.16,
+     "matched": [
+      "effectively",
+      "quotation",
+      "writing",
+      "key",
+      "text",
+      "literature"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "producing",
+    "coherent",
+    "discussing",
+    "maintaining",
+    "emphasising"
+   ]
+  },
+  "3.3.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.95,
+     "share": 0.16,
+     "matched": [
+      "punctuation"
+     ]
+    },
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.91,
+     "share": 0.07,
+     "matched": [
+      "english"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "accurate",
+    "standard",
+    "spelling",
+    "grammar"
+   ]
+  }
+ }
+}
