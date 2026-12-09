@@ -23,6 +23,28 @@ set `REWARDS_ON = true` in `kit/data/referrals.js`, add the reward terms page, a
 The invite code is kept in the browser for 30 days, latest link first, separately from first-touch attribution, so
 someone who visited before can still join through a friend.
 
+## The progress gate (P10, not yet approved by the owner)
+
+`supabase/migrations/20261211120000_referral_pack_gate.sql` (tested in `tests/referrals-db.test.mjs`) adds the rule
+from the strategy session: a referral qualifies only when **both** the referrer and the friend have each completed
+**3 checked packs**. It is enforced in the database.
+
+- A completed checked pack is a stored study pack (engine `claude` or `browser`, not the extra-questions log rows) with
+  at least one card checked against the learner's notes (`grounded = 'yes'`) where every card still in use has been
+  reviewed at least once. `completed_checked_packs` is internal; clients cannot call it.
+- `my_referral_progress()` gives the learner their own count and how many friends met the rule, never who.
+- `settle_my_referrals()` records `referrals.qualified_at` when both have met it. It marks the referral `eligible`
+  **only if `referral_settings.rewards_on` is true**. It never issues a month and never touches `issued` or
+  `disqualified` rows.
+- `referral_settings` (one row: `rewards_on`, default **false**; `packs_required`, default 3) has row-level security on
+  and no client access, like `referral_codes` and `referrals`. Only the service role or the SQL editor changes it.
+- This replaces "first payment settles" as the trigger the owner approved earlier; the owner must approve the change.
+  To go live: set `rewards_on = true` in `referral_settings`, set `REWARDS_ON = true` in `kit/data/referrals.js`, add the
+  terms page, and build the issuing step (below).
+- Limit to know about: packs, cards and reviews are rows the learner's own account writes, so the count shows real use
+  but is not proof against someone deliberately fabricating them. The monthly cap and the issuing checks below are the
+  backstop.
+
 ## Measuring the economics before switching rewards on
 
 ```sql
