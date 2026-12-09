@@ -9601,6 +9601,134 @@ SUM: The liver does too many jobs to replace fully, so support devices are short
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, unit 2, section 2.1.4 on organ replacement | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: NHS, Dialysis | secondary | 2026-12-07 | https://www.nhs.uk/conditions/dialysis/
 
+## Vascular tissue in monocot and dicot plants
+TIER: AI-checked
+S: Wheat and maize are monocotyledonous crops; peas, beans and potatoes are dicotyledonous. Cut across their roots, stems and leaves and the transport tissues sit in different patterns. This lesson looks at how xylem vessels, sieve tube elements and companion cells are arranged in each group, and how sclerenchyma fibres add support.
+LV: A level · Biology
+O: Describe the structure and function of xylem vessels, sieve tube elements and companion cells
+O: Describe where vascular tissue lies in the roots, stems and leaves of dicotyledonous plants
+O: Compare this with the arrangement in monocotyledonous plants
+O: Describe the structure, position and role of sclerenchyma fibres, and compare them with xylem and phloem
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.2.4.21 @1,2,3
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.2.4.28 @2,3
+REQ: pearson-a-level-biology-a-9bn0:topic-4.23 @1,4
+PRE: Transport in plants
+PRE: Plant tissues and the leaf
+H: Xylem vessels, sieve tube elements and companion cells @1
+HOOK: A slice through a stem under the microscope shows rings of wide empty tubes beside narrow tubes packed with dense cells. Which job does each one do?
+P: **Xylem vessels** are long tubes made from dead cells joined end to end. Their end walls break down, and their side walls are thickened with **lignin**, which makes them waterproof and strong. They carry water and mineral ions upwards, and the lignin also supports the plant.
+P: **Sieve tube elements** are living cells that form the phloem tubes. Their end walls are **sieve plates** with pores, and they have very little cytoplasm and no nucleus, which leaves room for sap to flow. Each is linked by plasmodesmata to a **companion cell**, a small cell with a nucleus and many mitochondria. The companion cell controls the sieve tube element's metabolism and supplies the ATP needed to load sucrose into it.
+DNEED: Labelled drawing of a xylem vessel and a sieve tube element with companion cell, showing lignified walls, sieve plate and nucleus of the companion cell
+!: "Sieve tube elements run their own metabolism." Without a nucleus they cannot, so the neighbouring companion cell does it for them.
+M1@1: Which cell supplies ATP for loading sucrose into a sieve tube element? | The companion cell | The xylem vessel | The sclerenchyma fibre | The sieve plate | The sieve tube element has no nucleus and little cytoplasm, so its companion cell, with many mitochondria, supplies the ATP.
+K: **Xylem vessels** are dead, **lignified** tubes carrying water and mineral ions. **Sieve tube elements** are living, have **sieve plates** and no nucleus, and depend on **companion cells** for energy.
+H: Vascular tissue in dicotyledonous plants @2
+P: In a **dicotyledonous** plant such as a pea or potato, the vascular tissue is arranged like this:
+- **Root**: the xylem forms a solid star or X shape in the centre, with the phloem lying in the gaps between its arms. A ring of cells called the **endodermis** surrounds this core.
+- **Stem**: separate **vascular bundles** form a **ring** towards the outside. In each bundle the phloem faces outwards and the xylem faces inwards, with a layer of dividing **cambium** cells between them. This cambium allows the stem to thicken.
+- **Leaf**: a branching, net-like pattern of veins. Each vein has xylem on the upper side and phloem on the lower side.
+DNEED: Cross-section diagrams of a dicot root and a dicot stem showing xylem, phloem, cambium and the ring of bundles
+!: "Xylem is always on the outside of a bundle." In a dicot stem the xylem is on the inner side of each bundle and the phloem is on the outer side.
+M1@2: Where do the vascular bundles lie in a dicotyledonous stem? | In a ring near the outside | Scattered through the whole stem | In a single central core | Only in the leaf stalks | A dicot stem has its bundles arranged in a ring, with cambium between the xylem and the phloem.
+SA2@2: Describe how vascular tissue is arranged in a dicotyledonous root and stem. | In the root, xylem forms a star shape in the centre with phloem between its arms. In the stem, separate vascular bundles form a ring, with the phloem on the outside, the xylem on the inside and cambium between them. | Root: xylem in a central star ; Phloem between the arms ; Stem: bundles in a ring ; Phloem outside, xylem inside, cambium between
+K: **Dicot** root: central **star of xylem** with phloem between its arms. Dicot stem: a **ring** of bundles with **cambium**. Dicot leaf: **net-like** veins.
+H: Vascular tissue in monocotyledonous plants @3
+P: A **monocotyledonous** plant, such as wheat, barley or maize, has a different layout:
+- **Root**: the xylem and phloem form a **ring** around a central core of **pith**, with the phloem lying between the points of xylem.
+- **Stem**: the vascular bundles are **scattered** through the stem rather than set in a ring. They have no cambium, so most monocot stems cannot thicken as a tree trunk does.
+- **Leaf**: long, narrow leaves with veins running **parallel** to each other along the blade.
+P: These patterns are useful for telling the two groups of crop plants apart in a section, and the scattered bundles are part of why grass stems are flexible and hollow-centred rather than woody.
+DNEED: Cross-section diagrams of a monocot root and a monocot stem with scattered bundles, beside dicot leaf and monocot leaf venation patterns
+!: "Monocot stems have a ring of bundles too." They do not: the bundles are spread through the stem.
+M2@3: Which pattern shows a monocotyledonous stem? | Vascular bundles scattered throughout | A ring of bundles with cambium | A central star of xylem | Xylem outside and phloem inside the whole stem | Monocot stems have scattered bundles without cambium; the ring pattern belongs to dicots.
+MATCH2@3: Match each feature to the plant group. | Scattered bundles in the stem = Monocot ; Ring of bundles with cambium = Dicot ; Parallel veins in the leaf = Monocot ; Net-like veins in the leaf = Dicot | In monocots the stem bundles are scattered and the leaf veins are parallel; in dicots the bundles form a ring with cambium and the veins form a net.
+K: **Monocot** root: xylem and phloem in a **ring** round the **pith**. Monocot stem: **scattered** bundles, no cambium. Monocot leaf: **parallel** veins.
+H: Sclerenchyma fibres and support @4
+P: **Sclerenchyma fibres** are long, narrow cells with thick walls full of **lignin**. They are **dead** when mature, and have no living contents, so they are not used for transport. They lie in **caps** of fibres beside the vascular bundles, often just outside the phloem, and in the outer region of stems and leaf midribs. Their strong walls resist bending and stretching and hold the plant up.
+P: Comparing three support and transport cells:
+- **Xylem vessels** are dead, have lignin, and **support** the plant and **transport** water and mineral ions.
+- **Phloem** is living, and **transports** sugars but gives little support.
+- **Sclerenchyma fibres** are dead, have lignin, and **support** only.
+!: "Sclerenchyma carries water because it is dead and lignified like xylem." The fibres are narrow with no wide lumen to form a continuous tube, and their job is support.
+M1@4: What is the main job of sclerenchyma fibres? | Support | Transporting sucrose | Absorbing mineral ions | Making ATP for sieve tubes | Sclerenchyma fibres have thick lignified walls that support the plant but do not transport substances.
+M3@4: Which statement is true of both xylem vessels and sclerenchyma fibres? | Both are dead and lignified | They have sieve plates in their end walls | They are each served by companion cells | Both of them carry sucrose around | Both are dead at maturity and have lignin in their walls; only xylem transports water.
+SA2@4: Compare the roles of xylem vessels and sclerenchyma fibres. | Both have lignified walls and are dead, so both help to support the plant. Xylem vessels also transport water and mineral ions, whereas sclerenchyma fibres only support. | Both dead with lignified walls ; Both support ; Only xylem transports water and mineral ions
+K: **Sclerenchyma fibres** are dead, thick-walled and **lignified**, and lie in caps beside bundles to give **support**. Xylem supports and transports; phloem transports.
+EXAM3#biology-u15-499-e1@2: Describe the arrangement of xylem and phloem in a dicotyledonous stem. | 3 | The vascular bundles form a ring near the outside of the stem. In each bundle the xylem lies on the inner side and the phloem on the outer side. There is a layer of cambium between the xylem and the phloem. | Bundles in a ring ; Xylem inside and phloem outside ; Cambium between them | Saying bundles are scattered ; Putting phloem inside the xylem ; Describing a root |  | Say where the xylem and the phloem are in relation to one another.
+EXAM4#biology-u15-499-e2@3: Describe how the arrangement of vascular tissue in the stem and leaf of a monocotyledonous crop differs from that in a dicotyledonous crop. | 4 | A monocot stem has its vascular bundles scattered through the stem, but a dicot stem has them in a ring. Monocot bundles have no cambium, whereas dicot bundles have cambium between the xylem and the phloem. A monocot leaf has parallel veins, but a dicot leaf has a net-like pattern of veins. | Monocot stem bundles scattered, dicot ring ; Monocot no cambium, dicot cambium ; Monocot leaf parallel veins ; Dicot leaf net-like veins | Describing only one group ; Mixing up the monocot and dicot patterns ; Only naming the organs |  | A difference needs both groups in the same sentence.
+EXAM4#biology-u15-499-e3@4: Explain how the structure of sclerenchyma fibres and of xylem vessels suits their roles in a stem. | 4 | Both have walls thickened with lignin, which makes them strong, so they support the stem. Both are dead and have no living contents. Xylem vessels have no end walls, so they form long, wide, hollow tubes that carry water and mineral ions. Sclerenchyma fibres are long and narrow, and only support. | Lignified walls give strength and support ; Dead cells ; Xylem vessels have no end walls and form hollow tubes for transport ; Sclerenchyma fibres are for support only | Saying fibres transport water ; Saying xylem is living ; Not linking structure to function |  | Link each feature to what it does.
+EV: established | In dicot stems vascular bundles form a ring with cambium between xylem and phloem, whereas monocot stems have scattered bundles without cambium; sclerenchyma fibres are dead, lignified cells that give support.
+T: Dicotyledonous plant | A flowering plant with two seed leaves, net-like leaf veins and stem bundles in a ring
+T: Monocotyledonous plant | A flowering plant with one seed leaf, parallel leaf veins and scattered stem bundles
+T: Sieve tube element | A living phloem cell with sieve plates and no nucleus that carries sugars
+T: Companion cell | A cell with a nucleus and many mitochondria that supplies a sieve tube element with energy
+T: Cambium | A layer of dividing cells between xylem and phloem that allows a stem to thicken
+T: Sclerenchyma fibre | A dead, lignified fibre that supports a plant
+T: Pith | Soft cells at the centre of a root or stem
+Q: What do companion cells do for sieve tube elements? | They control their metabolism and supply ATP.
+Q: Where are vascular bundles in a dicot stem? | In a ring near the outside.
+Q: Where are vascular bundles in a monocot stem? | Scattered through the stem.
+Q: What pattern do monocot leaf veins make? | They run parallel along the leaf.
+Q: What is the role of sclerenchyma fibres? | They give support, with thick lignified walls.
+Q: What lies between xylem and phloem in a dicot bundle? | Cambium.
+SUM: Xylem vessels are dead lignified tubes; sieve tube elements are living, helped by companion cells.
+SUM: Dicot stems have a ring of bundles with cambium, and a dicot root has a central xylem star.
+SUM: Monocot stems have scattered bundles without cambium, and monocot leaves have parallel veins.
+SUM: Sclerenchyma fibres are dead, lignified and give support.
+SRC: OCR, A Level Biology B (Advancing Biology) (H022, H422) specification, module 2 section 2.2.4 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
+SRC: Pearson, Edexcel A level Biology A (9BN0) specification, Topic 4 "Plant structure and function" | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930885-gce2015-a-bioa-spec.pdf
+SRC: OpenStax, Biology 2e, section 30.5 "Transport of Water and Solutes in Plants": xylem, phloem sieve-tube elements, companion cells | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants
+
+## Body mass index, waist-hip ratio and type 2 diabetes
+TIER: AI-checked
+S: Doctors use simple body measurements to judge whether someone's weight puts their health at risk. This lesson shows how to work out body mass index and waist-hip ratio, and how to evaluate the link between body mass and type 2 diabetes.
+LV: GCSE · Pearson Edexcel
+O: Calculate body mass index (BMI) and waist-hip ratio
+O: Describe type 2 diabetes and what it has to do with body mass
+O: Evaluate the evidence that heavier people are more likely to develop type 2 diabetes
+REQ: pearson-gcse-biology-1bi0:topic-7.15.i @1,2,3
+H: Calculating BMI and waist-hip ratio @1
+HOOK: Two people can weigh the same, yet one carries fat around the middle and faces a higher health risk.
+P: **Body mass index (BMI)** compares a person's mass with their height: **BMI = mass in kg ÷ (height in m)²**. A person of 90 kg and 1.5 m has a BMI of 90 ÷ 2.25 = 40. A BMI of 18.5 to 24.9 is usually called healthy, 25 to 29.9 overweight and 30 or more obese.
+P: The **waist-hip ratio** is the **waist circumference ÷ hip circumference**. A high ratio means fat is stored around the abdomen, which carries a higher health risk than fat stored on the hips.
+DNEED: Worked example showing mass and height measured and the BMI and waist-hip calculations laid out step by step
+M1@1: What is the BMI of a person with a mass of 80 kg and a height of 2.0 m? | 20 | 40 | 80 | 160 | BMI is mass divided by height squared, so 80 ÷ (2.0 × 2.0) = 20.
+K: **BMI** = mass (kg) ÷ height (m)². **Waist-hip ratio** = waist ÷ hip measurement.
+H: Type 2 diabetes @2
+P: In **type 2 diabetes** the body cells stop responding properly to **insulin**, so **blood glucose** stays too high. Being **overweight or obese** makes this more likely, and it is a risk factor that people can change through diet and exercise.
+DNEED: Diagram of a body cell with insulin receptors responding poorly, so glucose stays in the blood
+M2@2: Which best describes type 2 diabetes? | Cells respond poorly to insulin, so glucose stays high | The pancreas never makes any insulin at all | The body can never absorb glucose from food | Blood glucose falls too low after every meal | In type 2 diabetes the main problem is a poor response to insulin, so glucose stays high.
+K: In **type 2 diabetes** cells respond poorly to **insulin**, and **obesity** raises the risk.
+H: Evaluating the evidence @3
+P: Studies of large groups often show that as BMI or waist-hip ratio rises, the **percentage of people with type 2 diabetes** rises too. This is a **positive correlation**.
+P: A correlation shows a link, but does not on its own prove that one factor **causes** the other. Evaluate with care:
+- BMI cannot tell fat from muscle, so a muscular athlete can have a high BMI but little body fat.
+- Waist-hip ratio shows where fat is stored, which BMI does not.
+- Age, diet, family history and activity may also affect risk, so a sample should be large and well matched.
+DNEED: Scatter graph of percentage with type 2 diabetes against BMI, rising from left to right
+M3@3: Why can BMI be a poor measure of health for a muscular athlete? | It cannot tell muscle from fat | It only measures the height | It ignores the body mass | It measures only the waist | Muscle is heavy, so BMI can be high even when body fat is low in an athlete.
+SA3@3: Explain why a correlation between BMI and type 2 diabetes does not prove that a high BMI causes the disease. | A correlation shows only that the two change together. Other factors such as age, diet or family history could affect both. A cause needs further evidence, such as how the body responds to insulin. | Correlation shows a link only ; Other factors could affect both ; Cause needs more evidence
+K: A **positive correlation** shows a **link**, not proof of **cause**; BMI cannot separate **muscle** from **fat**.
+EXAM2#biology-u15-509-e1@1: Calculate the BMI of a person of mass 72 kg and height 1.80 m. | 2 | BMI = 72 ÷ (1.80 × 1.80) = 72 ÷ 3.24 = 22.2 (accept 22). | 72 ÷ 3.24 ; 22.2 as the BMI | Dividing by 1.80 only |  | Accept 22 to 22.3 if the working shows height squared.
+EXAM3#biology-u15-509-e2@2: Describe what happens in type 2 diabetes and give one risk factor. | 3 | Body cells do not respond properly to insulin. Blood glucose therefore stays high. Being overweight or obese is a risk factor. | Cells respond poorly to insulin ; Blood glucose stays high ; Risk factor of obesity or being overweight | Saying no insulin is made |  | Accept a poor diet or lack of exercise as the risk factor.
+EXAM3#biology-u15-509-e3@3: Evaluate how far a study showing that people with a higher waist-hip ratio are more likely to have type 2 diabetes proves that a high ratio causes the disease. | 3 | The study shows a positive correlation between the two. This does not prove cause, as age, diet or inherited factors may affect both. A larger sample and controlling these factors would make the conclusion more reliable. | positive correlation ; other factors may affect both ; larger sample | Saying the study proves the cause |  | Any three of these points earn the three marks.
+EV: established | BMI is mass divided by height squared, waist-hip ratio compares waist with hip measurements, and both show a positive correlation with type 2 diabetes risk without proving cause.
+T: Body mass index | Mass in kilograms divided by the square of height in metres
+T: Waist-hip ratio | Waist circumference divided by hip circumference
+T: Type 2 diabetes | A condition in which body cells respond poorly to insulin, so blood glucose stays high
+T: Correlation | A link between two variables that does not on its own show that one causes the other
+T: Obese | Having a BMI of 30 or more
+Q: How is BMI calculated? | Mass in kg divided by height in metres squared.
+Q: How is waist-hip ratio calculated? | Waist circumference divided by hip circumference.
+Q: What is the main problem in type 2 diabetes? | Body cells respond poorly to insulin, so blood glucose stays high.
+Q: Why can BMI mislead for an athlete? | It cannot tell muscle from fat.
+Q: Does a correlation prove cause? | No, it shows only a link.
+SUM: BMI is mass divided by height squared; waist-hip ratio is waist divided by hip.
+SUM: In type 2 diabetes cells respond poorly to insulin, and obesity raises the risk.
+SUM: A positive correlation with body mass does not alone prove that body mass causes the disease.
+SRC: Pearson Edexcel, GCSE (9-1) Biology (1BI0) specification, topic 7 "Animal coordination, control and homeostasis" | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/GCSE/Science/2016/Specification/gcse-biology-spec.pdf
+SRC: NHS, Type 2 diabetes | secondary | 2026-12-07 | https://www.nhs.uk/conditions/type-2-diabetes/
+
 ## The light-dependent reaction
 TIER: AI-checked
 S: Photosynthesis begins when light strikes chlorophyll in the membranes of a chloroplast. This lesson explains how that light energy is turned into chemical energy: photoionisation of chlorophyll, the making of ATP by chemiosmosis, the reduction of NADP, and the splitting of water that releases oxygen.
@@ -11921,6 +12049,66 @@ SUM: Treatment protects health and river oxygen.
 SRC: Cambridge IGCSE Biology (0970 and 0610) syllabus, section 10 "Human influences on ecosystems" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/697234-2026-2028-syllabus.pdf
 SRC: Wikipedia, Sewage treatment | secondary | 2026-12-07 | https://en.wikipedia.org/wiki/Sewage_treatment
 
+## Auxin and apical dominance experiments
+TIER: AI-checked
+S: A pea or bean seedling with its tip intact grows tall with few side branches; cut the tip off and side shoots burst out. This lesson looks at the experiments that show that the hormone auxin, made in the shoot tip, controls this apical dominance, and how to read their results.
+LV: A level · OCR A
+O: Describe apical dominance and the role of auxin in controlling it
+O: Describe and interpret the experiments that provide evidence for the role of auxin
+O: Evaluate the design of the experiments, including controls
+REQ: ocr-a-level-biology-a-h020-h420-2:5.1.5.5 @2
+H: What apical dominance is @1
+DNEED: A shoot with the apical bud, lateral buds and auxin arrows moving down the stem, labelled
+P: In many plants the **apical bud** at the shoot tip grows strongly and **inhibits** the growth of the **lateral buds** below it. This is **apical dominance**. It helps the plant grow tall towards the light rather than branching low down.
+P: **Auxin** (indoleacetic acid, **IAA**) is made in the shoot tip and **transported** down the stem. The idea to test is that this auxin, not the tip itself, keeps lateral buds dormant.
+M1@1: In apical dominance, what does the apical bud do to lateral buds? | Inhibits their growth | Stimulates their growth | Turns them into roots | Has no effect on them | The tip makes auxin which suppresses the growth of buds lower down.
+K: **Apical dominance**: the shoot tip **inhibits lateral buds**. The suspected cause is **auxin** made in the tip and carried down the stem.
+H: Experiments on shoots @2
+DNEED: Four bean seedlings A to D: intact, decapitated, decapitated with auxin agar, decapitated with plain agar, showing lateral bud growth
+P: The experiments use plants such as broad bean or pea, grown under the same conditions, and compare **three treatments**:
+- **Intact plant (control)**: the tip is left in place and lateral buds stay small.
+- **Decapitated plant**: the tip is cut off and the lateral buds grow out. This shows the tip has an inhibiting effect.
+- **Decapitated plant with auxin**: a small **agar block** containing auxin is placed on the cut stump. The lateral buds stay suppressed, as if the tip were still there.
+P: A further control is a decapitated plant with an **agar block with no auxin**; the buds grow out, which shows the agar itself is not the cause. Together these show that auxin can replace the tip.
+P: **Radioactively labelled** auxin applied to the tip can be traced moving **down** the stem, which supports the idea that it is transported from the tip to the buds. Chemicals that block auxin transport in the stem release the lateral buds, too.
+X: A student treats 20 bean seedlings each: A intact, B decapitated, C decapitated with auxin in agar, D decapitated with plain agar. After 10 days the mean lateral shoot length is A 2 mm, B 31 mm, C 3 mm, D 30 mm.
+> B and D are alike, so the agar block does no harm and no good by itself.
+> C is close to A, so auxin replaces the tip's inhibiting effect.
+> Comparing B with A shows that the tip is needed to suppress the buds.
+M2@2: In an experiment a decapitated plant given plain agar has long lateral shoots. What does this show? | Agar does not inhibit buds | Auxin is not made in the shoot tip at all | Auxin stimulates lateral buds to grow | The tip is not needed for any growth | It acts as a control showing the agar alone does not suppress the buds.
+SA3@2: Describe the evidence that auxin from the shoot tip controls apical dominance. | When the tip is removed the lateral buds grow, so the tip inhibits them. Placing auxin in an agar block on the cut stump stops the buds growing again, while plain agar does not. Labelled auxin can be traced moving down from the tip. | Removing tip releases lateral buds ; Auxin on the stump restores inhibition but plain agar does not ; Labelled auxin moves from the tip down the stem
+K: **Decapitation** releases lateral buds; **auxin in agar** on the stump restores **inhibition**; **plain agar** does not; **labelled auxin** moves down the stem. Together this is evidence that **auxin controls apical dominance**.
+H: Evaluating the evidence @3
+DNEED: Bar chart of mean lateral shoot length for treatments A to D with error bars
+P: The **control** treatments make the evidence strong. The mean of many plants lowers the effect of natural variation, and **standard deviation** or a t-test can show if differences are **significant**.
+P: Auxin concentration matters: very high levels in the stump can harm tissue, and the same hormone at the right concentration is not the whole story. **Cytokinins** promote lateral bud growth, so the balance between hormones decides the outcome. The patterns from pea and bean may not apply to every plant.
+M3@3: Why is the mean of many plants used in these experiments? | It reduces the effect of natural variation | It speeds up the growth of the shoots | It increases the auxin concentration used | It removes the need for any control group | Individual plants differ, so the mean gives a more reliable comparison.
+K: Strong evidence needs **controls**, **replicates** and **statistics**. Auxin works with other hormones such as **cytokinins**, and results from one species cannot be assumed for all.
+EXAM2#biology-u15-506-e1@1: Define apical dominance. | 2 | Apical dominance is when the apical bud at the tip of the shoot inhibits the growth of the lateral buds, because it produces auxin that is transported down the stem. | The shoot tip inhibits lateral buds ; → Due to auxin from the tip | Saying that lateral buds stimulate the tip ; Saying the roots control it |  | Do not accept hormone from the roots.
+EXAM3#biology-u15-506-e2@2: Describe an experiment to show that auxin causes apical dominance. | 3 | Use identical seedlings and remove the tip from some. Place an agar block containing auxin on the stump of some of these and plain agar on others, with an intact plant as a control. Measure and compare the lateral shoot growth: the auxin block should stop growth, while plain agar allows it. | Remove tips from identical plants, with an intact control ; Add auxin agar to some stumps and plain agar to others ; Measure and compare lateral shoot growth | Using plants in different conditions ; Not using a control |  | Credit each correct control.
+EXAM4#biology-u15-506-e3@3: Evaluate the evidence that auxin controls apical dominance. | 4 | Lateral buds grow when the tip is removed and are suppressed again by auxin in agar but not by plain agar, which is good evidence because the controls rule out other causes. Labelled auxin moves down the stem. However, results from a few species may not apply to all plants, and other hormones such as cytokinin also act. The evidence strongly supports a major role for auxin. | Buds grow without the tip and are suppressed by auxin ; Plain agar and intact controls rule out other causes ; Limitation: other hormones or other species ; Supported conclusion | Saying the evidence proves it for all plants ; No reference to controls |  | The last mark needs a reasoned judgement.
+EV: established | Auxin from the shoot tip inhibits lateral bud growth, and cytokinins act against this effect.
+T: Apical dominance | Inhibition of lateral buds by the shoot tip
+T: Apical bud | The bud at the tip of a shoot
+T: Lateral bud | A bud on the side of a stem
+T: Auxin | A plant hormone (IAA) made in the shoot tip that controls growth
+T: Decapitation | Removal of the shoot tip
+T: Agar block | A jelly block used to supply a chemical to a plant
+T: Cytokinin | A plant hormone that promotes lateral bud growth
+Q: What is apical dominance? | The shoot tip inhibits the growth of lateral buds.
+Q: What happens to lateral buds if the tip is removed? | They grow out.
+Q: What is the control for an agar block containing auxin? | An agar block without auxin.
+Q: What does auxin in agar on a cut stump show? | Auxin can replace the tip and suppress lateral buds.
+Q: Which hormone opposes auxin in lateral bud growth? | Cytokinin.
+Q: How is auxin transport shown? | By tracing labelled auxin moving down the stem.
+SUM: Apical dominance is the inhibition of lateral buds by the shoot tip.
+SUM: Removing the tip releases the lateral buds.
+SUM: Auxin in agar on the stump restores the inhibition, but plain agar does not.
+SUM: Labelled auxin moves down the stem from the tip.
+SUM: Good controls, replicates and statistics make the evidence reliable, but other hormones also act.
+SRC: OCR, A Level Biology A (H020, H420) specification, section 5.1.5 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171693-specification-accredited-as-level-gce-biology-a-h020.pdf
+SRC: Wikipedia, Apical dominance | secondary | 2026-12-09 | https://en.wikipedia.org/wiki/Apical_dominance
+
 ## Trophic levels
 TIER: AI-checked
 S: Ecologists number the steps in a food chain to show how far each organism is from the sun's energy. This lesson sets out the four trophic levels, explains what makes an apex predator, and shows how decomposers feed by digesting their food outside their cells.
@@ -13164,6 +13352,63 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.2.1 "Level
 SRC: AQA, GCSE Biology (8461) Required practical handbook, "Field investigations": random quadrats placed with numbered coordinates along two tapes at right angles, scaling up to estimate a population, and a transect from a tree into open ground with a light meter | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 SRC: OpenStax, Biology 2e, section 45.1 "Population Demography": multiple quadrat samples at random locations are used to estimate population size and density | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/45-1-population-demography
 
+## Evidence for past climate change
+TIER: AI-checked
+S: Nobody measured the temperature 10,000 years ago, yet scientists can say a good deal about it. This lesson covers four kinds of evidence about how the climate has changed: records of carbon dioxide, temperature records, pollen in peat bogs and tree rings, and why such evidence has to be treated with care.
+LV: A level · Pearson
+O: Describe records of carbon dioxide and temperature as evidence of climate change
+O: Explain how pollen in peat bogs and tree rings (dendrochronology) provide evidence of past climates
+O: Evaluate evidence for climate change, recognising the difference between correlation and causation
+REQ: pearson-a-level-biology-a-9bn0:topic-5.23 @3
+H: Carbon dioxide and temperature records @1
+DNEED: Ice core cross-section showing layers and trapped air bubbles, with a graph of carbon dioxide and temperature over time
+P: Direct measurements of atmospheric **carbon dioxide** have been made since 1958 and show a steady rise. Older concentrations come from **ice cores**: air bubbles trapped in layers of ice show the gas composition for up to hundreds of thousands of years.
+P: **Temperature records** from thermometers cover about 150 years. Before that, scientists use **proxies**: for example, the ratio of oxygen isotopes in ice layers changes with the temperature at which the snow fell.
+P: Plotting the two records together shows that periods of higher carbon dioxide go with warmer periods, and modern levels are far above the long-term range.
+M1@1: What do air bubbles trapped in ice cores show? | The gases of the past atmosphere | The pollen grains of past plants | The age of the nearest trees | The thickness of past ice sheets | The trapped gas provides a sample of ancient air, including carbon dioxide concentration.
+K: **Carbon dioxide** levels: direct records since 1958 and **ice core** bubbles for the past. **Temperature**: thermometer records plus **proxies** such as isotopes in ice.
+H: Pollen in peat bogs and tree rings @2
+DNEED: Peat bog profile with depth layers and pollen percentages, beside a tree cross-section with wide and narrow rings
+P: **Peat bogs** are acidic and waterlogged, so dead plants decay slowly and **pollen** grains are preserved in layers. Each layer can be dated, for example by **radiocarbon dating**. Pollen grains of different species look different, so counting them shows which plants grew nearby at each time. A shift from cold-tolerant to warm-loving species suggests the **climate** warmed.
+P: **Dendrochronology** is the study of **tree rings**. Trees add a ring each year. In a warm, wet year the ring is **wide**; in a cold or dry year it is **narrow**. Matching overlapping ring patterns from living trees, buildings and preserved wood builds a record going back thousands of years.
+X: Pollen counts from the layers of a peat bog (percent of grains).
+> 4 m deep: 70% pine and birch, 5% oak.
+> 2 m deep: 30% pine and birch, 45% oak.
+> Oak needs warmer conditions than pine and birch, so the climate warmed between the two layers.
+> The deeper layer is older, so the record reads from the bottom up.
+M2@2: What does a run of narrow tree rings suggest? | Years that were cold or dry | Years with warm, wet conditions | Years with more carbon dioxide | Years with no growth at all | Growth is reduced in poor conditions, so rings are narrower.
+SA3@2: Describe how pollen in a peat bog gives evidence of past climate. | Peat is waterlogged and acidic so pollen is preserved in layers. The layers are dated and the pollen identified and counted. Changes in the types of plants, such as more warm-loving species, show how the climate changed over time. | Pollen is preserved in peat layers ; Layers are dated and pollen identified and counted ; Changes in plant species show the climate change
+K: **Peat pollen**: preserved, dated layers, plant species show the **climate**. **Dendrochronology**: wide rings = good years, narrow = poor, overlapping patterns extend the record.
+H: Weighing up the evidence @3
+DNEED: Two graphs rising together, with a question mark between them, showing correlation versus a causal mechanism
+P: No single record is enough. Each has **limitations**: ice cores are only from certain places, pollen shows plants, which may respond to other factors such as soil or grazing, and tree rings are also affected by pests and rainfall.
+P: Two records that rise together show a **correlation**, but that alone does not prove one **causes** the other. Evidence for the **cause** of recent warming is stronger because it also has a mechanism (carbon dioxide absorbs infrared radiation) and because many independent records agree.
+M3@3: Why is the agreement of many separate records important? | It makes the conclusion more reliable | It proves that each record is perfect | It removes the need for any mechanism | It shows correlation is always causation | Different methods have different errors, so agreement strengthens confidence.
+K: Use **many independent records**. A **correlation** needs a plausible **mechanism** before it is accepted as a **cause**.
+EXAM2#biology-u15-507-e1@1: Describe how ice cores provide a record of past carbon dioxide levels. | 2 | Air is trapped in bubbles in the layers of ice as snow compacts. The gas in the bubbles from each dated layer can be analysed to find the carbon dioxide concentration at that time. | Air bubbles are trapped in layers of ice ; The gas of each dated layer is analysed for carbon dioxide | Saying that ice contains pollen ; Saying that bubbles show temperature directly |  | Accept layers dated by depth.
+EXAM3#biology-u15-507-e2@2: Explain how tree rings can be used to find out about past climates. | 3 | Trees add one ring per year. Wide rings show good growing conditions such as warm and wet years and narrow rings show poor conditions such as cold or dry years. Overlapping ring patterns from old and preserved wood can be matched to extend the record thousands of years back. | One ring per year ; Wide rings = good conditions, narrow = poor ; Matching patterns extends the record | Saying that rings show carbon dioxide levels ; Saying that ring width shows only age |  | Accept warm/wet and cold/dry.
+EXAM4#biology-u15-507-e3@3: Evaluate the use of pollen, tree ring and carbon dioxide records as evidence that human activity has caused recent climate change. | 4 | Pollen and tree rings show the climate in the past and that it has changed, and carbon dioxide records show a rapid rise in recent times, matching warming. Many independent records agree, which makes the evidence reliable. However, each has limitations, and a correlation alone does not prove cause, so a mechanism is needed. Overall the combined evidence strongly supports a human cause. | Records show climate changes and rising carbon dioxide ; Independent records agree ; Correlation does not prove cause, or limitation of one record ; Supported conclusion | Saying that one record proves it ; Saying that pollen shows carbon dioxide |  | Mark the final point for a balanced judgement.
+EV: established | Atmospheric carbon dioxide and global temperature have risen together in recent decades, and proxy records show long-term links between them.
+T: Ice core | A cylinder of ice drilled from an ice sheet that preserves ancient air
+T: Proxy | An indirect measure used in place of a direct record
+T: Peat bog | An acidic waterlogged habitat that preserves plant remains
+T: Pollen record | Pollen grains preserved in layers, showing past vegetation
+T: Dendrochronology | The study of tree rings to date and reconstruct past conditions
+T: Correlation | A relationship in which two variables change together
+Q: How are past carbon dioxide levels found? | By analysing air bubbles in ice cores.
+Q: Why is pollen preserved in peat bogs? | Peat is acidic and waterlogged, so decay is slow.
+Q: What do wide tree rings usually show? | A good growth year, such as warm and wet.
+Q: What is dendrochronology? | The study of tree rings.
+Q: Does a correlation prove a cause? | No, a mechanism and other evidence are needed.
+Q: Why use several records together? | Independent agreement increases reliability.
+SUM: Direct measurements and ice cores give records of carbon dioxide.
+SUM: Temperature records use thermometers and proxies.
+SUM: Pollen in peat shows past vegetation and so past climate.
+SUM: Tree rings show good and poor years and can be matched to extend the record.
+SUM: A correlation does not prove cause, so many independent records and a mechanism are needed.
+SRC: Pearson Edexcel, A Level Biology A (9BN0) specification, Topic 5 | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930885-gce2015-a-bioa-spec.pdf
+SRC: Wikipedia, Paleoclimatology | secondary | 2026-12-09 | https://en.wikipedia.org/wiki/Paleoclimatology
+
 ## Temperature and the decay of milk
 TIER: AI-checked
 S: This is the tenth required practical in GCSE Biology (biology only): finding out how temperature affects the rate of decay of milk, by following the fall in pH. Real milk takes days to go sour, so the practical speeds things up with an enzyme, lipase, and uses an indicator that changes colour as the milk turns acidic. This lesson explains what is happening, how to carry out the practical and calculate rates, and how to explain and evaluate the results.
@@ -13251,6 +13496,57 @@ SRC: AQA, GCSE Biology (8461) specification, version 1.0, section 4.7.2.3 "Decom
 SRC: AQA, GCSE Biology (8461) Required practical handbook, "Decay": lipase as a model of milk decay, cresol red and sodium carbonate, the fall in pH in natural decay being due to lactic acid, a suggested optimum of 35 to 45 °C, and trial times at 20, 35 and 45 °C | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 SRC: OpenStax, Biology 2e, section 34.3 "Digestive System Processes": lipases break down lipids into fatty acids | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/34-3-digestive-system-processes
 SRC: OpenStax, Biology 2e, section 6.5 "Enzymes": temperatures outside the optimal range affect the active site, and enzymes can denature | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
+
+## Indicator organisms and water pollution
+TIER: AI-checked
+S: A clean-looking stream may still be polluted, but the animals living in it can give the game away. This lesson explains how indicator species show the quality of water and how to evaluate their use.
+LV: GCSE · Pearson Edexcel
+O: Explain what an indicator species is and how it shows the level of pollution
+O: Describe how sewage and fertiliser run-off lower the oxygen in water
+O: Evaluate the use of indicator species compared with chemical measurements
+REQ: pearson-gcse-biology-1bi0:9.5.9.i @1,3
+H: Indicator species @1
+HOOK: A stonefly nymph will not survive in a stream where a rat-tailed maggot thrives.
+P: An **indicator species** is an organism whose presence, or absence, tells you about the conditions in its habitat. In streams, some animals need **clean, oxygen-rich water** and others tolerate **polluted, low-oxygen water**.
+- **Clean water**: stonefly nymphs and mayfly nymphs.
+- **Moderately polluted water**: freshwater shrimps and water lice.
+- **Heavily polluted water**: bloodworms and rat-tailed maggots, which cope with very little oxygen.
+DNEED: Chart of a stream showing which animals (stonefly nymph, mayfly nymph, shrimp, bloodworm, rat-tailed maggot) live in clean to heavily polluted water
+M1@1: Which animal found in a stream suggests that the water is heavily polluted? | Rat-tailed maggot | Stonefly nymph | Mayfly nymph | Freshwater shrimp | Rat-tailed maggots tolerate very low oxygen levels, so they live in polluted water.
+K: **Indicator species** show **water quality**: stonefly and mayfly nymphs mean clean water; **bloodworms** and **rat-tailed maggots** mean heavy pollution.
+H: Why pollution lowers oxygen @2
+P: **Sewage** and **fertiliser** run-off add nutrients to water. Algae grow quickly, then die, and **bacteria** that decompose them use up the dissolved oxygen. Animals that need a lot of oxygen die, leaving only the tolerant species.
+DNEED: Flow diagram from sewage or fertiliser run-off to algae growth and death, bacteria using oxygen, and loss of sensitive animals
+M2@2: What mainly causes oxygen to fall in a stream polluted with sewage? | Bacteria decomposing the waste use up oxygen | Fish breathe out too much carbon dioxide | Sewage is made of pure water | Plants stop absorbing nitrates | Decomposing bacteria respire aerobically and use up the oxygen dissolved in the water.
+K: Sewage and fertiliser → more **bacteria** → less **dissolved oxygen** → only tolerant species survive.
+H: Evaluating indicator species @3
+P: Indicator species give a **long-term** picture, because the animals reflect conditions over weeks, not just at one moment. They are **cheap** and need little equipment. However, they:
+- give only an **approximate** idea, not exact amounts of a pollutant;
+- can be affected by other factors such as temperature or the type of stream bed;
+- need a **representative sample** taken the same way, for example with a **kick sample** for the same time at each site.
+DNEED: Table comparing advantages and limitations of indicator species and chemical tests of water
+M3@3: What is one advantage of using indicator species rather than a single chemical test? | They reflect conditions over a longer period | They give an exact concentration | They need no sampling at all | They are unaffected by temperature | The animals' presence shows what the water has been like over a period of time.
+K: Indicator species are **cheap** and show **long-term** conditions, but are **approximate** and need a fair **sample**.
+SA3@3: Evaluate the use of indicator species to judge the pollution of a stream. | Indicator species show conditions over a long time and need little equipment. However they give only an approximate result, other factors such as temperature may change which animals live there, and the sample must be taken fairly. | Long-term and cheap ; Only approximate ; Other factors and fair sampling
+EXAM2#biology-u15-510-e1@1: Explain what is meant by an indicator species. | 2 | An organism whose presence or absence shows the conditions in its habitat. For example, mayfly nymphs show water is clean. | presence or absence shows the conditions ; mayfly nymphs as an example | Saying it is the most common organism |  | Accept any correct named example.
+EXAM3#biology-u15-510-e2@2: Explain why fertiliser run-off into a stream can kill fish. | 3 | Fertiliser adds nutrients so algae grow fast and then die. Bacteria decomposing them use up oxygen. Fish then have too little oxygen to respire. | Nutrients make algae grow then die ; Bacteria use up oxygen ; Too little oxygen for fish | Saying fertiliser is poisonous itself |  | Accept microorganisms for bacteria.
+EXAM3#biology-u15-510-e3@3: Evaluate the use of indicator species, rather than measuring oxygen concentration, to judge water pollution. | 3 | Indicator species show conditions over a long time and need little equipment. However they give only an approximate result. Other factors such as temperature may also affect which animals are present. | long time and need little equipment ; only approximate ; other factors such as temperature | Saying indicators are always exact |  | Any three of these points earn the three marks.
+EV: established | Animals such as mayfly nymphs, freshwater shrimps and rat-tailed maggots are used as indicator species because they differ in tolerance to low oxygen caused by organic pollution.
+T: Indicator species | An organism whose presence or absence shows the conditions in a habitat
+T: Pollution | Harmful substances added to the environment
+T: Dissolved oxygen | Oxygen gas present in water that aquatic animals use for respiration
+T: Sewage | Waste water and human waste that is carried away in drains
+T: Kick sample | A timed sample of stream animals taken by disturbing the stream bed over a net
+Q: What does a stonefly nymph show about a stream? | The water is clean and rich in oxygen.
+Q: Name an indicator of heavy water pollution. | Rat-tailed maggot, or bloodworm.
+Q: Why does sewage lower oxygen in water? | Bacteria that break it down use up dissolved oxygen.
+Q: Give one advantage of indicator species. | They show conditions over a long period, or are cheap.
+Q: Give one limitation of indicator species. | They give only an approximate result.
+SUM: An indicator species shows the conditions in a habitat by its presence or absence.
+SUM: Sewage and fertiliser lower oxygen because decomposing bacteria use it up.
+SUM: Indicator species are cheap and long-term but approximate.
+SRC: Pearson Edexcel, GCSE (9-1) Biology (1BI0) specification, topic 9 "Ecosystems and material cycles" | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/GCSE/Science/2016/Specification/gcse-biology-spec.pdf
+SRC: Wikipedia, Bioindicator | secondary | 2026-12-07 | https://en.wikipedia.org/wiki/Bioindicator
 
 ## Ecosystems and interdependence
 TIER: AI-checked
@@ -14766,9 +15062,11 @@ O: Describe the location and functions of the cerebrum, cerebellum, brainstem an
 O: Explain how photographic and scanned images reveal the location of the different parts of the brain
 O: Explain how the hypothalamic-pituitary-adrenal (HPA) axis links the brain to the body's response to stress
 O: Draw and annotate a low-power plan of the brain from a CT or MRI scan
+O: Explain how the motor cortex and cerebellum work with proprioceptors to control movement
 REQ: ocr-cambridge-advanced-national-human-biology-h049:1.1.11 @1,2,3
 REQ: ocr-cambridge-advanced-national-human-biology-h049:1.1.11 @4
 REQ: ocr-cambridge-advanced-national-human-biology-h049:1.1.14 @5
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.2.1.16.i @6
 PRE: The brain
 H: Protecting the brain @1
 HOOK: A cyclist's helmet cracks in a fall, but the cyclist walks away. The brain inside already had three layers of protection of its own. What are they?
@@ -14824,6 +15122,18 @@ D: bio-gcse-brain-mapping
 !: "A plan should copy every detail of the scan." A plan keeps outlines only; the annotations carry the extra information.
 M1@5: Which feature belongs on a low-power plan drawn from an MRI scan? | Ruled label lines | Shaded individual cells | Crossing label lines | Every fine detail copied | A plan shows tissue outlines only, labelled with ruled lines that do not cross.
 K: A **low-power plan** from a **CT** or **MRI** scan uses clear **outlines**, a **title**, **scale** and **ruled label lines**, and **annotations** add function or abnormalities.
+H: Controlling movement @6
+HOOK: You can touch your nose with your eyes shut. Nothing you can see is guiding your finger, so how does your brain know where it is?
+P: Movement is planned and fine-tuned by two linked parts of the brain, and both depend on feedback from the body.
+- The **motor cortex**, at the surface of the **cerebrum**, sends signals to the muscles for **voluntary (conscious) movement**.
+- The **cerebellum** adjusts the movement as it happens, giving **smooth, accurate, well-timed** actions and keeping **balance**.
+P: **Proprioceptors** are sensory receptors in **muscles, tendons and joints**. They report how stretched each muscle is and where each limb is, without you looking.
+D: bio-gcse-brain
+- Proprioceptors send impulses to the **cerebellum**, which compares the **position** you have with the one the motor cortex intended.
+- The cerebellum then sends corrections, so the movement is **adjusted** while it is still happening.
+!: "The cerebellum starts voluntary movements." The motor cortex starts a conscious movement; the cerebellum refines it using feedback from proprioceptors.
+M1@6: Which part of the brain uses feedback from proprioceptors to fine-tune a movement? | Cerebellum | Hypothalamus | Meninges | Corpus callosum | The cerebellum receives proprioceptor information and corrects the movement that the motor cortex started.
+K: The **motor cortex** (in the cerebrum) starts **voluntary movement**. **Proprioceptors** in muscles, tendons and joints report **position**. The **cerebellum** uses this feedback to give **fine control**, coordination and balance.
 EXAM3#biology-u15-337-e4@1: Describe how the brain is protected from damage. | 3 | The skull forms a hard bony case. Three membranes, the meninges, surround the brain. Cerebrospinal fluid between the membranes cushions the brain against knocks. | Skull forms a hard case ; Meninges (dura, arachnoid, pia mater) ; Cerebrospinal fluid cushions the brain | Listing the meninges in the wrong order ; Leaving out the fluid |  | Describe means give the facts. One mark for each layer of protection.
 EXAM4#biology-u15-337-e5@2: Name the cerebellum, medulla and hypothalamus, and give one function of each, and state where the cerebrum's two hemispheres are joined. | 4 | The cerebellum coordinates balance and movement. The medulla controls heart rate and breathing rate. The hypothalamus controls body temperature and water balance. The hemispheres are joined by the corpus callosum. | Cerebellum: balance or coordination ; Medulla: heart rate or breathing ; Hypothalamus: temperature or water balance ; Corpus callosum | Swapping cerebellum and cerebrum ; Saying the hypothalamus controls balance |  | State and give need short answers. One mark for each correct point.
 EXAM2#biology-u15-337-e6@3: Explain why a doctor would order a CT scan rather than MRI for a patient with a suspected skull fracture. | 2 | CT is built from X-ray images, which show bone very clearly. It is also quick, which matters after an injury. | CT (X-rays) shows bone clearly ; → Quick to carry out after injury | Saying MRI uses X-rays ; No reason given |  | Explain means give the reason. One mark for what CT shows, one for a second reason.
@@ -14837,6 +15147,8 @@ T: Hypothalamus | A structure deep in the brain that controls temperature and wa
 T: HPA axis | Chain of signals from hypothalamus to pituitary to adrenal cortex that releases cortisol in stress
 T: Cortisol | Hormone from the adrenal cortex that raises blood glucose and helps the body cope with stress
 T: Low-power plan | Outline drawing of the main regions seen in an image, without individual cells
+T: Motor cortex | The region of the cerebrum that sends signals for voluntary movement
+T: Proprioceptor | A receptor in a muscle, tendon or joint that detects position and stretch
 Q: Name the three meninges, outside to inside. | Dura mater, arachnoid mater, pia mater.
 Q: What does cerebrospinal fluid do? | Cushions the brain and carries nutrients and wastes.
 Q: What joins the two hemispheres? | The corpus callosum.
@@ -14846,12 +15158,14 @@ Q: What makes up the brainstem? | Midbrain, pons and medulla oblongata.
 Q: Give two things the hypothalamus controls. | Body temperature and water balance.
 Q: Which scan is best for soft brain tissue? | MRI.
 Q: Name the three structures of the HPA axis in order. | Hypothalamus, pituitary gland, adrenal cortex.
+Q: What do proprioceptors detect? | The position and stretch of muscles and joints.
 SUM: The skull, three meninges and cerebrospinal fluid protect the brain.
 SUM: The cerebrum has two hemispheres, joined by the corpus callosum, controlling thought, senses and voluntary movement.
 SUM: The cerebellum coordinates balance and movement; the brainstem controls heart and breathing rate.
 SUM: The hypothalamus controls body temperature and water balance.
 SUM: Photographs of dissected brains, CT and MRI show where each structure lies.
 SUM: The HPA axis links the hypothalamus to cortisol release, and a low-power plan records brain regions from scans.
+SUM: The motor cortex starts voluntary movement and the cerebellum refines it using feedback from proprioceptors.
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 1.1.11 "Brain anatomy/structure and function" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: OpenStax, Biology 2e, section 35.3 "The Central Nervous System": the brain is protected by the skull, meninges and cerebrospinal fluid; the cerebral cortex, cerebellum, brainstem and hypothalamus have distinct functions | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/35-3-the-central-nervous-system
 
@@ -20192,6 +20506,301 @@ SUM: Risk is a probability found from family history, lifestyle and genetic test
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, unit 2, section 2.3.3 on complex genetic disorders | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: MedlinePlus Genetics, What are complex or multifactorial disorders? | secondary | 2026-12-07 | https://medlineplus.gov/genetics/understanding/mutationsanddisorders/complexdisorders/
 
+## The lac operon
+TIER: AI-checked
+S: The bacterium E. coli lives in your gut, where its food supply changes from hour to hour. Sometimes lactose, the sugar in milk, is on the menu and sometimes it isn't. Making the enzymes that digest lactose costs energy, so the cell only does it when there is lactose to digest. The lac operon is the control system that makes this choice, and it is the classic model of how a cell decides which genes to use.
+LV: A level · Biology
+O: Describe the parts of the lac operon and what each one does
+O: Explain how the operon is switched off without lactose and switched on with it
+O: Link gene expression to mRNA and protein synthesis, and explain how differential gene expression makes cells different
+REQ: pearson-a-level-biology-a-9bn0:topic-3.20 @1,2,3
+REQ: pearson-a-level-biology-a-as-8bn0:topic-3.20 @1,2,3
+PRE: Cell differentiation
+H: A set of genes under one control @1
+HOOK: A bacterium has thousands of genes but only a few are needed at any moment. How does a cell with no nucleus and no brain keep the right ones running?
+P: Gene expression means using a gene: the DNA is **transcribed** into **mRNA**, and the mRNA is **translated** into a protein. A cell can control how much of any protein it makes by controlling these steps. In bacteria, genes with related jobs are often grouped together and controlled as one unit called an **operon**.
+P: The **lac operon** holds three **structural genes**. One codes for **beta-galactosidase**, an enzyme that splits lactose into glucose and galactose. One codes for **permease**, a membrane protein that lets lactose into the cell. The third codes for an enzyme with a smaller role, transacetylase. All three are copied into a single long mRNA.
+P: Next to the structural genes sit two control regions. The **promoter** is where **RNA polymerase** attaches to begin transcription. The **operator** lies just after it and is where a **repressor** protein can attach. The repressor is made from a separate **regulatory gene** that is always on at a low level.
+M1@1: Which part of the lac operon is the site where the repressor protein binds? | The operator | The promoter | The regulatory gene | Beta-galactosidase | The repressor binds to the operator. RNA polymerase binds at the promoter, and the regulatory gene codes for the repressor itself.
+DNEED: Draw the lac operon as a strip of DNA labelled regulatory gene, promoter, operator, lacZ, lacY and lacA, with the repressor protein and RNA polymerase shown above it.
+K: An **operon** is a group of **structural genes** controlled together by a **promoter** and an **operator**; a **regulatory gene** makes the **repressor**.
+H: Switching the operon off and on @2
+P: When there is **no lactose**, the repressor has a shape that fits the operator. It sits there and blocks RNA polymerase, so the structural genes are not transcribed. No mRNA is made, so no enzymes are made, and the cell wastes nothing.
+P: When **lactose** is present, a little of it is changed into a related sugar, **allolactose**. This binds to the repressor and alters its shape, so the repressor can no longer bind the operator. RNA polymerase is free to move along the genes and make mRNA, which ribosomes translate into the enzymes. Lactose is called an **inducer** because it induces the genes to be expressed.
+P: Once the lactose has been used up, the repressor is no longer held in its altered shape, so it binds the operator again and the genes go quiet. The system is a **negative feedback** loop of a kind: the enzymes remove the very molecule that switches them on.
+!: "The repressor is only made when lactose is absent." The repressor is made all the time. What changes is its shape, and so whether it can bind the operator.
+MORE: Real cells add a second layer. When glucose is available, E. coli prefers it, and a protein that senses low glucose is needed to boost transcription of the lac genes. The operon therefore responds to two signals, not one.
+MS1@2: Which of these statements about the lac operon are true? | Without lactose the repressor blocks RNA polymerase ; With lactose, allolactose changes the shape of the repressor ; The structural genes are copied into mRNA only when the repressor is off the operator | Lactose is broken down by the repressor ; The promoter makes the repressor ; Allolactose binds to the operator | The repressor stops transcription by blocking RNA polymerase at the operator. Allolactose binds the repressor, not the DNA, and releases the operator. The repressor does not digest anything.
+SA2@2: Explain why E. coli does not make beta-galactosidase when there is no lactose in its surroundings. | With no lactose, there is no allolactose to bind the repressor, so the repressor keeps its shape and stays on the operator. RNA polymerase is blocked, so the genes are not transcribed, no mRNA is made and no enzyme is synthesised. | No allolactose, so repressor keeps its shape ; Repressor stays bound to the operator ; RNA polymerase blocked so no transcription or mRNA
+DNEED: Two panels: no lactose (repressor on the operator, RNA polymerase blocked, no mRNA) and lactose present (allolactose bound to the repressor, repressor off the operator, RNA polymerase making mRNA and then enzymes).
+K: **No lactose**: repressor on the operator, genes **off**. **Lactose present**: allolactose reshapes the repressor, it leaves the operator, genes **on**.
+H: Gene expression in specialised cells @3
+HOOK: Your liver cell and your neurone hold the same genome. Yet one makes enzymes that handle toxins and the other builds long fibres that carry impulses.
+P: The lac operon is a bacterial system, but the idea carries over. In a multicellular organism, nearly every cell has the same genes, and cells become specialised through **differential gene expression**: each type of cell transcribes only some of its genes.
+P: A gene that is expressed gives **active mRNA**, which is translated at ribosomes into a protein. In eukaryotes the first RNA copy is processed in the nucleus before it is ready to be used, and cells also control which genes are copied with proteins called **transcription factors**. The proteins that result do two kinds of job. Some, such as enzymes, **control cell processes**. Others, such as keratin and collagen, **determine cell structure**.
+P: Eukaryotes do not use operons, and their control is more elaborate, but the principle matches: a regulatory protein decides whether RNA polymerase can start, and so which proteins the cell has.
+M1@3: What makes a muscle cell different from a skin cell in the same person? | Each transcribes a different set of its genes | They hold different genes in their DNA, from the start | One of the two has lost the genes it does not use | Only one of the two cells can make proteins at all | Both cells share the same genes. Each transcribes a different set, so each makes different proteins that control its processes and build its structure.
+DNEED: A flow diagram from gene to active mRNA to protein, with two arrows to "controls a cell process" (enzyme) and "determines cell structure" (keratin or collagen), labelled differential gene expression.
+K: **Differential gene expression**: cells with the same genes make different **active mRNA** and so different **proteins**, which control cell processes or build cell structure.
+EXAM2#biology-u15-493-e1@2: Describe how the lac operon is switched on when lactose is present. | 3 | Lactose is changed to allolactose, which binds to the repressor protein. This changes the repressor's shape so it can no longer bind to the operator. RNA polymerase can then transcribe the structural genes. | Allolactose (from lactose) binds to the repressor ; → Repressor changes shape and leaves the operator ; → RNA polymerase transcribes the genes | Saying lactose binds the operator ; Saying the repressor is destroyed ; Saying the promoter is removed |  | A describe question wants the sequence. Start with allolactose binding the repressor and end with transcription.
+EXAM3#biology-u15-493-e2@2: Explain why it is an advantage for a bacterium to switch off the lac operon when lactose is absent. | 2 | Making the enzymes uses energy and amino acids. If there is no lactose, there is no substrate, so the enzymes would be useless, and switching the genes off avoids wasting these resources. | Making enzymes uses energy or materials ; → No substrate, so the enzymes would be useless | Saying the enzymes would harm the cell ; Saying the genes would be lost |  | Give a reason, not a description: link switching off to the saving of resources.
+EXAM3#biology-u15-493-e3@3: Explain how differential gene expression makes a liver cell different from a nerve cell. | 4 | Both cells contain the same genes, but each cell transcribes only some of them. Different genes give different active mRNA, so the cells make different proteins. Enzymes and other proteins control the cell's processes, and structural proteins determine its structure, so the two cells look and work differently. | Same genes in both cells ; Different genes transcribed to mRNA in each ; Different proteins are made ; Proteins control processes or give structure | Saying the cells contain different genes ; Saying unused genes are removed ; Naming only the cell types |  | Link each step: genes, then mRNA, then proteins, then structure and function. The commonest slip is saying cells have different DNA.
+EV: established | The lac operon is a well-studied model of gene regulation in which a repressor bound to the operator blocks transcription until allolactose changes the repressor's shape.
+EV: established | Cells of a multicellular organism contain the same genes but express different subsets, giving each type its own set of proteins.
+T: Operon | A group of genes under the control of one promoter and operator
+T: Promoter | The DNA region where RNA polymerase binds to begin transcription
+T: Operator | The DNA region where the repressor binds to block transcription
+T: Repressor | A protein that binds to the operator and stops the genes being transcribed
+T: Inducer | A molecule, such as allolactose, that switches an operon on
+T: Structural gene | A gene that codes for a protein with a direct job, such as an enzyme
+T: Differential gene expression | Different types of cell using different genes, so making different proteins
+T: Active mRNA | mRNA that is ready to be translated into a protein
+Q: What is an operon? | A group of structural genes controlled together by one promoter and operator.
+Q: What does beta-galactosidase do? | It splits lactose into glucose and galactose.
+Q: Where does RNA polymerase bind in the lac operon? | At the promoter.
+Q: What does the repressor do when lactose is absent? | It binds to the operator and blocks transcription.
+Q: How does lactose switch the lac operon on? | A form of it, allolactose, binds the repressor and changes its shape so it leaves the operator.
+Q: What is differential gene expression? | Different types of cell using different genes, so they make different proteins.
+Q: Name two jobs of proteins made from active mRNA. | They control cell processes (as enzymes) and determine cell structure.
+SUM: The lac operon is a group of structural genes under one promoter and operator.
+SUM: Without lactose, the repressor sits on the operator and blocks RNA polymerase.
+SUM: Allolactose reshapes the repressor, so it leaves the operator and the genes are transcribed.
+SUM: Switching genes on only when needed saves energy and materials.
+SUM: In multicellular organisms, differential gene expression makes cells with the same genes different.
+SUM: Expressed genes give active mRNA, then proteins that control processes or build structure.
+SRC: Pearson, A level Biology A (9BN0) specification, Topic 3 "Voice of the genome", gene expression and specialised cells | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930885-gce2015-a-bioa-spec.pdf
+SRC: OpenStax, Biology 2e, section 16.2 "Prokaryotic Gene Regulation": the trp and lac operons | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation
+SRC: Pearson, AS Biology A (8BN0) specification, Topic 3 "Voice of the genome", gene expression and specialised cells | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930908_GCE2015_AS_BioA_spec.pdf
+
+## How bacterial offspring come to differ
+TIER: AI-checked
+S: When a bacterium divides, you might expect two exact copies. Most of the time that is what you get. Yet bacteria adapt quickly, spreading antibiotic resistance through whole populations. Two things explain the variation: mistakes that creep in when DNA is copied, and a way for bacteria to pass genes to a neighbour without dividing at all.
+LV: Level 3 · Cambridge Advanced National Human Biology
+O: Describe binary fission as asexual reproduction and say why its products are identical
+O: Explain how mutation makes offspring differ
+O: Describe how sex pili let bacteria exchange genes
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.4.1.i @1,2,3
+PRE: Culturing microorganisms
+H: Binary fission produces clones @1
+D: bio-gcse-binary-fission
+P: Bacteria reproduce by **binary fission**, a form of **asexual reproduction**. The cell copies its circular chromosome, grows, and splits into two daughter cells. Each daughter receives one copy of the DNA, so there is only one parent and no mixing of genes.
+P: Because the DNA is copied faithfully, the two daughter cells are **genetically identical** to the parent and to each other, a **clone**, unless a mutation occurs during the process.
+M1@1: Why are the cells made by binary fission usually identical? | Each receives an exact copy of the parent's DNA | They receive DNA from two parents | The cells exchange genes before splitting | They are made by meiosis | Binary fission has one parent, which copies its DNA, so the offspring are clones unless a mutation happens.
+DNEED: Draw a bacterium with a ring chromosome and plasmids copying its DNA and splitting into two identical cells, with a lightning flash marking one copying error that makes one daughter cell different.
+K: **Binary fission** is asexual: one parent, copied DNA, **identical** offspring unless a **mutation** occurs.
+H: Mutation @2
+P: A **mutation** is a random change in the base sequence of DNA. Most often it happens as a copying error when the chromosome is replicated before fission. Most mutations do nothing noticeable, some harm the cell, and a few give an advantage.
+P: Each time a cell divides, a mutation may add a difference. Bacteria divide so quickly that a population of billions soon holds many mutants. If a mutation lets a cell survive an antibiotic, that cell and its descendants thrive while the others die, so **resistance** spreads by natural selection.
+!: "Bacteria change because they need to." Mutations are random. The antibiotic does not cause the mutation; it only selects the cells that happen to have it.
+SA2@2: Explain how a population of bacteria that began as one cell can contain cells that differ genetically. | Mutations can occur at random when DNA is copied before binary fission. Each mutation is passed to that cell's descendants, so after many divisions the population includes cells with different DNA. | Mutation happens (by chance) during DNA copying ; Passed on to descendants ; Many divisions so differences build up
+DNEED: Show a family tree of bacteria dividing three times, with a mutation arising in one cell and its descendants all carrying it, shaded to show the spread of resistance after an antibiotic is added.
+K: A **mutation** is a random change in DNA, usually a copying error, and it is the main way **binary fission** makes offspring that differ.
+H: Sex pili and gene transfer @3
+P: Bacteria also swap genes in **conjugation**. A cell with a **sex pilus**, a thin tube of protein on its surface, attaches to another cell and pulls it close. A bridge forms, and a copy of a **plasmid**, a small ring of DNA, passes from donor to recipient.
+P: This is not reproduction, because no new cell is made. But the recipient now has new genes, so it differs from before, and it can pass them on when it divides. A plasmid that carries a resistance gene can spread through a population, even between different species.
+M2@3: What is passed from one bacterium to another through a sex pilus? | A copy of a plasmid | A whole new cell | A full set of chromosomes from a second parent | The cytoplasm of the donor cell | A plasmid copy moves through the conjugation bridge. Conjugation makes no new cell, so it is not reproduction.
+K: **Sex pili** join two bacteria so a **plasmid** copy can pass across (**conjugation**); this gives the recipient new genes without reproduction.
+EXAM2#biology-u15-494-e1@1: State why the daughter cells made by binary fission are identical. | 2 | The parent cell copies its DNA before dividing, and each daughter cell receives one copy, so they are clones unless a mutation occurs. | DNA is copied (before division) ; → Each daughter gets a copy so they are clones | Saying the cells swap genes ; Saying two parents are needed |  | Two marks mean two ideas: the DNA is copied, and each cell gets a copy.
+EXAM3#biology-u15-494-e2@2: Explain how mutation can lead to a population of bacteria becoming resistant to an antibiotic. | 4 | A random mutation in one cell gives resistance. When the antibiotic is used, non-resistant cells die but the resistant cell survives and divides by binary fission. The offspring inherit the gene, so the population becomes mostly resistant. | Random mutation gives resistance ; Antibiotic kills non-resistant cells ; Resistant cell survives and divides ; Offspring inherit the gene | Saying bacteria choose to mutate ; Saying the antibiotic causes the mutation |  | Tell the story in order: mutation, selection, reproduction, inheritance.
+EXAM3#biology-u15-494-e3@3: Describe how sex pili allow bacteria to share genes. | 3 | A sex pilus from the donor attaches to a recipient and pulls the two cells together. A copy of a plasmid passes across a bridge between the cells. The recipient gains the plasmid's genes. | Pilus joins the two cells ; → Plasmid copy passes across ; Recipient gains new genes | Saying the whole cell is transferred ; Calling it reproduction |  | Describe means set out the steps: join, transfer, result.
+EV: established | Binary fission gives offspring identical to the parent unless a mutation occurs, and conjugation through sex pili moves plasmid DNA between bacteria.
+T: Binary fission | Asexual reproduction in bacteria, in which a cell copies its DNA and splits in two
+T: Asexual reproduction | Reproduction by one parent that produces genetically identical offspring
+T: Clone | An organism genetically identical to its parent
+T: Mutation | A random change in the base sequence of DNA
+T: Sex pilus | A thin protein tube that joins two bacteria so DNA can pass across
+T: Conjugation | The transfer of a plasmid copy from one bacterium to another through a sex pilus
+T: Plasmid | A small ring of DNA, separate from the main chromosome, in a bacterium
+Q: Why are offspring of binary fission identical? | The DNA is copied and each daughter cell gets a copy, so they are clones unless a mutation occurs.
+Q: What is a mutation? | A random change in the base sequence of DNA.
+Q: When do most mutations in bacteria arise? | As copying errors when DNA is replicated before division.
+Q: What is a sex pilus? | A thin protein tube that joins two bacteria so a plasmid can pass between them.
+Q: Is conjugation reproduction? | No. No new cell is made, but the recipient gains new genes.
+SUM: Binary fission is asexual reproduction that gives identical offspring.
+SUM: Offspring differ from the parent only if a mutation occurs in the process.
+SUM: Mutations are random errors, often made when DNA is copied.
+SUM: Sex pili let bacteria pass plasmid copies to each other in conjugation.
+SUM: Gene transfer can spread characteristics such as antibiotic resistance quickly.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Unit 4 section 4.1.4.1 on bacteria: binary fission and sex pili | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: OpenStax, Biology 2e, section 14.6 "DNA Repair": mutations arising from replication errors | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/14-6-dna-repair
+
+## Cell potency and the cell cycle
+TIER: AI-checked
+S: Not every cell in your body has the same future. A fertilised egg can become a whole person, a stem cell in your bone marrow can only make blood cells, and a mature nerve cell will stay as it is. The ability of a cell to become other types is called its potency. To follow the story you also need the cell cycle, which gets cells ready to divide, and the idea of haploid and diploid cells.
+LV: Level 3 · BTEC National Applied Human Biology
+O: Describe the stages of interphase and what happens in each
+O: Distinguish haploid cells from diploid cells
+O: Compare the relative potency of cells, including somatic cells
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.18 @1,2,3
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.199 @1,2,3
+PRE: Cell differentiation
+H: Interphase: gap and synthesis stages @1
+P: Between one division and the next a cell spends most of its time in **interphase**, not dividing but busy. Interphase has three stages. In **G1** (the first **gap** phase) the cell grows and makes proteins and organelles. In the **S phase** (**synthesis**) the cell replicates its DNA, so each chromosome ends up as two identical chromatids. In **G2** (the second gap phase) the cell keeps growing, makes the proteins needed for division and checks the copied DNA.
+P: Interphase is followed by **mitosis** and cell division. Some cells, such as mature neurones, leave the cycle and stop dividing.
+M1@1: In which stage of interphase is DNA replicated? | S phase | G1 | G2 | Mitosis | DNA synthesis gives the S phase its name. G1 and G2 are the gap phases for growth and preparation, and mitosis comes after interphase.
+DNEED: Draw the cell cycle as a circle with G1, S, G2 and mitosis marked, with a note of what happens in each stage.
+K: **Interphase** = **G1** (growth) then **S** (DNA synthesis) then **G2** (preparation), before mitosis.
+H: Haploid and diploid cells @2
+P: A **diploid** cell has two full sets of chromosomes, one from each parent, written 2n. Most human body cells are diploid, with 46 chromosomes in 23 pairs. A **haploid** cell has a single set, written n. Human gametes (sperm and egg) are haploid, with 23 chromosomes. Fertilisation joins two haploid gametes to make a diploid zygote.
+NUM2@2: A human body cell has 46 chromosomes. How many chromosomes are in a human egg cell? | 23 | 0 | chromosomes | A human egg is a haploid gamete and holds half the number of a body cell, so 46 ÷ 2 = 23.
+M1@2: What does it mean for a cell to be haploid? | It has a single set of chromosomes | It has two sets of chromosomes, one from each parent | It has no chromosomes at all | It has three sets of chromosomes | A haploid cell has one set, as in a gamete. Two sets is diploid, and three sets is triploid.
+SA2@2: Explain why a gamete must be haploid. | At fertilisation two gametes fuse. If each had a diploid number, the zygote would have double the normal number of chromosomes, and this would double again each generation. Being haploid means the zygote has the correct diploid number. | Two gametes fuse at fertilisation ; Each gamete has half the normal number ; Zygote therefore has the diploid number
+DNEED: Draw a haploid sperm (n) and a haploid egg (n) fusing to give a diploid zygote (2n), showing the chromosome numbers 23, 23 and 46.
+K: **Diploid** (2n) cells have two sets of chromosomes; **haploid** (n) cells, such as gametes, have one.
+H: Relative potency and somatic cells @3
+P: **Potency** is how many types of cell a cell can become. The fertilised egg and cells of the very early embryo are **totipotent**: they can form every cell type, including the tissues that support the embryo. A little later, embryonic stem cells are **pluripotent**: they can form any type of body cell but not the supporting tissues. Adult stem cells are **multipotent** and make a limited range of cells; those in bone marrow make only blood cells. A **unipotent** cell can make only one type.
+P: **Somatic cells** are all the body cells apart from the gametes and the cells that make them. Most somatic cells, such as skin and muscle cells, are specialised and have low potency. Potency falls as development proceeds, but the stem cells inside some tissues stay multipotent.
+!: "Specialised somatic cells have lost genes." They still hold the whole genome. What differs is which genes are switched on.
+MS1@3: Which of these statements about potency are correct? | A totipotent cell can form every cell type ; A multipotent cell makes a limited range of cell types ; Potency generally falls as cells specialise | A somatic cell is a type of gamete ; A unipotent cell can form any cell in the body ; Pluripotent cells can form the placenta | Totipotent cells can form everything and potency falls as cells specialise. Somatic cells are body cells, not gametes. Pluripotent cells form the body but not the supporting tissue.
+M2@3: Which cell has the highest potency? | A fertilised egg | A bone marrow stem cell | A skin cell | A mature nerve cell | The fertilised egg is totipotent and can form every cell type. A bone marrow stem cell is multipotent, and skin and nerve cells are specialised somatic cells.
+SA2@3: Explain why a skin cell has lower potency than an embryonic stem cell. | A skin cell is a specialised somatic cell. It has switched off the genes it does not use and can only make skin cells, whereas an embryonic stem cell has not specialised and can form any type of body cell. | Skin cell specialised ; Can only make one type of cell ; Embryonic stem cell unspecialised and can form many types
+DNEED: Draw a branching tree from a zygote (totipotent) to embryonic stem cell (pluripotent), bone marrow stem cell (multipotent) and a specialised somatic cell, with the potency levels labelled.
+K: Potency falls from **totipotent** to **pluripotent** to **multipotent** to **unipotent**; most **somatic cells** are specialised and low in potency.
+EXAM2#biology-u15-495-e1@1: Describe what happens in the S phase of the cell cycle. | 2 | The cell replicates its DNA. Each chromosome is copied to give two identical chromatids. | DNA is replicated (synthesised) ; → Each chromosome becomes two identical chromatids | Saying the cell divides ; Saying the cell grows only |  | S stands for synthesis. Say what is made: new DNA.
+EXAM2#biology-u15-495-e2@2: State the number of chromosomes in a mouse sperm cell, given that a mouse somatic cell has 40 chromosomes, and explain your answer. | 2 | There are 20 chromosomes in the sperm cell, because a sperm is a haploid gamete with one set, which is half the number in a diploid somatic cell. | 20 chromosomes ; → Gamete is haploid, half the diploid number | Answering 40 ; Answering 80 |  | Gametes are haploid, so halve the number.
+EXAM3#biology-u15-495-e3@3: Compare the potency of a zygote, a bone marrow stem cell and a skin cell. | 3 | A zygote is totipotent and can form every cell type. A bone marrow stem cell is multipotent, making only blood cells. A skin cell is a specialised somatic cell with the lowest potency. | Zygote totipotent (all types) ; Bone marrow stem cell multipotent (blood cells only) ; Skin cell specialised, lowest potency | Saying all three can form any cell ; Saying a zygote is multipotent |  | Order the three cells from highest to lowest potency and give a reason for each.
+EV: established | Cells are totipotent, pluripotent, multipotent or unipotent according to the range of cell types they can form, and potency generally falls as cells become specialised.
+T: Interphase | The stage of the cell cycle between divisions, including G1, S and G2
+T: Haploid | Having one set of chromosomes
+T: Diploid | Having two sets of chromosomes
+T: Potency | The range of cell types a cell can become
+T: Totipotent | Able to form every type of cell, including supporting tissues
+T: Pluripotent | Able to form any body cell but not the supporting tissues
+T: Multipotent | Able to form only a limited range of cell types
+T: Somatic cell | Any body cell other than a gamete or the cells that make gametes
+Q: What happens in the S phase? | DNA is replicated.
+Q: What are the two gap phases? | G1 and G2, when the cell grows and prepares.
+Q: How many chromosomes does a human gamete have? | 23, one set (haploid).
+Q: What is a totipotent cell? | One that can form every type of cell, such as a zygote.
+Q: What is a somatic cell? | Any body cell other than a gamete or the cells that make them.
+SUM: Interphase has G1, S and G2 stages before mitosis.
+SUM: DNA is replicated in the S (synthesis) phase.
+SUM: Diploid cells have two sets of chromosomes and haploid cells have one.
+SUM: Potency is the range of cell types a cell can become.
+SUM: Potency falls from totipotent to pluripotent to multipotent to unipotent.
+SUM: Most somatic cells are specialised and have low potency.
+SRC: Pearson, BTEC National in Applied Human Biology, Unit 1 specification: cell cycle, haploid and diploid cells, relative potency including somatic cells | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: OpenStax, Biology 2e, section 10.1 "The Cell Cycle": interphase, G1, S and G2 | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/10-1-the-cell-cycle
+
+## Recombination, variants and gene mapping
+TIER: AI-checked
+S: Chromosomes are shuffled every time a person makes gametes, and that shuffling leaves a measurable trace. This lesson explains what a variant is, how recombination between linked genes is used to place human genes in order along a chromosome, and how variants, recombination and the environment together feed evolution.
+LV: Level 3 · Cambridge Advanced National
+O: Define a variant and describe how variants arise and how they differ from environmental variation
+O: Explain how recombination is measured and used to map the positions of human genes
+O: Explain how recombination and variants contribute to evolution
+REQ: ocr-cambridge-advanced-national-human-biology-h049:1.3.1.23 @2
+REQ: ocr-cambridge-advanced-national-human-biology-h049:1.3.1.23 @3
+H: Variants and environmental variation @1
+DNEED: Two siblings side by side, with labelled arrows showing inherited variants (eye colour, blood group) versus environmental effects (tan, scar)
+HOOK: Two siblings inherit different versions of the same gene from the same parents. One is taller, the other shorter. Is the gene to blame, or the dinner table?
+P: A **variant** is one of the different forms of a gene or DNA sequence found in a population. Most arose as **mutations**, and each different version of a gene is an **allele**. Having many variants in a population gives it a large store of **genetic variation**.
+P: Variation also has an **environmental** part. Diet, exercise, climate, infection and pollution change how a person develops without changing their DNA sequence. Environmental variation is **not inherited**, although the genes decide how strongly someone responds to the environment.
+P: Many human features, such as height and skin colour, show both: many variants of many genes, plus effects of the environment. Only a variant in the DNA can be passed to children.
+M1@1: Which change is an example of environmental variation in a person? | A tan produced by sunlight | A new allele for blood group | A different base sequence in a gene | An inherited disorder | A tan comes from exposure and is not coded in the DNA, so it is not passed on.
+K: A **variant** is a different version of a gene or DNA sequence, usually arising by **mutation** and **inherited**. **Environmental variation** comes from conditions during life and is **not inherited**.
+H: Recombination and mapping human genes @2
+DNEED: Two homologous chromosomes at prophase I with a chiasma, showing parental and recombinant gametes with alleles A, B, a, b
+P: During **meiosis** the **homologous chromosomes** pair up and may swap sections at points called **chiasmata**. This **crossing over** is the process of **recombination**, and it produces gametes with new combinations of alleles.
+P: Genes on the same chromosome are **linked** and tend to be inherited together. The **further apart** two genes are, the more likely a crossover falls between them, so the more often their alleles are separated. Close genes are rarely separated.
+P: The **recombination frequency** is: (number of recombinant offspring / total offspring) x 100. A frequency of 1% is defined as 1 **map unit** (1 centimorgan). Comparing frequencies for several pairs of genes lets us put them in order and draw a **genetic map**.
+P: People cannot be bred in test crosses, so human maps are built by following the inheritance of linked **markers** and conditions through large **family pedigrees**, and counting how often parents' allele combinations are broken up.
+X: In a family study, three genes A, B and C on one chromosome give recombination frequencies: A to B 4%, B to C 9%, A to C 13%.
+> The largest value, 13%, is between A and C, so these are the outer genes.
+> 4% + 9% = 13%, so B lies between them.
+> The map order is A, 4 units, B, 9 units, C.
+M2@2: Gene X and gene Y show 2% recombination; gene X and gene Z show 20%. What does this suggest? | X and Y are much closer together | X and Z are closer together | Y and Z are on different chromosomes | X has mutated | A lower recombination frequency means the genes are closer, so crossovers rarely separate them.
+SA3@2: Explain how recombination frequencies can be used to map human genes. | Genes close together on a chromosome are rarely separated by crossing over, while genes far apart are often separated. The percentage of recombinant offspring in families therefore gives the distance between genes, and comparing several pairs of genes puts them in order on a map. | Close genes rarely recombine, distant genes often do ; Recombination frequency measures distance (map units) ; Comparing pairs places genes in order
+K: **Crossing over** in meiosis causes **recombination**. The **recombination frequency** between **linked** genes rises with distance, and is used to build a **genetic map** (1% = 1 **map unit**) of human genes using family data.
+H: Recombination, variants and evolution @3
+DNEED: A genetic map line with genes A, B and C and map units between them, beside the recombination frequencies used
+P: **Evolution** is a change in the **allele frequencies** of a population over generations. It needs variants to act on. **Mutation** creates new alleles, and **recombination** shuffles alleles into new combinations every generation, so offspring differ from both parents and from each other.
+P: If the **environment** favours a particular combination, people carrying it are more likely to survive and reproduce, and the alleles become more common. Variation that is only environmental, such as a scar, is not inherited, so it cannot be selected in this way.
+P: Recombination can also break up a harmful allele from a helpful one lying beside it on the chromosome, so selection can act on each separately.
+M3@3: Why does recombination speed up evolution? | It makes new allele combinations | It creates entirely new bases in the DNA code | It makes every offspring genetically identical | It changes the environment around the population | Crossing over produces new allele combinations, which increases variation that can be selected.
+MS3@3: Which statements are true? | Mutation creates new alleles ; Recombination creates new combinations of alleles | Environmental variation is passed on in genes ; Recombination creates new bases | Mutation is the original source of variants, and recombination reshuffles them. Variation caused only by the environment is not inherited.
+K: **Mutation** makes new variants; **recombination** makes new **combinations**. **Selection** then acts on heritable variation, so allele frequencies change: **evolution**.
+EXAM2#biology-u15-504-e1@1: Compare genetic variants with environmental variation. | 2 | A variant is a different version of a gene or DNA sequence, which is inherited by offspring. Environmental variation is caused by conditions during life, such as diet or sunlight, and is not passed on in the DNA. | Variants are inherited differences in DNA ; → Environmental variation is caused by conditions and is not inherited | Saying that variants are caused by the environment ; Saying that all variation is genetic |  | Accept a correct example of each.
+EXAM3#biology-u15-504-e2@2: Explain the gene order. Genes P, Q and R lie on one chromosome. Recombination frequencies are P to Q 6%, Q to R 11% and P to R 5%. Give the order of the genes and explain your answer. | 3 | The order is Q, P, R. The largest frequency, 11%, is between Q and R, so these are the outer genes. P to Q (6%) and P to R (5%) add up to 11%, so P lies between them. | Order Q, P, R ; Largest frequency (11%) is between the outer genes Q and R ; 6 + 5 = 11 so P is between them | Giving the order P, Q, R ; Saying frequency shows gene size |  | Accept the reversed order R, P, Q.
+EXAM3#biology-u15-504-e3@3: Explain how recombination and mutation together contribute to evolution. | 3 | Mutation produces new alleles and recombination shuffles alleles into new combinations, so individuals in a population differ. When the environment favours certain combinations, those individuals survive and reproduce, so their alleles become more common over generations. | Mutation produces new alleles ; Recombination shuffles alleles into new combinations ; Favoured individuals survive and reproduce so their alleles become more common | Saying that mutation happens because the organism needs it ; Saying that recombination makes new bases |  | Allow credit for variation being the raw material for selection.
+EV: established | Crossing over between homologous chromosomes produces new allele combinations, and its frequency between linked genes increases with their distance apart.
+T: Variant | A different form of a gene or DNA sequence found in a population
+T: Environmental variation | Differences between individuals caused by conditions rather than inherited genes
+T: Recombination | The formation of new combinations of alleles by crossing over in meiosis
+T: Linkage | The tendency of genes on the same chromosome to be inherited together
+T: Recombination frequency | The percentage of offspring with a new combination of linked alleles
+T: Genetic map | A diagram showing the order and relative distances of genes on a chromosome
+Q: What is a variant? | A different form of a gene or DNA sequence in a population.
+Q: Is environmental variation inherited? | No.
+Q: What process in meiosis causes recombination? | Crossing over between homologous chromosomes.
+Q: How does the distance between two linked genes affect recombination frequency? | Further apart means a higher recombination frequency.
+Q: What is 1% recombination frequency called? | One map unit (one centimorgan).
+Q: How do variants and recombination help evolution? | They provide inherited variation for natural selection to act on.
+SUM: A variant is an inherited version of a gene or DNA sequence; environmental variation is not inherited.
+SUM: Crossing over in meiosis causes recombination between linked genes.
+SUM: The further apart two genes are, the higher their recombination frequency.
+SUM: Recombination frequencies from family studies are used to map the order of human genes.
+SUM: Mutation and recombination supply the variation on which selection acts in evolution.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 1.3.1 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: OpenStax, Biology 2e, section 19.1 "Population Evolution": sources of genetic variation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/19-1-population-evolution
+
+## Hybrid maize from inbred lines
+TIER: AI-checked
+S: Most maize grown in farm fields today is a hybrid: every plant is almost the same and grows unusually well. This lesson explains how breeders first inbreed maize to make pure lines, then cross two different lines to obtain vigorous and uniform hybrid seed.
+LV: A level · Cambridge International
+O: Describe how inbreeding produces uniform, homozygous lines of maize and why they lose vigour
+O: Explain how crossing two inbred lines produces a uniform and vigorous hybrid
+O: Evaluate the use of hybrid maize in agriculture
+REQ: cambridge-cambridge-a-level-biology-9700:17.2.3 @2
+H: Inbreeding to make pure lines @1
+DNEED: Flow chart of maize self-pollinated over several generations, with the proportion of homozygous plants rising each time
+P: Maize can **self-pollinate**. If a breeder repeatedly self-pollinates a plant for several generations, the plants become more and more **homozygous**: harmful and helpful recessive alleles are both revealed. Poor plants are discarded each generation.
+P: The result is an **inbred line**: all plants are almost genetically identical and breed true, so they are **uniform**. But inbred plants are usually small, weak and low yielding. This loss of vigour is called **inbreeding depression**.
+M1@1: What is the effect of many generations of self-pollination in maize? | The plants become more homozygous | The plants become more heterozygous | New alleles are created in every generation | Yield rises each generation | Self-pollination makes the same alleles meet, so the lines become homozygous.
+K: Repeated **self-pollination** gives **inbred lines**: **homozygous**, **uniform**, but weak and low yielding (**inbreeding depression**).
+H: Hybridisation for vigour and uniformity @2
+DNEED: Cross diagram of inbred line AAbb x inbred line aaBB giving uniform F1 AaBb, with F2 segregating
+P: **Hybridisation** means crossing two different inbred lines. Each parent line is homozygous for different alleles, so every offspring (the **F1 hybrid**) receives one allele set from each and is **heterozygous** at many genes.
+P: Hybrids are **vigorous**: they are taller and higher yielding than either parent (**hybrid vigour**), because harmful recessive alleles in one parent are masked by dominant alleles from the other.
+P: They are also **uniform**: because both parents are pure lines, every F1 plant has the same genotype. This makes crops ripen together and be harvested by machine.
+P: To make hybrid seed, workers remove the male flowers (the **tassels**) from the seed parent rows so that it can only be pollinated by the other line, which prevents self-pollination.
+X: Inbred line 1 is AAbb and inbred line 2 is aaBB.
+> Line 1 gametes are all Ab; line 2 gametes are all aB.
+> Every F1 plant is AaBb, so all are identical and heterozygous at both genes.
+> Seed saved from F1 plants would give a mixture of genotypes, because the F2 segregates.
+M2@2: Why are F1 hybrid maize plants uniform? | Both parents are pure lines | They are all produced as clones from cuttings | They are all homozygous at every gene | The environment is identical for each plant | Crossing two homozygous lines gives one genotype in every offspring.
+SA3@2: Explain why farmers growing hybrid maize usually buy new seed each year. | The hybrid is heterozygous. If its seed is sown, alleles segregate in the next generation, so the plants vary and many lose the vigour and uniformity. New F1 seed from the cross of inbred lines is needed to keep both. | Hybrid plants are heterozygous ; Their offspring show segregation so lose uniformity ; Vigour is reduced so new F1 seed is needed
+K: **Hybrid** maize = a cross of two different **inbred lines**. The **F1** is **heterozygous**, **vigorous** and **uniform**, but must be made afresh each year because later generations segregate.
+H: Weighing up hybrid maize @3
+DNEED: A field of uniform hybrid maize beside a mixed-height field of saved F2 seed, labelled with yield and risk
+P: **Advantages**: higher yield, even ripening, easier mechanical harvest and predictable quality, which helps feed more people from the same land.
+P: **Disadvantages**: seed is more costly and must be bought yearly; growing a single genotype over wide areas gives little genetic variation, so a new disease could damage the whole crop; and making inbred lines takes many years.
+M3@3: Which is a disadvantage of growing one hybrid variety over a large area? | A new disease could affect all the plants | The plants ripen at different times | Yields are lower | The plants are too variable | Uniform genotypes mean all plants may be equally susceptible.
+K: Hybrid maize gives **high uniform yields** but costs **new seed each year** and the lack of **variation** risks **disease** damage.
+EXAM2#biology-u15-505-e1@1: Explain why inbreeding maize for many generations produces uniform plants. | 2 | Repeated self-pollination makes the plants more homozygous, as the same alleles are combined each generation. The offspring then breed true, so all plants have almost the same genotype and are uniform. | Self-pollination increases homozygosity ; → So offspring have almost identical genotypes | Saying that inbreeding causes new mutations ; Saying that the plants are clones from cuttings |  | Accept breeding true for homozygous.
+EXAM3#biology-u15-505-e2@2: Describe how a breeder produces vigorous and uniform hybrid maize seed. | 3 | The breeder first makes two different inbred lines by repeated self-pollination. The two lines are then grown side by side and the tassels of the seed parent are removed so it is cross-pollinated by the other line. The seed collected is the F1 hybrid, which is vigorous and uniform. | Make inbred lines by self-pollination ; Cross two different lines, removing the tassels of one to prevent self-pollination ; Collect the F1 seed | Using clones ; Saving seed from the F1 plants |  | Accept male flowers for tassels.
+EXAM4#biology-u15-505-e3@3: Evaluate the use of hybrid maize by farmers. | 4 | Hybrid maize gives high yields and uniform plants that ripen together, which allows machine harvest and reliable income. However, the seed must be bought every year, so costs are higher. Growing uniform plants over a large area makes the crop at risk from one disease, so overall hybrids are beneficial if the farmer can afford seed and manages the disease risk. | Higher yield and uniformity ; Easier mechanical harvesting ; Seed must be bought each year or disease risk because of low variation ; Supported conclusion | Saying that hybrids are clones ; Judgement with no reason |  | Mark the final point for a balanced conclusion.
+EV: established | Crossing two homozygous inbred lines gives a uniform heterozygous F1 generation showing hybrid vigour.
+T: Inbreeding | Breeding closely related plants, such as by self-pollination, over generations
+T: Inbred line | A uniform, homozygous line that breeds true
+T: Inbreeding depression | The loss of vigour caused by increased homozygosity
+T: Hybridisation | Crossing two genetically different parent lines
+T: Hybrid vigour | Greater growth and yield of a heterozygous hybrid than its parents
+T: Uniform | Having the same genotype and so near-identical characteristics
+Q: What does repeated self-pollination do to the genotype of maize? | Makes it more homozygous.
+Q: What is inbreeding depression? | Weakness and low yield of inbred plants.
+Q: What do you call the offspring of two different inbred lines? | The F1 hybrid.
+Q: Why is the F1 hybrid uniform? | Both parents are pure lines, so all offspring share one genotype.
+Q: Why must hybrid seed be bought again each year? | The next generation segregates, losing vigour and uniformity.
+Q: Why remove maize tassels from the seed parent? | To prevent self-pollination.
+SUM: Self-pollination for many generations produces homozygous, uniform inbred lines with low vigour.
+SUM: Crossing two inbred lines gives a heterozygous F1 hybrid with high vigour.
+SUM: The F1 plants are uniform because both parents are pure lines.
+SUM: Hybrid seed must be made each year because the next generation segregates.
+SUM: Hybrid maize gives high yields but carries costs and disease risks.
+SRC: Cambridge International, AS and A Level Biology (9700) syllabus, section 17.2 "Selective breeding" | standard | 2026-12-08 | https://www.cambridgeinternational.org/Images/664560-2025-2027-syllabus.pdf
+SRC: Wikipedia, Heterosis | secondary | 2026-12-09 | https://en.wikipedia.org/wiki/Heterosis
+
 ## Sexual and asexual reproduction
 TIER: AI-checked
 S: Some living things need a partner to reproduce; others can copy themselves. This lesson compares sexual reproduction, where two gametes fuse, with asexual reproduction, where one parent makes identical copies, and weighs up the advantages of each, including organisms such as fungi and strawberries that can do both.
@@ -24500,6 +25109,126 @@ SUM: Root hairs and the Casparian strip help the root absorb water and control i
 SRC: Eduqas, A Level Biology specification, section "Transport and excretion" | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
 SRC: WJEC, A Level Biology specification, section "Transport and excretion" | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 
+## Antibiotic age and inhibition results
+TIER: AI-checked
+S: A laboratory tests a new strain of bacteria against a set of antibiotic discs. One disc gives no clear zone at all, and the report says the bacteria are resistant. But the disc had been at the back of a warm cupboard for two years. Was the strain resistant, or was the antibiotic simply no longer working? The age of an antibiotic is one of the variables that can change the result of a susceptibility test.
+LV: Level 3 · BTEC National Applied Human Biology
+O: Explain how the age and storage of an antibiotic change the size of a zone of inhibition
+O: Describe how to control for antibiotic age in susceptibility testing
+O: Interpret inhibition results while allowing for old or weakened antibiotic
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.133 @1,2,3
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.314 @1,2,3
+PRE: Antiseptics and zones of inhibition
+H: Why old antibiotics give smaller zones @1
+P: In **antimicrobial susceptibility testing**, discs soaked in antibiotic are placed on a lawn of bacteria. The antibiotic spreads into the agar, and where it is strong enough it stops growth, leaving a clear **zone of inhibition**. A bigger zone usually means the bacteria are more susceptible.
+P: The same method tests disinfectants and natural compounds, such as garlic extract or essential oils. These age too: the active compounds in garlic break down, and essential oils evaporate or oxidise, so an old sample gives a smaller zone.
+P: Antibiotics are chemicals, and they break down. Heat, light, moisture and time all make the molecules lose activity, so an **old** disc releases less active antibiotic. The concentration in the agar is lower, the clear zone is smaller, and a susceptible strain can wrongly look partly or fully **resistant**.
+M1@1: Why might an old antibiotic disc give a smaller zone of inhibition? | Some of the antibiotic has broken down | The bacteria have become older | The agar has more nutrients | The disc is larger | Antibiotics lose activity with age, so less active drug diffuses into the agar and the zone shrinks.
+DNEED: Draw an agar plate with a bacterial lawn and three antibiotic discs, one fresh, one old and one control, showing a large, a small and a standard clear zone.
+K: **Old or badly stored** antibiotic has **lost activity**, so zones are **smaller** and can falsely suggest **resistance**.
+H: Controlling the age of the antibiotic @2
+P: To keep age from distorting the results, a laboratory follows a few habits:
+- Check the **expiry date** and don't use discs that are out of date.
+- Store discs as the maker directs, cool and dry, often in a fridge or freezer with a drying agent, and let them warm up before opening so no moisture condenses.
+- Use discs from the **same batch** when comparing, so all have aged alike.
+- Include a **control strain** of bacteria whose zone sizes are known. If its zone is smaller than expected, the antibiotic has probably weakened.
+P: Make fresh solutions where discs are made in the laboratory, and record dates in a log.
+SA2@2: Explain how a control strain can show that an antibiotic disc has lost activity. | A control strain has known susceptibility, so it should give a zone of a known size. If the zone is smaller than expected, the disc is weaker than it should be, which suggests the antibiotic has lost activity. | Control strain has a known zone size ; Smaller zone than expected ; Suggests antibiotic weakened
+M1@2: Why is a control strain included in a susceptibility test? | Its zone size is known, so it checks the antibiotic | It makes all the clear zones larger on the plate | It removes the need to use any antibiotic discs | It kills any other bacteria growing on the plate | A control strain has known susceptibility, so a smaller zone than expected points to a weakened antibiotic.
+DNEED: Draw a graph of antibiotic activity falling with storage time, with a warm, bright shelf curve falling faster than a cool, dark freezer curve.
+K: Control age by checking **expiry**, correct **storage**, same **batch**, and a **control strain** with a known zone size.
+H: Interpreting the results @3
+P: A small zone has several possible causes: a resistant strain, a low **concentration**, an antibiotic that is **bacteriostatic** (stops growth, rather than killing as a **bactericidal** one does), or an antibiotic that has aged. A cautious scientist asks which of these fits the evidence.
+P: If the control strain gave a normal zone, then the disc is working and the small zone points to resistance. If the control zone is also small, the antibiotic is the likely cause, and the test should be repeated with fresh discs.
+!: "No clear zone always means the bacteria are resistant." It can also mean the antibiotic has expired or is too weak, so the result must be checked against a control.
+MS1@3: A student finds no zone around one antibiotic disc. Which checks would help decide whether the bacteria are resistant? | Test a control strain with the same disc ; Check the disc's expiry date ; Repeat with a fresh disc from the same antibiotic | Make the disc larger ; Incubate for twice as long without checking ; Ignore the result | Using a control strain, the expiry date and a fresh disc separate resistance from a weak antibiotic. A larger disc or a longer incubation does not.
+DNEED: A decision chart for a missing clear zone: if the control zone is normal then suspect resistance; if the control zone is small then suspect old or weak antibiotic and repeat with a fresh disc.
+K: A small or missing zone could mean **resistance** or a **weak, old antibiotic**; use a **control** and **repeat** with fresh discs to tell which.
+EXAM2#biology-u15-498-e1@1: Explain how the age of an antibiotic disc could affect the size of the zone of inhibition. | 3 | Over time the antibiotic breaks down and loses activity. So less active antibiotic diffuses into the agar, and the concentration is lower. This gives a smaller zone. | Antibiotic breaks down with age ; → Less active drug diffuses into agar ; → Smaller zone | Saying the bacteria age ; Saying the zone gets bigger |  | Show the chain: breakdown, lower concentration, smaller zone.
+EXAM3#biology-u15-498-e2@2: Describe two ways a laboratory can limit the effect of antibiotic age on its results. | 2 | Check the expiry date and discard old discs, and store the discs as directed, cool and dry. Using a control strain or discs from one batch would also work. | Check expiry date ; Store discs correctly (cool, dry) ; (Any two) control strain, same batch | Saying use more antibiotic ; Saying use older discs |  | Two distinct methods are needed, so don't repeat the same idea in different words.
+EXAM3#biology-u15-498-e3@3: Evaluate what can be concluded about a strain that shows no zone around an antibiotic disc, when the control strain also gives a smaller zone than expected. | 3 | The control strain's smaller zone suggests the antibiotic has weakened, so the lack of a zone may not mean the strain is resistant. The test should be repeated with a fresh disc before concluding. | Control zone smaller than expected ; → Antibiotic probably weakened ; Repeat with fresh disc before concluding | Concluding the strain is definitely resistant ; Ignoring the control |  | Use the control as evidence: it points to the antibiotic, not the bacteria, as the problem.
+EV: established | Antibiotic activity falls with age and poor storage, so susceptibility tests need in-date discs and control strains to avoid false resistance results.
+T: Zone of inhibition | The clear area around an antibiotic disc where bacteria cannot grow
+T: Susceptibility | How easily a bacterium is stopped by an antimicrobial
+T: Control strain | A bacterium with known susceptibility, used to check that a test works
+T: Expiry date | The date after which an antibiotic can no longer be relied on
+T: Bactericidal | Killing bacteria
+T: Bacteriostatic | Stopping bacteria from growing without killing them
+Q: How does antibiotic age affect the zone of inhibition? | An old antibiotic loses activity, so the zone is smaller.
+Q: Why use a control strain? | Its zone size is known, so a smaller zone shows the antibiotic may have weakened.
+Q: Name two ways to store discs safely. | Cool and dry, often in a fridge or freezer with a drying agent.
+Q: Does no clear zone always mean resistance? | No. The antibiotic may be old or weak, so check with a control.
+SUM: Antibiotics lose activity with age, heat, light and moisture.
+SUM: A weaker disc gives a smaller zone of inhibition.
+SUM: Old antibiotic can make a susceptible strain look resistant.
+SUM: Control age with expiry dates, correct storage and discs from one batch.
+SUM: A control strain with a known zone size shows whether the antibiotic still works.
+SRC: Pearson, BTEC National in Applied Human Biology, Unit 1 specification: antimicrobial susceptibility testing, including the age of the antibiotic | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: NHS, Antibiotics: how they work and why resistance matters | secondary | 2026-12-05 | https://www.nhs.uk/conditions/antibiotics/
+
+## Batch and continuous fermentation
+TIER: AI-checked
+S: A fermenter is a huge vessel where microorganisms make medicines, enzymes and food. This lesson explains how aseptic technique keeps cultures pure and how the choice between batch and continuous fermentation, and careful control of growing conditions, maximises the yield of product.
+LV: A level · OCR A
+O: Describe aseptic techniques used when culturing microorganisms
+O: Compare batch and continuous fermentation
+O: Explain how manipulating growing conditions maximises yield
+REQ: ocr-a-level-biology-a-h020-h420-2:6.2.1.10 @2
+REQ: ocr-a-level-biology-a-h020-h420-2:6.2.1.10 @3
+H: Aseptic culture @1
+DNEED: Aseptic technique steps: flaming a loop, opening a bottle neck near a flame, and sterilising in an autoclave
+P: A culture must contain only the chosen microorganism. **Aseptic technique** prevents contamination by unwanted microbes: equipment and growth medium are **sterilised** (for example in an **autoclave**), tools are flamed, work is done near a flame or in a cabinet, and containers are opened as briefly as possible.
+P: Contaminants compete for nutrients, can make toxins and can spoil the product, so one contaminated batch can be very costly.
+M1@1: Why is a growth medium sterilised before use? | To kill any microorganisms already in it | To add more nutrients | To raise its pH | To speed up growth of contaminants | Unwanted microbes would compete with the culture and spoil the product.
+K: **Aseptic technique** (sterilise, flame, limit exposure) stops **contamination** by unwanted microbes.
+H: Batch and continuous fermentation @2
+DNEED: Growth curve with lag, log, stationary and death phases, beside a continuous fermenter with inflow and outflow
+P: In **batch fermentation** the vessel is filled with medium and **inoculated** with the microorganism. It grows in a **closed** system with nothing added or removed, and the whole product is **harvested at the end**. The vessel is then emptied, cleaned and sterilised before the next batch. Because nutrients run out and waste builds up, cells pass through lag, **log**, stationary and death phases. Products such as **penicillin**, a **secondary metabolite** made mainly in the stationary phase, suit batch culture.
+P: In **continuous fermentation** fresh medium is **added at a steady rate** and culture is **removed at the same rate**, so the volume stays constant. The cells stay in the **log phase** for a long time and **primary metabolites** such as ethanol or biomass such as mycoprotein are made continuously.
+P: Comparison: batch is easier to set up, easier to keep sterile and good for secondary metabolites, but has downtime for cleaning. Continuous gives a higher output per hour and steadier quality but is harder to control, and a contaminant can ruin a long run.
+M2@2: Which product is best made by batch fermentation? | Penicillin, a secondary metabolite | Biomass for mycoprotein | A primary metabolite needed constantly | Any product that needs the log phase | Secondary metabolites are made in the stationary phase when nutrients run low, so batch is suitable.
+MATCH2@2: Match each feature to batch or continuous fermentation. | Closed system, harvested at end = Batch ; Medium added and culture removed steadily = Continuous ; Cells held in the log phase = Continuous ; Vessel cleaned between runs = Batch | Batch is a closed cycle, while continuous holds a steady state.
+K: **Batch**: closed, harvest at end, cleaning between runs, good for **secondary metabolites**. **Continuous**: steady in and out, cells kept in **log phase**, high steady output but harder to control.
+H: Maximising the yield @3
+DNEED: Labelled fermenter showing stirrer, cooling jacket, pH and temperature probes, sterile air inlet and harvest outlet
+P: Yield depends on keeping conditions close to the optimum for the microorganism. A fermenter has sensors and controls for:
+- **Temperature**: enzymes work fastest at the optimum, and metabolism makes heat, so a cooling jacket is used.
+- **pH**: buffers or added acid or alkali keep the pH at the optimum.
+- **Oxygen**: sterile air is bubbled in for aerobic organisms, with stirring to spread it.
+- **Nutrients**: carbon and nitrogen sources are provided in the right amounts, and **stirring** mixes them in.
+P: In a batch the manager may add nutrients gradually (**fed-batch**) to prolong growth. In a continuous culture the **dilution rate** is chosen so cells are removed no faster than they multiply.
+X: A fermenter's temperature rises from 30 C to 38 C during a run, and the yield falls.
+> The optimum is 30 C, so enzymes work less well above it.
+> A cooling jacket and a temperature probe with feedback control keep the temperature at 30 C.
+> Yield is then restored.
+M3@3: Why is a continuous fermenter stirred? | To mix oxygen, nutrients and heat | To kill the microorganisms in it | To add contaminants to the culture | To stop the growth of the cells | Even conditions throughout allow all cells to grow at the optimum.
+SA3@3: Explain how the yield of a product from a fermenter can be maximised. | Keep the temperature, pH and oxygen at the optimum for the microorganism, using sensors and feedback controls. Supply the right nutrients and stir to mix them evenly. Use aseptic technique so contaminants do not compete, and choose batch or continuous culture to suit the product. | Optimum temperature, pH and oxygen ; Nutrients supplied and stirring ; Aseptic conditions and the right culture type
+K: Yield rises when **temperature**, **pH**, **oxygen** and **nutrients** are held at the **optimum** by sensors and controls, with **stirring** and **aseptic** conditions.
+EXAM2#biology-u15-508-e1@1: Explain why aseptic technique is used when culturing microorganisms for industry. | 2 | Aseptic technique prevents contamination: unwanted microorganisms are kept out of the culture. These would compete with the culture for nutrients or produce toxins, reducing the yield or spoiling the product. | Prevents unwanted microorganisms entering the culture ; → Which would compete or spoil the product so yield falls | Saying that it kills the useful microorganism ; Saying that it provides nutrients |  | Accept lower yield or contaminated product.
+EXAM3#biology-u15-508-e2@2: Compare batch and continuous fermentation. | 3 | Batch fermentation is a closed system harvested once at the end and then cleaned, while continuous has medium added and product removed steadily. Continuous keeps cells in the log phase and has a higher steady output. Batch is easier to keep sterile and suits secondary metabolites such as penicillin. | Batch is closed and harvested at the end, continuous has steady input and output ; Continuous holds the log phase and gives a higher steady output ; Batch suits secondary metabolites or is easier to keep sterile | Describing only one type ; Saying that batch needs no sterilisation |  | Both types must be described to gain the first mark.
+EXAM4#biology-u15-508-e3@3: A company grows a bacterium aerobically in a fermenter. Explain how the company should control the conditions to maximise the yield of product. | 4 | Use a probe and cooling jacket to keep the temperature at the optimum for the bacterium's enzymes. Add acid, alkali or buffer to hold the pH at the optimum. Bubble in sterile air and stir so that oxygen and nutrients reach all the cells. Supply enough nutrients and keep the vessel aseptic so contaminants do not compete. | Temperature held at the optimum by cooling and a probe ; pH controlled at the optimum ; Sterile air and stirring supply oxygen evenly ; Nutrients supplied and aseptic conditions | Saying that the highest temperature gives the highest yield ; Saying that oxygen is not needed |  | Each condition needs a reason or method for credit.
+EV: established | Fermentation yield depends on maintaining optimum temperature, pH, oxygen and nutrient supply while excluding contaminants.
+T: Aseptic technique | Methods that prevent contamination of a culture by unwanted microorganisms
+T: Batch fermentation | Culture in a closed vessel with all product harvested at the end
+T: Continuous fermentation | Culture in which medium is added and product removed at a steady rate
+T: Inoculate | To add the microorganism to a sterile growth medium
+T: Secondary metabolite | A product made mainly after the growth phase, such as penicillin
+T: Primary metabolite | A product made during normal growth, such as ethanol
+T: Yield | The amount of useful product obtained
+Q: What is aseptic technique for? | Preventing contamination by unwanted microorganisms.
+Q: Is batch fermentation open or closed? | Closed; nothing is added or removed during the run.
+Q: What phase of growth does continuous culture maintain? | The log phase.
+Q: Which type of fermentation suits penicillin? | Batch.
+Q: Name two conditions controlled in a fermenter. | Any two of temperature, pH, oxygen and nutrients.
+Q: Why is a fermenter stirred? | To mix oxygen, nutrients and heat evenly.
+SUM: Aseptic technique stops contaminants competing with the culture or spoiling the product.
+SUM: Batch fermentation is a closed system harvested at the end, suited to secondary metabolites.
+SUM: Continuous fermentation adds and removes at a steady rate and holds cells in the log phase.
+SUM: Temperature, pH, oxygen and nutrients are controlled at the optimum to maximise yield.
+SUM: Stirring and aseptic conditions help keep the yield high.
+SRC: OCR, A Level Biology A (H020, H420) specification, section 6.2.1 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171693-specification-accredited-as-level-gce-biology-a-h020.pdf
+SRC: Wikipedia, Industrial fermentation | secondary | 2026-12-09 | https://en.wikipedia.org/wiki/Industrial_fermentation
+
 ## Pathogens, parasites and portals of entry
 TIER: AI-checked
 S: To cause disease, a pathogen first has to get into the body. This lesson looks at the routes pathogens use to get in, then at examples of bacterial diseases, a fungal disease (histoplasmosis), protozoan diseases, and parasites that live on or inside us, such as ticks, mites and worms.
@@ -26956,6 +27685,136 @@ SUM: It damages the liver and bile ducts.
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 1.3 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: CDC, DPDx Fascioliasis | secondary | 2026-12-07 | https://www.cdc.gov/dpdx/fascioliasis/index.html
 
+## Powdery mildew of barley and crown gall
+TIER: AI-checked
+S: Plants get infectious diseases just as people do. Some are caused by fungi, and some by bacteria. This lesson looks at two: powdery mildew of barley, a fungal disease, and crown gall, a bacterial disease that makes lumps on plant stems. It follows on from tobacco mosaic virus, the viral plant disease you have met.
+LV: GCSE · Foundation and Higher
+O: Describe the symptoms and spread of barley powdery mildew, a fungal disease of plants
+O: Describe the symptoms and spread of crown gall, a bacterial disease of plants
+O: Explain how these plant diseases harm the plant and how they can be controlled
+REQ: ocr-gcse-biology-a-gateway-science-j247:b6.3.15 @1,2
+REQ: ocr-gcse-biology-a-gateway-science-j247:b6.3.70 @1,2,3
+PRE: Viral diseases
+PRE: Communicable diseases
+H: Barley powdery mildew @1
+HOOK: A farmer sees a grey-white dusting on young barley leaves, like flour sprinkled on them. Within a fortnight, the whole field looks ill.
+P: **Barley powdery mildew** is a **fungal** disease caused by the fungus *Erysiphe graminis*. A fungus is not a plant, so it cannot make its own food. It grows on the surface of barley leaves and takes nutrients from the plant cells.
+P: Its main features:
+- **Symptoms**: a white or grey **powdery** coating on the leaves, which later turns yellowish and brown, and leaves that go pale and die.
+- **Spread**: the fungus makes huge numbers of tiny **spores** that are blown on the **wind** from plant to plant and field to field.
+- **Harm**: the coating blocks light and the fungus feeds on the leaf, so there is less **photosynthesis**, less growth and a smaller **yield** of grain.
+DNEED: Barley leaf with white powdery fungal coating, and a diagram of wind-blown spores spreading between plants
+!: "Powdery mildew is caused by a virus, like TMV." It is caused by a fungus, which spreads as spores, not by a virus.
+M1@1: How does barley powdery mildew spread between plants? | Fungal spores carried on the wind | Bacteria carried in water | Viruses carried by aphids only | Pollen carried by bees | The fungus produces spores that are blown from one barley plant to another.
+K: **Barley powdery mildew**: a **fungus** (*Erysiphe graminis*); white powdery coating on leaves; **spores** spread by **wind**; less **photosynthesis**, so lower yield.
+H: Crown gall @2
+P: **Crown gall** is a **bacterial** disease caused by the bacterium *Agrobacterium tumefaciens*, which lives in soil. It affects many plants, including fruit trees and roses.
+P: Its main features:
+- **Symptoms**: rough, lumpy swellings called **galls**, usually at the **crown** of the plant, where the stem meets the roots.
+- **Spread**: the bacteria enter through **wounds** in the stem or roots, and pass between plants in infected **soil**, on **tools** and on infected plants.
+- **Harm**: the bacteria cause the plant's own cells to divide abnormally into a gall. The gall disturbs the flow of water and mineral ions through the xylem, so the plant grows poorly.
+DNEED: Stem base of a plant with a gall at the crown, showing bacteria entering through a wound
+!: "Crown gall is an animal tumour." It is a growth in a plant, set off by a bacterium that has entered a wound.
+M1@2: Where does crown gall usually form on a plant? | Where the stem meets the roots | On the tips of the leaves, only | Inside the developing seeds | Only on the open flowers | The galls form at the crown of the plant, where the bacteria entered through a wound.
+SA2@2: Describe how crown gall spreads and how it harms a plant. | Bacteria enter plants through wounds, and are spread in soil, on tools and on infected plants. They cause galls to form at the crown, which disturb transport in the plant and so slow its growth. | Bacteria enter through wounds ; Spread in soil and on tools ; Galls disturb transport so growth slows
+K: **Crown gall**: a **bacterium** (*Agrobacterium tumefaciens*); **galls** at the **crown**; enters through **wounds**; spread in **soil** and on **tools**.
+H: Controlling plant infections @3
+P: Plant diseases cost farmers a great deal of food. Control focuses on stopping the pathogen spreading:
+- **Fungicides** sprayed on a barley crop kill the fungus, and growing **resistant varieties** of barley means that fewer plants are infected.
+- **Hygiene**: cleaning tools and removing and destroying infected plants stops crown gall bacteria spreading from one plant to another.
+- Avoiding **wounding** plants, and buying healthy stock, reduces the chance of bacteria entering.
+- Spacing crops out, and not planting barley after barley, helps lower the spread of airborne spores and soil-borne pathogens.
+P: A farmer can often **identify** a plant disease from its symptoms, as with powdery coating or galls. A gardening expert could test a plant sample to confirm which pathogen is present.
+DNEED: Table or diagram comparing barley powdery mildew, crown gall and tobacco mosaic virus by pathogen type, symptom and control
+M2@3: Which action best reduces the spread of crown gall between plants? | Disinfecting tools and avoiding wounds | Spraying the leaves with a fungicide | Planting the crops much closer together | Watering the plants a lot more often | Bacteria enter through wounds and move on tools, so clean tools and avoiding wounds stop its spread. A fungicide targets fungi, not bacteria.
+MATCH2@3: Match each disease to its cause and symptom. | Barley powdery mildew = Fungus; white powdery leaf coating ; Crown gall = Bacterium; lumpy galls at the crown ; Tobacco mosaic virus = Virus; mosaic discolouration of leaves | Each plant disease has a different type of pathogen and a characteristic symptom.
+K: Control by **fungicides**, **resistant varieties**, **hygiene** (clean tools, remove infected plants), and avoiding **wounds**.
+EXAM3#biology-u15-500-e1@1: Describe the symptoms of barley powdery mildew and explain how it reduces crop yield. | 3 | Barley leaves have a white powdery coating. The coating and fungus reduce the light reaching the leaf and damage the leaf cells. So there is less photosynthesis, and less growth, and the yield of grain falls. | White or grey powdery coating on leaves ; Less photosynthesis ; So less growth, so lower yield | Saying it is caused by a virus ; Saying the fungus is a plant ; Giving symptoms with no explanation |  | Name the symptom, then say how it leads to lower yield.
+EXAM3#biology-u15-500-e2@2: Describe how crown gall spreads from one plant to another. | 3 | The bacteria live in the soil and enter plants through wounds. They can be carried on tools and on infected plants from one plant to another. | Bacteria in soil ; Enter through wounds ; Spread on tools or infected plants | Saying spores are carried on the wind ; Saying it is spread by animals only ; Saying it is a virus |  | Say how it enters, and how it moves.
+EXAM3#biology-u15-500-e3@3: Suggest one way to control powdery mildew in a barley crop and one way to control crown gall in fruit trees. | 3 | For powdery mildew, spray the crop with a fungicide or grow resistant barley. For crown gall, avoid wounding trees and clean tools between trees, or remove and destroy infected plants. These measures fit the type of pathogen. | Fungicide or resistant variety for mildew ; Hygiene or avoiding wounds for crown gall ; Measures fit the type of pathogen | Using fungicide for a bacterial disease ; Giving the same measure for both ; Vague answers such as "use medicine" |  | Match each measure to the type of pathogen.
+EV: established | Powdery mildew of barley is caused by the fungus Erysiphe graminis, which spreads by wind-blown spores; crown gall is caused by the soil bacterium Agrobacterium tumefaciens, which enters plants through wounds.
+T: Barley powdery mildew | A fungal disease that coats barley leaves with a white powder
+T: Crown gall | A bacterial plant disease that causes lumpy galls at the base of the stem
+T: Fungus | An organism, such as the cause of powdery mildew, that feeds on other living things and makes spores
+T: Spore | A tiny reproductive cell of a fungus that can be blown by the wind
+T: Gall | A lumpy swelling on a plant caused by an infection
+T: Fungicide | A chemical that kills fungi
+Q: What causes barley powdery mildew? | A fungus, Erysiphe graminis.
+Q: How does powdery mildew spread? | By spores blown on the wind.
+Q: What causes crown gall? | A bacterium, Agrobacterium tumefaciens.
+Q: How do crown gall bacteria enter a plant? | Through wounds.
+Q: Where do crown galls form? | At the crown, where the stem meets the roots.
+Q: Why does powdery mildew lower the yield of barley? | Less photosynthesis, so less growth.
+SUM: Barley powdery mildew is a fungal disease with a powdery coating and wind-blown spores.
+SUM: Crown gall is a bacterial disease that forms galls and enters through wounds.
+SUM: Both reduce growth and yield; the fungus cuts photosynthesis and galls disturb transport.
+SUM: Control uses fungicides, resistant varieties, hygiene and avoiding wounds.
+SRC: OCR, GCSE (9-1) Biology A (Gateway Science) (J247) specification, topic B6.3 "Communicable diseases" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/234594-specification-accredited-gcse-gateway-science-suite-biology-a-j247.pdf
+SRC: Wikipedia, Powdery mildew | secondary | 2026-12-09 | https://en.wikipedia.org/wiki/Powdery_mildew
+
+## Neutrophils, basophils and mast cells
+TIER: AI-checked
+S: Within minutes of a cut becoming infected, the area turns red and swollen, and white blood cells flood in. This lesson looks at three of the cells that do this work: neutrophils, which engulf bacteria, and basophils and mast cells, which release histamine and set off inflammation.
+LV: Level 3 · Cambridge Advanced National
+O: Describe the structure and role of neutrophils in the innate immune response
+O: Describe the roles of basophils and mast cells, and the part played by histamine
+O: Explain how these cells work together in inflammation
+REQ: ocr-cambridge-advanced-national-human-biology-h049:3.1.4 @1,2,3
+PRE: Human defence systems
+PRE: Blood
+H: Neutrophils @1
+HOOK: Pus at the site of an infected spot is mostly dead neutrophils, along with the bacteria they have destroyed.
+P: **Neutrophils** are the most common white blood cell. They are made in the bone marrow, and live for only a few days. Each has a **lobed nucleus** and a cytoplasm full of small granules that hold digestive enzymes. They are part of the **non-specific** (innate) response, so they act in the same way whatever the pathogen is.
+P: Neutrophils are often the first white blood cells to arrive at an infection:
+- Chemical signals from damaged tissue and from pathogens attract them out of the blood. They squeeze through the capillary walls and move to the site.
+- They are **phagocytes**: they engulf bacteria in a vacuole, then destroy them with enzymes.
+- Most die soon after, and the dead cells collect as **pus**.
+DNEED: Labelled neutrophil with lobed nucleus and granules, and a neutrophil engulfing a bacterium
+!: "Neutrophils make antibodies." Antibodies are made by plasma cells, which come from B cells. Neutrophils engulf and digest pathogens.
+M1@1: What is the main way neutrophils destroy bacteria? | Engulfing and digesting them | Making antibodies in bulk | Releasing histamine from granules | Making new red blood cells | Neutrophils are phagocytes, which engulf bacteria and digest them using enzymes.
+K: **Neutrophils**: the most common white cells; **lobed nucleus**; **phagocytes** that engulf and digest bacteria; first to arrive; form **pus** when they die.
+H: Basophils and mast cells @2
+P: **Basophils** are the rarest white blood cells. They circulate in the blood and have large granules that stain dark with basic dyes. The granules hold **histamine** and **heparin**. **Mast cells** have a similar structure, but they stay in the **tissues**, especially the skin, the lining of the airways and the gut, where pathogens and allergens are likely to get in.
+P: When basophils and mast cells are triggered, for example by tissue damage, a pathogen or an **allergen** (when IgE antibodies on their surface bind to it), they release their granules in a process called **degranulation**. The **histamine** released:
+- makes small blood vessels **widen** (vasodilation), so more blood flows to the area
+- makes the capillary walls more **permeable**, so fluid and white blood cells leave the blood
+- in an allergy, causes itching, sneezing and swelling
+DNEED: Mast cell in tissue releasing histamine granules, with a capillary widening and becoming leaky
+!: "Basophils and mast cells are the same cell in a different place." They have a similar job, but basophils are in the blood and mast cells are in the tissues.
+M1@2: What is released from the granules of mast cells and basophils to widen blood vessels? | Histamine | Haemoglobin | Lysozyme | Antibodies | Histamine makes blood vessels widen and become more leaky.
+SA2@2: Describe the role of mast cells in the body's defences. | Mast cells are in tissues such as skin and airways. When triggered by damage or a pathogen, they release histamine, which widens blood vessels and makes them more permeable, causing inflammation. | Found in tissues ; Release histamine when triggered ; Vessels widen and become more permeable
+K: **Basophils** (in the blood) and **mast cells** (in the tissues) release **histamine** by **degranulation**, which widens vessels, makes them **permeable**, and causes **inflammation**.
+H: Working together in inflammation @3
+P: Infected tissue releases chemical signals. Mast cells near the site release histamine, so the blood vessels widen and become leaky. The area turns red, warm and swollen, and more fluid and white cells reach it. Neutrophils are drawn through the walls of the capillaries into the tissue, where they engulf and destroy the bacteria. **Macrophages** also arrive and clear up, and help to start the specific immune response.
+P: The same events can be harmful if the trigger is harmless, as in an **allergy**. Then the histamine causes unwanted symptoms, and antihistamine drugs block the effect of histamine.
+DNEED: Sequence diagram of inflammation: tissue damage, mast cell histamine release, widened leaky capillary, neutrophils moving into the tissue
+M2@3: Why does the infected area become swollen during inflammation? | Leaky capillaries let fluid out | The neutrophils divide into a lump | The blood vessels all narrow | Antibodies soak up water | Histamine makes capillaries more permeable, so fluid moves into the tissue.
+MATCH2@3: Match each cell to its role. | Neutrophil = Engulfs and digests bacteria ; Mast cell = Releases histamine in tissues ; Basophil = Releases histamine from blood ; Macrophage = Engulfs pathogens and helps start specific immunity | Neutrophils and macrophages are phagocytes; basophils and mast cells release histamine.
+K: Mast cells release **histamine**, vessels widen and leak, **neutrophils** move in to **phagocytose** bacteria, and **macrophages** clear up. Allergies are the same response to a harmless trigger.
+EXAM3#biology-u15-501-e1@1: Describe the role of neutrophils in defence against bacteria. | 3 | Neutrophils are attracted to the infection by chemical signals and leave the blood through the capillary walls. They engulf the bacteria by phagocytosis. They then digest the bacteria with enzymes. | Attracted to the site by chemicals ; Engulf the bacteria ; Digest them with enzymes | Saying neutrophils make antibodies ; Saying they are red blood cells ; Saying they release histamine |  | Say what they do in order: move, engulf, digest.
+EXAM3#biology-u15-501-e2@2: Describe the differences between basophils and mast cells. | 3 | Basophils circulate in the blood, whereas mast cells stay in tissues such as the skin and airways. Both have granules containing histamine. Basophils are rare white cells, but mast cells are tissue cells that are found where pathogens and allergens enter. | Basophils in the blood ; Mast cells in tissues ; Both contain histamine granules | Saying they are the same cell ; Saying basophils are in the tissues ; Saying they are phagocytes |  | A difference needs both cells, so say where each is found.
+EXAM4#biology-u15-501-e3@3: Explain how mast cells and neutrophils work together to deal with a bacterial infection in the skin. | 4 | Mast cells release histamine, which makes capillaries widen and leak. More blood flows to the area and fluid and white cells leave the capillaries, so the area becomes red and swollen. Neutrophils move into the tissue and engulf and digest the bacteria. | Mast cells release histamine ; Capillaries widen and become permeable ; Fluid and white cells enter tissue ; Neutrophils engulf and digest bacteria | Saying neutrophils release histamine ; Saying histamine kills bacteria ; Not linking histamine to the entry of white cells |  | Say what histamine does, then what that lets the neutrophils do.
+EV: established | Neutrophils are the most abundant white blood cells and phagocytose bacteria; basophils and mast cells contain granules rich in histamine that are released during inflammation and allergy.
+T: Neutrophil | The most common white blood cell, a phagocyte that engulfs and digests bacteria
+T: Basophil | A rare white blood cell in the blood whose granules hold histamine
+T: Mast cell | A tissue cell with granules that hold histamine, which sets off inflammation
+T: Histamine | A chemical that widens blood vessels and makes them leaky
+T: Degranulation | The release of the contents of a cell's granules
+T: Allergen | A harmless substance that triggers an allergic response
+T: Pus | A fluid made of dead white blood cells and pathogens
+Q: What do neutrophils do to bacteria? | Engulf them by phagocytosis and digest them.
+Q: Where are mast cells found? | In tissues such as the skin and airways.
+Q: Where are basophils found? | Circulating in the blood.
+Q: What does histamine do to blood vessels? | Widens them and makes them more permeable.
+Q: What is pus? | Dead white blood cells and pathogens.
+Q: What is degranulation? | The release of granule contents, such as histamine.
+SUM: Neutrophils are the most common white cells and are phagocytes that engulf bacteria.
+SUM: Basophils in blood and mast cells in tissues release histamine from granules.
+SUM: Histamine widens vessels and makes them leaky, which causes inflammation.
+SUM: Mast cells, neutrophils and macrophages work together; an allergy is the same response to a harmless trigger.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, unit 3 section 3.1.4 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: OpenStax, Biology 2e, section 42.2 "Innate Immune Response": neutrophils, mast cells, basophils and inflammation | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/42-2-innate-immune-response
+
 ## Key ideas: energy and the cycling of matter
 TIER: AI-checked
 S: Almost every living thing depends, in the end, on energy from the Sun. This lesson links three key ideas: photosynthesis traps light energy to make glucose, respiration transfers that energy for life processes, and the chemicals involved keep cycling between living things and their surroundings.
@@ -27919,6 +28778,57 @@ SUM: At the compensation point photosynthesis balances respiration; crops need t
 SRC: AQA, GCSE Biology (8461) specification, version 1.0, sections 4.4.1.1 and 4.4.1.2: photosynthesis, limiting factors, the inverse square law, and required practical activity 6 | standard | 2016-04-21 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-8461-SP-2016.PDF
 SRC: AQA, GCSE Biology (8461) Required practical handbook, "Photosynthesis": pondweed under a funnel and measuring cylinder, a lamp at measured distances from 100 cm to 20 cm, gas measured over 3 minutes, and the temperature kept steady | standard | 2016 | https://filestore.aqa.org.uk/resources/biology/AQA-8461-PRACTICALS-HB.PDF
 SRC: OpenStax, Biology 2e, section 8.1 "Overview of Photosynthesis": photosynthesis releases oxygen | secondary | 2026-12-06 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
+
+## Investigating factors that affect the rate of photosynthesis
+TIER: AI-checked
+S: The rate of photosynthesis changes with light, carbon dioxide and temperature, and a good investigation controls all but one of them. This lesson covers how to measure the rate and how to separate chloroplast pigments by chromatography.
+LV: A level · Eduqas and WJEC
+O: Plan an investigation into one factor affecting the rate of photosynthesis, using suitable apparatus
+O: Describe how paper or thin layer chromatography separates the pigments of a chloroplast
+O: Analyse results of an investigation into photosynthesis
+REQ: eduqas-a-level-biology:section-b.148.i @1,2
+REQ: wjec-a-level-biology:section-b.273.i @1,2
+H: Measuring the rate with aquatic plants @1
+HOOK: A sprig of pondweed in sunlight gives off a stream of tiny bubbles, and the stream speeds up when the lamp comes closer.
+P: Photosynthesis rate in an aquatic plant such as **Elodea** can be found from the volume of oxygen given off in a set time, using a **gas syringe** or a **photosynthometer**, or by counting **bubbles** (simpler, but less accurate).
+P: Change one **independent variable** and control the others:
+- **Light intensity**: move a lamp to measured distances; intensity falls with the **square** of distance (the **inverse square law**). A water bath in front of the lamp reduces heating.
+- **Carbon dioxide**: add different concentrations of **sodium hydrogencarbonate** solution.
+- **Temperature**: use a thermostatically controlled **water bath**.
+DNEED: Apparatus diagram of a lamp, water bath, beaker of pondweed in hydrogencarbonate solution and a gas syringe collecting oxygen
+M1@1: Why is a water bath placed between the lamp and the pondweed? | To absorb heat from the lamp | To make the light much brighter | To add carbon dioxide to the water | To help count the bubbles given off | Lamps give out heat, which would change the temperature as well as the light.
+SA3@1: Describe how you would investigate the effect of carbon dioxide concentration on the rate of photosynthesis in pondweed. | Place pondweed in sodium hydrogencarbonate solutions of different concentrations at the same light intensity and temperature. Collect the oxygen released in a set time with a gas syringe. Repeat each concentration and calculate a mean rate. | Different hydrogencarbonate concentrations ; Light and temperature kept constant ; Oxygen volume in a set time ; Repeats and mean
+K: Rate = **oxygen produced per unit time**; vary one factor (**light**, **CO₂** or **temperature**) and control the rest.
+H: Separating pigments by chromatography @2
+P: A leaf extract contains several pigments (**chlorophyll a**, **chlorophyll b**, **carotene** and **xanthophylls**). In **paper chromatography** or **thin layer chromatography (TLC)** a spot of extract is placed above a solvent, which then rises up the plate.
+P: Each pigment dissolves differently and sticks to the plate differently, so they travel different distances and separate. The **Rf value** = **distance moved by the pigment ÷ distance moved by the solvent front**, and it can be used to identify a pigment.
+DNEED: Chromatography plate with a start line, solvent front and four pigment spots at different heights, with distances marked for an Rf value
+M2@2: Which gives the Rf value of a pigment? | Distance moved by pigment ÷ distance moved by solvent front | Distance moved by solvent front ÷ distance moved by pigment | Distance moved by pigment × time | Mass of pigment ÷ mass of solvent | Rf compares how far the pigment travelled with how far the solvent front travelled.
+K: Pigments separate because they differ in **solubility** and **attraction** to the plate; **Rf** = pigment distance ÷ solvent front distance.
+H: Analysing results @3
+P: Plot **rate** against the factor. At low light the rate rises in proportion, then levels off when another factor, such as carbon dioxide or temperature, becomes the **limiting factor**. Calculate a **mean** from repeats and consider uncertainty, such as how well bubbles are counted.
+DNEED: Graph of rate of photosynthesis against light intensity that rises then levels off, with the limiting factor marked
+M3@3: A graph of photosynthesis rate against light intensity becomes flat. What is the best explanation? | Another factor is now limiting | The lamp has stopped giving out light | The plant has stopped respiring | Chlorophyll is no longer present | A flat line means that increasing light no longer helps, so another factor limits the rate.
+K: A **plateau** in rate means another **limiting factor** has taken over.
+EXAM4#biology-u15-511-e1@1: Describe how you would measure the effect of light intensity on the rate of photosynthesis of Elodea. | 4 | Place Elodea in water with hydrogencarbonate at a fixed temperature. Put the lamp at measured distances. Measure oxygen volume or bubbles in a set time at each distance. Repeat and find the mean rate. | lamp at measured distances ; temperature and carbon dioxide controlled ; oxygen volume or bubbles in a set time ; repeat and find the mean | Changing temperature with distance |  | Accept a water bath used to absorb heat.
+EXAM3#biology-u15-511-e2@2: Calculate the Rf value of a pigment that moved 3.0 cm while the solvent front moved 7.5 cm, and explain why pigments separate. | 3 | Rf = 3.0 ÷ 7.5 = 0.40. Pigments differ in solubility in the solvent and in how strongly they stick to the plate, so they move different distances. | Rf = 3.0 ÷ 7.5 = 0.40 ; differ in solubility in the solvent ; stick to the plate differently | Giving 2.5 |  | Allow 0.4 for the Rf value, with the working shown.
+EXAM2#biology-u15-511-e3@3: Explain why the rate of photosynthesis stops rising as light intensity increases. | 2 | Another factor such as carbon dioxide concentration or temperature has become limiting. More light cannot then increase the rate. | Another factor limiting ; Naming carbon dioxide or temperature | Saying the plant is dead |  | Accept low carbon dioxide for the limiting factor.
+EV: established | Photosynthesis rate can be measured from oxygen output in pondweed, and chloroplast pigments are separated by chromatography and identified using Rf values.
+T: Limiting factor | A factor whose low level restricts the rate of a process
+T: Photosynthometer | Apparatus that collects and measures oxygen from pondweed
+T: Chromatography | A method that separates substances by how far they travel in a solvent
+T: Rf value | Distance moved by a substance divided by distance moved by the solvent front
+T: Chlorophyll | The main green photosynthetic pigment of a chloroplast
+Q: What is measured to find the rate of photosynthesis in Elodea? | The oxygen given off in a set time.
+Q: Why is a water bath used in front of a lamp? | To absorb heat so temperature stays constant.
+Q: How is an Rf value calculated? | Distance moved by the pigment divided by distance moved by the solvent front.
+Q: Why do pigments separate in chromatography? | They differ in solubility and attraction to the plate.
+Q: What does a plateau on a rate graph suggest? | Another factor is limiting the rate.
+SUM: The rate of photosynthesis is measured by oxygen produced per unit time while one factor is varied.
+SUM: Chromatography separates pigments by solubility, and Rf values identify them.
+SUM: A plateau shows another limiting factor.
+SRC: WJEC Eduqas, A Level Biology specification, section on practical and investigative techniques | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+SRC: OpenStax, Biology 2e, section 8.1 "Overview of Photosynthesis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis
 
 ## Monomers, polymers, condensation and hydrolysis
 TIER: AI-checked
@@ -31497,6 +32407,120 @@ SUM: Viruses can also be grouped by size, host organism and capsid structure.
 SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 2 | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
 SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 2 learning aim on microorganisms | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
 
+## Extracting plasmid DNA from bacteria
+TIER: AI-checked
+S: To study a gene, or to put it into another cell, scientists first need the DNA in a form they can handle. For bacteria this means getting it out of the cells and away from everything else. Two sources are used: the large main chromosome, called genomic DNA, and the small rings called plasmids. Plasmid DNA is especially useful because it is easy to cut, edit and put back.
+LV: Level 3 · BTEC National Applied Human Biology
+O: Describe the difference between genomic DNA and plasmid DNA in a bacterium
+O: Describe the main steps in extracting plasmid DNA and why each is done
+O: Describe how the extracted DNA can be checked
+REQ: pearson-btec-national-applied-human-biology-2:unit-6.67 @1,2,3
+PRE: Eukaryotes and prokaryotes
+H: Genomic DNA and plasmids @1
+P: A bacterium keeps most of its genes on one large circular chromosome, its **genomic DNA**. It may also carry **plasmids**: small circular molecules of DNA that replicate separately and often hold useful genes, such as one for antibiotic resistance.
+P: Because a plasmid is small and a cell may hold many copies, it is far easier to purify than genomic DNA, and it can be used as a **vector** to carry a gene into another cell.
+M1@1: What is a plasmid? | A small ring of DNA outside the chromosome | A protein that makes copies of DNA in the cell | The tough outer wall of a bacterial cell | One short section cut from the main chromosome | Plasmids are small rings of DNA that replicate on their own and are separate from the genomic DNA.
+DNEED: Draw a bacterial cell with a large circular chromosome and several small plasmids, labelled genomic DNA and plasmid.
+K: **Genomic DNA** is the main chromosome; **plasmids** are small separate rings, easier to extract and useful as **vectors**.
+H: Steps in the extraction @2
+P: Extraction follows the same logic whichever DNA you want: break open the cells, remove everything except DNA, and collect the DNA.
+- **Lysis**: a **detergent** dissolves the cell membrane and **lysozyme** weakens the cell wall, so the contents are released.
+- **Separation**: for plasmid DNA, an alkaline solution makes the DNA and proteins unfold. Adding a neutralising solution lets the small plasmids re-form quickly, but the huge chromosomal DNA and the proteins clump together.
+- **Centrifugation**: spinning the tube pulls the clumped material to the bottom, leaving plasmids in the liquid above (the supernatant).
+- **Purification**: the plasmid DNA is bound to a silica column or precipitated with cold **ethanol**, washed, and dissolved in a buffer.
+P: To extract genomic DNA, a protease (to remove protein) and an enzyme that breaks down **RNA** are used after lysis, and the DNA is then precipitated with cold ethanol.
+SA2@2: Explain why the neutralising step is needed when extracting plasmid DNA. | The plasmids are small and re-form quickly after neutralising, so they stay dissolved. The large chromosomal DNA and proteins cannot re-form properly and clump together, so they can be removed by centrifugation, leaving plasmid DNA in solution. | Small plasmids re-form and stay in solution ; Chromosomal DNA and protein clump ; Centrifuging removes the clump
+DNEED: A flow chart of plasmid extraction: lyse the cells, neutralise, centrifuge to a pellet and a supernatant, purify the plasmids, with labels on what is in each tube.
+K: Plasmid extraction: **lyse** the cells, **separate** the plasmids from chromosomal DNA and protein, **centrifuge**, then **purify** and wash.
+H: Checking the DNA @3
+P: The DNA can be run on an **agarose gel** with a dye that binds DNA. It moves towards the positive electrode because it is negatively charged, and the bands show whether DNA is present. Plasmid DNA often shows more than one band, because the same plasmid can be coiled, relaxed or cut.
+P: A **spectrophotometer** gives a measure of purity. DNA absorbs ultraviolet light at 260 nm and protein at 280 nm, so the ratio of the two readings is about 1.8 for clean DNA, and a lower ratio suggests protein is still present.
+M2@3: A DNA sample gives a 260/280 absorbance ratio well below 1.8. What does this suggest? | The sample still contains protein | The sample is pure DNA | The sample contains only RNA | The DNA is too concentrated | Protein absorbs at 280 nm, so more protein lowers the ratio. Pure DNA gives about 1.8.
+DNEED: Draw an agarose gel with a ladder lane and a plasmid lane showing coiled and relaxed bands, with the wells at the negative end and an arrow to the positive end.
+K: Check extracted DNA by **gel electrophoresis** (bands) and by **absorbance ratio** at 260 and 280 nm (purity).
+EXAM2#biology-u15-496-e1@2: State the purpose of lysozyme and detergent at the start of DNA extraction. | 2 | The detergent breaks down the cell membrane and lysozyme weakens the cell wall, so the DNA is released. | Detergent dissolves the membrane ; Lysozyme weakens the cell wall | Saying they cut the DNA ; Saying they remove protein |  | Give one job for each. Lysis opens the cell.
+EXAM3#biology-u15-496-e2@2: Describe how plasmid DNA is separated from chromosomal DNA during extraction. | 3 | An alkaline step unfolds the DNA, then neutralising lets the small plasmids re-form while chromosomal DNA and protein clump together. Centrifuging pulls the clump to the bottom, leaving plasmid DNA in the supernatant. | Neutralising: plasmids re-form, chromosomal DNA clumps with protein ; → Centrifuge to pellet the clump ; → Plasmids stay in the supernatant | Saying plasmids are heavier ; Saying the chromosome is digested |  | Size is the key: small rings re-form, the large chromosome does not.
+EXAM3#biology-u15-496-e3@3: Explain what a scientist could conclude from a DNA sample with a 260/280 absorbance ratio of 1.2. | 2 | The ratio is lower than the 1.8 expected for pure DNA. This suggests the sample is contaminated with protein. | Lower than 1.8 (the pure DNA value) ; → Protein contamination | Saying the DNA is pure ; Saying the DNA is damaged |  | Compare with 1.8, then name the likely contaminant.
+EV: established | Plasmid DNA is separated from chromosomal DNA by alkaline lysis, because small plasmids renature after neutralisation while chromosomal DNA and protein precipitate.
+T: Genomic DNA | The main chromosome of a bacterium
+T: Plasmid | A small ring of DNA, separate from the main chromosome
+T: Vector | A DNA molecule, such as a plasmid, used to carry a gene into a cell
+T: Lysis | Breaking open cells to release their contents
+T: Centrifugation | Spinning a sample to separate parts of different density
+T: Supernatant | The liquid left above the solid after centrifugation
+T: Gel electrophoresis | Separating DNA fragments by size in an electric field across a gel
+Q: What is a plasmid? | A small circular DNA molecule, separate from the main chromosome.
+Q: Why is lysozyme used in DNA extraction? | It weakens the bacterial cell wall so the cell can be opened.
+Q: Why does plasmid DNA stay in solution after neutralising? | It is small, so it re-forms quickly, while chromosomal DNA and protein clump together.
+Q: What does centrifugation do in the extraction? | It pulls the clumped material to the bottom, leaving the plasmid DNA in the supernatant.
+Q: What does a low 260/280 ratio suggest? | Protein contamination.
+SUM: Genomic DNA is the main chromosome; plasmids are small separate rings.
+SUM: Extraction begins by lysing the cells with detergent and lysozyme.
+SUM: Neutralising lets plasmids re-form while chromosomal DNA and protein clump.
+SUM: Centrifuging leaves plasmid DNA in the supernatant for purification.
+SUM: Gel electrophoresis and absorbance ratios check the extracted DNA.
+SRC: Pearson, BTEC National in Applied Human Biology, Unit 6 specification: genomic and plasmid DNA extraction | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: OpenStax, Biology 2e, section 17.1 "Biotechnology": plasmids, DNA extraction and gel electrophoresis | secondary | 2026-12-05 | https://openstax.org/books/biology-2e/pages/17-1-biotechnology
+
+## Tissues under the microscope
+TIER: AI-checked
+S: Cut a thin slice from almost any organ, stain it and look under a microscope, and a pattern appears. Cells are not scattered at random but grouped into a small number of kinds of tissue. In animals these fall into four main kinds, and three of them, epithelial, muscle and connective tissue, can be recognised on a prepared slide once you know what to look for.
+LV: A level · Biology
+O: Describe how cells are organised into tissues, organs and organ systems
+O: Describe the structure of epithelial, muscle and connective tissue
+O: Examine prepared slides of these tissues, and calculate magnification from a drawing
+REQ: eduqas-a-level-biology:section-b.79 @1,2,3
+REQ: wjec-a-level-biology:section-b.99 @1,2,3
+PRE: Organisation and the digestive system
+H: From cells to organ systems @1
+P: In a large organism cells are grouped, or **aggregated**, into **tissues**: collections of similar cells, with their products, that do one job. Several tissues working together make up an **organ**, and a set of organs that cooperate is an **organ system**. The small intestine, for example, is an organ made of epithelial, muscle and connective tissue, and it belongs to the digestive system.
+P: Seeing the tissue type tells you something about the organ's job, which is why slides are such a useful way to learn physiology.
+M1@1: Which list shows the correct order of increasing organisation? | Cell, tissue, organ, organ system | Tissue, cell, organ system, organ | Organ, tissue, cell, organ system | Cell, organ, tissue, organ system | Similar cells form a tissue, a few tissues form an organ, and cooperating organs form an organ system.
+DNEED: Draw the four levels from a cell through a tissue and an organ to an organ system, with the small intestine as the example.
+K: Similar **cells** form a **tissue**; a few tissues form an **organ**; cooperating organs form an **organ system**.
+H: Three tissues and how to spot them @2
+P: **Epithelial tissue** covers surfaces and lines tubes. Its cells are packed closely in one or more layers on a thin **basement membrane**, with little material between them. **Squamous** epithelium is flat and thin, as in the lining of the alveoli; **columnar** epithelium is tall, as in the gut lining, and may have **goblet cells** that make mucus; **ciliated** epithelium has hair-like cilia, as in the airways.
+P: **Muscle tissue** is made of long cells called fibres that contract. **Skeletal** muscle is **striated** (striped), with many nuclei at the edge of each fibre. **Smooth** muscle has spindle-shaped cells with no stripes and one central nucleus, as in the gut wall. **Cardiac** muscle is striped but its cells branch and join at **intercalated discs**.
+P: **Connective tissue** has few cells scattered through a large amount of **extracellular matrix**, often containing **collagen** fibres. It supports, joins and protects. **Tendon** has rows of collagen fibres, **cartilage** a firm matrix with cells in small spaces, and **blood** has a liquid matrix, the plasma.
+MS1@2: Which features match the tissue named? | Epithelial: cells tightly packed on a basement membrane ; Skeletal muscle: striped fibres with several nuclei ; Connective tissue: few cells in a large matrix | Smooth muscle: striped cells with intercalated discs ; Epithelial: cells widely spaced in a thick matrix ; Cardiac muscle: unbranched cells with one nucleus | Epithelium is a close-packed sheet, skeletal muscle is striated and multinucleate, and connective tissue is mostly matrix. Smooth muscle has no stripes, and intercalated discs belong to cardiac muscle.
+DNEED: Draw labelled sketches of squamous epithelium on a basement membrane, striated skeletal muscle fibres with edge nuclei, smooth muscle with a central nucleus, and connective tissue with collagen fibres in a matrix.
+K: **Epithelial** = packed sheet; **muscle** = contractile fibres (striated or smooth); **connective** = few cells in an **extracellular matrix**.
+H: Examining prepared slides @3
+P: A prepared slide holds a very thin **section** of tissue, fixed and stained, for example with **haematoxylin and eosin**, which colours nuclei blue-purple and cytoplasm and fibres pink. Always start with the **low power** objective, to find the tissue and the layers, and only then move to **high power** to look at the cells.
+P: A drawing should use sharp single lines with no shading, label the tissue and show its **magnification**. The section may be cut across or along the cells, and a **transverse** and a **longitudinal** section of the same muscle can look quite different, so don't assume a round shape means a round cell.
+NUM2@3: A drawing of a muscle fibre is 60 mm long. The real fibre is 0.2 mm long. What is the magnification? | 300 | 0 | times | Magnification = image size ÷ actual size = 60 ÷ 0.2 = 300, so the drawing is ×300.
+M1@2: Which feature identifies connective tissue on a slide? | Few cells scattered in a large amount of matrix | Cells packed tightly into a sheet | Long striped fibres with several nuclei | Spindle-shaped cells with one central nucleus | Connective tissue is mostly extracellular matrix. A packed sheet is epithelium, striped fibres are skeletal muscle and spindle cells are smooth muscle.
+M2@3: Why should you start examining a slide with the low power objective? | It lets you find the tissue before you zoom in | It gives the highest possible detail straight away | It stops the stain from fading | It makes the section thicker | Low power gives a wide field of view, so you can find the right area, then switch to high power for detail.
+SA2@2: Explain how you would tell epithelial tissue from connective tissue on a prepared slide. | Epithelial tissue has cells packed closely together in a sheet on a basement membrane, with very little matrix between them. Connective tissue has few cells spread through a large amount of extracellular matrix, often with visible collagen fibres. | Epithelial: cells packed closely in a sheet ; Connective: few cells in a large matrix ; Collagen fibres visible in connective tissue
+DNEED: Draw a worked example of a drawing from a slide, with a scale bar and the magnification calculation, showing image size divided by actual size.
+K: Use **low power** first, then high power; draw clear lines; **magnification = image size ÷ actual size**.
+EXAM2#biology-u15-497-e1@1: Describe how an organ system is made from cells. | 2 | Similar cells aggregate to form a tissue. A few tissues form an organ, and the organs that cooperate form an organ system. | Similar cells make a tissue ; → A few tissues make an organ, and cooperating organs make an organ system | Reversing the order ; Omitting the tissue level |  | Name each level in order.
+EXAM3#biology-u15-497-e2@2: Describe how you could tell skeletal muscle from smooth muscle on a prepared slide. | 3 | Skeletal muscle fibres are long and show stripes, and each has several nuclei at its edge. Smooth muscle cells are spindle shaped, have no stripes and each has one central nucleus. | Skeletal: stripes ; Skeletal: many nuclei at the edge ; Smooth: no stripes, one central nucleus | Saying smooth muscle is striped ; Saying skeletal muscle has branched cells |  | Compare the same features in both tissues: stripes, nuclei and shape.
+EXAM3#biology-u15-497-e3@3: Calculate the magnification of a drawing in which a cell is 45 mm wide, when the real cell is 15 micrometres wide. | 2 | Converting 15 micrometres to millimetres gives 0.015 mm. Then 45 ÷ 0.015 = 3000, so the magnification is ×3000. | Convert 15 micrometres to 0.015 mm ; → 45 ÷ 0.015 = 3000 | Dividing without converting units ; Giving the answer as 3 |  | Convert both measurements to the same unit before dividing.
+EV: established | Epithelial, muscle and connective tissues can be identified in stained sections by cell arrangement, striation, nuclei and the amount of extracellular matrix.
+T: Tissue | A group of similar cells, with their products, that carry out one function
+T: Organ | A group of different tissues working together for a function
+T: Epithelial tissue | Tissue of tightly packed cells that covers surfaces and lines tubes
+T: Striated | Having stripes, as in skeletal and cardiac muscle
+T: Connective tissue | Tissue with few cells in a large extracellular matrix
+T: Extracellular matrix | The material made by cells that surrounds them, often with collagen fibres
+T: Magnification | Image size divided by actual size
+Q: What is a tissue? | A group of similar cells, with their products, that do one job.
+Q: How does epithelial tissue look on a slide? | Tightly packed cells in a sheet on a basement membrane.
+Q: How do you recognise skeletal muscle? | Long striped fibres with several nuclei.
+Q: What is special about connective tissue? | It has few cells in a large extracellular matrix, often with collagen.
+Q: Which objective do you use first? | The low power objective.
+Q: How do you calculate magnification? | Image size divided by actual size.
+SUM: Similar cells form tissues, a few tissues form an organ, and cooperating organs form an organ system.
+SUM: Epithelial tissue is a closely packed sheet of cells on a basement membrane.
+SUM: Muscle tissue is made of contractile fibres: skeletal, smooth or cardiac.
+SUM: Connective tissue has few cells in a large extracellular matrix.
+SUM: Prepared slides are viewed at low power first, then high power.
+SUM: Magnification equals image size divided by actual size.
+SRC: Eduqas, A level Biology specification, Component 2 section on levels of organisation and examining prepared slides | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
+SRC: OpenStax, Anatomy and Physiology 2e, section 4.1 "Types of Tissues": epithelial, muscle and connective tissue | secondary | 2026-12-05 | https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues
+SRC: WJEC, A level Biology specification, section on levels of organisation and examining prepared slides | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+
 ## DNA in prokaryotes, eukaryotes and organelles
 TIER: AI-checked
 S: Every cell stores its genes in DNA, but the way that DNA is arranged differs between bacteria, the nucleus of a eukaryotic cell, and the mitochondria and chloroplasts inside it. This lesson compares the three.
@@ -31640,8 +32664,10 @@ LV: A level · AS and A level
 O: Define genome and proteome
 O: Compare the structure of DNA and RNA
 O: Describe the structure of mRNA and tRNA molecules
+O: Describe how short interfering RNA (siRNA) can stop a gene from being used
 REQ: aqa-a-level-biology:3.4.2.a @1
 REQ: aqa-a-level-biology:3.4.2.b @2,3
+REQ: pearson-btec-national-applied-human-biology-2:unit-5.14 @4
 PRE: Genes, loci and the triplet code
 H: Genome and proteome @1
 HOOK: A liver cell and a skin cell from the same person have the same genome, but they make very different sets of proteins.
@@ -31669,23 +32695,33 @@ M3@3: How does the structure of tRNA differ from that of mRNA? | tRNA is folded 
 SEQ@3: Put the parts of a tRNA molecule in order, from the end that binds the amino acid. | Amino acid binding site ; Stem held by base pairing ; Folded loops ; Anticodon | The amino acid attaches at one end; the anticodon is at the opposite loop.
 SA3@3: Compare the structures of mRNA and tRNA. | Both are single polynucleotide strands made of RNA nucleotides with ribose and uracil. mRNA is a long, straight strand with no hydrogen bonds, carrying codons. tRNA is short and folded into a clover-leaf held by hydrogen bonds, with an anticodon and an amino acid binding site. | Both single strands with ribose and uracil ; mRNA long and unfolded, with codons ; tRNA folded by hydrogen bonds, with an anticodon and amino acid binding site
 K: **mRNA**: long single strand, read in **codons**. **tRNA**: folded **clover-leaf** held by hydrogen bonds, with an **anticodon** and an **amino acid binding site**.
+H: Short interfering RNA @4
+HOOK: A cell can be told to stop making one particular protein without any change to the gene itself.
+P: **Short interfering RNA (siRNA)** is a very short piece of **double-stranded RNA**, only about twenty base pairs long. Unlike mRNA and tRNA it does not carry a code for a protein or deliver amino acids.
+P: One strand of an siRNA is complementary to part of a particular mRNA. When the siRNA pairs with that mRNA, the mRNA is cut up, so it can no longer be read at a ribosome and the protein is not made. This switches off the gene's product, a process called **gene silencing**.
+M4@4: What happens to an mRNA molecule that is matched by an siRNA strand? | It is broken down, so its protein is not made | It is copied into extra DNA in the nucleus | It is folded into a clover-leaf shape | It gains an amino acid binding site | A paired siRNA marks its mRNA for destruction, so translation at the ribosome cannot go ahead.
+K: **siRNA**: short **double-stranded** RNA whose strand pairs with a matching **mRNA**, which is then broken down, so the protein is not made.
 EXAM3#biology-u15-123-e1@2: Give three differences between the structure of DNA and the structure of mRNA. | 3 | DNA contains deoxyribose while mRNA contains ribose. DNA has thymine while mRNA has uracil. DNA is double-stranded while mRNA is single-stranded. DNA is much longer. | Deoxyribose v ribose ; Thymine v uracil ; Double-stranded v single-stranded ; DNA longer | Saying mRNA has no phosphate ; Saying DNA contains uracil |  | Any three; both sides of the comparison needed for each mark.
 EXAM2#biology-u15-123-e2@3: Describe the structure of a tRNA molecule. | 2 | A single strand of RNA folded into a clover-leaf shape held by hydrogen bonds, with an anticodon of three bases at one end and an amino acid binding site at the other. | Folded single strand held by hydrogen bonds ; Anticodon and amino acid binding site | Saying tRNA is double-stranded ; Saying tRNA carries codons |  | Accept "clover-leaf" for the folded shape.
+EXAM2#biology-u15-123-e3@4: Explain how siRNA can stop a cell from making a protein. | 2 | A strand of the siRNA pairs with the matching mRNA. The mRNA is then broken down, so it cannot be translated and the protein is not made. | siRNA pairs with the matching mRNA ; mRNA is broken down so no protein is made | Saying siRNA changes the gene |  | Accept cut up for broken down.
 EV: established | RNA differs from DNA in having ribose and uracil and being typically single-stranded; mRNA carries codons and tRNA has an anticodon loop and a 3' acceptor end for its amino acid.
 T: Genome | All of the genes that a cell contains
 T: Proteome | The full range of proteins a cell can produce
 T: Codon | Three bases on mRNA that code for one amino acid
 T: Anticodon | Three tRNA bases complementary to a codon
 T: Uracil | The RNA base that replaces thymine and pairs with adenine
+T: siRNA | A short double-stranded RNA that pairs with a matching mRNA and leads to its breakdown
 Q: What sugar is found in RNA? | Ribose, rather than the deoxyribose of DNA.
 Q: Which base does uracil pair with? | Adenine, as thymine does in DNA.
 Q: What holds a tRNA molecule in its clover-leaf shape? | Hydrogen bonds between paired bases in parts of the strand.
 Q: What is found at the opposite end of tRNA from the anticodon? | The amino acid binding site.
 Q: Why can a cell's proteome be larger than its number of genes? | One gene can give rise to more than one protein.
+Q: What is the effect of siRNA on the mRNA it pairs with? | The mRNA is broken down, so its protein is not made.
 SUM: The genome is all of a cell's genes; the proteome is all the proteins it can make.
 SUM: RNA has ribose and uracil and is usually single-stranded.
 SUM: mRNA is a long single strand carrying codons from a gene.
 SUM: tRNA is folded into a clover-leaf with an anticodon and an amino acid binding site.
+SUM: siRNA is short double-stranded RNA that silences a gene by causing a matching mRNA to be broken down.
 SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.4.2 "DNA and protein synthesis" | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
 SRC: OpenStax, Biology 2e, section 15.4 "RNA Processing in Eukaryotes" and 15.5 "Ribosomes and Protein Synthesis" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis
 
@@ -32511,6 +33547,71 @@ SUM: Fetal cells for a karyotype come from amniocentesis or chorionic villus sam
 SUM: Down's syndrome is trisomy 21, Klinefelter's is an XXY male and Turner's is a female with a single X.
 SRC: OpenStax, Biology 2e, section 13.2 "Chromosomal Basis of Inherited Disorders" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders
 SRC: NHS, "Amniocentesis" | secondary | 2026-12-08 | https://www.nhs.uk/conditions/amniocentesis/
+
+## Student's t-test for continuous variation
+TIER: AI-checked
+S: Are the leaves of ivy in the sun really longer than the leaves of ivy in the shade, or did you just happen to pick longer ones? Biologists use the Student's t-test to decide if a difference between two sample means is likely to be real. This lesson shows how to plan an investigation of continuous variation, and how to carry out and interpret the test.
+LV: A level · Biology
+O: Describe how to investigate continuous variation in a species by sampling
+O: State a null hypothesis and calculate the Student's t value for two samples
+O: Use degrees of freedom and a critical value to interpret the result
+REQ: eduqas-a-level-biology:section-b.319 @1,2,3
+REQ: wjec-a-level-biology:section-b.442 @1,2,3
+PRE: Variation
+H: Investigating continuous variation @1
+HOOK: Two groups of ivy leaves have means of 6.2 cm and 7.1 cm. Is that gap real, or just chance?
+P: **Continuous variation** gives a **range** of values with no sharp categories, such as leaf length, height or mass. It is usually caused by many genes together with the environment. To investigate it:
+- Choose one **characteristic** to measure, for example leaf length, and two groups to compare, such as plants in sun and in shade.
+- Take a **random sample** of at least 10 to 30 individuals from each group, to avoid bias. Larger samples give more reliable means.
+- Measure each individual in the same way, with the same equipment.
+- Record the **mean** and **standard deviation** of each group.
+P: The standard deviation shows how spread out the data are around the mean. Two groups can have the same mean but very different spread, so the mean alone does not tell you whether a difference is real.
+DNEED: Two overlapping bell curves of leaf length for sun and shade samples with different means and spreads
+!: "A bigger mean in one sample proves the populations differ." Chance in sampling can produce a difference, which is why a statistical test is needed.
+M1@1: Which data suit a Student's t-test? | Continuous measurements from two samples | Counts of phenotypes in categories | Data from a single individual | Lists of species names | The t-test compares the means of continuous data from two samples.
+K: **Continuous variation**: a range of values. Take **random samples**, measure carefully, and find the **mean** and **standard deviation** for each group.
+H: Carrying out the t-test @2
+P: First state the **null hypothesis**: there is **no significant difference** between the means of the two populations. The test then tells you how likely it is that the difference you saw came about by chance.
+P: The value of t is found from the means, standard deviations and sample sizes:
+- t = (mean 1 − mean 2) ÷ √(s₁²/n₁ + s₂²/n₂)
+- where s is the standard deviation and n the sample size for each group.
+P: The bigger the difference between the means, the smaller the spreads and the larger the samples, the bigger the value of t.
+DNEED: Worked layout of the t formula showing means, standard deviations and sample sizes
+!: "A large t value means the means are large." It means the difference between the means is large compared with the spread.
+M1@2: What does the null hypothesis state for a t-test? | There is no significant difference between the means | The means are exactly equal in the samples | The sample is biased | The difference is caused by the environment | The null hypothesis says that any difference is just due to chance.
+SA2@2: State a null hypothesis for an investigation into the leaf length of ivy in sun and shade. | There is no significant difference between the mean leaf length of ivy growing in sun and in shade. | No significant difference ; Mean leaf length ; Sun and shade ivy
+K: **Null hypothesis**: **no significant difference** between the means. t = (difference between means) ÷ √(s₁²/n₁ + s₂²/n₂).
+H: Interpreting the result @3
+P: Work out the **degrees of freedom**: (n₁ + n₂) − 2. Look up the **critical value** of t in a table, at the probability of **0.05** (5%) for that number of degrees of freedom.
+- If the calculated t is **greater than or equal to** the critical value, the probability that the difference arose by chance is less than 5%. **Reject** the null hypothesis: the difference is **significant**.
+- If t is **smaller** than the critical value, the probability is more than 5%. **Accept** the null hypothesis: there is no significant difference, and any gap in the means could be chance.
+P: For example, two samples of 10 leaves have 18 degrees of freedom, and the critical value at 0.05 is 2.10. If t = 2.9, this is greater than 2.10, so the null hypothesis is rejected. A significant result does not say why the means differ: the light level may be a cause, but another factor could also differ between the two sites.
+DNEED: Part of a t table showing degrees of freedom, critical values at 0.05, and the reject and accept regions
+M2@3: Samples of 12 and 8 individuals are compared. How many degrees of freedom are there? | 18 | 20 | 19 | 10 | The degrees of freedom are (12 + 8) − 2, which is 18.
+M3@3: A calculated t of 1.5 is below the critical value of 2.10 at p = 0.05. What is the conclusion? | The difference is not significant | The difference is highly significant | The samples must have been biased | The test must be repeated with a new test | When t is below the critical value, the difference could be due to chance, so the null hypothesis is accepted.
+K: Degrees of freedom = (n₁ + n₂) − 2. If **t ≥ critical value** at **p = 0.05**, **reject** the null hypothesis (**significant**); if smaller, accept it.
+EXAM3#biology-u15-503-e1@1: Describe how you would collect data to investigate whether the mean length of leaves differs between two populations of a plant. | 3 | Take a random sample of leaves from each population, with the same number from each. Measure the length of each leaf in the same way. Calculate the mean and standard deviation for each population. | Random sample of leaves from each population ; Measure the length of each leaf in the same way ; Calculate the mean and standard deviation | Choosing the biggest leaves ; Measuring different leaves with different rulers ; Taking one leaf from each |  | Sampling must be random and the measuring must be the same each time.
+EXAM3#biology-u15-503-e2@2: Explain what is meant by the null hypothesis in a Student's t-test. | 3 | The null hypothesis states that there is no significant difference between the means of the two populations. Any difference between the sample means is due to chance. The t-test is used to reject or accept it. | No significant difference between means ; Difference due to chance ; The t-test is used to reject or accept it | Saying the null hypothesis is that the means are different ; Saying it proves the means are equal ; Saying the sample was not random |  | The null hypothesis always says there is no difference.
+EXAM4#biology-u15-503-e3@3: Two samples of 15 leaves give t = 2.4. The critical value at p = 0.05 with 28 degrees of freedom is 2.05. Interpret this result. | 4 | The calculated t, 2.4, is greater than the critical value of 2.05. The probability that the difference is due to chance is less than 5%. So the null hypothesis is rejected. There is a significant difference between the mean leaf lengths. | 2.4 greater than 2.05 ; Probability due to chance less than 5% ; Null hypothesis rejected ; Significant difference between the means | Saying t is less than the critical value ; Saying the null hypothesis is proved ; Saying the difference is caused by light |  | Compare t with the critical value, then conclude about the null hypothesis.
+EV: established | The Student's t-test compares the means of two samples of continuous data; if t is at least the critical value at p = 0.05, the null hypothesis is rejected.
+T: Student's t-test | A statistical test for whether the means of two samples differ significantly
+T: Null hypothesis | The statement that there is no significant difference between two sets of data
+T: Standard deviation | A measure of how spread out data are around the mean
+T: Degrees of freedom | For a two-sample t-test, the total number of values minus two
+T: Critical value | The value of a test statistic above which a result is significant at a stated probability
+T: Significant | Unlikely to have arisen by chance, at the chosen probability level
+Q: What data does a t-test compare? | The means of two samples of continuous data.
+Q: What is the null hypothesis? | There is no significant difference between the means.
+Q: How are degrees of freedom found for a t-test? | (n1 + n2) minus 2.
+Q: Which probability level is used for a critical value? | 0.05, or 5%.
+Q: When do you reject the null hypothesis? | When t is greater than or equal to the critical value.
+Q: What does standard deviation show? | How spread out the values are around the mean.
+SUM: Continuous variation is investigated with random samples, means and standard deviations.
+SUM: The null hypothesis says there is no significant difference between the means.
+SUM: t compares the difference between the means with the spread of the data.
+SUM: If t is at least the critical value at p = 0.05, reject the null hypothesis.
+SRC: Eduqas, A Level Biology specification, Component 2 section on investigating continuous variation | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
+SRC: WJEC, GCE AS and A Level Biology specification, Variation, Inheritance and Options section on investigating continuous variation | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 
 ## Plant growth factors, IAA and tropisms
 TIER: AI-checked
@@ -34092,6 +35193,55 @@ SUM: Long loops of Henle give concentrated urine in dry habitats; short loops su
 SRC: Eduqas, A Level Biology specification, section "Transport and excretion" | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
 SRC: WJEC, A Level Biology specification, section "Transport and excretion" | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 
+## Modelling oscilloscope traces from nerves
+TIER: AI-checked
+S: An oscilloscope draws a nerve impulse as a trace on a screen, and computers can model that trace. This lesson shows how to read the trace and how to use a spinal cord section and computer models to study nerve impulses.
+LV: A level · Eduqas and WJEC
+O: Interpret an oscilloscope trace of an action potential
+O: Describe how a prepared transverse section of spinal cord is observed
+O: Use a computer model to predict how changes affect an action potential
+REQ: eduqas-a-level-biology:section-b.424 @1,2,3
+REQ: wjec-a-level-biology:section-b.365 @1,2,3
+H: Reading an oscilloscope trace @1
+HOOK: A nerve impulse lasts about a millisecond, far too quick to see, until an oscilloscope draws it.
+P: An **oscilloscope** shows **potential difference** (vertical axis) against **time** (horizontal axis). A trace of an **action potential** shows the **resting potential** (about −70 mV), a rapid **depolarisation** to about +40 mV, **repolarisation** and a short **hyperpolarisation** before the resting level returns.
+P: From the trace you can read the **amplitude** and the **duration** of an impulse, and the **time between** two impulses, which gives their **frequency**.
+DNEED: Oscilloscope trace of an action potential, labelled with resting potential, depolarisation, repolarisation and hyperpolarisation
+M1@1: What does the vertical axis of an oscilloscope trace of a nerve impulse show? | Potential difference | Time | Distance along the axon | Concentration of sodium ions | The trace plots potential difference against time.
+K: A trace plots **potential difference** against **time**, showing **resting potential**, **depolarisation**, **repolarisation** and **hyperpolarisation**.
+H: Spinal cord sections @2
+P: A prepared **transverse section** of **spinal cord** has an inner H-shaped area of **grey matter**, rich in cell bodies, surrounded by **white matter** of myelinated axons. Under the microscope, draw an outline of areas seen at low power and add detail at higher power, with labels and a scale.
+DNEED: Transverse section of spinal cord showing the H-shaped grey matter, white matter and central canal
+M2@2: In a transverse section of spinal cord, which area contains most myelinated axons? | White matter | Grey matter | The central canal | The H-shaped core | White matter has many myelinated axons; grey matter is mainly cell bodies.
+K: **Grey matter** (cell bodies) lies inside **white matter** (myelinated axons) in the spinal cord.
+H: Computer modelling @3
+P: A computer **model** lets you change a factor, such as the **axon diameter**, **myelination** or **temperature**, and see the effect on the trace. For example, a **myelinated** axon gives faster conduction than an **unmyelinated** one, as impulses jump between **nodes of Ranvier** (**saltatory conduction**).
+P: Models save time and allow tests that would be difficult to do on living neurones, but they rest on **assumptions**, so their predictions should be checked against real data.
+DNEED: Diagram comparing impulse jumping between nodes of Ranvier in a myelinated axon with continuous conduction in an unmyelinated axon
+M3@3: Why should predictions from a computer model be checked against real data? | The model is based on assumptions | Computers cannot do calculations | Real data always matches the model | Models cannot change factors | A model simplifies reality, so its results may not match living nerve tissue.
+SA3@3: Evaluate the use of a computer model to study nerve impulses. | Models allow factors such as myelination to be changed quickly without harming living tissue. However they depend on assumptions, so predictions must be checked against real oscilloscope data. | Factors changed easily without harm ; Based on assumptions ; Check against real data
+K: Models let you **change one factor** at a time and compare with real traces, but depend on **assumptions**.
+EXAM3#biology-u15-512-e1@1: Describe what an oscilloscope trace of an action potential shows. | 3 | The potential difference rises quickly from the resting potential as depolarisation occurs. It then falls during repolarisation, dips below resting potential in hyperpolarisation, then returns to rest. | depolarisation ; repolarisation ; hyperpolarisation | Saying the trace shows sodium concentration |  | Accept numerical values near -70 mV and +40 mV.
+EXAM2#biology-u15-512-e2@2: Describe the appearance of a transverse section of spinal cord under a low-power microscope. | 2 | An H-shaped area of grey matter lies in the centre. It is surrounded by white matter. | Central H-shaped grey matter ; Surrounded by white matter | Saying grey matter is outside |  | Accept a central canal being mentioned.
+EXAM3#biology-u15-512-e3@3: Explain how a computer model could be used to predict the effect of myelination on the speed of nerve impulses. | 3 | The model would be run with and without myelin, keeping other factors the same. In the myelinated case impulses jump between nodes of Ranvier, so conduction is faster. Predictions would be compared with real traces. | run with and without myelin ; jump between nodes of Ranvier ; compared with real traces | Saying myelin slows impulses |  | Any three of these points earn the three marks.
+EV: established | An oscilloscope plots the potential difference of a nerve against time, and myelination speeds conduction by saltatory conduction between nodes of Ranvier.
+T: Oscilloscope | An instrument that displays a changing potential difference against time
+T: Resting potential | The potential difference across a neurone membrane when it is not firing
+T: Depolarisation | The rapid rise in potential across a membrane as an impulse begins
+T: Grey matter | Nervous tissue rich in cell bodies, found at the centre of the spinal cord
+T: White matter | Nervous tissue made mostly of myelinated axons
+T: Model | A simplified representation used to make predictions
+Q: What two quantities does an oscilloscope trace plot? | Potential difference against time.
+Q: What is the approximate resting potential of a neurone? | About -70 millivolts, inside relative to outside.
+Q: Which part of the spinal cord is rich in cell bodies? | The grey matter, found at the centre.
+Q: Why does myelination speed up conduction? | The impulse jumps between nodes of Ranvier.
+Q: Why must models be checked against real data? | They depend on assumptions and may not match living tissue.
+SUM: An oscilloscope trace plots potential difference against time during an action potential.
+SUM: Spinal cord has central grey matter surrounded by white matter.
+SUM: Computer models let one factor be changed but depend on assumptions.
+SRC: WJEC Eduqas, A Level Biology specification, section on practical and investigative techniques | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+SRC: OpenStax, Biology 2e, section 35.2 "How Neurons Communicate" | secondary | 2026-12-07 | https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate
+
 ## Genotype, phenotype and monohybrid inheritance
 TIER: AI-checked
 S: Why do two plants with the same alleles sometimes look different, and why do some offspring look like neither parent? This lesson sets out the language of inheritance and uses genetic diagrams to predict the results of monohybrid crosses, including codominance and multiple alleles.
@@ -35094,6 +36244,69 @@ SUM: Crosses reveal dominance, linkage and sex linkage, and a chi-squared test c
 SUM: Results may not transfer to other species and some uses raise ethical issues.
 SRC: OCR, A level Biology B (Advancing Biology) H022 and H422 specification, module 5.1.1 section on inheritance and model organisms | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
 SRC: OpenStax, Biology 2e, section 12.1 "Mendel's Experiments and the Laws of Probability": monohybrid crosses, test crosses and ratios | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability
+
+## Deflected succession and land management
+TIER: AI-checked
+S: Left alone, a patch of bare ground becomes grassland, then scrub, then woodland. Yet heather moorland and chalk grassland stay open, because people manage them. This lesson explains how land management stops succession from reaching its natural end point, and how to measure the effect on biodiversity.
+LV: A level · Biology
+O: Describe ecological succession and the idea of a climax community
+O: Explain how grazing, burning, mowing and other management deflect succession to a plagioclimax
+O: Describe how random and systematic sampling are used to compare the biodiversity of managed and unmanaged land
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.3.1.16 @1,2,3
+PRE: Sampling with quadrats and transects
+H: Succession and the climax community @1
+HOOK: Stop mowing a lawn for a few years and the grass is joined by tall weeds, then brambles, then tree seedlings.
+P: **Ecological succession** is the gradual change in the species of a community over time. On bare rock or sand, **primary succession** starts with pioneer species. On land where soil is already present, such as an abandoned field, **secondary succession** is faster. Each community changes the conditions, so that the soil deepens and new species can move in.
+P: With no disturbance, succession ends in a stable **climax community**, which in much of the UK is oak woodland. Its species stay the same for a long time, because it is limited by the climate and the soil.
+DNEED: Flow diagram of primary succession from bare rock through pioneer species and grassland and scrub to oak woodland as the climax community
+!: "Succession stops at grassland." It carries on, unless something stops it, through scrub to woodland.
+M1@1: What is the stable end point of succession called? | Climax community | Pioneer community | Plagioclimax | Primary succession | The climax community is stable and is controlled by climate and soil.
+K: **Succession**: a community changes over time. **Primary** starts on bare ground; **secondary** on soil. The stable end point is the **climax community**.
+H: Deflecting succession @2
+P: Human activity often **stops** succession before the climax, and holds the community at an earlier stage. The result is a **plagioclimax**, and the process is called **deflected succession**. Common examples are:
+- **Grazing** by sheep or rabbits on chalk grassland: the animals eat tree seedlings and scrub, so grassland is kept open and flower-rich.
+- **Mowing** a meadow once or twice a year, which stops shrubs growing and lets many wildflowers set seed.
+- **Burning** heather moorland in rotation, so that young heather regrows and trees do not take over.
+- **Ploughing** and harvesting crops, which set the ground back to an early stage every year.
+- **Coppicing** woodland, which cuts trees back so light reaches the woodland floor.
+P: Deflected succession can keep a very **high biodiversity**, for example in species-rich meadows. If the management stops, succession resumes, and the open habitat is lost to scrub and woodland.
+DNEED: Flow diagram of succession with an arrow showing grazing or burning holding the community at the grassland stage as a plagioclimax
+!: "Deflected succession is always bad for biodiversity." It can keep species-rich habitats, such as chalk grassland, which would be lost if succession carried on.
+M1@2: Which of these deflects succession on chalk grassland? | Grazing by sheep | Leaving the land undisturbed | Planting oak seedlings | Stopping all management | Grazing removes tree and scrub seedlings, so succession stays at the grassland stage.
+SA2@2: Explain why grazing a field by sheep prevents the field becoming woodland. | The sheep eat the tree seedlings and scrub as they grow, so succession cannot move on beyond grassland. The community is held at a plagioclimax. | Sheep eat seedlings and scrub ; Succession cannot continue to woodland ; Held at a plagioclimax
+K: Human management, such as **grazing**, **mowing**, **burning** and **coppicing**, holds a community before its climax: a **plagioclimax**, through **deflected succession**.
+H: Measuring the effect on biodiversity @3
+P: To compare managed and unmanaged land, you sample the species in each. Two approaches are:
+- **Random sampling**: use random coordinates to place **quadrats**, which avoids **bias** and suits an even area.
+- **Systematic sampling**: take samples at regular intervals along a **transect**, which suits a habitat that changes across the area, for example from the edge of a path into a woodland.
+P: **Simpson's index of diversity** can compare the sites: D = 1 − Σ(n/N)², where n is the number of one species and N the total of all organisms. A higher value shows greater **biodiversity**. Taking many samples, and repeating the work at the same time of year, makes the results more reliable.
+DNEED: Diagram of a belt transect crossing a managed meadow and an unmanaged scrub area, with quadrats at regular intervals
+M2@3: Which method is best for investigating how species change across a habitat gradient? | A systematic transect | One quadrat at random | Counting only the largest plants | Sampling only one corner | A transect samples at regular intervals along the gradient.
+M3@3: A managed meadow gives a Simpson's index of 0.90 and unmanaged scrub gives 0.55. What does this show? | The meadow has greater biodiversity | The scrub has greater biodiversity | The two have equal biodiversity | The meadow has fewer species | A higher index of diversity means that there is more biodiversity in the habitat.
+K: Use **random sampling** (quadrats at random coordinates) or **systematic sampling** (a **transect**) and **Simpson's index** to compare **biodiversity** of managed and unmanaged land.
+EXAM3#biology-u15-502-e1@1: Describe what is meant by a climax community. | 3 | A climax community is the final, stable stage of succession. Its species stay about the same over time. It is determined by the climate and soil of the area. | Final stage of succession ; Stable, with species staying the same ; Determined by climate and soil | Saying it is the first stage ; Saying it has the fewest species ; Saying it is always grassland |  | Give both what it is and why it is stable.
+EXAM4#biology-u15-502-e2@2: Explain how burning heather on a moor affects succession. | 4 | Burning removes older heather and tree seedlings. Young heather regrows from the roots and seeds, so the moor stays covered by heather. Trees and shrubs cannot establish. Succession is deflected, so the community remains a plagioclimax and does not become woodland. | Burning removes old heather and tree seedlings ; Heather regrows ; Trees cannot establish ; Succession deflected to a plagioclimax | Saying burning causes primary succession ; Saying burning speeds up woodland ; Not naming the end point |  | Say what is removed, what regrows, and what is prevented.
+EXAM4#biology-u15-502-e3@3: Describe how a student could compare the plant biodiversity of a grazed meadow and an ungrazed area next to it. | 4 | Use random coordinates to place quadrats in each area, with the same number of quadrats in each. Identify and count the plant species in each quadrat. Calculate Simpson's index of diversity for each area. Compare the two values, where a higher value means greater biodiversity. | Quadrats at random coordinates in both areas ; Same number of quadrats ; Identify and count species ; Calculate and compare Simpson's index | Placing quadrats where there are most flowers ; Using different numbers of quadrats ; Comparing without a calculation |  | Keep everything the same in the two areas except the management.
+EV: established | Grazing, mowing and burning prevent succession from reaching the climax community, producing a plagioclimax such as chalk grassland or heather moorland.
+T: Ecological succession | The change in the species of a community over time
+T: Climax community | The stable final community of succession, set by climate and soil
+T: Plagioclimax | A community held at an earlier stage by human activity
+T: Deflected succession | Succession that human activity stops from reaching its climax
+T: Pioneer species | The first species to colonise bare ground
+T: Systematic sampling | Taking samples at regular intervals, such as along a transect
+T: Simpson's index of diversity | A measure of biodiversity that takes account of species number and abundance
+Q: What is a climax community? | The stable end point of succession.
+Q: What is a plagioclimax? | A community held back from its climax by human activity.
+Q: How does grazing deflect succession? | Animals eat seedlings and scrub, so woodland cannot develop.
+Q: What happens if management stops? | Succession resumes towards woodland.
+Q: Which sampling suits a changing habitat? | Systematic sampling along a transect.
+Q: What does a higher Simpson's index show? | Greater biodiversity.
+SUM: Succession leads to a stable climax community unless it is interrupted.
+SUM: Grazing, mowing, burning and coppicing deflect succession to a plagioclimax.
+SUM: Deflected succession can keep species-rich habitats open, but only while management continues.
+SUM: Random and systematic sampling, with Simpson's index, compare biodiversity in managed and unmanaged land.
+SRC: OCR, A Level Biology B (Advancing Biology) (H022, H422) specification, module 4 section 4.3.1 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
+SRC: Wikipedia, Ecological succession | secondary | 2026-12-09 | https://en.wikipedia.org/wiki/Ecological_succession
 
 ## Gene mutations and their effects on polypeptides
 TIER: AI-checked

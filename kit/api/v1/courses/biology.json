@@ -3083,6 +3083,16 @@
      "module": "Organisation"
     },
     {
+     "id": "u15-499",
+     "title": "Vascular tissue in monocot and dicot plants",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-509",
+     "title": "Body mass index, waist-hip ratio and type 2 diabetes",
+     "module": "Organisation"
+    },
+    {
      "id": "u15-198",
      "title": "The light-dependent reaction",
      "module": "Energy transfers in and between organisms"
@@ -3243,6 +3253,11 @@
      "module": "Energy transfers in and between organisms"
     },
     {
+     "id": "u15-506",
+     "title": "Auxin and apical dominance experiments",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
      "id": "u15-100",
      "title": "Trophic levels",
      "module": "Ecology"
@@ -3328,8 +3343,18 @@
      "module": "Ecology"
     },
     {
+     "id": "u15-507",
+     "title": "Evidence for past climate change",
+     "module": "Ecology"
+    },
+    {
      "id": "u15-51",
      "title": "Temperature and the decay of milk",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-510",
+     "title": "Indicator organisms and water pollution",
      "module": "Ecology"
     },
     {
@@ -3813,6 +3838,31 @@
      "module": "Inheritance, variation and evolution"
     },
     {
+     "id": "u15-493",
+     "title": "The lac operon",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-494",
+     "title": "How bacterial offspring come to differ",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-495",
+     "title": "Cell potency and the cell cycle",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-504",
+     "title": "Recombination, variants and gene mapping",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-505",
+     "title": "Hybrid maize from inbred lines",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
      "id": "u15-52",
      "title": "Sexual and asexual reproduction",
      "module": "Inheritance, variation and evolution"
@@ -4063,6 +4113,16 @@
      "module": "Cell biology"
     },
     {
+     "id": "u15-498",
+     "title": "Antibiotic age and inhibition results",
+     "module": "Cell biology"
+    },
+    {
+     "id": "u15-508",
+     "title": "Batch and continuous fermentation",
+     "module": "Cell biology"
+    },
+    {
      "id": "u15-235",
      "title": "Pathogens, parasites and portals of entry",
      "module": "Infection and response"
@@ -4228,6 +4288,16 @@
      "module": "Infection and response"
     },
     {
+     "id": "u15-500",
+     "title": "Powdery mildew of barley and crown gall",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-501",
+     "title": "Neutrophils, basophils and mast cells",
+     "module": "Infection and response"
+    },
+    {
      "id": "u15-119",
      "title": "Key ideas: energy and the cycling of matter",
      "module": "Bioenergetics"
@@ -4285,6 +4355,11 @@
     {
      "id": "u15-47",
      "title": "Light intensity and photosynthesis",
+     "module": "Bioenergetics"
+    },
+    {
+     "id": "u15-511",
+     "title": "Investigating factors that affect the rate of photosynthesis",
      "module": "Bioenergetics"
     },
     {
@@ -4508,6 +4583,16 @@
      "module": "Cells"
     },
     {
+     "id": "u15-496",
+     "title": "Extracting plasmid DNA from bacteria",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-497",
+     "title": "Tissues under the microscope",
+     "module": "Cells"
+    },
+    {
      "id": "u15-121",
      "title": "DNA in prokaryotes, eukaryotes and organelles",
      "module": "Genetic information, variation and relationships between organisms"
@@ -4575,6 +4660,11 @@
     {
      "id": "u15-218",
      "title": "Karyotypes and chromosome disorders",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-503",
+     "title": "Student's t-test for continuous variation",
      "module": "Genetic information, variation and relationships between organisms"
     },
     {
@@ -4678,6 +4768,11 @@
      "module": "Organisms respond to changes in their internal and external environments"
     },
     {
+     "id": "u15-512",
+     "title": "Modelling oscilloscope traces from nerves",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
      "id": "u15-171",
      "title": "Genotype, phenotype and monohybrid inheritance",
      "module": "Genetics, populations, evolution and ecosystems"
@@ -4745,6 +4840,11 @@
     {
      "id": "u15-441",
      "title": "Model organisms and patterns of inheritance",
+     "module": "Genetics, populations, evolution and ecosystems"
+    },
+    {
+     "id": "u15-502",
+     "title": "Deflected succession and land management",
      "module": "Genetics, populations, evolution and ecosystems"
     },
     {
