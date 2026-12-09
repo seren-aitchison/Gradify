@@ -60,7 +60,8 @@ export function packOffer(s) {
 
 /**
  * The exam-season line for Today: an exam between 1 day and 6 weeks away, for someone on Free, rested 7 days after
- * "Not now". It says what the time is good for; it never counts down to a sale.
+ * "Not now". It names the exam date from the learner's profile and says what the time is good for; it never counts
+ * down to a sale (the count is to their own exam, which they set).
  */
 export function examSeason(s) {
   const now = s.now ?? Date.now(), left = daysUntil(s.examDate, new Date(now));
@@ -68,7 +69,9 @@ export function examSeason(s) {
   if (s.restedAt && now - s.restedAt < 7 * DAY) return null;
   const weeks = Math.round(left / 7);
   const when = left < 10 ? `${left} day${left === 1 ? "" : "s"}` : `${weeks} week${weeks === 1 ? "" : "s"}`;
-  return { left, title: `Your exam is in ${when}`, line: `That's time for ${Math.max(1, Math.floor(left / 7))} timed mock${left >= 14 ? "s" : ""} and a readiness forecast that tells you which topics to spend it on. Both are in Gradify Pro.`, offer: s.trialUsed ? "buy" : "trial" };
+  // the date the learner gave (profiles.exam_date), named, so the line is about their exam and nobody else's
+  const day = new Date(`${s.examDate}T12:00:00`).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+  return { left, day, title: `Your exam is in ${when}`, dateLine: `The exam date in your profile is ${day}.`, line: `That's time for ${Math.max(1, Math.floor(left / 7))} timed mock${left >= 14 ? "s" : ""} and a readiness forecast that tells you which topics to spend it on. Both are in Gradify Pro.`, offer: s.trialUsed ? "buy" : "trial" };
 }
 
 /** "Pro trial: 5 days left" while the reverse trial runs (whole days, rounding up; never shows 0). */
@@ -103,7 +106,7 @@ export function examSeasonHtml(e, { icon, esc }) {
   return `<section class="panel glass pro-preview pp-season" aria-labelledby="pps-h">
     <span class="kicker lo-kicker">${icon("calendar")}Exam season</span>
     <h2 id="pps-h">${esc(e.title)}</h2>
-    <p class="sub">${esc(e.line)}${e.offer === "trial" ? ` Try it for ${TRIAL} days, free, no card.` : ""}</p>
+    <p class="sub">${e.dateLine ? `${esc(e.dateLine)} ` : ""}${esc(e.line)}${e.offer === "trial" ? ` Try it for ${TRIAL} days, free, no card.` : ""}</p>
     <div class="pp-actions"><button type="button" class="btn btn-primary pp-btn" data-pp="${e.offer}"><span>${e.offer === "trial" ? `Try ${TRIAL} days free` : "See Gradify Pro"}</span></button><button type="button" class="btn btn-ghost pp-btn" data-pp="later"><span>Not now</span></button></div>
   </section>`;
 }
