@@ -107,7 +107,7 @@ export function resetDue(doneFor, now = Date.now()) {
 
 // ---------- the morning brief ----------
 /** today's top three: what's not done yet, chained anchors and the deadline's habit first, then the steadiest (the
- *  ones a habit rides on). rows: [{ id, name, done, c (consistency 0..1) }] */
+ *  ones the week rests on). rows: [{ id, name, done, c (consistency 0..1) }] */
 export function topThree(rows = [], { first = [] } = {}) {
   const f = new Set(first);
   return rows.filter((r) => !r.done).sort((a, b) => (f.has(b.id) - f.has(a.id)) || b.c - a.c).slice(0, 3);
@@ -116,7 +116,7 @@ export const isMorning = (now = Date.now()) => { const h = new Date(now).getHour
 /** the brief as words: { title, lines: [string] }, the same text the card shows and the lock-screen notification carries */
 export function briefOf({ yesterday = { done: 0, total: 0 }, momentum = null, top = [], slips = [], due = [], runway = null, deadline = null }) {
   const lines = [];
-  lines.push(yesterday.total ? `Yesterday: ${yesterday.done} of ${yesterday.total}${yesterday.done === yesterday.total ? ", a perfect day" : ""}${momentum?.line ? ` · ${momentum.line}` : ""}.` : momentum?.line ? `${momentum.line}.` : "A fresh day.");
+  lines.push(yesterday.total ? `Yesterday: ${yesterday.done} of ${yesterday.total}${yesterday.done === yesterday.total ? ", a perfect day" : ""}${momentum?.n ? ` · ${momentum.n} of the last ${momentum.of} days` : ""}.` : momentum?.n ? `${momentum.n} of the last ${momentum.of} days.` : "A fresh day.");
   if (runway && !runway.passed && deadline) lines.push(`${runway.left === 0 ? `${deadline.name} is today` : `${runway.left} day${runway.left === 1 ? "" : "s"} to ${deadline.name}`}.`);
   if (top.length) lines.push(`Today: ${top.map((t) => t.name).join(", ")}.`);
   if (due.length) lines.push(`Check in on ${due.map((s) => s.name).slice(0, 2).join(" and ")}.`);

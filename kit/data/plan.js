@@ -32,18 +32,19 @@ let cached = null;
 export async function access(store, { fresh = false } = {}) {
   if (!PLUS_ON_SALE) return { plan: "free", enforced: false, has: () => true };
   if (cached && !fresh && cached.store === store) return cached.value;
-  let plan = "free";
+  let plan = "free", trialEnds = null, trialUsed = false;
   if (store?.mode === "cloud" && store.db) {
     // a Supabase query is thenable but has no .catch of its own, so it is wrapped in a real promise first
     const r = await Promise.resolve(store.db.rpc("my_plan")).catch(() => null);
-    if (r?.data?.plan) plan = r.data.plan;
+    if (r?.data?.plan) { plan = r.data.plan; trialEnds = r.data.trial_ends || null; trialUsed = Boolean(r.data.trial_used); }
     else {
       // before the plans migration is applied: the learner's own subscription row, read the same way
       const { data } = await Promise.resolve(store.db.from("subscriptions").select("*").maybeSingle()).catch(() => ({ data: null }));
       plan = planOf(data);
     }
   }
-  const value = { plan, enforced: true, has: (feature) => !PLUS_FEATURES[feature] || includes(plan, "plus") };
+  // trialEnds: while the reverse trial runs (supabase/migrations/20261211120000_reverse_trial.sql); trialUsed: ever had it
+  const value = { plan, enforced: true, trialEnds, trialUsed, has: (feature) => !PLUS_FEATURES[feature] || includes(plan, "plus") };
   cached = { store, value };
   return value;
 }

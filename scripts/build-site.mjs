@@ -23,14 +23,14 @@ export const PUBLISH = {
     ".nojekyll", "CNAME", "404.html", "index.html", "app.html", "journey.html", "explore.html", "privacy.html", "terms.html", "quality.html", "pricing.html", "status.html", "ai-usage.html",
     "robots.txt", "favicon.ico", "sitemap.xml", "manifest.webmanifest", "sw.js", "gradify.config.js",
     // search pages and files written by scripts/build-seo.mjs (the IndexNow key file proves the site owns the key)
-    "about.html", "ambassadors.html", "site-map.html", "llms.txt", "llms-full.txt", "feed.xml", "send.html", "pack.html", "e0ae881afb2339548688d1f7ff91a66c.txt",
+    "about.html", "ambassadors.html", "site-map.html", "llms.txt", "llms-full.txt", "feed.xml", "send.html", "pack.html", "proof.html", "household.html", "verify.html", "e0ae881afb2339548688d1f7ff91a66c.txt",
   ],
   // folders published whole, apart from EXCLUDE.inside. Sub-site folders (lawgradify/, medgradify/ …) are matched by
   // name and must each be registered in kit/core/site.js.
   folders: ["assets", "kit", "sitemaps",
     // search pages written by scripts/build-seo.mjs (SEO_FOLDERS there)
     "tools", "guides", "compare", "glossary", "templates", "topics", "study-plan", "pdf-to-flashcards", "lecture-notes-to-mind-map", "notes-to-cheat-sheet",
-    "checklists", "vs", "questions", "exam-traps", "exam-boards", "exam-prep", "subjects", "revision", "library", "changelog", "youtube-to-flashcards", "notes-to-study-chant", "notes-to-flashcards", "powerpoint-to-flashcards", "study-guide-maker", "what-is-a-good-gpa", "how-to-take-notes", "harvard-referencing", "gcse", "a-level", "set-texts", "poems", "reference", "how-to-memorise", "how-to-revise", "ap", "test-prep", "times-tables", "ks2", "worksheets", ".well-known", "terms", "research", "lessons", "features"],
+    "checklists", "vs", "questions", "exam-traps", "verified", "exam-boards", "exam-prep", "subjects", "revision", "library", "changelog", "youtube-to-flashcards", "notes-to-study-chant", "notes-to-flashcards", "powerpoint-to-flashcards", "study-guide-maker", "what-is-a-good-gpa", "how-to-take-notes", "harvard-referencing", "gcse", "a-level", "set-texts", "poems", "reference", "how-to-memorise", "how-to-revise", "ap", "test-prep", "times-tables", "ks2", "worksheets", ".well-known", "terms", "research", "lessons", "features"],
   subsite: /^[a-z]+gradify$/,
 };
 

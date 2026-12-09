@@ -1,5 +1,12 @@
 # Gamification: the Gradify game engine and the Journey page
 
+> **Changed 8 December 2026 (strategy minutes §17, §19):** learners are only ever compared with themselves. Streaks,
+> streak shields, "keep your streak" nudges, the weekly XP league and leaderboards are gone. Learners see **Momentum**
+> instead ("12 of the last 14 days", where a miss takes one day off and nothing resets), plus Past Self and Personal Bests
+> (`kit/game/self.js`, `tests/self.test.mjs`). Duels became co-op Pairs with one shared count, and club and group boards
+> show one shared total and your own part of it. The streak sections below describe how the old run count is still
+> worked out for records. No screen shows it as a chain to protect.
+
 Written 7 November 2026. The engine is `kit/game/`, the page is `journey.html` (getgradify.com/journey.html), the styles are `kit/styles/game.css`, and the tests are `tests/game.test.mjs`.
 
 ## What existed

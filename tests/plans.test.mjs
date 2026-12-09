@@ -107,7 +107,7 @@ test("learners can't get round it or see anyone else's plan", async () => {
   await assert.rejects(as(FREE, PHONE, `select public.plus_allowed_for('${PRO}')`), /permission denied/);
   await assert.rejects(as(FREE, PHONE, `insert into public.subscriptions (user_id, status, plan) values ('${FREE}', 'active', 'plus')`), /permission denied/);
   const [{ m }] = await as(FREE, PHONE, "select public.my_plan() as m");
-  assert.deepEqual(m, { plan: "free", enforced: true, plus: false });
+  assert.deepEqual(m, { plan: "free", enforced: true, plus: false, trial_ends: null, trial_used: false });
   assert.equal((await as(FREE, PHONE, "select count(*)::int as n from public.study_devices"))[0].n, 1, "a learner sees their own device row only");
   assert.equal((await as(PLUS, PHONE, "select count(*)::int as n from public.study_devices"))[0].n, 0);
 });

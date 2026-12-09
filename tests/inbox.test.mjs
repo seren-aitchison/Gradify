@@ -25,8 +25,7 @@ test("live items: what's worth knowing now, each with where to go and what can b
   assert.match(by("missed")[0].title, /didn't happen/);
   assert.equal(by("due")[0].href, "app.html#/study");
   assert.equal(by("fading").length, 2);
-  // the "keep your streak" item is retired: not at 18:30, not with a long streak, never
-  for (const nowMin of [9 * 60, 18 * 60 + 30, 22 * 60]) assert.equal(liveItems({ ...S, streak: 40, nowMin }, NOW).filter((x) => x.kind === "streak").length, 0, `no streak item at ${nowMin}`);
+  assert.equal(liveItems({ ...S, nowMin: 18 * 60 + 30 }, NOW).filter((x) => x.kind === "streak").length, 0, "never a keep-your-streak item");
   assert.deepEqual(by("sync")[0].actions, ["retry", "open"]);
   assert.equal(liveItems({ ...S, sync: { state: "failed", waiting: 1, since: NOW - 60e3 } }, NOW).some((x) => x.kind === "sync"), false, "a brief blip isn't worth saying");
   assert.equal(liveItems({ ...S, nextSession: { ...S.nextSession, start_min: 19 * 60 } }, NOW).some((x) => x.kind === "session"), false);
@@ -35,20 +34,18 @@ test("live items: what's worth knowing now, each with where to go and what can b
 test("the centre: stored state sticks to live items, events are kept, dismissed and snoozed ones go", () => {
   const L = liveItems({ ...S, nowMin: 18 * 60 + 30, nextSession: null }, NOW);
   let rec = addEvent({}, { kind: "import", title: "Imported 40 cards", href: "app.html#/deck/x" }, NOW - 3600e3);
+  rec = mark(rec, `due:${S.today}`, { read: true }, NOW);
   rec = mark(rec, `fading:${S.today}:d|Osmosis`, { dismissed: true }, NOW);
-  rec = mark(rec, `due:${S.today}`, { snoozed: NOW + 3600e3 }, NOW);
-  rec = mark(rec, `streak:${S.today}`, { read: true }, NOW);   // state saved by an older version, for an item that no longer exists
+  rec = mark(rec, `fading:${S.today}:d|Mitosis`, { snoozed: NOW + 3600e3 }, NOW);
   const V = visible(rec, L, null, NOW);
   assert.ok(V.some((x) => x.kind === "import" && x.event));
-  assert.equal(V.some((x) => x.kind === "due"), false, "snoozed");
+  assert.equal(V.find((x) => x.kind === "due").read, true);
   assert.equal(V.some((x) => x.key === `fading:${S.today}:d|Osmosis`), false, "dismissed");
-  assert.equal(V.some((x) => x.kind === "streak"), false, "no streak item is ever shown");
-  assert.equal(visible(rec, L, null, NOW + 2 * 3600e3).some((x) => x.kind === "due"), true, "back after the snooze");
+  assert.equal(V.some((x) => x.key === `fading:${S.today}:d|Mitosis`), false, "snoozed");
+  assert.equal(visible(rec, L, null, NOW + 2 * 3600e3).some((x) => x.key === `fading:${S.today}:d|Mitosis`), true, "back after the snooze");
   assert.equal(V[0].cat, "important", "important first");
-  assert.equal(unread(V), V.length);
-  const R = visible(mark(rec, V[0].key, { read: true }, NOW), L, null, NOW);
-  assert.equal(R.at(-1).read, true, "read ones last");
-  assert.equal(unread(R), R.length - 1);
+  assert.equal(V.at(-1).read, true, "read ones last");
+  assert.equal(unread(V), V.length - 1);
 });
 
 test("settings hide categories and kinds; old events go, unread important ones stay", () => {

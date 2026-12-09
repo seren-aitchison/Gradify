@@ -6,13 +6,13 @@
 import { esc } from "../core/text.js";
 
 export const ICON_KEY = "gradify.appicon";
-/** state: { comebacks, best (streak), pillar (most of the last 90 days on one habit), evolved (any habit past its
+/** state: { comebacks, best (longest run, kept for old data), pillar (most of the last 90 days on one habit), evolved (any habit past its
  *  first title), perfect (perfect days this year), days (days in dots this year) } */
 export const APP_ICONS = [
   { id: "classic", name: "Classic", how: "Yours from the start", test: () => true },
   { id: "century", name: "Century", how: "100 days in dots in a year", test: (s) => s.days >= 100 },
   { id: "perfect", name: "Perfect week", how: "Seven perfect days in a year", test: (s) => s.perfect >= 7 },
-  { id: "comeback", name: "Comeback", how: "Come back from a break and learn on 30 days in a row", test: (s) => s.comebacks >= 1 && s.best >= 30 },
+  { id: "comeback", name: "Comeback", how: "Come back from a break, then keep showing up: 30 days in dots after it", test: (s) => s.comebacks >= 1 && s.days >= 30 },
   { id: "pillar", name: "Pillar", how: "60 of the last 90 days on one habit", test: (s) => s.pillar >= 60 },
   { id: "evolved", name: "Evolved", how: "A habit earns its second title", test: (s) => s.evolved },
 ];

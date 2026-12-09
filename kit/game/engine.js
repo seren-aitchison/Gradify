@@ -11,6 +11,8 @@
 //   claimable(state)                                    rewards that are earned and not yet paid
 //   claim(game, reward, now)                            → a new ledger with the reward paid once
 
+import { momentum } from "./self.js";
+
 export const DAY = 864e5;
 
 // ---------- XP, levels and ranks ----------
@@ -63,15 +65,9 @@ const addDays = (t, n) => { const d = new Date(t); d.setDate(d.getDate() + n); r
 // weeks start on Monday
 export const weekStart = (t) => { const d = new Date(dayStart(t)); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return d.getTime(); };
 
-// ---------- Momentum and habits ----------
-// Gradify shows Momentum, a trend, never a chain: "9 of the last 14 days". A miss nudges the line, it never resets it
-// to zero, and nothing here is loss-framed. The learner-facing number is `momentum`. The older run-length fields
-// (`streak`, `best`, `restBank`...) are still worked out so saved data and the Journey records keep working, but no
-// screen, widget, notification or share card shows them (tests/momentum.test.mjs holds that line).
-// A day counts when the learner earns any XP. For the stored run, every 7 active days bank a rest day (up to 3),
-// and a missed day is covered by a banked rest day automatically.
+// Momentum from a "was there activity on this day key" test, for callers that hold a per-day test rather than a list
+// of days (the flashcard home, the check-in panel). Same window and meaning as kit/game/self.js momentum().
 export const MOMENTUM_DAYS = 14;
-/** Momentum from a "was there activity on this day key" test: days active in the last 14, the 14 before, and a plain line */
 export function momentumOf(has, { now = Date.now(), span = MOMENTUM_DAYS } = {}) {
   const today = dayStart(now); let days = 0, prev = 0;
   for (let i = 0; i < span; i++) { if (has(dayKey(addDays(today, -i)))) days++; if (has(dayKey(addDays(today, -i - span)))) prev++; }
@@ -79,6 +75,12 @@ export function momentumOf(has, { now = Date.now(), span = MOMENTUM_DAYS } = {})
   const trend = !days ? "" : days > prev && prev ? `, up from ${prev}` : days === prev && prev ? ", holding steady" : "";
   return { days, of: span, prev, line: line + trend, trend: days > prev ? "up" : days < prev ? "down" : "steady" };
 }
+
+// ---------- habits and Momentum ----------
+// A day counts when the learner earns any XP. What learners see is Momentum (kit/game/self.js): how many of the last
+// 14 days they showed up, against their own average. A miss nudges the line; nothing resets to zero, and nothing
+// asks them to "keep" anything (strategy minutes §17, §19). The older run count (`streak`, rest days) is still
+// worked out for records and old badges, but no screen shows it as a chain to protect.
 export const REST_EVERY = 7, REST_MAX = 3;
 export function habits(events, { now = Date.now(), goal = 30 } = {}) {
   const byDay = new Map();
@@ -108,7 +110,7 @@ export function habits(events, { now = Date.now(), goal = 30 } = {}) {
   const consistentWeeks = [...weeks.values()].filter((n) => n >= 3).length;
   const lastActive = events.length ? events.filter((e) => e.xp > 0).at(-1)?.t ?? null : null;
   return {
-    momentum: momentumOf((k) => byDay.has(k), { now }),
+    momentum: momentum(byDay, { now }),
     streak, best, restBank: bank, restUsed, restDays: [...restDays], today: byDay.has(dayKey(now)), todayXp, weekXp,
     goal, goalMet: todayXp >= goal, goalDays, weekGoal: goal * 5, consistentWeeks,
     daysAway: lastActive == null ? null : Math.floor((today - dayStart(lastActive)) / DAY),

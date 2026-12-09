@@ -12,6 +12,7 @@ import { weightedGraph, usable } from "./graph.js";
 import { cardNeeds } from "./cardgen.js";
 import { teachingExperiments } from "./experiments.js";
 import { objectiveReadiness } from "./readiness.js";
+import { reentry, rampMinutes } from "./daily.js";
 
 /**
  * @param {object} store the app's store
@@ -25,7 +26,11 @@ export async function loadModel(store, profile, { courseNext = [], courses = [],
     store.listDocuments().catch(() => []), store.listBlocks(from, to).catch(() => []), store.listEvents?.(800).catch(() => []) ?? [],
   ]);
   const learner = learnerOf(profile), chosen = intelOf(learner);
-  const dailyMinutes = profile.daily_minutes || 20;
+  // the Re-entry Ramp (kit/intel/daily.js): after a gap, shorter days for a week or two, never announced
+  const ramp = reentry([...activity.map((a) => a.at || a.created_at), ...reviews.map((r) => r.at || r.created_at)].filter(Boolean).map((t) => dayKey(Date.parse(t))), now);
+  // an Alter Ego day (kit/cards/wellbeing): today's drill is 5 minutes, whatever the plan said
+  const alterDay = learner.wellbeing?.alter?.day === dayKey(now);
+  const dailyMinutes = rampMinutes(profile.daily_minutes || 20, alterDay ? { minutes: 5 } : ramp);
   const concepts = learnerMemory({ cards, reviews, docs, examDate: profile.exam_date || null, now });
   const preds = predictions({ concepts, cards, reviews, blocks, examDate: profile.exam_date || null, dailyMinutes, now });
   const today = dayKey(now);
@@ -67,5 +72,5 @@ export async function loadModel(store, profile, { courseNext = [], courses = [],
     teaching: teachingExperiments({ ledger: ledger || [], attempts: answers, now }),
     readiness: objectiveReadiness({ attempts: answers, cards, concepts, examDate: profile.exam_date || null, titles, now }),
   };
-  return { v3, cal, edges, debts, chosen, now, profile, learner, intel, dailyMinutes, cards, reviews, activity, docs, blocks, concepts, preds, prio, plan, missed, events, ledger: ledger || [], deadlines, today };
+  return { ramp, v3, cal, edges, debts, chosen, now, profile, learner, intel, dailyMinutes, cards, reviews, activity, docs, blocks, concepts, preds, prio, plan, missed, events, ledger: ledger || [], deadlines, today };
 }

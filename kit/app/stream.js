@@ -133,26 +133,27 @@ export async function renderStream(C) {
       shelfOn ? C.db.rpc("dot_shelf_peers", { p_club: slug }) : { data: [] },
       shelfOn ? C.db.rpc("dot_shelf_club", { p_club: slug }) : { data: [] }]);
     shelfNow = shelfMine.error ? null : (shelfMine.data || [])[0] || null;
-    const joined = (mine || []).length > 0, pace = pacerPace(), crunch = !!read(CRUNCH, false), top = withPacer((board || []).filter((r) => r.days_week || r.days_90 || r.me).slice(0, 10), pace).filter((r) => !crunch || r.me || r.pacer);
-    // the 90-day pillars: the three most consistent members over the last 90 days
-    const pillars = crunch ? [] : [...(board || [])].filter((r) => r.days_90 > 0).sort((a, b) => b.days_90 - a.days_90).slice(0, 3);
+    const joined = (mine || []).length > 0, pace = pacerPace(), crunch = !!read(CRUNCH, false), top = withPacer((board || []).filter((r) => r.days_week || r.days_90 || r.me).slice(0, 10), pace).filter((r) => r.me || r.pacer);
+    // no ranks (strategy minutes §19): the club's week is one shared total; the board shows only you and your Pacer
+    const together = (board || []).reduce((a, r) => a + (r.days_week || 0), 0), people = (board || []).filter((r) => r.days_week).length;
+    const pillars = [];   // retired: "the three most consistent members" was a ranking
     if (sess?.live && !picked.has(slug)) clubTab = "week";
     if (joined) for (const r of board || []) if (!r.me && r.user_id) seen.set(r.user_id, seen.get(r.user_id) || `In ${name} with you`);
-    club.innerHTML = `<article class="st-clubc${sess?.live ? " st-live-s" : ""}"><header><span class="st-hab">${icon(ic)}</span><div><h3>${esc(name)}</h3><small>${joined ? "You're in" : "Days, not hours"} · ${(board || []).length} on the board · resets every Monday</small></div>
+    club.innerHTML = `<article class="st-clubc${sess?.live ? " st-live-s" : ""}"><header><span class="st-hab">${icon(ic)}</span><div><h3>${esc(name)}</h3><small>${joined ? "You're in" : "Days, not hours"} · ${(board || []).length} in the club · a fresh week every Monday</small></div>
       <button type="button" class="btn ${joined ? "btn-ghost" : "btn-light"} lg btn-sm" data-join="${joined ? "leave" : "join"}"><span>${joined ? "Leave" : "Join the club"}</span></button></header>
       <div class="st-ctabs" role="tablist" aria-label="${esc(name)}" style="--i:${CTABS.findIndex(([k]) => k === clubTab)};--n:${CTABS.length}"><i class="st-ctpill" aria-hidden="true"></i>${CTABS.map(([k, l, ic2]) => `<button type="button" role="tab" id="st-ct-${k}" aria-controls="st-cp-${k}" aria-selected="${clubTab === k}" tabindex="${clubTab === k ? 0 : -1}" data-ctab="${k}">${icon(ic2)}${l}</button>`).join("")}</div>
       <div class="st-cpanel" role="tabpanel" id="st-cp-week" aria-labelledby="st-ct-week" ${clubTab === "week" ? "" : "hidden"}>
       ${sessionHtml(sess, { members: sc.data?.[0]?.members || 0, me: !!sc.data?.[0]?.me, club: slug })}
-      <div class="st-bhead${folds().pacer ? " folded" : ""}"><h4>This week</h4>${verified || pace !== 5 || crunch ? `<button type="button" class="st-preset" data-preset>Reset</button>` : ""}<button type="button" class="st-psum" data-pacefold aria-expanded="${!folds().pacer}">${icon("route")}${pace ? `${PNAME[pace]} ${pace}/wk` : "No pacer"} · ${crunch ? "Just me" : verified ? "Verified only" : "All days"}<i class="st-chev${folds().pacer ? "" : " up"}" aria-hidden="true"></i></button><div class="seg-chips st-pseg" role="group" aria-label="The Pacer's pace">${[...PACES, 0].map((p) => `<button type="button" class="chip" data-pace="${p}" aria-pressed="${p === pace}">${p ? `${PNAME[p]} ${p}/wk` : "No pacer"}</button>`).join("")}</div><div class="seg-chips st-vseg" role="group" aria-label="Which days count"><button type="button" class="chip" data-verified="0" aria-pressed="${!verified}">All days</button><button type="button" class="chip" data-verified="1" aria-pressed="${verified}">${icon("check")}Verified only</button><button type="button" class="chip" data-crunch aria-pressed="${crunch}" title="Exam crunch: hide the ranks, keep you and the Pacer">${icon("moon")}Just me</button></div></div>
-      ${top.length ? `<ol class="st-board">${top.map((r, i) => r.pacer ? `<li class="st-pacer"><span class="st-rank">${icon("route")}</span><span class="st-pav" aria-hidden="true">${icon("flame")}</span><b>Pacer<small>${PNAME[r.pace] || "Steady"}: ${r.pace} days a week</small></b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>` : `<li class="${r.me ? "me" : ""}"><span class="st-rank">${crunch ? "" : i + 1 - top.slice(0, i).filter((x) => x.pacer).length}</span>${avatar(r.user_id, r.display_name)}<b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>`).join("")}</ol>`
-        : `<p class="sub">${verified ? `No verified days this week yet: a post is verified when Gradify activity backs it up. <button type="button" class="linkish" data-verified="0">Show all days</button>` : joined ? "No one has posted to this club this week. Post a check-in and you're top." : "Join to show on this week's board. It counts days, not hours, so everyone can be on top."}</p>`}</div>
+      <div class="st-bhead${folds().pacer ? " folded" : ""}"><h4>This week</h4>${verified || pace !== 5 || crunch ? `<button type="button" class="st-preset" data-preset>Reset</button>` : ""}<button type="button" class="st-psum" data-pacefold aria-expanded="${!folds().pacer}">${icon("route")}${pace ? `${PNAME[pace]} ${pace}/wk` : "No pacer"} · ${verified ? "Verified only" : "All days"}<i class="st-chev${folds().pacer ? "" : " up"}" aria-hidden="true"></i></button><div class="seg-chips st-pseg" role="group" aria-label="The Pacer's pace">${[...PACES, 0].map((p) => `<button type="button" class="chip" data-pace="${p}" aria-pressed="${p === pace}">${p ? `${PNAME[p]} ${p}/wk` : "No pacer"}</button>`).join("")}</div><div class="seg-chips st-vseg" role="group" aria-label="Which days count"><button type="button" class="chip" data-verified="0" aria-pressed="${!verified}">All days</button><button type="button" class="chip" data-verified="1" aria-pressed="${verified}">${icon("check")}Verified only</button></div></div>
+      ${together ? `<p class="st-together"><b>${together} day${together === 1 ? "" : "s"}</b> together this week, across ${people} ${people === 1 ? "person" : "people"}. Nobody is ranked.</p>` : ""}${top.length ? `<ol class="st-board">${top.map((r, i) => r.pacer ? `<li class="st-pacer"><span class="st-rank">${icon("route")}</span><span class="st-pav" aria-hidden="true">${icon("flame")}</span><b>Pacer<small>${PNAME[r.pace] || "Steady"}: ${r.pace} days a week</small></b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>` : `<li class="${r.me ? "me" : ""}"><span class="st-rank"></span>${avatar(r.user_id, r.display_name)}<b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><span class="st-dots" aria-label="${r.days_week} of 7 days this week">${Array.from({ length: 7 }, (_, k) => `<i class="${k < r.days_week ? "on" : ""}"></i>`).join("")}</span></li>`).join("")}</ol>`
+        : `<p class="sub">${verified ? `No verified days this week yet: a post is verified when Gradify activity backs it up. <button type="button" class="linkish" data-verified="0">Show all days</button>` : joined ? "No one has posted to this club this week. Post a check-in and it adds to the club's week." : "Join to add your days to the club's week. It counts days, not hours, and nobody is ranked."}</p>`}</div>
       <div class="st-cpanel" role="tabpanel" id="st-cp-season" aria-labelledby="st-ct-season" ${clubTab === "season" ? "" : "hidden"}>
       ${weeks.error ? "" : `${seasonHtml(weeks.data || [])}${stampsHtml(weeks.data || [])}${mosaicHtml(weeks.data || [], { club: slug })}`}</div>
       <div class="st-cpanel" role="tabpanel" id="st-cp-people" aria-labelledby="st-ct-people" ${clubTab === "people" ? "" : "hidden"}>
       ${pillars.length ? `<div class="st-pillars"><h4>${icon("award")}90-day pillars</h4><ol>${pillars.map((r, i) => `<li class="${r.me ? "me" : ""}"><span class="st-rank">${i + 1}</span>${avatar(r.user_id, r.display_name)}<span class="st-pname"><b>${esc(r.display_name)}${r.me ? " (you)" : ""}</b><small>${r.days_90} of 90 days</small></span><span class="st-bar" role="img" aria-label="${r.days_90} of 90 days"><i style="width:${Math.round((100 * Math.min(90, r.days_90)) / 90)}%"></i></span></li>`).join("")}</ol></div>` : ""}
       ${spot.error ? "" : spotlightHtml(spot.data || [])}${hall.error ? "" : hallHtml(hall.data || [])}
       ${shelfOn && joined && !shelfMine.error ? shelfHtml(slug, { mine: shelfNow, peers: shelfPeers.data || [], titles: (shelfTitles.data || []).slice(0, 6) }) : ""}</div></article>`;
-    for (const p of club.querySelectorAll(".st-cpanel")) if (!p.children.length) p.innerHTML = `<p class="sub">${p.id === "st-cp-season" ? "The season starts showing once the club has a week of days together." : "Pillars, comebacks and the shelf show up here as the club fills in."}</p>`;
+    for (const p of club.querySelectorAll(".st-cpanel")) if (!p.children.length) p.innerHTML = `<p class="sub">${p.id === "st-cp-season" ? "The season starts showing once the club has a week of days together." : "Comebacks, club firsts and the shelf show up here as the club fills in."}</p>`;
   }
   // duels and accountability partners, with friends (shown on Following); quietly nothing before the migration
   let shelfNow = null;
@@ -162,19 +163,19 @@ export async function renderStream(C) {
     if (du.error || pa.error || scope !== "following") { duo.innerHTML = ""; return; }
     const duels = (du.data || []).filter((d) => d.status === "pending" || !d.starts || new Date(`${d.starts}T12:00:00`).getTime() + 7 * 864e5 > Date.now() - 3 * 864e5), pals = pa.data || [];
     if (!duels.length && !pals.length) {
-      duo.innerHTML = `<article class="st-clubc st-duo0"><span class="st-duo0t">${icon("trophy")}<span><b>Duels and partners</b><small>Race a friend for a week, or get a nudge.</small></span></span>
-        <span class="st-duo0b"><button type="button" class="btn btn-ghost lg btn-sm" data-duel-new><span>Duel</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-partner-add><span>Partner</span></button></span></article>`;
+      duo.innerHTML = `<article class="st-clubc st-duo0"><span class="st-duo0t">${icon("trophy")}<span><b>Pairs and partners</b><small>Pair up with a friend for a week, or get a nudge.</small></span></span>
+        <span class="st-duo0b"><button type="button" class="btn btn-ghost lg btn-sm" data-duel-new><span>Pair up</span></button><button type="button" class="btn btn-ghost lg btn-sm" data-partner-add><span>Partner</span></button></span></article>`;
       return;
     }
     // folded (remembered): one line; an open challenge keeps it open, as it needs an answer
     if (folds().duo && !duels.some((d) => d.status === "pending")) {
-      duo.innerHTML = `<button type="button" class="st-lpill st-duof" data-duofold aria-expanded="false">${icon("trophy")}<b>Duels and partners</b><small>${duels.length ? `${duels.length} duel${duels.length === 1 ? "" : "s"}` : "No duels"} · ${pals.length} partner${pals.length === 1 ? "" : "s"}</small><i class="st-chev" aria-hidden="true"></i></button>`;
+      duo.innerHTML = `<button type="button" class="st-lpill st-duof" data-duofold aria-expanded="false">${icon("people")}<b>Pairs and partners</b><small>${duels.length ? `${duels.length} pair${duels.length === 1 ? "" : "s"}` : "No pairs"} · ${pals.length} partner${pals.length === 1 ? "" : "s"}</small><i class="st-chev" aria-hidden="true"></i></button>`;
       return;
     }
-    duo.innerHTML = `<article class="st-clubc st-duo-c"><div class="st-duels"><h4>${icon("trophy")}Duels</h4>
+    duo.innerHTML = `<article class="st-clubc st-duo-c"><div class="st-duels"><h4>${icon("people")}Pairs</h4>
       ${duels.length ? `<ul>${duels.map((d) => duelHtml(d)).join("")}</ul>` : `<p class="sub">Seven days, one habit, a friend: a day you both do scores for both.</p>`}
-      <button type="button" class="btn btn-ghost lg btn-sm" data-duel-new><span>Challenge a friend</span></button></div>
-      ${partnersHtml(pals)}<button type="button" class="st-lfold st-duofx" data-duofold aria-expanded="true" aria-label="Fold duels and partners"><i class="st-chev up" aria-hidden="true"></i></button></article>`;
+      <button type="button" class="btn btn-ghost lg btn-sm" data-duel-new><span>Pair up with a friend</span></button></div>
+      ${partnersHtml(pals)}<button type="button" class="st-lfold st-duofx" data-duofold aria-expanded="true" aria-label="Fold pairs and partners"><i class="st-chev up" aria-hidden="true"></i></button></article>`;
   };
   // pick a friend (mutual follows), then something
   async function pickFriend(title, then) {
@@ -190,7 +191,7 @@ export async function renderStream(C) {
     const D = read(DOTS, {}), custom = D.custom || [];
     return (D.pinned || []).map((id) => TRACKERS[id] || custom.find((c) => c.id === id)).filter((t) => t && !t.sensitive && !["mood", "cry", "period"].includes(t.id));
   };
-  const challenge = () => pickFriend("Duel a friend", (uid, name, box, d) => {
+  const challenge = () => pickFriend("Pair up with a friend", (uid, name, box, d) => {
     const hs = myHabits();
     box.innerHTML = hs.length ? `<p class="sub">Which habit, with ${esc(name)}? Seven days from tomorrow; a day you both do scores a point each.</p><div class="st-pick">${hs.map((t) => `<button type="button" class="st-pickr" data-h="${esc(t.id)}">${icon(t.icon || "check")}<b>${esc(t.name)}</b></button>`).join("")}</div>`
       : `<p class="sub">Pin a habit on your <a href="/journey.html#dots">dots board</a> first.</p>`;

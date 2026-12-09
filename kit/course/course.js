@@ -1,7 +1,7 @@
 // Gradify courses: one subject as a game, in the style of techgradify.com. The Learn page is a road
 // that winds through every lesson of every unit, with the car parked at your next lesson; each unit
 // has a banner and a quiz; lessons have full notes, check questions and flashcards; and XP, levels,
-// Momentum, a daily goal, weekly challenges, badges, spaced review, a problem bank and a league keep
+// Momentum, a daily goal, weekly challenges, badges, spaced review, a problem bank and personal bests keep
 // you going. Progress is kept on this device and every XP is also logged to the Gradify account
 // (store.logActivity), so it shows in LifeOS and the account's progress pages.
 //
@@ -24,6 +24,7 @@ import { sixHtml, calibrationHtml } from "../learning/mastery-view.js";
 import { conceptGraph, prerequisitesOfLesson, weakPrerequisites } from "../learning/concepts.js";
 import { checkCourse } from "./spec.js";
 import { levelOf as gameLevelOf, habits } from "../game/engine.js";
+import { personalBests, newBest, weekRecords, pastSelf, pastSelfLine, PB_KINDS } from "../game/self.js";
 import { learnerOf, needsSetup, applyPrefs } from "../data/profile.js";
 import { paceFor } from "../learning/pace.js";
 import { trackView, track } from "../core/analytics.js";
@@ -137,9 +138,9 @@ const BADGES = [
   { id: "unit", name: "Unit cleared", d: "Finish every lesson in a unit", ok: (s) => s.units >= 1 },
   { id: "quiz", name: "Quiz passed", d: "Pass a unit quiz", ok: (s) => s.quizzes >= 1 },
   { id: "ace", name: "Ace", d: "Score 100% on a unit quiz", ok: (s) => s.perfect >= 1 },
-  { id: "streak3", name: "On a roll", d: "Learn on 3 days in a row", ok: (s) => s.best >= 3 },
-  { id: "streak7", name: "Week strong", d: "Learn on 7 days in a row", ok: (s) => s.best >= 7 },
-  { id: "streak30", name: "Unstoppable", d: "Learn on 30 days in a row", ok: (s) => s.best >= 30 },
+  { id: "streak3", name: "On a roll", d: "Learn on 3 different days", ok: (s) => s.days >= 3 },
+  { id: "streak7", name: "Week strong", d: "Learn on 7 different days", ok: (s) => s.days >= 7 },
+  { id: "streak30", name: "Unstoppable", d: "Learn on 30 different days", ok: (s) => s.days >= 30 },
   { id: "review", name: "Memory palace", d: "Review 50 flashcards", ok: (s) => s.reviews >= 50 },
   { id: "solver", name: "Problem solver", d: "Solve 25 problems", ok: (s) => s.solved >= 25 },
   { id: "xp1k", name: "1,000 XP", d: "Earn 1,000 XP", ok: (s) => s.xp >= 1000 },
@@ -443,7 +444,7 @@ export function mountCourse(root, cfg) {
     questionMenus(el);
     wireQuestions(el, (k) => pageQs.get(k)?.Q, (Q, res, first, box, meta) => {
       const it = pageQs.get(box.dataset.key); record(it, context, contextId, res, meta); onAnswer?.(it, res);
-      if (first) { if (res.score >= 0.7) { combo++; comboBest = Math.max(comboBest, combo); if ([3, 5, 8, 12].includes(combo)) comboPop(combo); } else { combo = 0; root.querySelectorAll(".cx-combo").forEach((x) => x.classList.remove("hot")); } root.querySelectorAll(".cx-combo-n").forEach((x) => { x.textContent = combo; x.closest(".cx-combo").hidden = !combo; }); }
+      if (first) { if (res.score >= 0.7) { combo++; comboBest = Math.max(comboBest, combo); if ([3, 5, 8, 12].includes(combo)) comboPop(combo); if (combo > (S.runBest || 0)) { const was = S.runBest || 0; S.runBest = combo; S.runBestT = Date.now(); save(); if (was >= 3 && combo === was + 1) toast(`${ic("star")} New personal best: ${combo} right in a row. Your previous best was ${was}.`); } } else { combo = 0; root.querySelectorAll(".cx-combo").forEach((x) => x.classList.remove("hot")); } root.querySelectorAll(".cx-combo-n").forEach((x) => { x.textContent = combo; x.closest(".cx-combo").hidden = !combo; }); }
       // an explanation shown in this lesson is judged by the next answer (kit/learning/explain.js)
       if (it.l && !res.self) { const credited = wayAnswered(it.l.id, res.correct); if (credited) logWay("explanation_outcome", credited, it.l.id, res.correct); }
       if (!res.correct && !res.self && it.l && !box.querySelector(".co-anotherw")) offerAnotherWay(box, Q, it);
@@ -536,11 +537,22 @@ export function mountCourse(root, cfg) {
   // ---------- XP, levels, Momentum ----------
   const totalXp = () => S.log.reduce((a, r) => a + r.xp, 0);
   const days = () => [...new Set(S.log.map((r) => day(r.t)))].sort();
-  // Momentum (kit/game/engine.js): days learned out of the last 14, a trend and never a chain. `n` and `best` are the
-  // stored run, still used for the older badges below; screens show `mo`, never the run.
+  // Momentum (kit/game/self.js): how many of the last 14 days you learned here, against your own average. A trend, not
+  // a streak: a missed day nudges it, nothing resets, and nothing asks you to "keep" it (strategy minutes §17, §19).
   function streak() {
-    const h = habits(S.log || [], { goal: S.goal });
-    return { n: h.streak, best: h.best, today: h.today, rest: h.restBank, mo: h.momentum };
+    const h = habits(S.log || [], { goal: S.goal }), m = h.momentum;
+    return { n: m.n, of: m.of, today: h.today, line: m.line, spark: m.spark, best: h.best };
+  }
+  const moChip = (st) => `<span class="co-mo" role="img" aria-label="${st.n} of the last ${st.of} days">${st.spark.map((on) => `<i class="${on ? "on" : ""}"></i>`).join("")}</span>`;
+  // Personal Bests from this course: each quiz's best score, the most learning days in a week, the most lessons in a day
+  function bestRecords() {
+    const recs = [];
+    for (const u of units) { const q = S.quiz[u.id]; if (q?.best) recs.push({ kind: "quiz", label: `${U} ${u.n}: ${u.title}`, value: q.best, t: q.t || 0 }); }
+    recs.push(...weekRecords(days()));
+    const perDay = {}; for (const r of S.log) if (r.k === "lesson") perDay[day(r.t)] = (perDay[day(r.t)] || 0) + 1;
+    for (const [d, n] of Object.entries(perDay)) recs.push({ kind: "lessons-day", value: n, t: new Date(`${d}T12:00:00`).getTime() });
+    if (S.runBest) recs.push({ kind: "run", value: S.runBest, t: S.runBestT || 0 });
+    return recs;
   }
   const todayXp = () => S.log.filter((r) => day(r.t) === day()).reduce((a, r) => a + r.xp, 0);
   function week() {
@@ -554,7 +566,7 @@ export function mountCourse(root, cfg) {
     const st = streak();
     return { xp: totalXp(), lessons: Object.keys(S.done).length, units: units.filter((u) => unitDone(u) === u.lessons.length).length,
       quizzes: Object.values(S.quiz).filter((q) => q.pass).length, perfect: Object.values(S.quiz).filter((q) => q.best === 1).length,
-      best: st.best, reviews: S.log.filter((r) => r.k === "review").length, solved: Object.keys(S.solved).length,
+      best: st.best, days: days().length, reviews: S.log.filter((r) => r.k === "review").length, solved: Object.keys(S.solved).length,
       tracks: cfg.tracks.filter((t) => t.units.every((n) => { const u = units.find((x) => x.n === n); return u && unitDone(u) === u.lessons.length; })).length,
       ...understandingStats(S.attempts || [], { exploration: EXPLORE, levels: cfg.levels || null, mocks: S.mocks }) };
   }
@@ -617,7 +629,7 @@ export function mountCourse(root, cfg) {
   }
   const trackOfPath = (p) => p?.track || null;
   const PRIMARY = [["home", "Home"], ...(QUAL ? [["qual", "Qualification"]] : []), ["learn", "Syllabus"], ["revise", "Revise"], ...(cfg.workspace ? [[cfg.workspace.route, cfg.workspace.label]] : []), ...(cfg.exams ? [["exams", "Exams"]] : []), ...(cfg.interactives ? [["practice", PL]] : []), ...(SPECS.length ? [["spec", "Specification"]] : []), ["me", "Progress"]];
-  const MORE = [...(cfg.overview ? [["overview", "About this course"]] : []), ["review", "Flashcard review"], ["problems", "Problem bank"], ...(cfg.authorities ? [["cases", cfg.authorities]] : []), ...(cfg.writing?.length ? [["write", "Written practice"]] : []), ...(cfg.revalidation ? [["revalidation", "Revalidation"]] : []), ["paths", "Paths"], ["tracks", `${TW}s`], ["leaderboard", "Leaderboard"], ["features", "Features"]];
+  const MORE = [...(cfg.overview ? [["overview", "About this course"]] : []), ["review", "Flashcard review"], ["problems", "Problem bank"], ...(cfg.authorities ? [["cases", cfg.authorities]] : []), ...(cfg.writing?.length ? [["write", "Written practice"]] : []), ...(cfg.revalidation ? [["revalidation", "Revalidation"]] : []), ["paths", "Paths"], ["tracks", `${TW}s`], ["bests", "Personal bests"], ["features", "Features"]];
   const VIEWS = [...PRIMARY, ...MORE];
   // which tab a view belongs to
   const TAB_OF = { lesson: "learn", quiz: "learn", review: "revise", target: "revise", problems: "revise", exam: "exams", overview: "home" };
@@ -787,7 +799,7 @@ export function mountCourse(root, cfg) {
     ["Target my weaknesses", "#/review/weak", "weak spots gaps"], ["Revisit questions", "#/review/questions", "retrieval spaced"],
     ["My progress", "#/me", "mastery strengths weaknesses stats"], ["Problem bank", "#/problems", "questions"],
     ...(cfg.exams ? [["Mock exams", "#/exams", "exam timed"]] : []), ...(ixs.length ? [[`${PL}`, "#/practice", "interactive simulation"]] : []),
-    ["Paths", "#/paths", "route goal"], ["Leaderboard", "#/leaderboard", "league"],
+    ["Paths", "#/paths", "route goal"], ["Personal bests", "#/bests", "best record past self progress"],
     ["Focus mode", null, "distraction reading", "", () => setFocus(!focusOn())],
   ].map(([t, href, keys, badge, run]) => ({ type: "action", t, href, keys, badge, run, k: "Go to" }));
   const searchHits = (raw) => {
@@ -855,7 +867,7 @@ export function mountCourse(root, cfg) {
   function paintHud() {
     const xp = totalXp(), L = levelOf(xp), st = streak(), due = dueCards().length;
     hud.innerHTML = xp > 0 ? `
-      ${st.mo.days ? `<span class="co-chip ${st.today ? "lit" : ""}" title="Momentum: ${st.mo.days} of the last ${st.mo.of} days">${ic("flame")}<b>${st.mo.days}</b></span>` : ""}
+      ${st.n ? `<span class="co-chip ${st.today ? "lit" : ""}" title="${esc(st.line)}">${moChip(st)}<b>${st.n}/${st.of}</b></span>` : ""}
       <span class="co-chip" title="Total XP">${ic("bolt")}<b>${xp.toLocaleString()}</b> XP</span>
       <span class="co-chip co-lvl" title="${L.to - xp} XP to level ${L.n + 1}"><b>Lv ${L.n}</b><i style="--p:${((xp - L.from) / (L.to - L.from)) * 100}%"></i></span>` : "";
     hud.hidden = !xp;
@@ -1083,7 +1095,7 @@ export function mountCourse(root, cfg) {
       <section class="co-card co-goal">
         <svg viewBox="0 0 76 76" class="co-ring"><circle cx="38" cy="38" r="${R}" class="bg"/><circle cx="38" cy="38" r="${R}" class="fg" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - goalP)}"/></svg>
         <div><span class="co-kicker">Daily goal</span><b>${tx} / ${S.goal} XP</b>
-          <small class="co-streak">${ic("flame")} Momentum: ${st.mo.days ? st.mo.line : "any lesson starts it"}</small>
+          <small class="co-streak">${moChip(st)} ${esc(st.line)}</small>
           <select aria-label="Daily goal">${[20, 30, 50, 100].map((g) => `<option value="${g}" ${g === S.goal ? "selected" : ""}>${g} XP a day</option>`).join("")}</select></div>
       </section>
       ${syncWarn ? `<section class="co-card co-syncwarn" role="status"><p>${esc(syncWarn)}</p></section>` : ""}
@@ -1091,7 +1103,7 @@ export function mountCourse(root, cfg) {
       ${planHtml()}
       ${nl ? `<section class="co-card"><span class="co-kicker">${ic("flag")} Next milestone</span><h3>Finish ${U} ${nu.n}: ${esc(nu.title)}</h3><p>${left} lesson${left === 1 ? "" : "s"} to go, then the ${u1} quiz for +${XP.quiz} XP.</p><a class="btn btn-light lg btn-sm co-go" href="#/lesson/${nl.id}"><span>Continue: ${esc(nl.title)}</span></a></section>` : `<section class="co-card"><h3>Course complete</h3><p>Every lesson done. Keep your memory fresh in Review.</p></section>`}
       <section class="co-card"><span class="co-kicker">${ic("trophy")} Weekly challenge</span><h3>${c.name}</h3><p>${c.d}. Reward: +${XP.weekly} XP.</p><div class="co-bar warm"><i style="width:${(cw / c.n) * 100}%"></i></div><small>${cw} / ${c.n}${S.weekly[String(weekStart())] ? " · claimed" : ""} · resets Monday</small></section>
-      <a class="co-card co-journey" href="/journey.html"><span class="co-kicker">${ic("trophy")} Your journey</span><h3>Quests, achievements and every subject</h3><p>Your level, Momentum and rewards across all of Gradify.</p></a>
+      <a class="co-card co-journey" href="/journey.html"><span class="co-kicker">${ic("trophy")} Your journey</span><h3>Quests, achievements and every subject</h3><p>Your level, Momentum and personal bests across all of Gradify.</p></a>
       <section class="co-card"><span class="co-kicker">Course progress</span><h3>${Object.keys(S.done).length} / ${lessons.length} lessons</h3>
         <div class="co-dots">${units.map((u) => { const t = trackOf(u), p = unitDone(u) / u.lessons.length; return `<a href="#/learn/${u.id}" title="${U} ${u.n}: ${esc(u.title)} (${Math.round(p * 100)}%)" style="--a:${t.from};--b:${t.to};--p:${p}"></a>`; }).join("")}</div></section>
       <section class="co-card"><span class="co-kicker">Badges · ${got.size} / ${BADGES.length}</span><div class="co-badges">${BADGES.map((b) => `<span class="${got.has(b.id) ? "on" : ""}" title="${b.name}: ${b.d}">${ic(got.has(b.id) ? "star" : "lock")}</span>`).join("")}</div><a class="co-more" href="#/me">See all your progress →</a></section>`;
@@ -1411,7 +1423,7 @@ export function mountCourse(root, cfg) {
         <div class="cx-heror">
           <div class="cx-habit"><div class="co-lvbadge"><b>${L.n}</b><small>level</small></div><div><b>${xp.toLocaleString()} XP</b><div class="co-bar"><i style="width:${((xp - L.from) / (L.to - L.from)) * 100}%"></i></div><small>${(L.to - xp).toLocaleString()} XP to level ${L.n + 1}</small></div></div>
           <div class="cx-habit">${ring(Math.min(1, tx / S.goal), 58, 7, "goal")}<div><b>${tx} / ${S.goal} XP</b><small>${tx >= S.goal ? "Daily goal reached" : "today's goal"}</small></div></div>
-          <div class="cx-habit"><span class="cx-flame ${sk.today ? "lit" : ""}">${ic("flame")}<b>${sk.mo.days}</b></span><div><b>Momentum: ${sk.mo.days} of ${sk.mo.of} days</b><small>${sk.today ? "Today counts" : sk.mo.days ? sk.mo.line : "Any lesson starts it"}</small></div></div>
+          <div class="cx-habit"><span class="cx-flame ${sk.today ? "lit" : ""}">${moChip(sk)}</span><div><b>${sk.n} of ${sk.of} days</b><small>${esc(sk.line)}</small></div></div>
         </div>
       </section>
       ${booksHtml}
@@ -2352,7 +2364,7 @@ export function mountCourse(root, cfg) {
       <div class="cx-donestats">
         ${nQ ? (right ? `<div><b>${right}/${nQ}</b><small>questions right</small></div>` : `<div><b>${nQ}</b><small>questions to come back to</small></div>`) : ""}
         <div><b>${mins} min</b><small>on this lesson</small></div>
-        <div><b>${ic("flame")} ${st.mo.days}</b><small>of the last ${st.mo.of} days</small></div>
+        <div><b>${st.n}/${st.of}</b><small>days, last fortnight</small></div>
         <div><b>${Math.min(tx, S.goal)}/${S.goal}</b><small>daily XP goal</small></div>
       </div>
       <div class="cx-donelv"><span>Level ${L.n}${ups ? " · level up!" : ""}</span><div class="co-bar"><i style="width:${from * 100}%"></i></div><small>${(L.to - xp).toLocaleString()} XP to level ${L.n + 1}</small></div>
@@ -2617,7 +2629,9 @@ export function mountCourse(root, cfg) {
     const finish = async () => {
       const p = score / qs.length, pass = p >= 0.75, prev = S.quiz[u.id];
       assessState(`${U} ${u.n} quiz`, "quiz", { state: "completed", answered: qs.length, total: qs.length, score: Math.round(p * 100), pass });
-      S.quiz[u.id] = { best: Math.max(p, prev?.best || 0), pass: pass || prev?.pass || false, t: Date.now() }; save();
+      const pbLine = prev?.best ? newBest([{ kind: "quiz", value: prev.best, t: 0 }], { kind: "quiz", value: p, t: 1 }) : null;
+      S.quiz[u.id] = { best: Math.max(p, prev?.best || 0), pass: pass || prev?.pass || false, t: p > (prev?.best || 0) ? Date.now() : prev?.t || Date.now() }; save();
+      if (pbLine) { toast(`${ic("star")} ${esc(pbLine.line.replace("New personal best: ", `New personal best on ${U} ${u.n}: `))}`); feel("achievement"); }
       globalThis.gradifyConsent?.event("quiz_complete", { passed: pass });   // Google Analytics, with consent: pass or not, never the score
       main.innerHTML = `<div class="co-panel co-result"><div class="co-burst">${ic(pass ? "trophy" : "target")}</div><h2>${Math.round(score * 10) / 10} / ${qs.length}</h2><p>${pass ? `Passed ${U} ${u.n}: ${esc(u.title)}.` : `You need 75% to pass. Look back over the lessons you missed, then try again.`}</p>
         <div class="co-row"><a class="btn btn-ghost lg btn-sm" href="#/learn/${u.id}"><span>Back to the ${u1}</span></a><button class="btn btn-light lg btn-sm" data-again><span>Try again</span></button></div></div>${missHtml(missed, N)}`;
@@ -3014,16 +3028,14 @@ export function mountCourse(root, cfg) {
     paint();
   }
 
-  // ---------- leaderboard ----------
-  function viewLeaderboard() {
-    const wk = weekStart(), r = rng(Math.floor(wk / DAY)), mine = week().xp;
-    const names = ["Ada", "Niels", "Lise", "Emmy", "Paul", "Chien-Shiung", "Richard", "Jocelyn", "Satyendra", "Vera", "Hideki", "Mae", "Subrahmanyan", "Donna"];
-    const elapsed = Math.min(7, (Date.now() - wk) / DAY + 0.3);
-    const rows = shuffle(names, r).slice(0, 14).map((n) => ({ n, xp: Math.round(r() * r() * 110 * elapsed) }));
-    rows.push({ n: "You", xp: mine, me: true }); rows.sort((a, b) => b.xp - a.xp);
-    const L = levelOf(totalXp()).n, league = ["Bronze", "Silver", "Gold", "Sapphire", "Ruby", "Emerald", "Diamond"][Math.min(6, Math.floor(L / 3))];
-    main.innerHTML = `<div class="co-intro"><span class="co-kicker">Leaderboard</span><h2>${league} league · this week</h2><p>Earn XP to climb. The top 5 move up a league on Monday. <b>This is an example league:</b> the other names are made up until live leagues open with Gradify accounts. Your own XP is real.</p></div>
-      <ol class="co-league">${rows.map((x, i) => `<li class="${x.me ? "me" : ""} ${i < 5 ? "up" : i >= rows.length - 3 ? "down" : ""}"><b>${i + 1}</b><span class="av" style="--h:${[...x.n].reduce((a, c) => a + c.charCodeAt(0), 0) % 360}">${x.n[0]}</span><span>${esc(x.n)}</span><span class="xp">${x.xp} XP</span></li>`).join("")}</ol>`;
+  // ---------- personal bests (there is no leaderboard: you're only ever compared with yourself) ----------
+  function viewBests() {
+    const pb = personalBests(bestRecords()), st = streak();
+    const acc = pastSelf((S.attempts || []).filter((a) => Number.isFinite(a.t) && Number.isFinite(a.score)).map((a) => ({ t: a.t, v: a.score > 1 ? a.score / 100 : a.score })));
+    main.innerHTML = `<div class="co-intro"><span class="co-kicker">Personal bests</span><h2>You, compared with you</h2><p>Every best here is yours, against your own earlier self. No ranks, no other people. ${esc(st.line)}</p></div>
+      ${acc ? `<section class="co-panel cx-pastself"><span class="co-kicker">Past self</span><p class="cx-psline">${esc(pastSelfLine(acc, { what: `${cfg.name} accuracy` }))}</p></section>` : ""}
+      ${pb.length ? `<ul class="co-bests">${pb.map((r) => { const K = PB_KINDS[r.kind] || { name: r.kind, fmt: String }; return `<li><span class="co-kicker">${esc(K.name)}</span><b>${esc(K.fmt(r.value))}</b>${r.label ? `<small>${esc(r.label)}</small>` : ""}${r.prev != null ? `<small>Up from ${esc(K.fmt(r.prev))}</small>` : ""}</li>`; }).join("")}</ul>`
+        : `<p class="co-empty">Your bests will show here as you go: your best quiz scores, your best weeks, your longest runs of right answers.</p>`}`;
   }
 
   // ---------- my progress: the course and the account together ----------
@@ -3159,13 +3171,13 @@ export function mountCourse(root, cfg) {
     const cells = Array.from({ length: weeks * 7 }, (_, i) => { const t = at(i), d = day(t), v = byDay[d] || 0; return t > Date.now() ? "<i class=future></i>" : `<button style="--v:${Math.min(1, v / Math.max(S.goal, 1))}" data-day="${d}" title="${d}: ${v} XP"></button>`; }).join("");
     const last14 = Array.from({ length: 14 }, (_, i) => { const d = day(Date.now() - (13 - i) * DAY); return [d, byDay[d] || 0]; }), mx = Math.max(S.goal, ...last14.map((x) => x[1]));
     main.innerHTML = `<div class="co-intro"><span class="co-kicker">My progress</span><h2>Your ${esc(cfg.name)}</h2><p>Everything you've done here, and what's saved to your Gradify account. Your quests, achievements and progress in every subject are on <a href="/journey.html">your journey</a>.</p></div>
-      <div class="co-tiles">${[["Level", L.n], ["Total XP", xp.toLocaleString()], ["Momentum", `${sk.mo.days} of ${sk.mo.of} days`], ["Lessons", `${st.lessons} / ${lessons.length}`], ["Units cleared", st.units], ["Quizzes passed", st.quizzes], ["Problems solved", st.solved]].map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join("")}</div>
+      <div class="co-tiles">${[["Level", L.n], ["Total XP", xp.toLocaleString()], ["Last 14 days", `${sk.n} of ${sk.of}`], ["Learning days", days().length], ["Lessons", `${st.lessons} / ${lessons.length}`], ["Units cleared", st.units], ["Quizzes passed", st.quizzes], ["Problems solved", st.solved]].map(([k, v]) => `<div><small>${k}</small><b>${v}</b></div>`).join("")}</div>
       <section class="co-panel cx-mmwrap" id="mastery-map"></section>
       ${SPECS.length ? LZ.sv.specSummaryHtml(specModel()) : ""}
       ${topicMapHtml()}
       ${masteryHtml()}
       ${insightHtml()}
-      <section class="co-panel cx-activity"><div class="cx-acth"><h3>Activity</h3><span>${Object.keys(byDay).length} day${Object.keys(byDay).length === 1 ? "" : "s"} learning${sk.mo.line ? ` · ${sk.mo.line}` : ""}</span></div>
+      <section class="co-panel cx-activity"><div class="cx-acth"><h3>Activity</h3><span>${Object.keys(byDay).length} day${Object.keys(byDay).length === 1 ? "" : "s"} learning · ${esc(sk.line)}</span></div>
         <div class="cx-heatwrap"><div class="cx-heatwd" aria-hidden="true">${["Mon", "", "Wed", "", "Fri", "", "Sun"].map((x) => `<small>${x}</small>`).join("")}</div>
         <div><div class="cx-heatm" aria-hidden="true">${Array.from({ length: weeks }, (_, w) => { const d = new Date(at(w * 7)), prev = new Date(at(w * 7 - 7)); return `<small>${w === 0 || d.getMonth() !== prev.getMonth() ? d.toLocaleDateString(undefined, { month: "short" }) : ""}</small>`; }).join("")}</div>
         <div class="co-heat">${cells}</div></div></div>
@@ -3173,7 +3185,7 @@ export function mountCourse(root, cfg) {
         <p class="co-dayinfo">Pick a day to see what you did.</p></section>
       <section class="co-panel cx-capsules"><div class="cx-acth"><h3>XP, last 14 days</h3><span>${last14.reduce((a, x) => a + x[1], 0).toLocaleString()} XP · goal ${S.goal} a day</span></div><div class="co-bars">${last14.map(([d, v]) => `<div title="${d}: ${v} XP"><span class="cx-cap"><i style="height:${Math.max(v ? 8 : 0, (v / mx) * 100)}%" class="${v >= S.goal ? "hit" : ""}"></i></span><small>${new Date(d + "T12:00").toLocaleDateString(undefined, { weekday: "narrow" })}</small></div>`).join("")}<span class="co-goalline" style="bottom:${(S.goal / mx) * 100}%">goal ${S.goal}</span></div></section>
       <section class="co-panel"><h3>${TW}s</h3><div class="co-mastery">${cfg.tracks.map((t) => { const us = t.units.map((n) => units.find((u) => u.n === n)).filter(Boolean), tot = us.reduce((a, u) => a + u.lessons.length, 0), dn = us.reduce((a, u) => a + unitDone(u), 0); return `<div style="--a:${t.from};--b:${t.to}"><span>${esc(t.name)}</span><div class="co-bar"><i style="width:${(dn / tot) * 100}%"></i></div><small>${dn}/${tot}</small></div>`; }).join("")}</div></section>
-      <section class="co-panel"><h3>Badges</h3>${[["Understanding", "Earned only from what your answers show you understand and remember. XP can't buy these.", true], ["Activity", "For keeping going: lessons, reviews and XP.", false]].map(([h, sub, u]) => `<h4>${h}</h4><p class="co-acct">${sub}</p><div class="co-badgelist">${BADGES.filter((b) => !!b.understanding === u).map((b) => `<div class="${b.ok(st) ? "on" : ""}">${ic(b.ok(st) ? "star" : "lock")}<b>${b.name}</b><small>${b.d}</small></div>`).join("")}</div>`).join("")}</section>
+      <section class="co-panel"><h3>Badges</h3>${[["Understanding", "Earned only from what your answers show you understand and remember. XP can't buy these.", true], ["Activity", "For keeping going: lessons, learning days, reviews and XP.", false]].map(([h, sub, u]) => `<h4>${h}</h4><p class="co-acct">${sub}</p><div class="co-badgelist">${BADGES.filter((b) => !!b.understanding === u).map((b) => `<div class="${b.ok(st) ? "on" : ""}">${ic(b.ok(st) ? "star" : "lock")}<b>${b.name}</b><small>${b.d}</small></div>`).join("")}</div>`).join("")}</section>
       <section class="co-panel co-saved"><h3>Saved to your account</h3>${skeleton("list", 3)}</section>`;
     // the mastery map (kit/learning/mastery-map.js): how the course fits together, and how far your answers have got
     LZ.mmv.renderMasteryMap(main.querySelector("#mastery-map"), courseMastery(), { hrefOf: (x) => `#/learn/${x.id}`, unitWord: U, title: "Your mastery map",
@@ -3207,10 +3219,10 @@ export function mountCourse(root, cfg) {
       ["Problem bank", `Every question in the course, filtered by ${u1}, difficulty and whether you've solved it.`],
       ["Paths", `${cfg.paths.length} routes through the course for different goals.`],
       ["XP and levels", "Earn XP for everything you do. Levels get further apart as you go."],
-      ["Momentum and daily goals", "Set a daily XP goal and watch your Momentum build."],
+      ["Momentum and daily goals", "Set a daily XP goal and see how many of the last 14 days you showed up. A missed day never resets anything."],
       ["Weekly challenges", `A new challenge every Monday, worth +${XP.weekly} XP.`],
       ["Badges", `${BADGES.length} badges to earn.`],
-      ["Leagues", "Climb the weekly league."],
+      ["Personal bests", "Your best quiz scores, weeks and runs, compared only with your own past self."],
       ["Your account", "XP counts in Gradify LifeOS; saved notes and cards live in your account."],
       ...(cfg.extras || []),
     ];
@@ -3451,7 +3463,7 @@ export function mountCourse(root, cfg) {
       </section>
       ${feat.length ? `<section class="co-osec"><div class="co-intro"><h2>Try it</h2></div><div class="co-herolab">${ixCard(feat[0], true)}</div></section>` : ""}
       ${O.learn?.length ? `<section class="co-osec"><div class="co-intro"><span class="co-kicker">What you'll learn</span><h2>${esc(O.learnTitle || `${cfg.name} from first ideas to research`)}</h2></div><div class="co-learn">${O.learn.map(([h, d]) => `<div><b>${esc(h)}</b><p>${esc(d)}</p></div>`).join("")}</div></section>` : ""}
-      <section class="co-osec"><div class="co-intro"><span class="co-kicker">Your progress</span><h2>${started ? `Level ${L.n} · ${st.xp.toLocaleString()} XP` : "Your progress will show here"}</h2><p>${started ? `${st.lessons} of ${lessons.length} lessons done, ${sk.mo.days} of the last ${sk.mo.of} days learned, ${st.quizzes} ${u1} quiz${st.quizzes === 1 ? "" : "zes"} passed.` : `XP, Momentum, quizzes and saved notes count in your Gradify account, alongside every other Gradify course.`} <a href="#/me">See all your progress →</a></p></div>
+      <section class="co-osec"><div class="co-intro"><span class="co-kicker">Your progress</span><h2>${started ? `Level ${L.n} · ${st.xp.toLocaleString()} XP` : "Your progress will show here"}</h2><p>${started ? `${st.lessons} of ${lessons.length} lessons done, ${sk.n} of the last ${sk.of} days, ${st.quizzes} ${u1} quiz${st.quizzes === 1 ? "" : "zes"} passed.` : `XP, learning days, quizzes and saved notes count in your Gradify account, alongside every other Gradify course.`} <a href="#/me">See all your progress →</a></p></div>
         <div class="co-dots big">${units.map((u) => { const t = trackOf(u), p = unitDone(u) / u.lessons.length; return `<a href="#/learn/${u.id}" title="${U} ${u.n}: ${esc(u.title)} (${Math.round(p * 100)}%)" style="--a:${t.from};--b:${t.to};--p:${p}"></a>`; }).join("")}</div></section>
       <section class="co-osec"><div class="co-intro"><span class="co-kicker">Curriculum</span><h2>${units.length} ${u1}s in ${cfg.tracks.length} ${tw1}s</h2></div>
         ${cfg.tracks.map((t) => `<div class="co-track"><span>${esc(t.name)}</span></div><div class="co-schools">${t.units.map((n) => units.find((u) => u.n === n)).filter(Boolean).map((u) => { const d = unitDone(u), w = isWritten(u);
@@ -3519,7 +3531,7 @@ export function mountCourse(root, cfg) {
     const inMore = MORE.some(([id]) => id === view) && !PRIMARY.some(([id]) => id === tab);
     moreBtn.classList.toggle("on", inMore); moreMenu.querySelectorAll("a").forEach((a) => a.toggleAttribute("aria-current", a.dataset.v === view));
     showTab(); closeMore(); drawer(false);
-    const wide = ["home", "qual", "me", "spec", "features", "leaderboard", "tracks", "paths", "exams", "exam", "practice", "overview", "target", cfg.workspace?.route].includes(view);
+    const wide = ["home", "qual", "me", "spec", "features", "leaderboard", "bests", "tracks", "paths", "exams", "exam", "practice", "overview", "target", cfg.workspace?.route].includes(view);
     side.hidden = wide; root.querySelector(".co-body").classList.toggle("wide", wide);
     // the course outline stays beside a lesson or a quiz (a drawer on smaller screens)
     root.dataset.view = view;
@@ -3577,7 +3589,7 @@ export function mountCourse(root, cfg) {
     else if (view === "practice") await viewPractice(arg);
     else if (cfg.workspace && view === cfg.workspace.route) await viewWorkspace(arg);
     else if (view === "overview") viewOverview();
-    else if (view === "leaderboard") viewLeaderboard();
+    else if (view === "leaderboard" || view === "bests") { if (view === "leaderboard") history.replaceState(null, "", "#/bests"); viewBests(); }
     else if (view === "me") await viewMe();
     else if (view === "spec") await viewSpec(arg);
     else viewFeatures();

@@ -1,17 +1,40 @@
-// The preference-led welcome (kit/app/welcome.js): every answer changes something real, claims never outrun coverage.
+// The one-thing welcome (kit/app/welcome.js): one decision per screen, a first win before the account, every answer
+// changes something real, the learner's own words never reach Analytics, and claims never outrun coverage.
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { STEPS, coursesFor, claimFor, recallFor, cleanAnswers, studySetup, profilePatch, answerEvent, RECALL } from "../kit/app/welcome.js";
+import { STEPS, WHEN, ONE_PICKS, FOCUS_MAX, matchCourse, coursesFor, claimFor, recallFor, cleanAnswers, studySetup, profilePatch, answerEvent, RECALL } from "../kit/app/welcome.js";
 import { COURSES } from "../kit/curriculum/coverage.js";
 
 const cat = JSON.parse(readFileSync(new URL("../kit/api/v1/catalogue.json", import.meta.url))).courses;
 const syllabus = (slug) => JSON.parse(readFileSync(new URL(`../kit/api/v1/courses/${slug}.json`, import.meta.url)));
 
-test("welcome: one question per screen, with the account screen before the first win", () => {
-  assert.ok(STEPS.length >= 4 && STEPS.length <= 8);
-  assert.ok(["level", "subjects", "aim"].every((s) => STEPS.includes(s)));
-  assert.ok(STEPS.indexOf("account") < STEPS.indexOf("first"));
+test("welcome: one thing, a date, a first card, and the account only after the win; no tour, no quiz", () => {
+  assert.deepEqual(STEPS, ["one", "when", "first", "account"]);
+  assert.ok(STEPS.indexOf("first") < STEPS.indexOf("account"), "the win comes before any account");
+  for (const s of ["prefs", "level", "easier", "preview"]) assert.ok(!STEPS.includes(s), `${s}: no preference quiz or tour`);
+  assert.deepEqual(WHEN.map((w) => w[0]), ["date", "week", "none"]);
+  for (const slug of ONE_PICKS) assert.ok(cat.some((c) => c.slug === slug), `${slug} is a real course`);
+  const view = readFileSync(new URL("../kit/app/welcome-view.js", import.meta.url), "utf8");
+  assert.match(view, /What's the one thing you want to make progress on this week\?/);
+  assert.match(view, /Today's 10-second win/);
+  assert.doesNotMatch(view, /streak/i, "no streak in the first win");
+  assert.doesNotMatch(view, /Explore Pro|wel-pro/, "Pro is offered after a pack, not during the welcome");
+});
+
+test("welcome: the learner's own words name a course when they can, and are cleaned and capped", () => {
+  const slug = (t) => matchCourse(t, cat)?.slug || null;
+  assert.equal(slug("Biology Paper 1"), "biology");
+  assert.equal(slug("my maths mock on friday"), "maths");
+  assert.equal(slug("Computer science NEA"), "computing");
+  assert.equal(slug("english lit essay"), "literature");
+  assert.equal(slug("biologyish"), null, "whole words only");
+  assert.equal(slug("get fit"), null);
+  assert.equal(slug(""), null);
+  const a = cleanAnswers({ focus: "  <b>Biology</b>   paper 1 " + "x".repeat(200), when: "someday" });
+  assert.ok(a.focus.length <= FOCUS_MAX && !/[<>]/.test(a.focus) && a.focus.startsWith("bBiology/b paper 1"));
+  assert.equal(a.when, null);
+  assert.equal(cleanAnswers({ when: "week" }).when, "week");
 });
 
 test("welcome: every subject offered is a real course, and no claim is stronger than coverage.js", () => {
@@ -64,6 +87,9 @@ test("welcome: answers are cleaned, and saved as the profile fields Gradify alre
   assert.deepEqual(profilePatch({ level: "gcse", aim: "exam", examDate: "2027-05-14", session: "short" }, maths), { goal: "exam", level: "school", exam_date: "2027-05-14", daily_minutes: 15, site: maths.site });
   assert.equal(profilePatch({ level: "university", aim: "improve" }).goal, "course");
   assert.equal(profilePatch({ level: "university", aim: "improve" }).level, "undergraduate");
+  // the one-thing welcome doesn't ask for a level, so it never sets one
+  assert.equal("level" in profilePatch({ subjects: ["maths"], when: "date", aim: "exam", examDate: "2027-05-14" }, maths), false);
+  assert.deepEqual(profilePatch({ subjects: ["maths"], when: "date", aim: "exam", examDate: "2027-05-14" }, maths), { goal: "exam", exam_date: "2027-05-14", daily_minutes: 25, site: maths.site });
 });
 
 test("welcome: the account screen asks for email and password only, and no longer says there is no password", () => {
@@ -79,4 +105,8 @@ test("welcome: Analytics parameters carry choices only, never free text", () => 
   assert.deepEqual(answerEvent("aim", a), { step: "aim", aim: "exam", has_date: 1 });
   assert.equal(answerEvent("easier", { easier: ["focus", "next"] }).easier, "focus+next");
   for (const v of Object.values(answerEvent("prefs", { styles: ["visual"] }))) assert.ok(String(v).length <= 100);
+  const one = answerEvent("one", { subjects: ["biology"], focus: "Mrs Patel's biology paper 1" });
+  assert.deepEqual(one, { step: "one", subject: "biology", typed: 1 });
+  assert.doesNotMatch(JSON.stringify(one), /Patel|paper/i, "their words never leave the device in an event");
+  assert.deepEqual(answerEvent("when", { when: "date", examDate: "2027-05-14" }), { step: "when", when: "date", has_date: 1 });
 });

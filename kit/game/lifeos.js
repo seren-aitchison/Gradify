@@ -627,13 +627,13 @@ export function insightDays({ lead, ctx = {}, sleep = null, values = new Map(), 
   return { after, hit };
 }
 /** a one-line pulse for the Today header, by time of day and how far along the day is */
-export function dayPulse({ hour = 12, done = 0, total = 0, perfect = false, left = [], todayIn = false } = {}) {
+export function dayPulse({ hour = 12, done = 0, total = 0, perfect = false, left = [] } = {}) {
   if (!total) return "";
   if (perfect) return `All ${total} in. Leave one line for tomorrow?`;
   const n = total - done, first = left[0] ? left[0].toLowerCase() : "";
-  if (hour < 12) return `Morning: ${n} to go${first ? `, start with ${first}` : ""}.`;
+  if (hour < 12) return `Morning: ${n} to go${first ? `, start with ${first}` : ""}. One dot is a whole day.`;
   if (hour < 17) return `${n} to go this afternoon${first ? `: ${left.slice(0, 2).map((x) => x.toLowerCase()).join(", ")}` : ""}.`;
-  return `Evening: ${n} left. The floors count in full.`;
+  return done ? `Evening: ${n} left. The floors count in full.` : "Evening: one dot, even a floor, counts in full. Or rest. That counts too.";
 }
 
 // ---------- ease round ----------

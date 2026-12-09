@@ -210,8 +210,33 @@ To switch it off: remove the secret and set `TRIAL_DAYS = 0`.
 The pricing page then offers "Or £60 a year (save £60)" under the monthly button; checkout's note says "A yearly
 membership: £60 a year…". Without the secret, a yearly checkout is refused ("isn't on sale yet").
 
+## Reverse trial (earned by a first study pack)
+
+Seven days of Gradify Pro with **no card**, offered once a learner has made their first study pack, then back to Free
+on its own. Nothing to cancel, and no Stripe involved (`supabase/migrations/20261211120000_reverse_trial.sql`).
+
+- `public.start_trial()` starts it: signed in, at least one row in `packs`, never had a Stripe subscription, on Free
+  now, and never had the trial before. It returns `{ started, ends_at }` or `{ started: false, reason }`.
+- `plan_of()` gives `'plus'` while `plan_trials.ends_at` is in the future, after any paid subscription. Everything that
+  already asks it (`plus_allowed`, `may_write`, Edge Functions) sees the trial with no other change.
+- `my_plan()` adds `trial_ends` and `trial_used`; Today shows "Pro trial: n days left. It goes back to Free on its own:
+  nothing to cancel." and, in the last two days, a "Keep Pro" link to pricing.
+- The Stripe free trial (above) is separate and stays off. If both are ever on, someone who had the reverse trial has
+  already seen Pro: consider passing `trial_used` to `billing-checkout` so they pay from day one.
+
+Applying it is an activation step (docs/ACTIVATION.md). Until the migration is applied, `start_trial` doesn't exist:
+the button says the free week isn't available, and nothing else changes.
+
 ## Upgrade prompt after a study pack
 
-Learners on Free (plans enforced, Pro on sale) see a Gradify Pro card on a study pack's page: what Pro would do with
-that pack, and a button straight to checkout (with the trial when it's on). "Not now" hides it for 7 days. GA4 event:
-`upgrade_prompt_click` (`where: deck`).
+Learners on Free (plans enforced, Pro on sale, signed in) see what Gradify Pro would do with **that pack**
+(`kit/app/pro-preview.js`): its Smart Plan dates from their cards and exam date, readiness from the first review on
+(no invented number), and a timed test from those cards. The first time, it reads "You've built your first checked
+pack. Want to see what Pro would add to it?" and offers the 7-day reverse trial; once the trial is used, it offers
+checkout. "Not now" rests it for 7 days. Buttons are 44px tall, 15px text, 12px corners.
+
+**Exam season:** with an exam date 1 day to 6 weeks away, Today shows "Your exam is in n weeks: that's time for timed
+mocks and a readiness forecast…", with the same offer and the same 7-day rest. No countdown to a sale, ever.
+
+GA4 events (with consent): `upgrade_prompt_view`, `upgrade_prompt_click` (`where`: `deck` or `today`, `offer`:
+`trial` or `buy`), `upgrade_prompt_later`, and `pro_trial_started` (`trial: reverse`).

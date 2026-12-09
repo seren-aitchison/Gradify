@@ -56,8 +56,8 @@ If you'd rather use a Google Ads conversion tag directly (an `AW-…` ID and con
 - Admin › Data streams › Web › Enhanced measurement: page views on; **turn off "Page changes based on browser history events"** if lesson routes (`#/lesson/…`) double-count page views; turn off form interactions (they can capture field names on sign-in forms).
 - Admin › Data filters: activate the **Internal traffic** filter (`traffic_type = internal`). Testers mark their own browsers with `localStorage.setItem("gradify.internal", "1")` in the console on getgradify.com.
 - Admin › Product links: link Google Ads (personalised advertising off), as in "Google Ads set-up" above. The banner already asks for advertising consent separately.
-- Key events: mark `sign_up`, `first_learning_action`, `begin_checkout` and `purchase`.
-- Admin › Custom definitions: add event-scoped dimensions for `gradify_site`, `method`, `plan`, `billing_interval`, `mode`, `passed`, `page_type`, `kind`, `experiment`, `variant`, `exp`, `where` and `landing`, and metrics for `cards` and `minutes`, to see them in reports.
+- Key events: mark `sign_up`, `first_learning_action`, `notes_pack_completed`, `begin_checkout`, `pro_trial_started`, `subscription_upgraded` and `purchase` (owner, in GA4 › Admin › Events).
+- Admin › Custom definitions: add event-scoped dimensions for `gradify_site`, `method`, `plan`, `billing_interval`, `mode`, `passed`, `page_type`, `kind`, `experiment`, `variant`, `exp`, `where`, `landing` and `engine`, and metrics for `cards`, `minutes` and `checked`, to see them in reports.
 
 ## Events
 
@@ -73,6 +73,8 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `tool_use`, `quiz_finish`, `cta_click`, `share`, `print`, `export` | free tools, guides, topics, study plans and feature pages, via `track()`; `cta_click` also counts each feature page's "Open" button (`data-cta`) | `page_type` (the page's first folder: `features`, `tools`, `guides`, `topics` …) |
 | `experiment_exposure` | `kit/core/experiments.js`, when a consenting visitor sees a running experiment | `experiment`, `variant`; `cta_click` and `first_learning_action` then carry `exp` (`id:variant`) |
 | `first_learning_action` | `kit/core/consent.js`, once per browser, after the first `lesson_complete`, `quiz_complete`, `quiz_finish`, `exam_finish`, `flashcard_session_complete` or `study_plan_block_done` (activation: a sign-up alone never counts) | `kind` (which of those it was) |
+| `notes_pack_completed` | `kit/app/main.js`, when a study pack made from the learner's own notes is saved (the activation step: account → first pack) | `cards`, `engine`, `checked` (the % of cards matched to the notes) |
+| `pro_trial_started` / `subscription_upgraded` | `kit/app/pro-preview.js` when the reverse trial starts (`trial: reverse`, `where`); `pricing.html`, back from Stripe Checkout once the plan shows on the account, once per checkout return: a trial when the subscription is `trialing`, otherwise a paid upgrade (alongside `purchase`) | `plan`, `currency` |
 | `study_plan_block_done` | `kit/lifeos/calendar.js` | `minutes` |
 | `upgrade_prompt_click` | `kit/app/main.js`, the Gradify Pro card on a study pack (Free learners) | `where` |
 | `signup_started` | `kit/data/store.js`, when an email sign-in link is sent or Google sign-in begins (new and returning people alike; `sign_up` vs `login` then says which finished) | `method` |
@@ -101,6 +103,30 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `save_prompt_signup` | `kit/data/store.js`, with `sign_up`, when this browser saw a save prompt in the last 30 days | `where`, `landing`, `days` (since the prompt) |
 | `begin_checkout` | `kit/data/billing.js` | `plan`, `billing_interval`, `currency` |
 | `purchase` | `pricing.html`, once per tab after Stripe returns | `plan`, `value` (monthly price, GBP), `currency` |
+| `morning_door_open` | `kit/app/daily-views.js`, the Morning Door card on Today | `choice` (`start`, `explore`) |
+| `restart_choice` | `kit/app/daily-views.js`, the Restart card after 3+ days away | `choice` (`pick`, `new`) |
+| `ten_second_win` | `kit/app/daily-views.js`, Today's 10-second win | `kind` (`missed`, `card`, `node`) |
+| `daily_mode` | `kit/app/daily-views.js`, Rest today and Quiet Mode | `mode` (`rest`, `quiet`, `off`) |
+| `reset_choice` | `kit/app/daily-views.js`, the Reset panel (what's typed to vent is never sent) | `choice` (`breathe`, `vent`, `nothing`) |
+| `replan_answered` | `kit/app/intel-views.js`, a missed session that would make a day longer | `choice` (`do`, `later`) |
+| `primary_card_start` | `kit/app/cards-view.js`, Start on the primary card | `card` |
+| `card_added`, `primary_card_set` | `kit/app/cards-view.js`, the card stack | `card` |
+| `card_waitlist` | `kit/app/cards-view.js`, a coming-soon card's "Tell me" (the email goes to the waitlist table, never to analytics) | `card` |
+| `season_started`, `season_ended`, `fallow_ended` | `kit/app/cards-view.js`, Seasons in the wallet | `preset` (`exam`, `job`, `energy`, `own`) on start |
+| `direction_answered` | `kit/app/cards-view.js`, the Compass's Direction question (what's typed is never sent) | none |
+| `proof_link_created`, `proof_link_revoked` | `kit/app/cards-view.js`, Share my progress | `fields`, `days` on create |
+| `proof_page_open` | `proof.html` | `fields` (how many) |
+| `habit_ticked`, `habit_added`, `habit_suggestion` | `kit/app/support-views.js`, the Starter Board (`#/habits`); never the habit's name | `own` on tick; `id`, `accepted` on a suggestion |
+| `weather_report`, `alter_ego` | `kit/app/support-views.js`, the Wellbeing card; never the word itself | `heavy` (true or false); `id` (`tired`, `anxious`, `overwhelmed`, `off`) |
+| `soundscape_play` | `kit/app/support-views.js`, the Study Soundscape | `preset` |
+| `recovery_started`, `recovery_done`, `recovery_skipped` | `kit/app/support-views.js`, the Fitness card | `kind` (`stop`, `walk`, `sleep`, `start`) |
+| `admin_task_added`, `admin_task_done`, `admin_checklist` | `kit/app/support-views.js`, Life Admin; never the task's title | `type`, `edited`, `dated` on add; `id`, `tasks` for a checklist |
+| `household_published`, `household_revoked` | `kit/app/support-views.js`, the household link | `tasks` on publish |
+| `household_claim` | `household.html`; never the name typed | `ok` |
+| `credential_issued`, `credential_revoked`, `credential_downloaded` | `kit/app/record-views.js`, Signed credentials in the wallet | `scope` (`subject`, `all`) on issue |
+| `verify_open` | `verify.html`; never the credential or its holder | `source` (`link`, `file`), `result` (`genuine`, `expired`, `revoked`, `other_issuer`, `signature`, `key`, `browser`, …) |
+| `qualification_added` | `kit/app/record-views.js`, the Qualifications card; never the subject or grade | `kind`, `status`, `expires` |
+| `chapter_open`, `chapter_card_shared`, `chapter_card_saved` | `kit/app/record-views.js`, The Chapter | `ready`; `picks` (how many), `format` |
 
 Pricing page visits are `page_view`s of `/pricing.html`.
 

@@ -12,7 +12,7 @@ import { conceptGraph } from "./concepts.js";
 import { isDue } from "./srs.js";
 import { minutesPerLesson } from "../course/lesson-time.js";
 import { paceFor } from "./pace.js";
-import { momentumOf } from "../game/engine.js";
+import { momentum } from "../game/self.js";
 
 const DAY = 864e5;
 // every course, where its pages live (tests/learner-data.test.mjs checks this matches kit/courses/)
@@ -65,7 +65,8 @@ export function activityDays(activity = [], { now = Date.now(), weeks = 52 } = {
   for (let d = new Date(start); d <= today; d = new Date(+d + DAY)) out.push({ date: d, key: dayKey(+d), counts: by.get(dayKey(+d)) || {}, leaves: leaves.get(dayKey(+d)) || {} });
   return out;
 }
-// the stored run (kept so saved data works; screens show `momentum` instead). It counts today if there's activity, otherwise up to yesterday (today isn't over yet)
+// the old run count (kept for records); what learners see is Momentum: kit/game/self.js, via momentumOf below
+export const momentumOf = (days) => momentum(days.filter((d) => Object.keys(d.counts).length).map((d) => d.key));
 export function streakOf(days) {
   let n = 0, i = days.length - 1;
   if (i >= 0 && !Object.keys(days[i].counts).length) i--;
@@ -181,6 +182,6 @@ export async function loadLearner({ now = Date.now(), store = null } = {}) {
   const decks = topicProfiles(cards.filter((c) => !c.suspended), reviews, { now, examDate: profile.exam_date || null });
   const days = activityDays(activity, { now });
   const started = courses.filter((c) => c.started);
-  return { mode: store.mode, profile, courses: started, decks, days, streak: streakOf(days), momentum: momentumOf((k) => Boolean(days.find((d) => d.key === k && Object.keys(d.counts).length)), { now }), xp: profile.xp || activity.reduce((a, x) => a + (x.xp || 0), 0),
+  return { mode: store.mode, profile, courses: started, decks, days, streak: streakOf(days), momentum: momentumOf(days), xp: profile.xp || activity.reduce((a, x) => a + (x.xp || 0), 0),
     hasData: Boolean(started.length || decks.length || activity.length), next: recommend(started, decks) };
 }

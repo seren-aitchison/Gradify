@@ -9,6 +9,12 @@ import { ONB_LEVELS, WEEK, levelFor, onboardingPatch } from "./onboarding.js";
 import { shareLink, cardsFrom, PENDING as PENDING_PACK } from "../data/share-pack.js";
 import { claimIfReferred, myCode, myStats, linkFor, REWARDS_ON } from "../data/referrals.js";
 import { publishPanelHtml, wirePublishPanel, renderMyLibrary, renderReview } from "./library-views.js";
+import { dailyLoopHtml, wireDailyLoop, quietHtml, dayMode } from "./daily-views.js";
+import { spineContext, updateFab, renderCards, renderWallet, compassCardHtml } from "./cards-view.js";
+import { renderHabits, renderWellbeing, renderFitness, renderAdmin, recoveryNow, recoveryCardHtml, sessionSound } from "./support-views.js";
+import { renderQualifications, renderChapter } from "./record-views.js";
+import { compassTime } from "../wallet/compass.js";
+import { savePrefs } from "../core/push.js";
 import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalogue } from "./welcome-view.js";
 import { actionCard } from "../core/action-card.js";
 import { tile, ink } from "../core/colour.js";
@@ -34,19 +40,21 @@ import { generate, regenerateCard, generateQuestions } from "../notes/engine.js"
 import { reviewCard } from "../notes/pack.js";
 import { gradeTyped, VERDICT_TEXT } from "../learning/typed.js";
 import { focusFromProfiles } from "../learning/focus.js";
-import { access, plusPanelHtml, promptPlus, deviceStatus, switchDevice, readOnly } from "../data/plan.js";
+import { access, forgetAccess, plusPanelHtml, promptPlus, deviceStatus, switchDevice, readOnly } from "../data/plan.js";
+import { packOffer, packPlan, packExam, packPreviewHtml, examSeason, examSeasonHtml, trialLine, wireProPreview } from "./pro-preview.js";
 import { schedule, preview, isDue, isLearned, fmtInterval, RATINGS } from "../learning/srs.js";
 import { topicProfiles, practiceOrder, LEVELS } from "../learning/mastery.js";
 import { sixHtml, calibrationHtml, HOW } from "../learning/mastery-view.js";
-import { levelOf as gameLevelOf, momentumOf } from "../game/engine.js";
+import { levelOf as gameLevelOf } from "../game/engine.js";
 import { loadLearner, COURSES, LIVE_COURSES, leafKind } from "../learning/learner-data.js";
 import { mountJourney, journeySummary } from "../game/journey.js";
+import { momentum } from "../game/self.js";
 import { AREAS, METRICS, PERIODS, HABIT_MODES, validateGoal, goalProgress, focusGoals } from "../learning/goals.js";
 import { goalData } from "../learning/goal-data.js";
-import { PLUS_ON_SALE, TRIAL_DAYS } from "../data/billing.js";
+import { PLUS_ON_SALE } from "../data/billing.js";
 import { cockpitHtml, wireCockpit, welcomeHtml } from "./cockpit.js";
 import { hydrate as glassIcons } from "../core/glass-icons.js";
-import { haptic, hapticsOn, setHaptics, hapticsSupported } from "../core/haptics.js";
+import { haptic, hapticsOn, setHaptics, hapticsSupported, hapticProfile, setHapticProfile } from "../core/haptics.js";
 import { complete } from "../core/complete.js";
 import { offerInstall, countVisit } from "../core/install.js";
 import { loadModel } from "../intel/model.js";
@@ -142,7 +150,7 @@ async function stats() {
   const learned = live.filter(isLearned);
   const right = reviews.filter((r) => r.rating !== "again").length;
   return {
-    cards: live, due, learned, docs, acts, byDay, streak, longest, momentum: momentumOf((k) => !!byDay[k]),
+    cards: live, due, learned, docs, acts, byDay, streak, longest, momentum: momentum(Object.keys(byDay)), learningDays: Object.keys(byDay).length,
     accuracy: reviews.length ? right / reviews.length : null, reviews30: reviews.length,
     // readiness: average mastery across topics, weighted by how many cards each has
     topics: topicProfiles(live, allReviews, { examDate: profile.exam_date || null }),
@@ -227,7 +235,9 @@ mountQuickKeys({ app: location.pathname, store: async () => store });
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
 
 // ---------- Router ----------
-const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute };
+const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
+  habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), fitness: () => renderSupport(renderFitness), admin: () => renderSupport(renderAdmin),
+  qualifications: () => renderSupport(renderQualifications), chapter: () => renderSupport(renderChapter) };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
 // rainbow line under the one that's open), so each is a short scroll. A pane is an element marked data-pane="id", or
@@ -287,6 +297,11 @@ async function model({ autoMove = true } = {}) {
     const made = await runAutopilot(m, apctx()).catch((e) => { console.warn("Autopilot", e); return []; });
     if (made.length) { profile = await store.getProfile(); m = await loadModel(store, profile, { courseNext, courses: L?.courses || [] }); }
     m.made = made;
+  } else if (autoMove && ACCESS.has("intelligence") && m.missed.moves.length) {
+    // Co-pilot too: a missed session that fits without making any day longer is moved silently (strategy minutes §17);
+    // only a move that would add time is asked (rescheduleHtml)
+    await applyMoves(m, store).catch(() => {});
+    m = await loadModel(store, profile, { courseNext, courses: L?.courses || [] });
   }
   m.L = L;
   m.storeMode = store.mode;
@@ -677,7 +692,7 @@ async function renderNew(arg) {
   view.innerHTML = `<section class="new">
     ${needsSetup(profile) ? "" : `<span class="kicker">${esc(s.n)}</span>`}
     <h1>Bring your notes</h1>
-    <p class="sub">Upload a PDF of your notes or paste them. Gradify turns them into flashcards checked against what you wrote, in about a minute.</p>
+    <p class="sub"><b>Checked, not generated.</b> Upload a PDF of your notes or paste them. Gradify turns them into flashcards, each matched to the line it came from, in about a minute.</p>
     ${needsSetup(profile) ? `<p class="try-sample"><button type="button" class="btn btn-ghost lg" data-sample-top><span>${icon("sparkles")} No notes to hand? Try it with sample notes</span></button></p>` : ""}
     <div class="engine-note ${ai ? "ai" : ""}">${ai ? `${icon("sparkles")}<span><b>Gradify AI</b> (Claude) will read your notes. Every flashcard is checked against them.</span>` : `${icon("lock")}<span><b>Working on this device.</b> The quick extractor runs in your browser. It works best on notes written in full sentences or as “term: definition” lines. ${user ? "Gradify AI, for messy notes and scans, isn't switched on yet." : cloudConfigured() ? '<a href="#/account">Sign in</a> to keep your packs on every device.' : ""}</span>`}</div>
     <form id="upload" class="upload panel glass">
@@ -765,9 +780,12 @@ async function renderNew(arg) {
       await store.logActivity({ site: profile.site, kind: "pack", xp: 15, detail: { title: doc.title, cards: out.cards.length } });
       // dates in the notes become plan items
       for (const d of out.pack.dates || []) if (d.date && d.date >= today()) await store.saveBlock({ day: d.date, start_min: 9 * 60, end_min: 9 * 60 + 30, title: d.what, cal: d.kind === "exam" ? "exam" : "deadline" });
+      // Google Analytics, with consent (kit/core/consent.js): the activation step, a pack made from the learner's own notes
+      try { globalThis.gradifyConsent?.event("notes_pack_completed", { cards: out.cards.length, engine: out.engine, checked: Math.round((out.cards.filter((c) => c.grounded === "yes").length / out.cards.length) * 100) }); } catch { /* analytics off */ }
       complete("Study pack ready", { sub: `${out.cards.length} cards from ${doc.title}` });
       if (out.notice) toast(esc(out.notice));
       record(store, { event: "pack_made", site: profile.site, concept: doc.id, source: out.engine, detail: { cards: out.cards.length, title: doc.title.slice(0, 120) } });
+      store.logEvidence?.({ event: "pack_completed", site: profile.site, card: "learn", grade: "self", ref: `doc:${doc.id}`, metrics: { items: out.cards.length }, detail: { title: doc.title.slice(0, 120) } });
       setTimeout(() => offerInstall({ reason: "Revise this pack anywhere: get the Gradify app for iPhone, iPad and Mac." }), 2600);
       logEvent({ act: "created", href: `${location.pathname}#/deck/${doc.id}`, title: doc.title, kind: "pack", where: `Study pack · ${out.cards.length} flashcards` });
       notesDraft.clear();
@@ -788,29 +806,27 @@ const GROUNDED = {
   no: ["bad", "Couldn't find this in your notes. Check it"],
   bonus: ["info", "Extra from Gradify AI, not in your notes"],
 };
-// The moment of value: a study pack has just been made. Learners on Free see what Gradify Pro would do with it, once a
-// week at most (a "Not now" hides it for 7 days). Only when Pro is on sale and plans are enforced for this learner.
-const UPSELL_KEY = "gradify.upsell.deck";
-function deckUpgradeHtml(n, title = "this pack") {
-  if (store.mode !== "cloud" || !PLUS_ON_SALE || !ACCESS.enforced || ACCESS.plan !== "free" || n < 3) return "";
-  const hidden = Number(readJsonSafe(UPSELL_KEY, 0)) || 0;
-  if (Date.now() - hidden < 7 * 864e5) return "";
-  // the outcome, in the context of what they've just made; the price, the free plan and the confirmation step all said plainly
-  return actionCard({ cls: "deck-upgrade", kicker: "Take your revision further", title: `Turn these ${n} cards into a revision schedule`, iconSvg: icon("calendar"),
-    why: `You've made “${String(title).slice(0, 60)}”. Gradify Pro schedules when to revise it around your exam, shows the topics that need more practice, tracks your progress across subjects, and lets you make unlimited study packs. £${PLAN_PRICES.plus.month / 100}/month, cancel anytime. The free plan stays available, and no subscription starts until you confirm it at checkout.`,
-    actions: [{ label: TRIAL_DAYS > 0 ? `Try Pro free for ${TRIAL_DAYS} days` : "Get Gradify Pro", icon: "sparkles", attrs: "data-upgrade" }, { label: "Not now", soft: true, attrs: "data-upgrade-later" }] });
+// The moment of value: a study pack has just been made. Learners on Free see what Gradify Pro would do with this pack
+// (kit/app/pro-preview.js): its Smart Plan dates, readiness and a timed test, with the reverse trial if they haven't
+// had it. "Not now" rests it for 7 days. Only when Pro is on sale and plans are enforced for this learner.
+const UPSELL_KEY = "gradify.upsell.deck", SEASON_KEY = "gradify.upsell.season";
+function deckUpgradeHtml(n, title = "this pack", packs = 1) {
+  const offer = packOffer({ onSale: PLUS_ON_SALE, enforced: ACCESS.enforced, plan: ACCESS.plan, cloud: store.mode === "cloud", cards: n, trialUsed: ACCESS.trialUsed, restedAt: Number(readJsonSafe(UPSELL_KEY, 0)) || 0 });
+  if (!offer) return "";
+  return packPreviewHtml({ n, title, offer, first: packs <= 1, plan: packPlan(n, { examDate: profile.exam_date, minutes: profile.daily_minutes || 25 }), exam: packExam(n) }, { icon, esc, price: `£${PLAN_PRICES.plus.month / 100}/month` });
 }
-function wireDeckUpgrade() {
-  const card = view.querySelector(".deck-upgrade"); if (!card) return;
-  card.querySelector("[data-upgrade]")?.addEventListener("click", async (e) => {
-    const b = e.currentTarget, label = b.querySelector("span"), was = label.textContent;
-    globalThis.gradifyConsent?.event("upgrade_prompt_click", { where: "deck" });
-    b.disabled = true; label.textContent = "Opening Stripe…";
-    try { await startCheckout(store, "plus", "month", "/pricing.html"); }
-    catch (err) { b.disabled = false; label.textContent = was; toast(esc(err.message)); }
-  });
-  card.querySelector("[data-upgrade-later]")?.addEventListener("click", () => { try { localStorage.setItem(UPSELL_KEY, JSON.stringify(Date.now())); } catch { /* private mode */ } card.remove(); });
+const proDeps = (where, restKey) => ({ store, toast, esc, startCheckout, forgetAccess, where, restKey, onStarted: async () => { ACCESS = await access(store, { fresh: true }); route(); } });
+// Today, while the reverse trial runs: how long is left, said once, calmly (no countdown to a sale)
+function trialBannerHtml() {
+  const t = ACCESS.plan === "plus" ? trialLine(ACCESS.trialEnds) : null;
+  return t ? `<p class="sub pp-trial" role="status">${icon("sparkles")}${esc(t.line)}${t.days <= 2 ? ` <a href="/pricing.html" data-cta="trial-keep">Keep Pro</a>` : ""}</p>` : "";
 }
+// Today, with an exam 1 day to 6 weeks away: what Pro's timed mocks and readiness forecast are for (kit/app/pro-preview.js)
+function examSeasonCardHtml() {
+  const e = examSeason({ onSale: PLUS_ON_SALE, enforced: ACCESS.enforced, plan: ACCESS.plan, cloud: store.mode === "cloud", examDate: profile.exam_date, trialUsed: ACCESS.trialUsed, restedAt: Number(readJsonSafe(SEASON_KEY, 0)) || 0 });
+  return e ? examSeasonHtml(e, { icon, esc }) : "";
+}
+function wireDeckUpgrade() { wireProPreview(view, proDeps("deck", UPSELL_KEY)); }
 async function renderDeck(id) {
   const docs = await store.listDocuments();
   const doc = docs.find((d) => d.id === id);
@@ -834,7 +850,7 @@ async function renderDeck(id) {
       <div class="${flagged.length ? "warn" : ""}"><b>${flagged.length}</b><span>to check</span></div>
       <div><b>${cards.filter(isLearned).length}</b><span>learned</span></div>
     </div>
-    ${deckUpgradeHtml(cards.length, doc.title)}
+    ${deckUpgradeHtml(cards.length, doc.title, docs.length)}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it schedules these cards and your next ones around it. About a minute.") : ""}
     ${store.mode !== "cloud" && cloudConfigured() ? savePanel(`Save these ${cards.length} cards to your free account`, "Keep this pack on every device, and let Gradify plan your revision around your exam.") : ""}
     ${cards.length ? packShareHtml(cards.length) : sharePanel()}
@@ -1138,14 +1154,18 @@ async function renderStudy(arg) {
   const kbSpec = arg?.startsWith("kb:") ? decodeURIComponent(arg.slice(3)) : null;
   // #/study/min:<n>: a micro-session, the due cards that fit in n minutes (2, 5, 10…), for when there's only a moment
   const minSpec = arg?.startsWith("min:") ? Math.max(1, Math.min(60, Number(arg.slice(4)) || 5)) : null;
-  if (minSpec) arg = null;
+  // #/study/card:<id>: just one card (Today's 10-second win, kit/intel/daily.js tenSecondWin)
+  const oneCard = arg?.startsWith("card:") ? decodeURIComponent(arg.slice(5)) : null;
+  if (minSpec || oneCard) arg = null;
   const deckId = kbSpec ? null : topicKey ? topicKey.split("|")[0] : arg;
   // Free: 5 flashcard sets in all (kit/data/limits.js), once Pro is on sale
   const { gate, lockedHtml } = await import("../data/limits.js");
   if (!(await gate("flashcards", deckId || (kbSpec ? "notes" : "due"), { store, pricing: PRICING }))) { view.innerHTML = lockedHtml("flashcards", { pricing: PRICING }); return; }
   const all = await store.listCards(deckId ? { documentId: deckId } : {});
   let queue, practice = false, topicName = null, kb = null;
-  if (kbSpec) {
+  if (oneCard) {
+    queue = all.filter((c) => String(c.id) === oneCard); practice = true;
+  } else if (kbSpec) {
     kb = await (await import("../notes/kb/view-study.js")).studyQueue(kbSpec, all);
     ({ queue, practice } = kb); topicName = kb.label;
   } else if (topicKey) {
@@ -1180,9 +1200,10 @@ async function renderStudy(arg) {
   // the ledger: the session starts, and a snapshot of what the learner knew, to see what changed by the end
   const before = queue.length && !practice ? learnerMemory({ cards: all, reviews: await store.listReviews(400) }) : null;
   let finished = false, answeredSoFar = 0;
+  if (queue.length) sessionSound(learnerOf(profile), true);   // the Study Soundscape, if the learner chose it (Wellbeing card)
   if (queue.length) record(store, { event: "session_started", site: profile.site, concept: topicKey, source: practice ? "practice" : topicKey ? "topic" : "due", detail: { cards: queue.length } });
   if (queue.length) globalThis.gradifyConsent?.event("flashcard_session_start", { cards: queue.length, mode: practice ? "practice" : topicKey ? "topic" : "due" });   // Google Analytics, with consent (kit/core/consent.js)
-  addEventListener("hashchange", () => { if (!finished && answeredSoFar) record(store, { event: "session_abandoned", site: profile.site, concept: topicKey, detail: { answered: answeredSoFar, of: queue.length } }); }, { once: true });
+  addEventListener("hashchange", () => { if (!finished) sessionSound(learnerOf(profile), false); if (!finished && answeredSoFar) record(store, { event: "session_abandoned", site: profile.site, concept: topicKey, detail: { answered: answeredSoFar, of: queue.length } }); }, { once: true });
   if (!queue.length) {
     view.innerHTML = actionCard({ cls: "empty-action", kicker: "Nothing due", title: topicKey ? "No cards in this topic" : "All caught up", iconSvg: icon("check"),
       why: kb ? "Nothing here is due right now. Practise all of them from the document's Practise button, or come back later." : "Nothing is due right now. Add more notes, or come back later.",
@@ -1226,7 +1247,7 @@ async function renderStudy(arg) {
     glassIcons(view, profile.site || "Gradify").catch(() => {});
   };
   const rate = async (r) => {
-    haptic(r === "again" ? "warn" : r === "easy" ? "success" : "select");
+    haptic(r === "again" ? "incorrect" : "correct");
     const c = queue[i];
     // in a topic session, cards that aren't due yet only move if you've forgotten them
     const reschedule = !practice && (!topicKey || !c.reps || isDue(c) || r === "again");
@@ -1248,8 +1269,10 @@ async function renderStudy(arg) {
     removeEventListener("keydown", keys);
     const answered = Object.values(results).reduce((a, b) => a + b, 0);
     xp += 10;
-    await store.logActivity({ site: profile.site, kind: "session", xp: Math.min(xp, 500), detail: { cards: answered, ...results, practice: Boolean(practice), topic: topicName } });
-    finished = true;
+    const act = await store.logActivity({ site: profile.site, kind: "session", xp: Math.min(xp, 500), detail: { cards: answered, ...results, practice: Boolean(practice), topic: topicName } });
+    finished = true; sessionSound(learnerOf(profile), false);
+    // the evidence ledger, silently: no "saved" pop-up (the wallet is a mirror, not a reward)
+    if (!practice && answered && act?.id != null) store.logEvidence?.({ event: "drill_completed", site: profile.site, card: "learn", grade: "self", ref: `act:${act.id}`, metrics: { items: answered, accuracy: Math.round((1 - results.again / answered) * 1000) / 1000 }, detail: topicName ? { topic: String(topicName).slice(0, 120) } : null });
     logEvent({ act: "studied", href: `${location.pathname}${deckId ? `#/deck/${deckId}` : "#/study"}`, title: topicName || "Flashcards", kind: "flashcards", where: practice ? "Flashcards · practice" : "Flashcards", n: answered, unit: "cards" });
     record(store, { event: "session_finished", site: profile.site, concept: topicKey, detail: { answered, ...results } });
     globalThis.gradifyConsent?.event("flashcard_session_complete", { cards: answered, practice: Boolean(practice) });
@@ -1268,7 +1291,7 @@ async function renderStudy(arg) {
       <h1>Session done</h1>
       <p class="sub">${answered} ${answered === 1 ? "answer" : "answers"} · ${Math.round((right / answered) * 100)}% right first time<span class="g-pts"> · +${Math.min(xp, 500)} XP</span></p>
       <div class="deck-stats">
-        <div class="g-pts"><b>${s.momentum.days}</b><span>of the last ${s.momentum.of} days ${icon("flame")}</span></div>
+        <div class="g-pts"><b>${s.momentum.n}/${s.momentum.of}</b><span>days, last fortnight</span></div>
         <div><b>${s.learned.length}</b><span>cards learned</span></div>
         <div><b>${s.due.length}</b><span>still due</span></div>
         <div class="g-pts"><b>Level ${levelOf(s.xp)}</b><span>${s.xp} XP</span></div>
@@ -1319,7 +1342,7 @@ async function boardData() {
   const [s, L, G] = await Promise.all([stats(), learnerAcross().catch(() => null), journeySummary({ store }).catch(() => null)]);
   const M = await model({ autoMove: false });
   const xp = G ? G.xp : s.xp, lv = levelOf(xp);
-  return { m: M, s, G, L, momentum: G ? G.momentum : s.momentum, xp, lv, xpForLevel, heat: heatmap(s.byDay), topicHref, studyHref };
+  return { m: M, s, G, L, mo: G?.momentum || s.momentum, xp, lv, xpForLevel, heat: heatmap(s.byDay), topicHref, studyHref };
 }
 // one flashcard answered outside a session (the Quick flashcards widget): the same records a session makes for it
 async function reviewOne(c, r, ms = null) {
@@ -1343,11 +1366,8 @@ export function microHtml(s, now = Date.now()) {
   const away = last ? Math.floor((new Date(dayKey(now)) - new Date(last)) / DAY) : 0;
   let dismissed = ""; try { dismissed = localStorage.getItem(WB_KEY) || ""; } catch { /* none */ }
   const fits = (m) => Math.min(s.due.length, Math.max(3, Math.round((m * 60) / SEC_PER_CARD)));
-  if (away >= 3 && dismissed !== dayKey(now)) {
-    return `<article class="panel glass micro welcome-back" aria-labelledby="wb-h"><h2 id="wb-h">Welcome back</h2>
-      <p>Good to see you. There's nothing to catch up on in one go: each session only takes what fits, and the rest waits for another day.${s.due.length ? " A few minutes is a good start." : ""}</p>
-      <div class="row-actions">${s.due.length ? `<a class="btn btn-primary" href="#/study/min:5"><span>Start with 5 minutes</span></a>` : ""}<button type="button" class="cp-pill" data-wb-close>Just look around</button></div></article>`;
-  }
+  // after 3+ days away, Today's Restart card speaks (kit/app/daily-views.js); the minutes row waits for another day
+  if (away >= 3 && dismissed !== dayKey(now)) return "";
   if (!s.due.length) return "";
   return `<div class="micro micro-row" role="group" aria-labelledby="micro-h"><span id="micro-h" class="micro-k">Got a few minutes?</span>
     ${[2, 5, 10].map((m) => `<a class="cp-pill" href="#/study/min:${m}">${m} min <small>${fits(m)} ${fits(m) === 1 ? "card" : "cards"}</small></a>`).join("")}</div>`;
@@ -1431,15 +1451,25 @@ function lastLessonCtx() {
   const u = new URL(r.href, location.href), lesson = u.hash.match(/#\/lesson\/([\w-]+)/)[1];
   return { coursePath: u.pathname, lesson, lessonTitle: r.title || r.course || "your last lesson", course: r.course, site: r.site, app: location.pathname, back: r.href, rid: `lesson:${u.pathname}${lesson}`, tests: encodeTest({ minutes: 5, scope: "lessons", lessons: [lesson] }) };
 }
+// the questions missed in the last week (latest answer "again"), newest first: for Today's 10-second win
+function missedLately(cards, reviews, now = Date.now()) {
+  const last = new Map();
+  for (const r of reviews) { const t = Date.parse(r.at || r.created_at); if (now - t < 7 * DAY && (!last.has(r.card_id) || t > last.get(r.card_id).t)) last.set(r.card_id, { t, again: r.rating === "again" }); }
+  const byId = new Map(cards.map((c) => [c.id, c]));
+  return [...last].filter(([, v]) => v.again).sort((a, b) => b[1].t - a[1].t).map(([id]) => byId.get(id)).filter((c) => c && !c.suspended);
+}
+const accuracyOf = (reviews) => (reviews.length >= 10 ? reviews.filter((r) => r.rating !== "again").length / reviews.length : null);
 async function renderToday() {
   const mine = routeSeq;   // the route() call that asked for Today (or fell back to it for an unknown route)
+  // Quiet Mode: nothing is expected today, so Today is just that (kit/app/daily-views.js)
+  if (dayMode(intelOf(learnerOf(profile))) === "quiet") { view.innerHTML = quietHtml(); wireDailyLoop(view, apctx()); return; }
   const [s, L, sub, G, GO] = await Promise.all([stats(), learnerAcross(), store.mode === "cloud" ? mySubscription(store).catch(() => null) : null, journeySummary({ store }).catch(() => null), loadGoals().catch(() => ({ goals: [], progress: {}, unavailable: "x" }))]);
   const blocks = (await ensureReviewBlock(s)).sort((a, b) => a.start_min - b.start_min);
   const [reviews, ahead] = await Promise.all([store.listReviews(400).catch(() => []), store.listBlocks(today(), dayKey(Date.now() + 14 * DAY)).catch(() => [])]);
   const allowance = store.mode === "cloud" ? myAllowance(store).then((u) => u.map((x) => ({ ...x, label: AI_ALLOWANCES.find((a) => a.feature === x.feature)?.label || x.feature }))) : null;
   const site = siteOf(profile.site);
   // level and Momentum as the Journey works them out, so every screen agrees
-  const gxp = G ? G.xp : s.xp, momentum = G ? G.momentum : s.momentum;
+  const gxp = G ? G.xp : s.xp, mo = G?.momentum || s.momentum;
   const lv = levelOf(gxp), into = gxp - xpForLevel(lv), need = xpForLevel(lv + 1) - xpForLevel(lv);
   const examIn = profile.exam_date ? Math.ceil((new Date(profile.exam_date) - new Date(today())) / DAY) : null;
   const mins = Math.ceil((s.due.length * SEC_PER_CARD) / 60);
@@ -1478,20 +1508,29 @@ async function renderToday() {
   // nothing to revise and no course yet: the welcome card is the whole job, so nothing else competes with it
   const firstRun = !s.cards.length && !courses.length;
   // the widget board: its data (also rebuilt for one widget's refresh: boardData) and the learner's widgets, in order
-  const boardD = { m: M, s, G, L, momentum, xp: gxp, lv, xpForLevel, heat: heatmap(s.byDay), topicHref, studyHref };
+  const boardD = { m: M, s, G, L, mo, xp: gxp, lv, xpForLevel, heat: heatmap(s.byDay), topicHref, studyHref };
   const boardIds = (Array.isArray(M.intel.widgets) ? M.intel.widgets : DEFAULT_WIDGETS).filter((id) => ACCESS.has("intelligence") || !INTEL_WIDGETS.has(id));
   // the data took a while and the learner has gone elsewhere meanwhile: Today doesn't draw over that screen
   // the welcome's answers put their actions first (kit/app/welcome.js studySetup), with the first chosen course
   const wel = learnerOf(profile).welcome, welcomeCourse = wel?.subjects?.length ? (await loadCatalogue()).find((c) => c.slug === wel.subjects[0]) || null : null;
   if (mine !== routeSeq) return;
+  const X = spineContext({ s, m: M, profile, learner: learnerOf(profile), reviews });
+  updateFab(X);
+  // a Fallow after a Season: the daily loop rests and the wallet is the main surface (kit/wallet/seasons.js)
+  if (X.sn.kind === "fallow") { await renderCards(view, spineCtx(X, { reviews })); return; }
   view.innerHTML = `<section class="today">
     <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
-      <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${momentum.days ? `<span class="g-pts"> · ${momentum.line}</span>` : ""}.` : "Nice to have you here."}</p></div>
-      ${heroArt(firstRun ? "path" : momentum.days ? "streak" : "cards", { cls: "today-art" })}</div>
+      <p class="sub lo-hello">${s.cards.length ? `${n0(s.cards.length)} flashcards across ${n0(s.docs.length)} study ${s.docs.length === 1 ? "pack" : "packs"}${mo.n ? `<span class="g-pts"> · ${mo.n} of the last ${mo.of} days</span>` : ""}.` : "Nice to have you here."}</p></div>
+      ${heroArt(firstRun ? "path" : mo.n ? "streak" : "cards", { cls: "today-art" })}</div>
     <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
+    ${firstRun ? "" : dailyLoopHtml({ s, m: M, ahead, missedCards: missedLately(s.cards, reviews), accuracy: accuracyOf(reviews) })}
+    ${!firstRun && compassTime() ? compassCardHtml(X, reviews) : ""}
+    ${firstRun ? "" : recoveryCardHtml(recoveryNow(X, reviews))}
     ${microHtml(s)}
     ${setupCardHtml(learnerOf(profile).welcome, welcomeCourse, { icon, esc })}
+    ${trialBannerHtml()}
+    ${examSeasonCardHtml()}
     ${offerCardHtml()}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it plans your study around them. About a minute, whenever you like.") : ""}
     <div id="ctx-ask"></div><div id="drafts-slot"></div><div id="paths-slot"></div>
@@ -1507,6 +1546,8 @@ async function renderToday() {
   contextAskInto(view.querySelector("#ctx-ask")).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
   wireOffer(view);
+  wireDailyLoop(view, apctx()); haptic("home");
+  wireProPreview(view.querySelector(".pp-season")?.parentElement, proDeps("today", SEASON_KEY));
   view.querySelector("[data-wb-close]")?.addEventListener("click", (e) => { try { localStorage.setItem(WB_KEY, dayKey(Date.now())); } catch { /* this visit only */ } e.target.closest(".welcome-back")?.remove(); });
   wireCockpit(view, cockpitCtx);
   wirePlanner(view, M);
@@ -1850,6 +1891,35 @@ async function renderTopic(arg) {
 }
 
 // ---------- Progress ----------
+// ---------- the spine: the Primary Card Stack, the wallet, Seasons (kit/app/cards-view.js) ----------
+const spineCtx = (x, extra = {}) => ({ x, store, toast, rerender, reviews: [], ...extra,
+  saveLearner: async (patch) => { await saveLearner(store, patch); profile = await store.getProfile(); },
+  // a Fallow pauses the daily loop, notifications included (kit/intel/nudges.js fallowUntil)
+  intel: () => intelOf(learnerOf(profile)),
+  // an Alter Ego day softens the morning notification too (kit/intel/nudges.js alter)
+  setAlter: async (alter) => { const n = intelOf(learnerOf(profile)).notify; if (!n) return; const next = { ...n, alter }; await saveIntel({ notify: next }); if (next.on) await savePrefs(store, next).catch(() => {}); },
+  setFallow: async (day) => { const n = intelOf(learnerOf(profile)).notify; if (!n) return; const next = { ...n, fallowUntil: day || null }; await saveIntel({ notify: next }); if (next.on) await savePrefs(store, next).catch(() => {}); } });
+async function spineData() {
+  const [s, m, events, reviews, attempts, catalogue] = await Promise.all([stats(), model({ autoMove: false }).catch(() => null), store.listEvents?.(800).catch(() => []) ?? [], store.listReviews(2000).catch(() => []),
+    store.listAttempts?.(800).catch(() => []) ?? [], loadCatalogue().catch(() => [])]);
+  // course slugs to names, so the wallet and credentials say "Law", not "law"
+  const names = Object.fromEntries((catalogue || []).map((c) => [c.slug, c.name]));
+  return { x: spineContext({ s, m, profile, learner: learnerOf(profile), events, reviews }), reviews, attempts, names };
+}
+async function renderCardsRoute() {
+  const mine = routeSeq, { x, reviews } = await spineData(); if (mine !== routeSeq) return;
+  updateFab(x); await renderCards(view, spineCtx(x, { reviews }));
+}
+async function renderWalletRoute() {
+  const mine = routeSeq, { x, reviews, attempts, names } = await spineData(); if (mine !== routeSeq) return;
+  updateFab(x); await renderWallet(view, spineCtx(x, { reviews, attempts, names }));
+  if (location.hash.endsWith("#seasons")) view.querySelector("#seasons")?.scrollIntoView({ block: "start" });
+}
+// the support cards (kit/app/support-views.js): Habits, Wellbeing, Fitness, Life Admin
+async function renderSupport(draw) {
+  const mine = routeSeq, { x, reviews, attempts, names } = await spineData(); if (mine !== routeSeq) return;
+  updateFab(x); await draw(view, spineCtx(x, { reviews, attempts, names }));
+}
 async function renderProgress() {
   const s = await stats();
   const docs = s.docs;
@@ -2104,7 +2174,8 @@ async function renderAccount() {
       <div class="row-actions" data-form-actions><span id="pf-state" class="gx-fstate"></span></div>
     </form>
     <article class="panel glass" data-pane="prefs"><div class="panel-head"><div><h3>Reading and accessibility</h3><p class="sub">Page size, font, spacing, line length, background tint, contrast, motion, focus mode, read aloud and how long your study blocks are. Each one separately, on every Gradify page.</p></div><button type="button" class="btn btn-light lg btn-sm" id="open-access"><span>Change</span></button></div></article>
-    ${hapticsSupported() ? `<article class="panel glass"><div class="panel-head"><div><h3>Haptics</h3><p class="sub">A light buzz when you rate a card, shuffle a pile or plan your day.</p></div><label class="switch"><input type="checkbox" id="haptics" role="switch" ${hapticsOn() ? "checked" : ""}><span class="sw-track lg" aria-hidden="true"><span class="sw-knob"></span></span></label></div></article>` : ""}
+    ${hapticsSupported() ? `<article class="panel glass"><div class="panel-head"><div><h3>Haptics</h3><p class="sub">One pattern for each moment: a light rising tap for a right answer, a soft thud for a wrong one, three beats when a session is done. Choose how strong.</p></div><label class="switch"><input type="checkbox" id="haptics" role="switch" ${hapticsOn() ? "checked" : ""}><span class="sw-track lg" aria-hidden="true"><span class="sw-knob"></span></span></label></div>
+      <div class="pp-actions" role="radiogroup" aria-label="Haptic strength">${[["soft", "Soft"], ["crisp", "Crisp"], ["warm", "Warm"], ["silent", "Silent"]].map(([v, t]) => `<button type="button" class="btn ${hapticProfile() === v ? "btn-primary" : "btn-ghost"} pp-btn" role="radio" aria-checked="${hapticProfile() === v}" data-hprofile="${v}"><span>${t}</span></button>`).join("")}</div></article>` : ""}
     <div id="notify-slot"></div>
     <article class="panel glass"><h3>Your data</h3><p class="sub">${SITE ? `It's yours. Download or delete everything you've added on ${esc(SITE)}. Your notes on other Gradify sites stay as they are.` : "It's yours. Download everything, or delete it."}</p>
       <div class="row-actions"><button type="button" class="btn btn-light lg btn-sm" id="export"><span>Download my data</span></button><button type="button" class="btn btn-ghost lg btn-sm danger" id="wipe"><span>Delete all my data</span></button></div></article>
@@ -2143,7 +2214,12 @@ async function renderAccount() {
     form.addEventListener("submit", (e) => { e.preventDefault(); clearTimeout(t); saveInOrder(); });
   }
   $("#open-access")?.addEventListener("click", (e) => window.gradifyAccess?.open(e.currentTarget));
-  $("#haptics")?.addEventListener("change", (e) => { setHaptics(e.target.checked); haptic("success"); });
+  $("#haptics")?.addEventListener("change", (e) => { setHaptics(e.target.checked); haptic("complete"); });
+  view.querySelectorAll("[data-hprofile]").forEach((b) => b.addEventListener("click", () => {
+    setHapticProfile(b.dataset.hprofile);
+    view.querySelectorAll("[data-hprofile]").forEach((x) => { const on = x === b; x.classList.toggle("btn-primary", on); x.classList.toggle("btn-ghost", !on); x.setAttribute("aria-checked", String(on)); });
+    haptic("complete");
+  }));
   { const nm = { intel: intelOf(learnerOf(profile)), storeMode: store.mode }; const slot = $("#notify-slot"); if (slot) { slot.outerHTML = notifyPanelHtml(nm); wireNotify(view, nm, apctx()); } }
   wireConsent(view, store, toast);
   wireWorkspaceData();

@@ -12,6 +12,9 @@ import { initCommunity } from "./community.js";
 import { initStudy } from "./study.js";
 import { initCalendar } from "./calendar.js";
 import { applyPrefs } from "../data/profile.js";
+// Signed in: the learner's own home is the Primary Card Stack (docs/STRATEGY-BUILD-PLAN.md batch 5), not this tour of a
+// made-up learner. ?tour keeps the tour for anyone who wants to see it.
+try { if (!new URLSearchParams(location.search).has("tour") && Object.keys(localStorage).some((k) => /^sb-[\w-]+-auth-token$/.test(k) && localStorage.getItem(k))) location.replace("app.html#/cards"); } catch { /* storage blocked: the tour */ }
 import { trackView } from "../core/analytics.js";
 applyPrefs();
 trackView("Gradify LifeOS");
@@ -92,7 +95,7 @@ const days = [];
       if (s.when && !s.when(d, age)) continue;
       if (rand() < s.p) counts[s.n] = 1 + Math.floor(rand() * s.max);
     }
-    // 23 days of activity running up to today
+    // 23 days of learning running up to today
     if (age < 23 && !Object.keys(counts).length) counts.MedGradify = 1;
     days.push({ date: d, counts });
   }
@@ -139,11 +142,10 @@ function renderStats() {
     total += t;
     if (t) { active++; run++; longest = Math.max(longest, run); } else run = 0;
   }
-  const m14 = days.slice(-14).filter((d) => summarise(d).total).length;
   const stat = (v, l, ic = "") => `<div class="stat">${ic}<b>${v.toLocaleString("en-GB")}</b><span>${l}</span></div>`;
   $("#heat-stats").innerHTML =
     stat(total, "activities") + stat(active, "active days") +
-    stat(`${m14} of 14`, "days, Momentum", icon("flame", "flame"));
+    stat(days.slice(-14).filter((d) => summarise(d).total).length, "of the last 14 days", icon("sparkles")) + stat(longest, "longest run");
   const a = AREAS.find((x) => x.id === area);
   $("#heat-sub").textContent = a ? `${a.name}: activity from ${a.sites.map(short).join(", ")}` : "Every activity across Gradify in the last year";
 }
@@ -398,7 +400,6 @@ function renderHero() {
   if (!hero) { hero = Object.assign(document.createElement("div"), { id: "today-hero", className: "today-hero" }); view.prepend(hero); }
   const h = new Date().getHours(), hello = h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
   const totals = days.map((d) => summarise(d).total), last14 = totals.slice(-14);
-  const m14 = last14.filter(Boolean).length;
   const goalsDone = GOALS.filter((g) => g.n >= g.of).length, goalPct = GOALS.reduce((a, g) => a + Math.min(1, g.n / g.of), 0) / GOALS.length;
   const mins7 = totals.slice(-7).reduce((a, n) => a + n, 0) * MIN_PER, next = EVENTS[0];
   const spark = (vals, c) => {
@@ -413,7 +414,7 @@ function renderHero() {
     <div class="th-main">
       <span class="th-date">${esc(fmt(today, { weekday: "long", day: "numeric", month: "long" }))}</span>
       <h2>${hello}, Alex.</h2>
-      <p>${goalsDone} of ${GOALS.length} goals done · ${m14} of the last 14 days${next ? ` · ${esc(next.what)} in ${next.in} ${next.in === 1 ? "day" : "days"}` : ""}</p>
+      <p>${goalsDone} of ${GOALS.length} goals done · ${last14.filter(Boolean).length} of the last 14 days${next ? ` · ${esc(next.what)} in ${next.in} ${next.in === 1 ? "day" : "days"}` : ""}</p>
     </div>
     <div class="th-ring" role="img" aria-label="Today's goals: ${Math.round(goalPct * 100)}% done">
       <svg viewBox="0 0 76 76"><defs><linearGradient id="th-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4641ff"/><stop offset=".5" stop-color="#f055dd"/><stop offset="1" stop-color="#ffc002"/></linearGradient></defs>
@@ -421,11 +422,11 @@ function renderHero() {
       <span><b>${Math.round(goalPct * 100)}%</b>of goals</span>
     </div>
     <div class="th-stats">
-      ${[["Momentum", `${m14} of 14`, "flame", "#ff8a3d", last14.map((v) => (v ? 1 : 0))],
+      ${[["Last 14 days", last14.filter(Boolean).length, "sparkles", "#40d4b1", last14.map((v) => (v ? 1 : 0))],
          ["XP this week", (420 + sessionXp).toLocaleString("en-GB"), "trend", "#ffc002", last14.map((v) => v * 12)],
          ["Study time · 7 days", `${(mins7 / 60).toFixed(1)} h`, "clock", "#40d4b1", last14.map((v) => v * MIN_PER)],
          ["Activities today", totals.at(-1), "sparkles", "#f055dd", last14]].map(([label, val, i, c, vals]) =>
-        `<div class="th-stat" style="--c:${c}"><span class="th-ico">${icon(i)}</span><b>${val}</b><small>${label}</small>${label === "Momentum" ? dots(vals, c) : spark(vals, c)}</div>`).join("")}
+        `<div class="th-stat" style="--c:${c}"><span class="th-ico">${icon(i)}</span><b>${val}</b><small>${label}</small>${label === "Last 14 days" ? dots(vals, c) : spark(vals, c)}</div>`).join("")}
     </div>`;
 }
 
@@ -438,7 +439,7 @@ function renderProfile() {
 }
 
 const BADGES = [
-  { id: "streak", i: "flame", name: "Seven days in a row", c: "ff8a3d", got: true },
+  { id: "streak", i: "sparkles", name: "7 learning days", c: "40d4b1", got: true },
   { id: "cred", i: "award", name: "First credential", c: "ff5a4d", got: true },
   { id: "lessons", i: "star", name: "100 lessons", c: "ffc002", got: true },
   { id: "unit", i: "trophy", name: "Unit finisher: complete a unit", c: "40d4b1", got: false },
@@ -574,7 +575,8 @@ const STYLES = {
 };
 const REMINDERS = [
   { label: "Daily plan at 8:00", on: true },
-    { label: "Deadline alerts 3 days before", on: true },
+  { label: "Your 10-minute drill, just before you usually open Gradify", on: true },
+  { label: "Deadline alerts 3 days before", on: true },
   { label: "Weekly progress summary on Sunday", on: false },
 ];
 const sw = (id, label, on, extra = "") => `<label class="switch row-switch"><span>${label}</span><input type="checkbox" ${extra} data-id="${id}" role="switch" ${on ? "checked" : ""}><span class="sw-track lg" aria-hidden="true"><span class="sw-knob"></span></span></label>`;

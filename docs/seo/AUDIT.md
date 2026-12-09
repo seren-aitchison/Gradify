@@ -6,12 +6,12 @@ This says what is **eligible** to be indexed. It is not evidence that Google has
 
 | | Pages |
 |---|---|
-| Published HTML pages | 3312 |
-| Indexable (not noindex, not blocked, not an app screen) | 2258 |
-| In the sitemap | 2258 |
-| Indexable with complete metadata (title, description, canonical, link preview, valid JSON-LD) | 2258 |
-| Indexable with structured data | 2231 |
-| Indexable and passing every error check | 2258 |
+| Published HTML pages | 3323 |
+| Indexable (not noindex, not blocked, not an app screen) | 2264 |
+| In the sitemap | 2264 |
+| Indexable with complete metadata (title, description, canonical, link preview, valid JSON-LD) | 2264 |
+| Indexable with structured data | 2238 |
+| Indexable and passing every error check | 2264 |
 | Errors | 0 |
 | Warnings | 1 |
 
@@ -22,24 +22,24 @@ This says what is **eligible** to be indexed. It is not evidence that Google has
 | key term | 1908 | 972 |
 | topic | 528 | 528 |
 | study plan | 209 | 205 |
-| resource | 105 | 105 |
+| resource | 106 | 106 |
 | private / app | 102 | 0 |
 | lesson | 85 | 84 |
-| tool | 72 | 72 |
-| practice questions | 70 | 70 |
+| practice questions | 74 | 74 |
+| tool | 73 | 73 |
 | guide | 43 | 43 |
 | feature | 41 | 38 |
 | course | 34 | 33 |
 | site home | 33 | 30 |
 | 3d explorer | 21 | 21 |
+| hub page | 16 | 10 |
 | glossary | 16 | 16 |
-| hub page | 13 | 10 |
 | checklist | 10 | 10 |
 | comparison | 8 | 8 |
 | site page | 7 | 7 |
 | template | 5 | 5 |
+| redirect | 3 | 0 |
 | home | 1 | 1 |
-| redirect | 1 | 0 |
 
 ## Errors (CI fails on any)
 
