@@ -571,7 +571,7 @@ test("status ladder: frameworks by country, requirements by the highest rung rea
   const { ladder, LADDER } = await import("../scripts/content/report.mjs");
   const L = ladder(), uk = L.frameworks.find((c) => c.country === "United Kingdom");
   assert.equal(uk.subjects.find((x) => x.subject === "biology").stage, "spec imported");
-  assert.equal(uk.subjects.find((x) => x.subject === "maths").stage, "not researched", "unknown stays unknown");
+  assert.equal(uk.subjects.find((x) => x.subject === "english").stage, "not researched", "unknown stays unknown");
   assert.ok(L.frameworks.filter((c) => c.country !== "United Kingdom").every((c) => c.subjects.every((x) => x.stage === "not researched")));
   const c = L.requirements["aqa-gcse-biology"];
   assert.deepEqual(Object.keys(c), LADDER.slice(2));

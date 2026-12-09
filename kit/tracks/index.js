@@ -13,8 +13,10 @@
 import aqaGcseBiology from "./aqa-gcse-biology-8461.js";
 import aqaGcsePhysics from "./aqa-gcse-physics-8463.js";
 import aqaALevelPhysics from "./aqa-a-level-physics-7408.js";
+import aqaGcseMaths from "./aqa-gcse-maths-8300.js";
+import aqaALevelMaths from "./aqa-a-level-maths-7357.js";
 
-export const TRACKS = [aqaGcseBiology, aqaGcsePhysics, aqaALevelPhysics];
+export const TRACKS = [aqaGcseBiology, aqaGcsePhysics, aqaALevelPhysics, aqaGcseMaths, aqaALevelMaths];
 export const tracksFor = (course) => TRACKS.filter((t) => t.course === course);
 export const trackById = (id) => TRACKS.find((t) => t.id === id) || null;
 
@@ -46,6 +48,31 @@ export const QUALIFICATIONS = {
       { name: "Cambridge IGCSE", code: "0610", spec: "cambridge-igcse-biology-0610" },
       { name: "IB Biology (SL)", spec: "ib-ib-dp-biology-sl" },
       { name: "IB Biology (HL)", spec: "ib-ib-dp-biology-hl" },
+    ] },
+  ],
+  maths: [
+    { id: "gcse", name: "GCSE Mathematics", boards: [
+      { name: "AQA", code: "8300", track: "aqa-gcse-maths-8300" },
+      { name: "Pearson Edexcel", code: "1MA1", spec: "pearson-gcse-mathematics-1ma1" },
+      { name: "OCR", code: "J560", spec: "ocr-gcse-maths-j560" },
+      { name: "Eduqas", spec: "eduqas-gcse-mathematics" },
+      { name: "CCEA", spec: "ccea-gcse-mathematics" },
+    ] },
+    { id: "a-level", name: "A level Mathematics", boards: [
+      { name: "AQA", code: "7357", track: "aqa-a-level-maths-7357" },
+      { name: "OCR A", code: "H240", spec: "ocr-a-level-mathematics-a-h230-h240-2" },
+      { name: "OCR B (MEI)", code: "H640", spec: "ocr-a-level-mathematics-b-mei-h630" },
+      { name: "Pearson Edexcel", spec: "pearson-a-level-mathematics" },
+      { name: "CCEA", spec: "ccea-a-level-mathematics" },
+    ] },
+    { id: "scotland", name: "Scottish Mathematics", boards: [
+      { name: "SQA National 5", spec: "sqa-nat5-mathematics" },
+      { name: "SQA Higher", spec: "sqa-higher-mathematics" },
+      { name: "SQA Advanced Higher", spec: "sqa-adv-higher-mathematics" },
+    ] },
+    { id: "international", name: "International Mathematics", boards: [
+      { name: "Cambridge IGCSE", code: "0580", spec: "cambridge-igcse-mathematics-0580" },
+      { name: "Cambridge International A level", code: "9709", spec: "cambridge-cambridge-a-level-mathematics-9709" },
     ] },
   ],
   physics: [
