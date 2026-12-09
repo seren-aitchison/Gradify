@@ -144,3 +144,13 @@ test("disputed rules: a reviewer's disagreement reaches the rule record the tuto
     assert.equal(P.predict(P.drawSmiles("C=CC"), "steam").rule.confidence, "provisional", "other rules unaffected");
   } finally { delete R.REVIEWS["C=CC|hbr"]; }
 });
+
+// ---------- the Career card's Interview Mirror (mode "interview", packet P40; more in tests/career.test.mjs) ----------
+test("interview: grounded in the learner's own evidence, ids and figures checked", () => {
+  const evidence = [{ id: "assessed:law", line: "80% across 40 marked answers in Law.", grade: "Verified by assessment" }];
+  const r = buildRequest({ mode: "interview", evidence, turns: [] });
+  assert.match(r.messages[0].content, /assessed:law: 80% across 40 marked answers/); assert.match(r.system, /practice, never selection/);
+  const body = { mode: "interview", evidence, turns: [{ role: "interviewer", text: "Q" }, { role: "learner", text: "A" }] };
+  assert.deepEqual(checkReply("interview", { feedback: "Use your 80%.", used: [{ id: "x", how: "" }], next: "Q2" }, body).used, []);
+  assert.throws(() => checkReply("interview", { feedback: "You got 95%.", used: [], next: "Q2" }, body), /isn't in your record/);
+});

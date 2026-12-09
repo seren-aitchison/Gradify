@@ -24,6 +24,10 @@
 //   degree    answers a question about the learner's degree from the degree tracker's own results
 //             (assets/study-tools.js degreeBrief). It explains those numbers and never calculates: every figure in
 //             the reply must already be in the brief or the question (checkReply), or the reply is withheld
+//   interview the Career card's Interview Mirror (kit/cards/career/mirror.js): practice interview questions built from
+//             the learner's own wallet evidence, and feedback on how they put their answer. Practice, never selection:
+//             it never rates the learner as a candidate, never invents experience, and every figure it uses must be in
+//             the evidence or the conversation (checkReply), or the reply is withheld
 // explain and socratic can also carry { lab: { title, state } }: what an interactive lab on the page shows right
 // now, written by the lab itself, so the tutor explains what the learner is actually looking at.
 // Not built: a "research" mode. It would need live sources the tutor can cite and check; until then the tutor
@@ -32,7 +36,7 @@
 
 export const MODEL = "claude-opus-5-5";
 // requests per learner per rolling 24 hours, by mode
-export const DAILY = { mark: 20, roleplay: 150, debrief: 10, explain: 40, diagnose: 40, socratic: 120, challenge: 15, connect: 20, examiner: 100, director: 6, coach: 30, degree: 30, chemistry: 80 };
+export const DAILY = { mark: 20, roleplay: 150, debrief: 10, explain: 40, diagnose: 40, socratic: 120, challenge: 15, connect: 20, examiner: 100, director: 6, coach: 30, degree: 30, chemistry: 80, interview: 60 };
 // modes whose reply is rubric feedback (returned as { feedback }); the rest return their fields directly
 export const FEEDBACK_MODES = ["mark", "debrief"];
 const CAP = { lab: 2000, answer: 8000, lesson: 30000, question: 1000, turn: 1500, turns: 40, field: 4000, candidates: 400, title: 200 };
@@ -135,6 +139,7 @@ export function buildRequest(body) {
   if (mode === "coach") return coachRequest(body, rules);
   if (mode === "chemistry") return chemistryRequest(body);
   if (mode === "degree") return degreeRequest(body, rules);
+  if (mode === "interview") return interviewRequest(body);
 
   if (mode === "mark") {
     checkTask(body.task);
@@ -365,6 +370,35 @@ ${turns ? `\nCONVERSATION SO FAR\n${turns}\n` : ""}
 QUESTION: ${q}`;
   return { mode: "degree", system, messages: [{ role: "user", content: user }], schema: DEGREE_SCHEMA, effort: "medium", maxTokens: 1500 };
 }
+export const INTERVIEW_SCHEMA = {
+  type: "object", additionalProperties: false, required: ["feedback", "used", "next"],
+  properties: {
+    feedback: { type: "string" },
+    used: { type: "array", items: { type: "object", additionalProperties: false, required: ["id", "how"], properties: { id: { type: "string" }, how: { type: "string" } } } },
+    next: { type: "string" },
+  },
+};
+// the evidence and conversation as text: what the Mirror may use, and nothing else
+function interviewText(body) {
+  const ev = (Array.isArray(body.evidence) ? body.evidence : []).slice(0, 12).map((e) => ({ id: cut(e?.id, 80), line: cut(e?.line, 400), grade: cut(e?.grade, 80) })).filter((e) => e.id && e.line);
+  const turns = Array.isArray(body.turns) ? body.turns.slice(-20).map((t) => `${t.role === "interviewer" ? "INTERVIEWER" : "LEARNER"}: ${cut(t.text, CAP.turn)}`).join("\n") : "";
+  return { ev, turns, text: `ROLE THEY'RE PRACTISING FOR: ${cut(body.role, 120) || "not given"}
+THE LEARNER'S EVIDENCE (from their Gradify wallet; each with how it was proven):
+${ev.map((e) => `${e.id}: ${e.line} [${e.grade}]`).join("\n") || "none yet"}
+${turns ? `\nTHE INTERVIEW SO FAR\n${turns}` : "\nThe interview hasn't started."}` };
+}
+// the Interview Mirror: one turn of a practice interview, grounded in the learner's own evidence
+function interviewRequest(body) {
+  const { ev, turns, text } = interviewText(body);
+  if (Array.isArray(body.turns) && body.turns.length > CAP.turns) throw bad(`An interview can have up to ${CAP.turns} turns.`);
+  if (turns && !/LEARNER: [^\n]*$/.test(turns)) throw bad("It's the learner's turn to answer.");
+  const system = `You are Gradify's Interview Mirror: a calm, honest practice interviewer for a UK student or early-career learner. This is practice, never selection: never rate, score or rank the learner as a candidate, never predict whether they would get a job, and never compare them with other people.
+Ask one interview question at a time, the kind a UK employer, college or apprenticeship provider asks (behavioural questions like "Tell me about a time..."), chosen so the learner's evidence gives them something real to talk about; probe gently where an answer was vague.
+After each answer, give feedback on how they put it, in "feedback": whether it had a situation, what they did themselves, and a result; whether they backed their claims with their own evidence; and one concrete improvement. At most 90 words, second person, plain British English, warm and specific, no headings or lists. Leave "feedback" empty before the first answer.
+Use only THE LEARNER'S EVIDENCE and what they said. Never invent experience, achievements, employers, grades or numbers, and never suggest they claim something the evidence doesn't show. Self-reported evidence is the learner's own record, so never call it verified. Quote figures exactly as written. In "used", list the evidence ids (only ids from the list) that their answer used or that would back it up, with a few words on how. Put the next question in "next". Never say "I noticed".`;
+  return { mode: "interview", system, messages: [{ role: "user", content: text }], schema: INTERVIEW_SCHEMA, effort: "medium", maxTokens: 1200 };
+}
+
 // every number written in a piece of text ("68.5%", "2:1", "120 credits" → 68.5, 2, 1, 120), normalised
 export const numbersIn = (s) => new Set([...String(s ?? "").matchAll(/\d+(?:\.\d+)?/g)].map((m) => String(Number(m[0]))));
 
@@ -380,6 +414,15 @@ export function checkReply(mode, data, body) {
     if (unknown.length) throw Object.assign(new Error("Gradify AI gave a figure that isn't in your tracker, so the answer was held back. Please ask again."), { unverified: unknown });
     const ok = new Set((Array.isArray(body.degree?.actions) ? body.degree.actions : []).map((a) => cut(a?.id, 40)));
     return { ...out, action: ok.has(data.action?.id) ? { id: data.action.id, why: String(data.action.why || "").slice(0, 300) } : null };
+  }
+  if (mode === "interview") {
+    // the Mirror may only use figures from the evidence or the conversation; anything else means it made one up
+    const allowed = numbersIn(interviewText(body).text);
+    const out = { feedback: String(data.feedback || "").slice(0, 1200), next: String(data.next || "").slice(0, 400) };
+    const unknown = [...numbersIn(`${out.feedback} ${out.next}`)].filter((n) => !allowed.has(n) && !(Number(n) <= 10 && Number.isInteger(Number(n))));
+    if (unknown.length) throw Object.assign(new Error("Gradify AI used a figure that isn't in your record, so the reply was held back. Please try again."), { unverified: unknown });
+    const ok = new Set(interviewText(body).ev.map((e) => e.id)), seen = new Set();
+    return { ...out, used: (data.used || []).filter((u) => ok.has(u?.id) && !seen.has(u.id) && seen.add(u.id)).slice(0, 4).map((u) => ({ id: u.id, how: String(u.how || "").slice(0, 200) })) };
   }
   if (mode === "coach") {
     const ok = new Set((Array.isArray(body.profile?.actions) ? body.profile.actions : []).map((a) => cut(a.id, 120)));
