@@ -1384,7 +1384,9 @@ export const TRACKS = [
 
 // curated routes through the units, for the Paths view
 export const PATHS = [
-  { id: "alevel", name: "A level Physics", sub: "Everything for A level and equivalent exams, in exam order.", units: [1, 3, 4, 6, 7, 10, 12, 15, 16, 17, 19, 20, 23, 30] },
+  // replaced in the course by the AQA A level Physics qualification track (kit/tracks/): hidden from the Paths list,
+  // still followed by anyone who chose it
+  { id: "alevel", name: "A level Physics", sub: "Everything for A level and equivalent exams, in exam order.", units: [1, 3, 4, 6, 7, 10, 12, 15, 16, 17, 19, 20, 23, 30], hidden: true },
   { id: "year1", name: "University year 1", sub: "The first-year core of a physics degree.", units: [2, 3, 4, 5, 6, 10, 12, 15, 16, 17, 25] },
   { id: "quantum", name: "Quantum physics", sub: "From the photoelectric effect to quantum computers.", units: [20, 21, 22, 13, 37, 42] },
   { id: "universe", name: "Astrophysics and cosmology", sub: "Stars, galaxies, black holes and the universe.", units: [7, 25, 26, 30, 31, 48] },

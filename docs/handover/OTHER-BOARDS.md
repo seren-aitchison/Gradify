@@ -17,6 +17,9 @@ physics, maths and the other tabs the same way. One script: `scripts/curriculum/
 
 1. `node scripts/curriculum/boards.mjs fetch <sheet id> --tabs all`: all 54 tabs (it downloads with curl, as Node's
    fetch can't use the container's proxy). The user gives the id in chat.
+
+1. `node scripts/curriculum/boards.mjs fetch <sheet id> --tabs all`: all 54 tabs in about 15s. The user gives the
+   id in chat.
 2. AQA's text, which `check` needs. Node's fetch can't resolve this host, so use curl, then import:
    ```bash
    for x in gcse-biology:biology/specifications/AQA-8461-SP-2016 a-level-biology:biology/specifications/AQA-7401-7402-SP-2015; do curl -sS -o data/curriculum/sources/aqa-${x%%:*}.pdf https://filestore.aqa.org.uk/resources/${x#*:}.PDF; node scripts/curriculum/engine.mjs import aqa-${x%%:*}; done
@@ -27,6 +30,8 @@ physics, maths and the other tabs the same way. One script: `scripts/curriculum/
 
 The "Gradify" environment allows docs.google.com, filestore.aqa.org.uk and api.anthropic.com; "Gradify (curriculum
 sources)" allows docs.google.com and the boards' sites but not api.anthropic.com. Every command takes
+
+The "Gradify" environment allows docs.google.com, filestore.aqa.org.uk and api.anthropic.com. Every command takes
 `--subject` (default `biology`); each subject has its own state, so run subjects in parallel sessions.
 
 ## The loop
@@ -44,11 +49,15 @@ only its summary, then push. The table below is what it runs, for running a step
 | # | Command | Model | Notes |
 |---|---|---|---|
 | 1 | `match data/curriculum/workbook/sheet/Biology.csv` | none, 3s | merges ideas across boards, settles strong matches and exam admin; keeps earlier answers |
+
+| 1b | `specs data/curriculum/workbook/sheet/Biology.csv` | none, 1s | every other board's bullets as private spec text (`data/curriculum/board-specs/`), so a lesson on a topic AQA lacks links `REQ: <board statement id>` and is checked against it |
 | 2 | `ask`, then `send` and `collect` | Opus, Batch API | 9 files, about 22k tokens each; only what the matcher couldn't settle |
 | 3 | `apply` | none | reads `ask-NN.out.txt`; lists bad lines; safe to re-run |
 | 4 | `plan`, then `packets --api` | none | EXTEND a lesson (10 groups a packet) or NEW lessons (3 a packet), ranked by boards × points × priority |
 | 5 | `write-send`, then `write-collect` (repeat until 0 to fix) | Opus, Batch API | collect checks every draft; send resends only refused drafts with their problems (4 rounds at most) |
 | 6 | `ship` | none | merges main, publishes every clean draft, rebuilds once, updates the lesson count, commits, runs `clean-test.sh` and prints only failures |
+
+| 6b | `merge <duplicate>:<kept>,… --n 91`, write, `ship --only 91` | one writer | two lessons on one topic and level: a patch folds the duplicate's extra content and REQs into the kept lesson; ship retires the duplicate's id (`ids.js` RETIRED) |
 | 7 | push, merge to main | none | |
 | 8 | `match`, `ask`, `send`, `collect`, `apply` again | Opus | only points next to newly written lessons (a few hundred) |
 | 9 | `catalogue`, then `node scripts/curriculum/workbook.mjs data/curriculum/workbook/sheet` | none | each board's page lists Gradify's lessons in its order (`catalogue` refuses while points are open, unless `--partial`) |
@@ -96,6 +105,8 @@ only its summary, then push. The table below is what it runs, for running a step
 
 - **Chemistry** has an exam course only since u21 (`docs/handover/CHEMISTRY.md`): write the AQA lessons first, then run
   this loop. `match` uses each subject's published unit (biology u15, chemistry u21) unless `--units` says otherwise.
+
+## Other subjects and countries
 
 - Same loop with `--subject <s>` and that tab's CSV.
 - Physics lessons still lack sources (`SRC:`): add them while extending.

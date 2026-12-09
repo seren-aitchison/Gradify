@@ -156,7 +156,9 @@ export function importSpec(id, file, { version, source, checked } = {}) {
 // every statement ("students should be able to explain …"). The stemmer below turns "this" into "thi", so both forms.
 const STOP = new Set(`a an the and or of to in on for with by from as at is are be been being was were this thi that these those how why what which who whom whose where when their its it they them there then than into onto between within including include includes such some any all each every both either other others another more most much many few less least very can could may might must shall should would will not no nor only also just even still yet so if but because while about above below over under after before during through up down out off again further once here same own too
 students student able describe explain understand know knowledge recall use using used uses state identify discuss evaluate compare suggest interpret apply calculate show give make made making makes way ways one two three first second new example examples simple simply main different differ term terms appropriate provided information given relate related relating level levels idea ideas include process processes role roles important importance effect effects type types range number numbers part parts form forms well have has having had do does doing done get gets mean means change changes changing result results lead leads cause causes allow allows need needs required require study affect affects affecting affected factor factors rate rates increase increases increased reduce reduces reduced local global rapidly people time times large small high low good better best`.split(/\s+/));
-export const tokens = (s) => String(s ?? "").toLowerCase().replace(/\*\*|`|\^\{|_\{|[{}]/g, "").match(/[a-z][a-z0-9'-]+/g)?.map((w) => w.replace(/'s$/, "").replace(/(ies)$/, "y").replace(/(?<=[a-z]{3})(es|s)$/, "")).filter((w) => w.length > 2 && !STOP.has(w)) || [];
+// subscript and superscript digits read as plain ones, so "CO₂" in a lesson matches "CO2" in a specification
+const SUBS = { "₀": "0", "₁": "1", "₂": "2", "₃": "3", "₄": "4", "₅": "5", "₆": "6", "₇": "7", "₈": "8", "₉": "9", "⁰": "0", "¹": "1", "²": "2", "³": "3", "⁴": "4", "⁵": "5", "⁶": "6", "⁷": "7", "⁸": "8", "⁹": "9" };
+export const tokens = (s) => String(s ?? "").normalize("NFKC").toLowerCase().replace(/[₀-₉⁰¹²³⁴-⁹]/g, (c) => SUBS[c]).replace(/\*\*|`|\^\{|_\{|[{}]/g, "").match(/[a-z][a-z0-9'-]+/g)?.map((w) => w.replace(/'s$/, "").replace(/(ies)$/, "y").replace(/(?<=[a-z]{3})(es|s)$/, "")).filter((w) => w.length > 2 && !STOP.has(w)) || [];
 /** a lesson as matchable text: title (weighted), objectives, headings, key terms, summary and lead */
 export function lessonDoc(x) {
   const L = x.L, heads = L.blocks.filter((b) => b.t === "h").map((b) => b.x);
@@ -240,7 +242,7 @@ export function mergeProposals(map, proposals, { keep = 0.7 } = {}) {
 export async function proposeFor(id) {
   const st = load(statementsPath(id));
   if (!st) throw new Error(`No statement text for ${id} here: run \`engine.mjs fetch ${id}\` and \`import ${id}\` (the text is local only).`);
-  const s = SPECS.find((x) => x.id === id), lessons = await lessonsOf(COURSE_OF[s.subject]);
+  const s = SPECS.find((x) => x.id === id), lessons = await lessonsOf(COURSE_OF[s.subject] || [s.subject]);
   const titles = new Map((st.sections || []).map((x) => [x.ref, x.title]));
   const prior = loadMap(id), map = mergeProposals(prior && prior.specVersion === st.version ? prior : { spec: id, specVersion: st.version, links: {} }, propose(st.statements, lessons, { context: (x) => titles.get(x.section) || x.title || "" }));
   // keep the map in document order, with the matcher named once
