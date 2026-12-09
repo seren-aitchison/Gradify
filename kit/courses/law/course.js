@@ -3,12 +3,16 @@ import { UNITS, TRACKS, PATHS } from "./syllabus.js";
 import { MAP, FRAMEWORKS } from "./map.js";
 import { QA } from "./qa.js";
 import { WRITING } from "./writing.js";
+import { REQS } from "./reqs.js";
+import { tracksFor, QUALIFICATIONS } from "../../tracks/index.js";
 import { defineCourse } from "../../subjects/define.js";
 import law from "../../subjects/law.js";
 // the law adapter (kit/subjects/) holds this subject's QA rules and reviewer flags
 export default defineCourse(law, {
   site: "LawGradify", slug: "law", name: "Law", app: "../app.html", unitWord: "School",
   units: UNITS, tracks: TRACKS, paths: PATHS,
+  // qualification tracks (kit/tracks/): the existing lessons regrouped under AQA's topics by their requirement links
+  qualifications: { tracks: tracksFor("law"), groups: QUALIFICATIONS.law, meta: REQS },
   // curriculum mapping to the SQE, with framework provenance (map.js)
   map: MAP, frameworks: FRAMEWORKS,
   // quality record per school (docs/CURRICULUM_QA.md); unready schools are labelled as drafts

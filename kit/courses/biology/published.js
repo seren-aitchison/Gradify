@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "Biology lessons",
- "syllabus": "15. Biology lessons\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Osmosis in potato tissue\n> Organisation\n* Key ideas: molecules, cells and organ systems\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Risk factors and non-communicable diseases\n* Cancer\n* Plant tissues and the leaf\n* Transport in plants\n* Transpiration\n* Investigating amylase and pH\n> Infection and response\n* Communicable diseases\n* Viral diseases\n* Bacterial diseases\n* Fungal and protist diseases\n* Human defence systems\n* Vaccination\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n> Bioenergetics\n* Key ideas: energy and the cycling of matter\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Light intensity and photosynthesis\n> Homeostasis and response\n* Measuring reaction time\n* Seedlings, light and gravity\n* Homeostasis\n* The nervous system and reflexes\n* The brain\n* The eye\n* Defects of the eye\n* Controlling body temperature\n* The endocrine system\n* Controlling blood glucose\n* Diabetes\n* Water balance and the kidneys\n* ADH, urea and kidney failure\n* Hormones in human reproduction\n* Hormone interactions in the menstrual cycle\n* Contraception\n* Treating infertility\n* Adrenaline and thyroxine\n* Plant hormones\n* Using plant hormones\n> Inheritance, variation and evolution\n* Key ideas: genes, environment and evolution\n* Sexual and asexual reproduction\n* Meiosis\n* DNA and the genome\n* Protein synthesis and mutations\n* Genetic inheritance\n* Inherited disorders and sex determination\n* Variation\n* Evolution by natural selection\n* Selective breeding\n* Genetic engineering\n* Cloning\n* Darwin and the theory of evolution\n* Wallace and speciation\n* Understanding genetics\n* Fossils and the evidence for evolution\n* Extinction\n* Antibiotic-resistant bacteria\n* Classification and the Linnaean system\n* New models of classification\n> Ecology\n* Trophic levels\n* Pyramids of biomass\n* Food security\n* Farming and fisheries\n* Biotechnology and food\n* Sampling with quadrats and transects\n* Temperature and the decay of milk\n* Ecosystems and interdependence\n* Abiotic and biotic factors\n* Adaptations\n* Food chains and predator–prey cycles\n* The carbon and water cycles\n* Decomposition\n* Environmental change and distribution\n* Biodiversity and pollution\n* Land use and deforestation\n* Global warming\n* Maintaining biodiversity\n> Biological molecules\n* Monomers, polymers, condensation and hydrolysis\n* Monosaccharides and disaccharides\n* Starch, glycogen and cellulose\n* Biochemical tests for biological molecules\n* Triglycerides and phospholipids\n* Amino acids and protein structure\n* How enzymes work\n* Factors that affect the rate of enzyme reactions\n* Required practical 1: how temperature affects an enzyme's rate\n* Structure of DNA and RNA\n* Semi-conservative replication of DNA\n* ATP: hydrolysis and resynthesis\n* Water and inorganic ions\n> Cells\n* Eukaryotic cell structure and organelles\n* Prokaryotic cells and virus particles\n* Microscopes, magnification and cell fractionation\n* The cell cycle and mitosis\n* Cancer, binary fission and virus replication\n* The fluid-mosaic model of membranes\n* Diffusion, osmosis and water potential\n* Active transport, co-transport and transport rates\n* Antigens and phagocytosis\n* T cells, B cells and antibodies\n* Vaccines and active and passive immunity\n* HIV, AIDS and antibiotics\n* Monoclonal antibodies and the ELISA test\n> Organisms exchange substances with their environment\n* Surface area to volume ratio and exchange\n* Gas exchange in single-celled organisms and insects\n* Gas exchange in fish\n* Gas exchange in leaves and xerophytes\n* The human gas exchange system\n* Ventilation of the lungs\n* Lung disease and risk factors\n* Digestion in mammals\n* Absorption in the ileum\n* Haemoglobin and the transport of oxygen\n* Blood vessels and tissue fluid\n* The heart and the cardiac cycle\n* Cardiovascular disease and risk factors\n* Required practical 5: dissecting a heart\n* Transport in the xylem\n* Translocation in the phloem\n> Genetic information, variation and relationships between organisms\n* DNA in prokaryotes, eukaryotes and organelles\n* Genes, loci and the triplet code\n* Genome, proteome, mRNA and tRNA\n* Transcription and splicing of pre-mRNA\n* Translation at the ribosome\n* Gene mutations and non-disjunction\n* Meiosis and genetic variation\n* Genetic diversity and natural selection\n* Directional and stabilising selection\n* Species, courtship and phylogenetic classification\n* Biodiversity and the index of diversity\n* Investigating genetic diversity\n* Required practical 6: antimicrobial substances\n> Energy transfers in and between organisms\n* The light-dependent reaction\n* The light-independent reaction\n* Limiting factors and agricultural practices\n* Required practical 7: chromatography of leaf pigments\n* Required practical 8: dehydrogenase activity in chloroplasts\n* Glycolysis and anaerobic respiration\n* The link reaction and the Krebs cycle\n* Oxidative phosphorylation\n* Required practical 9: the rate of respiration in yeast\n* Biomass and primary production\n* Secondary production and farming practices\n* Nutrient cycles and microorganisms\n* Fertilisers, leaching and eutrophication\n> Organisms respond to changes in their internal and external environments\n* Plant growth factors, IAA and tropisms\n* Taxes, kineses and simple reflexes\n* The Pacinian corpuscle and generator potentials\n* Rods, cones and the human retina\n* Myogenic heartbeat and control of heart rate\n* Myelinated motor neurones and the resting potential\n* Action potentials and their conduction\n* Cholinergic synapses and the neuromuscular junction\n* Skeletal muscle structure and fibre types\n* The sliding filament model of contraction\n* Homeostasis, negative and positive feedback\n* Insulin, glucagon, adrenaline and the liver\n* Diabetes and measuring glucose concentration\n* Osmoregulation and the nephron\n* Required practical 10: choice chambers and mazes\n* Required practical 11: a glucose calibration curve\n> Genetics, populations, evolution and ecosystems\n* Genotype, phenotype and monohybrid inheritance\n* Dihybrid crosses and independent assortment\n* Sex linkage and X-linked disorders\n* Autosomal linkage and epistasis\n* The chi-squared test in genetics\n* Populations, gene pools and the Hardy–Weinberg principle\n* Variation, natural selection and types of selection\n* Speciation and genetic drift\n* Ecosystems, niches and carrying capacity\n* Estimating population size and RP12\n* Succession and the conservation of habitats\n* Required practical 12: the distribution of a species\n> The control of gene expression\n* Gene mutations and their effects on polypeptides\n* Totipotent, pluripotent and induced stem cells\n* Transcription factors, RNA interference and phenotype\n* Epigenetic control of gene expression\n* Tumours, oncogenes and tumour suppressor genes\n* Genome projects, genomes and proteomes\n* Producing DNA fragments for gene technology\n* Amplifying DNA by PCR and in host cells\n* Recombinant DNA technology, its uses and gene therapy\n* DNA probes, screening and genetic counselling\n* Genetic fingerprinting and gel electrophoresis",
+ "syllabus": "15. Biology lessons\n> Organisms exchange substances with their environment\n* Surface area to volume ratio and exchange\n* Gas exchange in single-celled organisms and insects\n* Gas exchange in fish\n* Gas exchange in leaves and xerophytes\n* The human gas exchange system\n* Ventilation of the lungs\n* Lung disease and risk factors\n* Digestion in mammals\n* Absorption in the ileum\n* Haemoglobin and the transport of oxygen\n* Blood vessels and tissue fluid\n* The heart and the cardiac cycle\n* Cardiovascular disease and risk factors\n* Required practical 5: dissecting a heart\n* Transport in the xylem\n* Translocation in the phloem\n* The bell jar model of breathing\n* Septal defects and faulty heart valves\n* Carbon dioxide transport and oxygen dissociation\n* Measuring disease in populations\n* Transport in the blood\n* Tissue fluid\n* Epithelial cells of the kidney tubule\n* Inhaled and exhaled air\n* Expired air resuscitation\n* Herbivore and carnivore adaptations for feeding\n* First aid for heart attack and cardiac arrest\n* Ruminant digestion and cellulose breakdown\n* Layers of the heart wall\n* Nervous system support for other body systems\n> Organisation\n* Key ideas: molecules, cells and organ systems\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Starch digestion by germinating seeds\n* Risk factors and non-communicable diseases\n* Measuring and monitoring health\n* Reading ECG traces\n* Hypertension, COPD and digestive disorders\n* Sac-like guts and tube guts\n* Cancer\n* Haemostasis, thrombosis and tissue injury\n* Atherosclerosis\n* Digestive and urinary system disorders\n* Autoimmune diseases and remission\n* Skeletal disorders\n* Palliative care and incurable diseases\n* Diagnostic tests and clinical samples\n* Public health monitoring\n* Health checks: blood tests and FGM\n* Histology and cytology in diagnosis\n* Cholesterol, HDL and LDL\n* Balanced diet and dietary reference values\n* Blood clotting and cardiovascular disease\n* Energy in food\n* Plant tissues and the leaf\n* The liver and metabolism\n* How drugs act in the body\n* Transport in plants\n* Anaemia, thalassaemia and sickle cell disease\n* Lymphomas\n* Nutrient deficiency diseases in humans\n* Transpiration\n* Gene mutations and disease: albinism and sickle cell anaemia\n* Allergies, asthma and anaphylaxis\n* Urinalysis\n* Implications of disease diagnosis\n* Cancer screening and early detection\n* Preventative health care\n* Measuring the energy in food\n* A balanced diet\n* Investigating amylase and pH\n* Diagnosing by sound and X-ray\n* Joints as levers\n* Colon cancer and inflammatory bowel disease\n* Disorders of the immune system\n* Analysing cell and tissue specimens\n* Diagnostic devices and reagent strips\n* Biomedical specimens and tissue samples\n* Antenatal tests: urine and ultrasound\n* Brain surgery after injury\n* Collecting and preparing cell samples\n* Antenatal care\n* Traumatic brain injury\n* Mental health disorders\n* Autoimmune diseases and arthritis\n* Nervous system disorders and motor neurone disease\n* Eating, impulse-control and addiction disorders\n* Muscle attachment: tendons and fascia\n* Scanning the digestive system\n* Psychotic disorders and dementia\n* Medical technology and sport\n* Abdominal aortic aneurysm\n* Monitoring biomarkers\n* Complications of pregnancy\n* Nutrients, deficiency and food preservation\n* Immobilised enzymes in industry\n* Tendons, ligaments and cartilage\n* Bone and the vertebral column\n* Medical diagnosis and the biomedical laboratory\n* Blood, tissue and urine analysis\n* Health checks before and during pregnancy\n* Biological causes of mental ill health\n* Calculating BMI and using growth charts\n* Percentile charts and growth\n* Staining and microscopy of cytology samples\n* Collecting urine samples for urinalysis\n* The axial and appendicular skeleton\n* Muscular disorders\n* Clinical blood tests and blood typing\n* Types of joints in the human skeleton\n* Cell injury and necrosis\n* Vaginal candidiasis\n* Managing kidney disease\n* Diagnosing and treating mental health problems\n* Interpreting BMI charts\n* Urine tests and what they show\n* Perceived and actual health risks\n* Public health initiatives and lifestyle-related disease\n* Automated titration\n* Bones and the skeleton\n* Measuring peak expiratory flow\n* Disorders affecting posture\n* Why metabolic rates vary\n* The liver as a store\n* Primary germ layers\n* Stomach ulcers and stomach cancer\n* Bone marrow failure\n* Where bacteria normally live and taking swabs\n* Infection risks from donated blood\n* Blood donation and stored blood products\n* How inhalers treat asthma\n* Artificial organs: advantages and drawbacks\n* Vascular tissue in monocot and dicot plants\n* Body mass index, waist-hip ratio and type 2 diabetes\n* Melanoma skin cancer\n* Postnatal checks for mother and baby\n* Cystic fibrosis and its effects on body systems\n> Energy transfers in and between organisms\n* The light-dependent reaction\n* The light-independent reaction\n* Limiting factors and agricultural practices\n* Required practical 7: chromatography of leaf pigments\n* Required practical 8: dehydrogenase activity in chloroplasts\n* Glycolysis and anaerobic respiration\n* The link reaction and the Krebs cycle\n* Oxidative phosphorylation\n* Required practical 9: the rate of respiration in yeast\n* Biomass and primary production\n* Secondary production and farming practices\n* Nutrient cycles and microorganisms\n* Fertilisers, leaching and eutrophication\n* Feeding electrons to electron transport chains\n* Autotrophs and heterotrophs\n* Chromatography of chloroplast pigments\n* Eutrophication and wetland drainage\n* Mineral ions and plant growth\n* Dehydrogenase activity and redox indicators\n* How respiration makes ATP\n* Gross and net primary productivity\n* Photolysis of water in photosystem II\n* Eutrophication\n* Nitrification and farming\n* Glycolysis and the link reaction\n* Respiratory substrates and energy\n* Investigating mineral deficiencies in plants\n* Decomposers and decay\n* Rhizobium and root nodules\n* Measuring vitamin C in food\n* Chemiosmosis and ATP synthase\n* Stages of sewage treatment\n* Auxin and apical dominance experiments\n> Ecology\n* Trophic levels\n* Pyramids of biomass\n* Food security\n* Farming and fisheries\n* Biotechnology and food\n* Endoparasites and ectoparasites\n* Heavy metals in food chains\n* Biological control and invasive species\n* Seed germination\n* Phytochrome and the timing of flowering\n* Habitat loss and conserving endangered species\n* Estimating time of death\n* Climate change models and their limits\n* Enzymes in biological washing powders\n* Conservation agreements and ecotourism\n* Pectinase and fruit juice\n* Sampling with quadrats and transects\n* Evidence for past climate change\n* Temperature and the decay of milk\n* Indicator organisms and water pollution\n* Ecosystems and interdependence\n* Abiotic and biotic factors\n* Adaptations\n* Food chains and predator–prey cycles\n* The carbon and water cycles\n* Decomposition\n* Environmental change and distribution\n* Biodiversity and pollution\n* Land use and deforestation\n* Global warming\n* Maintaining biodiversity\n> Homeostasis and response\n* Language areas of the brain\n* The placenta and pregnancy hormones\n* Lifestyle, drugs and type 2 diabetes\n* Clinical reflexes and brain death\n* Divisions of the nervous system\n* The placenta and umbilical cord\n* The eye and its defects\n* Brain regions, language areas and imaging\n* Lobes of the cerebrum and the brain stem\n* Structures of the brain\n* Imaging neurones and sports injuries\n* Erythropoietin and failures of temperature control\n* Organisation of the mammalian nervous system\n* Too much or too little hormone\n* The human reproductive system\n* Ageing and the reproductive system\n* Reproductive hormones and fertility\n* Fertility and prenatal development\n* Environmental and occupational effects on fertility\n* The male reproductive system\n* Why ovulation fails\n* Embryonic and foetal development\n* Appetite and the hypothalamus\n* Semen analysis\n* Causes of infertility\n* Investigating infertility\n* Assisted reproduction\n* Infertility rates and their impact\n* Drug and surgical treatments for infertility\n* Labour and birth\n* Contraception advice from health workers\n* Depression, SAD and self-harm\n* The spinal cord\n* Organ systems in health and disease\n* Cell signalling with signal molecules\n* Oocyte morphology and ovulation disorders\n* Supportive therapies for long-term conditions\n* Hormone replacement therapy\n* Blood glucose regulation and diabetes\n* How the placenta supports the fetus\n* Weather, hypothermia and hyperthermia\n* Epidemiological data on HIV and TB\n* Routine eye tests\n* The amygdala\n* Somatostatin\n* The MAO gene, behaviour and psychological disorders\n* Menopause: causes and effects\n* Measuring reaction time\n* Seedlings, light and gravity\n* Homeostasis\n* The nervous system and reflexes\n* The brain\n* The eye\n* Defects of the eye\n* Controlling body temperature\n* The endocrine system\n* Controlling blood glucose\n* Diabetes\n* Water balance and the kidneys\n* ADH, urea and kidney failure\n* Hormones in human reproduction\n* Hormone interactions in the menstrual cycle\n* Contraception\n* Treating infertility\n* Adrenaline and thyroxine\n* Plant hormones\n* Using plant hormones\n> Inheritance, variation and evolution\n* Key ideas: genes, environment and evolution\n* Continuous and discontinuous variation\n* Classifying arthropods by their features\n* Gametogenesis and fertilisation in mammals\n* Flower structure and pollination\n* Fertilisation in flowering plants\n* Breeding disease-resistant wheat and rice\n* Genetic and environmental variation\n* Gametes and the histology of the gonads\n* Making eggs and sperm: gametogenesis\n* Fertilisation and implantation\n* The five vertebrate classes\n* Genes controlling the development of body plans\n* Classifying ferns and flowering plants\n* Apoptosis: programmed cell death\n* Seed and fruit structure in broad bean and maize\n* Tissue matching and transplant rejection\n* Polygenic disorders and complex inheritance\n* The lac operon\n* How bacterial offspring come to differ\n* Cell potency and the cell cycle\n* Recombination, variants and gene mapping\n* Hybrid maize from inbred lines\n* Sexual and asexual reproduction\n* Meiosis\n* DNA and the genome\n* Protein synthesis and mutations\n* Genetic inheritance\n* Inherited disorders and sex determination\n* Variation\n* Evolution by natural selection\n* Selective breeding\n* Genetic engineering\n* Cloning\n* Darwin and the theory of evolution\n* Wallace and speciation\n* Understanding genetics\n* Fossils and the evidence for evolution\n* Extinction\n* Antibiotic-resistant bacteria\n* Classification and the Linnaean system\n* New models of classification\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Identifying bacteria\n* Blood smears and white cell identification\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Dissecting stems to see xylem\n* Osmosis in potato tissue\n* Microbial growth in a closed culture\n* Serial dilution and plate counts\n* Brain development and critical periods\n* Histology of the pancreas\n* Cell theory\n* Tissue culture, organoids and stem cells\n* Learned behaviour: habituation, imprinting and conditioning\n* Dominance hierarchies and social structure\n* Fick's law and the rate of diffusion\n* Blood tests: cell counts, films and typing\n* Cell therapy: uses and risks\n* Social behaviour in primates and insects\n* Inside a dicotyledon root\n* Antibiotic age and inhibition results\n* Batch and continuous fermentation\n> Infection and response\n* Pathogens, parasites and portals of entry\n* Biodiversity as a source of medicines\n* Infection, hosts and disease patterns\n* Virulence factors of pathogens\n* Tuberculosis and Lyme disease\n* Cholera\n* Protist and fungal structure\n* Parasitic diseases\n* Septate fungal hyphae\n* Sources of pathogens\n* Prion diseases\n* Fungal, protozoan and tapeworm infections\n* Lyme disease\n* Medications for health and wellbeing\n* Classifying pharmaceutical drugs\n* Features of the five kingdoms\n* Communicable diseases\n* Viral diseases\n* Fungal hyphae and nutrition\n* Bacterial diseases\n* Fungi: structure and function\n* Fungal and protist diseases\n* Targeted cancer therapies\n* Human defence systems\n* Vaccination\n* The chain of infection\n* How antimicrobial drugs work\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n* Liver fluke infection\n* Powdery mildew of barley and crown gall\n* Neutrophils, basophils and mast cells\n> Bioenergetics\n* Key ideas: energy and the cycling of matter\n* Enhancing athletic performance\n* Training and aerobic fitness\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Urine tests in diagnosis and sport\n* Hyperplasia, hypertrophy, atrophy and metaplasia\n* Cardiac output\n* Light intensity and photosynthesis\n* Investigating factors that affect the rate of photosynthesis\n> Biological molecules\n* Monomers, polymers, condensation and hydrolysis\n* Monosaccharides and disaccharides\n* Starch, glycogen and cellulose\n* Biochemical tests for biological molecules\n* Triglycerides and phospholipids\n* Amino acids and protein structure\n* How enzymes work\n* Factors that affect the rate of enzyme reactions\n* Required practical 1: how temperature affects an enzyme's rate\n* Structure of DNA and RNA\n* Semi-conservative replication of DNA\n* ATP: hydrolysis and resynthesis\n* Water and inorganic ions\n* Enzymes and inhibitors in medicine\n* Compact bone and bone remodelling\n* Temperature and the development of organisms\n* Investigating the effect of caffeine on Daphnia heart rate\n* Cofactors and coenzymes in enzyme reactions\n* Bone as a tissue and an organ\n> Cells\n* Eukaryotic cell structure and organelles\n* Prokaryotic cells and virus particles\n* Microscopes, magnification and cell fractionation\n* The cell cycle and mitosis\n* Cancer, binary fission and virus replication\n* The fluid-mosaic model of membranes\n* Diffusion, osmosis and water potential\n* Active transport, co-transport and transport rates\n* Antigens and phagocytosis\n* T cells, B cells and antibodies\n* Vaccines and active and passive immunity\n* HIV, AIDS and antibiotics\n* Monoclonal antibodies and the ELISA test\n* Separating biological molecules\n* Treatments, antibiotic misuse and Koch's postulates\n* Smooth and rough endoplasmic reticulum\n* Structure of the hepatocyte\n* Centrioles and microtubule organisation\n* Structure and function of cilia and flagella\n* Epithelial tissue, basement membrane and muscle tissue\n* Southern blotting to detect specific DNA sequences\n* The cytoskeleton: strength, transport and movement\n* Seeing cells with fluorescence microscopy\n* Virus structure and bacteriophages\n* Classifying viruses\n* Extracting plasmid DNA from bacteria\n* Tissues under the microscope\n> Genetic information, variation and relationships between organisms\n* DNA in prokaryotes, eukaryotes and organelles\n* Genes, loci and the triplet code\n* Genome, proteome, mRNA and tRNA\n* Transcription and splicing of pre-mRNA\n* Translation at the ribosome\n* Gene mutations and non-disjunction\n* Meiosis and genetic variation\n* Genetic diversity and natural selection\n* Directional and stabilising selection\n* Species, courtship and phylogenetic classification\n* Biodiversity and the index of diversity\n* Investigating genetic diversity\n* Required practical 6: antimicrobial substances\n* Karyotypes and chromosome disorders\n* Student's t-test for continuous variation\n> Organisms respond to changes in their internal and external environments\n* Plant growth factors, IAA and tropisms\n* Taxes, kineses and simple reflexes\n* The Pacinian corpuscle and generator potentials\n* Rods, cones and the human retina\n* Myogenic heartbeat and control of heart rate\n* Myelinated motor neurones and the resting potential\n* Action potentials and their conduction\n* Cholinergic synapses and the neuromuscular junction\n* Skeletal muscle structure and fibre types\n* The sliding filament model of contraction\n* Homeostasis, negative and positive feedback\n* Insulin, glucagon, adrenaline and the liver\n* Diabetes and measuring glucose concentration\n* Osmoregulation and the nephron\n* Required practical 10: choice chambers and mazes\n* Required practical 11: a glucose calibration curve\n* Nociceptors and pain\n* Spinal cord, nerve nets and the homunculus\n* Dissecting the kidney and viewing its sections\n* Loop of Henle adaptations in different habitats\n* Modelling oscilloscope traces from nerves\n> Genetics, populations, evolution and ecosystems\n* Genotype, phenotype and monohybrid inheritance\n* Dihybrid crosses and independent assortment\n* Sex linkage and X-linked disorders\n* Autosomal linkage and epistasis\n* The chi-squared test in genetics\n* Populations, gene pools and the Hardy–Weinberg principle\n* Variation, natural selection and types of selection\n* Speciation and genetic drift\n* Ecosystems, niches and carrying capacity\n* Estimating population size and RP12\n* Succession and the conservation of habitats\n* Required practical 12: the distribution of a species\n* Incomplete dominance and codominance\n* Model organisms and patterns of inheritance\n* Deflected succession and land management\n> The control of gene expression\n* Gene mutations and their effects on polypeptides\n* Totipotent, pluripotent and induced stem cells\n* Transcription factors, RNA interference and phenotype\n* Epigenetic control of gene expression\n* Tumours, oncogenes and tumour suppressor genes\n* Genome projects, genomes and proteomes\n* Producing DNA fragments for gene technology\n* Amplifying DNA by PCR and in host cells\n* Recombinant DNA technology, its uses and gene therapy\n* DNA probes, screening and genetic counselling\n* Genetic fingerprinting and gel electrophoresis\n* Ethics of DNA databases\n* Health screening for different groups\n* Acute and chronic diseases\n* DNA barcoding with organelle genes\n* Genetic testing methods and uses",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -216,10 +216,307 @@ export const PUBLISHED = {
   "u15-208": "Secondary production and farming practices",
   "u15-209": "Nutrient cycles and microorganisms",
   "u15-210": "Fertilisers, leaching and eutrophication",
+  "u15-298": "Measuring the energy in food",
+  "u15-299": "A balanced diet",
+  "u15-300": "Diagnosing by sound and X-ray",
+  "u15-301": "Joints as levers",
+  "u15-215": "Feeding electrons to electron transport chains",
+  "u15-216": "Identifying bacteria",
+  "u15-217": "Starch digestion by germinating seeds",
+  "u15-218": "Karyotypes and chromosome disorders",
+  "u15-219": "Endoparasites and ectoparasites",
+  "u15-220": "Autotrophs and heterotrophs",
+  "u15-221": "Language areas of the brain",
+  "u15-222": "Measuring and monitoring health",
+  "u15-223": "Reading ECG traces",
+  "u15-224": "Hypertension, COPD and digestive disorders",
+  "u15-225": "Incomplete dominance and codominance",
+  "u15-226": "The bell jar model of breathing",
+  "u15-227": "Sac-like guts and tube guts",
+  "u15-228": "Heavy metals in food chains",
+  "u15-229": "Blood smears and white cell identification",
+  "u15-230": "Haemostasis, thrombosis and tissue injury",
+  "u15-231": "Atherosclerosis",
+  "u15-232": "Septal defects and faulty heart valves",
+  "u15-233": "Carbon dioxide transport and oxygen dissociation",
+  "u15-234": "Digestive and urinary system disorders",
+  "u15-235": "Pathogens, parasites and portals of entry",
+  "u15-236": "Autoimmune diseases and remission",
+  "u15-237": "Skeletal disorders",
+  "u15-238": "Palliative care and incurable diseases",
+  "u15-239": "Diagnostic tests and clinical samples",
+  "u15-240": "Public health monitoring",
+  "u15-241": "Health checks: blood tests and FGM",
+  "u15-243": "Histology and cytology in diagnosis",
+  "u15-244": "Cholesterol, HDL and LDL",
+  "u15-245": "Balanced diet and dietary reference values",
+  "u15-246": "Continuous and discontinuous variation",
+  "u15-247": "Blood clotting and cardiovascular disease",
+  "u15-248": "Chromatography of chloroplast pigments",
+  "u15-249": "Separating biological molecules",
+  "u15-250": "Eutrophication and wetland drainage",
+  "u15-251": "Mineral ions and plant growth",
+  "u15-252": "Biological control and invasive species",
+  "u15-253": "Dehydrogenase activity and redox indicators",
+  "u15-254": "Energy in food",
+  "u15-255": "Enhancing athletic performance",
+  "u15-256": "The placenta and pregnancy hormones",
+  "u15-257": "Dissecting stems to see xylem",
+  "u15-259": "How respiration makes ATP",
+  "u15-260": "Gross and net primary productivity",
+  "u15-261": "Photolysis of water in photosystem II",
+  "u15-262": "Eutrophication",
+  "u15-263": "Nitrification and farming",
+  "u15-264": "Biodiversity as a source of medicines",
+  "u15-265": "Microbial growth in a closed culture",
+  "u15-266": "Glycolysis and the link reaction",
+  "u15-267": "Training and aerobic fitness",
+  "u15-269": "Respiratory substrates and energy",
+  "u15-270": "The liver and metabolism",
+  "u15-271": "Infection, hosts and disease patterns",
+  "u15-272": "Virulence factors of pathogens",
+  "u15-273": "Tuberculosis and Lyme disease",
+  "u15-274": "Cholera",
+  "u15-275": "Serial dilution and plate counts",
+  "u15-276": "Protist and fungal structure",
+  "u15-277": "Parasitic diseases",
+  "u15-278": "How drugs act in the body",
+  "u15-279": "Classifying arthropods by their features",
+  "u15-280": "Investigating mineral deficiencies in plants",
+  "u15-281": "Anaemia, thalassaemia and sickle cell disease",
+  "u15-282": "Lymphomas",
+  "u15-283": "Septate fungal hyphae",
+  "u15-284": "Gametogenesis and fertilisation in mammals",
+  "u15-285": "Nutrient deficiency diseases in humans",
+  "u15-286": "Flower structure and pollination",
+  "u15-287": "Fertilisation in flowering plants",
+  "u15-288": "Seed germination",
+  "u15-289": "Sources of pathogens",
+  "u15-290": "Gene mutations and disease: albinism and sickle cell anaemia",
+  "u15-291": "Allergies, asthma and anaphylaxis",
+  "u15-292": "Urinalysis",
+  "u15-293": "Prion diseases",
+  "u15-294": "Implications of disease diagnosis",
+  "u15-295": "Breeding disease-resistant wheat and rice",
+  "u15-296": "Cancer screening and early detection",
+  "u15-297": "Preventative health care",
   "u15-211": "Required practical 6: antimicrobial substances",
   "u15-212": "Required practical 10: choice chambers and mazes",
   "u15-213": "Required practical 11: a glucose calibration curve",
-  "u15-214": "Required practical 12: the distribution of a species"
+  "u15-214": "Required practical 12: the distribution of a species",
+  "u15-302": "Colon cancer and inflammatory bowel disease",
+  "u15-303": "Disorders of the immune system",
+  "u15-304": "Analysing cell and tissue specimens",
+  "u15-305": "Fungal, protozoan and tapeworm infections",
+  "u15-306": "Diagnostic devices and reagent strips",
+  "u15-307": "Genetic and environmental variation",
+  "u15-308": "Biomedical specimens and tissue samples",
+  "u15-309": "Antenatal tests: urine and ultrasound",
+  "u15-311": "Nociceptors and pain",
+  "u15-312": "Brain surgery after injury",
+  "u15-313": "Lyme disease",
+  "u15-314": "Collecting and preparing cell samples",
+  "u15-315": "Antenatal care",
+  "u15-316": "Medications for health and wellbeing",
+  "u15-317": "Traumatic brain injury",
+  "u15-318": "Mental health disorders",
+  "u15-319": "Autoimmune diseases and arthritis",
+  "u15-320": "Measuring disease in populations",
+  "u15-321": "Treatments, antibiotic misuse and Koch's postulates",
+  "u15-322": "Classifying pharmaceutical drugs",
+  "u15-323": "Lifestyle, drugs and type 2 diabetes",
+  "u15-324": "Features of the five kingdoms",
+  "u15-325": "Spinal cord, nerve nets and the homunculus",
+  "u15-326": "Clinical reflexes and brain death",
+  "u15-327": "Divisions of the nervous system",
+  "u15-328": "Nervous system disorders and motor neurone disease",
+  "u15-329": "Eating, impulse-control and addiction disorders",
+  "u15-330": "The placenta and umbilical cord",
+  "u15-331": "The eye and its defects",
+  "u15-332": "Brain development and critical periods",
+  "u15-333": "Muscle attachment: tendons and fascia",
+  "u15-334": "Brain regions, language areas and imaging",
+  "u15-335": "Lobes of the cerebrum and the brain stem",
+  "u15-336": "Scanning the digestive system",
+  "u15-337": "Structures of the brain",
+  "u15-338": "Imaging neurones and sports injuries",
+  "u15-339": "Psychotic disorders and dementia",
+  "u15-340": "Medical technology and sport",
+  "u15-341": "Abdominal aortic aneurysm",
+  "u15-342": "Erythropoietin and failures of temperature control",
+  "u15-343": "Transport in the blood",
+  "u15-344": "Organisation of the mammalian nervous system",
+  "u15-345": "Histology of the pancreas",
+  "u15-346": "Too much or too little hormone",
+  "u15-347": "Monitoring biomarkers",
+  "u15-348": "The human reproductive system",
+  "u15-349": "Gametes and the histology of the gonads",
+  "u15-350": "Ageing and the reproductive system",
+  "u15-351": "Reproductive hormones and fertility",
+  "u15-352": "Fertility and prenatal development",
+  "u15-353": "Environmental and occupational effects on fertility",
+  "u15-354": "The male reproductive system",
+  "u15-355": "Making eggs and sperm: gametogenesis",
+  "u15-356": "Why ovulation fails",
+  "u15-357": "Embryonic and foetal development",
+  "u15-358": "Appetite and the hypothalamus",
+  "u15-359": "Semen analysis",
+  "u15-360": "Causes of infertility",
+  "u15-361": "Investigating infertility",
+  "u15-362": "Assisted reproduction",
+  "u15-363": "Infertility rates and their impact",
+  "u15-364": "Fertilisation and implantation",
+  "u15-365": "Complications of pregnancy",
+  "u15-366": "Drug and surgical treatments for infertility",
+  "u15-367": "Labour and birth",
+  "u15-368": "Contraception advice from health workers",
+  "u15-369": "Phytochrome and the timing of flowering",
+  "u15-370": "Decomposers and decay",
+  "u15-371": "Fungal hyphae and nutrition",
+  "u15-372": "Rhizobium and root nodules",
+  "u15-373": "Depression, SAD and self-harm",
+  "u15-374": "The five vertebrate classes",
+  "u15-375": "Nutrients, deficiency and food preservation",
+  "u15-376": "Measuring vitamin C in food",
+  "u15-377": "Immobilised enzymes in industry",
+  "u15-378": "Smooth and rough endoplasmic reticulum",
+  "u15-379": "Tendons, ligaments and cartilage",
+  "u15-380": "Cell theory",
+  "u15-381": "Tissue fluid",
+  "u15-382": "Bone and the vertebral column",
+  "u15-383": "The spinal cord",
+  "u15-384": "Fungi: structure and function",
+  "u15-385": "Organ systems in health and disease",
+  "u15-386": "Tissue culture, organoids and stem cells",
+  "u15-387": "Cell signalling with signal molecules",
+  "u15-388": "Chemiosmosis and ATP synthase",
+  "u15-389": "Medical diagnosis and the biomedical laboratory",
+  "u15-390": "Blood, tissue and urine analysis",
+  "u15-391": "Urine tests in diagnosis and sport",
+  "u15-392": "Enzymes and inhibitors in medicine",
+  "u15-393": "Health checks before and during pregnancy",
+  "u15-394": "Targeted cancer therapies",
+  "u15-395": "Biological causes of mental ill health",
+  "u15-396": "Habitat loss and conserving endangered species",
+  "u15-398": "Learned behaviour: habituation, imprinting and conditioning",
+  "u15-399": "Dominance hierarchies and social structure",
+  "u15-400": "Calculating BMI and using growth charts",
+  "u15-401": "Percentile charts and growth",
+  "u15-402": "Fick's law and the rate of diffusion",
+  "u15-403": "Staining and microscopy of cytology samples",
+  "u15-404": "Blood tests: cell counts, films and typing",
+  "u15-405": "Oocyte morphology and ovulation disorders",
+  "u15-406": "Collecting urine samples for urinalysis",
+  "u15-407": "The axial and appendicular skeleton",
+  "u15-408": "Muscular disorders",
+  "u15-409": "Clinical blood tests and blood typing",
+  "u15-410": "Types of joints in the human skeleton",
+  "u15-411": "Cell injury and necrosis",
+  "u15-412": "Structure of the hepatocyte",
+  "u15-413": "Vaginal candidiasis",
+  "u15-414": "Epithelial cells of the kidney tubule",
+  "u15-415": "Managing kidney disease",
+  "u15-416": "Hyperplasia, hypertrophy, atrophy and metaplasia",
+  "u15-417": "The chain of infection",
+  "u15-418": "How antimicrobial drugs work",
+  "u15-419": "Supportive therapies for long-term conditions",
+  "u15-420": "Ethics of DNA databases",
+  "u15-421": "Diagnosing and treating mental health problems",
+  "u15-422": "Hormone replacement therapy",
+  "u15-423": "Cell therapy: uses and risks",
+  "u15-424": "Health screening for different groups",
+  "u15-425": "Acute and chronic diseases",
+  "u15-426": "DNA barcoding with organelle genes",
+  "u15-427": "Blood glucose regulation and diabetes",
+  "u15-428": "Compact bone and bone remodelling",
+  "u15-429": "Interpreting BMI charts",
+  "u15-430": "Urine tests and what they show",
+  "u15-431": "Estimating time of death",
+  "u15-432": "Cardiac output",
+  "u15-433": "Inhaled and exhaled air",
+  "u15-434": "How the placenta supports the fetus",
+  "u15-435": "Expired air resuscitation",
+  "u15-436": "Weather, hypothermia and hyperthermia",
+  "u15-437": "Epidemiological data on HIV and TB",
+  "u15-438": "Perceived and actual health risks",
+  "u15-439": "Public health initiatives and lifestyle-related disease",
+  "u15-440": "Herbivore and carnivore adaptations for feeding",
+  "u15-441": "Model organisms and patterns of inheritance",
+  "u15-442": "Climate change models and their limits",
+  "u15-443": "Temperature and the development of organisms",
+  "u15-444": "Centrioles and microtubule organisation",
+  "u15-445": "Routine eye tests",
+  "u15-446": "The amygdala",
+  "u15-447": "Enzymes in biological washing powders",
+  "u15-448": "Automated titration",
+  "u15-449": "Conservation agreements and ecotourism",
+  "u15-450": "Pectinase and fruit juice",
+  "u15-451": "Somatostatin",
+  "u15-452": "Social behaviour in primates and insects",
+  "u15-453": "Structure and function of cilia and flagella",
+  "u15-454": "Epithelial tissue, basement membrane and muscle tissue",
+  "u15-455": "Bones and the skeleton",
+  "u15-456": "Genes controlling the development of body plans",
+  "u15-457": "The MAO gene, behaviour and psychological disorders",
+  "u15-458": "Investigating the effect of caffeine on Daphnia heart rate",
+  "u15-459": "Cofactors and coenzymes in enzyme reactions",
+  "u15-460": "Southern blotting to detect specific DNA sequences",
+  "u15-461": "Measuring peak expiratory flow",
+  "u15-462": "Liver fluke infection",
+  "u15-463": "Stages of sewage treatment",
+  "u15-464": "Disorders affecting posture",
+  "u15-465": "Bone as a tissue and an organ",
+  "u15-466": "Why metabolic rates vary",
+  "u15-467": "The liver as a store",
+  "u15-468": "First aid for heart attack and cardiac arrest",
+  "u15-469": "Primary germ layers",
+  "u15-470": "Classifying ferns and flowering plants",
+  "u15-471": "Apoptosis: programmed cell death",
+  "u15-472": "Seed and fruit structure in broad bean and maize",
+  "u15-473": "The cytoskeleton: strength, transport and movement",
+  "u15-474": "Stomach ulcers and stomach cancer",
+  "u15-475": "Bone marrow failure",
+  "u15-476": "Menopause: causes and effects",
+  "u15-477": "Tissue matching and transplant rejection",
+  "u15-478": "Inside a dicotyledon root",
+  "u15-479": "Dissecting the kidney and viewing its sections",
+  "u15-480": "Where bacteria normally live and taking swabs",
+  "u15-481": "Seeing cells with fluorescence microscopy",
+  "u15-482": "Infection risks from donated blood",
+  "u15-483": "Blood donation and stored blood products",
+  "u15-484": "Loop of Henle adaptations in different habitats",
+  "u15-485": "How inhalers treat asthma",
+  "u15-486": "Genetic testing methods and uses",
+  "u15-487": "Virus structure and bacteriophages",
+  "u15-488": "Classifying viruses",
+  "u15-489": "Ruminant digestion and cellulose breakdown",
+  "u15-490": "Layers of the heart wall",
+  "u15-491": "Polygenic disorders and complex inheritance",
+  "u15-492": "Artificial organs: advantages and drawbacks",
+  "u15-493": "The lac operon",
+  "u15-494": "How bacterial offspring come to differ",
+  "u15-495": "Cell potency and the cell cycle",
+  "u15-496": "Extracting plasmid DNA from bacteria",
+  "u15-497": "Tissues under the microscope",
+  "u15-498": "Antibiotic age and inhibition results",
+  "u15-499": "Vascular tissue in monocot and dicot plants",
+  "u15-500": "Powdery mildew of barley and crown gall",
+  "u15-501": "Neutrophils, basophils and mast cells",
+  "u15-502": "Deflected succession and land management",
+  "u15-503": "Student's t-test for continuous variation",
+  "u15-504": "Recombination, variants and gene mapping",
+  "u15-505": "Hybrid maize from inbred lines",
+  "u15-506": "Auxin and apical dominance experiments",
+  "u15-507": "Evidence for past climate change",
+  "u15-508": "Batch and continuous fermentation",
+  "u15-509": "Body mass index, waist-hip ratio and type 2 diabetes",
+  "u15-510": "Indicator organisms and water pollution",
+  "u15-511": "Investigating factors that affect the rate of photosynthesis",
+  "u15-512": "Modelling oscilloscope traces from nerves",
+  "u15-513": "Melanoma skin cancer",
+  "u15-514": "Postnatal checks for mother and baby",
+  "u15-515": "Nervous system support for other body systems",
+  "u15-516": "Cystic fibrosis and its effects on body systems"
  },
  "lessons": {
   "u15-01": {
@@ -332,7 +629,7 @@ export const PUBLISHED = {
    "topic": "biology/stem-cells",
    "module": "Cell biology",
    "tier": "AI-checked",
-   "hash": "68200d0d7f8af540",
+   "hash": "0651c55cd6ad685f",
    "reqs": [
     "aqa-gcse-biology:4.1.2.3.a",
     "aqa-gcse-biology:4.1.2.3.b",
@@ -382,12 +679,13 @@ export const PUBLISHED = {
    "topic": "biology/active-transport",
    "module": "Cell biology",
    "tier": "AI-checked",
-   "hash": "7009d5b33f774226",
+   "hash": "004d76333f989b6e",
    "reqs": [
     "aqa-gcse-biology:4.1.3.3.a",
     "aqa-gcse-biology:4.1.3.3.b",
     "aqa-gcse-biology:4.1.3.3.c",
-    "aqa-gcse-biology:4.1.3.3.d"
+    "aqa-gcse-biology:4.1.3.3.d",
+    "ccea-gcse-biology:3.1.86.i"
    ],
    "publishedOn": "2026-12-06"
   },
@@ -395,14 +693,18 @@ export const PUBLISHED = {
    "topic": "biology/organisation-and-the-digestive-system",
    "module": "Organisation",
    "tier": "AI-checked",
-   "hash": "bde12faae343f4e7",
+   "hash": "08b371204d51c1e7",
    "reqs": [
     "aqa-gcse-biology:4.2.1.a",
     "aqa-gcse-biology:4.2.1.b",
     "aqa-gcse-biology:4.2.1.c",
     "aqa-gcse-biology:4.2.1.d",
     "aqa-gcse-biology:4.2.2.1.a",
-    "aqa-gcse-biology:4.2.2.1.i"
+    "aqa-gcse-biology:4.2.2.1.i",
+    "cambridge-o-level-biology-5090:8.2.10",
+    "wjec-gcse-biology:1.3.38",
+    "cambridge-igcse-biology-9-1-0970:7.3.1.i",
+    "cambridge-igcse-biology-0610:7.3.1.i"
    ],
    "publishedOn": "2026-12-06"
   },
@@ -410,14 +712,15 @@ export const PUBLISHED = {
    "topic": "biology/enzymes",
    "module": "Organisation",
    "tier": "AI-checked",
-   "hash": "812d2ea298c0a6e7",
+   "hash": "bd5ea79253eb1ac7",
    "reqs": [
     "aqa-gcse-biology:4.2.2.1.b",
     "aqa-gcse-biology:4.2.2.1.e",
     "aqa-gcse-biology:4.2.2.1.f",
     "aqa-gcse-biology:4.2.2.1.c",
     "aqa-gcse-biology:4.2.2.1.RP5",
-    "aqa-gcse-biology:4.2.2.1.d"
+    "aqa-gcse-biology:4.2.2.1.d",
+    "pearson-gcse-biology-1bi0:1.16.18"
    ],
    "publishedOn": "2026-12-06"
   },
@@ -425,7 +728,7 @@ export const PUBLISHED = {
    "topic": "biology/digestive-enzymes-and-bile",
    "module": "Organisation",
    "tier": "AI-checked",
-   "hash": "81393aa93f5e7f19",
+   "hash": "cefbd3131347123a",
    "reqs": [
     "aqa-gcse-biology:4.2.2.1.g",
     "aqa-gcse-biology:4.2.2.1.h",
@@ -433,7 +736,8 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.2.2.1.k",
     "aqa-gcse-biology:4.2.2.1.l",
     "aqa-gcse-biology:4.2.2.1.m",
-    "aqa-gcse-biology:4.2.2.1.n"
+    "aqa-gcse-biology:4.2.2.1.n",
+    "cambridge-o-level-biology-5090:8.2.6"
    ],
    "publishedOn": "2026-12-06"
   },
@@ -555,9 +859,10 @@ export const PUBLISHED = {
    "topic": "biology/antiseptics-and-zones-of-inhibition",
    "module": "Cell biology",
    "tier": "AI-checked",
-   "hash": "2073330f5d04cf3e",
+   "hash": "e0c29d30c1d3dbac",
    "reqs": [
-    "aqa-gcse-biology:4.1.1.6.RP2"
+    "aqa-gcse-biology:4.1.1.6.RP2",
+    "pearson-gcse-biology-1bi0:topic-5.23"
    ],
    "publishedOn": "2026-12-06"
   },
@@ -603,12 +908,13 @@ export const PUBLISHED = {
    "topic": "biology/transpiration",
    "module": "Organisation",
    "tier": "AI-checked",
-   "hash": "b89768e10a56e201",
+   "hash": "bd5480d29e249e1f",
    "reqs": [
     "aqa-gcse-biology:4.2.3.2.f",
     "aqa-gcse-biology:4.2.3.2.b",
     "aqa-gcse-biology:4.2.3.2.c",
-    "aqa-gcse-biology:4.2.3.2.d"
+    "aqa-gcse-biology:4.2.3.2.d",
+    "ccea-gcse-biology:3.2.12"
    ],
    "publishedOn": "2026-12-06"
   },
@@ -639,14 +945,15 @@ export const PUBLISHED = {
    "topic": "biology/the-rate-of-photosynthesis",
    "module": "Bioenergetics",
    "tier": "AI-checked",
-   "hash": "e72654da9f06b3ae",
+   "hash": "b08b9f11bdeaa58e",
    "reqs": [
     "aqa-gcse-biology:4.4.1.2.a",
     "aqa-gcse-biology:4.4.1.2.c",
     "aqa-gcse-biology:4.4.1.2.d",
     "aqa-gcse-biology:4.4.1.2.b",
     "aqa-gcse-biology:4.4.1.2.e",
-    "aqa-gcse-biology:4.4.1.2.f"
+    "aqa-gcse-biology:4.4.1.2.f",
+    "wjec-gcse-biology:1.5.7"
    ],
    "publishedOn": "2026-12-06"
   },
@@ -654,7 +961,7 @@ export const PUBLISHED = {
    "topic": "biology/aerobic-and-anaerobic-respiration",
    "module": "Bioenergetics",
    "tier": "AI-checked",
-   "hash": "369ddd106ef66f12",
+   "hash": "8a43cf9f62c63f50",
    "reqs": [
     "aqa-gcse-biology:4.4.2.1.a",
     "aqa-gcse-biology:4.4.2.1.b",
@@ -663,7 +970,9 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.4.2.1.f",
     "aqa-gcse-biology:4.4.2.1.g",
     "aqa-gcse-biology:4.4.2.1.h",
-    "aqa-gcse-biology:4.4.2.1.d"
+    "aqa-gcse-biology:4.4.2.1.d",
+    "cambridge-igcse-biology-9-1-0970:21.2.1",
+    "cambridge-igcse-biology-0610:21.2.1"
    ],
    "publishedOn": "2026-12-06"
   },
@@ -697,14 +1006,19 @@ export const PUBLISHED = {
    "topic": "biology/communicable-diseases",
    "module": "Infection and response",
    "tier": "AI-checked",
-   "hash": "384b0e4357db0992",
+   "hash": "65688578e9518a15",
    "reqs": [
     "aqa-gcse-biology:4.3.1.1.c",
     "aqa-gcse-biology:4.3.1.1.d",
     "aqa-gcse-biology:4.3.1.1.e",
     "aqa-gcse-biology:4.3.1.1.f",
     "aqa-gcse-biology:4.3.1.1.a",
-    "aqa-gcse-biology:4.3.1.1.b"
+    "aqa-gcse-biology:4.3.1.1.b",
+    "ccea-gcse-biology:3.2.62",
+    "pearson-gcse-biology-1bi0:topic-5.6",
+    "pearson-gcse-biology-1bi0:topic-5.7",
+    "cambridge-igcse-biology-9-1-0970:16.4.8",
+    "cambridge-igcse-biology-0610:16.4.8"
    ],
    "publishedOn": "2026-12-06"
   },
@@ -772,7 +1086,7 @@ export const PUBLISHED = {
    "topic": "biology/antibiotics-and-painkillers",
    "module": "Infection and response",
    "tier": "AI-checked",
-   "hash": "674a9107348863bd",
+   "hash": "2b359715e86bc92d",
    "reqs": [
     "aqa-gcse-biology:4.3.1.8.a",
     "aqa-gcse-biology:4.3.1.8.b",
@@ -787,7 +1101,7 @@ export const PUBLISHED = {
    "topic": "biology/discovering-and-testing-new-drugs",
    "module": "Infection and response",
    "tier": "AI-checked",
-   "hash": "71b5198ba6f2e976",
+   "hash": "7aed09fcaf5fff26",
    "reqs": [
     "aqa-gcse-biology:4.3.1.9.a",
     "aqa-gcse-biology:4.3.1.9.b",
@@ -795,7 +1109,8 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.3.1.9.d",
     "aqa-gcse-biology:4.3.1.9.e",
     "aqa-gcse-biology:4.3.1.9.f",
-    "aqa-gcse-biology:4.3.1.9.g"
+    "aqa-gcse-biology:4.3.1.9.g",
+    "wjec-gcse-biology:2.8.19"
    ],
    "publishedOn": "2026-12-06"
   },
@@ -818,12 +1133,14 @@ export const PUBLISHED = {
    "topic": "biology/detecting-and-identifying-plant-diseases",
    "module": "Infection and response",
    "tier": "AI-checked",
-   "hash": "baa8876d24509064",
+   "hash": "a4b792022d31cdbe",
    "reqs": [
     "aqa-gcse-biology:4.3.3.1.a",
     "aqa-gcse-biology:4.3.3.1.b",
     "aqa-gcse-biology:4.3.3.1.c",
-    "aqa-gcse-biology:4.3.3.1.d"
+    "aqa-gcse-biology:4.3.3.1.d",
+    "ocr-gcse-biology-a-gateway-science-j247:b6.3.20",
+    "ocr-gcse-biology-a-gateway-science-j247:b6.3.75"
    ],
    "publishedOn": "2026-12-06"
   },
@@ -943,7 +1260,7 @@ export const PUBLISHED = {
    "topic": "biology/protein-synthesis-and-mutations",
    "module": "Inheritance, variation and evolution",
    "tier": "AI-checked",
-   "hash": "b53d675a7bd28fd2",
+   "hash": "60d90d8b9e9c0d7c",
    "reqs": [
     "aqa-gcse-biology:4.6.1.5.g",
     "aqa-gcse-biology:4.6.1.5.i",
@@ -952,7 +1269,8 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.6.1.5.h",
     "aqa-gcse-biology:4.6.1.5.k",
     "aqa-gcse-biology:4.6.1.5.l",
-    "aqa-gcse-biology:4.6.1.5.m"
+    "aqa-gcse-biology:4.6.1.5.m",
+    "pearson-gcse-biology-1bi0:topic-3.5.i"
    ],
    "publishedOn": "2026-12-06"
   },
@@ -960,7 +1278,7 @@ export const PUBLISHED = {
    "topic": "biology/genetic-inheritance",
    "module": "Inheritance, variation and evolution",
    "tier": "AI-checked",
-   "hash": "53f4adc9d14117e6",
+   "hash": "5e169402ae417f87",
    "reqs": [
     "aqa-gcse-biology:4.6.1.6.a",
     "aqa-gcse-biology:4.6.1.6.b",
@@ -971,7 +1289,9 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.6.1.6.i",
     "aqa-gcse-biology:4.6.1.6.j",
     "aqa-gcse-biology:4.6.1.6.f",
-    "aqa-gcse-biology:4.6.1.6.g"
+    "aqa-gcse-biology:4.6.1.6.g",
+    "wjec-gcse-biology:2.3.10",
+    "pearson-gcse-biology-1bi0:topic-3.25"
    ],
    "publishedOn": "2026-12-06"
   },
@@ -979,7 +1299,7 @@ export const PUBLISHED = {
    "topic": "biology/inherited-disorders-and-sex-determination",
    "module": "Inheritance, variation and evolution",
    "tier": "AI-checked",
-   "hash": "c6acaf8253ae40dc",
+   "hash": "22cfbb61547041f9",
    "reqs": [
     "aqa-gcse-biology:4.6.1.7.a",
     "aqa-gcse-biology:4.6.1.7.b",
@@ -1066,7 +1386,7 @@ export const PUBLISHED = {
    "topic": "biology/darwin-and-the-theory-of-evolution",
    "module": "Inheritance, variation and evolution",
    "tier": "AI-checked",
-   "hash": "e83a26cd41005e32",
+   "hash": "0b40b722eec0cf13",
    "reqs": [
     "aqa-gcse-biology:4.6.3.1.a",
     "aqa-gcse-biology:4.6.3.1.b",
@@ -1150,11 +1470,14 @@ export const PUBLISHED = {
    "topic": "biology/classification-and-the-linnaean-system",
    "module": "Inheritance, variation and evolution",
    "tier": "AI-checked",
-   "hash": "5500e70c59c5f7a6",
+   "hash": "b7aa0f66046a558f",
    "reqs": [
     "aqa-gcse-biology:4.6.4.a",
     "aqa-gcse-biology:4.6.4.b",
-    "aqa-gcse-biology:4.6.4.c"
+    "aqa-gcse-biology:4.6.4.c",
+    "cambridge-igcse-biology-9-1-0970:1.2.2",
+    "cambridge-igcse-biology-0610:1.2.2",
+    "wjec-gcse-biology:2.1.6"
    ],
    "publishedOn": "2026-12-06"
   },
@@ -1256,12 +1579,15 @@ export const PUBLISHED = {
    "topic": "biology/the-endocrine-system",
    "module": "Homeostasis and response",
    "tier": "AI-checked",
-   "hash": "0d39f623e67926d9",
+   "hash": "ba8302871b93d1f7",
    "reqs": [
     "aqa-gcse-biology:4.5.3.1.a",
     "aqa-gcse-biology:4.5.3.1.b",
     "aqa-gcse-biology:4.5.3.1.c",
-    "aqa-gcse-biology:4.5.3.1.d"
+    "aqa-gcse-biology:4.5.3.1.d",
+    "cambridge-o-level-biology-5090:14.3.6",
+    "ocr-gcse-biology-a-gateway-science-j247:b3.1.18",
+    "ocr-gcse-biology-a-gateway-science-j247:b3.1.40"
    ],
    "publishedOn": "2026-12-06"
   },
@@ -1476,13 +1802,17 @@ export const PUBLISHED = {
    "topic": "biology/the-carbon-and-water-cycles",
    "module": "Ecology",
    "tier": "AI-checked",
-   "hash": "ac63f1267681a083",
+   "hash": "9a1901a57df2fcd5",
    "reqs": [
     "aqa-gcse-biology:4.7.2.2.a",
     "aqa-gcse-biology:4.7.2.2.b",
     "aqa-gcse-biology:4.7.2.2.c",
     "aqa-gcse-biology:4.7.2.2.d",
-    "aqa-gcse-biology:4.7.2.2.e"
+    "aqa-gcse-biology:4.7.2.2.e",
+    "cambridge-igcse-biology-9-1-0970:19.3.5",
+    "cambridge-igcse-biology-0610:19.3.5",
+    "cambridge-o-level-biology-5090:19.2.4",
+    "pearson-gcse-biology-1bi0:9.5.8"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -1554,11 +1884,12 @@ export const PUBLISHED = {
    "topic": "biology/maintaining-biodiversity",
    "module": "Ecology",
    "tier": "AI-checked",
-   "hash": "b52706464e85db6c",
+   "hash": "fd574829f31d5d8b",
    "reqs": [
     "aqa-gcse-biology:4.7.3.6.a",
     "aqa-gcse-biology:4.7.3.6.b",
-    "aqa-gcse-biology:4.7.3.6.c"
+    "aqa-gcse-biology:4.7.3.6.c",
+    "ccea-gcse-biology:3.1.89"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -1600,7 +1931,7 @@ export const PUBLISHED = {
    "topic": "biology/food-security",
    "module": "Ecology",
    "tier": "AI-checked",
-   "hash": "4263e8df276d9f96",
+   "hash": "7b3b7c48d225a697",
    "reqs": [
     "aqa-gcse-biology:4.7.5.1.b",
     "aqa-gcse-biology:4.7.5.1.a",
@@ -1626,13 +1957,25 @@ export const PUBLISHED = {
    "topic": "biology/biotechnology-and-food",
    "module": "Ecology",
    "tier": "AI-checked",
-   "hash": "b21948cff0f315da",
+   "hash": "b1d8bef17cc9f6b3",
    "reqs": [
     "aqa-gcse-biology:4.7.5.4.b",
     "aqa-gcse-biology:4.7.5.4.c",
     "aqa-gcse-biology:4.7.5.4.d",
     "aqa-gcse-biology:4.7.5.4.a",
-    "aqa-gcse-biology:4.7.5.4.e"
+    "aqa-gcse-biology:4.7.5.4.e",
+    "cambridge-igcse-biology-9-1-0970:20.1.2",
+    "cambridge-igcse-biology-0610:20.1.2",
+    "cambridge-igcse-biology-9-1-0970:20.1.3",
+    "cambridge-igcse-biology-0610:20.1.3",
+    "cambridge-igcse-biology-9-1-0970:20.1.4",
+    "cambridge-igcse-biology-0610:20.1.4",
+    "cambridge-igcse-biology-9-1-0970:21.1.2",
+    "cambridge-igcse-biology-0610:21.1.2",
+    "cambridge-igcse-biology-9-1-0970:21.2.2",
+    "cambridge-igcse-biology-0610:21.2.2",
+    "wjec-gcse-biology:2.7.8",
+    "wjec-gcse-biology:2.7.8"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -1652,11 +1995,15 @@ export const PUBLISHED = {
    "topic": "biology/prokaryotic-cells-and-virus-particles",
    "module": "Cells",
    "tier": "AI-checked",
-   "hash": "2a06367de3050b5f",
+   "hash": "acf09baff2a4f2dd",
    "reqs": [
     "aqa-a-level-biology:3.2.1.2.a",
     "aqa-a-level-biology:3.2.1.2.b",
-    "aqa-a-level-biology:3.2.1.2.c"
+    "aqa-a-level-biology:3.2.1.2.c",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.1.1.11",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:ii.12",
+    "eduqas-a-level-biology:section-b.78",
+    "wjec-a-level-biology:section-b.98"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -1664,11 +2011,12 @@ export const PUBLISHED = {
    "topic": "biology/microscopes-magnification-and-cell-fractionation",
    "module": "Cells",
    "tier": "AI-checked",
-   "hash": "f5048359773281a9",
+   "hash": "aaa0f90365ed35da",
    "reqs": [
     "aqa-a-level-biology:3.2.1.3.a",
     "aqa-a-level-biology:3.2.1.3.b",
-    "aqa-a-level-biology:3.2.1.3.c"
+    "aqa-a-level-biology:3.2.1.3.c",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.14.i"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -1676,7 +2024,7 @@ export const PUBLISHED = {
    "topic": "biology/the-cell-cycle-and-mitosis",
    "module": "Cells",
    "tier": "AI-checked",
-   "hash": "f1a09596e66e7d84",
+   "hash": "ebc43c9c6b7a953b",
    "reqs": [
     "aqa-a-level-biology:3.2.2.a",
     "aqa-a-level-biology:3.2.2.b",
@@ -1692,11 +2040,15 @@ export const PUBLISHED = {
    "topic": "biology/cancer-binary-fission-and-virus-replication",
    "module": "Cells",
    "tier": "AI-checked",
-   "hash": "c5281b689dfdc918",
+   "hash": "5ba47b43604030e9",
    "reqs": [
     "aqa-a-level-biology:3.2.2.f",
     "aqa-a-level-biology:3.2.2.g",
-    "aqa-a-level-biology:3.2.2.h"
+    "aqa-a-level-biology:3.2.2.h",
+    "cambridge-cambridge-a-level-biology-9700:5.1.7",
+    "wjec-a-level-biology:section-b.455",
+    "eduqas-a-level-biology:section-b.452",
+    "wjec-a-level-biology:section-b.467"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -1726,11 +2078,12 @@ export const PUBLISHED = {
    "topic": "biology/active-transport-co-transport-and-transport-rates",
    "module": "Cells",
    "tier": "AI-checked",
-   "hash": "f3e33787098d4b9c",
+   "hash": "87b39b63d4087daf",
    "reqs": [
     "aqa-a-level-biology:3.2.3.c",
     "aqa-a-level-biology:3.2.3.d",
-    "aqa-a-level-biology:3.2.3.e"
+    "aqa-a-level-biology:3.2.3.e",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.1.1.17"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -1761,10 +2114,12 @@ export const PUBLISHED = {
    "topic": "biology/vaccines-and-active-and-passive-immunity",
    "module": "Cells",
    "tier": "AI-checked",
-   "hash": "e390883e2a09cfc6",
+   "hash": "a438fae8375db2d1",
    "reqs": [
     "aqa-a-level-biology:3.2.4.f",
-    "aqa-a-level-biology:3.2.4.g"
+    "aqa-a-level-biology:3.2.4.g",
+    "pearson-btec-national-applied-human-biology-2:unit-1.116",
+    "pearson-btec-national-applied-human-biology-2:unit-1.297"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -1772,10 +2127,15 @@ export const PUBLISHED = {
    "topic": "biology/hiv-aids-and-antibiotics",
    "module": "Cells",
    "tier": "AI-checked",
-   "hash": "1aeb02c2fbbf8036",
+   "hash": "b8eab773a9e365f8",
    "reqs": [
     "aqa-a-level-biology:3.2.4.h",
-    "aqa-a-level-biology:3.2.4.i"
+    "aqa-a-level-biology:3.2.4.i",
+    "pearson-a-level-biology-a-9bn0:topic-6.21",
+    "pearson-btec-national-applied-human-biology-2:unit-1.62",
+    "pearson-btec-national-applied-human-biology-2:unit-1.243",
+    "eduqas-a-level-biology:section-b.455",
+    "wjec-a-level-biology:section-b.470"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -1796,7 +2156,7 @@ export const PUBLISHED = {
    "topic": "biology/key-ideas-molecules-cells-and-organ-systems",
    "module": "Organisation",
    "tier": "AI-checked",
-   "hash": "5425126ce46df741",
+   "hash": "92deb6d6340527bf",
    "reqs": [
     "aqa-gcse-biology:4.2.2.1.e",
     "aqa-gcse-biology:4.6.1.4.c",
@@ -1804,7 +2164,8 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.2.1.b",
     "aqa-gcse-biology:4.2.1.c",
     "aqa-gcse-biology:4.2.1.d",
-    "aqa-gcse-biology:4.1.3.1.j"
+    "aqa-gcse-biology:4.1.3.1.j",
+    "ccea-gcse-biology:3.1.35"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -1827,14 +2188,17 @@ export const PUBLISHED = {
    "topic": "biology/key-ideas-genes-environment-and-evolution",
    "module": "Inheritance, variation and evolution",
    "tier": "AI-checked",
-   "hash": "406581090e82cc59",
+   "hash": "65000bcf25a835b1",
    "reqs": [
     "aqa-gcse-biology:4.6.1.4.d",
     "aqa-gcse-biology:4.6.2.1.a",
     "aqa-gcse-biology:4.6.2.2.a",
     "aqa-gcse-biology:4.6.2.2.c",
     "aqa-gcse-biology:4.6.2.2.b",
-    "aqa-gcse-biology:4.6.4.g"
+    "aqa-gcse-biology:4.6.4.g",
+    "ocr-gcse-biology-a-gateway-science-j247:b5.2.2",
+    "ocr-gcse-biology-a-gateway-science-j247:b5.2.15",
+    "pearson-gcse-biology-1bi0:topic-4.5"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -1867,10 +2231,11 @@ export const PUBLISHED = {
    "topic": "biology/genome-proteome-mrna-and-trna",
    "module": "Genetic information, variation and relationships between organisms",
    "tier": "AI-checked",
-   "hash": "7ab2a4f049b1bb93",
+   "hash": "d8fdbafaea76ddbc",
    "reqs": [
     "aqa-a-level-biology:3.4.2.a",
-    "aqa-a-level-biology:3.4.2.b"
+    "aqa-a-level-biology:3.4.2.b",
+    "pearson-btec-national-applied-human-biology-2:unit-5.14"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -1899,10 +2264,11 @@ export const PUBLISHED = {
    "topic": "biology/gene-mutations-and-non-disjunction",
    "module": "Genetic information, variation and relationships between organisms",
    "tier": "AI-checked",
-   "hash": "aec4446547a63c56",
+   "hash": "26b02d16a5e55f33",
    "reqs": [
     "aqa-a-level-biology:3.4.3.a",
-    "aqa-a-level-biology:3.4.3.b"
+    "aqa-a-level-biology:3.4.3.b",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.1.1.8"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2015,10 +2381,11 @@ export const PUBLISHED = {
    "topic": "biology/starch-glycogen-and-cellulose",
    "module": "Biological molecules",
    "tier": "AI-checked",
-   "hash": "14bd876c31ed4a83",
+   "hash": "daba5a4d518e1520",
    "reqs": [
     "aqa-a-level-biology:3.1.2.d",
-    "aqa-a-level-biology:3.1.2.e"
+    "aqa-a-level-biology:3.1.2.e",
+    "pearson-a-level-biology-a-9bn0:topic-4.34"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2130,11 +2497,20 @@ export const PUBLISHED = {
    "topic": "biology/skeletal-muscle-structure-and-fibre-types",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "bf03b85afaa3df00",
+   "hash": "5da0d80b59c294f7",
    "reqs": [
     "aqa-a-level-biology:3.6.3.a",
     "aqa-a-level-biology:3.6.3.b",
-    "aqa-a-level-biology:3.6.3.f"
+    "aqa-a-level-biology:3.6.3.f",
+    "eduqas-a-level-biology:section-b.468",
+    "wjec-a-level-biology:section-b.483",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.1.2.13",
+    "pearson-btec-national-applied-human-biology-2:unit-4.14",
+    "pearson-btec-national-applied-human-biology-2:unit-4.78",
+    "eduqas-a-level-biology:section-b.468",
+    "wjec-a-level-biology:section-b.483",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.1.2.13",
+    "pearson-btec-national-applied-human-biology-2:unit-4.78"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2154,14 +2530,15 @@ export const PUBLISHED = {
    "topic": "biology/homeostasis-negative-and-positive-feedback",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "1bd349c87509103a",
+   "hash": "122fcd8ed2ffc8fb",
    "reqs": [
     "aqa-a-level-biology:3.6.4.1.a",
     "aqa-a-level-biology:3.6.4.1.b",
     "aqa-a-level-biology:3.6.4.1.c",
     "aqa-a-level-biology:3.6.4.1.d",
     "aqa-a-level-biology:3.6.4.1.e",
-    "aqa-a-level-biology:3.6.4.1.f"
+    "aqa-a-level-biology:3.6.4.1.f",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.2.6"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2169,14 +2546,15 @@ export const PUBLISHED = {
    "topic": "biology/insulin-glucagon-adrenaline-and-the-liver",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "5dde6f5f38e5efdc",
+   "hash": "c1a2ce8e00f8fc62",
    "reqs": [
     "aqa-a-level-biology:3.6.4.2.a",
     "aqa-a-level-biology:3.6.4.2.b",
     "aqa-a-level-biology:3.6.4.2.c",
     "aqa-a-level-biology:3.6.4.2.d",
     "aqa-a-level-biology:3.6.4.2.e",
-    "aqa-a-level-biology:3.6.4.2.f"
+    "aqa-a-level-biology:3.6.4.2.f",
+    "cambridge-cambridge-a-level-biology-9700:14.1.21"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2184,11 +2562,13 @@ export const PUBLISHED = {
    "topic": "biology/diabetes-and-measuring-glucose-concentration",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "8fe561961053eb14",
+   "hash": "e0fe4c0f5aad5852",
    "reqs": [
     "aqa-a-level-biology:3.6.4.2.g",
     "aqa-a-level-biology:3.6.4.2.h",
-    "aqa-a-level-biology:3.6.4.2.RP11"
+    "aqa-a-level-biology:3.6.4.2.RP11",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.3.1.32",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.3.1.13"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2224,14 +2604,15 @@ export const PUBLISHED = {
    "topic": "biology/amino-acids-and-protein-structure",
    "module": "Biological molecules",
    "tier": "AI-checked",
-   "hash": "bae826b53354e691",
+   "hash": "73b1d928c74f339a",
    "reqs": [
     "aqa-a-level-biology:3.1.4.1.a",
     "aqa-a-level-biology:3.1.4.1.b",
     "aqa-a-level-biology:3.1.4.1.c",
     "aqa-a-level-biology:3.1.4.1.d",
     "aqa-a-level-biology:3.1.4.1.e",
-    "aqa-a-level-biology:3.1.4.1.g"
+    "aqa-a-level-biology:3.1.4.1.g",
+    "pearson-btec-national-applied-human-biology-2:unit-5.16"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2283,13 +2664,14 @@ export const PUBLISHED = {
    "topic": "biology/totipotent-pluripotent-and-induced-stem-cells",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "05da7d0eb5a3cf35",
+   "hash": "16b274711a7ad09a",
    "reqs": [
     "aqa-a-level-biology:3.8.2.1.a",
     "aqa-a-level-biology:3.8.2.1.c",
     "aqa-a-level-biology:3.8.2.1.b",
     "aqa-a-level-biology:3.8.2.1.d",
-    "aqa-a-level-biology:3.8.2.1.e"
+    "aqa-a-level-biology:3.8.2.1.e",
+    "pearson-btec-national-applied-human-biology-2:unit-6.84"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2297,11 +2679,12 @@ export const PUBLISHED = {
    "topic": "biology/transcription-factors-rna-interference-and-phenotype",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "1fce78b4b1606c85",
+   "hash": "c7654de238b63cd9",
    "reqs": [
     "aqa-a-level-biology:3.8.2.2.a",
     "aqa-a-level-biology:3.8.2.2.e",
-    "aqa-a-level-biology:3.8.2.2.f"
+    "aqa-a-level-biology:3.8.2.2.f",
+    "ocr-a-level-biology-a-h020-h420-2:6.1.1.5"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2309,11 +2692,13 @@ export const PUBLISHED = {
    "topic": "biology/epigenetic-control-of-gene-expression",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "ee0aa7ff76d4e42a",
+   "hash": "bb337f622dbc71b6",
    "reqs": [
     "aqa-a-level-biology:3.8.2.2.b",
     "aqa-a-level-biology:3.8.2.2.c",
-    "aqa-a-level-biology:3.8.2.2.d"
+    "aqa-a-level-biology:3.8.2.2.d",
+    "eduqas-a-level-biology:section-b.513",
+    "wjec-a-level-biology:section-b.529"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2333,12 +2718,13 @@ export const PUBLISHED = {
    "topic": "biology/genome-projects-genomes-and-proteomes",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "cca254320a2bb8f6",
+   "hash": "f0332d246d032d13",
    "reqs": [
     "aqa-a-level-biology:3.8.3.a",
     "aqa-a-level-biology:3.8.3.b",
     "aqa-a-level-biology:3.8.3.c",
-    "aqa-a-level-biology:3.8.3.d"
+    "aqa-a-level-biology:3.8.3.d",
+    "ocr-a-level-biology-a-h020-h420-2:6.1.3.3"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2369,9 +2755,19 @@ export const PUBLISHED = {
    "topic": "biology/recombinant-dna-technology-its-uses-and-gene-therapy",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "6c0c571b81b9db7c",
+   "hash": "7baec3331cb6e7b2",
    "reqs": [
-    "aqa-a-level-biology:3.8.4.1.f"
+    "aqa-a-level-biology:3.8.4.1.f",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.23",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.24",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.26",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.19",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.21",
+    "eduqas-a-level-biology:section-b.330",
+    "wjec-a-level-biology:section-b.453",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.1.3.22",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.23",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.2.2.5.i"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2379,12 +2775,13 @@ export const PUBLISHED = {
    "topic": "biology/dna-probes-screening-and-genetic-counselling",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "bbd933781877015f",
+   "hash": "509373029d3e0504",
    "reqs": [
     "aqa-a-level-biology:3.8.4.2.a",
     "aqa-a-level-biology:3.8.4.2.b",
     "aqa-a-level-biology:3.8.4.2.c",
-    "aqa-a-level-biology:3.8.4.2.d"
+    "aqa-a-level-biology:3.8.4.2.d",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.2.2.8"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2392,12 +2789,13 @@ export const PUBLISHED = {
    "topic": "biology/genetic-fingerprinting-and-gel-electrophoresis",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "59613de42be67315",
+   "hash": "9d68dec4a45f4c3d",
    "reqs": [
     "aqa-a-level-biology:3.8.4.3.a",
     "aqa-a-level-biology:3.8.4.3.b",
     "aqa-a-level-biology:3.8.4.3.c",
-    "aqa-a-level-biology:3.8.4.3.d"
+    "aqa-a-level-biology:3.8.4.3.d",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.1.3.7"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2457,10 +2855,11 @@ export const PUBLISHED = {
    "topic": "biology/genotype-phenotype-and-monohybrid-inheritance",
    "module": "Genetics, populations, evolution and ecosystems",
    "tier": "AI-checked",
-   "hash": "8d6cb7f9c9a0c91c",
+   "hash": "f1a55ea8c7a21604",
    "reqs": [
     "aqa-a-level-biology:3.7.1.a",
-    "aqa-a-level-biology:3.7.1.b"
+    "aqa-a-level-biology:3.7.1.b",
+    "wjec-a-level-biology:section-b.426"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2614,10 +3013,12 @@ export const PUBLISHED = {
    "topic": "biology/gas-exchange-in-leaves-and-xerophytes",
    "module": "Organisms exchange substances with their environment",
    "tier": "AI-checked",
-   "hash": "1f2c1b5ffe92b7c6",
+   "hash": "38a03029749439f3",
    "reqs": [
     "aqa-a-level-biology:3.3.2.a.4",
-    "aqa-a-level-biology:3.3.2.b.2"
+    "aqa-a-level-biology:3.3.2.b.2",
+    "eduqas-a-level-biology:section-b.385",
+    "wjec-a-level-biology:section-b.231"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2625,10 +3026,11 @@ export const PUBLISHED = {
    "topic": "biology/the-human-gas-exchange-system",
    "module": "Organisms exchange substances with their environment",
    "tier": "AI-checked",
-   "hash": "c18ff29d642a8617",
+   "hash": "37f8f2e278a79971",
    "reqs": [
     "aqa-a-level-biology:3.3.2.c",
-    "aqa-a-level-biology:3.3.2.d"
+    "aqa-a-level-biology:3.3.2.d",
+    "cambridge-o-level-biology-5090:9.1.1.i"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2636,9 +3038,11 @@ export const PUBLISHED = {
    "topic": "biology/ventilation-of-the-lungs",
    "module": "Organisms exchange substances with their environment",
    "tier": "AI-checked",
-   "hash": "f39e242e2386651b",
+   "hash": "f1ecc78a4af539f2",
    "reqs": [
-    "aqa-a-level-biology:3.3.2.e"
+    "aqa-a-level-biology:3.3.2.e",
+    "cambridge-igcse-biology-9-1-0970:11.1.13",
+    "cambridge-igcse-biology-0610:11.1.13"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2673,10 +3077,12 @@ export const PUBLISHED = {
    "topic": "biology/absorption-in-the-ileum",
    "module": "Organisms exchange substances with their environment",
    "tier": "AI-checked",
-   "hash": "0f93a8e922352bbe",
+   "hash": "cc612f12d94e40ef",
    "reqs": [
     "aqa-a-level-biology:3.3.3.c.1",
-    "aqa-a-level-biology:3.3.3.c.2"
+    "aqa-a-level-biology:3.3.3.c.2",
+    "eduqas-a-level-biology:section-b.403",
+    "wjec-a-level-biology:section-b.249"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2694,10 +3100,11 @@ export const PUBLISHED = {
    "topic": "biology/blood-vessels-and-tissue-fluid",
    "module": "Organisms exchange substances with their environment",
    "tier": "AI-checked",
-   "hash": "c5290bd3329fddf3",
+   "hash": "83bd4f0e582b5397",
    "reqs": [
     "aqa-a-level-biology:3.3.4.1.b",
-    "aqa-a-level-biology:3.3.4.1.c"
+    "aqa-a-level-biology:3.3.4.1.c",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.2.2.18"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2705,10 +3112,12 @@ export const PUBLISHED = {
    "topic": "biology/the-heart-and-the-cardiac-cycle",
    "module": "Organisms exchange substances with their environment",
    "tier": "AI-checked",
-   "hash": "45504f7ea3802771",
+   "hash": "c9c0adc2b279d75b",
    "reqs": [
     "aqa-a-level-biology:3.3.4.1.a.2",
-    "aqa-a-level-biology:3.3.4.1.d.1"
+    "aqa-a-level-biology:3.3.4.1.d.1",
+    "cambridge-igcse-biology-9-1-0970:9.3.12",
+    "cambridge-igcse-biology-0610:9.3.12"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2716,11 +3125,14 @@ export const PUBLISHED = {
    "topic": "biology/cardiovascular-disease-and-risk-factors",
    "module": "Organisms exchange substances with their environment",
    "tier": "AI-checked",
-   "hash": "7ee6df6deb684c90",
+   "hash": "bcf316bed850c50c",
    "reqs": [
     "aqa-a-level-biology:3.3.4.1.d.2",
     "aqa-a-level-biology:3.3.4.1.d.3",
-    "aqa-a-level-biology:3.3.4.1.d.4"
+    "aqa-a-level-biology:3.3.4.1.d.4",
+    "pearson-a-level-biology-a-9bn0:topic-1.14",
+    "pearson-a-level-biology-a-as-8bn0:topic-1.14",
+    "pearson-a-level-biology-a-9bn0:topic-7.27"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2738,10 +3150,11 @@ export const PUBLISHED = {
    "topic": "biology/transport-in-the-xylem",
    "module": "Organisms exchange substances with their environment",
    "tier": "AI-checked",
-   "hash": "44f4d41c8731c7fe",
+   "hash": "019efa7ee9ff176e",
    "reqs": [
     "aqa-a-level-biology:3.3.4.2.a.1",
-    "aqa-a-level-biology:3.3.4.2.b.1"
+    "aqa-a-level-biology:3.3.4.2.b.1",
+    "cambridge-cambridge-a-level-biology-9700:7.2.3.i"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2749,10 +3162,11 @@ export const PUBLISHED = {
    "topic": "biology/translocation-in-the-phloem",
    "module": "Organisms exchange substances with their environment",
    "tier": "AI-checked",
-   "hash": "9e91dcc9fa14168c",
+   "hash": "a43a2f83a3c3ea67",
    "reqs": [
     "aqa-a-level-biology:3.3.4.2.a.2",
-    "aqa-a-level-biology:3.3.4.2.b.2"
+    "aqa-a-level-biology:3.3.4.2.b.2",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.2.4.8"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2760,9 +3174,20 @@ export const PUBLISHED = {
    "topic": "biology/the-light-dependent-reaction",
    "module": "Energy transfers in and between organisms",
    "tier": "AI-checked",
-   "hash": "64d94421d402a9bc",
+   "hash": "bba01bda0e4be0a7",
    "reqs": [
-    "aqa-a-level-biology:3.5.1.a"
+    "aqa-a-level-biology:3.5.1.a",
+    "cambridge-cambridge-a-level-biology-9700:13.1.3",
+    "cambridge-cambridge-a-level-biology-9700:13.1.6",
+    "cambridge-cambridge-a-level-biology-9700:13.1.11",
+    "eduqas-a-level-biology:section-b.153",
+    "eduqas-a-level-biology:section-b.154",
+    "wjec-a-level-biology:section-b.279",
+    "ocr-a-level-biology-a-h020-h420-2:5.2.1.16",
+    "ocr-a-level-biology-a-h020-h420-2:5.2.1.18",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.3.1.20",
+    "pearson-a-level-biology-a-9bn0:topic-5.13",
+    "pearson-a-level-biology-a-9bn0:topic-5.18"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2770,10 +3195,15 @@ export const PUBLISHED = {
    "topic": "biology/the-light-independent-reaction",
    "module": "Energy transfers in and between organisms",
    "tier": "AI-checked",
-   "hash": "22c88b8f987aa790",
+   "hash": "ea1efe789aee3124",
    "reqs": [
     "aqa-a-level-biology:3.5.1.b",
-    "aqa-a-level-biology:3.5.1.c"
+    "aqa-a-level-biology:3.5.1.c",
+    "cambridge-cambridge-a-level-biology-9700:13.1.15",
+    "ocr-a-level-biology-a-h020-h420-2:5.2.1.20",
+    "eduqas-a-level-biology:section-b.161",
+    "wjec-a-level-biology:section-b.286",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.3.1.24"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2849,9 +3279,10 @@ export const PUBLISHED = {
    "topic": "biology/required-practical-9-the-rate-of-respiration-in-yeast",
    "module": "Energy transfers in and between organisms",
    "tier": "AI-checked",
-   "hash": "0b2e6bcde93dd025",
+   "hash": "7f81c941671dc05a",
    "reqs": [
-    "aqa-a-level-biology:3.5.2.RP9"
+    "aqa-a-level-biology:3.5.2.RP9",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.1.1.10"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2884,12 +3315,14 @@ export const PUBLISHED = {
    "topic": "biology/nutrient-cycles-and-microorganisms",
    "module": "Energy transfers in and between organisms",
    "tier": "AI-checked",
-   "hash": "58906ee5f8be4e50",
+   "hash": "27f35f19b75702fc",
    "reqs": [
     "aqa-a-level-biology:3.5.4.a",
     "aqa-a-level-biology:3.5.4.b.1",
     "aqa-a-level-biology:3.5.4.b.2",
-    "aqa-a-level-biology:3.5.4.b.3"
+    "aqa-a-level-biology:3.5.4.b.3",
+    "eduqas-a-level-biology:section-b.209",
+    "wjec-a-level-biology:section-b.334"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2904,13 +3337,994 @@ export const PUBLISHED = {
    ],
    "publishedOn": "2026-12-07"
   },
+  "u15-298": {
+   "topic": "biology/measuring-the-energy-in-food",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "7a1f84c8563a7f67",
+   "reqs": [
+    "aqa-gcse-biology:4.2.2.1.m"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-299": {
+   "topic": "biology/a-balanced-diet",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "02fc6d1bc3c23ca1",
+   "reqs": [
+    "aqa-gcse-biology:4.2.2.1.m"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-300": {
+   "topic": "biology/diagnosing-by-sound-and-x-ray",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "07e0fb3e3f458edc",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.2",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.15",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.2"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-301": {
+   "topic": "biology/joints-as-levers",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "343f6afe59819571",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.494",
+    "wjec-a-level-biology:section-b.510"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-215": {
+   "topic": "biology/feeding-electrons-to-electron-transport-chains",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "5d6a9cf371832151",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.156",
+    "wjec-a-level-biology:section-b.281",
+    "wjec-a-level-biology:section-b.300"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-216": {
+   "topic": "biology/identifying-bacteria",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "dbcc3399ae75974a",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.2.1.42",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.4.5",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.4.7",
+    "pearson-btec-national-applied-human-biology-2:unit-1.122",
+    "pearson-btec-national-applied-human-biology-2:unit-1.303",
+    "pearson-btec-national-applied-human-biology-2:unit-1.123",
+    "pearson-btec-national-applied-human-biology-2:unit-1.304",
+    "pearson-btec-national-applied-human-biology-2:unit-1.124",
+    "pearson-btec-national-applied-human-biology-2:unit-1.305",
+    "eduqas-a-level-biology:section-b.184",
+    "wjec-a-level-biology:section-b.309",
+    "pearson-btec-national-applied-human-biology-2:unit-2.27",
+    "pearson-btec-national-applied-human-biology-2:unit-2.58",
+    "pearson-btec-national-applied-human-biology-2:unit-1.120.i",
+    "pearson-btec-national-applied-human-biology-2:unit-1.301.i"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-217": {
+   "topic": "biology/starch-digestion-by-germinating-seeds",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "77dfc9ff3e7a3efb",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.286",
+    "wjec-a-level-biology:section-b.409"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-218": {
+   "topic": "biology/karyotypes-and-chromosome-disorders",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "21f5fbc12b570cbb",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.1.2.67"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-219": {
+   "topic": "biology/endoparasites-and-ectoparasites",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "53f57b3a686c36ac",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.2.11"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-220": {
+   "topic": "biology/autotrophs-and-heterotrophs",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "2a2eab3bda93d010",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.397",
+    "wjec-a-level-biology:section-b.243",
+    "eduqas-a-level-biology:section-b.398",
+    "wjec-a-level-biology:section-b.244",
+    "eduqas-a-level-biology:section-b.401",
+    "wjec-a-level-biology:section-b.247"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-221": {
+   "topic": "biology/language-areas-of-the-brain",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "95e1285f68e908f1",
+   "reqs": [
+    "wjec-a-level-biology:section-b.524"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-222": {
+   "topic": "biology/measuring-and-monitoring-health",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "b63012337dfc370d",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.2.2.1",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.2.10",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.3.1.i"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-223": {
+   "topic": "biology/reading-ecg-traces",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "462ce2df91c7bdd4",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.50",
+    "pearson-btec-national-applied-human-biology-2:unit-1.231"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-224": {
+   "topic": "biology/hypertension-copd-and-digestive-disorders",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "dd2aaf082e4fcd61",
+   "reqs": [
+    "aqa-gcse-biology:4.2.2.1.a",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.2.1.6",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.2.1.8",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.2.7"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-225": {
+   "topic": "biology/incomplete-dominance-and-codominance",
+   "module": "Genetics, populations, evolution and ecosystems",
+   "tier": "AI-checked",
+   "hash": "69713d881cce3659",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-6.62"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-226": {
+   "topic": "biology/the-bell-jar-model-of-breathing",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "42303acf1d6be7d7",
+   "reqs": [
+    "wjec-gcse-biology:1.2.12"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-227": {
+   "topic": "biology/sac-like-guts-and-tube-guts",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "3fc23d77ba0415a2",
+   "reqs": [
+    "aqa-gcse-biology:4.2.2.1.a",
+    "eduqas-a-level-biology:section-b.402",
+    "wjec-a-level-biology:section-b.248"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-228": {
+   "topic": "biology/heavy-metals-in-food-chains",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "6efac1261b408801",
+   "reqs": [
+    "wjec-gcse-biology:1.6.18"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-229": {
+   "topic": "biology/blood-smears-and-white-cell-identification",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "313b607fff55c34a",
+   "reqs": [
+    "ocr-a-level-biology-a-h020-h420-2:ii.27",
+    "ocr-a-level-biology-a-h020-h420-2:ii.78",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.1.1.23",
+    "pearson-btec-national-applied-human-biology-2:unit-7.18"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-230": {
+   "topic": "biology/haemostasis-thrombosis-and-tissue-injury",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "2b6ef9525f9a828f",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.44",
+    "pearson-btec-national-applied-human-biology-2:unit-1.225",
+    "pearson-btec-national-applied-human-biology-2:unit-7.22"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-231": {
+   "topic": "biology/atherosclerosis",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "a33991d2be83ec8f",
+   "reqs": [
+    "pearson-a-level-biology-a-9bn0:topic-1.9",
+    "pearson-a-level-biology-a-as-8bn0:topic-1.9"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-232": {
+   "topic": "biology/septal-defects-and-faulty-heart-valves",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "37dccd2dcf835c04",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.3.2"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-233": {
+   "topic": "biology/carbon-dioxide-transport-and-oxygen-dissociation",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "a0c29a7c55e0ccc5",
+   "reqs": [
+    "cambridge-cambridge-a-level-biology-9700:8.2.5",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.1.2.25"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-234": {
+   "topic": "biology/digestive-and-urinary-system-disorders",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "6591d57d4440f4f5",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.2.1.10",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.6",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.2.1.12"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-235": {
+   "topic": "biology/pathogens-parasites-and-portals-of-entry",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "9c26344f95c22b46",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.3.1.18",
+    "pearson-btec-national-applied-human-biology-2:unit-1.103",
+    "pearson-btec-national-applied-human-biology-2:unit-1.284",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.3.2.8",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.2.11",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.3.1.2",
+    "pearson-btec-national-applied-human-biology-2:unit-1.96",
+    "pearson-btec-national-applied-human-biology-2:unit-1.277",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.2.14"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-236": {
+   "topic": "biology/autoimmune-diseases-and-remission",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "cb0f8db16b44a69c",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.61",
+    "pearson-btec-national-applied-human-biology-2:unit-1.242",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.3",
+    "pearson-btec-national-applied-human-biology-2:unit-1.60",
+    "pearson-btec-national-applied-human-biology-2:unit-1.241"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-237": {
+   "topic": "biology/skeletal-disorders",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "df2568d728f3a0fb",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-4.26"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-238": {
+   "topic": "biology/palliative-care-and-incurable-diseases",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "0a9ec60293e33284",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.1",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.4"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-239": {
+   "topic": "biology/diagnostic-tests-and-clinical-samples",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "7c4e92f931e45e62",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.46",
+    "pearson-btec-national-applied-human-biology-2:unit-1.227",
+    "pearson-btec-national-applied-human-biology-2:unit-7.34",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.1.5",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.7",
+    "pearson-btec-national-applied-human-biology-2:unit-7.70",
+    "pearson-btec-national-applied-human-biology-2:unit-7.9",
+    "pearson-btec-national-applied-human-biology-2:unit-7.53",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.7.i",
+    "pearson-btec-national-applied-human-biology-2:unit-7.51"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-240": {
+   "topic": "biology/public-health-monitoring",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "0bf8512ca08e11bb",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:5.1.1.30",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.2.1.47"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-241": {
+   "topic": "biology/health-checks-blood-tests-and-fgm",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "e8e8d64015d8ee87",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.26",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.18"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-243": {
+   "topic": "biology/histology-and-cytology-in-diagnosis",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "ef237d645c355768",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-7.10",
+    "pearson-btec-national-applied-human-biology-2:unit-7.10"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-244": {
+   "topic": "biology/cholesterol-hdl-and-ldl",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "f8b15d5b564e198e",
+   "reqs": [
+    "pearson-a-level-biology-a-9bn0:topic-1.23",
+    "pearson-a-level-biology-a-as-8bn0:topic-1.23"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-245": {
+   "topic": "biology/balanced-diet-and-dietary-reference-values",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "e0ec9c2c89b40096",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.1.8"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-246": {
+   "topic": "biology/continuous-and-discontinuous-variation",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "aecc5c34c0ab48cd",
+   "reqs": [
+    "ccea-gcse-biology:3.2.55"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-247": {
+   "topic": "biology/blood-clotting-and-cardiovascular-disease",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "f35dd9a55bef496a",
+   "reqs": [
+    "pearson-a-level-biology-a-9bn0:topic-1.10",
+    "pearson-a-level-biology-a-as-8bn0:topic-1.10",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.1.3.6"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-248": {
+   "topic": "biology/chromatography-of-chloroplast-pigments",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "fa975a5833633abc",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.164",
+    "wjec-a-level-biology:section-b.289",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.3.1.19"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-249": {
+   "topic": "biology/separating-biological-molecules",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "47cc6e56dc337a8e",
+   "reqs": [
+    "eduqas-a-level-biology:component-3.48",
+    "wjec-a-level-biology:unit-5.29",
+    "wjec-a-level-biology:3.1.2",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.4.1",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.4.5"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-250": {
+   "topic": "biology/eutrophication-and-wetland-drainage",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "5feec3a085d23f6f",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.211",
+    "wjec-a-level-biology:section-b.336"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-251": {
+   "topic": "biology/mineral-ions-and-plant-growth",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "af9f1d9a9e1763d4",
+   "reqs": [
+    "wjec-gcse-biology:1.5.16"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-252": {
+   "topic": "biology/biological-control-and-invasive-species",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "d67cc5cacfe1f97a",
+   "reqs": [
+    "wjec-gcse-biology:2.1.14"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-253": {
+   "topic": "biology/dehydrogenase-activity-and-redox-indicators",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "1c4f86ec62c2a0b9",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.146",
+    "wjec-a-level-biology:section-b.271"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-254": {
+   "topic": "biology/energy-in-food",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "3b9cc8c4e58655e3",
+   "reqs": [
+    "wjec-gcse-biology:1.3.43"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-255": {
+   "topic": "biology/enhancing-athletic-performance",
+   "module": "Bioenergetics",
+   "tier": "AI-checked",
+   "hash": "9e0f8d398e19601e",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.1.2.22"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-256": {
+   "topic": "biology/the-placenta-and-pregnancy-hormones",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "d4809f4a812438df",
+   "reqs": [
+    "wjec-a-level-biology:section-b.395"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-257": {
+   "topic": "biology/dissecting-stems-to-see-xylem",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "b4874bf68e91c9c3",
+   "reqs": [
+    "ocr-a-level-biology-a-h020-h420-2:iii.1",
+    "ocr-a-level-biology-a-h020-h420-2:iii.9",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.2.4.30",
+    "eduqas-a-level-biology:section-b.382",
+    "wjec-a-level-biology:section-b.228"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-259": {
+   "topic": "biology/how-respiration-makes-atp",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "8b58c6fe0b17a291",
+   "reqs": [
+    "cambridge-cambridge-a-level-biology-9700:12.1.2",
+    "cambridge-cambridge-a-level-biology-9700:12.1.3",
+    "ocr-a-level-biology-a-h020-h420-2:5.2.2.8",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.1.1.4"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-260": {
+   "topic": "biology/gross-and-net-primary-productivity",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "0adfe8f95ac3cde9",
+   "reqs": [
+    "pearson-a-level-biology-a-9bn0:topic-5.21"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-261": {
+   "topic": "biology/photolysis-of-water-in-photosystem-ii",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "2b35d8f30e07514a",
+   "reqs": [
+    "cambridge-cambridge-a-level-biology-9700:13.1.7"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-262": {
+   "topic": "biology/eutrophication",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "553d7943fb677800",
+   "reqs": [
+    "cambridge-igcse-biology-9-1-0970:20.3.5",
+    "cambridge-igcse-biology-0610:20.3.5",
+    "cambridge-o-level-biology-5090:19.4.5"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-263": {
+   "topic": "biology/nitrification-and-farming",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "a7c60a515216d8d8",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.210",
+    "wjec-a-level-biology:section-b.335"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-264": {
+   "topic": "biology/biodiversity-as-a-source-of-medicines",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "4444f6691547b598",
+   "reqs": [
+    "ocr-a-level-biology-a-h020-h420-2:4.1.1.52",
+    "ocr-a-level-biology-a-h020-h420-2:ii.87"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-265": {
+   "topic": "biology/microbial-growth-in-a-closed-culture",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "49a526a2010ecd30",
+   "reqs": [
+    "ocr-a-level-biology-a-h020-h420-2:6.2.1.30"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-266": {
+   "topic": "biology/glycolysis-and-the-link-reaction",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "2ccac7beaa2bfa7e",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.17",
+    "pearson-btec-national-applied-human-biology-2:unit-1.198",
+    "eduqas-a-level-biology:section-b.173",
+    "wjec-a-level-biology:section-b.298",
+    "cambridge-cambridge-a-level-biology-9700:12.2.3",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.1.1.13"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-267": {
+   "topic": "biology/training-and-aerobic-fitness",
+   "module": "Bioenergetics",
+   "tier": "AI-checked",
+   "hash": "f152a8982668319c",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.1.2.21",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.1.2.23"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-269": {
+   "topic": "biology/respiratory-substrates-and-energy",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "3875a3716c6321a5",
+   "reqs": [
+    "ocr-a-level-biology-a-h020-h420-2:5.2.2.29"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-270": {
+   "topic": "biology/the-liver-and-metabolism",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "f53f0c4c72c743dc",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.2.1.30",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.2.3.2",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.2.3.2"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-271": {
+   "topic": "biology/infection-hosts-and-disease-patterns",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "21f30a85b706525b",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.447",
+    "wjec-a-level-biology:section-b.462",
+    "pearson-btec-national-applied-human-biology-2:unit-1.96",
+    "pearson-btec-national-applied-human-biology-2:unit-1.277",
+    "pearson-btec-national-applied-human-biology-2:unit-1.99",
+    "pearson-btec-national-applied-human-biology-2:unit-1.280",
+    "eduqas-a-level-biology:section-b.446",
+    "wjec-a-level-biology:section-b.461",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.2.1.44"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-272": {
+   "topic": "biology/virulence-factors-of-pathogens",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "d93f582fa63bcaf3",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-2.22",
+    "pearson-btec-national-applied-human-biology-2:unit-2.53",
+    "pearson-btec-national-applied-human-biology-2:unit-2.23",
+    "pearson-btec-national-applied-human-biology-2:unit-2.54",
+    "pearson-btec-national-applied-human-biology-2:unit-2.30",
+    "pearson-btec-national-applied-human-biology-2:unit-2.61",
+    "pearson-btec-national-applied-human-biology-2:unit-2.24",
+    "pearson-btec-national-applied-human-biology-2:unit-2.55"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-273": {
+   "topic": "biology/tuberculosis-and-lyme-disease",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "df13c534f5ed7ab4",
+   "reqs": [
+    "cambridge-cambridge-a-level-biology-9700:10.1.4",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.3.1.4"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-274": {
+   "topic": "biology/cholera",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "0c12b596b8c7723c",
+   "reqs": [
+    "cambridge-cambridge-a-level-biology-9700:10.1.2"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-275": {
+   "topic": "biology/serial-dilution-and-plate-counts",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "bc990dda417bcdca",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.128",
+    "pearson-btec-national-applied-human-biology-2:unit-1.309"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-276": {
+   "topic": "biology/protist-and-fungal-structure",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "54a1ee86969055a9",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-2.19",
+    "pearson-btec-national-applied-human-biology-2:unit-2.50"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-277": {
+   "topic": "biology/parasitic-diseases",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "80113687cd29f8c5",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.107",
+    "pearson-btec-national-applied-human-biology-2:unit-1.288"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-278": {
+   "topic": "biology/how-drugs-act-in-the-body",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "33da3c4555096a11",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.2.10",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.3.7",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.3.7"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-279": {
+   "topic": "biology/classifying-arthropods-by-their-features",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "6fafacc836d45429",
+   "reqs": [
+    "cambridge-igcse-biology-9-1-0970:1.3.14",
+    "cambridge-igcse-biology-0610:1.3.14",
+    "cambridge-igcse-biology-9-1-0970:1.3.15",
+    "cambridge-igcse-biology-0610:1.3.15"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-280": {
+   "topic": "biology/investigating-mineral-deficiencies-in-plants",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "be4644a9b6468847",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.166",
+    "wjec-a-level-biology:section-b.291"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-281": {
+   "topic": "biology/anaemia-thalassaemia-and-sickle-cell-disease",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "15db1a9d62fbfc7a",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-7.17",
+    "pearson-btec-national-applied-human-biology-2:unit-7.29"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-282": {
+   "topic": "biology/lymphomas",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "e2ef73c199c608a0",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-7.21"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-283": {
+   "topic": "biology/septate-fungal-hyphae",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "5fb290816f6fabb5",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.2.9"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-284": {
+   "topic": "biology/gametogenesis-and-fertilisation-in-mammals",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "79c35e15cfcc0d47",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.270",
+    "wjec-a-level-biology:section-b.393",
+    "pearson-a-level-biology-a-9bn0:topic-3.10",
+    "pearson-a-level-biology-a-as-8bn0:topic-3.10"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-285": {
+   "topic": "biology/nutrient-deficiency-diseases-in-humans",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "0bb19b27aec9dece",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.1.9",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.1.12",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.2.1.17"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-286": {
+   "topic": "biology/flower-structure-and-pollination",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "8e5c75950835c444",
+   "reqs": [
+    "cambridge-igcse-biology-9-1-0970:16.3.1",
+    "cambridge-igcse-biology-0610:16.3.1",
+    "cambridge-igcse-biology-9-1-0970:16.3.2",
+    "cambridge-igcse-biology-0610:16.3.2",
+    "cambridge-igcse-biology-9-1-0970:16.3.10",
+    "cambridge-igcse-biology-0610:16.3.10"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-287": {
+   "topic": "biology/fertilisation-in-flowering-plants",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "675394bcba609b23",
+   "reqs": [
+    "cambridge-igcse-biology-9-1-0970:16.3.6",
+    "cambridge-igcse-biology-0610:16.3.6"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-288": {
+   "topic": "biology/seed-germination",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "563ee01770a9d560",
+   "reqs": [
+    "cambridge-igcse-biology-9-1-0970:16.3.12",
+    "cambridge-igcse-biology-0610:16.3.12"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-289": {
+   "topic": "biology/sources-of-pathogens",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "0bbe0662d9ce96de",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.97",
+    "pearson-btec-national-applied-human-biology-2:unit-1.278"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-290": {
+   "topic": "biology/gene-mutations-and-disease-albinism-and-sickle-cell-anaemia",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "00f28b693bc520ef",
+   "reqs": [
+    "cambridge-cambridge-a-level-biology-9700:16.2.3",
+    "cambridge-cambridge-a-level-biology-9700:16.2.4"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-291": {
+   "topic": "biology/allergies-asthma-and-anaphylaxis",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "d05b5ca015131e7c",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.63",
+    "pearson-btec-national-applied-human-biology-2:unit-1.244"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-292": {
+   "topic": "biology/urinalysis",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "eda895d2e8f8a373",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-7.50"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-293": {
+   "topic": "biology/prion-diseases",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "9d989530fd10b44d",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.106",
+    "pearson-btec-national-applied-human-biology-2:unit-1.287"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-294": {
+   "topic": "biology/implications-of-disease-diagnosis",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "db52e9ef8f7c094b",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-7.37"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-295": {
+   "topic": "biology/breeding-disease-resistant-wheat-and-rice",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "9dfa8e7477ff2835",
+   "reqs": [
+    "cambridge-cambridge-a-level-biology-9700:17.2.2"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-296": {
+   "topic": "biology/cancer-screening-and-early-detection",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "a801b061f9eba7fe",
+   "reqs": [
+    "ccea-gcse-biology:3.2.92"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-297": {
+   "topic": "biology/preventative-health-care",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "9826534b6b05b927",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.3.1"
+   ],
+   "publishedOn": "2026-12-08"
+  },
   "u15-211": {
    "topic": "biology/required-practical-6-antimicrobial-substances",
    "module": "Genetic information, variation and relationships between organisms",
    "tier": "AI-checked",
-   "hash": "ee1441dc71aeb35b",
+   "hash": "13db0c3141d2c7de",
    "reqs": [
-    "aqa-a-level-biology:3.4.4.RP6"
+    "aqa-a-level-biology:3.4.4.RP6",
+    "pearson-btec-national-applied-human-biology-2:unit-1.127",
+    "pearson-btec-national-applied-human-biology-2:unit-1.308"
    ],
    "publishedOn": "2026-12-08"
   },
@@ -2943,6 +4357,2345 @@ export const PUBLISHED = {
     "aqa-a-level-biology:3.7.4.RP12"
    ],
    "publishedOn": "2026-12-08"
+  },
+  "u15-302": {
+   "topic": "biology/colon-cancer-and-inflammatory-bowel-disease",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "48221272347109f5",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.3.10"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-303": {
+   "topic": "biology/disorders-of-the-immune-system",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "0e4ae58463c3c207",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.2.1.4"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-304": {
+   "topic": "biology/analysing-cell-and-tissue-specimens",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "5f8abf00cfeaaeb7",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-7.35"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-305": {
+   "topic": "biology/fungal-protozoan-and-tapeworm-infections",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "19719d161f9585f1",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.3.1.8",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.3.1.12",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.3.2.12"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-306": {
+   "topic": "biology/diagnostic-devices-and-reagent-strips",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "3a61937d29432850",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.2.2.4",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.2.3.2",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.2.7"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-307": {
+   "topic": "biology/genetic-and-environmental-variation",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "91c83f7162b4d11e",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.3.1.21"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-308": {
+   "topic": "biology/biomedical-specimens-and-tissue-samples",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "90cf2f85702bf6f7",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.2.2",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.2.6"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-309": {
+   "topic": "biology/antenatal-tests-urine-and-ultrasound",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "37fa66f946807fa8",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.28",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.3.9"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-311": {
+   "topic": "biology/nociceptors-and-pain",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "af3a73c59ddf2473",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.2.14"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-312": {
+   "topic": "biology/brain-surgery-after-injury",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "e2c236fa63445f60",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.2.1.22",
+    "eduqas-a-level-biology:section-b.512",
+    "wjec-a-level-biology:section-b.528"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-313": {
+   "topic": "biology/lyme-disease",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "c402faffea1a2840",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.3.2.4"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-314": {
+   "topic": "biology/collecting-and-preparing-cell-samples",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "0777aeeeff71e4b8",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.1.3",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.1.6"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-315": {
+   "topic": "biology/antenatal-care",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "944b818e00a11076",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.29",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.1.2.7",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.1.2.6"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-316": {
+   "topic": "biology/medications-for-health-and-wellbeing",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "54e0b97b5497c52a",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.21"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-317": {
+   "topic": "biology/traumatic-brain-injury",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "86e48236d9dfabb4",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.36"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-318": {
+   "topic": "biology/mental-health-disorders",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "b5001412738efa59",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-5.22",
+    "pearson-btec-national-applied-human-biology-2:unit-5.65",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.37"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-319": {
+   "topic": "biology/autoimmune-diseases-and-arthritis",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "d4189d4a0322fa28",
+   "reqs": [
+    "ocr-a-level-biology-a-h020-h420-2:ii.34",
+    "ocr-a-level-biology-a-h020-h420-2:ii.85",
+    "ocr-a-level-biology-a-h020-h420-2:4.1.1.31",
+    "ocr-a-level-biology-a-h020-h420-2:4.1.1.50"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-320": {
+   "topic": "biology/measuring-disease-in-populations",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "0710e7e0317015bf",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.2.1.45"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-321": {
+   "topic": "biology/treatments-antibiotic-misuse-and-koch-s-postulates",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "17fcfad3eb14bf14",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.5",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.8.i",
+    "pearson-a-level-biology-a-9bn0:topic-6.25",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.8.i",
+    "pearson-btec-national-applied-human-biology-2:unit-1.111.i",
+    "pearson-btec-national-applied-human-biology-2:unit-1.292.i"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-322": {
+   "topic": "biology/classifying-pharmaceutical-drugs",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "3205ccd17ef2e016",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.1.15"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-323": {
+   "topic": "biology/lifestyle-drugs-and-type-2-diabetes",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "d9688e8dabb7acd3",
+   "reqs": [
+    "wjec-gcse-biology:2.5.17"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-324": {
+   "topic": "biology/features-of-the-five-kingdoms",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "55b73da2e3bcba17",
+   "reqs": [
+    "ocr-a-level-biology-a-h020-h420-2:4.2.2.49"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-325": {
+   "topic": "biology/spinal-cord-nerve-nets-and-the-homunculus",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "2c8df96aee962001",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.424",
+    "wjec-a-level-biology:section-b.365",
+    "eduqas-a-level-biology:section-b.430",
+    "wjec-a-level-biology:section-b.371",
+    "eduqas-a-level-biology:section-b.432",
+    "wjec-a-level-biology:section-b.373",
+    "eduqas-a-level-biology:section-b.507",
+    "wjec-a-level-biology:section-b.523"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-326": {
+   "topic": "biology/clinical-reflexes-and-brain-death",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "8023f6b01ed3de8d",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.2.1.8",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.2.1.23",
+    "ib-ib-dp-biology-hl:1.25.7"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-327": {
+   "topic": "biology/divisions-of-the-nervous-system",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "7064c698c4d23629",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-4.42",
+    "pearson-btec-national-applied-human-biology-2:unit-4.59",
+    "pearson-btec-national-applied-human-biology-2:unit-5.51",
+    "pearson-btec-national-applied-human-biology-2:unit-5.54",
+    "pearson-btec-national-applied-human-biology-2:unit-1.232",
+    "pearson-btec-national-applied-human-biology-2:unit-5.51"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-328": {
+   "topic": "biology/nervous-system-disorders-and-motor-neurone-disease",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "111bdeefd822b40d",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.2.1.2",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.2.1.3"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-329": {
+   "topic": "biology/eating-impulse-control-and-addiction-disorders",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "12a1cfa30705b50a",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-5.63"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-330": {
+   "topic": "biology/the-placenta-and-umbilical-cord",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "cf121d4636d0972d",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-8.29"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-331": {
+   "topic": "biology/the-eye-and-its-defects",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "327ed0a3ca66406e",
+   "reqs": [
+    "pearson-gcse-biology-1bi0:topic-2.12"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-332": {
+   "topic": "biology/brain-development-and-critical-periods",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "93a4629015a04a52",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.511",
+    "wjec-a-level-biology:section-b.527"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-333": {
+   "topic": "biology/muscle-attachment-tendons-and-fascia",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "5029d5fea4f71729",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-4.15"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-334": {
+   "topic": "biology/brain-regions-language-areas-and-imaging",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "ae18b7c3b1247bbd",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.502",
+    "wjec-a-level-biology:section-b.518",
+    "ocr-a-level-biology-a-h020-h420-2:5.1.5.12",
+    "ocr-a-level-biology-a-h020-h420-2:5.1.5.29",
+    "eduqas-a-level-biology:section-b.508",
+    "eduqas-a-level-biology:section-b.510",
+    "wjec-a-level-biology:section-b.526",
+    "ocr-cambridge-advanced-national-human-biology-h049:5.1.2.i"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-335": {
+   "topic": "biology/lobes-of-the-cerebrum-and-the-brain-stem",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "b98f1384b5a3778b",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-5.40",
+    "pearson-btec-national-applied-human-biology-2:unit-5.41",
+    "pearson-btec-national-applied-human-biology-2:unit-5.42",
+    "pearson-btec-national-applied-human-biology-2:unit-5.43",
+    "pearson-btec-national-applied-human-biology-2:unit-5.44",
+    "pearson-btec-national-applied-human-biology-2:unit-5.47"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-336": {
+   "topic": "biology/scanning-the-digestive-system",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "d855b9477f773d0c",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.1.12"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-337": {
+   "topic": "biology/structures-of-the-brain",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "57e2b1dd3817ada6",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.1.11",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.1.11",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.1.14",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.1.16.i",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.1.14"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-338": {
+   "topic": "biology/imaging-neurones-and-sports-injuries",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "9fa3e5c14f61feff",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:5.2.6"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-339": {
+   "topic": "biology/psychotic-disorders-and-dementia",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "64c91522e14e84c2",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-5.61",
+    "pearson-btec-national-applied-human-biology-2:unit-5.77",
+    "pearson-btec-national-applied-human-biology-2:unit-5.92"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-340": {
+   "topic": "biology/medical-technology-and-sport",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "38817c4e2e9de7f8",
+   "reqs": [
+    "pearson-a-level-biology-a-9bn0:topic-7.28"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-341": {
+   "topic": "biology/abdominal-aortic-aneurysm",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "017bf03d2ecee910",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.2.1.6"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-342": {
+   "topic": "biology/erythropoietin-and-failures-of-temperature-control",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "5972ced805f0edfa",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.1.5",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.2.1"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-343": {
+   "topic": "biology/transport-in-the-blood",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "2268170614e1115b",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.376",
+    "wjec-a-level-biology:section-b.222",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.3.3.2",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.2.1.i"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-344": {
+   "topic": "biology/organisation-of-the-mammalian-nervous-system",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "4e4a3ba8b701f8e0",
+   "reqs": [
+    "ocr-a-level-biology-a-h020-h420-2:5.1.5.27",
+    "eduqas-a-level-biology:section-b.505",
+    "wjec-a-level-biology:section-b.521"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-345": {
+   "topic": "biology/histology-of-the-pancreas",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "ea5e92193ee28d15",
+   "reqs": [
+    "ocr-a-level-biology-a-h020-h420-2:5.1.4.12",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.3.1.27"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-346": {
+   "topic": "biology/too-much-or-too-little-hormone",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "221a7c0837245f89",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-4.39",
+    "pearson-btec-national-applied-human-biology-2:unit-4.38"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-347": {
+   "topic": "biology/monitoring-biomarkers",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "01cd8f824f16f5c0",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.2.2.56",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.2.2.57",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.3.3",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.6",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.3.8"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-348": {
+   "topic": "biology/the-human-reproductive-system",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "76f0af61ac8a733f",
+   "reqs": [
+    "ccea-gcse-biology:3.2.24",
+    "ccea-gcse-biology:3.2.25"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-349": {
+   "topic": "biology/gametes-and-the-histology-of-the-gonads",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "cf14c22cc6affe20",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.269",
+    "wjec-a-level-biology:section-b.392",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.2.1.15",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.2.1.17"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-350": {
+   "topic": "biology/ageing-and-the-reproductive-system",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "fb137388331a4582",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.2.2.8",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.2.2.9",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.3.3.1.i"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-351": {
+   "topic": "biology/reproductive-hormones-and-fertility",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "c17fa05307027be8",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.3.1.6",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.1.10",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.3.2.5",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.3.2.6",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.2.6",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.3.2.1"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-352": {
+   "topic": "biology/fertility-and-prenatal-development",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "19787600152b76be",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-8.9",
+    "pearson-btec-national-applied-human-biology-2:unit-8.26",
+    "pearson-btec-national-applied-human-biology-2:unit-8.45",
+    "pearson-btec-national-applied-human-biology-2:unit-8.28",
+    "pearson-btec-national-applied-human-biology-2:unit-8.39"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-353": {
+   "topic": "biology/environmental-and-occupational-effects-on-fertility",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "c89ec8376a99aa34",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.20"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-354": {
+   "topic": "biology/the-male-reproductive-system",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "9f25a199f92e8775",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-8.10"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-355": {
+   "topic": "biology/making-eggs-and-sperm-gametogenesis",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "3b8f9a0892c7f6f6",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-8.23",
+    "pearson-btec-national-applied-human-biology-2:unit-8.25"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-356": {
+   "topic": "biology/why-ovulation-fails",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "2e09a0e83d90dd84",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.2.7"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-357": {
+   "topic": "biology/embryonic-and-foetal-development",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "359fc022beeec664",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-8.77"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-358": {
+   "topic": "biology/appetite-and-the-hypothalamus",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "125c9fdd31cc9e65",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.3.1.22",
+    "pearson-btec-national-applied-human-biology-2:unit-4.58",
+    "pearson-btec-national-applied-human-biology-2:unit-5.52",
+    "pearson-btec-national-applied-human-biology-2:unit-5.52"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-359": {
+   "topic": "biology/semen-analysis",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "0f5b1dcf1f4d2028",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.2.12"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-360": {
+   "topic": "biology/causes-of-infertility",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "700c2cebb2b19f4a",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.2.1",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.2.4",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.2.9",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.9",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.11",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.3.3",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.3.4",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.15"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-361": {
+   "topic": "biology/investigating-infertility",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "6fbad1d5610911dd",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.16",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.24",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.2.13"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-362": {
+   "topic": "biology/assisted-reproduction",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "98108d69e799ae61",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.3.5",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.3.14",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.34",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.2.23",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.3.9",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.3.10",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.2.3.1"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-363": {
+   "topic": "biology/infertility-rates-and-their-impact",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "cfd281b77754ab6c",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-8.56",
+    "pearson-btec-national-applied-human-biology-2:unit-8.55",
+    "pearson-btec-national-applied-human-biology-2:unit-8.57"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-364": {
+   "topic": "biology/fertilisation-and-implantation",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "2177e82d4217a3a0",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-8.14",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.2.8",
+    "ccea-gcse-biology:3.2.26.i"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-365": {
+   "topic": "biology/complications-of-pregnancy",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "925eb517243b1a0e",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.4.13"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-366": {
+   "topic": "biology/drug-and-surgical-treatments-for-infertility",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "7355f0a89daccaca",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.29",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.30"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-367": {
+   "topic": "biology/labour-and-birth",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "02d03bbba7dcf4cf",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-8.30"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-368": {
+   "topic": "biology/contraception-advice-from-health-workers",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "2881e90a5b5497d0",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-8.34"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-369": {
+   "topic": "biology/phytochrome-and-the-timing-of-flowering",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "f49d4009e14d5214",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.4.9"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-370": {
+   "topic": "biology/decomposers-and-decay",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "ef136e4c233d5138",
+   "reqs": [
+    "ccea-gcse-biology:3.1.78"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-371": {
+   "topic": "biology/fungal-hyphae-and-nutrition",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "da7d7820f52fd6d5",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.2.10",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.2.8",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.2.12"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-372": {
+   "topic": "biology/rhizobium-and-root-nodules",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "e097226d16703cae",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.3.1.27"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-373": {
+   "topic": "biology/depression-sad-and-self-harm",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "0562923297137035",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-5.60"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-374": {
+   "topic": "biology/the-five-vertebrate-classes",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "86e30f0ca29d4276",
+   "reqs": [
+    "cambridge-o-level-biology-5090:2.2.2"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-375": {
+   "topic": "biology/nutrients-deficiency-and-food-preservation",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "a40a84d59e103cd8",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.39",
+    "pearson-btec-national-applied-human-biology-2:unit-1.220",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.2.1.18",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.2.7",
+    "cambridge-o-level-biology-5090:8.1.1"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-376": {
+   "topic": "biology/measuring-vitamin-c-in-food",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "d8adb11c61eef7a5",
+   "reqs": [
+    "pearson-a-level-biology-a-9bn0:topic-1.30",
+    "pearson-a-level-biology-a-as-8bn0:topic-1.30"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-377": {
+   "topic": "biology/immobilised-enzymes-in-industry",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "65f8c9f023b0a1c6",
+   "reqs": [
+    "ocr-a-level-biology-a-h020-h420-2:6.2.1.32",
+    "ocr-a-level-biology-a-h020-h420-2:6.2.1.17",
+    "ocr-a-level-biology-a-h020-h420-2:6.2.1.36",
+    "ocr-a-level-biology-a-h020-h420-2:6.2.1.14",
+    "ocr-a-level-biology-a-h020-h420-2:6.2.1.33",
+    "ocr-a-level-biology-a-h020-h420-2:6.2.1.16",
+    "ocr-a-level-biology-a-h020-h420-2:6.2.1.35"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-378": {
+   "topic": "biology/smooth-and-rough-endoplasmic-reticulum",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "ce24c991886716f8",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.1.1.10"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-379": {
+   "topic": "biology/tendons-ligaments-and-cartilage",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "f447731c13ac718b",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-4.21",
+    "eduqas-a-level-biology:section-b.472",
+    "wjec-a-level-biology:section-b.488"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-380": {
+   "topic": "biology/cell-theory",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "77e2768feb27b105",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.70",
+    "wjec-a-level-biology:section-b.90"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-381": {
+   "topic": "biology/tissue-fluid",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "ce3144eab4fa0bd5",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.377",
+    "wjec-a-level-biology:section-b.223"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-382": {
+   "topic": "biology/bone-and-the-vertebral-column",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "e3d1f67c6dcc5399",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.476",
+    "wjec-a-level-biology:section-b.492",
+    "eduqas-a-level-biology:section-b.487",
+    "wjec-a-level-biology:section-b.503"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-383": {
+   "topic": "biology/the-spinal-cord",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "3290e9493ff5c027",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.2.9"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-384": {
+   "topic": "biology/fungi-structure-and-function",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "87cbc7dd04c9dea9",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.2.1",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.2.3",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.2.5",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.2.7"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-385": {
+   "topic": "biology/organ-systems-in-health-and-disease",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "98678a63f0d01beb",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.3.1.1",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.3.1"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-386": {
+   "topic": "biology/tissue-culture-organoids-and-stem-cells",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "cfd8dc9f444242c7",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.2.2.2",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.1.1.29"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-387": {
+   "topic": "biology/cell-signalling-with-signal-molecules",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "63ebc6aed7fe326c",
+   "reqs": [
+    "cambridge-cambridge-a-level-biology-9700:4.1.2",
+    "cambridge-cambridge-a-level-biology-9700:4.1.3",
+    "cambridge-cambridge-a-level-biology-9700:4.1.4",
+    "ocr-a-level-biology-a-h020-h420-2:5.1.1.11"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-388": {
+   "topic": "biology/chemiosmosis-and-atp-synthase",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "6e55103f958d47a1",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.142",
+    "wjec-a-level-biology:section-b.267"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-389": {
+   "topic": "biology/medical-diagnosis-and-the-biomedical-laboratory",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "c8f218766b8ccba5",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.1",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.12",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.1.2.2",
+    "pearson-btec-national-applied-human-biology-2:unit-8.47",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.4.10"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-390": {
+   "topic": "biology/blood-tissue-and-urine-analysis",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "c0d46e1404f38984",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-7.7",
+    "pearson-btec-national-applied-human-biology-2:unit-7.55"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-391": {
+   "topic": "biology/urine-tests-in-diagnosis-and-sport",
+   "module": "Bioenergetics",
+   "tier": "AI-checked",
+   "hash": "31e30946ebba26bf",
+   "reqs": [
+    "ocr-a-level-biology-a-h020-h420-2:5.1.2.25",
+    "pearson-a-level-biology-a-9bn0:topic-7.29"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-392": {
+   "topic": "biology/enzymes-and-inhibitors-in-medicine",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "66dac1c601115002",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.1.3.34"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-393": {
+   "topic": "biology/health-checks-before-and-during-pregnancy",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "ffb97e54c50f9edd",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.3.6",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.3.5"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-394": {
+   "topic": "biology/targeted-cancer-therapies",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "4511fb4964f94110",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-5.32"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-395": {
+   "topic": "biology/biological-causes-of-mental-ill-health",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "a79b9373d8add4b4",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-5.68"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-396": {
+   "topic": "biology/habitat-loss-and-conserving-endangered-species",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "29430a433e04115c",
+   "reqs": [
+    "cambridge-cambridge-a-level-biology-9700:18.3.5.i",
+    "cambridge-igcse-biology-9-1-0970:20.4.20",
+    "cambridge-igcse-biology-0610:20.4.20",
+    "cambridge-igcse-biology-9-1-0970:20.4.20",
+    "cambridge-igcse-biology-0610:20.4.20"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-398": {
+   "topic": "biology/learned-behaviour-habituation-imprinting-and-conditioning",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "ea43ab80c632eb08",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.517",
+    "wjec-a-level-biology:section-b.533"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-399": {
+   "topic": "biology/dominance-hierarchies-and-social-structure",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "4f2782bb8b9c4602",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.521",
+    "wjec-a-level-biology:section-b.537",
+    "eduqas-a-level-biology:section-b.519",
+    "wjec-a-level-biology:section-b.535"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-400": {
+   "topic": "biology/calculating-bmi-and-using-growth-charts",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "7203f51fd40f8ab8",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.2.22"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-401": {
+   "topic": "biology/percentile-charts-and-growth",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "ebc3ad4f07b3efea",
+   "reqs": [
+    "pearson-gcse-biology-1bi0:topic-2.8"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-402": {
+   "topic": "biology/fick-s-law-and-the-rate-of-diffusion",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "e17d0e8ce5ae24f8",
+   "reqs": [
+    "pearson-a-level-biology-a-9bn0:topic-2.5",
+    "pearson-a-level-biology-a-as-8bn0:topic-2.5"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-403": {
+   "topic": "biology/staining-and-microscopy-of-cytology-samples",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "540c9156a1159763",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.1.8",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.1.5"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-404": {
+   "topic": "biology/blood-tests-cell-counts-films-and-typing",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "f5c881d38c020d74",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.3.2.i"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-405": {
+   "topic": "biology/oocyte-morphology-and-ovulation-disorders",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "07f51aac4327f9f1",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-8.24"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-406": {
+   "topic": "biology/collecting-urine-samples-for-urinalysis",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "bbd2489394ef2051",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-7.48"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-407": {
+   "topic": "biology/the-axial-and-appendicular-skeleton",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "af59cc2df1537188",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.485",
+    "wjec-a-level-biology:section-b.501"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-408": {
+   "topic": "biology/muscular-disorders",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "2be8c55ee7f9b856",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-4.25"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-409": {
+   "topic": "biology/clinical-blood-tests-and-blood-typing",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "0b7b1e2dd3893521",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.52",
+    "pearson-btec-national-applied-human-biology-2:unit-1.233",
+    "pearson-btec-national-applied-human-biology-2:unit-7.32"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-410": {
+   "topic": "biology/types-of-joints-in-the-human-skeleton",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "e06dd20446750f10",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.491",
+    "wjec-a-level-biology:section-b.507",
+    "pearson-btec-national-applied-human-biology-2:unit-4.23"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-411": {
+   "topic": "biology/cell-injury-and-necrosis",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "9ac6797ad9e4fe17",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.45",
+    "pearson-btec-national-applied-human-biology-2:unit-1.226"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-412": {
+   "topic": "biology/structure-of-the-hepatocyte",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "156cb86190c41107",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.1.1.21"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-413": {
+   "topic": "biology/vaginal-candidiasis",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "dcf6fd064e06963e",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.2.15",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.3.2.7"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-414": {
+   "topic": "biology/epithelial-cells-of-the-kidney-tubule",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "bd3f0cdd3e773ed7",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.1.1.22"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-415": {
+   "topic": "biology/managing-kidney-disease",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "5eed7562377a46c4",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.2"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-416": {
+   "topic": "biology/hyperplasia-hypertrophy-atrophy-and-metaplasia",
+   "module": "Bioenergetics",
+   "tier": "AI-checked",
+   "hash": "a2ae16c636d0bd72",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.43",
+    "pearson-btec-national-applied-human-biology-2:unit-1.224"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-417": {
+   "topic": "biology/the-chain-of-infection",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "b90d79375b218e56",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.101",
+    "pearson-btec-national-applied-human-biology-2:unit-1.282"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-418": {
+   "topic": "biology/how-antimicrobial-drugs-work",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "e76e44b49f7bb41b",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.110",
+    "pearson-btec-national-applied-human-biology-2:unit-1.291",
+    "eduqas-a-level-biology:section-b.455",
+    "wjec-a-level-biology:section-b.470"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-419": {
+   "topic": "biology/supportive-therapies-for-long-term-conditions",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "014884b1fafd831b",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.8"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-420": {
+   "topic": "biology/ethics-of-dna-databases",
+   "module": "The control of gene expression",
+   "tier": "AI-checked",
+   "hash": "1f77aeb0ae4760fd",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.3.2.7"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-421": {
+   "topic": "biology/diagnosing-and-treating-mental-health-problems",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "12c0ccd85a7a2d58",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.42",
+    "pearson-btec-national-applied-human-biology-2:unit-5.74"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-422": {
+   "topic": "biology/hormone-replacement-therapy",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "7fff2d3f41ba87be",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-8.51"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-423": {
+   "topic": "biology/cell-therapy-uses-and-risks",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "1b46ef7bf4c90ede",
+   "reqs": [
+    "ocr-gcse-biology-b-twenty-first-century-science-j257:s.124"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-424": {
+   "topic": "biology/health-screening-for-different-groups",
+   "module": "The control of gene expression",
+   "tier": "AI-checked",
+   "hash": "21e7eede7a2d1518",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.2.1.1"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-425": {
+   "topic": "biology/acute-and-chronic-diseases",
+   "module": "The control of gene expression",
+   "tier": "AI-checked",
+   "hash": "098cfc47c0162e4a",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.3.2.31"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-426": {
+   "topic": "biology/dna-barcoding-with-organelle-genes",
+   "module": "The control of gene expression",
+   "tier": "AI-checked",
+   "hash": "c5e5e2208cd7eb9b",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.1.3.10"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-427": {
+   "topic": "biology/blood-glucose-regulation-and-diabetes",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "85f219498de87418",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.2.4",
+    "pearson-btec-national-applied-human-biology-2:unit-4.61"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-428": {
+   "topic": "biology/compact-bone-and-bone-remodelling",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "2ffe99743f27167a",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.473",
+    "wjec-a-level-biology:section-b.489",
+    "eduqas-a-level-biology:section-b.475",
+    "wjec-a-level-biology:section-b.491",
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.2.11.i"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-429": {
+   "topic": "biology/interpreting-bmi-charts",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "8abd395a0b5c6a83",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.40",
+    "pearson-btec-national-applied-human-biology-2:unit-1.221"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-430": {
+   "topic": "biology/urine-tests-and-what-they-show",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "e85a23d99ce5fc8e",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-7.49"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-431": {
+   "topic": "biology/estimating-time-of-death",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "4c49fa59ec72f385",
+   "reqs": [
+    "pearson-a-level-biology-a-9bn0:topic-6.5"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-432": {
+   "topic": "biology/cardiac-output",
+   "module": "Bioenergetics",
+   "tier": "AI-checked",
+   "hash": "c2a61abc2b9e57d0",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.2.1.32",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.2.1.45"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-433": {
+   "topic": "biology/inhaled-and-exhaled-air",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "3f26b35e7416e6e7",
+   "reqs": [
+    "cambridge-igcse-biology-0610:11.1.7",
+    "cambridge-igcse-biology-9-1-0970:11.1.7"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-434": {
+   "topic": "biology/how-the-placenta-supports-the-fetus",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "9419892590e2fd0f",
+   "reqs": [
+    "cambridge-igcse-biology-0610:16.4.4",
+    "cambridge-igcse-biology-9-1-0970:16.4.4"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-435": {
+   "topic": "biology/expired-air-resuscitation",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "573b45a439725fa5",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.2.3.16",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:ii.102"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-436": {
+   "topic": "biology/weather-hypothermia-and-hyperthermia",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "6fb9aaaada437aa8",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.3.1.8"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-437": {
+   "topic": "biology/epidemiological-data-on-hiv-and-tb",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "0aef59619be96cbd",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.2.1.46"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-438": {
+   "topic": "biology/perceived-and-actual-health-risks",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "7ba656acde9babfd",
+   "reqs": [
+    "pearson-a-level-biology-a-9bn0:topic-1.15",
+    "pearson-a-level-biology-a-as-8bn0:topic-1.15"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-439": {
+   "topic": "biology/public-health-initiatives-and-lifestyle-related-disease",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "f3018675cdf00c36",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-3.15"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-440": {
+   "topic": "biology/herbivore-and-carnivore-adaptations-for-feeding",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "784b7a5ac7964c49",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.405",
+    "wjec-a-level-biology:section-b.251"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-441": {
+   "topic": "biology/model-organisms-and-patterns-of-inheritance",
+   "module": "Genetics, populations, evolution and ecosystems",
+   "tier": "AI-checked",
+   "hash": "846772a3be7d1644",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.1.1.7"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-442": {
+   "topic": "biology/climate-change-models-and-their-limits",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "96073224de4d4ffa",
+   "reqs": [
+    "pearson-a-level-biology-a-9bn0:topic-5.26"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-443": {
+   "topic": "biology/temperature-and-the-development-of-organisms",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "2e4f0fbd6aab1b5f",
+   "reqs": [
+    "pearson-a-level-biology-a-9bn0:topic-5.36"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-444": {
+   "topic": "biology/centrioles-and-microtubule-organisation",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "99db9ad1ea8a1953",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-6.45"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-445": {
+   "topic": "biology/routine-eye-tests",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "a8da6f353b894779",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.2.2.5"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-446": {
+   "topic": "biology/the-amygdala",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "1839ae4030c18c19",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-5.49"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-447": {
+   "topic": "biology/enzymes-in-biological-washing-powders",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "e816f0508af5dbdd",
+   "reqs": [
+    "cambridge-o-level-biology-5090:18.1.4"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-448": {
+   "topic": "biology/automated-titration",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "e3a417ec682df32d",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.5.1.7"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-449": {
+   "topic": "biology/conservation-agreements-and-ecotourism",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "f48cdbd4b0f7fd5b",
+   "reqs": [
+    "ocr-gcse-biology-a-gateway-science-j247:b6.1.14"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-450": {
+   "topic": "biology/pectinase-and-fruit-juice",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "c3d5782c69628802",
+   "reqs": [
+    "cambridge-o-level-biology-5090:18.1.5"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-451": {
+   "topic": "biology/somatostatin",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "17ed5f0302465dbb",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.1.4"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-452": {
+   "topic": "biology/social-behaviour-in-primates-and-insects",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "75e94176864ecddb",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.518",
+    "wjec-a-level-biology:section-b.534",
+    "eduqas-a-level-biology:section-b.520",
+    "wjec-a-level-biology:section-b.536"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-453": {
+   "topic": "biology/structure-and-function-of-cilia-and-flagella",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "bc9a57a5a93ee967",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.1.1.14"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-454": {
+   "topic": "biology/epithelial-tissue-basement-membrane-and-muscle-tissue",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "d270694bec8acfab",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.2.2.1.i"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-455": {
+   "topic": "biology/bones-and-the-skeleton",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "ccb620b62a1b6526",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-4.19",
+    "pearson-btec-national-applied-human-biology-2:unit-4.20"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-456": {
+   "topic": "biology/genes-controlling-the-development-of-body-plans",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "84d89fc04b134af5",
+   "reqs": [
+    "ocr-a-level-biology-a-h020-h420-2:6.1.1.6"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-457": {
+   "topic": "biology/the-mao-gene-behaviour-and-psychological-disorders",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "507e380065cfa46c",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-5.71"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-458": {
+   "topic": "biology/investigating-the-effect-of-caffeine-on-daphnia-heart-rate",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "ac6e00fe0491b9b9",
+   "reqs": [
+    "pearson-a-level-biology-a-9bn0:topic-1.27",
+    "pearson-a-level-biology-a-as-8bn0:topic-1.27"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-459": {
+   "topic": "biology/cofactors-and-coenzymes-in-enzyme-reactions",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "d862b6b5c2011b5e",
+   "reqs": [
+    "ocr-a-level-biology-a-h020-h420-2:ii.10",
+    "ocr-a-level-biology-a-h020-h420-2:2.1.4.18"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-460": {
+   "topic": "biology/southern-blotting-to-detect-specific-dna-sequences",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "06fe622d88b8dd7f",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.4.7"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-461": {
+   "topic": "biology/measuring-peak-expiratory-flow",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "f57a7204271ecf40",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.10"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-462": {
+   "topic": "biology/liver-fluke-infection",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "fb1994042e14f1d5",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.3.2.11"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-463": {
+   "topic": "biology/stages-of-sewage-treatment",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "e69fbffaa240e65d",
+   "reqs": [
+    "cambridge-igcse-biology-9-1-0970:10.1.21",
+    "cambridge-igcse-biology-0610:10.1.21"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-464": {
+   "topic": "biology/disorders-affecting-posture",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "a0c1b250dd1f4c6e",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.488",
+    "wjec-a-level-biology:section-b.504"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-465": {
+   "topic": "biology/bone-as-a-tissue-and-an-organ",
+   "module": "Biological molecules",
+   "tier": "AI-checked",
+   "hash": "29131c1afc2fc2af",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.2.11.i"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-466": {
+   "topic": "biology/why-metabolic-rates-vary",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "4221f5d064ebfaa3",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.2.13"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-467": {
+   "topic": "biology/the-liver-as-a-store",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "8862daaf17a24898",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.2.2.10"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-468": {
+   "topic": "biology/first-aid-for-heart-attack-and-cardiac-arrest",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "127c2f2c08ea535f",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.2.1.11"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-469": {
+   "topic": "biology/primary-germ-layers",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "00605662d5dea2ab",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-8.78"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-470": {
+   "topic": "biology/classifying-ferns-and-flowering-plants",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "0e4662e17ec8a111",
+   "reqs": [
+    "cambridge-igcse-biology-9-1-0970:1.3.8",
+    "cambridge-igcse-biology-0610:1.3.8",
+    "cambridge-igcse-biology-9-1-0970:1.3.10",
+    "cambridge-igcse-biology-0610:1.3.10"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-471": {
+   "topic": "biology/apoptosis-programmed-cell-death",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "33badf862a2b5bc3",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.1.1.4"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-472": {
+   "topic": "biology/seed-and-fruit-structure-in-broad-bean-and-maize",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "87527674439e5dd9",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.283",
+    "wjec-a-level-biology:section-b.406"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-473": {
+   "topic": "biology/the-cytoskeleton-strength-transport-and-movement",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "238fc1851531fb6f",
+   "reqs": [
+    "ocr-a-level-biology-a-h020-h420-2:2.1.1.15"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-474": {
+   "topic": "biology/stomach-ulcers-and-stomach-cancer",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "e7944a0beba0dd91",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.3.9"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-475": {
+   "topic": "biology/bone-marrow-failure",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "e027192347bdee45",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-7.19"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-476": {
+   "topic": "biology/menopause-causes-and-effects",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "fedcef03e59db332",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-8.13"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-477": {
+   "topic": "biology/tissue-matching-and-transplant-rejection",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "511539c44fb6c94f",
+   "reqs": [
+    "wjec-gcse-biology:2.8.24"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-478": {
+   "topic": "biology/inside-a-dicotyledon-root",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "e1890c2b5faf37ae",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.378",
+    "wjec-a-level-biology:section-b.224"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-479": {
+   "topic": "biology/dissecting-the-kidney-and-viewing-its-sections",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "265aa97b47eeb791",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.408",
+    "wjec-a-level-biology:section-b.349"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-480": {
+   "topic": "biology/where-bacteria-normally-live-and-taking-swabs",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "8237c77c324304c9",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.3.1"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-481": {
+   "topic": "biology/seeing-cells-with-fluorescence-microscopy",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "888ba987ce8c91f7",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.13"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-482": {
+   "topic": "biology/infection-risks-from-donated-blood",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "406f0c4206e719d0",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.3.1.13"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-483": {
+   "topic": "biology/blood-donation-and-stored-blood-products",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "1436dc88f9776cbe",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.1.3.9",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:ii.34"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-484": {
+   "topic": "biology/loop-of-henle-adaptations-in-different-habitats",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "ea8b534d1c4aa155",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.421"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-485": {
+   "topic": "biology/how-inhalers-treat-asthma",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "d201cfc92cdbbf91",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.3.2.5"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-486": {
+   "topic": "biology/genetic-testing-methods-and-uses",
+   "module": "The control of gene expression",
+   "tier": "AI-checked",
+   "hash": "bc213e59728d3d69",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.2.9",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.2.1.5",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.2.1.8"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-487": {
+   "topic": "biology/virus-structure-and-bacteriophages",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "6715be590568e38c",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.5.2"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-488": {
+   "topic": "biology/classifying-viruses",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "c2b920d8bd2794d5",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-2.29",
+    "pearson-btec-national-applied-human-biology-2:unit-2.60"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-489": {
+   "topic": "biology/ruminant-digestion-and-cellulose-breakdown",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "68c53dfc5b3f5d30",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.3.1.14",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.3.1.31"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-490": {
+   "topic": "biology/layers-of-the-heart-wall",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "b9e0413acb9ee474",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.2.4"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-491": {
+   "topic": "biology/polygenic-disorders-and-complex-inheritance",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "da70583416bdfd62",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.3.3.1"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-492": {
+   "topic": "biology/artificial-organs-advantages-and-drawbacks",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "25f513fa6aa003df",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.4.3"
+   ],
+   "publishedOn": "2026-12-08"
+  },
+  "u15-493": {
+   "topic": "biology/the-lac-operon",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "6309f9d2c1ff8362",
+   "reqs": [
+    "pearson-a-level-biology-a-9bn0:topic-3.20",
+    "pearson-a-level-biology-a-as-8bn0:topic-3.20"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-494": {
+   "topic": "biology/how-bacterial-offspring-come-to-differ",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "1bde6a46f89cfa22",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.4.1.i"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-495": {
+   "topic": "biology/cell-potency-and-the-cell-cycle",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "272ce84ffe97472e",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.18",
+    "pearson-btec-national-applied-human-biology-2:unit-1.199"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-496": {
+   "topic": "biology/extracting-plasmid-dna-from-bacteria",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "8f6a50db80b95c8b",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-6.67"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-497": {
+   "topic": "biology/tissues-under-the-microscope",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "2a2a857b0da4b5a4",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.79",
+    "wjec-a-level-biology:section-b.99"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-498": {
+   "topic": "biology/antibiotic-age-and-inhibition-results",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "ed9637010e3aa9ce",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.133",
+    "pearson-btec-national-applied-human-biology-2:unit-1.314"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-499": {
+   "topic": "biology/vascular-tissue-in-monocot-and-dicot-plants",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "bdbf10864414eb20",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.2.4.21",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:2.2.4.28",
+    "pearson-a-level-biology-a-9bn0:topic-4.23"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-500": {
+   "topic": "biology/powdery-mildew-of-barley-and-crown-gall",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "0031e846ad625999",
+   "reqs": [
+    "ocr-gcse-biology-a-gateway-science-j247:b6.3.15",
+    "ocr-gcse-biology-a-gateway-science-j247:b6.3.70"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-501": {
+   "topic": "biology/neutrophils-basophils-and-mast-cells",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "8877b4fbba6c6df0",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.4"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-502": {
+   "topic": "biology/deflected-succession-and-land-management",
+   "module": "Genetics, populations, evolution and ecosystems",
+   "tier": "AI-checked",
+   "hash": "cf9417676cd63647",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.3.1.16"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-503": {
+   "topic": "biology/student-s-t-test-for-continuous-variation",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "4a89d7bce4c065a6",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.319",
+    "wjec-a-level-biology:section-b.442"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-504": {
+   "topic": "biology/recombination-variants-and-gene-mapping",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "c9225e02b6040bec",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.3.1.23",
+    "ocr-cambridge-advanced-national-human-biology-h049:1.3.1.23"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-505": {
+   "topic": "biology/hybrid-maize-from-inbred-lines",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "357bd695bbc6697c",
+   "reqs": [
+    "cambridge-cambridge-a-level-biology-9700:17.2.3"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-506": {
+   "topic": "biology/auxin-and-apical-dominance-experiments",
+   "module": "Energy transfers in and between organisms",
+   "tier": "AI-checked",
+   "hash": "0065b2f593969392",
+   "reqs": [
+    "ocr-a-level-biology-a-h020-h420-2:5.1.5.5"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-507": {
+   "topic": "biology/evidence-for-past-climate-change",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "c66c42371c052e2a",
+   "reqs": [
+    "pearson-a-level-biology-a-9bn0:topic-5.23"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-508": {
+   "topic": "biology/batch-and-continuous-fermentation",
+   "module": "Cell biology",
+   "tier": "AI-checked",
+   "hash": "7ccbc5e66ef90986",
+   "reqs": [
+    "ocr-a-level-biology-a-h020-h420-2:6.2.1.10",
+    "ocr-a-level-biology-a-h020-h420-2:6.2.1.10"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-509": {
+   "topic": "biology/body-mass-index-waist-hip-ratio-and-type-2-diabetes",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "a63906633d768f1d",
+   "reqs": [
+    "pearson-gcse-biology-1bi0:topic-7.15.i"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-510": {
+   "topic": "biology/indicator-organisms-and-water-pollution",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "7d64590a619fd6ce",
+   "reqs": [
+    "pearson-gcse-biology-1bi0:9.5.9.i"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-511": {
+   "topic": "biology/investigating-factors-that-affect-the-rate-of-photosynthesis",
+   "module": "Bioenergetics",
+   "tier": "AI-checked",
+   "hash": "e75779a22233c038",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.148.i",
+    "wjec-a-level-biology:section-b.273.i"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-512": {
+   "topic": "biology/modelling-oscilloscope-traces-from-nerves",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "efbbd82b510b24cb",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.424",
+    "wjec-a-level-biology:section-b.365"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-513": {
+   "topic": "biology/melanoma-skin-cancer",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "e80a3c3147ee37c8",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.2.1.16"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-514": {
+   "topic": "biology/postnatal-checks-for-mother-and-baby",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "29f1e3f0f68659f3",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-8.31"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-515": {
+   "topic": "biology/nervous-system-support-for-other-body-systems",
+   "module": "Organisms exchange substances with their environment",
+   "tier": "AI-checked",
+   "hash": "ed772293654ddc84",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.2.1.i"
+   ],
+   "publishedOn": "2026-12-09"
+  },
+  "u15-516": {
+   "topic": "biology/cystic-fibrosis-and-its-effects-on-body-systems",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "7a738f9f1d01ae3f",
+   "reqs": [
+    "pearson-a-level-biology-a-9bn0:topic-2.37",
+    "pearson-a-level-biology-a-as-8bn0:topic-2.37"
+   ],
+   "publishedOn": "2026-12-09"
   }
  },
  "blurb": "Lessons written at exam level, each teaching the requirements of the qualifications that need it, and checked against cited sources. Each one says whether AI or a subject expert checked it.",

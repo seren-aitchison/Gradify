@@ -31,7 +31,9 @@ const subject = args.includes("--subject") ? args[args.indexOf("--subject") + 1]
 const rel = (p) => new URL(p, ROOT);
 
 function specStatements(fw) {
-  const f = rel(`data/curriculum/specs/${fw}.json`);
+  // official imports (engine.mjs) first; else the board's bullets from the private sheet (boards.mjs specs), kept apart so
+  // coverage reports never count them as imported
+  const f = [rel(`data/curriculum/specs/${fw}.json`), rel(`data/curriculum/board-specs/${fw}.json`)].find(existsSync) || rel(`data/curriculum/specs/${fw}.json`);
   if (!existsSync(f)) throw new Error(`${fw}: specification text not imported. Run node scripts/curriculum/engine.mjs fetch ${fw} && node scripts/curriculum/engine.mjs import ${fw}`);
   const s = JSON.parse(readFileSync(f, "utf8"));
   return (s.statements || s).map((x) => ({ id: `${fw}:${x.ref}`, text: x.text, title: x.section || x.title || "" }));
@@ -89,12 +91,27 @@ async function readPublished() {
   return { src, P: JSON.parse(src.match(/export const PUBLISHED = (\{[\s\S]*\});\s*$/m)[1]) };
 }
 
-export async function publish(draftText) {
+// a lesson whose statements aren't AQA's (another board's) has no AQA place: it joins the module of the published lesson
+// that shares the most of its words, so it never lands in a module of its own
+function nearestModule(text, P, texts, self) {
+  const words = (t) => new Set(String(t).toLowerCase().match(/[a-z]{4,}/g) || []), me = words(text);
+  let best = null, bs = 0;
+  for (const [id, t] of texts) {
+    if (!id || id === self || !P.lessons[id]?.module || P.lessons[id].module === "Other") continue;
+    const w = words(t); let n = 0; for (const x of me) if (w.has(x)) n++;
+    const sc = n / Math.sqrt(w.size || 1); if (sc > bs) { bs = sc; best = P.lessons[id].module; }
+  }
+  return best || "Other";
+}
+/** retire: { duplicate id: id it was merged into }. Its id moves to RETIRED in ids.js (reserved forever) */
+export async function publish(draftText, retire = {}) {
   const { src, P } = await readPublished(), notes = rel(`kit/courses/${subject}/notes/${P.id}.js`);
   const mod = await import(`${pathToFileURL(notes.pathname).href}?t=${Date.now()}`);
   const existing = splitUnit(mod.default), byKey = new Map(Object.entries(P.ids).map(([id, t]) => [titleKey(t), id]));
   const texts = new Map(existing.map((l) => [byKey.get(titleKey(l.title)), l.text]));
-  let next = Math.max(0, ...Object.keys(P.ids).map((id) => Number(id.slice(4)))) + 1;
+  // retired ids are reserved forever, so they count too
+  const retired = Object.keys(JSON.parse(readFileSync(rel(`kit/courses/${subject}/ids.js`), "utf8").match(/export const RETIRED = (\{[\s\S]*?\});\s*$/)?.[1] || "{}"));
+  let next = Math.max(...[...Object.keys(P.ids), ...retired].filter((id) => id.startsWith(`${P.id}-`)).map((id) => Number(id.slice(4)))) + 1;
   const linked = [], done = [];
   for (const l of splitUnit(draftText)) {
     const text = l.text.split("\n").filter((x, i) => i === 0 || !/^\s*TIER:/.test(x));
@@ -103,8 +120,19 @@ export async function publish(draftText) {
     const withTier = [text[0], "TIER: AI-checked", ...text.slice(1)].join("\n").replace(/#NEW-e(\d+)/g, `#${subject}-${id}-e$1`);
     const reqs = [...withTier.matchAll(/^REQ:\s*(\S+)/gm)].map((m) => m[1]);
     P.ids[id] = l.title; byKey.set(titleKey(l.title), id); texts.set(id, withTier);
-    P.lessons[id] = { topic: `${subject}/${titleKey(l.title).replace(/\s+/g, "-")}`, module: placeOf(reqs)?.topic || "Other", tier: "AI-checked", hash: fp(withTier), reqs, publishedOn: P.lessons[id]?.publishedOn || today() };
+    P.lessons[id] = { topic: `${subject}/${titleKey(l.title).replace(/\s+/g, "-")}`, module: placeOf(reqs)?.topic || nearestModule(withTier, P, texts, id), tier: "AI-checked", hash: fp(withTier), reqs, publishedOn: P.lessons[id]?.publishedOn || today() };
     linked.push({ id, reqs, text: withTier, by: "claude-code (agent mode)" }); done.push(`${id} ${l.title}`);
+  }
+  const gone = {};
+  for (const [old, keep] of Object.entries(retire)) {
+    if (!P.ids[old] || !P.ids[keep]) throw new Error(`retire ${old} into ${keep}: no such lesson`);
+    gone[old] = { title: P.ids[old], retired: new Date().toISOString().slice(0, 10), reason: `merged into ${keep}` };
+    delete P.ids[old]; delete P.lessons[old]; texts.delete(old); done.push(`${old} retired (merged into ${keep})`);
+  }
+  if (Object.keys(gone).length) {
+    const f = rel(`kit/courses/${subject}/ids.js`), src = readFileSync(f, "utf8"), m = src.match(/export const RETIRED = (\{[\s\S]*?\});\s*$/);
+    if (!m) throw new Error("ids.js: no RETIRED object");
+    writeFileSync(f, src.replace(m[0], `export const RETIRED = ${JSON.stringify({ ...JSON.parse(m[1]), ...gone }, null, 2)};\n`));
   }
   // modules by level (GCSE before A level), then in specification order (4.1 before 4.2); lessons in id order within each
   const byModule = new Map();
@@ -131,6 +159,7 @@ export const REBUILD = [
   "node scripts/ix-manifest.mjs",
   `node scripts/diagrams/build.mjs ${{ biology: "bio-gcse-", chemistry: "chem-gcse-" }[subject] || ""}`,   // all specs need rdkit (chemistry); a subset merges into the manifest
   `node scripts/curriculum/engine.mjs refresh aqa-gcse-${subject}`,
+  ...(existsSync(new URL(`kit/curriculum/maps/aqa-a-level-${subject}.json`, ROOT)) ? [`node scripts/curriculum/engine.mjs refresh aqa-a-level-${subject}`] : []),
   `node scripts/curriculum/engine.mjs report ${subject}`,
   "node scripts/visual/inventory.mjs",
   "node scripts/build-search-index.mjs",
@@ -141,6 +170,8 @@ export const REBUILD = [
   "node scripts/seo-audit.mjs",
   "node scripts/sync-kit.mjs",   // again, for anything the steps above wrote
   "node scripts/preload-modules.mjs",   // a course that gains a unit (its first publish) imports published.js: its pages preload it
+  "node scripts/build-seo.mjs",   // again: its pages read files the steps above rewrote (stale pages were the commonest CI failure)
+  "git add -A -N", "node scripts/seo-audit.mjs",   // and its inventory, which reads those pages
   "node scripts/build-api.mjs",
 ];
 export function rebuild() {

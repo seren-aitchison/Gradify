@@ -88,8 +88,8 @@ test("AQA GCSE Biology 8461 is registered with the official document it was impo
   for (const k of ["version", "versionDate", "source", "sha1", "checkedOn"]) assert.ok(idx[k], `the index records ${k}`);
   assert.equal(idx.version, s.version); assert.equal(idx.sha1, s.document.sha1); assert.equal(idx.source, s.document.url);
   assert.match(checkRegistry([{ ...s, document: { ...s.document, sha1: "x" } }])[0], /document needs/);
-  // the other confirmed specifications, AQA GCSE Chemistry, AQA AS and A-level Chemistry and AQA AS and A-level Biology, each checked against its own document
-  assert.deepEqual(SPECS.filter((x) => x.id !== ID && x.confirmed).map((x) => x.id), ["aqa-gcse-chemistry", "aqa-a-level-chemistry", "aqa-a-level-biology"]);
+  // the other confirmed specifications (AQA GCSE Chemistry, Maths and Physics, AQA A level Maths, Physics and Biology), each checked against its own document
+  assert.deepEqual(SPECS.filter((x) => x.id !== ID && x.confirmed).map((x) => x.id), ["aqa-gcse-chemistry", "aqa-a-level-accounting", "aqa-gcse-art-and-design", "aqa-a-level-art-and-design", "aqa-gcse-business", "aqa-gcse-computer-science", "aqa-gcse-design-and-technology", "aqa-a-level-design-and-technology", "aqa-a-level-environmental-science", "aqa-gcse-engineering", "aqa-gcse-english-literature", "aqa-gcse-history", "aqa-a-level-law", "aqa-gcse-music", "aqa-gcse-psychology", "aqa-gcse-sociology", "aqa-gcse-physical-education", "aqa-a-level-physical-education", "aqa-gcse-spanish", "aqa-a-level-spanish", "aqa-gcse-food-preparation-and-nutrition", "aqa-gcse-maths", "aqa-a-level-maths", "aqa-gcse-physics", "aqa-a-level-physics", "aqa-a-level-biology"]);
   assert.ok(SPECS.filter((x) => x.confirmed).every((x) => /^[0-9a-f]{40}$/.test(x.document?.sha1 || "")), "every confirmed specification names its official document");
 });
 
@@ -130,7 +130,8 @@ test("the proposed map: a link for every statement, all proposed, none counted a
   for (const [ref, l] of Object.entries(map.links)) {
     // nothing is verified by a person yet; AI decisions name their lesson, objectives and who made them
     assert.ok(["proposed", "ai-confirmed", "rejected"].includes(l.status), `${ref}: ${l.status}`);
-    if (l.status === "ai-confirmed") { assert.equal(l.lessons.length, 1); assert.ok(l.lessons[0].objectives.length && l.by && l.on, `${ref}: an AI confirmation records its evidence`); continue; }
+    // a published lesson joins an AI-checked link beside the lesson it had (mapstore.linkPublished)
+    if (l.status === "ai-confirmed") { assert.ok(l.lessons.length >= 1 && new Set(l.lessons.map((x) => x.id)).size === l.lessons.length); assert.ok(l.lessons.every((x) => x.objectives.length) && l.by && l.on, `${ref}: an AI confirmation records its evidence`); continue; }
     if (l.status === "rejected") { assert.ok(l.missing?.length && l.by && l.on, `${ref}: a rejection says what's missing`); assert.equal(l.lessons.length, 0); continue; }
     assert.ok(l.lessons.every((x) => x.coverage === "partial"), `${ref}: a proposal never says "full"`);
     assert.equal(new Set(l.lessons.map((x) => x.id)).size, l.lessons.length, `${ref}: no lesson proposed twice`);
