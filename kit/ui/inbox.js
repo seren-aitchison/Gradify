@@ -64,6 +64,8 @@ function maybePop(it) {
   if (!mayInterrupt(it, { settings: s, quiet: s.quiet || null, minute: minuteNow(), focus: studying(), popped: rec.popped || [] })) return;
   // the hourly limit counts only what it limits: an important pop-up isn't recorded against it
   if (catOf(it) !== "important") write({ ...rec, popped: [...(rec.popped || []), Date.now()] });
+  // the notification sound picked in the Studio (none until picked)
+  import("../game/notify-sound.js").then((m) => m.playSound()).catch(() => {});
   toast({ html: `<b>${esc(it.title)}</b>${it.body ? ` ${esc(it.body)}` : ""}` }, { key: `inbox:${it.key}`, tone: it.cat === "important" ? "warn" : "info", icon: KIND[it.kind]?.icon, timeout: 7000, ...(it.href ? { action: { label: "Open", run: () => open(it) } } : {}) });
 }
 

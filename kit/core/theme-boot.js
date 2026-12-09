@@ -149,6 +149,18 @@ document.addEventListener("click", function (e) {
   document.head.appendChild(s);
 })();
 
+// The Studio's colour (kit/game/studio.js paletteFrom, kit/app/studio-views.js applyLook): localStorage "gradify.studio"
+// holds the solids for light and dark pages, already checked for contrast. Set before the first paint; no choice, no change.
+(function () {
+  var v = null; try { v = JSON.parse(localStorage.getItem("gradify.studio") || "null"); } catch (e) { /* storage blocked */ }
+  if (!v || !v.pal || !v.pal.l || !v.pal.d) return;
+  var ok = /^#[0-9a-f]{6}$/i, r = document.documentElement, p = v.pal;
+  if (![p.l[0], p.l[1], p.d[0], p.d[1]].every(function (c) { return ok.test(c || ""); })) return;
+  r.setAttribute("data-studio", "on");
+  r.style.setProperty("--studio-l", p.l[0]); r.style.setProperty("--studio-l-on", p.l[1]);
+  r.style.setProperty("--studio-d", p.d[0]); r.style.setProperty("--studio-d-on", p.d[1]);
+})();
+
 // The app icon a learner picked on the dots board (kit/game/app-icons.js, localStorage "gradify.appicon"): the tab icon
 // on every page, and the icon iPhone and iPad use the next time Gradify is added to the Home Screen. No choice, no change.
 (function () {

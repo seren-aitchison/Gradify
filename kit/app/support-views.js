@@ -10,7 +10,7 @@ import { icon } from "../core/icons.js";
 import { haptic } from "../core/haptics.js";
 import { qrSvg } from "../wallet/qr.js";
 import { HEADER, EMPTY, board, tick, toggle, addOwn, removeOwn, boardLine, suggestions, acceptSuggestion, dismissSuggestion, habitWeek } from "../cards/habits/starter.js";
-import { WEATHER_Q, WEATHER, report, todayWord, ALTER_EGOS, ALTER_SUB, alterToday, setAlter, companion } from "../cards/wellbeing/index.js";
+import { WEATHER_Q, WEATHER, report, todayWord, ALTER_EGOS, ALTER_SUB, alterToday, setAlter, companion, companionInsight } from "../cards/wellbeing/index.js";
 import { LAYERS, PRESETS, mix, stop as stopSound, playing, soundSupported } from "../cards/wellbeing/sound.js";
 import { loadToday, recovery, recoveryEvidence } from "../cards/fitness/index.js";
 import { inferTask, newTask, complete, edit, addTasks, adminView, householdSnapshot, checklistFor, checklistTasks, CHECKLISTS, TYPES, HORIZON } from "../cards/life_admin/index.js";
@@ -114,11 +114,11 @@ export async function renderWellbeing(view, c) {
   const days14 = Object.keys(x.s.byDay || {}).filter((d) => Date.parse(`${d}T12:00`) > Date.now() - 14 * DAY).length;
   const last = Object.keys(x.s.byDay || {}).sort().at(-1);
   const away = last ? Math.floor((Date.parse(`${key(Date.now())}T12:00`) - Date.parse(`${last}T12:00`)) / DAY) : 0;
-  const comp = companion({ days14, streakDays: L.streakDays, lateNights: L.lateNights, longDay: L.longDay, quiet: Boolean(c.intel?.()?.notify?.quietDay === key(Date.now())), away });
+  const sig = { ...L, days14, quiet: Boolean(c.intel?.()?.notify?.quietDay === key(Date.now())), away }, comp = companion(sig);
   const levels = sound.levels || PRESETS[sound.preset || "focus"].mix;
   view.innerHTML = `<section class="sup" aria-labelledby="wb-h">
     ${head("sun", "Wellbeing", "Small talk, not data entry. None of this is an assessment, and none of it leaves your account.")}
-    <div class="wb-companion">${companionSvg(comp.mood)}<p class="sup-note">${esc(comp.line)}</p></div>
+    <div class="wb-companion"><button type="button" class="wb-comp-btn" data-companion aria-expanded="false" aria-controls="wb-insight" aria-label="The companion: tap for one line about your rhythm">${companionSvg(comp.mood)}</button><div><p class="sup-note">${esc(comp.line)}</p><p class="sup-sub" id="wb-insight" role="status" aria-live="polite" hidden></p></div></div>
     <div class="panel glass sup-card" aria-labelledby="wb-h"><h1 id="wb-h" class="sup-h">${esc(WEATHER_Q)}</h1>
       <div class="wb-words" role="group" aria-label="One word">${WEATHER.map((w) => `<button type="button" class="btn ${w === word ? "btn-primary" : "btn-ghost"} pp-btn" data-word="${w}" aria-pressed="${w === word}">${esc(w)}</button>`).join("")}</div>
       <p class="sup-reply" role="status" aria-live="polite"></p></div>
@@ -137,6 +137,13 @@ export async function renderWellbeing(view, c) {
   const saveWb = (next, extra = {}) => c.saveLearner({ wellbeing: next, ...touch(x, "wellbeing"), ...extra });
   let cur = wb;
   view.firstElementChild.addEventListener("click", async (e) => {
+    const cb = e.target.closest("[data-companion]");
+    if (cb) {
+      const out = view.querySelector("#wb-insight"), open = out.hidden;
+      out.textContent = open ? companionInsight(sig) : ""; out.hidden = !open; cb.setAttribute("aria-expanded", String(open));
+      if (open) { haptic("pop"); ev_("companion_insight", { mood: comp.mood }); }
+      return;
+    }
     const w = e.target.closest("[data-word]");
     if (w) {
       const r = report(cur, w.dataset.word); cur = r.state;

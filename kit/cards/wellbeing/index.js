@@ -48,17 +48,8 @@ export const ALTER_SUB = "You don't have to be your best self today. Just be her
 export const alterToday = (state = {}, now = Date.now()) => (state.alter?.day === key(now) ? ALTER_EGOS.find((a) => a.id === state.alter.id) || null : null);
 export const setAlter = (state = {}, id, now = Date.now()) => ({ ...state, alter: id ? { day: key(now), id } : null });
 
-/**
- * The companion: a mirror of rhythm, never a pet that needs feeding. It never dies and never guilt-trips.
- * @param {{ days14?: number, streakDays?: number, lateNights?: number, longDay?: boolean, quiet?: boolean, away?: number }} s
- */
-export function companion(s = {}) {
-  if (s.quiet) return { mood: "sleeping", line: "Fast asleep. Quiet mode suits it." };
-  if ((s.away || 0) >= 3) return { mood: "waking", line: "It's just woken up. It missed you a bit, in a calm way." };
-  if (s.longDay || (s.streakDays || 0) >= 5 || (s.lateNights || 0) >= 3) return { mood: "tired", line: s.longDay ? "Big day. The companion is tired. Maybe a 10-minute reset?" : `You've studied ${s.streakDays >= 5 ? `${s.streakDays} days straight` : "late a few nights"}. The companion is tired. Maybe a 10-minute reset?` };
-  if ((s.days14 || 0) >= 6) return { mood: "bright", line: "Bright and steady. Whatever rhythm this is, it's working." };
-  return { mood: "calm", line: "Calm. No opinions today, just company." };
-}
+// The companion lives in kit/game/companion.js (P57): tired when overloaded, calm when consistent, never dies.
+export { companion, insight as companionInsight } from "../../game/companion.js";
 
 /** Earned by load (never diagnosis): late nights, a long day, or a heavy run of days near an exam. */
 export const wellbeingEarned = (load = {}) => (load.lateNights || 0) >= 3 || Boolean(load.longDay) || ((load.streakDays || 0) >= 5 && load.examIn != null && load.examIn <= 21);

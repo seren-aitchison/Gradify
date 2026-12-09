@@ -122,6 +122,11 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `habit_ticked`, `habit_added`, `habit_suggestion` | `kit/app/support-views.js`, the Starter Board (`#/habits`); never the habit's name | `own` on tick; `id`, `accepted` on a suggestion |
 | `weather_report`, `alter_ego` | `kit/app/support-views.js`, the Wellbeing card; never the word itself | `heavy` (true or false); `id` (`tired`, `anxious`, `overwhelmed`, `off`) |
 | `soundscape_play` | `kit/app/support-views.js`, the Study Soundscape | `preset` |
+| `companion_insight` | `kit/app/support-views.js`, tapping the companion on the Wellbeing card | `mood` (`sleeping`, `waking`, `tired`, `calm`, `bright`) |
+| `studio_change` | `kit/app/studio-views.js`, the Studio (`#/studio`); never the colour itself | `what` (`colour`, `theme`, `soft`, `pack`, `icon`, `sound`, `pattern`, `card_colour`, `slots`, `undo`) |
+| `studio_share`, `studio_remix` | `kit/app/studio-views.js`, Share Setup and Remix; never the code | `how` (`copy`, `image`) on share; none on remix |
+| `delight_used` | `kit/app/studio-views.js`, Small things (`#/studio/small`) and the First Minute; never anything typed, drawn or photographed | `what` (`wildcard`, `pin`, `win`, `daily_puzzle`, `remix_puzzle`, `dump_note`, `dump_tasks`, `voice_note`, `snapshot`, `doodle`, `first_minute`, `first_minute_seen`) |
+| `vision_board` | `kit/app/studio-views.js`, vision boards (`#/vision`); never a picture, word or title | `action` (`new`, `image`, `words`, `remove`, `delete`, `collage`) |
 | `recovery_started`, `recovery_done`, `recovery_skipped` | `kit/app/support-views.js`, the Fitness card | `kind` (`stop`, `walk`, `sleep`, `start`) |
 | `admin_task_added`, `admin_task_done`, `admin_checklist` | `kit/app/support-views.js`, Life Admin; never the task's title | `type`, `edited`, `dated` on add; `id`, `tasks` for a checklist |
 | `household_published`, `household_revoked` | `kit/app/support-views.js`, the household link | `tasks` on publish |
