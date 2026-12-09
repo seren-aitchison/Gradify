@@ -1,0 +1,5766 @@
+{
+ "spec": "aqa-gcse-sociology",
+ "specVersion": "1.2",
+ "proposedBy": "matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section)",
+ "proposedOn": "2026-12-09",
+ "links": {
+  "3.1.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.6,
+     "share": 0.25,
+     "matched": [
+      "kingdom",
+      "united"
+     ]
+    }
+   ]
+  },
+  "3.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.52,
+     "share": 0,
+     "matched": [
+      "sociological",
+      "approach"
+     ]
+    },
+    {
+     "id": "u15-19",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.66,
+     "share": 0,
+     "matched": [
+      "sociological",
+      "approach"
+     ]
+    }
+   ]
+  },
+  "3.1.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-23",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.83,
+     "share": 0.77,
+     "matched": [
+      "consensu",
+      "conflict",
+      "sociology",
+      "debat"
+     ]
+    }
+   ]
+  },
+  "3.1.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.2,
+     "share": 0.47,
+     "matched": [
+      "our",
+      "understanding",
+      "social"
+     ]
+    },
+    {
+     "id": "u01-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.37,
+     "share": 0.43,
+     "matched": [
+      "inform",
+      "sociological",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.1.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.74,
+     "share": 0.24,
+     "matched": [
+      "classical",
+      "durkheim",
+      "marx",
+      "weber"
+     ]
+    }
+   ]
+  },
+  "3.1.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.49,
+     "share": 0.1,
+     "matched": [
+      "marxism",
+      "feminism",
+      "social"
+     ]
+    },
+    {
+     "id": "u03-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.94,
+     "share": 0.1,
+     "matched": [
+      "feminism",
+      "argument",
+      "key"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "specified",
+    "listed",
+    "reading",
+    "responding",
+    "extract"
+   ]
+  },
+  "3.1.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.82,
+     "share": 0.38,
+     "matched": [
+      "core",
+      "sociology"
+     ]
+    },
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.22,
+     "share": 0.26,
+     "matched": [
+      "core",
+      "approach"
+     ]
+    },
+    {
+     "id": "u02-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.81,
+     "share": 0.12,
+     "matched": [
+      "sociology"
+     ]
+    }
+   ]
+  },
+  "3.1.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 23.62,
+     "share": 0.12,
+     "matched": [
+      "practical",
+      "method",
+      "sociologist",
+      "sociological",
+      "approach",
+      "research"
+     ]
+    },
+    {
+     "id": "u17-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.93,
+     "share": 0.1,
+     "matched": [
+      "field",
+      "method",
+      "sociologist",
+      "sociological"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "outlined",
+    "specified",
+    "undertake",
+    "small-scale"
+   ]
+  },
+  "3.1.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 22.47,
+     "share": 0.23,
+     "matched": [
+      "socialisation",
+      "rol",
+      "norm",
+      "valu",
+      "society"
+     ]
+    },
+    {
+     "id": "u06-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.99,
+     "share": 0.19,
+     "matched": [
+      "socialisation",
+      "rol",
+      "norm",
+      "concept"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "concerned"
+   ]
+  },
+  "3.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.06,
+     "share": 0.15,
+     "matched": [
+      "structur",
+      "featur",
+      "sociology",
+      "theory",
+      "social"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.74,
+     "share": 0.17,
+     "matched": [
+      "context",
+      "sociology",
+      "explanation",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-27",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.03,
+     "share": 0.13,
+     "matched": [
+      "issu",
+      "analyse",
+      "sociologist",
+      "social"
+     ]
+    },
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.34,
+     "share": 0.07,
+     "matched": [
+      "sociologist",
+      "sociological"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "demonstrate",
+    "reading",
+    "responding",
+    "extract",
+    "illustrate"
+   ]
+  },
+  "3.2.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u17-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 38.92,
+     "share": 0.34,
+     "matched": [
+      "methodological",
+      "mixed",
+      "quantitative",
+      "qualitative",
+      "method",
+      "approach"
+     ]
+    },
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 31.18,
+     "share": 0.27,
+     "matched": [
+      "mixed",
+      "quantitative",
+      "qualitative",
+      "method",
+      "approach"
+     ]
+    }
+   ]
+  },
+  "3.2.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-19",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 22.17,
+     "share": 0.2,
+     "matched": [
+      "career",
+      "everyday",
+      "debate",
+      "sociological",
+      "social"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.35,
+     "share": 0.15,
+     "matched": [
+      "issu",
+      "everyday",
+      "sociological",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.3.1.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.77,
+     "share": 0.3,
+     "matched": [
+      "family",
+      "view"
+     ]
+    },
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12,
+     "share": 0.3,
+     "matched": [
+      "family",
+      "view"
+     ]
+    }
+   ]
+  },
+  "3.3.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.84,
+     "share": 1,
+     "matched": [
+      "function"
+     ]
+    },
+    {
+     "id": "u12-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.65,
+     "share": 1,
+     "matched": [
+      "function"
+     ]
+    }
+   ]
+  },
+  "3.3.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 32.61,
+     "share": 0.23,
+     "matched": [
+      "primary",
+      "socialisation",
+      "functionalist",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.1.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 25.89,
+     "share": 0.3,
+     "matched": [
+      "functionalist",
+      "marxist",
+      "feminist",
+      "family"
+     ]
+    },
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.09,
+     "share": 0.39,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist",
+      "family"
+     ]
+    },
+    {
+     "id": "u16-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.11,
+     "share": 0.32,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    }
+   ]
+  },
+  "3.3.2.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.17,
+     "share": 1,
+     "matched": [
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.6,
+     "share": 0,
+     "matched": [
+      "family"
+     ]
+    },
+    {
+     "id": "u08-20",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.6,
+     "share": 0,
+     "matched": [
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.2.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u08-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 31.99,
+     "share": 0.64,
+     "matched": [
+      "nuclear",
+      "extended",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.2.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.22,
+     "share": 0.73,
+     "matched": [
+      "rapoport",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.2.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.21,
+     "share": 0.35,
+     "matched": [
+      "lone",
+      "parent",
+      "family"
+     ]
+    },
+    {
+     "id": "u08-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14,
+     "share": 0.16,
+     "matched": [
+      "parent",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.3.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.74,
+     "share": 0.24,
+     "matched": [
+      "view"
+     ]
+    },
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.35,
+     "share": 0.24,
+     "matched": [
+      "relationship",
+      "view"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "conjugal"
+   ]
+  },
+  "3.3.3.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.83,
+     "share": 0,
+     "matched": [
+      "relationship"
+     ]
+    },
+    {
+     "id": "u08-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.49,
+     "share": 0,
+     "matched": [
+      "relationship"
+     ]
+    }
+   ]
+  },
+  "3.3.3.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.6,
+     "share": 1,
+     "matched": [
+      "joint"
+     ]
+    }
+   ]
+  },
+  "3.3.3.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.34,
+     "share": 0.34,
+     "matched": [
+      "perspective",
+      "relationship"
+     ]
+    },
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.77,
+     "share": 0.22,
+     "matched": [
+      "feminist"
+     ]
+    }
+   ]
+  },
+  "3.3.3.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.83,
+     "share": 0.22,
+     "matched": [
+      "rol"
+     ]
+    }
+   ]
+  },
+  "3.3.3.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.7,
+     "share": 1,
+     "matched": [
+      "division",
+      "domestic"
+     ]
+    },
+    {
+     "id": "u08-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.56,
+     "share": 1,
+     "matched": [
+      "division",
+      "domestic"
+     ]
+    },
+    {
+     "id": "u13-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.46,
+     "share": 0.51,
+     "matched": [
+      "division"
+     ]
+    }
+   ]
+  },
+  "3.3.3.g": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.67,
+     "share": 0.43,
+     "matched": [
+      "labour",
+      "family"
+     ]
+    },
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.76,
+     "share": 0.2,
+     "matched": [
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.3.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 29.83,
+     "share": 0.19,
+     "matched": [
+      "decision",
+      "money",
+      "management",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.3.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.83,
+     "share": 0.35,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    },
+    {
+     "id": "u16-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.49,
+     "share": 0.35,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.88,
+     "share": 0.43,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "relationship",
+      "feminist"
+     ]
+    }
+   ]
+  },
+  "3.3.4.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.61,
+     "share": 1,
+     "matched": [
+      "relationship",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.4.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.65,
+     "share": 0,
+     "matched": [
+      "relationship",
+      "family"
+     ]
+    },
+    {
+     "id": "u01-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.13,
+     "share": 0,
+     "matched": [
+      "relationship",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.4.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.61,
+     "share": 1,
+     "matched": [
+      "relationship",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.4.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.2,
+     "share": 0.48,
+     "matched": [
+      "family"
+     ]
+    },
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.07,
+     "share": 1,
+     "matched": [
+      "relationship",
+      "family"
+     ]
+    },
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.66,
+     "share": 0.48,
+     "matched": [
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.4.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.58,
+     "share": 0.49,
+     "matched": [
+      "changed",
+      "family"
+     ]
+    },
+    {
+     "id": "u08-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.2,
+     "share": 0.19,
+     "matched": [
+      "family"
+     ]
+    },
+    {
+     "id": "u08-21",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.19,
+     "share": 0.49,
+     "matched": [
+      "changed",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.4.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.57,
+     "share": 0.41,
+     "matched": [
+      "industrial",
+      "family"
+     ]
+    },
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.17,
+     "share": 0.41,
+     "matched": [
+      "industrial",
+      "family"
+     ]
+    },
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.84,
+     "share": 0.41,
+     "matched": [
+      "industrial",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.4.g": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.19,
+     "share": 0.8,
+     "matched": [
+      "symmetrical",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.4.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.31,
+     "share": 1,
+     "matched": [
+      "contemporary",
+      "relationship",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.4.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.61,
+     "share": 0.36,
+     "matched": [
+      "parenting"
+     ]
+    },
+    {
+     "id": "u08-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.2,
+     "share": 0.16,
+     "matched": [
+      "family"
+     ]
+    },
+    {
+     "id": "u06-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.66,
+     "share": 0.16,
+     "matched": [
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.4.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.32,
+     "share": 0.37,
+     "matched": [
+      "adult",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.4.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.12,
+     "share": 0.39,
+     "matched": [
+      "arranged",
+      "care",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.4.l": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u08-20",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.8,
+     "share": 1,
+     "matched": [
+      "marriage",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.4.m": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.52,
+     "share": 0.48,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist",
+      "family"
+     ]
+    },
+    {
+     "id": "u16-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.88,
+     "share": 0.4,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    },
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.39,
+     "share": 0.37,
+     "matched": [
+      "functionalist",
+      "marxist",
+      "feminist",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.4.n": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.49,
+     "share": 0.19,
+     "matched": [
+      "young",
+      "family"
+     ]
+    },
+    {
+     "id": "u08-21",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.34,
+     "share": 0.14,
+     "matched": [
+      "key",
+      "family"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "willmott"
+   ]
+  },
+  "3.3.5.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.32,
+     "share": 1,
+     "matched": [
+      "criticism",
+      "family"
+     ]
+    },
+    {
+     "id": "u08-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.76,
+     "share": 1,
+     "matched": [
+      "criticism",
+      "family"
+     ]
+    },
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.74,
+     "share": 0.42,
+     "matched": [
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.5.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.34,
+     "share": 0,
+     "matched": [
+      "criticism",
+      "family"
+     ]
+    },
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.92,
+     "share": 0,
+     "matched": [
+      "criticism",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.5.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.23,
+     "share": 0.12,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.5.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.83,
+     "share": 0.17,
+     "matched": [
+      "criticism",
+      "marxist",
+      "family",
+      "work"
+     ]
+    },
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.66,
+     "share": 0.16,
+     "matched": [
+      "perspective",
+      "family"
+     ]
+    },
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.54,
+     "share": 0.12,
+     "matched": [
+      "marxist",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.5.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.56,
+     "share": 0.33,
+     "matched": [
+      "feminist",
+      "family"
+     ]
+    },
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.32,
+     "share": 0.33,
+     "matched": [
+      "criticism",
+      "feminist",
+      "family"
+     ]
+    },
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.94,
+     "share": 0.33,
+     "matched": [
+      "feminist",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.6.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u08-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.19,
+     "share": 0.76,
+     "matched": [
+      "divorce",
+      "chang"
+     ]
+    },
+    {
+     "id": "u08-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.17,
+     "share": 0.69,
+     "matched": [
+      "divorce",
+      "pattern"
+     ]
+    }
+   ]
+  },
+  "3.3.6.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.39,
+     "share": 0.31,
+     "matched": [
+      "divorce",
+      "consequenc"
+     ]
+    },
+    {
+     "id": "u15-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.99,
+     "share": 0.57,
+     "matched": [
+      "consequenc",
+      "britain"
+     ]
+    },
+    {
+     "id": "u08-21",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.74,
+     "share": 0.43,
+     "matched": [
+      "since",
+      "divorce"
+     ]
+    }
+   ]
+  },
+  "3.3.6.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.25,
+     "share": 0.33,
+     "matched": [
+      "statistical",
+      "structur",
+      "family",
+      "data"
+     ]
+    },
+    {
+     "id": "u08-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.27,
+     "share": 0.25,
+     "matched": [
+      "divorce",
+      "family",
+      "pattern"
+     ]
+    }
+   ]
+  },
+  "3.3.6.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u08-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 35.35,
+     "share": 0.47,
+     "matched": [
+      "divorce",
+      "reason",
+      "attitud",
+      "chang",
+      "law",
+      "society",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.3.6.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u08-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 32.1,
+     "share": 0.42,
+     "matched": [
+      "lone",
+      "divorce",
+      "parent",
+      "consequenc",
+      "family"
+     ]
+    },
+    {
+     "id": "u08-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.84,
+     "share": 0.33,
+     "matched": [
+      "extended",
+      "parent",
+      "children",
+      "family"
+     ]
+    },
+    {
+     "id": "u08-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.97,
+     "share": 0.27,
+     "matched": [
+      "extended",
+      "lone",
+      "family"
+     ]
+    }
+   ]
+  },
+  "3.3.6.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.69,
+     "share": 0.42,
+     "matched": [
+      "divorce",
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    },
+    {
+     "id": "u16-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.36,
+     "share": 0.42,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    }
+   ]
+  },
+  "3.4.1.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.63,
+     "share": 1,
+     "matched": [
+      "rol",
+      "education",
+      "view"
+     ]
+    }
+   ]
+  },
+  "3.4.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.21,
+     "share": 0,
+     "matched": [
+      "function"
+     ]
+    },
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.76,
+     "share": 0,
+     "matched": [
+      "rol",
+      "education"
+     ]
+    }
+   ]
+  },
+  "3.4.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.45,
+     "share": 1,
+     "matched": [
+      "function"
+     ]
+    },
+    {
+     "id": "u10-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.1,
+     "share": 1,
+     "matched": [
+      "function"
+     ]
+    }
+   ]
+  },
+  "3.4.1.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.25,
+     "share": 0.42,
+     "matched": [
+      "rol",
+      "functionalist",
+      "education"
+     ]
+    },
+    {
+     "id": "u12-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.25,
+     "share": 0.42,
+     "matched": [
+      "function",
+      "functionalist"
+     ]
+    }
+   ]
+  },
+  "3.4.1.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.73,
+     "share": 1,
+     "matched": [
+      "serving",
+      "rol",
+      "education"
+     ]
+    }
+   ]
+  },
+  "3.4.1.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.33,
+     "share": 0.34,
+     "matched": [
+      "mobility",
+      "education",
+      "social"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.71,
+     "share": 0.34,
+     "matched": [
+      "mobility",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.4.1.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.97,
+     "share": 0.43,
+     "matched": [
+      "cohesion",
+      "education",
+      "social"
+     ]
+    },
+    {
+     "id": "u04-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.4,
+     "share": 0.43,
+     "matched": [
+      "cohesion",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.4.1.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.24,
+     "share": 0.65,
+     "matched": [
+      "variety"
+     ]
+    }
+   ]
+  },
+  "3.4.1.i": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.29,
+     "share": 0.61,
+     "matched": [
+      "secondary",
+      "school",
+      "education"
+     ]
+    },
+    {
+     "id": "u10-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.5,
+     "share": 0.73,
+     "matched": [
+      "primary",
+      "secondary"
+     ]
+    },
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.01,
+     "share": 0.61,
+     "matched": [
+      "secondary",
+      "school",
+      "education"
+     ]
+    }
+   ]
+  },
+  "3.4.1.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.23,
+     "share": 1,
+     "matched": [
+      "private",
+      "education"
+     ]
+    }
+   ]
+  },
+  "3.4.1.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.87,
+     "share": 0.27,
+     "matched": [
+      "home",
+      "educational",
+      "education"
+     ]
+    },
+    {
+     "id": "u07-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.7,
+     "share": 0.27,
+     "matched": [
+      "home",
+      "educational",
+      "education"
+     ]
+    }
+   ]
+  },
+  "3.4.1.l": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.75,
+     "share": 0.22,
+     "matched": [
+      "rol",
+      "perspectiv",
+      "functionalist",
+      "education"
+     ]
+    },
+    {
+     "id": "u16-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.88,
+     "share": 0.42,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    },
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.26,
+     "share": 0.42,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    }
+   ]
+  },
+  "3.4.1.m": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.49,
+     "share": 0.41,
+     "matched": [
+      "rol",
+      "durkheim",
+      "education"
+     ]
+    }
+   ]
+  },
+  "3.4.1.n": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.81,
+     "share": 0.44,
+     "matched": [
+      "parson",
+      "rol",
+      "education"
+     ]
+    }
+   ]
+  },
+  "3.4.2.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u09-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 28.06,
+     "share": 0.81,
+     "matched": [
+      "correspondence",
+      "principle",
+      "education",
+      "view"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.11,
+     "share": 0.81,
+     "matched": [
+      "correspondence",
+      "principle",
+      "education",
+      "view"
+     ]
+    }
+   ]
+  },
+  "3.4.2.b": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u09-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 56.23,
+     "share": 0.45,
+     "matched": [
+      "bowl",
+      "ginti",
+      "correspondence",
+      "principle",
+      "perspectiv",
+      "marxist",
+      "education"
+     ]
+    }
+   ]
+  },
+  "3.4.3.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.81,
+     "share": 1,
+     "matched": [
+      "achievement",
+      "educational"
+     ]
+    },
+    {
+     "id": "u09-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.69,
+     "share": 1,
+     "matched": [
+      "achievement",
+      "educational"
+     ]
+    },
+    {
+     "id": "u09-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.35,
+     "share": 1,
+     "matched": [
+      "achievement",
+      "educational"
+     ]
+    }
+   ]
+  },
+  "3.4.3.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.21,
+     "share": 0,
+     "matched": [
+      "achievement",
+      "educational"
+     ]
+    },
+    {
+     "id": "u09-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.99,
+     "share": 0,
+     "matched": [
+      "achievement",
+      "educational"
+     ]
+    }
+   ]
+  },
+  "3.4.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.21,
+     "share": 0,
+     "matched": [
+      "achievement",
+      "educational"
+     ]
+    },
+    {
+     "id": "u09-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.99,
+     "share": 0,
+     "matched": [
+      "achievement",
+      "educational"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "variou"
+   ]
+  },
+  "3.4.3.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.79,
+     "share": 0.14,
+     "matched": [
+      "educational",
+      "work"
+     ]
+    },
+    {
+     "id": "u06-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.01,
+     "share": 0.14,
+     "matched": [
+      "work"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "halsey",
+    "class-based"
+   ]
+  },
+  "3.4.3.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u09-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.91,
+     "share": 1,
+     "matched": [
+      "achievement",
+      "educational"
+     ]
+    },
+    {
+     "id": "u09-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.73,
+     "share": 1,
+     "matched": [
+      "achievement",
+      "educational"
+     ]
+    },
+    {
+     "id": "u09-07",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.43,
+     "share": 1,
+     "matched": [
+      "achievement",
+      "educational"
+     ]
+    }
+   ]
+  },
+  "3.4.3.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u09-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.3,
+     "share": 1,
+     "matched": [
+      "educational",
+      "ethnicity",
+      "gender",
+      "clas"
+     ]
+    },
+    {
+     "id": "u09-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.78,
+     "share": 0.41,
+     "matched": [
+      "achievement",
+      "educational",
+      "ethnicity"
+     ]
+    },
+    {
+     "id": "u09-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.96,
+     "share": 0.29,
+     "matched": [
+      "achievement",
+      "educational",
+      "clas"
+     ]
+    }
+   ]
+  },
+  "3.4.3.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.33,
+     "share": 0.48,
+     "matched": [
+      "variety"
+     ]
+    }
+   ]
+  },
+  "3.4.3.h": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u16-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.15,
+     "share": 0.67,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    },
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.87,
+     "share": 0.67,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    },
+    {
+     "id": "u09-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.64,
+     "share": 0.34,
+     "matched": [
+      "achievement",
+      "perspectiv",
+      "feminist"
+     ]
+    }
+   ]
+  },
+  "3.4.3.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.42,
+     "share": 0.31,
+     "matched": [
+      "page",
+      "inequality"
+     ]
+    }
+   ]
+  },
+  "3.4.3.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.18,
+     "share": 0.37,
+     "matched": [
+      "ball",
+      "educational",
+      "choice",
+      "school"
+     ]
+    },
+    {
+     "id": "u09-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.34,
+     "share": 0.19,
+     "matched": [
+      "achievement",
+      "choice",
+      "school"
+     ]
+    }
+   ]
+  },
+  "3.4.4.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.51,
+     "share": 1,
+     "matched": [
+      "school"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.92,
+     "share": 1,
+     "matched": [
+      "school"
+     ]
+    },
+    {
+     "id": "u07-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.17,
+     "share": 1,
+     "matched": [
+      "school"
+     ]
+    }
+   ]
+  },
+  "3.4.4.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.57,
+     "share": 0,
+     "matched": [
+      "school"
+     ]
+    },
+    {
+     "id": "u03-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.44,
+     "share": 0,
+     "matched": [
+      "school"
+     ]
+    }
+   ]
+  },
+  "3.4.4.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.57,
+     "share": 0,
+     "matched": [
+      "school"
+     ]
+    },
+    {
+     "id": "u03-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.44,
+     "share": 0,
+     "matched": [
+      "school"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "variou"
+   ]
+  },
+  "3.4.4.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.55,
+     "share": 0.4,
+     "matched": [
+      "teacher"
+     ]
+    },
+    {
+     "id": "u09-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.88,
+     "share": 0.4,
+     "matched": [
+      "teacher",
+      "school"
+     ]
+    },
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.59,
+     "share": 0.6,
+     "matched": [
+      "ball",
+      "school",
+      "work"
+     ]
+    }
+   ]
+  },
+  "3.4.4.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.76,
+     "share": 1,
+     "matched": [
+      "educational",
+      "school"
+     ]
+    },
+    {
+     "id": "u07-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.65,
+     "share": 1,
+     "matched": [
+      "educational",
+      "school"
+     ]
+    },
+    {
+     "id": "u09-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.33,
+     "share": 1,
+     "matched": [
+      "educational",
+      "school"
+     ]
+    }
+   ]
+  },
+  "3.4.4.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u09-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.59,
+     "share": 0.72,
+     "matched": [
+      "streaming",
+      "setting",
+      "school"
+     ]
+    }
+   ]
+  },
+  "3.4.4.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.1,
+     "share": 0.25,
+     "matched": [
+      "prophecy",
+      "labelling",
+      "school"
+     ]
+    },
+    {
+     "id": "u09-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.7,
+     "share": 0.25,
+     "matched": [
+      "prophecy",
+      "labelling"
+     ]
+    },
+    {
+     "id": "u09-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.94,
+     "share": 0.12,
+     "matched": [
+      "labelling",
+      "school"
+     ]
+    }
+   ]
+  },
+  "3.4.4.h": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u16-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 29.57,
+     "share": 0.49,
+     "matched": [
+      "interactionist",
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 28.03,
+     "share": 0.49,
+     "matched": [
+      "interactionist",
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist",
+      "school"
+     ]
+    }
+   ]
+  },
+  "3.4.4.i": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u09-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.82,
+     "share": 0.4,
+     "matched": [
+      "teacher",
+      "expectation"
+     ]
+    }
+   ]
+  },
+  "3.4.4.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.51,
+     "share": 0.08,
+     "matched": [
+      "school"
+     ]
+    },
+    {
+     "id": "u09-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.11,
+     "share": 0.18,
+     "matched": [
+      "cultur",
+      "school"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "creation",
+    "counter"
+   ]
+  },
+  "3.5.1.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.62,
+     "share": 0.57,
+     "matched": [
+      "deviance",
+      "crime",
+      "social"
+     ]
+    },
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.11,
+     "share": 0.57,
+     "matched": [
+      "deviance",
+      "crime",
+      "social"
+     ]
+    },
+    {
+     "id": "u10-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.64,
+     "share": 0.54,
+     "matched": [
+      "construction",
+      "crime",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.5.1.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.16,
+     "share": 0.39,
+     "matched": [
+      "deviance",
+      "crime",
+      "social"
+     ]
+    },
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.67,
+     "share": 0.39,
+     "matched": [
+      "deviance",
+      "crime",
+      "social"
+     ]
+    },
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.48,
+     "share": 0.39,
+     "matched": [
+      "deviance",
+      "crime"
+     ]
+    }
+   ]
+  },
+  "3.5.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 33.39,
+     "share": 0.29,
+     "matched": [
+      "anomie",
+      "merton",
+      "caus",
+      "theory",
+      "social"
+     ]
+    },
+    {
+     "id": "u10-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 26.12,
+     "share": 0.25,
+     "matched": [
+      "anomie",
+      "functionalist",
+      "crime",
+      "theory"
+     ]
+    }
+   ]
+  },
+  "3.5.1.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26,
+     "share": 0.54,
+     "matched": [
+      "deviance",
+      "interactionist",
+      "crime",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.5.1.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u16-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 29.73,
+     "share": 0.41,
+     "matched": [
+      "interactionist",
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist",
+      "social"
+     ]
+    },
+    {
+     "id": "u10-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 26,
+     "share": 0.29,
+     "matched": [
+      "deviance",
+      "interactionist",
+      "crime",
+      "social"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.77,
+     "share": 0.39,
+     "matched": [
+      "interactionist",
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    }
+   ]
+  },
+  "3.5.1.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.68,
+     "share": 0.41,
+     "matched": [
+      "merton",
+      "caus",
+      "social"
+     ]
+    },
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.89,
+     "share": 0.28,
+     "matched": [
+      "deviance",
+      "crime",
+      "key",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.5.1.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.89,
+     "share": 0.26,
+     "matched": [
+      "deviance",
+      "crime",
+      "key",
+      "social"
+     ]
+    },
+    {
+     "id": "u02-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.37,
+     "share": 0.16,
+     "matched": [
+      "caus",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.5.2.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-30",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 25.89,
+     "share": 0.75,
+     "matched": [
+      "informal",
+      "formal",
+      "control",
+      "social"
+     ]
+    },
+    {
+     "id": "u13-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.85,
+     "share": 0.75,
+     "matched": [
+      "informal",
+      "formal",
+      "control"
+     ]
+    }
+   ]
+  },
+  "3.5.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-30",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.71,
+     "share": 0,
+     "matched": [
+      "control",
+      "social"
+     ]
+    },
+    {
+     "id": "u16-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.6,
+     "share": 0,
+     "matched": [
+      "control",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.5.2.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-30",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.7,
+     "share": 1,
+     "matched": [
+      "formal",
+      "control",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.5.2.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u13-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.15,
+     "share": 0.16,
+     "matched": [
+      "control",
+      "work"
+     ]
+    },
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.57,
+     "share": 0.42,
+     "matched": [
+      "heidensohn"
+     ]
+    }
+   ]
+  },
+  "3.5.2.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-30",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.6,
+     "share": 0.75,
+     "matched": [
+      "informal",
+      "control",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.5.2.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.51,
+     "share": 0.55,
+     "matched": [
+      "sanction",
+      "rul"
+     ]
+    }
+   ]
+  },
+  "3.5.2.g": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u16-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 30.66,
+     "share": 0.52,
+     "matched": [
+      "interactionist",
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist",
+      "social"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.94,
+     "share": 0.49,
+     "matched": [
+      "interactionist",
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    }
+   ]
+  },
+  "3.5.2.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.99,
+     "share": 0.59,
+     "matched": [
+      "heidensohn",
+      "key"
+     ]
+    }
+   ]
+  },
+  "3.5.2.i": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-30",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.28,
+     "share": 0.46,
+     "matched": [
+      "conformity",
+      "control",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.5.3.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-26",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.74,
+     "share": 1,
+     "matched": [
+      "criminal"
+     ]
+    },
+    {
+     "id": "u10-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.38,
+     "share": 1,
+     "matched": [
+      "criminal"
+     ]
+    }
+   ]
+  },
+  "3.5.3.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.31,
+     "share": 0,
+     "matched": [
+      "deviant"
+     ]
+    },
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.8,
+     "share": 0,
+     "matched": [
+      "criminal",
+      "behaviour"
+     ]
+    }
+   ]
+  },
+  "3.5.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.31,
+     "share": 0,
+     "matched": [
+      "deviant"
+     ]
+    },
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.8,
+     "share": 0,
+     "matched": [
+      "criminal",
+      "behaviour"
+     ]
+    }
+   ]
+  },
+  "3.5.3.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-26",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.74,
+     "share": 0.31,
+     "matched": [
+      "criminal"
+     ]
+    },
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.9,
+     "share": 0.4,
+     "matched": [
+      "deviant"
+     ]
+    },
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.9,
+     "share": 0.6,
+     "matched": [
+      "criminal",
+      "behaviour",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.5.3.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u17-32",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.07,
+     "share": 1,
+     "matched": [
+      "age",
+      "ethnicity",
+      "gender",
+      "clas"
+     ]
+    },
+    {
+     "id": "u11-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.27,
+     "share": 0.52,
+     "matched": [
+      "age",
+      "behaviour",
+      "clas"
+     ]
+    },
+    {
+     "id": "u10-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.64,
+     "share": 0.28,
+     "matched": [
+      "criminal",
+      "ethnicity"
+     ]
+    }
+   ]
+  },
+  "3.5.3.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-27",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.42,
+     "share": 0.42,
+     "matched": [
+      "public",
+      "debat"
+     ]
+    },
+    {
+     "id": "u14-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.15,
+     "share": 0.42,
+     "matched": [
+      "public",
+      "debat"
+     ]
+    }
+   ]
+  },
+  "3.5.3.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-26",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.41,
+     "share": 0.16,
+     "matched": [
+      "criminal",
+      "work"
+     ]
+    },
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.83,
+     "share": 0.33,
+     "matched": [
+      "deviant",
+      "cohen"
+     ]
+    },
+    {
+     "id": "u10-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.41,
+     "share": 0.33,
+     "matched": [
+      "cohen"
+     ]
+    }
+   ]
+  },
+  "3.5.3.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-26",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.74,
+     "share": 0.34,
+     "matched": [
+      "criminal"
+     ]
+    },
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.9,
+     "share": 0.43,
+     "matched": [
+      "deviant"
+     ]
+    },
+    {
+     "id": "u10-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.38,
+     "share": 0.34,
+     "matched": [
+      "criminal"
+     ]
+    }
+   ]
+  },
+  "3.5.3.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-26",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.9,
+     "share": 0.14,
+     "matched": [
+      "criminal",
+      "crime"
+     ]
+    },
+    {
+     "id": "u10-28",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.91,
+     "share": 0.3,
+     "matched": [
+      "sentencing"
+     ]
+    },
+    {
+     "id": "u10-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.57,
+     "share": 0.33,
+     "matched": [
+      "concern",
+      "crime"
+     ]
+    }
+   ]
+  },
+  "3.5.3.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-26",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 26.7,
+     "share": 0.33,
+     "matched": [
+      "prison",
+      "criminal",
+      "system",
+      "crime"
+     ]
+    },
+    {
+     "id": "u10-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.02,
+     "share": 0.33,
+     "matched": [
+      "prison",
+      "criminal",
+      "system",
+      "crime"
+     ]
+    }
+   ]
+  },
+  "3.5.3.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u16-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 31.02,
+     "share": 0.39,
+     "matched": [
+      "interactionist",
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    }
+   ]
+  },
+  "3.5.3.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.83,
+     "share": 0.23,
+     "matched": [
+      "deviant",
+      "cohen"
+     ]
+    },
+    {
+     "id": "u10-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.41,
+     "share": 0.23,
+     "matched": [
+      "cohen"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "albert"
+   ]
+  },
+  "3.5.3.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.41,
+     "share": 0.39,
+     "matched": [
+      "subcultur"
+     ]
+    },
+    {
+     "id": "u04-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.16,
+     "share": 0.39,
+     "matched": [
+      "subcultur"
+     ]
+    }
+   ]
+  },
+  "3.5.3.n": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.93,
+     "share": 0.6,
+     "matched": [
+      "carlen",
+      "women",
+      "crime",
+      "key"
+     ]
+    }
+   ]
+  },
+  "3.5.4.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.9,
+     "share": 0,
+     "matched": [
+      "crime",
+      "data"
+     ]
+    },
+    {
+     "id": "u10-23",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.46,
+     "share": 0,
+     "matched": [
+      "crime",
+      "data"
+     ]
+    }
+   ]
+  },
+  "3.5.4.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.52,
+     "share": 0.35,
+     "matched": [
+      "crime",
+      "data"
+     ]
+    },
+    {
+     "id": "u17-22",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.98,
+     "share": 1,
+     "matched": [
+      "sourc",
+      "data"
+     ]
+    }
+   ]
+  },
+  "3.5.4.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.93,
+     "share": 1,
+     "matched": [
+      "crime",
+      "data"
+     ]
+    },
+    {
+     "id": "u08-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.41,
+     "share": 1,
+     "matched": [
+      "crime"
+     ]
+    }
+   ]
+  },
+  "3.5.4.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.19,
+     "share": 0.4,
+     "matched": [
+      "trend",
+      "crime",
+      "pattern",
+      "data"
+     ]
+    },
+    {
+     "id": "u08-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.24,
+     "share": 0.32,
+     "matched": [
+      "figur",
+      "crime"
+     ]
+    }
+   ]
+  },
+  "3.5.4.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.87,
+     "share": 0.48,
+     "matched": [
+      "dark",
+      "figure",
+      "crime",
+      "data"
+     ]
+    },
+    {
+     "id": "u08-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.19,
+     "share": 0.48,
+     "matched": [
+      "dark",
+      "figure",
+      "crime"
+     ]
+    }
+   ]
+  },
+  "3.5.4.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u16-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.81,
+     "share": 0.41,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    },
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.18,
+     "share": 0.41,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    },
+    {
+     "id": "u08-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.23,
+     "share": 0.26,
+     "matched": [
+      "feminist",
+      "crime",
+      "sociological"
+     ]
+    }
+   ]
+  },
+  "3.6.1.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.11,
+     "share": 1,
+     "matched": [
+      "stratification",
+      "functionalist",
+      "view",
+      "theory"
+     ]
+    },
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.12,
+     "share": 1,
+     "matched": [
+      "functionalist",
+      "view",
+      "theory"
+     ]
+    }
+   ]
+  },
+  "3.6.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.85,
+     "share": 0,
+     "matched": [
+      "stratification",
+      "functionalist",
+      "theory"
+     ]
+    },
+    {
+     "id": "u10-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.04,
+     "share": 0,
+     "matched": [
+      "functionalist",
+      "theory"
+     ]
+    }
+   ]
+  },
+  "3.6.1.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.18,
+     "share": 1,
+     "matched": [
+      "stratification",
+      "functionalist",
+      "theory"
+     ]
+    },
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.93,
+     "share": 1,
+     "matched": [
+      "functionalist",
+      "theory"
+     ]
+    }
+   ]
+  },
+  "3.6.1.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 29.23,
+     "share": 0.82,
+     "matched": [
+      "davi",
+      "moore",
+      "stratification",
+      "functionalist",
+      "theory"
+     ]
+    },
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 25.7,
+     "share": 0.82,
+     "matched": [
+      "davi",
+      "moore",
+      "functionalist",
+      "theory"
+     ]
+    }
+   ]
+  },
+  "3.6.1.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.36,
+     "share": 0.3,
+     "matched": [
+      "stratification",
+      "functionalist",
+      "theory"
+     ]
+    },
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.83,
+     "share": 0.37,
+     "matched": [
+      "allocation",
+      "functionalist",
+      "theory"
+     ]
+    }
+   ]
+  },
+  "3.6.1.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u13-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.11,
+     "share": 0.24,
+     "matched": [
+      "reward",
+      "functionalist"
+     ]
+    },
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.85,
+     "share": 0,
+     "matched": [
+      "stratification",
+      "functionalist",
+      "theory"
+     ]
+    }
+   ]
+  },
+  "3.6.1.g": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 29.23,
+     "share": 0.55,
+     "matched": [
+      "davi",
+      "moore",
+      "stratification",
+      "functionalist",
+      "theory"
+     ]
+    },
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 25.7,
+     "share": 0.55,
+     "matched": [
+      "davi",
+      "moore",
+      "functionalist",
+      "theory"
+     ]
+    }
+   ]
+  },
+  "3.6.1.h": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.62,
+     "share": 0.44,
+     "matched": [
+      "stratification",
+      "functionalist",
+      "marxist",
+      "feminist",
+      "theory"
+     ]
+    },
+    {
+     "id": "u16-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.88,
+     "share": 0.52,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    },
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.43,
+     "share": 0.34,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "theory"
+     ]
+    }
+   ]
+  },
+  "3.6.2.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.97,
+     "share": 0.28,
+     "matched": [
+      "view"
+     ]
+    },
+    {
+     "id": "u07-26",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.67,
+     "share": 0.72,
+     "matched": [
+      "socio-economic"
+     ]
+    },
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.5,
+     "share": 0.28,
+     "matched": [
+      "clas",
+      "view"
+     ]
+    }
+   ]
+  },
+  "3.6.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-26",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.34,
+     "share": 0,
+     "matched": [
+      "socio-economic"
+     ]
+    },
+    {
+     "id": "u04-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.4,
+     "share": 0,
+     "matched": [
+      "clas"
+     ]
+    }
+   ]
+  },
+  "3.6.2.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-26",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.67,
+     "share": 1,
+     "matched": [
+      "socio-economic"
+     ]
+    }
+   ]
+  },
+  "3.6.2.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-19",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.47,
+     "share": 0.75,
+     "matched": [
+      "marx",
+      "weber",
+      "clas"
+     ]
+    },
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.94,
+     "share": 1,
+     "matched": [
+      "marx",
+      "weber",
+      "clas",
+      "work"
+     ]
+    },
+    {
+     "id": "u13-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.35,
+     "share": 0.63,
+     "matched": [
+      "marx",
+      "work"
+     ]
+    }
+   ]
+  },
+  "3.6.2.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u13-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.41,
+     "share": 0.51,
+     "matched": [
+      "division"
+     ]
+    }
+   ]
+  },
+  "3.6.2.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u16-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.38,
+     "share": 0.37,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    },
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.11,
+     "share": 0.37,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    },
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.8,
+     "share": 0.33,
+     "matched": [
+      "functionalist",
+      "marxist",
+      "feminist",
+      "clas"
+     ]
+    }
+   ]
+  },
+  "3.6.2.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.59,
+     "share": 0.29,
+     "matched": [
+      "marx",
+      "clas"
+     ]
+    },
+    {
+     "id": "u05-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.44,
+     "share": 0.29,
+     "matched": [
+      "marx",
+      "clas"
+     ]
+    },
+    {
+     "id": "u02-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.44,
+     "share": 0.29,
+     "matched": [
+      "marx",
+      "clas"
+     ]
+    }
+   ]
+  },
+  "3.6.2.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.31,
+     "share": 0.28,
+     "matched": [
+      "weber",
+      "clas"
+     ]
+    },
+    {
+     "id": "u05-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.17,
+     "share": 0.28,
+     "matched": [
+      "weber",
+      "clas"
+     ]
+    },
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.13,
+     "share": 0.28,
+     "matched": [
+      "weber",
+      "clas"
+     ]
+    }
+   ]
+  },
+  "3.6.3.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.76,
+     "share": 1,
+     "matched": [
+      "view",
+      "life"
+     ]
+    }
+   ]
+  },
+  "3.6.3.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.13,
+     "share": 0,
+     "matched": [
+      "chanc",
+      "life"
+     ]
+    },
+    {
+     "id": "u05-19",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.74,
+     "share": 0,
+     "matched": [
+      "chanc",
+      "life"
+     ]
+    }
+   ]
+  },
+  "3.6.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.13,
+     "share": 0,
+     "matched": [
+      "chanc",
+      "life"
+     ]
+    },
+    {
+     "id": "u05-19",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.74,
+     "share": 0,
+     "matched": [
+      "chanc",
+      "life"
+     ]
+    }
+   ]
+  },
+  "3.6.3.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.14,
+     "share": 0.14,
+     "matched": [
+      "work"
+     ]
+    },
+    {
+     "id": "u13-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.38,
+     "share": 0.14,
+     "matched": [
+      "work"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "devine",
+    "revisiting"
+   ]
+  },
+  "3.6.3.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-10",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.09,
+     "share": 0.63,
+     "matched": [
+      "chanc",
+      "clas",
+      "life",
+      "social"
+     ]
+    },
+    {
+     "id": "u06-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.49,
+     "share": 0.59,
+     "matched": [
+      "race",
+      "gender",
+      "clas",
+      "social"
+     ]
+    },
+    {
+     "id": "u05-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.15,
+     "share": 0.56,
+     "matched": [
+      "chanc",
+      "clas",
+      "life"
+     ]
+    }
+   ]
+  },
+  "3.6.3.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.09,
+     "share": 0.4,
+     "matched": [
+      "disability",
+      "sexuality"
+     ]
+    },
+    {
+     "id": "u03-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.82,
+     "share": 0.4,
+     "matched": [
+      "disability",
+      "sexuality"
+     ]
+    },
+    {
+     "id": "u12-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.56,
+     "share": 0.29,
+     "matched": [
+      "belief",
+      "religion"
+     ]
+    }
+   ]
+  },
+  "3.6.3.g": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.87,
+     "share": 0.45,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist",
+      "life"
+     ]
+    },
+    {
+     "id": "u16-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.36,
+     "share": 0.39,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    },
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.09,
+     "share": 0.28,
+     "matched": [
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    }
+   ]
+  },
+  "3.6.3.h": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.57,
+     "share": 0.46,
+     "matched": [
+      "page",
+      "affluent"
+     ]
+    }
+   ]
+  },
+  "3.6.4.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u18-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.22,
+     "share": 0.46,
+     "matched": [
+      "poverty"
+     ]
+    },
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.94,
+     "share": 0.46,
+     "matched": [
+      "poverty"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.48,
+     "share": 0.54,
+     "matched": [
+      "interpretation"
+     ]
+    }
+   ]
+  },
+  "3.6.4.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.67,
+     "share": 0,
+     "matched": [
+      "poverty"
+     ]
+    },
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.63,
+     "share": 0,
+     "matched": [
+      "poverty"
+     ]
+    }
+   ]
+  },
+  "3.6.4.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.67,
+     "share": 0,
+     "matched": [
+      "poverty"
+     ]
+    },
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.63,
+     "share": 0,
+     "matched": [
+      "poverty"
+     ]
+    }
+   ]
+  },
+  "3.6.4.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 27.53,
+     "share": 0.81,
+     "matched": [
+      "townsend",
+      "relative",
+      "poverty"
+     ]
+    }
+   ]
+  },
+  "3.6.4.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u18-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.22,
+     "share": 0.28,
+     "matched": [
+      "poverty"
+     ]
+    },
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.94,
+     "share": 0.28,
+     "matched": [
+      "poverty"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.48,
+     "share": 0.32,
+     "matched": [
+      "interpretation"
+     ]
+    }
+   ]
+  },
+  "3.6.4.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u18-18",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.91,
+     "share": 0.73,
+     "matched": [
+      "poverty",
+      "material"
+     ]
+    },
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.94,
+     "share": 0.38,
+     "matched": [
+      "poverty"
+     ]
+    },
+    {
+     "id": "u04-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.98,
+     "share": 0.62,
+     "matched": [
+      "material",
+      "culture"
+     ]
+    }
+   ]
+  },
+  "3.6.4.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u18-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.11,
+     "share": 0.19,
+     "matched": [
+      "poverty",
+      "deprivation"
+     ]
+    }
+   ]
+  },
+  "3.6.4.h": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u16-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.71,
+     "share": 0.42,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist",
+      "social"
+     ]
+    },
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.87,
+     "share": 0.42,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.46,
+     "share": 0.42,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    }
+   ]
+  },
+  "3.6.4.i": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 27.53,
+     "share": 0.44,
+     "matched": [
+      "townsend",
+      "relative",
+      "poverty"
+     ]
+    },
+    {
+     "id": "u18-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.66,
+     "share": 0.34,
+     "matched": [
+      "relative",
+      "poverty",
+      "deprivation"
+     ]
+    }
+   ]
+  },
+  "3.6.4.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.39,
+     "share": 0.3,
+     "matched": [
+      "underclas",
+      "poverty",
+      "right"
+     ]
+    },
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.59,
+     "share": 0.27,
+     "matched": [
+      "right",
+      "link",
+      "theory",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.6.5.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.7,
+     "share": 1,
+     "matched": [
+      "authority",
+      "power"
+     ]
+    },
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.3,
+     "share": 1,
+     "matched": [
+      "authority",
+      "power"
+     ]
+    }
+   ]
+  },
+  "3.6.5.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.54,
+     "share": 0,
+     "matched": [
+      "authority",
+      "power"
+     ]
+    },
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.44,
+     "share": 0,
+     "matched": [
+      "authority",
+      "power"
+     ]
+    }
+   ]
+  },
+  "3.6.5.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.54,
+     "share": 0,
+     "matched": [
+      "authority",
+      "power"
+     ]
+    },
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.44,
+     "share": 0,
+     "matched": [
+      "authority",
+      "power"
+     ]
+    }
+   ]
+  },
+  "3.6.5.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.8,
+     "share": 0.72,
+     "matched": [
+      "authority",
+      "weber",
+      "power"
+     ]
+    }
+   ]
+  },
+  "3.6.5.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.01,
+     "share": 1,
+     "matched": [
+      "authority",
+      "traditional",
+      "power"
+     ]
+    }
+   ]
+  },
+  "3.6.5.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 25.15,
+     "share": 0.3,
+     "matched": [
+      "charismatic",
+      "authority",
+      "power"
+     ]
+    }
+   ]
+  },
+  "3.6.5.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u16-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.45,
+     "share": 0.38,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.37,
+     "share": 0.45,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist",
+      "power"
+     ]
+    },
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.09,
+     "share": 0.21,
+     "matched": [
+      "authority",
+      "power"
+     ]
+    }
+   ]
+  },
+  "3.6.5.h": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.18,
+     "share": 0.55,
+     "matched": [
+      "authority",
+      "weber",
+      "power"
+     ]
+    }
+   ]
+  },
+  "3.6.6.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u16-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.54,
+     "share": 1,
+     "matched": [
+      "power",
+      "view"
+     ]
+    },
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.97,
+     "share": 1,
+     "matched": [
+      "power",
+      "view"
+     ]
+    },
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.43,
+     "share": 1,
+     "matched": [
+      "power",
+      "view"
+     ]
+    }
+   ]
+  },
+  "3.6.6.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.56,
+     "share": 0.85,
+     "matched": [
+      "relationship",
+      "power"
+     ]
+    },
+    {
+     "id": "u17-32",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.5,
+     "share": 1,
+     "matched": [
+      "relationship",
+      "power",
+      "social"
+     ]
+    },
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.43,
+     "share": 0.38,
+     "matched": [
+      "power"
+     ]
+    }
+   ]
+  },
+  "3.6.6.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 30.27,
+     "share": 0.35,
+     "matched": [
+      "walby",
+      "patriarchy",
+      "sexuality"
+     ]
+    },
+    {
+     "id": "u06-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.56,
+     "share": 0.44,
+     "matched": [
+      "disability",
+      "sexuality",
+      "race",
+      "gender",
+      "clas"
+     ]
+    }
+   ]
+  },
+  "3.6.6.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.5,
+     "share": 0.57,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "relationship",
+      "feminist",
+      "power"
+     ]
+    },
+    {
+     "id": "u16-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.03,
+     "share": 0.4,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    },
+    {
+     "id": "u08-19",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.3,
+     "share": 0.4,
+     "matched": [
+      "perspectiv",
+      "functionalist",
+      "marxist",
+      "feminist"
+     ]
+    }
+   ]
+  },
+  "3.6.6.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.26,
+     "share": 0.68,
+     "matched": [
+      "walby",
+      "patriarchy",
+      "key"
+     ]
+    },
+    {
+     "id": "u06-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.1,
+     "share": 0.53,
+     "matched": [
+      "walby",
+      "patriarchy"
+     ]
+    }
+   ]
+  },
+  "3.7.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u17-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.19,
+     "share": 0.27,
+     "matched": [
+      "context",
+      "structur",
+      "method",
+      "research",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.7.b": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u17-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.34,
+     "share": 0.4,
+     "matched": [
+      "methodological",
+      "method",
+      "research"
+     ]
+    },
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.59,
+     "share": 0.15,
+     "matched": [
+      "method",
+      "sociological",
+      "research"
+     ]
+    },
+    {
+     "id": "u17-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.97,
+     "share": 0.36,
+     "matched": [
+      "issu",
+      "method",
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.7.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.3,
+     "share": 0.22,
+     "matched": [
+      "strength",
+      "method",
+      "sociological",
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.7.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.46,
+     "share": 0.23,
+     "matched": [
+      "ethical",
+      "practical",
+      "method",
+      "sociological",
+      "research"
+     ]
+    },
+    {
+     "id": "u17-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 26.27,
+     "share": 0.31,
+     "matched": [
+      "ethical",
+      "practical",
+      "design",
+      "sociological",
+      "research"
+     ]
+    },
+    {
+     "id": "u17-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.34,
+     "share": 0.29,
+     "matched": [
+      "proces",
+      "issu",
+      "understanding",
+      "method",
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.7.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u17-22",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 20.43,
+     "share": 0.23,
+     "matched": [
+      "primary",
+      "secondary",
+      "sourc"
+     ]
+    },
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.87,
+     "share": 0.04,
+     "matched": [
+      "method",
+      "sociological",
+      "research"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "demonstrate",
+    "variou"
+   ]
+  },
+  "3.7.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.45,
+     "share": 0.07,
+     "matched": [
+      "method",
+      "sociological",
+      "research",
+      "data"
+     ]
+    },
+    {
+     "id": "u17-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.92,
+     "share": 0.07,
+     "matched": [
+      "method",
+      "research",
+      "data"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "demonstrate",
+    "presented"
+   ]
+  },
+  "3.7.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u17-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.14,
+     "share": 0.27,
+     "matched": [
+      "hypothes",
+      "analysi",
+      "method",
+      "research",
+      "data"
+     ]
+    },
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.69,
+     "share": 0.12,
+     "matched": [
+      "method",
+      "sociological",
+      "research",
+      "data"
+     ]
+    }
+   ]
+  },
+  "3.7.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 35.2,
+     "share": 0.36,
+     "matched": [
+      "observation",
+      "quantitative",
+      "qualitative",
+      "strength",
+      "method",
+      "sociological",
+      "research"
+     ]
+    },
+    {
+     "id": "u17-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 34.3,
+     "share": 0.37,
+     "matched": [
+      "interview",
+      "observation",
+      "qualitative",
+      "strength",
+      "method",
+      "research"
+     ]
+    },
+    {
+     "id": "u17-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 28.38,
+     "share": 0.29,
+     "matched": [
+      "observation",
+      "quantitative",
+      "strength",
+      "method",
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.7.i": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.51,
+     "share": 0.45,
+     "matched": [
+      "mixed",
+      "method",
+      "sociological",
+      "approach",
+      "research"
+     ]
+    },
+    {
+     "id": "u17-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.55,
+     "share": 0.45,
+     "matched": [
+      "mixed",
+      "method",
+      "approach",
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.7.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 29.37,
+     "share": 0.25,
+     "matched": [
+      "quantitative",
+      "qualitative",
+      "method",
+      "sociological",
+      "research",
+      "data"
+     ]
+    }
+   ]
+  },
+  "3.7.k": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u17-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.15,
+     "share": 1,
+     "matched": [
+      "primary",
+      "secondary",
+      "sourc",
+      "data"
+     ]
+    },
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.45,
+     "share": 0.14,
+     "matched": [
+      "method",
+      "sociological",
+      "research",
+      "data"
+     ]
+    }
+   ]
+  },
+  "3.7.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u18-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.85,
+     "share": 0.18,
+     "matched": [
+      "chart",
+      "pattern",
+      "data"
+     ]
+    },
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.45,
+     "share": 0.04,
+     "matched": [
+      "method",
+      "sociological",
+      "research",
+      "data"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "demonstrate",
+    "graph",
+    "diagram",
+    "discern"
+   ]
+  },
+  "3.7.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.38,
+     "share": 0.28,
+     "matched": [
+      "practical",
+      "method",
+      "sociological",
+      "research"
+     ]
+    },
+    {
+     "id": "u17-38",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.74,
+     "share": 0.72,
+     "matched": [
+      "practical",
+      "issu",
+      "acces",
+      "sociological",
+      "research"
+     ]
+    },
+    {
+     "id": "u17-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.3,
+     "share": 0.72,
+     "matched": [
+      "practical",
+      "issu",
+      "acces"
+     ]
+    }
+   ]
+  },
+  "3.7.n": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.05,
+     "share": 0.27,
+     "matched": [
+      "ethical",
+      "participant",
+      "method",
+      "sociological",
+      "research"
+     ]
+    },
+    {
+     "id": "u17-35",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.83,
+     "share": 0.41,
+     "matched": [
+      "confidentiality",
+      "participant",
+      "harm",
+      "research"
+     ]
+    },
+    {
+     "id": "u17-34",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.99,
+     "share": 0.42,
+     "matched": [
+      "consent",
+      "ethical",
+      "participant",
+      "research"
+     ]
+    }
+   ]
+  }
+ }
+}

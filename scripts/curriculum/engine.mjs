@@ -242,7 +242,7 @@ export function mergeProposals(map, proposals, { keep = 0.7 } = {}) {
 export async function proposeFor(id) {
   const st = load(statementsPath(id));
   if (!st) throw new Error(`No statement text for ${id} here: run \`engine.mjs fetch ${id}\` and \`import ${id}\` (the text is local only).`);
-  const s = SPECS.find((x) => x.id === id), lessons = await lessonsOf(COURSE_OF[s.subject]);
+  const s = SPECS.find((x) => x.id === id), lessons = await lessonsOf(COURSE_OF[s.subject] || [s.subject]);
   const titles = new Map((st.sections || []).map((x) => [x.ref, x.title]));
   const prior = loadMap(id), map = mergeProposals(prior && prior.specVersion === st.version ? prior : { spec: id, specVersion: st.version, links: {} }, propose(st.statements, lessons, { context: (x) => titles.get(x.section) || x.title || "" }));
   // keep the map in document order, with the matcher named once
