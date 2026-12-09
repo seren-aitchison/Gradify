@@ -1,0 +1,8430 @@
+{
+ "spec": "aqa-gcse-engineering",
+ "specVersion": "1.2",
+ "proposedBy": "matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section)",
+ "proposedOn": "2026-12-09",
+ "links": {
+  "3.1.1.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.21,
+     "share": 0.14,
+     "matched": [
+      "material",
+      "property",
+      "engineering"
+     ]
+    },
+    {
+     "id": "u05-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.87,
+     "share": 0.14,
+     "matched": [
+      "material",
+      "property",
+      "engineering"
+     ]
+    }
+   ]
+  },
+  "3.1.1.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.76,
+     "share": 0.56,
+     "matched": [
+      "brittlenes",
+      "property"
+     ]
+    },
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.26,
+     "share": 0.44,
+     "matched": [
+      "toughnes",
+      "property"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.16,
+     "share": 0.44,
+     "matched": [
+      "toughnes",
+      "material"
+     ]
+    }
+   ]
+  },
+  "3.1.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.46,
+     "share": 1,
+     "matched": [
+      "ductility",
+      "material",
+      "property"
+     ]
+    },
+    {
+     "id": "u05-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.4,
+     "share": 1,
+     "matched": [
+      "ductility",
+      "material",
+      "property"
+     ]
+    }
+   ]
+  },
+  "3.1.1.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.96,
+     "share": 0,
+     "matched": [
+      "material",
+      "property"
+     ]
+    },
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.93,
+     "share": 0,
+     "matched": [
+      "material",
+      "property"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "malleability"
+   ]
+  },
+  "3.1.1.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.1,
+     "share": 1,
+     "matched": [
+      "hardnes",
+      "material"
+     ]
+    }
+   ]
+  },
+  "3.1.1.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.48,
+     "share": 1,
+     "matched": [
+      "stiffnes",
+      "strength",
+      "property"
+     ]
+    },
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.87,
+     "share": 0.57,
+     "matched": [
+      "stiffnes",
+      "material",
+      "property"
+     ]
+    },
+    {
+     "id": "u05-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.05,
+     "share": 0.43,
+     "matched": [
+      "strength",
+      "material",
+      "property"
+     ]
+    }
+   ]
+  },
+  "3.1.1.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.28,
+     "share": 0.21,
+     "matched": [
+      "machining",
+      "material"
+     ]
+    },
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.08,
+     "share": 0.07,
+     "matched": [
+      "material",
+      "property"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "demonstrate",
+    "understanding",
+    "behavioural",
+    "handling"
+   ]
+  },
+  "3.1.1.1.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.88,
+     "share": 0,
+     "matched": [
+      "alloy",
+      "metal"
+     ]
+    },
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.93,
+     "share": 0,
+     "matched": [
+      "metal"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.1.1.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.43,
+     "share": 0.23,
+     "matched": [
+      "working",
+      "metal"
+     ]
+    },
+    {
+     "id": "u12-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.39,
+     "share": 0.26,
+     "matched": [
+      "experience"
+     ]
+    }
+   ]
+  },
+  "3.1.1.1.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.19,
+     "share": 1,
+     "matched": [
+      "cast",
+      "iron",
+      "alloy",
+      "metal"
+     ]
+    }
+   ]
+  },
+  "3.1.1.1.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.77,
+     "share": 0.55,
+     "matched": [
+      "alloy",
+      "metal"
+     ]
+    }
+   ]
+  },
+  "3.1.1.1.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 28.11,
+     "share": 1,
+     "matched": [
+      "carbon",
+      "alloy",
+      "steel",
+      "metal"
+     ]
+    }
+   ]
+  },
+  "3.1.1.1.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.88,
+     "share": 0,
+     "matched": [
+      "alloy",
+      "metal"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.94,
+     "share": 0.45,
+     "matched": [
+      "question"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "refer"
+   ]
+  },
+  "3.1.1.1.g": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 34.07,
+     "share": 1,
+     "matched": [
+      "stainles",
+      "alloy",
+      "steel",
+      "metal"
+     ]
+    }
+   ]
+  },
+  "3.1.1.1.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.05,
+     "share": 0.28,
+     "matched": [
+      "alloy",
+      "metal",
+      "property"
+     ]
+    }
+   ]
+  },
+  "3.1.1.1.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.88,
+     "share": 0,
+     "matched": [
+      "alloy",
+      "metal"
+     ]
+    },
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.93,
+     "share": 0,
+     "matched": [
+      "metal"
+     ]
+    }
+   ]
+  },
+  "3.1.1.1.j": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.45,
+     "share": 1,
+     "matched": [
+      "aluminium",
+      "alloy",
+      "metal"
+     ]
+    }
+   ]
+  },
+  "3.1.1.1.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.88,
+     "share": 0,
+     "matched": [
+      "alloy",
+      "metal"
+     ]
+    },
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.93,
+     "share": 0,
+     "matched": [
+      "metal"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "demonstrate"
+   ]
+  },
+  "3.1.1.1.l": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.76,
+     "share": 1,
+     "matched": [
+      "copper",
+      "alloy",
+      "metal"
+     ]
+    }
+   ]
+  },
+  "3.1.1.1.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.89,
+     "share": 0.39,
+     "matched": [
+      "alloy",
+      "metal",
+      "property"
+     ]
+    }
+   ]
+  },
+  "3.1.1.1.n": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.88,
+     "share": 0,
+     "matched": [
+      "alloy",
+      "metal"
+     ]
+    },
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.93,
+     "share": 0,
+     "matched": [
+      "metal"
+     ]
+    }
+   ]
+  },
+  "3.1.1.1.o": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.88,
+     "share": 0,
+     "matched": [
+      "alloy",
+      "metal"
+     ]
+    },
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.93,
+     "share": 0,
+     "matched": [
+      "metal"
+     ]
+    }
+   ]
+  },
+  "3.1.1.1.p": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.88,
+     "share": 0,
+     "matched": [
+      "alloy",
+      "metal"
+     ]
+    },
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.93,
+     "share": 0,
+     "matched": [
+      "metal"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "zinc"
+   ]
+  },
+  "3.1.1.1.q": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.93,
+     "share": 0.25,
+     "matched": [
+      "alloy",
+      "metal"
+     ]
+    }
+   ]
+  },
+  "3.1.1.1.r": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.93,
+     "share": 0.37,
+     "matched": [
+      "alloy",
+      "metal"
+     ]
+    }
+   ]
+  },
+  "3.1.1.1.s": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.73,
+     "share": 0.29,
+     "matched": [
+      "grain",
+      "metal"
+     ]
+    },
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.88,
+     "share": 0,
+     "matched": [
+      "alloy",
+      "metal"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "heating"
+   ]
+  },
+  "3.1.1.1.t": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.78,
+     "share": 1,
+     "matched": [
+      "cold",
+      "working",
+      "metal"
+     ]
+    }
+   ]
+  },
+  "3.1.1.1.u": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.58,
+     "share": 0.4,
+     "matched": [
+      "hardening",
+      "metal"
+     ]
+    },
+    {
+     "id": "u05-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.47,
+     "share": 0.4,
+     "matched": [
+      "hardening"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "quenching"
+   ]
+  },
+  "3.1.1.1.v": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.15,
+     "share": 1,
+     "matched": [
+      "corrosion",
+      "metal"
+     ]
+    }
+   ]
+  },
+  "3.1.1.1.w": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 28.11,
+     "share": 0.43,
+     "matched": [
+      "carbon",
+      "alloy",
+      "steel",
+      "metal"
+     ]
+    }
+   ]
+  },
+  "3.1.1.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    },
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.06,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.1.1.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.82,
+     "share": 0.26,
+     "matched": [
+      "experience"
+     ]
+    },
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.8,
+     "share": 0.26,
+     "matched": [
+      "expected"
+     ]
+    }
+   ]
+  },
+  "3.1.1.2.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.3,
+     "share": 0.4,
+     "matched": [
+      "polymer"
+     ]
+    }
+   ]
+  },
+  "3.1.1.2.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    },
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.06,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "acrylic"
+   ]
+  },
+  "3.1.1.2.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.12,
+     "share": 0.45,
+     "matched": [
+      "question"
+     ]
+    },
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "refer"
+   ]
+  },
+  "3.1.1.2.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    },
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.06,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "nylon"
+   ]
+  },
+  "3.1.1.2.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.04,
+     "share": 0.28,
+     "matched": [
+      "polymer",
+      "property"
+     ]
+    }
+   ]
+  },
+  "3.1.1.2.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    },
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.06,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "polycarbonate"
+   ]
+  },
+  "3.1.1.2.i": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.49,
+     "share": 0.66,
+     "matched": [
+      "thermoset",
+      "polymer"
+     ]
+    }
+   ]
+  },
+  "3.1.1.2.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    },
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.06,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "polystyrene"
+   ]
+  },
+  "3.1.1.2.k": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.49,
+     "share": 1,
+     "matched": [
+      "thermoplastic",
+      "polymer"
+     ]
+    }
+   ]
+  },
+  "3.1.1.2.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    },
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.06,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "epoxy"
+   ]
+  },
+  "3.1.1.2.m": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    },
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.06,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "polyester",
+    "melamine",
+    "resin"
+   ]
+  },
+  "3.1.1.2.n": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    },
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.06,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "polyurethan"
+   ]
+  },
+  "3.1.1.2.o": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.65,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    },
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.06,
+     "share": 0,
+     "matched": [
+      "polymer"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "vulcanised",
+    "rubber"
+   ]
+  },
+  "3.1.1.3.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.56,
+     "share": 0,
+     "matched": [
+      "composit"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.1.1.3.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.84,
+     "share": 0.33,
+     "matched": [
+      "fibre",
+      "composit"
+     ]
+    }
+   ]
+  },
+  "3.1.1.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.55,
+     "share": 1,
+     "matched": [
+      "expected"
+     ]
+    },
+    {
+     "id": "u12-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.63,
+     "share": 1,
+     "matched": [
+      "expected"
+     ]
+    }
+   ]
+  },
+  "3.1.1.3.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.57,
+     "share": 0.36,
+     "matched": [
+      "experience"
+     ]
+    },
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.29,
+     "share": 0.33,
+     "matched": [
+      "practical"
+     ]
+    }
+   ]
+  },
+  "3.1.1.3.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.56,
+     "share": 0,
+     "matched": [
+      "composit"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "carbon-fibre",
+    "reinforced"
+   ]
+  },
+  "3.1.1.3.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.12,
+     "share": 0.45,
+     "matched": [
+      "composit"
+     ]
+    }
+   ]
+  },
+  "3.1.1.3.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.01,
+     "share": 0.45,
+     "matched": [
+      "question"
+     ]
+    },
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.56,
+     "share": 0,
+     "matched": [
+      "composit"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "refer"
+   ]
+  },
+  "3.1.1.3.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.28,
+     "share": 0.3,
+     "matched": [
+      "glas"
+     ]
+    }
+   ]
+  },
+  "3.1.1.3.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.11,
+     "share": 0.28,
+     "matched": [
+      "composit",
+      "property"
+     ]
+    }
+   ]
+  },
+  "3.1.1.3.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.56,
+     "share": 0,
+     "matched": [
+      "composit"
+     ]
+    }
+   ]
+  },
+  "3.1.1.3.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.56,
+     "share": 0,
+     "matched": [
+      "composit"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "plywood"
+   ]
+  },
+  "3.1.1.3.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.56,
+     "share": 0,
+     "matched": [
+      "composit"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "demonstrate"
+   ]
+  },
+  "3.1.1.3.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.84,
+     "share": 0.23,
+     "matched": [
+      "fibre",
+      "composit"
+     ]
+    }
+   ]
+  },
+  "3.1.1.3.n": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.38,
+     "share": 0.34,
+     "matched": [
+      "mechanical"
+     ]
+    },
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.1,
+     "share": 0.34,
+     "matched": [
+      "mechanical"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.1.1.3.o": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.71,
+     "share": 1,
+     "matched": [
+      "composit",
+      "material",
+      "property"
+     ]
+    }
+   ]
+  },
+  "3.1.1.3.p": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.56,
+     "share": 0,
+     "matched": [
+      "composit"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "oriented",
+    "strand",
+    "board",
+    "osb"
+   ]
+  },
+  "3.1.1.3.q": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.56,
+     "share": 0,
+     "matched": [
+      "composit"
+     ]
+    }
+   ]
+  },
+  "3.1.1.3.r": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.28,
+     "share": 0.42,
+     "matched": [
+      "composit",
+      "concrete"
+     ]
+    }
+   ]
+  },
+  "3.1.1.3.s": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.06,
+     "share": 0.35,
+     "matched": [
+      "reinforcement",
+      "composit"
+     ]
+    }
+   ]
+  },
+  "3.1.1.3.t": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 27.43,
+     "share": 0.58,
+     "matched": [
+      "reinforcement",
+      "composit",
+      "matrix"
+     ]
+    }
+   ]
+  },
+  "3.1.1.3.u": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.06,
+     "share": 0.55,
+     "matched": [
+      "reinforcement",
+      "composit"
+     ]
+    }
+   ]
+  },
+  "3.1.1.3.v": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.06,
+     "share": 0.38,
+     "matched": [
+      "reinforcement",
+      "composit"
+     ]
+    }
+   ]
+  },
+  "3.1.1.4.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.38,
+     "share": 0,
+     "matched": [
+      "material"
+     ]
+    },
+    {
+     "id": "u11-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.32,
+     "share": 0,
+     "matched": [
+      "material"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.1.1.4.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.38,
+     "share": 0,
+     "matched": [
+      "material"
+     ]
+    },
+    {
+     "id": "u11-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.32,
+     "share": 0,
+     "matched": [
+      "material"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "timber",
+    "structural",
+    "grad"
+   ]
+  },
+  "3.1.1.4.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.04,
+     "share": 1,
+     "matched": [
+      "expected"
+     ]
+    }
+   ]
+  },
+  "3.1.1.4.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.58,
+     "share": 1,
+     "matched": [
+      "ceramic"
+     ]
+    }
+   ]
+  },
+  "3.1.1.4.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.74,
+     "share": 0.06,
+     "matched": [
+      "property"
+     ]
+    },
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.2,
+     "share": 0.12,
+     "matched": [
+      "material",
+      "property"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "exam",
+    "refer",
+    "listed"
+   ]
+  },
+  "3.1.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.12,
+     "share": 0.1,
+     "matched": [
+      "property",
+      "engineering"
+     ]
+    },
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.11,
+     "share": 0.21,
+     "matched": [
+      "cost",
+      "material",
+      "property"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding",
+    "availability",
+    "listed",
+    "page"
+   ]
+  },
+  "3.1.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.9,
+     "share": 0,
+     "matched": [
+      "cost",
+      "material"
+     ]
+    },
+    {
+     "id": "u08-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3,
+     "share": 0,
+     "matched": [
+      "supply"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.1.2.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.55,
+     "share": 1,
+     "matched": [
+      "expected"
+     ]
+    },
+    {
+     "id": "u12-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.33,
+     "share": 1,
+     "matched": [
+      "expected"
+     ]
+    }
+   ]
+  },
+  "3.1.2.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 34.65,
+     "share": 0.2,
+     "matched": [
+      "copper",
+      "alloy",
+      "steel",
+      "metal"
+     ]
+    }
+   ]
+  },
+  "3.1.2.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.71,
+     "share": 0.06,
+     "matched": [
+      "specific"
+     ]
+    },
+    {
+     "id": "u12-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.38,
+     "share": 0.1,
+     "matched": [
+      "individual",
+      "work"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "asked",
+    "exam",
+    "demonstrate",
+    "understanding",
+    "manufacturer"
+   ]
+  },
+  "3.1.2.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.85,
+     "share": 0.47,
+     "matched": [
+      "expected",
+      "provide"
+     ]
+    }
+   ]
+  },
+  "3.1.2.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.18,
+     "share": 0.16,
+     "matched": [
+      "manufacture",
+      "cost"
+     ]
+    },
+    {
+     "id": "u11-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.21,
+     "share": 0.09,
+     "matched": [
+      "manufacture",
+      "material"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "item",
+    "inform",
+    "following",
+    "engineered"
+   ]
+  },
+  "3.1.2.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.43,
+     "share": 0.14,
+     "matched": [
+      "supply"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.25,
+     "share": 0.13,
+     "matched": [
+      "solution"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "available",
+    "stock",
+    "siz"
+   ]
+  },
+  "3.1.2.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.25,
+     "share": 0.27,
+     "matched": [
+      "break",
+      "cost"
+     ]
+    }
+   ]
+  },
+  "3.1.2.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.23,
+     "share": 0.42,
+     "matched": [
+      "waste",
+      "material"
+     ]
+    }
+   ]
+  },
+  "3.1.2.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.2,
+     "share": 0.11,
+     "matched": [
+      "material",
+      "engineering"
+     ]
+    },
+    {
+     "id": "u10-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.03,
+     "share": 0.14,
+     "matched": [
+      "concept"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "familiar",
+    "listed"
+   ]
+  },
+  "3.1.2.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.9,
+     "share": 0,
+     "matched": [
+      "cost",
+      "material"
+     ]
+    },
+    {
+     "id": "u08-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3,
+     "share": 0,
+     "matched": [
+      "supply"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "machined"
+   ]
+  },
+  "3.1.2.m": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.9,
+     "share": 0,
+     "matched": [
+      "cost",
+      "material"
+     ]
+    },
+    {
+     "id": "u08-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3,
+     "share": 0,
+     "matched": [
+      "supply"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "treated"
+   ]
+  },
+  "3.1.2.n": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.55,
+     "share": 1,
+     "matched": [
+      "shaped",
+      "cost"
+     ]
+    },
+    {
+     "id": "u07-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.47,
+     "share": 1,
+     "matched": [
+      "shaped"
+     ]
+    }
+   ]
+  },
+  "3.1.2.o": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.9,
+     "share": 0,
+     "matched": [
+      "cost",
+      "material"
+     ]
+    },
+    {
+     "id": "u08-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3,
+     "share": 0,
+     "matched": [
+      "supply"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "recycled"
+   ]
+  },
+  "3.1.3.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.02,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.92,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.1.3.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.39,
+     "share": 0.39,
+     "matched": [
+      "benefit",
+      "design"
+     ]
+    },
+    {
+     "id": "u11-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.49,
+     "share": 0.39,
+     "matched": [
+      "benefit",
+      "design"
+     ]
+    },
+    {
+     "id": "u10-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.25,
+     "share": 0.39,
+     "matched": [
+      "benefit"
+     ]
+    }
+   ]
+  },
+  "3.1.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.48,
+     "share": 1,
+     "matched": [
+      "wind"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.02,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    }
+   ]
+  },
+  "3.1.3.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.71,
+     "share": 0.32,
+     "matched": [
+      "production"
+     ]
+    }
+   ]
+  },
+  "3.1.3.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.95,
+     "share": 1,
+     "matched": [
+      "solar"
+     ]
+    }
+   ]
+  },
+  "3.1.3.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.4,
+     "share": 0.53,
+     "matched": [
+      "environmental"
+     ]
+    }
+   ]
+  },
+  "3.1.3.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.02,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.92,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "tidal"
+   ]
+  },
+  "3.1.3.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.41,
+     "share": 1,
+     "matched": [
+      "impact"
+     ]
+    },
+    {
+     "id": "u04-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.83,
+     "share": 1,
+     "matched": [
+      "impact"
+     ]
+    }
+   ]
+  },
+  "3.1.3.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.95,
+     "share": 1,
+     "matched": [
+      "nuclear"
+     ]
+    }
+   ]
+  },
+  "3.1.3.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.02,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.92,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "fossil",
+    "fuel"
+   ]
+  },
+  "3.1.3.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.95,
+     "share": 1,
+     "matched": [
+      "biomas"
+     ]
+    }
+   ]
+  },
+  "3.1.3.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.02,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.92,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.1.3.m": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.02,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.92,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "planned",
+    "obsolescence"
+   ]
+  },
+  "3.1.3.n": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.02,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.92,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "sealed"
+   ]
+  },
+  "3.1.3.o": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.21,
+     "share": 0.45,
+     "matched": [
+      "requirement",
+      "design"
+     ]
+    },
+    {
+     "id": "u11-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.15,
+     "share": 0.55,
+     "matched": [
+      "maintenance",
+      "design"
+     ]
+    }
+   ]
+  },
+  "3.1.3.p": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.04,
+     "share": 0.57,
+     "matched": [
+      "expected"
+     ]
+    },
+    {
+     "id": "u01-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.76,
+     "share": 0.43,
+     "matched": [
+      "measurement"
+     ]
+    }
+   ]
+  },
+  "3.1.3.q": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.37,
+     "share": 0.16,
+     "matched": [
+      "product",
+      "design"
+     ]
+    },
+    {
+     "id": "u10-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.69,
+     "share": 0.24,
+     "matched": [
+      "toleranc"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "engineered"
+   ]
+  },
+  "3.1.3.r": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.52,
+     "share": 0.24,
+     "matched": [
+      "safety",
+      "design"
+     ]
+    },
+    {
+     "id": "u11-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.01,
+     "share": 0.24,
+     "matched": [
+      "safety"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "ensure"
+   ]
+  },
+  "3.1.3.s": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.73,
+     "share": 0.14,
+     "matched": [
+      "efficiency",
+      "work"
+     ]
+    },
+    {
+     "id": "u05-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.88,
+     "share": 0.3,
+     "matched": [
+      "enable",
+      "typ",
+      "work"
+     ]
+    },
+    {
+     "id": "u08-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.76,
+     "share": 0.27,
+     "matched": [
+      "operation",
+      "efficiency",
+      "work"
+     ]
+    }
+   ]
+  },
+  "3.1.3.t": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.02,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.92,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "lubrication"
+   ]
+  },
+  "3.1.3.u": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.33,
+     "share": 0.5,
+     "matched": [
+      "corrosion",
+      "design"
+     ]
+    }
+   ]
+  },
+  "3.1.3.v": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.02,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.92,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "compensating",
+    "wear"
+   ]
+  },
+  "3.1.3.w": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.55,
+     "share": 0.22,
+     "matched": [
+      "statistic",
+      "material"
+     ]
+    },
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.83,
+     "share": 0.24,
+     "matched": [
+      "disposal",
+      "material"
+     ]
+    }
+   ]
+  },
+  "3.1.3.x": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.02,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.92,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    }
+   ]
+  },
+  "3.1.3.y": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.14,
+     "share": 0.19,
+     "matched": [
+      "interval"
+     ]
+    },
+    {
+     "id": "u11-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.29,
+     "share": 0.15,
+     "matched": [
+      "service"
+     ]
+    }
+   ]
+  },
+  "3.1.3.z": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.02,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.92,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "availability"
+   ]
+  },
+  "3.1.3.aa": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.02,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.92,
+     "share": 0,
+     "matched": [
+      "solution"
+     ]
+    }
+   ]
+  },
+  "3.1.3.ab": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.88,
+     "share": 0.32,
+     "matched": [
+      "cost",
+      "material",
+      "design"
+     ]
+    }
+   ]
+  },
+  "3.1.3.ac": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 22.5,
+     "share": 0.16,
+     "matched": [
+      "fibre",
+      "composit",
+      "material",
+      "design"
+     ]
+    },
+    {
+     "id": "u11-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 21.48,
+     "share": 0.14,
+     "matched": [
+      "user",
+      "carbon",
+      "material",
+      "design"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "requiring"
+   ]
+  },
+  "3.2.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.32,
+     "share": 0.14,
+     "matched": [
+      "manufacturing"
+     ]
+    },
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.79,
+     "share": 0.14,
+     "matched": [
+      "expected"
+     ]
+    }
+   ]
+  },
+  "3.2.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.95,
+     "share": 0.29,
+     "matched": [
+      "manufacturing",
+      "proces"
+     ]
+    },
+    {
+     "id": "u01-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.33,
+     "share": 0.55,
+     "matched": [
+      "proces",
+      "material",
+      "engineering"
+     ]
+    },
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.56,
+     "share": 0.45,
+     "matched": [
+      "specific",
+      "engineering"
+     ]
+    }
+   ]
+  },
+  "3.2.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.16,
+     "share": 0,
+     "matched": [
+      "manufacturing"
+     ]
+    },
+    {
+     "id": "u10-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.67,
+     "share": 0,
+     "matched": [
+      "manufacturing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "carried"
+   ]
+  },
+  "3.2.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.79,
+     "share": 0.15,
+     "matched": [
+      "expected"
+     ]
+    }
+   ]
+  },
+  "3.2.1.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.89,
+     "share": 0,
+     "matched": [
+      "additive",
+      "manufacturing"
+     ]
+    },
+    {
+     "id": "u10-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.67,
+     "share": 0,
+     "matched": [
+      "manufacturing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.2.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.89,
+     "share": 0,
+     "matched": [
+      "additive",
+      "manufacturing"
+     ]
+    },
+    {
+     "id": "u10-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.67,
+     "share": 0,
+     "matched": [
+      "manufacturing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "fused",
+    "deposition"
+   ]
+  },
+  "3.2.1.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.89,
+     "share": 0,
+     "matched": [
+      "additive",
+      "manufacturing"
+     ]
+    },
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.73,
+     "share": 0.36,
+     "matched": [
+      "metal"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "sintering"
+   ]
+  },
+  "3.2.1.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.89,
+     "share": 0,
+     "matched": [
+      "additive",
+      "manufacturing"
+     ]
+    },
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.64,
+     "share": 0.25,
+     "matched": [
+      "polymer"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "rapid",
+    "prototyping"
+   ]
+  },
+  "3.2.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.45,
+     "share": 0,
+     "matched": [
+      "removal",
+      "material"
+     ]
+    },
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.38,
+     "share": 0,
+     "matched": [
+      "material"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.2.2.b": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.49,
+     "share": 0.66,
+     "matched": [
+      "removal",
+      "cutting",
+      "speed",
+      "material"
+     ]
+    }
+   ]
+  },
+  "3.2.2.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.45,
+     "share": 0,
+     "matched": [
+      "removal",
+      "material"
+     ]
+    },
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.38,
+     "share": 0,
+     "matched": [
+      "material"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "sawing"
+   ]
+  },
+  "3.2.2.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.45,
+     "share": 0,
+     "matched": [
+      "removal",
+      "material"
+     ]
+    },
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.38,
+     "share": 0,
+     "matched": [
+      "material"
+     ]
+    }
+   ]
+  },
+  "3.2.2.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.45,
+     "share": 0,
+     "matched": [
+      "removal",
+      "material"
+     ]
+    },
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.38,
+     "share": 0,
+     "matched": [
+      "material"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "shearing"
+   ]
+  },
+  "3.2.2.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.45,
+     "share": 0,
+     "matched": [
+      "removal",
+      "material"
+     ]
+    },
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.38,
+     "share": 0,
+     "matched": [
+      "material"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "laser"
+   ]
+  },
+  "3.2.2.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.45,
+     "share": 0,
+     "matched": [
+      "removal",
+      "material"
+     ]
+    },
+    {
+     "id": "u01-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.68,
+     "share": 0.56,
+     "matched": [
+      "angl"
+     ]
+    }
+   ]
+  },
+  "3.2.2.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.45,
+     "share": 0,
+     "matched": [
+      "removal",
+      "material"
+     ]
+    },
+    {
+     "id": "u04-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.04,
+     "share": 1,
+     "matched": [
+      "cylindrical"
+     ]
+    }
+   ]
+  },
+  "3.2.2.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.45,
+     "share": 0,
+     "matched": [
+      "removal",
+      "material"
+     ]
+    },
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.38,
+     "share": 0,
+     "matched": [
+      "material"
+     ]
+    }
+   ]
+  },
+  "3.2.2.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.45,
+     "share": 0,
+     "matched": [
+      "removal",
+      "material"
+     ]
+    },
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.38,
+     "share": 0,
+     "matched": [
+      "material"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "tapered"
+   ]
+  },
+  "3.2.2.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.45,
+     "share": 0,
+     "matched": [
+      "removal",
+      "material"
+     ]
+    },
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.38,
+     "share": 0,
+     "matched": [
+      "material"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "boring"
+   ]
+  },
+  "3.2.2.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.45,
+     "share": 0,
+     "matched": [
+      "removal",
+      "material"
+     ]
+    },
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.38,
+     "share": 0,
+     "matched": [
+      "material"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "face"
+   ]
+  },
+  "3.2.2.m": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.45,
+     "share": 0,
+     "matched": [
+      "removal",
+      "material"
+     ]
+    },
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.38,
+     "share": 0,
+     "matched": [
+      "material"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "slot"
+   ]
+  },
+  "3.2.2.n": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.46,
+     "share": 0.52,
+     "matched": [
+      "selection",
+      "material"
+     ]
+    }
+   ]
+  },
+  "3.2.2.o": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.67,
+     "share": 0.45,
+     "matched": [
+      "drill",
+      "removal",
+      "material"
+     ]
+    }
+   ]
+  },
+  "3.2.2.p": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.57,
+     "share": 1,
+     "matched": [
+      "spindle",
+      "removal",
+      "speed",
+      "material"
+     ]
+    }
+   ]
+  },
+  "3.2.2.q": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.46,
+     "share": 0.34,
+     "matched": [
+      "drilling",
+      "removal",
+      "material"
+     ]
+    }
+   ]
+  },
+  "3.2.2.r": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.45,
+     "share": 0,
+     "matched": [
+      "removal",
+      "material"
+     ]
+    },
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.38,
+     "share": 0,
+     "matched": [
+      "material"
+     ]
+    }
+   ]
+  },
+  "3.2.2.s": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.64,
+     "share": 0.15,
+     "matched": [
+      "manufacturing"
+     ]
+    },
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.39,
+     "share": 0.15,
+     "matched": [
+      "manufacture"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "pcb",
+    "alternative",
+    "accepted"
+   ]
+  },
+  "3.2.3.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.2.3.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.23,
+     "share": 1,
+     "matched": [
+      "calculation"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.94,
+     "share": 1,
+     "matched": [
+      "calculation"
+     ]
+    }
+   ]
+  },
+  "3.2.3.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.14,
+     "share": 1,
+     "matched": [
+      "bending"
+     ]
+    }
+   ]
+  },
+  "3.2.3.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.28,
+     "share": 1,
+     "matched": [
+      "angl"
+     ]
+    }
+   ]
+  },
+  "3.2.3.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [],
+   "notInGradify": [
+    "folding"
+   ]
+  },
+  "3.2.3.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.59,
+     "share": 1,
+     "matched": [
+      "toleranc"
+     ]
+    }
+   ]
+  },
+  "3.2.3.g": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.16,
+     "share": 0.45,
+     "matched": [
+      "forming"
+     ]
+    }
+   ]
+  },
+  "3.2.3.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.22,
+     "share": 1,
+     "matched": [
+      "pressure"
+     ]
+    },
+    {
+     "id": "u07-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.1,
+     "share": 1,
+     "matched": [
+      "pressure"
+     ]
+    }
+   ]
+  },
+  "3.2.3.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.25,
+     "share": 0.37,
+     "matched": [
+      "composite"
+     ]
+    }
+   ]
+  },
+  "3.2.3.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.83,
+     "share": 1,
+     "matched": [
+      "force"
+     ]
+    },
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.12,
+     "share": 1,
+     "matched": [
+      "force"
+     ]
+    }
+   ]
+  },
+  "3.2.3.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [],
+   "notInGradify": [
+    "punching"
+   ]
+  },
+  "3.2.3.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": []
+  },
+  "3.2.3.m": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [],
+   "notInGradify": [
+    "stamping"
+   ]
+  },
+  "3.2.3.n": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [],
+   "notInGradify": [
+    "e10"
+   ]
+  },
+  "3.2.4.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.89,
+     "share": 0,
+     "matched": [
+      "casting"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.2.4.b": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.01,
+     "share": 0.75,
+     "matched": [
+      "casting",
+      "die"
+     ]
+    }
+   ]
+  },
+  "3.2.4.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.9,
+     "share": 1,
+     "matched": [
+      "sand",
+      "casting"
+     ]
+    }
+   ]
+  },
+  "3.2.4.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.89,
+     "share": 0,
+     "matched": [
+      "casting"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "injection",
+    "moulding"
+   ]
+  },
+  "3.2.5.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.51,
+     "share": 0,
+     "matched": [
+      "assembly"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.2.5.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.51,
+     "share": 0,
+     "matched": [
+      "assembly"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "rivet"
+   ]
+  },
+  "3.2.5.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.51,
+     "share": 0,
+     "matched": [
+      "assembly"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "threaded",
+    "fastening"
+   ]
+  },
+  "3.2.5.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.8,
+     "share": 0.27,
+     "matched": [
+      "hard"
+     ]
+    }
+   ]
+  },
+  "3.2.5.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.51,
+     "share": 0,
+     "matched": [
+      "assembly"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "brazing"
+   ]
+  },
+  "3.2.5.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.51,
+     "share": 0,
+     "matched": [
+      "assembly"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "welding"
+   ]
+  },
+  "3.2.6.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.66,
+     "share": 0,
+     "matched": [
+      "treatment",
+      "heat"
+     ]
+    },
+    {
+     "id": "u06-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.5,
+     "share": 0,
+     "matched": [
+      "heat"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.2.6.b": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-16",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.77,
+     "share": 1,
+     "matched": [
+      "normalising",
+      "treatment",
+      "heat"
+     ]
+    }
+   ]
+  },
+  "3.2.6.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-16",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.77,
+     "share": 1,
+     "matched": [
+      "annealing",
+      "treatment",
+      "heat"
+     ]
+    }
+   ]
+  },
+  "3.2.6.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-16",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.58,
+     "share": 1,
+     "matched": [
+      "treatment",
+      "hardening",
+      "heat"
+     ]
+    }
+   ]
+  },
+  "3.2.6.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.66,
+     "share": 0,
+     "matched": [
+      "treatment",
+      "heat"
+     ]
+    },
+    {
+     "id": "u06-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.5,
+     "share": 0,
+     "matched": [
+      "heat"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "quenching"
+   ]
+  },
+  "3.2.7.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.03,
+     "share": 0,
+     "matched": [
+      "surface"
+     ]
+    },
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.98,
+     "share": 0,
+     "matched": [
+      "surface"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.2.7.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.03,
+     "share": 0,
+     "matched": [
+      "surface"
+     ]
+    },
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.98,
+     "share": 0,
+     "matched": [
+      "surface"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "painting"
+   ]
+  },
+  "3.2.7.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.03,
+     "share": 0,
+     "matched": [
+      "surface"
+     ]
+    },
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.98,
+     "share": 0,
+     "matched": [
+      "surface"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "dip",
+    "coating"
+   ]
+  },
+  "3.2.7.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.03,
+     "share": 0,
+     "matched": [
+      "surface"
+     ]
+    },
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.98,
+     "share": 0,
+     "matched": [
+      "surface"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "electroplating"
+   ]
+  },
+  "3.2.7.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.03,
+     "share": 0,
+     "matched": [
+      "surface"
+     ]
+    },
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.98,
+     "share": 0,
+     "matched": [
+      "surface"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "galvanising"
+   ]
+  },
+  "3.2.7.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.03,
+     "share": 0,
+     "matched": [
+      "surface"
+     ]
+    },
+    {
+     "id": "u07-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.98,
+     "share": 0,
+     "matched": [
+      "surface"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "polishing"
+   ]
+  },
+  "3.3.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.21,
+     "share": 0.08,
+     "matched": [
+      "system"
+     ]
+    },
+    {
+     "id": "u03-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.36,
+     "share": 0.15,
+     "matched": [
+      "system",
+      "engineering"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding",
+    "following"
+   ]
+  },
+  "3.3.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.5,
+     "share": 0.26,
+     "matched": [
+      "block",
+      "function",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.21,
+     "share": 0.11,
+     "matched": [
+      "system"
+     ]
+    },
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.15,
+     "share": 0.11,
+     "matched": [
+      "system"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "divided",
+    "sub-system"
+   ]
+  },
+  "3.3.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.45,
+     "share": 0,
+     "matched": [
+      "system"
+     ]
+    },
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.43,
+     "share": 0,
+     "matched": [
+      "system"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.3.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u09-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.68,
+     "share": 1,
+     "matched": [
+      "block",
+      "input",
+      "diagram",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.3.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.45,
+     "share": 0,
+     "matched": [
+      "system"
+     ]
+    },
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.43,
+     "share": 0,
+     "matched": [
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.3.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.2,
+     "share": 0.56,
+     "matched": [
+      "output",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.3.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.54,
+     "share": 0.4,
+     "matched": [
+      "drawing"
+     ]
+    },
+    {
+     "id": "u06-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.65,
+     "share": 0.4,
+     "matched": [
+      "drawing",
+      "system"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "schematic"
+   ]
+  },
+  "3.3.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.21,
+     "share": 1,
+     "matched": [
+      "chart",
+      "flow"
+     ]
+    }
+   ]
+  },
+  "3.3.1.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.93,
+     "share": 0,
+     "matched": [
+      "mechanical",
+      "system"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.51,
+     "share": 0,
+     "matched": [
+      "mechanical",
+      "system"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.3.1.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.57,
+     "share": 1,
+     "matched": [
+      "linkag",
+      "mechanical"
+     ]
+    }
+   ]
+  },
+  "3.3.1.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.93,
+     "share": 0,
+     "matched": [
+      "mechanical",
+      "system"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.51,
+     "share": 0,
+     "matched": [
+      "mechanical",
+      "system"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "e14",
+    "e15"
+   ]
+  },
+  "3.3.1.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.41,
+     "share": 0.18,
+     "matched": [
+      "linear",
+      "motion"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.13,
+     "share": 0.1,
+     "matched": [
+      "mechanical",
+      "linear",
+      "system"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "conversion",
+    "rotary",
+    "reciprocating",
+    "oscillating"
+   ]
+  },
+  "3.3.1.e": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-10",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 32.08,
+     "share": 1,
+     "matched": [
+      "train",
+      "gear",
+      "chain"
+     ]
+    }
+   ]
+  },
+  "3.3.1.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.7,
+     "share": 1,
+     "matched": [
+      "ratio"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.73,
+     "share": 1,
+     "matched": [
+      "mechanical",
+      "ratio",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.3.1.g": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-10",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.9,
+     "share": 1,
+     "matched": [
+      "gear"
+     ]
+    }
+   ]
+  },
+  "3.3.1.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.9,
+     "share": 0.53,
+     "matched": [
+      "follower"
+     ]
+    },
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.87,
+     "share": 0.47,
+     "matched": [
+      "cam"
+     ]
+    }
+   ]
+  },
+  "3.3.1.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.42,
+     "share": 1,
+     "matched": [
+      "mechanical"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.83,
+     "share": 1,
+     "matched": [
+      "mechanical",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.3.1.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.95,
+     "share": 1,
+     "matched": [
+      "advantage",
+      "mechanical"
+     ]
+    }
+   ]
+  },
+  "3.3.1.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.93,
+     "share": 0,
+     "matched": [
+      "mechanical",
+      "system"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.51,
+     "share": 0,
+     "matched": [
+      "mechanical",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.3.2.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.87,
+     "share": 0,
+     "matched": [
+      "electrical",
+      "system"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.19,
+     "share": 0,
+     "matched": [
+      "electrical",
+      "system"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.3.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.87,
+     "share": 0,
+     "matched": [
+      "electrical",
+      "system"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.19,
+     "share": 0,
+     "matched": [
+      "electrical",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.3.2.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.61,
+     "share": 0.53,
+     "matched": [
+      "supply",
+      "power",
+      "system"
+     ]
+    },
+    {
+     "id": "u03-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.59,
+     "share": 0.19,
+     "matched": [
+      "power",
+      "system"
+     ]
+    },
+    {
+     "id": "u07-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.06,
+     "share": 0.53,
+     "matched": [
+      "supply",
+      "power",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.3.2.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.7,
+     "share": 0.58,
+     "matched": [
+      "relay",
+      "switch",
+      "control"
+     ]
+    }
+   ]
+  },
+  "3.3.2.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.81,
+     "share": 0.2,
+     "matched": [
+      "motor",
+      "output",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.3.3.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.95,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    },
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.1,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.3.3.b": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u09-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.69,
+     "share": 0.47,
+     "matched": [
+      "sensor",
+      "temperature",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.3.3.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.03,
+     "share": 0.72,
+     "matched": [
+      "analogue",
+      "electronic",
+      "digital"
+     ]
+    },
+    {
+     "id": "u09-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.67,
+     "share": 0.58,
+     "matched": [
+      "digital",
+      "signal"
+     ]
+    },
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.38,
+     "share": 0.31,
+     "matched": [
+      "digital",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.3.3.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.82,
+     "share": 0.65,
+     "matched": [
+      "devic",
+      "electronic"
+     ]
+    },
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.96,
+     "share": 0.35,
+     "matched": [
+      "proces",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.3.3.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.95,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    },
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.1,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "timer"
+   ]
+  },
+  "3.3.3.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.95,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    },
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.1,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "counter"
+   ]
+  },
+  "3.3.3.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.95,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    },
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.1,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "comparator"
+   ]
+  },
+  "3.3.3.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.17,
+     "share": 1,
+     "matched": [
+      "logic",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.3.3.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.95,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    },
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.1,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    }
+   ]
+  },
+  "3.3.3.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.95,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    },
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.1,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.3.3.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.76,
+     "share": 1,
+     "matched": [
+      "led"
+     ]
+    }
+   ]
+  },
+  "3.3.3.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.31,
+     "share": 0.45,
+     "matched": [
+      "segment"
+     ]
+    },
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.95,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "display"
+   ]
+  },
+  "3.3.3.m": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.95,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    },
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.1,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "buzzer"
+   ]
+  },
+  "3.3.3.n": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.34,
+     "share": 0.11,
+     "matched": [
+      "circuit"
+     ]
+    },
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.2,
+     "share": 0.11,
+     "matched": [
+      "electronic",
+      "circuit"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "piezo",
+    "sounder"
+   ]
+  },
+  "3.3.3.o": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.95,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    },
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.1,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "e12",
+    "e13"
+   ]
+  },
+  "3.3.3.p": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.45,
+     "share": 0.34,
+     "matched": [
+      "resistor"
+     ]
+    }
+   ]
+  },
+  "3.3.3.q": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.95,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    },
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.1,
+     "share": 0,
+     "matched": [
+      "electronic"
+     ]
+    }
+   ]
+  },
+  "3.3.3.r": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.85,
+     "share": 0.35,
+     "matched": [
+      "diod"
+     ]
+    }
+   ]
+  },
+  "3.3.3.s": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.24,
+     "share": 0.21,
+     "matched": [
+      "capacitor"
+     ]
+    }
+   ]
+  },
+  "3.3.4.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.45,
+     "share": 0,
+     "matched": [
+      "system"
+     ]
+    },
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.43,
+     "share": 0,
+     "matched": [
+      "system"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.3.5.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.45,
+     "share": 0,
+     "matched": [
+      "system"
+     ]
+    },
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.43,
+     "share": 0,
+     "matched": [
+      "system"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.3.5.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.45,
+     "share": 0,
+     "matched": [
+      "system"
+     ]
+    },
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.43,
+     "share": 0,
+     "matched": [
+      "system"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "robotic"
+   ]
+  },
+  "3.3.5.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.09,
+     "share": 0.18,
+     "matched": [
+      "proces",
+      "system"
+     ]
+    },
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.45,
+     "share": 0.18,
+     "matched": [
+      "proces",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.3.5.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.84,
+     "share": 1,
+     "matched": [
+      "machinery"
+     ]
+    },
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 1.45,
+     "share": 0,
+     "matched": [
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.4.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.27,
+     "share": 0.25,
+     "matched": [
+      "solution",
+      "calculation",
+      "engineering"
+     ]
+    },
+    {
+     "id": "u11-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.78,
+     "share": 0.17,
+     "matched": [
+      "investigation",
+      "engineering"
+     ]
+    }
+   ]
+  },
+  "3.4.1.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.19,
+     "share": 0,
+     "matched": [
+      "modelling"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.16,
+     "share": 0,
+     "matched": [
+      "modelling"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.4.1.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.99,
+     "share": 0.14,
+     "matched": [
+      "cad",
+      "modelling"
+     ]
+    },
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.55,
+     "share": 0.11,
+     "matched": [
+      "modelling",
+      "design",
+      "system"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "predicting",
+    "referred",
+    "page",
+    "simulation",
+    "manually",
+    "computer",
+    "aided"
+   ]
+  },
+  "3.4.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.87,
+     "share": 0.26,
+     "matched": [
+      "test"
+     ]
+    },
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.05,
+     "share": 0.74,
+     "matched": [
+      "electronic",
+      "circuit",
+      "design"
+     ]
+    }
+   ]
+  },
+  "3.4.1.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.49,
+     "share": 0.16,
+     "matched": [
+      "forc"
+     ]
+    },
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.49,
+     "share": 0.16,
+     "matched": [
+      "forc"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "hydraulic",
+    "pneumatic"
+   ]
+  },
+  "3.4.1.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.99,
+     "share": 0.19,
+     "matched": [
+      "four",
+      "component"
+     ]
+    },
+    {
+     "id": "u01-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.95,
+     "share": 0.17,
+     "matched": [
+      "complex",
+      "system"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "exam",
+    "examine"
+   ]
+  },
+  "3.4.1.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.19,
+     "share": 0,
+     "matched": [
+      "modelling"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.16,
+     "share": 0,
+     "matched": [
+      "modelling"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.4.1.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.19,
+     "share": 0,
+     "matched": [
+      "modelling"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.16,
+     "share": 0,
+     "matched": [
+      "modelling"
+     ]
+    }
+   ]
+  },
+  "3.4.1.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.5,
+     "share": 1,
+     "matched": [
+      "area"
+     ]
+    }
+   ]
+  },
+  "3.4.1.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.19,
+     "share": 0,
+     "matched": [
+      "modelling"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.16,
+     "share": 0,
+     "matched": [
+      "modelling"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "e10",
+    "e11"
+   ]
+  },
+  "3.4.1.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.08,
+     "share": 1,
+     "matched": [
+      "volume"
+     ]
+    },
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.51,
+     "share": 1,
+     "matched": [
+      "volume"
+     ]
+    }
+   ]
+  },
+  "3.4.1.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.19,
+     "share": 0,
+     "matched": [
+      "modelling"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.16,
+     "share": 0,
+     "matched": [
+      "modelling"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "e12",
+    "e13",
+    "e14"
+   ]
+  },
+  "3.4.1.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.97,
+     "share": 1,
+     "matched": [
+      "stiffnes"
+     ]
+    },
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.44,
+     "share": 1,
+     "matched": [
+      "stiffnes"
+     ]
+    }
+   ]
+  },
+  "3.4.1.m": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.73,
+     "share": 1,
+     "matched": [
+      "density"
+     ]
+    },
+    {
+     "id": "u05-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.62,
+     "share": 1,
+     "matched": [
+      "density"
+     ]
+    }
+   ]
+  },
+  "3.4.1.n": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.19,
+     "share": 0,
+     "matched": [
+      "modelling"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.16,
+     "share": 0,
+     "matched": [
+      "modelling"
+     ]
+    }
+   ]
+  },
+  "3.4.1.o": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.68,
+     "share": 1,
+     "matched": [
+      "young",
+      "modulu"
+     ]
+    },
+    {
+     "id": "u05-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.83,
+     "share": 1,
+     "matched": [
+      "young",
+      "modulu"
+     ]
+    }
+   ]
+  },
+  "3.4.1.p": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.19,
+     "share": 0,
+     "matched": [
+      "modelling"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.16,
+     "share": 0,
+     "matched": [
+      "modelling"
+     ]
+    }
+   ]
+  },
+  "3.4.1.q": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.1,
+     "share": 1,
+     "matched": [
+      "safety"
+     ]
+    },
+    {
+     "id": "u04-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.24,
+     "share": 1,
+     "matched": [
+      "safety"
+     ]
+    }
+   ]
+  },
+  "3.4.1.r": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.19,
+     "share": 0,
+     "matched": [
+      "modelling"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.16,
+     "share": 0,
+     "matched": [
+      "modelling"
+     ]
+    }
+   ]
+  },
+  "3.4.1.s": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.57,
+     "share": 0.69,
+     "matched": [
+      "applied"
+     ]
+    }
+   ]
+  },
+  "3.4.1.t": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.19,
+     "share": 0,
+     "matched": [
+      "modelling"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.16,
+     "share": 0,
+     "matched": [
+      "modelling"
+     ]
+    }
+   ]
+  },
+  "3.4.1.u": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 33.91,
+     "share": 0.44,
+     "matched": [
+      "tensile",
+      "strain",
+      "strength",
+      "stres",
+      "material"
+     ]
+    }
+   ]
+  },
+  "3.4.1.v": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u08-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 27.43,
+     "share": 1,
+     "matched": [
+      "resistance",
+      "voltage",
+      "sery",
+      "parallel",
+      "current"
+     ]
+    }
+   ]
+  },
+  "3.4.2.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.19,
+     "share": 0.27,
+     "matched": [
+      "testing",
+      "method"
+     ]
+    }
+   ]
+  },
+  "3.4.2.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.13,
+     "share": 0,
+     "matched": [
+      "testing"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.09,
+     "share": 0,
+     "matched": [
+      "testing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.4.2.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.67,
+     "share": 1,
+     "matched": [
+      "expected"
+     ]
+    },
+    {
+     "id": "u12-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.77,
+     "share": 1,
+     "matched": [
+      "expected"
+     ]
+    }
+   ]
+  },
+  "3.4.2.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.13,
+     "share": 0,
+     "matched": [
+      "testing"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.09,
+     "share": 0,
+     "matched": [
+      "testing"
+     ]
+    }
+   ]
+  },
+  "3.4.2.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.12,
+     "share": 0.39,
+     "matched": [
+      "calculation"
+     ]
+    }
+   ]
+  },
+  "3.4.2.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.66,
+     "share": 0.4,
+     "matched": [
+      "modelling"
+     ]
+    }
+   ]
+  },
+  "3.4.2.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.34,
+     "share": 0.26,
+     "matched": [
+      "cad"
+     ]
+    }
+   ]
+  },
+  "3.4.2.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.39,
+     "share": 0.74,
+     "matched": [
+      "electronic",
+      "circuit",
+      "design"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.56,
+     "share": 0.26,
+     "matched": [
+      "testing",
+      "test"
+     ]
+    }
+   ]
+  },
+  "3.4.2.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.1,
+     "share": 0.03,
+     "matched": [
+      "testing",
+      "system"
+     ]
+    },
+    {
+     "id": "u01-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.82,
+     "share": 0.12,
+     "matched": [
+      "complex",
+      "system"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "hydraulic",
+    "pneumatic",
+    "exam",
+    "examine"
+   ]
+  },
+  "3.4.2.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.92,
+     "share": 1,
+     "matched": [
+      "difference"
+     ]
+    }
+   ]
+  },
+  "3.4.2.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.06,
+     "share": 0.31,
+     "matched": [
+      "testing",
+      "method"
+     ]
+    }
+   ]
+  },
+  "3.4.2.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.13,
+     "share": 0,
+     "matched": [
+      "testing"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.09,
+     "share": 0,
+     "matched": [
+      "testing"
+     ]
+    }
+   ]
+  },
+  "3.4.2.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.29,
+     "share": 0.37,
+     "matched": [
+      "controller"
+     ]
+    }
+   ]
+  },
+  "3.4.2.n": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.67,
+     "share": 0.17,
+     "matched": [
+      "sensor",
+      "speed"
+     ]
+    },
+    {
+     "id": "u08-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.84,
+     "share": 0.16,
+     "matched": [
+      "motor",
+      "speed"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "engineered",
+    "adjust",
+    "rang"
+   ]
+  },
+  "3.4.2.o": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.13,
+     "share": 0,
+     "matched": [
+      "testing"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.09,
+     "share": 0,
+     "matched": [
+      "testing"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.4.2.p": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.6,
+     "share": 1,
+     "matched": [
+      "testing",
+      "quality",
+      "control",
+      "method"
+     ]
+    }
+   ]
+  },
+  "3.4.2.q": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.13,
+     "share": 0,
+     "matched": [
+      "testing"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.09,
+     "share": 0,
+     "matched": [
+      "testing"
+     ]
+    }
+   ]
+  },
+  "3.4.2.r": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.97,
+     "share": 0.06,
+     "matched": [
+      "testing",
+      "proces"
+     ]
+    },
+    {
+     "id": "u10-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.29,
+     "share": 0.1,
+     "matched": [
+      "toleranc"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "ensure",
+    "successful"
+   ]
+  },
+  "3.4.3.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.4.3.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [],
+   "notInGradify": [
+    "asked"
+   ]
+  },
+  "3.4.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.12,
+     "share": 1,
+     "matched": [
+      "context"
+     ]
+    }
+   ]
+  },
+  "3.4.3.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.68,
+     "share": 1,
+     "matched": [
+      "lift"
+     ]
+    }
+   ]
+  },
+  "3.4.3.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.7,
+     "share": 0.22,
+     "matched": [
+      "design"
+     ]
+    },
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.66,
+     "share": 0.22,
+     "matched": [
+      "design"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "refining"
+   ]
+  },
+  "3.4.3.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u07-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.64,
+     "share": 1,
+     "matched": [
+      "drag"
+     ]
+    }
+   ]
+  },
+  "3.4.3.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u06-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.05,
+     "share": 0.17,
+     "matched": [
+      "gas"
+     ]
+    },
+    {
+     "id": "u06-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.5,
+     "share": 0.17,
+     "matched": [
+      "gas"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "powered",
+    "dragster"
+   ]
+  },
+  "3.4.3.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.95,
+     "share": 1,
+     "matched": [
+      "thrust"
+     ]
+    }
+   ]
+  },
+  "3.4.3.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5,
+     "share": 1,
+     "matched": [
+      "acceptable"
+     ]
+    },
+    {
+     "id": "u01-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.68,
+     "share": 1,
+     "matched": [
+      "acceptable"
+     ]
+    }
+   ]
+  },
+  "3.5.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.29,
+     "share": 0.35,
+     "matched": [
+      "expected",
+      "provide"
+     ]
+    }
+   ]
+  },
+  "3.5.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.85,
+     "share": 0,
+     "matched": [
+      "technology"
+     ]
+    },
+    {
+     "id": "u03-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.58,
+     "share": 0,
+     "matched": [
+      "impact"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.5.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.3,
+     "share": 1,
+     "matched": [
+      "expected",
+      "impact"
+     ]
+    }
+   ]
+  },
+  "3.5.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.44,
+     "share": 0.23,
+     "matched": [
+      "impact"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 9.25,
+     "share": 0.23,
+     "matched": [
+      "impact"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "demonstrate",
+    "understanding"
+   ]
+  },
+  "3.5.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.8,
+     "share": 1,
+     "matched": [
+      "production"
+     ]
+    }
+   ]
+  },
+  "3.5.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.91,
+     "share": 1,
+     "matched": [
+      "society"
+     ]
+    },
+    {
+     "id": "u11-14",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.85,
+     "share": 0,
+     "matched": [
+      "technology"
+     ]
+    }
+   ]
+  },
+  "3.5.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.44,
+     "share": 1,
+     "matched": [
+      "environment"
+     ]
+    },
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.89,
+     "share": 1,
+     "matched": [
+      "environment"
+     ]
+    }
+   ]
+  },
+  "3.5.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.53,
+     "share": 0.18,
+     "matched": [
+      "economic",
+      "positive",
+      "engineering"
+     ]
+    }
+   ]
+  },
+  "3.6.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.43,
+     "share": 0.04,
+     "matched": [
+      "engineering"
+     ]
+    },
+    {
+     "id": "u12-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.61,
+     "share": 0.13,
+     "matched": [
+      "expected"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding",
+    "following",
+    "skill"
+   ]
+  },
+  "3.6.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.04,
+     "share": 0,
+     "matched": [
+      "practical"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.63,
+     "share": 0,
+     "matched": [
+      "practical",
+      "engineering"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.6.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.35,
+     "share": 0.51,
+     "matched": [
+      "block",
+      "diagram"
+     ]
+    }
+   ]
+  },
+  "3.6.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.82,
+     "share": 1,
+     "matched": [
+      "electrical",
+      "mechanical"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.73,
+     "share": 1,
+     "matched": [
+      "electrical",
+      "mechanical"
+     ]
+    }
+   ]
+  },
+  "3.6.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.09,
+     "share": 0.37,
+     "matched": [
+      "drawing",
+      "convention",
+      "engineering"
+     ]
+    }
+   ]
+  },
+  "3.6.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.39,
+     "share": 0.56,
+     "matched": [
+      "orthographic",
+      "engineering"
+     ]
+    }
+   ]
+  },
+  "3.6.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.45,
+     "share": 0.45,
+     "matched": [
+      "representation",
+      "engineering"
+     ]
+    },
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.04,
+     "share": 0,
+     "matched": [
+      "practical"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "isometric"
+   ]
+  },
+  "3.6.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.35,
+     "share": 1,
+     "matched": [
+      "assembly"
+     ]
+    }
+   ]
+  },
+  "3.6.i": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.1,
+     "share": 1,
+     "matched": [
+      "view",
+      "section",
+      "engineering"
+     ]
+    }
+   ]
+  },
+  "3.6.j": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.47,
+     "share": 1,
+     "matched": [
+      "cad",
+      "engineering"
+     ]
+    }
+   ]
+  },
+  "3.6.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.16,
+     "share": 0.38,
+     "matched": [
+      "circuit"
+     ]
+    },
+    {
+     "id": "u03-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.02,
+     "share": 0.62,
+     "matched": [
+      "exampl",
+      "engineering"
+     ]
+    }
+   ]
+  },
+  "3.6.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.99,
+     "share": 0.21,
+     "matched": [
+      "diagram"
+     ]
+    },
+    {
+     "id": "u09-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.23,
+     "share": 0.21,
+     "matched": [
+      "diagram"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "pcb"
+   ]
+  },
+  "3.6.m": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.19,
+     "share": 1,
+     "matched": [
+      "orthographic",
+      "view",
+      "engineering"
+     ]
+    }
+   ]
+  },
+  "3.6.n": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.18,
+     "share": 0.5,
+     "matched": [
+      "modelling",
+      "engineering"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.88,
+     "share": 0.5,
+     "matched": [
+      "modelling",
+      "engineering"
+     ]
+    }
+   ]
+  },
+  "3.6.o": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.02,
+     "share": 0.45,
+     "matched": [
+      "view",
+      "engineering"
+     ]
+    }
+   ]
+  },
+  "3.6.p": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.51,
+     "share": 1,
+     "matched": [
+      "cam",
+      "engineering"
+     ]
+    },
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.73,
+     "share": 1,
+     "matched": [
+      "cam"
+     ]
+    }
+   ]
+  },
+  "3.6.q": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 28.47,
+     "share": 0.32,
+     "matched": [
+      "drilling",
+      "cutting",
+      "turning"
+     ]
+    }
+   ]
+  },
+  "3.6.r": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.07,
+     "share": 0.21,
+     "matched": [
+      "milling"
+     ]
+    }
+   ]
+  },
+  "3.6.s": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.18,
+     "share": 0.74,
+     "matched": [
+      "modelling",
+      "engineering"
+     ]
+    },
+    {
+     "id": "u09-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.27,
+     "share": 1,
+     "matched": [
+      "modelling",
+      "system"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.88,
+     "share": 0.74,
+     "matched": [
+      "modelling",
+      "engineering"
+     ]
+    }
+   ]
+  },
+  "3.6.t": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.88,
+     "share": 0.22,
+     "matched": [
+      "modelling",
+      "analysi",
+      "engineering"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.66,
+     "share": 0.25,
+     "matched": [
+      "modelling",
+      "calculation",
+      "engineering"
+     ]
+    }
+   ]
+  },
+  "3.6.u": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.04,
+     "share": 0,
+     "matched": [
+      "practical"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.63,
+     "share": 0,
+     "matched": [
+      "practical",
+      "engineering"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.6.v": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.97,
+     "share": 1,
+     "matched": [
+      "material"
+     ]
+    }
+   ]
+  },
+  "3.6.w": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.04,
+     "share": 0,
+     "matched": [
+      "practical"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.63,
+     "share": 0,
+     "matched": [
+      "practical",
+      "engineering"
+     ]
+    }
+   ]
+  },
+  "3.6.x": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.72,
+     "share": 1,
+     "matched": [
+      "component"
+     ]
+    },
+    {
+     "id": "u03-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.52,
+     "share": 1,
+     "matched": [
+      "component"
+     ]
+    }
+   ]
+  },
+  "3.6.y": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.36,
+     "share": 1,
+     "matched": [
+      "tool"
+     ]
+    }
+   ]
+  },
+  "3.6.z": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.24,
+     "share": 1,
+     "matched": [
+      "equipment"
+     ]
+    },
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.04,
+     "share": 0,
+     "matched": [
+      "practical"
+     ]
+    }
+   ]
+  },
+  "3.6.aa": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.02,
+     "share": 1,
+     "matched": [
+      "exampl",
+      "engineering"
+     ]
+    },
+    {
+     "id": "u03-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.86,
+     "share": 1,
+     "matched": [
+      "exampl"
+     ]
+    }
+   ]
+  },
+  "3.6.ab": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.04,
+     "share": 0,
+     "matched": [
+      "practical"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.63,
+     "share": 0,
+     "matched": [
+      "practical",
+      "engineering"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "measuring"
+   ]
+  },
+  "3.6.ac": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.04,
+     "share": 0,
+     "matched": [
+      "practical"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.63,
+     "share": 0,
+     "matched": [
+      "practical",
+      "engineering"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "marking"
+   ]
+  },
+  "3.6.ad": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.33,
+     "share": 1,
+     "matched": [
+      "turning"
+     ]
+    }
+   ]
+  },
+  "3.6.ae": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.07,
+     "share": 1,
+     "matched": [
+      "milling"
+     ]
+    }
+   ]
+  },
+  "3.6.af": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.07,
+     "share": 1,
+     "matched": [
+      "drilling"
+     ]
+    }
+   ]
+  },
+  "3.6.ag": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.49,
+     "share": 1,
+     "matched": [
+      "forming"
+     ]
+    }
+   ]
+  },
+  "3.6.ah": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.84,
+     "share": 1,
+     "matched": [
+      "bending"
+     ]
+    },
+    {
+     "id": "u02-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.7,
+     "share": 1,
+     "matched": [
+      "bending"
+     ]
+    }
+   ]
+  },
+  "3.6.ai": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.03,
+     "share": 1,
+     "matched": [
+      "casting"
+     ]
+    }
+   ]
+  },
+  "3.6.aj": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.04,
+     "share": 0,
+     "matched": [
+      "practical"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.63,
+     "share": 0,
+     "matched": [
+      "practical",
+      "engineering"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "joining"
+   ]
+  },
+  "3.6.ak": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.04,
+     "share": 0,
+     "matched": [
+      "practical"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.63,
+     "share": 0,
+     "matched": [
+      "practical",
+      "engineering"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "fastening"
+   ]
+  },
+  "3.6.al": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.04,
+     "share": 0,
+     "matched": [
+      "practical"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.63,
+     "share": 0,
+     "matched": [
+      "practical",
+      "engineering"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "folding"
+   ]
+  },
+  "3.6.am": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.04,
+     "share": 0,
+     "matched": [
+      "practical"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.63,
+     "share": 0,
+     "matched": [
+      "practical",
+      "engineering"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "shaping"
+   ]
+  },
+  "3.6.an": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.04,
+     "share": 0,
+     "matched": [
+      "practical"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.63,
+     "share": 0,
+     "matched": [
+      "practical",
+      "engineering"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "finishing"
+   ]
+  },
+  "3.6.ao": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.95,
+     "share": 0.3,
+     "matched": [
+      "manufacture",
+      "quality"
+     ]
+    },
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.5,
+     "share": 0.3,
+     "matched": [
+      "quality",
+      "control",
+      "method"
+     ]
+    }
+   ]
+  },
+  "3.6.ap": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.75,
+     "share": 0.69,
+     "matched": [
+      "techniqu",
+      "engineering"
+     ]
+    },
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.25,
+     "share": 0.31,
+     "matched": [
+      "practical",
+      "method"
+     ]
+    }
+   ]
+  },
+  "3.6.aq": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.63,
+     "share": 0.31,
+     "matched": [
+      "toleranc"
+     ]
+    }
+   ]
+  },
+  "3.6.ar": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.36,
+     "share": 0.07,
+     "matched": [
+      "tool"
+     ]
+    },
+    {
+     "id": "u10-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.7,
+     "share": 0.05,
+     "matched": [
+      "check",
+      "engineering"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "demonstrating",
+    "vernier",
+    "caliper",
+    "micrometer"
+   ]
+  },
+  "3.6.as": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.56,
+     "share": 0.21,
+     "matched": [
+      "cnc",
+      "cam"
+     ]
+    }
+   ]
+  },
+  "3.6.at": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 3.04,
+     "share": 0,
+     "matched": [
+      "practical"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 2.63,
+     "share": 0,
+     "matched": [
+      "practical",
+      "engineering"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "understanding"
+   ]
+  },
+  "3.6.au": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.87,
+     "share": 0.1,
+     "matched": [
+      "test",
+      "product",
+      "design",
+      "engineering"
+     ]
+    },
+    {
+     "id": "u10-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.63,
+     "share": 0.1,
+     "matched": [
+      "test",
+      "product",
+      "design"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "fitnes",
+    "completed",
+    "modification",
+    "identified",
+    "alternative"
+   ]
+  }
+ }
+}

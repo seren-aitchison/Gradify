@@ -1,0 +1,2786 @@
+{
+ "spec": "aqa-gcse-psychology",
+ "specVersion": "1.1",
+ "proposedBy": "matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section)",
+ "proposedOn": "2026-12-09",
+ "links": {
+  "3.1.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.28,
+     "share": 1,
+     "matched": [
+      "expected"
+     ]
+    }
+   ]
+  },
+  "3.1.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u14-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.5,
+     "share": 0.17,
+     "matched": [
+      "procedur",
+      "psychological"
+     ]
+    }
+   ]
+  },
+  "3.1.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u15-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.39,
+     "share": 0.19,
+     "matched": [
+      "context",
+      "cognition",
+      "psychological"
+     ]
+    },
+    {
+     "id": "u03-24",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.16,
+     "share": 0.21,
+     "matched": [
+      "content"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "specified"
+   ]
+  },
+  "3.1.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-24",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 23.95,
+     "share": 0.18,
+     "matched": [
+      "content",
+      "reasoning",
+      "conclusion"
+     ]
+    },
+    {
+     "id": "u05-21",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.85,
+     "share": 0.09,
+     "matched": [
+      "reasoning",
+      "development",
+      "behaviour"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "specified",
+    "refinement"
+   ]
+  },
+  "3.1.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.07,
+     "share": 0.39,
+     "matched": [
+      "effectivenes",
+      "therapy"
+     ]
+    },
+    {
+     "id": "u09-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.78,
+     "share": 0.44,
+     "matched": [
+      "effectivenes",
+      "treatment"
+     ]
+    },
+    {
+     "id": "u09-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.22,
+     "share": 0.37,
+     "matched": [
+      "treatment",
+      "therapy"
+     ]
+    }
+   ]
+  },
+  "3.1.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u14-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.55,
+     "share": 0.64,
+     "matched": [
+      "inform",
+      "understanding",
+      "psychological",
+      "behaviour"
+     ]
+    },
+    {
+     "id": "u14-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.88,
+     "share": 0.33,
+     "matched": [
+      "inform",
+      "psychological"
+     ]
+    }
+   ]
+  },
+  "3.1.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.49,
+     "share": 0.22,
+     "matched": [
+      "individual",
+      "social",
+      "psychology",
+      "behaviour"
+     ]
+    }
+   ]
+  },
+  "3.1.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.44,
+     "share": 0.29,
+     "matched": [
+      "understanding",
+      "develop"
+     ]
+    }
+   ]
+  },
+  "3.1.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.85,
+     "share": 0.42,
+     "matched": [
+      "topic",
+      "behaviour"
+     ]
+    },
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.21,
+     "share": 0.42,
+     "matched": [
+      "topic",
+      "behaviour"
+     ]
+    }
+   ]
+  },
+  "3.1.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.77,
+     "share": 0.08,
+     "matched": [
+      "topic",
+      "acros",
+      "behaviour",
+      "research"
+     ]
+    },
+    {
+     "id": "u13-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.57,
+     "share": 0.12,
+     "matched": [
+      "activity",
+      "skill",
+      "method",
+      "research"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "page",
+    "appendix",
+    "requirement"
+   ]
+  },
+  "3.1.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.5,
+     "share": 0.23,
+     "matched": [
+      "behaviour",
+      "research"
+     ]
+    },
+    {
+     "id": "u14-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.04,
+     "share": 0.23,
+     "matched": [
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.1.l": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.5,
+     "share": 0.18,
+     "matched": [
+      "behaviour",
+      "research"
+     ]
+    },
+    {
+     "id": "u14-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.04,
+     "share": 0.18,
+     "matched": [
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.1.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.61,
+     "share": 0.6,
+     "matched": [
+      "interpreting",
+      "data"
+     ]
+    }
+   ]
+  },
+  "3.1.n": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.13,
+     "share": 0.09,
+     "matched": [
+      "risk",
+      "behaviour",
+      "research"
+     ]
+    },
+    {
+     "id": "u16-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.07,
+     "share": 0.11,
+     "matched": [
+      "technology",
+      "cognition",
+      "research"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "carrying",
+    "ict"
+   ]
+  },
+  "3.1.1.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 32.03,
+     "share": 1,
+     "matched": [
+      "episodic",
+      "semantic",
+      "memory",
+      "typ"
+     ]
+    }
+   ]
+  },
+  "3.1.1.b": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.95,
+     "share": 0.43,
+     "matched": [
+      "procedural",
+      "memory"
+     ]
+    }
+   ]
+  },
+  "3.1.1.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 65.4,
+     "share": 0.55,
+     "matched": [
+      "recency",
+      "serial",
+      "short",
+      "coding",
+      "duration",
+      "store",
+      "position",
+      "capacity"
+     ]
+    }
+   ]
+  },
+  "3.1.1.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 40.17,
+     "share": 0.35,
+     "matched": [
+      "reconstructive",
+      "bartlett",
+      "false",
+      "memory",
+      "theory"
+     ]
+    }
+   ]
+  },
+  "3.1.2.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.47,
+     "share": 1,
+     "matched": [
+      "sensation",
+      "difference",
+      "perception"
+     ]
+    }
+   ]
+  },
+  "3.1.2.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 36.77,
+     "share": 0.25,
+     "matched": [
+      "retinal",
+      "disparity",
+      "cue",
+      "depth",
+      "perception"
+     ]
+    }
+   ]
+  },
+  "3.1.2.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.22,
+     "share": 0.18,
+     "matched": [
+      "world",
+      "perception"
+     ]
+    }
+   ]
+  },
+  "3.1.2.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.22,
+     "share": 0.12,
+     "matched": [
+      "perception"
+     ]
+    },
+    {
+     "id": "u04-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.04,
+     "share": 0.36,
+     "matched": [
+      "everyday",
+      "perception",
+      "without"
+     ]
+    }
+   ]
+  },
+  "3.1.2.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 40.18,
+     "share": 0.14,
+     "matched": [
+      "constancy",
+      "visual",
+      "cue",
+      "depth",
+      "perception"
+     ]
+    }
+   ]
+  },
+  "3.1.2.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.47,
+     "share": 0.52,
+     "matched": [
+      "visual",
+      "cue",
+      "perception"
+     ]
+    },
+    {
+     "id": "u15-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.11,
+     "share": 0.52,
+     "matched": [
+      "visual",
+      "cue",
+      "perception"
+     ]
+    }
+   ]
+  },
+  "3.1.2.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u15-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.99,
+     "share": 0.19,
+     "matched": [
+      "perception",
+      "experience"
+     ]
+    },
+    {
+     "id": "u10-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.14,
+     "share": 0.31,
+     "matched": [
+      "construct"
+     ]
+    }
+   ]
+  },
+  "3.1.2.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.99,
+     "share": 0.14,
+     "matched": [
+      "perceptual",
+      "perception"
+     ]
+    }
+   ]
+  },
+  "3.1.3.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 34.56,
+     "share": 0.27,
+     "matched": [
+      "thalamu",
+      "cortex",
+      "structur",
+      "function",
+      "rol",
+      "brain"
+     ]
+    }
+   ]
+  },
+  "3.1.3.b": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-28",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 27.6,
+     "share": 1,
+     "matched": [
+      "piaget",
+      "development",
+      "cognitive",
+      "theory"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 25.96,
+     "share": 1,
+     "matched": [
+      "piaget",
+      "development",
+      "cognitive",
+      "theory"
+     ]
+    }
+   ]
+  },
+  "3.1.3.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-28",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 25.55,
+     "share": 1,
+     "matched": [
+      "assimilation",
+      "accommodation",
+      "concept",
+      "development"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.85,
+     "share": 1,
+     "matched": [
+      "assimilation",
+      "accommodation",
+      "concept",
+      "development"
+     ]
+    }
+   ]
+  },
+  "3.1.3.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-28",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.51,
+     "share": 0.13,
+     "matched": [
+      "conservation",
+      "four",
+      "stag",
+      "development"
+     ]
+    }
+   ]
+  },
+  "3.1.3.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u07-21",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 26.76,
+     "share": 0.22,
+     "matched": [
+      "dweck",
+      "mindset",
+      "growth",
+      "theory"
+     ]
+    },
+    {
+     "id": "u07-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.63,
+     "share": 0.16,
+     "matched": [
+      "his",
+      "styl",
+      "learning",
+      "theory"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "self-",
+    "verbaliser",
+    "visualiser",
+    "willingham"
+   ]
+  },
+  "3.1.4.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.98,
+     "share": 1,
+     "matched": [
+      "null",
+      "alternative",
+      "hypothesi"
+     ]
+    }
+   ]
+  },
+  "3.1.4.b": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 33.34,
+     "share": 0.75,
+     "matched": [
+      "dependent",
+      "variable",
+      "variabl",
+      "independent"
+     ]
+    },
+    {
+     "id": "u10-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 30.72,
+     "share": 0.77,
+     "matched": [
+      "extraneou",
+      "variable",
+      "variabl",
+      "independent"
+     ]
+    }
+   ]
+  },
+  "3.1.4.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-20",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 30.17,
+     "share": 0.66,
+     "matched": [
+      "target",
+      "population",
+      "sampling",
+      "sampl"
+     ]
+    }
+   ]
+  },
+  "3.1.4.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.66,
+     "share": 1,
+     "matched": [
+      "random"
+     ]
+    }
+   ]
+  },
+  "3.1.4.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-21",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.86,
+     "share": 1,
+     "matched": [
+      "opportunity",
+      "method",
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.1.4.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.62,
+     "share": 1,
+     "matched": [
+      "systematic",
+      "method",
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.1.4.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.75,
+     "share": 0.33,
+     "matched": [
+      "stratified",
+      "sampling",
+      "strength"
+     ]
+    }
+   ]
+  },
+  "3.1.4.h": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-19",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 29.59,
+     "share": 1,
+     "matched": [
+      "quantitative",
+      "qualitative",
+      "method",
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.1.4.i": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 64.31,
+     "share": 0.93,
+     "matched": [
+      "matched",
+      "pair",
+      "experimental",
+      "repeated",
+      "weakness",
+      "independent",
+      "measur",
+      "design"
+     ]
+    }
+   ]
+  },
+  "3.1.4.j": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-07",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.32,
+     "share": 1,
+     "matched": [
+      "laboratory",
+      "experiment"
+     ]
+    },
+    {
+     "id": "u10-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.24,
+     "share": 1,
+     "matched": [
+      "laboratory",
+      "experiment"
+     ]
+    }
+   ]
+  },
+  "3.1.4.k": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.83,
+     "share": 1,
+     "matched": [
+      "field",
+      "experiment",
+      "natural"
+     ]
+    },
+    {
+     "id": "u10-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.55,
+     "share": 0.65,
+     "matched": [
+      "experiment",
+      "natural"
+     ]
+    }
+   ]
+  },
+  "3.1.4.l": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.32,
+     "share": 1,
+     "matched": [
+      "interview"
+     ]
+    },
+    {
+     "id": "u09-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.23,
+     "share": 1,
+     "matched": [
+      "interview"
+     ]
+    }
+   ]
+  },
+  "3.1.4.m": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-16",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.71,
+     "share": 1,
+     "matched": [
+      "questionnair"
+     ]
+    },
+    {
+     "id": "u09-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.99,
+     "share": 1,
+     "matched": [
+      "questionnair",
+      "method"
+     ]
+    }
+   ]
+  },
+  "3.1.4.n": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.34,
+     "share": 1,
+     "matched": [
+      "case",
+      "method"
+     ]
+    }
+   ]
+  },
+  "3.1.4.o": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 25.29,
+     "share": 0.36,
+     "matched": [
+      "observation",
+      "category",
+      "reliability",
+      "method"
+     ]
+    },
+    {
+     "id": "u10-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.09,
+     "share": 0.32,
+     "matched": [
+      "observation",
+      "weakness",
+      "strength",
+      "behaviour"
+     ]
+    }
+   ]
+  },
+  "3.1.4.p": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 32.32,
+     "share": 0.36,
+     "matched": [
+      "correlational",
+      "correlation",
+      "weakness",
+      "variabl",
+      "relationship",
+      "strength",
+      "research"
+     ]
+    },
+    {
+     "id": "u11-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.92,
+     "share": 0.3,
+     "matched": [
+      "correlational",
+      "correlation",
+      "variabl",
+      "relationship",
+      "strength"
+     ]
+    }
+   ]
+  },
+  "3.1.4.q": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 40.22,
+     "share": 0.52,
+     "matched": [
+      "randomisation",
+      "extraneou",
+      "counterbalancing",
+      "allocation",
+      "variabl",
+      "control"
+     ]
+    },
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 33.43,
+     "share": 0.33,
+     "matched": [
+      "counterbalancing",
+      "participant",
+      "variabl",
+      "control",
+      "condition",
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.1.4.r": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.92,
+     "share": 0.3,
+     "matched": [
+      "reliability",
+      "validity",
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.1.4.s": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u10-21",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.64,
+     "share": 1,
+     "matched": [
+      "sampling",
+      "method",
+      "research"
+     ]
+    },
+    {
+     "id": "u10-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.37,
+     "share": 1,
+     "matched": [
+      "sampling",
+      "method"
+     ]
+    },
+    {
+     "id": "u15-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.31,
+     "share": 1,
+     "matched": [
+      "sampling",
+      "method",
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.1.4.t": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.02,
+     "share": 1,
+     "matched": [
+      "experimental",
+      "design",
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.1.4.u": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-19",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 29.59,
+     "share": 1,
+     "matched": [
+      "quantitative",
+      "qualitative",
+      "method",
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.1.4.v": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.43,
+     "share": 0.37,
+     "matched": [
+      "understanding"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.96,
+     "share": 0.37,
+     "matched": [
+      "understanding",
+      "research"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "demonstrate"
+   ]
+  },
+  "3.1.4.w": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.47,
+     "share": 0.31,
+     "matched": [
+      "issu",
+      "ethical",
+      "psychological",
+      "research"
+     ]
+    },
+    {
+     "id": "u05-26",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.19,
+     "share": 0.25,
+     "matched": [
+      "issu",
+      "ethical",
+      "method",
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.1.4.x": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u05-26",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.38,
+     "share": 0.38,
+     "matched": [
+      "issu",
+      "method",
+      "research"
+     ]
+    },
+    {
+     "id": "u10-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.89,
+     "share": 0.38,
+     "matched": [
+      "issu"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "dealing"
+   ]
+  },
+  "3.1.4.1.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u10-19",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 32.03,
+     "share": 0.77,
+     "matched": [
+      "quantitative",
+      "qualitative",
+      "data"
+     ]
+    }
+   ]
+  },
+  "3.1.4.1.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.52,
+     "share": 0.15,
+     "matched": [
+      "data"
+     ]
+    }
+   ]
+  },
+  "3.1.4.1.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u11-19",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.9,
+     "share": 0.14,
+     "matched": [
+      "ratio",
+      "significant"
+     ]
+    },
+    {
+     "id": "u11-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.97,
+     "share": 0.07,
+     "matched": [
+      "ratio",
+      "data"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "decimal",
+    "percentag",
+    "find",
+    "arithmetic"
+   ]
+  },
+  "3.1.4.1.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.47,
+     "share": 1,
+     "matched": [
+      "mode",
+      "median",
+      "data"
+     ]
+    }
+   ]
+  },
+  "3.1.4.1.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u10-03",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.42,
+     "share": 0.29,
+     "matched": [
+      "construct"
+     ]
+    },
+    {
+     "id": "u11-20",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.4,
+     "share": 0.28,
+     "matched": [
+      "frequency"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "tabl"
+   ]
+  },
+  "3.1.4.1.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 31.78,
+     "share": 0.49,
+     "matched": [
+      "bar",
+      "chart",
+      "histogram",
+      "data"
+     ]
+    }
+   ]
+  },
+  "3.1.4.1.g": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.33,
+     "share": 0.71,
+     "matched": [
+      "normal",
+      "distribution"
+     ]
+    }
+   ]
+  },
+  "3.2.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.28,
+     "share": 1,
+     "matched": [
+      "expected"
+     ]
+    }
+   ]
+  },
+  "3.2.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u14-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.5,
+     "share": 0.17,
+     "matched": [
+      "procedur",
+      "psychological"
+     ]
+    }
+   ]
+  },
+  "3.2.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-24",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.16,
+     "share": 0.21,
+     "matched": [
+      "content"
+     ]
+    },
+    {
+     "id": "u08-18",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.08,
+     "share": 0.22,
+     "matched": [
+      "understanding",
+      "psychological",
+      "social"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "specified"
+   ]
+  },
+  "3.2.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-24",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 23.95,
+     "share": 0.18,
+     "matched": [
+      "content",
+      "reasoning",
+      "conclusion"
+     ]
+    },
+    {
+     "id": "u05-21",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.85,
+     "share": 0.09,
+     "matched": [
+      "reasoning",
+      "development",
+      "behaviour"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "specified",
+    "refinement"
+   ]
+  },
+  "3.2.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.98,
+     "share": 0.39,
+     "matched": [
+      "effectivenes",
+      "therapy",
+      "social"
+     ]
+    },
+    {
+     "id": "u09-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.78,
+     "share": 0.44,
+     "matched": [
+      "effectivenes",
+      "treatment"
+     ]
+    },
+    {
+     "id": "u09-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.22,
+     "share": 0.37,
+     "matched": [
+      "treatment",
+      "therapy"
+     ]
+    }
+   ]
+  },
+  "3.2.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u14-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.55,
+     "share": 0.64,
+     "matched": [
+      "inform",
+      "understanding",
+      "psychological",
+      "behaviour"
+     ]
+    },
+    {
+     "id": "u14-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.88,
+     "share": 0.33,
+     "matched": [
+      "inform",
+      "psychological"
+     ]
+    }
+   ]
+  },
+  "3.2.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.49,
+     "share": 0.22,
+     "matched": [
+      "individual",
+      "social",
+      "psychology",
+      "behaviour"
+     ]
+    }
+   ]
+  },
+  "3.2.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.78,
+     "share": 0.29,
+     "matched": [
+      "understanding",
+      "develop",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.2.i": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.37,
+     "share": 0.42,
+     "matched": [
+      "topic",
+      "social",
+      "behaviour"
+     ]
+    },
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.13,
+     "share": 0.42,
+     "matched": [
+      "topic",
+      "social",
+      "behaviour"
+     ]
+    }
+   ]
+  },
+  "3.2.j": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 20.29,
+     "share": 0.08,
+     "matched": [
+      "topic",
+      "acros",
+      "social",
+      "behaviour",
+      "research"
+     ]
+    },
+    {
+     "id": "u01-13",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 19.06,
+     "share": 0.1,
+     "matched": [
+      "topic",
+      "ethical",
+      "method",
+      "social",
+      "behaviour"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "page",
+    "appendix",
+    "requirement"
+   ]
+  },
+  "3.2.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.02,
+     "share": 0.23,
+     "matched": [
+      "social",
+      "behaviour",
+      "research"
+     ]
+    },
+    {
+     "id": "u14-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.04,
+     "share": 0.23,
+     "matched": [
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.2.l": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.02,
+     "share": 0.18,
+     "matched": [
+      "social",
+      "behaviour",
+      "research"
+     ]
+    },
+    {
+     "id": "u14-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.04,
+     "share": 0.18,
+     "matched": [
+      "research"
+     ]
+    }
+   ]
+  },
+  "3.2.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.61,
+     "share": 0.6,
+     "matched": [
+      "interpreting",
+      "data"
+     ]
+    }
+   ]
+  },
+  "3.2.n": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-04",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.65,
+     "share": 0.09,
+     "matched": [
+      "risk",
+      "social",
+      "behaviour",
+      "research"
+     ]
+    },
+    {
+     "id": "u04-20",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.08,
+     "share": 0.08,
+     "matched": [
+      "technology",
+      "social"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "carrying",
+    "ict"
+   ]
+  },
+  "3.2.1.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 48.59,
+     "share": 0.48,
+     "matched": [
+      "asch",
+      "identification",
+      "conformity",
+      "size",
+      "influence",
+      "difficulty",
+      "group",
+      "social"
+     ]
+    }
+   ]
+  },
+  "3.2.1.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 36.49,
+     "share": 0.33,
+     "matched": [
+      "milgram",
+      "authority",
+      "obedience",
+      "explanation"
+     ]
+    }
+   ]
+  },
+  "3.2.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.57,
+     "share": 0.12,
+     "matched": [
+      "identification",
+      "influence",
+      "social",
+      "behaviour"
+     ]
+    }
+   ]
+  },
+  "3.2.1.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u06-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.16,
+     "share": 0.17,
+     "matched": [
+      "identification",
+      "influence",
+      "culture",
+      "social",
+      "behaviour"
+     ]
+    }
+   ]
+  },
+  "3.2.2.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u15-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.45,
+     "share": 0.43,
+     "matched": [
+      "language",
+      "thought"
+     ]
+    },
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.37,
+     "share": 0.4,
+     "matched": [
+      "piaget",
+      "theory"
+     ]
+    },
+    {
+     "id": "u03-28",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.14,
+     "share": 0.4,
+     "matched": [
+      "piaget",
+      "theory"
+     ]
+    }
+   ]
+  },
+  "3.2.2.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u16-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.73,
+     "share": 0.57,
+     "matched": [
+      "thinking",
+      "depend",
+      "hypothesi"
+     ]
+    }
+   ]
+  },
+  "3.2.2.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u15-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.6,
+     "share": 1,
+     "matched": [
+      "language",
+      "thought"
+     ]
+    }
+   ]
+  },
+  "3.2.2.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u15-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.17,
+     "share": 0.32,
+     "matched": [
+      "recognition",
+      "variation",
+      "cultur"
+     ]
+    },
+    {
+     "id": "u15-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.01,
+     "share": 0.26,
+     "matched": [
+      "colour",
+      "language",
+      "cultur"
+     ]
+    }
+   ]
+  },
+  "3.2.2.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.85,
+     "share": 0.27,
+     "matched": [
+      "survival"
+     ]
+    },
+    {
+     "id": "u12-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.12,
+     "share": 0.16,
+     "matched": [
+      "function"
+     ]
+    },
+    {
+     "id": "u09-24",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.5,
+     "share": 0.36,
+     "matched": [
+      "limited",
+      "function"
+     ]
+    }
+   ]
+  },
+  "3.2.2.f": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u12-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.22,
+     "share": 0.06,
+     "matched": [
+      "reproduction"
+     ]
+    },
+    {
+     "id": "u04-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.12,
+     "share": 0.12,
+     "matched": [
+      "plan",
+      "animal",
+      "human"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "territory",
+    "food",
+    "von",
+    "frisch",
+    "bee",
+    "present",
+    "ahead",
+    "discus"
+   ]
+  },
+  "3.2.2.g": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 23.32,
+     "share": 0.13,
+     "matched": [
+      "space",
+      "touch",
+      "body",
+      "function"
+     ]
+    },
+    {
+     "id": "u12-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 18.77,
+     "share": 0.05,
+     "matched": [
+      "emotion",
+      "function"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "non-verbal",
+    "signaling",
+    "posture",
+    "postural",
+    "echo"
+   ]
+  },
+  "3.2.2.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u12-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 28.46,
+     "share": 0.19,
+     "matched": [
+      "adaptive",
+      "evolved",
+      "evolutionary",
+      "theory",
+      "evidence"
+     ]
+    },
+    {
+     "id": "u12-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.72,
+     "share": 0.19,
+     "matched": [
+      "adaptive",
+      "evolved",
+      "evolutionary",
+      "theory",
+      "evidence"
+     ]
+    }
+   ]
+  },
+  "3.2.3.a": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 31.27,
+     "share": 0.84,
+     "matched": [
+      "division",
+      "nervou",
+      "central",
+      "system",
+      "brain"
+     ]
+    },
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.65,
+     "share": 0.84,
+     "matched": [
+      "division",
+      "nervou",
+      "central",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.2.3.b": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 46.41,
+     "share": 0.43,
+     "matched": [
+      "autonomic",
+      "somatic",
+      "peripheral",
+      "division",
+      "nervou",
+      "system"
+     ]
+    },
+    {
+     "id": "u02-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 37.15,
+     "share": 0.52,
+     "matched": [
+      "fight",
+      "flight",
+      "autonomic",
+      "division",
+      "nervou",
+      "response",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.2.3.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 38.9,
+     "share": 0.29,
+     "matched": [
+      "reuptake",
+      "transmission",
+      "synaptic",
+      "neurotransmitter",
+      "release"
+     ]
+    }
+   ]
+  },
+  "3.2.3.d": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 69.44,
+     "share": 0.5,
+     "matched": [
+      "frontal",
+      "lobe",
+      "parietal",
+      "occipital",
+      "somatosensory",
+      "localisation",
+      "temporal",
+      "cortex"
+     ]
+    }
+   ]
+  },
+  "3.2.3.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 32.49,
+     "share": 0.2,
+     "matched": [
+      "damage",
+      "injury",
+      "function",
+      "ability",
+      "structure",
+      "brain"
+     ]
+    },
+    {
+     "id": "u02-25",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 28.81,
+     "share": 0.15,
+     "matched": [
+      "pet",
+      "fmri",
+      "structure",
+      "brain"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "scanning",
+    "scan",
+    "tulving",
+    "gold'",
+    "stroke"
+   ]
+  },
+  "3.2.4.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u16-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.93,
+     "share": 0.34,
+     "matched": [
+      "engagement",
+      "mental",
+      "health"
+     ]
+    }
+   ]
+  },
+  "3.2.4.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-19",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.53,
+     "share": 1,
+     "matched": [
+      "challeng",
+      "psychological"
+     ]
+    },
+    {
+     "id": "u16-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.63,
+     "share": 1,
+     "matched": [
+      "challeng",
+      "psychological"
+     ]
+    }
+   ]
+  },
+  "3.2.4.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-31",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 22.75,
+     "share": 0.21,
+     "matched": [
+      "stigma",
+      "mental",
+      "health",
+      "social"
+     ]
+    },
+    {
+     "id": "u15-12",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.28,
+     "share": 0.19,
+     "matched": [
+      "variation",
+      "cultural",
+      "mental",
+      "health"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "isolation",
+    "lessening"
+   ]
+  },
+  "3.2.4.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.02,
+     "share": 0.48,
+     "matched": [
+      "damage"
+     ]
+    }
+   ]
+  },
+  "3.2.4.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-10",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 17.95,
+     "share": 0.21,
+     "matched": [
+      "economy",
+      "care",
+      "life"
+     ]
+    },
+    {
+     "id": "u08-32",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 16.99,
+     "share": 0.19,
+     "matched": [
+      "implication",
+      "care",
+      "difficulty",
+      "psychological"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "impact"
+   ]
+  },
+  "3.2.4.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 31.72,
+     "share": 0.17,
+     "matched": [
+      "mood",
+      "energy",
+      "depression",
+      "symptom",
+      "psychological"
+     ]
+    }
+   ]
+  },
+  "3.2.4.g": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u08-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.86,
+     "share": 0.41,
+     "matched": [
+      "neurotransmitter",
+      "biological",
+      "brain",
+      "explanation",
+      "psychological"
+     ]
+    },
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.01,
+     "share": 0.44,
+     "matched": [
+      "neurotransmitter",
+      "biological",
+      "influence",
+      "brain"
+     ]
+    }
+   ]
+  },
+  "3.2.4.h": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 23.47,
+     "share": 0.16,
+     "matched": [
+      "cbt",
+      "therapy",
+      "cognitive",
+      "psychological",
+      "behaviour"
+     ]
+    },
+    {
+     "id": "u08-09",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 20.82,
+     "share": 0.14,
+     "matched": [
+      "holistic",
+      "mental",
+      "health",
+      "psychological"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "antidepressant",
+    "wil"
+   ]
+  },
+  "3.2.4.i": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u08-23",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 31.13,
+     "share": 0.14,
+     "matched": [
+      "substance",
+      "addiction",
+      "despite",
+      "problem"
+     ]
+    },
+    {
+     "id": "u02-27",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 15.34,
+     "share": 0.09,
+     "matched": [
+      "dependence",
+      "activity"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "abuse",
+    "international",
+    "diagnosing",
+    "desire",
+    "priority"
+   ]
+  },
+  "3.2.4.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u08-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.33,
+     "share": 0.25,
+     "matched": [
+      "vulnerability",
+      "biological",
+      "explanation",
+      "psychological"
+     ]
+    },
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.08,
+     "share": 0.37,
+     "matched": [
+      "twin",
+      "genetic",
+      "biological",
+      "influence"
+     ]
+    },
+    {
+     "id": "u02-22",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.69,
+     "share": 0.29,
+     "matched": [
+      "twin",
+      "genetic",
+      "influence"
+     ]
+    }
+   ]
+  },
+  "3.2.4.k": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u09-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 29.02,
+     "share": 0.17,
+     "matched": [
+      "self-help",
+      "recovery",
+      "therapy",
+      "psychological"
+     ]
+    },
+    {
+     "id": "u04-20",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 20.96,
+     "share": 0.16,
+     "matched": [
+      "aversion",
+      "programm",
+      "therapy",
+      "health"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "abuse",
+    "self-management"
+   ]
+  }
+ }
+}

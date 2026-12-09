@@ -1,0 +1,5416 @@
+{
+ "spec": "aqa-a-level-law",
+ "specVersion": "1.1",
+ "proposedBy": "matcher v2 (BM25 on lesson titles, objectives, headings and key terms; statement text, its section title at half weight, and the fit to its whole section)",
+ "proposedOn": "2026-12-09",
+ "links": {
+  "3.1.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.91,
+     "share": 0.28,
+     "matched": [
+      "norm",
+      "enforceable",
+      "system",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u14-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.83,
+     "share": 0.35,
+     "matched": [
+      "custom",
+      "sourc",
+      "statute",
+      "law"
+     ]
+    },
+    {
+     "id": "u01-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.02,
+     "share": 0.35,
+     "matched": [
+      "differenc",
+      "civil",
+      "criminal",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.58,
+     "share": 0.51,
+     "matched": [
+      "society",
+      "nature",
+      "legal",
+      "law"
+     ]
+    },
+    {
+     "id": "u01-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.73,
+     "share": 0.6,
+     "matched": [
+      "play",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.4,
+     "share": 0.26,
+     "matched": [
+      "private",
+      "public",
+      "law"
+     ]
+    },
+    {
+     "id": "u02-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.69,
+     "share": 0.36,
+     "matched": [
+      "balance",
+      "public",
+      "right",
+      "law"
+     ]
+    },
+    {
+     "id": "u13-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.16,
+     "share": 0.28,
+     "matched": [
+      "enforceable",
+      "system",
+      "right",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u17-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.48,
+     "share": 0.43,
+     "matched": [
+      "civil",
+      "system",
+      "criminal",
+      "legal",
+      "law"
+     ]
+    },
+    {
+     "id": "u01-25",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.37,
+     "share": 0.35,
+     "matched": [
+      "civil",
+      "criminal",
+      "legal"
+     ]
+    },
+    {
+     "id": "u17-06",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.27,
+     "share": 0.54,
+     "matched": [
+      "fault",
+      "english",
+      "civil",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.31,
+     "share": 0.33,
+     "matched": [
+      "morality",
+      "moral",
+      "system",
+      "legal",
+      "law"
+     ]
+    },
+    {
+     "id": "u01-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.13,
+     "share": 0.13,
+     "matched": [
+      "diversity",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.1.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.12,
+     "share": 0.67,
+     "matched": [
+      "morality",
+      "system",
+      "legal",
+      "law"
+     ]
+    },
+    {
+     "id": "u02-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.64,
+     "share": 0.44,
+     "matched": [
+      "relationship",
+      "system",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.h": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.45,
+     "share": 0.41,
+     "matched": [
+      "valu",
+      "nature",
+      "legal",
+      "law"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.55,
+     "share": 0.45,
+     "matched": [
+      "moral",
+      "system",
+      "legal",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.16,
+     "share": 0.22,
+     "matched": [
+      "system",
+      "justice"
+     ]
+    },
+    {
+     "id": "u13-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.71,
+     "share": 0.39,
+     "matched": [
+      "theory",
+      "nature",
+      "law"
+     ]
+    },
+    {
+     "id": "u01-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.78,
+     "share": 0.39,
+     "matched": [
+      "theory",
+      "system",
+      "legal",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.j": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-25",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.98,
+     "share": 0.42,
+     "matched": [
+      "civil",
+      "justice",
+      "criminal",
+      "legal"
+     ]
+    },
+    {
+     "id": "u17-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.48,
+     "share": 0.35,
+     "matched": [
+      "civil",
+      "system",
+      "criminal",
+      "legal",
+      "law"
+     ]
+    },
+    {
+     "id": "u06-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.79,
+     "share": 0.27,
+     "matched": [
+      "system",
+      "justice",
+      "criminal"
+     ]
+    }
+   ]
+  },
+  "3.1.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u17-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.64,
+     "share": 0.29,
+     "matched": [
+      "constitutional",
+      "system",
+      "legal",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.l": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.2,
+     "share": 0.34,
+     "matched": [
+      "accordance",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u15-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.31,
+     "share": 0.81,
+     "matched": [
+      "equality"
+     ]
+    }
+   ]
+  },
+  "3.1.n": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u19-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.61,
+     "share": 0.52,
+     "matched": [
+      "clarity",
+      "english",
+      "legal"
+     ]
+    }
+   ]
+  },
+  "3.1.o": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.86,
+     "share": 1,
+     "matched": [
+      "parliamentary",
+      "law"
+     ]
+    },
+    {
+     "id": "u02-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.78,
+     "share": 1,
+     "matched": [
+      "parliamentary",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.p": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-07",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.55,
+     "share": 0,
+     "matched": [
+      "english",
+      "system",
+      "legal",
+      "law"
+     ]
+    },
+    {
+     "id": "u15-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.46,
+     "share": 0.29,
+     "matched": [
+      "paper",
+      "law"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "green"
+   ]
+  },
+  "3.1.q": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.83,
+     "share": 0.68,
+     "matched": [
+      "legislative",
+      "proces"
+     ]
+    },
+    {
+     "id": "u02-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.63,
+     "share": 0.69,
+     "matched": [
+      "legislative",
+      "formal"
+     ]
+    },
+    {
+     "id": "u14-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.63,
+     "share": 0.36,
+     "matched": [
+      "legislative",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.r": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u17-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.39,
+     "share": 0.64,
+     "matched": [
+      "influenc",
+      "system",
+      "legal",
+      "law"
+     ]
+    },
+    {
+     "id": "u01-18",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.17,
+     "share": 0.36,
+     "matched": [
+      "parliament",
+      "law"
+     ]
+    },
+    {
+     "id": "u17-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.79,
+     "share": 0.36,
+     "matched": [
+      "parliament",
+      "system",
+      "legal",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.s": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u14-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.95,
+     "share": 0.51,
+     "matched": [
+      "supremacy",
+      "doctrine",
+      "law"
+     ]
+    },
+    {
+     "id": "u02-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.23,
+     "share": 0.54,
+     "matched": [
+      "supremacy",
+      "parliamentary",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.t": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.2,
+     "share": 0.48,
+     "matched": [
+      "disadvantag",
+      "advantag",
+      "legal"
+     ]
+    },
+    {
+     "id": "u17-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.61,
+     "share": 0.33,
+     "matched": [
+      "influenc",
+      "system",
+      "legal",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.u": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-18",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 36.06,
+     "share": 0.46,
+     "matched": [
+      "delegated",
+      "instrument",
+      "legislation",
+      "body",
+      "statutory",
+      "law"
+     ]
+    },
+    {
+     "id": "u17-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 26.55,
+     "share": 0.32,
+     "matched": [
+      "council",
+      "legislation",
+      "body",
+      "system",
+      "order",
+      "legal",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.v": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-18",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 35.77,
+     "share": 1,
+     "matched": [
+      "delegated",
+      "parliamentary",
+      "judicial",
+      "legislation",
+      "control",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.w": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-18",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.75,
+     "share": 0.68,
+     "matched": [
+      "delegated",
+      "legislation",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.x": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-18",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.75,
+     "share": 0.46,
+     "matched": [
+      "delegated",
+      "legislation",
+      "law"
+     ]
+    },
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.2,
+     "share": 0.54,
+     "matched": [
+      "disadvantag",
+      "advantag",
+      "legal"
+     ]
+    }
+   ]
+  },
+  "3.1.y": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 53.14,
+     "share": 1,
+     "matched": [
+      "literal",
+      "mischief",
+      "purposive",
+      "golden",
+      "interpretation",
+      "approach",
+      "statutory",
+      "rul"
+     ]
+    }
+   ]
+  },
+  "3.1.z": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-31",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.63,
+     "share": 0.35,
+     "matched": [
+      "external",
+      "internal",
+      "nature"
+     ]
+    },
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.08,
+     "share": 0.17,
+     "matched": [
+      "aid"
+     ]
+    }
+   ]
+  },
+  "3.1.aa": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 28.49,
+     "share": 0.48,
+     "matched": [
+      "european",
+      "interpretation",
+      "human",
+      "system",
+      "right",
+      "law"
+     ]
+    },
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 27.04,
+     "share": 0.42,
+     "matched": [
+      "interpretation",
+      "human",
+      "statutory",
+      "right",
+      "act"
+     ]
+    },
+    {
+     "id": "u13-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.05,
+     "share": 0.44,
+     "matched": [
+      "european",
+      "interpretation",
+      "human",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.1.ab": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.58,
+     "share": 0.47,
+     "matched": [
+      "interpretation",
+      "approach",
+      "statutory"
+     ]
+    }
+   ]
+  },
+  "3.1.ac": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.89,
+     "share": 0.72,
+     "matched": [
+      "precedent",
+      "doctrine",
+      "legal",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.ad": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.76,
+     "share": 1,
+     "matched": [
+      "hierarchy",
+      "supreme",
+      "court"
+     ]
+    },
+    {
+     "id": "u02-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.88,
+     "share": 0.55,
+     "matched": [
+      "supreme",
+      "court"
+     ]
+    },
+    {
+     "id": "u17-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.71,
+     "share": 0.55,
+     "matched": [
+      "supreme",
+      "system",
+      "legal",
+      "court",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.ae": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 49.53,
+     "share": 0.54,
+     "matched": [
+      "decidendi",
+      "dicta",
+      "obiter",
+      "ratio",
+      "reason",
+      "legal"
+     ]
+    }
+   ]
+  },
+  "3.1.af": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.27,
+     "share": 0.33,
+     "matched": [
+      "distinguishing",
+      "precedent",
+      "legal",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.ag": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.89,
+     "share": 0.3,
+     "matched": [
+      "precedent",
+      "doctrine",
+      "legal",
+      "law"
+     ]
+    },
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.2,
+     "share": 0.37,
+     "matched": [
+      "disadvantag",
+      "advantag",
+      "legal"
+     ]
+    }
+   ]
+  },
+  "3.1.ah": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-22",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.71,
+     "share": 0.3,
+     "matched": [
+      "commission",
+      "reform",
+      "system",
+      "legal",
+      "law"
+     ]
+    },
+    {
+     "id": "u01-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.25,
+     "share": 0.15,
+     "matched": [
+      "commission",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.1.ai": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.71,
+     "share": 0.47,
+     "matched": [
+      "commission",
+      "reform",
+      "system",
+      "legal",
+      "law"
+     ]
+    },
+    {
+     "id": "u01-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.25,
+     "share": 0.23,
+     "matched": [
+      "commission",
+      "system"
+     ]
+    },
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.2,
+     "share": 0.53,
+     "matched": [
+      "disadvantag",
+      "advantag",
+      "legal"
+     ]
+    }
+   ]
+  },
+  "3.1.aj": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u14-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 42.07,
+     "share": 0.72,
+     "matched": [
+      "institution",
+      "commission",
+      "council",
+      "european",
+      "parliament",
+      "justice",
+      "court",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.ak": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u14-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 27.3,
+     "share": 0.67,
+     "matched": [
+      "directiv",
+      "treaty",
+      "regulation",
+      "sourc",
+      "law"
+     ]
+    },
+    {
+     "id": "u14-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 27.28,
+     "share": 0.54,
+     "matched": [
+      "union",
+      "european",
+      "treaty",
+      "legal",
+      "law"
+     ]
+    },
+    {
+     "id": "u02-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 20.72,
+     "share": 0.37,
+     "matched": [
+      "european",
+      "treaty",
+      "system",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.al": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.85,
+     "share": 0.33,
+     "matched": [
+      "english",
+      "wal",
+      "england",
+      "system",
+      "legal",
+      "law"
+     ]
+    },
+    {
+     "id": "u14-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.05,
+     "share": 0.42,
+     "matched": [
+      "union",
+      "european",
+      "legal",
+      "law"
+     ]
+    },
+    {
+     "id": "u17-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.35,
+     "share": 0.33,
+     "matched": [
+      "wal",
+      "england",
+      "system",
+      "legal",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.am": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u17-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.26,
+     "share": 0.33,
+     "matched": [
+      "civil",
+      "system",
+      "legal",
+      "court",
+      "law"
+     ]
+    },
+    {
+     "id": "u12-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.15,
+     "share": 0.33,
+     "matched": [
+      "civil",
+      "system",
+      "court"
+     ]
+    },
+    {
+     "id": "u01-21",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.51,
+     "share": 0.33,
+     "matched": [
+      "civil",
+      "system",
+      "court"
+     ]
+    }
+   ]
+  },
+  "3.1.an": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u12-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.38,
+     "share": 0.67,
+     "matched": [
+      "track",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.1.ao": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-21",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 33.23,
+     "share": 0.51,
+     "matched": [
+      "mediation",
+      "negotiation",
+      "resolution",
+      "dispute",
+      "system"
+     ]
+    },
+    {
+     "id": "u12-25",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 27.13,
+     "share": 0.51,
+     "matched": [
+      "mediation",
+      "negotiation",
+      "resolution",
+      "dispute"
+     ]
+    }
+   ]
+  },
+  "3.1.ap": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.49,
+     "share": 0.54,
+     "matched": [
+      "understanding",
+      "proces"
+     ]
+    },
+    {
+     "id": "u05-28",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.83,
+     "share": 0.46,
+     "matched": [
+      "basic",
+      "criminal"
+     ]
+    }
+   ]
+  },
+  "3.1.aq": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.51,
+     "share": 0.71,
+     "matched": [
+      "classification",
+      "offenc",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.1.ar": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.59,
+     "share": 0.49,
+     "matched": [
+      "sentencing",
+      "power",
+      "criminal",
+      "legal",
+      "court"
+     ]
+    },
+    {
+     "id": "u01-25",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.18,
+     "share": 0.55,
+     "matched": [
+      "offender",
+      "sentencing",
+      "criminal",
+      "legal"
+     ]
+    },
+    {
+     "id": "u06-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.8,
+     "share": 0.42,
+     "matched": [
+      "offender",
+      "system",
+      "criminal",
+      "court"
+     ]
+    }
+   ]
+  },
+  "3.1.as": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u06-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.4,
+     "share": 0.56,
+     "matched": [
+      "lay",
+      "power",
+      "criminal",
+      "legal",
+      "court"
+     ]
+    },
+    {
+     "id": "u06-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.12,
+     "share": 0.5,
+     "matched": [
+      "magistrat",
+      "jury",
+      "court"
+     ]
+    }
+   ]
+  },
+  "3.1.at": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.2,
+     "share": 0.56,
+     "matched": [
+      "disadvantag",
+      "advantag",
+      "legal"
+     ]
+    },
+    {
+     "id": "u17-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.88,
+     "share": 0.44,
+     "matched": [
+      "jury",
+      "criminal",
+      "court",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.au": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.36,
+     "share": 0.33,
+     "matched": [
+      "rol",
+      "legal"
+     ]
+    },
+    {
+     "id": "u01-22",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.17,
+     "share": 0.33,
+     "matched": [
+      "rol",
+      "system",
+      "legal",
+      "law"
+     ]
+    },
+    {
+     "id": "u18-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.83,
+     "share": 0.33,
+     "matched": [
+      "rol",
+      "legal",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.av": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-23",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.57,
+     "share": 1,
+     "matched": [
+      "executiv",
+      "barrister",
+      "solicitor",
+      "legal"
+     ]
+    },
+    {
+     "id": "u18-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.59,
+     "share": 1,
+     "matched": [
+      "executiv",
+      "barrister",
+      "solicitor",
+      "legal",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.aw": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.67,
+     "share": 0.27,
+     "matched": [
+      "regulation",
+      "legal"
+     ]
+    }
+   ]
+  },
+  "3.1.ax": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-19",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.43,
+     "share": 0.4,
+     "matched": [
+      "judiciary",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.1.ay": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u17-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.25,
+     "share": 1,
+     "matched": [
+      "judg",
+      "civil",
+      "criminal",
+      "court"
+     ]
+    },
+    {
+     "id": "u17-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.81,
+     "share": 0.62,
+     "matched": [
+      "civil",
+      "system",
+      "criminal",
+      "legal",
+      "court",
+      "law"
+     ]
+    },
+    {
+     "id": "u01-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.73,
+     "share": 0.38,
+     "matched": [
+      "judg",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.1.az": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 29.73,
+     "share": 0.53,
+     "matched": [
+      "independence",
+      "judiciary",
+      "tenure",
+      "security"
+     ]
+    },
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.44,
+     "share": 0.38,
+     "matched": [
+      "independence",
+      "tenure",
+      "security",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.1.ba": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.01,
+     "share": 0.3,
+     "matched": [
+      "independence",
+      "judicial",
+      "law"
+     ]
+    },
+    {
+     "id": "u02-12",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.51,
+     "share": 0.3,
+     "matched": [
+      "independence",
+      "judicial"
+     ]
+    },
+    {
+     "id": "u01-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.9,
+     "share": 0.12,
+     "matched": [
+      "judicial",
+      "system"
+     ]
+    }
+   ]
+  },
+  "3.1.bb": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u01-21",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.12,
+     "share": 0.28,
+     "matched": [
+      "alternative",
+      "system"
+     ]
+    },
+    {
+     "id": "u12-25",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.43,
+     "share": 0.28,
+     "matched": [
+      "alternative"
+     ]
+    }
+   ]
+  },
+  "3.1.bc": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u14-01",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 14.41,
+     "share": 0.15,
+     "matched": [
+      "union",
+      "legal",
+      "law"
+     ]
+    },
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.92,
+     "share": 0.13,
+     "matched": [
+      "nature",
+      "help",
+      "legal",
+      "law"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "bureau",
+    "cab"
+   ]
+  },
+  "3.1.bd": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u07-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.99,
+     "share": 0.3,
+     "matched": [
+      "conditional",
+      "fee",
+      "legal"
+     ]
+    }
+   ]
+  },
+  "3.1.be": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u01-25",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.45,
+     "share": 0.59,
+     "matched": [
+      "funding",
+      "civil",
+      "criminal",
+      "public",
+      "legal"
+     ]
+    }
+   ]
+  },
+  "3.2.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-37",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.76,
+     "share": 0.36,
+     "matched": [
+      "attempt",
+      "offenc",
+      "element",
+      "criminal",
+      "law"
+     ]
+    },
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.22,
+     "share": 0.27,
+     "matched": [
+      "element",
+      "criminal",
+      "liability",
+      "person",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.2.b": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.63,
+     "share": 0.13,
+     "matched": [
+      "criminal",
+      "conduct",
+      "rul"
+     ]
+    }
+   ]
+  },
+  "3.2.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.69,
+     "share": 0.38,
+     "matched": [
+      "fair",
+      "criminal"
+     ]
+    }
+   ]
+  },
+  "3.2.d": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u13-11",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.85,
+     "share": 1,
+     "matched": [
+      "correspondence",
+      "law"
+     ]
+    },
+    {
+     "id": "u16-20",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 5.23,
+     "share": 1,
+     "matched": [
+      "correspondence"
+     ]
+    }
+   ]
+  },
+  "3.2.e": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.39,
+     "share": 0.42,
+     "matched": [
+      "certainty",
+      "law"
+     ]
+    },
+    {
+     "id": "u09-08",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.25,
+     "share": 0.42,
+     "matched": [
+      "certainty"
+     ]
+    }
+   ]
+  },
+  "3.2.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.87,
+     "share": 0.26,
+     "matched": [
+      "criminal",
+      "liability"
+     ]
+    },
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.75,
+     "share": 0.26,
+     "matched": [
+      "criminal",
+      "liability",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.2.g": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.4,
+     "share": 1,
+     "matched": [
+      "reu",
+      "actu",
+      "criminal"
+     ]
+    },
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.57,
+     "share": 1,
+     "matched": [
+      "reu",
+      "actu",
+      "criminal",
+      "law"
+     ]
+    },
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.44,
+     "share": 1,
+     "matched": [
+      "reu",
+      "actu"
+     ]
+    }
+   ]
+  },
+  "3.2.h": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.92,
+     "share": 0.63,
+     "matched": [
+      "omission",
+      "criminal",
+      "conduct",
+      "act"
+     ]
+    }
+   ]
+  },
+  "3.2.i": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.53,
+     "share": 0.46,
+     "matched": [
+      "voluntarines",
+      "criminal"
+     ]
+    }
+   ]
+  },
+  "3.2.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-21",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.51,
+     "share": 1,
+     "matched": [
+      "causation"
+     ]
+    },
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.72,
+     "share": 1,
+     "matched": [
+      "causation",
+      "criminal",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.2.k": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-02",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.26,
+     "share": 0.4,
+     "matched": [
+      "consequenc",
+      "element",
+      "criminal"
+     ]
+    }
+   ]
+  },
+  "3.2.l": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 38.19,
+     "share": 1,
+     "matched": [
+      "recklessnes",
+      "subjective",
+      "men",
+      "rea",
+      "intention"
+     ]
+    },
+    {
+     "id": "u05-20",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 35.84,
+     "share": 1,
+     "matched": [
+      "recklessnes",
+      "subjective",
+      "men",
+      "rea",
+      "intention"
+     ]
+    }
+   ]
+  },
+  "3.2.m": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.51,
+     "share": 1,
+     "matched": [
+      "negligence"
+     ]
+    },
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.05,
+     "share": 1,
+     "matched": [
+      "negligence",
+      "criminal"
+     ]
+    }
+   ]
+  },
+  "3.2.n": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 36.94,
+     "share": 0.5,
+     "matched": [
+      "coincidence",
+      "reu",
+      "actu",
+      "men",
+      "rea"
+     ]
+    },
+    {
+     "id": "u05-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 33.85,
+     "share": 0.42,
+     "matched": [
+      "reu",
+      "actu",
+      "men",
+      "rea",
+      "criminal",
+      "liability",
+      "law"
+     ]
+    },
+    {
+     "id": "u05-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 32.85,
+     "share": 0.5,
+     "matched": [
+      "reu",
+      "actu",
+      "strict",
+      "men",
+      "rea",
+      "liability"
+     ]
+    }
+   ]
+  },
+  "3.2.o": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.89,
+     "share": 0.77,
+     "matched": [
+      "manslaughter",
+      "murder",
+      "voluntary",
+      "common"
+     ]
+    },
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.3,
+     "share": 0.65,
+     "matched": [
+      "manslaughter",
+      "murder",
+      "voluntary"
+     ]
+    },
+    {
+     "id": "u05-16",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.87,
+     "share": 0.45,
+     "matched": [
+      "manslaughter",
+      "murder"
+     ]
+    }
+   ]
+  },
+  "3.2.p": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.07,
+     "share": 0.7,
+     "matched": [
+      "coroner",
+      "los",
+      "control",
+      "justice",
+      "act"
+     ]
+    }
+   ]
+  },
+  "3.2.q": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 31.1,
+     "share": 0.56,
+     "matched": [
+      "homicide",
+      "diminished",
+      "amended",
+      "responsibility",
+      "act"
+     ]
+    },
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 30.9,
+     "share": 0.47,
+     "matched": [
+      "homicide",
+      "involuntary",
+      "manslaughter",
+      "common"
+     ]
+    },
+    {
+     "id": "u05-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 25.16,
+     "share": 0.37,
+     "matched": [
+      "diminished",
+      "manslaughter",
+      "responsibility"
+     ]
+    }
+   ]
+  },
+  "3.2.r": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-16",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.5,
+     "share": 1,
+     "matched": [
+      "manslaughter",
+      "unlawful",
+      "act"
+     ]
+    },
+    {
+     "id": "u05-18",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.53,
+     "share": 1,
+     "matched": [
+      "manslaughter",
+      "unlawful",
+      "act"
+     ]
+    },
+    {
+     "id": "u05-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.65,
+     "share": 0.87,
+     "matched": [
+      "manslaughter",
+      "unlawful"
+     ]
+    }
+   ]
+  },
+  "3.2.s": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-16",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 27.89,
+     "share": 1,
+     "matched": [
+      "gros",
+      "manslaughter",
+      "negligence"
+     ]
+    },
+    {
+     "id": "u05-17",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 27.17,
+     "share": 1,
+     "matched": [
+      "gros",
+      "manslaughter",
+      "negligence",
+      "criminal"
+     ]
+    }
+   ]
+  },
+  "3.2.t": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.69,
+     "share": 0.66,
+     "matched": [
+      "assault"
+     ]
+    },
+    {
+     "id": "u05-21",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.86,
+     "share": 0.66,
+     "matched": [
+      "assault"
+     ]
+    },
+    {
+     "id": "u05-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.8,
+     "share": 1,
+     "matched": [
+      "assault",
+      "common"
+     ]
+    }
+   ]
+  },
+  "3.2.u": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.69,
+     "share": 1,
+     "matched": [
+      "assault"
+     ]
+    },
+    {
+     "id": "u05-21",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.86,
+     "share": 1,
+     "matched": [
+      "assault"
+     ]
+    }
+   ]
+  },
+  "3.2.v": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-20",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.58,
+     "share": 0.91,
+     "matched": [
+      "battery",
+      "offenc",
+      "against",
+      "person"
+     ]
+    },
+    {
+     "id": "u05-21",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.75,
+     "share": 1,
+     "matched": [
+      "battery",
+      "offenc",
+      "against",
+      "person",
+      "act"
+     ]
+    },
+    {
+     "id": "u05-19",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.19,
+     "share": 1,
+     "matched": [
+      "battery",
+      "offenc",
+      "against",
+      "person",
+      "act"
+     ]
+    }
+   ]
+  },
+  "3.2.w": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-21",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 52.06,
+     "share": 0.79,
+     "matched": [
+      "occasioning",
+      "bodily",
+      "assault",
+      "battery",
+      "actual",
+      "harm"
+     ]
+    }
+   ]
+  },
+  "3.2.x": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 38.33,
+     "share": 0.58,
+     "matched": [
+      "inflicting",
+      "wounding",
+      "grievou",
+      "bodily",
+      "harm"
+     ]
+    },
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 30.51,
+     "share": 0.4,
+     "matched": [
+      "grievou",
+      "bodily",
+      "unlawful",
+      "harm"
+     ]
+    }
+   ]
+  },
+  "3.2.y": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 39.2,
+     "share": 0.51,
+     "matched": [
+      "wounding",
+      "grievou",
+      "bodily",
+      "intent",
+      "harm"
+     ]
+    },
+    {
+     "id": "u05-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 36.98,
+     "share": 0.47,
+     "matched": [
+      "grievou",
+      "bodily",
+      "intent",
+      "unlawful",
+      "harm"
+     ]
+    }
+   ]
+  },
+  "3.2.z": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-25",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.91,
+     "share": 1,
+     "matched": [
+      "robbery",
+      "theft",
+      "act"
+     ]
+    }
+   ]
+  },
+  "3.2.aa": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-07",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.04,
+     "share": 1,
+     "matched": [
+      "attempt",
+      "criminal",
+      "act"
+     ]
+    },
+    {
+     "id": "u05-37",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.79,
+     "share": 1,
+     "matched": [
+      "attempt",
+      "criminal",
+      "law",
+      "act"
+     ]
+    }
+   ]
+  },
+  "3.2.ab": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-31",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.63,
+     "share": 1,
+     "matched": [
+      "insanity"
+     ]
+    }
+   ]
+  },
+  "3.2.ac": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-32",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.35,
+     "share": 1,
+     "matched": [
+      "automatism"
+     ]
+    }
+   ]
+  },
+  "3.2.ad": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-33",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.02,
+     "share": 1,
+     "matched": [
+      "intoxication"
+     ]
+    },
+    {
+     "id": "u05-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10,
+     "share": 1,
+     "matched": [
+      "intoxication"
+     ]
+    }
+   ]
+  },
+  "3.2.ae": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-30",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.78,
+     "share": 1,
+     "matched": [
+      "self-defence",
+      "prevention",
+      "crime",
+      "criminal",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.2.af": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u05-34",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.03,
+     "share": 1,
+     "matched": [
+      "dures"
+     ]
+    },
+    {
+     "id": "u03-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.23,
+     "share": 1,
+     "matched": [
+      "dures",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.2.ag": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-34",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.53,
+     "share": 1,
+     "matched": [
+      "dures",
+      "circumstanc"
+     ]
+    },
+    {
+     "id": "u05-35",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.91,
+     "share": 1,
+     "matched": [
+      "dures",
+      "circumstanc",
+      "law"
+     ]
+    },
+    {
+     "id": "u05-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.7,
+     "share": 0.38,
+     "matched": [
+      "circumstanc",
+      "criminal"
+     ]
+    }
+   ]
+  },
+  "3.3.a": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-17",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 22.65,
+     "share": 0.22,
+     "matched": [
+      "vicariou",
+      "fault",
+      "tort",
+      "liability"
+     ]
+    },
+    {
+     "id": "u04-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 21.98,
+     "share": 0.15,
+     "matched": [
+      "occupiers'",
+      "liability"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "concerning",
+    "associated"
+   ]
+  },
+  "3.3.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-27",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.31,
+     "share": 0.21,
+     "matched": [
+      "analysi",
+      "issu",
+      "law"
+     ]
+    },
+    {
+     "id": "u04-21",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 12.9,
+     "share": 0.19,
+     "matched": [
+      "particular",
+      "tort"
+     ]
+    }
+   ]
+  },
+  "3.3.c": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u04-21",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 22.67,
+     "share": 0.16,
+     "matched": [
+      "damage",
+      "tort",
+      "claim",
+      "public",
+      "property"
+     ]
+    },
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 22.65,
+     "share": 0.18,
+     "matched": [
+      "damage",
+      "tort",
+      "care",
+      "claim",
+      "duty"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "governing",
+    "imposition",
+    "three-part"
+   ]
+  },
+  "3.3.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 37.6,
+     "share": 0.34,
+     "matched": [
+      "pure",
+      "economic",
+      "injury",
+      "los"
+     ]
+    }
+   ]
+  },
+  "3.3.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.17,
+     "share": 0.29,
+     "matched": [
+      "objective",
+      "care",
+      "standard"
+     ]
+    },
+    {
+     "id": "u04-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.78,
+     "share": 0.28,
+     "matched": [
+      "negligence",
+      "care",
+      "standard"
+     ]
+    }
+   ]
+  },
+  "3.3.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17,
+     "share": 0.38,
+     "matched": [
+      "balanced",
+      "conflicting",
+      "understanding"
+     ]
+    }
+   ]
+  },
+  "3.3.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.14,
+     "share": 0.33,
+     "matched": [
+      "vicariou",
+      "tort",
+      "liability"
+     ]
+    }
+   ]
+  },
+  "3.3.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.32,
+     "share": 0.55,
+     "matched": [
+      "care",
+      "principle",
+      "duty"
+     ]
+    },
+    {
+     "id": "u04-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.28,
+     "share": 0.35,
+     "matched": [
+      "tort",
+      "care",
+      "duty"
+     ]
+    },
+    {
+     "id": "u04-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.28,
+     "share": 0.35,
+     "matched": [
+      "care",
+      "duty"
+     ]
+    }
+   ]
+  },
+  "3.3.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.37,
+     "share": 0.39,
+     "matched": [
+      "caparo"
+     ]
+    }
+   ]
+  },
+  "3.3.j": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.17,
+     "share": 1,
+     "matched": [
+      "objective",
+      "care",
+      "standard",
+      "breach",
+      "duty"
+     ]
+    },
+    {
+     "id": "u09-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.65,
+     "share": 0.75,
+     "matched": [
+      "care",
+      "standard",
+      "breach",
+      "duty"
+     ]
+    },
+    {
+     "id": "u04-07",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.17,
+     "share": 0.67,
+     "matched": [
+      "objective",
+      "care",
+      "standard"
+     ]
+    }
+   ]
+  },
+  "3.3.k": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.4,
+     "share": 0.73,
+     "matched": [
+      "factual",
+      "causation",
+      "damage",
+      "legal"
+     ]
+    },
+    {
+     "id": "u05-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.89,
+     "share": 0.54,
+     "matched": [
+      "factual",
+      "causation",
+      "legal"
+     ]
+    },
+    {
+     "id": "u04-08",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.04,
+     "share": 0.65,
+     "matched": [
+      "factual",
+      "causation",
+      "damage"
+     ]
+    }
+   ]
+  },
+  "3.3.l": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 33.89,
+     "share": 0.68,
+     "matched": [
+      "pure",
+      "economic",
+      "los"
+     ]
+    }
+   ]
+  },
+  "3.3.m": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 21.38,
+     "share": 0.89,
+     "matched": [
+      "misstatement",
+      "negligent"
+     ]
+    },
+    {
+     "id": "u03-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.13,
+     "share": 1,
+     "matched": [
+      "misstatement",
+      "negligent",
+      "act"
+     ]
+    }
+   ]
+  },
+  "3.3.n": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-12",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 43.03,
+     "share": 0.69,
+     "matched": [
+      "psychiatric",
+      "victim",
+      "secondary",
+      "injury",
+      "primary"
+     ]
+    }
+   ]
+  },
+  "3.3.o": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 32.65,
+     "share": 0.76,
+     "matched": [
+      "visitor",
+      "occupier",
+      "liability",
+      "act"
+     ]
+    }
+   ]
+  },
+  "3.3.p": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 31.92,
+     "share": 0.76,
+     "matched": [
+      "occupiers'",
+      "trespasser",
+      "liability",
+      "act"
+     ]
+    }
+   ]
+  },
+  "3.3.q": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-21",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.35,
+     "share": 1,
+     "matched": [
+      "nuisance",
+      "tort",
+      "private"
+     ]
+    },
+    {
+     "id": "u04-20",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.35,
+     "share": 1,
+     "matched": [
+      "nuisance",
+      "private"
+     ]
+    }
+   ]
+  },
+  "3.3.r": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.4,
+     "share": 0.16,
+     "matched": [
+      "rule"
+     ]
+    }
+   ]
+  },
+  "3.3.s": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-17",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.14,
+     "share": 0.51,
+     "matched": [
+      "vicariou",
+      "tort",
+      "liability"
+     ]
+    }
+   ]
+  },
+  "3.3.t": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u16-06",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 8.2,
+     "share": 0.27,
+     "matched": [
+      "statu"
+     ]
+    },
+    {
+     "id": "u13-15",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 6.71,
+     "share": 0.27,
+     "matched": [
+      "statu"
+     ]
+    }
+   ]
+  },
+  "3.3.u": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-17",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.14,
+     "share": 0.67,
+     "matched": [
+      "vicariou",
+      "tort",
+      "liability"
+     ]
+    }
+   ]
+  },
+  "3.3.v": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-28",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.56,
+     "share": 1,
+     "matched": [
+      "contributory",
+      "negligence"
+     ]
+    },
+    {
+     "id": "u04-27",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.05,
+     "share": 1,
+     "matched": [
+      "contributory",
+      "tort",
+      "negligence"
+     ]
+    }
+   ]
+  },
+  "3.3.w": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-29",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 46.69,
+     "share": 1,
+     "matched": [
+      "volenti",
+      "injuria",
+      "non",
+      "fit",
+      "consent"
+     ]
+    }
+   ]
+  },
+  "3.3.x": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-20",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.12,
+     "share": 0.36,
+     "matched": [
+      "nuisance",
+      "defenc",
+      "private"
+     ]
+    },
+    {
+     "id": "u04-21",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.35,
+     "share": 0.26,
+     "matched": [
+      "nuisance",
+      "tort",
+      "private"
+     ]
+    }
+   ]
+  },
+  "3.3.y": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u04-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 36.81,
+     "share": 0.46,
+     "matched": [
+      "physical",
+      "economic",
+      "injury",
+      "damage",
+      "los",
+      "property"
+     ]
+    },
+    {
+     "id": "u04-30",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.27,
+     "share": 0.27,
+     "matched": [
+      "compensatory",
+      "injury",
+      "tort",
+      "damag"
+     ]
+    }
+   ]
+  },
+  "3.3.z": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u04-30",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.7,
+     "share": 1,
+     "matched": [
+      "injunction",
+      "tort"
+     ]
+    },
+    {
+     "id": "u09-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.18,
+     "share": 1,
+     "matched": [
+      "injunction"
+     ]
+    }
+   ]
+  },
+  "3.4.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u17-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 25.39,
+     "share": 0.38,
+     "matched": [
+      "formation",
+      "principl",
+      "remedy",
+      "contract",
+      "rul",
+      "law"
+     ]
+    },
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 23.81,
+     "share": 0.3,
+     "matched": [
+      "vitiating",
+      "remedy",
+      "contract",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.4.b": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u01-27",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.36,
+     "share": 0.16,
+     "matched": [
+      "analysi",
+      "issu",
+      "law"
+     ]
+    },
+    {
+     "id": "u17-05",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 13.06,
+     "share": 0.14,
+     "matched": [
+      "principl",
+      "contract",
+      "law"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "governing"
+   ]
+  },
+  "3.4.c": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-22",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.8,
+     "share": 0.22,
+     "matched": [
+      "consumer",
+      "contract"
+     ]
+    },
+    {
+     "id": "u11-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.04,
+     "share": 0.3,
+     "matched": [
+      "consumer",
+      "protect",
+      "contract",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.4.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 36.11,
+     "share": 0.28,
+     "matched": [
+      "postal",
+      "electronic",
+      "communication",
+      "rule"
+     ]
+    },
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 33.31,
+     "share": 0.25,
+     "matched": [
+      "invitation",
+      "offer",
+      "treat",
+      "contract"
+     ]
+    }
+   ]
+  },
+  "3.4.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22,
+     "share": 0.28,
+     "matched": [
+      "dures",
+      "economic",
+      "contract",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.4.f": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-22",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.78,
+     "share": 0.19,
+     "matched": [
+      "claus",
+      "contract",
+      "law"
+     ]
+    },
+    {
+     "id": "u09-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.34,
+     "share": 0.4,
+     "matched": [
+      "exemption",
+      "claus"
+     ]
+    }
+   ]
+  },
+  "3.4.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-24",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.01,
+     "share": 0.25,
+     "matched": [
+      "consumer",
+      "remedy",
+      "contract"
+     ]
+    },
+    {
+     "id": "u11-22",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.98,
+     "share": 0.15,
+     "matched": [
+      "consumer",
+      "contract"
+     ]
+    },
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.84,
+     "share": 0.27,
+     "matched": [
+      "outline",
+      "remedy",
+      "contract",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.4.h": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19,
+     "share": 1,
+     "matched": [
+      "acceptance",
+      "offer",
+      "contract"
+     ]
+    },
+    {
+     "id": "u03-02",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.4,
+     "share": 0.47,
+     "matched": [
+      "offer",
+      "contract"
+     ]
+    }
+   ]
+  },
+  "3.4.i": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u17-05",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.31,
+     "share": 0.57,
+     "matched": [
+      "consideration",
+      "contract",
+      "law"
+     ]
+    },
+    {
+     "id": "u03-21",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.75,
+     "share": 0.62,
+     "matched": [
+      "privity",
+      "contract"
+     ]
+    },
+    {
+     "id": "u03-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.84,
+     "share": 0.57,
+     "matched": [
+      "consideration",
+      "contract",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.4.j": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-06",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.92,
+     "share": 1,
+     "matched": [
+      "relation",
+      "create",
+      "intention",
+      "contract",
+      "legal"
+     ]
+    }
+   ]
+  },
+  "3.4.k": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-22",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.95,
+     "share": 0.51,
+     "matched": [
+      "implied",
+      "contract"
+     ]
+    },
+    {
+     "id": "u03-08",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.51,
+     "share": 1,
+     "matched": [
+      "implied",
+      "expres",
+      "contract",
+      "law"
+     ]
+    },
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.45,
+     "share": 1,
+     "matched": [
+      "implied",
+      "expres",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.4.l": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 31.62,
+     "share": 1,
+     "matched": [
+      "innominate",
+      "warranty",
+      "condition",
+      "contract"
+     ]
+    }
+   ]
+  },
+  "3.4.m": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.11,
+     "share": 0.44,
+     "matched": [
+      "consumer",
+      "implied",
+      "contract",
+      "act"
+     ]
+    },
+    {
+     "id": "u03-24",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.62,
+     "share": 0.47,
+     "matched": [
+      "consumer",
+      "statute",
+      "contract",
+      "right",
+      "act"
+     ]
+    },
+    {
+     "id": "u03-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.4,
+     "share": 0.52,
+     "matched": [
+      "consumer",
+      "statute",
+      "contract",
+      "right",
+      "law",
+      "act"
+     ]
+    }
+   ]
+  },
+  "3.4.n": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.54,
+     "share": 1,
+     "matched": [
+      "supply",
+      "implied",
+      "contract"
+     ]
+    }
+   ]
+  },
+  "3.4.o": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-21",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 20.34,
+     "share": 1,
+     "matched": [
+      "satisfactory",
+      "quality"
+     ]
+    },
+    {
+     "id": "u19-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.58,
+     "share": 1,
+     "matched": [
+      "satisfactory",
+      "quality",
+      "contract"
+     ]
+    }
+   ]
+  },
+  "3.4.p": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-21",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.03,
+     "share": 0.47,
+     "matched": [
+      "fitnes",
+      "purpose"
+     ]
+    }
+   ]
+  },
+  "3.4.q": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-21",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.69,
+     "share": 0.46,
+     "matched": [
+      "description"
+     ]
+    }
+   ]
+  },
+  "3.4.r": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.54,
+     "share": 0.7,
+     "matched": [
+      "supply",
+      "implied",
+      "contract"
+     ]
+    }
+   ]
+  },
+  "3.4.s": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-24",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.68,
+     "share": 0.39,
+     "matched": [
+      "reject",
+      "contract",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.4.t": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-22",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.1,
+     "share": 0.08,
+     "matched": [
+      "contract",
+      "right",
+      "law"
+     ]
+    },
+    {
+     "id": "u03-24",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 10.34,
+     "share": 0.08,
+     "matched": [
+      "contract",
+      "right"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "s23",
+    "replacement"
+   ]
+  },
+  "3.4.u": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-24",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 17.68,
+     "share": 0.25,
+     "matched": [
+      "reject",
+      "contract",
+      "right"
+     ]
+    },
+    {
+     "id": "u11-22",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.24,
+     "share": 0.17,
+     "matched": [
+      "price",
+      "contract"
+     ]
+    }
+   ]
+  },
+  "3.4.v": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 34.5,
+     "share": 1,
+     "matched": [
+      "supply",
+      "servic",
+      "implied",
+      "contract"
+     ]
+    }
+   ]
+  },
+  "3.4.w": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 25.09,
+     "share": 0.58,
+     "matched": [
+      "skill",
+      "care",
+      "reasonable",
+      "contract"
+     ]
+    }
+   ]
+  },
+  "3.4.x": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-22",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.48,
+     "share": 0.19,
+     "matched": [
+      "reasonable",
+      "contract"
+     ]
+    },
+    {
+     "id": "u03-25",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.88,
+     "share": 0.3,
+     "matched": [
+      "performance",
+      "contract"
+     ]
+    },
+    {
+     "id": "u03-31",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.63,
+     "share": 0.3,
+     "matched": [
+      "performance"
+     ]
+    }
+   ]
+  },
+  "3.4.y": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u11-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 34.5,
+     "share": 0.76,
+     "matched": [
+      "supply",
+      "servic",
+      "implied",
+      "contract"
+     ]
+    }
+   ]
+  },
+  "3.4.z": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u03-25",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.88,
+     "share": 0.23,
+     "matched": [
+      "performance",
+      "contract"
+     ]
+    },
+    {
+     "id": "u03-22",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 11.1,
+     "share": 0.09,
+     "matched": [
+      "contract",
+      "right",
+      "law"
+     ]
+    }
+   ],
+   "notInGradify": [
+    "s55"
+   ]
+  },
+  "3.4.aa": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u11-22",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 16.24,
+     "share": 0.26,
+     "matched": [
+      "price",
+      "contract"
+     ]
+    }
+   ]
+  },
+  "3.4.ab": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-22",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.01,
+     "share": 0.33,
+     "matched": [
+      "claus",
+      "exclusion",
+      "contract",
+      "law"
+     ]
+    },
+    {
+     "id": "u03-23",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.68,
+     "share": 0.49,
+     "matched": [
+      "claus",
+      "limitation",
+      "exclusion",
+      "contract"
+     ]
+    }
+   ]
+  },
+  "3.4.ac": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 48.39,
+     "share": 0.72,
+     "matched": [
+      "construction",
+      "incorporation",
+      "claus",
+      "exclusion",
+      "control",
+      "contract",
+      "common",
+      "rul"
+     ]
+    }
+   ]
+  },
+  "3.4.ad": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 35.94,
+     "share": 0.42,
+     "matched": [
+      "claus",
+      "consumer",
+      "exclusion",
+      "control",
+      "contract",
+      "right",
+      "law",
+      "act"
+     ]
+    },
+    {
+     "id": "u03-24",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 34.47,
+     "share": 0.39,
+     "matched": [
+      "unfair",
+      "consumer",
+      "control",
+      "statutory",
+      "contract",
+      "right",
+      "act"
+     ]
+    },
+    {
+     "id": "u03-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 28.81,
+     "share": 0.39,
+     "matched": [
+      "claus",
+      "unfair",
+      "exclusion",
+      "control",
+      "contract",
+      "act"
+     ]
+    }
+   ]
+  },
+  "3.4.ae": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.3,
+     "share": 0.71,
+     "matched": [
+      "misrepresentation",
+      "typ",
+      "remedy",
+      "contract",
+      "law"
+     ]
+    },
+    {
+     "id": "u03-16",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.21,
+     "share": 0.71,
+     "matched": [
+      "misrepresentation",
+      "typ",
+      "remedy"
+     ]
+    }
+   ]
+  },
+  "3.4.af": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-17",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.68,
+     "share": 0.75,
+     "matched": [
+      "dures",
+      "economic",
+      "remedy",
+      "contract",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.4.ag": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u03-25",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.88,
+     "share": 1,
+     "matched": [
+      "performance",
+      "contract"
+     ]
+    },
+    {
+     "id": "u03-31",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.63,
+     "share": 1,
+     "matched": [
+      "performance"
+     ]
+    },
+    {
+     "id": "u09-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.47,
+     "share": 1,
+     "matched": [
+      "performance",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.4.ah": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-27",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.15,
+     "share": 0.66,
+     "matched": [
+      "anticipatory",
+      "breach"
+     ]
+    }
+   ]
+  },
+  "3.4.ai": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-28",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.09,
+     "share": 1,
+     "matched": [
+      "frustration",
+      "contract",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.4.aj": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-30",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 41.3,
+     "share": 0.58,
+     "matched": [
+      "mitigation",
+      "remotenes",
+      "causation",
+      "los",
+      "damag",
+      "contract"
+     ]
+    }
+   ]
+  },
+  "3.4.ak": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u09-16",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 31.8,
+     "share": 1,
+     "matched": [
+      "rescission",
+      "performance",
+      "specific",
+      "equitable",
+      "remedy",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.4.al": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u03-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.72,
+     "share": 1,
+     "matched": [
+      "termination",
+      "breach",
+      "contract"
+     ]
+    },
+    {
+     "id": "u03-22",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.06,
+     "share": 0.48,
+     "matched": [
+      "breach",
+      "contract",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.5.a": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 33.03,
+     "share": 0.2,
+     "matched": [
+      "assembly",
+      "association",
+      "freedom",
+      "law"
+     ]
+    },
+    {
+     "id": "u13-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 31.42,
+     "share": 0.26,
+     "matched": [
+      "expression",
+      "freedom",
+      "convention",
+      "human",
+      "right",
+      "rul",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.5.b": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u13-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 16.34,
+     "share": 1,
+     "matched": [
+      "theory",
+      "human",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.5.c": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u13-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.17,
+     "share": 0.5,
+     "matched": [
+      "liberty",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.5.d": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.05,
+     "share": 0.38,
+     "matched": [
+      "human",
+      "right"
+     ]
+    },
+    {
+     "id": "u02-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.03,
+     "share": 0.38,
+     "matched": [
+      "human",
+      "right"
+     ]
+    },
+    {
+     "id": "u13-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.79,
+     "share": 0.42,
+     "matched": [
+      "scope",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.5.e": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 40.35,
+     "share": 0.34,
+     "matched": [
+      "europe",
+      "council",
+      "european",
+      "human",
+      "convention",
+      "right"
+     ]
+    },
+    {
+     "id": "u13-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 32.96,
+     "share": 0.34,
+     "matched": [
+      "europe",
+      "council",
+      "european",
+      "human",
+      "convention",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.5.f": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.12,
+     "share": 0.72,
+     "matched": [
+      "european",
+      "convention",
+      "human",
+      "right"
+     ]
+    },
+    {
+     "id": "u13-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.32,
+     "share": 0.72,
+     "matched": [
+      "european",
+      "convention",
+      "human",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.5.g": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 21.87,
+     "share": 0.32,
+     "matched": [
+      "european",
+      "human",
+      "right",
+      "court"
+     ]
+    },
+    {
+     "id": "u13-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 19.61,
+     "share": 0.32,
+     "matched": [
+      "european",
+      "human",
+      "right",
+      "court"
+     ]
+    },
+    {
+     "id": "u17-01",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 17.2,
+     "share": 0.4,
+     "matched": [
+      "united",
+      "kingdom",
+      "court"
+     ]
+    }
+   ]
+  },
+  "3.5.h": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u02-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 30.37,
+     "share": 0.31,
+     "matched": [
+      "european",
+      "interpretation",
+      "human",
+      "convention",
+      "right"
+     ]
+    },
+    {
+     "id": "u13-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.6,
+     "share": 0.31,
+     "matched": [
+      "european",
+      "interpretation",
+      "human",
+      "convention",
+      "right"
+     ]
+    },
+    {
+     "id": "u13-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 24.31,
+     "share": 0.25,
+     "matched": [
+      "provision",
+      "human",
+      "convention",
+      "right",
+      "act"
+     ]
+    }
+   ]
+  },
+  "3.5.i": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u17-01",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 33.41,
+     "share": 0.37,
+     "matched": [
+      "united",
+      "kingdom",
+      "scotland",
+      "northern",
+      "ireland",
+      "law"
+     ]
+    },
+    {
+     "id": "u02-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 28.67,
+     "share": 0.26,
+     "matched": [
+      "entrenched",
+      "constitutional",
+      "human",
+      "right",
+      "law",
+      "act"
+     ]
+    },
+    {
+     "id": "u02-10",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 27.88,
+     "share": 0.27,
+     "matched": [
+      "settlement",
+      "scotland",
+      "northern",
+      "ireland",
+      "law",
+      "act"
+     ]
+    }
+   ]
+  },
+  "3.5.j": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-04",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.05,
+     "share": 0.47,
+     "matched": [
+      "human",
+      "right"
+     ]
+    },
+    {
+     "id": "u02-15",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.03,
+     "share": 0.47,
+     "matched": [
+      "human",
+      "right"
+     ]
+    },
+    {
+     "id": "u13-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12,
+     "share": 0.47,
+     "matched": [
+      "human",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.5.k": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 25.53,
+     "share": 0.44,
+     "matched": [
+      "european",
+      "convention",
+      "human",
+      "right"
+     ]
+    },
+    {
+     "id": "u13-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.86,
+     "share": 0.44,
+     "matched": [
+      "european",
+      "convention",
+      "human",
+      "right"
+     ]
+    },
+    {
+     "id": "u13-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 22.68,
+     "share": 0.32,
+     "matched": [
+      "life",
+      "article",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.5.l": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u13-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 29.88,
+     "share": 0.52,
+     "matched": [
+      "liberty",
+      "security",
+      "article",
+      "right"
+     ]
+    },
+    {
+     "id": "u02-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 25.53,
+     "share": 0.45,
+     "matched": [
+      "european",
+      "convention",
+      "human",
+      "right"
+     ]
+    },
+    {
+     "id": "u13-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.86,
+     "share": 0.45,
+     "matched": [
+      "european",
+      "convention",
+      "human",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.5.m": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u13-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 42.55,
+     "share": 0.66,
+     "matched": [
+      "deprivation",
+      "liberty",
+      "detention",
+      "lawful",
+      "article",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.5.n": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u13-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 41.28,
+     "share": 0.53,
+     "matched": [
+      "deprivation",
+      "liberty",
+      "detention",
+      "lawful",
+      "article",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.5.o": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u13-11",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 52.21,
+     "share": 0.64,
+     "matched": [
+      "correspondence",
+      "respect",
+      "home",
+      "family",
+      "life",
+      "article",
+      "private",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.5.p": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u13-04",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 31.58,
+     "share": 0.83,
+     "matched": [
+      "expression",
+      "freedom",
+      "article",
+      "convention",
+      "human",
+      "right"
+     ]
+    },
+    {
+     "id": "u13-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 28.6,
+     "share": 0.57,
+     "matched": [
+      "expression",
+      "freedom",
+      "article",
+      "right"
+     ]
+    },
+    {
+     "id": "u02-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 25.53,
+     "share": 0.5,
+     "matched": [
+      "european",
+      "convention",
+      "human",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.5.q": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.15,
+     "share": 1,
+     "matched": [
+      "receive",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.5.r": {
+   "status": "proposed",
+   "confidence": "none",
+   "lessons": [],
+   "gap": "likely gap: no lesson shares enough of the statement's vocabulary (to confirm)",
+   "nearest": [
+    {
+     "id": "u16-20",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 7.08,
+     "share": 1,
+     "matched": [
+      "communicate"
+     ]
+    },
+    {
+     "id": "u13-02",
+     "coverage": "partial",
+     "confidence": "weak",
+     "score": 4.54,
+     "share": 0,
+     "matched": [
+      "human",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.5.s": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u13-14",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 46.12,
+     "share": 0.64,
+     "matched": [
+      "assembly",
+      "peaceful",
+      "association",
+      "freedom",
+      "article"
+     ]
+    }
+   ]
+  },
+  "3.5.t": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u13-09",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.8,
+     "share": 1,
+     "matched": [
+      "restriction",
+      "article",
+      "right"
+     ]
+    },
+    {
+     "id": "u13-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 18.55,
+     "share": 1,
+     "matched": [
+      "restriction",
+      "article",
+      "right"
+     ]
+    },
+    {
+     "id": "u13-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 15.51,
+     "share": 0.55,
+     "matched": [
+      "article",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.5.u": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-09",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 12.35,
+     "share": 0.43,
+     "matched": [
+      "restriction",
+      "right"
+     ]
+    },
+    {
+     "id": "u13-13",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 11.82,
+     "share": 0.43,
+     "matched": [
+      "restriction",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.5.v": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-15",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 26.24,
+     "share": 0.45,
+     "matched": [
+      "european",
+      "stat",
+      "human",
+      "right",
+      "court"
+     ]
+    },
+    {
+     "id": "u13-22",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 24.49,
+     "share": 0.47,
+     "matched": [
+      "domestic",
+      "human",
+      "claimant",
+      "claim",
+      "right"
+     ]
+    },
+    {
+     "id": "u13-03",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 22.98,
+     "share": 0.45,
+     "matched": [
+      "european",
+      "stat",
+      "human",
+      "right",
+      "court"
+     ]
+    }
+   ]
+  },
+  "3.5.w": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-22",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.68,
+     "share": 0.63,
+     "matched": [
+      "judicial",
+      "human",
+      "review",
+      "right"
+     ]
+    },
+    {
+     "id": "u02-16",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.66,
+     "share": 0.63,
+     "matched": [
+      "judicial",
+      "review",
+      "right"
+     ]
+    },
+    {
+     "id": "u02-23",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 13.6,
+     "share": 0.63,
+     "matched": [
+      "judicial",
+      "human",
+      "review",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.5.x": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 18.51,
+     "share": 0.22,
+     "matched": [
+      "life",
+      "right",
+      "law"
+     ]
+    },
+    {
+     "id": "u17-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.86,
+     "share": 0.29,
+     "matched": [
+      "procedur",
+      "civil",
+      "criminal"
+     ]
+    }
+   ]
+  },
+  "3.5.y": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u05-30",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 23.33,
+     "share": 0.43,
+     "matched": [
+      "self-defence",
+      "prevention",
+      "crime",
+      "defence"
+     ]
+    }
+   ]
+  },
+  "3.5.z": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u09-05",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.83,
+     "share": 0.25,
+     "matched": [
+      "operation"
+     ]
+    }
+   ]
+  },
+  "3.5.aa": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-17",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 9.52,
+     "share": 0.46,
+     "matched": [
+      "protective",
+      "right"
+     ]
+    }
+   ]
+  },
+  "3.5.ab": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-03",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.96,
+     "share": 0.4,
+     "matched": [
+      "human",
+      "civil",
+      "right"
+     ]
+    },
+    {
+     "id": "u13-11",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 10.59,
+     "share": 0.16,
+     "matched": [
+      "right",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.5.ac": {
+   "status": "proposed",
+   "confidence": "moderate",
+   "lessons": [
+    {
+     "id": "u13-14",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 36.75,
+     "share": 0.15,
+     "matched": [
+      "assembly",
+      "association",
+      "freedom",
+      "protect",
+      "law"
+     ]
+    }
+   ]
+  },
+  "3.5.ad": {
+   "status": "proposed",
+   "confidence": "strong",
+   "lessons": [
+    {
+     "id": "u02-13",
+     "coverage": "partial",
+     "confidence": "strong",
+     "score": 19.49,
+     "share": 1,
+     "matched": [
+      "reform",
+      "human",
+      "protection",
+      "right"
+     ]
+    },
+    {
+     "id": "u14-19",
+     "coverage": "partial",
+     "confidence": "moderate",
+     "score": 14.87,
+     "share": 0.7,
+     "matched": [
+      "human",
+      "protection",
+      "right"
+     ]
+    }
+   ]
+  }
+ }
+}
