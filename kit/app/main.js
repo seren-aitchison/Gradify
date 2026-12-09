@@ -11,6 +11,7 @@ import { claimIfReferred, myCode, myStats, myProgress, progressLine, linkFor, RE
 import { publishPanelHtml, wirePublishPanel, renderMyLibrary, renderReview } from "./library-views.js";
 import { dailyLoopHtml, wireDailyLoop, quietHtml, dayMode } from "./daily-views.js";
 import { spineContext, updateFab, renderCards, renderWallet, compassCardHtml } from "./cards-view.js";
+import { todayOffer, offerHtml, wireOffer as wireIntelOffer, insightFor, wireInsight } from "./state-views.js";
 import { renderHabits, renderWellbeing, renderFitness, renderAdmin, recoveryNow, recoveryCardHtml, sessionSound } from "./support-views.js";
 import { renderQualifications, renderChapter } from "./record-views.js";
 import { renderSocial, renderId, renderConnect, renderPeople, renderCircles, renderProofOfDay, renderSwipe } from "./social-views.js";
@@ -1474,6 +1475,8 @@ async function renderToday() {
   updateFab(X);
   // a Fallow after a Season: the daily loop rests and the wallet is the main surface (kit/wallet/seasons.js)
   if (X.sn.kind === "fallow") { await renderCards(view, spineCtx(X, { reviews })); return; }
+  // Gradify Intelligence: one question at most (kit/intel/state.js), and on Sunday evening the week's insight in the Compass
+  const offerNow = firstRun ? null : todayOffer(X, M), insightNow = !firstRun && compassTime() ? insightFor(X, reviews) : null;
   view.innerHTML = `<section class="today">
     <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
@@ -1481,8 +1484,9 @@ async function renderToday() {
       ${heroArt(firstRun ? "path" : mo.n ? "streak" : "cards", { cls: "today-art" })}</div>
     <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
     ${firstRun ? "" : dailyLoopHtml({ s, m: M, ahead, missedCards: missedLately(s.cards, reviews), accuracy: accuracyOf(reviews) })}
-    ${!firstRun && compassTime() ? compassCardHtml(X, reviews) : ""}
+    ${!firstRun && compassTime() ? compassCardHtml(X, reviews, insightNow) : ""}
     ${firstRun ? "" : recoveryCardHtml(recoveryNow(X, reviews))}
+    ${offerHtml(offerNow)}
     ${firstRun ? "" : `<a class="panel glass sw-entry" href="#/swipe">${icon("layers")}<span><b>Learn swipe</b><span class="small muted">10 quick items, then it stops. Every answer counts.</span></span></a>`}
     ${microHtml(s)}
     ${setupCardHtml(learnerOf(profile).welcome, welcomeCourse, { icon, esc })}
@@ -1502,6 +1506,7 @@ async function renderToday() {
   contextAskInto(view.querySelector("#ctx-ask")).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
   wireDailyLoop(view, apctx()); haptic("home");
+  wireIntelOffer(view, offerNow, spineCtx(X, { reviews })); wireInsight(view, insightNow, spineCtx(X, { reviews }));
   wireProPreview(view.querySelector(".pp-season")?.parentElement, proDeps("today", SEASON_KEY));
   view.querySelector("[data-wb-close]")?.addEventListener("click", (e) => { try { localStorage.setItem(WB_KEY, dayKey(Date.now())); } catch { /* this visit only */ } e.target.closest(".welcome-back")?.remove(); });
   wireCockpit(view, cockpitCtx);

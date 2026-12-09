@@ -22,6 +22,9 @@ import { evidenceHtml, credentialsHtml, wireCredentials, gradeChip } from "./rec
 import { gradeOf } from "../wallet/grade.js";
 import { careerOn } from "../cards/career/index.js";
 
+import { insightFor, insightAskHtml, wireInsight, pausedHtml, resumed } from "./state-views.js";
+import { isPaused } from "../intel/state.js";
+
 const ev_ = (n, p) => globalThis.gradifyConsent?.event(n, p);
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const link = (label, href, primary = false, attrs = "") => `<a class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" href="${esc(href)}" ${attrs}>${label}</a>`;
@@ -106,11 +109,12 @@ export async function renderCards(view, ctx) {
         ${walletPreview(x)}</article>`;
   const list = order.filter((c) => !c.primary).map((c) => {
     const m = cardById(c.id), dim = c.untouched || c.status === "coming_soon" || c.status === "locked";
-    const body = c.status === "active" ? `<div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/cards" data-face="${c.id}">Open</a>${btn("Make primary", `data-primary="${c.id}"`)}</div>`
+    const paused = c.status === "active" && isPaused(x.learner.cards?.paused, c.id) ? x.learner.cards.paused[c.id] : null;
+    const body = paused ? pausedHtml(c.id, paused) : c.status === "active" ? `<div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/cards" data-face="${c.id}">Open</a>${btn("Make primary", `data-primary="${c.id}"`)}</div>`
       : c.status === "available" ? `<p>${esc(c.prompt || "")}</p><div class="pp-actions">${btn("Add card", `data-add="${c.id}"`, true)}</div>`
       : c.status === "coming_soon" ? `<form class="scard-wait" data-wait="${c.id}"><label><span class="sr-only">Email for ${esc(c.name)}</span><input type="email" name="e" placeholder="Email me when it opens" autocomplete="email" required></label>${`<button class="btn btn-ghost pp-btn" type="submit">Tell me</button>`}</form>`
       : `<p class="small muted">Opens after ${m.trigger.count || 5} review sessions.</p>`;
-    return `<article class="scard ${dim ? "dim" : ""} st-${c.status}" style="--card:${c.colour}" aria-labelledby="sc-${c.id}"><div class="scard-top"><span class="scard-ic" aria-hidden="true">${icon(c.icon)}</span><h2 id="sc-${c.id}">${esc(c.name)}</h2><span class="scard-st">${{ active: "", available: "New", coming_soon: "Coming soon", locked: "Locked" }[c.status]}</span></div>${body}</article>`;
+    return `<article class="scard ${dim || paused ? "dim" : ""} st-${c.status}" style="--card:${c.colour}" aria-labelledby="sc-${c.id}"><div class="scard-top"><span class="scard-ic" aria-hidden="true">${icon(c.icon)}</span><h2 id="sc-${c.id}">${esc(c.name)}</h2><span class="scard-st">${{ active: "", available: "New", coming_soon: "Coming soon", locked: "Locked" }[c.status]}</span></div>${body}</article>`;
   }).join("");
   view.innerHTML = `<section class="cstack" data-open="false">
     ${primaryHtml}
@@ -139,6 +143,7 @@ function wireCards(view, ctx) {
     else if (t.matches("[data-face]")) { e.preventDefault(); const f = await faceOf(t.dataset.face, ctx.x); await saveCards({ lastUsed: { ...ctx.x.lastUsed, [t.dataset.face]: Date.now() } }); location.href = f.href; }
     else if (t.matches("[data-exam-season]")) { const o = examSuggestion({ examDate: ctx.x.profile.exam_date, seasons: ctx.x.seasons }); if (o) { if (ctx.x.primary !== "learn") await saveCards({ primary: "learn" }); haptic("milestone"); await ctx.saveLearner({ seasons: [...ctx.x.seasons, o.season] }); ev_("season_started", { preset: "exam" }); ctx.rerender(); } }
     else if (t.matches("[data-ready]")) { await readyAgain(ctx); }
+    else if (t.matches("[data-resume]")) { haptic("saved"); await ctx.saveLearner({ cards: resumed(ctx.x.learner.cards, t.dataset.resume) }); ev_("card_resumed", { card: t.dataset.resume }); ctx.rerender(); }
   });
   root.querySelectorAll("[data-wait]").forEach((form) => form.addEventListener("submit", async (e) => {
     e.preventDefault(); const id = form.dataset.wait, email = form.querySelector("input").value;
@@ -167,7 +172,7 @@ export async function renderWallet(view, ctx) {
   const x = ctx.x, reviews = ctx.reviews || [], subject = x.learner.welcome?.focus || null;
   const prof = livingProfile({ ev: x.ev, reviews, subject }), pog = proofOfGrowth(reviews), last = latestArtifact(x.ev);
   const wk = weekReview({ ev: x.ev, reviews }), memory = x.learner.compass || [];
-  const comp = compass(wk, { memory, weather: weatherOf(x) }), q = direction(wk, { weeksActive: weeksActive(x.s.byDay) });
+  const ins = insightFor(x, reviews), comp = compass(wk, { memory, weather: weatherOf(x), insight: ins }), q = direction(wk, { weeksActive: weeksActive(x.s.byDay) });
   const answered = memory.find((m) => m.week === wk.from);
   const cal = seasonCalendar(x.seasons);
   const links = ctx.store.mode === "cloud" ? await ctx.store.db.from("proof_links").select("token,title,fields,created_at,expires_at,revoked_at,views").order("created_at", { ascending: false }).limit(20).then((r) => r.data || [], () => []) : [];
@@ -186,7 +191,7 @@ export async function renderWallet(view, ctx) {
       <article class="panel glass" aria-labelledby="w-last"><h2 id="w-last">Latest</h2>
         ${last ? `<p><b>${esc(last.title)}</b><br><span class="small muted">${last.type === "pack_completed" ? `Study pack · ${last.metrics.items} ${last.metrics.items === 1 ? "card" : "cards"}${last.metrics.checked ? " · checked" : ""}` : `Review session · ${last.metrics.items} answers · ${Math.round((last.metrics.accuracy || 0) * 100)}%`} · ${new Date(last.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</span></p><p>${gradeChip(gradeOf(last))}</p>` : `<p class="sub">Your first pack or review session appears here.</p>`}</article>
       <article class="panel glass w-compass" aria-labelledby="w-comp"><h2 id="w-comp">${icon("compass") || icon("sparkles")} Compass</h2>
-        ${comp ? `<p class="w-big">${esc(comp.line)}</p>` : ""}
+        ${comp ? `<p class="w-big">${esc(comp.line)}</p>${insightAskHtml(comp)}` : ""}
         ${q ? `<form class="w-dir" data-dir><label><span>${esc(q)}</span><textarea name="a" rows="2" maxlength="280" placeholder="One sentence is enough. Or ignore it.">${answered ? esc(answered.a) : ""}</textarea></label><div class="pp-actions"><button class="btn btn-ghost pp-btn" type="submit">${answered ? "Update" : "Keep it"}</button></div></form>` : ""}</article>
     </div>
     ${evidenceHtml(x, ctx.attempts || [], ctx.names || {})}
@@ -194,7 +199,7 @@ export async function renderWallet(view, ctx) {
     ${creds}
     ${proofHtml(ctx, live)}
   </section>`;
-  wireWallet(view, ctx, { wk, q, live }); wireCredentials(view, ctx);
+  wireWallet(view, ctx, { wk, q, live }); wireCredentials(view, ctx); if (comp?.kind === "insight") wireInsight(view, ins, ctx);
   // a learner who signed in before the ledger existed: their history becomes evidence once (silently)
   if (ctx.store.mode === "cloud") { try { if (!localStorage.getItem("gradify.backfilled")) { await ctx.store.backfillEvidence?.(); localStorage.setItem("gradify.backfilled", "1"); } } catch { /* next time */ } }
 }
@@ -274,9 +279,9 @@ function wireWallet(view, ctx, { wk, q }) {
 const lateDays = (acts = []) => new Set(acts.map((a) => new Date(Date.parse(a.at || a.created_at))).filter((d) => d.getHours() >= 22).map((d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`));
 const weatherOf = (x) => weatherPattern(x.learner.wellbeing || {}, { late: lateDays(x.s.acts) });
 /** Today, Sunday evening: the Compass in one line (the wallet has it all week). */
-export function compassCardHtml(x, reviews) {
-  const c = compass(weekReview({ ev: x.ev, reviews }), { memory: x.learner.compass || [], weather: weatherOf(x) });
+export function compassCardHtml(x, reviews, insight = null) {
+  const c = compass(weekReview({ ev: x.ev, reviews }), { memory: x.learner.compass || [], weather: weatherOf(x), insight });
   if (!c) return "";
-  return `<aside class="daily compass-card"><span class="ten-win-ico" aria-hidden="true">${icon("compass") || icon("sparkles")}</span><div><b>This week</b><span class="small">${esc(c.line)}</span></div>${link("Open your wallet", "#/wallet")}</aside>`;
+  return `<aside class="daily compass-card"><span class="ten-win-ico" aria-hidden="true">${icon("compass") || icon("sparkles")}</span><div><b>This week</b><span class="small">${esc(c.line)}</span>${insightAskHtml(c)}</div>${link("Open your wallet", "#/wallet")}</aside>`;
 }
 export const CARD_IDS = CARDS.map((c) => c.id);

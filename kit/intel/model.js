@@ -30,7 +30,9 @@ export async function loadModel(store, profile, { courseNext = [], courses = [],
   const ramp = reentry([...activity.map((a) => a.at || a.created_at), ...reviews.map((r) => r.at || r.created_at)].filter(Boolean).map((t) => dayKey(Date.parse(t))), now);
   // an Alter Ego day (kit/cards/wellbeing): today's drill is 5 minutes, whatever the plan said
   const alterDay = learner.wellbeing?.alter?.day === dayKey(now);
-  const dailyMinutes = rampMinutes(profile.daily_minutes || 20, alterDay ? { minutes: 5 } : ramp);
+  // a lighter day the learner said yes to (kit/intel/state.js applyOffer): today only, back to normal tomorrow
+  const lighter = learner.lighter?.day === dayKey(now) ? { minutes: learner.lighter.minutes || 5 } : null;
+  const dailyMinutes = rampMinutes(profile.daily_minutes || 20, alterDay ? { minutes: 5 } : lighter || ramp);
   const concepts = learnerMemory({ cards, reviews, docs, examDate: profile.exam_date || null, now });
   const preds = predictions({ concepts, cards, reviews, blocks, examDate: profile.exam_date || null, dailyMinutes, now });
   const today = dayKey(now);
