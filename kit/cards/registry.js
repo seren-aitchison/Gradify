@@ -5,7 +5,8 @@
 // without touching learn/. Cards share only kit/cards/shared/ and the evidence ledger.
 //   status        active | available | locked | coming_soon (and hidden: an institution card nobody assigned)
 //   trigger       what earns it: { kind: "always" } | { kind: "sessions", count } | { kind: "load", signal } (study load,
-//                 never a diagnosis) | { kind: "assigned" } | { kind: "none" }. A card with something in it already
+//                 never a diagnosis) | { kind: "data", signal } (the learner has that data: ctx.data[signal]) |
+//                 { kind: "assigned" } | { kind: "none" }. A card with something in it already
 //                 (a Life Admin task) is active.
 //   requires      cards that must be active first
 //   prompt        the one-line contextual offer when it's earned (state 3 of the selector)
@@ -20,7 +21,11 @@ export const CARDS = [
   { id: "habits", name: "Habits", icon: "check", colour: "#10b981", status: "available", trigger: { kind: "sessions", count: 5 }, requires: ["learn"],
     evidence: ["habit_done"], shareable: false, owner: "self", widgets: ["habit_grid"], module: () => import("./habits/index.js"),
     prompt: () => "Five sessions in. Want to track the small habits around them too?" },
-  { id: "career", name: "Career", icon: "briefcase", colour: "#f59e0b", status: "coming_soon", trigger: { kind: "none" }, requires: ["learn"], evidence: [], shareable: true, owner: "self", widgets: [] },
+  // Career (P40): coming soon until the owner opens it (kit/cards/career/index.js careerOn, passed in as ctx.open);
+  // then earned when there's qualification data (minutes §10)
+  { id: "career", name: "Career", icon: "briefcase", colour: "#f59e0b", status: "coming_soon", trigger: { kind: "data", signal: "quals" }, requires: ["learn"],
+    evidence: [], shareable: true, owner: "self", widgets: [], module: () => import("./career/index.js"),
+    prompt: () => "Your record has things an interviewer will ask about. Want help turning them into answers in your own words?" },
   { id: "fitness", name: "Fitness", icon: "dumbbell", colour: "#ef4444", status: "available", trigger: { kind: "load", signal: "fitness" }, requires: ["learn"],
     evidence: ["habit_done"], shareable: false, owner: "self", widgets: ["recovery_trend"], module: () => import("./fitness/index.js"),
     prompt: () => "Long study days and an exam coming up. Want a card that tells you when a 10-minute walk would help more than another hour?" },
@@ -36,19 +41,20 @@ export const cardById = (id) => CARDS.find((c) => c.id === id) || null;
 
 /**
  * Each card's status for this learner.
- * @param {{ sessions?: number, added?: string[], assigned?: string[], load?: { fitness?: boolean, wellbeing?: boolean }, using?: string[] }} ctx
+ * @param {{ sessions?: number, added?: string[], assigned?: string[], load?: { fitness?: boolean, wellbeing?: boolean }, using?: string[], data?: Record<string, boolean>, open?: string[] }} ctx
+ *   open: coming-soon cards the owner has switched on (a flag), which are then earned like any other
  * @returns {{ id, name, icon, colour, status: "active"|"available"|"locked"|"coming_soon"|"hidden", prompt?: string }[]}
  */
 export function cardStates(ctx = {}, cards = CARDS) {
-  const sessions = ctx.sessions || 0, added = new Set([...(ctx.added || []), ...(ctx.using || [])]), assigned = new Set(ctx.assigned || []), load = ctx.load || {};
+  const sessions = ctx.sessions || 0, added = new Set([...(ctx.added || []), ...(ctx.using || [])]), assigned = new Set(ctx.assigned || []), load = ctx.load || {}, data = ctx.data || {}, open = new Set(ctx.open || []);
   const out = new Map();
   for (const c of cards) {
     let status;
-    if (c.status === "coming_soon") status = "coming_soon";
+    if (c.status === "coming_soon" && !open.has(c.id)) status = "coming_soon";
     else if (c.trigger.kind === "assigned") status = assigned.has(c.id) ? "active" : "hidden";
     else if (c.trigger.kind === "always") status = "active";
     else {
-      const earned = c.trigger.kind === "sessions" ? sessions >= c.trigger.count : c.trigger.kind === "load" ? Boolean(load[c.trigger.signal]) : false;
+      const earned = c.trigger.kind === "sessions" ? sessions >= c.trigger.count : c.trigger.kind === "load" ? Boolean(load[c.trigger.signal]) : c.trigger.kind === "data" ? Boolean(data[c.trigger.signal]) : false;
       const met = (earned || (ctx.using || []).includes(c.id)) && c.requires.every((r) => out.get(r)?.status === "active");
       status = !met ? "locked" : added.has(c.id) ? "active" : "available";
     }

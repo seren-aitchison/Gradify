@@ -16,6 +16,7 @@ import { renderQualifications, renderChapter } from "./record-views.js";
 import { renderSocial, renderId, renderConnect, renderPeople, renderCircles, renderProofOfDay, renderSwipe } from "./social-views.js";
 import { renderSkills, renderSkillCheck } from "./skills-views.js";
 import { renderPrint } from "./print-views.js";
+import { renderCareer, renderRequest, renderBridge } from "./career-views.js";
 import { compassTime } from "../wallet/compass.js";
 import { savePrefs } from "../core/push.js";
 import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalogue } from "./welcome-view.js";
@@ -246,7 +247,8 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   people: () => renderSupport(renderPeople), circles: (a) => renderSupport((v, c) => renderCircles(v, c, a)), "proof-of-day": () => renderSupport(renderProofOfDay),
   swipe: (a) => renderSupport((v, c) => renderSwipe(v, c, a)),
   print: () => renderSupport(renderPrint),
-  skills: (a, more) => renderSupport((v, c) => (a === "check" ? renderSkillCheck(v, c, more?.[0]) : renderSkills(v, c))) };
+  skills: (a, more) => renderSupport((v, c) => (a === "check" ? renderSkillCheck(v, c, more?.[0]) : renderSkills(v, c))),
+  career: (a, more) => renderSupport((v, c) => renderCareer(v, c, a, more)), request: (a) => renderSupport((v, c) => renderRequest(v, c, a)), bring: () => renderSupport(renderBridge) };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
 // rainbow line under the one that's open), so each is a short scroll. A pane is an element marked data-pane="id", or
