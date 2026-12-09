@@ -12,7 +12,7 @@ export const ACTIONS = {
   read_assigned_card: { what: "Read the name, status and time of the card the institution assigned", self: "yes", partner: "no", institution: "grant" },
   read_other_cards: { what: "Read any other card (Learn, Habits, Wellbeing, Fitness, Life Admin, Qualifications)", self: "yes", partner: "no", institution: "no" },
   read_evidence_ledger: { what: "Read the evidence ledger (every event, with grades and metrics)", self: "yes", partner: "no", institution: "no" },
-  read_usage_patterns: { what: "Read usage patterns: time on task, hours, streaks, accuracy", self: "yes", partner: "no", institution: "no" },
+  read_usage_patterns: { what: "Read usage patterns: time on task, hours, which days, accuracy", self: "yes", partner: "no", institution: "no" },
   read_account_details: { what: "Read the account: user id, email, profile", self: "yes", partner: "no", institution: "no" },
   read_proof_fields: { what: "Read the fields the holder picked on a Proof page", self: "yes", partner: "link", institution: "no" },
   create_template: { what: "Create a card template and its deadline rule", self: "no", partner: "no", institution: "yes" },

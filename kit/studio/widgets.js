@@ -50,6 +50,8 @@ export const WIDGETS = {
     render: () => tile("export_button", "Proof", "Share", "Pick what's in it, and what isn't", "#/wallet") },
   next_step: { id: "next_step", name: "Career next step", card: "career", what: "A shortcut to your one next step in Career.",
     render: () => tile("next_step", "Career", "Next", "One step, from what you've already done", "#/career") },
+  next_due: { id: "next_due", name: "Work training due", card: "compliance", what: "A shortcut to the training your workplace assigned you.",
+    render: () => tile("next_due", "Work training", "Due", "What's assigned, and by when", "#/work") },
 };
 export const WIDGET_IDS = Object.keys(WIDGETS);
 export const widgetInfo = (id) => WIDGETS[id] || null;
