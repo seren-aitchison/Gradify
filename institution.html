@@ -45,7 +45,23 @@
     .code { font-size: 26px; letter-spacing: .12em; font-variant-numeric: tabular-nums; }
     .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   </style>
-</head>
+
+  <!-- module-preload: written by scripts/preload-modules.mjs; run it after changing imports -->
+  <link rel="modulepreload" href="/kit/institution/admin.js">
+  <link rel="modulepreload" href="/kit/data/store.js">
+  <link rel="modulepreload" href="/kit/data/institutions.js">
+  <link rel="modulepreload" href="/kit/institution/rules.js">
+  <link rel="modulepreload" href="/gradify.config.js">
+  <link rel="modulepreload" href="/kit/data/billing.js">
+  <link rel="modulepreload" href="/kit/data/plan.js">
+  <link rel="modulepreload" href="/kit/core/sites.js">
+  <link rel="modulepreload" href="/kit/core/save-prompt.js">
+  <link rel="modulepreload" href="/kit/data/social.js">
+  <link rel="modulepreload" href="/kit/data/functions.js">
+  <link rel="modulepreload" href="/kit/core/analytics.js">
+  <link rel="modulepreload" href="/kit/core/text.js">
+  <link rel="modulepreload" href="/kit/core/attribution.js">
+  <!-- /module-preload --></head>
 <body>
   <header class="top"><a class="brand" href="/">Gradify</a><a class="fine" href="/app.html#/work">Your own work cards</a></header>
   <main id="admin" aria-live="polite"><p class="sub">Opening…</p></main>
