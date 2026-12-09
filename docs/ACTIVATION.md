@@ -101,6 +101,16 @@ uploaded by it, so a determined learner could forge rows through the API. That's
 isn't enough for the employer pilots (plan 4.6): before then, mark at least the questions used for credentials on
 the server, or limit credentials to timed exams marked on the server.
 
+### Local Skills Exchange (switched off)
+
+Not part of the numbered batches; leave it off unless the owner has decided to run it (`docs/strategy/BACKWARDS.md`).
+
+1. **The migration**: `20261218120000_local_exchange.sql` (after `20261217120000_credentials.sql`). Rehearse it with
+   `node --test tests/exchange.test.mjs`.
+2. **The function**: `supabase functions deploy skill-check`, then `supabase secrets set LOCAL_EXCHANGE=on
+   EXCHANGE_REVIEWERS=<comma-separated reviewer user ids>`. It signs with the batch 7 key (`CREDENTIAL_SIGNING_JWK`).
+3. **The switch**: set `LOCAL_EXCHANGE = true` in `gradify.config.js`.
+
 ## 2. Review security and data handling
 
 - **Row-level security:** each new table enables it, and every policy is `user_id = auth.uid()`.

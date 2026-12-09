@@ -4,6 +4,7 @@
 //   #/chapter         The Chapter: the year as a story, and a Chapter Card to share (only the parts picked)
 //   in the wallet     the Evidence Grade on every item (evidenceHtml) and signed credentials (credentialsHtml)
 // Buttons are .pp-btn (44px, 15px, 12px corners). Events are consent-gated. Nothing here ranks or compares anyone.
+import { LOCAL_EXCHANGE } from "../../gradify.config.js";
 import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 import { haptic } from "../core/haptics.js";
@@ -115,13 +116,13 @@ export async function renderChapter(view, c) {
 // ---------- in the wallet: the Evidence Grade on every item ----------
 export function evidenceHtml(x, attempts = [], names = {}) {
   const a = assessedSummary(attempts, { names }), recent = x.ev.slice(0, 8);
-  const what = (e) => (e.type === "pack_completed" ? `Study pack · ${e.metrics?.items || 0} cards${e.metrics?.checked ? " · checked" : ""}` : e.type === "drill_completed" ? `Flashcard reviews · ${e.metrics?.items || 0} answers` : e.type === "habit_done" ? "Habit" : "Record");
+  const what = (e) => (e.type === "pack_completed" ? `Study pack · ${e.metrics?.items || 0} cards${e.metrics?.checked ? " · checked" : ""}` : e.type === "drill_completed" ? `Flashcard reviews · ${e.metrics?.items || 0} answers` : e.type === "habit_done" ? "Habit" : e.type === "skill_verified" ? "Practical skill, checked by a Gradify reviewer" : "Record");
   return `<article class="panel glass w-evidence" aria-labelledby="w-ev"><h2 id="w-ev">How it was proven</h2>
     <p class="sub">Every item says how it was proven. Only answers Gradify marked count as verified; anything you rated or made yourself is self-reported.</p>
     ${a.all ? `<div class="w-assessed"><p class="w-big">${esc(a.all.line)}</p>${gradeChip("assessment")}${a.subjects.length > 1 ? `<ul class="ch-list">${a.subjects.slice(0, 6).map((s) => `<li>${esc(s.line)}</li>`).join("")}</ul>` : ""}</div>`
       : `<p class="sub">Course questions you answer in Gradify's courses are marked as you go, and show here as ${gradeChip("assessment")}.</p>`}
     ${recent.length ? `<ul class="w-ev-list">${recent.map((e) => `<li><span><b>${esc(e.title)}</b><span class="small muted">${esc(what(e))} · ${new Date(e.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</span></span>${gradeChip(gradeOf(e))}</li>`).join("")}</ul>` : ""}
-    <div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/chapter">${icon("book")}<span>Your ${chapterYear()} Chapter</span></a><a class="btn btn-ghost pp-btn" href="#/qualifications">${icon("badge")}<span>Qualifications</span></a></div>
+    <div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/chapter">${icon("book")}<span>Your ${chapterYear()} Chapter</span></a><a class="btn btn-ghost pp-btn" href="#/qualifications">${icon("badge")}<span>Qualifications</span></a>${LOCAL_EXCHANGE ? `<a class="btn btn-ghost pp-btn" href="#/exchange">${icon("award")}<span>Show a practical skill</span></a>` : ""}</div>
   </article>`;
 }
 

@@ -41,8 +41,8 @@ export function evidenceFrom({ docs = [], cards = [], activity = [], events = []
   }
   // ledger rows from other devices (the same ref never counts twice)
   for (const e of events) {
-    if (!["pack_completed", "drill_completed", "habit_done"].includes(e.event) || !e.ref || out.has(e.ref)) continue;
-    out.set(e.ref, { at: t(e), card: e.card || "learn", type: e.event, grade: gradeOf(e), title: e.detail?.title || e.detail?.topic || (e.event === "pack_completed" ? "Study pack" : "Review session"), ref: e.ref, metrics: e.metrics || {} });
+    if (!["pack_completed", "drill_completed", "habit_done", "skill_verified"].includes(e.event) || !e.ref || out.has(e.ref)) continue;
+    out.set(e.ref, { at: t(e), card: e.card || "learn", type: e.event, grade: gradeOf(e), title: e.detail?.title || e.detail?.topic || (e.event === "pack_completed" ? "Study pack" : e.event === "skill_verified" ? "Practical skill" : "Review session"), ref: e.ref, metrics: e.metrics || {} });
   }
   return [...out.values()].sort((a, b) => b.at - a.at);
 }
