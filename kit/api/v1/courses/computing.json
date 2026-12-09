@@ -1003,7 +1003,7 @@
    "id": "u10",
    "n": 10,
    "title": "Databases and SQL",
-   "written": false,
+   "written": true,
    "lessons": [
     {
      "id": "u10-01",
@@ -1081,7 +1081,7 @@
    "id": "u11",
    "n": 11,
    "title": "Software Engineering and Object-Oriented Programming",
-   "written": false,
+   "written": true,
    "lessons": [
     {
      "id": "u11-01",
