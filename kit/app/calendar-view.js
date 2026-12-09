@@ -183,6 +183,7 @@ export async function mountCalendar(host, ctx) {
           <label><span>Whose</span><select data-f="source"><option value="">Everything</option>${SOURCES.map(([s, l]) => `<option value="${s}" ${S.f.source === s ? "selected" : ""}>${l}</option>`).join("")}</select></label>
           <label class="pc-chk"><input type="checkbox" data-f="done" ${S.f.done !== false ? "checked" : ""}> Show what's done</label>
           ${nf ? `<button type="button" class="cp-pill" data-fclear>Clear filters</button>` : ""}</div></details>
+        <a class="cp-pill" href="#/print" title="Planner and binder pages from your plan">${ic("print")} Print</a>
         ${ctx.smart ? `<button type="button" class="cp-pill" data-replan title="Rebuild Gradify's sessions, with a preview first">${ic("sparkles")} Rebuild plan</button>` : ""}
         ${sync ? `<button type="button" class="pc-sync ${sync.upToDate ? "ok" : ""}" data-export-now title="${sync.upToDate ? "Your exported calendar matches this plan" : "Export again to bring your calendar up to date"}">${ic(sync.upToDate ? "check" : "cloud")} ${sync.upToDate ? "Calendar up to date" : `${sync.added + sync.changed + sync.removed.length} ${sync.added + sync.changed + sync.removed.length === 1 ? "change" : "changes"} not in your calendar`}</button>` : ""}
       </div></div>

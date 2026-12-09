@@ -123,7 +123,7 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `admin_task_added`, `admin_task_done`, `admin_checklist` | `kit/app/support-views.js`, Life Admin; never the task's title | `type`, `edited`, `dated` on add; `id`, `tasks` for a checklist |
 | `household_published`, `household_revoked` | `kit/app/support-views.js`, the household link | `tasks` on publish |
 | `household_claim` | `household.html`; never the name typed | `ok` |
-| `credential_issued`, `credential_revoked`, `credential_downloaded` | `kit/app/record-views.js`, Signed credentials in the wallet | `scope` (`subject`, `all`) on issue |
+| `credential_issued`, `credential_revoked`, `credential_downloaded` | `kit/app/record-views.js`, Signed credentials in the wallet | `scope` (`subject`, `all`) on issue; `format` (`ob3`, or `elm` for the Europass copy behind `FLAGS.europassExport`) on download |
 | `verify_open` | `verify.html`; never the credential or its holder | `source` (`link`, `file`), `result` (`genuine`, `expired`, `revoked`, `other_issuer`, `signature`, `key`, `browser`, …) |
 | `qualification_added` | `kit/app/record-views.js`, the Qualifications card; never the subject or grade | `kind`, `status`, `expires` |
 | `chapter_open`, `chapter_card_shared`, `chapter_card_saved` | `kit/app/record-views.js`, The Chapter | `ready`; `picks` (how many), `format` |
@@ -134,6 +134,9 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `proof_posted` | `kit/app/social-views.js`, Proof of Day; never the caption or photo | `card`, `photo` (true or false) |
 | `shield_used` | `kit/app/social-views.js`, every social surface | `kind` (`person`, `prop`, `post`, `circle`) |
 | `swipe_started`, `swipe_deeper`, `swipe_finished` | `kit/app/social-views.js`, the Learn swipe feed | `source` (`course`, `packs`); `items`, `deeper`, `minutes` on finish |
+| `skill_check_asked`, `skill_check_confirmed` | `kit/app/skills-views.js`, Practical skills (`#/skills`, behind `FLAGS.skillChecks`); never the skill, a link, a name or a token | `route` (`video`, `project`, `in_person`), `items`, `fingerprint` on ask; `all`, `items` on confirm |
+| `teach_suggestion_dismissed` | `kit/app/skills-views.js`, `kit/app/community.js` (tutors tab); never the skill or subject | none |
+| `planner_printed` | `kit/app/print-views.js`, printable inserts (`#/print`); never the plan or topics | `insert` (`week`, `topic`, `momentum`), `paper` |
 
 Pricing page visits are `page_view`s of `/pricing.html`.
 
