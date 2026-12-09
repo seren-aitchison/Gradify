@@ -11,16 +11,19 @@ export const compassTime = (now = Date.now()) => { const d = new Date(now), h = 
 /**
  * One sentence about the week.
  * @param {ReturnType<import("./evidence.js").weekReview>} w
- * @param {{ memory?: { q: string, a: string, at: number }[], weather?: { line: string } | null }} o past Direction
- *   answers, newest first; a Weather Report pattern from the Wellbeing card (kit/cards/wellbeing weatherPattern)
+ * @param {{ memory?: { q: string, a: string, at: number }[], weather?: { line: string } | null, insight?: object | null }} o
+ *   past Direction answers, newest first; a Weather Report pattern from the Wellbeing card (kit/cards/wellbeing
+ *   weatherPattern); the week's one insight (kit/intel/insight.js weeklyInsight), offered as a question
  */
-export function compass(w, { memory = [], weather = null, now = Date.now() } = {}) {
+export function compass(w, { memory = [], weather = null, insight = null, now = Date.now() } = {}) {
   if (!w) return null;
   if (weather?.line) return { kind: "weather", line: weather.line };
   // Compass Memory: an answer from one to three weeks ago, and what changed since
   const past = memory.find((m) => m?.a && now - m.at > 10 * 864e5 && now - m.at < 25 * 864e5);
   if (past && w.accuracy != null && w.month.accuracy != null && w.accuracy - w.month.accuracy >= 0.05 && w.answers >= 20)
     return { kind: "memory", line: `A couple of weeks ago you said: “${past.a.slice(0, 120)}”. Since then your accuracy is up ${pct(w.accuracy - w.month.accuracy)} points. Something changed. Want to say what?` };
+  // the Quiet Insight Engine's one "aha" of the week: a question, with its evidence kept for a tap
+  if (insight?.line) return { kind: "insight", line: insight.line, ask: insight.ask, try: insight.try, href: insight.href || null, why: insight.why, week: insight.week, insight: insight.kind, reply: insight.reply || null };
   const m = w.morning, l = w.later;
   if (m.n >= 15 && l.n >= 15 && m.accuracy != null && l.accuracy != null && Math.abs(m.accuracy - l.accuracy) >= 0.1) {
     const am = m.accuracy > l.accuracy;
