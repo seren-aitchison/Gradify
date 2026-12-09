@@ -2204,6 +2204,63 @@ SUM: Coronary arteries deliver oxygenated blood to the myocardium.
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, unit 2, section 2.1.2 on the heart | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: OpenStax, Anatomy and Physiology 2e, section 19.1 "Heart Anatomy" | secondary | 2026-12-07 | https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy
 
+## Nervous system support for other body systems
+TIER: AI-checked
+S: No body system works alone. The nervous system senses changes and sends rapid signals that adjust the heart, lungs, gut, muscles and more. This lesson covers how it supports the circulatory and respiratory systems, the digestive system and the musculoskeletal system.
+LV: Level 3 · Cambridge Advanced National in Human Biology
+O: Explain how the nervous system supports the circulatory and respiratory systems
+O: Explain how the nervous system supports the digestive and excretory systems
+O: Explain how the nervous system works with the musculoskeletal and lymphatic systems
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.2.2.1.i @1,2,3
+H: Support for the circulatory and respiratory systems @1
+HOOK: You start sprinting for a bus. Within seconds your heart pounds and your breathing deepens. Nobody told your heart what to do, so what did?
+P: The **nervous system** detects changes and sends fast electrical **impulses** to organs. This lets the **circulatory** and **respiratory** systems match the body's needs.
+- **Receptors** in the blood vessels and brainstem detect changes in **blood pressure**, carbon dioxide and pH.
+- The **medulla** sends impulses along **autonomic** nerves that raise or lower **heart rate** and the force of each beat.
+- It also adjusts the width of blood vessels to move blood to where it is needed.
+- It controls the **breathing muscles**, increasing rate and depth during exercise so more oxygen enters and more carbon dioxide leaves.
+DNEED: A flow diagram: receptors detect rising carbon dioxide, impulses to the medulla, impulses along nerves to heart and breathing muscles, faster heart rate and deeper breathing
+!: "The heart beats only because of nerve signals." The heart has its own pacemaker; nerves only speed it up or slow it down.
+M1@1: How does the nervous system help the circulatory system during exercise? | Impulses raise the heart rate | It makes new red blood cells | It makes plasma proteins | It filters the blood | Autonomic nerves speed up the heart so more blood and oxygen reach working muscles.
+MS2@1: Which are controlled by the nervous system? | Heart rate ; Rate of breathing ; Width of blood vessels | Making of red blood cells ; Production of haemoglobin ; Making of plasma proteins | Nerves adjust heart, breathing and vessels in response to receptors.
+K: **Receptors** detect blood pressure and CO₂; the **medulla** sends impulses via **autonomic** nerves to change **heart rate**, vessel width and **breathing**.
+H: Support for the digestive and excretory systems @2
+P: The nervous system also helps the **digestive** system. Sight and smell of food trigger **salivary** and gastric secretions. Nerves in the gut wall control **peristalsis**, the waves of muscle contraction that push food along. The parasympathetic division increases digestion, while the sympathetic division slows it in times of danger.
+P: The **excretory** system is helped too. Nerves control the **sphincter** muscles of the bladder, and the brain receives signals when the bladder is full, so urination can be delayed until convenient. Sweat glands, controlled by nerves, release water to cool the body.
+DNEED: A labelled diagram of the digestive tract showing nerves controlling saliva release, peristalsis in the gut wall, and the bladder sphincter
+!: "You choose when your stomach digests." Digestion is automatic and controlled by the autonomic nervous system.
+M2@2: What does the nervous system control in the gut wall? | The muscle contractions of peristalsis | The making of bile in the liver | The absorption of vitamins into blood | The making of urea | Gut nerves coordinate muscle waves that push food through the digestive tract.
+SA1@2: Give two ways the nervous system helps the digestive system. | It triggers saliva and gastric juices when food is sensed. It controls peristalsis in the gut wall. | Triggers secretions (saliva or gastric juice) ; Controls peristalsis
+K: Nerves trigger **secretions**, control **peristalsis**, and control the bladder **sphincter**; **parasympathetic** boosts digestion.
+H: Working with the musculoskeletal and lymphatic systems @3
+P: **Motor neurones** carry impulses to **skeletal muscles**, making them contract and move the bones of the **skeleton** at joints. **Sensory neurones** return information about position and tension, so movement can be smooth and posture kept. Without nerve signals, muscles waste and bones weaken from lack of use.
+P: The **lymphatic** system returns tissue fluid to the blood and helps defend the body. Nerves control the smooth muscle in lymph vessel walls, and the muscle movement of the body squeezes lymph along. The nervous system also links to immune responses, for example through fever controlled by the hypothalamus.
+DNEED: A diagram: motor neurone to muscle to bone at a joint, with a sensory neurone returning information on position to the brain
+!: "Muscles and bones can work without the nervous system." Without nerve signals, muscles cannot contract and gradually waste away.
+M3@3: What carries impulses from the brain to a skeletal muscle? | Motor neurones | Sensory neurones | Lymph vessels | Red blood cells | Motor neurones carry commands from the CNS to muscles, making them contract.
+SA2@3: Give two ways the nervous system supports the musculoskeletal system. | Motor neurones make muscles contract to move bones. Sensory neurones report position so movement and posture are controlled. | Motor neurones cause contraction ; Sensory feedback for posture
+K: **Motor neurones** make **skeletal muscle** move bones; **sensory** feedback controls posture; nerves help **lymph** movement and the **hypothalamus** controls fever.
+EXAM3#biology-u15-515-e1@1: Explain how the nervous system increases the heart rate during exercise. | 3 | Receptors detect a rise in carbon dioxide. They send impulses to the medulla, which coordinates a response. Impulses along autonomic nerves speed up the heart. | Receptors detect increased carbon dioxide ; Medulla coordinates a response ; Impulses along nerves increase heart rate | Saying hormones only act ; Saying the heart has no nerves |  | Explain means give the reasons. One mark for each linked point.
+EXAM2#biology-u15-515-e2@2: Describe how the nervous system supports the digestive system. | 2 | Nerves trigger secretions, the release of saliva and digestive juices. Nerves control peristalsis, the muscle contractions that move food along the gut. | Triggers secretions ; Controls peristalsis | Saying nerves absorb food ; Saying nerves make enzymes |  | Describe means say what happens. One mark for each point.
+EXAM3#biology-u15-515-e3@3: Explain how the nervous system and the musculoskeletal system work together to move a limb. | 3 | Motor neurones carry impulses from the brain to skeletal muscles. The muscles contract and pull on bones across a joint. Sensory neurones give sensory feedback on position, which allows control of the movement. | Motor neurones carry impulses to muscles ; Contraction moves bones at joint ; Sensory feedback allows control | Saying bones contract ; Saying muscles send impulses to the brain only |  | Explain means give the reasons. One mark for each linked point.
+EV: established | The autonomic nervous system adjusts cardiac output, ventilation and gut motility, and motor neurones drive skeletal muscle contraction; the body systems function as an integrated whole.
+T: Medulla | The part of the brainstem that controls heart rate and breathing
+T: Peristalsis | Waves of muscle contraction that push food along the gut
+T: Motor neurone | A nerve cell that carries impulses from the CNS to muscles
+T: Sensory neurone | A nerve cell that carries impulses from receptors to the CNS
+T: Lymphatic system | A network of vessels that returns tissue fluid to the blood and helps defence
+Q: Which part of the brain controls heart rate? | The medulla.
+Q: What is peristalsis? | Waves of muscle contraction that move food along the gut.
+Q: What do motor neurones do? | Carry impulses to muscles.
+Q: Which neurones report position back to the brain? | Sensory neurones.
+Q: Give one way the nervous system supports breathing. | It controls the breathing muscles, changing rate and depth.
+Q: Which part of the brain controls fever? | The hypothalamus.
+SUM: Nerves adjust the heart, vessels and breathing muscles to meet the body's needs.
+SUM: Nerves control secretions, peristalsis and the bladder sphincter.
+SUM: Motor and sensory neurones allow muscles to move the skeleton under control.
+SRC: OCR Cambridge Advanced National in Human Biology (H049) specification, section 2.2.2 "Body systems" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: OpenStax Anatomy and Physiology 2e, section 14.1 Divisions of the Autonomic Nervous System | standard | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-divisions-of-the-autonomic-nervous-system
+
 ## Key ideas: molecules, cells and organ systems
 TIER: AI-checked
 S: Biology covers an enormous range of living things, but a few big ideas run through all of it. This lesson pulls together two of them: the shape of a molecule decides what it can do, and living things are built from cells, organised into tissues, organs and systems, with structures adapted to do their jobs well.
@@ -6801,6 +6858,7 @@ S: When neurones are damaged, the effects can show up anywhere: in movement, mem
 LV: Level 3 · Cambridge Advanced National in Human Biology
 O: Describe how disorders of the nervous system change the physiology of the body
 O: Describe the causes and effects of motor neurone disease
+O: Explain how the loss of dopamine-producing neurones leads to the symptoms of Parkinson's disease
 REQ: ocr-cambridge-advanced-national-human-biology-h049:1.2.1.2 @1
 REQ: ocr-cambridge-advanced-national-human-biology-h049:1.2.1.3 @2
 PRE: The nervous system and reflexes
@@ -6828,6 +6886,16 @@ DNEED: A diagram tracing upper motor neurones from the motor cortex down to the 
 M2@2: Why do muscles waste away in motor neurone disease? | Motor neurones no longer send them impulses | The sensory neurones stop working | Bacteria attack the muscle fibres | They receive far too many impulses | Without stimulation from motor neurones, muscles aren't used and waste away.
 M1@2: Which type of neurone is mainly lost in MND? | Motor neurones | Sensory neurones | Relay neurones only | Neurones in the retina | MND destroys motor neurones, so muscles lose their nerve supply.
 K: **MND**: progressive death of **motor neurones** in brain and spinal cord. Cause mostly **unknown**; about **10%** inherited. Effects: **muscle weakness and wasting**, speech and **swallowing** problems, **breathing failure**; senses unaffected. **No cure**.
+H: Neurone loss and dopamine shortage in Parkinson's @3
+D: bio-gcse-nerve-pathway
+P: Neurones pass messages across **synapses** using chemical **neurotransmitters**. If too little of a transmitter is released, messages are weaker and the cells they target respond less. **Parkinson's disease** is an example.
+- Neurones in a part of the midbrain called the **substantia nigra** make the neurotransmitter **dopamine**. In Parkinson's these neurones slowly die.
+- Dopamine normally helps the brain areas that control movement to pass signals smoothly. With less dopamine, signals are weak and poorly timed.
+- The result is **tremor** at rest, **slow movement**, **stiff muscles** and poor balance.
+- The drug **levodopa** is turned into dopamine in the brain and eases symptoms. It does not stop neurones dying, so the disease still progresses.
+!: "Parkinson's disease is caused by a shortage of dopamine in the diet." The shortage is caused by the death of dopamine-making neurones, not by what a person eats.
+M1@3: Why does Parkinson's disease cause problems with movement? | Dopamine-making neurones die, so movement signals are weak | Muscles stop making protein | Myelin around motor neurones is destroyed by the immune system | Blood supply to the muscles is blocked | Loss of neurones that release dopamine weakens the signals that control smooth movement.
+K: **Parkinson's**: **dopamine** neurones in the **substantia nigra** die, so less **dopamine** is released; causes **tremor**, slowness and **stiffness**. **Levodopa** helps but does not stop the loss.
 EXAM3#biology-u15-328-e1@1: Explain how damage to the myelin sheath in multiple sclerosis affects the body. | 3 | The myelin sheath insulates axons and lets impulses jump between nodes, so it speeds up conduction. In MS the immune system damages the myelin, so impulses travel more slowly or are blocked. This causes effects such as muscle weakness, poor balance or vision problems. | Myelin speeds up impulses / allows saltatory conduction ; Damage slows or blocks impulses ; Effects such as muscle weakness, poor balance or vision problems | Saying MS is caused by bacteria ; Saying neurones grow faster |  | Credit any correct named symptom for the third mark.
 EXAM4#biology-u15-328-e2@2: Describe the effects of motor neurone disease on the body and explain why it is usually fatal. | 4 | Motor neurones die, so muscles no longer receive impulses. Muscles weaken and waste away, and speech and swallowing become difficult. Sensory neurones are unaffected. Eventually the breathing muscles fail, so the person can't ventilate their lungs. | Motor neurones die / no impulses to muscles ; Muscle weakness or wasting ; Speech or swallowing problems ; Breathing muscles fail, causing death | Saying sensory neurones are lost ; Saying it is caused by infection |  | Accept 'respiratory failure' for the final mark.
 EXAM2#biology-u15-328-e3@2: State what is known about the causes of motor neurone disease. | 2 | For most people the cause is unknown. About one in ten cases are inherited, linked to gene mutations. | Cause usually unknown ; Some (about 10%) inherited / gene mutations | Saying it is caused by a virus ; Saying it is caused by smoking |  | Accept 'familial' or 'genetic' for inherited cases.
@@ -6836,15 +6904,19 @@ T: Motor neurone disease | A progressive disease in which motor neurones in the 
 T: Multiple sclerosis | A disease in which the immune system damages the myelin sheath in the CNS
 T: Parkinson's disease | A disease in which dopamine-releasing neurones die, affecting control of movement
 T: Muscle wasting | Loss of muscle tissue, for example when a muscle no longer receives impulses
+T: Dopamine | A neurotransmitter made by some neurones, needed for smooth control of movement
+T: Levodopa | A drug that is turned into dopamine in the brain to ease Parkinson's symptoms
 Q: What happens to neurones in MND? | Motor neurones in the brain and spinal cord stop working and die.
 Q: Which neurones are not affected by MND? | Sensory neurones.
 Q: What is the usual cause of death in MND? | Weakness of the breathing muscles.
 Q: Which disease damages the myelin sheath? | Multiple sclerosis.
 Q: Which neurotransmitter is lost in Parkinson's disease? | Dopamine.
+Q: What is lost in Parkinson's disease? | Neurones that make dopamine.
 SUM: Nervous system disorders change physiology according to which neurones are damaged.
 SUM: MS damages myelin; Parkinson's kills dopamine neurones; Alzheimer's causes memory loss.
 SUM: MND kills motor neurones, causing muscle weakness, speech and swallowing problems and breathing failure.
 SUM: Most MND causes are unknown; about one in ten is inherited.
+SUM: In Parkinson's disease, dopamine-making neurones die, so movement signals are weak and symptoms such as tremor and stiffness result.
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 1.2.1 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: NHS, "Motor neurone disease" | guidance | 2026-12-08 | https://www.nhs.uk/conditions/motor-neurone-disease/
 
@@ -9728,6 +9800,191 @@ SUM: In type 2 diabetes cells respond poorly to insulin, and obesity raises the 
 SUM: A positive correlation with body mass does not alone prove that body mass causes the disease.
 SRC: Pearson Edexcel, GCSE (9-1) Biology (1BI0) specification, topic 7 "Animal coordination, control and homeostasis" | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/GCSE/Science/2016/Specification/gcse-biology-spec.pdf
 SRC: NHS, Type 2 diabetes | secondary | 2026-12-07 | https://www.nhs.uk/conditions/type-2-diabetes/
+
+## Melanoma skin cancer
+TIER: AI-checked
+S: Skin cancer is the most common cancer in many countries, and most of it is linked to sunlight. This lesson covers how ultraviolet light can turn pigment cells into a tumour, how melanoma is spotted, and how it is treated and prevented.
+LV: Level 3 · Cambridge Advanced National in Human Biology
+O: Explain how ultraviolet radiation can lead to melanoma
+O: Describe the signs used to spot melanoma and how it is diagnosed
+O: Describe how melanoma is treated and how the risk can be reduced
+REQ: ocr-cambridge-advanced-national-human-biology-h049:1.2.1.16 @1,2,3
+H: How ultraviolet light causes melanoma @1
+HOOK: Two people spend a week on the same beach. One gets a little tanned; the other burns badly and peels. Years later, why might only one of them need to worry about a mole?
+P: **Melanocytes** are cells in the lower skin layer that make **melanin**, a dark pigment that absorbs some **ultraviolet (UV)** light. **Melanoma** is a cancer that starts in melanocytes. It is less common than other skin cancers but much more dangerous.
+- **UV radiation** from the sun and sunbeds damages the **DNA** in skin cells. Most damage is repaired, but some becomes a **mutation**.
+- If the mutation hits genes that control the **cell cycle**, a melanocyte divides again and again without control, forming a **tumour**.
+- Melanoma is dangerous because its cells can break away and spread through the blood and lymph to other organs. This spread is called **metastasis**.
+- Risk rises with **sunburn** (especially in childhood), use of sunbeds, fair skin that burns easily, many moles and a family history of melanoma.
+DNEED: A flow diagram: UV light damages DNA in a melanocyte, a mutation in a cell-cycle gene, uncontrolled division, tumour in the skin, cells spread through blood and lymph to other organs
+!: "Only a tan protects you, so a base tan is safe." A tan is a sign the skin has already been damaged by UV, and it gives little real protection.
+M1@1: What is the first step by which UV light can lead to melanoma? | It damages the DNA in melanocytes | It makes melanocytes stop making melanin | It dries out the top layer of the skin | It stops the blood supply to the skin | UV light damages DNA; a mutation in a gene controlling cell division can then lead to a tumour.
+MS2@1: Which increase the risk of melanoma? | Repeated sunburn ; Using sunbeds ; A family history of melanoma | Eating too little vitamin C ; Wearing a hat in the sun ; Having very dark hair only | Sunburn and sunbed use deliver damaging UV, and some people inherit a higher risk.
+K: **UV** damages **DNA** in **melanocytes**; a **mutation** in a cell-cycle gene gives uncontrolled division and a **tumour**. Melanoma can **metastasise**, so it is dangerous.
+H: Spotting and diagnosing melanoma @2
+P: Melanoma often starts as a new mole or a change in an existing one. The **ABCDE** checklist helps people notice warning signs:
+- **A**symmetry: the two halves of the mole do not match.
+- **B**order: the edge is ragged or blurred.
+- **C**olour: more than one shade, such as brown, black, red or white patches.
+- **D**iameter: wider than about 6 mm, roughly the size of a pencil end.
+- **E**volving: the mole changes in size, shape or colour, or becomes itchy or bleeds.
+P: A doctor looks at the mole with a **dermatoscope**, a magnifying light. If melanoma is suspected, the mole is cut out and examined under a microscope in a **biopsy**. The **thickness** of the tumour shows how deeply it has grown, and helps decide the stage and treatment.
+DNEED: A labelled drawing comparing a normal mole with a melanoma, marking asymmetry, irregular border, uneven colour and large diameter
+!: "Melanoma only appears on skin that is often in the sun." It can also occur on the soles of the feet, under nails and in places that rarely see sunlight.
+M2@2: Which sign on a mole is a warning of melanoma? | An uneven edge and more than one colour | A smooth round shape and one even colour | A diameter smaller than a grain of rice | No change for many years | An irregular border and patchy colour are two of the ABCDE warning signs.
+SA1@2: Give two features of a mole that may suggest melanoma. | It is asymmetrical and has an uneven colour. A ragged border, a large diameter or change over time are also signs. | Asymmetry (or ragged border) ; Uneven colour (or wide diameter, changing)
+K: Use **ABCDE**: **asymmetry**, **border**, **colour**, **diameter**, **evolving**. Diagnosis: **dermatoscope**, then **biopsy**; tumour **thickness** guides treatment.
+H: Treatment and prevention @3
+P: **Surgery** to cut out the tumour and a margin of normal skin is the main treatment. If melanoma is found while the tumour is thin and still only in the skin, surgery can often cure it. When it has spread, doctors may use **immunotherapy** (drugs that help the immune system attack cancer cells), **targeted drugs** or **radiotherapy**.
+P: Prevention reduces exposure to UV: **shade** at midday, **clothing** and hats, **sunscreen** with a high **SPF** and good UV-A protection, and avoiding **sunbeds**. Checking the skin regularly lets changes be seen and acted on early.
+DNEED: A bar chart comparing five-year survival when melanoma is found early (thin, in skin only) and late (spread to other organs), with labels
+!: "Sunscreen means you can stay out in the sun for as long as you like." Sunscreen reduces UV damage but does not remove it, and it must be reapplied.
+M3@3: Why is melanoma found early more likely to be cured? | It can be removed by surgery before it has spread | Early melanoma cells cannot divide | The immune system always kills thin tumours | Early melanoma only needs sunscreen to treat | A thin tumour that has not metastasised can be cut out completely.
+SA2@3: Give two ways to lower the risk of melanoma. | Avoid sunbeds and use high-SPF sunscreen. Staying in the shade at midday and covering up also help. | Avoid sunbeds (or midday sun) ; Sunscreen (or cover up, shade)
+K: **Surgery** cures early melanoma; spread cases need **immunotherapy**, **targeted drugs** or **radiotherapy**. Prevent by **shade**, clothing, **sunscreen** and no **sunbeds**.
+EXAM4#biology-u15-513-e1@1: Explain how exposure to ultraviolet light can lead to melanoma. | 4 | UV light damages the DNA in melanocytes. A mutation in a gene that controls cell division means the cell divides without control. The cells form a tumour. Cells can then spread to other organs. | UV damages DNA in melanocytes ; Mutation in a gene controlling cell division ; Uncontrolled division forms a tumour ; Cells can spread (metastasis) | Saying UV makes melanin cells die ; Saying melanoma is caused by infection |  | Explain means give the reasons. One mark for each linked point.
+EXAM3#biology-u15-513-e2@2: Describe three features of a mole that suggest it may be melanoma. | 3 | It is asymmetrical, with halves that do not match. It has an irregular border and the colour is uneven. It may be wide or changing in size, shape or colour. | Asymmetry ; Irregular border ; Uneven colour (or large diameter, or changing) | Saying the mole is painful only ; Saying a mole is round and even |  | Describe means say what you see. One mark for each feature.
+EXAM2#biology-u15-513-e3@3: Explain why melanoma that is found early is more likely to be cured. | 2 | The tumour is still thin and in the skin, so surgery can remove all of it. It has not metastasised (spread) to other organs. | Tumour small or confined, so surgery can remove it ; Has not metastasised | Saying early melanoma does not divide ; Saying sunscreen cures it |  | Explain means give the reasons. One mark for each linked point.
+EV: established | Melanoma arises from melanocytes; UV-induced DNA damage is the main modifiable risk factor, and survival is much better when it is excised while thin and localised.
+T: Melanocyte | A skin cell that makes the pigment melanin
+T: Melanoma | A cancer that starts in melanocytes
+T: Metastasis | Spread of cancer cells to other parts of the body
+T: Biopsy | Removal of a small sample of tissue to be examined for disease
+T: Immunotherapy | Treatment that helps the immune system attack cancer cells
+Q: What is a melanocyte? | A skin cell that makes melanin.
+Q: How does UV light cause melanoma? | It damages DNA, causing mutations that lead to uncontrolled cell division.
+Q: What does the E in ABCDE stand for? | Evolving (the mole changes).
+Q: What is metastasis? | Cancer cells spreading to other parts of the body.
+Q: What is the main treatment for early melanoma? | Surgery to remove the tumour.
+Q: Give one way to reduce the risk of melanoma. | Avoid sunbeds (or use sunscreen, stay in the shade).
+SUM: Melanoma is a cancer of melanocytes, usually triggered by UV damage to DNA.
+SUM: The ABCDE checklist helps spot warning signs, and a biopsy confirms the diagnosis.
+SUM: Early surgery can cure melanoma; avoiding UV exposure lowers the risk.
+SRC: OCR Cambridge Advanced National in Human Biology (H049) specification, section 1.2.1 "Disorders and diseases" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: NHS, Melanoma skin cancer | standard | 2026-12-08 | https://www.nhs.uk/conditions/melanoma-skin-cancer/
+
+## Postnatal checks for mother and baby
+TIER: AI-checked
+S: Care does not stop when a baby is born. Around six weeks later, both the baby and the mother are checked to catch problems early and to offer support. This lesson covers why postnatal checks matter, what is checked in the baby, and what is checked in the mother.
+LV: Level 3 · BTEC National in Applied Human Biology
+O: Explain why postnatal checks are offered to mothers and babies
+O: Describe the main parts of the six-week check of the baby
+O: Describe the main parts of the postnatal health check for the mother
+REQ: pearson-btec-national-applied-human-biology-2:unit-8.31 @1,2,3
+H: Why postnatal checks matter @1
+HOOK: A newborn baby looks perfect, yet a heart murmur or a hip that sits loosely in its socket may show no signs for weeks. How can such problems be caught in time?
+P: **Postnatal care** is the care given after birth. Routine **check-ups** and **screening** continue because some conditions only become clear as a baby grows, and a mother may be recovering from the birth, feeding difficulties or low mood without telling anyone.
+- Checks are offered to **find problems early**, when treatment works best.
+- They allow **advice and support** on feeding, sleep, safety and contraception.
+- The baby and mother are usually seen separately, at about **six to eight weeks** after birth, by a GP or other health professional.
+DNEED: A timeline from birth: newborn check in the first days, health visitor contacts, six-week check of baby and mother, first vaccinations at eight weeks
+!: "If the baby seems well, checks are not needed." Some conditions, such as heart defects and hip problems, may not show clear signs in a baby who looks healthy.
+M1@1: Why are postnatal checks offered to a baby who seems healthy? | Some problems show up only later | Healthy babies are checked so that they will gain weight faster | The checks replace the need for any later vaccinations | They are only a legal formality that has no health purpose | Early detection lets treatment start sooner, even when the baby looks well.
+MS2@1: Which are aims of postnatal checks? | Finding health problems early ; Offering advice on feeding and care ; Checking the mother's recovery | Replacing antenatal screening ; Checking only the baby ; Treating all conditions on the spot | Checks look for problems early and give support to both baby and mother.
+K: **Postnatal checks** at about **six to eight weeks** find problems **early** and give **advice and support** to baby and mother.
+H: The six-week check of the baby @2
+P: The baby has a head-to-toe physical examination, often with the parent present, to look at:
+- **Growth**: weight, length and **head circumference** are measured and plotted on a chart.
+- **Heart**: the doctor listens with a stethoscope for a **heart murmur**, which may show a defect.
+- **Hips**: the doctor moves the legs to test for **developmental dysplasia of the hip**, where the joint is poorly formed.
+- **Eyes**: checking for cloudiness or a missing red reflex, which could mean a **cataract** or other problem.
+- **Testes** in boys: checking both have descended into the scrotum.
+- **Development and behaviour**: feeding, alertness, reaction to sound, and early smiling. Parents are asked about concerns.
+P: At about eight weeks the baby is also offered the first routine **vaccinations**. Any abnormal finding leads to a **referral** to a specialist, such as a heart doctor or hip clinic.
+DNEED: A labelled outline of a baby showing the areas examined: head, eyes, heart, hips and testes, with what is checked in each
+!: "The six-week check is the same as the newborn check." It repeats some parts of the examination, but later changes, such as in the heart or hips, may only be found now.
+M2@2: What may a heart murmur found at the six-week check suggest? | A defect in the heart | Too little vitamin C | A problem with the baby's hearing | An infection of the gut | A murmur is an unusual sound of blood flow that can show a structural heart problem.
+SA1@2: Give two things checked in a baby at six weeks. | The heart is listened to for a murmur, and the hips are tested. Weight and head size are also measured. | Heart (or hips, eyes) ; Growth measurements (or development, testes)
+K: Baby check: **growth**, **heart**, **hips**, **eyes**, **testes**, **development**; first **vaccinations**; **referral** if anything is abnormal.
+H: The mother's postnatal health check @3
+P: The mother's check looks at her **physical** and **mental** recovery after pregnancy and birth:
+- **Blood pressure** and **bleeding**: to see that these have returned to normal.
+- **Healing**: of any tear, cut or **caesarean** wound, and **pelvic floor** strength.
+- **Mental health**: the doctor asks about mood, sleep and anxiety, to spot **postnatal depression**.
+- **Feeding**: support with **breastfeeding** or bottle feeding.
+- **Contraception** and advice on when to restart exercise.
+DNEED: A checklist diagram of the mother's check: blood pressure, bleeding, wound healing, pelvic floor, mood, feeding, contraception
+!: "Low mood after a baby is just tiredness." Postnatal depression is a medical condition that needs support and sometimes treatment.
+M3@3: Why is the mother asked about her mood at the postnatal check? | To spot postnatal depression and help her | To check how well the baby sleeps at night | To measure how much milk she is making | To decide when the baby is vaccinated | Mood questions find postnatal depression, which is common and treatable.
+SA2@3: Give two things checked in the mother after birth. | Her blood pressure and the healing of any wound. Her mood and contraception needs are also discussed. | Blood pressure (or bleeding) ; Healing (or mood, pelvic floor)
+K: Mother's check: **blood pressure**, **bleeding**, **healing**, **pelvic floor**, **mood** (**postnatal depression**), **feeding**, **contraception**.
+EXAM3#biology-u15-514-e1@1: Explain why a baby is checked again at about six weeks even if the newborn check was normal. | 3 | Some conditions, such as heart or hip problems, develop or show later. Early detection allows earlier treatment. Growth and development can also be followed to see if the baby is thriving. | Some conditions show later ; Early detection allows earlier treatment ; Growth and development monitored | Saying the baby is always unwell ; Saying the check replaces vaccination |  | Explain means give the reasons. One mark for each linked point.
+EXAM3#biology-u15-514-e2@2: Describe three parts of the six-week physical examination of a baby. | 3 | The heart is checked with a stethoscope for a murmur. The hips are moved to test the joint. The eyes are checked, and weight, length and head size are measured. | Heart checked for a murmur ; Hips tested ; Eyes (or growth measurements, testes, development) | Saying the baby is given a blood test ; Listing only vaccinations |  | Describe means say what happens. One mark for each part.
+EXAM2#biology-u15-514-e3@3: Explain why a mother's mood is checked at the postnatal appointment. | 2 | To find postnatal depression, which can affect her and the baby. Early support or treatment can then be given. | Identify postnatal depression ; → so support or treatment can be given early | Saying it is checked because the baby is hungry ; Not linking to support |  | Explain means give the reasons. One mark for each linked point.
+EV: established | UK postnatal care includes a physical examination of the infant at six to eight weeks, including heart, hips, eyes and testes, and a maternal review covering physical recovery, mental health and contraception.
+T: Postnatal care | Care given to a mother and her baby after birth
+T: Head circumference | A measure of head size used to follow a baby's growth
+T: Heart murmur | An unusual sound of blood flow that can signal a heart defect
+T: Developmental dysplasia of the hip | A condition where the hip joint does not form properly
+T: Postnatal depression | Depression affecting a mother after giving birth
+Q: What is postnatal care? | Care given to a mother and baby after birth.
+Q: When is the postnatal check usually done? | At about six to eight weeks.
+Q: Give one thing checked in the baby's heart examination. | A murmur (an unusual sound).
+Q: What is measured to follow a baby's growth? | Weight, length and head circumference.
+Q: Why is the mother's mood checked? | To find postnatal depression.
+Q: Give one other part of the mother's check. | Blood pressure (or healing, contraception, feeding).
+SUM: Postnatal checks at about six weeks find problems early and give support.
+SUM: The baby is examined for heart, hips, eyes, testes, growth and development.
+SUM: The mother's check covers physical recovery, mood, feeding and contraception.
+SRC: Pearson BTEC National in Applied Human Biology specification, Unit 8 "Human reproduction and development" | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: NHS, Your 6-week postnatal check | standard | 2026-12-08 | https://www.nhs.uk/pregnancy/labour-and-birth/after-the-birth/your-6-week-postnatal-check/
+
+## Cystic fibrosis and its effects on body systems
+TIER: AI-checked
+S: A single faulty gene can disturb the lungs, the gut and the reproductive system at once. This lesson explains how a mutation in the CFTR gene changes a membrane protein, why mucus becomes thick, and how that affects gas exchange, digestion and fertility.
+LV: A level · Pearson Edexcel Biology A
+O: Explain how a mutation in the CFTR gene produces a faulty channel protein and thick mucus
+O: Explain how cystic fibrosis impairs the gas exchange and digestive systems
+O: Explain how cystic fibrosis affects the reproductive system and how it is managed
+REQ: pearson-a-level-biology-a-9bn0:topic-2.37 @1,2,3
+REQ: pearson-a-level-biology-a-as-8bn0:topic-2.37 @1,2,3
+H: The CFTR protein and thick mucus @1
+HOOK: Parents of a baby notice that the baby's skin tastes very salty. Why might one faulty gene explain this, and also later lung infections?
+P: **Cystic fibrosis (CF)** is a **recessive** inherited disorder. It is caused by a **mutation** in the gene for the **CFTR protein**, a **channel protein** in the cell-surface membrane of epithelial cells. The most common mutation is a deletion of three bases that removes one amino acid, so the protein folds wrongly.
+- In healthy cells CFTR moves **chloride ions** out of the cell. Water then follows by **osmosis**, keeping the mucus thin and runny.
+- In CF the channel is missing or does not work, so too few chloride ions leave. Less water enters the mucus, which becomes **thick and sticky**.
+- In sweat glands the channel normally takes chloride back into the body, so in CF **salty sweat** results.
+DNEED: A labelled diagram of an epithelial cell membrane: a working CFTR channel moving chloride ions out with water following, compared with a faulty channel and thick mucus
+!: "Cystic fibrosis is only a lung disease." The same faulty protein is found in many tissues, so several systems are affected.
+M1@1: Why is the mucus thick in a person with cystic fibrosis? | Less water enters it, as fewer chloride ions leave | Too much water enters the mucus from the cells | The mucus cells divide much too slowly | The mucus contains far too much oxygen | Without working CFTR channels, less water follows chloride into the mucus, so it is sticky.
+MS2@1: Which statements about CFTR are correct? | It is a channel protein ; It moves chloride ions ; A mutation changes its shape | It is an enzyme that digests mucus ; It carries oxygen in blood ; It is only found in lung cells | CFTR is a membrane channel protein; mutation changes its shape so it does not work.
+K: **CF** is a **recessive** disease; a **CFTR** mutation gives a faulty **chloride channel**. Less water follows by **osmosis**, so **mucus** is **thick** and sweat is **salty**.
+H: Effects on gas exchange and digestion @2
+P: In the **gaseous exchange system**, thick mucus is hard to move with the **cilia**. It blocks the **bronchioles** and traps bacteria, causing repeated chest infections and inflammation. The airways become damaged and the **alveoli** are less able to exchange gases. Less oxygen reaches the blood and breathing becomes hard.
+P: In the **digestive system**, thick mucus blocks the **pancreatic duct**. **Digestive enzymes** such as lipase cannot reach the small intestine, so fats and proteins are not fully digested or absorbed. This causes poor growth, fatty stools and shortages of fat-soluble vitamins. The mucus can also block the intestine.
+DNEED: A two-part labelled diagram: in the lungs, mucus blocking a bronchiole with trapped bacteria; in the digestive system, mucus blocking the pancreatic duct so enzymes cannot reach the small intestine
+!: "Mucus in CF is just more mucus." It is the thickness, not the amount, that stops cilia moving it and blocks the ducts.
+M2@2: Why does CF cause poor digestion? | Mucus blocks the duct, so enzymes cannot reach the gut | Stomach acid becomes too weak to digest food | The liver stops making any bile at all | The gut makes far too much water | Blocked ducts stop pancreatic enzymes entering the small intestine, so food is not fully digested.
+SA1@2: Give two effects of thick mucus on the gaseous exchange system. | Cilia cannot move mucus out, so bacteria are trapped and infections occur. Airways block, so less gas exchange occurs. | Cilia cannot clear mucus (or bacteria trapped, infections) ; Blocked airways, reduced gas exchange
+K: Gas exchange: mucus blocks **bronchioles**, traps bacteria, **infections**. Digestive: blocks **pancreatic duct**, **enzymes** cannot act, **malabsorption**.
+H: Effects on reproduction and management @3
+P: In **males**, the tube that carries sperm, the **vas deferens**, is often absent or blocked by thick mucus, so sperm cannot leave and most men with CF are **infertile**. In **females**, thick mucus at the **cervix** makes it hard for sperm to pass, so **fertility** is reduced, although many can still become pregnant.
+P: CF has no cure. Management includes **physiotherapy** to loosen mucus, **antibiotics** for infections, **enzyme** capsules taken with meals and a high-energy diet. Newer drugs help some CFTR proteins to work. **Gene therapy** is being researched.
+DNEED: A diagram comparing male and female reproductive tracts in CF, marking blocked vas deferens and thick cervical mucus
+!: "People with cystic fibrosis cannot have children." Many women can, and men can often be helped by assisted reproduction.
+M3@3: Why are most men with cystic fibrosis infertile? | The vas deferens is blocked or missing | They make no testosterone at all | Their sperm are too large to swim | Their testes are always removed | Thick mucus blocks or prevents formation of the sperm duct.
+SA2@3: Give two ways cystic fibrosis is managed. | Physiotherapy to clear mucus and antibiotics for infection. Enzyme capsules and a high-energy diet also help. | Physiotherapy (or clearing mucus) ; Antibiotics (or enzymes, diet)
+K: **Males**: **vas deferens** blocked, **infertile**. **Females**: thick **cervical** mucus, reduced **fertility**. Manage: **physiotherapy**, **antibiotics**, **enzymes**, diet.
+EXAM4#biology-u15-516-e1@1: Explain how a mutation in the CFTR gene leads to thick mucus. | 4 | The mutation changes the amino acid sequence of the CFTR protein. The channel protein has the wrong shape and does not work. Chloride ions are not moved out of the cell. Less water moves into the mucus by osmosis, so it is thick. | Mutation changes protein structure ; Channel does not work ; Chloride ions not transported out ; Less water by osmosis so mucus thick | Saying more water enters mucus ; Saying the protein is an enzyme |  | Explain means give the reasons. One mark for each linked point.
+EXAM3#biology-u15-516-e2@2: Explain how cystic fibrosis affects the digestive system. | 3 | Thick mucus blocks the pancreatic duct. Digestive enzymes cannot reach the small intestine. Food is poorly digested and absorbed, so growth is poor. | Mucus blocks pancreatic duct ; Enzymes cannot reach small intestine ; Poor digestion and absorption | Saying the stomach makes too much acid ; Saying the liver is blocked |  | Explain means give the reasons. One mark for each linked point.
+EXAM3#biology-u15-516-e3@3: Explain how cystic fibrosis can reduce fertility in men and in women. | 3 | In men the vas deferens is blocked or missing, so sperm cannot leave. In women thick cervical mucus makes it hard for sperm to pass. Both reduce the chance of fertilisation. | Vas deferens blocked in men ; Thick cervical mucus in women ; Sperm cannot reach egg | Saying CF stops egg production ; Saying CF destroys sperm |  | Explain means give the reasons. One mark for each linked point.
+EV: established | CFTR encodes a chloride channel; loss of function dehydrates airway and ductal secretions, causing airway obstruction and infection, pancreatic insufficiency and obstructive infertility, especially absent vas deferens in males.
+T: Cystic fibrosis | A recessive inherited disorder caused by a faulty CFTR gene
+T: CFTR protein | A channel protein that moves chloride ions out of epithelial cells
+T: Channel protein | A membrane protein that lets specific ions pass through
+T: Pancreatic duct | The tube that carries digestive enzymes from the pancreas to the small intestine
+T: Vas deferens | The tube that carries sperm from the testis
+Q: What type of protein is CFTR? | A channel protein for chloride ions.
+Q: Why is mucus thick in CF? | Less water follows chloride ions out, so the mucus is not diluted.
+Q: Which tube is blocked in the digestive system in CF? | The pancreatic duct.
+Q: What happens to the vas deferens in most men with CF? | It is blocked or missing.
+Q: Give one way CF is managed. | Physiotherapy (or antibiotics, enzymes).
+Q: What is the inheritance pattern of CF? | Recessive.
+SUM: A mutation in the CFTR gene gives a faulty chloride channel, so mucus is thick.
+SUM: Thick mucus blocks airways and the pancreatic duct, harming gas exchange and digestion.
+SUM: It also blocks or thickens fertility pathways; management eases symptoms but is not a cure.
+SRC: Pearson Edexcel A level Biology A (9BN0) specification, Topic 2 "Genes and health" | standard | 2026-12-08 | https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930885-gce2015-a-bioa-spec.pdf
+SRC: NHS, Cystic fibrosis | standard | 2026-12-08 | https://www.nhs.uk/conditions/cystic-fibrosis/
 
 ## The light-dependent reaction
 TIER: AI-checked
@@ -15063,10 +15320,12 @@ O: Explain how photographic and scanned images reveal the location of the differ
 O: Explain how the hypothalamic-pituitary-adrenal (HPA) axis links the brain to the body's response to stress
 O: Draw and annotate a low-power plan of the brain from a CT or MRI scan
 O: Explain how the motor cortex and cerebellum work with proprioceptors to control movement
+O: Describe the role of the brain in central and autonomic control, including the midbrain
 REQ: ocr-cambridge-advanced-national-human-biology-h049:1.1.11 @1,2,3
 REQ: ocr-cambridge-advanced-national-human-biology-h049:1.1.11 @4
 REQ: ocr-cambridge-advanced-national-human-biology-h049:1.1.14 @5
 REQ: ocr-cambridge-advanced-national-human-biology-h049:2.2.1.16.i @6
+REQ: ocr-cambridge-advanced-national-human-biology-h049:1.1.14 @7
 PRE: The brain
 H: Protecting the brain @1
 HOOK: A cyclist's helmet cracks in a fall, but the cyclist walks away. The brain inside already had three layers of protection of its own. What are they?
@@ -15134,6 +15393,16 @@ D: bio-gcse-brain
 !: "The cerebellum starts voluntary movements." The motor cortex starts a conscious movement; the cerebellum refines it using feedback from proprioceptors.
 M1@6: Which part of the brain uses feedback from proprioceptors to fine-tune a movement? | Cerebellum | Hypothalamus | Meninges | Corpus callosum | The cerebellum receives proprioceptor information and corrects the movement that the motor cortex started.
 K: The **motor cortex** (in the cerebrum) starts **voluntary movement**. **Proprioceptors** in muscles, tendons and joints report **position**. The **cerebellum** uses this feedback to give **fine control**, coordination and balance.
+H: Central and autonomic control @7
+D: bio-gcse-brain
+P: The brain and spinal cord form the **central nervous system (CNS)**. It receives information, decides what to do and sends out commands along nerves. The nerves carry two kinds of command:
+- **Somatic** control is voluntary, for example moving a leg, and starts in the cerebrum.
+- **Autonomic** control is automatic, such as heart rate, breathing rate, digestion and pupil size. It is organised by the **medulla** and the **hypothalamus**.
+- The **sympathetic** division prepares the body for action, speeding the heart. The **parasympathetic** division calms it, slowing the heart.
+- The **midbrain**, the top part of the brainstem, passes on information from the eyes and ears, controls eye movements and pupil size, and helps to coordinate movement.
+!: "You have to think about breathing for it to happen." Breathing is under autonomic control from the medulla, so it carries on while you sleep.
+M1@7: Which part of the brain mainly controls heart rate and breathing rate? | The medulla in the brainstem | The cerebrum at the top of the brain | The corpus callosum joining the two halves | The pia mater covering the brain surface | The medulla is the autonomic control centre for the heart and breathing.
+K: **CNS** = brain and spinal cord. **Somatic** = voluntary; **autonomic** = automatic (**medulla**, **hypothalamus**); **sympathetic** speeds up, **parasympathetic** calms. The **midbrain** relays sight and sound and controls eye movements.
 EXAM3#biology-u15-337-e4@1: Describe how the brain is protected from damage. | 3 | The skull forms a hard bony case. Three membranes, the meninges, surround the brain. Cerebrospinal fluid between the membranes cushions the brain against knocks. | Skull forms a hard case ; Meninges (dura, arachnoid, pia mater) ; Cerebrospinal fluid cushions the brain | Listing the meninges in the wrong order ; Leaving out the fluid |  | Describe means give the facts. One mark for each layer of protection.
 EXAM4#biology-u15-337-e5@2: Name the cerebellum, medulla and hypothalamus, and give one function of each, and state where the cerebrum's two hemispheres are joined. | 4 | The cerebellum coordinates balance and movement. The medulla controls heart rate and breathing rate. The hypothalamus controls body temperature and water balance. The hemispheres are joined by the corpus callosum. | Cerebellum: balance or coordination ; Medulla: heart rate or breathing ; Hypothalamus: temperature or water balance ; Corpus callosum | Swapping cerebellum and cerebrum ; Saying the hypothalamus controls balance |  | State and give need short answers. One mark for each correct point.
 EXAM2#biology-u15-337-e6@3: Explain why a doctor would order a CT scan rather than MRI for a patient with a suspected skull fracture. | 2 | CT is built from X-ray images, which show bone very clearly. It is also quick, which matters after an injury. | CT (X-rays) shows bone clearly ; → Quick to carry out after injury | Saying MRI uses X-rays ; No reason given |  | Explain means give the reason. One mark for what CT shows, one for a second reason.
@@ -15149,6 +15418,8 @@ T: Cortisol | Hormone from the adrenal cortex that raises blood glucose and help
 T: Low-power plan | Outline drawing of the main regions seen in an image, without individual cells
 T: Motor cortex | The region of the cerebrum that sends signals for voluntary movement
 T: Proprioceptor | A receptor in a muscle, tendon or joint that detects position and stretch
+T: Autonomic nervous system | The part of the nervous system that controls automatic functions such as heart rate
+T: Midbrain | The top part of the brainstem, involved in eye movement and relaying sight and sound
 Q: Name the three meninges, outside to inside. | Dura mater, arachnoid mater, pia mater.
 Q: What does cerebrospinal fluid do? | Cushions the brain and carries nutrients and wastes.
 Q: What joins the two hemispheres? | The corpus callosum.
@@ -15159,6 +15430,7 @@ Q: Give two things the hypothalamus controls. | Body temperature and water balan
 Q: Which scan is best for soft brain tissue? | MRI.
 Q: Name the three structures of the HPA axis in order. | Hypothalamus, pituitary gland, adrenal cortex.
 Q: What do proprioceptors detect? | The position and stretch of muscles and joints.
+Q: Which division of the autonomic system speeds up the heart? | The sympathetic division.
 SUM: The skull, three meninges and cerebrospinal fluid protect the brain.
 SUM: The cerebrum has two hemispheres, joined by the corpus callosum, controlling thought, senses and voluntary movement.
 SUM: The cerebellum coordinates balance and movement; the brainstem controls heart and breathing rate.
@@ -15166,6 +15438,7 @@ SUM: The hypothalamus controls body temperature and water balance.
 SUM: Photographs of dissected brains, CT and MRI show where each structure lies.
 SUM: The HPA axis links the hypothalamus to cortisol release, and a low-power plan records brain regions from scans.
 SUM: The motor cortex starts voluntary movement and the cerebellum refines it using feedback from proprioceptors.
+SUM: The CNS controls voluntary (somatic) and automatic (autonomic) actions, with the medulla and midbrain playing key roles.
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, section 1.1.11 "Brain anatomy/structure and function" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: OpenStax, Biology 2e, section 35.3 "The Central Nervous System": the brain is protected by the skull, meninges and cerebrospinal fluid; the cerebral cortex, cerebellum, brainstem and hypothalamus have distinct functions | secondary | 2026-12-08 | https://openstax.org/books/biology-2e/pages/35-3-the-central-nervous-system
 

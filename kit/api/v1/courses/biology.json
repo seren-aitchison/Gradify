@@ -2538,6 +2538,11 @@
      "module": "Organisms exchange substances with their environment"
     },
     {
+     "id": "u15-515",
+     "title": "Nervous system support for other body systems",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
      "id": "u15-118",
      "title": "Key ideas: molecules, cells and organ systems",
      "module": "Organisation"
@@ -3090,6 +3095,21 @@
     {
      "id": "u15-509",
      "title": "Body mass index, waist-hip ratio and type 2 diabetes",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-513",
+     "title": "Melanoma skin cancer",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-514",
+     "title": "Postnatal checks for mother and baby",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-516",
+     "title": "Cystic fibrosis and its effects on body systems",
      "module": "Organisation"
     },
     {
