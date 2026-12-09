@@ -167,6 +167,34 @@ export function credentialFrom(s, { id, holder = null, now = Date.now(), years =
   };
 }
 
+/**
+ * An unsigned Open Badges 3.0 credential for a skill a Gradify reviewer checked (the Local Skills Exchange,
+ * kit/exchange/skills.js). It says what was checked and, as plainly, what wasn't: the person and any meeting.
+ * Graded "Verified by project" (work reviewed against set criteria).
+ * @param {{ skill: string, criteria: string[], items: number, at: number|string }} s  @param {{ id: string, holder?: string|null, now?: number, years?: number }} o
+ */
+export function skillCredentialFrom(s, { id, holder = null, now = Date.now(), years = 5 } = {}) {
+  const skill = String(s.skill || "").replace(/[<>]/g, "").trim().slice(0, 60), n = s.criteria.length;
+  const narrative = `A Gradify reviewer checked evidence of ${skill}, submitted by the holder, and found ${n === 1 ? "the criterion" : `all ${n} criteria`} met, in ${monthYear(s.at)}.`;
+  const until = new Date(now); until.setUTCFullYear(until.getUTCFullYear() + years);
+  const name = String(holder || "").replace(/[<>]/g, "").trim().slice(0, 80);
+  return {
+    "@context": CONTEXT, id: `urn:uuid:${id}`, type: ["VerifiableCredential", "OpenBadgeCredential"],
+    issuer: ISSUER, validFrom: iso(now), validUntil: iso(until),
+    name: `${skill}: practical skill checked`,
+    credentialSubject: {
+      type: ["AchievementSubject"],
+      ...(name ? { identifier: [{ type: "IdentityObject", identityHash: name, identityType: "name", hashed: false }] } : {}),
+      achievement: {
+        id: "https://getgradify.com/credentials/practical-skill", type: ["Achievement"], achievementType: "Competency", name: `${skill}: practical skill checked`,
+        description: narrative,
+        criteria: { narrative: `Evidence of the skill (${s.items} ${s.items === 1 ? "item" : "items"}: video, photo or file, or a checklist) was checked against these criteria: ${s.criteria.join(" ")} Gradify checked the skill shown. It did not check who the person is, and it did not check or take part in any meeting where the skill was taught or learned.` },
+      },
+    },
+    evidence: [{ type: ["Evidence"], name: `Evidence Grade: ${GRADES.project.label}`, narrative, description: GRADES.project.how }],
+  };
+}
+
 /** What a credential says, in plain words, for the verify page. Only the fields Open Badges 3.0 defines. */
 export function describe(vc) {
   const sub = vc?.credentialSubject || {}, ach = sub.achievement || {};

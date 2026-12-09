@@ -49,6 +49,8 @@
   <!-- module-preload: written by scripts/preload-modules.mjs; run it after changing imports -->
   <link rel="modulepreload" href="/gradify.config.js">
   <link rel="modulepreload" href="/kit/wallet/qr.js">
+  <link rel="modulepreload" href="/kit/wallet/vc.js">
+  <link rel="modulepreload" href="/kit/wallet/grade.js">
   <!-- /module-preload --></head>
 <body>
   <header class="top"><a class="brand" href="/">Gradify</a></header>
@@ -96,7 +98,7 @@
         </dl></section>
         <div class="row"><button type="button" class="pp-btn" data-dl>Download the credential (JSON)</button><a class="pp-btn" style="display:inline-flex;align-items:center;text-decoration:none" href="/verify.html">Check another</a></div>
         ${source === "link" ? `<section class="box qr">${qrSvg(location.href, { label: "QR code for this page", size: 132 })}<p class="fine">Scan to check this on another device.</p></section>` : ""}
-        <p class="fine">The signature was checked in this browser against Gradify's public key, published at <code>getgradify.com/.well-known/did.json</code> (did:web:getgradify.com). The answers it describes were marked by Gradify's course software as they were answered. It's an Open Badges 3.0 credential, so any Open Badges or W3C Verifiable Credentials verifier can check it too, without Gradify.</p>`;
+        <p class="fine">The signature was checked in this browser against Gradify's public key, published at <code>getgradify.com/.well-known/did.json</code> (did:web:getgradify.com). ${d.grade && /project/.test(d.grade) ? "The work it describes was checked by a Gradify reviewer against set criteria. Gradify checks the skill shown, not who the person is or any meeting where it was taught." : "The answers it describes were marked by Gradify's course software as they were answered."} It's an Open Badges 3.0 credential, so any Open Badges or W3C Verifiable Credentials verifier can check it too, without Gradify.</p>`;
       root.querySelector("[data-dl]").addEventListener("click", () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(vc, null, 2)], { type: "application/json" })); a.download = "gradify-credential.json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); });
     }
 

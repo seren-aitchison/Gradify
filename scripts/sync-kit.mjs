@@ -13,5 +13,6 @@ await copyFile("kit/intel/nudges.js", "supabase/functions/_shared/nudges.js");
 console.log("Copied kit/intel/nudges.js to supabase/functions/_shared/nudges.js");
 await copyFile("kit/wallet/vc.js", "supabase/functions/_shared/vc.js");
 await copyFile("kit/wallet/grade.js", "supabase/functions/_shared/grade.js");
+await copyFile("kit/exchange/skills.js", "supabase/functions/_shared/skills.js");
 console.log("Copied kit/wallet/vc.js and grade.js to supabase/functions/_shared/");
 await import("./build-dashboard-function.mjs");

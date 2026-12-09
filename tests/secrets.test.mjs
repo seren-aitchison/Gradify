@@ -45,7 +45,9 @@ test("the site config holds only the public project URL and anon key", async () 
 // learners must not be able to write: everything else they do (sign-in, saved packs) uses the learner's own token.
 const SERVICE_ROLE_ALLOWED = new Set(["supabase/functions/billing-webhook/index.ts", "supabase/functions/billing-checkout/index.ts",
   "supabase/functions/course-tutor/index.ts", "supabase/functions/study-pack/index.ts", "supabase/functions/push-send/index.ts",
-  "supabase/functions/youtube-notes/index.ts"]);
+  "supabase/functions/youtube-notes/index.ts", "supabase/functions/issue-credential/index.ts", "supabase/functions/skill-check/index.ts"]);
+// issue-credential and skill-check sign and store credentials, which learners must never be able to write themselves
+// (the credentials table has no learner write policy); skill-check also reads the evidence queue for reviewers.
 
 test("server functions act as the signed-in learner, never with the service role (billing writes excepted)", async () => {
   for (const f of files.filter((x) => x.startsWith("supabase/functions/") && /\.(ts|js)$/.test(x))) {

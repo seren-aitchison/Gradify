@@ -28,3 +28,9 @@ export const APP_STORE = { ios: "", mac: "" };
 // with Do Not Track, Global Privacy Control or the privacy-page opt-out), and Clarity is told the visitor hasn't
 // consented to cookies, so it sets none. Leave it empty and nothing loads.
 export const CLARITY_ID = "";
+
+// The Local Skills Exchange (kit/exchange/, docs/strategy/BACKWARDS.md): offer or ask for a practical skill, show it,
+// and have a Gradify reviewer check the evidence so it lands in the wallet as a signed credential. Gradify verifies the
+// skill, never the person or the event; there's no directory, matching or meeting arrangement. Adults only. Leave it
+// false until the skill-check function and reviewers are in place and the owner has signed off the safety checklist.
+export const LOCAL_EXCHANGE = false;
