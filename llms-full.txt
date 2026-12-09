@@ -2096,6 +2096,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - ICE: The patient's ideas about the cause, their concerns and their expectations of the consultation (https://getgradify.com/terms/ice/)
 - Identity: The ways people understand who they are and where they belong (https://getgradify.com/terms/identity/)
 - Imagery: Language that appeals to the senses, literally or figuratively (https://getgradify.com/terms/imagery/)
+- Immunotherapy: Treatment that helps the immune system attack cancer cells (https://getgradify.com/terms/immunotherapy/)
 - Impairment: A long-term limitation of physical, mental, sensory or cognitive function (https://getgradify.com/terms/impairment/)
 - Impedance: The complex ratio of voltage phasor to current phasor, Z = R + jX, in ohms (https://getgradify.com/terms/impedance/)
 - Implementation intention: An if–then plan linking a specific situation to a goal-directed action (https://getgradify.com/terms/implementation-intention/)
