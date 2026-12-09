@@ -854,3 +854,10 @@ main.seo .mt-table td.hit { background: var(--fg); color: var(--bg); font-weight
 .spell-table td { height: 40px; min-width: 6em; border: 1px solid var(--line); }
 @media (max-width: 480px) { .ws-list { columns: 1; } }
 @media print { .ws-sheet { color: #000; } .ws-list { columns: 2; } }
+
+/* Audit a lesson (assets/audit-lesson.js): nine dimensions, each with its score in words as well as a bar */
+.audit-dims { list-style: none; padding: 0 !important; margin: 12px 0 0; } .audit-dims > li { padding: 12px 0; border-top: 1px solid var(--tile-edge); }
+.audit-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; } .audit-head span { font-variant-numeric: tabular-nums; }
+.audit-bar { display: block; height: 8px; border-radius: 4px; background: var(--tile-edge); margin: 6px 0; overflow: hidden; } .audit-bar > span { display: block; height: 100%; background: var(--brand); }
+[data-criteria][hidden] { display: none; } .audit-low { margin: 4px 0; } .audit-dims ul { margin: 4px 0 0; padding-left: 20px; }
+@media print { .audit-bar > span { background: #000; } }
