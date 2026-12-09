@@ -2343,6 +2343,13 @@ a.onb-card.wel-first { text-decoration: none; color: var(--fg); }
 .ten-win-ico { width: 36px; height: 36px; border-radius: 12px; display: grid; place-items: center; background: var(--inset, rgba(127, 127, 127, .12)); }
 .ten-win-ico svg { width: 18px; height: 18px; }
 @media (max-width: 520px) { .ten-win { grid-template-columns: 36px 1fr; } .ten-win > .pp-btn { grid-column: 1 / -1; } }
+/* Gradify Intelligence: the one offer on Today and the week's insight in the Compass (kit/app/state-views.js) */
+.io-why, .w-insight details { margin: 0 0 10px; font-size: 14px; }
+.io-why summary, .w-insight summary { cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; color: var(--mute); }
+.io-why p, .w-insight details p { margin: 4px 0 0; }
+.intel-offer .io-said:empty { display: none; }
+.w-insight { margin-top: 8px; }
+.w-insight .pp-actions { margin-top: 6px; }
 .reset-panel { display: grid; gap: 10px; }
 .reset-h { margin: 0; font-size: 18px; }
 .reset-body textarea { width: 100%; margin-top: 6px; border-radius: 12px; font: inherit; font-size: 15px; padding: 10px 12px; }
