@@ -8,7 +8,7 @@ import { CloudStore } from "../data/store.js";
 import { institutionAdmin } from "../data/institutions.js";
 import { KINDS, ADMIN_STATUS, CONTRACTS_ON, reasonText, templateFrom, dashboardGrid, templateSummary, ADMIN_SEES } from "./rules.js";
 
-const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+import { esc } from "../core/text.js";
 const ev_ = (n, p = {}) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
 const when = (t) => (t ? new Date(t).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "");
