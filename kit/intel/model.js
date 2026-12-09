@@ -13,6 +13,7 @@ import { cardNeeds } from "./cardgen.js";
 import { teachingExperiments } from "./experiments.js";
 import { objectiveReadiness } from "./readiness.js";
 import { reentry, rampMinutes } from "./daily.js";
+import { agreedMinutes } from "./signals.js";
 
 /**
  * @param {object} store the app's store
@@ -30,7 +31,8 @@ export async function loadModel(store, profile, { courseNext = [], courses = [],
   const ramp = reentry([...activity.map((a) => a.at || a.created_at), ...reviews.map((r) => r.at || r.created_at)].filter(Boolean).map((t) => dayKey(Date.parse(t))), now);
   // an Alter Ego day (kit/cards/wellbeing): today's drill is 5 minutes, whatever the plan said
   const alterDay = learner.wellbeing?.alter?.day === dayKey(now);
-  const dailyMinutes = rampMinutes(profile.daily_minutes || 20, alterDay ? { minutes: 5 } : ramp);
+  // what the learner said yes to (a lighter day, a shorter dose, a Fade: kit/intel/signals.js) can only lower the day, never raise it
+  const dailyMinutes = agreedMinutes(rampMinutes(profile.daily_minutes || 20, alterDay ? { minutes: 5 } : ramp), learner.intel?.signals || {}, now);
   const concepts = learnerMemory({ cards, reviews, docs, examDate: profile.exam_date || null, now });
   const preds = predictions({ concepts, cards, reviews, blocks, examDate: profile.exam_date || null, dailyMinutes, now });
   const today = dayKey(now);

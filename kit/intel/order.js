@@ -7,7 +7,7 @@
 //   foundations    a prerequisite's cards come before the cards that build on them
 //   confidence     a card answered wrong while sure (a misconception) is worth fixing first
 //   time           the session fits the learner's minutes, using their own measured seconds per card
-// New cards are capped at a third of the session, and no topic runs more than three cards in a row (interleaving
+// New cards are capped at a third of the session (Adaptive Pace can lower or raise that quietly), and no topic runs more than three cards in a row (interleaving
 // helps memory and keeps a session from being one topic's slog). Pure, so Node can test it (tests/intel3.test.mjs).
 import { recallNow } from "../learning/srs.js";
 import { depthOf } from "./graph.js";
@@ -22,7 +22,7 @@ const DAY = 864e5;
  *   edges: usable links (kit/intel/graph.js usable())
  * @returns {{ queue: object[], why: Map<string, string[]>, seconds: number, left: number }}
  */
-export function orderCards(cards, { concepts = [], edges = [], reviews = [], examDate = null, minutes = 20, now = Date.now() } = {}) {
+export function orderCards(cards, { concepts = [], edges = [], reviews = [], examDate = null, minutes = 20, newShare = null, now = Date.now() } = {}) {
   const byKey = new Map(concepts.map((c) => [c.key, c]));
   const under = new Map();
   for (const e of edges) under.set(e.from, (under.get(e.from) || 0) + 1);
@@ -51,7 +51,7 @@ export function orderCards(cards, { concepts = [], edges = [], reviews = [], exa
   });
   // foundations first among cards of similar worth: a prerequisite's card is lifted above its dependants' cards
   scored.sort((a, b) => b.s - a.s || a.d - b.d);
-  const budget = Math.max(60, minutes * 60), maxNew = Math.max(1, Math.floor(budget / secs / 3));
+  const budget = Math.max(60, minutes * 60), maxNew = newShare == null ? Math.max(1, Math.floor(budget / secs / 3)) : newShare <= 0 ? 0 : Math.max(1, Math.floor((budget / secs) * newShare));   // Adaptive Pace: a share of the session that may be new (kit/intel/pace.js)
   const picked = [];
   let used = 0, fresh = 0;
   for (const x of scored) {

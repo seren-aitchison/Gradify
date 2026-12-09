@@ -2600,3 +2600,8 @@ a.onb-card.wel-first { text-decoration: none; color: var(--fg); }
 :root[data-a-motion="reduce"] :is(.fm, .cele, .fm-ring, .cele-dots i), :root[data-a-soft="on"] :is(.fm, .cele, .fm-ring, .cele-dots i) { animation: none; }
 .fm[data-still="true"] .fm-ring { display: none; }
 @media (max-width: 520px) { .sw-grid[data-cols="3"] { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* the quiet offers on Today (kit/app/signals-views.js) */
+.signal-line, .signal-state { margin: 0 0 10px; font-size: 16px; line-height: 1.45; }
+.signal-wrong { background: none; border: 0; padding: 8px 0; min-height: 44px; font: inherit; font-size: 14px; color: inherit; opacity: .75; text-decoration: underline; cursor: pointer; }
+.signal-why summary { cursor: pointer; font-size: 14px; opacity: .75; min-height: 32px; }
