@@ -147,3 +147,43 @@ test("prices read the same everywhere: code, the Plus panel, and the terms", asy
     assert.ok(!/nothing that's free today will move/i.test(html), `${page} no longer promises nothing moves to a paid plan`);
   }
 });
+
+// ---- the pricing page's "What's missing without Pro" table and the exam-season line (kit/data/compare.js) ----
+test("comparison table: the Free numbers are the real limits, and every Pro row belongs to a real Pro feature", async () => {
+  const { WITHOUT_PRO } = await import("../kit/data/compare.js");
+  const { FREE } = await import("../kit/data/limits.js");
+  const { PLUS_FEATURES } = await import("../kit/data/plan.js");
+  const free = WITHOUT_PRO.map((r) => r[1]).join(" | ");
+  for (const n of [FREE.lesson, FREE.flashcards, FREE.map, FREE.tool]) assert.match(free, new RegExp(`\\b${n}\\b`));
+  for (const [what, , , feature] of WITHOUT_PRO) assert.ok(feature === null || PLUS_FEATURES[feature], `"${what}" names a Pro feature that exists`);
+  // every Pro feature group is on the table, so nothing in Pro goes unexplained
+  for (const key of Object.keys(PLUS_FEATURES)) assert.ok(WITHOUT_PRO.some((r) => r[3] === key), `${key} is on the table`);
+  // nothing here may promise Gradify AI (Ultra, not on sale) or anything not built
+  assert.doesNotMatch(JSON.stringify(WITHOUT_PRO), /\bAI\b|unlimited|guarantee|lifetime|coming soon/i);
+});
+
+test("exam-season line: only with an exam date still ahead, and it never sets a deadline to buy", async () => {
+  const { examSeasonLine, daysToExam } = await import("../kit/data/compare.js");
+  const now = new Date(2026, 4, 1);   // 1 May 2026, local time
+  assert.equal(examSeasonLine(null, now), null);
+  assert.equal(examSeasonLine(undefined, now), null);
+  assert.equal(examSeasonLine("not a date", now), null);
+  assert.equal(examSeasonLine("2026-04-20", now), null, "an exam that has passed gets nothing");
+  assert.equal(examSeasonLine("2026-05-01", now), null, "an exam today gets nothing");
+  assert.equal(examSeasonLine("2027-05-01", now), null, "an exam a year away is not exam season");
+  assert.equal(daysToExam("2026-06-12", now), 42);
+  assert.equal(examSeasonLine("2026-06-12", now), "Your exam is in 6 weeks. Gradify Pro adds timed exams and readiness forecasts for it.");
+  assert.match(examSeasonLine("2026-05-02", now), /in 1 day\./);
+  assert.match(examSeasonLine("2026-05-06", now), /in 5 days\./);
+  for (const d of ["2026-05-02", "2026-06-12", "2026-10-01"]) assert.doesNotMatch(examSeasonLine(d, now), /limited|only|ends|hurry|last chance|\bnow\b|left to/i);
+});
+
+test("the pricing page and the app show exam-season copy only behind an exam date, and say why Pro costs what it does", async () => {
+  const page = await readFile(new URL("../pricing.html", import.meta.url), "utf8");
+  const app = await readFile(new URL("../kit/app/main.js", import.meta.url), "utf8");
+  assert.match(page, /What's missing without Pro/);
+  assert.match(page, /checked packs, not generated guesses/);
+  assert.match(page, /examSeasonLine\(examDate\)/, "the pricing page's exam line comes from the learner's exam date");
+  assert.match(page, /select\("exam_date"\)/);
+  assert.match(app, /examSeason\(\{[^}]*examDate: profile\.exam_date/, "the app's exam-season card comes from the profile's exam date");
+});

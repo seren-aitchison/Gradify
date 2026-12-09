@@ -27,7 +27,6 @@ import { SAMPLE, readFile } from "../notes/studio.js";
 import { renderJot, jotStripHtml, wireJotStrip, takePackDraft, exportJots, clearJots } from "../notes/jot.js";
 import { LocalStore, CloudStore, cloudConfigured, scopeToSite, authProviders } from "../data/store.js";
 import { describePlan, mySubscription, myAllowance, openPortal, startCheckout, AI_ALLOWANCES, PLAN_PRICES } from "../data/billing.js";
-import { OFFER, captureOffer, offerToShow, storedOffer, dismissOffer, offerForAccount, offerTerms } from "../data/offer.js";
 import { learnerOf, saveLearner, syncMirror, needsSetup, applyPrefs, PRIOR } from "../data/profile.js";
 import { trackView } from "../core/analytics.js";
 import { captureFirstTouch, recordFirstTouch } from "../core/attribution.js";
@@ -38,8 +37,6 @@ applyPrefs();
 import { currentSite, nameHtml, pathOf } from "../core/site.js";
 // on a sub-site (getgradify.com/medgradify/), the app belongs to that site
 const SITE = currentSite();
-// the Pro launch offer, kept from the campaign link through sign-in and set-up (kit/data/offer.js)
-captureOffer();
 trackView(SITE || "Gradify app");
 import { generate, regenerateCard, generateQuestions } from "../notes/engine.js";
 import { reviewCard } from "../notes/pack.js";
@@ -240,7 +237,7 @@ mountQuickKeys({ app: location.pathname, store: async () => store });
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
 
 // ---------- Router ----------
-const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
+const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
   habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), fitness: () => renderSupport(renderFitness), admin: () => renderSupport(renderAdmin),
   qualifications: () => renderSupport(renderQualifications), chapter: () => renderSupport(renderChapter), career: () => renderSupport(renderCareer),
   studio: (arg) => renderSupport((v, c) => renderStudio(v, c, arg)), rituals: () => renderSupport(renderRituals),
@@ -534,68 +531,7 @@ async function renderImportPlan() {
   location.replace("#/plan");
 }
 
-// ---------- The Gradify Pro launch offer ----------
-// Shown to learners on Free who came from the campaign link (kit/data/offer.js): a full screen straight after set-up,
-// then a card on Today they can dismiss. Claiming it opens Stripe Checkout with the code already applied.
 const signedIn = () => store?.mode === "cloud";
-function currentOffer({ includeDismissed = false } = {}) {
-  return offerToShow({ plan: ACCESS.enforced ? ACCESS.plan : "free", learner: learnerOf(profile), includeDismissed });
-}
-const OFFER_PERKS = [
-  ["calendar", "Smart Plan autopilot", "Your week planned for you, and kept on track when life gets in the way."],
-  ["trend", "Readiness forecasts", "How ready you are for your exam, and the cards that matter most and are fading first."],
-  ["clock", "Exam preparation", "Timed exams over each part of a course and the whole course, and the complete question bank."],
-  ["bell", "Calendar sync and reminders", "Plan around Google, Apple or Outlook, with reminders even when Gradify is closed."],
-];
-function offerClaimHtml(id) {
-  return signedIn()
-    ? `<button type="button" class="btn btn-primary lg" data-claim id="${id}"><span>Claim my £5 month</span></button>`
-    : `<a class="btn btn-primary lg" href="#/account"><span>Sign in to claim</span></a>`;
-}
-function offerCardHtml() {
-  const o = currentOffer();
-  if (!o) return "";
-  return `<article class="panel glass offer-card" aria-labelledby="offer-card-h">
-    <button type="button" class="offer-x" data-dismiss-offer aria-label="Dismiss the offer">✕</button>
-    <span class="offer-kicker">Launch offer · ends ${esc(OFFER.endsLabel.replace(/ 2026$/, ""))}</span>
-    <h3 id="offer-card-h">Your first month of Gradify Pro for £5</h3>
-    <p class="sub">${esc(offerTerms(PLAN_PRICES.plus.month))} Code <b class="offer-code">${OFFER.code}</b> is applied for you at checkout.</p>
-    <div class="row-actions">${offerClaimHtml("claim-card")}<a class="btn btn-ghost lg btn-sm" href="#/offer"><span>What's in Pro</span></a></div>
-  </article>`;
-}
-async function renderOffer() {
-  const o = currentOffer({ includeDismissed: true });
-  if (!o) { location.replace("#/today"); return; }
-  view.innerHTML = `<section class="offer-page">
-    <span class="offer-kicker">Launch offer · ends ${esc(OFFER.endsLabel)}</span>
-    <h1>Your £5 month of Gradify Pro is ready</h1>
-    <p class="sub">You're set up. Gradify Free is yours to keep. Gradify Pro is the part that organises your learning for you.</p>
-    <ul class="offer-perks">${OFFER_PERKS.map(([ic, t, d]) => `<li class="panel glass">${icon(ic)}<div><b>${esc(t)}</b><span>${esc(d)}</span></div></li>`).join("")}</ul>
-    <div class="panel glass offer-box">
-      <p class="offer-price"><b>£5</b> for your first month</p>
-      <p class="sub">${esc(offerTerms(PLAN_PRICES.plus.month))} Stripe shows the £5 total and the renewal price before you pay.</p>
-      <p class="sub">Code <b class="offer-code">${OFFER.code}</b> is applied for you. One use per person, for your first Gradify Pro subscription.</p>
-      <div class="row-actions">${offerClaimHtml("claim-page")}<a class="btn btn-ghost lg" href="#/new" data-not-now><span>Not now, keep learning free</span></a></div>
-    </div>
-  </section>`;
-  wireOffer(view);
-}
-function wireOffer(root) {
-  root.querySelectorAll("[data-claim]").forEach((b) => b.addEventListener("click", async () => {
-    const label = b.querySelector("span"), was = label.textContent;
-    b.disabled = true; label.textContent = "Opening Stripe…";
-    // back to the pricing page, which waits for the plan to arrive and says so (or says nothing was charged)
-    try { await startCheckout(store, "plus", "month", "/pricing.html", OFFER.code); }
-    catch (err) { b.disabled = false; label.textContent = was; toast(esc(err.message)); }
-  }));
-  root.querySelector("[data-dismiss-offer]")?.addEventListener("click", (e) => {
-    const shown = storedOffer(Date.now(), learnerOf(profile));   // from this browser or, on another device, the account
-    dismissOffer(shown);
-    if (signedIn() && shown) saveLearner(store, offerForAccount({ ...shown, dismissed: true })).then(async () => { profile = await store.getProfile(); }).catch(() => {});
-    e.currentTarget.closest(".offer-card")?.remove();
-    toast("Hidden. The offer is still on the Gradify Pro page until it ends.");
-  });
-}
 
 // Onboarding (Lesson System Brief v2, pillar 3; the owner's reference is one question per screen): full screen, a
 // back arrow and a segmented progress bar, one question with large choice cards, and one Continue that lights up once
@@ -687,7 +623,7 @@ async function renderStart(stepArg) {
     profile = await store.getProfile();
     document.documentElement.classList.remove("onb");
     academicFromStart = ["undergraduate", "postgraduate"].includes(patch.level) && !/^(JuniorGradify|YouthGradify)$/.test(site);
-    location.hash = academicFromStart ? "#/academic/1" : currentOffer() ? "#/offer" : "#/new";
+    location.hash = academicFromStart ? "#/academic/1" : "#/new";
   });
 }
 
@@ -824,7 +760,7 @@ function deckUpgradeHtml(n, title = "this pack", packs = 1) {
   return packPreviewHtml({ n, title, offer, first: packs <= 1, plan: packPlan(n, { examDate: profile.exam_date, minutes: profile.daily_minutes || 25 }), exam: packExam(n) }, { icon, esc, price: `£${PLAN_PRICES.plus.month / 100}/month` });
 }
 const proDeps = (where, restKey) => ({ store, toast, esc, startCheckout, forgetAccess, where, restKey, onStarted: async () => { ACCESS = await access(store, { fresh: true }); route(); } });
-// Today, while the reverse trial runs: how long is left, said once, calmly (no countdown to a sale)
+// Today, while the reverse trial runs: how long is left, said once, calmly (nothing ticking towards a sale)
 function trialBannerHtml() {
   const t = ACCESS.plan === "plus" ? trialLine(ACCESS.trialEnds) : null;
   return t ? `<p class="sub pp-trial" role="status">${icon("sparkles")}${esc(t.line)}${t.days <= 2 ? ` <a href="/pricing.html" data-cta="trial-keep">Keep Pro</a>` : ""}</p>` : "";
@@ -1539,7 +1475,6 @@ async function renderToday() {
     ${setupCardHtml(learnerOf(profile).welcome, welcomeCourse, { icon, esc })}
     ${trialBannerHtml()}
     ${examSeasonCardHtml()}
-    ${offerCardHtml()}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it plans your study around them. About a minute, whenever you like.") : ""}
     <div id="ctx-ask"></div><div id="drafts-slot"></div><div id="paths-slot"></div>
     ${firstRun ? welcomeHtml(profile.display_name) : ""}
@@ -1553,7 +1488,6 @@ async function renderToday() {
   </section>`;
   contextAskInto(view.querySelector("#ctx-ask")).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
-  wireOffer(view);
   wireDailyLoop(view, apctx()); haptic("home");
   wireProPreview(view.querySelector(".pp-season")?.parentElement, proDeps("today", SEASON_KEY));
   view.querySelector("[data-wb-close]")?.addEventListener("click", (e) => { try { localStorage.setItem(WB_KEY, dayKey(Date.now())); } catch { /* this visit only */ } e.target.closest(".welcome-back")?.remove(); });
@@ -2147,7 +2081,7 @@ async function renderAcademicRoute(step) {
     profile: () => profile,
     refresh: async () => { profile = await store.getProfile(); syncMirror(profile); },
     rerender: () => route(),
-    next: () => (academicFromStart ? (currentOffer() ? "#/offer" : "#/new") : "#/my"),
+    next: () => (academicFromStart ? ("#/new") : "#/my"),
   });
 }
 async function renderAccount() {
@@ -2159,7 +2093,7 @@ async function renderAccount() {
     <article class="panel glass">
       ${user ? `<div class="panel-head"><div><h3>Signed in</h3><p class="sub">${esc(user.email)} · your notes and progress are saved to your Gradify account.</p></div><button type="button" class="btn btn-ghost lg btn-sm" id="signout"><span>Sign out</span></button></div>
         <form id="newpw" class="signin pw-form" novalidate><label for="newpw-pass">Set or change your password</label><span class="pw-wrap"><input id="newpw-pass" type="password" minlength="8" autocomplete="new-password" aria-describedby="newpw-hint"><button type="button" class="btn btn-ghost btn-sm" id="newpw-show" aria-controls="newpw-pass" aria-pressed="false">Show password</button></span><p class="sub" id="newpw-hint">At least 8 characters. This is also where you land after a password reset email.</p><p class="pw-err" role="alert"></p><button class="btn btn-primary lg btn-sm" type="submit"><span>Save password</span></button></form>`
-        : cloudConfigured() ? `${currentOffer({ includeDismissed: true }) ? `<p class="offer-note"><b>Your £5 Gradify Pro offer is saved.</b> Sign in or create your free account, and it'll be waiting for you.</p>` : ""}<h3>Save your progress to a Gradify account</h3><p class="sub">Sign in to keep your notes on every device and to use Gradify AI. Anything on this device moves across.</p>
+        : cloudConfigured() ? `<h3>Save your progress to a Gradify account</h3><p class="sub">Sign in to keep your notes on every device and to use Gradify AI. Anything on this device moves across.</p>
           <form id="signin" class="signin"><label class="sr-only" for="email">Email</label><input id="email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg btn-sm" type="submit"><span>Email me a sign-in link</span></button></form>
           <button type="button" class="btn btn-ghost lg btn-sm" id="google"><span>Continue with Google</span></button>
           ${passwordFormHtml("acct", { esc })}`
@@ -2484,9 +2418,6 @@ async function start() {
     const next = retiredIntel(learnerOf(profile).intel);
     if (next) { await saveLearner(store, { intel: next }).catch((e) => console.warn("Calendar links not removed yet", e?.message)); profile = await store.getProfile(); }
   }
-  // the launch offer follows the account to the learner's other devices
-  // (awaited, once per account, so it can't race a set-up or settings save made straight after)
-  if (user) { const o = storedOffer(Date.now(), learnerOf(profile)); if (o && !learnerOf(profile).offer) { await saveLearner(store, offerForAccount(o)).catch(() => {}); profile = await store.getProfile(); } }
   // arriving from a site card on getgradify.com: "Study MedGradify in Gradify"
   const fromSite = SITE ? null : new URLSearchParams(location.search).get("site");
   if (fromSite && SITES.some((x) => x.n === fromSite)) {
