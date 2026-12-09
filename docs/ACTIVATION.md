@@ -127,6 +127,19 @@ works as before. The Learn swipe feed (`#/swipe`) needs nothing new.
 
 Rehearse it with `node --test tests/social-db.test.mjs`.
 
+### Pricing and referral batch (P06, P10)
+
+- **Pricing (P06):** nothing to apply. The £5 launch offer is retired in code (`OFFER_ON = false` in
+  `kit/data/offer.js`). Optional: deactivate the `GRADIFY48` promotion code in the Stripe Dashboard (it expired on
+  22 November 2026 anyway) and don't send `campaign/plus-launch/`.
+- **Referral progress (P10):** one migration, `20261220120000_referral_progress.sql` (after
+  `20261218120000_social_layer.sql`; it needs `20261203120000_referrals.sql`). It adds `referral_settings` (one row,
+  `rewards_on = false`; RLS on, every grant revoked), a `progress_met_at` column on `referrals`, and three
+  security-definer functions: `checked_packs_completed(uuid)` (internal, no grant), `refresh_referral_progress()` and
+  `my_referral_progress()` (both for signed-in learners, counts only). No existing row is changed. Rehearse it with
+  `node --test tests/referrals-db.test.mjs`. **Don't** switch the reward on until the owner has chosen it
+  (docs/REFERRALS.md, "Switching the reward on").
+
 ## 2. Review security and data handling
 
 - **Row-level security:** each new table enables it, and every policy is `user_id = auth.uid()`.

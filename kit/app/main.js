@@ -7,7 +7,7 @@ import { GROUPS, canonicalSite } from "../core/sites.js";
 import { icon } from "../core/icons.js";
 import { ONB_LEVELS, WEEK, levelFor, onboardingPatch } from "./onboarding.js";
 import { shareLink, cardsFrom, PENDING as PENDING_PACK } from "../data/share-pack.js";
-import { claimIfReferred, myCode, myStats, linkFor, REWARDS_ON } from "../data/referrals.js";
+import { claimIfReferred, myCode, myStats, myProgress, progressLine, linkFor, REWARDS_ON } from "../data/referrals.js";
 import { publishPanelHtml, wirePublishPanel, renderMyLibrary, renderReview } from "./library-views.js";
 import { dailyLoopHtml, wireDailyLoop, quietHtml, dayMode } from "./daily-views.js";
 import { spineContext, updateFab, renderCards, renderWallet, compassCardHtml } from "./cards-view.js";
@@ -23,7 +23,7 @@ import { SAMPLE, readFile } from "../notes/studio.js";
 import { renderJot, jotStripHtml, wireJotStrip, takePackDraft, exportJots, clearJots } from "../notes/jot.js";
 import { LocalStore, CloudStore, cloudConfigured, scopeToSite, authProviders } from "../data/store.js";
 import { describePlan, mySubscription, myAllowance, openPortal, startCheckout, AI_ALLOWANCES, PLAN_PRICES } from "../data/billing.js";
-import { OFFER, captureOffer, offerToShow, storedOffer, dismissOffer, offerForAccount, offerTerms } from "../data/offer.js";
+import { retireOffer } from "../data/offer.js";
 import { learnerOf, saveLearner, syncMirror, needsSetup, applyPrefs, PRIOR } from "../data/profile.js";
 import { trackView } from "../core/analytics.js";
 import { captureFirstTouch, recordFirstTouch } from "../core/attribution.js";
@@ -34,8 +34,8 @@ applyPrefs();
 import { currentSite, nameHtml, pathOf } from "../core/site.js";
 // on a sub-site (getgradify.com/medgradify/), the app belongs to that site
 const SITE = currentSite();
-// the Pro launch offer, kept from the campaign link through sign-in and set-up (kit/data/offer.js)
-captureOffer();
+// the Pro launch offer is retired (P06, no blanket discounts): clear any copy this browser kept (kit/data/offer.js)
+retireOffer();
 trackView(SITE || "Gradify app");
 import { generate, regenerateCard, generateQuestions } from "../notes/engine.js";
 import { reviewCard } from "../notes/pack.js";
@@ -492,11 +492,14 @@ async function renderShared() {
 async function renderInvite() {
   if (store?.mode !== "cloud") { view.innerHTML = `<div class="panel glass"><h3>Invite friends</h3><p class="sub">Sign in to get your own invite link.</p><a class="btn btn-primary lg" href="#/account"><span>Sign in</span></a></div>`; return; }
   const [code, st] = await Promise.all([myCode(store), myStats(store).catch(() => ({ joined: 0, paying: 0, rewarded: 0 }))]);
+  // the progress-gated reward: the server re-checks both sides' checked packs (only once the owner has switched it on)
+  const progress = REWARDS_ON ? progressLine(await myProgress(store).catch(() => null)) : null;
   const url = linkFor(code);
   view.innerHTML = `<section class="invite"><h1>Invite friends to Gradify</h1>
     <p class="sub">Revising is easier together. Send your link: your friends get the same free Gradify, and you can see how many joined.</p>
     <div class="panel glass invite-link"><input readonly value="${esc(url)}" aria-label="Your invite link"><div class="row-actions"><button type="button" class="btn btn-primary lg" id="inv-share"><span>Share my link</span></button><button type="button" class="btn btn-light lg" id="inv-copy"><span>Copy</span></button></div></div>
     <div class="deck-stats"><div><b>${st.joined}</b><span>friends joined</span></div><div><b>${st.paying}</b><span>on Gradify Pro</span></div>${REWARDS_ON ? `<div><b>${st.rewarded}</b><span>rewards earned</span></div>` : ""}</div>
+    ${progress ? `<p class="sub" data-ref-progress>${esc(progress)}</p>` : ""}
     <p class="sub">${REWARDS_ON ? "" : "We only count friends who join through your link. You'll see their number, never who they are."}</p></section>`;
   const text = "I revise with Gradify: free notes-to-flashcards, revision plans and calculators. Join me:";
   $("#inv-copy").addEventListener("click", async () => { try { await navigator.clipboard.writeText(url); toast("Copied. Paste it in your group chat."); globalThis.gradifyConsent?.event("referral_link_copy"); } catch { toast(esc(url)); } });
@@ -531,68 +534,10 @@ async function renderImportPlan() {
   location.replace("#/plan");
 }
 
-// ---------- The Gradify Pro launch offer ----------
-// Shown to learners on Free who came from the campaign link (kit/data/offer.js): a full screen straight after set-up,
-// then a card on Today they can dismiss. Claiming it opens Stripe Checkout with the code already applied.
-const signedIn = () => store?.mode === "cloud";
-function currentOffer({ includeDismissed = false } = {}) {
-  return offerToShow({ plan: ACCESS.enforced ? ACCESS.plan : "free", learner: learnerOf(profile), includeDismissed });
-}
-const OFFER_PERKS = [
-  ["calendar", "Smart Plan autopilot", "Your week planned for you, and kept on track when life gets in the way."],
-  ["trend", "Readiness forecasts", "How ready you are for your exam, and the cards that matter most and are fading first."],
-  ["clock", "Exam preparation", "Timed exams over each part of a course and the whole course, and the complete question bank."],
-  ["bell", "Calendar sync and reminders", "Plan around Google, Apple or Outlook, with reminders even when Gradify is closed."],
-];
-function offerClaimHtml(id) {
-  return signedIn()
-    ? `<button type="button" class="btn btn-primary lg" data-claim id="${id}"><span>Claim my £5 month</span></button>`
-    : `<a class="btn btn-primary lg" href="#/account"><span>Sign in to claim</span></a>`;
-}
-function offerCardHtml() {
-  const o = currentOffer();
-  if (!o) return "";
-  return `<article class="panel glass offer-card" aria-labelledby="offer-card-h">
-    <button type="button" class="offer-x" data-dismiss-offer aria-label="Dismiss the offer">✕</button>
-    <span class="offer-kicker">Launch offer · ends ${esc(OFFER.endsLabel.replace(/ 2026$/, ""))}</span>
-    <h3 id="offer-card-h">Your first month of Gradify Pro for £5</h3>
-    <p class="sub">${esc(offerTerms(PLAN_PRICES.plus.month))} Code <b class="offer-code">${OFFER.code}</b> is applied for you at checkout.</p>
-    <div class="row-actions">${offerClaimHtml("claim-card")}<a class="btn btn-ghost lg btn-sm" href="#/offer"><span>What's in Pro</span></a></div>
-  </article>`;
-}
-async function renderOffer() {
-  const o = currentOffer({ includeDismissed: true });
-  if (!o) { location.replace("#/today"); return; }
-  view.innerHTML = `<section class="offer-page">
-    <span class="offer-kicker">Launch offer · ends ${esc(OFFER.endsLabel)}</span>
-    <h1>Your £5 month of Gradify Pro is ready</h1>
-    <p class="sub">You're set up. Gradify Free is yours to keep. Gradify Pro is the part that organises your learning for you.</p>
-    <ul class="offer-perks">${OFFER_PERKS.map(([ic, t, d]) => `<li class="panel glass">${icon(ic)}<div><b>${esc(t)}</b><span>${esc(d)}</span></div></li>`).join("")}</ul>
-    <div class="panel glass offer-box">
-      <p class="offer-price"><b>£5</b> for your first month</p>
-      <p class="sub">${esc(offerTerms(PLAN_PRICES.plus.month))} Stripe shows the £5 total and the renewal price before you pay.</p>
-      <p class="sub">Code <b class="offer-code">${OFFER.code}</b> is applied for you. One use per person, for your first Gradify Pro subscription.</p>
-      <div class="row-actions">${offerClaimHtml("claim-page")}<a class="btn btn-ghost lg" href="#/new" data-not-now><span>Not now, keep learning free</span></a></div>
-    </div>
-  </section>`;
-  wireOffer(view);
-}
-function wireOffer(root) {
-  root.querySelectorAll("[data-claim]").forEach((b) => b.addEventListener("click", async () => {
-    const label = b.querySelector("span"), was = label.textContent;
-    b.disabled = true; label.textContent = "Opening Stripe…";
-    // back to the pricing page, which waits for the plan to arrive and says so (or says nothing was charged)
-    try { await startCheckout(store, "plus", "month", "/pricing.html", OFFER.code); }
-    catch (err) { b.disabled = false; label.textContent = was; toast(esc(err.message)); }
-  }));
-  root.querySelector("[data-dismiss-offer]")?.addEventListener("click", (e) => {
-    const shown = storedOffer(Date.now(), learnerOf(profile));   // from this browser or, on another device, the account
-    dismissOffer(shown);
-    if (signedIn() && shown) saveLearner(store, offerForAccount({ ...shown, dismissed: true })).then(async () => { profile = await store.getProfile(); }).catch(() => {});
-    e.currentTarget.closest(".offer-card")?.remove();
-    toast("Hidden. The offer is still on the Gradify Pro page until it ends.");
-  });
-}
+// ---------- The retired launch offer ----------
+// The £5 first-month offer was removed (docs/strategy/ROADMAP.md P06: no blanket discounts, no countdowns). Old links
+// to #/offer land on Today. What Pro adds, and what Free keeps, is on pricing.html.
+function renderOffer() { location.replace("#/today"); }
 
 // Onboarding (Lesson System Brief v2, pillar 3; the owner's reference is one question per screen): full screen, a
 // back arrow and a segmented progress bar, one question with large choice cards, and one Continue that lights up once
@@ -684,7 +629,7 @@ async function renderStart(stepArg) {
     profile = await store.getProfile();
     document.documentElement.classList.remove("onb");
     academicFromStart = ["undergraduate", "postgraduate"].includes(patch.level) && !/^(JuniorGradify|YouthGradify)$/.test(site);
-    location.hash = academicFromStart ? "#/academic/1" : currentOffer() ? "#/offer" : "#/new";
+    location.hash = academicFromStart ? "#/academic/1" : "#/new";
   });
 }
 
@@ -1537,7 +1482,6 @@ async function renderToday() {
     ${setupCardHtml(learnerOf(profile).welcome, welcomeCourse, { icon, esc })}
     ${trialBannerHtml()}
     ${examSeasonCardHtml()}
-    ${offerCardHtml()}
     ${needsSetup(profile) ? setupNudgeHtml("Tell it your goal and exam date, and it plans your study around them. About a minute, whenever you like.") : ""}
     <div id="ctx-ask"></div><div id="drafts-slot"></div><div id="paths-slot"></div>
     ${firstRun ? welcomeHtml(profile.display_name) : ""}
@@ -1551,7 +1495,6 @@ async function renderToday() {
   </section>`;
   contextAskInto(view.querySelector("#ctx-ask")).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
-  wireOffer(view);
   wireDailyLoop(view, apctx()); haptic("home");
   wireProPreview(view.querySelector(".pp-season")?.parentElement, proDeps("today", SEASON_KEY));
   view.querySelector("[data-wb-close]")?.addEventListener("click", (e) => { try { localStorage.setItem(WB_KEY, dayKey(Date.now())); } catch { /* this visit only */ } e.target.closest(".welcome-back")?.remove(); });
@@ -2145,7 +2088,7 @@ async function renderAcademicRoute(step) {
     profile: () => profile,
     refresh: async () => { profile = await store.getProfile(); syncMirror(profile); },
     rerender: () => route(),
-    next: () => (academicFromStart ? (currentOffer() ? "#/offer" : "#/new") : "#/my"),
+    next: () => (academicFromStart ? "#/new" : "#/my"),
   });
 }
 async function renderAccount() {
@@ -2157,7 +2100,7 @@ async function renderAccount() {
     <article class="panel glass">
       ${user ? `<div class="panel-head"><div><h3>Signed in</h3><p class="sub">${esc(user.email)} · your notes and progress are saved to your Gradify account.</p></div><button type="button" class="btn btn-ghost lg btn-sm" id="signout"><span>Sign out</span></button></div>
         <form id="newpw" class="signin pw-form" novalidate><label for="newpw-pass">Set or change your password</label><span class="pw-wrap"><input id="newpw-pass" type="password" minlength="8" autocomplete="new-password" aria-describedby="newpw-hint"><button type="button" class="btn btn-ghost btn-sm" id="newpw-show" aria-controls="newpw-pass" aria-pressed="false">Show password</button></span><p class="sub" id="newpw-hint">At least 8 characters. This is also where you land after a password reset email.</p><p class="pw-err" role="alert"></p><button class="btn btn-primary lg btn-sm" type="submit"><span>Save password</span></button></form>`
-        : cloudConfigured() ? `${currentOffer({ includeDismissed: true }) ? `<p class="offer-note"><b>Your £5 Gradify Pro offer is saved.</b> Sign in or create your free account, and it'll be waiting for you.</p>` : ""}<h3>Save your progress to a Gradify account</h3><p class="sub">Sign in to keep your notes on every device and to use Gradify AI. Anything on this device moves across.</p>
+        : cloudConfigured() ? `<h3>Save your progress to a Gradify account</h3><p class="sub">Sign in to keep your notes on every device and to use Gradify AI. Anything on this device moves across.</p>
           <form id="signin" class="signin"><label class="sr-only" for="email">Email</label><input id="email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg btn-sm" type="submit"><span>Email me a sign-in link</span></button></form>
           <button type="button" class="btn btn-ghost lg btn-sm" id="google"><span>Continue with Google</span></button>
           ${passwordFormHtml("acct", { esc })}`
@@ -2482,9 +2425,6 @@ async function start() {
     const next = retiredIntel(learnerOf(profile).intel);
     if (next) { await saveLearner(store, { intel: next }).catch((e) => console.warn("Calendar links not removed yet", e?.message)); profile = await store.getProfile(); }
   }
-  // the launch offer follows the account to the learner's other devices
-  // (awaited, once per account, so it can't race a set-up or settings save made straight after)
-  if (user) { const o = storedOffer(Date.now(), learnerOf(profile)); if (o && !learnerOf(profile).offer) { await saveLearner(store, offerForAccount(o)).catch(() => {}); profile = await store.getProfile(); } }
   // arriving from a site card on getgradify.com: "Study MedGradify in Gradify"
   const fromSite = SITE ? null : new URLSearchParams(location.search).get("site");
   if (fromSite && SITES.some((x) => x.n === fromSite)) {

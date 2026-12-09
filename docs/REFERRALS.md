@@ -3,10 +3,11 @@
 Each signed-in learner has a personal invite link, `getgradify.com/?ref=<code>` (app: `#/invite`, and the "Share
 Gradify" panel). A new account that arrives through one records it on the server, once.
 
-**Rewards are off.** Nothing in the product promises a reward. The owner approved a reward (one free month of Pro
-for both students when the friend's first payment settles, after the refund period, capped at 10 a month per
-referrer, non-cash, not stackable) but asked to keep it off until the economics are known. To switch it on:
-set `REWARDS_ON = true` in `kit/data/referrals.js`, add the reward terms page, and add the issuing step below.
+**Rewards are off.** Nothing in the product promises a reward. The strategy decision (docs/strategy/ROADMAP.md P10) is
+a **progress-gated** reward: a free month for both students, but only once **each** of them has completed **3 checked
+packs**. That replaces the earlier "when the friend's first payment settles" rule. The owner still has to choose the
+reward itself (a free month of Pro, as in the minutes, or something else), so it stays behind a flag that starts off
+(docs/strategy/BACKWARDS.md).
 
 ## What is recorded, and the fraud rules already enforced
 
@@ -22,6 +23,36 @@ set `REWARDS_ON = true` in `kit/data/referrals.js`, add the reward terms page, a
 
 The invite code is kept in the browser for 30 days, latest link first, separately from first-touch attribution, so
 someone who visited before can still join through a friend.
+
+## The progress gate (server-side)
+
+`supabase/migrations/20261220120000_referral_progress.sql` (tested in `tests/referrals-db.test.mjs`):
+
+- **A checked pack** is one set of notes (`documents`, with its text kept) with at least `min_cards` cards (5), of
+  which at least `checked_share` (80%, the same as `CHECKED_SHARE` in `kit/wallet/evidence.js`) were matched to the
+  line of the notes they came from (`cards.grounded = 'yes'`).
+- **Completed** means at least `reviewed_share` (80%) of those cards have been reviewed at least once (`reviews`).
+- `checked_packs_completed(user)` counts them from the learner's own rows. It's security definer with no grant, so
+  only the functions below can call it and nobody can ask about someone else.
+- `refresh_referral_progress()` (no arguments: the app never sends a count) re-checks the caller's referrals, as the
+  friend or as the inviter. When both sides have completed `packs_needed` (3), it sets `referrals.progress_met_at`.
+  With `rewards_on`, it also marks them `eligible`, at most `monthly_cap` (10) per inviter per calendar month.
+- `my_referral_progress()` gives the caller their own packs done (up to the number needed), how many friends joined,
+  how many referrals have met the bar, whether they were referred, and whether rewards are on. Counts only.
+- The app calls both on `#/invite`, only once `REWARDS_ON` is true (`kit/data/referrals.js`); its line names the
+  learner's own progress and has no deadline.
+
+The cards, reviews and notes are written by the learner's own app, so this is a bar against casual farming (it needs
+real notes, cards that match them, and reviews), not proof. Keep the monthly cap and look at eligible referrals
+before issuing anything.
+
+## Switching the reward on (the owner)
+
+1. Choose the reward and write its terms page (non-cash, not stackable, one per pair).
+2. Build the issuing step: for referrals with `reward_status = 'eligible'`, apply the month to **both** accounts (a
+   Stripe customer balance credit or a 100%-off one-month coupon), then set `reward_status = 'issued'`.
+3. Run `update public.referral_settings set rewards_on = true where id;` and set `REWARDS_ON = true` in
+   `kit/data/referrals.js` in the same release.
 
 ## Measuring the economics before switching rewards on
 
@@ -41,7 +72,6 @@ exceed the two free months it costs; read retention from `subscriptions` before 
 
 ## Before rewards go live (to build then)
 
-Issue only after the friend's first payment has settled and the refund period has passed (Stripe webhook:
-`invoice.paid`, then a check N days later), cap at 10 per referrer per calendar month, skip customers who had a
-subscription before (`stripe_customer_id` seen earlier), disqualify on refund or chargeback, and apply the month as
-a Stripe customer balance credit or a 100%-off coupon for one month (not stackable with other promotions).
+Issue only to referrals the server has marked `eligible` (both completed 3 checked packs, within the monthly cap).
+Disqualify (`reward_status = 'disqualified'`) on signs of farming, and apply the month as a Stripe customer balance
+credit or a 100%-off coupon for one month (not stackable with other promotions).
