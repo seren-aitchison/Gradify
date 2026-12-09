@@ -134,6 +134,9 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `proof_posted` | `kit/app/social-views.js`, Proof of Day; never the caption or photo | `card`, `photo` (true or false) |
 | `shield_used` | `kit/app/social-views.js`, every social surface | `kind` (`person`, `prop`, `post`, `circle`) |
 | `swipe_started`, `swipe_deeper`, `swipe_finished` | `kit/app/social-views.js`, the Learn swipe feed | `source` (`course`, `packs`); `items`, `deeper`, `minutes` on finish |
+| `institution_joined`, `institution_left` | `kit/app/work-views.js`, the Work card; never the institution, name or code | `kind` (`school`, `college`, `university`, `employer`, `other`) on join |
+| `work_card_accepted`, `work_card_declined`, `work_card_done`, `work_artifact_shared` | `kit/app/work-views.js`, the Work card; never the card or what was submitted | `submitted` on done; `on` on share |
+| `institution_created`, `institution_invite_made`, `institution_template_created`, `institution_card_assigned`, `institution_member_removed` | `kit/institution/admin.js`, Gradify Admin (`institution.html`); never a name, code or member | `kind` on create and template; `n` (how many people) on assign |
 
 Pricing page visits are `page_view`s of `/pricing.html`.
 

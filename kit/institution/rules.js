@@ -17,6 +17,13 @@ export const SEES = [
   "Whether each card is waiting, accepted, done or not taken on, and when that changed",
   "Anything you choose to submit when you finish a card (you can take it back)",
 ];
+/** The same list, in the admin's words (institution.html). */
+export const ADMIN_SEES = [
+  "The name each member chose to show you",
+  "The cards you assign them",
+  "Whether each card is waiting, accepted, done or not taken on, and when that changed",
+  "Anything they choose to submit when they finish a card (they can take it back)",
+];
 export const NEVER_SEES = "Never your other cards, your study, your notes, your scores, your email or anything else in Gradify.";
 export const LEAVE_LINE = "If you leave, they lose access straight away. Everything you completed stays on your record.";
 

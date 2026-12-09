@@ -13,6 +13,7 @@ import { dailyLoopHtml, wireDailyLoop, quietHtml, dayMode } from "./daily-views.
 import { spineContext, updateFab, renderCards, renderWallet, compassCardHtml } from "./cards-view.js";
 import { renderHabits, renderWellbeing, renderFitness, renderAdmin, recoveryNow, recoveryCardHtml, sessionSound } from "./support-views.js";
 import { renderQualifications, renderChapter } from "./record-views.js";
+import { renderWork } from "./work-views.js";
 import { renderSocial, renderId, renderConnect, renderPeople, renderCircles, renderProofOfDay, renderSwipe } from "./social-views.js";
 import { compassTime } from "../wallet/compass.js";
 import { savePrefs } from "../core/push.js";
@@ -242,7 +243,9 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   // the optional social layer and the Learn swipe feed (kit/app/social-views.js)
   social: () => renderSupport(renderSocial), id: () => renderSupport(renderId), connect: (a) => renderSupport((v, c) => renderConnect(v, c, a)),
   people: () => renderSupport(renderPeople), circles: (a) => renderSupport((v, c) => renderCircles(v, c, a)), "proof-of-day": () => renderSupport(renderProofOfDay),
-  swipe: (a) => renderSupport((v, c) => renderSwipe(v, c, a)) };
+  swipe: (a) => renderSupport((v, c) => renderSwipe(v, c, a)),
+  // the Work card: cards from a school, college or employer the learner joined (kit/app/work-views.js)
+  work: (a) => renderSupport((v, c) => renderWork(v, c, a)) };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
 // rainbow line under the one that's open), so each is a short scroll. A pane is an element marked data-pane="id", or

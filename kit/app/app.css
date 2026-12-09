@@ -2449,6 +2449,15 @@ a.onb-card.wel-first { text-decoration: none; color: var(--fg); }
 .sup-card { display: grid; gap: 10px; padding: 18px 20px; border-radius: 16px; }
 .sup-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .sup-row .input { flex: 1 1 200px; min-height: 44px; font-size: 15px; border-radius: 12px; }
+/* the Work card (kit/app/work-views.js) */
+.sup-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.sup-list > li:not(.sup-card) { padding-left: 0; }
+ul.sup-list:not(.work-list) > li::before { content: "· "; color: var(--mute); }
+.sup-h2 { font-size: 17px; margin: 14px 0 0; }
+.sup-finish { display: grid; gap: 10px; }
+.sup-finish label:not(.w-check) { display: grid; gap: 4px; font-size: 15px; }
+.sup-finish .input { min-height: 44px; font-size: 15px; border-radius: 12px; }
+.sup-row > span { flex: 1 1 200px; }
 .sup-check { display: flex; gap: 10px; align-items: center; min-height: 44px; font-size: 15px; }
 .sup-check input { width: 20px; height: 20px; }
 .sup-more summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-size: 15px; color: var(--mute); }

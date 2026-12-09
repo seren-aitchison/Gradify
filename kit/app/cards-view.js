@@ -70,6 +70,7 @@ async function faceOf(id, x) {
   if (id === "wellbeing") return mod.todayFace({ word: todayWord(wb), alter });
   if (id === "fitness") return mod.todayFace({ rec: recovery({ today: { hours: x.load?.todayH || 0, drop: null }, examIn: x.load?.examIn ?? null }) });
   if (id === "life_admin") return mod.todayFace({ view: adminView(x.learner.admin || {}) });
+  if (id === "compliance") return mod.todayFace({ cards: x.learner.work?.cards || [] });
   if (id === "qualifications") return mod.todayFace({ quals: x.learner.quals || [], deadline: x.deadline, offering: academic.offering?.name || null });
   return mod.todayFace({
     top: top ? { title: top.title, mins: top.mins, href: top.href, why: top.why } : null, due: x.s.due?.length || 0, cards: x.s.cards?.length || 0,
