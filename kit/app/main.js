@@ -14,6 +14,7 @@ import { spineContext, updateFab, renderCards, renderWallet, compassCardHtml } f
 import { renderHabits, renderWellbeing, renderFitness, renderAdmin, recoveryNow, recoveryCardHtml, sessionSound } from "./support-views.js";
 import { renderQualifications, renderChapter } from "./record-views.js";
 import { renderSocial, renderId, renderConnect, renderPeople, renderCircles, renderProofOfDay, renderSwipe } from "./social-views.js";
+import { renderStudio, renderVision, firstMinute } from "./studio-views.js";
 import { compassTime } from "../wallet/compass.js";
 import { savePrefs } from "../core/push.js";
 import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalogue } from "./welcome-view.js";
@@ -242,7 +243,9 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   // the optional social layer and the Learn swipe feed (kit/app/social-views.js)
   social: () => renderSupport(renderSocial), id: () => renderSupport(renderId), connect: (a) => renderSupport((v, c) => renderConnect(v, c, a)),
   people: () => renderSupport(renderPeople), circles: (a) => renderSupport((v, c) => renderCircles(v, c, a)), "proof-of-day": () => renderSupport(renderProofOfDay),
-  swipe: (a) => renderSupport((v, c) => renderSwipe(v, c, a)) };
+  swipe: (a) => renderSupport((v, c) => renderSwipe(v, c, a)),
+  // the Studio, the small things and vision boards (kit/app/studio-views.js)
+  studio: (a, more) => renderSupport((v, c) => renderStudio(v, c, a, more)), vision: (a) => renderSupport((v, c) => renderVision(v, c, a)) };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
 // rainbow line under the one that's open), so each is a short scroll. A pane is an element marked data-pane="id", or
@@ -1468,6 +1471,8 @@ async function renderToday() {
   const mine = routeSeq;   // the route() call that asked for Today (or fell back to it for an unknown route)
   // Quiet Mode: nothing is expected today, so Today is just that (kit/app/daily-views.js)
   if (dayMode(intelOf(learnerOf(profile))) === "quiet") { view.innerHTML = quietHtml(); wireDailyLoop(view, apctx()); return; }
+  // the First Minute (kit/app/studio-views.js): a 2-second breath and one line, once a day, only if turned on
+  firstMinute(learnerOf(profile), async (patch) => { await saveLearner(store, patch); profile = await store.getProfile(); });
   const [s, L, sub, G, GO] = await Promise.all([stats(), learnerAcross(), store.mode === "cloud" ? mySubscription(store).catch(() => null) : null, journeySummary({ store }).catch(() => null), loadGoals().catch(() => ({ goals: [], progress: {}, unavailable: "x" }))]);
   const blocks = (await ensureReviewBlock(s)).sort((a, b) => a.start_min - b.start_min);
   const [reviews, ahead] = await Promise.all([store.listReviews(400).catch(() => []), store.listBlocks(today(), dayKey(Date.now() + 14 * DAY)).catch(() => [])]);
@@ -2165,6 +2170,7 @@ async function renderAccount() {
     </article>
     ${user ? `<article class="panel glass plan-panel" id="plan-panel" aria-live="polite"><h3>Your plan</h3><p class="sub">Checking your plan…</p></article>` : ""}
     ${academicPanelHtml(learnerOf(profile), { site: SITE || profile.site })}
+    <article class="panel glass"><div class="panel-head"><div><h3>Studio</h3><p class="sub">Colours, app icon, notification sound, widgets on your cards, and a setup to share or remix. All free.</p></div><a class="btn btn-ghost pp-btn" href="#/studio">${icon("palette")}<span>Studio</span></a></div></article>
     ${user && !/^JuniorGradify$/.test(SITE || profile.site || "") ? `<article class="panel glass"><div class="panel-head"><div><h3>Visibility and people</h3><p class="sub">Solo by default. Connect with people you choose by Gradify ID, give props, join a circle. No counts, no rankings, no directory.</p></div><a class="btn btn-ghost pp-btn" href="#/social">${icon("lock")}<span>Visibility</span></a></div></article>` : ""}
     <form class="panel glass setup-form" id="prefs">
       <h3>Your learning</h3>

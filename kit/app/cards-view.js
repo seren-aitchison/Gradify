@@ -20,6 +20,9 @@ import { adminView } from "../cards/life_admin/index.js";
 import { hoursByDay, fitnessEarned, recovery } from "../cards/fitness/index.js";
 import { evidenceHtml, credentialsHtml, wireCredentials, gradeChip } from "./record-views.js";
 import { gradeOf } from "../wallet/grade.js";
+import { slotsOf } from "../game/studio.js";
+import { companion } from "../game/companion.js";
+import { pinToday, lastWin } from "../game/delight.js";
 
 const ev_ = (n, p) => globalThis.gradifyConsent?.event(n, p);
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
@@ -83,6 +86,24 @@ const walletPreview = (x) => {
   return `<a class="pcard-wallet" href="#/wallet"><span>${last ? `${icon(last.type === "pack_completed" ? "book" : "check")}<span class="truncate">${esc(last.title)}</span>` : `${icon("wallet") || icon("star")}<span>Your wallet</span>`}</span>${spark(mo.spark)}<span class="sr-only">${esc(mo.line || "")}</span></a>`;
 };
 
+// ---------- the Studio's widget slots under a card (kit/game/studio.js; none unless the learner picks some) ----------
+/** Up to three small widgets the learner chose for this card in the Studio. */
+export function slotsHtml(x, cardId) {
+  const ids = slotsOf(x.learner.studio || {}, cardId); if (!ids.length) return "";
+  const days14 = Object.keys(x.s.byDay || {}).filter((d) => Date.parse(`${d}T12:00`) > Date.now() - 14 * 864e5).length;
+  const one = (id) => {
+    if (id === "momentum") { const mo = momentum(Object.keys(x.s.byDay || {})); return [icon("sparkles"), `${mo.n} of ${mo.of} days`, "#/progress"]; }
+    if (id === "deadline") return [icon("calendar"), x.deadline ? `${x.deadline.days} ${x.deadline.days === 1 ? "day" : "days"}: ${x.deadline.title}` : "No dates yet", "#/plan"];
+    if (id === "latest") { const l = latestArtifact(x.ev); return [icon("wallet") || icon("star"), l ? l.title : "Nothing yet", "#/wallet"]; }
+    if (id === "companion") return [icon("sun"), companion({ ...(x.load || {}), days14 }).line, "#/wellbeing"];
+    if (id === "pin") return [icon("flag"), pinToday(x.learner.delight || {}) || "Pin today's one thing", "#/studio/small?pin"];
+    if (id === "win") return [icon("award"), lastWin(x.learner.delight || {})?.text || "Save a win", "#/studio/small?win"];
+    return null;
+  };
+  return `<div class="pcard-slots">${ids.map(one).filter(Boolean).map(([ic, t, href]) => `<a class="pcard-slot" href="${href}">${ic}<span class="truncate">${esc(t)}</span></a>`).join("")}</div>`;
+}
+const lookOf = (x, id, colour) => { const l = x.learner.studio?.cards?.[id] || {}; return { colour: l.colour || colour, pat: l.pattern && l.pattern !== "plain" ? ` pat-${l.pattern}` : "" }; };
+
 // ---------- #/cards: the Primary Card Stack ----------
 export async function renderCards(view, ctx) {
   const x = ctx.x, order = stackOrder(x.states, { primary: x.primary, lastUsed: x.lastUsed }), pc = cardById(x.primary);
@@ -95,18 +116,18 @@ export async function renderCards(view, ctx) {
         <h1 id="pc-h">${esc(x.sn.season.name)} is done. The daily loop is resting.</h1>
         <p class="pcard-why">Nothing is asked of you for ${x.sn.daysLeft === 1 ? "another day" : `${x.sn.daysLeft} more days`}. Your wallet keeps everything you did.</p>
         <div class="pp-actions">${link("Open your wallet", "#/wallet", true)}${btn("I'm ready again", "data-ready")}${link("Start a new season", "#/wallet#seasons")}</div></article>`
-    : `<article class="pcard" style="--card:${pc.colour}" aria-labelledby="pc-h"><span class="pcard-kicker">${icon(pc.icon)}${esc(pc.name)}${seasonLine ? ` · ${seasonLine}` : ""}</span>
+    : `<article class="pcard${lookOf(x, pc.id, pc.colour).pat}" style="--card:${lookOf(x, pc.id, pc.colour).colour}" aria-labelledby="pc-h"><span class="pcard-kicker">${icon(pc.icon)}${esc(pc.name)}${seasonLine ? ` · ${seasonLine}` : ""}</span>
         <h1 id="pc-h">${esc(f.action)}</h1>${f.why ? `<p class="pcard-why">${esc(f.why)}</p>` : ""}
         <div class="pp-actions">${link(esc(f.cta), f.href, true, 'data-start')}</div>
         ${offer ? `<p class="pcard-offer">${esc(offer.line)} ${btn("Start exam season", "data-exam-season")}</p>` : ""}
-        ${walletPreview(x)}</article>`;
+        ${slotsHtml(x, pc.id)}${walletPreview(x)}</article>`;
   const list = order.filter((c) => !c.primary).map((c) => {
     const m = cardById(c.id), dim = c.untouched || c.status === "coming_soon" || c.status === "locked";
     const body = c.status === "active" ? `<div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/cards" data-face="${c.id}">Open</a>${btn("Make primary", `data-primary="${c.id}"`)}</div>`
       : c.status === "available" ? `<p>${esc(c.prompt || "")}</p><div class="pp-actions">${btn("Add card", `data-add="${c.id}"`, true)}</div>`
       : c.status === "coming_soon" ? `<form class="scard-wait" data-wait="${c.id}"><label><span class="sr-only">Email for ${esc(c.name)}</span><input type="email" name="e" placeholder="Email me when it opens" autocomplete="email" required></label>${`<button class="btn btn-ghost pp-btn" type="submit">Tell me</button>`}</form>`
       : `<p class="small muted">Opens after ${m.trigger.count || 5} review sessions.</p>`;
-    return `<article class="scard ${dim ? "dim" : ""} st-${c.status}" style="--card:${c.colour}" aria-labelledby="sc-${c.id}"><div class="scard-top"><span class="scard-ic" aria-hidden="true">${icon(c.icon)}</span><h2 id="sc-${c.id}">${esc(c.name)}</h2><span class="scard-st">${{ active: "", available: "New", coming_soon: "Coming soon", locked: "Locked" }[c.status]}</span></div>${body}</article>`;
+    return `<article class="scard ${dim ? "dim" : ""} st-${c.status}${lookOf(x, c.id, c.colour).pat}" style="--card:${lookOf(x, c.id, c.colour).colour}" aria-labelledby="sc-${c.id}"><div class="scard-top"><span class="scard-ic" aria-hidden="true">${icon(c.icon)}</span><h2 id="sc-${c.id}">${esc(c.name)}</h2><span class="scard-st">${{ active: "", available: "New", coming_soon: "Coming soon", locked: "Locked" }[c.status]}</span></div>${body}</article>`;
   }).join("");
   view.innerHTML = `<section class="cstack" data-open="false">
     ${primaryHtml}

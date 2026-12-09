@@ -35,13 +35,13 @@ export const markFirstMinute = (d = {}, now = Date.now()) => ({ ...d, firstSeen:
 // ---------- Wildcard ----------
 export const WILDCARDS = [
   { id: "explain", line: "Explain one card out loud to an empty room. Or a plant." },
-  { id: "doodle", line: "Draw the answer to one card instead of writing it.", href: "#/studio/small#doodle" },
+  { id: "doodle", line: "Draw the answer to one card instead of writing it.", href: "#/studio/small?doodle" },
   { id: "stand", line: "Do your next review standing up. Just to see." },
   { id: "sound", line: "Try a soundscape you haven't used yet.", href: "#/wellbeing" },
   { id: "teach", line: "Write a card for a friend: the one thing you wish someone had told you." },
   { id: "walk", line: "Take one card on a walk. Look at it at the end of the street." },
   { id: "oldest", line: "Find the oldest card you've made. Do you still know it?" },
-  { id: "win", line: "Save one win from this week, however small.", href: "#/studio/small#win" },
+  { id: "win", line: "Save one win from this week, however small.", href: "#/studio/small?win" },
 ];
 const week = (now) => Math.floor((dayNo(now) + 3) / 7);   // weeks start on Monday
 /** This week's wildcard, or null once it's done or waved away. The same all week. */
