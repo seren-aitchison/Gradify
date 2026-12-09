@@ -38,6 +38,10 @@
     .notice .ic { flex: none; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font: 700 13px var(--sans); background: rgba(255, 255, 255, .1); }
     .notice.ok { border-color: #5fe3a166; } .notice.ok .ic { background: #5fe3a1; color: #000; }
     .notice.warn { border-color: #ffc00266; } .notice.warn .ic { background: #ffc002; color: #000; }
+    .brand-line { margin: 10px 0 0; font-weight: 600; }
+    .season { max-width: 900px; margin: 0 auto 24px; }
+    .season p { margin: 0; line-height: 1.5; }
+    .missing td, .missing th { text-align: left; vertical-align: top; }
 
     .plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; max-width: 1180px; margin: 0 auto; align-items: start; }
     .plan.plus { border: 1px solid transparent; background: linear-gradient(var(--panel-strong), var(--panel-strong)) padding-box, var(--spectrum) border-box; box-shadow: 0 30px 80px -40px rgba(240, 85, 221, .55); }
@@ -104,9 +108,10 @@
   <link rel="modulepreload" href="/kit/data/waitlist.js">
   <link rel="modulepreload" href="/kit/data/billing.js">
   <link rel="modulepreload" href="/kit/data/limits.js">
-  <link rel="modulepreload" href="/kit/data/compare.js">
   <link rel="modulepreload" href="/kit/core/analytics.js">
   <link rel="modulepreload" href="/kit/data/plan.js">
+  <link rel="modulepreload" href="/kit/data/offer.js">
+  <link rel="modulepreload" href="/kit/app/pro-preview.js">
   <link rel="modulepreload" href="/kit/core/attribution.js">
   <link rel="modulepreload" href="/kit/ui/global-nav.js">
   <link rel="modulepreload" href="/kit/core/menu-set.js">
@@ -153,8 +158,10 @@
         <span class="badge"><span class="spark"></span> Pricing</span>
         <h1>Learn free.<br><em>Let Gradify run the rest.</em></h1>
         <p>Free is for learning with Gradify. Gradify Pro organises, optimises and manages your learning. Gradify Ultra adds Gradify AI.</p>
+        <p class="brand-line" data-brand-line>Checked packs, not generated guesses.</p>
       </div>
 
+      <div id="season" class="season" hidden></div>
       <div id="status" aria-live="polite"></div>
 
       <div class="plans">
@@ -194,11 +201,10 @@
 
       <section class="more" aria-labelledby="missing-h">
         <h2 id="missing-h">What's missing without Pro</h2>
-        <p id="missing-lede"></p>
-        <div id="exam-season" class="notice info" role="note" hidden></div>
-        <div class="table-wrap" tabindex="0" role="region" aria-label="What Free has and what Gradify Pro adds, scrolls sideways">
-          <table>
-            <thead><tr><th scope="col">What you do</th><th scope="col">Free</th><th scope="col">Gradify Pro</th></tr></thead>
+        <p>What Free keeps, and what only Gradify Pro does. Free never runs out of time and never asks for a card.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="What's missing without Pro, scrolls sideways">
+          <table class="missing">
+            <thead><tr><th scope="col">What</th><th scope="col">Free</th><th scope="col">Gradify Pro</th></tr></thead>
             <tbody id="missing-rows"></tbody>
           </table>
         </div>
@@ -249,13 +255,14 @@
   <script type="module">
     import { SUPABASE_URL, SUPABASE_ANON_KEY } from "/gradify.config.js";
     import { joinWaitlist, PRO_LIST, PLUS_LIST } from "/kit/data/waitlist.js";
-    import { PLAN_PRICES, PLUS_ON_SALE, PRO_ON_SALE, AI_ALLOWANCES, uses, planOf, describePlan, clientStore, mySubscription, startCheckout, openPortal, trialFor, PLUS_YEAR_PENCE } from "/kit/data/billing.js";
+    import { PLAN_PRICES, PLUS_ON_SALE, PRO_ON_SALE, AI_ALLOWANCES, uses, planOf, describePlan, clientStore, mySubscription, startCheckout, openPortal, trialFor, PLUS_YEAR_PENCE, withoutPro } from "/kit/data/billing.js";
     import { FREE } from "/kit/data/limits.js";
-    import { WITHOUT_PRO, examSeasonLine } from "/kit/data/compare.js";
     import { track } from "/kit/core/analytics.js";
     // the Plus funnel: this page opened (anonymous count; kit/core/analytics.js)
     track("pricing_view", "Gradify");
     import { pounds } from "/kit/data/plan.js";
+    import { retireOffer } from "/kit/data/offer.js";
+    import { examSeason } from "/kit/app/pro-preview.js";
     import { captureFirstTouch } from "/kit/core/attribution.js";
     import { trackView } from "/kit/core/analytics.js";
 
@@ -271,6 +278,8 @@
     captureFirstTouch();
     // an anonymous page-view count (kit/core/analytics.js): no cookie, no identifier, nothing after ? or #
     trackView("Gradify");
+    // the launch offer is retired (no blanket discounts): clear any copy kept from the old campaign (kit/data/offer.js)
+    retireOffer();
 
     // ---------- the parts that don't depend on the learner ----------
     $("#plus-amt").textContent = pounds(PLAN_PRICES.plus.month);
@@ -298,8 +307,8 @@
       ...AI_ALLOWANCES.map((a) => li(spark, uses(a, a.pro), `a month, instead of ${a.free}`)),
       li(spark, "More AI-powered learning as it arrives"),
     ].join("");
-    $("#missing-lede").textContent = `Why Pro costs ${pounds(PLAN_PRICES.plus.month)} a month: checked packs, not generated guesses. Here is what Free has, and what Gradify Pro adds.`;
-    $("#missing-rows").innerHTML = WITHOUT_PRO.map(([what, free, pro]) => `<tr><th scope="row">${esc(what)}</th><td>${esc(free)}</td><td>${esc(pro)}</td></tr>`).join("");
+    // what's missing without Pro, from the real Free limits (kit/data/limits.js) and the Pro features
+    $("#missing-rows").innerHTML = withoutPro(FREE).map(([what, free, pro]) => `<tr><th scope="row">${esc(what)}</th><td>${esc(free)}</td><td>${esc(pro)}</td></tr>`).join("");
     $("#allow-rows").innerHTML = AI_ALLOWANCES.map((a) => `<tr><th scope="row">${esc(a.label)}</th><td class="n">${a.free}</td><td class="n">${a.free}</td><td class="n">${a.pro}</td></tr>`).join("");
 
     const faq = [
@@ -330,15 +339,16 @@
       if (trial) return `<button class="btn btn-primary lg" data-buy="plus" type="button">Start your ${trial}-day free trial</button>${yearly}<p>Free for ${trial} days, then ${pounds(PLAN_PRICES.plus.month)} a month. Stripe asks for a card; cancel before the trial ends and you won't be charged.</p>`;
       return `<button class="btn ${plan === "plus" ? "btn-primary" : "btn-ghost"} lg" data-buy="${plan}" type="button">Get ${name} · ${pounds(PLAN_PRICES[plan].month)} a month</button>${yearly}<p>Secure checkout by Stripe. Cancel any time.</p>`;
     }
-    // only for a learner who has set an exam date (their profile): the time left, never a deadline to buy
-    function renderExamSeason(plan) {
-      const line = plan === "free" && signedIn ? examSeasonLine(examDate) : null, box = $("#exam-season");
-      box.hidden = !line;
-      box.innerHTML = line ? `<span class="ic" aria-hidden="true">i</span><p>${esc(line)}</p>` : "";
+    // Exam season, for a signed-in learner on Free: named from the exam date in their own profile, never a countdown
+    // to a sale (the same rule as the card on Today, kit/app/pro-preview.js)
+    function renderSeason() {
+      const e = canBuy.plus && examSeason({ onSale: true, enforced: true, plan: planOf(sub), cloud: signedIn, examDate, trialUsed: true }), box = $("#season");
+      box.hidden = !e;
+      box.innerHTML = e ? `<div class="notice info" role="note"><span class="ic" aria-hidden="true">i</span><p><b>${esc(e.title)}.</b> ${esc(e.dateLine)} ${esc(e.line)}</p></div>` : "";
     }
     function renderCta() {
+      renderSeason();
       const plan = planOf(sub);
-      renderExamSeason(plan);
       $("#free-current").hidden = !signedIn || plan !== "free";
       $("#plus-current").hidden = plan !== "plus";
       $("#pro-current").hidden = plan !== "pro";
@@ -377,7 +387,7 @@
       signedIn = Boolean(data.session);
       document.querySelectorAll(".hub-signin").forEach((a) => { a.textContent = signedIn ? "Account" : "Sign in"; });
       if (signedIn) sub = await mySubscription(store).catch(() => null);
-      // the learner's own exam date, if they've set one (their profile row), for the exam-season line
+      // the exam date from the learner's own profile row, for the exam-season note
       if (signedIn) examDate = (await Promise.resolve(client.from("profiles").select("exam_date").maybeSingle()).catch(() => ({ data: null }))).data?.exam_date || null;
     }
 

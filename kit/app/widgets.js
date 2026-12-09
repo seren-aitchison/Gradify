@@ -33,7 +33,7 @@ const SMALL = [
     render: (d) => small(d.w, { label: "Due now", value: n0(d.m.preds.dueCards), sub: d.m.preds.dueCards ? `about ${Math.max(1, Math.ceil((d.m.preds.dueCards * 25) / 60))} min · tap to start` : "You're caught up", href: "#/study" }) },
   // Momentum, not a streak (strategy minutes §19): the id stays "s-streak" so learners' saved boards keep the widget
   { id: "s-streak", name: "Momentum", tone: "green", icon: "sparkles", what: "How many of the last 14 days you studied. A missed day never resets it.",
-    render: (d) => { const mo = d.mo || { n: 0, of: 14, spark: [], line: "" };
+    render: (d) => { const mo = { n: 0, of: 14, spark: [], line: "", ...(d.mo || d.momentum || {}) }; mo.n ??= mo.days;
       return small(d.w, { label: "Momentum", value: `${mo.n}<small> of ${mo.of} days</small>`, sub: esc(mo.line), href: "#/progress", extra: `<span class="wd-dots">${mo.spark.map((on) => `<i class="${on ? "on" : ""}"></i>`).join("")}</span>` }); } },
   { id: "s-deadline", name: "Next deadline", tone: "pink", icon: "calendar", what: "Days to your next exam or deadline.",
     render: (d) => { const x = d.m.deadlines.slice().sort((a, b) => a.day.localeCompare(b.day))[0]; const n = x ? daysTo(x.day, d.m.today) : null;

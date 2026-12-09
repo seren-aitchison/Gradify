@@ -439,33 +439,20 @@ export function mountDots(el, { events = [], courses = [], now = () => Date.now(
       ${D.sample ? "" : `<p class="dt-grace">${icon("leaf")}<span><b>Nothing here resets.</b> A missed day takes one dot off the fortnight, and that's all it does. Set days aside for exams, travel or rest and they aren't misses at all.</span></p>`}
       ${erasHtml()}${storyShareHtml()}</article>${focusVolHtml()}`;
   }
-  // ---------- app icons (kit/game/app-icons.js): milestones unlock icons, drawn in a colour from the palette ----------
+  // ---------- app icons (kit/game/app-icons.js): all free (rule R45), drawn in a colour from the palette ----------
   const shade = (hex, k = 0.28) => { const n = parseInt(hex.slice(1), 16), c = (v) => Math.round(v * (1 - k)).toString(16).padStart(2, "0"); return `#${c(n >> 16)}${c((n >> 8) & 255)}${c(n & 255)}`; };
-  const iconState = () => once("icons", () => {
-    const st = storyNow().stats, back90 = Array.from({ length: 90 }, (_, i) => keyOf(now() - i * DAY));
-    const pillar = Math.max(0, ...pinned().filter((t) => !t.sensitive).map((t) => { const v = values(t); return back90.filter((d) => (v.get(d) || 0) > 0).length; }));
-    return { comebacks: backNow().size, best: st.best, perfect: st.perfect, days: st.days, pillar, evolved: pinned().some((t) => (levelOf2(t)?.level || 0) >= 3) };
-  });
-  // a toast the first time a new icon unlocks (what was unlocked before this existed isn't news)
-  async function iconCheck() {
-    if (D.sample) return;
-    const A = await import("./app-icons.js"), got = [...A.unlockedIcons(iconState())];
-    if (!Array.isArray(D.iconsSeen)) { D.iconsSeen = got; save(); return; }
-    const fresh = got.filter((id) => !D.iconsSeen.includes(id)); if (!fresh.length) return;
-    D.iconsSeen = [...D.iconsSeen, ...fresh]; save();
-    const x = A.APP_ICONS.find((i) => i.id === fresh[0]);
-    toast(`New app icon unlocked: ${x.name}`, { key: "dt-icon", action: { label: "See it", run: () => openIcons(x.id) } });
-  }
+  // every app icon is free (strategy rule R45, the Studio): nothing unlocks, so nothing is announced
+  function iconCheck() { /* kept so its callers stay as they are */ }
   function openIcons(start = null) {
     if (D.sample) return sampleNotice();
     import("./app-icons.js").then((A) => {
-      const got = A.unlockedIcons(iconState()), cur = A.currentIcon();
+      const got = new Set(A.APP_ICONS.map((i) => i.id)), cur = A.currentIcon();   // all free (R45)
       let pick = start || cur?.id || "classic", hue = D.iconHue && PALETTE[D.iconHue] ? D.iconHue : Object.keys(PALETTE)[0];
       sheet("", (box, close) => {
         const draw = () => {
           const hex = PALETTE[hue].hex, x = A.APP_ICONS.find((i) => i.id === pick);
           box.innerHTML = `<header class="dt-sh">${icon("grid")}<b>App icons</b>${closeX}</header>
-            <ul class="dt-iconsgrid">${A.APP_ICONS.map((i) => { const on = got.has(i.id); return `<li><button type="button" class="dt-iconpick${on ? "" : " locked"}" data-ipick="${i.id}" aria-pressed="${i.id === pick}" ${on ? "" : "disabled"} aria-label="${esc(`${i.name}${on ? "" : `: locked. ${i.how}`}`)}"><span class="dt-iconimg">${A.iconSvg(i.id, on ? hex : "#a1a1aa", on ? shade(hex) : "#71717a")}${on ? "" : `<i>${icon("lock")}</i>`}</span><b>${esc(i.name)}</b><small>${esc(on ? (cur?.id === i.id ? "In use" : "Unlocked") : i.how)}</small></button></li>`; }).join("")}</ul>
+            <ul class="dt-iconsgrid">${A.APP_ICONS.map((i) => { const on = got.has(i.id); return `<li><button type="button" class="dt-iconpick${on ? "" : " locked"}" data-ipick="${i.id}" aria-pressed="${i.id === pick}" ${on ? "" : "disabled"} aria-label="${esc(`${i.name}${on ? "" : `: locked. ${i.how}`}`)}"><span class="dt-iconimg">${A.iconSvg(i.id, on ? hex : "#a1a1aa", on ? shade(hex) : "#71717a")}${on ? "" : `<i>${icon("lock")}</i>`}</span><b>${esc(i.name)}</b><small>${esc(on ? (cur?.id === i.id ? "In use" : "Free") : i.how)}</small></button></li>`; }).join("")}</ul>
             <div class="dt-field"><span>Colour</span>${swatches(hue, "data-ihue")}</div>
             <p class="dt-note">The tab icon changes on every page at once. A Home Screen icon can't change by itself on the web: on iPhone and iPad it uses this one the next time you add Gradify to the Home Screen.</p>
             <button type="button" class="dt-btn" data-iuse>Use ${esc(x.name)}</button>`;

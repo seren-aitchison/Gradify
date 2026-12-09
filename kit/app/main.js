@@ -7,22 +7,23 @@ import { GROUPS, canonicalSite } from "../core/sites.js";
 import { icon } from "../core/icons.js";
 import { ONB_LEVELS, WEEK, levelFor, onboardingPatch } from "./onboarding.js";
 import { shareLink, cardsFrom, PENDING as PENDING_PACK } from "../data/share-pack.js";
-import { claimIfReferred, myCode, myStats, linkFor, REWARDS_ON } from "../data/referrals.js";
+import { claimIfReferred, myCode, myStats, myProgress, linkFor, REWARDS_ON } from "../data/referrals.js";
+// your own progress towards the referral reward, in one line (counts from my_referral_progress)
+const progressLine = (p) => (p ? `${Math.min(p.my_packs, p.needed)} of ${p.needed} checked packs done${p.friends_joined ? ` · ${p.friends_met} of ${p.friends_joined} friends there too` : ""}.` : null);
 import { publishPanelHtml, wirePublishPanel, renderMyLibrary, renderReview } from "./library-views.js";
 import { dailyLoopHtml, wireDailyLoop, quietHtml, dayMode } from "./daily-views.js";
 import { spineContext, updateFab, renderCards, renderWallet, compassCardHtml } from "./cards-view.js";
-import { renderStudio, syncStudio } from "./studio-views.js";
-import { renderRituals, maybeFirstMinute } from "./rituals-views.js";
+import { todayOffer, offerHtml, wireOffer as wireIntelOffer, insightFor, wireInsight } from "./state-views.js";
 import { renderHabits, renderWellbeing, renderFitness, renderAdmin, recoveryNow, recoveryCardHtml, sessionSound } from "./support-views.js";
 import { renderQualifications, renderChapter } from "./record-views.js";
+import { renderWork } from "./work-views.js";
+import { renderSocial, renderId, renderConnect, renderPeople, renderCircles, renderProofOfDay, renderSwipe } from "./social-views.js";
+import { renderPrint } from "./print-views.js";
+import { renderStudio, renderVision, firstMinute } from "./studio-views.js";
 import { renderCareer } from "./career-views.js";
 import { renderExchange } from "./exchange-views.js";
 import { LOCAL_EXCHANGE } from "../../gradify.config.js";
-import { renderWork } from "./work-views.js";
-import { institutionsOn } from "../institutions/flag.js";
 import { compassTime } from "../wallet/compass.js";
-import { todayWord, alterToday } from "../cards/wellbeing/index.js";
-import { microProgress } from "../intel/pace.js";
 import { savePrefs } from "../core/push.js";
 import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalogue } from "./welcome-view.js";
 import { actionCard } from "../core/action-card.js";
@@ -31,6 +32,7 @@ import { SAMPLE, readFile } from "../notes/studio.js";
 import { renderJot, jotStripHtml, wireJotStrip, takePackDraft, exportJots, clearJots } from "../notes/jot.js";
 import { LocalStore, CloudStore, cloudConfigured, scopeToSite, authProviders } from "../data/store.js";
 import { describePlan, mySubscription, myAllowance, openPortal, startCheckout, AI_ALLOWANCES, PLAN_PRICES } from "../data/billing.js";
+import { retireOffer } from "../data/offer.js";
 import { learnerOf, saveLearner, syncMirror, needsSetup, applyPrefs, PRIOR } from "../data/profile.js";
 import { trackView } from "../core/analytics.js";
 import { captureFirstTouch, recordFirstTouch } from "../core/attribution.js";
@@ -41,6 +43,8 @@ applyPrefs();
 import { currentSite, nameHtml, pathOf } from "../core/site.js";
 // on a sub-site (getgradify.com/medgradify/), the app belongs to that site
 const SITE = currentSite();
+// the Pro launch offer is retired (P06, no blanket discounts): clear any copy this browser kept (kit/data/offer.js)
+retireOffer();
 trackView(SITE || "Gradify app");
 import { generate, regenerateCard, generateQuestions } from "../notes/engine.js";
 import { reviewCard } from "../notes/pack.js";
@@ -75,10 +79,6 @@ import { mountIntel3 } from "./intel3-views.js";
 import { plannerHtml, wirePlanner, renderSession, sessionPill } from "./session-views.js";
 import { consent, consentPanelHtml, wireConsent } from "../data/outcomes.js";
 import { orderCards } from "../intel/order.js";
-import { agreedMinutes, signalsOf } from "../intel/signals.js";
-import { adaptivePace } from "../intel/pace.js";
-import { sessionsOf } from "../intel/offers.js";
-import { signalsHtml, oneThingHtml, microGoalHtml, wireSignals } from "./signals-views.js";
 import { weightedGraph, usable } from "../intel/graph.js";
 import { dependencyGraph } from "../intel/debt.js";
 import { renderAcademic, academicPanelHtml, wireAcademicPanel } from "./academic-views.js";
@@ -177,7 +177,7 @@ async function stats() {
 // Settings sits on its own at the end (and behind the account button in the top bar). Every screen keeps its own URL.
 // [section id, label, icon, [[route, label, icon], …]]; a section opens its first screen
 const SECTIONS = [
-  ["today", "Today", "home", [["today", "Today", "home"], ["search", "Search", "search"], ...(MY_CHILD.test(SITE || "") ? [] : [["my", "MyGradify", "cap"]]), ["plan", "Smart Plan", "calendar"], ["goals", "Path", "route"], ["studio", "Studio", "palette"], ["rituals", "Small rituals", "sparkles"]]],
+  ["today", "Today", "home", [["today", "Today", "home"], ["search", "Search", "search"], ...(MY_CHILD.test(SITE || "") ? [] : [["my", "MyGradify", "cap"]]), ["plan", "Smart Plan", "calendar"], ["goals", "Path", "route"]]],
   ["learn", "Learn", "cap", [["learning", "Courses", "cap"], ["curriculum", "My curriculum", "book"], ["knowledge", "My Knowledge", "brain"], ["earth", "Earth", "globe"]]],
   ["study", "Study", "layers", [["study", "Flashcards", "layers"], ["revise", "Revision Centre", "checklist"], ["tools", "Tools", "forge"], ["ai", "Gradify AI", "bulb"]]],
   ["library", "Library", "book", [["notes", "Notes", "feather"], ["library", "Your library", "book"], ["collections", "Collections", "board"], ["new", "Add notes", "upload"], ["community", "Community", "people"]]],
@@ -186,7 +186,7 @@ const SECTIONS = [
 const SETTINGS = ["account", "Settings", "cog"];
 // progressive disclosure: these wait behind each section's "N more" in the sidebar until the learner opens the extras
 // or uses one, then stay (kit/app/app-nav.js). The rest are what most learners need most days.
-const ADVANCED = new Set(["studio", "rituals", "my", "goals", "curriculum", "knowledge", "earth", "community", "intel", "history"]);
+const ADVANCED = new Set(["my", "goals", "curriculum", "knowledge", "earth", "community", "intel", "history"]);
 // screens that belong to another screen's place in the navigation (a pack lives in your library, a topic in Progress)
 const SCREEN_OF = { academic: "my", deck: "library", import: "library", jot: "notes", topic: "progress", goal: "goals", session: "study" };
 const screenOf = (route) => SCREEN_OF[route] || route;
@@ -245,11 +245,18 @@ mountQuickKeys({ app: location.pathname, store: async () => store });
 const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/pricing.html" : "https://getgradify.com/pricing.html";
 
 // ---------- Router ----------
-const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
+const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
   habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), fitness: () => renderSupport(renderFitness), admin: () => renderSupport(renderAdmin),
+  // the optional social layer and the Learn swipe feed (kit/app/social-views.js)
+  social: () => renderSupport(renderSocial), id: () => renderSupport(renderId), connect: (a) => renderSupport((v, c) => renderConnect(v, c, a)),
+  people: () => renderSupport(renderPeople), circles: (a) => renderSupport((v, c) => renderCircles(v, c, a)), "proof-of-day": () => renderSupport(renderProofOfDay),
+  swipe: (a) => renderSupport((v, c) => renderSwipe(v, c, a)),
+  print: () => renderSupport(renderPrint),
+  // the Work card: cards from a school, college or employer the learner joined (kit/app/work-views.js)
+  work: (a) => renderSupport((v, c) => renderWork(v, c, a)),
+  // the Studio, the small things and vision boards (kit/app/studio-views.js)
+  studio: (a, more) => renderSupport((v, c) => renderStudio(v, c, a, more)), vision: (a) => renderSupport((v, c) => renderVision(v, c, a)),
   qualifications: () => renderSupport(renderQualifications), chapter: () => renderSupport(renderChapter), career: () => renderSupport(renderCareer),
-  studio: (arg) => renderSupport((v, c) => renderStudio(v, c, arg)), rituals: () => renderSupport(renderRituals),
-  work: () => renderSupport(renderWork),
   ...(LOCAL_EXCHANGE ? { exchange: () => renderSupport(renderExchange) } : {}) };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
@@ -375,7 +382,6 @@ async function route() {
   decorate(view);
   tabify(name);
   appNav.arrived(name);
-  if (name === "today" && !needsSetup(profile)) maybeFirstMinute(learnerOf(profile));   // the First Minute: once a day, skippable (kit/app/rituals-views.js)
   sessionPill(name);
   // 3D glass icons from the learner's subject set (kit/core/glass-icons.js), matched to each card, pack and lesson
   glassIcons(view, profile.site || "Gradify").catch(() => {});
@@ -501,11 +507,14 @@ async function renderShared() {
 async function renderInvite() {
   if (store?.mode !== "cloud") { view.innerHTML = `<div class="panel glass"><h3>Invite friends</h3><p class="sub">Sign in to get your own invite link.</p><a class="btn btn-primary lg" href="#/account"><span>Sign in</span></a></div>`; return; }
   const [code, st] = await Promise.all([myCode(store), myStats(store).catch(() => ({ joined: 0, paying: 0, rewarded: 0 }))]);
+  // the progress-gated reward: the server re-checks both sides' checked packs (only once the owner has switched it on)
+  const progress = REWARDS_ON ? progressLine(await myProgress(store).catch(() => null)) : null;
   const url = linkFor(code);
   view.innerHTML = `<section class="invite"><h1>Invite friends to Gradify</h1>
     <p class="sub">Revising is easier together. Send your link: your friends get the same free Gradify, and you can see how many joined.</p>
     <div class="panel glass invite-link"><input readonly value="${esc(url)}" aria-label="Your invite link"><div class="row-actions"><button type="button" class="btn btn-primary lg" id="inv-share"><span>Share my link</span></button><button type="button" class="btn btn-light lg" id="inv-copy"><span>Copy</span></button></div></div>
     <div class="deck-stats"><div><b>${st.joined}</b><span>friends joined</span></div><div><b>${st.paying}</b><span>on Gradify Pro</span></div>${REWARDS_ON ? `<div><b>${st.rewarded}</b><span>rewards earned</span></div>` : ""}</div>
+    ${progress ? `<p class="sub" data-ref-progress>${esc(progress)}</p>` : ""}
     <p class="sub">${REWARDS_ON ? "" : "We only count friends who join through your link. You'll see their number, never who they are."}</p></section>`;
   const text = "I revise with Gradify: free notes-to-flashcards, revision plans and calculators. Join me:";
   $("#inv-copy").addEventListener("click", async () => { try { await navigator.clipboard.writeText(url); toast("Copied. Paste it in your group chat."); globalThis.gradifyConsent?.event("referral_link_copy"); } catch { toast(esc(url)); } });
@@ -540,7 +549,10 @@ async function renderImportPlan() {
   location.replace("#/plan");
 }
 
-const signedIn = () => store?.mode === "cloud";
+// ---------- The retired launch offer ----------
+// The £5 first-month offer was removed (docs/strategy/ROADMAP.md P06: no blanket discounts, no countdowns). Old links
+// to #/offer land on Today. What Pro adds, and what Free keeps, is on pricing.html.
+function renderOffer() { location.replace("#/today"); }
 
 // Onboarding (Lesson System Brief v2, pillar 3; the owner's reference is one question per screen): full screen, a
 // back arrow and a segmented progress bar, one question with large choice cards, and one Continue that lights up once
@@ -769,7 +781,7 @@ function deckUpgradeHtml(n, title = "this pack", packs = 1) {
   return packPreviewHtml({ n, title, offer, first: packs <= 1, plan: packPlan(n, { examDate: profile.exam_date, minutes: profile.daily_minutes || 25 }), exam: packExam(n) }, { icon, esc, price: `£${PLAN_PRICES.plus.month / 100}/month` });
 }
 const proDeps = (where, restKey) => ({ store, toast, esc, startCheckout, forgetAccess, where, restKey, onStarted: async () => { ACCESS = await access(store, { fresh: true }); route(); } });
-// Today, while the reverse trial runs: how long is left, said once, calmly (nothing ticking towards a sale)
+// Today, while the reverse trial runs: how long is left, said once, calmly (no countdown to a sale)
 function trialBannerHtml() {
   const t = ACCESS.plan === "plus" ? trialLine(ACCESS.trialEnds) : null;
   return t ? `<p class="sub pp-trial" role="status">${icon("sparkles")}${esc(t.line)}${t.days <= 2 ? ` <a href="/pricing.html" data-cta="trial-keep">Keep Pro</a>` : ""}</p>` : "";
@@ -1131,8 +1143,7 @@ async function renderStudy(arg) {
     if (practice) queue = [...all].sort(() => Math.random() - 0.5);
   }
   // a session fits the learner's daily time, or the few minutes they chose (a micro-session: at least 3 cards)
-  const dayMin = agreedMinutes(profile.daily_minutes || 20, intelOf(learnerOf(profile)).signals || {});   // what the learner agreed to (a lighter day, a tried dose)
-  const cap = minSpec ? Math.max(3, Math.round((minSpec * 60) / SEC_PER_CARD)) : Math.max(10, Math.round((dayMin * 60) / SEC_PER_CARD));
+  const cap = minSpec ? Math.max(3, Math.round((minSpec * 60) / SEC_PER_CARD)) : Math.max(10, Math.round(((profile.daily_minutes || 20) * 60) / SEC_PER_CARD));
   // Intelligence 3.0 card order (kit/intel/order.js): fading and important cards first, foundations before what
   // builds on them, sure-but-wrong cards early, new cards capped, topics interleaved, fitted to the learner's minutes.
   // Practice and topic sessions keep their own order.
@@ -1141,7 +1152,7 @@ async function renderStudy(arg) {
     try {
       const reviews = await store.listReviews(400), concepts = learnerMemory({ cards: all, reviews, examDate: profile.exam_date || null });
       const edges = usable(weightedGraph({ noteEdges: dependencyGraph(all), concepts }));
-      const fitted = orderCards(queue, { concepts, edges, reviews, examDate: profile.exam_date || null, minutes: minSpec || dayMin, newShare: adaptivePace({ sessions: sessionsOf(reviews), planned: dayMin }).newShare }).queue;
+      const fitted = orderCards(queue, { concepts, edges, reviews, examDate: profile.exam_date || null, minutes: minSpec || profile.daily_minutes || 20 }).queue;
       // a slow learner's two minutes can fit no card by the estimate: then it's still the due cards, a few of them,
       // not "all caught up"
       if (fitted.length) { queue = fitted; ordered = true; }
@@ -1184,7 +1195,6 @@ async function renderStudy(arg) {
       <div class="sess-top"><a href="${kb ? kb.back : topicKey ? `#/topic/${encodeURIComponent(topicKey)}` : deckId ? `#/deck/${deckId}` : "#/today"}" class="back">✕ End</a><span class="goal-bar"><i style="width:${(i / total) * 100}%"></i></span><span class="sub">${Math.min(i + 1, total)} / ${total}${practice ? " · practice" : ""}${topicName ? ` · ${esc(topicName)}` : ""}${ordered ? ` · <span title="Fading and important cards first, foundations before what builds on them, topics mixed">ordered by Gradify</span>` : ""}</span></div>
       <article class="flash-card ${shown ? "shown" : ""}" aria-live="polite">
         <span class="fc-icon" data-g3d="${esc(`${c.topic || ""} ${c.front}`)}" data-g3d-size="58"></span>
-        ${intelOf(learnerOf(profile)).signals?.careful && !shown ? `<span class="small muted">Read it all the way through first.</span>` : ""}
         <span class="kicker">${deep ? `<b class="kind-tag ${c.kind}">${c.kind === "why" ? "Explain" : "Apply"}</b>` : ""}${esc(c.topic || "")}${c.reps ? "" : " · new"}</span>
         ${c._front ? `<div class="fc-front fc-img">${shown ? c._back : c._front}</div>` : `<p class="fc-front">${esc(c.front)}</p>`}
         ${!deep && !shown ? `<label class="fc-type"><span class="sr-only">Type your answer (optional)</span><input id="typed" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="Type your answer, or just think it" value="${esc(attempt)}"></label>` : ""}
@@ -1418,6 +1428,8 @@ async function renderToday() {
   const mine = routeSeq;   // the route() call that asked for Today (or fell back to it for an unknown route)
   // Quiet Mode: nothing is expected today, so Today is just that (kit/app/daily-views.js)
   if (dayMode(intelOf(learnerOf(profile))) === "quiet") { view.innerHTML = quietHtml(); wireDailyLoop(view, apctx()); return; }
+  // the First Minute (kit/app/studio-views.js): a 2-second breath and one line, once a day, only if turned on
+  firstMinute(learnerOf(profile), async (patch) => { await saveLearner(store, patch); profile = await store.getProfile(); });
   const [s, L, sub, G, GO] = await Promise.all([stats(), learnerAcross(), store.mode === "cloud" ? mySubscription(store).catch(() => null) : null, journeySummary({ store }).catch(() => null), loadGoals().catch(() => ({ goals: [], progress: {}, unavailable: "x" }))]);
   const blocks = (await ensureReviewBlock(s)).sort((a, b) => a.start_min - b.start_min);
   const [reviews, ahead] = await Promise.all([store.listReviews(400).catch(() => []), store.listBlocks(today(), dayKey(Date.now() + 14 * DAY)).catch(() => [])]);
@@ -1473,16 +1485,8 @@ async function renderToday() {
   updateFab(X);
   // a Fallow after a Season: the daily loop rests and the wallet is the main surface (kit/wallet/seasons.js)
   if (X.sn.kind === "fallow") { await renderCards(view, spineCtx(X, { reviews })); return; }
-  // the rest of Gradify Intelligence (kit/intel/signals.js): at most one quiet offer; what the learner told us wins
-  const LR = learnerOf(profile), sg = signalsOf({ cards: s.cards, reviews, activity: s.acts || [], blocks: ahead, ledger: M.ledger, concepts: M.concepts, docs: s.docs, profile, learner: LR, intel: M.intel,
-    ramp: M.ramp, season: X.sn.kind === "season" ? X.sn.season : null, states: X.states, primary: X.primary, word: todayWord(LR.wellbeing || {}), alter: alterToday(LR.wellbeing || {})?.id || null,
-    labels: { [profile.site]: siteOf(profile.site).n }, dailyMinutes: M.dailyMinutes, ai: false });
-  const sgCtx = { sg, minutes: M.dailyMinutes };
-  // the One Thing Filter: today is one priority, and everything else waits (the learner can turn it off)
-  if (sg.oneThing) {
-    view.innerHTML = `<section class="today"><div class="today-head"><div><h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""}</h1></div></div>${oneThingHtml(M.prio?.items?.[0] || null)}</section>`;
-    wireSignals(view, { ...sgCtx, ...apctx(), intel: () => intelOf(learnerOf(profile)) }); haptic("home"); return;
-  }
+  // Gradify Intelligence: one question at most (kit/intel/state.js), and on Sunday evening the week's insight in the Compass
+  const offerNow = firstRun ? null : todayOffer(X, M), insightNow = !firstRun && compassTime() ? insightFor(X, reviews) : null;
   view.innerHTML = `<section class="today">
     <div class="today-head"><div><span class="kicker lo-kicker">${icon("home")}Command Centre · ${fmtDate(Date.now(), { weekday: "long", day: "numeric", month: "long" })}</span>
       <h1>${hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening"}${profile.display_name ? `, ${esc(profile.display_name)}` : ""} <span class="wave" aria-hidden="true">👋</span></h1>
@@ -1490,10 +1494,10 @@ async function renderToday() {
       ${heroArt(firstRun ? "path" : mo.n ? "streak" : "cards", { cls: "today-art" })}</div>
     <div class="ct-slot" data-pane="overview">${continueHtml(continueItems(contInputs(todayBlocks = ahead.filter((b) => b.day === today()))), { appPath: location.pathname })}</div>
     ${firstRun ? "" : dailyLoopHtml({ s, m: M, ahead, missedCards: missedLately(s.cards, reviews), accuracy: accuracyOf(reviews) })}
-    ${firstRun ? "" : signalsHtml(sg)}
-    ${firstRun ? "" : microGoalHtml(sg.microGoal, microProgress(sg.microGoal, sessionsOf(reviews)))}
-    ${!firstRun && compassTime() ? compassCardHtml(X, reviews) : ""}
+    ${!firstRun && compassTime() ? compassCardHtml(X, reviews, insightNow) : ""}
     ${firstRun ? "" : recoveryCardHtml(recoveryNow(X, reviews))}
+    ${offerHtml(offerNow)}
+    ${firstRun ? "" : `<a class="panel glass sw-entry" href="#/swipe">${icon("layers")}<span><b>Learn swipe</b><span class="small muted">10 quick items, then it stops. Every answer counts.</span></span></a>`}
     ${microHtml(s)}
     ${setupCardHtml(learnerOf(profile).welcome, welcomeCourse, { icon, esc })}
     ${trialBannerHtml()}
@@ -1511,7 +1515,8 @@ async function renderToday() {
   </section>`;
   contextAskInto(view.querySelector("#ctx-ask")).catch(() => {}); draftsInto(view.querySelector("#drafts-slot")).catch(() => {});
   pathsPanel?.stop(); pathsPanel = pathwaysPanel(view.querySelector("#paths-slot"), { here: lastLessonCtx(), store: async () => store });
-  wireDailyLoop(view, apctx()); wireSignals(view, { ...sgCtx, ...apctx(), intel: () => intelOf(learnerOf(profile)) }); haptic("home");
+  wireDailyLoop(view, apctx()); haptic("home");
+  wireIntelOffer(view, offerNow, spineCtx(X, { reviews })); wireInsight(view, insightNow, spineCtx(X, { reviews }));
   wireProPreview(view.querySelector(".pp-season")?.parentElement, proDeps("today", SEASON_KEY));
   view.querySelector("[data-wb-close]")?.addEventListener("click", (e) => { try { localStorage.setItem(WB_KEY, dayKey(Date.now())); } catch { /* this visit only */ } e.target.closest(".welcome-back")?.remove(); });
   wireCockpit(view, cockpitCtx);
@@ -2104,7 +2109,7 @@ async function renderAcademicRoute(step) {
     profile: () => profile,
     refresh: async () => { profile = await store.getProfile(); syncMirror(profile); },
     rerender: () => route(),
-    next: () => (academicFromStart ? ("#/new") : "#/my"),
+    next: () => (academicFromStart ? "#/new" : "#/my"),
   });
 }
 async function renderAccount() {
@@ -2124,6 +2129,8 @@ async function renderAccount() {
     </article>
     ${user ? `<article class="panel glass plan-panel" id="plan-panel" aria-live="polite"><h3>Your plan</h3><p class="sub">Checking your plan…</p></article>` : ""}
     ${academicPanelHtml(learnerOf(profile), { site: SITE || profile.site })}
+    <article class="panel glass"><div class="panel-head"><div><h3>Studio</h3><p class="sub">Colours, app icon, notification sound, widgets on your cards, and a setup to share or remix. All free.</p></div><a class="btn btn-ghost pp-btn" href="#/studio">${icon("palette")}<span>Studio</span></a></div></article>
+    ${user && !/^JuniorGradify$/.test(SITE || profile.site || "") ? `<article class="panel glass"><div class="panel-head"><div><h3>Visibility and people</h3><p class="sub">Solo by default. Connect with people you choose by Gradify ID, give props, join a circle. No counts, no rankings, no directory.</p></div><a class="btn btn-ghost pp-btn" href="#/social">${icon("lock")}<span>Visibility</span></a></div></article>` : ""}
     <form class="panel glass setup-form" id="prefs">
       <h3>Your learning</h3>
       <label><span>Goal</span><select name="goal">${GOALS.map((g) => `<option value="${g.id}" ${profile.goal === g.id ? "selected" : ""}>${g.t}</option>`).join("")}</select></label>
@@ -2432,10 +2439,7 @@ async function start() {
   markLocks();
   sendOrKeep(async () => store).catch(() => {});   // reports and feedback that waited on this device
   syncMirror(profile);   // the account's settings, for every site in this browser
-  syncStudio(learnerOf(profile));   // the Studio's palette, kept on this device for first paint (kit/core/theme-boot.js)
   import("../core/studying.js").then((m) => m.syncStudying(store)).catch(() => {});   // "Your courses", on every device
-  // institution cards (kit/institutions/, off): keep the Work card and institutional deadlines current. Does nothing while the flag is off.
-  if (institutionsOn()) import("../institutions/client.js").then((m) => m.syncWork({ db: store.db, store, setWork: async ({ assigned, work }) => { const cards = { ...(learnerOf(profile).cards || {}), assigned, work }; await saveLearner(store, { cards }); profile = await store.getProfile(); } })).catch(() => {});
   // calendar links saved before November 2026 are removed from the account and this browser (a feed link works like
   // a password); events already imported from them stay in the plan, and the calendar panel says so once
   {

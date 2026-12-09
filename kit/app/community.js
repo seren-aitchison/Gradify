@@ -14,6 +14,9 @@
 import { icon } from "../core/icons.js";
 import { esc } from "../core/text.js";
 import { confirmDestructive } from "../ui/overlay.js";
+import { FLAGS } from "../data/features.js";
+import { assessedSummary, credentialReady } from "../wallet/grade.js";
+import { teachSuggestion } from "../wallet/skill.js";
 
 const TABS = [["stream", "Dots stream", "flame"], ["chats", "Subject chats", "share"], ["groups", "Study groups", "people"], ["friends", "Friends", "people"], ["tutors", "Tutors", "cap"], ["mentors", "Student mentors", "people"], ["internships", "InternshipGradify", "briefcase"]];
 const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
@@ -199,7 +202,8 @@ async function helpers(C, kind) {
   const [{ data: list, error }, { data: reqs }] = await Promise.all([C.db.rpc("community_directory", { p_kind: kind, p_subject: subj }), C.db.from("help_requests").select("*").eq("kind", kind).order("created_at", { ascending: false }).limit(50)]);
   const name = (slug) => C.courses.find((c) => c.slug === slug)?.name || slug;
   const inbox = (reqs || []).filter((r) => r.to_user === C.me.user_id), sent = (reqs || []).filter((r) => r.from_user === C.me.user_id);
-  C.body.innerHTML = `<p class="sub">${kind === "tutor" ? "Learners and graduates offering to tutor. Ask for help with a topic and they reply here. Agree any lessons, and any payment, with a parent or guardian if you're under 18." : "Students a year or two ahead of you, offering advice on choosing courses, applications and getting through the year. Ask a question and they reply here."} Keep personal details private: Gradify blocks email addresses and phone numbers.</p>
+  const tip = kind === "tutor" ? await teachTip(C) : null;
+  C.body.innerHTML = `${tip ? `<p class="sub cm-teach" data-tip="${esc(tip.key)}">${esc(tip.line)} <a class="tl-mini" href="#/community/profile">Offer to tutor</a> <button type="button" class="btn btn-ghost pp-btn" data-notnow>Not now</button></p>` : ""}<p class="sub">${kind === "tutor" ? "Learners and graduates offering to tutor. Ask for help with a topic and they reply here. Agree any lessons, and any payment, with a parent or guardian if you're under 18." : "Students a year or two ahead of you, offering advice on choosing courses, applications and getting through the year. Ask a question and they reply here."} Keep personal details private: Gradify blocks email addresses and phone numbers.</p>
     <div class="cm-row"><label class="tl-sel">Subject <select data-subj><option value="">Every subject</option>${C.courses.map((c) => `<option value="${esc(c.slug)}" ${c.slug === subj ? "selected" : ""}>${esc(c.name)}</option>`).join("")}</select></label>${C.me[kind === "tutor" ? "is_tutor" : "is_mentor"] ? `<span class="pill-dark">You're offering to ${label}</span>` : `<a class="tl-mini" href="#/community/profile">Offer to ${label}</a>`}</div>
     ${inbox.length ? `<h2 class="lo-h">Asked of you</h2>${inbox.map((r) => reqHtml(r, true, name)).join("")}` : ""}
     ${sent.length ? `<h2 class="lo-h">Your questions</h2>${sent.map((r) => reqHtml(r, false, name)).join("")}` : ""}
@@ -216,7 +220,20 @@ async function helpers(C, kind) {
     if (error) { C.toast(esc(errText(error))); return; }
     C.toast("Sent."); helpers(C, kind);
   });
-  C.body.addEventListener("click", async (e) => { const b = e.target.closest("[data-withdraw]"); if (!b) return; await C.db.from("help_requests").delete().eq("id", b.dataset.withdraw); helpers(C, kind); });
+  C.body.addEventListener("click", async (e) => {
+    const n = e.target.closest("[data-notnow]");
+    if (n) { const k = n.closest("[data-tip]").dataset.tip; write(TEACH_NOT_NOW, [...read(TEACH_NOT_NOW, []), k].slice(-50)); n.closest("[data-tip]").remove(); globalThis.gradifyConsent?.event("teach_suggestion_dismissed", {}); return; }
+    const b = e.target.closest("[data-withdraw]"); if (!b) return; await C.db.from("help_requests").delete().eq("id", b.dataset.withdraw); helpers(C, kind);
+  });
+}
+// Generosity Intelligence (strategy minutes §15, §29; kit/wallet/skill.js): when something is mastered, one quiet,
+// optional line offering to tutor it. Only for someone not already tutoring, and "Not now" means not again for that.
+const TEACH_NOT_NOW = "gradify.teach.notnow";
+async function teachTip(C) {
+  if (C.me.is_tutor) return null;
+  const names = Object.fromEntries((C.courses || []).map((c) => [c.slug, c.name]));
+  const [attempts, skills] = await Promise.all([C.store.listAttempts?.(800).catch(() => []) ?? [], FLAGS.skillChecks ? C.db.rpc("skill_checks_mine").then((r) => r.data || [], () => []) : []]);
+  return teachSuggestion({ skills, subjects: assessedSummary(attempts || [], { names }).subjects, ready: credentialReady, dismissed: read(TEACH_NOT_NOW, []) });
 }
 const STATUS = { open: "Waiting for a reply", answered: "Answered", accepted: "Accepted", declined: "Declined" };
 function reqHtml(r, toMe, name) {

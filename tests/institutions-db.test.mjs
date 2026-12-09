@@ -1,161 +1,158 @@
-// Gradify Admin (supabase/migrations/20261218120000_institutions.sql) against real PostgreSQL: off until switched on, an
-// institution sees only name, card, status and time for people whose grant is live, can't reach anything else of theirs,
-// and a person's completion record is theirs after they leave.
+// Institutions (supabase/migrations/20261221120000_institutions.sql; roadmap §12, P38 and P39) against real PostgreSQL,
+// with two learner accounts and one admin: membership needs the learner's yes, each card is accepted on its own, the
+// admin sees only name, card, status, timestamp (and the artifact the learner chose to submit), never any other card
+// or study data; a learner never sees other members; leaving keeps the learner's record and ends the institution's access.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readdir, readFile } from "node:fs/promises";
 import { tempDb } from "../scripts/pg-rehearsal.mjs";
 import { destructive } from "../scripts/supabase-admin.mjs";
 
-const ADMIN = "00000000-0000-4000-8000-0000000000a1", ANA = "00000000-0000-4000-8000-0000000000b2", BEN = "00000000-0000-4000-8000-0000000000c3", OTHER = "00000000-0000-4000-8000-0000000000d4";
-async function db({ on = true } = {}) {
+const ADM = "00000000-0000-4000-8000-0000000000d1", ANA = "00000000-0000-4000-8000-0000000000a1", BEN = "00000000-0000-4000-8000-0000000000b2", KID = "00000000-0000-4000-8000-0000000000c3";
+async function db() {
   const d = await tempDb();
   await d.sql(`grant usage on schema public to anon, authenticated, service_role;
     alter default privileges in schema public grant all on tables to anon, authenticated, service_role;
     alter default privileges in schema public grant execute on functions to anon, authenticated, service_role;`);
   const dir = new URL("../supabase/migrations/", import.meta.url);
   for (const f of (await readdir(dir)).filter((f) => f.endsWith(".sql")).sort()) await d.sql(await readFile(new URL(f, dir), "utf8"));
-  await d.sql(`insert into auth.users (id, email) values ('${ADMIN}', 'admin@x'), ('${ANA}', 'ana@x'), ('${BEN}', 'ben@x'), ('${OTHER}', 'o@x')`);
-  if (on) await d.sql("update public.institution_settings set enabled = true");
+  await d.sql(`insert into auth.users (id, email) values ('${ADM}', 'admin@x'), ('${ANA}', 'ana@x'), ('${BEN}', 'ben@x'), ('${KID}', 'kid@x')`);
+  await d.sql(`insert into public.profiles (id, display_name, site) values ('${ADM}', 'Admin', 'Gradify'), ('${ANA}', 'Ana Private', 'MedGradify'), ('${BEN}', 'Ben', 'Gradify'), ('${KID}', 'Kid', 'JuniorGradify')
+    on conflict (id) do update set site = excluded.site, display_name = excluded.display_name`);
   const as = (uid, q) => d.sql(`set role authenticated; set request.jwt.claim.sub = '${uid}'; ${q};`).finally(() => d.sql("reset role; reset request.jwt.claim.sub;"));
   const anon = (q) => d.sql(`set role anon; ${q};`).finally(() => d.sql("reset role;"));
-  return { d, as, anon };
-}
-const one = async (p) => Object.values((await p)[0])[0];
-const RULE = JSON.stringify({ kind: "annual", lead_days: 30 });
-
-// an institution with one admin, a template and a group (made by the owner with the service role, as the migration says)
-async function setup(t) {
-  const [{ id: inst }] = await t.d.sql(`insert into public.institutions (name) values ('Example Institution') returning id`);
-  const [{ id: other }] = await t.d.sql(`insert into public.institutions (name) values ('Another Institution') returning id`);
-  await t.d.sql(`insert into public.institution_admins (institution_id, user_id) values ('${inst}', '${ADMIN}')`);
-  const g = await one(t.as(ADMIN, `select public.admin_create_group('${inst}', 'Site staff', 'site')`));
-  const tp = await one(t.as(ADMIN, `select public.admin_create_template('${inst}', 'Fire safety refresher', '${RULE}', 'all site staff')`));
-  return { inst, other, group: g.id, code: g.join_code, template: tp.id };
+  const one = async (p) => Object.values((await p)[0])[0];
+  const lit = (s) => `'${String(s).replace(/'/g, "''")}'`;
+  // an institution with Ana and Ben as members (each said yes with a one-time code)
+  async function setUp() {
+    const inst = await one(as(ADM, "select public.institution_create('Riverside College', 'college')"));
+    const join = async (uid, name) => { const c = await one(as(ADM, `select public.institution_invite('${inst.id}')`)); return one(as(uid, `select public.institution_join('${c.code}', ${lit(name)}, true)`)); };
+    await join(ANA, "Ana B"); await join(BEN, "Ben C");
+    const t = await one(as(ADM, `select public.template_create('${inst.id}', 'Fire safety', 'Finish the 20-minute module and upload the certificate', '2027-01-31', 'compliance', 12)`));
+    return { inst, join, t };
+  }
+  return { d, as, anon, one, lit, setUp };
 }
 
 test("the migration passes the safety allowlist", async () => {
-  assert.deepEqual(destructive(await readFile(new URL("../supabase/migrations/20261218120000_institutions.sql", import.meta.url), "utf8")), []);
+  assert.deepEqual(destructive(await readFile(new URL("../supabase/migrations/20261221120000_institutions.sql", import.meta.url), "utf8")), []);
 });
 
-test("off until the owner switches it on: nothing works, and no institution exists", async () => {
-  const t = await db({ on: false });
-  assert.equal(await one(t.anon("select public.institutions_on()")), false);
-  assert.equal((await t.d.sql("select count(*)::int as n from public.institutions"))[0].n, 0);
-  assert.equal((await one(t.as(ADMIN, `select public.join_group('x', 'Ana')`))).reason, "off");
-  assert.equal((await one(t.as(ADMIN, `select public.admin_create_group('${ADMIN}', 'g', 'site')`))).reason, "off");
-  assert.deepEqual(await one(t.as(ADMIN, "select public.my_work()")), []);
-  await assert.rejects(t.as(ADMIN, "select * from public.institution_settings"));
+test("no table can be read or written directly, by anyone signed in or not", async () => {
+  const { as, anon } = await db();
+  for (const t of ["institutions", "institution_admins", "institution_invites", "institution_members", "card_templates", "work_cards"]) {
+    await assert.rejects(as(ANA, `select * from public.${t}`)); await assert.rejects(anon(`select * from public.${t}`));
+  }
+  await assert.rejects(anon("select public.institution_create('X College', 'college')"));
+  await assert.rejects(anon("select public.my_work_cards()"));
 });
 
-test("the whole flow: template, group, invitation, accept, complete, and the admin sees four fields", async () => {
-  const t = await db(), s = await setup(t);
-  const j = await one(t.as(ANA, `select public.join_group('${s.code}', 'Ana P')`));
-  assert.equal(j.ok, true); assert.equal(j.institution, "Example Institution");
-  const a = await one(t.as(ADMIN, `select public.admin_assign('${s.template}', '${s.group}', '2027-03-14')`));
-  assert.deepEqual([a.ok, a.invited], [true, 1]);
-  // someone who joins later gets the invitation too
-  assert.equal((await one(t.as(BEN, `select public.join_group('${s.code}', 'Ben')`))).invited, 1);
-  const mine = await one(t.as(ANA, "select public.my_work()"));
-  assert.equal(mine.length, 1); assert.deepEqual([mine[0].institution, mine[0].card, mine[0].due, mine[0].status, mine[0].sees], ["Example Institution", "Fire safety refresher", "2027-03-14", "invited", []]);
-  // before accepting, the institution sees an invitation and nothing of the person but the name they gave
-  let rows = (await one(t.as(ADMIN, `select public.admin_completions('${s.inst}')`))).rows;
-  assert.deepEqual(rows.map((r) => r.status), ["invited", "invited"]);
-  assert.equal((await one(t.as(ANA, `select public.complete_assignment('${mine[0].id}')`))).ok, false, "can't complete what isn't accepted");
-  assert.equal((await one(t.as(ANA, `select public.accept_assignment('${mine[0].id}')`))).ok, true);
-  assert.equal((await one(t.as(ANA, `select public.accept_assignment('${mine[0].id}')`))).ok, false, "only once");
-  const accepted = (await one(t.as(ANA, "select public.my_work()")))[0];
-  assert.deepEqual(accepted.sees, ["name", "card", "status", "at"]);
-  assert.equal((await one(t.as(ANA, `select public.complete_assignment('${mine[0].id}')`))).ok, true);
-  rows = (await one(t.as(ADMIN, `select public.admin_completions('${s.inst}')`))).rows;
-  const ana = rows.find((r) => r.name === "Ana P");
-  assert.deepEqual(Object.keys(ana).sort(), ["at", "card", "due", "name", "status"], "four fields and the institution's own due date");
-  assert.deepEqual([ana.status, ana.card], ["completed", "Fire safety refresher"]); assert.ok(ana.at);
-  assert.equal(rows.find((r) => r.name === "Ben").status, "invited");
-  assert.ok(!JSON.stringify(rows).includes(ANA) && !JSON.stringify(rows).includes("ana@x"), "no user id, no email");
-  // Ben declines
-  const ben = (await one(t.as(BEN, "select public.my_work()")))[0];
-  assert.equal(await one(t.as(BEN, `select public.decline_assignment('${ben.id}')`)), true);
-  assert.equal((await one(t.as(ADMIN, `select public.admin_completions('${s.inst}')`))).rows.find((r) => r.name === "Ben").status, "declined");
+test("membership needs the learner's yes, a one-time code, and never a JuniorGradify account", async () => {
+  const { as, one } = await db();
+  const inst = await one(as(ADM, "select public.institution_create('Riverside College', 'college')"));
+  const c = await one(as(ADM, `select public.institution_invite('${inst.id}')`));
+  assert.match(c.code, /^[0-9A-F]{10}$/);
+  const p = await one(as(ANA, `select public.institution_preview('${c.code.toLowerCase()}')`));
+  assert.deepEqual(Object.keys(p).sort(), ["kind", "member", "name", "ok"]); assert.equal(p.name, "Riverside College");
+  assert.equal((await one(as(ANA, `select public.institution_join('${c.code}', 'Ana B', false)`))).reason, "consent", "no yes, no membership");
+  assert.equal((await one(as(ADM, `select public.institution_dashboard('${inst.id}')`))).members.length, 0);
+  assert.equal((await one(as(KID, `select public.institution_join('${c.code}', 'Kid', true)`))).reason, "junior");
+  assert.equal((await one(as(ANA, `select public.institution_join('${c.code}', 'Ana B', true)`))).ok, true);
+  assert.equal((await one(as(BEN, `select public.institution_join('${c.code}', 'Ben C', true)`))).reason, "expired", "the code is spent on first use");
+  assert.equal((await one(as(BEN, `select public.institution_invite('${inst.id}')`))).reason, "forbidden", "only an admin makes codes");
 });
 
-test("isolation: an admin reaches no person's data, another institution's admin sees nothing, strangers see nothing", async () => {
-  const t = await db(), s = await setup(t);
-  await t.as(ANA, `select public.join_group('${s.code}', 'Ana P')`);
-  await t.as(ADMIN, `select public.admin_assign('${s.template}', '${s.group}', '2027-03-14')`);
-  await t.d.sql(`insert into public.learning_events (user_id, event, site, card, grade) values ('${ANA}', 'habit_done', 'UnderGradify', 'habits', 'self')`);
-  for (const table of ["institution_members", "card_assignments", "institution_grants", "completion_records", "learning_events", "plan_blocks"])
-    assert.equal((await t.as(ADMIN, `select count(*)::int as n from public.${table}`))[0].n, 0, `the admin reads no ${table}`);
-  await assert.rejects(t.as(ADMIN, `insert into public.card_templates (institution_id, name, rule) values ('${s.inst}', 'x', '${RULE}')`), "writes go through the functions");
-  await assert.rejects(t.as(ADMIN, `update public.institution_grants set revoked_at = now()`));
-  await assert.rejects(t.anon("select * from public.card_templates"));
-  // admins can read their own setup, a stranger can't
-  assert.equal((await t.as(ADMIN, "select count(*)::int as n from public.card_templates"))[0].n, 1);
-  assert.equal((await t.as(OTHER, "select count(*)::int as n from public.card_templates"))[0].n, 0);
-  assert.equal((await one(t.as(OTHER, `select public.admin_completions('${s.inst}')`))).reason, "not_admin");
-  assert.equal((await one(t.as(OTHER, `select public.admin_create_group('${s.inst}', 'x', 'role')`))).reason, "not_admin");
-  assert.equal((await one(t.as(OTHER, `select public.admin_assign('${s.template}', '${s.group}', '2027-01-01')`))).reason, "not_admin");
-  assert.equal((await one(t.as(ADMIN, `select public.admin_completions('${s.other}')`))).reason, "not_admin", "not another institution's");
-  // a template can't be handed to another institution's group
-  const g2 = await t.d.sql(`insert into public.institution_groups (institution_id, name, kind) values ('${s.other}', 'Theirs', 'role') returning id`);
-  assert.equal((await one(t.as(ADMIN, `select public.admin_assign('${s.template}', '${g2[0].id}', '2027-01-01')`))).reason, "missing");
-  // a person only ever reads their own assignments
-  assert.equal((await t.as(BEN, "select count(*)::int as n from public.card_assignments"))[0].n, 0);
-  assert.equal((await t.as(ANA, "select count(*)::int as n from public.card_assignments"))[0].n, 1);
+test("assign, accept (Work card), complete: the admin sees only name, card, status, timestamp and the chosen artifact", async () => {
+  const { d, as, one, setUp } = await db();
+  const { inst, t } = await setUp();
+  // the learner's other life in Gradify: study data, evidence, a qualification and a card from another institution
+  await d.sql(`insert into public.documents (user_id, title, text) values ('${ANA}', 'My secret notes', 'private text')`);
+  await d.sql(`insert into public.activity (user_id, kind, detail, at) values ('${ANA}', 'session', '{"cards":5}', now())`);
+  await d.sql(`insert into public.learning_events (user_id, event, card, grade) values ('${ANA}', 'pack_completed', 'learn', 'self')`);
+  const other = await one(as(BEN, "select public.institution_create('Ben Plumbing Ltd', 'employer')"));
+  const oc = await one(as(BEN, `select public.institution_invite('${other.id}')`)); await as(ANA, `select public.institution_join('${oc.code}', 'Ana', true)`);
+  const ot = await one(as(BEN, `select public.template_create('${other.id}', 'Gas safety', 'Pass the test', null, 'task', null)`));
+  await as(BEN, `select public.card_assign('${ot.id}', null)`);
+
+  assert.deepEqual(await one(as(ADM, `select public.card_assign('${t.id}', null)`)), { ok: true, assigned: 2 }, "assigned to the group");
+  assert.equal((await one(as(ADM, `select public.card_assign('${t.id}', null)`))).assigned, 0, "never twice while open");
+  const mine = await one(as(ANA, "select public.my_work_cards()"));
+  assert.equal(mine.length, 2, "Ana sees her own cards from both institutions");
+  const fire = mine.find((w) => w.title === "Fire safety");
+  assert.equal(fire.status, "offered"); assert.equal(fire.institution, "Riverside College");
+  assert.equal((await one(as(ANA, `select public.work_card_complete('${fire.id}', '{"note":"done"}', true)`))).reason, "not accepted", "accept first");
+  assert.equal((await one(as(BEN, `select public.work_card_answer('${fire.id}', true)`))).reason, "missing", "nobody accepts for someone else");
+  assert.equal((await one(as(ANA, `select public.work_card_answer('${fire.id}', true)`))).ok, true);
+  const done = await one(as(ANA, `select public.work_card_complete('${fire.id}', '{"title":"Certificate","note":"Completed the module"}', true)`));
+  assert.ok(done.expires_on, "compliance: valid for 12 months");
+
+  const dash = await one(as(ADM, `select public.institution_dashboard('${inst.id}')`));
+  assert.deepEqual(dash.members.map((m) => Object.keys(m).sort()), [["id", "joined_at", "name"], ["id", "joined_at", "name"]]);
+  assert.equal(dash.cards.length, 2, "only this institution's cards");
+  for (const c of dash.cards) assert.deepEqual(Object.keys(c).sort(), ["artifact", "at", "card", "id", "member", "name", "status", "valid_until"]);
+  const ana = dash.cards.find((c) => c.name === "Ana B");
+  assert.equal(ana.status, "done"); assert.deepEqual(ana.artifact, { title: "Certificate", note: "Completed the module" });
+  assert.equal(dash.cards.find((c) => c.name === "Ben C").artifact, null);
+  const json = JSON.stringify(dash);
+  for (const leak of [ANA, BEN, "ana@x", "Ana Private", "MedGradify", "My secret notes", "private text", "Gas safety", "Ben Plumbing", "pack_completed"]) assert.ok(!json.includes(leak), `the dashboard leaks ${leak}`);
+  // the admin can't read any of Ana's study data, evidence or profile directly
+  for (const q of ["documents", "activity", "learning_events", "profiles"]) {
+    const where = `where ${q === "profiles" ? "id" : "user_id"} = '${ANA}'`;
+    assert.ok((await d.sql(`select count(*)::int as n from public.${q} ${where}`))[0].n > 0, `Ana has ${q} rows`);
+    const rows = await as(ADM, `select count(*)::int as n from public.${q} ${where}`).catch(() => [{ n: 0 }]);   // denied counts as unread
+    assert.equal(rows[0].n, 0, `admin reads ${q}`);
+  }
+  assert.equal((await one(as(ADM, `select public.institution_dashboard('${other.id}')`))).reason, "forbidden", "not another institution's dashboard");
+  // the learner withdraws the artifact: the status stays, the artifact goes
+  await as(ANA, `select public.work_card_share('${fire.id}', false)`);
+  assert.equal((await one(as(ADM, `select public.institution_dashboard('${inst.id}')`))).cards.find((c) => c.name === "Ana B").artifact, null);
+  // a lapsed compliance card shows as expired, with no more detail
+  await d.sql(`update public.work_cards set expires_on = current_date - 1 where id = '${fire.id}'`);
+  assert.equal((await one(as(ADM, `select public.institution_dashboard('${inst.id}')`))).cards.find((c) => c.name === "Ana B").status, "expired");
 });
 
-test("bad input is refused: a rule that isn't one, a group kind that isn't one, a join code that doesn't exist", async () => {
-  const t = await db(), s = await setup(t);
-  assert.equal((await one(t.as(ADMIN, `select public.admin_create_template('${s.inst}', 'x y', '{"kind":"never"}', null)`))).reason, "rule");
-  assert.equal((await one(t.as(ADMIN, `select public.admin_create_template('${s.inst}', 'x', '${RULE}', null)`))).reason, "invalid", "name too short");
-  assert.equal((await one(t.as(ADMIN, `select public.admin_create_group('${s.inst}', 'Gym', 'club')`))).reason, "invalid");
-  assert.equal((await one(t.as(ANA, `select public.join_group('nope', 'Ana')`))).reason, "missing");
-  assert.equal((await one(t.as(ANA, `select public.join_group('${s.code}', '   ')`))).reason, "name");
-  assert.equal((await one(t.as(ADMIN, `select public.admin_assign('${s.template}', '${s.group}', null)`))).reason, "due");
+test("a learner never sees other members, and can't use admin functions", async () => {
+  const { as, one, setUp } = await db();
+  const { inst, t } = await setUp();
+  const mine = await one(as(ANA, "select public.my_institutions()"));
+  assert.equal(mine.length, 1); assert.deepEqual(Object.keys(mine[0]).sort(), ["id", "joined_at", "kind", "left_at", "name", "shown_as"]);
+  assert.ok(!JSON.stringify(mine).includes("Ben"));
+  assert.equal((await one(as(ANA, `select public.institution_dashboard('${inst.id}')`))).reason, "forbidden");
+  assert.equal((await one(as(ANA, `select public.card_assign('${t.id}', null)`))).reason, "forbidden");
+  assert.equal((await one(as(ANA, `select public.template_create('${inst.id}', 'X thing', 'Y thing', null, 'task', null)`))).reason, "forbidden");
+  await as(ADM, `select public.card_assign('${t.id}', null)`);
+  const cards = await one(as(ANA, "select public.my_work_cards()"));
+  assert.equal(cards.length, 1, "only her own card"); assert.ok(!JSON.stringify(cards).includes("Ben"));
 });
 
-test("the person controls what's seen: switching a grant off hides their row, and it stays hidden", async () => {
-  const t = await db(), s = await setup(t);
-  await t.as(ANA, `select public.join_group('${s.code}', 'Ana P')`);
-  await t.as(ADMIN, `select public.admin_assign('${s.template}', '${s.group}', '2027-03-14')`);
-  const w = (await one(t.as(ANA, "select public.my_work()")))[0];
-  await t.as(ANA, `select public.accept_assignment('${w.id}')`);
-  const g = (await one(t.as(ANA, "select public.my_work()")))[0].grant_id;
-  assert.equal(await one(t.as(BEN, `select public.revoke_institution_grant('${g}')`)), false, "only the owner");
-  assert.equal(await one(t.as(ANA, `select public.revoke_institution_grant('${g}')`)), true);
-  await t.as(ANA, `select public.complete_assignment('${w.id}')`);   // they can still do it, privately
-  const row = (await one(t.as(ADMIN, `select public.admin_completions('${s.inst}')`))).rows[0];
-  assert.deepEqual([row.status, row.at], ["withdrawn", null]);
-  assert.deepEqual((await one(t.as(ANA, "select public.my_work()")))[0].sees, []);
-  assert.equal((await t.as(ANA, "select count(*)::int as n from public.completion_records"))[0].n, 1);
-});
+test("leaving keeps the learner's record and ends the institution's access", async () => {
+  const { as, one, setUp } = await db();
+  const { inst, t } = await setUp();
+  const t2 = await one(as(ADM, `select public.template_create('${inst.id}', 'Induction', 'Read the handbook', null, 'task', null)`));
+  await as(ADM, `select public.card_assign('${t.id}', null)`); await as(ADM, `select public.card_assign('${t2.id}', null)`);
+  const cards = await one(as(ANA, "select public.my_work_cards()"));
+  const fire = cards.find((w) => w.title === "Fire safety");
+  await as(ANA, `select public.work_card_answer('${fire.id}', true)`);
+  await as(ANA, `select public.work_card_complete('${fire.id}', '{"note":"Completed"}', true)`);
+  assert.equal((await one(as(ADM, `select public.institution_dashboard('${inst.id}')`))).cards.filter((c) => c.name === "Ana B").length, 2);
 
-test("portable: the record stays in the person's wallet after they leave, and the institution's view goes quiet", async () => {
-  const t = await db(), s = await setup(t);
-  await t.as(ANA, `select public.join_group('${s.code}', 'Ana P')`);
-  await t.as(ADMIN, `select public.admin_assign('${s.template}', '${s.group}', '2027-03-14')`);
-  const w = (await one(t.as(ANA, "select public.my_work()")))[0];
-  await t.as(ANA, `select public.accept_assignment('${w.id}')`);
-  await t.as(ANA, `select public.complete_assignment('${w.id}')`);
-  assert.equal(await one(t.as(ANA, `select public.leave_institution('${s.inst}')`)), true);
-  const rec = await t.as(ANA, "select institution_name, template_name, due_date::text, completed_at, artifact from public.completion_records");
-  assert.equal(rec.length, 1); assert.deepEqual([rec[0].institution_name, rec[0].template_name, rec[0].due_date], ["Example Institution", "Fire safety refresher", "2027-03-14"]);
-  assert.equal(rec[0].artifact.kind, "completion_record");
-  const row = (await one(t.as(ADMIN, `select public.admin_completions('${s.inst}')`))).rows[0];
-  assert.deepEqual([row.status, row.at], ["withdrawn", null]);
-  // new assignments don't reach someone who left
-  await t.as(ADMIN, `select public.admin_assign('${s.template}', '${s.group}', '2028-03-14')`);
-  assert.deepEqual((await one(t.as(ANA, "select public.my_work()"))).map((x) => x.due), ["2027-03-14"], "only the completed one: nothing new reaches them");
-  // and the record is theirs: only they can read or delete it
-  assert.equal((await t.as(ADMIN, "select count(*)::int as n from public.completion_records"))[0].n, 0);
-  await assert.rejects(t.as(ANA, `update public.completion_records set template_name = 'x'`));
-  await t.as(ANA, "delete from public.completion_records");
-  assert.equal((await t.as(ANA, "select count(*)::int as n from public.completion_records"))[0].n, 0);
-});
-
-test("a plan block can carry where an institutional deadline came from, and only that shape", async () => {
-  const t = await db();
-  const src = "institution:11111111-2222-4333-8444-555555555555";
-  await t.d.sql(`insert into public.plan_blocks (user_id, day, start_min, end_min, title, cal, source) values ('${ANA}', '2027-03-14', 540, 570, 'Fire safety refresher', 'deadline', '${src}')`);
-  await assert.rejects(t.d.sql(`insert into public.plan_blocks (user_id, day, start_min, end_min, title, source) values ('${ANA}', '2027-03-14', 540, 570, 'x', 'whatever')`));
+  assert.equal((await one(as(ANA, `select public.institution_leave('${inst.id}')`))).ok, true);
+  const after = await one(as(ANA, "select public.my_work_cards()"));
+  assert.equal(after.length, 1, "the completed card stays; the never-accepted offer goes");
+  assert.equal(after[0].title, "Fire safety"); assert.equal(after[0].status, "done"); assert.deepEqual(after[0].artifact, { note: "Completed" });
+  assert.equal(after[0].visible_to_institution, false); assert.equal(after[0].shared, false);
+  const dash = await one(as(ADM, `select public.institution_dashboard('${inst.id}')`));
+  assert.deepEqual(dash.members.map((m) => m.name), ["Ben C"]); assert.ok(dash.cards.every((c) => c.name !== "Ana B"), "no access after leaving");
+  assert.ok(!JSON.stringify(dash).includes("Completed"));
+  assert.equal((await one(as(ANA, `select public.work_card_share('${fire.id}', true)`))).ok, true);
+  assert.equal((await one(as(ANA, "select public.my_work_cards()")))[0].shared, false, "can't be re-shared to an institution she left");
+  assert.equal((await one(as(ADM, `select public.card_assign('${t.id}', null)`))).assigned, 0, "a former member gets nothing new");
+  assert.equal((await one(as(ANA, "select public.my_institutions()")))[0].left_at !== null, true);
+  // an admin can end a membership too, with the same result for the learner
+  const bens = await one(as(BEN, "select public.my_work_cards()"));
+  await as(BEN, `select public.work_card_answer('${bens.find((w) => w.title === "Induction").id}', true)`);
+  const benId = (await one(as(ADM, `select public.institution_dashboard('${inst.id}')`))).members[0].id;
+  assert.equal((await one(as(ADM, `select public.institution_remove('${benId}')`))).ok, true);
+  assert.deepEqual((await one(as(BEN, "select public.my_work_cards()"))).map((w) => w.title), ["Induction"]);
+  assert.equal((await one(as(ADM, `select public.institution_dashboard('${inst.id}')`))).cards.length, 0);
 });

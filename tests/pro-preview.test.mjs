@@ -61,6 +61,8 @@ test("exam season: 1 day to 6 weeks out, on Free, calm and specific", () => {
   assert.equal(at("2027-01-20"), null, "past");
   const e = at("2027-03-15");
   assert.equal(e.title, "Your exam is in 6 weeks");
+  assert.equal(e.dateLine, "The exam date in your profile is Monday 15 March.", "tied to the learner's own exam date");
+  assert.match(examSeasonHtml(e, deps), /The exam date in your profile is Monday 15 March\./);
   assert.match(e.line, /timed mocks and a readiness forecast/);
   assert.equal(at("2027-02-04").title, "Your exam is in 3 days");
   assert.equal(examSeason({ ...base, examDate: "2027-03-01", plan: "plus" }), null);

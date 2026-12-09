@@ -101,6 +101,106 @@ uploaded by it, so a determined learner could forge rows through the API. That's
 isn't enough for the employer pilots (plan 4.6): before then, mark at least the questions used for credentials on
 the server, or limit credentials to timed exams marked on the server.
 
+### Batch 8: the optional social layer
+
+One migration: `20261218130000_social_layer.sql` (after `20261217120000_credentials.sql`). Until it's applied,
+Visibility, Gradify ID, People, Circles and Proof of Day each say they need the update, and the rest of Gradify
+works as before. The Learn swipe feed (`#/swipe`) needs nothing new.
+
+- New tables (`social_profiles`, `connect_tokens`, `connections`, `social_blocks`, `props`, `circles`,
+  `circle_members`, `proof_posts`, `shields`) have row-level security on and **every grant revoked**: nothing is read
+  or written directly. Everything goes through security-definer functions that never return a user id (people are
+  shown by an opaque `public_id`, a display name and a mask).
+- Solo is the default: a learner has no profile until they switch one on, and Anonymous makes no ID.
+- Gradify ID codes work once and last 24 hours; a fresh code retires the old one. A request needs the other person to
+  accept; at most 10 waiting. There's no directory or search function.
+- Props are four effort tags, one a day per person, shown for 48 hours, with no count anywhere. `give_prop()` always
+  answers ok, so nobody can probe who has shielded them.
+- Circles: 2–10 people, at most 5 active each, one shared total; `mine` is returned only to the caller. A circle
+  dissolves when the total reaches the goal.
+- Proof of Day needs Selective (with that card switched on) or Open to connections, a 16+ confirmation and the
+  community policy (`/community-policy.html`). Connections only, 3 a day, gone after 48 hours. Photos are JPEG data
+  URLs under 300 KB, redrawn in the browser so location and camera data are dropped.
+- **Moderation:** anyone in `library_moderators` can call `social_flags()` (what people have shielded, most first)
+  and `moderate_proof_post(id, hide)`. Add at least one moderator before telling anyone about Proof of Day, and
+  check the flags daily while it's new. The 16+ check is self-declared; JuniorGradify never shows these screens.
+
+Rehearse it with `node --test tests/social-db.test.mjs`.
+
+### Pricing and referral batch (P06, P10)
+
+- **Pricing (P06):** nothing to apply. The £5 launch offer is retired in code (`OFFER_ON = false` in
+  `kit/data/offer.js`). Optional: deactivate the `GRADIFY48` promotion code in the Stripe Dashboard (it expired on
+  22 November 2026 anyway) and don't send `campaign/plus-launch/`.
+  `20261218130000_social_layer.sql`; it needs `20261203120000_referrals.sql`). It adds `referral_settings` (one row,
+  `rewards_on = false`; RLS on, every grant revoked), a `progress_met_at` column on `referrals`, and three
+  security-definer functions: `checked_packs_completed(uuid)` (internal, no grant), `refresh_referral_progress()` and
+  `my_referral_progress()` (both for signed-in learners, counts only). No existing row is changed. Rehearse it with
+  `node --test tests/referrals-db.test.mjs`. **Don't** switch the reward on until the owner has chosen it
+  (docs/REFERRALS.md, "Switching the reward on").
+
+### Last phases: practical skills, printable inserts, going global
+
+(`#/skills`, roadmap P60), which stays hidden behind `FLAGS.skillChecks` in `kit/data/features.js` until the owner
+switches it on (see `docs/strategy/BACKWARDS.md`).
+
+- One table, `skill_checks`, with row-level security on and **every grant revoked**. Everything goes through
+  security-definer functions: `skill_check_ask`, `skill_check_view`, `skill_check_confirm`, `skill_checks_mine`,
+  `skill_check_remove`, all for signed-in users only.
+- A check link works once and lasts 14 days; the learner can't check their own; the checker gives a name and a role
+  (peer or assessor) and confirms each item. Neither side's account id is ever returned to the other.
+- Gradify never stores the video or file: only an `https://` link and, optionally, a SHA-256 fingerprint.
+- There are no listings, search, meet-ups or matching functions, by design (rule R15).
+- Before switching the flag on, settle the liability wording on the screen ("Gradify checks the skill, not the
+  person, and doesn't arrange meet-ups") with whoever advises Gradify on it.
+
+Rehearse it with `node --test tests/skill-checks-db.test.mjs`.
+
+The printable inserts (`#/print`) and the framework levels on the Qualifications card need nothing new. The Europass
+copy of a signed credential is behind `FLAGS.europassExport`: before switching it on, run one downloaded copy through
+Europass's own credential validator and adjust `kit/wallet/elm.js` to what it reports (docs/strategy/GLOBAL.md).
+
+### Batch 9: Career and verifier trust
+
+One migration and one redeploy. Until they're done, sharing with a named verifier says it needs the update (and shares
+nothing), the Proof and verify pages show no "shared with" section, and the Interview Mirror uses Gradify's own checks
+instead of Gradify AI. Bringing in credentials (`#/bring`) needs nothing new.
+
+1. **The migration**: `20261222120000_career_and_verifier_trust.sql` (after `20261218130000_social_layer.sql`). It
+   lets `tutor_usage` record mode `interview` (counted as tutor use; it keeps every earlier mode), and adds
+   `proof_shares` (row-level security on, every write grant revoked; read own rows only), `approve_share()` (only for
+   the caller's own live Proof link or credential, at most 5 live shares each), `revoke_share()`, and `share_trust()`
+   (callable without signing in; returns names, websites, dates and the verifier's signed request, never a user id, and
+   nothing once the link or credential is switched off). Rehearse it with `node --test tests/career-db.test.mjs`.
+2. **The function**: `supabase functions deploy course-tutor` (it now has mode `interview`; `_shared/ai.js` counts its
+   follow-up turns as one conversation).
+3. **Career itself stays off** until you decide R05 (docs/strategy/BACKWARDS.md): set `CAREER_ON = true` in
+   `kit/cards/career/index.js`.
+
+### Batch 9: institutions and the Work card (P38, P39)
+
+One migration: `20261221120000_institutions.sql` (after `20261218130000_social_layer.sql`). Until it's applied,
+`institution.html` and the app's `#/work` screen answer with "That didn't work just now", and nothing else changes.
+
+- New tables (`institutions`, `institution_admins`, `institution_invites`, `institution_members`, `card_templates`,
+  `work_cards`) have row-level security on and **every grant revoked**. Everything goes through security-definer
+  functions; none returns a user id or an email to an admin (members are shown by a membership id and the name they
+  chose when joining).
+- **What an admin sees** (`institution_dashboard`): per member, the chosen name; per card, the title, status, a
+  timestamp, a "valid until" date for compliance training, and the artifact only if the learner chose to submit it.
+  Nothing from any other card, study data or evidence. A learner sees no other members.
+- Membership needs a one-time code (one person, 14 days) and an explicit yes; each card is then accepted or not by
+  the learner. JuniorGradify accounts (`profiles.site = 'JuniorGradify'`) are refused, and the screens are hidden there.
+- Leaving (`institution_leave`) or being removed (`institution_remove`) ends the institution's access at once: the
+  learner keeps every card they accepted or finished (`work_cards` is theirs; deleting an institution keeps it too).
+- Anyone signed in can create an institution (at most 5 each) for the free pilot. Before telling schools or employers
+  about it, decide the items in `docs/strategy/BACKWARDS.md` (batch 9): contracts, billing and a data processing
+  agreement are off (`kit/institution/rules.js` `CONTRACTS_ON = false`).
+- Renewal reminders for compliance training are in the app only (the Work card and `#/work`), once in each band
+  (60, 30 and 7 days before). They are not sent as push notifications yet.
+
+Rehearse it with `node --test tests/institutions-db.test.mjs`.
+
 ### Local Skills Exchange (switched off)
 
 Not part of the numbered batches; leave it off unless the owner has decided to run it (`docs/strategy/BACKWARDS.md`).
@@ -117,7 +217,7 @@ Not part of the numbered batches; leave it off unless the owner has decided to r
 - **Append-only:** `learning_events` has no update policy, and update is revoked from `authenticated`.
 - **Delete all my data** (`CloudStore.wipe`) deletes `learning_events`. Deleting the account cascades to both new tables.
 - **Export** (`CloudStore.exportAll`) includes `learning_events`.
-- **Server access:** `push-send` is the only new user of the service role. `tests/secrets.test.mjs` checks four things:
+- **Server access:** `push-send` and `issue-credential` (which only reads and adds the learner's own `credentials` rows) are the new users of the service role. `tests/secrets.test.mjs` checks four things:
   - it checks the cron secret first
   - it reads only `cards`, `plan_blocks`, `activity` and `push_subscriptions`
   - it never inserts

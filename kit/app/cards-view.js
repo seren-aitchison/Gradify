@@ -20,11 +20,12 @@ import { adminView } from "../cards/life_admin/index.js";
 import { hoursByDay, fitnessEarned, recovery } from "../cards/fitness/index.js";
 import { evidenceHtml, credentialsHtml, wireCredentials, gradeChip } from "./record-views.js";
 import { gradeOf } from "../wallet/grade.js";
+import { insightFor, insightAskHtml, wireInsight, pausedHtml, resumed } from "./state-views.js";
+import { isPaused } from "../intel/state.js";
+import { slotsOf } from "../game/studio.js";
+import { companion } from "../game/companion.js";
+import { pinToday, lastWin } from "../game/delight.js";
 import { careerContext } from "./career-views.js";
-import { cardAttrs } from "../studio/apply.js";
-import { slotsHtml, widgetData } from "../studio/widgets.js";
-import { normalise as studioOf } from "../studio/studio.js";
-import { intentionHtml, celebrate } from "./rituals-views.js";
 
 const ev_ = (n, p) => globalThis.gradifyConsent?.event(n, p);
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
@@ -36,11 +37,8 @@ export function spineContext({ s, m = null, profile, learner, events = [], revie
   const sessions = (s.acts || []).filter((a) => a.kind === "session" && !a.detail?.practice && a.detail?.cards > 0).length;
   const c = learner.cards || {}, seasons = learner.seasons || [];
   const load = loadSignals({ s, profile, reviews });
-  const paused = learner.intel?.signals?.paused || {}, today = dk(Date.now());
   const states = cardStates({ sessions, added: c.added || [], assigned: c.assigned || [], course: learner.welcome?.focus || null,
-    load: { fitness: fitnessEarned(load), wellbeing: wellbeingEarned(load) }, record: { qualifications: (learner.quals || []).length > 0 }, using: (learner.admin?.tasks || []).length ? ["life_admin"] : [] })
-    // Load Balance (kit/intel/load.js): a card the learner agreed to pause rests until its day; nothing in it is removed
-    .map((st) => (st.status === "active" && st.id !== "learn" && paused[st.id] >= today ? { ...st, status: "paused", until: paused[st.id] } : st));
+    load: { fitness: fitnessEarned(load), wellbeing: wellbeingEarned(load) }, record: { qualifications: (learner.quals || []).length > 0 }, using: (learner.admin?.tasks || []).length ? ["life_admin"] : [] });
   const sn = seasonNow(seasons);
   const primary = primaryOf(states, { chosen: c.primary || null, season: sn.kind === "season" ? sn.season.card : null });
   const ev = evidenceFrom({ docs: s.docs || [], cards: s.cards || [], activity: s.acts || [], events });
@@ -79,8 +77,8 @@ async function faceOf(id, x) {
   if (id === "fitness") return mod.todayFace({ rec: recovery({ today: { hours: x.load?.todayH || 0, drop: null }, examIn: x.load?.examIn ?? null }) });
   if (id === "life_admin") return mod.todayFace({ view: adminView(x.learner.admin || {}) });
   if (id === "career") return mod.todayFace(await careerContext(x));
+  if (id === "compliance") return mod.todayFace({ cards: x.learner.work?.cards || [] });
   if (id === "qualifications") return mod.todayFace({ quals: x.learner.quals || [], deadline: x.deadline, offering: academic.offering?.name || null });
-  if (id === "compliance") return mod.todayFace({ work: x.learner.cards?.work || [] }) || { action: "Nothing assigned to you right now", why: "", href: "#/work", cta: "Open" };
   return mod.todayFace({
     top: top ? { title: top.title, mins: top.mins, href: top.href, why: top.why } : null, due: x.s.due?.length || 0, cards: x.s.cards?.length || 0,
     offering: academic.offering?.name || null, deadline: x.deadline,
@@ -92,6 +90,24 @@ const walletPreview = (x) => {
   const last = latestArtifact(x.ev), mo = momentum(Object.keys(x.s.byDay || {}));
   return `<a class="pcard-wallet" href="#/wallet"><span>${last ? `${icon(last.type === "pack_completed" ? "book" : "check")}<span class="truncate">${esc(last.title)}</span>` : `${icon("wallet") || icon("star")}<span>Your wallet</span>`}</span>${spark(mo.spark)}<span class="sr-only">${esc(mo.line || "")}</span></a>`;
 };
+
+// ---------- the Studio's widget slots under a card (kit/game/studio.js; none unless the learner picks some) ----------
+/** Up to three small widgets the learner chose for this card in the Studio. */
+export function slotsHtml(x, cardId) {
+  const ids = slotsOf(x.learner.studio || {}, cardId); if (!ids.length) return "";
+  const days14 = Object.keys(x.s.byDay || {}).filter((d) => Date.parse(`${d}T12:00`) > Date.now() - 14 * 864e5).length;
+  const one = (id) => {
+    if (id === "momentum") { const mo = momentum(Object.keys(x.s.byDay || {})); return [icon("sparkles"), `${mo.n} of ${mo.of} days`, "#/progress"]; }
+    if (id === "deadline") return [icon("calendar"), x.deadline ? `${x.deadline.days} ${x.deadline.days === 1 ? "day" : "days"}: ${x.deadline.title}` : "No dates yet", "#/plan"];
+    if (id === "latest") { const l = latestArtifact(x.ev); return [icon("wallet") || icon("star"), l ? l.title : "Nothing yet", "#/wallet"]; }
+    if (id === "companion") return [icon("sun"), companion({ ...(x.load || {}), days14 }).line, "#/wellbeing"];
+    if (id === "pin") return [icon("flag"), pinToday(x.learner.delight || {}) || "Pin today's one thing", "#/studio/small?pin"];
+    if (id === "win") return [icon("award"), lastWin(x.learner.delight || {})?.text || "Save a win", "#/studio/small?win"];
+    return null;
+  };
+  return `<div class="pcard-slots">${ids.map(one).filter(Boolean).map(([ic, t, href]) => `<a class="pcard-slot" href="${href}">${ic}<span class="truncate">${esc(t)}</span></a>`).join("")}</div>`;
+}
+const lookOf = (x, id, colour) => { const l = x.learner.studio?.cards?.[id] || {}; return { colour: l.colour || colour, pat: l.pattern && l.pattern !== "plain" ? ` pat-${l.pattern}` : "" }; };
 
 // ---------- #/cards: the Primary Card Stack ----------
 export async function renderCards(view, ctx) {
@@ -105,19 +121,19 @@ export async function renderCards(view, ctx) {
         <h1 id="pc-h">${esc(x.sn.season.name)} is done. The daily loop is resting.</h1>
         <p class="pcard-why">Nothing is asked of you for ${x.sn.daysLeft === 1 ? "another day" : `${x.sn.daysLeft} more days`}. Your wallet keeps everything you did.</p>
         <div class="pp-actions">${link("Open your wallet", "#/wallet", true)}${btn("I'm ready again", "data-ready")}${link("Start a new season", "#/wallet#seasons")}</div></article>`
-    : `<article class="pcard" ${cardAttrs(x.learner.studio, x.primary, pc.colour)} aria-labelledby="pc-h"><span class="pcard-kicker">${icon(pc.icon)}${esc(pc.name)}${pc.tag ? ` · ${esc(pc.tag)}` : ""}${seasonLine ? ` · ${seasonLine}` : ""}</span>
-        <h1 id="pc-h">${esc(f.action)}</h1>${f.why ? `<p class="pcard-why">${esc(f.why)}</p>` : ""}${intentionHtml(x.learner)}
-        <div class="pp-actions">${link(esc(f.cta), f.href, true, 'data-start')}</div>${slotsHtml(studioOf(x.learner.studio), x.primary, widgetData(x, ctx.reviews || []))}
+    : `<article class="pcard${lookOf(x, pc.id, pc.colour).pat}" style="--card:${lookOf(x, pc.id, pc.colour).colour}" aria-labelledby="pc-h"><span class="pcard-kicker">${icon(pc.icon)}${esc(pc.name)}${seasonLine ? ` · ${seasonLine}` : ""}</span>
+        <h1 id="pc-h">${esc(f.action)}</h1>${f.why ? `<p class="pcard-why">${esc(f.why)}</p>` : ""}
+        <div class="pp-actions">${link(esc(f.cta), f.href, true, 'data-start')}</div>
         ${offer ? `<p class="pcard-offer">${esc(offer.line)} ${btn("Start exam season", "data-exam-season")}</p>` : ""}
-        ${walletPreview(x)}</article>`;
+        ${slotsHtml(x, pc.id)}${walletPreview(x)}</article>`;
   const list = order.filter((c) => !c.primary).map((c) => {
     const m = cardById(c.id), dim = c.untouched || c.status === "coming_soon" || c.status === "locked";
-    const body = c.status === "active" ? `<div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/cards" data-face="${c.id}">Open</a>${btn("Make primary", `data-primary="${c.id}"`)}</div>`
+    const paused = c.status === "active" && isPaused(x.learner.cards?.paused, c.id) ? x.learner.cards.paused[c.id] : null;
+    const body = paused ? pausedHtml(c.id, paused) : c.status === "active" ? `<div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/cards" data-face="${c.id}">Open</a>${btn("Make primary", `data-primary="${c.id}"`)}</div>`
       : c.status === "available" ? `<p>${esc(c.prompt || "")}</p><div class="pp-actions">${btn("Add card", `data-add="${c.id}"`, true)}</div>`
-      : c.status === "paused" ? `<p class="small muted">Paused until ${fmtDay(c.until)}. Nothing is lost.</p><div class="pp-actions">${btn("Resume", `data-resume="${c.id}"`)}</div>`
       : c.status === "coming_soon" ? `<form class="scard-wait" data-wait="${c.id}"><label><span class="sr-only">Email for ${esc(c.name)}</span><input type="email" name="e" placeholder="Email me when it opens" autocomplete="email" required></label>${`<button class="btn btn-ghost pp-btn" type="submit">Tell me</button>`}</form>`
       : `<p class="small muted">${m.trigger.kind === "record" ? "Opens once you've added a qualification." : `Opens after ${m.trigger.count || 5} review sessions.`}</p>`;
-    return `<article class="scard ${dim ? "dim" : ""} st-${c.status}" ${cardAttrs(x.learner.studio, c.id, c.colour)} aria-labelledby="sc-${c.id}"><div class="scard-top"><span class="scard-ic" aria-hidden="true">${icon(c.icon)}</span><h2 id="sc-${c.id}">${esc(c.name)}${c.tag ? ` <span class="scard-tag">${esc(c.tag)}</span>` : ""}</h2><span class="scard-st">${{ active: "", available: "New", coming_soon: "Coming soon", locked: "Locked" }[c.status]}</span></div>${body}</article>`;
+    return `<article class="scard ${dim || paused ? "dim" : ""} st-${c.status}${lookOf(x, c.id, c.colour).pat}" style="--card:${lookOf(x, c.id, c.colour).colour}" aria-labelledby="sc-${c.id}"><div class="scard-top"><span class="scard-ic" aria-hidden="true">${icon(c.icon)}</span><h2 id="sc-${c.id}">${esc(c.name)}</h2><span class="scard-st">${{ active: "", available: "New", coming_soon: "Coming soon", locked: "Locked" }[c.status]}</span></div>${body}</article>`;
   }).join("");
   view.innerHTML = `<section class="cstack" data-open="false">
     ${primaryHtml}
@@ -127,7 +143,6 @@ export async function renderCards(view, ctx) {
   </section>`;
   haptic("home");
   wireCards(view, ctx);
-  if (fallow) celebrate(ctx, "season_complete", x.sn.season.id).catch(() => {});
 }
 
 function wireCards(view, ctx) {
@@ -147,7 +162,7 @@ function wireCards(view, ctx) {
     else if (t.matches("[data-face]")) { e.preventDefault(); const f = await faceOf(t.dataset.face, ctx.x); await saveCards({ lastUsed: { ...ctx.x.lastUsed, [t.dataset.face]: Date.now() } }); location.href = f.href; }
     else if (t.matches("[data-exam-season]")) { const o = examSuggestion({ examDate: ctx.x.profile.exam_date, seasons: ctx.x.seasons }); if (o) { if (ctx.x.primary !== "learn") await saveCards({ primary: "learn" }); haptic("milestone"); await ctx.saveLearner({ seasons: [...ctx.x.seasons, o.season] }); ev_("season_started", { preset: "exam" }); ctx.rerender(); } }
     else if (t.matches("[data-ready]")) { await readyAgain(ctx); }
-    else if (t.matches("[data-resume]")) { haptic("saved"); const it = ctx.x.learner.intel || {}, sg = it.signals || {}, { [t.dataset.resume]: _, ...rest } = sg.paused || {}; await ctx.saveLearner({ intel: { ...it, signals: { ...sg, paused: rest } } }); ctx.rerender(); }
+    else if (t.matches("[data-resume]")) { haptic("saved"); await ctx.saveLearner({ cards: resumed(ctx.x.learner.cards, t.dataset.resume) }); ev_("card_resumed", { card: t.dataset.resume }); ctx.rerender(); }
   });
   root.querySelectorAll("[data-wait]").forEach((form) => form.addEventListener("submit", async (e) => {
     e.preventDefault(); const id = form.dataset.wait, email = form.querySelector("input").value;
@@ -176,7 +191,7 @@ export async function renderWallet(view, ctx) {
   const x = ctx.x, reviews = ctx.reviews || [], subject = x.learner.welcome?.focus || null;
   const prof = livingProfile({ ev: x.ev, reviews, subject }), pog = proofOfGrowth(reviews), last = latestArtifact(x.ev);
   const wk = weekReview({ ev: x.ev, reviews }), memory = x.learner.compass || [];
-  const comp = compass(wk, { memory, weather: weatherOf(x) }), q = direction(wk, { weeksActive: weeksActive(x.s.byDay) });
+  const ins = insightFor(x, reviews), comp = compass(wk, { memory, weather: weatherOf(x), insight: ins }), q = direction(wk, { weeksActive: weeksActive(x.s.byDay) });
   const answered = memory.find((m) => m.week === wk.from);
   const cal = seasonCalendar(x.seasons);
   const links = ctx.store.mode === "cloud" ? await ctx.store.db.from("proof_links").select("token,title,fields,created_at,expires_at,revoked_at,views").order("created_at", { ascending: false }).limit(20).then((r) => r.data || [], () => []) : [];
@@ -195,7 +210,7 @@ export async function renderWallet(view, ctx) {
       <article class="panel glass" aria-labelledby="w-last"><h2 id="w-last">Latest</h2>
         ${last ? `<p><b>${esc(last.title)}</b><br><span class="small muted">${last.type === "pack_completed" ? `Study pack · ${last.metrics.items} ${last.metrics.items === 1 ? "card" : "cards"}${last.metrics.checked ? " · checked" : ""}` : last.type === "skill_verified" ? "Practical skill, checked by a Gradify reviewer" : `Review session · ${last.metrics.items} answers · ${Math.round((last.metrics.accuracy || 0) * 100)}%`} · ${new Date(last.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</span></p><p>${gradeChip(gradeOf(last))}</p>` : `<p class="sub">Your first pack or review session appears here.</p>`}</article>
       <article class="panel glass w-compass" aria-labelledby="w-comp"><h2 id="w-comp">${icon("compass") || icon("sparkles")} Compass</h2>
-        ${comp ? `<p class="w-big">${esc(comp.line)}</p>` : ""}
+        ${comp ? `<p class="w-big">${esc(comp.line)}</p>${insightAskHtml(comp)}` : ""}
         ${q ? `<form class="w-dir" data-dir><label><span>${esc(q)}</span><textarea name="a" rows="2" maxlength="280" placeholder="One sentence is enough. Or ignore it.">${answered ? esc(answered.a) : ""}</textarea></label><div class="pp-actions"><button class="btn btn-ghost pp-btn" type="submit">${answered ? "Update" : "Keep it"}</button></div></form>` : ""}</article>
     </div>
     ${evidenceHtml(x, ctx.attempts || [], ctx.names || {})}
@@ -203,7 +218,7 @@ export async function renderWallet(view, ctx) {
     ${creds}
     ${proofHtml(ctx, live)}
   </section>`;
-  wireWallet(view, ctx, { wk, q, live }); wireCredentials(view, ctx);
+  wireWallet(view, ctx, { wk, q, live }); wireCredentials(view, ctx); if (comp?.kind === "insight") wireInsight(view, ins, ctx);
   // a learner who signed in before the ledger existed: their history becomes evidence once (silently)
   if (ctx.store.mode === "cloud") { try { if (!localStorage.getItem("gradify.backfilled")) { await ctx.store.backfillEvidence?.(); localStorage.setItem("gradify.backfilled", "1"); } } catch { /* next time */ } }
 }
@@ -283,9 +298,9 @@ function wireWallet(view, ctx, { wk, q }) {
 const lateDays = (acts = []) => new Set(acts.map((a) => new Date(Date.parse(a.at || a.created_at))).filter((d) => d.getHours() >= 22).map((d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`));
 const weatherOf = (x) => weatherPattern(x.learner.wellbeing || {}, { late: lateDays(x.s.acts) });
 /** Today, Sunday evening: the Compass in one line (the wallet has it all week). */
-export function compassCardHtml(x, reviews) {
-  const c = compass(weekReview({ ev: x.ev, reviews }), { memory: x.learner.compass || [], weather: weatherOf(x) });
+export function compassCardHtml(x, reviews, insight = null) {
+  const c = compass(weekReview({ ev: x.ev, reviews }), { memory: x.learner.compass || [], weather: weatherOf(x), insight });
   if (!c) return "";
-  return `<aside class="daily compass-card"><span class="ten-win-ico" aria-hidden="true">${icon("compass") || icon("sparkles")}</span><div><b>This week</b><span class="small">${esc(c.line)}</span></div>${link("Open your wallet", "#/wallet")}</aside>`;
+  return `<aside class="daily compass-card"><span class="ten-win-ico" aria-hidden="true">${icon("compass") || icon("sparkles")}</span><div><b>This week</b><span class="small">${esc(c.line)}</span>${insightAskHtml(c)}</div>${link("Open your wallet", "#/wallet")}</aside>`;
 }
 export const CARD_IDS = CARDS.map((c) => c.id);

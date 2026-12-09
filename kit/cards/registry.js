@@ -8,7 +8,6 @@
 //                 never a diagnosis) | { kind: "assigned" } | { kind: "none" }. A card with something in it already
 //                 (a Life Admin task) is active.
 //   requires      cards that must be active first
-//   tag           a small label on the card ("Work": an institution card, a guest in the wallet, kit/institutions/)
 //   prompt        the one-line contextual offer when it's earned (state 3 of the selector)
 //   a { kind: "record", signal } trigger is earned by something in the learner's own record (ctx.record[signal]): Career
 //   waits for qualification data to exist (minutes §10)
@@ -39,8 +38,9 @@ export const CARDS = [
   { id: "life_admin", name: "Life Admin", icon: "checklist", colour: "#14b8a6", status: "available", trigger: { kind: "sessions", count: 5 }, requires: ["learn"],
     evidence: ["habit_done"], shareable: true, owner: "self", widgets: ["tasks_due"], module: () => import("./life_admin/index.js"),
     prompt: () => "Got life admin piling up? Type one thing and Gradify fills in the rest." },
-  { id: "compliance", name: "Work training", icon: "shield", colour: "#64748b", status: "locked", trigger: { kind: "assigned" }, requires: [], evidence: ["lesson_completed"], shareable: false, owner: "institution", widgets: ["next_due"],
-    tag: "Work", module: () => import("./compliance/index.js") },
+  // the Work card: assigned by a school, college or employer the learner joined (kit/cards/compliance/), tagged "Work"
+  { id: "compliance", name: "Work", tag: "Work", icon: "shield", colour: "#64748b", status: "locked", trigger: { kind: "assigned" }, requires: [], evidence: ["lesson_completed"], shareable: false, owner: "institution",
+    widgets: ["next_renewal"], module: () => import("./compliance/index.js") },
 ];
 export const cardById = (id) => CARDS.find((c) => c.id === id) || null;
 
@@ -62,7 +62,7 @@ export function cardStates(ctx = {}, cards = CARDS) {
       const met = (earned || (ctx.using || []).includes(c.id)) && c.requires.every((r) => out.get(r)?.status === "active");
       status = !met ? "locked" : added.has(c.id) ? "active" : "available";
     }
-    out.set(c.id, { id: c.id, name: c.name, icon: c.icon, colour: c.colour, status, ...(c.tag ? { tag: c.tag } : {}), ...(status === "available" && c.prompt ? { prompt: c.prompt(ctx) } : {}) });
+    out.set(c.id, { id: c.id, name: c.name, icon: c.icon, colour: c.colour, status, ...(status === "available" && c.prompt ? { prompt: c.prompt(ctx) } : {}) });
   }
   return [...out.values()];
 }
@@ -93,7 +93,7 @@ export function primaryOf(states, { chosen = null, season = null } = {}) {
  * @param {{ primary: string, deadlines?: Record<string, number>, lastUsed?: Record<string, number> }} o
  */
 export function stackOrder(states, { primary = "learn", deadlines = {}, lastUsed = {} } = {}) {
-  const rank = { active: 0, paused: 0.5, available: 1, coming_soon: 2, locked: 3 };
+  const rank = { active: 0, available: 1, coming_soon: 2, locked: 3 };
   return states.filter((s) => s.status !== "hidden").map((s) => ({ ...s, primary: s.id === primary, untouched: s.status === "active" && s.id !== primary && !lastUsed[s.id] && deadlines[s.id] == null }))
     .sort((a, b) => (b.primary - a.primary) || (rank[a.status] - rank[b.status])
       || ((a.untouched - b.untouched))

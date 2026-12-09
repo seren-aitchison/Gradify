@@ -45,6 +45,8 @@
   <link rel="modulepreload" href="/gradify.config.js">
   <link rel="modulepreload" href="/kit/wallet/qr.js">
   <link rel="modulepreload" href="/kit/wallet/grade.js">
+  <link rel="modulepreload" href="/kit/wallet/verifier.js">
+  <link rel="modulepreload" href="/kit/wallet/vc.js">
   <!-- /module-preload --></head>
 <body>
   <header class="top"><a class="brand" href="/">Gradify</a></header>
@@ -53,6 +55,8 @@
     import { SUPABASE_URL, SUPABASE_ANON_KEY } from "/gradify.config.js";
     import { qrSvg } from "/kit/wallet/qr.js";
     import { gradeLabel, GRADES } from "/kit/wallet/grade.js";
+    import { trustLines } from "/kit/wallet/verifier.js";
+    import { ISSUER } from "/kit/wallet/vc.js";
     const root = document.getElementById("proof");
     const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     const day = (d) => new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
@@ -73,10 +77,19 @@
       // the Evidence Grade on every item (kit/wallet/grade.js): how it was proven; self-reported is never shown as verified
       const graded = (g, extra = "") => `<span class="how">Evidence Grade: <b>${esc(gradeLabel(g))}</b>. ${esc(GRADES[g]?.how || GRADES.self.how)}${extra}</span>`;
       const assessed = graded("assessment"), made = graded("self", ": the holder made these packs"), rated = graded("self", ": the holder rated their own recall on each flashcard");
+      // the Verifier Trust Signal (P25): who the holder approved to see this, and when. Each verifier's signed request
+      // is checked again here, in this browser, so "verified" never rests on the server's word alone
+      let shared = [];
+      try {
+        const t = await fetch(`${SUPABASE_URL}/rest/v1/rpc/share_trust`, { method: "POST", headers: { apikey: SUPABASE_ANON_KEY, Authorization: `Bearer ${SUPABASE_ANON_KEY}`, "Content-Type": "application/json" }, body: JSON.stringify({ p_kind: "proof", p_ref: token }) });
+        const fetchDid = async (url, did) => { const x = await fetch(did === ISSUER.id ? "/.well-known/did.json" : url); if (!x.ok) throw new Error("no key"); return x.json(); };
+        shared = t.ok ? await trustLines(await t.json(), { fetchDid }) : [];
+      } catch { shared = []; }
       document.title = `${r.title} · Proof of Progress · Gradify`;
-      ga("proof_page_open", { fields: (r.fields || []).length });
+      ga("proof_page_open", { fields: (r.fields || []).length, shared: shared.length });
       root.innerHTML = `
         <div><p class="kicker">Proof of Progress</p><h1>${esc(r.title)}</h1><p class="sub">Shared from a Gradify record on ${day(r.created_at)}. Only what the holder chose to show.</p></div>
+        ${shared.length ? `<section class="box"><h2>Who this is shared with</h2><ul class="packs">${shared.map((x) => `<li>${x.verified ? '<span class="ok">✓</span> ' : ""}${esc(x.line)}</li>`).join("")}</ul><span class="how">"Verified" means the request to see this was signed with a key published on that website, checked in this browser. If you're not one of these, the holder didn't share it with you.</span></section>` : ""}
         ${s.assessed ? `<section class="box"><h2>Marked course answers</h2><p class="big">${esc(s.assessed.line)}</p>${(s.assessed.subjects || []).length > 1 ? `<ul class="packs">${s.assessed.subjects.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>` : ""}${assessed}</section>` : ""}
         ${s.profile ? `<section class="box"><h2>What the record shows</h2><p class="big">${esc(s.profile)}</p>${rated}</section>` : ""}
         ${s.growth || s.spark ? `<section class="box"><h2>Proof of Growth</h2>${s.growth ? `<p class="big">${esc(s.growth)}</p>` : ""}${spark(s.spark)}<span class="how">Weekly flashcard recall over 12 weeks.</span> ${rated}</section>` : ""}

@@ -1,6 +1,15 @@
-# Strategy build: handover (9 Dec 2026)
+# Strategy build: handover (9 Dec 2026, updated)
 
 This note is for whoever picks up the strategy minutes build, either the owner or a new session. The minutes are in `docs/strategy/STRATEGY-SESSION-MINUTES.md`. The audit of every item is in `docs/strategy/ROADMAP.md`.
+
+## Update: the branches are joined
+
+- `claude/affectionate-cannon-kmc2fw` now holds everything: batches 1–8 (batch 8, optional surfaces, is built) and
+  all of `claude/bold-ride-2qe1hf` (merged in commit `79508a639`). Continue on `claude/affectionate-cannon-kmc2fw`.
+- The writers listed below were never pushed, so their work was lost when that session hit its limit. They were
+  started again from the joined branch (as worktree branches `worktree-agent-*` in the new session), with the
+  Local Skills Exchange, going global and physical products in one batch. The same recovery steps apply: list them
+  with `git branch -a | grep worktree-agent` and merge any with commits.
 
 ## Where things stand
 
@@ -8,7 +17,7 @@ This note is for whoever picks up the strategy minutes build, either the owner o
 - **Another session's branch:** `claude/affectionate-cannon-kmc2fw` builds the same list from the front. Its plan is in `docs/STRATEGY-BUILD-PLAN.md`.
   - Its batches 1–7 are merged into this branch in commit `ef609ca9f`.
   - Where both sessions built the same thing, its version is the base. From this branch I kept the password sign-up, the copy lint and the Momentum line on the flashcard home and check-in.
-  - **Batch 8 (optional surfaces) belongs to that session.** Don't build it here.
+  - Batch 8 (optional surfaces) is built and merged.
 - **Done on this branch:**
   - The entity graph in structured data
   - Password sign-up

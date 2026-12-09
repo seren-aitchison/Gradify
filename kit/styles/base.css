@@ -927,3 +927,8 @@ body.ds { font-family: var(--ds-font-text); }
    one main action (Explore's "Your specification") rather than being it */
 :root .g-action.quiet::before, :root .g-action.quiet::after { content: none; animation: none; }
 :root .g-action.quiet { border: 1px solid var(--line-strong, var(--line)); }
+
+/* ---------- The Studio's colour (kit/core/theme-boot.js, kit/game/studio.js) ----------
+   One base colour the learner picked: the main action and the accent take its solid for this theme, checked to 4.5:1. */
+:root[data-studio="on"] { --calm-solid: var(--studio-l); --calm-on-solid: var(--studio-l-on); --g-accent: var(--studio-l); --g-btn: var(--studio-l); }
+:root[data-studio="on"][data-theme="dark"] { --calm-solid: var(--studio-d); --calm-on-solid: var(--studio-d-on); --g-accent: var(--studio-d); --g-btn: var(--studio-d); }
