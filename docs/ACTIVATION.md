@@ -101,13 +101,39 @@ uploaded by it, so a determined learner could forge rows through the API. That's
 isn't enough for the employer pilots (plan 4.6): before then, mark at least the questions used for credentials on
 the server, or limit credentials to timed exams marked on the server.
 
+### Batch 8: the optional social layer
+
+One migration: `20261218120000_social_layer.sql` (after `20261217120000_credentials.sql`). Until it's applied,
+Visibility, Gradify ID, People, Circles and Proof of Day each say they need the update, and the rest of Gradify
+works as before. The Learn swipe feed (`#/swipe`) needs nothing new.
+
+- New tables (`social_profiles`, `connect_tokens`, `connections`, `social_blocks`, `props`, `circles`,
+  `circle_members`, `proof_posts`, `shields`) have row-level security on and **every grant revoked**: nothing is read
+  or written directly. Everything goes through security-definer functions that never return a user id (people are
+  shown by an opaque `public_id`, a display name and a mask).
+- Solo is the default: a learner has no profile until they switch one on, and Anonymous makes no ID.
+- Gradify ID codes work once and last 24 hours; a fresh code retires the old one. A request needs the other person to
+  accept; at most 10 waiting. There's no directory or search function.
+- Props are four effort tags, one a day per person, shown for 48 hours, with no count anywhere. `give_prop()` always
+  answers ok, so nobody can probe who has shielded them.
+- Circles: 2–10 people, at most 5 active each, one shared total; `mine` is returned only to the caller. A circle
+  dissolves when the total reaches the goal.
+- Proof of Day needs Selective (with that card switched on) or Open to connections, a 16+ confirmation and the
+  community policy (`/community-policy.html`). Connections only, 3 a day, gone after 48 hours. Photos are JPEG data
+  URLs under 300 KB, redrawn in the browser so location and camera data are dropped.
+- **Moderation:** anyone in `library_moderators` can call `social_flags()` (what people have shielded, most first)
+  and `moderate_proof_post(id, hide)`. Add at least one moderator before telling anyone about Proof of Day, and
+  check the flags daily while it's new. The 16+ check is self-declared; JuniorGradify never shows these screens.
+
+Rehearse it with `node --test tests/social-db.test.mjs`.
+
 ## 2. Review security and data handling
 
 - **Row-level security:** each new table enables it, and every policy is `user_id = auth.uid()`.
 - **Append-only:** `learning_events` has no update policy, and update is revoked from `authenticated`.
 - **Delete all my data** (`CloudStore.wipe`) deletes `learning_events`. Deleting the account cascades to both new tables.
 - **Export** (`CloudStore.exportAll`) includes `learning_events`.
-- **Server access:** `push-send` is the only new user of the service role. `tests/secrets.test.mjs` checks four things:
+- **Server access:** `push-send` and `issue-credential` (which only reads and adds the learner's own `credentials` rows) are the new users of the service role. `tests/secrets.test.mjs` checks four things:
   - it checks the cron secret first
   - it reads only `cards`, `plan_blocks`, `activity` and `push_subscriptions`
   - it never inserts

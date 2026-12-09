@@ -121,7 +121,7 @@ export function evidenceHtml(x, attempts = [], names = {}) {
     ${a.all ? `<div class="w-assessed"><p class="w-big">${esc(a.all.line)}</p>${gradeChip("assessment")}${a.subjects.length > 1 ? `<ul class="ch-list">${a.subjects.slice(0, 6).map((s) => `<li>${esc(s.line)}</li>`).join("")}</ul>` : ""}</div>`
       : `<p class="sub">Course questions you answer in Gradify's courses are marked as you go, and show here as ${gradeChip("assessment")}.</p>`}
     ${recent.length ? `<ul class="w-ev-list">${recent.map((e) => `<li><span><b>${esc(e.title)}</b><span class="small muted">${esc(what(e))} · ${new Date(e.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</span></span>${gradeChip(gradeOf(e))}</li>`).join("")}</ul>` : ""}
-    <div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/chapter">${icon("book")}<span>Your ${chapterYear()} Chapter</span></a><a class="btn btn-ghost pp-btn" href="#/qualifications">${icon("badge")}<span>Qualifications</span></a></div>
+    <div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/chapter">${icon("book")}<span>Your ${chapterYear()} Chapter</span></a><a class="btn btn-ghost pp-btn" href="#/qualifications">${icon("badge")}<span>Qualifications</span></a><a class="btn btn-ghost pp-btn" href="#/social">${icon("lock")}<span>Visibility</span></a></div>
   </article>`;
 }
 

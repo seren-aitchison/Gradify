@@ -45,7 +45,11 @@ test("the site config holds only the public project URL and anon key", async () 
 // learners must not be able to write: everything else they do (sign-in, saved packs) uses the learner's own token.
 const SERVICE_ROLE_ALLOWED = new Set(["supabase/functions/billing-webhook/index.ts", "supabase/functions/billing-checkout/index.ts",
   "supabase/functions/course-tutor/index.ts", "supabase/functions/study-pack/index.ts", "supabase/functions/push-send/index.ts",
-  "supabase/functions/youtube-notes/index.ts"]);
+  "supabase/functions/youtube-notes/index.ts",
+  // issue-credential: a signed credential is Gradify's word, so learners can't write the credentials table themselves.
+  // The learner comes from their own token, their answers are read with their own token (row-level security applies),
+  // and the service role only reads and adds rows in credentials, for that learner.
+  "supabase/functions/issue-credential/index.ts"]);
 
 test("server functions act as the signed-in learner, never with the service role (billing writes excepted)", async () => {
   for (const f of files.filter((x) => x.startsWith("supabase/functions/") && /\.(ts|js)$/.test(x))) {
@@ -82,6 +86,12 @@ test("server functions act as the signed-in learner, never with the service role
     if (f.includes("youtube-notes")) {
       assert.deepEqual([...src.matchAll(/\.rpc\("(\w+)"/g)].map((m) => m[1]), ["youtube_take"], `${f} may only call youtube_take`);
       assert.doesNotMatch(src, /\.from\(/, `${f} must not touch any table`);
+    }
+    if (f.includes("issue-credential")) {
+      assert.match(src, /auth\.getUser\(\)/, `${f} must identify the learner from their token`);
+      for (const m of src.matchAll(/\badmin\.(\w+)(\("(\w+)"\))?/g)) assert.ok(m[1] === "from" && m[3] === "credentials", `${f} may use the service role only on credentials`);
+      assert.match(src, /db\.from\("assessment_attempts"\)/, `${f} reads answers as the learner`);
+      for (const m of src.matchAll(/admin\.from\("credentials"\)[^;]*/g)) assert.match(m[0], /user\.id/, `${f} touches only the learner's own credentials`);
     }
     if (f.includes("tutor") || f.includes("study-pack")) {
       assert.match(src, /auth\.getUser\(\)/, `${f} must identify the learner from their token`);

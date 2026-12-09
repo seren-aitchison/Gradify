@@ -127,6 +127,13 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `verify_open` | `verify.html`; never the credential or its holder | `source` (`link`, `file`), `result` (`genuine`, `expired`, `revoked`, `other_issuer`, `signature`, `key`, `browser`, …) |
 | `qualification_added` | `kit/app/record-views.js`, the Qualifications card; never the subject or grade | `kind`, `status`, `expires` |
 | `chapter_open`, `chapter_card_shared`, `chapter_card_saved` | `kit/app/record-views.js`, The Chapter | `ready`; `picks` (how many), `format` |
+| `social_enabled`, `social_mode_set` | `kit/app/social-views.js`, Visibility; never the name or mask | `mode` |
+| `gradify_id_shown`, `connect_requested`, `connect_answered` | `kit/app/social-views.js`, Gradify ID and People; never a code or a person | `ok` on request; `accepted` on answer |
+| `prop_given` | `kit/app/social-views.js`, People and Proof of Day; never who to | `tag`, `reveal`, `from` |
+| `circle_created`, `circle_joined`, `circle_compare` | `kit/app/social-views.js`, Circles; never the name, code or numbers | `on` for compare |
+| `proof_posted` | `kit/app/social-views.js`, Proof of Day; never the caption or photo | `card`, `photo` (true or false) |
+| `shield_used` | `kit/app/social-views.js`, every social surface | `kind` (`person`, `prop`, `post`, `circle`) |
+| `swipe_started`, `swipe_deeper`, `swipe_finished` | `kit/app/social-views.js`, the Learn swipe feed | `source` (`course`, `packs`); `items`, `deeper`, `minutes` on finish |
 
 Pricing page visits are `page_view`s of `/pricing.html`.
 
