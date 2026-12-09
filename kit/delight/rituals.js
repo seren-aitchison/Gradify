@@ -30,7 +30,7 @@ export function firstMinute({ now = Date.now(), seen = null } = {}) {
 }
 
 // ---------- Mirror ----------
-export const MIRROR_PROMPT = "One thing I noticed today:";
+export const MIRROR_PROMPT = "One thing that stood out today:";
 /** One line a day, replacing the day's earlier one; the last 120 days are kept. No category, no follow-up. */
 export function mirrorSave(list = [], text, now = Date.now()) {
   const t = clean(text, 280), day = key(now), rest = list.filter((m) => m.day !== day);

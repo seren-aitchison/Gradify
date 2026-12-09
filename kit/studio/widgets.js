@@ -48,6 +48,8 @@ export const WIDGETS = {
     extra: (d) => spark(growthSpark(d.reviews || [], { now: d.now || Date.now() })) },
   export_button: { id: "export_button", name: "Proof links", card: "learn", what: "A shortcut to your wallet's Proof links.",
     render: () => tile("export_button", "Proof", "Share", "Pick what's in it, and what isn't", "#/wallet") },
+  next_step: { id: "next_step", name: "Career next step", card: "career", what: "A shortcut to your one next step in Career.",
+    render: () => tile("next_step", "Career", "Next", "One step, from what you've already done", "#/career") },
 };
 export const WIDGET_IDS = Object.keys(WIDGETS);
 export const widgetInfo = (id) => WIDGETS[id] || null;

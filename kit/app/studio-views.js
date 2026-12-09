@@ -113,7 +113,7 @@ export async function renderStudio(view, c, arg = "") {
         ${pk.archived.length ? `<p class="small muted">Resting until their season comes round: ${pk.archived.map((p) => esc(p.name)).join(", ")}.</p>` : ""}</section>
 
       <section class="panel glass st-sec" aria-labelledby="st-garden"><h2 id="st-garden">Widget Garden</h2>
-        <p class="sup-sub">What a Home Screen widget would show: a mirror, not a nag. No streak, no badge, nothing about days away.</p>
+        <p class="sup-sub">What a Home Screen widget would show: a mirror, not a nag. No run to keep up, no badge, nothing about days away.</p>
         <div class="st-row">${sel("data-garden", GARDEN_KINDS, gardenKind, "Show")}<div class="st-garden" aria-live="polite"><span>${esc(g.title)}</span><b>${esc(g.big)}</b><span>${esc(g.line)}</span></div></div>
         ${HOME_SCREEN_WIDGET ? "" : `<p class="small muted">This is a preview. Putting it on your phone's Home Screen needs the Gradify app; a web app can't do it.</p>`}</section>
 
