@@ -68,7 +68,7 @@ test("remix: a link loads as the remixer's own; junk is refused, never thrown", 
 test("remix notes are off by default and send nothing while off", async () => {
   assert.equal(STUDIO_REMIX_NOTES, false);
   let called = 0; assert.equal(await registerSetup({ db: { rpc: () => { called++; } } }), null); assert.equal(called, 0);
-  const sql = await readFile(new URL("../supabase/migrations/20261218120000_studio_remix.sql", import.meta.url), "utf8");
+  const sql = await readFile(new URL("../supabase/migrations/20261218120200_studio_remix.sql", import.meta.url), "utf8");
   assert.match(sql, /enable row level security/g); assert.match(sql, /revoke all on table public\.studio_remixes/); assert.doesNotMatch(sql, /drop table|alter table public\.(profiles|household)/i);
 });
 test("widget slots: three at most, reorderable, the library matches the card registry", () => {

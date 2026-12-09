@@ -25,7 +25,7 @@ someone who visited before can still join through a friend.
 
 ## The progress gate (P10, not yet approved by the owner)
 
-`supabase/migrations/20261211120000_referral_pack_gate.sql` (tested in `tests/referrals-db.test.mjs`) adds the rule
+`supabase/migrations/20261211120100_referral_pack_gate.sql` (tested in `tests/referrals-db.test.mjs`) adds the rule
 from the strategy session: a referral qualifies only when **both** the referrer and the friend have each completed
 **3 checked packs**. It is enforced in the database.
 

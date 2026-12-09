@@ -105,7 +105,7 @@ the server, or limit credentials to timed exams marked on the server.
 
 Not part of the numbered batches; leave it off unless the owner has decided to run it (`docs/strategy/BACKWARDS.md`).
 
-1. **The migration**: `20261218120000_local_exchange.sql` (after `20261217120000_credentials.sql`). Rehearse it with
+1. **The migration**: `20261218120100_local_exchange.sql` (after `20261217120000_credentials.sql`). Rehearse it with
    `node --test tests/exchange.test.mjs`.
 2. **The function**: `supabase functions deploy skill-check`, then `supabase secrets set LOCAL_EXCHANGE=on
    EXCHANGE_REVIEWERS=<comma-separated reviewer user ids>`. It signs with the batch 7 key (`CREDENTIAL_SIGNING_JWK`).
@@ -188,3 +188,17 @@ Until the provider is on, the app checks Supabase's public settings and hides th
   - check nothing arrives in quiet hours
   - check no more than the cap arrive in a day
 - Google sign-in should complete and return to the app.
+
+## Gradify Admin (institutions), switched off
+
+`20261218120000_institutions.sql` (after `20261217120000_credentials.sql`) adds institutions, groups, card templates, assignments, `institution_grants` and the person-owned `completion_records`, plus a `source` column on `plan_blocks`. It changes nothing for anyone: `institution_settings.enabled` is false and every function refuses until it is true. Rehearse it with `node --test tests/institutions-db.test.mjs`.
+
+To open it, in this order, each needing the owner's approval:
+
+1. Legal review of the institution terms and the retention question below, and an update to `privacy.html`.
+2. Apply the migration.
+3. Add the first institution and its admin by hand with the service role (`institutions`, `institution_admins`). There is no sign-up for institutions.
+4. `update public.institution_settings set enabled = true;`
+5. Set `INSTITUTIONS_ON = true` in `kit/institutions/flag.js` (this shows `admin.html`, the `#/work` screen and the Work card), and rebuild.
+
+Decisions for the owner: whether an institution keeps an audit copy after a person switches access off or leaves (built as: it doesn't, the row reads "Access withdrawn"); whether completion needs an institution co-signature (then the record could be graded `partner`; today it is `self`, recorded by the person); how invitations reach people (the in-app card exists, a push notification needs the push-send function wired to `my_work()`).

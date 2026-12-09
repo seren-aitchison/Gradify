@@ -18,6 +18,8 @@ import { renderQualifications, renderChapter } from "./record-views.js";
 import { renderCareer } from "./career-views.js";
 import { renderExchange } from "./exchange-views.js";
 import { LOCAL_EXCHANGE } from "../../gradify.config.js";
+import { renderWork } from "./work-views.js";
+import { institutionsOn } from "../institutions/flag.js";
 import { compassTime } from "../wallet/compass.js";
 import { savePrefs } from "../core/push.js";
 import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalogue } from "./welcome-view.js";
@@ -241,6 +243,7 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), fitness: () => renderSupport(renderFitness), admin: () => renderSupport(renderAdmin),
   qualifications: () => renderSupport(renderQualifications), chapter: () => renderSupport(renderChapter), career: () => renderSupport(renderCareer),
   studio: (arg) => renderSupport((v, c) => renderStudio(v, c, arg)), rituals: () => renderSupport(renderRituals),
+  work: () => renderSupport(renderWork),
   ...(LOCAL_EXCHANGE ? { exchange: () => renderSupport(renderExchange) } : {}) };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
@@ -2411,6 +2414,8 @@ async function start() {
   syncMirror(profile);   // the account's settings, for every site in this browser
   syncStudio(learnerOf(profile));   // the Studio's palette, kept on this device for first paint (kit/core/theme-boot.js)
   import("../core/studying.js").then((m) => m.syncStudying(store)).catch(() => {});   // "Your courses", on every device
+  // institution cards (kit/institutions/, off): keep the Work card and institutional deadlines current. Does nothing while the flag is off.
+  if (institutionsOn()) import("../institutions/client.js").then((m) => m.syncWork({ db: store.db, store, setWork: async ({ assigned, work }) => { const cards = { ...(learnerOf(profile).cards || {}), assigned, work }; await saveLearner(store, { cards }); profile = await store.getProfile(); } })).catch(() => {});
   // calendar links saved before November 2026 are removed from the account and this browser (a feed link works like
   // a password); events already imported from them stay in the plan, and the calendar panel says so once
   {

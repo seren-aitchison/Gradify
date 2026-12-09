@@ -1,4 +1,4 @@
-// The Local Skills Exchange (kit/exchange/skills.js, the skill-check function, 20261218120000_local_exchange.sql):
+// The Local Skills Exchange (kit/exchange/skills.js, the skill-check function, 20261218120100_local_exchange.sql):
 // gradify verifies the skill, never the person or the event. Switched off, adults only, no directory, no meeting
 // arrangement, and a verified skill lands in the wallet as a signed credential graded "Verified by project".
 import { test } from "node:test";
@@ -109,7 +109,7 @@ test("the wallet reads a verified skill from the ledger as 'Verified by project'
 });
 
 test("there's no directory, search or meeting arrangement anywhere in the build", async () => {
-  const src = (await Promise.all(["kit/exchange/skills.js", "kit/app/exchange-views.js", "supabase/functions/skill-check/index.ts", "supabase/migrations/20261218120000_local_exchange.sql"].map(read))).join("\n");
+  const src = (await Promise.all(["kit/exchange/skills.js", "kit/app/exchange-views.js", "supabase/functions/skill-check/index.ts", "supabase/migrations/20261218120100_local_exchange.sql"].map(read))).join("\n");
   assert.ok(!/fetch\(|XMLHttpRequest|navigator\.geolocation|\.from\("(?!skill_checks|credentials|learning_events|exchange_members)/.test(src), "no network or location calls beyond its own tables");
   assert.ok(!/create table[^;]*(listing|offer|request|directory|location|message)/i.test(src), "offers and requests are never stored where others can read them");
   const fn = await read("supabase/functions/skill-check/index.ts");
@@ -137,7 +137,7 @@ async function db() {
 }
 
 test("the migration passes the safety allowlist", async () => {
-  assert.deepEqual(destructive(await read("supabase/migrations/20261218120000_local_exchange.sql")), []);
+  assert.deepEqual(destructive(await read("supabase/migrations/20261218120100_local_exchange.sql")), []);
 });
 
 test("skill checks and membership: written only by the function, read only by their owner, never anonymous", async () => {

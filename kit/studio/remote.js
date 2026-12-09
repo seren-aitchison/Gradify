@@ -1,4 +1,4 @@
-// Remix notes: the one part of the Studio that needs the server (supabase/migrations/20261218120000_studio_remix.sql).
+// Remix notes: the one part of the Studio that needs the server (supabase/migrations/20261218120200_studio_remix.sql).
 // OFF until the owner has run that migration and turned this on. While it is off, no share link carries an id, nothing is
 // sent anywhere, and the Studio shows no remix line. Counts only: never who, never which setup, never a ranking.
 export const STUDIO_REMIX_NOTES = false;

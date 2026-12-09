@@ -2370,6 +2370,7 @@ a.onb-card.wel-first { text-decoration: none; color: var(--fg); }
 .scard-ic { width: 36px; height: 36px; border-radius: 12px; display: grid; place-items: center; background: color-mix(in srgb, var(--card) 28%, transparent); }
 .scard-ic svg { width: 18px; height: 18px; }
 .scard-st { font-size: 13px; color: var(--mute); }
+.scard-tag { font-size: 12px; font-weight: 650; letter-spacing: .04em; text-transform: uppercase; color: var(--mute); border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; vertical-align: middle; }
 .scard p { margin: 0; font-size: 15px; }
 .scard-wait { display: flex; flex-wrap: wrap; gap: 8px; }
 .scard-wait input { min-height: 44px; border-radius: 12px; padding: 0 12px; font-size: 15px; min-width: 14rem; }
