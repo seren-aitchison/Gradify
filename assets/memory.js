@@ -22,7 +22,8 @@ export function togglePin(path, title) {
   return !has;
 }
 
-// ---------- study streak: days on which the visitor did something (a quiz, a tool, a review) ----------
+// ---------- study days: days on which the visitor did something (a quiz, a tool, a review) ----------
+// Shown as Momentum ("5 of the last 14 days"), never as a streak to keep (strategy minutes §17, §19).
 /** pure: the current streak from a list of day keys, counting today or, if today is empty, up to yesterday */
 export function streakOf(days, today = new Date()) {
   const s = new Set(days); let n = 0, d = new Date(today);
@@ -32,6 +33,7 @@ export function streakOf(days, today = new Date()) {
 }
 export function studied() { const days = get("gradify.days", []); const k = dayKey(); if (!days.includes(k)) set("gradify.days", [...days, k].slice(-400)); }
 export const streak = () => streakOf(get("gradify.days", []));
+export const recentDays = (days = get("gradify.days", []), today = new Date()) => { const s = new Set(days); let n = 0; for (let i = 0; i < 14; i++) if (s.has(dayKey(new Date(today.getTime() - i * DAY)))) n++; return n; };
 
 // ---------- topic confidence and reviews ----------
 // low → review tomorrow, medium → in 3 days, strong → in 7 days (a simple spaced schedule; the app itself uses FSRS)
@@ -62,11 +64,11 @@ export function badgeTitle(doc = document) {
 
 /** the "pick up where you left off" strip: reviews due, low-confidence topics, recent pages and pinned tools */
 export function resumeHtml(esc, here = "") {
-  const d = due().slice(0, 3), r = recent().filter((x) => x.path !== here).slice(0, 4), p = pins().slice(0, 4), s = streak();
+  const d = due().slice(0, 3), r = recent().filter((x) => x.path !== here).slice(0, 4), p = pins().slice(0, 4), s = recentDays();
   if (!d.length && !r.length && !p.length) return "";
   const a = (x) => `<a href="${esc(x.path)}">${esc(x.title)}</a>`;
   return `<div class="resume">
-    ${s > 1 ? `<p class="resume-streak">${s}-day study streak. Keep it going today.</p>` : ""}
+    ${s > 1 ? `<p class="resume-streak">You've studied on ${s} of the last 14 days. Welcome back.</p>` : ""}
     ${d.length ? `<p><b>Due for review:</b> ${d.map((x) => `${a(x)}${x.level === "low" ? " (you marked it low confidence: try the 3-question quiz first)" : ""}`).join(" · ")}</p>` : ""}
     ${p.length ? `<p><b>Pinned:</b> ${p.map(a).join(" · ")}</p>` : ""}
     ${r.length ? `<p><b>Pick up where you left off:</b> ${r.map(a).join(" · ")}</p>` : ""}

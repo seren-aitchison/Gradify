@@ -854,3 +854,17 @@ main.seo .mt-table td.hit { background: var(--fg); color: var(--bg); font-weight
 .spell-table td { height: 40px; min-width: 6em; border: 1px solid var(--line); }
 @media (max-width: 480px) { .ws-list { columns: 1; } }
 @media print { .ws-sheet { color: #000; } .ws-list { columns: 2; } }
+
+/* "Checked, not generated": the line that says where a page's content was checked (exam traps, Verified) */
+.checked-line { border-left: 3px solid #16a34a; padding: 6px 12px; background: rgba(22, 163, 74, .08); border-radius: 0 10px 10px 0; }
+/* getgradify.com/verified/ */
+.vsteps li { margin: 6px 0; }
+.vtable { width: 100%; border-collapse: collapse; font-size: 14px; }
+.vtable th, .vtable td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line-strong); vertical-align: top; }
+.vtable td b { font-variant-numeric: tabular-nums; }
+.vbar { display: block; height: 4px; margin-top: 4px; border-radius: 4px; background: var(--inset); overflow: hidden; }
+.vbar i { display: block; height: 100%; background: #16a34a; }
+.vbadge { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: rgba(22, 163, 74, .15); color: #15803d; }
+[data-verified-join] select { font: inherit; color: var(--fg); background: var(--inset); border: 1px solid var(--line-strong); border-radius: 10px; padding: 10px 12px; flex: 1 1 180px; }
+[data-verified-join] .optin-row + .optin-row { margin-top: 8px; }
+.table-scroll { overflow-x: auto; }

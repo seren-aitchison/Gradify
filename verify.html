@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Check a credential · Gradify</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://getgradify.com/verify.html">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Check a Gradify credential: whether the signature is genuine, whether it is still valid, and what it says, in plain English.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gradify">
+  <meta property="og:title" content="Check a Gradify credential">
+  <meta property="og:description" content="Signed Open Badges 3.0 credentials, checked in your browser against Gradify's public key.">
+  <meta property="og:image" content="https://getgradify.com/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/icons/favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/Inter-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/kit/styles/base.css">
+  <script src="/kit/core/theme-boot.js"></script>
+  <style>
+    body { background: var(--bg); }
+    .top { max-width: 760px; margin: 0 auto; padding: 18px 16px 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .brand { font-weight: 800; font-size: 19px; color: var(--fg); text-decoration: none; letter-spacing: -.01em; }
+    main { max-width: 760px; margin: 0 auto; padding: 28px 16px 80px; display: grid; gap: 18px; }
+    .kicker { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); margin: 0; }
+    h1 { font-size: clamp(28px, 5vw, 40px); letter-spacing: -.02em; line-height: 1.1; margin: 6px 0; text-wrap: balance; }
+    h2 { font-size: 17px; margin: 0 0 6px; }
+    .sub, .fine { color: var(--mute); margin: 0; }
+    .fine { font-size: 13px; }
+    .box { border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 18px 20px; }
+    .big { font-size: 19px; line-height: 1.45; margin: 0; }
+    .verdict { display: flex; gap: 14px; align-items: flex-start; }
+    .mark { flex: 0 0 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; font-size: 24px; font-weight: 800; color: #fff; }
+    .good .mark { background: #15803d; } .bad .mark { background: #b91c1c; } .warn .mark { background: #b45309; }
+    .big { font-size: 19px; line-height: 1.45; margin: 0; }
+    dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 16px; margin: 0; }
+    dt { color: var(--mute); } dd { margin: 0; }
+    .pp-btn { min-height: 44px; font-size: 15px; border-radius: 12px; padding: 0 16px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); cursor: pointer; font-weight: 600; }
+    .pp-btn.primary { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+    .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    textarea { width: 100%; min-height: 140px; font: 13px/1.4 ui-monospace, monospace; border-radius: 12px; border: 1px solid var(--line); padding: 12px; background: var(--bg); color: var(--fg); box-sizing: border-box; }
+    .qr { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+    .qr svg { border-radius: 12px; }
+    .empty { text-align: center; padding: 40px 0; }
+  </style>
+
+  <!-- module-preload: written by scripts/preload-modules.mjs; run it after changing imports -->
+  <link rel="modulepreload" href="/gradify.config.js">
+  <link rel="modulepreload" href="/kit/wallet/qr.js">
+  <link rel="modulepreload" href="/kit/wallet/vc.js">
+  <link rel="modulepreload" href="/kit/wallet/formats.js">
+  <link rel="modulepreload" href="/kit/core/locale.js">
+  <link rel="modulepreload" href="/kit/wallet/grade.js">
+  <link rel="modulepreload" href="/kit/curriculum/scales.js">
+  <!-- /module-preload --></head>
+<body>
+  <header class="top"><a class="brand" href="/">Gradify</a></header>
+  <main id="verify" aria-live="polite"><p class="sub">Checking…</p></main>
+  <script type="module">
+    // The verify page (docs/STRATEGY-BUILD-PLAN.md 4.2, batch 7): a Gradify credential is an Open Badges 3.0 / W3C
+    // Verifiable Credential signed with Ed25519 (eddsa-jcs-2022). This page checks the signature here, in the browser,
+    // against Gradify's public key (/.well-known/did.json), asks the server only whether the holder has switched it
+    // off, and says what it means in plain English. It never shows whose account it came from.
+    import { SUPABASE_URL, SUPABASE_ANON_KEY } from "/gradify.config.js";
+    import { qrSvg } from "/kit/wallet/qr.js";
+    import { ISSUER } from "/kit/wallet/vc.js";
+    import { check, exportAs } from "/kit/wallet/formats.js";
+    import { formatDate, regionFrom } from "/kit/core/locale.js";
+    const root = document.getElementById("verify");
+    const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    // dates in the reader's own region (kit/core/locale.js): a saved choice, then the browser language, then the time zone
+    const region = regionFrom({ saved: (() => { try { return localStorage.getItem("gradify.region"); } catch { return null; } })(), language: navigator.language, timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone });
+    const day = (d) => (d ? formatDate(d, region) : "");
+    const ga = (n, p = {}) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
+    // Gradify's own key from this site (the same file did:web:getgradify.com resolves to); other did:web issuers over HTTPS
+    const fetchDid = async (url, did) => { const r = await fetch(did === ISSUER.id ? "/.well-known/did.json" : url); if (!r.ok) throw new Error("no key"); return r.json(); };
+    const id = new URLSearchParams(location.hash.slice(1)).get("c");
+    let ed = true; try { await crypto.subtle.importKey("raw", new Uint8Array(32), { name: "Ed25519" }, false, ["verify"]); } catch { ed = false; }
+
+    // "input" is a credential in any format kit/wallet/formats.js reads: JSON, a compact JWT, an SD-JWT or a presentation
+    async function show(input, { revoked = false, revokedAt = null, source = "link" } = {}) {
+      const r = ed ? await check(input, { fetchDid }) : { ok: false, reason: "browser", format: "unknown", summary: null };
+      const d = r.summary || { title: "Credential", holder: null, says: "", how: "", grade: null, issuer: "", issued: null, until: null };
+      const vc = r.credential || input;
+      const [tone, mark, head, sub] = !ed ? ["warn", "?", "This browser can't check signatures", "Open this page in an up-to-date browser (Chrome, Edge, Firefox or Safari) to check it."]
+        : revoked ? ["bad", "✕", "Switched off by its holder", `The person this was issued to switched it off${revokedAt ? ` on ${day(revokedAt)}` : ""}. Don't rely on it.`]
+        : r.reason === "hosted" ? ["warn", "?", "Read, but not checked here", r.note]
+        : r.reason === "unreadable" || r.reason === "unknown" ? ["bad", "✕", "This isn't a credential this page can read", "It reads Open Badges 3.0 and 2.0, W3C Verifiable Credentials, Comprehensive Learner Records, JWT and SD-JWT credentials, and presentations of them."]
+        : r.reason === "disclosures" ? ["bad", "✕", "Something in this credential has been changed", "A detail it reveals doesn't match what the issuer signed. Don't rely on it."]
+        : r.reason === "signature" ? ["bad", "✕", "This credential has been changed", "The signature doesn't match what it says, so something in it was edited after it was signed. Don't rely on it."]
+        : r.reason === "key" ? ["warn", "?", "The signing key couldn't be checked", r.gradify ? "Gradify's public key couldn't be found just now. Try again later." : "The issuer's public key couldn't be found."]
+        : r.reason ? ["bad", "✕", "This isn't a credential this page can check", "It has no signature this page can check. It checks eddsa-jcs-2022 proofs and EdDSA or ES256 signed tokens."]
+        : r.expired ? ["warn", "!", "Genuine, but expired", `The signature is genuine. It was valid until ${day(d.until)}.`]
+        : r.gradify ? ["good", "✓", "Genuine: signed by Gradify", "The signature matches, so nothing in it has been changed since Gradify signed it."]
+        : ["warn", "✓", `Signed by ${d.issuer || "another issuer"}`, "The signature matches, but this issuer isn't Gradify, and Gradify can't vouch for who they are."];
+      ga("verify_open", { source, result: !ed ? "browser" : revoked ? "revoked" : r.ok ? (r.expired ? "expired" : r.gradify ? "genuine" : "other_issuer") : r.reason });
+      document.title = `${d.title} · Check a credential · Gradify`;
+      root.innerHTML = `
+        <div><p class="kicker">Check a credential</p><h1>${esc(d.title)}</h1></div>
+        <section class="box verdict ${tone}"><span class="mark" aria-hidden="true">${mark}</span><div><h2>${esc(head)}</h2><p class="sub">${esc(sub)}</p></div></section>
+        ${d.says ? `<section class="box"><h2>What it says</h2><p class="big">${esc(d.says)}</p></section>` : ""}
+        <section class="box"><h2>How it was proven</h2><dl>
+          ${d.grade ? `<dt>Evidence Grade</dt><dd><b>${esc(d.grade)}</b></dd>` : ""}
+          ${d.how ? `<dt>What counted</dt><dd>${esc(d.how)}</dd>` : ""}
+          ${d.holder ? `<dt>Name on it</dt><dd>${esc(d.holder)} <span class="fine">(added by the holder; Gradify doesn't check names or identity)</span></dd>` : ""}
+          <dt>Issued by</dt><dd>${esc(d.issuer)}</dd>
+          ${d.issued ? `<dt>Issued</dt><dd>${day(d.issued)}</dd>` : ""}${d.until ? `<dt>Valid until</dt><dd>${day(d.until)}</dd>` : ""}
+        </dl></section>
+        <div class="row"><button type="button" class="pp-btn" data-dl="json">Download the credential${typeof input === "string" ? "" : " (JSON)"}</button>${r.format === "ob2" || r.format === "vp" || typeof vc !== "object" ? "" : `<button type="button" class="pp-btn" data-dl="presentation">As a presentation</button><button type="button" class="pp-btn" data-dl="text">In plain words</button>`}<a class="pp-btn" style="display:inline-flex;align-items:center;text-decoration:none" href="/verify.html">Check another</a></div>
+        ${source === "link" ? `<section class="box qr">${qrSvg(location.href, { label: "QR code for this page", size: 132 })}<p class="fine">Scan to check this on another device.</p></section>` : ""}
+        ${r.gradify ? `<p class="fine">The signature was checked in this browser against Gradify's public key, published at <code>getgradify.com/.well-known/did.json</code> (did:web:getgradify.com). The answers it describes were marked by Gradify's course software as they were answered. It's a ${esc(r.label || "W3C Verifiable Credential")}, so any compatible verifier can check it too, without Gradify.</p>`
+          : `<p class="fine">Format: ${esc(r.label)}. ${esc(r.note || "Any signature was checked in this browser against the key the issuer publishes. Gradify doesn't vouch for this issuer or for what it says.")}</p>`}`;
+      root.querySelectorAll("[data-dl]").forEach((b) => b.addEventListener("click", () => {
+        const x = typeof input === "string" && b.dataset.dl === "json" ? { body: input, mime: "text/plain", filename: "gradify-credential.txt" } : exportAs(vc, b.dataset.dl);
+        const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([x.body], { type: x.mime })); a.download = x.filename; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      }));
+    }
+
+    function form(note = "") {
+      root.innerHTML = `
+        <div><p class="kicker">Check a credential</p><h1>Is this credential genuine?</h1><p class="sub">Open the link a Gradify learner shared, or paste or choose the credential file (JSON) below. It's checked here, in your browser.</p></div>
+        ${note ? `<section class="box verdict bad"><span class="mark" aria-hidden="true">✕</span><div><p class="sub">${esc(note)}</p></div></section>` : ""}
+        <form class="box" data-check><label for="vc"><h2>The credential</h2></label><textarea id="vc" spellcheck="false" placeholder='{ "@context": [...], "type": ["VerifiableCredential", "OpenBadgeCredential"], ... }'></textarea>
+          <div class="row" style="margin-top:10px"><button class="pp-btn primary" type="submit">Check it</button><label class="pp-btn" style="display:inline-flex;align-items:center">Choose a file<input type="file" accept=".json,.jwt,.txt,application/json,application/ld+json,text/plain" hidden></label></div></form>`;
+      const f = root.querySelector("[data-check]"), ta = root.querySelector("#vc");
+      f.querySelector("input[type=file]").addEventListener("change", async (e) => { const file = e.target.files[0]; if (file && file.size < 200000) ta.value = await file.text(); });
+      f.addEventListener("submit", (e) => { e.preventDefault(); if (!ta.value.trim()) return form("Paste the whole credential, or choose its file."); show(ta.value, { source: "file" }); });
+    }
+
+    if (id && /^[0-9a-f-]{36}$/i.test(id) && SUPABASE_URL) {
+      let r = null;
+      try { const res = await fetch(`${SUPABASE_URL}/rest/v1/rpc/credential_view`, { method: "POST", headers: { apikey: SUPABASE_ANON_KEY, Authorization: `Bearer ${SUPABASE_ANON_KEY}`, "Content-Type": "application/json" }, body: JSON.stringify({ p_id: id }) }); r = res.ok ? await res.json() : null; } catch { r = null; }
+      if (r?.ok) await show(r.credential, { revoked: r.revoked, revokedAt: r.revoked_at }); else form("This link doesn't open a credential. It may have been cut short when it was copied.");
+    } else form();
+  </script>
+</body>
+</html>

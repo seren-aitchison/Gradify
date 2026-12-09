@@ -1,5 +1,10 @@
 # Gradify Pro launch email (code GRADIFY48)
 
+> **Retired, December 2026.** The owner removed the £5 first-month offer (no blanket discounts, no countdowns:
+> docs/strategy/ROADMAP.md P06, rule R64). Do not send this email. The app and pricing page no longer show the offer
+> (`OFFER_ON = false` in `kit/data/offer.js`). To stop the code being used at Stripe too, the owner can deactivate the
+> GRADIFY48 promotion code in the Stripe Dashboard (it also expired on 22 November 2026).
+
 The introductory email for Gradify Plus: £5 for the first month with code **GRADIFY48**, one use per person,
 ending 48 hours after launch. Nothing here has been sent. `campaign/` is left out of the published site
 (`scripts/build-site.mjs`, `EXCLUDE.top.campaign`), so none of this appears on getgradify.com.

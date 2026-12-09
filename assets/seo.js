@@ -159,6 +159,20 @@ for (const f of $$("[data-optin]")) f.addEventListener("submit", async (e) => {
   } catch (err) { msg.textContent = err?.invalid ? err.message : "That didn't send. Try again in a moment."; }
 });
 
+// ---------- the Verified waitlist (getgradify.com/verified/): one list per subject and role ----------
+for (const f of $$("[data-verified-join]")) f.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const msg = f.querySelector(".optin-msg"), email = f.querySelector("input[type=email]").value, subject = f.querySelector("[name=subject]").value, role = f.querySelector("[name=role]").value;
+  if (!subject) { msg.textContent = "Choose a subject first."; return; }
+  msg.textContent = "Sending…";
+  try {
+    const { joinWaitlist } = await import("/kit/data/waitlist.js");
+    await joinWaitlist(email, `Verified: ${subject} (${role === "teacher" ? "teacher" : role === "reviewer" ? "reviewer" : "student"})`);
+    msg.textContent = role === "reviewer" ? `Thank you. We'll email you about reviewing ${subject}.` : `You're on the list. We'll email you once, when ${subject} is Verified.`;
+    f.querySelector("button").disabled = true;
+  } catch (err) { msg.textContent = err?.invalid ? err.message : "That didn't send. Try again in a moment."; }
+});
+
 // ---------- print: plain, or a mode (cheat sheet, blurting sheet, index cards) set on <html> while printing ----------
 for (const b of $$("[data-print]")) b.addEventListener("click", () => {
   const mode = b.dataset.print;

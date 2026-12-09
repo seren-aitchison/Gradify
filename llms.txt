@@ -40,9 +40,9 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Key-term games](https://getgradify.com/features/key-term-games/): Key-term games turn the vocabulary of any lesson, unit or your own flashcard deck into three quick games: Match, Speed round and Missing letters
 - [Interim quizzes](https://getgradify.com/features/interim-quizzes/): Every Gradify course has short quizzes along the way, at the end of each unit, so you know where you stand before you move on
 - [Gradify Tree](https://getgradify.com/features/gradify-tree/): The Gradify Tree grows as you learn, with a branch for every subject you study, so you can see your progress at a glance
-- [Heatmap](https://getgradify.com/features/heatmap/): The heatmap shows every day you've learned across every Gradify site, in one calendar grid, so gaps and streaks are easy to see
+- [Heatmap](https://getgradify.com/features/heatmap/): The heatmap shows every day you've learned across every Gradify site, in one calendar grid, so gaps and good runs are easy to see
 - [XP and levels](https://getgradify.com/features/xp-and-levels/): You earn XP for what you learn on Gradify and level up as it adds up
-- [Streaks](https://getgradify.com/features/streaks/): Gradify counts two kinds of streak: a daily streak for every day in a row you learn something, and a streak of correct answers in a row
+- [Momentum](https://getgradify.com/features/momentum/): Gradify shows Momentum instead of a streak: how many of the last 14 days you learned something, compared with your own 3-month average
 - [Challenges](https://getgradify.com/features/challenges/): Gradify sets daily and weekly challenges across your sites, such as a number of questions or lessons, for XP and rewards
 - [Reward scheme](https://getgradify.com/features/reward-scheme/): Gradify rewards long-term milestones, such as answering 1,000 questions or keeping a 100-day streak, and each one is earned once and kept
 - [Projects for XP](https://getgradify.com/features/projects-for-xp/): Projects for XP are real projects to complete step by step, such as teaching a topic in a 3-minute video
@@ -51,7 +51,7 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Tutors](https://getgradify.com/features/tutors/): In Gradify's community, learners offer to tutor in subjects they know well, and you can ask one for help inside Gradify
 - [Student mentors](https://getgradify.com/features/student-mentors/): Student mentors are students a year or two ahead of you who offer advice, on subjects, applications and what comes next, inside Gradify
 - [Study groups](https://getgradify.com/features/study-groups/): Gradify study groups are private groups with a join code, a chat, members and a weekly leaderboard, for revising together online
-- [Friends and school leaderboards](https://getgradify.com/features/friends-and-school-leaderboards/): Follow your friends with their friend code and compare progress on friends' and school leaderboards in Gradify
+- [Friends and your circle](https://getgradify.com/features/friends-and-your-circle/): Follow your friends with their friend code and see one shared total for the week: what you all did together, and your own part of it
 - [Community chats](https://getgradify.com/features/community-chats/): Gradify has a chat for every subject and site, where learners can ask and answer each other's questions about what they're studying
 - [InternshipGradify](https://getgradify.com/features/internshipgradify/): InternshipGradify lists well-known internship, placement and work experience schemes in the UK, matched to the subjects you study
 
@@ -137,6 +137,8 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Exam stress calm reset](https://getgradify.com/tools/calm-reset/): 60 seconds of paced breathing, then one small task.
 - [Mistake log (error log)](https://getgradify.com/tools/mistake-log/): Log what you got wrong and why; see your pattern.
 - [Syllabus coverage checker](https://getgradify.com/tools/syllabus-checker/): Paste the spec and your notes: see what's missing.
+- [Audit a lesson](https://getgradify.com/tools/audit-a-lesson/): Paste a lesson plan: a score on nine dimensions, flags in plain words, fixes.
+- [Check a flashcard](https://getgradify.com/tools/check-a-flashcard/): Is the answer really in your notes? Paste the card and the notes.
 - [Mark scheme checker](https://getgradify.com/tools/mark-scheme-checker/): Which mark-scheme points your answer mentions.
 - [Citation and reference formatter](https://getgradify.com/tools/citation-helper/): Harvard, APA 7, MLA 9, Chicago, Vancouver and IEEE, with the in-text form.
 - [Essay outline helper](https://getgradify.com/tools/essay-outline-helper/): Turn an essay question into a paragraph plan with word counts.

@@ -61,6 +61,12 @@ export const SPECS = [
   spec({ id: "aqa-gcse-chemistry", subject: "chemistry", body: "aqa", qual: "gcse", title: "AQA GCSE Chemistry", code: "8462", firstTeaching: 2016, firstExams: 2018,
     confirmed: true, version: "1.1", source: "https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF", checkedOn: "2026-11-25", statements: "imported", applies: { from: "2016", to: null },
     document: { url: "https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-8462-SP-2016.PDF", sha1: "9e1579c8cdada254bf7726b794379cf4c1a56036", version: "1.1", versionDate: "2019-10-04", pages: 112, checkedOn: "2026-11-25" } }),
+  // Checked 2026-12-07 against the PDF on AQA's file host: "AQA AS and A-level Chemistry 7404 7405 … Version 1.1
+  // 1 December 2015". The SHA-1 is the file's own (AQA's page wasn't compared).
+  spec({ id: "aqa-a-level-chemistry", subject: "chemistry", body: "aqa", qual: "a-level", title: "AQA A level Chemistry", code: "7405", firstTeaching: 2015, firstExams: 2016,
+    confirmed: true, version: "1.1", source: "https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF", checkedOn: "2026-12-07", statements: "imported", applies: { from: "2015", to: null },
+    content: { first: "3.1", stop: "^4\\s+Scheme", split: true, modules: 3 },
+    document: { url: "https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF", sha1: "9bc48d822ce0f2a5b8a6ce62de590a4c06281535", version: "1.1", versionDate: "2015-12-01", pages: 96, checkedOn: "2026-12-07" } }),
   spec({ id: "aqa-a-level-accounting", subject: "finance", body: "aqa", qual: "a-level", title: "AQA A level Accounting", code: "7127", firstTeaching: 2017, firstExams: 2019,
     confirmed: true, version: "1.1", source: "https://cdn.sanity.io/files/p28bar15/green/4d3d81453c58c69d8a821b30e08e5f87aa76fad9.pdf", checkedOn: "2026-12-09", statements: "imported", applies: { from: "2017", to: null },
     document: { url: "https://cdn.sanity.io/files/p28bar15/green/4d3d81453c58c69d8a821b30e08e5f87aa76fad9.pdf", sha1: "4d3d81453c58c69d8a821b30e08e5f87aa76fad9", version: "1.1", versionDate: "2026-10-01", pages: 40, checkedOn: "2026-12-09" } }),

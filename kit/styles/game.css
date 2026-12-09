@@ -21,6 +21,7 @@
 .gj-ring b { font-size: 30px; line-height: 1; } .gj-ring small { font: 10px var(--mono); color: var(--mute); text-transform: uppercase; letter-spacing: .12em; }
 .gj-goal { display: grid; grid-template-columns: 56px 1fr; gap: 10px; align-items: start; } .gj-goal svg { width: 56px; height: 56px; transform: rotate(-90deg); }
 .gj-goal circle { fill: none; stroke-width: 8; } .gj-goal .bg { stroke: rgba(var(--ink-rgb), .08); } .gj-goal .fg { stroke: var(--ok); stroke-linecap: round; transition: stroke-dashoffset .6s ease; }
+.gj-mospark { display: flex; gap: 3px; align-items: flex-end; height: 16px; margin: 6px 0 4px; } .gj-mospark i { flex: 1; max-width: 8px; height: 6px; border-radius: 2px; background: rgba(var(--ink-rgb), .12); } .gj-mospark i.on { height: 14px; background: var(--ok); }
 .gj-goal select { margin-left: 6px; background: transparent; color: var(--fg); border: 1px solid var(--line); border-radius: 12px; padding: 2px 4px; }
 .gj-next { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
 .gj-step { text-decoration: none; color: var(--fg); display: grid; gap: 4px; transition: border-color .2s; }
@@ -1146,7 +1147,7 @@ body:has(.dt-dock.on) .gx-totop { bottom: calc(90px + env(safe-area-inset-bottom
 .dt-today .dt-checks > li[data-intent="full"] { background: color-mix(in srgb, var(--acc) 16%, transparent); } .dt-today .dt-checks > li[data-intent="full"]::after { content: "Log it"; left: 12px; color: var(--acc); }
 .dt-today .dt-checks > li[data-intent="floor"] { background: color-mix(in srgb, var(--acc) 8%, transparent); } .dt-today .dt-checks > li[data-intent="floor"]::after { content: "Floor"; left: 12px; color: var(--acc); }
 .dt-today .dt-checks > li[data-intent="later"] { background: color-mix(in srgb, #6a78a3 14%, transparent); } .dt-today .dt-checks > li[data-intent="later"]::after { content: "This evening"; right: 12px; color: #4d5b86; }
-.dt-board[data-dark="1"] .dt-today .dt-checks > li[data-intent="later"]::after { color: #aab6dd; }
+.dt-board[data-dark="1"] .dt-today .dt-checks > li[data-intent="later"]::after { color: #aab6dd; color: light-dark(#2b428c, #aab6dd); }
 .dt-checks li.dt-eve { display: flex; align-items: center; gap: 8px; padding: 14px 0 6px; font: 600 12px var(--sans); letter-spacing: .05em; text-transform: uppercase; color: var(--dt-mute); border-top: 1px solid var(--dt-line); }
 .dt-checks li.dt-eve .ico { width: 14px; height: 14px; }
 .dt-checks li.later { opacity: .72; }
@@ -1162,7 +1163,7 @@ body:has(.dt-dock.on) .gx-totop { bottom: calc(90px + env(safe-area-inset-bottom
 .dt-board:not([data-dark="1"]) .dt-today[data-tod="night"] { background-image: linear-gradient(180deg, color-mix(in srgb, #3b4a9a 10%, var(--dt-card)), var(--dt-card)); }
 /* the focus curtain: the whole page folds to one glowing dot and a ring counting down */
 html.dt-curtained { overflow: hidden; }
-.dt-curtain { position: fixed; inset: 0; z-index: 2000; display: grid; place-items: center; background: radial-gradient(60% 50% at 50% 45%, #11121c, #050509 75%); color: #f5f5f7; animation: dt-cin .5s ease both; }
+.dt-curtain { position: fixed; inset: 0; z-index: 2000; display: grid; place-items: center; background: radial-gradient(60% 50% at 50% 45%, #11121c, #050509 75%); background: radial-gradient(60% 50% at 50% 45%, light-dark(#f2f3f7, #11121c), light-dark(#ffffff, #050509) 75%); color: #f5f5f7; animation: dt-cin .5s ease both; }
 @keyframes dt-cin { from { opacity: 0; } }
 .dt-cin { position: relative; display: grid; justify-items: center; gap: 14px; }
 .dt-cring { width: min(64vw, 300px); height: auto; transform: rotate(-90deg); }

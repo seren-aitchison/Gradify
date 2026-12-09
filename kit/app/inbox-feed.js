@@ -2,7 +2,7 @@
 // trouble from the learner-state sync, and the actions that change the plan. Rules: kit/intel/inbox.js.
 //
 //   feedInbox(m, { extraDates })   from the model: deadlines this week, sessions missed and starting, cards due,
-//                                  topics slipping, the streak
+//                                  topics slipping
 //   watchSync()                    sync failing or offline for a while becomes an important item; recovering is noted
 //   inboxActions({ store, rerender, intel })   done, tomorrow, plan, retry
 import { setLive, notify, onInboxAction } from "../ui/inbox.js";
@@ -30,7 +30,7 @@ export function feedInbox(m, { extraDates = [], rebuild = null } = {}) {
     deadlines: deadlinesAhead(blocks, { now, days: 8, extra: extraDates }),
     missed: missed.map((b) => ({ id: b.id, title: b.title, day: b.day })),
     nextSession: sum.nextSession ? { id: sum.nextSession.id, title: sum.nextSession.title, start_min: sum.nextSession.start_min, href: blocks.find((b) => b.id === sum.nextSession.id)?.m?.link?.href || "app.html#/today" } : null,
-    dueCards: sum.dueCards, fading: sum.fading, streak: sum.streak, studiedToday: sum.studiedToday,
+    dueCards: sum.dueCards, fading: sum.fading, studiedToday: sum.studiedToday,
     sync,
   }, now);
   setLive(items);

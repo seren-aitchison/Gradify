@@ -26,9 +26,9 @@ test("a duel scores every day each of you did, so both can score on the same day
   const s = duelScore({ starts: "2026-12-07", mine_days: ["2026-12-07", "2026-12-08", "2026-12-10"], their_days: ["2026-12-07", "2026-12-09"] }, now);
   assert.equal(s.mine, 3); assert.equal(s.theirs, 2); assert.equal(s.both, 1);
   assert.equal(s.played, 4); assert.equal(s.left, 3); assert.equal(s.status, "on"); assert.equal(s.lead, "me");
-  assert.equal(duelLine(s, "Ben"), "3–2 · 3 days left, you lead");
+  assert.equal(duelLine(s, "Ben"), "Together: 5 of 14 · 3 days left, 1 day side by side"); assert.doesNotMatch(duelLine(s, "Ben"), /lead|won|–/);
   const done = duelScore({ starts: "2026-12-01", mine_days: ["2026-12-01"], their_days: ["2026-12-01"] }, now);
-  assert.equal(done.status, "done"); assert.equal(duelLine(done, "Ben"), "Drawn 1–1, 1 day side by side");
+  assert.equal(done.status, "done"); assert.equal(duelLine(done, "Ben"), "Together: 2 of 14, 1 day side by side. Nice week, you two.");
   assert.equal(duelScore({ starts: "2026-12-11" }, now).status, "upcoming");
   const html = duelHtml({ id: 4, status: "pending", habit: "<b>Read</b>", other_name: "Ben", i_challenged: false }, now);
   assert.match(html, /data-ok="1"/); assert.doesNotMatch(html, /<b>Read<\/b>/);
