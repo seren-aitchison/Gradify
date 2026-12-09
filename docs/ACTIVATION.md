@@ -127,6 +127,28 @@ works as before. The Learn swipe feed (`#/swipe`) needs nothing new.
 
 Rehearse it with `node --test tests/social-db.test.mjs`.
 
+### Last phases: practical skills, printable inserts, going global
+
+One migration: `20261225120000_skill_checks.sql` (after `20261218120000_social_layer.sql`). It backs Practical skills
+(`#/skills`, roadmap P60), which stays hidden behind `FLAGS.skillChecks` in `kit/data/features.js` until the owner
+switches it on (see `docs/strategy/BACKWARDS.md`).
+
+- One table, `skill_checks`, with row-level security on and **every grant revoked**. Everything goes through
+  security-definer functions: `skill_check_ask`, `skill_check_view`, `skill_check_confirm`, `skill_checks_mine`,
+  `skill_check_remove`, all for signed-in users only.
+- A check link works once and lasts 14 days; the learner can't check their own; the checker gives a name and a role
+  (peer or assessor) and confirms each item. Neither side's account id is ever returned to the other.
+- Gradify never stores the video or file: only an `https://` link and, optionally, a SHA-256 fingerprint.
+- There are no listings, search, meet-ups or matching functions, by design (rule R15).
+- Before switching the flag on, settle the liability wording on the screen ("Gradify checks the skill, not the
+  person, and doesn't arrange meet-ups") with whoever advises Gradify on it.
+
+Rehearse it with `node --test tests/skill-checks-db.test.mjs`.
+
+The printable inserts (`#/print`) and the framework levels on the Qualifications card need nothing new. The Europass
+copy of a signed credential is behind `FLAGS.europassExport`: before switching it on, run one downloaded copy through
+Europass's own credential validator and adjust `kit/wallet/elm.js` to what it reports (docs/strategy/GLOBAL.md).
+
 ## 2. Review security and data handling
 
 - **Row-level security:** each new table enables it, and every policy is `user_id = auth.uid()`.
