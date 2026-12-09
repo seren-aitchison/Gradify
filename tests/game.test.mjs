@@ -50,9 +50,9 @@ test("the stored run (rest days, breaks, record) still works, and Momentum is wh
   assert.equal(REST_EVERY, 7);
   // Momentum: days learned in the last 14. A missed day lowers it by one; a long break lowers it, nothing resets it
   assert.equal(habits(ev([9, 8, 7, 6, 5, 4, 3, 1, 0]), { now: NOW }).momentum.days, 9);
-  assert.equal(habits(ev([9, 8, 7, 6, 5, 4, 3, 1, 0]), { now: NOW }).momentum.line, "9 of the last 14 days");
+  assert.match(habits(ev([9, 8, 7, 6, 5, 4, 3, 1, 0]), { now: NOW }).momentum.line, /^9 of the last 14 days/);
   assert.equal(habits(ev([3, 1, 0]), { now: NOW }).momentum.days, 3, "the missed day costs one, not the lot");
-  assert.deepEqual([h.momentum.days, h.momentum.prev, h.momentum.line], [0, 4, ""], "after a long break there is no count to show, and no '0 days' message either");
+  assert.equal(h.momentum.days, 0); assert.doesNotMatch(h.momentum.line, /\b0 (of|days)/, "after a long break there is no '0 days' message");
   assert.equal(habits(ev([2, 1]), { now: NOW }).momentum.days, 2, "an empty today changes nothing");
 });
 

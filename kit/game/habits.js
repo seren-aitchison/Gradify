@@ -73,7 +73,7 @@ export function habitStats(counts, { target = 1, perWeek = 7, now = Date.now() }
   const want30 = perWeek >= 7 ? 30 : Math.round((30 / 7) * perWeek);
   const weekDone = (() => { let n = 0; const ws = weekStart(now); for (let i = 0; i < 7; i++) if (met(dayKey(ws + i * DAY + 12 * 36e5))) n++; return n; })();
   let met14 = 0; for (let i = met(today) ? 0 : 1, n = 0; n < 14; i++, n++) if (met(dayKey(now - i * DAY))) met14++;
-  return { met14, streak, best, unit: unitWord, checkins: keys.length, rate30: Math.min(1, met30 / Math.max(1, want30)), todayCount: counts.get(today) || 0, todayMet: met(today), weekDone, perWeek, target };
+  return { met14, momentum: met14, streak, best, unit: unitWord, checkins: keys.length, rate30: Math.min(1, met30 / Math.max(1, want30)), todayCount: counts.get(today) || 0, todayMet: met(today), weekDone, perWeek, target };
 }
 
 /** the grid: weeks × 7 days, oldest first, each cell { d, v: 0…1, lvl: 0…4, future, today } */

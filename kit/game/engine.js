@@ -73,7 +73,8 @@ export function momentumOf(has, { now = Date.now(), span = MOMENTUM_DAYS } = {})
   for (let i = 0; i < span; i++) { if (has(dayKey(addDays(today, -i)))) days++; if (has(dayKey(addDays(today, -i - span)))) prev++; }
   const line = !days ? "" : days === span ? `Every one of the last ${span} days` : `${days} of the last ${span} days`;
   const trend = !days ? "" : days > prev && prev ? `, up from ${prev}` : days === prev && prev ? ", holding steady" : "";
-  return { days, of: span, prev, line: line + trend, trend: days > prev ? "up" : days < prev ? "down" : "steady" };
+  // `n` as well as `days`: the same count under the name kit/game/self.js momentum() uses, so either can be passed on
+  return { days, n: days, of: span, prev, line: line + trend, trend: days > prev ? "up" : days < prev ? "down" : "steady" };
 }
 
 // ---------- habits and Momentum ----------

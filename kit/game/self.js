@@ -28,7 +28,7 @@ export function momentum(days, { now = Date.now(), window = WINDOW } = {}) {
   const n = count(set, end, window);
   const keys = [...set].sort(), first = keys.length ? start(new Date(`${keys[0]}T12:00:00`).getTime()) : null;
   const spark = Array.from({ length: window }, (_, i) => set.has(key(add(end, i - window + 1))));
-  if (first == null) return { n: 0, of: window, today: false, avg: null, bestYet: false, direction: "new", spark, line: "Your first day counts. That's all it takes." };
+  if (first == null) return { n: 0, days: 0, of: window, today: false, avg: null, bestYet: false, direction: "new", spark, line: "Your first day counts. That's all it takes." };
   // your own average over the 3 months before this window (only the time since you started), in "days per 14"
   const histDays = Math.min(90, Math.max(0, Math.round((add(end, -window) - first) / DAY) + 1));
   const avg = histDays >= window ? (count(set, add(end, -window), histDays) / histDays) * window : null;
@@ -43,7 +43,7 @@ export function momentum(days, { now = Date.now(), window = WINDOW } = {}) {
   else if (bestYet) line = `${n} of the last ${window} days. Your best run yet.`;
   else if (avg != null && n >= avg) line = `${n} of the last ${window} days, ${direction === "up" ? "above" : "in line with"} your 3-month average.`;
   else line = `${n} of the last ${window} days. Every one of them counts.`;
-  return { n, of: window, today: todayDone, avg: avg == null ? null : Math.round(avg * 10) / 10, bestYet, direction, spark, away, line };
+  return { n, days: n, of: window, today: todayDone, avg: avg == null ? null : Math.round(avg * 10) / 10, bestYet, direction, spark, away, line };
 }
 
 const mean = (xs) => xs.reduce((a, x) => a + x, 0) / xs.length;
