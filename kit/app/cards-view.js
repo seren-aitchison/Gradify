@@ -71,6 +71,7 @@ async function faceOf(id, x) {
   if (id === "fitness") return mod.todayFace({ rec: recovery({ today: { hours: x.load?.todayH || 0, drop: null }, examIn: x.load?.examIn ?? null }) });
   if (id === "life_admin") return mod.todayFace({ view: adminView(x.learner.admin || {}) });
   if (id === "qualifications") return mod.todayFace({ quals: x.learner.quals || [], deadline: x.deadline, offering: academic.offering?.name || null });
+  if (id === "compliance") return mod.todayFace({ work: x.learner.cards?.work || [] }) || { action: "Nothing assigned to you right now", why: "", href: "#/work", cta: "Open" };
   return mod.todayFace({
     top: top ? { title: top.title, mins: top.mins, href: top.href, why: top.why } : null, due: x.s.due?.length || 0, cards: x.s.cards?.length || 0,
     offering: academic.offering?.name || null, deadline: x.deadline,
@@ -95,7 +96,7 @@ export async function renderCards(view, ctx) {
         <h1 id="pc-h">${esc(x.sn.season.name)} is done. The daily loop is resting.</h1>
         <p class="pcard-why">Nothing is asked of you for ${x.sn.daysLeft === 1 ? "another day" : `${x.sn.daysLeft} more days`}. Your wallet keeps everything you did.</p>
         <div class="pp-actions">${link("Open your wallet", "#/wallet", true)}${btn("I'm ready again", "data-ready")}${link("Start a new season", "#/wallet#seasons")}</div></article>`
-    : `<article class="pcard" style="--card:${pc.colour}" aria-labelledby="pc-h"><span class="pcard-kicker">${icon(pc.icon)}${esc(pc.name)}${seasonLine ? ` · ${seasonLine}` : ""}</span>
+    : `<article class="pcard" style="--card:${pc.colour}" aria-labelledby="pc-h"><span class="pcard-kicker">${icon(pc.icon)}${esc(pc.name)}${pc.tag ? ` · ${esc(pc.tag)}` : ""}${seasonLine ? ` · ${seasonLine}` : ""}</span>
         <h1 id="pc-h">${esc(f.action)}</h1>${f.why ? `<p class="pcard-why">${esc(f.why)}</p>` : ""}
         <div class="pp-actions">${link(esc(f.cta), f.href, true, 'data-start')}</div>
         ${offer ? `<p class="pcard-offer">${esc(offer.line)} ${btn("Start exam season", "data-exam-season")}</p>` : ""}
@@ -106,7 +107,7 @@ export async function renderCards(view, ctx) {
       : c.status === "available" ? `<p>${esc(c.prompt || "")}</p><div class="pp-actions">${btn("Add card", `data-add="${c.id}"`, true)}</div>`
       : c.status === "coming_soon" ? `<form class="scard-wait" data-wait="${c.id}"><label><span class="sr-only">Email for ${esc(c.name)}</span><input type="email" name="e" placeholder="Email me when it opens" autocomplete="email" required></label>${`<button class="btn btn-ghost pp-btn" type="submit">Tell me</button>`}</form>`
       : `<p class="small muted">Opens after ${m.trigger.count || 5} review sessions.</p>`;
-    return `<article class="scard ${dim ? "dim" : ""} st-${c.status}" style="--card:${c.colour}" aria-labelledby="sc-${c.id}"><div class="scard-top"><span class="scard-ic" aria-hidden="true">${icon(c.icon)}</span><h2 id="sc-${c.id}">${esc(c.name)}</h2><span class="scard-st">${{ active: "", available: "New", coming_soon: "Coming soon", locked: "Locked" }[c.status]}</span></div>${body}</article>`;
+    return `<article class="scard ${dim ? "dim" : ""} st-${c.status}" style="--card:${c.colour}" aria-labelledby="sc-${c.id}"><div class="scard-top"><span class="scard-ic" aria-hidden="true">${icon(c.icon)}</span><h2 id="sc-${c.id}">${esc(c.name)}${c.tag ? ` <span class="scard-tag">${esc(c.tag)}</span>` : ""}</h2><span class="scard-st">${{ active: "", available: "New", coming_soon: "Coming soon", locked: "Locked" }[c.status]}</span></div>${body}</article>`;
   }).join("");
   view.innerHTML = `<section class="cstack" data-open="false">
     ${primaryHtml}
