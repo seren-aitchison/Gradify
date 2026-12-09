@@ -2524,3 +2524,10 @@ a.onb-card.wel-first { text-decoration: none; color: var(--fg); }
 .ch-preview { display: grid; gap: 12px; justify-items: start; }
 .ch-canvas { width: min(100%, 360px); height: auto; border-radius: 16px; border: 1px solid var(--line); }
 @media (max-width: 520px) { .q-item { grid-template-columns: 1fr; } }
+/* the Career card (kit/app/career-views.js) */
+.car-prompt { border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+.car-prompt > summary { min-height: 44px; padding: 10px 14px; cursor: pointer; font-size: 15px; display: flex; align-items: center; }
+.car-body { display: grid; gap: 10px; padding: 4px 14px 14px; }
+.car-body textarea, .career form textarea { width: 100%; font-size: 15px; border-radius: 12px; }
+.car-parts { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 15px; }
+.car-clock { font-weight: 650; font-variant-numeric: tabular-nums; }
