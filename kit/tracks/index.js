@@ -11,8 +11,10 @@
 //   trackView(track, meta, spec)  the topics with their lessons and how many specification points have a lesson so far
 //   checkTrack(track, ctx)        [] or a list of problems (tests run this on every track)
 import aqaGcseBiology from "./aqa-gcse-biology-8461.js";
+import aqaGcsePhysics from "./aqa-gcse-physics-8463.js";
+import aqaALevelPhysics from "./aqa-a-level-physics-7408.js";
 
-export const TRACKS = [aqaGcseBiology];
+export const TRACKS = [aqaGcseBiology, aqaGcsePhysics, aqaALevelPhysics];
 export const tracksFor = (course) => TRACKS.filter((t) => t.course === course);
 export const trackById = (id) => TRACKS.find((t) => t.id === id) || null;
 
@@ -44,6 +46,34 @@ export const QUALIFICATIONS = {
       { name: "Cambridge IGCSE", code: "0610", spec: "cambridge-igcse-biology-0610" },
       { name: "IB Biology (SL)", spec: "ib-ib-dp-biology-sl" },
       { name: "IB Biology (HL)", spec: "ib-ib-dp-biology-hl" },
+    ] },
+  ],
+  physics: [
+    { id: "gcse", name: "GCSE Physics", boards: [
+      { name: "AQA", code: "8463", track: "aqa-gcse-physics-8463" },
+      { name: "Pearson Edexcel", code: "1PH0", spec: "pearson-gcse-physics-1ph0" },
+      { name: "OCR Gateway", code: "J249", spec: "ocr-gcse-physics-a-gateway-science-j249" },
+      { name: "OCR Twenty First Century", code: "J259", spec: "ocr-gcse-physics-b-twenty-first-century-science-j259" },
+      { name: "WJEC", spec: "wjec-gcse-physics" },
+      { name: "CCEA", spec: "ccea-gcse-physics" },
+    ] },
+    { id: "a-level", name: "A level Physics", boards: [
+      { name: "AQA", code: "7408", track: "aqa-a-level-physics-7408" },
+      { name: "OCR A", code: "H556", spec: "ocr-a-level-physics-a-h156-h556-2" },
+      { name: "OCR B (Advancing Physics)", code: "H557", spec: "ocr-a-level-physics-b-advancing-physics-h157-h557-2" },
+      { name: "Pearson Edexcel", code: "9PH0", spec: "pearson-a-level-physics-9ph0" },
+      { name: "Eduqas", spec: "eduqas-a-level-physics" },
+      { name: "CCEA", spec: "ccea-a-level-physics" },
+    ] },
+    { id: "scotland", name: "Scottish Physics", boards: [
+      { name: "SQA National 5", spec: "sqa-nat5-physics" },
+      { name: "SQA Higher", spec: "sqa-higher-physics" },
+      { name: "SQA Advanced Higher", spec: "sqa-adv-higher-physics" },
+    ] },
+    { id: "international", name: "International Physics", boards: [
+      { name: "Cambridge IGCSE", code: "0625", spec: "cambridge-igcse-physics-0625" },
+      { name: "Cambridge International A level", code: "9702", spec: "cambridge-cambridge-a-level-physics-9702" },
+      { name: "IB Physics (SL)", spec: "ib-ib-dp-physics-sl" },
     ] },
   ],
 };

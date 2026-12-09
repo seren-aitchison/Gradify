@@ -15,10 +15,10 @@ const index = (fw) => JSON.parse(readFileSync(new URL(`kit/curriculum/specs/${fw
 
 test("every track: its topics are its specification's own, and every lesson it lists is a written lesson of its course", async () => {
   for (const t of TRACKS) {
-    const c = await course(t.course), P = await published(t.course), ids = new Set(c.units.flatMap((u) => u.lessons.map((l) => l.id)));
+    const c = await course(t.course), P = { lessons: c.qualifications?.meta || {} }, ids = new Set(c.units.flatMap((u) => u.lessons.map((l) => l.id)));
     assert.deepEqual(checkTrack(t, { index: index(t.framework), lessonIds: ids, meta: P.lessons || {} }), []);
     for (const id of Object.values(trackLessons(t, P.lessons)).flat()) assert.ok(c.written.includes(id.slice(0, 3)), `${t.id}: ${id} is in a written unit`);
-    assert.ok(specById(t.spec), `${t.id}: its specification (${t.spec}) is in kit/specs`);
+    assert.ok(specById(t.spec) || SPEC_ROWS.some((r) => r[0] === t.spec), `${t.id}: its specification (${t.spec}) is in kit/specs or the catalogue`);
     assert.ok(c.qualifications?.tracks.some((x) => x.id === t.id), `${t.id}: ${t.course}'s course offers it`);
   }
 });

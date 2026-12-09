@@ -1,0 +1,6654 @@
+{
+ "spec": "aqa-gcse-physics",
+ "title": "AQA GCSE Physics",
+ "code": "8463",
+ "version": "1.1",
+ "versionDate": "2019-09-30",
+ "published": "2019-09-30",
+ "applies": {
+  "from": "2016",
+  "to": null
+ },
+ "source": "https://filestore.aqa.org.uk/resources/physics/specifications/AQA-8463-SP-2016.PDF",
+ "sha1": "e96b2cef624c0970b0f90d9678a438580aed0f65",
+ "checkedOn": "2026-12-09",
+ "pages": 104,
+ "extractedBy": "scripts/curriculum/aqa.mjs from the PDF's layout (pdftotext -bbox-layout)",
+ "licence": "Statement text is the awarding body's copyright and is not in this repository: rebuild it with `engine.mjs fetch` and `import`. Sections carry the document's own headings; refs ending in a letter are Gradify's subdivision of a numbered section.",
+ "counts": {
+  "statements": 372,
+  "content": 251,
+  "skill": 113,
+  "practical": 8,
+  "higherTier": 63,
+  "biologyOnly": 0,
+  "sections": 113
+ },
+ "sections": [
+  {
+   "ref": "4.1",
+   "title": "Energy",
+   "page": 17
+  },
+  {
+   "ref": "4.1.1",
+   "title": "Energy changes in a system, and the ways energy is stored before and after such changes",
+   "page": 18
+  },
+  {
+   "ref": "4.1.1.1",
+   "title": "Energy stores and systems",
+   "page": 18
+  },
+  {
+   "ref": "4.1.1.2",
+   "title": "Changes in energy",
+   "page": 18
+  },
+  {
+   "ref": "4.1.1.3",
+   "title": "Energy changes in systems",
+   "page": 19
+  },
+  {
+   "ref": "4.1.1.4",
+   "title": "Power",
+   "page": 21
+  },
+  {
+   "ref": "4.1.2",
+   "title": "Conservation and dissipation of energy",
+   "page": 21
+  },
+  {
+   "ref": "4.1.2.1",
+   "title": "Energy transfers in a system",
+   "page": 21
+  },
+  {
+   "ref": "4.1.2.2",
+   "title": "Efficiency",
+   "page": 22
+  },
+  {
+   "ref": "4.1.3",
+   "title": "National and global energy resources",
+   "page": 23
+  },
+  {
+   "ref": "4.2",
+   "title": "Electricity",
+   "page": 23
+  },
+  {
+   "ref": "4.2.1",
+   "title": "Current, potential difference and resistance",
+   "page": 24
+  },
+  {
+   "ref": "4.2.1.1",
+   "title": "Standard circuit diagram symbols",
+   "page": 24
+  },
+  {
+   "ref": "4.2.1.2",
+   "title": "Electrical charge and current",
+   "page": 24
+  },
+  {
+   "ref": "4.2.1.3",
+   "title": "Current, resistance and potential difference",
+   "page": 25
+  },
+  {
+   "ref": "4.2.1.4",
+   "title": "Resistors",
+   "page": 26
+  },
+  {
+   "ref": "4.2.2",
+   "title": "Series and parallel circuits",
+   "page": 27
+  },
+  {
+   "ref": "4.2.3",
+   "title": "Domestic uses and safety",
+   "page": 28
+  },
+  {
+   "ref": "4.2.3.1",
+   "title": "Direct and alternating potential difference",
+   "page": 28
+  },
+  {
+   "ref": "4.2.3.2",
+   "title": "Mains electricity",
+   "page": 29
+  },
+  {
+   "ref": "4.2.4",
+   "title": "Energy transfers",
+   "page": 29
+  },
+  {
+   "ref": "4.2.4.1",
+   "title": "Power",
+   "page": 29
+  },
+  {
+   "ref": "4.2.4.2",
+   "title": "Energy transfers in everyday appliances",
+   "page": 30
+  },
+  {
+   "ref": "4.2.4.3",
+   "title": "The National Grid",
+   "page": 30
+  },
+  {
+   "ref": "4.2.5",
+   "title": "Static electricity",
+   "page": 31,
+   "physicsOnly": true
+  },
+  {
+   "ref": "4.2.5.1",
+   "title": "Static charge",
+   "page": 31
+  },
+  {
+   "ref": "4.2.5.2",
+   "title": "Electric fields",
+   "page": 32
+  },
+  {
+   "ref": "4.3",
+   "title": "Particle model of matter",
+   "page": 32
+  },
+  {
+   "ref": "4.3.1",
+   "title": "Changes of state and the particle model",
+   "page": 32
+  },
+  {
+   "ref": "4.3.1.1",
+   "title": "Density of materials",
+   "page": 32
+  },
+  {
+   "ref": "4.3.1.2",
+   "title": "Changes of state",
+   "page": 33
+  },
+  {
+   "ref": "4.3.2",
+   "title": "Internal energy and energy transfers",
+   "page": 33
+  },
+  {
+   "ref": "4.3.2.1",
+   "title": "Internal energy",
+   "page": 33
+  },
+  {
+   "ref": "4.3.2.2",
+   "title": "Temperature changes in a system and specific heat capacity",
+   "page": 34
+  },
+  {
+   "ref": "4.3.2.3",
+   "title": "Changes of state and specific latent heat",
+   "page": 34
+  },
+  {
+   "ref": "4.3.3",
+   "title": "Particle model and pressure",
+   "page": 35
+  },
+  {
+   "ref": "4.3.3.1",
+   "title": "Particle motion in gases",
+   "page": 35
+  },
+  {
+   "ref": "4.3.3.2",
+   "title": "Pressure in gases",
+   "page": 36,
+   "physicsOnly": true
+  },
+  {
+   "ref": "4.3.3.3",
+   "title": "Increasing the pressure of a gas",
+   "page": 36,
+   "higherTier": true,
+   "physicsOnly": true
+  },
+  {
+   "ref": "4.4",
+   "title": "Atomic structure",
+   "page": 36
+  },
+  {
+   "ref": "4.4.1",
+   "title": "Atoms and isotopes",
+   "page": 36
+  },
+  {
+   "ref": "4.4.1.1",
+   "title": "The structure of an atom",
+   "page": 37
+  },
+  {
+   "ref": "4.4.1.2",
+   "title": "Mass number, atomic number and isotopes",
+   "page": 37
+  },
+  {
+   "ref": "4.4.1.3",
+   "title": "The development of the model of the atom (common content with chemistry)",
+   "page": 38
+  },
+  {
+   "ref": "4.4.2",
+   "title": "Atoms and nuclear radiation",
+   "page": 39
+  },
+  {
+   "ref": "4.4.2.1",
+   "title": "Radioactive decay and nuclear radiation",
+   "page": 39
+  },
+  {
+   "ref": "4.4.2.2",
+   "title": "Nuclear equations",
+   "page": 40
+  },
+  {
+   "ref": "4.4.2.3",
+   "title": "Half-lives and the random nature of radioactive decay",
+   "page": 40
+  },
+  {
+   "ref": "4.4.2.4",
+   "title": "Radioactive contamination",
+   "page": 41
+  },
+  {
+   "ref": "4.4.3",
+   "title": "Hazards and uses of radioactive emissions and of background radiation",
+   "page": 41
+  },
+  {
+   "ref": "4.4.3.1",
+   "title": "Background radiation",
+   "page": 42
+  },
+  {
+   "ref": "4.4.3.2",
+   "title": "Different half-lives of radioactive isotopes",
+   "page": 42
+  },
+  {
+   "ref": "4.4.3.3",
+   "title": "Uses of nuclear radiation",
+   "page": 42
+  },
+  {
+   "ref": "4.4.4",
+   "title": "Nuclear fission and fusion",
+   "page": 42,
+   "physicsOnly": true
+  },
+  {
+   "ref": "4.4.4.1",
+   "title": "Nuclear fission",
+   "page": 43
+  },
+  {
+   "ref": "4.4.4.2",
+   "title": "Nuclear fusion",
+   "page": 43
+  },
+  {
+   "ref": "4.5",
+   "title": "Forces",
+   "page": 43
+  },
+  {
+   "ref": "4.5.1",
+   "title": "Forces and their interactions",
+   "page": 44
+  },
+  {
+   "ref": "4.5.1.1",
+   "title": "Scalar and vector quantities",
+   "page": 44
+  },
+  {
+   "ref": "4.5.1.2",
+   "title": "Contact and non-contact forces",
+   "page": 44
+  },
+  {
+   "ref": "4.5.1.3",
+   "title": "Gravity",
+   "page": 44
+  },
+  {
+   "ref": "4.5.1.4",
+   "title": "Resultant forces",
+   "page": 45
+  },
+  {
+   "ref": "4.5.2",
+   "title": "Work done and energy transfer",
+   "page": 46
+  },
+  {
+   "ref": "4.5.3",
+   "title": "Forces and elasticity",
+   "page": 46
+  },
+  {
+   "ref": "4.5.4",
+   "title": "Moments, levers and gears",
+   "page": 48,
+   "physicsOnly": true
+  },
+  {
+   "ref": "4.5.5",
+   "title": "Pressure and pressure differences in fluids",
+   "page": 48,
+   "physicsOnly": true
+  },
+  {
+   "ref": "4.5.5.1",
+   "title": "Pressure in a fluid",
+   "page": 48
+  },
+  {
+   "ref": "4.5.5.2",
+   "title": "Atmospheric pressure",
+   "page": 50
+  },
+  {
+   "ref": "4.5.6",
+   "title": "Forces and motion",
+   "page": 50
+  },
+  {
+   "ref": "4.5.6.1",
+   "title": "Describing motion along a line",
+   "page": 50
+  },
+  {
+   "ref": "4.5.6.2",
+   "title": "Forces, accelerations and Newton's Laws of motion",
+   "page": 54
+  },
+  {
+   "ref": "4.5.6.3",
+   "title": "Forces and braking",
+   "page": 55
+  },
+  {
+   "ref": "4.5.7",
+   "title": "Momentum",
+   "page": 58,
+   "higherTier": true
+  },
+  {
+   "ref": "4.5.7.1",
+   "title": "Momentum is a property of moving objects",
+   "page": 58
+  },
+  {
+   "ref": "4.5.7.2",
+   "title": "Conservation of momentum",
+   "page": 58
+  },
+  {
+   "ref": "4.5.7.3",
+   "title": "Changes in momentum",
+   "page": 58,
+   "physicsOnly": true
+  },
+  {
+   "ref": "4.6",
+   "title": "Waves",
+   "page": 59
+  },
+  {
+   "ref": "4.6.1",
+   "title": "Waves in air, fluids and solids",
+   "page": 59
+  },
+  {
+   "ref": "4.6.1.1",
+   "title": "Transverse and longitudinal waves",
+   "page": 59
+  },
+  {
+   "ref": "4.6.1.2",
+   "title": "Properties of waves",
+   "page": 60
+  },
+  {
+   "ref": "4.6.1.3",
+   "title": "Reflection of waves",
+   "page": 61,
+   "physicsOnly": true
+  },
+  {
+   "ref": "4.6.1.4",
+   "title": "Sound waves",
+   "page": 62,
+   "higherTier": true,
+   "physicsOnly": true
+  },
+  {
+   "ref": "4.6.1.5",
+   "title": "Waves for detection and exploration",
+   "page": 62,
+   "higherTier": true,
+   "physicsOnly": true
+  },
+  {
+   "ref": "4.6.2",
+   "title": "Electromagnetic waves",
+   "page": 63
+  },
+  {
+   "ref": "4.6.2.1",
+   "title": "Types of electromagnetic waves",
+   "page": 63
+  },
+  {
+   "ref": "4.6.2.2",
+   "title": "Properties of electromagnetic waves 1",
+   "page": 63
+  },
+  {
+   "ref": "4.6.2.3",
+   "title": "Properties of electromagnetic waves 2",
+   "page": 64
+  },
+  {
+   "ref": "4.6.2.4",
+   "title": "Uses and applications of electromagnetic waves",
+   "page": 64
+  },
+  {
+   "ref": "4.6.2.5",
+   "title": "Lenses",
+   "page": 65,
+   "physicsOnly": true
+  },
+  {
+   "ref": "4.6.2.6",
+   "title": "Visible light",
+   "page": 66,
+   "physicsOnly": true
+  },
+  {
+   "ref": "4.6.3",
+   "title": "Black body radiation",
+   "page": 66,
+   "physicsOnly": true
+  },
+  {
+   "ref": "4.6.3.1",
+   "title": "Emission and absorption of infrared radiation",
+   "page": 66
+  },
+  {
+   "ref": "4.6.3.2",
+   "title": "Perfect black bodies and radiation",
+   "page": 67
+  },
+  {
+   "ref": "4.7",
+   "title": "Magnetism and electromagnetism",
+   "page": 67
+  },
+  {
+   "ref": "4.7.1",
+   "title": "Permanent and induced magnetism, magnetic forces and fields",
+   "page": 67
+  },
+  {
+   "ref": "4.7.1.1",
+   "title": "Poles of a magnet",
+   "page": 68
+  },
+  {
+   "ref": "4.7.1.2",
+   "title": "Magnetic fields",
+   "page": 68
+  },
+  {
+   "ref": "4.7.2",
+   "title": "The motor effect",
+   "page": 69
+  },
+  {
+   "ref": "4.7.2.1",
+   "title": "Electromagnetism",
+   "page": 69
+  },
+  {
+   "ref": "4.7.2.2",
+   "title": "Fleming's left-hand rule",
+   "page": 69,
+   "higherTier": true
+  },
+  {
+   "ref": "4.7.2.3",
+   "title": "Electric motors",
+   "page": 70,
+   "higherTier": true
+  },
+  {
+   "ref": "4.7.2.4",
+   "title": "Loudspeakers",
+   "page": 70,
+   "higherTier": true,
+   "physicsOnly": true
+  },
+  {
+   "ref": "4.7.3",
+   "title": "Induced potential, transformers and the National Grid (physics only)",
+   "page": 70
+  },
+  {
+   "ref": "4.7.3.1",
+   "title": "Induced potential",
+   "page": 71,
+   "higherTier": true
+  },
+  {
+   "ref": "4.7.3.2",
+   "title": "Uses of the generator effect",
+   "page": 71,
+   "higherTier": true
+  },
+  {
+   "ref": "4.7.3.3",
+   "title": "Microphones",
+   "page": 71,
+   "higherTier": true
+  },
+  {
+   "ref": "4.7.3.4",
+   "title": "Transformers",
+   "page": 72,
+   "higherTier": true
+  },
+  {
+   "ref": "4.8",
+   "title": "Space physics",
+   "page": 72,
+   "physicsOnly": true
+  },
+  {
+   "ref": "4.8.1",
+   "title": "Solar system; stability of orbital motions; satellites",
+   "page": 73,
+   "physicsOnly": true
+  },
+  {
+   "ref": "4.8.1.1",
+   "title": "Our solar system",
+   "page": 73
+  },
+  {
+   "ref": "4.8.1.2",
+   "title": "The life cycle of a star",
+   "page": 74
+  },
+  {
+   "ref": "4.8.1.3",
+   "title": "Orbital motion, natural and artificial satellites",
+   "page": 75
+  },
+  {
+   "ref": "4.8.2",
+   "title": "Red-shift",
+   "page": 75,
+   "physicsOnly": true
+  }
+ ],
+ "statements": [
+  {
+   "ref": "4.1.1.1.a",
+   "section": "4.1.1.1",
+   "kind": "content",
+   "page": 18,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.1",
+    "4.1.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "79f6dd0f8d63cbdb"
+  },
+  {
+   "ref": "4.1.1.1.b",
+   "section": "4.1.1.1",
+   "kind": "content",
+   "page": 18,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.1",
+    "4.1.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "65ba5dd2b2b2ea46"
+  },
+  {
+   "ref": "4.1.1.1.c",
+   "section": "4.1.1.1",
+   "kind": "skill",
+   "page": 18,
+   "skills": [
+    "WS 4.5"
+   ],
+   "topic": [
+    "4.1",
+    "4.1.1",
+    "4.1.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2c0982a442254720"
+  },
+  {
+   "ref": "4.1.1.1.d",
+   "section": "4.1.1.1",
+   "kind": "content",
+   "page": 18,
+   "skills": [
+    "WS 1.2",
+    "WS 4.3",
+    "WS 4.5",
+    "WS 4.6",
+    "MS 1a"
+   ],
+   "topic": [
+    "4.1",
+    "4.1.1",
+    "4.1.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "143cfa9d39807184"
+  },
+  {
+   "ref": "4.1.1.2.a",
+   "section": "4.1.1.2",
+   "kind": "skill",
+   "page": 18,
+   "skills": [
+    "WS 1.2",
+    "WS 4.3",
+    "WS 4.4",
+    "WS 4.6",
+    "MS 1a"
+   ],
+   "topic": [
+    "4.1",
+    "4.1.1",
+    "4.1.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "db292ec0b9a1681b"
+  },
+  {
+   "ref": "4.1.1.2.b",
+   "section": "4.1.1.2",
+   "kind": "content",
+   "page": 19,
+   "skills": [
+    "MS 3b",
+    "AT 1"
+   ],
+   "topic": [
+    "4.1",
+    "4.1.1",
+    "4.1.1.2"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0da9c4ad023c0914"
+  },
+  {
+   "ref": "4.1.1.3.a",
+   "section": "4.1.1.3",
+   "kind": "content",
+   "page": 19,
+   "skills": [
+    "MS 3b"
+   ],
+   "topic": [
+    "4.1",
+    "4.1.1",
+    "4.1.1.3"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c9cf6a5a85e3a411"
+  },
+  {
+   "ref": "4.1.1.3.RP1",
+   "section": "4.1.1.3",
+   "kind": "practical",
+   "page": 20,
+   "skills": [
+    "AT 1",
+    "AT 5"
+   ],
+   "topic": [
+    "4.1",
+    "4.1.1",
+    "4.1.1.3"
+   ],
+   "status": "official",
+   "type": "practical",
+   "hash": "fe6f8904b362db15"
+  },
+  {
+   "ref": "4.1.1.4.a",
+   "section": "4.1.1.4",
+   "kind": "content",
+   "page": 21,
+   "skills": [
+    "MS 3b"
+   ],
+   "topic": [
+    "4.1",
+    "4.1.1",
+    "4.1.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "428dd67a0551a114"
+  },
+  {
+   "ref": "4.1.1.4.b",
+   "section": "4.1.1.4",
+   "kind": "skill",
+   "page": 21,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.1",
+    "4.1.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d816095e778c723a"
+  },
+  {
+   "ref": "4.1.2.1.a",
+   "section": "4.1.2.1",
+   "kind": "content",
+   "page": 21,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.2",
+    "4.1.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dac0af233a2d233c"
+  },
+  {
+   "ref": "4.1.2.1.b",
+   "section": "4.1.2.1",
+   "kind": "skill",
+   "page": 21,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.2",
+    "4.1.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "42889078da051bbf"
+  },
+  {
+   "ref": "4.1.2.1.c",
+   "section": "4.1.2.1",
+   "kind": "skill",
+   "page": 21,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.2",
+    "4.1.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9a89ce92658c1c91"
+  },
+  {
+   "ref": "4.1.2.1.d",
+   "section": "4.1.2.1",
+   "kind": "skill",
+   "page": 22,
+   "skills": [
+    "WS 1.4",
+    "AT 1",
+    "AT 5"
+   ],
+   "topic": [
+    "4.1",
+    "4.1.2",
+    "4.1.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "00afaad603fb7f94"
+  },
+  {
+   "ref": "4.1.2.1.e",
+   "section": "4.1.2.1",
+   "kind": "content",
+   "page": 22,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.2",
+    "4.1.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a06c32c940ab83f9"
+  },
+  {
+   "ref": "4.1.2.1.f",
+   "section": "4.1.2.1",
+   "kind": "skill",
+   "page": 22,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.2",
+    "4.1.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4d5db131904e9625"
+  },
+  {
+   "ref": "4.1.2.1.g",
+   "section": "4.1.2.1",
+   "kind": "content",
+   "page": 22,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.2",
+    "4.1.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4929fa8387d97191"
+  },
+  {
+   "ref": "4.1.2.2.a",
+   "section": "4.1.2.2",
+   "kind": "content",
+   "page": 22,
+   "skills": [
+    "MS 3b",
+    "MS 1a",
+    "WS 1.4"
+   ],
+   "higherTier": true,
+   "topic": [
+    "4.1",
+    "4.1.2",
+    "4.1.2.2"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e49f9c5713ffe1b9"
+  },
+  {
+   "ref": "4.1.3.a",
+   "section": "4.1.3",
+   "kind": "content",
+   "page": 23,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c6bc4518fe62fb17"
+  },
+  {
+   "ref": "4.1.3.b",
+   "section": "4.1.3",
+   "kind": "content",
+   "page": 23,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "04fdbfce604f57a6"
+  },
+  {
+   "ref": "4.1.3.c",
+   "section": "4.1.3",
+   "kind": "content",
+   "page": 23,
+   "skills": [],
+   "topic": [
+    "4.1",
+    "4.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f2c296da90dc253d"
+  },
+  {
+   "ref": "4.1.3.d",
+   "section": "4.1.3",
+   "kind": "skill",
+   "page": 23,
+   "skills": [
+    "WS 1.3",
+    "WS 1.4",
+    "WS 3.5"
+   ],
+   "topic": [
+    "4.1",
+    "4.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "scoped": 1,
+   "hash": "84244712f6217c31"
+  },
+  {
+   "ref": "4.1.3.e",
+   "section": "4.1.3",
+   "kind": "skill",
+   "page": 23,
+   "skills": [
+    "WS 1.3",
+    "WS 1.4",
+    "WS 4.4"
+   ],
+   "topic": [
+    "4.1",
+    "4.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a7aff0883f065fd1"
+  },
+  {
+   "ref": "4.2.1.1.a",
+   "section": "4.2.1.1",
+   "kind": "content",
+   "page": 24,
+   "skills": [
+    "WS 1.2"
+   ],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e7ba8092e955d062"
+  },
+  {
+   "ref": "4.2.1.1.b",
+   "section": "4.2.1.1",
+   "kind": "skill",
+   "page": 24,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7da1e4494ac72617"
+  },
+  {
+   "ref": "4.2.1.2.a",
+   "section": "4.2.1.2",
+   "kind": "content",
+   "page": 24,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "590ae3de3d9724cd"
+  },
+  {
+   "ref": "4.2.1.2.b",
+   "section": "4.2.1.2",
+   "kind": "content",
+   "page": 25,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.2"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "676f7e037bc4215a"
+  },
+  {
+   "ref": "4.2.1.2.c",
+   "section": "4.2.1.2",
+   "kind": "content",
+   "page": 25,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "95119c25cb5c9a93"
+  },
+  {
+   "ref": "4.2.1.3.a",
+   "section": "4.2.1.3",
+   "kind": "content",
+   "page": 25,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c448ce3bc2b1ff34"
+  },
+  {
+   "ref": "4.2.1.3.b",
+   "section": "4.2.1.3",
+   "kind": "content",
+   "page": 25,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9a73a6190de98fb3"
+  },
+  {
+   "ref": "4.2.1.3.c",
+   "section": "4.2.1.3",
+   "kind": "content",
+   "page": 25,
+   "skills": [
+    "MS 3b"
+   ],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.3"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "72fd93fd0b097a51"
+  },
+  {
+   "ref": "4.2.1.3.RP3",
+   "section": "4.2.1.3",
+   "kind": "practical",
+   "page": 25,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.3"
+   ],
+   "status": "official",
+   "type": "practical",
+   "hash": "bdd0de95efd10616"
+  },
+  {
+   "ref": "4.2.1.3.d",
+   "section": "4.2.1.3",
+   "kind": "content",
+   "page": 25,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7ca5a693d8e76867"
+  },
+  {
+   "ref": "4.2.1.4.a",
+   "section": "4.2.1.4",
+   "kind": "skill",
+   "page": 26,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fa4ab8bb6b4e1e35"
+  },
+  {
+   "ref": "4.2.1.4.b",
+   "section": "4.2.1.4",
+   "kind": "content",
+   "page": 26,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a5de55d93d9c82ba"
+  },
+  {
+   "ref": "4.2.1.4.c",
+   "section": "4.2.1.4",
+   "kind": "content",
+   "page": 26,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6acb0a2e709ac056"
+  },
+  {
+   "ref": "4.2.1.4.d",
+   "section": "4.2.1.4",
+   "kind": "content",
+   "page": 26,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "39b3e5bbed881e65"
+  },
+  {
+   "ref": "4.2.1.4.e",
+   "section": "4.2.1.4",
+   "kind": "content",
+   "page": 26,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f5a7020f4dc73268"
+  },
+  {
+   "ref": "4.2.1.4.f",
+   "section": "4.2.1.4",
+   "kind": "content",
+   "page": 27,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "08e291469d77541e"
+  },
+  {
+   "ref": "4.2.1.4.g",
+   "section": "4.2.1.4",
+   "kind": "content",
+   "page": 27,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "af53b3b71ffc6bd6"
+  },
+  {
+   "ref": "4.2.1.4.h",
+   "section": "4.2.1.4",
+   "kind": "content",
+   "page": 27,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c4cd7b91cdfe8b10"
+  },
+  {
+   "ref": "4.2.1.4.i",
+   "section": "4.2.1.4",
+   "kind": "content",
+   "page": 27,
+   "skills": [
+    "WS 1.2",
+    "WS 1.4"
+   ],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4f1ea04d5af1838b"
+  },
+  {
+   "ref": "4.2.1.4.j",
+   "section": "4.2.1.4",
+   "kind": "skill",
+   "page": 27,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bcff3569c11f4b69"
+  },
+  {
+   "ref": "4.2.1.4.k",
+   "section": "4.2.1.4",
+   "kind": "skill",
+   "page": 27,
+   "skills": [
+    "AT 6",
+    "WS 1.2",
+    "WS 1.4",
+    "MS 4c"
+   ],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f5775f2976da5768"
+  },
+  {
+   "ref": "4.2.1.4.RP4",
+   "section": "4.2.1.4",
+   "kind": "practical",
+   "page": 27,
+   "skills": [
+    "AT 6",
+    "AT 7"
+   ],
+   "topic": [
+    "4.2",
+    "4.2.1",
+    "4.2.1.4"
+   ],
+   "status": "official",
+   "type": "practical",
+   "hash": "1ba464a4919a25e6"
+  },
+  {
+   "ref": "4.2.2.a",
+   "section": "4.2.2",
+   "kind": "content",
+   "page": 27,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "be77f0e60edb8ab2"
+  },
+  {
+   "ref": "4.2.2.b",
+   "section": "4.2.2",
+   "kind": "content",
+   "page": 27,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8b51f250e7cfdfe1"
+  },
+  {
+   "ref": "4.2.2.c",
+   "section": "4.2.2",
+   "kind": "content",
+   "page": 28,
+   "skills": [
+    "MS 1c",
+    "MS 3b",
+    "MS 3c",
+    "MS 3d"
+   ],
+   "topic": [
+    "4.2",
+    "4.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "95c39fc17e36c4ec"
+  },
+  {
+   "ref": "4.2.2.d",
+   "section": "4.2.2",
+   "kind": "skill",
+   "page": 28,
+   "skills": [
+    "AT 7",
+    "WS 1.4"
+   ],
+   "topic": [
+    "4.2",
+    "4.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "scoped": 1,
+   "hash": "02e11ab19d193d06"
+  },
+  {
+   "ref": "4.2.3.1.a",
+   "section": "4.2.3.1",
+   "kind": "content",
+   "page": 28,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.3",
+    "4.2.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2e2c623f6122fd15"
+  },
+  {
+   "ref": "4.2.3.1.b",
+   "section": "4.2.3.1",
+   "kind": "skill",
+   "page": 28,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.3",
+    "4.2.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ab907a8ccc02302a"
+  },
+  {
+   "ref": "4.2.3.2.a",
+   "section": "4.2.3.2",
+   "kind": "content",
+   "page": 29,
+   "skills": [
+    "WS 1.5"
+   ],
+   "topic": [
+    "4.2",
+    "4.2.3",
+    "4.2.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9c8b604c1a506291"
+  },
+  {
+   "ref": "4.2.3.2.b",
+   "section": "4.2.3.2",
+   "kind": "content",
+   "page": 29,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.3",
+    "4.2.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "57f8bbef6f301a9b"
+  },
+  {
+   "ref": "4.2.3.2.c",
+   "section": "4.2.3.2",
+   "kind": "content",
+   "page": 29,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.3",
+    "4.2.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4eb7054cebdfc0bd"
+  },
+  {
+   "ref": "4.2.3.2.d",
+   "section": "4.2.3.2",
+   "kind": "content",
+   "page": 29,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.3",
+    "4.2.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8768b7f9a806d951"
+  },
+  {
+   "ref": "4.2.3.2.e",
+   "section": "4.2.3.2",
+   "kind": "skill",
+   "page": 29,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.3",
+    "4.2.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1f08aad0d4a85a0d"
+  },
+  {
+   "ref": "4.2.4.1.a",
+   "section": "4.2.4.1",
+   "kind": "skill",
+   "page": 29,
+   "skills": [
+    "MS 3b",
+    "WS 4.5"
+   ],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "397a7aac4e673e95"
+  },
+  {
+   "ref": "4.2.4.2.a",
+   "section": "4.2.4.2",
+   "kind": "content",
+   "page": 30,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dace2860355f8f57"
+  },
+  {
+   "ref": "4.2.4.2.b",
+   "section": "4.2.4.2",
+   "kind": "content",
+   "page": 30,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "763b8b67fbad56d2"
+  },
+  {
+   "ref": "4.2.4.2.c",
+   "section": "4.2.4.2",
+   "kind": "skill",
+   "page": 30,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a17ab434a12cf2e2"
+  },
+  {
+   "ref": "4.2.4.2.d",
+   "section": "4.2.4.2",
+   "kind": "content",
+   "page": 30,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "99c663826783110e"
+  },
+  {
+   "ref": "4.2.4.2.e",
+   "section": "4.2.4.2",
+   "kind": "content",
+   "page": 30,
+   "skills": [
+    "MS 3b",
+    "WS 1.4"
+   ],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.2"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "df0c609d32e0e42b"
+  },
+  {
+   "ref": "4.2.4.2.f",
+   "section": "4.2.4.2",
+   "kind": "skill",
+   "page": 30,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bff7515ec0d614fa"
+  },
+  {
+   "ref": "4.2.4.3.a",
+   "section": "4.2.4.3",
+   "kind": "content",
+   "page": 30,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "491adec47addd4f7"
+  },
+  {
+   "ref": "4.2.4.3.b",
+   "section": "4.2.4.3",
+   "kind": "content",
+   "page": 31,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5ba041c70c473654"
+  },
+  {
+   "ref": "4.2.4.3.c",
+   "section": "4.2.4.3",
+   "kind": "content",
+   "page": 31,
+   "skills": [
+    "WS 1.4"
+   ],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "960caa790594f22c"
+  },
+  {
+   "ref": "4.2.4.3.d",
+   "section": "4.2.4.3",
+   "kind": "skill",
+   "page": 31,
+   "skills": [],
+   "topic": [
+    "4.2",
+    "4.2.4",
+    "4.2.4.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "95cbb137cf0c1eaf"
+  },
+  {
+   "ref": "4.2.5.1.a",
+   "section": "4.2.5.1",
+   "kind": "content",
+   "page": 31,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.2",
+    "4.2.5",
+    "4.2.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "825f3d607448f14e"
+  },
+  {
+   "ref": "4.2.5.1.b",
+   "section": "4.2.5.1",
+   "kind": "content",
+   "page": 31,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.2",
+    "4.2.5",
+    "4.2.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ff04f8c0f89ac710"
+  },
+  {
+   "ref": "4.2.5.1.c",
+   "section": "4.2.5.1",
+   "kind": "skill",
+   "page": 31,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.2",
+    "4.2.5",
+    "4.2.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "edbf24501e5a79ec"
+  },
+  {
+   "ref": "4.2.5.2.a",
+   "section": "4.2.5.2",
+   "kind": "content",
+   "page": 32,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.2",
+    "4.2.5",
+    "4.2.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1128e01923902735"
+  },
+  {
+   "ref": "4.2.5.2.b",
+   "section": "4.2.5.2",
+   "kind": "content",
+   "page": 32,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.2",
+    "4.2.5",
+    "4.2.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a72cbc2017b61bbc"
+  },
+  {
+   "ref": "4.2.5.2.c",
+   "section": "4.2.5.2",
+   "kind": "skill",
+   "page": 32,
+   "skills": [
+    "WS 1.2",
+    "WS 1.5"
+   ],
+   "physicsOnly": true,
+   "topic": [
+    "4.2",
+    "4.2.5",
+    "4.2.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6ee09d12bb0e09ec"
+  },
+  {
+   "ref": "4.3.1.1.a",
+   "section": "4.3.1.1",
+   "kind": "content",
+   "page": 32,
+   "skills": [
+    "MS 1a"
+   ],
+   "topic": [
+    "4.3",
+    "4.3.1",
+    "4.3.1.1"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f08e0b1d7ee263ed"
+  },
+  {
+   "ref": "4.3.1.1.b",
+   "section": "4.3.1.1",
+   "kind": "skill",
+   "page": 33,
+   "skills": [
+    "WS 1.2"
+   ],
+   "topic": [
+    "4.3",
+    "4.3.1",
+    "4.3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5d0984a695f39dca"
+  },
+  {
+   "ref": "4.3.1.1.c",
+   "section": "4.3.1.1",
+   "kind": "skill",
+   "page": 33,
+   "skills": [
+    "WS 1.2"
+   ],
+   "topic": [
+    "4.3",
+    "4.3.1",
+    "4.3.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "91f3822d5e0cc5ed"
+  },
+  {
+   "ref": "4.3.1.1.RP5",
+   "section": "4.3.1.1",
+   "kind": "practical",
+   "page": 33,
+   "skills": [
+    "AT 1"
+   ],
+   "topic": [
+    "4.3",
+    "4.3.1",
+    "4.3.1.1"
+   ],
+   "status": "official",
+   "type": "practical",
+   "hash": "48996ef2bb429d62"
+  },
+  {
+   "ref": "4.3.1.2.a",
+   "section": "4.3.1.2",
+   "kind": "skill",
+   "page": 33,
+   "skills": [],
+   "topic": [
+    "4.3",
+    "4.3.1",
+    "4.3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5844a22898c2da22"
+  },
+  {
+   "ref": "4.3.1.2.b",
+   "section": "4.3.1.2",
+   "kind": "content",
+   "page": 33,
+   "skills": [],
+   "topic": [
+    "4.3",
+    "4.3.1",
+    "4.3.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2dd1ebf43bc7a8d5"
+  },
+  {
+   "ref": "4.3.2.1.a",
+   "section": "4.3.2.1",
+   "kind": "content",
+   "page": 33,
+   "skills": [],
+   "topic": [
+    "4.3",
+    "4.3.2",
+    "4.3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1965aec764ff6c6d"
+  },
+  {
+   "ref": "4.3.2.1.b",
+   "section": "4.3.2.1",
+   "kind": "content",
+   "page": 33,
+   "skills": [],
+   "topic": [
+    "4.3",
+    "4.3.2",
+    "4.3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d1a6fa45af24441c"
+  },
+  {
+   "ref": "4.3.2.1.c",
+   "section": "4.3.2.1",
+   "kind": "content",
+   "page": 33,
+   "skills": [],
+   "topic": [
+    "4.3",
+    "4.3.2",
+    "4.3.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4bc5fc9397d03311"
+  },
+  {
+   "ref": "4.3.2.2.a",
+   "section": "4.3.2.2",
+   "kind": "content",
+   "page": 34,
+   "skills": [],
+   "topic": [
+    "4.3",
+    "4.3.2",
+    "4.3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cf865ef848fe3c2e"
+  },
+  {
+   "ref": "4.3.2.2.b",
+   "section": "4.3.2.2",
+   "kind": "content",
+   "page": 34,
+   "skills": [
+    "MS 1a",
+    "MS 3b"
+   ],
+   "topic": [
+    "4.3",
+    "4.3.2",
+    "4.3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d2348e0b5664cb12"
+  },
+  {
+   "ref": "4.3.2.2.c",
+   "section": "4.3.2.2",
+   "kind": "content",
+   "page": 34,
+   "skills": [],
+   "topic": [
+    "4.3",
+    "4.3.2",
+    "4.3.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2d1faa35f4ec79cc"
+  },
+  {
+   "ref": "4.3.2.3.a",
+   "section": "4.3.2.3",
+   "kind": "content",
+   "page": 34,
+   "skills": [],
+   "topic": [
+    "4.3",
+    "4.3.2",
+    "4.3.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8aee5589da424728"
+  },
+  {
+   "ref": "4.3.2.3.b",
+   "section": "4.3.2.3",
+   "kind": "content",
+   "page": 34,
+   "skills": [
+    "MS 1a",
+    "MS 3b",
+    "MS 4a",
+    "AT 5"
+   ],
+   "topic": [
+    "4.3",
+    "4.3.2",
+    "4.3.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e78d01be25ee16d5"
+  },
+  {
+   "ref": "4.3.2.3.c",
+   "section": "4.3.2.3",
+   "kind": "skill",
+   "page": 35,
+   "skills": [],
+   "topic": [
+    "4.3",
+    "4.3.2",
+    "4.3.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3c287b671834cf8d"
+  },
+  {
+   "ref": "4.3.3.1.a",
+   "section": "4.3.3.1",
+   "kind": "content",
+   "page": 35,
+   "skills": [
+    "WS 1.2"
+   ],
+   "topic": [
+    "4.3",
+    "4.3.3",
+    "4.3.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "088b96faaad80c03"
+  },
+  {
+   "ref": "4.3.3.1.b",
+   "section": "4.3.3.1",
+   "kind": "content",
+   "page": 35,
+   "skills": [],
+   "topic": [
+    "4.3",
+    "4.3.3",
+    "4.3.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dc6fce80f03db2da"
+  },
+  {
+   "ref": "4.3.3.1.c",
+   "section": "4.3.3.1",
+   "kind": "skill",
+   "page": 35,
+   "skills": [
+    "WS 1.2"
+   ],
+   "topic": [
+    "4.3",
+    "4.3.3",
+    "4.3.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "14c1eb26cf243824"
+  },
+  {
+   "ref": "4.3.3.2.a",
+   "section": "4.3.3.2",
+   "kind": "content",
+   "page": 36,
+   "skills": [
+    "WS 1.2"
+   ],
+   "physicsOnly": true,
+   "topic": [
+    "4.3",
+    "4.3.3",
+    "4.3.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "776461038309e09b"
+  },
+  {
+   "ref": "4.3.3.2.b",
+   "section": "4.3.3.2",
+   "kind": "skill",
+   "page": 36,
+   "skills": [
+    "MS 3b"
+   ],
+   "physicsOnly": true,
+   "topic": [
+    "4.3",
+    "4.3.3",
+    "4.3.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "83ba87f2e1bd9972"
+  },
+  {
+   "ref": "4.3.3.2.c",
+   "section": "4.3.3.2",
+   "kind": "content",
+   "page": 36,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.3",
+    "4.3.3",
+    "4.3.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "509f788ca3ffc2cb"
+  },
+  {
+   "ref": "4.3.3.3.a",
+   "section": "4.3.3.3",
+   "kind": "content",
+   "page": 36,
+   "skills": [],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.3",
+    "4.3.3",
+    "4.3.3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ae12d33be9146e18"
+  },
+  {
+   "ref": "4.3.3.3.b",
+   "section": "4.3.3.3",
+   "kind": "content",
+   "page": 36,
+   "skills": [],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.3",
+    "4.3.3",
+    "4.3.3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7328303a6e6e6b41"
+  },
+  {
+   "ref": "4.3.3.3.c",
+   "section": "4.3.3.3",
+   "kind": "skill",
+   "page": 36,
+   "skills": [
+    "WS 1.2"
+   ],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.3",
+    "4.3.3",
+    "4.3.3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1bb701c6d73e2e63"
+  },
+  {
+   "ref": "4.4.1.1.a",
+   "section": "4.4.1.1",
+   "kind": "content",
+   "page": 37,
+   "skills": [
+    "MS 1b"
+   ],
+   "topic": [
+    "4.4",
+    "4.4.1",
+    "4.4.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "39257ae94d150a74"
+  },
+  {
+   "ref": "4.4.1.1.b",
+   "section": "4.4.1.1",
+   "kind": "content",
+   "page": 37,
+   "skills": [
+    "WS 4.4"
+   ],
+   "topic": [
+    "4.4",
+    "4.4.1",
+    "4.4.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b034f1dba0906013"
+  },
+  {
+   "ref": "4.4.1.1.c",
+   "section": "4.4.1.1",
+   "kind": "content",
+   "page": 37,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.1",
+    "4.4.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e867d96230dd6bbb"
+  },
+  {
+   "ref": "4.4.1.1.d",
+   "section": "4.4.1.1",
+   "kind": "content",
+   "page": 37,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.1",
+    "4.4.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d4ba6ba7f96a1b94"
+  },
+  {
+   "ref": "4.4.1.2.a",
+   "section": "4.4.1.2",
+   "kind": "content",
+   "page": 37,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.1",
+    "4.4.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8a9ccb1341e97510"
+  },
+  {
+   "ref": "4.4.1.2.b",
+   "section": "4.4.1.2",
+   "kind": "content",
+   "page": 37,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.1",
+    "4.4.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "489013d4ae7e8e66"
+  },
+  {
+   "ref": "4.4.1.2.c",
+   "section": "4.4.1.2",
+   "kind": "content",
+   "page": 37,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.1",
+    "4.4.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d1fbe4c76d89f5c6"
+  },
+  {
+   "ref": "4.4.1.2.d",
+   "section": "4.4.1.2",
+   "kind": "content",
+   "page": 37,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.1",
+    "4.4.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "055540c136b7d70b"
+  },
+  {
+   "ref": "4.4.1.2.e",
+   "section": "4.4.1.2",
+   "kind": "content",
+   "page": 37,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.1",
+    "4.4.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "62b0d02c61cd670a"
+  },
+  {
+   "ref": "4.4.1.2.f",
+   "section": "4.4.1.2",
+   "kind": "skill",
+   "page": 37,
+   "skills": [
+    "WS 4.1"
+   ],
+   "topic": [
+    "4.4",
+    "4.4.1",
+    "4.4.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6809f3b04970b841"
+  },
+  {
+   "ref": "4.4.1.3.a",
+   "section": "4.4.1.3",
+   "kind": "content",
+   "page": 38,
+   "skills": [
+    "WS 1.1",
+    "WS 1.6"
+   ],
+   "topic": [
+    "4.4",
+    "4.4.1",
+    "4.4.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f2bea9facb3b2762"
+  },
+  {
+   "ref": "4.4.1.3.b",
+   "section": "4.4.1.3",
+   "kind": "content",
+   "page": 38,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.1",
+    "4.4.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "237b3bb52c637b2b"
+  },
+  {
+   "ref": "4.4.1.3.c",
+   "section": "4.4.1.3",
+   "kind": "content",
+   "page": 38,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.1",
+    "4.4.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cef92712acbd688b"
+  },
+  {
+   "ref": "4.4.1.3.d",
+   "section": "4.4.1.3",
+   "kind": "content",
+   "page": 38,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.1",
+    "4.4.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "41076b2334e56d28"
+  },
+  {
+   "ref": "4.4.1.3.e",
+   "section": "4.4.1.3",
+   "kind": "content",
+   "page": 38,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.1",
+    "4.4.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "97cc21126311176d"
+  },
+  {
+   "ref": "4.4.1.3.f",
+   "section": "4.4.1.3",
+   "kind": "content",
+   "page": 38,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.1",
+    "4.4.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5c0f123e1a7e94f9"
+  },
+  {
+   "ref": "4.4.1.3.g",
+   "section": "4.4.1.3",
+   "kind": "content",
+   "page": 38,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.1",
+    "4.4.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6f3edd2268391e63"
+  },
+  {
+   "ref": "4.4.1.3.h",
+   "section": "4.4.1.3",
+   "kind": "skill",
+   "page": 38,
+   "skills": [
+    "WS 1.2"
+   ],
+   "topic": [
+    "4.4",
+    "4.4.1",
+    "4.4.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "scoped": 2,
+   "hash": "46a244f669d0aa91"
+  },
+  {
+   "ref": "4.4.2.1.a",
+   "section": "4.4.2.1",
+   "kind": "content",
+   "page": 39,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8148c5d23b5af683"
+  },
+  {
+   "ref": "4.4.2.1.b",
+   "section": "4.4.2.1",
+   "kind": "content",
+   "page": 39,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5ec6982bc5fc9dc5"
+  },
+  {
+   "ref": "4.4.2.1.c",
+   "section": "4.4.2.1",
+   "kind": "content",
+   "page": 39,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3d6e8cdefe7dde50"
+  },
+  {
+   "ref": "4.4.2.1.d",
+   "section": "4.4.2.1",
+   "kind": "content",
+   "page": 39,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1217aacdb50cc7fd"
+  },
+  {
+   "ref": "4.4.2.1.e",
+   "section": "4.4.2.1",
+   "kind": "content",
+   "page": 39,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bd8f3b7547a1114c"
+  },
+  {
+   "ref": "4.4.2.1.f",
+   "section": "4.4.2.1",
+   "kind": "content",
+   "page": 39,
+   "skills": [
+    "WS 1.4",
+    "WS 1.5"
+   ],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "99eb2c052d1e28d5"
+  },
+  {
+   "ref": "4.4.2.1.g",
+   "section": "4.4.2.1",
+   "kind": "skill",
+   "page": 39,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "41345fffc47b9743"
+  },
+  {
+   "ref": "4.4.2.2.a",
+   "section": "4.4.2.2",
+   "kind": "content",
+   "page": 40,
+   "skills": [
+    "WS 1.2",
+    "WS 4.1"
+   ],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "34cf4e221a955d11"
+  },
+  {
+   "ref": "4.4.2.2.b",
+   "section": "4.4.2.2",
+   "kind": "content",
+   "page": 40,
+   "skills": [
+    "MS 1b"
+   ],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3bc627035a5012de"
+  },
+  {
+   "ref": "4.4.2.2.c",
+   "section": "4.4.2.2",
+   "kind": "content",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "scoped": 2,
+   "hash": "a263c41ad67674e2"
+  },
+  {
+   "ref": "4.4.2.2.d",
+   "section": "4.4.2.2",
+   "kind": "content",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ea91639213e9c665"
+  },
+  {
+   "ref": "4.4.2.3.a",
+   "section": "4.4.2.3",
+   "kind": "content",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "109ceb7a716e81ac"
+  },
+  {
+   "ref": "4.4.2.3.b",
+   "section": "4.4.2.3",
+   "kind": "content",
+   "page": 40,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6a3c5af1be63bc74"
+  },
+  {
+   "ref": "4.4.2.3.c",
+   "section": "4.4.2.3",
+   "kind": "skill",
+   "page": 41,
+   "skills": [
+    "WS 1.2"
+   ],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1b0bc0615917cd53"
+  },
+  {
+   "ref": "4.4.2.3.d",
+   "section": "4.4.2.3",
+   "kind": "skill",
+   "page": 41,
+   "skills": [
+    "MS 4a"
+   ],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d64cc485d2fbcd1e"
+  },
+  {
+   "ref": "4.4.2.3.e",
+   "section": "4.4.2.3",
+   "kind": "skill",
+   "page": 41,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "aac4470934d1ea70"
+  },
+  {
+   "ref": "4.4.2.4.a",
+   "section": "4.4.2.4",
+   "kind": "content",
+   "page": 41,
+   "skills": [
+    "WS 1.5"
+   ],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0ea283fcc75c0e49"
+  },
+  {
+   "ref": "4.4.2.4.b",
+   "section": "4.4.2.4",
+   "kind": "content",
+   "page": 41,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "beca9f94ee2ef4d9"
+  },
+  {
+   "ref": "4.4.2.4.c",
+   "section": "4.4.2.4",
+   "kind": "skill",
+   "page": 41,
+   "skills": [
+    "WS 1.5"
+   ],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "69c1562d9025c393"
+  },
+  {
+   "ref": "4.4.2.4.d",
+   "section": "4.4.2.4",
+   "kind": "content",
+   "page": 41,
+   "skills": [
+    "WS 1.5"
+   ],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1ecd32cba7d673d6"
+  },
+  {
+   "ref": "4.4.2.4.e",
+   "section": "4.4.2.4",
+   "kind": "skill",
+   "page": 41,
+   "skills": [
+    "WS 1.6"
+   ],
+   "topic": [
+    "4.4",
+    "4.4.2",
+    "4.4.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "311ab0592ae70835"
+  },
+  {
+   "ref": "4.4.3.1.a",
+   "section": "4.4.3.1",
+   "kind": "content",
+   "page": 42,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.3",
+    "4.4.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6bfa7aa96cbb517e"
+  },
+  {
+   "ref": "4.4.3.1.b",
+   "section": "4.4.3.1",
+   "kind": "content",
+   "page": 42,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.3",
+    "4.4.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "edadbdb840bd0ab3"
+  },
+  {
+   "ref": "4.4.3.1.c",
+   "section": "4.4.3.1",
+   "kind": "content",
+   "page": 42,
+   "skills": [
+    "WS 4.4"
+   ],
+   "topic": [
+    "4.4",
+    "4.4.3",
+    "4.4.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b50ced99a2019b72"
+  },
+  {
+   "ref": "4.4.3.1.d",
+   "section": "4.4.3.1",
+   "kind": "content",
+   "page": 42,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.3",
+    "4.4.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b6aaf7366bf0bbfc"
+  },
+  {
+   "ref": "4.4.3.1.e",
+   "section": "4.4.3.1",
+   "kind": "content",
+   "page": 42,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.3",
+    "4.4.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dbb9d153fda89c73"
+  },
+  {
+   "ref": "4.4.3.2.a",
+   "section": "4.4.3.2",
+   "kind": "content",
+   "page": 42,
+   "skills": [
+    "MS 1b"
+   ],
+   "topic": [
+    "4.4",
+    "4.4.3",
+    "4.4.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5eb19d369b0c01e1"
+  },
+  {
+   "ref": "4.4.3.2.b",
+   "section": "4.4.3.2",
+   "kind": "skill",
+   "page": 42,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.3",
+    "4.4.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "40d55a6bd98fd771"
+  },
+  {
+   "ref": "4.4.3.3.a",
+   "section": "4.4.3.3",
+   "kind": "content",
+   "page": 42,
+   "skills": [],
+   "topic": [
+    "4.4",
+    "4.4.3",
+    "4.4.3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "da4e37903951bd3f"
+  },
+  {
+   "ref": "4.4.3.3.b",
+   "section": "4.4.3.3",
+   "kind": "skill",
+   "page": 42,
+   "skills": [
+    "WS 1.5"
+   ],
+   "topic": [
+    "4.4",
+    "4.4.3",
+    "4.4.3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e0dd4e999f156794"
+  },
+  {
+   "ref": "4.4.4.1.a",
+   "section": "4.4.4.1",
+   "kind": "content",
+   "page": 43,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.4",
+    "4.4.4",
+    "4.4.4.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6586f265a954688a"
+  },
+  {
+   "ref": "4.4.4.1.b",
+   "section": "4.4.4.1",
+   "kind": "content",
+   "page": 43,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.4",
+    "4.4.4",
+    "4.4.4.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ebc1adfbe76213e7"
+  },
+  {
+   "ref": "4.4.4.1.c",
+   "section": "4.4.4.1",
+   "kind": "content",
+   "page": 43,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.4",
+    "4.4.4",
+    "4.4.4.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a26352f0faa445f7"
+  },
+  {
+   "ref": "4.4.4.1.d",
+   "section": "4.4.4.1",
+   "kind": "content",
+   "page": 43,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.4",
+    "4.4.4",
+    "4.4.4.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "eb8b6d556fb69741"
+  },
+  {
+   "ref": "4.4.4.1.e",
+   "section": "4.4.4.1",
+   "kind": "content",
+   "page": 43,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.4",
+    "4.4.4",
+    "4.4.4.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "333d15a4d56f3aa7"
+  },
+  {
+   "ref": "4.4.4.1.f",
+   "section": "4.4.4.1",
+   "kind": "content",
+   "page": 43,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.4",
+    "4.4.4",
+    "4.4.4.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4b2637b10c844a53"
+  },
+  {
+   "ref": "4.4.4.1.g",
+   "section": "4.4.4.1",
+   "kind": "skill",
+   "page": 43,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.4",
+    "4.4.4",
+    "4.4.4.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cf3bb030e97158e2"
+  },
+  {
+   "ref": "4.4.4.2.a",
+   "section": "4.4.4.2",
+   "kind": "content",
+   "page": 43,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.4",
+    "4.4.4",
+    "4.4.4.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "07504f3db68cb926"
+  },
+  {
+   "ref": "4.5.1.1.a",
+   "section": "4.5.1.1",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "24fa5b0f9150b3bb"
+  },
+  {
+   "ref": "4.5.1.1.b",
+   "section": "4.5.1.1",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2713421e6c4bde5f"
+  },
+  {
+   "ref": "4.5.1.1.c",
+   "section": "4.5.1.1",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "18f537234980e260"
+  },
+  {
+   "ref": "4.5.1.2.a",
+   "section": "4.5.1.2",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bccc9cdb5e3ece3e"
+  },
+  {
+   "ref": "4.5.1.2.b",
+   "section": "4.5.1.2",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e0728d625e2debf9"
+  },
+  {
+   "ref": "4.5.1.2.c",
+   "section": "4.5.1.2",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d792de0701c8f820"
+  },
+  {
+   "ref": "4.5.1.2.d",
+   "section": "4.5.1.2",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8efc1eca265fcf73"
+  },
+  {
+   "ref": "4.5.1.2.e",
+   "section": "4.5.1.2",
+   "kind": "skill",
+   "page": 44,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e2928ab57da7ebcf"
+  },
+  {
+   "ref": "4.5.1.3.a",
+   "section": "4.5.1.3",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fe6e757f59b17d49"
+  },
+  {
+   "ref": "4.5.1.3.b",
+   "section": "4.5.1.3",
+   "kind": "content",
+   "page": 44,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4d6fb186cf9fe044"
+  },
+  {
+   "ref": "4.5.1.3.c",
+   "section": "4.5.1.3",
+   "kind": "content",
+   "page": 45,
+   "skills": [
+    "MS 3b"
+   ],
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.3"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8d63839d5ddd549b"
+  },
+  {
+   "ref": "4.5.1.3.d",
+   "section": "4.5.1.3",
+   "kind": "content",
+   "page": 45,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9eb7d01e8cfd7590"
+  },
+  {
+   "ref": "4.5.1.3.e",
+   "section": "4.5.1.3",
+   "kind": "content",
+   "page": 45,
+   "skills": [
+    "MS 3a"
+   ],
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a137f8e18ffb02f3"
+  },
+  {
+   "ref": "4.5.1.3.f",
+   "section": "4.5.1.3",
+   "kind": "content",
+   "page": 45,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8ce922b6ff3e499c"
+  },
+  {
+   "ref": "4.5.1.4.a",
+   "section": "4.5.1.4",
+   "kind": "content",
+   "page": 45,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "081b8ea6772bde4e"
+  },
+  {
+   "ref": "4.5.1.4.b",
+   "section": "4.5.1.4",
+   "kind": "skill",
+   "page": 45,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "30652285fefdd590"
+  },
+  {
+   "ref": "4.5.1.4.c",
+   "section": "4.5.1.4",
+   "kind": "skill",
+   "page": 45,
+   "skills": [
+    "WS 1.2"
+   ],
+   "higherTier": true,
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a66c13be4dce4833"
+  },
+  {
+   "ref": "4.5.1.4.d",
+   "section": "4.5.1.4",
+   "kind": "content",
+   "page": 45,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3c3adfbbc798cd0a"
+  },
+  {
+   "ref": "4.5.1.4.e",
+   "section": "4.5.1.4",
+   "kind": "skill",
+   "page": 45,
+   "skills": [
+    "MS 4a",
+    "MS 5a"
+   ],
+   "higherTier": true,
+   "topic": [
+    "4.5",
+    "4.5.1",
+    "4.5.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1d1695c09dd0cc69"
+  },
+  {
+   "ref": "4.5.2.a",
+   "section": "4.5.2",
+   "kind": "content",
+   "page": 46,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "781a982c73fe25d8"
+  },
+  {
+   "ref": "4.5.2.b",
+   "section": "4.5.2",
+   "kind": "content",
+   "page": 46,
+   "skills": [
+    "MS 3b",
+    "WS 4.5"
+   ],
+   "topic": [
+    "4.5",
+    "4.5.2"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d57092c7ef4f58b9"
+  },
+  {
+   "ref": "4.5.2.c",
+   "section": "4.5.2",
+   "kind": "content",
+   "page": 46,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dbe51492c41304e3"
+  },
+  {
+   "ref": "4.5.2.d",
+   "section": "4.5.2",
+   "kind": "skill",
+   "page": 46,
+   "skills": [
+    "MS 1c",
+    "WS 4.5"
+   ],
+   "topic": [
+    "4.5",
+    "4.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8e386fe968bbe53f"
+  },
+  {
+   "ref": "4.5.2.e",
+   "section": "4.5.2",
+   "kind": "content",
+   "page": 46,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "03db666d9aaf9c47"
+  },
+  {
+   "ref": "4.5.3.a",
+   "section": "4.5.3",
+   "kind": "skill",
+   "page": 46,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6566ba5e828239d9"
+  },
+  {
+   "ref": "4.5.3.b",
+   "section": "4.5.3",
+   "kind": "content",
+   "page": 46,
+   "skills": [
+    "MS 3b"
+   ],
+   "topic": [
+    "4.5",
+    "4.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f00a94c7f5909a3e"
+  },
+  {
+   "ref": "4.5.3.c",
+   "section": "4.5.3",
+   "kind": "content",
+   "page": 47,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "666975ef38d498a2"
+  },
+  {
+   "ref": "4.5.3.d",
+   "section": "4.5.3",
+   "kind": "skill",
+   "page": 47,
+   "skills": [
+    "WS 3.5",
+    "MS 3c"
+   ],
+   "topic": [
+    "4.5",
+    "4.5.3"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5efa617e8ade4f17"
+  },
+  {
+   "ref": "4.5.3.RP6",
+   "section": "4.5.3",
+   "kind": "practical",
+   "page": 47,
+   "skills": [
+    "AT 1",
+    "AT 2"
+   ],
+   "topic": [
+    "4.5",
+    "4.5.3"
+   ],
+   "status": "official",
+   "type": "practical",
+   "hash": "fafd85d76cfcc045"
+  },
+  {
+   "ref": "4.5.4.a",
+   "section": "4.5.4",
+   "kind": "content",
+   "page": 48,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f86c88d4b65540c5"
+  },
+  {
+   "ref": "4.5.4.b",
+   "section": "4.5.4",
+   "kind": "skill",
+   "page": 48,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "93af8a32d6301ea5"
+  },
+  {
+   "ref": "4.5.4.c",
+   "section": "4.5.4",
+   "kind": "content",
+   "page": 48,
+   "skills": [
+    "MS 3c"
+   ],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.4"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8c1ea267c0494ab3"
+  },
+  {
+   "ref": "4.5.4.d",
+   "section": "4.5.4",
+   "kind": "content",
+   "page": 48,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c35c807456d992e7"
+  },
+  {
+   "ref": "4.5.4.e",
+   "section": "4.5.4",
+   "kind": "skill",
+   "page": 48,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3109d3551659e1cb"
+  },
+  {
+   "ref": "4.5.4.f",
+   "section": "4.5.4",
+   "kind": "content",
+   "page": 48,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ca5e300fdbb3191f"
+  },
+  {
+   "ref": "4.5.4.g",
+   "section": "4.5.4",
+   "kind": "skill",
+   "page": 48,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1673968489705083"
+  },
+  {
+   "ref": "4.5.5.1.a",
+   "section": "4.5.5.1",
+   "kind": "content",
+   "page": 48,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.5",
+    "4.5.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4113fb47415af75c"
+  },
+  {
+   "ref": "4.5.5.1.b",
+   "section": "4.5.5.1",
+   "kind": "content",
+   "page": 48,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.5",
+    "4.5.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1a99f09998089290"
+  },
+  {
+   "ref": "4.5.5.1.c",
+   "section": "4.5.5.1",
+   "kind": "content",
+   "page": 48,
+   "skills": [
+    "MS 3b",
+    "WS 4.3",
+    "WS 4.4",
+    "WS 4.5",
+    "WS 4.6",
+    "MS 3c"
+   ],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.5",
+    "4.5.5.1"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "54060ea77357730d"
+  },
+  {
+   "ref": "4.5.5.1.d",
+   "section": "4.5.5.1",
+   "kind": "skill",
+   "page": 49,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.5",
+    "4.5.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "aff573a416193523"
+  },
+  {
+   "ref": "4.5.5.1.e",
+   "section": "4.5.5.1",
+   "kind": "skill",
+   "page": 49,
+   "skills": [
+    "MS 1c",
+    "MS 3c"
+   ],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.5",
+    "4.5.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "29bd02dde4370531"
+  },
+  {
+   "ref": "4.5.5.1.f",
+   "section": "4.5.5.1",
+   "kind": "content",
+   "page": 49,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.5",
+    "4.5.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5ecc5ee6cc1f83f5"
+  },
+  {
+   "ref": "4.5.5.1.g",
+   "section": "4.5.5.1",
+   "kind": "skill",
+   "page": 49,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.5",
+    "4.5.5.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7b844aedc949f9e2"
+  },
+  {
+   "ref": "4.5.5.2.a",
+   "section": "4.5.5.2",
+   "kind": "content",
+   "page": 50,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.5",
+    "4.5.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c99d989611e7ba6d"
+  },
+  {
+   "ref": "4.5.5.2.b",
+   "section": "4.5.5.2",
+   "kind": "content",
+   "page": 50,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.5",
+    "4.5.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "819a3484016673a0"
+  },
+  {
+   "ref": "4.5.5.2.c",
+   "section": "4.5.5.2",
+   "kind": "skill",
+   "page": 50,
+   "skills": [
+    "WS 1.2"
+   ],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.5",
+    "4.5.5.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "047c7dcf8a83753d"
+  },
+  {
+   "ref": "4.5.6.1.a",
+   "section": "4.5.6.1",
+   "kind": "content",
+   "page": 50,
+   "skills": [
+    "MS 1",
+    "MS 3c"
+   ],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8f4489e8ab81b075"
+  },
+  {
+   "ref": "4.5.6.1.b",
+   "section": "4.5.6.1",
+   "kind": "content",
+   "page": 50,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6c88df5874375ef6"
+  },
+  {
+   "ref": "4.5.6.1.c",
+   "section": "4.5.6.1",
+   "kind": "skill",
+   "page": 50,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "05924727d2b61375"
+  },
+  {
+   "ref": "4.5.6.1.d",
+   "section": "4.5.6.1",
+   "kind": "content",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "63ec23f8d6d20f6b"
+  },
+  {
+   "ref": "4.5.6.1.e",
+   "section": "4.5.6.1",
+   "kind": "content",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fc120026bf5718d1"
+  },
+  {
+   "ref": "4.5.6.1.f",
+   "section": "4.5.6.1",
+   "kind": "content",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1ee2aa1b671b8576"
+  },
+  {
+   "ref": "4.5.6.1.g",
+   "section": "4.5.6.1",
+   "kind": "content",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ef9761c3e77ab0ab"
+  },
+  {
+   "ref": "4.5.6.1.h",
+   "section": "4.5.6.1",
+   "kind": "skill",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "983fbb660358e035"
+  },
+  {
+   "ref": "4.5.6.1.i",
+   "section": "4.5.6.1",
+   "kind": "content",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f65fbf60708f2771"
+  },
+  {
+   "ref": "4.5.6.1.j",
+   "section": "4.5.6.1",
+   "kind": "content",
+   "page": 51,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "50b34f89e57ddd50"
+  },
+  {
+   "ref": "4.5.6.1.k",
+   "section": "4.5.6.1",
+   "kind": "skill",
+   "page": 51,
+   "skills": [
+    "MS 1a"
+   ],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3a832cf4cec60c54"
+  },
+  {
+   "ref": "4.5.6.1.l",
+   "section": "4.5.6.1",
+   "kind": "content",
+   "page": 51,
+   "skills": [
+    "MS 3b",
+    "MS 3c"
+   ],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "23dd60b5104156d6"
+  },
+  {
+   "ref": "4.5.6.1.m",
+   "section": "4.5.6.1",
+   "kind": "content",
+   "page": 52,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c8dfa55e707f0874"
+  },
+  {
+   "ref": "4.5.6.1.n",
+   "section": "4.5.6.1",
+   "kind": "skill",
+   "page": 52,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b667300cd8c99263"
+  },
+  {
+   "ref": "4.5.6.1.o",
+   "section": "4.5.6.1",
+   "kind": "skill",
+   "page": 52,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5a43befb89ac85b8"
+  },
+  {
+   "ref": "4.5.6.1.p",
+   "section": "4.5.6.1",
+   "kind": "content",
+   "page": 52,
+   "skills": [
+    "MS 4a"
+   ],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "17ed3326f982f535"
+  },
+  {
+   "ref": "4.5.6.1.q",
+   "section": "4.5.6.1",
+   "kind": "content",
+   "page": 52,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "39318196fbba1f2d"
+  },
+  {
+   "ref": "4.5.6.1.r",
+   "section": "4.5.6.1",
+   "kind": "content",
+   "page": 52,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6df9e26344cae121"
+  },
+  {
+   "ref": "4.5.6.1.s",
+   "section": "4.5.6.1",
+   "kind": "skill",
+   "page": 52,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b1c24b0f90c0104c"
+  },
+  {
+   "ref": "4.5.6.1.t",
+   "section": "4.5.6.1",
+   "kind": "skill",
+   "page": 52,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ba727a371504f8e7"
+  },
+  {
+   "ref": "4.5.6.1.u",
+   "section": "4.5.6.1",
+   "kind": "content",
+   "page": 52,
+   "skills": [
+    "MS 1d",
+    "MS 3b",
+    "MS 3c"
+   ],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "517eeba712b5b0c5"
+  },
+  {
+   "ref": "4.5.6.1.v",
+   "section": "4.5.6.1",
+   "kind": "skill",
+   "page": 53,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "68a17e30cbb89614"
+  },
+  {
+   "ref": "4.5.6.1.w",
+   "section": "4.5.6.1",
+   "kind": "content",
+   "page": 53,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f275da5371d1bf74"
+  },
+  {
+   "ref": "4.5.6.1.x",
+   "section": "4.5.6.1",
+   "kind": "content",
+   "page": 53,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "34ed6d11554b0d09"
+  },
+  {
+   "ref": "4.5.6.1.y",
+   "section": "4.5.6.1",
+   "kind": "skill",
+   "page": 53,
+   "skills": [
+    "WS 3.3"
+   ],
+   "higherTier": true,
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "86d96869ce3e9d60"
+  },
+  {
+   "ref": "4.5.6.1.z",
+   "section": "4.5.6.1",
+   "kind": "content",
+   "page": 53,
+   "skills": [
+    "MS 3b",
+    "MS 3c"
+   ],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6956a68b6b7298c2"
+  },
+  {
+   "ref": "4.5.6.1.aa",
+   "section": "4.5.6.1",
+   "kind": "content",
+   "page": 53,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c075d7f8bee5138a"
+  },
+  {
+   "ref": "4.5.6.1.ab",
+   "section": "4.5.6.1",
+   "kind": "skill",
+   "page": 53,
+   "skills": [
+    "WS 3.3",
+    "WS 3.5",
+    "AT 1",
+    "AT 2"
+   ],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cf4bf87bf18c8b07"
+  },
+  {
+   "ref": "4.5.6.2.a",
+   "section": "4.5.6.2",
+   "kind": "content",
+   "page": 54,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "54215bcc3c246412"
+  },
+  {
+   "ref": "4.5.6.2.b",
+   "section": "4.5.6.2",
+   "kind": "content",
+   "page": 54,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0f4f0d161392bc55"
+  },
+  {
+   "ref": "4.5.6.2.c",
+   "section": "4.5.6.2",
+   "kind": "content",
+   "page": 54,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b063ca125de34b9e"
+  },
+  {
+   "ref": "4.5.6.2.d",
+   "section": "4.5.6.2",
+   "kind": "skill",
+   "page": 54,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "84ae9248737654d6"
+  },
+  {
+   "ref": "4.5.6.2.e",
+   "section": "4.5.6.2",
+   "kind": "content",
+   "page": 54,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d7974841cf52da27"
+  },
+  {
+   "ref": "4.5.6.2.f",
+   "section": "4.5.6.2",
+   "kind": "content",
+   "page": 54,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "dca94476f213e2e6"
+  },
+  {
+   "ref": "4.5.6.2.g",
+   "section": "4.5.6.2",
+   "kind": "content",
+   "page": 54,
+   "skills": [
+    "MS 3a",
+    "MS 3b",
+    "WS 4.2"
+   ],
+   "higherTier": true,
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.2"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d780b7a369758dcd"
+  },
+  {
+   "ref": "4.5.6.2.h",
+   "section": "4.5.6.2",
+   "kind": "skill",
+   "page": 55,
+   "skills": [
+    "MS 1d"
+   ],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "72f7859f65da9f6d"
+  },
+  {
+   "ref": "4.5.6.2.i",
+   "section": "4.5.6.2",
+   "kind": "skill",
+   "page": 55,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fa0d3115f0e90891"
+  },
+  {
+   "ref": "4.5.6.2.RP7",
+   "section": "4.5.6.2",
+   "kind": "practical",
+   "page": 55,
+   "skills": [
+    "AT 1",
+    "AT 2",
+    "AT 3"
+   ],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.2"
+   ],
+   "status": "official",
+   "type": "practical",
+   "hash": "0bda7c9a9998b949"
+  },
+  {
+   "ref": "4.5.6.2.j",
+   "section": "4.5.6.2",
+   "kind": "content",
+   "page": 55,
+   "skills": [
+    "WS 1.2"
+   ],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7a7c43be160675af"
+  },
+  {
+   "ref": "4.5.6.2.k",
+   "section": "4.5.6.2",
+   "kind": "skill",
+   "page": 55,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "19b0d34921bfad12"
+  },
+  {
+   "ref": "4.5.6.3.a",
+   "section": "4.5.6.3",
+   "kind": "content",
+   "page": 56,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8aae4a7390eaa672"
+  },
+  {
+   "ref": "4.5.6.3.b",
+   "section": "4.5.6.3",
+   "kind": "skill",
+   "page": 56,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a2ff601aeaf58e4f"
+  },
+  {
+   "ref": "4.5.6.3.c",
+   "section": "4.5.6.3",
+   "kind": "content",
+   "page": 56,
+   "skills": [
+    "WS 3.3"
+   ],
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ece7b6e6985f5dfe"
+  },
+  {
+   "ref": "4.5.6.3.d",
+   "section": "4.5.6.3",
+   "kind": "content",
+   "page": 56,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0442438faf30595c"
+  },
+  {
+   "ref": "4.5.6.3.e",
+   "section": "4.5.6.3",
+   "kind": "content",
+   "page": 56,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5ccd4e11c00697a8"
+  },
+  {
+   "ref": "4.5.6.3.f",
+   "section": "4.5.6.3",
+   "kind": "skill",
+   "page": 56,
+   "skills": [
+    "WS 1.5",
+    "WS 2.2",
+    "MS 1a",
+    "AT 1"
+   ],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4d35f811d9776e53"
+  },
+  {
+   "ref": "4.5.6.3.g",
+   "section": "4.5.6.3",
+   "kind": "content",
+   "page": 57,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cc228583a8b75a2b"
+  },
+  {
+   "ref": "4.5.6.3.h",
+   "section": "4.5.6.3",
+   "kind": "content",
+   "page": 57,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d1cf27b5536945bc"
+  },
+  {
+   "ref": "4.5.6.3.i",
+   "section": "4.5.6.3",
+   "kind": "skill",
+   "page": 57,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "79f102d4f17432f1"
+  },
+  {
+   "ref": "4.5.6.3.j",
+   "section": "4.5.6.3",
+   "kind": "content",
+   "page": 57,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5805ae76a8a5eea9"
+  },
+  {
+   "ref": "4.5.6.3.k",
+   "section": "4.5.6.3",
+   "kind": "content",
+   "page": 57,
+   "skills": [],
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "328f9c4b333670c1"
+  },
+  {
+   "ref": "4.5.6.3.l",
+   "section": "4.5.6.3",
+   "kind": "skill",
+   "page": 57,
+   "skills": [
+    "WS 1.5",
+    "MS 1d"
+   ],
+   "higherTier": true,
+   "topic": [
+    "4.5",
+    "4.5.6",
+    "4.5.6.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c2925b39f97b07d5"
+  },
+  {
+   "ref": "4.5.7.1.a",
+   "section": "4.5.7.1",
+   "kind": "content",
+   "page": 58,
+   "skills": [
+    "WS 1.2",
+    "MS 3b"
+   ],
+   "higherTier": true,
+   "topic": [
+    "4.5",
+    "4.5.7",
+    "4.5.7.1"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1a19dd8a0ca867f0"
+  },
+  {
+   "ref": "4.5.7.2.a",
+   "section": "4.5.7.2",
+   "kind": "content",
+   "page": 58,
+   "skills": [],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.7",
+    "4.5.7.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "74a4a85f83d6e341"
+  },
+  {
+   "ref": "4.5.7.3.a",
+   "section": "4.5.7.3",
+   "kind": "content",
+   "page": 58,
+   "skills": [],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.7",
+    "4.5.7.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e34dfb4068cd94f2"
+  },
+  {
+   "ref": "4.5.7.3.b",
+   "section": "4.5.7.3",
+   "kind": "content",
+   "page": 58,
+   "skills": [
+    "MS 3b"
+   ],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.7",
+    "4.5.7.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "406269fe6c7e1360"
+  },
+  {
+   "ref": "4.5.7.3.c",
+   "section": "4.5.7.3",
+   "kind": "skill",
+   "page": 59,
+   "skills": [],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.7",
+    "4.5.7.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2650eaf76594684b"
+  },
+  {
+   "ref": "4.5.7.3.d",
+   "section": "4.5.7.3",
+   "kind": "skill",
+   "page": 59,
+   "skills": [
+    "MS 3b",
+    "MS 3c",
+    "MS 3d"
+   ],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.5",
+    "4.5.7",
+    "4.5.7.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9ccee25b609ab0b4"
+  },
+  {
+   "ref": "4.6.1.1.a",
+   "section": "4.6.1.1",
+   "kind": "content",
+   "page": 59,
+   "skills": [],
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "43672b5e6a72237b"
+  },
+  {
+   "ref": "4.6.1.1.b",
+   "section": "4.6.1.1",
+   "kind": "content",
+   "page": 59,
+   "skills": [],
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "005314a9a8e80f0f"
+  },
+  {
+   "ref": "4.6.1.1.c",
+   "section": "4.6.1.1",
+   "kind": "content",
+   "page": 59,
+   "skills": [],
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "568560c4dcc45486"
+  },
+  {
+   "ref": "4.6.1.1.d",
+   "section": "4.6.1.1",
+   "kind": "skill",
+   "page": 59,
+   "skills": [
+    "WS 1.2"
+   ],
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "163328b7b71bf46d"
+  },
+  {
+   "ref": "4.6.1.1.e",
+   "section": "4.6.1.1",
+   "kind": "skill",
+   "page": 59,
+   "skills": [
+    "WS 1.2",
+    "WS 2.2"
+   ],
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "44538ca6c6e06bdb"
+  },
+  {
+   "ref": "4.6.1.2.a",
+   "section": "4.6.1.2",
+   "kind": "skill",
+   "page": 60,
+   "skills": [
+    "MS 1c",
+    "MS 3b"
+   ],
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "aba809a164925ff9"
+  },
+  {
+   "ref": "4.6.1.2.b",
+   "section": "4.6.1.2",
+   "kind": "content",
+   "page": 60,
+   "skills": [],
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d3bf08fd8bbae2d4"
+  },
+  {
+   "ref": "4.6.1.2.c",
+   "section": "4.6.1.2",
+   "kind": "content",
+   "page": 60,
+   "skills": [],
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "94d6c5114664b74b"
+  },
+  {
+   "ref": "4.6.1.2.d",
+   "section": "4.6.1.2",
+   "kind": "content",
+   "page": 60,
+   "skills": [
+    "MS 1c",
+    "MS 3b"
+   ],
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e77f86eff0623d14"
+  },
+  {
+   "ref": "4.6.1.2.e",
+   "section": "4.6.1.2",
+   "kind": "content",
+   "page": 60,
+   "skills": [
+    "MS 1c",
+    "MS 3b",
+    "MS 3c",
+    "WS 2.3",
+    "WS 2.4",
+    "WS 2.6",
+    "WS 2.7",
+    "WS 3.1",
+    "WS 3.5"
+   ],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.2"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "39bf9515aaf92537"
+  },
+  {
+   "ref": "4.6.1.2.RP8",
+   "section": "4.6.1.2",
+   "kind": "practical",
+   "page": 61,
+   "skills": [
+    "AT 4"
+   ],
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.2"
+   ],
+   "status": "official",
+   "type": "practical",
+   "hash": "d8b3ae65a4a2741e"
+  },
+  {
+   "ref": "4.6.1.3.a",
+   "section": "4.6.1.3",
+   "kind": "content",
+   "page": 61,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "39c82b7cb7acfd1f"
+  },
+  {
+   "ref": "4.6.1.3.b",
+   "section": "4.6.1.3",
+   "kind": "content",
+   "page": 61,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "819ce6835a072840"
+  },
+  {
+   "ref": "4.6.1.3.c",
+   "section": "4.6.1.3",
+   "kind": "skill",
+   "page": 61,
+   "skills": [
+    "MS 5a",
+    "MS 5c",
+    "WS 1.2"
+   ],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "eb2a18b374e3266d"
+  },
+  {
+   "ref": "4.6.1.3.d",
+   "section": "4.6.1.3",
+   "kind": "skill",
+   "page": 61,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "46ac88a3e00d5e77"
+  },
+  {
+   "ref": "4.6.1.4.a",
+   "section": "4.6.1.4",
+   "kind": "content",
+   "page": 62,
+   "skills": [],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9861416a78ad5039"
+  },
+  {
+   "ref": "4.6.1.4.b",
+   "section": "4.6.1.4",
+   "kind": "content",
+   "page": 62,
+   "skills": [],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cbb911f5ca0ecd9b"
+  },
+  {
+   "ref": "4.6.1.4.c",
+   "section": "4.6.1.4",
+   "kind": "skill",
+   "page": 62,
+   "skills": [],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f884e75d59bacf10"
+  },
+  {
+   "ref": "4.6.1.4.d",
+   "section": "4.6.1.4",
+   "kind": "skill",
+   "page": 62,
+   "skills": [],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5f0be3c34f99cdae"
+  },
+  {
+   "ref": "4.6.1.5.a",
+   "section": "4.6.1.5",
+   "kind": "skill",
+   "page": 62,
+   "skills": [],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3c70776df7d91d73"
+  },
+  {
+   "ref": "4.6.1.5.b",
+   "section": "4.6.1.5",
+   "kind": "content",
+   "page": 62,
+   "skills": [],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "50320813936040a3"
+  },
+  {
+   "ref": "4.6.1.5.c",
+   "section": "4.6.1.5",
+   "kind": "content",
+   "page": 62,
+   "skills": [],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2e424e3902dab771"
+  },
+  {
+   "ref": "4.6.1.5.d",
+   "section": "4.6.1.5",
+   "kind": "content",
+   "page": 62,
+   "skills": [],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2bc90bac1269814d"
+  },
+  {
+   "ref": "4.6.1.5.e",
+   "section": "4.6.1.5",
+   "kind": "skill",
+   "page": 62,
+   "skills": [],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.1",
+    "4.6.1.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6b7a6b07688fe88a"
+  },
+  {
+   "ref": "4.6.2.1.a",
+   "section": "4.6.2.1",
+   "kind": "content",
+   "page": 63,
+   "skills": [],
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5ee28a63b593b25d"
+  },
+  {
+   "ref": "4.6.2.1.b",
+   "section": "4.6.2.1",
+   "kind": "content",
+   "page": 63,
+   "skills": [],
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cfd3c66aa77bf7b4"
+  },
+  {
+   "ref": "4.6.2.1.c",
+   "section": "4.6.2.1",
+   "kind": "content",
+   "page": 63,
+   "skills": [],
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c8522949a83532a2"
+  },
+  {
+   "ref": "4.6.2.1.d",
+   "section": "4.6.2.1",
+   "kind": "content",
+   "page": 63,
+   "skills": [],
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "cf5d819d636d03ed"
+  },
+  {
+   "ref": "4.6.2.1.e",
+   "section": "4.6.2.1",
+   "kind": "skill",
+   "page": 63,
+   "skills": [],
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "01adcd0108279524"
+  },
+  {
+   "ref": "4.6.2.2.a",
+   "section": "4.6.2.2",
+   "kind": "content",
+   "page": 63,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e1844e5c44683298"
+  },
+  {
+   "ref": "4.6.2.2.b",
+   "section": "4.6.2.2",
+   "kind": "content",
+   "page": 63,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "67f1e67b5cc1047a"
+  },
+  {
+   "ref": "4.6.2.2.c",
+   "section": "4.6.2.2",
+   "kind": "skill",
+   "page": 63,
+   "skills": [],
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "626189f23e2e79d3"
+  },
+  {
+   "ref": "4.6.2.2.d",
+   "section": "4.6.2.2",
+   "kind": "skill",
+   "page": 63,
+   "skills": [
+    "WS 1.2"
+   ],
+   "higherTier": true,
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8646f1c9d365b44f"
+  },
+  {
+   "ref": "4.6.2.2.RP10",
+   "section": "4.6.2.2",
+   "kind": "practical",
+   "page": 63,
+   "skills": [
+    "AT 1",
+    "AT 4"
+   ],
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.2"
+   ],
+   "status": "official",
+   "type": "practical",
+   "hash": "f06dc2f407b93eb2"
+  },
+  {
+   "ref": "4.6.2.3.a",
+   "section": "4.6.2.3",
+   "kind": "content",
+   "page": 64,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "8a18805d87d22737"
+  },
+  {
+   "ref": "4.6.2.3.b",
+   "section": "4.6.2.3",
+   "kind": "content",
+   "page": 64,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "09577f6baafc5e73"
+  },
+  {
+   "ref": "4.6.2.3.c",
+   "section": "4.6.2.3",
+   "kind": "content",
+   "page": 64,
+   "skills": [],
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "851bd074afa63b70"
+  },
+  {
+   "ref": "4.6.2.3.d",
+   "section": "4.6.2.3",
+   "kind": "content",
+   "page": 64,
+   "skills": [
+    "WS 1.5"
+   ],
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1509d3ca441a1e7d"
+  },
+  {
+   "ref": "4.6.2.3.e",
+   "section": "4.6.2.3",
+   "kind": "content",
+   "page": 64,
+   "skills": [
+    "WS 1.5"
+   ],
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "scoped": 1,
+   "hash": "b6aaf7366bf0bbfc"
+  },
+  {
+   "ref": "4.6.2.3.f",
+   "section": "4.6.2.3",
+   "kind": "skill",
+   "page": 64,
+   "skills": [],
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a92a98e7ae2926db"
+  },
+  {
+   "ref": "4.6.2.3.g",
+   "section": "4.6.2.3",
+   "kind": "content",
+   "page": 64,
+   "skills": [],
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f271ad99b1946d4a"
+  },
+  {
+   "ref": "4.6.2.4.a",
+   "section": "4.6.2.4",
+   "kind": "content",
+   "page": 64,
+   "skills": [],
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "1322eefdcff26f4c"
+  },
+  {
+   "ref": "4.6.2.4.b",
+   "section": "4.6.2.4",
+   "kind": "skill",
+   "page": 65,
+   "skills": [
+    "WS 1.4"
+   ],
+   "higherTier": true,
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "80bd35f5c74ad56c"
+  },
+  {
+   "ref": "4.6.2.5.a",
+   "section": "4.6.2.5",
+   "kind": "content",
+   "page": 65,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "a52168c77f600e3c"
+  },
+  {
+   "ref": "4.6.2.5.b",
+   "section": "4.6.2.5",
+   "kind": "content",
+   "page": 65,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "45d888b52267ab63"
+  },
+  {
+   "ref": "4.6.2.5.c",
+   "section": "4.6.2.5",
+   "kind": "skill",
+   "page": 65,
+   "skills": [
+    "MS 5a",
+    "MS 5c",
+    "WS 1.2"
+   ],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "32c2f21005d65c1f"
+  },
+  {
+   "ref": "4.6.2.5.d",
+   "section": "4.6.2.5",
+   "kind": "content",
+   "page": 65,
+   "skills": [
+    "MS 3b"
+   ],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.5"
+   ],
+   "check": "contains a formula or equation set out over lines in the PDF: read it there",
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d3021f53c3160875"
+  },
+  {
+   "ref": "4.6.2.5.e",
+   "section": "4.6.2.5",
+   "kind": "content",
+   "page": 65,
+   "skills": [
+    "AT 4",
+    "AT 8"
+   ],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f1f14963f71cf0e6"
+  },
+  {
+   "ref": "4.6.2.5.f",
+   "section": "4.6.2.5",
+   "kind": "content",
+   "page": 65,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.5"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fb777f57f8415604"
+  },
+  {
+   "ref": "4.6.2.6.a",
+   "section": "4.6.2.6",
+   "kind": "content",
+   "page": 66,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5a2c2652acc95a0f"
+  },
+  {
+   "ref": "4.6.2.6.b",
+   "section": "4.6.2.6",
+   "kind": "content",
+   "page": 66,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2dbccbd4b3f56271"
+  },
+  {
+   "ref": "4.6.2.6.c",
+   "section": "4.6.2.6",
+   "kind": "content",
+   "page": 66,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "88ffca2cd6d2ee93"
+  },
+  {
+   "ref": "4.6.2.6.d",
+   "section": "4.6.2.6",
+   "kind": "content",
+   "page": 66,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e7fea1775d0cfc9d"
+  },
+  {
+   "ref": "4.6.2.6.e",
+   "section": "4.6.2.6",
+   "kind": "content",
+   "page": 66,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "2ae87de4cc6f83c7"
+  },
+  {
+   "ref": "4.6.2.6.f",
+   "section": "4.6.2.6",
+   "kind": "skill",
+   "page": 66,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.2",
+    "4.6.2.6"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "802e80ed56f321e7"
+  },
+  {
+   "ref": "4.6.3.1.a",
+   "section": "4.6.3.1",
+   "kind": "content",
+   "page": 66,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.3",
+    "4.6.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e1886fdd560a831b"
+  },
+  {
+   "ref": "4.6.3.1.b",
+   "section": "4.6.3.1",
+   "kind": "content",
+   "page": 66,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.3",
+    "4.6.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7c7bd722bb5a44cb"
+  },
+  {
+   "ref": "4.6.3.2.a",
+   "section": "4.6.3.2",
+   "kind": "skill",
+   "page": 67,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.6",
+    "4.6.3",
+    "4.6.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4c7aa873cd543510"
+  },
+  {
+   "ref": "4.6.3.2.b",
+   "section": "4.6.3.2",
+   "kind": "content",
+   "page": 67,
+   "skills": [],
+   "physicsOnly": true,
+   "higherTier": true,
+   "topic": [
+    "4.6",
+    "4.6.3",
+    "4.6.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0365671603f6f4c0"
+  },
+  {
+   "ref": "4.6.3.2.c",
+   "section": "4.6.3.2",
+   "kind": "content",
+   "page": 67,
+   "skills": [],
+   "physicsOnly": true,
+   "higherTier": true,
+   "topic": [
+    "4.6",
+    "4.6.3",
+    "4.6.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6edcadc503b1cffa"
+  },
+  {
+   "ref": "4.6.3.2.d",
+   "section": "4.6.3.2",
+   "kind": "skill",
+   "page": 67,
+   "skills": [],
+   "physicsOnly": true,
+   "higherTier": true,
+   "topic": [
+    "4.6",
+    "4.6.3",
+    "4.6.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "fce8d9e6e70ffc1e"
+  },
+  {
+   "ref": "4.6.3.2.e",
+   "section": "4.6.3.2",
+   "kind": "skill",
+   "page": 67,
+   "skills": [
+    "WS 1.2"
+   ],
+   "physicsOnly": true,
+   "higherTier": true,
+   "topic": [
+    "4.6",
+    "4.6.3",
+    "4.6.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4ff25cd28c3b6419"
+  },
+  {
+   "ref": "4.7.1.1.a",
+   "section": "4.7.1.1",
+   "kind": "content",
+   "page": 68,
+   "skills": [],
+   "topic": [
+    "4.7",
+    "4.7.1",
+    "4.7.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7a194b2d15dc9044"
+  },
+  {
+   "ref": "4.7.1.1.b",
+   "section": "4.7.1.1",
+   "kind": "content",
+   "page": 68,
+   "skills": [],
+   "topic": [
+    "4.7",
+    "4.7.1",
+    "4.7.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d2e4f2cb4ba800cf"
+  },
+  {
+   "ref": "4.7.1.1.c",
+   "section": "4.7.1.1",
+   "kind": "skill",
+   "page": 68,
+   "skills": [],
+   "topic": [
+    "4.7",
+    "4.7.1",
+    "4.7.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3f03061154c7b754"
+  },
+  {
+   "ref": "4.7.1.2.a",
+   "section": "4.7.1.2",
+   "kind": "content",
+   "page": 68,
+   "skills": [],
+   "topic": [
+    "4.7",
+    "4.7.1",
+    "4.7.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ac8daeee3c5eb8e4"
+  },
+  {
+   "ref": "4.7.1.2.b",
+   "section": "4.7.1.2",
+   "kind": "content",
+   "page": 68,
+   "skills": [],
+   "topic": [
+    "4.7",
+    "4.7.1",
+    "4.7.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "99ac690e05274a77"
+  },
+  {
+   "ref": "4.7.1.2.c",
+   "section": "4.7.1.2",
+   "kind": "content",
+   "page": 68,
+   "skills": [],
+   "topic": [
+    "4.7",
+    "4.7.1",
+    "4.7.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0a09b0dcd581ddc9"
+  },
+  {
+   "ref": "4.7.1.2.d",
+   "section": "4.7.1.2",
+   "kind": "content",
+   "page": 68,
+   "skills": [],
+   "topic": [
+    "4.7",
+    "4.7.1",
+    "4.7.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6be5ad5242f549e6"
+  },
+  {
+   "ref": "4.7.1.2.e",
+   "section": "4.7.1.2",
+   "kind": "content",
+   "page": 68,
+   "skills": [],
+   "topic": [
+    "4.7",
+    "4.7.1",
+    "4.7.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "34552a02e3216bc9"
+  },
+  {
+   "ref": "4.7.1.2.f",
+   "section": "4.7.1.2",
+   "kind": "skill",
+   "page": 68,
+   "skills": [],
+   "topic": [
+    "4.7",
+    "4.7.1",
+    "4.7.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "065bdd452bfaa428"
+  },
+  {
+   "ref": "4.7.2.1.a",
+   "section": "4.7.2.1",
+   "kind": "content",
+   "page": 69,
+   "skills": [],
+   "topic": [
+    "4.7",
+    "4.7.2",
+    "4.7.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6ae747a8eef0be1c"
+  },
+  {
+   "ref": "4.7.2.1.b",
+   "section": "4.7.2.1",
+   "kind": "content",
+   "page": 69,
+   "skills": [],
+   "topic": [
+    "4.7",
+    "4.7.2",
+    "4.7.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "d0cc54a0c2bd5f0f"
+  },
+  {
+   "ref": "4.7.2.1.c",
+   "section": "4.7.2.1",
+   "kind": "content",
+   "page": 69,
+   "skills": [],
+   "topic": [
+    "4.7",
+    "4.7.2",
+    "4.7.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "96dbf377be8a2452"
+  },
+  {
+   "ref": "4.7.2.1.d",
+   "section": "4.7.2.1",
+   "kind": "skill",
+   "page": 69,
+   "skills": [],
+   "topic": [
+    "4.7",
+    "4.7.2",
+    "4.7.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b31f39731800cfc9"
+  },
+  {
+   "ref": "4.7.2.1.e",
+   "section": "4.7.2.1",
+   "kind": "skill",
+   "page": 69,
+   "skills": [
+    "WS 2.2",
+    "WS 1.4"
+   ],
+   "physicsOnly": true,
+   "topic": [
+    "4.7",
+    "4.7.2",
+    "4.7.2.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f318466ad8bd0559"
+  },
+  {
+   "ref": "4.7.2.2.a",
+   "section": "4.7.2.2",
+   "kind": "content",
+   "page": 69,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.2",
+    "4.7.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5e87630006135d9e"
+  },
+  {
+   "ref": "4.7.2.2.b",
+   "section": "4.7.2.2",
+   "kind": "skill",
+   "page": 69,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.2",
+    "4.7.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "459edcc9b94a9e5a"
+  },
+  {
+   "ref": "4.7.2.2.c",
+   "section": "4.7.2.2",
+   "kind": "skill",
+   "page": 69,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.2",
+    "4.7.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "19dc1975bde96e1e"
+  },
+  {
+   "ref": "4.7.2.2.d",
+   "section": "4.7.2.2",
+   "kind": "content",
+   "page": 70,
+   "skills": [
+    "MS 3b"
+   ],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.2",
+    "4.7.2.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bb0fbe29a0195567"
+  },
+  {
+   "ref": "4.7.2.3.a",
+   "section": "4.7.2.3",
+   "kind": "content",
+   "page": 70,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.2",
+    "4.7.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c8aefebb5aec3ecc"
+  },
+  {
+   "ref": "4.7.2.3.b",
+   "section": "4.7.2.3",
+   "kind": "skill",
+   "page": 70,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.2",
+    "4.7.2.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "347e57e795a8f5c2"
+  },
+  {
+   "ref": "4.7.2.4.a",
+   "section": "4.7.2.4",
+   "kind": "content",
+   "page": 70,
+   "skills": [],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.7",
+    "4.7.2",
+    "4.7.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "60fe64055ad33f29"
+  },
+  {
+   "ref": "4.7.2.4.b",
+   "section": "4.7.2.4",
+   "kind": "skill",
+   "page": 70,
+   "skills": [],
+   "higherTier": true,
+   "physicsOnly": true,
+   "topic": [
+    "4.7",
+    "4.7.2",
+    "4.7.2.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ceb611d5959ac49a"
+  },
+  {
+   "ref": "4.7.3.1.a",
+   "section": "4.7.3.1",
+   "kind": "content",
+   "page": 71,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.3",
+    "4.7.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f472d6bdca33faee"
+  },
+  {
+   "ref": "4.7.3.1.b",
+   "section": "4.7.3.1",
+   "kind": "content",
+   "page": 71,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.3",
+    "4.7.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6a0e728e5102d428"
+  },
+  {
+   "ref": "4.7.3.1.c",
+   "section": "4.7.3.1",
+   "kind": "skill",
+   "page": 71,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.3",
+    "4.7.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "643a9c48e28b478a"
+  },
+  {
+   "ref": "4.7.3.1.d",
+   "section": "4.7.3.1",
+   "kind": "skill",
+   "page": 71,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.3",
+    "4.7.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "0371a48feab9be50"
+  },
+  {
+   "ref": "4.7.3.1.e",
+   "section": "4.7.3.1",
+   "kind": "skill",
+   "page": 71,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.3",
+    "4.7.3.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5a76e110864b1a26"
+  },
+  {
+   "ref": "4.7.3.2.a",
+   "section": "4.7.3.2",
+   "kind": "content",
+   "page": 71,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.3",
+    "4.7.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b2a996ed53aae883"
+  },
+  {
+   "ref": "4.7.3.2.b",
+   "section": "4.7.3.2",
+   "kind": "skill",
+   "page": 71,
+   "skills": [
+    "WS 1.4"
+   ],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.3",
+    "4.7.3.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f2952b181298ef87"
+  },
+  {
+   "ref": "4.7.3.3.a",
+   "section": "4.7.3.3",
+   "kind": "content",
+   "page": 71,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.3",
+    "4.7.3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "144e1f1708d213b7"
+  },
+  {
+   "ref": "4.7.3.3.b",
+   "section": "4.7.3.3",
+   "kind": "skill",
+   "page": 71,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.3",
+    "4.7.3.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "6e428efc5e94f665"
+  },
+  {
+   "ref": "4.7.3.4.a",
+   "section": "4.7.3.4",
+   "kind": "content",
+   "page": 72,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.3",
+    "4.7.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5d35fc134c508e85"
+  },
+  {
+   "ref": "4.7.3.4.b",
+   "section": "4.7.3.4",
+   "kind": "content",
+   "page": 72,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.3",
+    "4.7.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "scoped": 1,
+   "hash": "a7056fb92949634d"
+  },
+  {
+   "ref": "4.7.3.4.c",
+   "section": "4.7.3.4",
+   "kind": "content",
+   "page": 72,
+   "skills": [
+    "MS 3b"
+   ],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.3",
+    "4.7.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "84d8d2cac11ade95"
+  },
+  {
+   "ref": "4.7.3.4.d",
+   "section": "4.7.3.4",
+   "kind": "content",
+   "page": 72,
+   "skills": [
+    "MS 3b"
+   ],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.3",
+    "4.7.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "4511b162f67d5d18"
+  },
+  {
+   "ref": "4.7.3.4.e",
+   "section": "4.7.3.4",
+   "kind": "skill",
+   "page": 72,
+   "skills": [],
+   "higherTier": true,
+   "topic": [
+    "4.7",
+    "4.7.3",
+    "4.7.3.4"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "89db591a4959db8f"
+  },
+  {
+   "ref": "4.8.1.1.a",
+   "section": "4.8.1.1",
+   "kind": "content",
+   "page": 73,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.8",
+    "4.8.1",
+    "4.8.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "460695a8a061fcb2"
+  },
+  {
+   "ref": "4.8.1.1.b",
+   "section": "4.8.1.1",
+   "kind": "content",
+   "page": 73,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.8",
+    "4.8.1",
+    "4.8.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "44fa93ad00a8d4df"
+  },
+  {
+   "ref": "4.8.1.1.c",
+   "section": "4.8.1.1",
+   "kind": "content",
+   "page": 73,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.8",
+    "4.8.1",
+    "4.8.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "16ae0a4799f136f1"
+  },
+  {
+   "ref": "4.8.1.1.d",
+   "section": "4.8.1.1",
+   "kind": "skill",
+   "page": 73,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.8",
+    "4.8.1",
+    "4.8.1.1"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "75c468ed52658f4c"
+  },
+  {
+   "ref": "4.8.1.2.a",
+   "section": "4.8.1.2",
+   "kind": "content",
+   "page": 74,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.8",
+    "4.8.1",
+    "4.8.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "f2797dae1c850c25"
+  },
+  {
+   "ref": "4.8.1.2.b",
+   "section": "4.8.1.2",
+   "kind": "skill",
+   "page": 74,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.8",
+    "4.8.1",
+    "4.8.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "3cc741028b81ab04"
+  },
+  {
+   "ref": "4.8.1.2.c",
+   "section": "4.8.1.2",
+   "kind": "content",
+   "page": 74,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.8",
+    "4.8.1",
+    "4.8.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "9aafe74c03d7e9b7"
+  },
+  {
+   "ref": "4.8.1.2.d",
+   "section": "4.8.1.2",
+   "kind": "content",
+   "page": 74,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.8",
+    "4.8.1",
+    "4.8.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "caaf4573bfbd2967"
+  },
+  {
+   "ref": "4.8.1.2.e",
+   "section": "4.8.1.2",
+   "kind": "skill",
+   "page": 74,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.8",
+    "4.8.1",
+    "4.8.1.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "bb4b6de525ff365d"
+  },
+  {
+   "ref": "4.8.1.3.a",
+   "section": "4.8.1.3",
+   "kind": "content",
+   "page": 75,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.8",
+    "4.8.1",
+    "4.8.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "565d416278b1ec97"
+  },
+  {
+   "ref": "4.8.1.3.b",
+   "section": "4.8.1.3",
+   "kind": "skill",
+   "page": 75,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.8",
+    "4.8.1",
+    "4.8.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "c0215b919c01b2c0"
+  },
+  {
+   "ref": "4.8.1.3.c",
+   "section": "4.8.1.3",
+   "kind": "skill",
+   "page": 75,
+   "skills": [],
+   "physicsOnly": true,
+   "higherTier": true,
+   "topic": [
+    "4.8",
+    "4.8.1",
+    "4.8.1.3"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "7453ebdb432a046b"
+  },
+  {
+   "ref": "4.8.2.a",
+   "section": "4.8.2",
+   "kind": "content",
+   "page": 75,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.8",
+    "4.8.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "5524c64642371f2b"
+  },
+  {
+   "ref": "4.8.2.b",
+   "section": "4.8.2",
+   "kind": "content",
+   "page": 75,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.8",
+    "4.8.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "ccea0a489fa008f1"
+  },
+  {
+   "ref": "4.8.2.c",
+   "section": "4.8.2",
+   "kind": "content",
+   "page": 75,
+   "skills": [
+    "WS 1.2"
+   ],
+   "physicsOnly": true,
+   "topic": [
+    "4.8",
+    "4.8.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e51a092e96f236b8"
+  },
+  {
+   "ref": "4.8.2.d",
+   "section": "4.8.2",
+   "kind": "content",
+   "page": 75,
+   "skills": [],
+   "physicsOnly": true,
+   "topic": [
+    "4.8",
+    "4.8.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "e22aef50b640d753"
+  },
+  {
+   "ref": "4.8.2.e",
+   "section": "4.8.2",
+   "kind": "skill",
+   "page": 75,
+   "skills": [
+    "WS 1.1",
+    "WS 1.3"
+   ],
+   "physicsOnly": true,
+   "topic": [
+    "4.8",
+    "4.8.2"
+   ],
+   "status": "official",
+   "type": "spec-bullet",
+   "hash": "b919fab44422c300"
+  }
+ ]
+}
