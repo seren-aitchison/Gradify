@@ -45,6 +45,24 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount); else mount();
 })();
 
+// The Studio's palette (kit/studio/: a theme, or a palette made from one colour). Saved on this device as ready-made CSS
+// variables for light and dark, each already checked for contrast, and set on <html> before first paint. Nothing saved means
+// nothing set: Gradify looks as it always did. Re-applied whenever the theme changes.
+(function () {
+  var KEY = "gradify.studio", root = document.documentElement, set = [];
+  function apply() {
+    var i; for (i = 0; i < set.length; i++) root.style.removeProperty(set[i]);
+    set = [];
+    var s; try { s = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) { s = null; }
+    var v = s && s.vars && s.vars[root.dataset.theme === "dark" ? "dark" : "light"]; if (!v) return;
+    for (var k in v) if (/^--[a-z0-9-]+$/.test(k) && /^[#0-9a-z, .()%-]+$/i.test(String(v[k]))) { root.style.setProperty(k, String(v[k])); set.push(k); }
+  }
+  apply();
+  document.addEventListener("gradify:theme", apply);
+  window.addEventListener("storage", function (e) { if (e.key === KEY) apply(); });
+  window.gradifyStudioApply = apply;
+})();
+
 // Reading and accessibility settings (kit/core/access-panel.js has the panel and the details). Each setting is chosen
 // on its own, never bundled by diagnosis, and applied here before the first paint as attributes on <html>, which
 // kit/styles/base.css styles: data-a-size, data-a-font, data-a-spacing, data-a-lines, data-a-measure, data-a-tint,

@@ -21,6 +21,10 @@ import { hoursByDay, fitnessEarned, recovery } from "../cards/fitness/index.js";
 import { evidenceHtml, credentialsHtml, wireCredentials, gradeChip } from "./record-views.js";
 import { gradeOf } from "../wallet/grade.js";
 import { careerContext } from "./career-views.js";
+import { cardAttrs } from "../studio/apply.js";
+import { slotsHtml, widgetData } from "../studio/widgets.js";
+import { normalise as studioOf } from "../studio/studio.js";
+import { intentionHtml, celebrate } from "./rituals-views.js";
 
 const ev_ = (n, p) => globalThis.gradifyConsent?.event(n, p);
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
@@ -97,9 +101,9 @@ export async function renderCards(view, ctx) {
         <h1 id="pc-h">${esc(x.sn.season.name)} is done. The daily loop is resting.</h1>
         <p class="pcard-why">Nothing is asked of you for ${x.sn.daysLeft === 1 ? "another day" : `${x.sn.daysLeft} more days`}. Your wallet keeps everything you did.</p>
         <div class="pp-actions">${link("Open your wallet", "#/wallet", true)}${btn("I'm ready again", "data-ready")}${link("Start a new season", "#/wallet#seasons")}</div></article>`
-    : `<article class="pcard" style="--card:${pc.colour}" aria-labelledby="pc-h"><span class="pcard-kicker">${icon(pc.icon)}${esc(pc.name)}${seasonLine ? ` · ${seasonLine}` : ""}</span>
-        <h1 id="pc-h">${esc(f.action)}</h1>${f.why ? `<p class="pcard-why">${esc(f.why)}</p>` : ""}
-        <div class="pp-actions">${link(esc(f.cta), f.href, true, 'data-start')}</div>
+    : `<article class="pcard" ${cardAttrs(x.learner.studio, x.primary, pc.colour)} aria-labelledby="pc-h"><span class="pcard-kicker">${icon(pc.icon)}${esc(pc.name)}${seasonLine ? ` · ${seasonLine}` : ""}</span>
+        <h1 id="pc-h">${esc(f.action)}</h1>${f.why ? `<p class="pcard-why">${esc(f.why)}</p>` : ""}${intentionHtml(x.learner)}
+        <div class="pp-actions">${link(esc(f.cta), f.href, true, 'data-start')}</div>${slotsHtml(studioOf(x.learner.studio), x.primary, widgetData(x, ctx.reviews || []))}
         ${offer ? `<p class="pcard-offer">${esc(offer.line)} ${btn("Start exam season", "data-exam-season")}</p>` : ""}
         ${walletPreview(x)}</article>`;
   const list = order.filter((c) => !c.primary).map((c) => {
@@ -108,7 +112,7 @@ export async function renderCards(view, ctx) {
       : c.status === "available" ? `<p>${esc(c.prompt || "")}</p><div class="pp-actions">${btn("Add card", `data-add="${c.id}"`, true)}</div>`
       : c.status === "coming_soon" ? `<form class="scard-wait" data-wait="${c.id}"><label><span class="sr-only">Email for ${esc(c.name)}</span><input type="email" name="e" placeholder="Email me when it opens" autocomplete="email" required></label>${`<button class="btn btn-ghost pp-btn" type="submit">Tell me</button>`}</form>`
       : `<p class="small muted">${m.trigger.kind === "record" ? "Opens once you've added a qualification." : `Opens after ${m.trigger.count || 5} review sessions.`}</p>`;
-    return `<article class="scard ${dim ? "dim" : ""} st-${c.status}" style="--card:${c.colour}" aria-labelledby="sc-${c.id}"><div class="scard-top"><span class="scard-ic" aria-hidden="true">${icon(c.icon)}</span><h2 id="sc-${c.id}">${esc(c.name)}</h2><span class="scard-st">${{ active: "", available: "New", coming_soon: "Coming soon", locked: "Locked" }[c.status]}</span></div>${body}</article>`;
+    return `<article class="scard ${dim ? "dim" : ""} st-${c.status}" ${cardAttrs(x.learner.studio, c.id, c.colour)} aria-labelledby="sc-${c.id}"><div class="scard-top"><span class="scard-ic" aria-hidden="true">${icon(c.icon)}</span><h2 id="sc-${c.id}">${esc(c.name)}</h2><span class="scard-st">${{ active: "", available: "New", coming_soon: "Coming soon", locked: "Locked" }[c.status]}</span></div>${body}</article>`;
   }).join("");
   view.innerHTML = `<section class="cstack" data-open="false">
     ${primaryHtml}
@@ -118,6 +122,7 @@ export async function renderCards(view, ctx) {
   </section>`;
   haptic("home");
   wireCards(view, ctx);
+  if (fallow) celebrate(ctx, "season_complete", x.sn.season.id).catch(() => {});
 }
 
 function wireCards(view, ctx) {

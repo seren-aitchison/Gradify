@@ -2531,3 +2531,92 @@ a.onb-card.wel-first { text-decoration: none; color: var(--fg); }
 .car-body textarea, .career form textarea { width: 100%; font-size: 15px; border-radius: 12px; }
 .car-parts { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 15px; }
 .car-clock { font-weight: 650; font-variant-numeric: tabular-nums; }
+
+/* ---- the Studio, widgets, small rituals (docs/STRATEGY-BUILD-PLAN.md "the Studio and delight"; kit/app/studio-views.js, rituals-views.js) ----
+   Every control is a 44px target. Motion is only ever a gentle fade, and none at all with reduced motion or Soft mode. */
+.st .input, .rt .input { min-height: 44px; font-size: 15px; border-radius: 12px; color: var(--fg); }
+.st-sec, .rt .sup-card { display: grid; gap: 12px; padding: 18px 20px; border-radius: 16px; margin-top: 14px; }
+.st-sec h2, .rt h2 { margin: 0; font-size: 18px; }
+.st-top { display: grid; gap: 12px; margin-top: 12px; }
+.st-preview { display: grid; gap: 12px; padding: 16px; border-radius: 16px; background: var(--bg); color: var(--fg); border: 1px solid var(--line-strong); }
+.st-pv-card { display: grid; gap: 6px; padding: 16px; border-radius: 16px; background: color-mix(in srgb, var(--card) 14%, rgb(var(--surface-rgb))); border: 1px solid color-mix(in srgb, var(--card) 35%, transparent); }
+.st-pv-kicker { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--mute); }
+.st-pv-kicker svg { width: 16px; height: 16px; }
+.st-pv-sub { color: var(--mute); font-size: 14px; }
+.st-pv-btn { justify-self: start; min-height: 44px; display: inline-flex; align-items: center; padding: 0 20px; border-radius: 12px; background: var(--accent); color: var(--accent-fg, #fff); font-weight: 600; }
+.st-contrast summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+.st-table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0; }
+.st-table caption { text-align: left; font-weight: 600; padding: 4px 0; }
+.st-table th, .st-table td { text-align: left; padding: 4px 8px 4px 0; border-top: 1px solid var(--line); font-weight: 400; }
+.st-themes, .st-icons, .st-lib, .st-packs { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.st-theme, .st-icon, .st-lib-item { display: grid; gap: 4px; justify-items: start; text-align: left; min-height: 44px; padding: 12px; border-radius: 12px; border: 1px solid var(--line-strong); background: transparent; color: var(--fg); font: inherit; cursor: pointer; }
+.st-theme span, .st-icon span, .st-lib-item span { font-size: 13px; color: var(--mute); }
+.st-theme i { width: 28px; height: 28px; border-radius: 50%; display: block; }
+.st-theme[aria-pressed="true"], .st-icon[aria-pressed="true"] { border-color: var(--fg); box-shadow: 0 0 0 2px var(--fg) inset; }
+.st-lib-item:disabled { opacity: .5; cursor: default; }
+.st-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+.st-field { display: grid; gap: 4px; font-size: 14px; color: var(--mute); }
+.st-colour { display: inline-flex; align-items: center; gap: 8px; }
+.st-colour input[type=color], .st-field input[type=color] { width: 56px; height: 44px; padding: 2px; border-radius: 12px; border: 1px solid var(--line-strong); background: transparent; }
+.st-set { border: 0; margin: 0; padding: 0; display: grid; gap: 10px; }
+.st-set legend { font-weight: 600; margin-bottom: 6px; }
+.st-check { display: flex; gap: 10px; align-items: flex-start; min-height: 44px; font-size: 15px; }
+.st-check input { width: 22px; height: 22px; margin-top: 2px; flex: none; }
+.st-slots { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.st-slots li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.st-slots li > span { flex: 1 1 140px; }
+.st-pack { display: grid; gap: 6px; justify-items: start; padding: 14px; border-radius: 12px; border: 1px solid var(--line-strong); }
+.st-pack span { color: var(--mute); font-size: 14px; }
+.st-garden { display: grid; gap: 2px; padding: 12px 16px; border-radius: 16px; border: 1px solid var(--line-strong); min-width: 180px; }
+.st-garden b { font-size: 28px; line-height: 1.1; }
+.st-garden span { color: var(--mute); font-size: 14px; }
+.st-share-img { max-width: 270px; height: auto; border-radius: 16px; border: 1px solid var(--line-strong); }
+.st-icon img { border-radius: 14px; }
+/* card patterns and textures (primary card, the stack, and the Studio preview): drawn under the content, never over it */
+:is(.pcard, .scard, .st-pv-card)[data-pattern="dots"] { background-image: radial-gradient(color-mix(in srgb, var(--card) 28%, transparent) 1.5px, transparent 1.6px); background-size: 16px 16px; }
+:is(.pcard, .scard, .st-pv-card)[data-pattern="lines"] { background-image: repeating-linear-gradient(135deg, color-mix(in srgb, var(--card) 16%, transparent) 0 2px, transparent 2px 14px); }
+:is(.pcard, .scard, .st-pv-card)[data-pattern="grid"] { background-image: linear-gradient(color-mix(in srgb, var(--card) 14%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in srgb, var(--card) 14%, transparent) 1px, transparent 1px); background-size: 20px 20px; }
+:is(.pcard, .scard, .st-pv-card)[data-pattern="waves"] { background-image: repeating-radial-gradient(circle at 0 100%, transparent 0 14px, color-mix(in srgb, var(--card) 16%, transparent) 14px 16px); }
+:is(.pcard, .scard, .st-pv-card)[data-pattern="leaves"] { background-image: radial-gradient(ellipse 10px 5px at 20% 30%, color-mix(in srgb, var(--card) 26%, transparent) 99%, transparent), radial-gradient(ellipse 10px 5px at 70% 70%, color-mix(in srgb, var(--card) 22%, transparent) 99%, transparent); background-size: 48px 48px; }
+:is(.pcard, .scard, .st-pv-card)[data-texture="paper"] { box-shadow: inset 0 0 0 1px rgba(127, 127, 127, .12), inset 0 8px 24px -16px rgba(127, 127, 127, .35); }
+:is(.pcard, .scard, .st-pv-card)[data-texture="grain"] { box-shadow: inset 0 0 40px -8px rgba(127, 127, 127, .3); }
+/* widget slots */
+.sw-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 6px; }
+.sw-grid[data-cols="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sw { position: relative; display: grid; gap: 2px; align-content: start; min-height: 44px; padding: 12px 14px; border-radius: 12px; background: color-mix(in srgb, var(--card, var(--accent, #888)) 10%, rgb(var(--surface-rgb))); border: 1px solid var(--line); color: var(--fg); text-decoration: none; overflow: hidden; }
+.sw-label { font-size: 13px; color: var(--mute); }
+.sw-num { font-size: 26px; line-height: 1.1; font-weight: 700; overflow-wrap: anywhere; }
+.sw-num small { font-size: 13px; font-weight: 400; color: var(--mute); }
+.sw-sub { font-size: 13px; color: var(--mute); }
+.sw-spark { width: 100%; height: 30px; margin-top: 4px; color: var(--accent, var(--fg)); }
+.sw-bars { display: flex; align-items: end; gap: 3px; height: 30px; margin-top: 4px; }
+.sw-bars i { flex: 1; background: var(--accent, var(--fg)); opacity: .7; border-radius: 2px; }
+/* the One-Thing sticky note on the primary card */
+.one-thing { display: flex; gap: 8px; align-items: baseline; margin: 8px 0 0; padding: 10px 14px; border-radius: 12px; background: color-mix(in srgb, var(--card, #888) 16%, rgb(var(--surface-rgb))); font-size: 15px; }
+.one-thing-k { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--mute); }
+/* small rituals */
+.rt-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; font-size: 15px; }
+.rt-list time { color: var(--mute); margin-right: 6px; font-size: 13px; }
+.rt-opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.rt-opts [aria-pressed="true"] { border-color: var(--fg); }
+.rt-reveal { margin: 0; min-height: 1.4em; }
+.rt-canvas { width: 100%; max-width: 640px; height: auto; aspect-ratio: 16 / 9; border-radius: 12px; border: 1px solid var(--line-strong); background: var(--invert-bg); }
+.rt-doodles { display: flex; flex-wrap: wrap; gap: 10px; }
+.rt-doodles figure { margin: 0; display: grid; gap: 6px; }
+.rt-doodles img { border-radius: 8px; border: 1px solid var(--line); background: var(--invert-bg); height: auto; }
+.rt .forest { width: 100%; height: auto; max-height: 240px; }
+/* the First Minute and a celebration: a plain overlay with the words in it, gone by itself */
+.fm { position: fixed; inset: 0; z-index: 90; display: grid; place-content: center; justify-items: center; gap: 18px; padding: 24px; text-align: center; background: var(--bg); color: var(--fg); animation: fm-in .35s ease both; }
+.cele { position: fixed; left: 16px; right: 16px; bottom: 16px; max-width: 420px; margin: 0 auto; z-index: 80; display: grid; gap: 10px; justify-items: start; padding: 16px 18px; border-radius: 16px; background: rgb(var(--surface-rgb)); color: var(--fg); border: 1px solid var(--line-strong); animation: fm-in .35s ease both; overflow: hidden; }
+.fm-line { margin: 0; font-size: clamp(22px, 5vw, 32px); line-height: 1.2; max-width: 20ch; }
+.cele p { margin: 0; font-size: 17px; }
+.fm-ring { width: 72px; height: 72px; border-radius: 50%; border: 6px solid var(--accent, var(--fg)); animation: fm-breathe 2s ease-in-out both; }
+.cele-dots { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.cele-dots i { position: absolute; left: calc(var(--i) * 7%); top: 100%; width: 8px; height: 8px; border-radius: 50%; background: var(--accent, #6c5ce7); animation: cele-rise 2.2s ease-out both; animation-delay: calc(var(--i) * 40ms); }
+@keyframes fm-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fm-breathe { from { transform: scale(.7); } 50% { transform: scale(1.1); } to { transform: scale(1); } }
+@keyframes cele-rise { from { transform: translateY(0); opacity: 1; } to { transform: translateY(-110px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .fm, .cele, .fm-ring, .cele-dots i { animation: none; } }
+:root[data-a-motion="reduce"] :is(.fm, .cele, .fm-ring, .cele-dots i), :root[data-a-soft="on"] :is(.fm, .cele, .fm-ring, .cele-dots i) { animation: none; }
+.fm[data-still="true"] .fm-ring { display: none; }
+@media (max-width: 520px) { .sw-grid[data-cols="3"] { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
