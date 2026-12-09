@@ -2574,3 +2574,15 @@ a.onb-card.wel-first { text-decoration: none; color: var(--fg); }
 .sw-sum { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: 15px; }
 @keyframes sw-in { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .sw-stage, .sw-deeper, .soc-bar i { transition: none; animation: none; } }
+
+/* printable planner and binder inserts (#/print, kit/app/print-views.js): a preview on screen; on paper, only the
+   sheets, one to a page, at the paper size picked (the @page rule is set when Print is pressed) */
+.ins-sheets { display: grid; gap: 16px; justify-items: start; margin-top: 16px; }
+.ins-sheets svg { width: min(100%, 440px); height: auto; border-radius: 4px; box-shadow: 0 1px 8px rgba(0, 0, 0, .14); }
+.ins-swatch { display: inline-block; width: 16px; height: 16px; border-radius: 50%; margin-right: 6px; vertical-align: -3px; }
+@media print {
+  html.ins-printing body * { visibility: hidden; }
+  html.ins-printing .ins-sheets, html.ins-printing .ins-sheets * { visibility: visible; }
+  html.ins-printing .ins-sheets { position: absolute; left: 0; top: 0; display: block; margin: 0; }
+  html.ins-printing .ins-sheets svg { width: var(--ins-w); height: var(--ins-h); border-radius: 0; box-shadow: none; break-after: page; }
+}
