@@ -2200,6 +2200,14 @@
       4
      ],
      "published": true
+    },
+    {
+     "id": "u15-118",
+     "coverage": "full",
+     "objectives": [
+      3
+     ],
+     "published": true
     }
    ]
   },
@@ -2375,6 +2383,14 @@
       1,
       2,
       3
+     ],
+     "published": true
+    },
+    {
+     "id": "u15-11",
+     "coverage": "full",
+     "objectives": [
+      2
      ],
      "published": true
     }
@@ -2620,6 +2636,14 @@
       1
      ],
      "published": true
+    },
+    {
+     "id": "u15-118",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
     }
    ]
   },
@@ -2673,6 +2697,14 @@
      "coverage": "full",
      "objectives": [
       1
+     ],
+     "published": true
+    },
+    {
+     "id": "u15-118",
+     "coverage": "full",
+     "objectives": [
+      2
      ],
      "published": true
     }
@@ -2730,6 +2762,14 @@
       1
      ],
      "published": true
+    },
+    {
+     "id": "u15-118",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
     }
    ]
   },
@@ -2780,6 +2820,14 @@
       1
      ],
      "published": true
+    },
+    {
+     "id": "u15-118",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
     }
    ]
   },
@@ -2808,6 +2856,22 @@
    "lessons": [
     {
      "id": "u15-13",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
+    },
+    {
+     "id": "u15-224",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
+    },
+    {
+     "id": "u15-227",
      "coverage": "full",
      "objectives": [
       2
@@ -2957,6 +3021,14 @@
    "lessons": [
     {
      "id": "u15-14",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
+    },
+    {
+     "id": "u15-118",
      "coverage": "full",
      "objectives": [
       1
@@ -3290,6 +3362,22 @@
       2
      ],
      "published": true
+    },
+    {
+     "id": "u15-298",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
+    },
+    {
+     "id": "u15-299",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
     }
    ]
   },
@@ -3424,6 +3512,14 @@
      "objectives": [
       1,
       2,
+      3
+     ],
+     "published": true
+    },
+    {
+     "id": "u15-14",
+     "coverage": "full",
+     "objectives": [
       3
      ],
      "published": true
@@ -7069,6 +7165,14 @@
       1
      ],
      "published": true
+    },
+    {
+     "id": "u15-119",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
     }
    ]
   },
@@ -7113,6 +7217,14 @@
      "coverage": "full",
      "objectives": [
       2
+     ],
+     "published": true
+    },
+    {
+     "id": "u15-119",
+     "coverage": "full",
+     "objectives": [
+      1
      ],
      "published": true
     }
@@ -7492,6 +7604,14 @@
       1
      ],
      "published": true
+    },
+    {
+     "id": "u15-119",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
     }
    ]
   },
@@ -7530,6 +7650,14 @@
      "coverage": "full",
      "objectives": [
       1
+     ],
+     "published": true
+    },
+    {
+     "id": "u15-119",
+     "coverage": "full",
+     "objectives": [
+      2
      ],
      "published": true
     }
@@ -7669,6 +7797,14 @@
       1
      ],
      "published": true
+    },
+    {
+     "id": "u15-119",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
     }
    ]
   },
@@ -7699,6 +7835,14 @@
      "coverage": "full",
      "objectives": [
       2
+     ],
+     "published": true
+    },
+    {
+     "id": "u15-119",
+     "coverage": "full",
+     "objectives": [
+      3
      ],
      "published": true
     }
@@ -11740,6 +11884,14 @@
       1
      ],
      "published": true
+    },
+    {
+     "id": "u15-118",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
     }
    ]
   },
@@ -11786,6 +11938,14 @@
      "coverage": "full",
      "objectives": [
       3
+     ],
+     "published": true
+    },
+    {
+     "id": "u15-120",
+     "coverage": "full",
+     "objectives": [
+      1
      ],
      "published": true
     }
@@ -12992,6 +13152,14 @@
       2
      ],
      "published": true
+    },
+    {
+     "id": "u15-120",
+     "coverage": "full",
+     "objectives": [
+      1
+     ],
+     "published": true
     }
    ]
   },
@@ -13155,6 +13323,14 @@
       1
      ],
      "published": true
+    },
+    {
+     "id": "u15-120",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
     }
    ]
   },
@@ -13188,6 +13364,14 @@
      "coverage": "full",
      "objectives": [
       1
+     ],
+     "published": true
+    },
+    {
+     "id": "u15-120",
+     "coverage": "full",
+     "objectives": [
+      3
      ],
      "published": true
     }
@@ -13241,6 +13425,14 @@
    "lessons": [
     {
      "id": "u15-59",
+     "coverage": "full",
+     "objectives": [
+      2
+     ],
+     "published": true
+    },
+    {
+     "id": "u15-120",
      "coverage": "full",
      "objectives": [
       2
@@ -15321,6 +15513,14 @@
    "lessons": [
     {
      "id": "u15-70",
+     "coverage": "full",
+     "objectives": [
+      3
+     ],
+     "published": true
+    },
+    {
+     "id": "u15-120",
      "coverage": "full",
      "objectives": [
       3

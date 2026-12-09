@@ -65,7 +65,7 @@ test("the workbook index holds facts and headings only, and every row is complet
       assert.ok(Object.keys(x).every((k) => ["lessons", "ref", "title", "summary"].includes(k)), `${f}: ${Object.keys(x)}`);
       assert.ok(!x.summary || x.summary.length <= 600, `${f} ${x.ref}: a summary, not a passage`);
       assert.ok(x.title.length <= 90 && x.ref.length <= 20, `${f} ${x.ref}: a heading`);
-      for (const l of x.lessons) assert.ok(/^u\d{2}-\d{2}$/.test(l.id) && ["strong", "moderate", "checked", "partly"].includes(l.band), `${f} ${x.ref}`);
+      for (const l of x.lessons) assert.ok(/^u\d{2}-\d{2,}$/.test(l.id) && ["strong", "moderate", "checked", "partly"].includes(l.band), `${f} ${x.ref}`);
     }
   }
 });
@@ -98,7 +98,9 @@ test("Claude's results hold Gradify's own words and lesson verdicts only, never 
   let files = []; try { files = readdirSync(dir); } catch { return; }   // the pass hasn't run yet
   for (const f of files) {
     const d = JSON.parse(readFileSync(new URL(f, dir), "utf8"));
-    assert.ok(Object.keys(d).every((k) => ["id", "model", "at", "sections", "topics"].includes(k)), f);
+    assert.ok(Object.keys(d).every((k) => ["id", "model", "at", "sections", "topics", "boards"].includes(k)), f);
+    // boards.mjs stamps the files it folded its verdicts into: which script, on which day, nothing else
+    if (d.boards) assert.deepEqual(Object.keys(d.boards).sort(), ["by", "on"], f);
     for (const x of [...(d.sections || []), ...(d.topics || [])]) {
       assert.ok(Object.keys(x).every((k) => ["ref", "heading", "summary", "lessons"].includes(k)), `${f}: ${Object.keys(x)}`);
       assert.ok(x.heading.length <= 90 && x.summary.length <= 600, f);
