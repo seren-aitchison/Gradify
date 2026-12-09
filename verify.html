@@ -50,7 +50,10 @@
   <link rel="modulepreload" href="/gradify.config.js">
   <link rel="modulepreload" href="/kit/wallet/qr.js">
   <link rel="modulepreload" href="/kit/wallet/vc.js">
+  <link rel="modulepreload" href="/kit/wallet/formats.js">
+  <link rel="modulepreload" href="/kit/core/locale.js">
   <link rel="modulepreload" href="/kit/wallet/grade.js">
+  <link rel="modulepreload" href="/kit/curriculum/scales.js">
   <!-- /module-preload --></head>
 <body>
   <header class="top"><a class="brand" href="/">Gradify</a></header>
@@ -62,24 +65,33 @@
     // off, and says what it means in plain English. It never shows whose account it came from.
     import { SUPABASE_URL, SUPABASE_ANON_KEY } from "/gradify.config.js";
     import { qrSvg } from "/kit/wallet/qr.js";
-    import { verify, describe, ISSUER } from "/kit/wallet/vc.js";
+    import { ISSUER } from "/kit/wallet/vc.js";
+    import { check, exportAs } from "/kit/wallet/formats.js";
+    import { formatDate, regionFrom } from "/kit/core/locale.js";
     const root = document.getElementById("verify");
     const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-    const day = (d) => (d ? new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : "");
+    // dates in the reader's own region (kit/core/locale.js): a saved choice, then the browser language, then the time zone
+    const region = regionFrom({ saved: (() => { try { return localStorage.getItem("gradify.region"); } catch { return null; } })(), language: navigator.language, timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone });
+    const day = (d) => (d ? formatDate(d, region) : "");
     const ga = (n, p = {}) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
     // Gradify's own key from this site (the same file did:web:getgradify.com resolves to); other did:web issuers over HTTPS
     const fetchDid = async (url, did) => { const r = await fetch(did === ISSUER.id ? "/.well-known/did.json" : url); if (!r.ok) throw new Error("no key"); return r.json(); };
     const id = new URLSearchParams(location.hash.slice(1)).get("c");
     let ed = true; try { await crypto.subtle.importKey("raw", new Uint8Array(32), { name: "Ed25519" }, false, ["verify"]); } catch { ed = false; }
 
-    async function show(vc, { revoked = false, revokedAt = null, source = "link" } = {}) {
-      const r = ed ? await verify(vc, { fetchDid }) : { ok: false, reason: "browser" };
-      const d = describe(vc);
+    // "input" is a credential in any format kit/wallet/formats.js reads: JSON, a compact JWT, an SD-JWT or a presentation
+    async function show(input, { revoked = false, revokedAt = null, source = "link" } = {}) {
+      const r = ed ? await check(input, { fetchDid }) : { ok: false, reason: "browser", format: "unknown", summary: null };
+      const d = r.summary || { title: "Credential", holder: null, says: "", how: "", grade: null, issuer: "", issued: null, until: null };
+      const vc = r.credential || input;
       const [tone, mark, head, sub] = !ed ? ["warn", "?", "This browser can't check signatures", "Open this page in an up-to-date browser (Chrome, Edge, Firefox or Safari) to check it."]
         : revoked ? ["bad", "✕", "Switched off by its holder", `The person this was issued to switched it off${revokedAt ? ` on ${day(revokedAt)}` : ""}. Don't rely on it.`]
+        : r.reason === "hosted" ? ["warn", "?", "Read, but not checked here", r.note]
+        : r.reason === "unreadable" || r.reason === "unknown" ? ["bad", "✕", "This isn't a credential this page can read", "It reads Open Badges 3.0 and 2.0, W3C Verifiable Credentials, Comprehensive Learner Records, JWT and SD-JWT credentials, and presentations of them."]
+        : r.reason === "disclosures" ? ["bad", "✕", "Something in this credential has been changed", "A detail it reveals doesn't match what the issuer signed. Don't rely on it."]
         : r.reason === "signature" ? ["bad", "✕", "This credential has been changed", "The signature doesn't match what it says, so something in it was edited after it was signed. Don't rely on it."]
         : r.reason === "key" ? ["warn", "?", "The signing key couldn't be checked", r.gradify ? "Gradify's public key couldn't be found just now. Try again later." : "The issuer's public key couldn't be found."]
-        : r.reason ? ["bad", "✕", "This isn't a credential this page can check", "It has no signature in a format this page knows (Open Badges 3.0 with an eddsa-jcs-2022 proof)."]
+        : r.reason ? ["bad", "✕", "This isn't a credential this page can check", "It has no signature this page can check. It checks eddsa-jcs-2022 proofs and EdDSA or ES256 signed tokens."]
         : r.expired ? ["warn", "!", "Genuine, but expired", `The signature is genuine. It was valid until ${day(d.until)}.`]
         : r.gradify ? ["good", "✓", "Genuine: signed by Gradify", "The signature matches, so nothing in it has been changed since Gradify signed it."]
         : ["warn", "✓", `Signed by ${d.issuer || "another issuer"}`, "The signature matches, but this issuer isn't Gradify, and Gradify can't vouch for who they are."];
@@ -96,10 +108,14 @@
           <dt>Issued by</dt><dd>${esc(d.issuer)}</dd>
           ${d.issued ? `<dt>Issued</dt><dd>${day(d.issued)}</dd>` : ""}${d.until ? `<dt>Valid until</dt><dd>${day(d.until)}</dd>` : ""}
         </dl></section>
-        <div class="row"><button type="button" class="pp-btn" data-dl>Download the credential (JSON)</button><a class="pp-btn" style="display:inline-flex;align-items:center;text-decoration:none" href="/verify.html">Check another</a></div>
+        <div class="row"><button type="button" class="pp-btn" data-dl="json">Download the credential${typeof input === "string" ? "" : " (JSON)"}</button>${r.format === "ob2" || r.format === "vp" || typeof vc !== "object" ? "" : `<button type="button" class="pp-btn" data-dl="presentation">As a presentation</button><button type="button" class="pp-btn" data-dl="text">In plain words</button>`}<a class="pp-btn" style="display:inline-flex;align-items:center;text-decoration:none" href="/verify.html">Check another</a></div>
         ${source === "link" ? `<section class="box qr">${qrSvg(location.href, { label: "QR code for this page", size: 132 })}<p class="fine">Scan to check this on another device.</p></section>` : ""}
-        <p class="fine">The signature was checked in this browser against Gradify's public key, published at <code>getgradify.com/.well-known/did.json</code> (did:web:getgradify.com). The answers it describes were marked by Gradify's course software as they were answered. It's an Open Badges 3.0 credential, so any Open Badges or W3C Verifiable Credentials verifier can check it too, without Gradify.</p>`;
-      root.querySelector("[data-dl]").addEventListener("click", () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(vc, null, 2)], { type: "application/json" })); a.download = "gradify-credential.json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); });
+        ${r.gradify ? `<p class="fine">The signature was checked in this browser against Gradify's public key, published at <code>getgradify.com/.well-known/did.json</code> (did:web:getgradify.com). The answers it describes were marked by Gradify's course software as they were answered. It's a ${esc(r.label || "W3C Verifiable Credential")}, so any compatible verifier can check it too, without Gradify.</p>`
+          : `<p class="fine">Format: ${esc(r.label)}. ${esc(r.note || "Any signature was checked in this browser against the key the issuer publishes. Gradify doesn't vouch for this issuer or for what it says.")}</p>`}`;
+      root.querySelectorAll("[data-dl]").forEach((b) => b.addEventListener("click", () => {
+        const x = typeof input === "string" && b.dataset.dl === "json" ? { body: input, mime: "text/plain", filename: "gradify-credential.txt" } : exportAs(vc, b.dataset.dl);
+        const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([x.body], { type: x.mime })); a.download = x.filename; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      }));
     }
 
     function form(note = "") {
@@ -107,10 +123,10 @@
         <div><p class="kicker">Check a credential</p><h1>Is this credential genuine?</h1><p class="sub">Open the link a Gradify learner shared, or paste or choose the credential file (JSON) below. It's checked here, in your browser.</p></div>
         ${note ? `<section class="box verdict bad"><span class="mark" aria-hidden="true">✕</span><div><p class="sub">${esc(note)}</p></div></section>` : ""}
         <form class="box" data-check><label for="vc"><h2>The credential</h2></label><textarea id="vc" spellcheck="false" placeholder='{ "@context": [...], "type": ["VerifiableCredential", "OpenBadgeCredential"], ... }'></textarea>
-          <div class="row" style="margin-top:10px"><button class="pp-btn primary" type="submit">Check it</button><label class="pp-btn" style="display:inline-flex;align-items:center">Choose a file<input type="file" accept=".json,application/json,application/ld+json" hidden></label></div></form>`;
+          <div class="row" style="margin-top:10px"><button class="pp-btn primary" type="submit">Check it</button><label class="pp-btn" style="display:inline-flex;align-items:center">Choose a file<input type="file" accept=".json,.jwt,.txt,application/json,application/ld+json,text/plain" hidden></label></div></form>`;
       const f = root.querySelector("[data-check]"), ta = root.querySelector("#vc");
       f.querySelector("input[type=file]").addEventListener("change", async (e) => { const file = e.target.files[0]; if (file && file.size < 200000) ta.value = await file.text(); });
-      f.addEventListener("submit", (e) => { e.preventDefault(); let vc; try { vc = JSON.parse(ta.value); } catch { return form("That isn't valid JSON. Paste the whole credential file."); } show(vc, { source: "file" }); });
+      f.addEventListener("submit", (e) => { e.preventDefault(); if (!ta.value.trim()) return form("Paste the whole credential, or choose its file."); show(ta.value, { source: "file" }); });
     }
 
     if (id && /^[0-9a-f-]{36}$/i.test(id) && SUPABASE_URL) {

@@ -4,6 +4,7 @@
 // marked answers back them: then the backing is shown next to it, graded "Verified by assessment".
 // State: profiles.learner.quals = [{ id, kind, subject, grade, status, awarded, expires, issuer }]
 import { face } from "../shared/face.js";
+import { parseResult } from "../../curriculum/scales.js";
 
 const DAY = 864e5;
 const key = (t) => { const x = new Date(t); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`; };
@@ -18,6 +19,13 @@ export const KINDS = {
   higher: { label: "Scottish Higher", grades: ["A", "B", "C", "D"], points: { A: 33, B: 27, C: 21, D: 15 } },
   adv_higher: { label: "Scottish Advanced Higher", grades: ["A", "B", "C", "D"], points: { A: 56, B: 48, C: 40, D: 32 } },
   btec_ext_cert: { label: "BTEC National Extended Certificate", grades: ["D*", "D", "M", "P"], points: { "D*": 56, D: 48, M: 32, P: 16 } },
+  // Frameworks beyond the UK (the scales are in kit/curriculum/scales.js). A result is kept only if it is on the scale, and
+  // none of these carries UCAS points: what a score is worth is the receiving institution's call.
+  ap: { label: "AP exam (United States)", grades: ["5", "4", "3", "2", "1"], points: null, scale: "ap" },
+  ib_subject: { label: "IB Diploma subject", grades: ["7", "6", "5", "4", "3", "2", "1"], points: null, scale: "ib-subject" },
+  ib_diploma: { label: "IB Diploma total (out of 45)", grades: null, points: null, scale: "ib-diploma" },
+  sat: { label: "SAT total", grades: null, points: null, scale: "sat" },
+  act: { label: "ACT composite", grades: null, points: null, scale: "act" },
   gcse: { label: "GCSE", grades: ["9", "8", "7", "6", "5", "4", "3", "2", "1"], points: null },
   degree: { label: "Degree", grades: ["First", "2:1", "2:2", "Third", "Pass"], points: null },
   certificate: { label: "Certificate or licence", grades: null, points: null, expires: true },
@@ -40,7 +48,9 @@ export function tariff(quals = []) {
 export function newQual(f = {}, now = Date.now()) {
   const clean = (s, n) => String(s || "").replace(/[<>]/g, "").trim().slice(0, n);
   const kind = KINDS[f.kind] ? f.kind : "other", d = (s) => (/^\d{4}-\d{2}-\d{2}$/.test(s || "") ? s : null);
-  return { id: f.id || `q${now.toString(36)}`, kind, subject: clean(f.subject, 80), grade: clean(f.grade, 20) || null, status: STATUSES[f.status] ? f.status : "achieved",
+  let grade = clean(f.grade, 20) || null;
+  if (grade && KINDS[kind].scale) grade = parseResult(KINDS[kind].scale, grade).value;   // off the scale: left blank, never guessed
+  return { id: f.id || `q${now.toString(36)}`, kind, subject: clean(f.subject, 80), grade, status: STATUSES[f.status] ? f.status : "achieved",
     awarded: d(f.awarded), expires: d(f.expires), issuer: clean(f.issuer, 80) || null };
 }
 /** Expired, or expiring within EXPIRY_WARN days, soonest first. */
