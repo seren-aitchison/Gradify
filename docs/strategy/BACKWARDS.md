@@ -277,3 +277,164 @@ Deferred:
 - **2-5 minute checked reads.** No lesson has a reading time or an expert review yet (`kit/api/v1/quality.json`:
   `reviewed: 0`), so nothing could honestly be called a checked 2-5 minute read.
 - **Card texture and icon per card**, and a home-screen Widget Garden (needs the native app).
+
+# Backwards build: status notes
+
+One section per task, built from the end of the plan backwards. Each says what's built, what's flagged off, and what the owner must do.
+
+## Going global (minutes §14 "Global market gaps" and §31; STRATEGY-BUILD-PLAN Phase 7)
+
+Order followed: credential formats, then qualification frameworks, then locale plumbing. Principles are not localised.
+
+**Built**
+- Credential formats (`kit/wallet/formats.js`, on top of batch 7's `kit/wallet/vc.js`). The verify page (`verify.html`) now reads and checks: Open Badges 3.0, W3C VC 1.1 and 2.0 and CLR 2.0 with an eddsa-jcs-2022 proof; compact JWT credentials and SD-JWT (EdDSA or ES256, key taken from the issuer's DID document or `/.well-known/jwt-vc-issuer`, never from the token; SD-JWT disclosures must match their signed digests); presentations (each credential inside is checked, the presentation's own signature is not). Open Badges 2.0 is read but reported "not checked here" (a hosted badge is verified at the issuer). Unknown input is never reported as valid.
+- Exports: a credential as issued (signature still checks), wrapped in an unsigned presentation, or in plain words. `signJwt()` makes a `vc+jwt` for the server.
+- Frameworks: the registry (`kit/curriculum/world.js`) already lists AP, IB DP and MYP, SAT, ACT, IGCSE, CBSE, Gaokao and others, so nothing was added there. New `kit/curriculum/scales.js` holds grading scales for ten of them (GCSE, A level, AP, IB subject and total, SAT, ACT, baccalauréat, Abitur, Leaving Certificate), and the Qualifications card now accepts AP, IB, SAT and ACT results and drops any value off the scale. No UCAS points or cross-country conversions are made.
+- Locale (`kit/core/locale.js`): region choice (saved, then browser language, then time zone, default UK), region-aware dates (used on the verify page), week start, data-law lookup (UK GDPR, GDPR, PDPA, LGPD, Privacy Act, PIPEDA, DPDP Act, POPIA, US state laws), and the scales per region. Tests: `tests/global.test.mjs`.
+
+**Flagged off**
+- `LOCALE_FLAGS.dataLawNotices` in `kit/core/locale.js` is `false`: the notice wording names real statutes and regulators and nothing shows it yet.
+
+**Not done**
+- The app is not translated; region only changes how dates and scores are written. No region picker screen exists yet (verify.html reads `localStorage["gradify.region"]` if something sets it).
+- The issue-credential function still issues only the Open Badges 3.0 Data Integrity form; JWT issuing (`signJwt`) is not wired into it.
+- Dates elsewhere in the app still use `en-GB`; only the verify page uses the region so far.
+
+**Owner must**
+- Have a lawyer review the data-law wording for each region, then set `dataLawNotices` to `true`.
+- Check the scales in `kit/curriculum/scales.js` against each body's published tables before quoting them in marketing (they were written from public facts, but no `checked` dates are recorded).
+- Decide whether the issue-credential function should also offer JWT credentials (a deployment).
+# Built from the end backwards
+
+Status notes for features built from the end of the strategy minutes backwards, while `docs/STRATEGY-BUILD-PLAN.md` is
+worked front to back. One section per task: what's built, what's flagged off, what the owner must do.
+
+## Career card (minutes §10, §14, §32 Phase 4, §35; build plan Phase 6)
+
+**In one sentence** (the D4 test): Qualifications is the record of what you've earned; Career is the next move and the
+practice for saying it.
+
+### Built
+- **The card** (`kit/cards/career/`, registry entry in `kit/cards/registry.js`). Earned by qualification data
+  (`trigger: { kind: "record", signal: "qualifications" }`, a new trigger kind the registry now understands), requires
+  Learn, added by the learner and never auto-added. Screen: `#/career` (`kit/app/career-views.js`).
+- **The "earned second card" prompt, Learn to Career** (`careerPrompt`): "You're revising for A-level Biology and you've
+  added what you've earned. Want to turn that into answers you can give in an interview?" Offered in state 3 of the card
+  selector as a dot, never a number.
+- **The one next step** (the Transition Engine's "one next step", §35): `nextStep()` returns one thing, never a list: a
+  deadline within 14 days, else add what you've earned, else a first answer, else the shortest path to a gap in a
+  published role, else the least-practised prompt. The Transition Engine itself (detect a transition, build a 3-5
+  milestone plan, archive it) was overruled by the founder (Gradify is a daily app) and is not built.
+- **Articulation practice** (`articulate.js`): "tell me about a time you…" prompts built from real evidence records: marked
+  course answers by subject, study packs, review sessions, Proof of Growth and qualifications the learner typed in. Each
+  carries its Evidence Grade. A 60-second timer, a situation / what you did / what changed shape with only the record's
+  own facts filled in, and answers kept on the learner's own record (`learner.career.stories`, no new table). Works with
+  no AI.
+- **AI Interview Mirror** (`mirror.js`, `kit/assess/tutor.js` mode `interview`, copied to `supabase/functions/_shared/`):
+  adaptive questions and feedback on articulation from only the evidence the learner ticks (nothing sent by default).
+  Practice, not selection. A reply naming a figure that isn't in the evidence, the question or the answer is withheld, and
+  it can only point at evidence ids it was sent. Behind the Gradify AI switch: while `ai_settings.enabled` is false the
+  server answers `ai_off` and the screen says so.
+- **Reverse Verification** (`employer.js`, migration `20261230130000_reverse_verification.sql`): an employer registers,
+  writes a skills profile about a role (never a candidate) and publishes it once the owner has verified them. A learner
+  sees, in their own browser, which of their evidence matches each skill (met, self-reported only, not there yet), and
+  "This role needs X, Y and Z. You have X and Y. Shortest path to Z: …". They tick exactly which items to share; nothing is
+  shared by default; they confirm with a consent line; the share is a Proof page (the wallet's existing `proof_links`),
+  with the role and verified employer's name taken from the database, not the browser, that they can switch off and that
+  expires (7, 30 or 90 days). `proof.html` shows it with each item's Evidence Grade and "verified employer" (the
+  verifier signal).
+
+### Flagged off
+- `CAREER_LIVE = false` in `kit/cards/career/flags.js`: the card shows as "Coming soon" in the stack and `#/career`
+  says it isn't open. The minutes (§9) say Career only after 100+ weekly active users have completed a pack, and D4 says
+  to add it only if learners can tell it from Qualifications in one sentence.
+- `EMPLOYER_FLOW_LIVE = false` in the same file: the employer side and the roles list are hidden.
+- The Interview Mirror is off by the existing Gradify AI switch.
+
+### The owner must
+1. Decide when to set `CAREER_LIVE` (the 100-weekly-active-users gate, and the one-sentence test with real learners).
+2. Apply `20261230120000_interview_mode.sql` (adds the `interview` mode to the usage table and counts it as tutor use) and
+   redeploy `course-tutor`; switch Gradify AI on (`ai_settings.enabled`) and accept the cost (`docs/AI-COSTS.md`) before the
+   Mirror answers anything.
+3. Apply `20261230130000_reverse_verification.sql` before setting `EMPLOYER_FLOW_LIVE`. Verify each real employer by hand
+   (`update public.employers set verified_at = now() where id = '…';`): nobody is shown as verified until you do. Get the
+   employer terms legally reviewed, and check how the Mirror and sharing are described in the privacy policy.
+4. Check the minutes' figures before quoting them anywhere (e.g. the IEEE and SK AX numbers); none is used in the app.
+
+### Not built (and why)
+- Recording and transcribing a 60-second answer: the learner types what they said. Audio would need consent and storage
+  decisions.
+- Open Badges signing of the shared evidence: the shared page says it isn't a signed credential, as Proof pages do.
+- Skills taxonomy matching (ESCO): matching is by the words an employer lists, and can miss; an employer's profile says
+  which words show a skill.
+# Built backwards: status notes
+
+Work done from the end of `docs/STRATEGY-BUILD-PLAN.md` backwards, so it never touches batch 8's area. One section per task:
+what's built, what's flagged off, what the owner must do.
+
+## Local Skills Exchange (minutes §15 and §32; plan Phase 7)
+
+Gradify verifies the skill, never the person or the event.
+
+**Built (all switched off)**
+- `kit/exchange/skills.js` (pure): the gate (flag, adults only), a private list of offers and requests, text that
+  refuses contact details, places and arrangements to meet, the evidence a session produces (a video link, a photo or
+  file link, and optionally a checklist a second adult ticked off), the five criteria, and the reviewer's decision.
+- `#/exchange` (`kit/app/exchange-views.js`): confirm you're 18 or over, keep a private list, send evidence for review,
+  see the result. The route exists only when the flag is on, and the wallet links to it only then.
+- `supabase/functions/skill-check`: `join`, `submit`, and for reviewers `queue` and `review`. A review that meets every
+  criterion signs a credential with `skillCredentialFrom` (added to `kit/wallet/vc.js`, signed and saved exactly like
+  `issue-credential`), so the wallet and `verify.html` show it. It also writes one `skill_verified` ledger row, graded
+  "Verified by project". `verify.html` now describes a project-graded credential as reviewed work, not marked answers.
+- `20261218120000_local_exchange.sql`: `exchange_members`, `skill_checks` (learner reads own, only the function writes)
+  and the `skill_verified` ledger event, which learners cannot write themselves.
+- Tests: `tests/exchange.test.mjs` (includes a real-PostgreSQL rehearsal of the migration).
+
+**Deliberately not built** (each needs moderation and an age check Gradify doesn't have)
+- No public directory of people, no search, no "classes near you", no matching, messaging, locations or meeting
+  arrangement. Offers and requests live only in the learner's own profile; there's no table for them.
+- No file upload (no storage bucket): evidence is a https link the learner hosts. A reviewer opens it as untrusted.
+- No skill-specific criteria: the five criteria are generic. Trade criteria would need an industry partner.
+- A second adult's checklist is recorded for the reviewer but never decides anything by itself.
+
+**Flagged off**
+- `LOCAL_EXCHANGE = false` in `gradify.config.js` (the app), and the function refuses unless `LOCAL_EXCHANGE=on`.
+
+**The owner must**
+1. Decide whether to run this at all, and who the reviewers are. Reviewing is human work; set their user ids in the
+   function secret `EXCHANGE_REVIEWERS`. There is no reviewer screen yet: reviewers call `queue` and `review` (a small
+   internal page is the next step).
+2. Accept that "18 or over" is the learner's own word. Gradify can't verify age. The app also refuses learners whose
+   level is GCSE or A level (or Year 12 or 13) and the children's sites. Stronger age assurance, and legal review of
+   the liability and data-protection position (photos and video of people, a second adult named), come before launch.
+3. Apply the migration, deploy the function (`supabase functions deploy skill-check`), set `LOCAL_EXCHANGE=on`
+   and `EXCHANGE_REVIEWERS`, then set `LOCAL_EXCHANGE = true` in `gradify.config.js` and publish.
+4. Keep the credential signing key from batch 7 in place (`CREDENTIAL_SIGNING_JWK`); skill credentials use the same key.
+5. Decide what, if anything, follows: any matching or meeting feature needs a moderation queue, reporting and a real age
+   check first, and the minutes' liability warning (§15) applies.
+# Built from the end backwards
+
+Status notes for work done from the back of `docs/STRATEGY-BUILD-PLAN.md`, away from the front-to-back batches. One
+section per task: what's built, what's flagged off, what the owner must do.
+
+## Physical products: printable planner pages and the interest list (minutes §30, §32; Phase 7)
+
+**Built**
+- `kit/physical/inserts.js`: print-ready pages (week on a page, month, exams and deadlines, subject dividers; A5 or A4)
+  from the learner's own plan and set-up. Calendar imports are left out unless ticked.
+- `kit/physical/print-view.js`: the "Print pages" panel on the Plan screen (`kit/app/calendar-view.js`, wired in
+  `kit/app/main.js`). Prints from a hidden frame in the browser; nothing is uploaded. On by default.
+- `tests/physical-inserts.test.mjs`.
+- `docs/strategy/PHYSICAL-PRODUCTS.md`: planner/binder line, modular insert system and the DaaS / "Gradify Certified"
+  pitch. Marked as a draft; no figures, prices or partners.
+
+**Flagged off**
+- `PHYSICAL_INTEREST_ON` in `kit/physical/flags.js` (false): the "tell me if a planner or binder is made" form. It adds
+  a row to the existing insert-only `public.waitlist` (list name "Gradify planner and binder"); no migration. No price,
+  pre-order or shipping wording.
+
+**Owner must**
+- Decide whether to turn the interest list on; if so, add a line to `privacy.html` naming this list.
+- Read and edit the draft; check every figure from the minutes before using it anywhere.
+- Decide format, supplier, pricing and whether personalised printing at purchase is wanted (needs a privacy review).
+- The Studio (palette from one colour, soft mode) is not built; the pages take the main site's colour until it is.

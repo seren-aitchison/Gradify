@@ -4,14 +4,13 @@
 //   #/chapter         The Chapter: the year as a story, and a Chapter Card to share (only the parts picked)
 //   in the wallet     the Evidence Grade on every item (evidenceHtml) and signed credentials (credentialsHtml)
 // Buttons are .pp-btn (44px, 15px, 12px corners). Events are consent-gated. Nothing here ranks or compares anyone.
+import { LOCAL_EXCHANGE } from "../../gradify.config.js";
 import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 import { haptic } from "../core/haptics.js";
 import { qrSvg } from "../wallet/qr.js";
 import { GRADES, gradeOf, gradeLabel, assessedSummary, credentialReady, CREDENTIAL_MIN } from "../wallet/grade.js";
 import { chapter, chapterYear, chapterReady, CARD_PICKS } from "../wallet/chapter.js";
-import { FLAGS } from "../data/features.js";
-import { levelOf, FRAMEWORKS } from "../cards/qualifications/frameworks.js";
 import { KINDS, STATUSES, ucasPoints, tariff, newQual, expiring, sorted, backing } from "../cards/qualifications/record.js";
 
 const ev_ = (n, p) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
@@ -26,9 +25,9 @@ export async function renderQualifications(view, c) {
   const x = c.x, quals = x.learner.quals || [], subs = assessedSummary(c.attempts || [], { names: c.names || {} }).subjects;
   const t = tariff(quals), ex = expiring(quals);
   const row = (q) => {
-    const pts = ucasPoints(q), b = q.status === "achieved" || q.status === "predicted" || q.status === "studying" ? backing(q, subs) : null, e = ex.find((y) => y.id === q.id), lv = levelOf(q);
+    const pts = ucasPoints(q), b = q.status === "achieved" || q.status === "predicted" || q.status === "studying" ? backing(q, subs) : null, e = ex.find((y) => y.id === q.id);
     return `<li class="q-item" data-id="${esc(q.id)}"><div class="q-main"><strong>${esc(q.subject || KINDS[q.kind].label)}</strong>
-      <span class="adm-meta">${esc(KINDS[q.kind].label)}${q.grade ? ` · ${esc(q.grade)}` : ""} · ${esc(STATUSES[q.status])}${q.awarded ? ` · ${fmtDay(q.awarded)}` : ""}${q.issuer ? ` · ${esc(q.issuer)}` : ""}${pts != null ? ` · ${pts} UCAS points` : ""}${lv ? ` · <abbr title="${esc(`${FRAMEWORKS[lv.fw].name}${lv.eqf ? `; ${FRAMEWORKS.eqf.name}` : ""}`)}">${esc(lv.line)}</abbr>` : ""}</span>
+      <span class="adm-meta">${esc(KINDS[q.kind].label)}${q.grade ? ` · ${esc(q.grade)}` : ""} · ${esc(STATUSES[q.status])}${q.awarded ? ` · ${fmtDay(q.awarded)}` : ""}${q.issuer ? ` · ${esc(q.issuer)}` : ""}${pts != null ? ` · ${pts} UCAS points` : ""}</span>
       ${e ? `<span class="adm-nudge">${esc(e.line)}</span>` : q.expires ? `<span class="adm-meta">Valid until ${fmtDay(q.expires)}</span>` : ""}
       <span class="q-grades">${gradeChip("self")}${b ? ` ${gradeChip("assessment")} <span class="adm-meta">Backed by Gradify: ${esc(b.line)}</span>` : ""}</span></div>
       ${btn("Remove", `data-remove="${esc(q.id)}" aria-label="Remove ${esc(q.subject)}"`)}</li>`;
@@ -117,20 +116,20 @@ export async function renderChapter(view, c) {
 // ---------- in the wallet: the Evidence Grade on every item ----------
 export function evidenceHtml(x, attempts = [], names = {}) {
   const a = assessedSummary(attempts, { names }), recent = x.ev.slice(0, 8);
-  const what = (e) => (e.type === "pack_completed" ? `Study pack · ${e.metrics?.items || 0} cards${e.metrics?.checked ? " · checked" : ""}` : e.type === "drill_completed" ? `Flashcard reviews · ${e.metrics?.items || 0} answers` : e.type === "habit_done" ? "Habit" : e.type === "skill_checked" ? `Practical skill · ${e.metrics?.items || 0} items${e.metrics?.checker ? ` · checked by ${e.metrics.checker === "assessor" ? "an assessor" : "a peer"}` : ""}` : "Record");
+  const what = (e) => (e.type === "pack_completed" ? `Study pack · ${e.metrics?.items || 0} cards${e.metrics?.checked ? " · checked" : ""}` : e.type === "drill_completed" ? `Flashcard reviews · ${e.metrics?.items || 0} answers` : e.type === "habit_done" ? "Habit" : e.type === "skill_verified" ? "Practical skill, checked by a Gradify reviewer" : "Record");
   return `<article class="panel glass w-evidence" aria-labelledby="w-ev"><h2 id="w-ev">How it was proven</h2>
     <p class="sub">Every item says how it was proven. Only answers Gradify marked count as verified; anything you rated or made yourself is self-reported.</p>
     ${a.all ? `<div class="w-assessed"><p class="w-big">${esc(a.all.line)}</p>${gradeChip("assessment")}${a.subjects.length > 1 ? `<ul class="ch-list">${a.subjects.slice(0, 6).map((s) => `<li>${esc(s.line)}</li>`).join("")}</ul>` : ""}</div>`
       : `<p class="sub">Course questions you answer in Gradify's courses are marked as you go, and show here as ${gradeChip("assessment")}.</p>`}
     ${recent.length ? `<ul class="w-ev-list">${recent.map((e) => `<li><span><b>${esc(e.title)}</b><span class="small muted">${esc(what(e))} · ${new Date(e.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</span></span>${gradeChip(gradeOf(e))}</li>`).join("")}</ul>` : ""}
-    <div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/chapter">${icon("book")}<span>Your ${chapterYear()} Chapter</span></a><a class="btn btn-ghost pp-btn" href="#/qualifications">${icon("badge")}<span>Qualifications</span></a>${FLAGS.skillChecks ? `<a class="btn btn-ghost pp-btn" href="#/skills">${icon("check")}<span>Practical skills</span></a>` : ""}<a class="btn btn-ghost pp-btn" href="#/social">${icon("lock")}<span>Visibility</span></a></div>
+    <div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/chapter">${icon("book")}<span>Your ${chapterYear()} Chapter</span></a><a class="btn btn-ghost pp-btn" href="#/qualifications">${icon("badge")}<span>Qualifications</span></a>${LOCAL_EXCHANGE ? `<a class="btn btn-ghost pp-btn" href="#/exchange">${icon("award")}<span>Show a practical skill</span></a>` : ""}</div>
   </article>`;
 }
 
 // ---------- in the wallet: signed credentials ----------
 export async function credentialsHtml(ctx) {
   const attempts = ctx.attempts || [], names = ctx.names || {}, a = assessedSummary(attempts, { names });
-  if (ctx.store.mode !== "cloud") return `<article class="panel glass w-cred" aria-labelledby="w-cred-h"><h2 id="w-cred-h">${icon("award")}Signed credentials</h2><p class="sub">Sign in to turn your marked answers into a signed credential anyone can check.</p><p class="small"><a href="#/bring">Bring in a credential from elsewhere</a>: Open Badges 3.0 or W3C Verifiable Credentials, from a school, college or course.</p></article>`;
+  if (ctx.store.mode !== "cloud") return `<article class="panel glass w-cred" aria-labelledby="w-cred-h"><h2 id="w-cred-h">${icon("award")}Signed credentials</h2><p class="sub">Sign in to turn your marked answers into a signed credential anyone can check.</p></article>`;
   const list = await ctx.store.db.from("credentials").select("id,subject,created_at,valid_until,revoked_at,credential").order("created_at", { ascending: false }).limit(20).then((r) => r.data || [], () => []);
   const live = list.filter((l) => !l.revoked_at);
   const options = [...(credentialReady(a.all) && a.subjects.length > 1 ? [{ v: "", label: `All my courses (${a.all.answers} answers)` }] : []), ...a.subjects.filter(credentialReady).map((s) => ({ v: s.subject, label: `${s.name} (${s.answers} answers)` }))];
@@ -141,8 +140,7 @@ export async function credentialsHtml(ctx) {
       <button class="btn btn-primary pp-btn" type="submit">Sign it</button></form>`
       : `<p class="sub">A credential needs at least ${CREDENTIAL_MIN.answers} marked course answers on ${CREDENTIAL_MIN.days} different days${a.all ? `. So far: ${a.all.answers} on ${a.all.days} ${a.all.days === 1 ? "day" : "days"}` : ""}.</p>`}
     <div class="w-cred-made" aria-live="polite"></div>
-    ${live.length ? `<ul class="w-links">${live.map((l) => `<li><span><b>${esc(l.credential?.name || "Credential")}</b><span class="small muted">${esc(l.credential?.credentialSubject?.achievement?.description || "")} · signed ${fmtDay(l.created_at)}</span></span><span class="pp-actions">${btn("Copy link", `data-cred-copy="${esc(l.id)}"`)}${btn("Download", `data-cred-dl="${esc(l.id)}"`)}${FLAGS.europassExport ? btn("Europass copy", `data-cred-elm="${esc(l.id)}" title="An unsigned copy in the European Learning Model, pointing to this signed credential"`) : ""}${btn("Switch off", `data-cred-revoke="${esc(l.id)}"`)}</span></li>`).join("")}</ul>` : ""}
-    <p class="small"><a href="#/bring">Bring in a credential from elsewhere</a>: Open Badges 3.0 or W3C Verifiable Credentials, from a school, college or course.</p>
+    ${live.length ? `<ul class="w-links">${live.map((l) => `<li><span><b>${esc(l.credential?.name || "Credential")}</b><span class="small muted">${esc(l.credential?.credentialSubject?.achievement?.description || "")} · signed ${fmtDay(l.created_at)}</span></span><span class="pp-actions">${btn("Copy link", `data-cred-copy="${esc(l.id)}"`)}${btn("Download", `data-cred-dl="${esc(l.id)}"`)}${btn("Switch off", `data-cred-revoke="${esc(l.id)}"`)}</span></li>`).join("")}</ul>` : ""}
   </article>`;
 }
 export function wireCredentials(view, ctx) {
@@ -161,16 +159,11 @@ export function wireCredentials(view, ctx) {
     b.disabled = false;
   });
   box.addEventListener("click", async (e) => {
-    const c = e.target.closest("[data-cred-copy]"), d = e.target.closest("[data-cred-dl]"), r = e.target.closest("[data-cred-revoke]"), m = e.target.closest("[data-cred-elm]");
-    if (m) {
-      const [{ data }, { elmFrom }] = await Promise.all([ctx.store.db.from("credentials").select("credential").eq("id", m.dataset.credElm).maybeSingle(), import("../wallet/elm.js")]);
-      const doc = data && elmFrom(data.credential, { verifyUrl: verifyUrl(m.dataset.credElm) });
-      if (doc) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(doc, null, 2)], { type: "application/ld+json" })); a.download = "gradify-credential-europass.jsonld"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); ev_("credential_downloaded", { format: "elm" }); }
-    }
+    const c = e.target.closest("[data-cred-copy]"), d = e.target.closest("[data-cred-dl]"), r = e.target.closest("[data-cred-revoke]");
     if (c) { try { await navigator.clipboard.writeText(verifyUrl(c.dataset.credCopy)); c.textContent = "Copied"; haptic("correct"); } catch { ctx.toast(esc(verifyUrl(c.dataset.credCopy))); } }
     if (d) {
       const { data } = await ctx.store.db.from("credentials").select("credential").eq("id", d.dataset.credDl).maybeSingle();
-      if (data) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(data.credential, null, 2)], { type: "application/json" })); a.download = "gradify-credential.json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); ev_("credential_downloaded", { format: "ob3" }); }
+      if (data) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(data.credential, null, 2)], { type: "application/json" })); a.download = "gradify-credential.json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); ev_("credential_downloaded", {}); }
     }
     if (r) { r.disabled = true; await ctx.store.db.rpc("revoke_credential", { p_id: r.dataset.credRevoke }); haptic("swipe"); ev_("credential_revoked", {}); r.closest("li")?.remove(); }
   });

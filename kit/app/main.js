@@ -7,7 +7,9 @@ import { GROUPS, canonicalSite } from "../core/sites.js";
 import { icon } from "../core/icons.js";
 import { ONB_LEVELS, WEEK, levelFor, onboardingPatch } from "./onboarding.js";
 import { shareLink, cardsFrom, PENDING as PENDING_PACK } from "../data/share-pack.js";
-import { claimIfReferred, myCode, myStats, myProgress, progressLine, linkFor, REWARDS_ON } from "../data/referrals.js";
+import { claimIfReferred, myCode, myStats, myProgress, linkFor, REWARDS_ON } from "../data/referrals.js";
+// your own progress towards the referral reward, in one line (counts from my_referral_progress)
+const progressLine = (p) => (p ? `${Math.min(p.my_packs, p.needed)} of ${p.needed} checked packs done${p.friends_joined ? ` · ${p.friends_met} of ${p.friends_joined} friends there too` : ""}.` : null);
 import { publishPanelHtml, wirePublishPanel, renderMyLibrary, renderReview } from "./library-views.js";
 import { dailyLoopHtml, wireDailyLoop, quietHtml, dayMode } from "./daily-views.js";
 import { spineContext, updateFab, renderCards, renderWallet, compassCardHtml } from "./cards-view.js";
@@ -18,8 +20,10 @@ import { renderWork } from "./work-views.js";
 import { renderSocial, renderId, renderConnect, renderPeople, renderCircles, renderProofOfDay, renderSwipe } from "./social-views.js";
 import { renderSkills, renderSkillCheck } from "./skills-views.js";
 import { renderPrint } from "./print-views.js";
-import { renderCareer, renderRequest, renderBridge } from "./career-views.js";
 import { renderStudio, renderVision, firstMinute } from "./studio-views.js";
+import { renderCareer } from "./career-views.js";
+import { renderExchange } from "./exchange-views.js";
+import { LOCAL_EXCHANGE } from "../../gradify.config.js";
 import { compassTime } from "../wallet/compass.js";
 import { savePrefs } from "../core/push.js";
 import { renderWelcome, setupCardHtml, welcomeVariant, welcomeResume, loadCatalogue } from "./welcome-view.js";
@@ -244,18 +248,18 @@ const PRICING = /(^|\.)getgradify\.com$|^localhost/.test(location.hostname) ? "/
 // ---------- Router ----------
 const routes = { invite: renderInvite, library: renderLibraryRoute, review: renderReviewRoute, "import-plan": renderImportPlan, shared: renderShared, welcome: (a) => renderWelcome(a, welcomeDeps()), offer: renderOffer, today: renderToday, start: renderStart, new: renderNew, deck: renderDeck, study: renderStudy, topic: renderTopic, progress: renderProgress, plan: renderPlan, account: renderAccount, academic: renderAcademicRoute, my: renderMyRoute, cards: renderCardsRoute, wallet: renderWalletRoute,
   habits: () => renderSupport(renderHabits), wellbeing: () => renderSupport(renderWellbeing), fitness: () => renderSupport(renderFitness), admin: () => renderSupport(renderAdmin),
-  qualifications: () => renderSupport(renderQualifications), chapter: () => renderSupport(renderChapter),
   // the optional social layer and the Learn swipe feed (kit/app/social-views.js)
   social: () => renderSupport(renderSocial), id: () => renderSupport(renderId), connect: (a) => renderSupport((v, c) => renderConnect(v, c, a)),
   people: () => renderSupport(renderPeople), circles: (a) => renderSupport((v, c) => renderCircles(v, c, a)), "proof-of-day": () => renderSupport(renderProofOfDay),
   swipe: (a) => renderSupport((v, c) => renderSwipe(v, c, a)),
   print: () => renderSupport(renderPrint),
   skills: (a, more) => renderSupport((v, c) => (a === "check" ? renderSkillCheck(v, c, more?.[0]) : renderSkills(v, c))),
-  career: (a, more) => renderSupport((v, c) => renderCareer(v, c, a, more)), request: (a) => renderSupport((v, c) => renderRequest(v, c, a)), bring: () => renderSupport(renderBridge),
   // the Work card: cards from a school, college or employer the learner joined (kit/app/work-views.js)
   work: (a) => renderSupport((v, c) => renderWork(v, c, a)),
   // the Studio, the small things and vision boards (kit/app/studio-views.js)
-  studio: (a, more) => renderSupport((v, c) => renderStudio(v, c, a, more)), vision: (a) => renderSupport((v, c) => renderVision(v, c, a)) };
+  studio: (a, more) => renderSupport((v, c) => renderStudio(v, c, a, more)), vision: (a) => renderSupport((v, c) => renderVision(v, c, a)),
+  qualifications: () => renderSupport(renderQualifications), chapter: () => renderSupport(renderChapter), career: () => renderSupport(renderCareer),
+  ...(LOCAL_EXCHANGE ? { exchange: () => renderSupport(renderExchange) } : {}) };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a
 // rainbow line under the one that's open), so each is a short scroll. A pane is an element marked data-pane="id", or
@@ -1860,7 +1864,7 @@ async function renderTopic(arg) {
 
 // ---------- Progress ----------
 // ---------- the spine: the Primary Card Stack, the wallet, Seasons (kit/app/cards-view.js) ----------
-const spineCtx = (x, extra = {}) => ({ x, store, toast, rerender, reviews: [], ...extra,
+const spineCtx = (x, extra = {}) => ({ x, store, toast, rerender, reviews: [], site: SITE, ...extra,
   saveLearner: async (patch) => { await saveLearner(store, patch); profile = await store.getProfile(); },
   // a Fallow pauses the daily loop, notifications included (kit/intel/nudges.js fallowUntil)
   intel: () => intelOf(learnerOf(profile)),
@@ -2078,7 +2082,7 @@ async function renderPlan(arg) {
     const { mountCalendar } = await import("./calendar-view.js");
     const subjects = [...new Set([...(L?.courses || []).map((c) => c.name), ...(profile.subjects || [])].filter(Boolean))];
     mountCalendar(view.querySelector("#pcal"), {
-      store, toast, complete, rerender, saveIntel, onDone: blockDone, intel: () => intelOf(learnerOf(profile)), items: () => M.prio.items, minutes: M.dailyMinutes, subjects, smart: ACCESS.has("intelligence"),
+      store, toast, complete, rerender, saveIntel, onDone: blockDone, intel: () => intelOf(learnerOf(profile)), items: () => M.prio.items, minutes: M.dailyMinutes, subjects, smart: ACCESS.has("intelligence"), print: { profile, subjects, sites: SITES, extraDates: profile.exam_date ? [{ day: profile.exam_date, title: "Your exam" }] : [] },
       extraDates: [...(profile.exam_date ? [{ day: profile.exam_date, title: `Your exam${profile.site ? ` (${profile.site})` : ""}`, kind: "exam" }] : []), ...goalDates.map((g) => ({ day: g.target_date, title: g.title, kind: "goal" }))],
     }).catch((e) => { console.warn("Calendar", e); view.querySelector("#pcal").innerHTML = `<p class="sub">The calendar couldn't load just now. Your plan is safe: try again in a moment.</p>`; });
   }

@@ -2632,3 +2632,11 @@ ul.sup-list:not(.work-list) > li::before { content: "· "; color: var(--mute); }
 .fm-line { font-size: 20px; font-weight: 600; max-width: 26ch; margin: 0; }
 @media (prefers-reduced-motion: no-preference) { .fm-circle { animation: fm-breathe 2s ease-in-out 1; } }
 @keyframes fm-breathe { 50% { transform: scale(1.25); } }
+
+/* the Career card (kit/app/career-views.js) */
+.car-prompt { border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+.car-prompt > summary { min-height: 44px; padding: 10px 14px; cursor: pointer; font-size: 15px; display: flex; align-items: center; }
+.car-body { display: grid; gap: 10px; padding: 4px 14px 14px; }
+.car-body textarea, .career form textarea { width: 100%; font-size: 15px; border-radius: 12px; }
+.car-parts { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 15px; }
+.car-clock { font-weight: 650; font-variant-numeric: tabular-nums; }

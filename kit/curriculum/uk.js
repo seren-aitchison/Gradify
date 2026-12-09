@@ -67,7 +67,6 @@ export const SPECS = [
     confirmed: true, version: "1.1", source: "https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF", checkedOn: "2026-12-07", statements: "imported", applies: { from: "2015", to: null },
     content: { first: "3.1", stop: "^4\\s+Scheme", split: true, modules: 3 },
     document: { url: "https://filestore.aqa.org.uk/resources/chemistry/specifications/AQA-7404-7405-SP-2015.PDF", sha1: "9bc48d822ce0f2a5b8a6ce62de590a4c06281535", version: "1.1", versionDate: "2015-12-01", pages: 96, checkedOn: "2026-12-07" } }),
-
   spec({ id: "aqa-a-level-accounting", subject: "finance", body: "aqa", qual: "a-level", title: "AQA A level Accounting", code: "7127", firstTeaching: 2017, firstExams: 2019,
     confirmed: true, version: "1.1", source: "https://cdn.sanity.io/files/p28bar15/green/4d3d81453c58c69d8a821b30e08e5f87aa76fad9.pdf", checkedOn: "2026-12-09", statements: "imported", applies: { from: "2017", to: null },
     document: { url: "https://cdn.sanity.io/files/p28bar15/green/4d3d81453c58c69d8a821b30e08e5f87aa76fad9.pdf", sha1: "4d3d81453c58c69d8a821b30e08e5f87aa76fad9", version: "1.1", versionDate: "2026-10-01", pages: 40, checkedOn: "2026-12-09" } }),

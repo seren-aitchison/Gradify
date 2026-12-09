@@ -1,4 +1,4 @@
-// The social layer's calls (supabase/migrations/20261218120000_social_layer.sql). Every call goes through a
+// The social layer's calls (supabase/migrations/20261218130000_social_layer.sql). Every call goes through a
 // security-definer function; no table is read directly. On this device only (no account) everything answers
 // { ok: false, reason: "offline" } and the screens say the layer needs an account.
 const off = { ok: false, reason: "offline" };

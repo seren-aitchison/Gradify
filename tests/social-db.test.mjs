@@ -1,4 +1,4 @@
-// The optional social layer (supabase/migrations/20261218120000_social_layer.sql) against real PostgreSQL:
+// The optional social layer (supabase/migrations/20261218130000_social_layer.sql) against real PostgreSQL:
 // Anonymous by default, no directory, one-time ID tokens with mutual consent, props that fade with no counts,
 // circles with one shared bar that dissolves, Proof of Day for connections only, and Shield.
 import { test } from "node:test";
@@ -24,7 +24,7 @@ async function db() {
 }
 
 test("the migration passes the safety allowlist", async () => {
-  assert.deepEqual(destructive(await readFile(new URL("../supabase/migrations/20261218120000_social_layer.sql", import.meta.url), "utf8")), []);
+  assert.deepEqual(destructive(await readFile(new URL("../supabase/migrations/20261218130000_social_layer.sql", import.meta.url), "utf8")), []);
 });
 
 test("solo by default: no profile until switched on, Anonymous first, and no table can be read directly", async () => {

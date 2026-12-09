@@ -1,5 +1,5 @@
 // The social layer's rules and words (docs/STRATEGY-BUILD-PLAN.md batch 8; strategy minutes, "social without the
-// scoreboard"). Pure: no DOM, no network. The server (supabase/migrations/20261218120000_social_layer.sql) enforces
+// scoreboard"). Pure: no DOM, no network. The server (supabase/migrations/20261218130000_social_layer.sql) enforces
 // every rule here again; this module only decides what to show and how to say it.
 // Solo is the default and the best version: Anonymous is framed as a choice, not a lesser tier.
 

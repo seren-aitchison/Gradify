@@ -103,7 +103,7 @@ the server, or limit credentials to timed exams marked on the server.
 
 ### Batch 8: the optional social layer
 
-One migration: `20261218120000_social_layer.sql` (after `20261217120000_credentials.sql`). Until it's applied,
+One migration: `20261218130000_social_layer.sql` (after `20261217120000_credentials.sql`). Until it's applied,
 Visibility, Gradify ID, People, Circles and Proof of Day each say they need the update, and the rest of Gradify
 works as before. The Learn swipe feed (`#/swipe`) needs nothing new.
 
@@ -132,8 +132,7 @@ Rehearse it with `node --test tests/social-db.test.mjs`.
 - **Pricing (P06):** nothing to apply. The £5 launch offer is retired in code (`OFFER_ON = false` in
   `kit/data/offer.js`). Optional: deactivate the `GRADIFY48` promotion code in the Stripe Dashboard (it expired on
   22 November 2026 anyway) and don't send `campaign/plus-launch/`.
-- **Referral progress (P10):** one migration, `20261220120000_referral_progress.sql` (after
-  `20261218120000_social_layer.sql`; it needs `20261203120000_referrals.sql`). It adds `referral_settings` (one row,
+  `20261218130000_social_layer.sql`; it needs `20261203120000_referrals.sql`). It adds `referral_settings` (one row,
   `rewards_on = false`; RLS on, every grant revoked), a `progress_met_at` column on `referrals`, and three
   security-definer functions: `checked_packs_completed(uuid)` (internal, no grant), `refresh_referral_progress()` and
   `my_referral_progress()` (both for signed-in learners, counts only). No existing row is changed. Rehearse it with
@@ -142,7 +141,7 @@ Rehearse it with `node --test tests/social-db.test.mjs`.
 
 ### Last phases: practical skills, printable inserts, going global
 
-One migration: `20261225120000_skill_checks.sql` (after `20261218120000_social_layer.sql`). It backs Practical skills
+One migration: `20261225120000_skill_checks.sql` (after `20261218130000_social_layer.sql`). It backs Practical skills
 (`#/skills`, roadmap P60), which stays hidden behind `FLAGS.skillChecks` in `kit/data/features.js` until the owner
 switches it on (see `docs/strategy/BACKWARDS.md`).
 
@@ -168,7 +167,7 @@ One migration and one redeploy. Until they're done, sharing with a named verifie
 nothing), the Proof and verify pages show no "shared with" section, and the Interview Mirror uses Gradify's own checks
 instead of Gradify AI. Bringing in credentials (`#/bring`) needs nothing new.
 
-1. **The migration**: `20261222120000_career_and_verifier_trust.sql` (after `20261218120000_social_layer.sql`). It
+1. **The migration**: `20261222120000_career_and_verifier_trust.sql` (after `20261218130000_social_layer.sql`). It
    lets `tutor_usage` record mode `interview` (counted as tutor use; it keeps every earlier mode), and adds
    `proof_shares` (row-level security on, every write grant revoked; read own rows only), `approve_share()` (only for
    the caller's own live Proof link or credential, at most 5 live shares each), `revoke_share()`, and `share_trust()`
@@ -181,7 +180,7 @@ instead of Gradify AI. Bringing in credentials (`#/bring`) needs nothing new.
 
 ### Batch 9: institutions and the Work card (P38, P39)
 
-One migration: `20261221120000_institutions.sql` (after `20261218120000_social_layer.sql`). Until it's applied,
+One migration: `20261221120000_institutions.sql` (after `20261218130000_social_layer.sql`). Until it's applied,
 `institution.html` and the app's `#/work` screen answer with "That didn't work just now", and nothing else changes.
 
 - New tables (`institutions`, `institution_admins`, `institution_invites`, `institution_members`, `card_templates`,
@@ -202,6 +201,16 @@ One migration: `20261221120000_institutions.sql` (after `20261218120000_social_l
   (60, 30 and 7 days before). They are not sent as push notifications yet.
 
 Rehearse it with `node --test tests/institutions-db.test.mjs`.
+
+### Local Skills Exchange (switched off)
+
+Not part of the numbered batches; leave it off unless the owner has decided to run it (`docs/strategy/BACKWARDS.md`).
+
+1. **The migration**: `20261218120000_local_exchange.sql` (after `20261217120000_credentials.sql`). Rehearse it with
+   `node --test tests/exchange.test.mjs`.
+2. **The function**: `supabase functions deploy skill-check`, then `supabase secrets set LOCAL_EXCHANGE=on
+   EXCHANGE_REVIEWERS=<comma-separated reviewer user ids>`. It signs with the batch 7 key (`CREDENTIAL_SIGNING_JWK`).
+3. **The switch**: set `LOCAL_EXCHANGE = true` in `gradify.config.js`.
 
 ## 2. Review security and data handling
 

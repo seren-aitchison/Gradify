@@ -20,14 +20,12 @@ import { adminView } from "../cards/life_admin/index.js";
 import { hoursByDay, fitnessEarned, recovery } from "../cards/fitness/index.js";
 import { evidenceHtml, credentialsHtml, wireCredentials, gradeChip } from "./record-views.js";
 import { gradeOf } from "../wallet/grade.js";
-import { careerOn } from "../cards/career/index.js";
-
 import { insightFor, insightAskHtml, wireInsight, pausedHtml, resumed } from "./state-views.js";
 import { isPaused } from "../intel/state.js";
-
 import { slotsOf } from "../game/studio.js";
 import { companion } from "../game/companion.js";
 import { pinToday, lastWin } from "../game/delight.js";
+import { careerContext } from "./career-views.js";
 
 const ev_ = (n, p) => globalThis.gradifyConsent?.event(n, p);
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
@@ -40,9 +38,7 @@ export function spineContext({ s, m = null, profile, learner, events = [], revie
   const c = learner.cards || {}, seasons = learner.seasons || [];
   const load = loadSignals({ s, profile, reviews });
   const states = cardStates({ sessions, added: c.added || [], assigned: c.assigned || [], course: learner.welcome?.focus || null,
-    load: { fitness: fitnessEarned(load), wellbeing: wellbeingEarned(load) }, using: (learner.admin?.tasks || []).length ? ["life_admin"] : [],
-    // Career (P40) opens only when its flag is on, and is earned by qualification data
-    open: careerOn() ? ["career"] : [], data: { quals: (learner.quals || []).length > 0 } });
+    load: { fitness: fitnessEarned(load), wellbeing: wellbeingEarned(load) }, record: { qualifications: (learner.quals || []).length > 0 }, using: (learner.admin?.tasks || []).length ? ["life_admin"] : [] });
   const sn = seasonNow(seasons);
   const primary = primaryOf(states, { chosen: c.primary || null, season: sn.kind === "season" ? sn.season.card : null });
   const ev = evidenceFrom({ docs: s.docs || [], cards: s.cards || [], activity: s.acts || [], events });
@@ -80,8 +76,7 @@ async function faceOf(id, x) {
   if (id === "wellbeing") return mod.todayFace({ word: todayWord(wb), alter });
   if (id === "fitness") return mod.todayFace({ rec: recovery({ today: { hours: x.load?.todayH || 0, drop: null }, examIn: x.load?.examIn ?? null }) });
   if (id === "life_admin") return mod.todayFace({ view: adminView(x.learner.admin || {}) });
-  if (id === "career") return mod.todayFace({ stories: x.learner.career?.stories || [], items: (x.learner.quals || []).length + (x.learner.imported || []).length + x.ev.length });
-
+  if (id === "career") return mod.todayFace(await careerContext(x));
   if (id === "compliance") return mod.todayFace({ cards: x.learner.work?.cards || [] });
   if (id === "qualifications") return mod.todayFace({ quals: x.learner.quals || [], deadline: x.deadline, offering: academic.offering?.name || null });
   return mod.todayFace({
@@ -137,7 +132,7 @@ export async function renderCards(view, ctx) {
     const body = paused ? pausedHtml(c.id, paused) : c.status === "active" ? `<div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/cards" data-face="${c.id}">Open</a>${btn("Make primary", `data-primary="${c.id}"`)}</div>`
       : c.status === "available" ? `<p>${esc(c.prompt || "")}</p><div class="pp-actions">${btn("Add card", `data-add="${c.id}"`, true)}</div>`
       : c.status === "coming_soon" ? `<form class="scard-wait" data-wait="${c.id}"><label><span class="sr-only">Email for ${esc(c.name)}</span><input type="email" name="e" placeholder="Email me when it opens" autocomplete="email" required></label>${`<button class="btn btn-ghost pp-btn" type="submit">Tell me</button>`}</form>`
-      : `<p class="small muted">Opens after ${m.trigger.count || 5} review sessions.</p>`;
+      : `<p class="small muted">${m.trigger.kind === "record" ? "Opens once you've added a qualification." : `Opens after ${m.trigger.count || 5} review sessions.`}</p>`;
     return `<article class="scard ${dim || paused ? "dim" : ""} st-${c.status}${lookOf(x, c.id, c.colour).pat}" style="--card:${lookOf(x, c.id, c.colour).colour}" aria-labelledby="sc-${c.id}"><div class="scard-top"><span class="scard-ic" aria-hidden="true">${icon(c.icon)}</span><h2 id="sc-${c.id}">${esc(c.name)}</h2><span class="scard-st">${{ active: "", available: "New", coming_soon: "Coming soon", locked: "Locked" }[c.status]}</span></div>${body}</article>`;
   }).join("");
   view.innerHTML = `<section class="cstack" data-open="false">
@@ -213,7 +208,7 @@ export async function renderWallet(view, ctx) {
         ${pog ? `<p class="w-big">${esc(pog.line)}</p>` : `<p class="sub">When your accuracy has clearly gone up against your own past, it shows here. It never shows a drop as a comparison.</p>`}
         ${sparkSvg(growthSpark(reviews))}${pog ? `<p>${gradeChip("self")} <span class="small muted">From flashcard recall you rated</span></p>` : ""}</article>
       <article class="panel glass" aria-labelledby="w-last"><h2 id="w-last">Latest</h2>
-        ${last ? `<p><b>${esc(last.title)}</b><br><span class="small muted">${last.type === "pack_completed" ? `Study pack · ${last.metrics.items} ${last.metrics.items === 1 ? "card" : "cards"}${last.metrics.checked ? " · checked" : ""}` : `Review session · ${last.metrics.items} answers · ${Math.round((last.metrics.accuracy || 0) * 100)}%`} · ${new Date(last.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</span></p><p>${gradeChip(gradeOf(last))}</p>` : `<p class="sub">Your first pack or review session appears here.</p>`}</article>
+        ${last ? `<p><b>${esc(last.title)}</b><br><span class="small muted">${last.type === "pack_completed" ? `Study pack · ${last.metrics.items} ${last.metrics.items === 1 ? "card" : "cards"}${last.metrics.checked ? " · checked" : ""}` : last.type === "skill_verified" ? "Practical skill, checked by a Gradify reviewer" : `Review session · ${last.metrics.items} answers · ${Math.round((last.metrics.accuracy || 0) * 100)}%`} · ${new Date(last.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}</span></p><p>${gradeChip(gradeOf(last))}</p>` : `<p class="sub">Your first pack or review session appears here.</p>`}</article>
       <article class="panel glass w-compass" aria-labelledby="w-comp"><h2 id="w-comp">${icon("compass") || icon("sparkles")} Compass</h2>
         ${comp ? `<p class="w-big">${esc(comp.line)}</p>${insightAskHtml(comp)}` : ""}
         ${q ? `<form class="w-dir" data-dir><label><span>${esc(q)}</span><textarea name="a" rows="2" maxlength="280" placeholder="One sentence is enough. Or ignore it.">${answered ? esc(answered.a) : ""}</textarea></label><div class="pp-actions"><button class="btn btn-ghost pp-btn" type="submit">${answered ? "Update" : "Keep it"}</button></div></form>` : ""}</article>

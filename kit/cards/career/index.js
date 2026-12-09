@@ -1,18 +1,46 @@
-// The Career card (packet P40; strategy minutes §10: "the next move: a coach", against Qualifications, "the record").
-// Its screen is #/career (kit/app/career-views.js): the AI Interview Mirror, 60-second story drafts from the wallet,
-// and matching a role's needs against the record. Earned when there's qualification data (minutes §10 trigger).
-// Behind a flag that starts off: the minutes (§9, R05) open Career only after 100+ weekly active learners have
-// completed a pack, which is the owner's call (docs/strategy/BACKWARDS.md). The owner can preview it on one device with
-// localStorage "gradify.flag.career" = "on".
+// The Career card (strategy minutes §10, §14, §32 Phase 4; docs/STRATEGY-BUILD-PLAN.md Phase 6). In one sentence, and the
+// one that keeps it apart from Qualifications: Qualifications is the record of what you've earned; Career is the next
+// move, and practice at saying what your evidence shows. Its screen is #/career (kit/app/career-views.js).
+//   careerPrompt(ctx)   the "earned second card" line, offered when the record shows qualification data (state 3)
+//   nextStep(ctx)       the Transition Engine's "one next step" for this card: one thing, never a list (§35)
+//   careerFace(ctx)     today's one action for the card face
+// The minutes overruled a transition-only Transition Engine (Gradify is a daily app), so there is no transition
+// detector here: only the one next step, drawn from what the learner already has. Pure: no DOM, no storage.
 import { face } from "../shared/face.js";
 
-export const CAREER_ON = false;
-export const careerOn = () => CAREER_ON || (() => { try { return globalThis.localStorage?.getItem("gradify.flag.career") === "on"; } catch { return false; } })();
+export const ONE_SENTENCE = "Qualifications is the record of what you've earned; Career is the next move and the practice for saying it.";
 
-/** Today's one action: practise the next answer, else draft the first. */
-export function careerFace({ stories = [], items = 0 } = {}) {
-  if (!items) return face("Add a qualification or answer some marked questions, then turn them into interview answers", "#/qualifications", { cta: "Open" });
-  if (!stories.length) return face("Turn your record into a 60-second interview answer", "#/career", { cta: "Draft one", why: "Built only from what your record shows. You edit every word." });
-  return face("Practise one interview question out loud", "#/career/mirror", { cta: "Start", why: "Feedback on how you said it, backed by your own record." });
+/** The contextual line for the second card (state 3 of the card selector), Learn to Career. */
+export function careerPrompt(c = {}) {
+  return c.course
+    ? `You're revising for ${c.course} and you've added what you've earned. Want to turn that into answers you can give in an interview?`
+    : "You've added what you've earned. Want to turn it into answers you can give in an interview?";
+}
+
+const inDays = (n) => (n === 0 ? "today" : n === 1 ? "tomorrow" : `in ${n} days`);
+
+/**
+ * The one next step, in this order, and only the first that applies:
+ *  1. a job or apprenticeship deadline in the next 14 days: rehearse for it
+ *  2. nothing in the record yet: add what you've earned (that's the raw material)
+ *  3. no answer practised yet: practise one
+ *  4. a published role that wants something you don't have yet: the shortest path to it
+ *  5. the prompt you've practised least
+ * @param {{ deadline?: {title, days}|null, items?: object[], stories?: object[], prompts?: object[], roleGap?: {role, path}|null }} ctx
+ * @returns {{ action: string, href: string, cta: string, why: string, step: string }}
+ */
+export function nextStep({ deadline = null, items = [], stories = [], prompts = [], roleGap = null } = {}) {
+  if (deadline && deadline.days >= 0 && deadline.days <= 14) return { step: "deadline", action: `${deadline.title}: ${inDays(deadline.days)}. Practise one answer first.`, href: "#/career#practise", cta: "Practise", why: "One answer you've said out loud is worth more than a dozen you've only read." };
+  if (!items.length) return { step: "record", action: "Add what you've earned or made, so there's something to say", href: "#/qualifications", cta: "Add it", why: "Interview answers start from evidence. Yours comes from your packs, your marked answers and your qualifications." };
+  if (!stories.length) return { step: "first", action: "Say one thing you've done, in 60 seconds", href: "#/career#practise", cta: "Practise", why: prompts[0] ? `Starting from: ${prompts[0].title || prompts[0].skill}.` : "" };
+  if (roleGap?.path) return { step: "role", action: `For ${roleGap.role}: ${roleGap.path.action.charAt(0).toLowerCase()}${roleGap.path.action.slice(1)}`, href: roleGap.path.href, cta: "Open", why: roleGap.path.why };
+  const next = prompts[0];
+  return { step: "again", action: next ? `Next: ${next.skill}` : "Practise another answer", href: "#/career#practise", cta: "Practise", why: next ? `You've practised this one ${next.practised === 0 ? "least: not yet" : `${next.practised} ${next.practised === 1 ? "time" : "times"}`}.` : "" };
+}
+
+/** Today's one action on the card face. */
+export function careerFace(ctx = {}) {
+  const n = nextStep(ctx);
+  return face(n.action, n.href, { cta: n.cta, why: n.why });
 }
 export { careerFace as todayFace };
