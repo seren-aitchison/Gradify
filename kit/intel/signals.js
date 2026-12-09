@@ -9,7 +9,7 @@
 //   { answered, paused, light, oneThing, dose, fade, careful, microGoal, calibration, told, experiment }
 import { INTEL_DEFAULTS } from "./schedule.js";
 import { offer, sessionsOf, filterOffers, pickOne, tOf, dayOf, DAY } from "./offers.js";
-import { detectState, answersOf, friction, pushedOf, unblockOffer, stateLine } from "./state.js";
+import { detectState, answersOf, friction, pushedOf, unblockOffer, stateLine } from "./inferred-state.js";
 import { adaptivePace, peakOffer, fade, fadedMinutes, minimumDose, microGoal, microProgress, weekKey } from "./pace.js";
 import { loadBalance, timeDebt, recoveryIntel, oneThing, openTasks, goalGradient, confidenceCheck, isLight, oneThingOn, lightMinutes, pausedNow } from "./load.js";
 import { patternMirror, learningFingerprint, latentGoal } from "./patterns.js";

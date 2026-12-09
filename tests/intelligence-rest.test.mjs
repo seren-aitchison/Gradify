@@ -3,7 +3,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { offer, filterOffers, pickOne, answerOffer, sessionsOf, WRONG_LINE, DAY } from "../kit/intel/offers.js";
-import { detectState, stateLine, friction, pushedOf, unblock, unblockOffer, answersOf } from "../kit/intel/state.js";
+import { detectState, stateLine, friction, pushedOf, unblock, unblockOffer, answersOf } from "../kit/intel/inferred-state.js";
 import { adaptivePace, peakOffer, optionalLabel, fade, fadedMinutes, minimumDose, microGoal, microProgress, weekKey } from "../kit/intel/pace.js";
 import { loadBalance, timeDebt, recoveryIntel, oneThing, openTasks, goalGradient, confidenceCheck, pausedNow, isLight } from "../kit/intel/load.js";
 import { patternMirror, learningFingerprint, latentGoal, retentionAfter } from "../kit/intel/patterns.js";

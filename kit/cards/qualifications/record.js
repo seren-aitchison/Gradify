@@ -16,6 +16,7 @@ export const KINDS = {
   a_level: { label: "A level", grades: ["A*", "A", "B", "C", "D", "E"], points: { "A*": 56, A: 48, B: 40, C: 32, D: 24, E: 16 } },
   as_level: { label: "AS level", grades: ["A", "B", "C", "D", "E"], points: { A: 20, B: 16, C: 12, D: 10, E: 6 } },
   epq: { label: "Extended Project (EPQ)", grades: ["A*", "A", "B", "C", "D", "E"], points: { "A*": 28, A: 24, B: 20, C: 16, D: 12, E: 8 } },
+  national_5: { label: "Scottish National 5", grades: ["A", "B", "C", "D"], points: null },   // National 5 carries no UCAS Tariff points
   higher: { label: "Scottish Higher", grades: ["A", "B", "C", "D"], points: { A: 33, B: 27, C: 21, D: 15 } },
   adv_higher: { label: "Scottish Advanced Higher", grades: ["A", "B", "C", "D"], points: { A: 56, B: 48, C: 40, D: 32 } },
   btec_ext_cert: { label: "BTEC National Extended Certificate", grades: ["D*", "D", "M", "P"], points: { "D*": 56, D: 48, M: 32, P: 16 } },
