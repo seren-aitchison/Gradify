@@ -115,7 +115,7 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `season_started`, `season_ended`, `fallow_ended` | `kit/app/cards-view.js`, Seasons in the wallet | `preset` (`exam`, `job`, `energy`, `own`) on start |
 | `direction_answered` | `kit/app/cards-view.js`, the Compass's Direction question (what's typed is never sent) | none |
 | `proof_link_created`, `proof_link_revoked` | `kit/app/cards-view.js`, Share my progress | `fields`, `days` on create |
-| `proof_page_open` | `proof.html` | `fields` (how many) |
+| `proof_page_open` | `proof.html` | `fields` (how many), `shared` (how many verifiers the holder approved) |
 | `habit_ticked`, `habit_added`, `habit_suggestion` | `kit/app/support-views.js`, the Starter Board (`#/habits`); never the habit's name | `own` on tick; `id`, `accepted` on a suggestion |
 | `weather_report`, `alter_ego` | `kit/app/support-views.js`, the Wellbeing card; never the word itself | `heavy` (true or false); `id` (`tired`, `anxious`, `overwhelmed`, `off`) |
 | `soundscape_play` | `kit/app/support-views.js`, the Study Soundscape | `preset` |
@@ -134,6 +134,12 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `proof_posted` | `kit/app/social-views.js`, Proof of Day; never the caption or photo | `card`, `photo` (true or false) |
 | `shield_used` | `kit/app/social-views.js`, every social surface | `kind` (`person`, `prop`, `post`, `circle`) |
 | `swipe_started`, `swipe_deeper`, `swipe_finished` | `kit/app/social-views.js`, the Learn swipe feed | `source` (`course`, `packs`); `items`, `deeper`, `minutes` on finish |
+| `career_story_saved` | `kit/app/career-views.js`, Career story drafts; never the question or the text | `from_record` (how many sentences still link to the record) |
+| `career_mirror_turn` | `kit/app/career-views.js`, the Interview Mirror; never the question or the answer | `ai` (true, or false for Gradify's own checks), `n` (turn number) |
+| `career_role_matched` | `kit/app/career-views.js`, Match a role; never what the role asks for | `needs`, `gaps` (how many) |
+| `verifier_request_open`, `verifier_approved` | `kit/app/career-views.js`, a verifier's request; never who is asking | `status` (`verified`, `unverified`, `changed`, `expired`, `invalid`) on open; `verified`, `fields` (how many) on approve |
+| `verifier_request_made` | `verify.html`, "Asking someone for their proof?"; never the organisation | `signed` (always false from the page) |
+| `credentials_imported` | `kit/app/career-views.js`, Bring in a credential; never the credential or issuer | `n`, `gradify`, `issuer`, `unverified`, `skipped` (counts) |
 
 Pricing page visits are `page_view`s of `/pricing.html`.
 

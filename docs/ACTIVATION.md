@@ -127,6 +127,23 @@ works as before. The Learn swipe feed (`#/swipe`) needs nothing new.
 
 Rehearse it with `node --test tests/social-db.test.mjs`.
 
+### Batch 9: Career and verifier trust
+
+One migration and one redeploy. Until they're done, sharing with a named verifier says it needs the update (and shares
+nothing), the Proof and verify pages show no "shared with" section, and the Interview Mirror uses Gradify's own checks
+instead of Gradify AI. Bringing in credentials (`#/bring`) needs nothing new.
+
+1. **The migration**: `20261222120000_career_and_verifier_trust.sql` (after `20261218120000_social_layer.sql`). It
+   lets `tutor_usage` record mode `interview` (counted as tutor use; it keeps every earlier mode), and adds
+   `proof_shares` (row-level security on, every write grant revoked; read own rows only), `approve_share()` (only for
+   the caller's own live Proof link or credential, at most 5 live shares each), `revoke_share()`, and `share_trust()`
+   (callable without signing in; returns names, websites, dates and the verifier's signed request, never a user id, and
+   nothing once the link or credential is switched off). Rehearse it with `node --test tests/career-db.test.mjs`.
+2. **The function**: `supabase functions deploy course-tutor` (it now has mode `interview`; `_shared/ai.js` counts its
+   follow-up turns as one conversation).
+3. **Career itself stays off** until you decide R05 (docs/strategy/BACKWARDS.md): set `CAREER_ON = true` in
+   `kit/cards/career/index.js`.
+
 ## 2. Review security and data handling
 
 - **Row-level security:** each new table enables it, and every policy is `user_id = auth.uid()`.

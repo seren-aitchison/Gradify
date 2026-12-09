@@ -128,7 +128,7 @@ export function evidenceHtml(x, attempts = [], names = {}) {
 // ---------- in the wallet: signed credentials ----------
 export async function credentialsHtml(ctx) {
   const attempts = ctx.attempts || [], names = ctx.names || {}, a = assessedSummary(attempts, { names });
-  if (ctx.store.mode !== "cloud") return `<article class="panel glass w-cred" aria-labelledby="w-cred-h"><h2 id="w-cred-h">${icon("award")}Signed credentials</h2><p class="sub">Sign in to turn your marked answers into a signed credential anyone can check.</p></article>`;
+  if (ctx.store.mode !== "cloud") return `<article class="panel glass w-cred" aria-labelledby="w-cred-h"><h2 id="w-cred-h">${icon("award")}Signed credentials</h2><p class="sub">Sign in to turn your marked answers into a signed credential anyone can check.</p><p class="small"><a href="#/bring">Bring in a credential from elsewhere</a>: Open Badges 3.0 or W3C Verifiable Credentials, from a school, college or course.</p></article>`;
   const list = await ctx.store.db.from("credentials").select("id,subject,created_at,valid_until,revoked_at,credential").order("created_at", { ascending: false }).limit(20).then((r) => r.data || [], () => []);
   const live = list.filter((l) => !l.revoked_at);
   const options = [...(credentialReady(a.all) && a.subjects.length > 1 ? [{ v: "", label: `All my courses (${a.all.answers} answers)` }] : []), ...a.subjects.filter(credentialReady).map((s) => ({ v: s.subject, label: `${s.name} (${s.answers} answers)` }))];
@@ -140,6 +140,7 @@ export async function credentialsHtml(ctx) {
       : `<p class="sub">A credential needs at least ${CREDENTIAL_MIN.answers} marked course answers on ${CREDENTIAL_MIN.days} different days${a.all ? `. So far: ${a.all.answers} on ${a.all.days} ${a.all.days === 1 ? "day" : "days"}` : ""}.</p>`}
     <div class="w-cred-made" aria-live="polite"></div>
     ${live.length ? `<ul class="w-links">${live.map((l) => `<li><span><b>${esc(l.credential?.name || "Credential")}</b><span class="small muted">${esc(l.credential?.credentialSubject?.achievement?.description || "")} · signed ${fmtDay(l.created_at)}</span></span><span class="pp-actions">${btn("Copy link", `data-cred-copy="${esc(l.id)}"`)}${btn("Download", `data-cred-dl="${esc(l.id)}"`)}${btn("Switch off", `data-cred-revoke="${esc(l.id)}"`)}</span></li>`).join("")}</ul>` : ""}
+    <p class="small"><a href="#/bring">Bring in a credential from elsewhere</a>: Open Badges 3.0 or W3C Verifiable Credentials, from a school, college or course.</p>
   </article>`;
 }
 export function wireCredentials(view, ctx) {

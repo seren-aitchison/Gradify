@@ -83,7 +83,7 @@ test("tutor mode 'interview': grounded in the evidence, practice not selection, 
   const body = mirrorPayload({ items, role: "Paralegal apprenticeship", turns: [] });
   const r = buildRequest(body);
   assert.equal(r.mode, "interview"); assert.ok(r.schema);
-  assert.match(r.system, /never selection/); assert.match(r.system, /Never invent experience/); assert.match(r.system, /never call it verified/); assert.match(r.system, /Never say "I noticed"/);
+  assert.match(r.system, /never selection/); assert.match(r.system, /Never invent experience/); assert.match(r.system, /never call it verified/); assert.match(r.system, /Never phrase feedback as something you observed/);
   assert.match(r.messages[0].content, /assessed:law: 80% across 40 marked answers in Law/); assert.match(r.messages[0].content, /\[Verified by assessment\]/);
   assert.match(r.messages[0].content, /Paralegal apprenticeship/);
   assert.throws(() => buildRequest({ ...body, turns: [{ role: "interviewer", text: "Q?" }] }), /learner's turn/);
@@ -114,4 +114,12 @@ test("the Career card: behind a flag that starts off, earned by qualification da
   assert.equal(cardStates({ sessions: 9, open: ["career"], data: { quals: true }, added: ["career"] }).find((x) => x.id === "career").status, "active");
   assert.equal(careerFace({ items: 3 }).href, "#/career"); assert.equal(careerFace({ items: 3, stories: [{}] }).href, "#/career/mirror");
   assert.equal(evidenceFor(QUESTIONS[0], []).length, 0);
+});
+
+test("the screens follow the house rules: .pp-btn buttons, listeners on the view's first child, no names in events", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const s = await readFile(new URL("../kit/app/career-views.js", import.meta.url), "utf8");
+  assert.doesNotMatch(s, /class="btn (?!btn-(primary|ghost) pp-btn|\$\{)/, "every button is .pp-btn");
+  assert.doesNotMatch(s, /\bview\.addEventListener/);
+  for (const [, props] of s.matchAll(/ev_\("[a-z_]+", (\{[^}]*\})/g)) assert.doesNotMatch(props, /name|title|text|domain|id:/, props);
 });

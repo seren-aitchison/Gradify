@@ -44,12 +44,14 @@
     .qr { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
     .qr svg { border-radius: 12px; }
     .empty { text-align: center; padding: 40px 0; }
+    .field { width: 100%; min-height: 44px; font-size: 15px; border-radius: 12px; border: 1px solid var(--line); padding: 0 12px; background: var(--bg); color: var(--fg); box-sizing: border-box; }
   </style>
 
   <!-- module-preload: written by scripts/preload-modules.mjs; run it after changing imports -->
   <link rel="modulepreload" href="/gradify.config.js">
   <link rel="modulepreload" href="/kit/wallet/qr.js">
   <link rel="modulepreload" href="/kit/wallet/vc.js">
+  <link rel="modulepreload" href="/kit/wallet/verifier.js">
   <link rel="modulepreload" href="/kit/wallet/grade.js">
   <!-- /module-preload --></head>
 <body>
@@ -63,6 +65,7 @@
     import { SUPABASE_URL, SUPABASE_ANON_KEY } from "/gradify.config.js";
     import { qrSvg } from "/kit/wallet/qr.js";
     import { verify, describe, ISSUER } from "/kit/wallet/vc.js";
+    import { trustLines, requestFrom, requestLink, FIELDS } from "/kit/wallet/verifier.js";
     const root = document.getElementById("verify");
     const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     const day = (d) => (d ? new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) : "");
@@ -72,7 +75,9 @@
     const id = new URLSearchParams(location.hash.slice(1)).get("c");
     let ed = true; try { await crypto.subtle.importKey("raw", new Uint8Array(32), { name: "Ed25519" }, false, ["verify"]); } catch { ed = false; }
 
-    async function show(vc, { revoked = false, revokedAt = null, source = "link" } = {}) {
+    async function show(vc, { revoked = false, revokedAt = null, source = "link", shares = [] } = {}) {
+      // the Verifier Trust Signal (P25): who the holder approved, each signed request checked again here
+      const shared = shares.length ? await trustLines(shares, { fetchDid }).catch(() => []) : [];
       const r = ed ? await verify(vc, { fetchDid }) : { ok: false, reason: "browser" };
       const d = describe(vc);
       const [tone, mark, head, sub] = !ed ? ["warn", "?", "This browser can't check signatures", "Open this page in an up-to-date browser (Chrome, Edge, Firefox or Safari) to check it."]
@@ -89,6 +94,7 @@
         <div><p class="kicker">Check a credential</p><h1>${esc(d.title)}</h1></div>
         <section class="box verdict ${tone}"><span class="mark" aria-hidden="true">${mark}</span><div><h2>${esc(head)}</h2><p class="sub">${esc(sub)}</p></div></section>
         ${d.says ? `<section class="box"><h2>What it says</h2><p class="big">${esc(d.says)}</p></section>` : ""}
+        ${shared.length ? `<section class="box"><h2>Who this is shared with</h2><dl>${shared.map((x) => `<dt>${x.verified ? "Verified" : "Not verified"}</dt><dd>${esc(x.line)}</dd>`).join("")}</dl><p class="fine">"Verified" means the request was signed with a key published on that website, checked in this browser. Gradify checks the website, not the organisation behind it.</p></section>` : ""}
         <section class="box"><h2>How it was proven</h2><dl>
           ${d.grade ? `<dt>Evidence Grade</dt><dd><b>${esc(d.grade)}</b></dd>` : ""}
           ${d.how ? `<dt>What counted</dt><dd>${esc(d.how)}</dd>` : ""}
@@ -107,7 +113,18 @@
         <div><p class="kicker">Check a credential</p><h1>Is this credential genuine?</h1><p class="sub">Open the link a Gradify learner shared, or paste or choose the credential file (JSON) below. It's checked here, in your browser.</p></div>
         ${note ? `<section class="box verdict bad"><span class="mark" aria-hidden="true">✕</span><div><p class="sub">${esc(note)}</p></div></section>` : ""}
         <form class="box" data-check><label for="vc"><h2>The credential</h2></label><textarea id="vc" spellcheck="false" placeholder='{ "@context": [...], "type": ["VerifiableCredential", "OpenBadgeCredential"], ... }'></textarea>
-          <div class="row" style="margin-top:10px"><button class="pp-btn primary" type="submit">Check it</button><label class="pp-btn" style="display:inline-flex;align-items:center">Choose a file<input type="file" accept=".json,application/json,application/ld+json" hidden></label></div></form>`;
+          <div class="row" style="margin-top:10px"><button class="pp-btn primary" type="submit">Check it</button><label class="pp-btn" style="display:inline-flex;align-items:center">Choose a file<input type="file" accept=".json,application/json,application/ld+json" hidden></label></div></form>
+        <form class="box" data-ask><h2>Asking someone for their proof?</h2><p class="fine">Make a request link and send it to them. They see who is asking before they choose what to share, and the page they send back shows you as who it was shared with. A request made here isn't signed, so it shows as "not verified"; to show as verified, sign it with a key published on your website (Gradify can help with this during an employer pilot).</p>
+          <dl><dt><label for="ask-n">Organisation</label></dt><dd><input id="ask-n" name="n" maxlength="80" required class="field"></dd>
+          <dt><label for="ask-d">Website</label></dt><dd><input id="ask-d" name="d" maxlength="120" placeholder="example.co.uk" class="field"></dd>
+          <dt><label for="ask-p">What for</label></dt><dd><input id="ask-p" name="p" maxlength="200" placeholder="e.g. Apprenticeship application" class="field"></dd></dl>
+          <div class="row" style="margin-top:10px"><button class="pp-btn primary" type="submit">Make the request link</button></div><div data-asked aria-live="polite"></div></form>`;
+      root.querySelector("[data-ask]").addEventListener("submit", (e) => {
+        e.preventDefault(); const f = new FormData(e.target);
+        let url; try { url = requestLink(requestFrom({ name: f.get("n"), domain: f.get("d"), purpose: f.get("p"), fields: FIELDS.filter((x) => ["assessed", "growth"].includes(x)) }), location.origin); } catch (err) { e.target.querySelector("[data-asked]").innerHTML = `<p class="fine">${esc(err.message)}</p>`; return; }
+        e.target.querySelector("[data-asked]").innerHTML = `<p class="fine" style="margin-top:10px">Send this link to the person you're asking. It works for 14 days.</p><textarea readonly style="min-height:80px">${esc(url)}</textarea>`;
+        ga("verifier_request_made", { signed: false });
+      });
       const f = root.querySelector("[data-check]"), ta = root.querySelector("#vc");
       f.querySelector("input[type=file]").addEventListener("change", async (e) => { const file = e.target.files[0]; if (file && file.size < 200000) ta.value = await file.text(); });
       f.addEventListener("submit", (e) => { e.preventDefault(); let vc; try { vc = JSON.parse(ta.value); } catch { return form("That isn't valid JSON. Paste the whole credential file."); } show(vc, { source: "file" }); });
@@ -116,7 +133,9 @@
     if (id && /^[0-9a-f-]{36}$/i.test(id) && SUPABASE_URL) {
       let r = null;
       try { const res = await fetch(`${SUPABASE_URL}/rest/v1/rpc/credential_view`, { method: "POST", headers: { apikey: SUPABASE_ANON_KEY, Authorization: `Bearer ${SUPABASE_ANON_KEY}`, "Content-Type": "application/json" }, body: JSON.stringify({ p_id: id }) }); r = res.ok ? await res.json() : null; } catch { r = null; }
-      if (r?.ok) await show(r.credential, { revoked: r.revoked, revokedAt: r.revoked_at }); else form("This link doesn't open a credential. It may have been cut short when it was copied.");
+      let shares = [];
+      if (r?.ok && !r.revoked) { try { const t = await fetch(`${SUPABASE_URL}/rest/v1/rpc/share_trust`, { method: "POST", headers: { apikey: SUPABASE_ANON_KEY, Authorization: `Bearer ${SUPABASE_ANON_KEY}`, "Content-Type": "application/json" }, body: JSON.stringify({ p_kind: "credential", p_ref: id }) }); shares = t.ok ? await t.json() : []; } catch { shares = []; } }
+      if (r?.ok) await show(r.credential, { revoked: r.revoked, revokedAt: r.revoked_at, shares: Array.isArray(shares) ? shares : [] }); else form("This link doesn't open a credential. It may have been cut short when it was copied.");
     } else form();
   </script>
 </body>
