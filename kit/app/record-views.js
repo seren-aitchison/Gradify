@@ -11,6 +11,7 @@ import { qrSvg } from "../wallet/qr.js";
 import { GRADES, gradeOf, gradeLabel, assessedSummary, credentialReady, CREDENTIAL_MIN } from "../wallet/grade.js";
 import { chapter, chapterYear, chapterReady, CARD_PICKS } from "../wallet/chapter.js";
 import { FLAGS } from "../data/features.js";
+import { levelOf, FRAMEWORKS } from "../cards/qualifications/frameworks.js";
 import { KINDS, STATUSES, ucasPoints, tariff, newQual, expiring, sorted, backing } from "../cards/qualifications/record.js";
 
 const ev_ = (n, p) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
@@ -25,9 +26,9 @@ export async function renderQualifications(view, c) {
   const x = c.x, quals = x.learner.quals || [], subs = assessedSummary(c.attempts || [], { names: c.names || {} }).subjects;
   const t = tariff(quals), ex = expiring(quals);
   const row = (q) => {
-    const pts = ucasPoints(q), b = q.status === "achieved" || q.status === "predicted" || q.status === "studying" ? backing(q, subs) : null, e = ex.find((y) => y.id === q.id);
+    const pts = ucasPoints(q), b = q.status === "achieved" || q.status === "predicted" || q.status === "studying" ? backing(q, subs) : null, e = ex.find((y) => y.id === q.id), lv = levelOf(q);
     return `<li class="q-item" data-id="${esc(q.id)}"><div class="q-main"><strong>${esc(q.subject || KINDS[q.kind].label)}</strong>
-      <span class="adm-meta">${esc(KINDS[q.kind].label)}${q.grade ? ` · ${esc(q.grade)}` : ""} · ${esc(STATUSES[q.status])}${q.awarded ? ` · ${fmtDay(q.awarded)}` : ""}${q.issuer ? ` · ${esc(q.issuer)}` : ""}${pts != null ? ` · ${pts} UCAS points` : ""}</span>
+      <span class="adm-meta">${esc(KINDS[q.kind].label)}${q.grade ? ` · ${esc(q.grade)}` : ""} · ${esc(STATUSES[q.status])}${q.awarded ? ` · ${fmtDay(q.awarded)}` : ""}${q.issuer ? ` · ${esc(q.issuer)}` : ""}${pts != null ? ` · ${pts} UCAS points` : ""}${lv ? ` · <abbr title="${esc(`${FRAMEWORKS[lv.fw].name}${lv.eqf ? `; ${FRAMEWORKS.eqf.name}` : ""}`)}">${esc(lv.line)}</abbr>` : ""}</span>
       ${e ? `<span class="adm-nudge">${esc(e.line)}</span>` : q.expires ? `<span class="adm-meta">Valid until ${fmtDay(q.expires)}</span>` : ""}
       <span class="q-grades">${gradeChip("self")}${b ? ` ${gradeChip("assessment")} <span class="adm-meta">Backed by Gradify: ${esc(b.line)}</span>` : ""}</span></div>
       ${btn("Remove", `data-remove="${esc(q.id)}" aria-label="Remove ${esc(q.subject)}"`)}</li>`;
@@ -140,7 +141,7 @@ export async function credentialsHtml(ctx) {
       <button class="btn btn-primary pp-btn" type="submit">Sign it</button></form>`
       : `<p class="sub">A credential needs at least ${CREDENTIAL_MIN.answers} marked course answers on ${CREDENTIAL_MIN.days} different days${a.all ? `. So far: ${a.all.answers} on ${a.all.days} ${a.all.days === 1 ? "day" : "days"}` : ""}.</p>`}
     <div class="w-cred-made" aria-live="polite"></div>
-    ${live.length ? `<ul class="w-links">${live.map((l) => `<li><span><b>${esc(l.credential?.name || "Credential")}</b><span class="small muted">${esc(l.credential?.credentialSubject?.achievement?.description || "")} · signed ${fmtDay(l.created_at)}</span></span><span class="pp-actions">${btn("Copy link", `data-cred-copy="${esc(l.id)}"`)}${btn("Download", `data-cred-dl="${esc(l.id)}"`)}${btn("Switch off", `data-cred-revoke="${esc(l.id)}"`)}</span></li>`).join("")}</ul>` : ""}
+    ${live.length ? `<ul class="w-links">${live.map((l) => `<li><span><b>${esc(l.credential?.name || "Credential")}</b><span class="small muted">${esc(l.credential?.credentialSubject?.achievement?.description || "")} · signed ${fmtDay(l.created_at)}</span></span><span class="pp-actions">${btn("Copy link", `data-cred-copy="${esc(l.id)}"`)}${btn("Download", `data-cred-dl="${esc(l.id)}"`)}${FLAGS.europassExport ? btn("Europass copy", `data-cred-elm="${esc(l.id)}" title="An unsigned copy in the European Learning Model, pointing to this signed credential"`) : ""}${btn("Switch off", `data-cred-revoke="${esc(l.id)}"`)}</span></li>`).join("")}</ul>` : ""}
   </article>`;
 }
 export function wireCredentials(view, ctx) {
@@ -159,11 +160,16 @@ export function wireCredentials(view, ctx) {
     b.disabled = false;
   });
   box.addEventListener("click", async (e) => {
-    const c = e.target.closest("[data-cred-copy]"), d = e.target.closest("[data-cred-dl]"), r = e.target.closest("[data-cred-revoke]");
+    const c = e.target.closest("[data-cred-copy]"), d = e.target.closest("[data-cred-dl]"), r = e.target.closest("[data-cred-revoke]"), m = e.target.closest("[data-cred-elm]");
+    if (m) {
+      const [{ data }, { elmFrom }] = await Promise.all([ctx.store.db.from("credentials").select("credential").eq("id", m.dataset.credElm).maybeSingle(), import("../wallet/elm.js")]);
+      const doc = data && elmFrom(data.credential, { verifyUrl: verifyUrl(m.dataset.credElm) });
+      if (doc) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(doc, null, 2)], { type: "application/ld+json" })); a.download = "gradify-credential-europass.jsonld"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); ev_("credential_downloaded", { format: "elm" }); }
+    }
     if (c) { try { await navigator.clipboard.writeText(verifyUrl(c.dataset.credCopy)); c.textContent = "Copied"; haptic("correct"); } catch { ctx.toast(esc(verifyUrl(c.dataset.credCopy))); } }
     if (d) {
       const { data } = await ctx.store.db.from("credentials").select("credential").eq("id", d.dataset.credDl).maybeSingle();
-      if (data) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(data.credential, null, 2)], { type: "application/json" })); a.download = "gradify-credential.json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); ev_("credential_downloaded", {}); }
+      if (data) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(data.credential, null, 2)], { type: "application/json" })); a.download = "gradify-credential.json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); ev_("credential_downloaded", { format: "ob3" }); }
     }
     if (r) { r.disabled = true; await ctx.store.db.rpc("revoke_credential", { p_id: r.dataset.credRevoke }); haptic("swipe"); ev_("credential_revoked", {}); r.closest("li")?.remove(); }
   });
