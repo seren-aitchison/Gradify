@@ -1,6 +1,7 @@
 import { actionCard } from "../../kit/core/action-card.js";
 // Comparison pages, the study glossary, printable templates, and the About and Ambassadors pages.
 import { faq, related, optIn, esc, ORG } from "./shell.mjs";
+import { founderNode } from "./entity.mjs";
 import { titleCase, firstFit } from "./serp.mjs";
 /** "What Is the Feynman Technique? Definition and How to Use It": title case, "the" before a named method, ≤ 60 */
 export function glossaryTitle(term) {
@@ -123,7 +124,7 @@ export function templatePages() {
 export function aboutPages() {
   return [{
     path: "about.html", title: "About Gradify: Who Builds It and How Lessons Are Checked", description: "About Gradify: who builds it, why, and how every lesson and flashcard is checked. Turn your notes into flashcards checked against what you wrote.", crumbs: [["About", "about.html"]], ogType: "website", updated: U,
-    schema: [{ "@type": "AboutPage", name: "About Gradify", about: { "@id": "https://getgradify.com/#org" } }, { ...ORG, founder: { "@type": "Person", "@id": "https://getgradify.com/#founder", name: "Seren Aitchison", worksFor: { "@id": "https://getgradify.com/#org" }, ...(FOUNDER.linkedin ? { sameAs: [FOUNDER.linkedin] } : {}) } }],
+    schema: [{ "@type": "AboutPage", name: "About Gradify", about: { "@id": "https://getgradify.com/#org" } }, ORG, founderNode(FOUNDER)],
     body: `<h1>About Gradify</h1><p class="answer">Gradify turns your notes into flashcards and mind maps checked against what you wrote, and schedules your revision with spaced repetition. It also has free courses in more than 30 subjects, from GCSE to postgraduate study.</p>
     <h2>Why we built it</h2><p>Students spend hours making study material and then revise it the least effective way: re-reading. AI tools can make cards in seconds, but they invent things that aren't in your course. Gradify does the making for you and shows you the evidence for every card, so you can trust what you revise and spend your time on recall.</p>
     <h2>Who builds Gradify</h2><p>Gradify was started by <b>Seren Aitchison</b> and is built by a small team in the UK. The same team makes BioFrontier, Eirova, Erya and Vizeon.</p>${FOUNDER.bio ? `<p>${esc(FOUNDER.bio)}</p>` : ""}${FOUNDER.linkedin ? `<p><a href="${esc(FOUNDER.linkedin)}" rel="me noopener">Seren on LinkedIn</a></p>` : ""}

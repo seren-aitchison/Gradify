@@ -9,17 +9,11 @@ import { actionCard } from "../../kit/core/action-card.js";
 export const ORIGIN = "https://getgradify.com";
 export const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 export const url = (path) => `${ORIGIN}/${String(path).replace(/^\//, "").replace(/(^|\/)index\.html$/, "$1")}`;
+import { orgNode } from "./entity.mjs";
 import { TERM_EXTRAS } from "./term-extras.mjs";
 const ld = (o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, "\\u003c")}</script>`;
 
-export const ORG = {
-  "@type": "EducationalOrganization", "@id": `${ORIGIN}/#org`, name: "Gradify", alternateName: ["GetGradify", "Gradify study"],
-  url: `${ORIGIN}/`, logo: `${ORIGIN}/assets/icons/icon-512.png`, email: "hello@getgradify.com",
-  // Gradify's own profiles elsewhere, so search engines know which "Gradify" this is (add each new one here and on index.html)
-  sameAs: ["https://www.tiktok.com/@gradify7"],
-  founder: { "@id": `${ORIGIN}/#founder` },
-  description: "Gradify turns your notes into flashcards and mind maps checked against what you wrote, and schedules revision with spaced repetition. Free courses across 30+ subjects.",
-};
+export const ORG = orgNode();
 
 // ---------- internal links: the key terms a page mentions, linked to their pages ----------
 // Guides, tools, comparisons and checklists name terms that have their own pages (the study-technique glossary and
