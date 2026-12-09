@@ -122,7 +122,7 @@ export async function renderWellbeing(view, c) {
     <div class="panel glass sup-card" aria-labelledby="wb-h"><h1 id="wb-h" class="sup-h">${esc(WEATHER_Q)}</h1>
       <div class="wb-words" role="group" aria-label="One word">${WEATHER.map((w) => `<button type="button" class="btn ${w === word ? "btn-primary" : "btn-ghost"} pp-btn" data-word="${w}" aria-pressed="${w === word}">${esc(w)}</button>`).join("")}</div>
       <p class="sup-reply" role="status" aria-live="polite"></p></div>
-    <div class="panel glass sup-card"><h2 class="sup-h">Alter Ego</h2><p class="sup-sub">${esc(ALTER_SUB)} Today only, and only you see it.</p>
+    <div class="panel glass sup-card"><h2 class="sup-h">Alter Ego</h2><p class="sup-sub">${esc(ALTER_SUB)} It lasts until tonight, and only you see it.</p>
       <div class="sup-row">${ALTER_EGOS.map((a) => btn(esc(a.name), `data-alter="${a.id}" aria-pressed="${alter?.id === a.id}"`, alter?.id === a.id)).join("")}${alter ? btn("Back to normal", 'data-alter=""') : ""}</div>
       ${alter ? `<p class="sup-note">${esc(alter.line)}</p>` : ""}</div>
     <div class="panel glass sup-card"><h2 class="sup-h">${icon("sound")}Study Soundscape</h2>
