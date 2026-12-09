@@ -27,6 +27,8 @@ counts().then((m) => m?.trackView("Gradify"));
 // start fetching the drag-up sheet now, in parallel with the tool's own code, so it's ready the moment the tool is
 if (document.querySelector("[data-sheet]")) import("/assets/sheet.js").catch(() => {});
 if (document.querySelector("[data-handoff]")) import("/assets/handoff-drop.js").catch(() => {});
+if (document.querySelector("[data-ref]")) import("/assets/reference.js").catch(() => {});
+if (document.querySelector("[data-primary]")) import("/assets/primary.js").catch(() => {});
 // ---------- revision-note lessons (/lessons/…): less open at once ----------
 // The page is written in full (search engines and no-script readers get everything); here the goals, the "Questions
 // this page answers" flashcards, the summary and key terms, and the sources fold into grouped accordions, styled in

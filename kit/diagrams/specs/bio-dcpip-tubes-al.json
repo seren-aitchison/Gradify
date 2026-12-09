@@ -1,0 +1,32 @@
+{
+ "id": "bio-dcpip-tubes-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 8: dehydrogenase activity in chloroplasts",
+ "title": "The tubes in the DCPIP practical",
+ "caption": "Tube X holds DCPIP and chloroplast suspension in the light, and loses its blue as DCPIP is reduced. Tube A is wrapped in foil and tube B has no chloroplasts: neither changes, so both light and chloroplasts are needed. Tube C has no DCPIP and shows the end colour. Tube Y tests the named factor, ammonium hydroxide; in AQA's trial no end point was timed within 300 seconds.",
+ "alt": "A wide panel of a green tube marked X under a lamp, linked to four panels below: a tube wrapped in grey foil; a blue tube under a lamp; a green tube; a dark green tube under a lamp.",
+ "description": [
+  "Tube X: light, chloroplasts and DCPIP; turns green.",
+  "Tube A: in foil, no light; stays blue-green.",
+  "Tube B: no chloroplasts; stays blue.",
+  "Tube C: no DCPIP; the colour standard.",
+  "Tube Y: the named factor."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_dcpipTubesAL",
+ "labels": [
+  "tube X",
+  "tube A",
+  "tube B",
+  "tube C",
+  "tube Y"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every panel is linked to the top one"
+  }
+ ]
+}

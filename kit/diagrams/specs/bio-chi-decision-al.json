@@ -22,5 +22,12 @@
    "id": "accept",
    "text": "accept the null hypothesis"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Required practical 10: choice chambers and mazes"
+  }
  ]
 }

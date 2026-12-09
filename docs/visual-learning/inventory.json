@@ -5,41 +5,33 @@
   "sitesServingCourses": 31,
   "courses": 34,
   "coursesWithPlan": 6,
-  "lessons": 10434,
-  "written": 10301,
+  "lessons": 10460,
+  "written": 10327,
   "assessed": 2920,
   "plannedVisual": 1484,
   "plannedDiagram": 1347,
   "plannedLab": 409,
   "excluded": 1436,
-  "notAssessed": 7381,
-  "withDiagram": 1671,
+  "notAssessed": 7407,
+  "withDiagram": 1697,
   "withLab": 871,
   "withBoth": 307,
-  "withAny": 2235,
+  "withAny": 2261,
   "plannedNotDelivered": 0,
-  "placements": 2434,
+  "placements": 2519,
   "withInteractiveDiagram": 276,
   "withSimulation": 397,
   "withLabActivity": 232
  },
  "diagrams": {
-  "manifest": 1829,
-  "uniquePlaced": 1822,
-  "placements": 2434,
-  "reused": 333,
-  "byStatus": {"ai-reviewed":4,"approved":11,"failed":7,"validated":1807},
-  "placedByStatus": {"ai-reviewed":4,"approved":11,"validated":1807},
-  "failing": [
-   {"id":"bio-carb-digestion-al","course":"biology","lesson":"Digestion in mammals","failed":["the lesson exists","the lesson places this diagram (D: line)"]},
-   {"id":"bio-peptidases-al","course":"biology","lesson":"Digestion in mammals","failed":["the lesson exists","the lesson places this diagram (D: line)"]},
-   {"id":"bio-lipid-absorption-al","course":"biology","lesson":"Absorption in the ileum","failed":["the lesson exists","the lesson places this diagram (D: line)"]},
-   {"id":"bio-haemoglobin-al","course":"biology","lesson":"Haemoglobin and the transport of oxygen","failed":["the lesson exists","the lesson places this diagram (D: line)"]},
-   {"id":"bio-cooperative-binding-al","course":"biology","lesson":"Haemoglobin and the transport of oxygen","failed":["the lesson exists","the lesson places this diagram (D: line)"]},
-   {"id":"bio-tissue-fluid-al","course":"biology","lesson":"Blood vessels and tissue fluid","failed":["the lesson exists","the lesson places this diagram (D: line)"]},
-   {"id":"bio-capillary-pressure-al","course":"biology","lesson":"Blood vessels and tissue fluid","failed":["the lesson exists","the lesson places this diagram (D: line)"]}
-  ],
-  "unplaced": ["bio-capillary-pressure-al","bio-carb-digestion-al","bio-cooperative-binding-al","bio-haemoglobin-al","bio-lipid-absorption-al","bio-peptidases-al","bio-tissue-fluid-al"]
+  "manifest": 1866,
+  "uniquePlaced": 1866,
+  "placements": 2519,
+  "reused": 366,
+  "byStatus": {"ai-reviewed":4,"approved":11,"validated":1851},
+  "placedByStatus": {"ai-reviewed":4,"approved":11,"validated":1851},
+  "failing": [],
+  "unplaced": []
  },
  "problems": [
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-amylase-practical in u15 Investigating amylase and pH"},
@@ -59,6 +51,7 @@
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-urea in u15 ADH, urea and kidney failure"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-virus-cycle in u15 Communicable diseases"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-white-blood-cells in u15 Human defence systems"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"chem-paper-chromatography in u15 Required practical 7: chromatography of leaf pigments"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-activation-energy in u21 Collision theory and catalysts"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-activation-energy in u21 Collision theory and molecular energy distributions"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-activation-energy in u21 Enthalpy changes and calorimetry"},
@@ -1027,20 +1020,20 @@
    "pages": ["scigradify/biology/index.html","scigradify/chemistry/index.html","scigradify/physics/index.html"],
    "courses": ["biology","chemistry","physics"],
    "totals": {
-    "lessons": 2481,
-    "written": 2431,
+    "lessons": 2507,
+    "written": 2457,
     "assessed": 1935,
     "plannedVisual": 953,
     "plannedDiagram": 852,
     "plannedLab": 322,
     "excluded": 982,
-    "notAssessed": 496,
-    "withDiagram": 1175,
+    "notAssessed": 522,
+    "withDiagram": 1201,
     "withLab": 347,
     "withBoth": 247,
-    "withAny": 1275,
+    "withAny": 1301,
     "plannedNotDelivered": 0,
-    "placements": 1934,
+    "placements": 2019,
     "withInteractiveDiagram": 89,
     "withSimulation": 228,
     "withLabActivity": 43
@@ -1931,20 +1924,20 @@
    "plan": ["kit/diagrams/plans/biology.mjs"],
    "labs": 35,
    "totals": {
-    "lessons": 579,
-    "written": 579,
+    "lessons": 605,
+    "written": 605,
     "assessed": 391,
     "plannedVisual": 217,
     "plannedDiagram": 174,
     "plannedLab": 100,
     "excluded": 174,
-    "notAssessed": 188,
-    "withDiagram": 363,
+    "notAssessed": 214,
+    "withDiagram": 389,
     "withLab": 103,
     "withBoth": 61,
-    "withAny": 405,
+    "withAny": 431,
     "plannedNotDelivered": 0,
-    "placements": 828,
+    "placements": 913,
     "withInteractiveDiagram": 34,
     "withSimulation": 61,
     "withLabActivity": 8
@@ -3693,20 +3686,20 @@
      "title": "Biology lessons",
      "writtenUnit": true,
      "totals": {
-      "lessons": 188,
-      "written": 188,
+      "lessons": 214,
+      "written": 214,
       "assessed": 0,
       "plannedVisual": 0,
       "plannedDiagram": 0,
       "plannedLab": 0,
       "excluded": 0,
-      "notAssessed": 188,
-      "withDiagram": 188,
+      "notAssessed": 214,
+      "withDiagram": 214,
       "withLab": 3,
       "withBoth": 3,
-      "withAny": 188,
+      "withAny": 214,
       "plannedNotDelivered": 0,
-      "placements": 633,
+      "placements": 718,
       "withInteractiveDiagram": 3,
       "withSimulation": 0,
       "withLabActivity": 0
@@ -5005,6 +4998,88 @@
        "plan": {"verdict":"not yet assessed"}
       },
       {
+       "id": "u15-189",
+       "title": "Digestion in mammals",
+       "written": true,
+       "diagrams": [{"id":"bio-carb-digestion-al","status":"validated"},{"id":"bio-disaccharides-al","status":"validated"},{"id":"bio-peptidases-al","status":"validated"},{"id":"bio-gcse-bile","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-190",
+       "title": "Absorption in the ileum",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-exchange-surfaces","status":"validated"},{"id":"bio-active-transport-gut","status":"validated"},{"id":"bio-lipid-absorption-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-191",
+       "title": "Haemoglobin and the transport of oxygen",
+       "written": true,
+       "diagrams": [{"id":"bio-haemoglobin-al","status":"validated"},{"id":"bio-oxygen-dissociation","status":"approved"},{"id":"bio-cooperative-binding-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-192",
+       "title": "Blood vessels and tissue fluid",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-blood-vessels","status":"validated"},
+        {"id":"bio-gcse-vessel-circuit","status":"validated"},
+        {"id":"bio-capillary-pressure-al","status":"validated"},
+        {"id":"bio-tissue-fluid-al","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-193",
+       "title": "The heart and the cardiac cycle",
+       "written": true,
+       "diagrams": [{"id":"bio-circulation-al","status":"validated"},{"id":"bio-gcse-heart-path","status":"validated"},{"id":"bio-cardiac-cycle-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-194",
+       "title": "Cardiovascular disease and risk factors",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-coronary-arteries","status":"validated"},{"id":"bio-cvd-age-al","status":"validated"},{"id":"bio-cvd-scatter-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-195",
+       "title": "Required practical 5: dissecting a heart",
+       "written": true,
+       "diagrams": [{"id":"bio-heart-dissection-al","status":"validated"},{"id":"bio-gcse-heart-path","status":"validated"},{"id":"bio-gcse-drawing-rules","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-196",
+       "title": "Transport in the xylem",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-xylem-vessel","status":"validated"},
+        {"id":"bio-gcse-transpiration-stream","status":"validated"},
+        {"id":"bio-cohesion-tension-al","status":"validated"},
+        {"id":"bio-gcse-potometer","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-197",
+       "title": "Translocation in the phloem",
+       "written": true,
+       "diagrams": [{"id":"bio-phloem-cells","status":"validated"},{"id":"bio-mass-flow-al","status":"validated"},{"id":"bio-ringing-al","status":"validated"},{"id":"bio-tracer-trunk-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
        "id": "u15-121",
        "title": "DNA in prokaryotes, eukaryotes and organelles",
        "written": true,
@@ -5129,6 +5204,128 @@
        "plan": {"verdict":"not yet assessed"}
       },
       {
+       "id": "u15-211",
+       "title": "Required practical 6: antimicrobial substances",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-aseptic-technique","status":"validated"},{"id":"bio-rp6-al","status":"validated"},{"id":"bio-serial-dilution-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-198",
+       "title": "The light-dependent reaction",
+       "written": true,
+       "diagrams": [{"id":"bio-photosynthesis-outline","status":"validated"},{"id":"bio-thylakoid-al","status":"validated"},{"id":"bio-atp-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-199",
+       "title": "The light-independent reaction",
+       "written": true,
+       "diagrams": [{"id":"bio-photosynthesis-outline","status":"validated"},{"id":"bio-calvin-al","status":"validated"},{"id":"bio-calvin-cycle","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-200",
+       "title": "Limiting factors and agricultural practices",
+       "written": true,
+       "diagrams": [{"id":"bio-limiting-factors","status":"validated"},{"id":"bio-gcse-greenhouse","status":"validated"},{"id":"bio-greenhouse-co2-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-201",
+       "title": "Required practical 7: chromatography of leaf pigments",
+       "written": true,
+       "diagrams": [{"id":"bio-chromatography-al","status":"validated"},{"id":"bio-leaf-chromatogram-al","status":"validated"},{"id":"chem-paper-chromatography","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-202",
+       "title": "Required practical 8: dehydrogenase activity in chloroplasts",
+       "written": true,
+       "diagrams": [{"id":"bio-dcpip-method-al","status":"validated"},{"id":"bio-thylakoid-al","status":"validated"},{"id":"bio-dcpip-tubes-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-203",
+       "title": "Glycolysis and anaerobic respiration",
+       "written": true,
+       "diagrams": [{"id":"bio-glycolysis-al","status":"validated"},{"id":"bio-atp-al","status":"validated"},{"id":"bio-anaerobic-al","status":"validated"},{"id":"bio-gcse-anaerobic","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-204",
+       "title": "The link reaction and the Krebs cycle",
+       "written": true,
+       "diagrams": [{"id":"bio-link-reaction-al","status":"validated"},{"id":"bio-krebs-al","status":"validated"},{"id":"bio-resp-substrates-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-205",
+       "title": "Oxidative phosphorylation",
+       "written": true,
+       "diagrams": [{"id":"bio-resp-stages-al","status":"validated"},{"id":"bio-mito-membrane-al","status":"validated"},{"id":"bio-atp-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-206",
+       "title": "Required practical 9: the rate of respiration in yeast",
+       "written": true,
+       "diagrams": [{"id":"bio-mito-membrane-al","status":"validated"},{"id":"bio-yeast-methylene-al","status":"validated"},{"id":"bio-yeast-rate-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-207",
+       "title": "Biomass and primary production",
+       "written": true,
+       "diagrams": [{"id":"bio-biomass-measure-al","status":"validated"},{"id":"bio-primary-production-al","status":"validated"},{"id":"bio-energy-pyramid","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-208",
+       "title": "Secondary production and farming practices",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-consumer-production-al","status":"validated"},
+        {"id":"bio-gcse-biomass-losses","status":"validated"},
+        {"id":"bio-gcse-intensive-farming","status":"validated"},
+        {"id":"bio-gcse-energy-housing","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-209",
+       "title": "Nutrient cycles and microorganisms",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-decomposer-enzymes","status":"validated"},
+        {"id":"bio-nitrogen-cycle","status":"validated"},
+        {"id":"bio-phosphorus-cycle-al","status":"validated"},
+        {"id":"bio-mycorrhizae-al","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-210",
+       "title": "Fertilisers, leaching and eutrophication",
+       "written": true,
+       "diagrams": [{"id":"bio-nitrogen-cycle","status":"validated"},{"id":"bio-gcse-compost-bin","status":"validated"},{"id":"bio-eutrophication-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
        "id": "u15-137",
        "title": "Plant growth factors, IAA and tropisms",
        "written": true,
@@ -5246,6 +5443,22 @@
        "plan": {"verdict":"not yet assessed"}
       },
       {
+       "id": "u15-212",
+       "title": "Required practical 10: choice chambers and mazes",
+       "written": true,
+       "diagrams": [{"id":"bio-rp10-method-al","status":"validated"},{"id":"bio-choice-chamber-al","status":"validated"},{"id":"bio-chi-decision-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-213",
+       "title": "Required practical 11: a glucose calibration curve",
+       "written": true,
+       "diagrams": [{"id":"bio-dilution-series-al","status":"validated"},{"id":"bio-rp11-method-al","status":"validated"},{"id":"bio-glucose-calibration-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
        "id": "u15-171",
        "title": "Genotype, phenotype and monohybrid inheritance",
        "written": true,
@@ -5340,6 +5553,14 @@
        "title": "Succession and the conservation of habitats",
        "written": true,
        "diagrams": [{"id":"bio-succession-al","status":"validated"},{"id":"bio-conservation-al","status":"validated"},{"id":"bio-farming-conservation-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-214",
+       "title": "Required practical 12: the distribution of a species",
+       "written": true,
+       "diagrams": [{"id":"bio-point-quadrat-al","status":"validated"},{"id":"bio-random-quadrat-al","status":"validated"},{"id":"bio-belt-transect-al","status":"validated"}],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },

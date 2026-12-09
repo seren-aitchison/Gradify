@@ -1,0 +1,30 @@
+{
+ "id": "bio-calvin-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The light-independent reaction",
+ "title": "The Calvin cycle",
+ "caption": "In the stroma, carbon dioxide combines with ribulose bisphosphate (RuBP), catalysed by rubisco, forming two molecules of glycerate 3-phosphate (GP). ATP and reduced NADP from the light-dependent reaction reduce GP to triose phosphate. Most triose phosphate is used to regenerate RuBP, which also uses ATP; the rest is converted to useful organic substances.",
+ "alt": "Four panels in a cycle: a five-carbon chain with phosphates meeting one CO₂, labelled rubisco; two three-carbon chains marked ×2; a three-carbon chain with arrows from ATP and reduced NADP; a five-carbon chain marked uses ATP, leading back to the start.",
+ "description": [
+  "Carbon dioxide combines with RuBP, catalysed by rubisco.",
+  "Two molecules of glycerate 3-phosphate (GP) form.",
+  "ATP and reduced NADP reduce GP to triose phosphate.",
+  "Most triose phosphate regenerates RuBP, using ATP."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_calvinCycleAL",
+ "labels": [
+  "carbon dioxide",
+  "glycerate 3-phosphate",
+  "triose phosphate",
+  "RuBP"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "closesLoop",
+   "text": "the cycle returns to its start"
+  }
+ ]
+}

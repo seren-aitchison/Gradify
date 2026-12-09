@@ -1,0 +1,32 @@
+{
+ "id": "bio-eutrophication-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Fertilisers, leaching and eutrophication",
+ "title": "Eutrophication",
+ "caption": "Rain leaches soluble nitrates and phosphates from fields into rivers and lakes. Algae grow quickly into an algal bloom that blocks light, so plants below the surface can't photosynthesise and die. Saprobiotic bacteria decompose the dead matter and respire aerobically, using up dissolved oxygen, so fish and other animals die.",
+ "alt": "Five numbered panels: a brown field slope with blue nitrate dots running into a blue lake; a lake with a green layer of algae on top under the sun; the lake with green algae and brown dead plant stems, with the word shaded; the lake with brown dead matter and grey bacteria dots, with the words O₂ used; the lake with a fish and the words less O₂.",
+ "description": [
+  "Leaching: nitrates and phosphates wash into water.",
+  "Algal bloom blocks light.",
+  "Plants below can't photosynthesise and die.",
+  "Saprobionts decompose them and respire aerobically.",
+  "Dissolved oxygen falls, so fish die."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_eutrophicationAL",
+ "labels": [
+  "leaching",
+  "algal bloom",
+  "plants die",
+  "saprobionts",
+  "oxygen falls"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

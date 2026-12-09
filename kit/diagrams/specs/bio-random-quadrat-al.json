@@ -24,5 +24,12 @@
    "id": "random",
    "text": "random coordinates"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Required practical 12: the distribution of a species"
+  }
  ]
 }

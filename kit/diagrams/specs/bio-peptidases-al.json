@@ -1,0 +1,36 @@
+{
+ "id": "bio-peptidases-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Digestion in mammals",
+ "title": "Endopeptidases, exopeptidases and dipeptidases",
+ "caption": "Endopeptidases hydrolyse peptide bonds inside a polypeptide, making many shorter chains with more ends. Exopeptidases hydrolyse the bonds at the ends, releasing single amino acids and dipeptides. Membrane-bound dipeptidases on the ileum's epithelial cells hydrolyse dipeptides into amino acids.",
+ "alt": "Three rows. Top: a chain of twelve beads cut in two places in the middle. Middle: three short chains, each with the end bead cut off. Bottom: a pair of beads on a purple enzyme in a membrane, with an arrow to two separate beads.",
+ "description": [
+  "Endopeptidases cut peptide bonds inside the chain.",
+  "Exopeptidases cut the peptide bonds at the ends.",
+  "Dipeptidases, on the epithelial cell membrane, split dipeptides.",
+  "The products are amino acids."
+ ],
+ "renderer": "anatomy",
+ "template": "peptidasesAL",
+ "labels": [
+  "polypeptide",
+  "endopeptidase",
+  "exopeptidase",
+  "dipeptidase",
+  "amino acid"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "internalCuts",
+   "text": "endopeptidases cut inside the chain"
+  },
+  {
+   "type": "fact",
+   "id": "terminalCuts",
+   "text": "exopeptidases cut at the ends"
+  }
+ ]
+}

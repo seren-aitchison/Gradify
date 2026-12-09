@@ -30,6 +30,11 @@ import { ws3Pages } from "./seo/ws3.mjs";
 import { ws5Pages } from "./seo/ws5.mjs";
 import { ws6Pages } from "./seo/ws6.mjs";
 import { ws7Pages } from "./seo/ws7.mjs";
+import { ws8Pages } from "./seo/ws8.mjs";
+import { ws9Pages } from "./seo/ws9.mjs";
+import { ws10Pages } from "./seo/ws10.mjs";
+import { ws11Pages } from "./seo/ws11.mjs";
+import { ws13Pages } from "./seo/ws13.mjs";
 import { clusterPages } from "./seo/clusters.mjs";
 import { libraryIndex, libraryRules } from "./seo/library-pages.mjs";
 import { registry, applySeo } from "./seo/registry.mjs";
@@ -236,7 +241,7 @@ ${pick(/^terms\/[^/]+\/index\.html$/).map(([p, h]) => `- ${text(h.match(/<p clas
 export async function outputs() {
   const prog = await programmaticPages();
   const lessons = await lessonPages();
-  const specs = [...lessons, ...featurePages(), ...hubPages(), ...ws3Pages(), ...ws5Pages(), ...ws6Pages(), ...ws7Pages(), ...clusterPages(), libraryIndex(), libraryRules(), ...toolPages(), ...tools2Pages(), ...landingPages(), ...checklistPages(), ...guidePages(), ...guides2Pages(), ...comparePages(), ...glossaryPages(), ...templatePages(), ...aboutPages(), ...prog];
+  const specs = [...lessons, ...featurePages(), ...hubPages(), ...ws3Pages(), ...ws5Pages(), ...ws6Pages(), ...ws7Pages(), ...ws8Pages(), ...ws9Pages(), ...ws10Pages(), ...ws11Pages(), ...ws13Pages(), ...clusterPages(), libraryIndex(), libraryRules(), ...toolPages(), ...tools2Pages(), ...landingPages(), ...checklistPages(), ...guidePages(), ...guides2Pages(), ...comparePages(), ...glossaryPages(), ...templatePages(), ...aboutPages(), ...prog];
   const files = new Map(specs.map((s) => [s.path, s.raw ? s.html : page(s)]));
   const courses = prog.filter((p) => /^topics\/[^/]+\/index\.html$/.test(p.path));
   files.set("site-map.html", siteMapPage(specs, courses));

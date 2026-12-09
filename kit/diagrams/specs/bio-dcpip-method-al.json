@@ -1,0 +1,30 @@
+{
+ "id": "bio-dcpip-method-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 8: dehydrogenase activity in chloroplasts",
+ "title": "Measuring dehydrogenase activity with DCPIP",
+ "caption": "AQA's example method: blend spinach leaves in cold isolation medium, filter through muslin into a beaker on ice to make a chloroplast suspension, then mix DCPIP with the suspension in a tube near a bright lamp and time how long the colour takes to change from blue-green to green. A faster change means a higher rate of dehydrogenase activity.",
+ "alt": "Four numbered panels: a blender jug of pale blue liquid with leaf pieces; a funnel lined with green muslin over a green-filled beaker on ice cubes; a lamp shining on a blue-green tube as DCPIP is added; a blue-green tube with an arrow to a green tube.",
+ "description": [
+  "Blend spinach in cold isolation medium.",
+  "Filter on ice to make a chloroplast suspension.",
+  "Add DCPIP near a bright lamp and start the timer.",
+  "Time the change from blue-green to green."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_dcpipMethodAL",
+ "labels": [
+  "isolation medium",
+  "chloroplast suspension",
+  "bright lamp",
+  "blue-green"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

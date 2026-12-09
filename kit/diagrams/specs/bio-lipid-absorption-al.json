@@ -1,0 +1,34 @@
+{
+ "id": "bio-lipid-absorption-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Absorption in the ileum",
+ "title": "Digesting and absorbing lipids",
+ "caption": "Bile salts emulsify fat into small droplets, giving lipase a larger surface to act on. Lipase hydrolyses triglycerides to monoglycerides and fatty acids, which bile salts carry in micelles to the epithelial cells. These diffuse in and are made back into triglycerides, which leave the cell as chylomicrons and enter the lymphatic vessels.",
+ "alt": "Six numbered panels: a large fat drop becoming many small droplets; a triglyceride with its fatty acid tails cut off; a micelle of bile salts round fatty acids; a micelle next to a cell with a triglyceride inside; a chylomicron coated in proteins; chylomicrons in a lymphatic vessel.",
+ "description": [
+  "Bile salts emulsify fat into small droplets.",
+  "Lipase hydrolyses triglycerides to monoglycerides and fatty acids.",
+  "Micelles carry them to the epithelial cells.",
+  "They diffuse in and are made back into triglycerides.",
+  "Chylomicrons leave the cell by exocytosis.",
+  "Chylomicrons enter the lymphatic vessels."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_lipidAbsorptionAL",
+ "labels": [
+  "bile salts",
+  "lipase",
+  "micelles",
+  "epithelial cell",
+  "chylomicrons",
+  "lymphatic vessels"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

@@ -25,7 +25,7 @@ const STARTERS = ["hours", "workout", "water", "sleep"];
 export async function renderStream(C) {
   streamCss();
   const say = (m, o) => C.toast(esc(m), o);   // the page's toast takes HTML; everything here is text
-  let scope = read(SCOPE, "following"), rows = [], more = false, verified = false, sharesAny = true;
+  let scope = read(SCOPE, "following"), rows = [], more = false, verified = !!read("gradify.stream.verified", false), sharesAny = true;
   { const q = hashQ(), k = q.get("club"); if (k && CLUBS.some(([c]) => c === k)) { scope = `club:${k}`; write(SCOPE, scope); } const t = q.get("tab"); if (t && k) write(CTAB, { ...read(CTAB, {}), [k]: t === "this-week" ? "week" : t }); }
   const blocked = new Set(read(BLOCKED, []));
   // who you share something with, as you've seen them here: studying now, or on a club board with you (for picking a
@@ -334,7 +334,7 @@ export async function renderStream(C) {
   C.body.addEventListener("click", (e) => {
     const s = e.target.closest("[data-scope]"); if (s) { go(s.dataset.scope); return; }
     if (e.target.closest("[data-duofold]")) { setFold("duo", !folds().duo); haptic("light"); drawDuo().then(() => duo.querySelector("[data-duofold]")?.focus()); return; }
-    if (e.target.closest("[data-preset]")) { verified = false; write(PACE, 5); write(CRUNCH, false); haptic("selection"); clubHead(); return; }
+    if (e.target.closest("[data-preset]")) { verified = false; write("gradify.stream.verified", false); write(PACE, 5); write(CRUNCH, false); haptic("selection"); clubHead(); return; }
     if (e.target.closest("[data-crunch]")) { write(CRUNCH, !read(CRUNCH, false)); haptic("selection"); clubHead(); return; }
     if (e.target.closest("[data-livefold]")) { setFold("live", !folds().live); haptic("light"); drawLive().then(() => liveBox.querySelector("[data-livefold]")?.focus()); return; }
     if (e.target.closest("[data-pacefold]")) { const b = club.querySelector(".st-bhead"), f = !folds().pacer; setFold("pacer", f); haptic("light"); b?.classList.toggle("folded", f); const p = b?.querySelector("[data-pacefold]"); if (p) { p.setAttribute("aria-expanded", String(!f)); p.querySelector(".st-chev")?.classList.toggle("up", !f); } return; }
@@ -377,7 +377,7 @@ export async function renderStream(C) {
     if (e.target.closest("[data-shelfset]")) { setShelf(scope.slice(5)); return; }
     const sp = e.target.closest("[data-shelfpick]"); if (sp) { shelfPick(scope.slice(5), sp); return; }
     const ct = e.target.closest("[data-ctab]"); if (ct) { setClubTab(ct.dataset.ctab); return; }
-    const v = e.target.closest("[data-verified]"); if (v) { verified = v.dataset.verified === "1"; haptic("selection"); clubHead(); return; }
+    const v = e.target.closest("[data-verified]"); if (v) { verified = v.dataset.verified === "1"; write("gradify.stream.verified", verified); haptic("selection"); clubHead(); return; }
     const pc = e.target.closest("[data-pace]"); if (pc) { write(PACE, Number(pc.dataset.pace)); haptic("selection"); clubHead(); return; }
     if (e.target.closest("[data-starter-x]")) { write(STARTER, true); drawStarter(); return; }
     const st = e.target.closest("[data-starter]");

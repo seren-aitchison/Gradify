@@ -12,7 +12,13 @@
   ],
   "course": "biology",
   "lesson": "Oxygen transport",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Haemoglobin and the transport of oxygen"
+   }
+  ],
   "renderer": "graph",
   "status": "approved",
   "review": {
@@ -31,6 +37,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Haemoglobin and the transport of oxygen",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -24988,6 +24999,11 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "Water and inorganic ions"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Absorption in the ileum"
    }
   ],
   "renderer": "membrane",
@@ -25010,6 +25026,11 @@
    },
    {
     "name": "also placed in biology: Water and inorganic ions",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: Absorption in the ileum",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
    },
@@ -25789,7 +25810,13 @@
   ],
   "course": "biology",
   "lesson": "Calvin cycle",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "The light-independent reaction"
+   }
+  ],
   "renderer": "carbonflow",
   "status": "validated",
   "review": null,
@@ -25802,6 +25829,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: The light-independent reaction",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -28201,7 +28233,13 @@
   ],
   "course": "biology",
   "lesson": "Photosynthesis",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Limiting factors and agricultural practices"
+   }
+  ],
   "renderer": "graph",
   "status": "validated",
   "review": null,
@@ -28214,6 +28252,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Limiting factors and agricultural practices",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -29645,7 +29688,18 @@
   ],
   "course": "biology",
   "lesson": "Photosynthesis",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "The light-dependent reaction"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "The light-independent reaction"
+   }
+  ],
   "renderer": "flow",
   "status": "validated",
   "review": null,
@@ -29658,6 +29712,16 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: The light-dependent reaction",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: The light-independent reaction",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -42019,7 +42083,13 @@
   ],
   "course": "biology",
   "lesson": "Energy flow",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Biomass and primary production"
+   }
+  ],
   "renderer": "pyramid",
   "status": "validated",
   "review": null,
@@ -42032,6 +42102,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Biomass and primary production",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -43209,7 +43284,18 @@
   ],
   "course": "biology",
   "lesson": "Nitrogen cycle",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Nutrient cycles and microorganisms"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Fertilisers, leaching and eutrophication"
+   }
+  ],
   "renderer": "biocycle",
   "status": "validated",
   "review": null,
@@ -43222,6 +43308,16 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Nutrient cycles and microorganisms",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: Fertilisers, leaching and eutrophication",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -43529,7 +43625,13 @@
   ],
   "course": "biology",
   "lesson": "Phloem",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Translocation in the phloem"
+   }
+  ],
   "renderer": "section",
   "status": "validated",
   "review": null,
@@ -43542,6 +43644,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Translocation in the phloem",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -44650,7 +44757,13 @@
   ],
   "course": "biology",
   "lesson": "Xylem",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Transport in the xylem"
+   }
+  ],
   "renderer": "section",
   "status": "validated",
   "review": null,
@@ -44663,6 +44776,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Transport in the xylem",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -78594,6 +78712,11 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "Directional and stabilising selection"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 6: antimicrobial substances"
    }
   ],
   "renderer": "anatomy",
@@ -78611,6 +78734,11 @@
    },
    {
     "name": "also placed in biology: Directional and stabilising selection",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: Required practical 6: antimicrobial substances",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
    },
@@ -79373,7 +79501,13 @@
   ],
   "course": "biology",
   "lesson": "Diffusion and exchange surfaces",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Absorption in the ileum"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -79386,6 +79520,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Absorption in the ileum",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -79940,7 +80079,13 @@
   ],
   "course": "biology",
   "lesson": "Digestive enzymes and bile",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Digestion in mammals"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -79953,6 +80098,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Digestion in mammals",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -80820,7 +80970,13 @@
   ],
   "course": "biology",
   "lesson": "Blood vessels",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Blood vessels and tissue fluid"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -80833,6 +80989,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Blood vessels and tissue fluid",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -80897,7 +81058,18 @@
   ],
   "course": "biology",
   "lesson": "The heart and lungs",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "The heart and the cardiac cycle"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 5: dissecting a heart"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -80910,6 +81082,16 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: The heart and the cardiac cycle",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: Required practical 5: dissecting a heart",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -81116,7 +81298,13 @@
   ],
   "course": "biology",
   "lesson": "Blood vessels",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Blood vessels and tissue fluid"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -81129,6 +81317,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Blood vessels and tissue fluid",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -82167,7 +82360,13 @@
   ],
   "course": "biology",
   "lesson": "Coronary heart disease",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Cardiovascular disease and risk factors"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -82180,6 +82379,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Cardiovascular disease and risk factors",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -83006,7 +83210,13 @@
   ],
   "course": "biology",
   "lesson": "Observing cells with a light microscope",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 5: dissecting a heart"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -83019,6 +83229,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 5: dissecting a heart",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -83465,7 +83680,13 @@
   ],
   "course": "biology",
   "lesson": "Transpiration",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Transport in the xylem"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -83478,6 +83699,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Transport in the xylem",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -83664,7 +83890,13 @@
   ],
   "course": "biology",
   "lesson": "Transpiration",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Transport in the xylem"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -83677,6 +83909,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Transport in the xylem",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -83949,7 +84186,13 @@
   ],
   "course": "biology",
   "lesson": "Aerobic and anaerobic respiration",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Glycolysis and anaerobic respiration"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -83962,6 +84205,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Glycolysis and anaerobic respiration",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -84365,7 +84613,13 @@
   ],
   "course": "biology",
   "lesson": "The rate of photosynthesis",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Limiting factors and agricultural practices"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -84378,6 +84632,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Limiting factors and agricultural practices",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -95526,7 +95785,13 @@
   ],
   "course": "biology",
   "lesson": "Decomposition",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Fertilisers, leaching and eutrophication"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -95539,6 +95804,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Fertilisers, leaching and eutrophication",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -96424,7 +96694,13 @@
   ],
   "course": "biology",
   "lesson": "Pyramids of biomass",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Secondary production and farming practices"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -96437,6 +96713,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Secondary production and farming practices",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -96630,7 +96911,13 @@
   ],
   "course": "biology",
   "lesson": "Trophic levels",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Nutrient cycles and microorganisms"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -96643,6 +96930,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Nutrient cycles and microorganisms",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -96763,7 +97055,13 @@
   ],
   "course": "biology",
   "lesson": "Farming and fisheries",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Secondary production and farming practices"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -96776,6 +97074,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Secondary production and farming practices",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -97450,7 +97753,13 @@
   ],
   "course": "biology",
   "lesson": "Farming and fisheries",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Secondary production and farming practices"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -97463,6 +97772,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Secondary production and farming practices",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -103369,7 +103683,13 @@
   ],
   "course": "biology",
   "lesson": "Directional and stabilising selection",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 6: antimicrobial substances"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -103382,6 +103702,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 6: antimicrobial substances",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -103909,7 +104234,13 @@
   ],
   "course": "biology",
   "lesson": "Monosaccharides and disaccharides",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Digestion in mammals"
+   }
+  ],
   "renderer": "structures",
   "status": "validated",
   "review": null,
@@ -103922,6 +104253,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Digestion in mammals",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -104427,7 +104763,13 @@
   ],
   "course": "biology",
   "lesson": "Taxes, kineses and simple reflexes",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 10: choice chambers and mazes"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -104440,6 +104782,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 10: choice chambers and mazes",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -109794,7 +110141,23 @@
   ],
   "course": "biology",
   "lesson": "ATP: hydrolysis and resynthesis",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "The light-dependent reaction"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Glycolysis and anaerobic respiration"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Oxidative phosphorylation"
+   }
+  ],
   "renderer": "structures",
   "status": "validated",
   "review": null,
@@ -109807,6 +110170,21 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: The light-dependent reaction",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: Glycolysis and anaerobic respiration",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: Oxidative phosphorylation",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -110934,7 +111312,13 @@
   ],
   "course": "biology",
   "lesson": "Estimating population size and RP12",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 12: the distribution of a species"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -110947,6 +111331,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 12: the distribution of a species",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -111065,7 +111454,13 @@
   ],
   "course": "biology",
   "lesson": "The chi-squared test in genetics",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 10: choice chambers and mazes"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -111078,6 +111473,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 10: choice chambers and mazes",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -112205,7 +112605,13 @@
   ],
   "course": "biology",
   "lesson": "Estimating population size and RP12",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 12: the distribution of a species"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -112218,6 +112624,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 12: the distribution of a species",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -112652,17 +113063,17 @@
   "lesson": "Digestion in mammals",
   "also": [],
   "renderer": "anatomy",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
-    "ok": false,
-    "detail": "biology: Digestion in mammals not found"
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Digestion in mammals"
    },
    {
     "name": "the lesson places this diagram (D: line)",
-    "ok": false
+    "ok": true
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -112680,6 +113091,11 @@
    },
    {
     "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
     "ok": true,
     "detail": ""
    },
@@ -112714,17 +113130,17 @@
   "lesson": "Digestion in mammals",
   "also": [],
   "renderer": "anatomy",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
-    "ok": false,
-    "detail": "biology: Digestion in mammals not found"
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Digestion in mammals"
    },
    {
     "name": "the lesson places this diagram (D: line)",
-    "ok": false
+    "ok": true
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -112742,6 +113158,11 @@
    },
    {
     "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
     "ok": true,
     "detail": ""
    },
@@ -112783,17 +113204,17 @@
   "lesson": "Absorption in the ileum",
   "also": [],
   "renderer": "anatomy",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
-    "ok": false,
-    "detail": "biology: Absorption in the ileum not found"
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Absorption in the ileum"
    },
    {
     "name": "the lesson places this diagram (D: line)",
-    "ok": false
+    "ok": true
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -112811,6 +113232,11 @@
    },
    {
     "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
     "ok": true,
     "detail": ""
    },
@@ -112845,17 +113271,17 @@
   "lesson": "Haemoglobin and the transport of oxygen",
   "also": [],
   "renderer": "anatomy",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
-    "ok": false,
-    "detail": "biology: Haemoglobin and the transport of oxygen not found"
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Haemoglobin and the transport of oxygen"
    },
    {
     "name": "the lesson places this diagram (D: line)",
-    "ok": false
+    "ok": true
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -112873,6 +113299,11 @@
    },
    {
     "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
     "ok": true,
     "detail": ""
    },
@@ -112907,17 +113338,17 @@
   "lesson": "Haemoglobin and the transport of oxygen",
   "also": [],
   "renderer": "anatomy",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
-    "ok": false,
-    "detail": "biology: Haemoglobin and the transport of oxygen not found"
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Haemoglobin and the transport of oxygen"
    },
    {
     "name": "the lesson places this diagram (D: line)",
-    "ok": false
+    "ok": true
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -112935,6 +113366,11 @@
    },
    {
     "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
     "ok": true,
     "detail": ""
    },
@@ -112969,17 +113405,17 @@
   "lesson": "Blood vessels and tissue fluid",
   "also": [],
   "renderer": "anatomy",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
-    "ok": false,
-    "detail": "biology: Blood vessels and tissue fluid not found"
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Blood vessels and tissue fluid"
    },
    {
     "name": "the lesson places this diagram (D: line)",
-    "ok": false
+    "ok": true
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -112997,6 +113433,11 @@
    },
    {
     "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
     "ok": true,
     "detail": ""
    },
@@ -113031,17 +113472,17 @@
   "lesson": "Blood vessels and tissue fluid",
   "also": [],
   "renderer": "graph",
-  "status": "failed",
+  "status": "validated",
   "review": null,
   "checks": [
    {
     "name": "the lesson exists",
-    "ok": false,
-    "detail": "biology: Blood vessels and tissue fluid not found"
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Blood vessels and tissue fluid"
    },
    {
     "name": "the lesson places this diagram (D: line)",
-    "ok": false
+    "ok": true
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -113175,6 +113616,2424 @@
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "700px wide, shown at 101% (labels 15.2px)"
+   }
+  ]
+ },
+ "bio-circulation-al": {
+  "title": "The general pattern of circulation in a mammal",
+  "caption": "Mammals have a double circulation. The right ventricle pumps blood along the pulmonary artery to the lungs, and it returns along the pulmonary vein to the left atrium. The left ventricle pumps it along the aorta to the body; the renal arteries take blood to the kidneys, and the renal veins and the vena cava bring it back to the right atrium. The coronary arteries, branching from the aorta, supply the heart muscle.",
+  "alt": "A schematic: the lungs at the top, the four-chambered heart in the middle, and the body and kidneys at the bottom. Blue vessels carry deoxygenated blood: the vena cava, renal vein and pulmonary artery. Red vessels carry oxygenated blood: the pulmonary vein, aorta and renal artery. A thin red coronary artery curls over the heart.",
+  "description": [
+   "Pulmonary artery: right ventricle to the lungs.",
+   "Pulmonary vein: lungs to the left atrium.",
+   "Aorta: left ventricle to the body.",
+   "Renal artery and renal vein: to and from the kidneys.",
+   "Vena cava: body to the right atrium.",
+   "Coronary arteries: supply the heart muscle."
+  ],
+  "course": "biology",
+  "lesson": "The heart and the cardiac cycle",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The heart and the cardiac cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"circulationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "9 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "blood passes through the heart twice in one full circuit",
+    "ok": true,
+    "detail": "doubleCirculation"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-cardiac-cycle-al": {
+  "title": "Pressure changes in the left side of the heart",
+  "caption": "Pressure in the left atrium, left ventricle and aorta during one cardiac cycle of 0.8 s. Valves open and close passively: an atrioventricular valve closes when ventricular pressure rises above atrial pressure, and the semilunar valve opens when it rises above aortic pressure. Illustrative values.",
+  "alt": "Three lines of pressure in kilopascals against time from 0 to 0.8 seconds. The left ventricle line rises steeply from near zero to a peak of about 16 kPa between 0.1 and 0.45 s. The aorta line stays between about 11 and 16 kPa, rising with the ventricle while the semilunar valve is open. The left atrium line stays below 2 kPa, with a small bump at the start. Four dots mark when the valves open and close.",
+  "description": [
+   "0–0.1 s: the atrium contracts, pushing blood into the ventricle.",
+   "About 0.1 s: ventricular pressure rises above atrial pressure, so the atrioventricular valve closes.",
+   "About 0.18 s: ventricular pressure rises above aortic pressure, so the semilunar valve opens and blood is ejected.",
+   "About 0.35 s: ventricular pressure falls below aortic pressure, so the semilunar valve closes.",
+   "About 0.45 s: ventricular pressure falls below atrial pressure, so the atrioventricular valve opens and the ventricle fills."
+  ],
+  "course": "biology",
+  "lesson": "The heart and the cardiac cycle",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The heart and the cardiac cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "ventricle above atrium in systole: AV valve shut",
+    "ok": true,
+    "detail": "12.6 > 0.5"
+   },
+   {
+    "name": "ventricle below aorta before ejection: semilunar valve shut",
+    "ok": true,
+    "detail": "7.17 < 10.88"
+   },
+   {
+    "name": "ventricle below atrium in diastole: AV valve open",
+    "ok": true,
+    "detail": "0.4 < 0.69"
+   },
+   {
+    "name": "ventricle peaks at about 16 kPa",
+    "ok": true,
+    "detail": "0.4+15.6*sin(3.14159265*(x-0.1)/0.35) at 0.275 = 16; expected 15–17"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-cvd-age-al": {
+  "title": "Coronary heart disease deaths by age in smokers and non-smokers (example data)",
+  "caption": "Made-up example data. Deaths from coronary heart disease rise steeply with age in both groups, and at every age the rate is higher in smokers. The rates are given per 100 000 people per year, so groups of different sizes can be compared.",
+  "alt": "Two rising curves of deaths per 100 000 people per year against age from 35 to 75 years. The smokers' curve, solid, rises from about 45 to about 1100. The non-smokers' curve, dashed, rises from about 20 to about 490. The smokers' curve is above the non-smokers' at every age.",
+  "description": [
+   "Both curves rise with age: age is a risk factor.",
+   "The smokers' curve is higher at every age: smoking is a risk factor.",
+   "At 65 years: about 500 deaths per 100 000 in smokers, about 220 in non-smokers.",
+   "Made-up example data, for practice in reading graphs."
+  ],
+  "course": "biology",
+  "lesson": "Cardiovascular disease and risk factors",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cardiovascular disease and risk factors"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "smokers above non-smokers",
+    "ok": true,
+    "detail": "149.41 > 66.4"
+   },
+   {
+    "name": "about 500 per 100 000 smokers at 65",
+    "ok": true,
+    "detail": "45*exp(0.08*(x-35)) at 65 = 496.04; expected 480–520"
+   },
+   {
+    "name": "about 220 per 100 000 non-smokers at 65",
+    "ok": true,
+    "detail": "20*exp(0.08*(x-35)) at 65 = 220.46; expected 210–235"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-cvd-scatter-al": {
+  "title": "Blood pressure and cardiovascular disease in ten populations (example data)",
+  "caption": "Made-up example data. Each point is one population. Populations with a higher mean blood pressure tend to have more deaths from cardiovascular disease: a positive correlation. The points scatter around the trend line, so the correlation is not perfect, and on its own it doesn't show that blood pressure causes the deaths.",
+  "alt": "A scatter graph of deaths from cardiovascular disease per 100 000 people per year against mean systolic blood pressure from 110 to 150 mm Hg. Ten points rise from lower left to upper right, scattered around a dashed straight trend line.",
+  "description": [
+   "Each point is one population.",
+   "Higher mean blood pressure goes with more deaths: a positive correlation.",
+   "The points scatter about the line: the correlation is not perfect.",
+   "A correlation alone doesn't show a cause.",
+   "Made-up example data."
+  ],
+  "course": "biology",
+  "lesson": "Cardiovascular disease and risk factors",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Cardiovascular disease and risk factors"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "trend about 310 at 130 mm Hg",
+    "ok": true,
+    "detail": "12*x-1250 at 130 = 310; expected 300–320"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-heart-dissection-al": {
+  "title": "Dissecting a mammalian heart",
+  "caption": "AQA's example for this practical: examine the outside of a sheep's heart and find the coronary arteries; run water into the arteries at the top to see the semilunar valves close; cut open each side to find the tendinous cords and the thin atrioventricular valves; compare the thickness of the walls; then label the parts with pin flags and photograph or draw the dissection.",
+  "alt": "Five numbered panels: a heart with red coronary arteries on its surface; water poured into the top of a heart with two valve cusps shut; a thin valve flap held by thread-like cords, lifted on a needle; a cross-section with a thick-walled left ventricle and a thin-walled right ventricle; a heart with three yellow pin flags labelled atrium, ventricle and aorta.",
+  "description": [
+   "Find the coronary arteries on the outside.",
+   "Run water in: the semilunar valves close.",
+   "Cut open each side: tendinous cords hold the atrioventricular valves.",
+   "Compare wall thickness: the left ventricle is thickest.",
+   "Label the parts with pin flags, then photograph or draw."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 5: dissecting a heart",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 5: dissecting a heart"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_heartDissectionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-cohesion-tension-al": {
+  "title": "The cohesion-tension theory",
+  "caption": "Water evaporates from the mesophyll cells into the air spaces and diffuses out through the stomata. Water is drawn out of the xylem to replace it, which puts the column of water in the xylem under tension. Hydrogen bonds between water molecules (cohesion) hold the column together, so it is pulled up as a continuous column, and more water enters the roots from the soil.",
+  "alt": "Four numbered panels: a leaf cell with water dots evaporating and an arrow of water vapour leaving; a xylem tube full of a chain of water dots with an upward arrow and the word tension; two chains of water dots joined by dashed lines marked cohesion; a root hair cell with arrows of water entering from the soil.",
+  "description": [
+   "Water evaporates from the leaves: transpiration.",
+   "Water is drawn out of the xylem, creating tension.",
+   "Cohesion, from hydrogen bonds, holds the water column together.",
+   "More water enters the roots from the soil."
+  ],
+  "course": "biology",
+  "lesson": "Transport in the xylem",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Transport in the xylem"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_cohesionTensionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mass-flow-al": {
+  "title": "The mass flow hypothesis",
+  "caption": "At the source, companion cells actively load sucrose into the sieve tubes, using ATP. This lowers the water potential in the sieve tubes, so water enters from the xylem by osmosis, raising the hydrostatic pressure. The solution flows by mass flow towards the sink, where the pressure is lower. At the sink, sucrose is removed and used in respiration or stored.",
+  "alt": "Four numbered panels: a green leaf cell next to a sieve tube with orange sucrose dots and ATP; blue arrows of water entering the sieve tube from a xylem vessel above; a sieve tube with an arrow from high pressure to low; sucrose leaving the end of a sieve tube into a brown storage organ.",
+  "description": [
+   "Source: sucrose actively loaded into the sieve tubes.",
+   "Water enters from the xylem by osmosis.",
+   "Higher hydrostatic pressure causes mass flow to the sink.",
+   "Sink: sucrose unloaded for respiration or storage."
+  ],
+  "course": "biology",
+  "lesson": "Translocation in the phloem",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Translocation in the phloem"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_massFlowAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-ringing-al": {
+  "title": "A ringing experiment",
+  "caption": "A ring of bark, which includes the phloem, is removed from a stem, leaving the xylem. Sugars build up above the ring and the stem swells there, while growth below it is interrupted. Water still reaches the leaves through the xylem. So the phloem, not the xylem, carries sugars down the stem.",
+  "alt": "Four numbered panels: a stem with a gap in its brown bark; the same stem bulging just above the gap, with orange sugar dots; the stem with few sugar dots below the gap; the stem with a blue arrow of water rising through the middle past the gap to a leaf.",
+  "description": [
+   "A ring of bark, including the phloem, is removed.",
+   "Sugars accumulate above the ring, which swells.",
+   "Growth below the ring is interrupted.",
+   "The xylem is intact, so water still reaches the leaves."
+  ],
+  "course": "biology",
+  "lesson": "Translocation in the phloem",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Translocation in the phloem"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_ringingAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-tracer-trunk-al": {
+  "title": "Radioactive carbon at the top and bottom of a tree trunk (example data)",
+  "caption": "Made-up example data. A tree is given carbon dioxide containing radioactive carbon, ¹⁴C, which its leaves use in photosynthesis. The radioactivity of the phloem sap is measured at the top and the bottom of the trunk. The peak reaches the bottom about 30 hours after the top. Dividing the length of trunk by this time gives the rate of translocation.",
+  "alt": "Two bell-shaped peaks of radioactivity, as a percentage of the maximum, against time from 0 to 50 hours. The top-of-trunk peak, solid, is at 10 hours; the bottom-of-trunk peak, dashed, is at 40 hours.",
+  "description": [
+   "The ¹⁴C peak at the top of the trunk is at about 10 hours.",
+   "The peak at the bottom is at about 40 hours.",
+   "So the labelled sugars took about 30 hours to travel down the trunk.",
+   "Rate = length of trunk ÷ 30 hours.",
+   "Made-up example data."
+  ],
+  "course": "biology",
+  "lesson": "Translocation in the phloem",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Translocation in the phloem"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "top peaks at 10 hours",
+    "ok": true,
+    "detail": "100*exp(-((x-10)/4)^2) at 10 = 100; expected 99–101"
+   },
+   {
+    "name": "bottom peaks at 40 hours",
+    "ok": true,
+    "detail": "100*exp(-((x-40)/4)^2) at 40 = 100; expected 99–101"
+   },
+   {
+    "name": "label reaches the top first",
+    "ok": true,
+    "detail": "77.88 > 0"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-thylakoid-al": {
+  "title": "The light-dependent reaction in the thylakoid membrane",
+  "caption": "Light absorbed by chlorophyll in photosystem II excites electrons, which are lost (photoionisation). They pass along the electron transfer chain, and the energy released moves protons into the thylakoid space. Photolysis of water replaces the lost electrons and adds protons and oxygen. A second photosystem re-excites the electrons, which reduce NADP in the stroma. Protons diffuse back into the stroma through ATP synthase, which makes ATP: chemiosmosis.",
+  "alt": "A horizontal membrane between the stroma above and the thylakoid space below. From left: a green photosystem II hit by a light arrow, with water splitting below it; purple electron carriers with a red arrow carrying H⁺ down across the membrane; a green photosystem I hit by light, with a dashed electron path up to NADP becoming reduced NADP; an orange ATP synthase with a red arrow carrying H⁺ up and ADP + Pi becoming ATP. Red dots of H⁺ crowd the thylakoid space.",
+  "description": [
+   "Chlorophyll absorbs light; electrons are lost (photoionisation).",
+   "Photolysis: water → protons, electrons and oxygen.",
+   "Electrons pass along the electron transfer chain, moving protons into the thylakoid space.",
+   "Electrons reduce NADP in the stroma.",
+   "Protons diffuse back through ATP synthase, which makes ATP."
+  ],
+  "course": "biology",
+  "lesson": "The light-dependent reaction",
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 8: dehydrogenase activity in chloroplasts"
+   }
+  ],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The light-dependent reaction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 8: dehydrogenase activity in chloroplasts",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"thylakoidAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "6 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the electron transfer chain moves protons into the thylakoid space",
+    "ok": true,
+    "detail": "protonsPumpedOut"
+   },
+   {
+    "name": "protons return through ATP synthase",
+    "ok": true,
+    "detail": "protonsReturnThroughSynthase"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-calvin-al": {
+  "title": "The Calvin cycle",
+  "caption": "In the stroma, carbon dioxide combines with ribulose bisphosphate (RuBP), catalysed by rubisco, forming two molecules of glycerate 3-phosphate (GP). ATP and reduced NADP from the light-dependent reaction reduce GP to triose phosphate. Most triose phosphate is used to regenerate RuBP, which also uses ATP; the rest is converted to useful organic substances.",
+  "alt": "Four panels in a cycle: a five-carbon chain with phosphates meeting one CO₂, labelled rubisco; two three-carbon chains marked ×2; a three-carbon chain with arrows from ATP and reduced NADP; a five-carbon chain marked uses ATP, leading back to the start.",
+  "description": [
+   "Carbon dioxide combines with RuBP, catalysed by rubisco.",
+   "Two molecules of glycerate 3-phosphate (GP) form.",
+   "ATP and reduced NADP reduce GP to triose phosphate.",
+   "Most triose phosphate regenerates RuBP, using ATP."
+  ],
+  "course": "biology",
+  "lesson": "The light-independent reaction",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The light-independent reaction"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_calvinCycleAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the cycle returns to its start",
+    "ok": true,
+    "detail": "closesLoop"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-greenhouse-co2-al": {
+  "title": "Carbon dioxide in a closed greenhouse over a day (example data)",
+  "caption": "Made-up example data, shaped like the measurements reviewed by Wang and colleagues (2022). At night the crop only respires, so carbon dioxide builds up in the closed greenhouse. After sunrise photosynthesis takes it up faster than respiration releases it, and by midday the concentration inside is well below the outside air. In the daytime, carbon dioxide is then the limiting factor, which is why growers add it.",
+  "alt": "A graph of carbon dioxide concentration in parts per million against time of day from 0 to 24 hours. A solid curve, inside the greenhouse, starts at about 650 at midnight, falls to about 190 at midday and rises back to about 650 at midnight. A dashed flat line, outside air, stays at 420. The solid curve is below the dashed line from about 6 am to 6 pm.",
+  "description": [
+   "At night: respiration only, so carbon dioxide builds up inside.",
+   "In the day: photosynthesis takes up carbon dioxide faster than respiration releases it.",
+   "Around midday the inside concentration falls well below the outside air.",
+   "Made-up example data."
+  ],
+  "course": "biology",
+  "lesson": "Limiting factors and agricultural practices",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Limiting factors and agricultural practices"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "about 190 ppm inside at midday",
+    "ok": true,
+    "detail": "420+230*cos(6.2832*x/24) at 12 = 190; expected 180–200"
+   },
+   {
+    "name": "inside below outside at midday",
+    "ok": true,
+    "detail": "420 > 190"
+   },
+   {
+    "name": "inside above outside at night",
+    "ok": true,
+    "detail": "642.16 > 420"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-chromatography-al": {
+  "title": "Separating leaf pigments by chromatography",
+  "caption": "AQA's example method: rule a pencil origin 2 cm from the bottom of the paper; crush a leaf disc onto it; hang the paper in a stoppered tube with the solvent below the origin; take it out just before the solvent reaches the top and mark the solvent front at once; then circle the spots and calculate an Rf value for each.",
+  "alt": "Five numbered panels: a strip of paper with a pencil line near the bottom; a leaf with a disc cut out and a green spot on the paper's line; the paper hanging in a tube of solvent below the line; the paper with a dashed blue line at the top and green, light green and yellow spots; the paper with arrows measuring a spot and the solvent front, and the letters Rf.",
+  "description": [
+   "Rule a pencil origin line.",
+   "Crush a leaf disc onto the origin.",
+   "Hang the paper in solvent below the origin.",
+   "Mark the solvent front as soon as you remove it.",
+   "Calculate Rf = spot distance ÷ solvent distance."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 7: chromatography of leaf pigments",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 7: chromatography of leaf pigments"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_chromatographyAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-leaf-chromatogram-al": {
+  "title": "Chromatograms of two leaves (example data)",
+  "caption": "Made-up example data. Each lane shows the pigments from one leaf. Spots that match in Rf value are the same pigment. Leaf B has the same yellow and green spots as leaf A, plus an extra spot that leaf A lacks, so the two leaves contain different pigments.",
+  "alt": "A paper chromatogram with two lanes. Lane leaf A has three spots, at Rf 0.18, 0.32 and 0.94. Lane leaf B has four spots, at 0.18, 0.32, 0.55 and 0.94. A pencil origin line runs along the bottom and a solvent front line along the top.",
+  "description": [
+   "Leaf A: spots at Rf 0.18, 0.32 and 0.94.",
+   "Leaf B: the same three spots, plus one at Rf 0.55.",
+   "Spots with the same Rf value are the same pigment.",
+   "Made-up example data."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 7: chromatography of leaf pigments",
+  "also": [],
+  "renderer": "apparatus",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 7: chromatography of leaf pigments"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the baseline is above the solvent, so the spots do not dissolve into it",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every spot lies between the baseline and the solvent front (0 < Rf < 1)",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "leaf A and leaf B share a spot at Rf 0.18",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "leaf A and leaf B share a spot at Rf 0.32",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "Rf = 4.4 ÷ 8 = 0.55",
+    "ok": true,
+    "detail": "0.550"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-dcpip-method-al": {
+  "title": "Measuring dehydrogenase activity with DCPIP",
+  "caption": "AQA's example method: blend spinach leaves in cold isolation medium, filter through muslin into a beaker on ice to make a chloroplast suspension, then mix DCPIP with the suspension in a tube near a bright lamp and time how long the colour takes to change from blue-green to green. A faster change means a higher rate of dehydrogenase activity.",
+  "alt": "Four numbered panels: a blender jug of pale blue liquid with leaf pieces; a funnel lined with green muslin over a green-filled beaker on ice cubes; a lamp shining on a blue-green tube as DCPIP is added; a blue-green tube with an arrow to a green tube.",
+  "description": [
+   "Blend spinach in cold isolation medium.",
+   "Filter on ice to make a chloroplast suspension.",
+   "Add DCPIP near a bright lamp and start the timer.",
+   "Time the change from blue-green to green."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 8: dehydrogenase activity in chloroplasts",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 8: dehydrogenase activity in chloroplasts"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_dcpipMethodAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-dcpip-tubes-al": {
+  "title": "The tubes in the DCPIP practical",
+  "caption": "Tube X holds DCPIP and chloroplast suspension in the light, and loses its blue as DCPIP is reduced. Tube A is wrapped in foil and tube B has no chloroplasts: neither changes, so both light and chloroplasts are needed. Tube C has no DCPIP and shows the end colour. Tube Y tests the named factor, ammonium hydroxide; in AQA's trial no end point was timed within 300 seconds.",
+  "alt": "A wide panel of a green tube marked X under a lamp, linked to four panels below: a tube wrapped in grey foil; a blue tube under a lamp; a green tube; a dark green tube under a lamp.",
+  "description": [
+   "Tube X: light, chloroplasts and DCPIP; turns green.",
+   "Tube A: in foil, no light; stays blue-green.",
+   "Tube B: no chloroplasts; stays blue.",
+   "Tube C: no DCPIP; the colour standard.",
+   "Tube Y: the named factor."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 8: dehydrogenase activity in chloroplasts",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 8: dehydrogenase activity in chloroplasts"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_dcpipTubesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every panel is linked to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-glycolysis-al": {
+  "title": "Glycolysis",
+  "caption": "Glycolysis happens in the cytoplasm and does not need oxygen. Glucose is phosphorylated, using 2 ATP, to glucose phosphate, which splits into two molecules of triose phosphate. Each triose phosphate is oxidised to pyruvate, making ATP and reduced NAD. Per glucose: 4 ATP made, 2 used, so a net gain of 2 ATP and 2 reduced NAD.",
+  "alt": "Four numbered panels: a row of six orange circles; the same row with a yellow phosphate dot at each end and the words uses 2 ATP; two rows of three orange circles each with a phosphate; two rows of three blue circles with the labels plus 4 ATP, plus 2 reduced NAD and net 2 ATP.",
+  "description": [
+   "Glucose: 6 carbons.",
+   "Phosphorylated to glucose phosphate, using ATP.",
+   "Split into two triose phosphates.",
+   "Each oxidised to pyruvate: net 2 ATP and 2 reduced NAD per glucose."
+  ],
+  "course": "biology",
+  "lesson": "Glycolysis and anaerobic respiration",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Glycolysis and anaerobic respiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_glycolysisAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-anaerobic-al": {
+  "title": "Anaerobic respiration regenerates NAD",
+  "caption": "Without oxygen, reduced NAD can't be oxidised in the mitochondria. Instead it passes its hydrogen to pyruvate: in animals pyruvate becomes lactate, and in yeast it loses carbon dioxide and the product becomes ethanol. Either way, oxidised NAD is regenerated and used again in glycolysis, so a little ATP can still be made.",
+  "alt": "A wide panel of three blue circles marked pyruvate and the words reduced NAD to NAD, linked to three panels below: three pink circles marked lactate; two purple circles and a grey circle marked ethanol and carbon dioxide; a green curved arrow marked NAD reused.",
+  "description": [
+   "Pyruvate and reduced NAD from glycolysis.",
+   "Animals: pyruvate is reduced to lactate.",
+   "Yeast: ethanol and carbon dioxide.",
+   "Oxidised NAD goes back to glycolysis."
+  ],
+  "course": "biology",
+  "lesson": "Glycolysis and anaerobic respiration",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Glycolysis and anaerobic respiration"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_anaerobicAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every panel is linked to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-link-reaction-al": {
+  "title": "The link reaction",
+  "caption": "In aerobic respiration, pyruvate from glycolysis enters the mitochondrial matrix by active transport. There it is oxidised to acetate, which releases carbon dioxide and produces reduced NAD. Acetate then combines with coenzyme A to form acetylcoenzyme A, which carries it into the Krebs cycle.",
+  "alt": "Three numbered panels: three blue circles crossing an orange membrane into the matrix, with the word ATP; two blue circles beside a grey circle marked carbon dioxide, with the words reduced NAD; two blue circles joined to a purple box marked CoA.",
+  "description": [
+   "Pyruvate enters the matrix by active transport.",
+   "Oxidised to acetate: carbon dioxide and reduced NAD.",
+   "Acetate + coenzyme A → acetylcoenzyme A."
+  ],
+  "course": "biology",
+  "lesson": "The link reaction and the Krebs cycle",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The link reaction and the Krebs cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_linkReactionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-krebs-al": {
+  "title": "The Krebs cycle",
+  "caption": "Acetylcoenzyme A reacts with a 4-carbon molecule, releasing coenzyme A and forming a 6-carbon molecule. In a series of oxidation-reduction reactions, the 6-carbon molecule loses two carbon dioxide molecules and the 4-carbon molecule is regenerated. Each turn makes reduced coenzymes (three reduced NAD and one reduced FAD) and one ATP by substrate-level phosphorylation.",
+  "alt": "A cycle of four panels: two blue circles joining four pink circles, with the words CoA released; six pink circles; two grey circles marked 2 CO₂ with the words ATP, reduced NAD and reduced FAD; four pink circles marked regenerated, with an arrow back to the first panel.",
+  "description": [
+   "Acetylcoenzyme A + a 4-carbon molecule → a 6-carbon molecule.",
+   "Oxidation-reduction reactions remove carbon dioxide.",
+   "Reduced NAD, reduced FAD and ATP are made.",
+   "The 4-carbon molecule is regenerated."
+  ],
+  "course": "biology",
+  "lesson": "The link reaction and the Krebs cycle",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The link reaction and the Krebs cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_krebsCycleAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the cycle returns to its start",
+    "ok": true,
+    "detail": "closesLoop"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-resp-substrates-al": {
+  "title": "Other respiratory substrates",
+  "caption": "Glucose isn't the only respiratory substrate. Triglycerides are hydrolysed to glycerol, which enters glycolysis, and fatty acids, which are broken down into 2-carbon acetyl units that join coenzyme A. Amino acids have their amino group removed, and their carbon skeletons can then enter the Krebs cycle.",
+  "alt": "A wide panel of two blue circles joined to a purple box marked CoA, linked to two panels below: a yellow oval with three lines, marked glycerol and fatty acids; three green circles with the label minus NH₂.",
+  "description": [
+   "Several substrates feed into the Krebs cycle.",
+   "Lipids: glycerol and fatty acids.",
+   "Amino acids: after the amino group is removed."
+  ],
+  "course": "biology",
+  "lesson": "The link reaction and the Krebs cycle",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: The link reaction and the Krebs cycle"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_substratesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every panel is linked to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mito-membrane-al": {
+  "title": "Oxidative phosphorylation on the inner mitochondrial membrane",
+  "caption": "Reduced NAD and reduced FAD give up electrons to the electron transfer chain in the inner mitochondrial membrane. As electrons pass along the carriers, the energy released moves protons from the matrix into the intermembrane space. Protons diffuse back into the matrix through ATP synthase, which makes ATP from ADP and Pi: chemiosmosis. At the end of the chain, oxygen accepts the electrons and combines with protons to form water.",
+  "alt": "A horizontal membrane between the matrix above and the intermembrane space below. From left: reduced NAD giving electrons to purple carriers; red arrows carrying H⁺ down across the membrane; oxygen joining electrons and H⁺ to form water; an orange ATP synthase with a red arrow carrying H⁺ up and ADP + Pi becoming ATP. Red dots of H⁺ crowd the intermembrane space.",
+  "description": [
+   "Reduced NAD and reduced FAD give electrons to the chain.",
+   "Energy from the electrons moves protons into the intermembrane space.",
+   "Oxygen is the final electron acceptor, forming water.",
+   "Protons diffuse back through ATP synthase, which makes ATP."
+  ],
+  "course": "biology",
+  "lesson": "Oxidative phosphorylation",
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 9: the rate of respiration in yeast"
+   }
+  ],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Oxidative phosphorylation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 9: the rate of respiration in yeast",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"mitoMembraneAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the electron transfer chain moves protons into the intermembrane space",
+    "ok": true,
+    "detail": "protonsPumpedOut"
+   },
+   {
+    "name": "protons return through ATP synthase",
+    "ok": true,
+    "detail": "protonsReturnThroughSynthase"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-resp-stages-al": {
+  "title": "The four stages of aerobic respiration",
+  "caption": "Glycolysis happens in the cytoplasm. The link reaction and the Krebs cycle happen in the mitochondrial matrix, and produce carbon dioxide and reduced coenzymes. Oxidative phosphorylation happens on the inner mitochondrial membrane, where the reduced coenzymes give up their electrons and most of the ATP is made.",
+  "alt": "Four numbered panels: six orange circles; two blue circles joined to a purple CoA box; two grey circles marked carbon dioxide with ATP, reduced NAD and reduced FAD; an orange membrane with purple carriers, an orange box and H⁺.",
+  "description": [
+   "Glycolysis: cytoplasm.",
+   "Link reaction: matrix.",
+   "Krebs cycle: matrix.",
+   "Oxidative phosphorylation: inner mitochondrial membrane."
+  ],
+  "course": "biology",
+  "lesson": "Oxidative phosphorylation",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Oxidative phosphorylation"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_respStagesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-yeast-methylene-al": {
+  "title": "Measuring respiration in yeast with methylene blue",
+  "caption": "AQA's example method: warm tubes of yeast and glucose mixture in a water bath; add methylene blue to one tube, shake it once for 10 seconds, and time how long the blue colour takes to disappear as the methylene blue is reduced; repeat with the other tubes, then at other temperatures.",
+  "alt": "Four numbered panels: four test tubes of pale yellow yeast suspension standing in a blue water bath labelled 35 °C; a blue tube with methylene blue being added and the words shake 10 s; a blue tube with an arrow to a pale yellow tube and the words time it; three coloured beakers labelled 20, 35 and 45 °C.",
+  "description": [
+   "Warm the yeast and glucose mixture in a water bath.",
+   "Add methylene blue and shake once for 10 seconds.",
+   "Time how long the blue takes to disappear.",
+   "Repeat at other temperatures."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 9: the rate of respiration in yeast",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 9: the rate of respiration in yeast"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_yeastMethyleneAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-yeast-rate-al": {
+  "title": "Temperature and the rate of respiration in yeast (AQA trial data)",
+  "caption": "AQA's sample results, converted to rates. Mean decolourisation times were 275 s at 20 °C, 128 s at 35 °C and 145 s at 45 °C, so the rates (1 ÷ time) were about 3.6, 7.8 and 6.9 × 10⁻³ s⁻¹. The rate rose from 20 °C to 35 °C, then fell at 45 °C. Three temperatures can't pin down the optimum: it may lie anywhere between about 35 °C and 45 °C.",
+  "alt": "A graph of rate of respiration, as 1 ÷ time in units of 10⁻³ per second, against temperature from 15 to 50 °C. Three points, joined by straight lines: about 3.6 at 20 °C, about 7.8 at 35 °C and about 6.9 at 45 °C.",
+  "description": [
+   "20 °C: 275 s, rate about 3.6 × 10⁻³ s⁻¹.",
+   "35 °C: 128 s, rate about 7.8 × 10⁻³ s⁻¹.",
+   "45 °C: 145 s, rate about 6.9 × 10⁻³ s⁻¹.",
+   "Rate = 1 ÷ mean decolourisation time."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 9: the rate of respiration in yeast",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 9: the rate of respiration in yeast"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "20 °C: 1 ÷ 275 s ≈ 3.6 × 10⁻³ s⁻¹",
+    "ok": true,
+    "detail": "y(20) = 3.64"
+   },
+   {
+    "name": "35 °C: 1 ÷ 128 s ≈ 7.8 × 10⁻³ s⁻¹",
+    "ok": true,
+    "detail": "y(35) = 7.81"
+   },
+   {
+    "name": "45 °C: 1 ÷ 145 s ≈ 6.9 × 10⁻³ s⁻¹",
+    "ok": true,
+    "detail": "y(45) = 6.9"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-biomass-measure-al": {
+  "title": "Measuring biomass and its energy store",
+  "caption": "Biomass can be measured as dry mass per given area: collect the organisms from a known area and dry them in an oven until the mass stops changing, so all the water has gone. The chemical energy store in the dry biomass can then be estimated by calorimetry: burn a sample and measure the temperature rise of a known volume of water.",
+  "alt": "Three numbered panels: plants in a square marked known area; a grey oven with a brown tray and the words to constant mass; a beaker of water with a thermometer above a flame and the words temperature rise.",
+  "description": [
+   "Sample a known area.",
+   "Dry to constant mass: dry mass per area.",
+   "Calorimetry: burn a sample and measure the temperature rise."
+  ],
+  "course": "biology",
+  "lesson": "Biomass and primary production",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Biomass and primary production"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_biomassMeasureAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "3 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-primary-production-al": {
+  "title": "Gross and net primary production",
+  "caption": "Plants store chemical energy in their biomass by photosynthesis: gross primary production (GPP). Some of this is lost to the environment as heat from respiration (R). What remains is net primary production: NPP = GPP − R. NPP is available for the plant's growth and reproduction, and to other trophic levels such as herbivores and decomposers.",
+  "alt": "Four numbered panels: the sun shining on a plant; a plant giving off red wavy heat lines; a larger plant marked new biomass; a plant with an arrow to a brown herbivore.",
+  "description": [
+   "GPP: chemical energy stored by photosynthesis.",
+   "Respiratory losses (R) as heat.",
+   "NPP = GPP − R.",
+   "NPP is available for growth, reproduction and other trophic levels."
+  ],
+  "course": "biology",
+  "lesson": "Biomass and primary production",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Biomass and primary production"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_primaryProductionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-consumer-production-al": {
+  "title": "Net production of consumers",
+  "caption": "The net production of a consumer is the chemical energy left for growth after losses: N = I − (F + R). I is the chemical energy store in the food ingested; F is the energy lost in faeces and urine; R is the energy lost as heat from respiration.",
+  "alt": "Four numbered panels: a brown animal shape eating a plant, marked I; the animal with brown droppings, marked F; the animal giving off red wavy heat lines, marked R; a larger animal shape with the equation N = I − (F + R).",
+  "description": [
+   "I: energy in the food ingested.",
+   "F: lost in faeces and urine.",
+   "R: lost as heat in respiration.",
+   "N = I − (F + R)."
+  ],
+  "course": "biology",
+  "lesson": "Secondary production and farming practices",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Secondary production and farming practices"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_consumerProductionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-phosphorus-cycle-al": {
+  "title": "The phosphorus cycle",
+  "caption": "Weathering of rocks releases phosphate ions into the soil and water. Plants absorb them and use them to make molecules such as DNA, ATP and phospholipids. Animals get phosphate by eating plants or other animals, and some is lost in excretion. Saprobionts decompose dead organisms and waste, returning phosphate ions to the soil. Over very long times, phosphate in ocean sediments forms new rock.",
+  "alt": "A cycle of four panels: grey rock with orange phosphate dots above it; a plant with an arrow of phosphate dots into its roots; a brown animal eating a plant, with droppings; brown dead matter with grey fungal threads and orange phosphate dots, with an arrow back to the first panel.",
+  "description": [
+   "Weathering releases phosphate ions.",
+   "Plants absorb phosphate ions.",
+   "Animals eat plants; some phosphate is excreted.",
+   "Saprobionts release phosphate ions from dead matter."
+  ],
+  "course": "biology",
+  "lesson": "Nutrient cycles and microorganisms",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Nutrient cycles and microorganisms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_phosphorusCycleAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the cycle returns to its start",
+    "ok": true,
+    "detail": "closesLoop"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-mycorrhizae-al": {
+  "title": "Mycorrhizae",
+  "caption": "Mycorrhizae are associations between fungi and plant roots. The thin fungal hyphae spread far into the soil, increasing the surface area for absorption, so the plant takes up more water and inorganic ions, especially phosphate. In return the fungus obtains sugars from the plant, so both benefit.",
+  "alt": "A wide panel of a brown branching root with fine grey threads spreading out, linked to three panels below: the root and threads with the words more surface; the root and threads with a blue arrow of water and orange ion dots; a plant with an orange arrow of sugars to grey threads.",
+  "description": [
+   "Mycorrhizae: fungi associated with plant roots.",
+   "Hyphae increase the surface area for absorption.",
+   "More water and inorganic ions, especially phosphate, are taken up.",
+   "The fungus obtains sugars from the plant."
+  ],
+  "course": "biology",
+  "lesson": "Nutrient cycles and microorganisms",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Nutrient cycles and microorganisms"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_mycorrhizaeAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every panel is linked to the top one",
+    "ok": true,
+    "detail": "allLinked"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-eutrophication-al": {
+  "title": "Eutrophication",
+  "caption": "Rain leaches soluble nitrates and phosphates from fields into rivers and lakes. Algae grow quickly into an algal bloom that blocks light, so plants below the surface can't photosynthesise and die. Saprobiotic bacteria decompose the dead matter and respire aerobically, using up dissolved oxygen, so fish and other animals die.",
+  "alt": "Five numbered panels: a brown field slope with blue nitrate dots running into a blue lake; a lake with a green layer of algae on top under the sun; the lake with green algae and brown dead plant stems, with the word shaded; the lake with brown dead matter and grey bacteria dots, with the words O₂ used; the lake with a fish and the words less O₂.",
+  "description": [
+   "Leaching: nitrates and phosphates wash into water.",
+   "Algal bloom blocks light.",
+   "Plants below can't photosynthesise and die.",
+   "Saprobionts decompose them and respire aerobically.",
+   "Dissolved oxygen falls, so fish die."
+  ],
+  "course": "biology",
+  "lesson": "Fertilisers, leaching and eutrophication",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Fertilisers, leaching and eutrophication"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_eutrophicationAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "5 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-serial-dilution-al": {
+  "title": "Serial dilution and colony counts",
+  "caption": "A broth culture treated with an antimicrobial substance is serially diluted: 1 cm³ into 9 cm³ of sterile broth gives a 1/10 dilution, and repeating gives 1/100, 1/1000 and so on. A lawn plate is spread from each dilution and incubated. A plate with about 20 to 100 separate colonies is counted; each colony grew from one bacterium, so the count is scaled up by the volume and dilution to give the population density.",
+  "alt": "Four numbered panels: a yellow bottle of broth; four test tubes, each paler than the last, with curved arrows from each tube to the next; three agar plates with the word incubate; an agar plate with brown dots and the words 20–100.",
+  "description": [
+   "Start with the treated broth culture.",
+   "Serial dilution: 1 cm³ into 9 cm³ each step.",
+   "Spread a lawn plate from each dilution and incubate.",
+   "Count a plate with 20–100 separate colonies and scale up."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 6: antimicrobial substances",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 6: antimicrobial substances"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_serialDilutionAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-rp10-method-al": {
+  "title": "Using a choice chamber",
+  "caption": "AQA's example method. First a control: with nothing in the base, put 12 animals in through the central hole, wait four minutes and count how many are in each half; six in each half are expected if there is no effect. To test light, cover half the chamber with black paper. To test humidity, put damp paper in one half and silica gel in the other, checking the gradient with cobalt chloride paper. Each time, count the animals in each half after four minutes, and use a chi-squared test.",
+  "alt": "Four numbered panels, each a round chamber seen from above with grey woodlice: one with woodlice spread across both halves and the words nothing in the base; one with the right half shaded dark and the words half covered; one with blue dots on the left marked damp and grey dots on the right marked dry; one with most woodlice in the left half and the words count each half.",
+  "description": [
+   "Control: nothing in the base.",
+   "Light: cover half with black paper.",
+   "Humidity: damp paper and silica gel.",
+   "Add 12 animals; count each half after four minutes."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 10: choice chambers and mazes",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 10: choice chambers and mazes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_rp10MethodAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-dilution-series-al": {
+  "title": "Making a glucose dilution series",
+  "caption": "Start with a 10 mmol dm⁻³ glucose standard. For each tube, measure the volume of standard with a graduated pipette (final concentration ÷ 10 × 2 cm³), then make it up to 2 cm³ with distilled water. This gives six tubes of known concentration, from 0.0 to 10.0 mmol dm⁻³.",
+  "alt": "Four numbered panels: an orange-tinted bottle marked 10 mmol dm⁻³; a graduated pipette; a test tube with a blue arrow of water going in; six tubes, getting more orange from left to right, with the words 0 to 10.",
+  "description": [
+   "Glucose standard: 10 mmol dm⁻³.",
+   "Measure the standard with graduated pipettes.",
+   "Make up to 2 cm³ with distilled water.",
+   "Six tubes from 0.0 to 10.0 mmol dm⁻³."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 11: a glucose calibration curve",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 11: a glucose calibration curve"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_dilutionSeriesAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-rp11-method-al": {
+  "title": "Benedict's test and the colorimeter",
+  "caption": "Add 2 cm³ of Benedict's solution to each tube of standard and each unknown sample. Heat all the tubes together in a water bath at 90 °C for four minutes, then cool. Set the colorimeter to zero absorbance with the 0.0 mmol dm⁻³ tube heated with Benedict's, the blank, then read the absorbance of each sample in a cuvette.",
+  "alt": "Four numbered panels: a blue test tube with an arrow adding 2 cm³; three tubes in a pale blue water bath; a colorimeter reading 0.00 beside a blue cuvette; a colorimeter reading 1.19 beside an orange cuvette.",
+  "description": [
+   "Add 2 cm³ of Benedict's solution to every tube.",
+   "Heat together in a water bath at 90 °C for four minutes.",
+   "Zero the colorimeter with the blank.",
+   "Read the absorbance of each sample."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 11: a glucose calibration curve",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 11: a glucose calibration curve"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_rp11MethodAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-glucose-calibration-al": {
+  "title": "A glucose calibration curve (AQA sample results)",
+  "caption": "AQA's sample results at 600 nm with qualitative Benedict's solution. Absorbance rises steeply at low glucose concentrations, then more slowly: 0.76 at 2.0, 1.00 at 4.0, 1.15 at 6.0, 1.22 at 8.0 and 1.39 at 10.0 mmol dm⁻³. An unknown with an absorbance of 1.19 reads off at about 7 mmol dm⁻³.",
+  "alt": "A graph of absorbance from 0 to 1.6 against glucose concentration from 0 to 10 mmol dm⁻³. Six points joined by straight lines: 0 at 0, 0.76 at 2, 1.00 at 4, 1.15 at 6, 1.22 at 8 and 1.39 at 10. The line rises steeply at first and then flattens.",
+  "description": [
+   "0.0 mmol dm⁻³: absorbance 0.00 (the blank).",
+   "2.0: 0.76. 4.0: 1.00. 6.0: 1.15.",
+   "8.0: 1.22. 10.0: 1.39.",
+   "The curve flattens at higher concentrations."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 11: a glucose calibration curve",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 11: a glucose calibration curve"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "0.0 mmol dm⁻³: the blank, absorbance 0.00",
+    "ok": true,
+    "detail": "y(0) = 0"
+   },
+   {
+    "name": "2.0 mmol dm⁻³: absorbance 0.76",
+    "ok": true,
+    "detail": "y(2) = 0.76"
+   },
+   {
+    "name": "4.0 mmol dm⁻³: absorbance 1.00",
+    "ok": true,
+    "detail": "y(4) = 1"
+   },
+   {
+    "name": "6.0 mmol dm⁻³: absorbance 1.15",
+    "ok": true,
+    "detail": "y(6) = 1.15"
+   },
+   {
+    "name": "8.0 mmol dm⁻³: absorbance 1.22",
+    "ok": true,
+    "detail": "y(8) = 1.22"
+   },
+   {
+    "name": "10.0 mmol dm⁻³: absorbance 1.39",
+    "ok": true,
+    "detail": "y(10) = 1.39"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-point-quadrat-al": {
+  "title": "Using a point quadrat",
+  "caption": "Generate 10 sets of random coordinates before sampling, and lay two tape measures at right angles. Place the point quadrat frame at each pair of coordinates and lower each of its pointers in turn, recording a hit for every dandelion a pointer touches. With 10 placements there are 100 pointer samples, and percentage cover = hits ÷ pointer samples × 100.",
+  "alt": "Four numbered panels: two tape measures at right angles with red dots at random points and the label (6, 7); a frame with ten grey pointers above a green line of grass; the frame with a dandelion under one pointer, circled in red; the words hits ÷ samples × 100 and a red percent sign.",
+  "description": [
+   "Random coordinates, with tapes at right angles.",
+   "Place the point quadrat frame.",
+   "Record a hit for each dandelion touched.",
+   "Percentage cover = hits ÷ pointer samples × 100."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 12: the distribution of a species",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 12: the distribution of a species"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_pointQuadratAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
    }
   ]
  }
