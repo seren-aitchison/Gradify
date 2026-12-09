@@ -31,9 +31,9 @@ const SMALL = [
     render: (d) => { const r = d.m.preds.readiness; return small(d.w, { label: "Readiness", value: d.m.concepts.length ? pct(r.value) : "–", sub: d.m.concepts.length ? `likely ${pct(r.low)}–${pct(r.high)}` : "Answer a few cards", href: "#/intel" }); } },
   { id: "s-due", name: "Due now", icon: "layers", what: "Cards due, and how long they'll take.",
     render: (d) => small(d.w, { label: "Due now", value: n0(d.m.preds.dueCards), sub: d.m.preds.dueCards ? `about ${Math.max(1, Math.ceil((d.m.preds.dueCards * 25) / 60))} min · tap to start` : "You're caught up", href: "#/study" }) },
-  { id: "s-streak", name: "Streak", tone: "orange", icon: "flame", what: "Days in a row, with this week's days.",
+  { id: "s-streak", name: "Momentum", tone: "orange", icon: "flame", what: "How many of the last 14 days you studied, with this week's days.",   // id kept so saved boards still load
     render: (d) => { const days = Array.from({ length: 7 }, (_, k) => dayKey(Date.now() - (6 - k) * DAY)); const by = d.s.byDay || {};
-      return small(d.w, { label: "Streak", value: `${d.streak}<small> ${d.streak === 1 ? "day" : "days"}</small>`, sub: by[d.m.today] ? "Done today" : d.streak ? "Study today to keep it" : "Start one today", href: "#/progress", extra: `<span class="wd-dots">${days.map((k) => `<i class="${by[k] ? "on" : ""}"></i>`).join("")}</span>` }); } },
+      return small(d.w, { label: "Momentum", value: `${d.momentum.days}<small> of ${d.momentum.of} days</small>`, sub: by[d.m.today] ? "Done today" : d.momentum.days ? (d.momentum.line.includes(",") ? d.momentum.line.slice(d.momentum.line.indexOf(",") + 2) : "A short one today keeps it moving") : "Any card starts it", href: "#/progress", extra: `<span class="wd-dots">${days.map((k) => `<i class="${by[k] ? "on" : ""}"></i>`).join("")}</span>` }); } },
   { id: "s-deadline", name: "Next deadline", tone: "pink", icon: "calendar", what: "Days to your next exam or deadline.",
     render: (d) => { const x = d.m.deadlines.slice().sort((a, b) => a.day.localeCompare(b.day))[0]; const n = x ? daysTo(x.day, d.m.today) : null;
       return small(d.w, { label: x ? (x.kind === "exam" ? "Next exam" : "Next deadline") : "Deadlines", value: x ? `${n}<small> ${n === 1 ? "day" : "days"}</small>` : "–", sub: x ? esc(x.title) : "Tell Gradify your dates", href: "#/plan" }); } },
@@ -116,7 +116,7 @@ const BIG = [
     render: (d) => { const st = [["new", "Not started"], ["seen", "Seen"], ["understood", "Understood"], ["retained", "Retained"], ["applied", "Applied"]];
       return shell(d.w, d.m.concepts.length ? `<div class="wd-funnel">${st.map(([k, l], i) => `<span class="s${i}"><b>${d.m.concepts.filter((c) => c.stage === k).length}</b><em>${l}</em></span>`).join("")}</div><p class="wd-sub2">Concepts move up only on evidence: right answers, kept over time, used on new problems.</p>` : `<p class="wd-empty">Your concepts appear here as you study.</p>`, { link: chip("#/knowledge", "My Knowledge") }); } },
   { id: "b-heat", name: "Last 16 weeks", icon: "calendar", what: "Every day you studied, across Gradify.",
-    render: (d) => shell(d.w, d.heat, { link: chip("#/progress", "Progress"), sub: `Best streak ${d.s.longest || 0} days` }) },
+    render: (d) => shell(d.w, d.heat, { link: chip("#/progress", "Progress"), sub: d.momentum.days ? d.momentum.line : "Every day you study fills a square" }) },
   { id: "b-coming", name: "Coming up", icon: "calendar", what: "Exams, deadlines and calendar events in the next two weeks.",
     render: (d) => { const m = d.m, end = dayKey(Date.now() + 14 * DAY);
       const items = m.blocks.filter((b) => b.day >= m.today && b.day <= end && ["exam", "deadline", "ext-exam", "ext-deadline", "away"].includes(b.cal)).sort((a, b) => a.day.localeCompare(b.day)).slice(0, 6);

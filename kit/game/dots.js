@@ -10,7 +10,7 @@
 //            logs[trackerId]["YYYY-MM-DD"] = value (a number: hours, a 1–5 rating, or 1 for yes).
 // Every tracker turns a day's value into a level, 0 (nothing) to its number of levels, and the theme gives each level
 // its colour. 
-import { dayKey, weekStart, DAY } from "./engine.js";
+import { dayKey, weekStart, DAY, momentumOf } from "./engine.js";
 
 const PRACTICE = ["check", "problem", "quiz", "practice", "mock", "write"];
 const lifeId = (e, ids) => e.k === "life" && ids.includes(e.id);
@@ -229,7 +229,7 @@ export function yearGrid(values, tracker, { year, now = Date.now() } = {}) {
   }));
 }
 
-/** the numbers above the grid: dots (days with anything), total, best streak, the year's share of days so far */
+/** the numbers above the grid: dots (days with anything), total, best run, the year's share of days so far */
 export function yearStats(grid) {
   const days = grid.flat(), past = days.filter((c) => !c.future), dots = past.filter((c) => c.lvl > 0);
   let run = 0, best = 0, current = 0;
@@ -362,7 +362,14 @@ export function weeklyRest(values, d, n, today = d) {
   return wk.filter((x) => x > d && x >= today).length >= n - done;
 }
 
-// ---------- the game: streaks and levels ----------
+// ---------- the game: Momentum and levels ----------
+/** Momentum across everything tracked: days with a check-in in the last 14 ({ days, of, prev, line, trend }). A day set
+ *  aside or covered counts as on, never as a miss. This is what screens show; checkInStreak below only keeps the stored
+ *  run (trophies and old shields) working. */
+export function checkInMomentum(list = [], { now = Date.now(), frozen = [] } = {}) {
+  const ice = new Set(frozen);
+  return momentumOf((d) => ice.has(d) || checkIn(list, d).done > 0, { now });
+}
 /** the run of days checked in (anything counted logged), ending today, or yesterday while today is still open:
  *  { run, best, today } (today: whether today already counts) */
 export function checkInStreak(list = [], { now = Date.now(), days = 400, frozen = [] } = {}) {
@@ -421,13 +428,13 @@ export function trophies(list = [], events = [], { now = Date.now(), levels = {}
   const T = (id, name, desc, icon, have, goal) => ({ id, name, desc, icon, have: Math.min(have, goal), goal, got: have >= goal });
   return [
     T("first", "First dot", "Check in for the first time", "sparkles", dotDays, 1),
-    T("streak7", "On a roll", "A 7-day check-in streak", "flame", streak, 7),
+    T("streak7", "On a roll", "Check in on 7 days in a row", "flame", streak, 7),
     T("perfect", "Perfect day", "Tick off everything in a day", "check", perfects, 1),
     T("allround", "All-rounder", "Five trackers in one day", "star", most, 5),
     T("level5", "Levelled up", "Any tracker to Level 5", "trophy", lv, 5),
     T("quest", "Quest master", "Clear all three quests in a week", "award", weeks, 1),
     T("comeback", "The comeback", "Check in again after a few days away", "route", comebacks(list, { now, frozen }).length, 1),
-    T("streak30", "Unstoppable", "A 30-day check-in streak", "flame", streak, 30),
+    T("streak30", "Unstoppable", "Check in on 30 days in a row", "flame", streak, 30),
     T("perfect7", "Perfect week", "Seven perfect days in a row", "sparkles", perfectRun, 7),
     ...(hours ? [T("hours100", "Century", "100 study hours this year", "clock", hrs, 100)] : []),
     T("lessons50", "Bookworm", "50 lessons this year", "book", lessons, 50),

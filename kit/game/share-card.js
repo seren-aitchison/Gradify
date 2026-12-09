@@ -372,7 +372,7 @@ function fit(src, theme, format, { mark: withMark = false } = {}) {
  *  style "grid" is a strict 10×3; "constellation" nudges each dot a little off the grid and joins the days of a run with
  *  a hairline (about 1.5px on screen, half the accent's strength), the last day of a 3-day run or longer glowing.
  *  bare (Hide stats): only the dots and the getgradify.com mark, for a quiet background. */
-export function drawSticker({ tracker, cells, theme, streak = 0, title = "", club = null, shape = "", style = "grid", bare = false }) {
+export function drawSticker({ tracker, cells, theme, momentum = null, title = "", club = null, shape = "", style = "grid", bare = false }) {
   const H = 720, [c, g] = canvas(H), ink = theme.dark ? "#ffffff" : "#16161a", soft = theme.dark ? "rgba(255,255,255,.72)" : "rgba(22,22,26,.66)";
   const glowInk = theme.dark ? "rgba(0,0,0,.45)" : "rgba(255,255,255,.6)", star = style === "constellation";
   g.clearRect(0, 0, W, H);
@@ -415,7 +415,7 @@ export function drawSticker({ tracker, cells, theme, streak = 0, title = "", clu
       if (ic) drawIcon(g, ic, x + 22, by - 32, 34, theme.accent);
       text(g, label, x + (ic ? 64 : 22), by, { size: 36, weight: 700, colour: ink }); x += w + 18;
     };
-    if (streak > 1) pill(`${streak}-day streak`, "flame");
+    if (momentum && momentum.days > 1) pill(`${momentum.days} of ${momentum.of} days`, "flame");
     if (title) pill(title, "trophy");
     if (shape) pill(shape, "sparkles"); else if (club) pill(club.name, club.icon);
   }

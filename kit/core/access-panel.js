@@ -26,7 +26,7 @@ export const SETTINGS = [
   { k: "focus", label: "Focus mode", why: "Hides decoration and moving backgrounds and makes the next thing to do stand out. Useful when attention drifts.", opts: [["default", "Off"], ["on", "On"]] },
   { k: "density", label: "Information density", why: "How much fits on the screen. Compact shows more at once; spacious gives each thing more room.", opts: [["default", "Comfortable"], ["compact", "Compact"], ["spacious", "Spacious"]] },
   { k: "tips", label: "Suggestions and extra panels", why: "Hides the widget board, offers and Gradify's suggestion panels, so only what you're doing and what's next stay.", opts: [["default", "Show"], ["hide", "Hide"]] },
-  { k: "game", label: "Points, levels and streaks", why: "Some people find streaks motivating, some find them stressful. Hiding them changes nothing about your progress.", opts: [["default", "Show"], ["hide", "Hide"]] },
+  { k: "game", label: "Points, levels and Momentum", why: "Some people like seeing their points and Momentum, some would rather not. Hiding them changes nothing about your progress.", opts: [["default", "Show"], ["hide", "Hide"]] },
   { k: "social", label: "Community", why: "Hides links to the community and other learners.", opts: [["default", "Show"], ["hide", "Hide"]] },
   { k: "readaloud", label: "Read aloud", why: "Select any text and a Read aloud button appears beside it, using your device's voice.", opts: [["default", "Off"], ["on", "On"]] },
   { k: "sound", label: "Sounds", why: "A short, quiet sound for a right answer, a finished lesson or a new level.", opts: [["default", "Off"], ["on", "On"]] },

@@ -2,6 +2,7 @@
 // browser with each card's memory), exam plans (kit/notes/kb/exam.js) with their calendar and readiness, and the
 // practice sessions the app's revision screen runs (studyQueue, called from kit/app/main.js renderStudy).
 import * as M from "./model.js";
+import { momentumOf } from "../../game/engine.js";
 import * as S from "./store.js";
 import { examPlan, examQueue, newExam, masteredCount } from "./exam.js";
 import { isDue, recallNow, memoryOf, fmtInterval } from "../../learning/srs.js";
@@ -38,7 +39,8 @@ async function home(main, api) {
   const days = Array.from({ length: 7 }, (_, i) => M.dayKey(Date.now() - (6 - i) * DAY));
   const perDay = days.map((d) => rv.filter((r) => M.dayKey(r.reviewed_at) === d).length);
   const goal = Math.max(10, Math.round(((api.ctx.profile?.daily_minutes || 20) * 60) / 25));
-  let streak = 0; for (let i = 0; ; i++) { const d = M.dayKey(Date.now() - i * DAY); if (rv.some((r) => M.dayKey(r.reviewed_at) === d)) streak++; else if (i) break; if (i > 400) break; }
+  const reviewDays = new Set(rv.map((r) => M.dayKey(r.reviewed_at)));
+  const mo = momentumOf((k) => reviewDays.has(k), { now: Date.now() });
   const due = all.filter((x) => stateOf(x.a) === "due").length, fresh = all.filter((x) => stateOf(x.a) === "new").length;
   const docs = new Map();
   for (const x of all) { const d = M.docOf(kb, x.k.rem); if (!docs.has(d)) docs.set(d, []); docs.get(d).push(x); }
@@ -51,7 +53,7 @@ async function home(main, api) {
       <div class="panel glass"><span class="sub">Due now</span><b>${due}</b></div>
       <div class="panel glass"><span class="sub">New</span><b>${fresh}</b></div>
       <div class="panel glass"><span class="sub">Today</span><b>${perDay[6]} <small>/ ${goal}</small></b><span class="goal-bar"><i style="width:${Math.min(100, (perDay[6] / goal) * 100)}%"></i></span></div>
-      <div class="panel glass"><span class="sub">Streak</span><b>${streak} ${streak === 1 ? "day" : "days"}</b></div>
+      <div class="panel glass"><span class="sub">Momentum</span><b>${mo.days} <small>/ ${mo.of} days</small></b></div>
       <div class="panel glass"><span class="sub">Mastered</span><b>${all.filter((x) => stateOf(x.a) === "mastered").length} <small>/ ${all.length}</small></b></div>
     </div>
     <div class="lo-grid kb-two">
