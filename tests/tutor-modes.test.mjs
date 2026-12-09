@@ -151,6 +151,6 @@ test("interview: grounded in the learner's own evidence, ids and figures checked
   const r = buildRequest({ mode: "interview", evidence, turns: [] });
   assert.match(r.messages[0].content, /assessed:law: 80% across 40 marked answers/); assert.match(r.system, /practice, never selection/);
   const body = { mode: "interview", evidence, turns: [{ role: "interviewer", text: "Q" }, { role: "learner", text: "A" }] };
-  assert.deepEqual(checkReply("interview", { feedback: "Use your 80%.", used: [{ id: "x", how: "" }], next: "Q2" }, body).used, []);
-  assert.throws(() => checkReply("interview", { feedback: "You got 95%.", used: [], next: "Q2" }, body), /isn't in your record/);
+  assert.equal(checkReply("interview", { question: "Tell me about your 80%.", evidenceId: "x", why: "" }, body).evidenceId, null, "an id that isn't in the evidence is dropped");
+  assert.throws(() => checkReply("interview", { question: "You got 95%?", evidenceId: "assessed:law", why: "" }, body), /isn't in your evidence/);
 });

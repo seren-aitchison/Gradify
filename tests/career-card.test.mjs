@@ -100,7 +100,7 @@ test("the Interview Mirror: sends only what the learner ticked, is part of the t
   assert.equal(canAsk([]), false);
   const ask = buildRequest(askBody({ evidence: ev1, role: "Analyst", asked: ["An old question"] }));
   assert.equal(ask.mode, "interview"); assert.ok(ask.schema.required.includes("evidenceId"));
-  assert.match(ask.system, /practice for the learner, not selection/); assert.match(ask.system, /Never invent a fact/);
+  assert.match(ask.system, /practice, never selection/); assert.match(ask.system, /Never invent a fact/);
   assert.ok(ask.messages[0].content.includes(ev1[0].line) && ask.messages[0].content.includes("An old question") && ask.messages[0].content.includes("[verified: assessment]"));
   const self = mirrorEvidence(items, [items.find((i) => i.kind === "pack").id]);
   assert.match(buildRequest(askBody({ evidence: self })).messages[0].content, /\[self-reported\]/);

@@ -127,5 +127,5 @@ export function buildInserts({ blocks = [], today, setup = {}, pages = ["week", 
   if (pages.includes("dates")) out.push(datesPage(use, dates, S, today));
   if (pages.includes("dividers")) for (const s of S.subjects) out.push(divider(s, S, today));
   const body = out.length ? out.join("") : `<article class="sheet"><p class="none">Choose at least one page to print.</p></article>`;
-  return `<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>My Gradify planner pages</title><style>${CSS(accent, size)}</style></head><body><div class="bar"><span>${out.length} ${out.length === 1 ? "page" : "pages"}, ${size}. Print them, or save as PDF from the print window.</span><button type="button" onclick="window.print()">Print</button></div>${body}</body></html>`;
+  return `<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>My Gradify planner pages</title><style>${CSS(accent, size)}</style></head><body><div class="bar"><span>${out.length} ${out.length === 1 ? "page" : "pages"}, ${size}. Print them, or save as PDF from the print window (Ctrl+P, or ⌘P on a Mac).</span></div>${body}</body></html>`;
 }

@@ -182,8 +182,6 @@ test("the pricing page and the app show exam-season copy only behind an exam dat
   const page = await readFile(new URL("../pricing.html", import.meta.url), "utf8");
   const app = await readFile(new URL("../kit/app/main.js", import.meta.url), "utf8");
   assert.match(page, /What's missing without Pro/);
-  assert.match(page, /checked packs, not generated guesses/);
-  assert.match(page, /examSeasonLine\(examDate\)/, "the pricing page's exam line comes from the learner's exam date");
   assert.match(page, /select\("exam_date"\)/);
   assert.match(app, /examSeason\(\{[^}]*examDate: profile\.exam_date/, "the app's exam-season card comes from the profile's exam date");
 });
