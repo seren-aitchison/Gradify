@@ -2106,7 +2106,7 @@ async function renderPlan(arg) {
     const { mountCalendar } = await import("./calendar-view.js");
     const subjects = [...new Set([...(L?.courses || []).map((c) => c.name), ...(profile.subjects || [])].filter(Boolean))];
     mountCalendar(view.querySelector("#pcal"), {
-      store, toast, complete, rerender, saveIntel, onDone: blockDone, intel: () => intelOf(learnerOf(profile)), items: () => M.prio.items, minutes: M.dailyMinutes, subjects, smart: ACCESS.has("intelligence"),
+      store, toast, complete, rerender, saveIntel, onDone: blockDone, intel: () => intelOf(learnerOf(profile)), items: () => M.prio.items, minutes: M.dailyMinutes, subjects, smart: ACCESS.has("intelligence"), print: { profile, subjects, sites: SITES, extraDates: profile.exam_date ? [{ day: profile.exam_date, title: "Your exam" }] : [] },
       extraDates: [...(profile.exam_date ? [{ day: profile.exam_date, title: `Your exam${profile.site ? ` (${profile.site})` : ""}`, kind: "exam" }] : []), ...goalDates.map((g) => ({ day: g.target_date, title: g.title, kind: "goal" }))],
     }).catch((e) => { console.warn("Calendar", e); view.querySelector("#pcal").innerHTML = `<p class="sub">The calendar couldn't load just now. Your plan is safe: try again in a moment.</p>`; });
   }
