@@ -66,6 +66,12 @@ test("welcome: answers are cleaned, and saved as the profile fields Gradify alre
   assert.equal(profilePatch({ level: "university", aim: "improve" }).level, "undergraduate");
 });
 
+test("welcome: the account screen asks for email and password only, and no longer says there is no password", () => {
+  const src = readFileSync(new URL("../kit/app/welcome-view.js", import.meta.url), "utf8");
+  assert.match(src, /passwordFormHtml\("wel"/);
+  assert.doesNotMatch(src, /so there's no password/);
+});
+
 test("welcome: Analytics parameters carry choices only, never free text", () => {
   const a = { level: "gcse", aim: "exam", subjects: ["maths", "biology"], examDate: "2027-05-14" };
   assert.deepEqual(answerEvent("level", a), { step: "level", level: "gcse" });
