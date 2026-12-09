@@ -7,7 +7,7 @@ import { GROUPS, canonicalSite } from "../core/sites.js";
 import { icon } from "../core/icons.js";
 import { ONB_LEVELS, WEEK, levelFor, onboardingPatch } from "./onboarding.js";
 import { shareLink, cardsFrom, PENDING as PENDING_PACK } from "../data/share-pack.js";
-import { claimIfReferred, myCode, myStats, linkFor, REWARDS_ON } from "../data/referrals.js";
+import { claimIfReferred, myCode, myStats, myProgress, progressLine, linkFor, REWARDS_ON } from "../data/referrals.js";
 import { publishPanelHtml, wirePublishPanel, renderMyLibrary, renderReview } from "./library-views.js";
 import { dailyLoopHtml, wireDailyLoop, quietHtml, dayMode } from "./daily-views.js";
 import { spineContext, updateFab, renderCards, renderWallet, compassCardHtml } from "./cards-view.js";
@@ -492,11 +492,14 @@ async function renderShared() {
 async function renderInvite() {
   if (store?.mode !== "cloud") { view.innerHTML = `<div class="panel glass"><h3>Invite friends</h3><p class="sub">Sign in to get your own invite link.</p><a class="btn btn-primary lg" href="#/account"><span>Sign in</span></a></div>`; return; }
   const [code, st] = await Promise.all([myCode(store), myStats(store).catch(() => ({ joined: 0, paying: 0, rewarded: 0 }))]);
+  // the progress-gated reward: the server re-checks both sides' checked packs (only once the owner has switched it on)
+  const progress = REWARDS_ON ? progressLine(await myProgress(store).catch(() => null)) : null;
   const url = linkFor(code);
   view.innerHTML = `<section class="invite"><h1>Invite friends to Gradify</h1>
     <p class="sub">Revising is easier together. Send your link: your friends get the same free Gradify, and you can see how many joined.</p>
     <div class="panel glass invite-link"><input readonly value="${esc(url)}" aria-label="Your invite link"><div class="row-actions"><button type="button" class="btn btn-primary lg" id="inv-share"><span>Share my link</span></button><button type="button" class="btn btn-light lg" id="inv-copy"><span>Copy</span></button></div></div>
     <div class="deck-stats"><div><b>${st.joined}</b><span>friends joined</span></div><div><b>${st.paying}</b><span>on Gradify Pro</span></div>${REWARDS_ON ? `<div><b>${st.rewarded}</b><span>rewards earned</span></div>` : ""}</div>
+    ${progress ? `<p class="sub" data-ref-progress>${esc(progress)}</p>` : ""}
     <p class="sub">${REWARDS_ON ? "" : "We only count friends who join through your link. You'll see their number, never who they are."}</p></section>`;
   const text = "I revise with Gradify: free notes-to-flashcards, revision plans and calculators. Join me:";
   $("#inv-copy").addEventListener("click", async () => { try { await navigator.clipboard.writeText(url); toast("Copied. Paste it in your group chat."); globalThis.gradifyConsent?.event("referral_link_copy"); } catch { toast(esc(url)); } });
