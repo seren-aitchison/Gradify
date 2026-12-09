@@ -1,5 +1,6 @@
 // Gradify app: bring your notes, get a checked study pack, revise it, and watch your progress.
 // Every screen reads and writes the same store, so they always agree.
+import { passwordFormHtml, wirePasswordForm } from "./password-form.js";
 import { heroArt } from "../ui/art.js";
 import { toast as uiToast } from "../ui/feedback.js";
 import { GROUPS, canonicalSite } from "../core/sites.js";
@@ -399,7 +400,8 @@ function savePanel(title, line) {
   return `<article class="panel glass save-panel" id="save-panel"><div><h3>${title}</h3><p class="sub">${line}</p></div>
     <form id="save-signin" class="signin"><label class="sr-only" for="save-email">Email</label><input id="save-email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg btn-sm" type="submit"><span>Email me a link</span></button></form>
     <button type="button" class="btn btn-light lg btn-sm" id="save-google"><span>Continue with Google</span></button>
-    <p class="sub save-fine">Free. No password, no card. Everything on this device moves into your account.</p></article>`;
+    ${passwordFormHtml("save", { esc })}
+    <p class="sub save-fine">Free. No card. Everything on this device moves into your account.</p></article>`;
 }
 function wireSavePanel() {
   $("#save-signin")?.addEventListener("submit", async (e) => {
@@ -409,6 +411,8 @@ function wireSavePanel() {
     try { await store.signInWithEmail($("#save-email").value.trim()); $("#save-panel").innerHTML = `<div><h3>Check your email</h3><p class="sub">We've sent a sign-in link to ${esc($("#save-email").value.trim())}. Open it on this device and your pack is saved to your account.</p></div>`; }
     catch (err) { btn.disabled = false; toast(esc(err.message)); }
   });
+  const sp = $("#save-panel");
+  if (sp) wirePasswordForm(sp, { store, toast: (m) => toast(esc(m)), onConfirm: (email) => { sp.innerHTML = `<div><h3>Check your email</h3><p class="sub">We've sent a message to ${esc(email)}. Open it on this device to confirm your account, then sign in and your pack is saved.</p></div>`; } });
   $("#save-google")?.addEventListener("click", () => store.signInWithGoogle().catch((err) => toast(esc(err.message))));
 }
 // the same save prompt on any other screen that has made something worth keeping (the Tools results: a video's notes,
@@ -2075,10 +2079,12 @@ async function renderAccount() {
   view.innerHTML = `<section class="account">
     <h1>Account</h1>
     <article class="panel glass">
-      ${user ? `<div class="panel-head"><div><h3>Signed in</h3><p class="sub">${esc(user.email)} · your notes and progress are saved to your Gradify account.</p></div><button type="button" class="btn btn-ghost lg btn-sm" id="signout"><span>Sign out</span></button></div>`
+      ${user ? `<div class="panel-head"><div><h3>Signed in</h3><p class="sub">${esc(user.email)} · your notes and progress are saved to your Gradify account.</p></div><button type="button" class="btn btn-ghost lg btn-sm" id="signout"><span>Sign out</span></button></div>
+        <form id="newpw" class="signin pw-form" novalidate><label for="newpw-pass">Set or change your password</label><span class="pw-wrap"><input id="newpw-pass" type="password" minlength="8" autocomplete="new-password" aria-describedby="newpw-hint"><button type="button" class="btn btn-ghost btn-sm" id="newpw-show" aria-controls="newpw-pass" aria-pressed="false">Show password</button></span><p class="sub" id="newpw-hint">At least 8 characters. This is also where you land after a password reset email.</p><p class="pw-err" role="alert"></p><button class="btn btn-primary lg btn-sm" type="submit"><span>Save password</span></button></form>`
         : cloudConfigured() ? `${currentOffer({ includeDismissed: true }) ? `<p class="offer-note"><b>Your £5 Gradify Pro offer is saved.</b> Sign in or create your free account, and it'll be waiting for you.</p>` : ""}<h3>Save your progress to a Gradify account</h3><p class="sub">Sign in to keep your notes on every device and to use Gradify AI. Anything on this device moves across.</p>
           <form id="signin" class="signin"><label class="sr-only" for="email">Email</label><input id="email" type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn btn-primary lg btn-sm" type="submit"><span>Email me a sign-in link</span></button></form>
-          <button type="button" class="btn btn-ghost lg btn-sm" id="google"><span>Continue with Google</span></button>`
+          <button type="button" class="btn btn-ghost lg btn-sm" id="google"><span>Continue with Google</span></button>
+          ${passwordFormHtml("acct", { esc })}`
         : `<h3>Saved on this device</h3><p class="sub">Gradify accounts aren't switched on yet, so your notes and progress are saved in this browser${store.persistent ? "" : " for this visit only (this browser is blocking storage)"}. Export a copy below to keep it safe.</p>`}
     </article>
     ${user ? `<article class="panel glass plan-panel" id="plan-panel" aria-live="polite"><h3>Your plan</h3><p class="sub">Checking your plan…</p></article>` : ""}
@@ -2158,6 +2164,14 @@ async function renderAccount() {
   $("#signin")?.addEventListener("submit", async (e) => {
     e.preventDefault();
     try { await store.signInWithEmail($("#email").value.trim()); toast("Check your email for a sign-in link."); } catch (err) { toast(esc(err.message)); }
+  });
+  { const ap = $("#signin")?.closest("article"); if (ap) wirePasswordForm(ap, { store, toast: (m) => toast(esc(m)), onConfirm: (email) => toast(`Check ${esc(email)} to confirm your account, then sign in.`) }); }
+  $("#newpw-show")?.addEventListener("click", (e) => { const f = $("#newpw-pass"), on = f.type === "password"; f.type = on ? "text" : "password"; e.currentTarget.setAttribute("aria-pressed", String(on)); e.currentTarget.textContent = on ? "Hide password" : "Show password"; });
+  $("#newpw")?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const f = $("#newpw-pass"), err = e.target.querySelector(".pw-err");
+    if (f.value.length < 8) { err.textContent = "Choose a password of at least 8 characters."; f.focus(); return; }
+    try { await store.updatePassword(f.value); f.value = ""; err.textContent = ""; toast("Password saved."); } catch (x) { err.textContent = x.message; }
   });
   $("#google")?.addEventListener("click", () => store.signInWithGoogle().catch((err) => toast(esc(err.message))));
   // signing out forgets this device's recent and saved searches too, so the next person on it doesn't see them
@@ -2347,7 +2361,7 @@ async function start() {
   const local = new LocalStore();
   const cloud = await within(CloudStore.create(), 10000, "Connecting");
   const user = cloud ? await within(cloud.user(), 12000, "Signing in") : null;
-  store = user ? cloud : (cloud && cloudConfigured() ? Object.assign(local, { signInWithEmail: (e) => cloud.signInWithEmail(e), signInWithGoogle: () => cloud.signInWithGoogle() }) : local);
+  store = user ? cloud : (cloud && cloudConfigured() ? Object.assign(local, { signInWithEmail: (e) => cloud.signInWithEmail(e), signInWithGoogle: () => cloud.signInWithGoogle(), signUpWithPassword: (e, p) => cloud.signUpWithPassword(e, p), signInWithPassword: (e, p) => cloud.signInWithPassword(e, p), resetPassword: (e) => cloud.resetPassword(e) }) : local);
   // Free studies on one active device: on any other, everything stays readable and nothing is changed (kit/data/plan.js)
   const device = user ? await within(deviceStatus(cloud), 8000, "Checking this device").catch(() => ({ active: true })) : { active: true };
   if (user && device.active && local.hasData() && !localStorage.getItem(`gradify.moved.${user.id}`)) {

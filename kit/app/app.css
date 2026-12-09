@@ -2294,3 +2294,13 @@ a.onb-card.wel-first { text-decoration: none; color: var(--fg); }
 /* the way back to where a topic was tapped (the stream's club tab) */
 .back-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; margin: 0 0 12px; padding: 0 12px; border-radius: 12px; font-size: 13.5px; font-weight: 600; color: inherit; text-decoration: none; background: color-mix(in srgb, currentColor 6%, transparent); }
 .back-chip:hover { background: color-mix(in srgb, currentColor 10%, transparent); }
+
+/* email + password sign-up and sign-in (kit/app/password-form.js) */
+.pw-form { display: grid; gap: 8px; margin-top: 12px; }
+.pw-form label { font-weight: 600; font-size: .9rem; }
+.pw-form input { width: 100%; min-height: 44px; }
+.pw-wrap { display: flex; gap: 8px; align-items: center; }
+.pw-wrap input { flex: 1 1 auto; }
+.pw-err { margin: 0; color: var(--danger, #b42318); min-height: 1.2em; }
+.pw-err:empty { display: none; }
+.pw-links { display: flex; gap: 8px; flex-wrap: wrap; margin: 0; }

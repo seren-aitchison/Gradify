@@ -190,6 +190,29 @@ export class CloudStore {
     // the funnel step between "clicked a button" and sign_up / login: an email link was sent (never the address)
     globalThis.gradifyConsent?.event("signup_started", { method: "email" });
   }
+  // Email + password, through Supabase's own calls: the password goes straight to Supabase and is never kept, logged
+  // or put in an analytics event. Sign-up asks for nothing else (name, school and exam board come later). When the
+  // project asks new accounts to confirm their email, there is no session yet: { confirm: true } says to check email.
+  async signUpWithPassword(email, password) {
+    globalThis.gradifyConsent?.event("signup_started", { method: "password" });
+    const { data, error } = await this.db.auth.signUp({ email, password, options: { emailRedirectTo: location.origin + location.pathname } });
+    if (error) throw error;
+    if (data?.session) { globalThis.gradifyConsent?.event("sign_up", { method: "password" }); savePromptSignup(); }
+    return { confirm: !data?.session };
+  }
+  async signInWithPassword(email, password) {
+    const { error } = await this.db.auth.signInWithPassword({ email, password });
+    if (error) throw error;
+  }
+  // Supabase's reset email. The link brings them back signed in to set a new password (updatePassword).
+  async resetPassword(email) {
+    const { error } = await this.db.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname });
+    if (error) throw error;
+  }
+  async updatePassword(password) {
+    const { error } = await this.db.auth.updateUser({ password });
+    if (error) throw error;
+  }
   async signInWithGoogle() {
     const p = await authProviders();
     if (!p.google) throw Object.assign(new Error(p.checked ? "Google sign-in isn't switched on for Gradify yet. Use the email link: it takes a few seconds." : "Couldn't check Google sign-in just now. Use the email link, or try again in a moment."), { disabled: true });
