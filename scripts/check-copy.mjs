@@ -46,17 +46,10 @@ export const ALLOWED = [
   // P18 (retire streaks; Momentum and mastery progress instead) owns every entry in this block.
   ...[
     "index.html", "journey.html", "pricing.html", "site-map.html",
-    "kit/app/inbox-feed.js", "kit/app/main.js", "kit/app/notify-views.js", "kit/app/widgets.js",
-    "kit/core/access-panel.js", "kit/core/install.js", "kit/core/site-content.js", "kit/core/site-pages.js",
-    "kit/course/course.js",
-    "kit/game/achievements.js", "kit/game/app-icons.js", "kit/game/dots-view.js", "kit/game/dots.js",
-    "kit/game/engine.js", "kit/game/habits-view.js", "kit/game/habits.js", "kit/game/journey.js", "kit/game/kind.js",
-    "kit/game/lifeos.js", "kit/game/rhythm.js", "kit/game/share-card.js",
-    "kit/intel/inbox.js", "kit/intel/nudges.js",
-    "kit/learning/learner-data.js", "kit/learning/mastery.js",
-    "kit/lifeos/lifeos.js", "kit/lifeos/mine.js",
-    "kit/notes/kb/view-study.js", "kit/quality/constitution.js",
-    "kit/tools/practise.js", "kit/ui/art.js", "kit/ui/global-nav.js",
+    "kit/app/main.js", "kit/app/widgets.js", "kit/course/course.js", "kit/game/achievements.js",
+    "kit/game/dots-view.js", "kit/game/dots.js", "kit/game/engine.js", "kit/game/habits.js",
+    "kit/game/journey.js", "kit/intel/inbox.js", "kit/learning/learner-data.js", "kit/learning/mastery.js",
+    "kit/lifeos/lifeos.js", "kit/quality/constitution.js", "kit/tools/practise.js", "kit/ui/art.js",
   ].map((file) => ({ file, rules: ["streak", "streak-loss"], packet: "P18", why: "streak feature copy, retired by P18" })),
 ];
 
