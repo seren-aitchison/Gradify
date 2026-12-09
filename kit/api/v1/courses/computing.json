@@ -774,7 +774,7 @@
    "id": "u07",
    "n": 7,
    "title": "Computer Architecture",
-   "written": false,
+   "written": true,
    "lessons": [
     {
      "id": "u07-01",
@@ -852,7 +852,7 @@
    "id": "u08",
    "n": 8,
    "title": "Operating Systems and Software",
-   "written": false,
+   "written": true,
    "lessons": [
     {
      "id": "u08-01",
@@ -925,7 +925,7 @@
    "id": "u09",
    "n": 9,
    "title": "Networks and the Internet",
-   "written": false,
+   "written": true,
    "lessons": [
     {
      "id": "u09-01",
@@ -1159,7 +1159,7 @@
    "id": "u12",
    "n": 12,
    "title": "Security, AI and Society",
-   "written": false,
+   "written": true,
    "lessons": [
     {
      "id": "u12-01",
