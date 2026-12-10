@@ -4,7 +4,7 @@ export const PUBLISHED = {
  "n": 15,
  "id": "u15",
  "title": "Biology lessons",
- "syllabus": "15. Biology lessons\n> Organisms exchange substances with their environment\n* Surface area to volume ratio and exchange\n* Gas exchange in single-celled organisms and insects\n* Gas exchange in fish\n* Gas exchange in leaves and xerophytes\n* The human gas exchange system\n* Ventilation of the lungs\n* Lung disease and risk factors\n* Digestion in mammals\n* Absorption in the ileum\n* Haemoglobin and the transport of oxygen\n* Blood vessels and tissue fluid\n* The heart and the cardiac cycle\n* Cardiovascular disease and risk factors\n* Required practical 5: dissecting a heart\n* Transport in the xylem\n* Translocation in the phloem\n* The bell jar model of breathing\n* Septal defects and faulty heart valves\n* Carbon dioxide transport and oxygen dissociation\n* Measuring disease in populations\n* Transport in the blood\n* Tissue fluid\n* Epithelial cells of the kidney tubule\n* Inhaled and exhaled air\n* Expired air resuscitation\n* Herbivore and carnivore adaptations for feeding\n* First aid for heart attack and cardiac arrest\n* Ruminant digestion and cellulose breakdown\n* Layers of the heart wall\n* Nervous system support for other body systems\n* The bell jar model and the evidence on smoking\n> Organisation\n* Key ideas: molecules, cells and organ systems\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Starch digestion by germinating seeds\n* Risk factors and non-communicable diseases\n* Measuring and monitoring health\n* Reading ECG traces\n* Hypertension, COPD and digestive disorders\n* Sac-like guts and tube guts\n* Cancer\n* Haemostasis, thrombosis and tissue injury\n* Atherosclerosis\n* Digestive and urinary system disorders\n* Autoimmune diseases and remission\n* Skeletal disorders\n* Palliative care and incurable diseases\n* Diagnostic tests and clinical samples\n* Public health monitoring\n* Health checks: blood tests and FGM\n* Histology and cytology in diagnosis\n* Cholesterol, HDL and LDL\n* Balanced diet and dietary reference values\n* Blood clotting and cardiovascular disease\n* Energy in food\n* Plant tissues and the leaf\n* The liver and metabolism\n* How drugs act in the body\n* Transport in plants\n* Anaemia, thalassaemia and sickle cell disease\n* Lymphomas\n* Nutrient deficiency diseases in humans\n* Transpiration\n* Allergies, asthma and anaphylaxis\n* Urinalysis\n* Implications of disease diagnosis\n* Cancer screening and early detection\n* Preventative health care\n* Measuring the energy in food\n* A balanced diet\n* Investigating amylase and pH\n* Diagnosing by sound and X-ray\n* Joints as levers\n* Colon cancer and inflammatory bowel disease\n* Disorders of the immune system\n* Analysing cell and tissue specimens\n* Diagnostic devices and reagent strips\n* Biomedical specimens and tissue samples\n* Antenatal tests: urine and ultrasound\n* Brain surgery after injury\n* Collecting and preparing cell samples\n* Antenatal care\n* Traumatic brain injury\n* Mental health disorders\n* Autoimmune diseases and arthritis\n* Nervous system disorders and motor neurone disease\n* Eating, impulse-control and addiction disorders\n* Muscle attachment: tendons and fascia\n* Scanning the digestive system\n* Psychotic disorders and dementia\n* Medical technology and sport\n* Abdominal aortic aneurysm\n* Monitoring biomarkers\n* Infertility rates and their impact\n* Complications of pregnancy\n* Nutrients, deficiency and food preservation\n* Immobilised enzymes in industry\n* Tendons, ligaments and cartilage\n* Bone and the vertebral column\n* Medical diagnosis and the biomedical laboratory\n* Blood, tissue and urine analysis\n* Health checks before and during pregnancy\n* Biological causes of mental ill health\n* Calculating BMI and using growth charts\n* Percentile charts and growth\n* Staining and microscopy of cytology samples\n* Collecting urine samples for urinalysis\n* The axial and appendicular skeleton\n* Muscular disorders\n* Clinical blood tests and blood typing\n* Types of joints in the human skeleton\n* Cell injury and necrosis\n* Vaginal candidiasis\n* Managing kidney disease\n* Diagnosing and treating mental health problems\n* Interpreting BMI charts\n* Urine tests and what they show\n* Perceived and actual health risks\n* Public health initiatives and lifestyle-related disease\n* Bones and the skeleton\n* Measuring peak expiratory flow\n* Disorders affecting posture\n* Why metabolic rates vary\n* The liver as a store\n* Primary germ layers\n* Stomach ulcers and stomach cancer\n* Bone marrow failure\n* Where bacteria normally live and taking swabs\n* Infection risks from donated blood\n* Blood donation and stored blood products\n* How inhalers treat asthma\n* Artificial organs: advantages and drawbacks\n* Vascular tissue in monocot and dicot plants\n* Body mass index, waist-hip ratio and type 2 diabetes\n* Melanoma skin cancer\n* Postnatal checks for mother and baby\n* Cystic fibrosis and its effects on body systems\n* The blood clotting cascade\n* Genetically modified starch potatoes\n* Cyclins and control of the cell cycle\n* Gibberellins and plant growth\n* Chemical tests for hydrogen and potassium ions\n* Defining health, disease and disorder\n* Obsessive-compulsive disorder\n* The neurologist's role in brain care\n* Treatment plans for brain injuries and disorders\n* Cellular injury, adaptation and repair\n* The role of a physiologist\n* Specialist clinics, support groups and food agencies\n> Energy transfers in and between organisms\n* The light-dependent reaction\n* The light-independent reaction\n* Limiting factors and agricultural practices\n* Required practical 7: chromatography of leaf pigments\n* Required practical 8: dehydrogenase activity in chloroplasts\n* Glycolysis and anaerobic respiration\n* The link reaction and the Krebs cycle\n* Oxidative phosphorylation\n* Required practical 9: the rate of respiration in yeast\n* Biomass and primary production\n* Secondary production and farming practices\n* Nutrient cycles and microorganisms\n* Fertilisers, leaching and eutrophication\n* Feeding electrons to electron transport chains\n* Autotrophs and heterotrophs\n* Chromatography of chloroplast pigments\n* Eutrophication and wetland drainage\n* Mineral ions and plant growth\n* Dehydrogenase activity and redox indicators\n* How respiration makes ATP\n* Gross and net primary productivity\n* Photolysis of water in photosystem II\n* Eutrophication\n* Nitrification and farming\n* Glycolysis and the link reaction\n* Respiratory substrates and energy\n* Investigating mineral deficiencies in plants\n* Decomposers and decay\n* Rhizobium and root nodules\n* Measuring vitamin C in food\n* Chemiosmosis and ATP synthase\n* Automated titration\n* Stages of sewage treatment\n* Auxin and apical dominance experiments\n* Identifying metal ions with spectrometry\n> Ecology\n* Trophic levels\n* Pyramids of biomass\n* Food security\n* Farming and fisheries\n* Biotechnology and food\n* Endoparasites and ectoparasites\n* Heavy metals in food chains\n* Biological control and invasive species\n* Seed germination\n* Phytochrome and the timing of flowering\n* Habitat loss and conserving endangered species\n* Estimating time of death\n* Climate change models and their limits\n* Enzymes in biological washing powders\n* Conservation agreements and ecotourism\n* Pectinase and fruit juice\n* Sampling with quadrats and transects\n* Evidence for past climate change\n* Temperature and the decay of milk\n* Indicator organisms and water pollution\n* Sampling organisms in the field\n* Planetary boundaries: safe limits for human impact\n* Ecosystems and interdependence\n* Abiotic and biotic factors\n* Adaptations\n* Food chains and predator–prey cycles\n* The carbon and water cycles\n* Decomposition\n* Environmental change and distribution\n* Biodiversity and pollution\n* Land use and deforestation\n* Global warming\n* Maintaining biodiversity\n> The control of gene expression\n* Gene mutations and their effects on polypeptides\n* Totipotent, pluripotent and induced stem cells\n* Transcription factors, RNA interference and phenotype\n* Epigenetic control of gene expression\n* Tumours, oncogenes and tumour suppressor genes\n* Genome projects, genomes and proteomes\n* Producing DNA fragments for gene technology\n* Amplifying DNA by PCR and in host cells\n* Recombinant DNA technology, its uses and gene therapy\n* DNA probes, screening and genetic counselling\n* Genetic fingerprinting and gel electrophoresis\n* Ethics of DNA databases\n* Health screening for different groups\n* Acute and chronic diseases\n* DNA barcoding with organelle genes\n* Genetic testing methods and uses\n* Storing genetic test data securely\n* Discovering the structure of DNA\n> Homeostasis and response\n* Language areas of the brain\n* The placenta and pregnancy hormones\n* Lifestyle, drugs and type 2 diabetes\n* Clinical reflexes and brain death\n* Divisions of the nervous system\n* The placenta and umbilical cord\n* The eye and its defects\n* Brain regions, language areas and imaging\n* Lobes of the cerebrum and the brain stem\n* Structures of the brain\n* Imaging neurones and sports injuries\n* Erythropoietin and failures of temperature control\n* Organisation of the mammalian nervous system\n* Too much or too little hormone\n* The human reproductive system\n* Ageing and the reproductive system\n* Reproductive hormones and fertility\n* Fertility and prenatal development\n* Environmental and occupational effects on fertility\n* The male reproductive system\n* Why ovulation fails\n* Embryonic and foetal development\n* Appetite and the hypothalamus\n* Semen analysis\n* Causes of infertility\n* Investigating infertility\n* Assisted reproduction\n* Drug and surgical treatments for infertility\n* Labour and birth\n* Contraception advice from health workers\n* Depression, SAD and self-harm\n* The spinal cord\n* Organ systems in health and disease\n* Cell signalling with signal molecules\n* Oocyte morphology and ovulation disorders\n* Supportive therapies for long-term conditions\n* Hormone replacement therapy\n* Blood glucose regulation and diabetes\n* How the placenta supports the fetus\n* Weather, hypothermia and hyperthermia\n* Epidemiological data on HIV and TB\n* Routine eye tests\n* The amygdala\n* Somatostatin\n* The MAO gene, behaviour and psychological disorders\n* Menopause: causes and effects\n* Measuring reaction time\n* Seedlings, light and gravity\n* IVF and fertility treatments\n* Homeostasis\n* The nervous system and reflexes\n* The brain\n* The eye\n* Defects of the eye\n* Controlling body temperature\n* The endocrine system\n* Controlling blood glucose\n* Diabetes\n* Water balance and the kidneys\n* ADH, urea and kidney failure\n* Hormones in human reproduction\n* Hormone interactions in the menstrual cycle\n* Contraception\n* Treating infertility\n* Adrenaline and thyroxine\n* Plant hormones\n* Using plant hormones\n> Inheritance, variation and evolution\n* Key ideas: genes, environment and evolution\n* Continuous and discontinuous variation\n* Classifying arthropods by their features\n* Gametogenesis and fertilisation in mammals\n* Flower structure and pollination\n* Fertilisation in flowering plants\n* Breeding disease-resistant wheat and rice\n* Genetic and environmental variation\n* Gametes and the histology of the gonads\n* Making eggs and sperm: gametogenesis\n* Fertilisation and implantation\n* The five vertebrate classes\n* Genes controlling the development of body plans\n* Classifying ferns and flowering plants\n* Apoptosis: programmed cell death\n* Seed and fruit structure in broad bean and maize\n* Tissue matching and transplant rejection\n* Polygenic disorders and complex inheritance\n* The lac operon\n* How bacterial offspring come to differ\n* Cell potency and the cell cycle\n* Recombination, variants and gene mapping\n* Hybrid maize from inbred lines\n* Sexual and asexual reproduction\n* Meiosis\n* Artificial selection\n* DNA and the genome\n* Protein synthesis and mutations\n* Genetic inheritance\n* Inherited disorders and sex determination\n* Variation\n* Evolution by natural selection\n* Selective breeding\n* Genetic engineering\n* Cloning\n* Darwin and the theory of evolution\n* Wallace and speciation\n* Understanding genetics\n* Fossils and the evidence for evolution\n* Extinction\n* Antibiotic-resistant bacteria\n* Classification and the Linnaean system\n* New models of classification\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Identifying bacteria\n* Blood smears and white cell identification\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Dissecting stems to see xylem\n* Osmosis in potato tissue\n* Microbial growth in a closed culture\n* Serial dilution and plate counts\n* Brain development and critical periods\n* Histology of the pancreas\n* Cell theory\n* Tissue culture, organoids and stem cells\n* Learned behaviour: habituation, imprinting and conditioning\n* Dominance hierarchies and social structure\n* Fick's law and the rate of diffusion\n* Blood tests: cell counts, films and typing\n* Cell therapy: uses and risks\n* Social behaviour in primates and insects\n* Inside a dicotyledon root\n* Antibiotic age and inhibition results\n* Batch and continuous fermentation\n> Infection and response\n* Pathogens, parasites and portals of entry\n* Biodiversity as a source of medicines\n* Infection, hosts and disease patterns\n* Virulence factors of pathogens\n* Tuberculosis and Lyme disease\n* Cholera\n* Protist and fungal structure\n* Parasitic diseases\n* Septate fungal hyphae\n* Sources of pathogens\n* Prion diseases\n* Fungal, protozoan and tapeworm infections\n* Lyme disease\n* Medications for health and wellbeing\n* Classifying pharmaceutical drugs\n* Features of the five kingdoms\n* Communicable diseases\n* Viral diseases\n* Fungal hyphae and nutrition\n* Bacterial diseases\n* Fungi: structure and function\n* Fungal and protist diseases\n* Targeted cancer therapies\n* Human defence systems\n* Vaccination\n* The chain of infection\n* How antimicrobial drugs work\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n* Liver fluke infection\n* Powdery mildew of barley and crown gall\n* Neutrophils, basophils and mast cells\n* Randomised controlled trials\n* People and phases in drug development\n* The ethics of vaccination programmes\n* Biosafety levels, cabinets and PPE\n> Bioenergetics\n* Key ideas: energy and the cycling of matter\n* Enhancing athletic performance\n* Training and aerobic fitness\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Urine tests in diagnosis and sport\n* Hyperplasia, hypertrophy, atrophy and metaplasia\n* Cardiac output\n* Light intensity and photosynthesis\n* Investigating factors that affect the rate of photosynthesis\n> Biological molecules\n* Monomers, polymers, condensation and hydrolysis\n* Monosaccharides and disaccharides\n* Starch, glycogen and cellulose\n* Biochemical tests for biological molecules\n* Triglycerides and phospholipids\n* Amino acids and protein structure\n* How enzymes work\n* Factors that affect the rate of enzyme reactions\n* Required practical 1: how temperature affects an enzyme's rate\n* Structure of DNA and RNA\n* Semi-conservative replication of DNA\n* ATP: hydrolysis and resynthesis\n* Water and inorganic ions\n* Enzymes and inhibitors in medicine\n* Compact bone and bone remodelling\n* Temperature and the development of organisms\n* Investigating the effect of caffeine on Daphnia heart rate\n* Cofactors and coenzymes in enzyme reactions\n* Bone as a tissue and an organ\n* Elements in biological compounds\n* Modifying polypeptides after translation\n* ATP as the cell's energy carrier\n* Intracellular and extracellular enzymes\n> Cells\n* Eukaryotic cell structure and organelles\n* Prokaryotic cells and virus particles\n* Microscopes, magnification and cell fractionation\n* The cell cycle and mitosis\n* Cancer, binary fission and virus replication\n* The fluid-mosaic model of membranes\n* Diffusion, osmosis and water potential\n* Active transport, co-transport and transport rates\n* Antigens and phagocytosis\n* T cells, B cells and antibodies\n* Vaccines and active and passive immunity\n* HIV, AIDS and antibiotics\n* Monoclonal antibodies and the ELISA test\n* Separating biological molecules\n* Treatments, antibiotic misuse and Koch's postulates\n* Smooth and rough endoplasmic reticulum\n* Structure of the hepatocyte\n* Centrioles and microtubule organisation\n* Structure and function of cilia and flagella\n* Epithelial tissue, basement membrane and muscle tissue\n* Southern blotting to detect specific DNA sequences\n* The cytoskeleton: strength, transport and movement\n* Seeing cells with fluorescence microscopy\n* Virus structure and bacteriophages\n* Classifying viruses\n* Extracting plasmid DNA from bacteria\n* Tissues under the microscope\n* Cytotoxic T cells and cell-mediated immunity\n* Antibody structure and function\n> Genetic information, variation and relationships between organisms\n* DNA in prokaryotes, eukaryotes and organelles\n* Genes, loci and the triplet code\n* Genome, proteome, mRNA and tRNA\n* Transcription and splicing of pre-mRNA\n* Translation at the ribosome\n* Gene mutations and non-disjunction\n* Meiosis and genetic variation\n* Genetic diversity and natural selection\n* Directional and stabilising selection\n* Species, courtship and phylogenetic classification\n* Biodiversity and the index of diversity\n* Investigating genetic diversity\n* Required practical 6: antimicrobial substances\n* Karyotypes and chromosome disorders\n* Gene mutations and disease: albinism and sickle cell anaemia\n* Student's t-test for continuous variation\n> Organisms respond to changes in their internal and external environments\n* Plant growth factors, IAA and tropisms\n* Taxes, kineses and simple reflexes\n* The Pacinian corpuscle and generator potentials\n* Rods, cones and the human retina\n* Myogenic heartbeat and control of heart rate\n* Myelinated motor neurones and the resting potential\n* Action potentials and their conduction\n* Cholinergic synapses and the neuromuscular junction\n* Skeletal muscle structure and fibre types\n* The sliding filament model of contraction\n* Homeostasis, negative and positive feedback\n* Insulin, glucagon, adrenaline and the liver\n* Diabetes and measuring glucose concentration\n* Osmoregulation and the nephron\n* Required practical 10: choice chambers and mazes\n* Required practical 11: a glucose calibration curve\n* Nociceptors and pain\n* Spinal cord, nerve nets and the homunculus\n* Dissecting the kidney and viewing its sections\n* Loop of Henle adaptations in different habitats\n* Modelling oscilloscope traces from nerves\n* ADH and water reabsorption in the kidney\n* Drugs, pesticides and synaptic transmission\n* Cell signalling with G proteins and cyclic AMP\n* Digestive and excretory systems\n> Genetics, populations, evolution and ecosystems\n* Genotype, phenotype and monohybrid inheritance\n* Dihybrid crosses and independent assortment\n* Sex linkage and X-linked disorders\n* Autosomal linkage and epistasis\n* The chi-squared test in genetics\n* Populations, gene pools and the Hardy–Weinberg principle\n* Variation, natural selection and types of selection\n* Speciation and genetic drift\n* Ecosystems, niches and carrying capacity\n* Estimating population size and RP12\n* Succession and the conservation of habitats\n* Required practical 12: the distribution of a species\n* Incomplete dominance and codominance\n* Model organisms and patterns of inheritance\n* Deflected succession and land management",
+ "syllabus": "15. Biology lessons\n> Organisms exchange substances with their environment\n* Surface area to volume ratio and exchange\n* Gas exchange in single-celled organisms and insects\n* Gas exchange in fish\n* Gas exchange in leaves and xerophytes\n* The human gas exchange system\n* Ventilation of the lungs\n* Lung disease and risk factors\n* Digestion in mammals\n* Absorption in the ileum\n* Haemoglobin and the transport of oxygen\n* Blood vessels and tissue fluid\n* The heart and the cardiac cycle\n* Cardiovascular disease and risk factors\n* Required practical 5: dissecting a heart\n* Transport in the xylem\n* Translocation in the phloem\n* The bell jar model of breathing\n* Septal defects and faulty heart valves\n* Carbon dioxide transport and oxygen dissociation\n* Measuring disease in populations\n* Transport in the blood\n* Tissue fluid\n* Epithelial cells of the kidney tubule\n* Inhaled and exhaled air\n* Expired air resuscitation\n* Herbivore and carnivore adaptations for feeding\n* First aid for heart attack and cardiac arrest\n* Ruminant digestion and cellulose breakdown\n* Layers of the heart wall\n* Nervous system support for other body systems\n* The bell jar model and the evidence on smoking\n> Organisation\n* Key ideas: molecules, cells and organ systems\n* Organisation and the digestive system\n* Enzymes\n* Digestive enzymes and bile\n* Food tests\n* The heart and lungs\n* Blood vessels\n* Blood\n* Coronary heart disease\n* Health and disease\n* Starch digestion by germinating seeds\n* Risk factors and non-communicable diseases\n* Measuring and monitoring health\n* Reading ECG traces\n* Hypertension, COPD and digestive disorders\n* Sac-like guts and tube guts\n* Cancer\n* Haemostasis, thrombosis and tissue injury\n* Atherosclerosis\n* Digestive and urinary system disorders\n* Autoimmune diseases and remission\n* Skeletal disorders\n* Palliative care and incurable diseases\n* Diagnostic tests and clinical samples\n* Public health monitoring\n* Health checks: blood tests and FGM\n* Histology and cytology in diagnosis\n* Cholesterol, HDL and LDL\n* Balanced diet and dietary reference values\n* Blood clotting and cardiovascular disease\n* Energy in food\n* Plant tissues and the leaf\n* The liver and metabolism\n* How drugs act in the body\n* Transport in plants\n* Anaemia, thalassaemia and sickle cell disease\n* Lymphomas\n* Nutrient deficiency diseases in humans\n* Transpiration\n* Allergies, asthma and anaphylaxis\n* Urinalysis\n* Implications of disease diagnosis\n* Cancer screening and early detection\n* Preventative health care\n* Measuring the energy in food\n* A balanced diet\n* Investigating amylase and pH\n* Diagnosing by sound and X-ray\n* Joints as levers\n* Colon cancer and inflammatory bowel disease\n* Disorders of the immune system\n* Analysing cell and tissue specimens\n* Diagnostic devices and reagent strips\n* Biomedical specimens and tissue samples\n* Antenatal tests: urine and ultrasound\n* Brain surgery after injury\n* Collecting and preparing cell samples\n* Antenatal care\n* Traumatic brain injury\n* Mental health disorders\n* Autoimmune diseases and arthritis\n* Nervous system disorders and motor neurone disease\n* Eating, impulse-control and addiction disorders\n* Muscle attachment: tendons and fascia\n* Scanning the digestive system\n* Psychotic disorders and dementia\n* Medical technology and sport\n* Abdominal aortic aneurysm\n* Monitoring biomarkers\n* Environmental and occupational effects on fertility\n* Infertility rates and their impact\n* Complications of pregnancy\n* Nutrients, deficiency and food preservation\n* Immobilised enzymes in industry\n* Tendons, ligaments and cartilage\n* Bone and the vertebral column\n* Medical diagnosis and the biomedical laboratory\n* Blood, tissue and urine analysis\n* Health checks before and during pregnancy\n* Biological causes of mental ill health\n* Calculating BMI and using growth charts\n* Percentile charts and growth\n* Staining and microscopy of cytology samples\n* Collecting urine samples for urinalysis\n* The axial and appendicular skeleton\n* Muscular disorders\n* Clinical blood tests and blood typing\n* Types of joints in the human skeleton\n* Cell injury and necrosis\n* Vaginal candidiasis\n* Managing kidney disease\n* Diagnosing and treating mental health problems\n* Interpreting BMI charts\n* Urine tests and what they show\n* Perceived and actual health risks\n* Public health initiatives and lifestyle-related disease\n* Bones and the skeleton\n* Measuring peak expiratory flow\n* Disorders affecting posture\n* Why metabolic rates vary\n* The liver as a store\n* Primary germ layers\n* Stomach ulcers and stomach cancer\n* Bone marrow failure\n* Where bacteria normally live and taking swabs\n* Infection risks from donated blood\n* Blood donation and stored blood products\n* How inhalers treat asthma\n* Artificial organs: advantages and drawbacks\n* Vascular tissue in monocot and dicot plants\n* Body mass index, waist-hip ratio and type 2 diabetes\n* Melanoma skin cancer\n* Postnatal checks for mother and baby\n* Cystic fibrosis and its effects on body systems\n* The blood clotting cascade\n* Genetically modified starch potatoes\n* Cyclins and control of the cell cycle\n* Gibberellins and plant growth\n* Chemical tests for hydrogen and potassium ions\n* Defining health, disease and disorder\n* Obsessive-compulsive disorder\n* The neurologist's role in brain care\n* Treatment plans for brain injuries and disorders\n* Cellular injury, adaptation and repair\n* The role of a physiologist\n* Specialist clinics, support groups and food agencies\n* Water pathways through the root\n* Practical investigations: locust ventilation and fish muscle\n* Alcohol, the liver and the foetus\n* Causes of autoimmune disorders\n* Evaluating treatments for cardiovascular disease\n* Supporting pregnant women experiencing domestic abuse\n> Energy transfers in and between organisms\n* The light-dependent reaction\n* The light-independent reaction\n* Limiting factors and agricultural practices\n* Required practical 7: chromatography of leaf pigments\n* Required practical 8: dehydrogenase activity in chloroplasts\n* Glycolysis and anaerobic respiration\n* The link reaction and the Krebs cycle\n* Oxidative phosphorylation\n* Required practical 9: the rate of respiration in yeast\n* Biomass and primary production\n* Secondary production and farming practices\n* Nutrient cycles and microorganisms\n* Fertilisers, leaching and eutrophication\n* Feeding electrons to electron transport chains\n* Autotrophs and heterotrophs\n* Chromatography of chloroplast pigments\n* Eutrophication and wetland drainage\n* Mineral ions and plant growth\n* Dehydrogenase activity and redox indicators\n* How respiration makes ATP\n* Gross and net primary productivity\n* Photolysis of water in photosystem II\n* Eutrophication\n* Nitrification and farming\n* Glycolysis and the link reaction\n* Respiratory substrates and energy\n* Investigating mineral deficiencies in plants\n* Decomposers and decay\n* Rhizobium and root nodules\n* Measuring vitamin C in food\n* Chemiosmosis and ATP synthase\n* Automated titration\n* Stages of sewage treatment\n* Auxin and apical dominance experiments\n* Identifying metal ions with spectrometry\n> Ecology\n* Trophic levels\n* Pyramids of biomass\n* Food security\n* Farming and fisheries\n* Biotechnology and food\n* Endoparasites and ectoparasites\n* Heavy metals in food chains\n* Biological control and invasive species\n* Seed germination\n* Phytochrome and the timing of flowering\n* Habitat loss and conserving endangered species\n* Estimating time of death\n* Climate change models and their limits\n* Enzymes in biological washing powders\n* Conservation agreements and ecotourism\n* Pectinase and fruit juice\n* Sampling with quadrats and transects\n* Evidence for past climate change\n* Temperature and the decay of milk\n* Indicator organisms and water pollution\n* Sampling organisms in the field\n* Planetary boundaries: safe limits for human impact\n* Extracting natural resources and habitat destruction\n* Ecosystems and interdependence\n* Abiotic and biotic factors\n* Adaptations\n* Food chains and predator–prey cycles\n* The carbon and water cycles\n* Decomposition\n* Environmental change and distribution\n* Biodiversity and pollution\n* Land use and deforestation\n* Global warming\n* Maintaining biodiversity\n> The control of gene expression\n* Gene mutations and their effects on polypeptides\n* Totipotent, pluripotent and induced stem cells\n* Transcription factors, RNA interference and phenotype\n* Epigenetic control of gene expression\n* Tumours, oncogenes and tumour suppressor genes\n* Genome projects, genomes and proteomes\n* Producing DNA fragments for gene technology\n* Amplifying DNA by PCR and in host cells\n* Recombinant DNA technology, its uses and gene therapy\n* DNA probes, screening and genetic counselling\n* Genetic fingerprinting and gel electrophoresis\n* Ethics of DNA databases\n* Health screening for different groups\n* Acute and chronic diseases\n* DNA barcoding with organelle genes\n* Genetic testing methods and uses\n* Storing genetic test data securely\n* Discovering the structure of DNA\n> Homeostasis and response\n* Language areas of the brain\n* The placenta and pregnancy hormones\n* Lifestyle, drugs and type 2 diabetes\n* Clinical reflexes and brain death\n* Divisions of the nervous system\n* The placenta and umbilical cord\n* The eye and its defects\n* Brain regions, language areas and imaging\n* Lobes of the cerebrum and the brain stem\n* Structures of the brain\n* Imaging neurones and sports injuries\n* Erythropoietin and failures of temperature control\n* Organisation of the mammalian nervous system\n* Too much or too little hormone\n* The human reproductive system\n* Ageing and the reproductive system\n* Reproductive hormones and fertility\n* Fertility and prenatal development\n* The male reproductive system\n* Why ovulation fails\n* Embryonic and foetal development\n* Appetite and the hypothalamus\n* Semen analysis\n* Causes of infertility\n* Investigating infertility\n* Assisted reproduction\n* Drug and surgical treatments for infertility\n* Labour and birth\n* Contraception advice from health workers\n* Depression, SAD and self-harm\n* The spinal cord\n* Organ systems in health and disease\n* Cell signalling with signal molecules\n* Oocyte morphology and ovulation disorders\n* Supportive therapies for long-term conditions\n* Hormone replacement therapy\n* Blood glucose regulation and diabetes\n* How the placenta supports the fetus\n* Weather, hypothermia and hyperthermia\n* Epidemiological data on HIV and TB\n* Routine eye tests\n* The amygdala\n* Somatostatin\n* The MAO gene, behaviour and psychological disorders\n* Menopause: causes and effects\n* Measuring reaction time\n* Seedlings, light and gravity\n* IVF and fertility treatments\n* Condoms: barrier contraception and protection from STIs\n* Homeostasis\n* The nervous system and reflexes\n* The brain\n* The eye\n* Defects of the eye\n* Controlling body temperature\n* The endocrine system\n* Controlling blood glucose\n* Diabetes\n* Water balance and the kidneys\n* ADH, urea and kidney failure\n* Hormones in human reproduction\n* Hormone interactions in the menstrual cycle\n* Contraception\n* Treating infertility\n* Adrenaline and thyroxine\n* Plant hormones\n* Using plant hormones\n> Inheritance, variation and evolution\n* Key ideas: genes, environment and evolution\n* Continuous and discontinuous variation\n* Classifying arthropods by their features\n* Gametogenesis and fertilisation in mammals\n* Flower structure and pollination\n* Fertilisation in flowering plants\n* Breeding disease-resistant wheat and rice\n* Genetic and environmental variation\n* Gametes and the histology of the gonads\n* Making eggs and sperm: gametogenesis\n* Fertilisation and implantation\n* The five vertebrate classes\n* Genes controlling the development of body plans\n* Classifying ferns and flowering plants\n* Apoptosis: programmed cell death\n* Seed and fruit structure in broad bean and maize\n* Tissue matching and transplant rejection\n* Polygenic disorders and complex inheritance\n* The lac operon\n* Cell potency and the cell cycle\n* Recombination, variants and gene mapping\n* Hybrid maize from inbred lines\n* Sexual and asexual reproduction\n* Meiosis\n* Artificial selection\n* DNA and the genome\n* Protein synthesis and mutations\n* Evidence used to classify organisms\n* Human activity and the threat to biodiversity\n* Genetic inheritance\n* Pollen tubes and double fertilisation\n* Inherited disorders and sex determination\n* Variation\n* Evolution by natural selection\n* Selective breeding\n* Genetic engineering\n* Cloning\n* Darwin and the theory of evolution\n* Wallace and speciation\n* Understanding genetics\n* Fossils and the evidence for evolution\n* Extinction\n* Antibiotic-resistant bacteria\n* Classification and the Linnaean system\n* New models of classification\n> Infection and response\n* Pathogens, parasites and portals of entry\n* Biodiversity as a source of medicines\n* Infection, hosts and disease patterns\n* Virulence factors of pathogens\n* Tuberculosis and Lyme disease\n* Cholera\n* Protist and fungal structure\n* Parasitic diseases\n* Septate fungal hyphae\n* Sources of pathogens\n* Prion diseases\n* Fungal, protozoan and tapeworm infections\n* Lyme disease\n* Medications for health and wellbeing\n* Classifying pharmaceutical drugs\n* Features of the five kingdoms\n* Communicable diseases\n* Viral diseases\n* Fungal hyphae and nutrition\n* Bacterial diseases\n* Fungi: structure and function\n* Fungal and protist diseases\n* Targeted cancer therapies\n* Human defence systems\n* Vaccination\n* The chain of infection\n* Antibiotics and painkillers\n* Discovering and testing new drugs\n* Monoclonal antibodies\n* Detecting and identifying plant diseases\n* Plant defences\n* Liver fluke infection\n* Powdery mildew of barley and crown gall\n* Neutrophils, basophils and mast cells\n* Randomised controlled trials\n* People and phases in drug development\n* The ethics of vaccination programmes\n* Biosafety levels, cabinets and PPE\n* Malaria: cause, spread and control\n* The value of species to people\n* Designing and optimising new drug compounds\n> Cell biology\n* Eukaryotes and prokaryotes\n* Animal and plant cells\n* Cell specialisation\n* Cell differentiation\n* Microscopy\n* Culturing microorganisms\n* Chromosomes\n* Mitosis and the cell cycle\n* Stem cells\n* Diffusion and exchange surfaces\n* Osmosis\n* Active transport\n* Identifying bacteria\n* Blood smears and white cell identification\n* Observing cells with a light microscope\n* Antiseptics and zones of inhibition\n* Dissecting stems to see xylem\n* Osmosis in potato tissue\n* Microbial growth in a closed culture\n* Serial dilution and plate counts\n* Brain development and critical periods\n* Histology of the pancreas\n* Cell theory\n* Tissue culture, organoids and stem cells\n* Learned behaviour: habituation, imprinting and conditioning\n* Dominance hierarchies and social structure\n* Fick's law and the rate of diffusion\n* Blood tests: cell counts, films and typing\n* Cell therapy: uses and risks\n* Social behaviour in primates and insects\n* Inside a dicotyledon root\n* How bacterial offspring come to differ\n* Antibiotic age and inhibition results\n* Batch and continuous fermentation\n> Bioenergetics\n* Key ideas: energy and the cycling of matter\n* Enhancing athletic performance\n* Training and aerobic fitness\n* Photosynthesis\n* The rate of photosynthesis\n* Aerobic and anaerobic respiration\n* Respiration and exercise\n* Metabolism\n* Urine tests in diagnosis and sport\n* Hyperplasia, hypertrophy, atrophy and metaplasia\n* Cardiac output\n* Light intensity and photosynthesis\n* Investigating factors that affect the rate of photosynthesis\n> Biological molecules\n* Monomers, polymers, condensation and hydrolysis\n* Monosaccharides and disaccharides\n* Starch, glycogen and cellulose\n* Biochemical tests for biological molecules\n* Triglycerides and phospholipids\n* Amino acids and protein structure\n* How enzymes work\n* Factors that affect the rate of enzyme reactions\n* Required practical 1: how temperature affects an enzyme's rate\n* Structure of DNA and RNA\n* Semi-conservative replication of DNA\n* ATP: hydrolysis and resynthesis\n* Water and inorganic ions\n* Enzymes and inhibitors in medicine\n* Compact bone and bone remodelling\n* Temperature and the development of organisms\n* Investigating the effect of caffeine on Daphnia heart rate\n* Cofactors and coenzymes in enzyme reactions\n* Bone as a tissue and an organ\n* Elements in biological compounds\n* Modifying polypeptides after translation\n* ATP as the cell's energy carrier\n* Intracellular and extracellular enzymes\n> Cells\n* Eukaryotic cell structure and organelles\n* Prokaryotic cells and virus particles\n* Microscopes, magnification and cell fractionation\n* The cell cycle and mitosis\n* Cancer, binary fission and virus replication\n* The fluid-mosaic model of membranes\n* Diffusion, osmosis and water potential\n* Active transport, co-transport and transport rates\n* Antigens and phagocytosis\n* T cells, B cells and antibodies\n* Vaccines and active and passive immunity\n* HIV, AIDS and antibiotics\n* Monoclonal antibodies and the ELISA test\n* Separating biological molecules\n* Treatments, antibiotic misuse and Koch's postulates\n* Smooth and rough endoplasmic reticulum\n* Structure of the hepatocyte\n* How antimicrobial drugs work\n* Centrioles and microtubule organisation\n* Structure and function of cilia and flagella\n* Epithelial tissue, basement membrane and muscle tissue\n* Southern blotting to detect specific DNA sequences\n* The cytoskeleton: strength, transport and movement\n* Seeing cells with fluorescence microscopy\n* Virus structure and bacteriophages\n* Classifying viruses\n* Extracting plasmid DNA from bacteria\n* Tissues under the microscope\n* Cytotoxic T cells and cell-mediated immunity\n* Antibody structure and function\n* How pathogens cause disease\n> Genetic information, variation and relationships between organisms\n* DNA in prokaryotes, eukaryotes and organelles\n* Genes, loci and the triplet code\n* Genome, proteome, mRNA and tRNA\n* Transcription and splicing of pre-mRNA\n* Translation at the ribosome\n* Gene mutations and non-disjunction\n* Meiosis and genetic variation\n* Genetic diversity and natural selection\n* Directional and stabilising selection\n* Species, courtship and phylogenetic classification\n* Biodiversity and the index of diversity\n* Investigating genetic diversity\n* Required practical 6: antimicrobial substances\n* Karyotypes and chromosome disorders\n* Gene mutations and disease: albinism and sickle cell anaemia\n* Student's t-test for continuous variation\n* Transcription: copying a gene in the nucleus\n> Organisms respond to changes in their internal and external environments\n* Plant growth factors, IAA and tropisms\n* Taxes, kineses and simple reflexes\n* The Pacinian corpuscle and generator potentials\n* Rods, cones and the human retina\n* Myogenic heartbeat and control of heart rate\n* Myelinated motor neurones and the resting potential\n* Action potentials and their conduction\n* Cholinergic synapses and the neuromuscular junction\n* Skeletal muscle structure and fibre types\n* The sliding filament model of contraction\n* Homeostasis, negative and positive feedback\n* Insulin, glucagon, adrenaline and the liver\n* Diabetes and measuring glucose concentration\n* Osmoregulation and the nephron\n* Required practical 10: choice chambers and mazes\n* Required practical 11: a glucose calibration curve\n* Nociceptors and pain\n* Spinal cord, nerve nets and the homunculus\n* Dissecting the kidney and viewing its sections\n* Loop of Henle adaptations in different habitats\n* Modelling oscilloscope traces from nerves\n* ADH and water reabsorption in the kidney\n* Drugs, pesticides and synaptic transmission\n* Cell signalling with G proteins and cyclic AMP\n* Digestive and excretory systems\n* The structure of the retina\n> Genetics, populations, evolution and ecosystems\n* Genotype, phenotype and monohybrid inheritance\n* Dihybrid crosses and independent assortment\n* Sex linkage and X-linked disorders\n* Autosomal linkage and epistasis\n* The chi-squared test in genetics\n* Populations, gene pools and the Hardy–Weinberg principle\n* Variation, natural selection and types of selection\n* Speciation and genetic drift\n* Ecosystems, niches and carrying capacity\n* Estimating population size and RP12\n* Succession and the conservation of habitats\n* Required practical 12: the distribution of a species\n* Incomplete dominance and codominance\n* Model organisms and patterns of inheritance\n* Deflected succession and land management",
  "ids": {
   "u15-01": "Eukaryotes and prokaryotes",
   "u15-02": "Animal and plant cells",
@@ -550,7 +550,24 @@ export const PUBLISHED = {
   "u15-547": "Digestive and excretory systems",
   "u15-548": "Identifying metal ions with spectrometry",
   "u15-549": "Biosafety levels, cabinets and PPE",
-  "u15-550": "The bell jar model and the evidence on smoking"
+  "u15-550": "The bell jar model and the evidence on smoking",
+  "u15-551": "Water pathways through the root",
+  "u15-552": "Condoms: barrier contraception and protection from STIs",
+  "u15-553": "Malaria: cause, spread and control",
+  "u15-554": "Evidence used to classify organisms",
+  "u15-555": "The structure of the retina",
+  "u15-556": "How pathogens cause disease",
+  "u15-557": "Human activity and the threat to biodiversity",
+  "u15-558": "Transcription: copying a gene in the nucleus",
+  "u15-559": "Practical investigations: locust ventilation and fish muscle",
+  "u15-560": "Extracting natural resources and habitat destruction",
+  "u15-561": "Alcohol, the liver and the foetus",
+  "u15-562": "Causes of autoimmune disorders",
+  "u15-563": "Evaluating treatments for cardiovascular disease",
+  "u15-564": "Supporting pregnant women experiencing domestic abuse",
+  "u15-565": "The value of species to people",
+  "u15-566": "Designing and optimising new drug compounds",
+  "u15-567": "Pollen tubes and double fertilisation"
  },
  "lessons": {
   "u15-01": {
@@ -1305,7 +1322,7 @@ export const PUBLISHED = {
    "topic": "biology/protein-synthesis-and-mutations",
    "module": "Inheritance, variation and evolution",
    "tier": "AI-checked",
-   "hash": "60d90d8b9e9c0d7c",
+   "hash": "701de164325dc8b8",
    "reqs": [
     "aqa-gcse-biology:4.6.1.5.g",
     "aqa-gcse-biology:4.6.1.5.i",
@@ -1315,6 +1332,7 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.6.1.5.k",
     "aqa-gcse-biology:4.6.1.5.l",
     "aqa-gcse-biology:4.6.1.5.m",
+    "pearson-gcse-biology-1bi0:topic-3.5.i",
     "pearson-gcse-biology-1bi0:topic-3.5.i"
    ],
    "publishedOn": "2026-12-06"
@@ -1399,7 +1417,7 @@ export const PUBLISHED = {
    "topic": "biology/genetic-engineering",
    "module": "Inheritance, variation and evolution",
    "tier": "AI-checked",
-   "hash": "dd648267b6e8e684",
+   "hash": "6a6d2bd310dea619",
    "reqs": [
     "aqa-gcse-biology:4.6.2.4.a",
     "aqa-gcse-biology:4.6.2.4.e",
@@ -1410,7 +1428,10 @@ export const PUBLISHED = {
     "aqa-gcse-biology:4.6.2.4.g",
     "aqa-gcse-biology:4.6.2.4.h",
     "aqa-gcse-biology:4.6.2.4.i",
-    "aqa-gcse-biology:4.6.2.4.j"
+    "aqa-gcse-biology:4.6.2.4.j",
+    "cambridge-igcse-biology-9-1-0970:21.1.7",
+    "cambridge-igcse-biology-0610:21.1.7",
+    "cambridge-o-level-biology-5090:18.1.2"
    ],
    "publishedOn": "2026-12-06"
   },
@@ -2622,14 +2643,15 @@ export const PUBLISHED = {
    "topic": "biology/diabetes-and-measuring-glucose-concentration",
    "module": "Organisms respond to changes in their internal and external environments",
    "tier": "AI-checked",
-   "hash": "f386cc5213f67ebd",
+   "hash": "a340cd245969cf82",
    "reqs": [
     "aqa-a-level-biology:3.6.4.2.g",
     "aqa-a-level-biology:3.6.4.2.h",
     "aqa-a-level-biology:3.6.4.2.RP11",
     "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.3.1.32",
     "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.3.1.13",
-    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.3.1.16"
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.3.1.16",
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.2.4"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2821,7 +2843,7 @@ export const PUBLISHED = {
    "topic": "biology/recombinant-dna-technology-its-uses-and-gene-therapy",
    "module": "The control of gene expression",
    "tier": "AI-checked",
-   "hash": "7baec3331cb6e7b2",
+   "hash": "c3b1e81258167448",
    "reqs": [
     "aqa-a-level-biology:3.8.4.1.f",
     "ocr-cambridge-advanced-national-human-biology-h049:4.1.23",
@@ -2833,7 +2855,8 @@ export const PUBLISHED = {
     "wjec-a-level-biology:section-b.453",
     "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.1.3.22",
     "ocr-cambridge-advanced-national-human-biology-h049:4.1.23",
-    "ocr-cambridge-advanced-national-human-biology-h049:4.2.2.5.i"
+    "ocr-cambridge-advanced-national-human-biology-h049:4.2.2.5.i",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.1.3.10"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -2869,7 +2892,7 @@ export const PUBLISHED = {
    "topic": "biology/structure-of-dna-and-rna",
    "module": "Biological molecules",
    "tier": "AI-checked",
-   "hash": "1458d3bbd5294d1c",
+   "hash": "d27e399c1e36e684",
    "reqs": [
     "aqa-a-level-biology:3.1.5.1.c",
     "aqa-a-level-biology:3.1.5.1.d",
@@ -2879,7 +2902,8 @@ export const PUBLISHED = {
     "aqa-a-level-biology:3.1.5.1.f",
     "ocr-a-level-biology-a-h020-h420-2:2.1.3.17",
     "ocr-a-level-biology-b-advancing-biology-h022-h422-2:ii.36",
-    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:ii.93"
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:ii.93",
+    "ocr-a-level-biology-a-h020-h420-2:2.1.3.17"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -3251,7 +3275,7 @@ export const PUBLISHED = {
    "topic": "biology/the-light-dependent-reaction",
    "module": "Energy transfers in and between organisms",
    "tier": "AI-checked",
-   "hash": "bba01bda0e4be0a7",
+   "hash": "fa27a9a07f7e70c9",
    "reqs": [
     "aqa-a-level-biology:3.5.1.a",
     "cambridge-cambridge-a-level-biology-9700:13.1.3",
@@ -3264,7 +3288,9 @@ export const PUBLISHED = {
     "ocr-a-level-biology-a-h020-h420-2:5.2.1.18",
     "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.3.1.20",
     "pearson-a-level-biology-a-9bn0:topic-5.13",
-    "pearson-a-level-biology-a-9bn0:topic-5.18"
+    "pearson-a-level-biology-a-9bn0:topic-5.18",
+    "eduqas-a-level-biology:section-b.152",
+    "wjec-a-level-biology:section-b.277"
    ],
    "publishedOn": "2026-12-07"
   },
@@ -3475,7 +3501,7 @@ export const PUBLISHED = {
    "topic": "biology/identifying-bacteria",
    "module": "Cell biology",
    "tier": "AI-checked",
-   "hash": "19b72ab209ca64cd",
+   "hash": "31afa248f7e8ed57",
    "reqs": [
     "ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.2.1.42",
     "ocr-cambridge-advanced-national-human-biology-h049:2.4.5",
@@ -3492,7 +3518,9 @@ export const PUBLISHED = {
     "pearson-btec-national-applied-human-biology-2:unit-2.58",
     "pearson-btec-national-applied-human-biology-2:unit-1.120.i",
     "pearson-btec-national-applied-human-biology-2:unit-1.301.i",
-    "ocr-cambridge-advanced-national-human-biology-h049:2.4.12"
+    "ocr-cambridge-advanced-national-human-biology-h049:2.4.12",
+    "pearson-btec-national-applied-human-biology-2:unit-1.124",
+    "pearson-btec-national-applied-human-biology-2:unit-1.305"
    ],
    "publishedOn": "2026-12-08"
   },
@@ -5053,11 +5081,12 @@ export const PUBLISHED = {
   },
   "u15-353": {
    "topic": "biology/environmental-and-occupational-effects-on-fertility",
-   "module": "Homeostasis and response",
+   "module": "Organisation",
    "tier": "AI-checked",
-   "hash": "c89ec8376a99aa34",
+   "hash": "3a3ac946680c9094",
    "reqs": [
-    "ocr-cambridge-advanced-national-human-biology-h049:3.1.20"
+    "ocr-cambridge-advanced-national-human-biology-h049:3.1.20",
+    "pearson-btec-national-applied-human-biology-2:unit-8.59.i"
    ],
    "publishedOn": "2026-12-08"
   },
@@ -5785,14 +5814,16 @@ export const PUBLISHED = {
   },
   "u15-418": {
    "topic": "biology/how-antimicrobial-drugs-work",
-   "module": "Infection and response",
+   "module": "Cells",
    "tier": "AI-checked",
-   "hash": "e76e44b49f7bb41b",
+   "hash": "09657eb6255351a5",
    "reqs": [
     "pearson-btec-national-applied-human-biology-2:unit-1.110",
     "pearson-btec-national-applied-human-biology-2:unit-1.291",
     "eduqas-a-level-biology:section-b.455",
-    "wjec-a-level-biology:section-b.470"
+    "wjec-a-level-biology:section-b.470",
+    "pearson-btec-national-applied-human-biology-2:unit-1.110",
+    "pearson-btec-national-applied-human-biology-2:unit-1.291"
    ],
    "publishedOn": "2026-12-08"
   },
@@ -6590,10 +6621,11 @@ export const PUBLISHED = {
   },
   "u15-494": {
    "topic": "biology/how-bacterial-offspring-come-to-differ",
-   "module": "Inheritance, variation and evolution",
+   "module": "Cell biology",
    "tier": "AI-checked",
-   "hash": "1bde6a46f89cfa22",
+   "hash": "ed7955c76a3dd868",
    "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:4.1.4.1.i",
     "ocr-cambridge-advanced-national-human-biology-h049:4.1.4.1.i"
    ],
    "publishedOn": "2026-12-09"
@@ -7101,11 +7133,12 @@ export const PUBLISHED = {
    "topic": "biology/treatment-plans-for-brain-injuries-and-disorders",
    "module": "Organisation",
    "tier": "AI-checked",
-   "hash": "19cfc03cb92a7ce4",
+   "hash": "3e4dffe706c5a91b",
    "reqs": [
     "ocr-cambridge-advanced-national-human-biology-h049:4.2.1.11",
     "ocr-cambridge-advanced-national-human-biology-h049:4.2.1.17",
-    "ocr-cambridge-advanced-national-human-biology-h049:4.2.1.19"
+    "ocr-cambridge-advanced-national-human-biology-h049:4.2.1.19",
+    "ocr-cambridge-advanced-national-human-biology-h049:4.2.1.22.i"
    ],
    "publishedOn": "2026-12-10"
   },
@@ -7191,6 +7224,182 @@ export const PUBLISHED = {
    "hash": "e8e4bd687d21cb05",
    "reqs": [
     "wjec-gcse-biology:1.2.4.i"
+   ],
+   "publishedOn": "2026-12-10"
+  },
+  "u15-551": {
+   "topic": "biology/water-pathways-through-the-root",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "4435768be9332b10",
+   "reqs": [
+    "eduqas-a-level-biology:section-b.380",
+    "wjec-a-level-biology:section-b.226"
+   ],
+   "publishedOn": "2026-12-10"
+  },
+  "u15-552": {
+   "topic": "biology/condoms-barrier-contraception-and-protection-from-stis",
+   "module": "Homeostasis and response",
+   "tier": "AI-checked",
+   "hash": "bf76027c4ad6b024",
+   "reqs": [
+    "ccea-gcse-biology:3.2.33"
+   ],
+   "publishedOn": "2026-12-10"
+  },
+  "u15-553": {
+   "topic": "biology/malaria-cause-spread-and-control",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "4eb8b55b0dacd609",
+   "reqs": [
+    "wjec-gcse-biology:2.8.10"
+   ],
+   "publishedOn": "2026-12-10"
+  },
+  "u15-554": {
+   "topic": "biology/evidence-used-to-classify-organisms",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "3011b1056aafcb02",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.1.2.14",
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.1.3.3"
+   ],
+   "publishedOn": "2026-12-10"
+  },
+  "u15-555": {
+   "topic": "biology/the-structure-of-the-retina",
+   "module": "Organisms respond to changes in their internal and external environments",
+   "tier": "AI-checked",
+   "hash": "a5b5524b6d1244ca",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:5.2.2.3"
+   ],
+   "publishedOn": "2026-12-10"
+  },
+  "u15-556": {
+   "topic": "biology/how-pathogens-cause-disease",
+   "module": "Cells",
+   "tier": "AI-checked",
+   "hash": "aa3bcd5811c7a1fe",
+   "reqs": [
+    "pearson-btec-national-applied-human-biology-2:unit-1.166",
+    "pearson-btec-national-applied-human-biology-2:unit-1.347"
+   ],
+   "publishedOn": "2026-12-10"
+  },
+  "u15-557": {
+   "topic": "biology/human-activity-and-the-threat-to-biodiversity",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "682e9d428bb9b528",
+   "reqs": [
+    "pearson-a-level-biology-a-9bn0:topic-4.5"
+   ],
+   "publishedOn": "2026-12-10"
+  },
+  "u15-558": {
+   "topic": "biology/transcription-copying-a-gene-in-the-nucleus",
+   "module": "Genetic information, variation and relationships between organisms",
+   "tier": "AI-checked",
+   "hash": "67df239e92fed979",
+   "reqs": [
+    "ocr-gcse-biology-a-gateway-science-j247:b1.2.14",
+    "ocr-gcse-biology-a-gateway-science-j247:b1.2.34"
+   ],
+   "publishedOn": "2026-12-10"
+  },
+  "u15-559": {
+   "topic": "biology/practical-investigations-locust-ventilation-and-fish-muscle",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "58cb9afd4c3b940a",
+   "reqs": [
+    "pearson-a-level-biology-a-9bn0:topic-7.2"
+   ],
+   "publishedOn": "2026-12-10"
+  },
+  "u15-560": {
+   "topic": "biology/extracting-natural-resources-and-habitat-destruction",
+   "module": "Ecology",
+   "tier": "AI-checked",
+   "hash": "86e3628f52478f47",
+   "reqs": [
+    "cambridge-igcse-biology-9-1-0970:20.2.3",
+    "cambridge-igcse-biology-0610:20.2.3"
+   ],
+   "publishedOn": "2026-12-10"
+  },
+  "u15-561": {
+   "topic": "biology/alcohol-the-liver-and-the-foetus",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "7d83c6d837eb4d07",
+   "reqs": [
+    "ccea-gcse-biology:3.2.81"
+   ],
+   "publishedOn": "2026-12-10"
+  },
+  "u15-562": {
+   "topic": "biology/causes-of-autoimmune-disorders",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "c19612f36a60a6b0",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:1.2.2.3.i"
+   ],
+   "publishedOn": "2026-12-10"
+  },
+  "u15-563": {
+   "topic": "biology/evaluating-treatments-for-cardiovascular-disease",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "cfc95f093066493f",
+   "reqs": [
+    "pearson-gcse-biology-1bi0:topic-5.16"
+   ],
+   "publishedOn": "2026-12-10"
+  },
+  "u15-564": {
+   "topic": "biology/supporting-pregnant-women-experiencing-domestic-abuse",
+   "module": "Organisation",
+   "tier": "AI-checked",
+   "hash": "73dc155949731cd7",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.1.17"
+   ],
+   "publishedOn": "2026-12-10"
+  },
+  "u15-565": {
+   "topic": "biology/the-value-of-species-to-people",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "b2215e9a9acef0cb",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.3.2.4"
+   ],
+   "publishedOn": "2026-12-10"
+  },
+  "u15-566": {
+   "topic": "biology/designing-and-optimising-new-drug-compounds",
+   "module": "Infection and response",
+   "tier": "AI-checked",
+   "hash": "9040318579f73b18",
+   "reqs": [
+    "ocr-cambridge-advanced-national-human-biology-h049:2.2.20",
+    "pearson-btec-national-applied-human-biology-2:unit-5.83"
+   ],
+   "publishedOn": "2026-12-10"
+  },
+  "u15-567": {
+   "topic": "biology/pollen-tubes-and-double-fertilisation",
+   "module": "Inheritance, variation and evolution",
+   "tier": "AI-checked",
+   "hash": "80bc3464174ffbfc",
+   "reqs": [
+    "ocr-a-level-biology-b-advancing-biology-h022-h422-2:4.4.4"
    ],
    "publishedOn": "2026-12-10"
   }

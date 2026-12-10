@@ -5,20 +5,20 @@
   "sitesServingCourses": 31,
   "courses": 34,
   "coursesWithPlan": 6,
-  "lessons": 10791,
-  "written": 10791,
+  "lessons": 10808,
+  "written": 10808,
   "assessed": 2920,
   "plannedVisual": 1484,
   "plannedDiagram": 1347,
   "plannedLab": 409,
   "excluded": 1436,
-  "notAssessed": 7871,
-  "withDiagram": 1775,
+  "notAssessed": 7888,
+  "withDiagram": 1783,
   "withLab": 879,
   "withBoth": 307,
-  "withAny": 2347,
+  "withAny": 2355,
   "plannedNotDelivered": 0,
-  "placements": 2820,
+  "placements": 2835,
   "withInteractiveDiagram": 276,
   "withSimulation": 402,
   "withLabActivity": 235
@@ -26,8 +26,8 @@
  "diagrams": {
   "manifest": 1866,
   "uniquePlaced": 1866,
-  "placements": 2820,
-  "reused": 513,
+  "placements": 2835,
+  "reused": 515,
   "byStatus": {"ai-reviewed":4,"approved":11,"validated":1851},
   "placedByStatus": {"ai-reviewed":4,"approved":11,"validated":1851},
   "failing": [],
@@ -40,6 +40,7 @@
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-antagonistic-al in u15 The axial and appendicular skeleton"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-antagonistic-al in u15 The axial and appendicular skeleton"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-atp-al in u15 ATP as the cell's energy carrier"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-conservation-al in u15 Human activity and the threat to biodiversity"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-counselling-al in u15 Acute and chronic diseases"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-counselling-al in u15 Health screening for different groups"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-elisa-al in u15 Enzymes and inhibitors in medicine"},
@@ -47,6 +48,7 @@
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-farming-conservation-al in u15 Habitat loss and conserving endangered species"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-farming-conservation-al in u15 Habitat loss and conserving endangered species"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-fibre-types-al in u15 Muscular disorders"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-fibre-types-al in u15 Practical investigations: locust ventilation and fish muscle"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-fingerprints-al in u15 Genetic inheritance"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-fluid-mosaic in u15 Cell signalling with signal molecules"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-adrenaline-effects in u15 The amygdala"},
@@ -65,6 +67,7 @@
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-bacterial-cell in u15 Identifying bacteria"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-bacterial-cell in u15 Serial dilution and plate counts"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-bacterial-cell in u15 Virulence factors of pathogens"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-binary-fission in u15 How bacterial offspring come to differ"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-binary-fission in u15 How bacterial offspring come to differ"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-biomolecules in u15 Respiratory substrates and energy"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-biomolecules in u15 The light-independent reaction"},
@@ -95,6 +98,7 @@
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-cell-cycle in u15 Karyotypes and chromosome disorders"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-chloroplast in u15 Photolysis of water in photosystem II"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-chloroplast in u15 The light-dependent reaction"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-chloroplast in u15 The light-dependent reaction"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-classify-evidence in u15 Features of the five kingdoms"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-clear-zones in u15 Antiseptics and zones of inhibition"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-clear-zones in u15 Starch digestion by germinating seeds"},
@@ -110,13 +114,17 @@
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-disease-spread in u15 Parasitic diseases"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-disease-spread in u15 Tuberculosis and Lyme disease"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-double-blind in u15 Randomised controlled trials"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-drug-testing in u15 Designing and optimising new drug compounds"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-drug-testing in u15 How drugs act in the body"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-drug-testing in u15 People and phases in drug development"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-endocrine-glands in u15 Adrenaline and thyroxine"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-eye in u15 Routine eye tests"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-eye in u15 The structure of the retina"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-glucose-uses in u15 The light-independent reaction"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-glucose-uses in u15 The liver and metabolism"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-gravitropism in u15 Plant hormones"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-hiv-aids in u15 Condoms: barrier contraception and protection from STIs"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-hiv-aids in u15 Malaria: cause, spread and control"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-inverse-square in u15 The rate of photosynthesis"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-ion-deficiency in u15 Investigating mineral deficiencies in plants"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-ivf-steps in u15 Assisted reproduction"},
@@ -151,6 +159,7 @@
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-sampling in u15 Biomedical specimens and tissue samples"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-sampling in u15 Continuous and discontinuous variation"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-surface-volume in u15 Weather, hypothermia and hyperthermia"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-transpiration-stream in u15 Water pathways through the root"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-urea in u15 ADH, urea and kidney failure"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-urea in u15 ADH, urea and kidney failure"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-gcse-urea in u15 The liver and metabolism"},
@@ -171,7 +180,9 @@
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-normal-distribution in u15 Percentile charts and growth"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-organelles-al in u15 Smooth and rough endoplasmic reticulum"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-pregnancy-test-al in u15 Urine tests in diagnosis and sport"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-prokaryotic-cell in u15 How pathogens cause disease"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-succession-al in u15 Estimating time of death"},
+  {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"bio-virus-particle-al in u15 How pathogens cause disease"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"biology","detail":"chem-paper-chromatography in u15 Required practical 7: chromatography of leaf pigments"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-activation-energy in u21 Collision theory and catalysts"},
   {"kind":"diagram placed in a lesson its spec does not name","course":"chemistry","detail":"chem-activation-energy in u21 Collision theory and molecular energy distributions"},
@@ -1145,20 +1156,20 @@
    "pages": ["scigradify/biology/index.html","scigradify/chemistry/index.html","scigradify/physics/index.html"],
    "courses": ["biology","chemistry","physics"],
    "totals": {
-    "lessons": 2838,
-    "written": 2838,
+    "lessons": 2855,
+    "written": 2855,
     "assessed": 1935,
     "plannedVisual": 953,
     "plannedDiagram": 852,
     "plannedLab": 322,
     "excluded": 982,
-    "notAssessed": 903,
-    "withDiagram": 1279,
+    "notAssessed": 920,
+    "withDiagram": 1287,
     "withLab": 355,
     "withBoth": 247,
-    "withAny": 1387,
+    "withAny": 1395,
     "plannedNotDelivered": 0,
-    "placements": 2320,
+    "placements": 2335,
     "withInteractiveDiagram": 89,
     "withSimulation": 233,
     "withLabActivity": 46
@@ -2049,20 +2060,20 @@
    "plan": ["kit/diagrams/plans/biology.mjs"],
    "labs": 35,
    "totals": {
-    "lessons": 936,
-    "written": 936,
+    "lessons": 953,
+    "written": 953,
     "assessed": 391,
     "plannedVisual": 217,
     "plannedDiagram": 174,
     "plannedLab": 100,
     "excluded": 174,
-    "notAssessed": 545,
-    "withDiagram": 464,
+    "notAssessed": 562,
+    "withDiagram": 472,
     "withLab": 103,
     "withBoth": 61,
-    "withAny": 506,
+    "withAny": 514,
     "plannedNotDelivered": 0,
-    "placements": 1210,
+    "placements": 1225,
     "withInteractiveDiagram": 34,
     "withSimulation": 61,
     "withLabActivity": 8
@@ -3811,20 +3822,20 @@
      "title": "Biology lessons",
      "writtenUnit": true,
      "totals": {
-      "lessons": 545,
-      "written": 545,
+      "lessons": 562,
+      "written": 562,
       "assessed": 0,
       "plannedVisual": 0,
       "plannedDiagram": 0,
       "plannedLab": 0,
       "excluded": 0,
-      "notAssessed": 545,
-      "withDiagram": 289,
+      "notAssessed": 562,
+      "withDiagram": 297,
       "withLab": 3,
       "withBoth": 3,
-      "withAny": 289,
+      "withAny": 297,
       "plannedNotDelivered": 0,
-      "placements": 1015,
+      "placements": 1030,
       "withInteractiveDiagram": 3,
       "withSimulation": 0,
       "withLabActivity": 0
@@ -4315,6 +4326,7 @@
       {"id":"u15-340","title":"Medical technology and sport","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-341","title":"Abdominal aortic aneurysm","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-347","title":"Monitoring biomarkers","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-353","title":"Environmental and occupational effects on fertility","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-363","title":"Infertility rates and their impact","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-365","title":"Complications of pregnancy","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-375","title":"Nutrients, deficiency and food preservation","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
@@ -4385,11 +4397,30 @@
       {"id":"u15-543","title":"Cellular injury, adaptation and repair","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-544","title":"The role of a physiologist","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-545","title":"Specialist clinics, support groups and food agencies","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-551","title":"Water pathways through the root","written":true,"diagrams":[{"id":"bio-gcse-transpiration-stream","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {
+       "id": "u15-559",
+       "title": "Practical investigations: locust ventilation and fish muscle",
+       "written": true,
+       "diagrams": [{"id":"bio-fibre-types-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {"id":"u15-561","title":"Alcohol, the liver and the foetus","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-562","title":"Causes of autoimmune disorders","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-563","title":"Evaluating treatments for cardiovascular disease","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-564","title":"Supporting pregnant women experiencing domestic abuse","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {
        "id": "u15-198",
        "title": "The light-dependent reaction",
        "written": true,
-       "diagrams": [{"id":"bio-photosynthesis-outline","status":"validated"},{"id":"bio-thylakoid-al","status":"validated"},{"id":"bio-atp-al","status":"validated"},{"id":"bio-gcse-chloroplast","status":"validated"}],
+       "diagrams": [
+        {"id":"bio-photosynthesis-outline","status":"validated"},
+        {"id":"bio-thylakoid-al","status":"validated"},
+        {"id":"bio-atp-al","status":"validated"},
+        {"id":"bio-gcse-chloroplast","status":"validated"},
+        {"id":"bio-gcse-chloroplast","status":"validated"}
+       ],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },
@@ -4656,6 +4687,7 @@
       {"id":"u15-510","title":"Indicator organisms and water pollution","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-523","title":"Sampling organisms in the field","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-536","title":"Planetary boundaries: safe limits for human impact","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-560","title":"Extracting natural resources and habitat destruction","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {
        "id": "u15-89",
        "title": "Ecosystems and interdependence",
@@ -4890,6 +4922,7 @@
         {"id":"bio-gm-crop-al","status":"validated"},
         {"id":"bio-gene-therapy-al","status":"validated"},
         {"id":"bio-gene-therapy-al","status":"validated"},
+        {"id":"bio-gene-therapy-al","status":"validated"},
         {"id":"bio-gene-therapy-al","status":"validated"}
        ],
        "labs": [],
@@ -4977,7 +5010,6 @@
       {"id":"u15-350","title":"Ageing and the reproductive system","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-351","title":"Reproductive hormones and fertility","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-352","title":"Fertility and prenatal development","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-353","title":"Environmental and occupational effects on fertility","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-354","title":"The male reproductive system","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-356","title":"Why ovulation fails","written":true,"diagrams":[{"id":"bio-gcse-cycle-hormones","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-357","title":"Embryonic and foetal development","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
@@ -5039,6 +5071,14 @@
        "plan": {"verdict":"not yet assessed"}
       },
       {"id":"u15-518","title":"IVF and fertility treatments","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {
+       "id": "u15-552",
+       "title": "Condoms: barrier contraception and protection from STIs",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-hiv-aids","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
       {
        "id": "u15-71",
        "title": "Homeostasis",
@@ -5279,7 +5319,6 @@
       {"id":"u15-477","title":"Tissue matching and transplant rejection","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-491","title":"Polygenic disorders and complex inheritance","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-493","title":"The lac operon","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-494","title":"How bacterial offspring come to differ","written":true,"diagrams":[{"id":"bio-gcse-binary-fission","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-495","title":"Cell potency and the cell cycle","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-504","title":"Recombination, variants and gene mapping","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-505","title":"Hybrid maize from inbred lines","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
@@ -5326,11 +5365,14 @@
         {"id":"bio-gcse-protein-synthesis","status":"validated"},
         {"id":"bio-gcse-mutation-shape","status":"validated"},
         {"id":"bio-gcse-gene-switch","status":"validated"},
+        {"id":"bio-gcse-protein-synthesis","status":"validated"},
         {"id":"bio-gcse-protein-synthesis","status":"validated"}
        ],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },
+      {"id":"u15-554","title":"Evidence used to classify organisms","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-557","title":"Human activity and the threat to biodiversity","written":true,"diagrams":[{"id":"bio-conservation-al","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {
        "id": "u15-56",
        "title": "Genetic inheritance",
@@ -5344,6 +5386,7 @@
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },
+      {"id":"u15-567","title":"Pollen tubes and double fertilisation","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {
        "id": "u15-57",
        "title": "Inherited disorders and sex determination",
@@ -5403,7 +5446,13 @@
        "id": "u15-61",
        "title": "Genetic engineering",
        "written": true,
-       "diagrams": [{"id":"bio-gcse-gm-crops","status":"validated"},{"id":"bio-gcse-ge-scales","status":"validated"},{"id":"bio-gcse-ge-steps","status":"validated"},{"id":"bio-gcse-ge-scales","status":"validated"}],
+       "diagrams": [
+        {"id":"bio-gcse-gm-crops","status":"validated"},
+        {"id":"bio-gcse-ge-scales","status":"validated"},
+        {"id":"bio-gcse-ge-steps","status":"validated"},
+        {"id":"bio-gcse-ge-scales","status":"validated"},
+        {"id":"bio-gcse-ge-scales","status":"validated"}
+       ],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },
@@ -5517,6 +5566,199 @@
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
       },
+      {"id":"u15-235","title":"Pathogens, parasites and portals of entry","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-264","title":"Biodiversity as a source of medicines","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {
+       "id": "u15-271",
+       "title": "Infection, hosts and disease patterns",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-pathogen-types","status":"validated"},{"id":"bio-gcse-disease-spread","status":"validated"},{"id":"bio-gcse-reducing-spread","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-272",
+       "title": "Virulence factors of pathogens",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-bacterial-cell","status":"validated"},{"id":"bio-gcse-virus-cycle","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-273",
+       "title": "Tuberculosis and Lyme disease",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-disease-spread","status":"validated"},{"id":"bio-gcse-reducing-spread","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {"id":"u15-274","title":"Cholera","written":true,"diagrams":[{"id":"bio-gcse-bacterial-cell","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-276","title":"Protist and fungal structure","written":true,"diagrams":[{"id":"bio-gcse-pathogen-types","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-277","title":"Parasitic diseases","written":true,"diagrams":[{"id":"bio-gcse-disease-spread","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-283","title":"Septate fungal hyphae","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-289","title":"Sources of pathogens","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-293","title":"Prion diseases","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-305","title":"Fungal, protozoan and tapeworm infections","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-313","title":"Lyme disease","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-316","title":"Medications for health and wellbeing","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-322","title":"Classifying pharmaceutical drugs","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-324","title":"Features of the five kingdoms","written":true,"diagrams":[{"id":"bio-gcse-classify-evidence","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {
+       "id": "u15-36",
+       "title": "Communicable diseases",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-pathogen-types","status":"validated"},
+        {"id":"bio-gcse-virus-cycle","status":"validated"},
+        {"id":"bio-gcse-bacterial-cell","status":"validated"},
+        {"id":"bio-gcse-disease-spread","status":"validated"},
+        {"id":"bio-gcse-reducing-spread","status":"validated"},
+        {"id":"bio-gcse-pathogen-types","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-37",
+       "title": "Viral diseases",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-virus-cycle","status":"validated"},
+        {"id":"bio-gcse-hiv-aids","status":"validated"},
+        {"id":"bio-gcse-tmv-effect","status":"validated"},
+        {"id":"bio-gcse-virus-cycle","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {"id":"u15-371","title":"Fungal hyphae and nutrition","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {
+       "id": "u15-38",
+       "title": "Bacterial diseases",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-salmonella","status":"validated"},
+        {"id":"bio-gcse-salmonella-control","status":"validated"},
+        {"id":"bio-gcse-gonorrhoea","status":"validated"},
+        {"id":"bio-gcse-salmonella-control","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {"id":"u15-384","title":"Fungi: structure and function","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {
+       "id": "u15-39",
+       "title": "Fungal and protist diseases",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-black-spot","status":"validated"},
+        {"id":"bio-gcse-black-spot-control","status":"validated"},
+        {"id":"bio-gcse-malaria-cycle","status":"validated"},
+        {"id":"bio-gcse-malaria-control","status":"validated"},
+        {"id":"bio-gcse-black-spot","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {"id":"u15-394","title":"Targeted cancer therapies","written":true,"diagrams":[{"id":"bio-mab-drug-al","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {
+       "id": "u15-40",
+       "title": "Human defence systems",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-body-barriers","status":"validated"},
+        {"id":"bio-gcse-white-blood-cells","status":"validated"},
+        {"id":"bio-gcse-white-cell-defences","status":"validated"},
+        {"id":"bio-gcse-phagocytosis","status":"validated"},
+        {"id":"bio-gcse-body-barriers","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-41",
+       "title": "Vaccination",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-vaccination-steps","status":"validated"},
+        {"id":"bio-gcse-antibody-response","status":"validated"},
+        {"id":"bio-gcse-herd-immunity","status":"validated"},
+        {"id":"bio-gcse-herd-immunity","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {"id":"u15-417","title":"The chain of infection","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {
+       "id": "u15-42",
+       "title": "Antibiotics and painkillers",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-medicines","status":"validated"},
+        {"id":"bio-gcse-bacterial-cell","status":"validated"},
+        {"id":"bio-gcse-resistance","status":"validated"},
+        {"id":"bio-gcse-bacterial-cell","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-43",
+       "title": "Discovering and testing new drugs",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-drug-sources","status":"validated"},
+        {"id":"bio-gcse-drug-testing","status":"validated"},
+        {"id":"bio-gcse-double-blind","status":"validated"},
+        {"id":"bio-gcse-drug-sources","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-44",
+       "title": "Monoclonal antibodies",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-mab-production","status":"validated"},{"id":"bio-gcse-mab-uses","status":"validated"},{"id":"bio-gcse-mab-cancer","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-45",
+       "title": "Detecting and identifying plant diseases",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-plant-signs","status":"validated"},
+        {"id":"bio-gcse-plant-signs-2","status":"validated"},
+        {"id":"bio-gcse-plant-identify","status":"validated"},
+        {"id":"bio-gcse-ion-deficiency","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {
+       "id": "u15-46",
+       "title": "Plant defences",
+       "written": true,
+       "diagrams": [
+        {"id":"bio-gcse-plant-defences","status":"validated"},
+        {"id":"bio-gcse-physical-defences","status":"validated"},
+        {"id":"bio-gcse-mechanical-defences","status":"validated"},
+        {"id":"bio-gcse-plant-defences","status":"validated"}
+       ],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
+      {"id":"u15-462","title":"Liver fluke infection","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-500","title":"Powdery mildew of barley and crown gall","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-501","title":"Neutrophils, basophils and mast cells","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-519","title":"Randomised controlled trials","written":true,"diagrams":[{"id":"bio-gcse-double-blind","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-520","title":"People and phases in drug development","written":true,"diagrams":[{"id":"bio-gcse-drug-testing","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-526","title":"The ethics of vaccination programmes","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-549","title":"Biosafety levels, cabinets and PPE","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-553","title":"Malaria: cause, spread and control","written":true,"diagrams":[{"id":"bio-gcse-hiv-aids","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-565","title":"The value of species to people","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-566","title":"Designing and optimising new drug compounds","written":true,"diagrams":[{"id":"bio-gcse-drug-testing","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {
        "id": "u15-01",
        "title": "Eukaryotes and prokaryotes",
@@ -5736,199 +5978,16 @@
       {"id":"u15-423","title":"Cell therapy: uses and risks","written":true,"diagrams":[{"id":"bio-marrow-transplant-al","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-452","title":"Social behaviour in primates and insects","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-478","title":"Inside a dicotyledon root","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {
+       "id": "u15-494",
+       "title": "How bacterial offspring come to differ",
+       "written": true,
+       "diagrams": [{"id":"bio-gcse-binary-fission","status":"validated"},{"id":"bio-gcse-binary-fission","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
       {"id":"u15-498","title":"Antibiotic age and inhibition results","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-508","title":"Batch and continuous fermentation","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-235","title":"Pathogens, parasites and portals of entry","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-264","title":"Biodiversity as a source of medicines","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {
-       "id": "u15-271",
-       "title": "Infection, hosts and disease patterns",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-pathogen-types","status":"validated"},{"id":"bio-gcse-disease-spread","status":"validated"},{"id":"bio-gcse-reducing-spread","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-272",
-       "title": "Virulence factors of pathogens",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-bacterial-cell","status":"validated"},{"id":"bio-gcse-virus-cycle","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-273",
-       "title": "Tuberculosis and Lyme disease",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-disease-spread","status":"validated"},{"id":"bio-gcse-reducing-spread","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {"id":"u15-274","title":"Cholera","written":true,"diagrams":[{"id":"bio-gcse-bacterial-cell","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-276","title":"Protist and fungal structure","written":true,"diagrams":[{"id":"bio-gcse-pathogen-types","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-277","title":"Parasitic diseases","written":true,"diagrams":[{"id":"bio-gcse-disease-spread","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-283","title":"Septate fungal hyphae","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-289","title":"Sources of pathogens","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-293","title":"Prion diseases","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-305","title":"Fungal, protozoan and tapeworm infections","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-313","title":"Lyme disease","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-316","title":"Medications for health and wellbeing","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-322","title":"Classifying pharmaceutical drugs","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-324","title":"Features of the five kingdoms","written":true,"diagrams":[{"id":"bio-gcse-classify-evidence","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {
-       "id": "u15-36",
-       "title": "Communicable diseases",
-       "written": true,
-       "diagrams": [
-        {"id":"bio-gcse-pathogen-types","status":"validated"},
-        {"id":"bio-gcse-virus-cycle","status":"validated"},
-        {"id":"bio-gcse-bacterial-cell","status":"validated"},
-        {"id":"bio-gcse-disease-spread","status":"validated"},
-        {"id":"bio-gcse-reducing-spread","status":"validated"},
-        {"id":"bio-gcse-pathogen-types","status":"validated"}
-       ],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-37",
-       "title": "Viral diseases",
-       "written": true,
-       "diagrams": [
-        {"id":"bio-gcse-virus-cycle","status":"validated"},
-        {"id":"bio-gcse-hiv-aids","status":"validated"},
-        {"id":"bio-gcse-tmv-effect","status":"validated"},
-        {"id":"bio-gcse-virus-cycle","status":"validated"}
-       ],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {"id":"u15-371","title":"Fungal hyphae and nutrition","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {
-       "id": "u15-38",
-       "title": "Bacterial diseases",
-       "written": true,
-       "diagrams": [
-        {"id":"bio-gcse-salmonella","status":"validated"},
-        {"id":"bio-gcse-salmonella-control","status":"validated"},
-        {"id":"bio-gcse-gonorrhoea","status":"validated"},
-        {"id":"bio-gcse-salmonella-control","status":"validated"}
-       ],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {"id":"u15-384","title":"Fungi: structure and function","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {
-       "id": "u15-39",
-       "title": "Fungal and protist diseases",
-       "written": true,
-       "diagrams": [
-        {"id":"bio-gcse-black-spot","status":"validated"},
-        {"id":"bio-gcse-black-spot-control","status":"validated"},
-        {"id":"bio-gcse-malaria-cycle","status":"validated"},
-        {"id":"bio-gcse-malaria-control","status":"validated"},
-        {"id":"bio-gcse-black-spot","status":"validated"}
-       ],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {"id":"u15-394","title":"Targeted cancer therapies","written":true,"diagrams":[{"id":"bio-mab-drug-al","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {
-       "id": "u15-40",
-       "title": "Human defence systems",
-       "written": true,
-       "diagrams": [
-        {"id":"bio-gcse-body-barriers","status":"validated"},
-        {"id":"bio-gcse-white-blood-cells","status":"validated"},
-        {"id":"bio-gcse-white-cell-defences","status":"validated"},
-        {"id":"bio-gcse-phagocytosis","status":"validated"},
-        {"id":"bio-gcse-body-barriers","status":"validated"}
-       ],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-41",
-       "title": "Vaccination",
-       "written": true,
-       "diagrams": [
-        {"id":"bio-gcse-vaccination-steps","status":"validated"},
-        {"id":"bio-gcse-antibody-response","status":"validated"},
-        {"id":"bio-gcse-herd-immunity","status":"validated"},
-        {"id":"bio-gcse-herd-immunity","status":"validated"}
-       ],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {"id":"u15-417","title":"The chain of infection","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-418","title":"How antimicrobial drugs work","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {
-       "id": "u15-42",
-       "title": "Antibiotics and painkillers",
-       "written": true,
-       "diagrams": [
-        {"id":"bio-gcse-medicines","status":"validated"},
-        {"id":"bio-gcse-bacterial-cell","status":"validated"},
-        {"id":"bio-gcse-resistance","status":"validated"},
-        {"id":"bio-gcse-bacterial-cell","status":"validated"}
-       ],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-43",
-       "title": "Discovering and testing new drugs",
-       "written": true,
-       "diagrams": [
-        {"id":"bio-gcse-drug-sources","status":"validated"},
-        {"id":"bio-gcse-drug-testing","status":"validated"},
-        {"id":"bio-gcse-double-blind","status":"validated"},
-        {"id":"bio-gcse-drug-sources","status":"validated"}
-       ],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-44",
-       "title": "Monoclonal antibodies",
-       "written": true,
-       "diagrams": [{"id":"bio-gcse-mab-production","status":"validated"},{"id":"bio-gcse-mab-uses","status":"validated"},{"id":"bio-gcse-mab-cancer","status":"validated"}],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-45",
-       "title": "Detecting and identifying plant diseases",
-       "written": true,
-       "diagrams": [
-        {"id":"bio-gcse-plant-signs","status":"validated"},
-        {"id":"bio-gcse-plant-signs-2","status":"validated"},
-        {"id":"bio-gcse-plant-identify","status":"validated"},
-        {"id":"bio-gcse-ion-deficiency","status":"validated"}
-       ],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {
-       "id": "u15-46",
-       "title": "Plant defences",
-       "written": true,
-       "diagrams": [
-        {"id":"bio-gcse-plant-defences","status":"validated"},
-        {"id":"bio-gcse-physical-defences","status":"validated"},
-        {"id":"bio-gcse-mechanical-defences","status":"validated"},
-        {"id":"bio-gcse-plant-defences","status":"validated"}
-       ],
-       "labs": [],
-       "plan": {"verdict":"not yet assessed"}
-      },
-      {"id":"u15-462","title":"Liver fluke infection","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-500","title":"Powdery mildew of barley and crown gall","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-501","title":"Neutrophils, basophils and mast cells","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-519","title":"Randomised controlled trials","written":true,"diagrams":[{"id":"bio-gcse-double-blind","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-520","title":"People and phases in drug development","written":true,"diagrams":[{"id":"bio-gcse-drug-testing","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-526","title":"The ethics of vaccination programmes","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
-      {"id":"u15-549","title":"Biosafety levels, cabinets and PPE","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {
        "id": "u15-119",
        "title": "Key ideas: energy and the cycling of matter",
@@ -6372,6 +6431,7 @@
       },
       {"id":"u15-378","title":"Smooth and rough endoplasmic reticulum","written":true,"diagrams":[{"id":"bio-organelles-al","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-412","title":"Structure of the hepatocyte","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-418","title":"How antimicrobial drugs work","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-444","title":"Centrioles and microtubule organisation","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-453","title":"Structure and function of cilia and flagella","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-454","title":"Epithelial tissue, basement membrane and muscle tissue","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
@@ -6384,6 +6444,14 @@
       {"id":"u15-497","title":"Tissues under the microscope","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-539","title":"Cytotoxic T cells and cell-mediated immunity","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-546","title":"Antibody structure and function","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {
+       "id": "u15-556",
+       "title": "How pathogens cause disease",
+       "written": true,
+       "diagrams": [{"id":"bio-prokaryotic-cell","status":"validated"},{"id":"bio-virus-particle-al","status":"validated"}],
+       "labs": [],
+       "plan": {"verdict":"not yet assessed"}
+      },
       {
        "id": "u15-121",
        "title": "DNA in prokaryotes, eukaryotes and organelles",
@@ -6540,6 +6608,7 @@
       {"id":"u15-218","title":"Karyotypes and chromosome disorders","written":true,"diagrams":[{"id":"bio-gcse-cell-cycle","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-290","title":"Gene mutations and disease: albinism and sickle cell anaemia","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-503","title":"Student's t-test for continuous variation","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-558","title":"Transcription: copying a gene in the nucleus","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {
        "id": "u15-137",
        "title": "Plant growth factors, IAA and tropisms",
@@ -6686,7 +6755,8 @@
         {"id":"bio-diabetes-types-al","status":"validated"},
         {"id":"bio-glucose-colorimeter-al","status":"validated"},
         {"id":"bio-glucose-factors-al","status":"validated"},
-        {"id":"bio-diabetes-types-al","status":"validated"}
+        {"id":"bio-diabetes-types-al","status":"validated"},
+        {"id":"bio-glucose-factors-al","status":"validated"}
        ],
        "labs": [],
        "plan": {"verdict":"not yet assessed"}
@@ -6731,6 +6801,7 @@
       {"id":"u15-525","title":"Drugs, pesticides and synaptic transmission","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-537","title":"Cell signalling with G proteins and cyclic AMP","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {"id":"u15-547","title":"Digestive and excretory systems","written":true,"diagrams":[],"labs":[],"plan":{"verdict":"not yet assessed"}},
+      {"id":"u15-555","title":"The structure of the retina","written":true,"diagrams":[{"id":"bio-gcse-eye","status":"validated"}],"labs":[],"plan":{"verdict":"not yet assessed"}},
       {
        "id": "u15-171",
        "title": "Genotype, phenotype and monohybrid inheritance",
