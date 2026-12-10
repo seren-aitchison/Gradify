@@ -2738,11 +2738,6 @@
      "module": "Organisation"
     },
     {
-     "id": "u15-290",
-     "title": "Gene mutations and disease: albinism and sickle cell anaemia",
-     "module": "Organisation"
-    },
-    {
      "id": "u15-291",
      "title": "Allergies, asthma and anaphylaxis",
      "module": "Organisation"
@@ -2893,6 +2888,11 @@
      "module": "Organisation"
     },
     {
+     "id": "u15-363",
+     "title": "Infertility rates and their impact",
+     "module": "Organisation"
+    },
+    {
      "id": "u15-365",
      "title": "Complications of pregnancy",
      "module": "Organisation"
@@ -3018,11 +3018,6 @@
      "module": "Organisation"
     },
     {
-     "id": "u15-448",
-     "title": "Automated titration",
-     "module": "Organisation"
-    },
-    {
      "id": "u15-455",
      "title": "Bones and the skeleton",
      "module": "Organisation"
@@ -3110,6 +3105,41 @@
     {
      "id": "u15-516",
      "title": "Cystic fibrosis and its effects on body systems",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-517",
+     "title": "The blood clotting cascade",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-521",
+     "title": "Genetically modified starch potatoes",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-524",
+     "title": "Cyclins and control of the cell cycle",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-529",
+     "title": "Gibberellins and plant growth",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-530",
+     "title": "Chemical tests for hydrogen and potassium ions",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-531",
+     "title": "Defining health, disease and disorder",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-532",
+     "title": "Obsessive-compulsive disorder",
      "module": "Organisation"
     },
     {
@@ -3268,6 +3298,11 @@
      "module": "Energy transfers in and between organisms"
     },
     {
+     "id": "u15-448",
+     "title": "Automated titration",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
      "id": "u15-463",
      "title": "Stages of sewage treatment",
      "module": "Energy transfers in and between organisms"
@@ -3378,6 +3413,11 @@
      "module": "Ecology"
     },
     {
+     "id": "u15-523",
+     "title": "Sampling organisms in the field",
+     "module": "Ecology"
+    },
+    {
      "id": "u15-89",
      "title": "Ecosystems and interdependence",
      "module": "Ecology"
@@ -3431,6 +3471,96 @@
      "id": "u15-99",
      "title": "Maintaining biodiversity",
      "module": "Ecology"
+    },
+    {
+     "id": "u15-156",
+     "title": "Gene mutations and their effects on polypeptides",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-157",
+     "title": "Totipotent, pluripotent and induced stem cells",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-158",
+     "title": "Transcription factors, RNA interference and phenotype",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-159",
+     "title": "Epigenetic control of gene expression",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-160",
+     "title": "Tumours, oncogenes and tumour suppressor genes",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-161",
+     "title": "Genome projects, genomes and proteomes",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-162",
+     "title": "Producing DNA fragments for gene technology",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-163",
+     "title": "Amplifying DNA by PCR and in host cells",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-164",
+     "title": "Recombinant DNA technology, its uses and gene therapy",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-165",
+     "title": "DNA probes, screening and genetic counselling",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-166",
+     "title": "Genetic fingerprinting and gel electrophoresis",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-420",
+     "title": "Ethics of DNA databases",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-424",
+     "title": "Health screening for different groups",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-425",
+     "title": "Acute and chronic diseases",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-426",
+     "title": "DNA barcoding with organelle genes",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-486",
+     "title": "Genetic testing methods and uses",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-534",
+     "title": "Storing genetic test data securely",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-535",
+     "title": "Discovering the structure of DNA",
+     "module": "The control of gene expression"
     },
     {
      "id": "u15-221",
@@ -3568,11 +3698,6 @@
      "module": "Homeostasis and response"
     },
     {
-     "id": "u15-363",
-     "title": "Infertility rates and their impact",
-     "module": "Homeostasis and response"
-    },
-    {
      "id": "u15-366",
      "title": "Drug and surgical treatments for infertility",
      "module": "Homeostasis and response"
@@ -3675,6 +3800,11 @@
     {
      "id": "u15-49",
      "title": "Seedlings, light and gravity",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-518",
+     "title": "IVF and fertility treatments",
      "module": "Homeostasis and response"
     },
     {
@@ -3890,6 +4020,11 @@
     {
      "id": "u15-53",
      "title": "Meiosis",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-533",
+     "title": "Artificial selection",
      "module": "Inheritance, variation and evolution"
     },
     {
@@ -4318,6 +4453,21 @@
      "module": "Infection and response"
     },
     {
+     "id": "u15-519",
+     "title": "Randomised controlled trials",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-520",
+     "title": "People and phases in drug development",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-526",
+     "title": "The ethics of vaccination programmes",
+     "module": "Infection and response"
+    },
+    {
      "id": "u15-119",
      "title": "Key ideas: energy and the cycling of matter",
      "module": "Bioenergetics"
@@ -4475,6 +4625,16 @@
     {
      "id": "u15-465",
      "title": "Bone as a tissue and an organ",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-527",
+     "title": "Elements in biological compounds",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-528",
+     "title": "Modifying polypeptides after translation",
      "module": "Biological molecules"
     },
     {
@@ -4683,6 +4843,11 @@
      "module": "Genetic information, variation and relationships between organisms"
     },
     {
+     "id": "u15-290",
+     "title": "Gene mutations and disease: albinism and sickle cell anaemia",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
      "id": "u15-503",
      "title": "Student's t-test for continuous variation",
      "module": "Genetic information, variation and relationships between organisms"
@@ -4793,6 +4958,16 @@
      "module": "Organisms respond to changes in their internal and external environments"
     },
     {
+     "id": "u15-522",
+     "title": "ADH and water reabsorption in the kidney",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-525",
+     "title": "Drugs, pesticides and synaptic transmission",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
      "id": "u15-171",
      "title": "Genotype, phenotype and monohybrid inheritance",
      "module": "Genetics, populations, evolution and ecosystems"
@@ -4866,86 +5041,6 @@
      "id": "u15-502",
      "title": "Deflected succession and land management",
      "module": "Genetics, populations, evolution and ecosystems"
-    },
-    {
-     "id": "u15-156",
-     "title": "Gene mutations and their effects on polypeptides",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-157",
-     "title": "Totipotent, pluripotent and induced stem cells",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-158",
-     "title": "Transcription factors, RNA interference and phenotype",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-159",
-     "title": "Epigenetic control of gene expression",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-160",
-     "title": "Tumours, oncogenes and tumour suppressor genes",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-161",
-     "title": "Genome projects, genomes and proteomes",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-162",
-     "title": "Producing DNA fragments for gene technology",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-163",
-     "title": "Amplifying DNA by PCR and in host cells",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-164",
-     "title": "Recombinant DNA technology, its uses and gene therapy",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-165",
-     "title": "DNA probes, screening and genetic counselling",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-166",
-     "title": "Genetic fingerprinting and gel electrophoresis",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-420",
-     "title": "Ethics of DNA databases",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-424",
-     "title": "Health screening for different groups",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-425",
-     "title": "Acute and chronic diseases",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-426",
-     "title": "DNA barcoding with organelle genes",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-486",
-     "title": "Genetic testing methods and uses",
-     "module": "The control of gene expression"
     }
    ]
   }
