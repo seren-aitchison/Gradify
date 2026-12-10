@@ -1034,6 +1034,8 @@ REQ: aqa-a-level-biology:3.3.4.1.a.2 @1,2,3
 REQ: aqa-a-level-biology:3.3.4.1.d.1 @3
 REQ: cambridge-igcse-biology-9-1-0970:9.3.12 @4
 REQ: cambridge-igcse-biology-0610:9.3.12 @4
+REQ: cambridge-igcse-biology-9-1-0970:9.3.13 @1
+REQ: cambridge-igcse-biology-0610:9.3.13 @1
 PRE: Blood vessels and tissue fluid
 H: The pattern of circulation @1
 HOOK: On one complete trip round your body, your blood passes through your heart twice: once on the way to the lungs, and once on the way to everything else.
@@ -1041,6 +1043,7 @@ P: Mammals have a **double circulation**: blood goes through the heart **twice**
 - The **pulmonary circulation** takes blood from the heart to the **lungs**, where it is oxygenated, and back to the heart.
 - The **systemic circulation** takes oxygenated blood from the heart to the rest of the **body**, and brings deoxygenated blood back.
 D: bio-circulation-al
+- On a diagram the heart is drawn as if you are facing the person, so its left side is on the right of the page. Trace the route to name each vessel: **vena cava** → right atrium → right ventricle → **pulmonary artery** → lungs → **pulmonary vein** → left atrium → left ventricle → **aorta**.
 P: You need to name the vessels that carry blood into and out of the heart, the lungs and the kidneys, and the coronary arteries:
 - **Heart**: the **vena cava** brings deoxygenated blood from the body into the right atrium; the **aorta** carries oxygenated blood from the left ventricle to the body.
 - **Lungs**: the **pulmonary artery** carries deoxygenated blood from the right ventricle to the lungs; the **pulmonary vein** returns oxygenated blood to the left atrium.
@@ -2304,6 +2307,49 @@ SUM: Nerves control secretions, peristalsis and the bladder sphincter.
 SUM: Motor and sensory neurones allow muscles to move the skeleton under control.
 SRC: OCR Cambridge Advanced National in Human Biology (H049) specification, section 2.2.2 "Body systems" | standard | 2026-12-08 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: OpenStax Anatomy and Physiology 2e, section 14.1 Divisions of the Autonomic Nervous System | standard | 2026-12-08 | https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-divisions-of-the-autonomic-nervous-system
+
+## The bell jar model and the evidence on smoking
+TIER: AI-checked
+S: You cannot see your lungs working, so scientists use models to explain breathing. This lesson uses the bell jar model to show how air moves in and out, considers its limits, and looks at how evidence showed that smoking harms health.
+LV: GCSE · WJEC Biology
+O: Use the bell jar model to explain inspiration and expiration, and describe its limitations
+O: Evaluate the evidence that links smoking with harm to health
+REQ: wjec-gcse-biology:1.2.4.i @1,2
+PRE: Health and disease
+H: The bell jar model of breathing @1
+HOOK: A glass jar, two balloons and a rubber sheet can show you how you breathe. How good a model is it?
+P: In the **bell jar model**, the glass jar stands for the **chest (thorax)**, the balloons for the **lungs**, the tubes for the **trachea** and **bronchi**, and the rubber sheet at the bottom for the **diaphragm**.
+- **Inspiration:** pulling the rubber sheet down increases the volume inside the jar, so pressure falls and air rushes into the balloons, which inflate. In the body the diaphragm contracts and flattens, and the ribs move up and out.
+- **Expiration:** letting the sheet go back up decreases the volume, so pressure rises and air is pushed out of the balloons. In the body the diaphragm relaxes and the ribs move down and in.
+DNEED: Two bell jar diagrams side by side, one with the rubber sheet pulled down and balloons inflated, one with the sheet pushed up and balloons deflated, labelled with lungs, trachea, thorax and diaphragm
+P: The model has **limitations**: the glass jar is rigid, so it cannot show the **ribs** and **intercostal muscles** moving; the diaphragm in the body is dome-shaped and muscular, not pulled by hand; balloons are hollow bags, not spongy tissue full of **alveoli**; and there is no **pleural fluid**.
+M1@1: In the bell jar model, what happens when the rubber sheet is pulled down? | Volume increases, pressure falls and air goes in | Volume decreases, pressure rises and air goes in | Volume increases, pressure rises and air goes out | The balloons deflate | A bigger volume lowers the pressure inside, so air flows in from outside.
+M2@1: Which is a limitation of the bell jar model? | It cannot show the ribs moving | It shows the diaphragm | It has tubes for the trachea | It shows air moving in | The glass jar is rigid, so the work of the ribs and intercostal muscles is missing.
+K: In the **bell jar model** the sheet is the **diaphragm** and the balloons the **lungs**. Volume up, **pressure** down, air in; volume down, pressure up, air out. It cannot show the **ribs** or **alveoli**.
+H: Evidence that smoking harms health @2
+P: In the 1950s, studies by Richard **Doll** and Austin Bradford **Hill** compared smokers and non-smokers. Lung cancer patients were far more likely to be smokers, and a long study of British doctors found that the more people smoked, the higher their risk of dying from lung cancer, and that risk fell after stopping.
+DNEED: A bar chart of lung cancer death rate against number of cigarettes smoked per day, rising from non-smokers to heavy smokers
+P: On its own a **correlation** does not prove a **cause**, but the case became convincing because: the link was found in many large studies; risk rose with the number smoked; giving up reduced risk; and laboratory work showed **tar** contains **carcinogens** that damage DNA. Smoking also causes **COPD**, including emphysema, in which alveoli walls break down, and heart disease, because **carbon monoxide** reduces oxygen carried and nicotine raises heart rate.
+M2@2: Which evidence best supports smoking causing lung cancer, not just being linked to it? | Risk rises with the number of cigarettes smoked | Some smokers never get lung cancer | Lung cancer is found in many countries | Some non-smokers smoke at parties | A dose-response pattern, with a known mechanism, makes a causal link far more likely.
+DNEED: A comparison of healthy alveoli with many thin walls and emphysema alveoli with broken-down walls forming large air spaces
+SA3@2: Explain how smoking damages the lungs and heart. | Tar contains carcinogens that can cause lung cancer. Emphysema breaks down alveoli walls, reducing surface area for gas exchange. Carbon monoxide reduces oxygen carried by the blood, straining the heart. | Carcinogens cause cancer ; Alveoli walls break down ; Carbon monoxide reduces oxygen carried
+K: Large studies such as those of **Doll** and **Hill** showed a **correlation** between smoking and **lung cancer**. A rise in risk with amount smoked, lower risk after quitting and **carcinogens** in **tar** show smoking is a **cause**.
+EXAM3#biology-u15-550-e1@1: Explain, using the bell jar model, how air enters the lungs. | 3 | The rubber sheet, like the diaphragm, is pulled down. Volume in the jar increases, so pressure decreases. Air moves in from outside, inflating the balloons. | Sheet or diaphragm moves down ; Volume up and pressure down ; Air moves in and balloons inflate | Saying the balloons pull air in |  | Give the movement, then volume, then pressure, then air.
+EXAM2#biology-u15-550-e2@1: Give two limitations of the bell jar model. | 2 | The ribs or intercostal muscles are not shown because the jar is rigid. There are no alveoli, as balloons are not spongy tissue. | Ribs or intercostal muscles not shown ; No alveoli or not spongy tissue | Saying the model has no lungs |  | Compare each part of the model with the real body.
+EXAM3#biology-u15-550-e3@2: Explain why scientists concluded that smoking causes lung cancer rather than only being correlated with it. | 3 | Risk rises with the amount smoked. Risk falls after quitting. Carcinogens in tar give a mechanism, damaging DNA. | Risk rises with amount smoked ; Risk falls after quitting ; Carcinogens in tar give a mechanism | Saying all smokers get cancer |  | Give evidence beyond a simple correlation.
+EV: established | Doll and Hill's studies of the 1950s showed that lung cancer risk rises with the number of cigarettes smoked.
+T: Bell jar model | A model using a jar, balloons and a rubber sheet to show breathing
+T: Diaphragm | A sheet of muscle below the lungs that contracts to draw air in
+T: Correlation | A link between two variables that does not alone prove cause
+T: Carcinogen | A substance that causes cancer
+Q: What does the rubber sheet represent in the bell jar model? | The diaphragm.
+Q: What happens to pressure in the chest during inspiration? | It falls.
+Q: Name a carcinogenic part of tobacco smoke. | Tar.
+SUM: In the bell jar model, pulling the diaphragm down lowers pressure so air flows in.
+SUM: The model cannot show the ribs, intercostal muscles or alveoli.
+SUM: Evidence such as a dose-response link and carcinogens in tar shows smoking causes lung cancer.
+SRC: WJEC, GCSE Biology specification, section 1.2.4 | standard | 2026-12-10 | https://www.wjec.co.uk/media/m1lm4qb5/wjec-gcse-biology-from-2016-spec.pdf
+SRC: NHS, "Lung cancer": smoking is the most significant risk factor for lung cancer | secondary | 2026-12-10 | https://www.nhs.uk/conditions/lung-cancer/
 
 ## Key ideas: molecules, cells and organ systems
 TIER: AI-checked
@@ -4334,9 +4380,11 @@ LV: A level · Biology B (Advancing Biology) and Level 3 · Cambridge Advanced N
 O: Explain why monitoring climate and pollution is important for public health
 O: Explain why notifiable diseases are reported, and the role of the national public health agency
 O: Describe the roles of the World Health Organization, the Public Health Agency, the NHS and Health Education England
+O: Describe the role of NICE in providing guidelines for treatments
 REQ: ocr-cambridge-advanced-national-human-biology-h049:5.1.1.30 @1
 REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.2.1.47 @2
 REQ: pearson-btec-national-applied-human-biology-2:unit-3.19 @3
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.3.2.8 @4
 PRE: Health and disease
 H: Climate, pollution and health @1
 HOOK: During a heatwave, emergency departments get busier and more older people die. How can knowing the weather forecast save lives?
@@ -4386,6 +4434,16 @@ P: Several organisations collect health data and act on it, at global and nation
 - **Health Education England (HEE)**: planned, recruited and trained the NHS workforce in England, so that enough staff with the right skills were available. In 2023 its work became part of NHS England.
 M1@3: Which organisation declares international health emergencies and coordinates the global response to outbreaks? | World Health Organization | Health Education England | Public Health Agency | A local GP surgery | The WHO is the United Nations agency that works across countries.
 K: **WHO** leads on health worldwide; the **Public Health Agency** protects health in Northern Ireland; the **NHS** treats, screens, vaccinates and records data; **HEE** trained the NHS workforce.
+H: NICE and treatment guidelines @4
+P: **NICE** (short for National Institute for Health and Care Excellence) is an independent body that advises the NHS in England on which treatments to use. It does not treat patients or make drugs; instead it weighs up the evidence and publishes **guidelines**. Its work includes:
+- reviewing evidence from **clinical trials** and other studies on how well a drug, device or procedure works and how safe it is;
+- judging **cost-effectiveness**, by comparing the health gained (often measured in **quality-adjusted life years**, QALYs) with the cost to the NHS;
+- issuing **technology appraisals**, which say whether a new medicine should be made available on the NHS;
+- publishing **clinical guidelines** on how a condition should be diagnosed, treated and managed, so that patients get the same standard of care wherever they live.
+P: Guidelines are written by committees of doctors, nurses, scientists, economists and patients, and are consulted on before they are published. They are reviewed when new evidence appears. Because NHS money is limited, paying for one expensive treatment can mean less for others, so NICE decisions can be controversial, for example when a costly cancer drug is not recommended.
+!: "NICE decides how each individual patient is treated." NICE sets out recommendations based on evidence; doctors still use their judgement with each patient.
+M1@4: What is the main role of NICE? | To issue evidence-based treatment guidelines | To develop and manufacture new medicines for NHS patients | To collect reports of notifiable disease outbreaks | To carry out operations in NHS hospitals | NICE weighs up evidence on effectiveness, safety and cost, then publishes guidance for the NHS.
+K: **NICE** reviews evidence on **effectiveness**, safety and **cost-effectiveness** and issues **guidelines** and **technology appraisals** so NHS treatment is consistent and good value.
 EXAM4#biology-u15-240-e22@1: Explain why monitoring climate and air pollution is important from a public health point of view. | 4 | Air pollution worsens asthma and COPD and raises the risk of heart disease and lung cancer. Heatwaves increase deaths, especially among older people. Monitoring allows warnings to be issued so vulnerable people can protect themselves and services can prepare. It also identifies pollution sources so action can be taken, and shows whether that action works. | Pollution harms health (e.g. asthma, heart disease) ; Extreme temperatures harm health (e.g. heatstroke, deaths in older people) ; Warnings let vulnerable people and services prepare ; Identifies sources / checks whether actions work | Saying pollution causes infectious disease ; Describing only effects without monitoring ; Describing only monitoring without health effects |  | Two marks for health effects, two for the value of monitoring.
 EXAM4#biology-u15-240-e23@2: Explain why doctors must report notifiable diseases, and describe what Public Health England, which replaced the Health Protection Agency, did with these reports. | 4 | Doctors must report suspected cases of notifiable diseases so outbreaks are detected early. Contacts can then be traced and vaccinated and the source found. Public Health England, which took over from the Health Protection Agency, collected and analysed these reports, led the response to outbreaks and advised on vaccination; this role is now carried out by the UK Health Security Agency. | Outbreaks detected early ; Contacts traced / source found / vaccination given ; Trends tracked over time ; Agency carries out surveillance and leads the response to outbreaks | Saying notification needs a confirmed laboratory result ; Saying the agency treats individual patients ; Describing only one role |  | Credit trends showing whether vaccination works.
 EXAM2#biology-u15-240-e24@2: Calculate the incidence per 100000 people when 75 cases of a notifiable disease are reported in one month in a city of 250000 people. | 2 | Incidence = cases ÷ population × 100000 = 75 ÷ 250000 × 100000 = 30 cases per 100000 people per month. | Correct method: cases ÷ population × 100000 ; 30 cases per 100000 | Dividing population by cases ; Using per 1000 instead of per 100000 ; Missing the time period |  | Award the method mark even if the arithmetic is wrong.
@@ -4397,15 +4455,19 @@ T: Surveillance | Collecting and analysing data on disease to spot outbreaks and
 T: Outbreak | More cases of a disease than expected in a particular place and time
 T: Pollution monitoring | Measuring levels of pollutants in air or water over time
 T: World Health Organization | The United Nations agency that coordinates international public health
+T: NICE | The independent national body that issues guidelines on treatments for the NHS in England
+T: Cost-effectiveness | How much health benefit a treatment gives for the money it costs
 Q: Name two pollutants that harm health. | Fine particles (PM2.5) and nitrogen dioxide.
 Q: Who is most at risk in a heatwave? | Older people, babies and people with long-term illnesses.
 Q: What is a notifiable disease? | A disease doctors must legally report when they suspect a case.
 Q: Give two reasons for reporting notifiable diseases. | To spot outbreaks early and to trace contacts.
 Q: Which agency took over from Public Health England in 2021? | The UK Health Security Agency.
 Q: Why does the WHO collect disease data from many countries? | To spot outbreaks that cross borders early and coordinate a global response.
+Q: What does NICE consider before recommending a treatment? | Evidence of how well it works, its safety and its cost-effectiveness.
 SUM: Monitoring climate and pollution lets public health bodies warn people, prepare services and take action.
 SUM: Notifiable diseases are reported on suspicion so outbreaks are controlled; the HPA, then PHE, now UKHSA, leads surveillance.
 SUM: WHO, the Public Health Agency, the NHS and HEE each play a part in protecting public health.
+SUM: NICE reviews evidence on effectiveness, safety and cost and issues treatment guidelines so care across the NHS is consistent.
 SRC: OCR, Cambridge Advanced Nationals in Human Biology (H049) specification, section 5.1 | standard | 2026-12-10 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 SRC: OCR, A Level Biology B (Advancing Biology) H422 specification, section 3.2.1 | standard | 2026-12-10 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
 SRC: GOV.UK, "Notifiable diseases and causative organisms: how to report" | guidance | 2026-12-08 | https://www.gov.uk/guidance/notifiable-diseases-and-causative-organisms-how-to-report
@@ -6906,10 +6968,12 @@ LV: Level 3 · BTEC National in Applied Human Biology
 O: Describe the main types of mental health disorder
 O: Describe the causes, symptoms and treatment of post-traumatic stress disorder
 O: Compare behavioural, cognitive, interpersonal and psychodynamic talking therapies
+O: Describe the features, causes and treatment of personality disorders, including borderline and antisocial personality disorder
 REQ: pearson-btec-national-applied-human-biology-2:unit-5.22 @1
 REQ: pearson-btec-national-applied-human-biology-2:unit-5.65 @2
 REQ: ocr-cambridge-advanced-national-human-biology-h049:4.1.37 @2
 REQ: pearson-btec-national-applied-human-biology-2:unit-5.75 @3
+REQ: pearson-btec-national-applied-human-biology-2:unit-5.62 @4
 PRE: Health and disease
 H: Types of mental health disorder @1
 HOOK: About one in four people will have a mental health problem in a year. What forms can it take?
@@ -6947,6 +7011,14 @@ P: **Psychotherapy** (talking therapy) treats mental health disorders by working
 - **Psychodynamic therapy** explores unconscious feelings and past experiences, often from childhood, to understand present problems; it is usually longer-term.
 M1@3: Which talking therapy focuses mainly on a person's relationships and life events? | Interpersonal therapy | Behavioural therapy | Psychodynamic therapy | Graded exposure | IPT works on grief, conflict and role changes in relationships.
 K: **Behavioural** therapy changes behaviour; **cognitive** therapy challenges thoughts (together **CBT**); **interpersonal** therapy works on relationships; **psychodynamic** therapy explores the unconscious and the past.
+H: Personality disorders @4
+P: A **personality disorder** is a long-lasting pattern of thinking, feeling and relating to others that differs strongly from what is expected, starts in the teenage or early adult years, and causes distress or problems at home, at work and in relationships. The person may not see the pattern as a problem, which can delay help.
+- **Borderline personality disorder (BPD):** intense and quickly changing emotions, fear of being abandoned, unstable relationships, impulsive or risky behaviour, self-harm and feelings of emptiness.
+- **Antisocial personality disorder:** a lasting disregard for other people's rights and feelings, lying, aggression, impulsiveness and little guilt; it is diagnosed only in adults, usually after conduct problems in childhood.
+P: Causes combine **genes** with **childhood experiences** such as neglect, abuse or trauma, and differences in how brain areas that control emotion and impulses work. Treatment is mainly long-term **talking therapy**, such as **dialectical behaviour therapy (DBT)** for BPD, which teaches skills to manage emotions and distress. Medicines are not a cure but may ease linked problems such as depression or anxiety.
+M1@4: Which feature is typical of borderline personality disorder? | Intense emotions that change quickly | A lasting loss of short-term memory | Hearing voices that are not there | A single panic attack after a shock | BPD involves unstable emotions, fear of abandonment and impulsive behaviour.
+M2@4: What is the main treatment for personality disorders? | Long-term talking therapy | A short course of antibiotics | Surgery on the brain | A single dose of vaccine | Therapies such as DBT help people learn to manage emotions and relationships; medicines only help linked symptoms.
+K: **Personality disorders** are long-lasting patterns that cause distress. **BPD** brings unstable **emotions** and relationships; **antisocial personality disorder** brings disregard for others. Causes mix **genes** and **childhood trauma**; treatment is mainly **talking therapy** such as **DBT**.
 EXAM3#biology-u15-318-e1@2: Describe the symptoms of PTSD. | 3 | Flashbacks and nightmares of the event. Avoidance of reminders. Hyperarousal: being on edge and easily startled. | Flashbacks ; Avoidance ; Hyperarousal | Listing psychosis |  | Give one symptom from each of the three groups.
 EXAM2#biology-u15-318-e2@1: Give two differences between anxiety and psychotic disorders. | 2 | Anxiety involves worry, while psychosis involves loss of reality. There are hallucinations in psychosis but not in anxiety. | Worry vs loss of reality ; Hallucinations in psychosis | Describing only one |  | Each difference must mention both disorders.
 EXAM3#biology-u15-318-e3@1: Explain how Alzheimer's disease causes memory loss. | 3 | Plaques and tangles of protein form in the brain. This causes neurone death. Hippocampus damage means new memories cannot be formed. | Plaques and tangles ; Neurone death ; Hippocampus damage | Saying it is caused by infection |  | Go from the cause in the brain to the effect on memory.
@@ -6956,14 +7028,18 @@ T: PTSD | A disorder after trauma, with flashbacks and avoidance
 T: Alzheimer's disease | A dementia where neurones die, causing memory loss
 T: Psychotherapy | Treating a mental health disorder by talking through problems with a trained therapist
 T: Psychodynamic therapy | A talking therapy that explores unconscious feelings and past experiences
+T: Personality disorder | A long-lasting pattern of thinking and behaving that causes distress or problems with others
+T: Dialectical behaviour therapy (DBT) | A talking therapy that teaches skills to manage strong emotions
 Q: Name a psychotic disorder. | Schizophrenia.
 Q: What causes PTSD? | A traumatic event.
 Q: What is a flashback? | Reliving a traumatic event.
 Q: What does cognitive therapy try to change? | Unhelpful patterns of thinking, by identifying and challenging them.
+Q: Name two features of borderline personality disorder. | Rapidly changing emotions and fear of abandonment (also impulsive behaviour or self-harm).
 SUM: Mental health disorders include Alzheimer's, anxiety, mood, psychotic, personality and addiction disorders.
 SUM: PTSD follows trauma, causing flashbacks, avoidance and hyperarousal.
 SUM: Treatment includes talking therapies and medicines.
 SUM: Talking therapies may be behavioural, cognitive, interpersonal or psychodynamic.
+SUM: Personality disorders such as BPD and antisocial personality disorder are long-lasting and treated mainly with talking therapy.
 SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 5 | standard | 2026-12-10 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
 SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, Unit F204 topic area 1 | standard | 2026-12-10 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
 
@@ -10766,6 +10842,273 @@ SUM: SSRIs keep more serotonin in synapses but can take up to 12 weeks to work; 
 SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 5 | standard | 2026-12-10 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
 SRC: NHS, Obsessive compulsive disorder (OCD) | secondary | 2026-12-08 | https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/
 
+## The neurologist's role in brain care
+TIER: AI-checked
+S: When someone has a stroke, seizures or a brain injury, a neurologist is often the doctor who works out what is wrong and leads their care. This lesson explains what neurologists do, from diagnosis to long-term support.
+LV: Level 3 · Cambridge Advanced National in Human Biology
+O: Describe how a neurologist diagnoses brain injuries and disorders
+O: Explain how neurologists support patients with brain injuries and disorders over time
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.2.2.59 @1,2
+PRE: Health and disease
+H: Diagnosis by a neurologist @1
+HOOK: A patient's hand has started to shake and their writing has become tiny. Who decides whether this is Parkinson's disease?
+P: A **neurologist** is a doctor who specialises in disorders of the **nervous system**: the brain, spinal cord and nerves. Patients are usually **referred** by a GP or an emergency doctor. Neurologists do not usually operate; that is the work of a **neurosurgeon**.
+P: To reach a **diagnosis** the neurologist:
+- takes a **history** of the symptoms, when they began and how they have changed;
+- carries out a **neurological examination**, testing reflexes, muscle strength, coordination, sensation, vision and speech;
+- orders **investigations**, such as **MRI** or **CT scans** to show the brain's structure, an **EEG** to record electrical activity in epilepsy, blood tests or a lumbar puncture;
+- uses rating scales and the results together to identify the disorder and its severity.
+DNEED: Flow chart of a patient's route to diagnosis: GP referral, neurologist history and examination, investigations (MRI, CT, EEG), diagnosis.
+!: "A neurologist and a neurosurgeon do the same job." Neurologists diagnose and treat with medicines and other therapies; neurosurgeons operate.
+M1@1: Which test would a neurologist order to record electrical activity in the brain of a patient with suspected epilepsy? | EEG | MRI scan | Blood glucose test | Reagent strip test of urine | An EEG uses electrodes on the scalp to record the brain's electrical activity.
+DNEED: Labelled diagram of a neurological examination showing tests of reflexes (tendon hammer at the knee), coordination (finger to nose), strength, sensation and eye movements.
+SA2@1: Explain why a neurologist orders scans as well as examining the patient. | Examination shows which functions are affected, but an MRI or CT scan shows the structure of the brain, revealing damage, tumours or bleeding and ruling out other causes. | Examination shows which functions are affected ; Scans show brain structure / damage / rule out other causes
+K: A **neurologist** diagnoses brain disorders using a **history**, a **neurological examination** and **investigations** such as **MRI**, **CT** and **EEG**.
+H: Supporting patients over time @2
+P: Many brain disorders, such as epilepsy, multiple sclerosis, Parkinson's disease and the effects of stroke or brain injury, are long-term. The neurologist supports the patient by:
+- **explaining** the diagnosis, what to expect and the choices available, so the patient can make informed decisions;
+- **prescribing** and adjusting **medication**, such as anti-seizure drugs or levodopa, and watching for side effects;
+- **monitoring** the condition at follow-up appointments, using scans and rating scales to see whether it is changing;
+- **referring** to other professionals, such as a neurosurgeon, physiotherapist, speech and language therapist or specialist nurse;
+- giving advice on daily life, such as driving, work and safety.
+DNEED: Diagram of the neurologist at the centre of patient support, linked to diagnosis, medication, monitoring, referral and advice.
+!: "The neurologist's job ends once the diagnosis is made." For long-term disorders, the neurologist reviews the patient regularly and changes treatment as the condition progresses.
+M3@2: Why does a neurologist see a patient with epilepsy at regular follow-up appointments? | To check how well seizures are controlled and adjust medication | To carry out brain surgery at each visit | Because epilepsy must be reported as a notifiable disease | To replace the patient's GP completely | Follow-up lets the neurologist monitor the condition and change the dose or drug if needed.
+SA2@2: Give two reasons why a neurologist refers a patient to other professionals. | Other professionals such as physiotherapists or speech therapists treat problems a neurologist does not, and a neurosurgeon is needed if surgery is required. | Therapists treat movement / speech problems ; Neurosurgeon needed for surgery ; Specialist nurses give ongoing support
+K: Neurologists **support** patients long term by **explaining** the condition, **prescribing** and adjusting medicines, **monitoring** progress and **referring** to other professionals.
+EXAM3#biology-u15-541-e1@1: Describe how a neurologist would diagnose a patient with suspected Parkinson's disease. | 3 | The neurologist takes a history of the symptoms and carries out a neurological examination of movement, reflexes and coordination. Scans such as MRI may be ordered to rule out other causes, and a rating scale scores the severity of symptoms. | History of symptoms ; Neurological examination (e.g. tremor, reflexes, coordination) ; Investigations / scans / rating scale | Saying a neurosurgeon makes the diagnosis by operating ; Naming only one step |  | Credit any appropriate investigation.
+EXAM4#biology-u15-541-e2@2: Explain how a neurologist supports a patient with a long-term brain disorder. | 4 | The neurologist explains the diagnosis so the patient understands it and can make choices. They prescribe medication and adjust it, watching for side effects. They monitor the condition at follow-up appointments. They refer the patient to other professionals such as physiotherapists or specialist nurses. | Explains diagnosis / options ; Prescribes / adjusts medication ; Monitors progress at follow-up ; Refers to other professionals | Describing surgery as the neurologist's role ; Listing roles without explaining the benefit |  | Credit advice on driving or work as an alternative point.
+EXAM2#biology-u15-541-e3@1: State two differences between the work of a neurologist and a neurosurgeon. | 2 | A neurologist diagnoses brain disorders and treats them mainly with medicines, while a neurosurgeon treats them by operating. The neurologist usually manages long-term care, while the neurosurgeon is involved when surgery is needed. | Neurologist diagnoses / treats with medicines, neurosurgeon operates ; Neurologist manages long-term care, neurosurgeon for surgical treatment | Saying they are the same ; Giving only one side of each difference |  | Each difference must compare both roles.
+EV: established | Neurologists are doctors who diagnose and manage disorders of the brain, spinal cord and nerves, using examination and investigations such as MRI, CT and EEG, and provide ongoing care for long-term conditions.
+T: Neurologist | A doctor who specialises in diagnosing and treating disorders of the nervous system
+T: Neurosurgeon | A surgeon who operates on the brain, spinal cord and nerves
+T: Neurological examination | Tests of reflexes, strength, coordination, sensation, vision and speech
+T: EEG | A recording of the electrical activity of the brain from electrodes on the scalp
+T: Referral | Sending a patient to another professional for specialist care
+Q: What does a neurologist specialise in? | Disorders of the brain, spinal cord and nerves.
+Q: Name two investigations a neurologist may order. | MRI or CT scans and an EEG.
+Q: How is a neurologist's role different from a neurosurgeon's? | Neurologists diagnose and treat with medicines; neurosurgeons operate.
+Q: Give two ways a neurologist supports a patient long term. | Adjusting medication and monitoring at follow-up appointments.
+SUM: Neurologists diagnose brain disorders from a history, examination and investigations such as MRI, CT and EEG.
+SUM: Neurologists support patients long term by explaining, prescribing, monitoring and referring.
+SRC: OCR, Cambridge Advanced Nationals in Human Biology (H049) specification, section 4.2.2 | standard | 2026-12-10 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: NHS, "Epilepsy: diagnosis" | guidance | 2026-12-10 | https://www.nhs.uk/conditions/epilepsy/diagnosis/
+
+## Treatment plans for brain injuries and disorders
+TIER: AI-checked
+S: Recovering from a brain injury can take months and involve many different people. This lesson explains what goes into a treatment plan, how a drug schedule is planned after brain surgery, and how professionals and non-specialists share information about a patient's personalised plan.
+LV: Level 3 · Cambridge Advanced National in Human Biology
+O: Describe the key components of a treatment plan and how one is created
+O: Explain why a post-operative drug schedule is needed after brain surgery
+O: Explain how healthcare professionals and non-specialists share information about a personalised treatment plan
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.2.1.11 @1
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.2.1.17 @2
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.2.1.19 @3
+PRE: Brain surgery after injury
+H: Components of a treatment plan @1
+HOOK: Two people have the same type of head injury, but one is 20 and fit and the other is 80 with diabetes. Should they get exactly the same care?
+P: A **treatment plan** is a written document that sets out how a patient's condition will be managed. It is **personalised**: it is built around the individual's needs, wishes and circumstances. Its key components are:
+- the patient's details and **diagnosis**, including test results and other health conditions;
+- **goals**, both short term (such as walking unaided) and long term (such as returning to work), agreed with the patient;
+- the **treatments**: surgery, medicines with doses, and therapies such as physiotherapy;
+- **who is responsible** for each part, and how to contact them;
+- a **timeline**, with dates for **reviews** to check progress and update the plan.
+P: To create a plan, the team **assesses** the patient, **discusses** options with the patient and family, agrees goals, writes the plan down, then **reviews** and changes it as the patient recovers.
+DNEED: Cycle diagram of creating a treatment plan: assess, discuss and agree goals, write plan, carry out treatment, review, then back to assess.
+!: "A treatment plan is fixed once it is written." It is reviewed regularly and changed as the patient improves or new problems appear.
+M1@1: Why are treatment plan goals agreed with the patient? | So the plan fits the patient's own needs and wishes | Because the law requires the patient to write the whole plan | So the doctor never needs to review the plan again | Because recovery goals are the same for every patient | A personalised plan reflects what matters to the patient, which improves cooperation.
+SA2@1: Explain why a treatment plan includes review dates. | The patient's needs change as they recover, so reviews check progress against the goals and let the plan be updated. | Checks progress against goals ; Plan updated as needs change
+K: A **personalised treatment plan** records the **diagnosis**, **goals**, **treatments**, responsibilities and **review** dates; it is created by assessing, agreeing goals and reviewing.
+H: Post-operative drug schedules @2
+P: After brain surgery, a **post-operative drug schedule** sets out exactly which drugs are given, at what dose and at what times. It is needed because several problems are likely:
+- **pain** at the wound, treated with **analgesics**;
+- **swelling** of the brain, which raises intracranial pressure, reduced with **corticosteroids** such as dexamethasone;
+- **seizures**, which irritated brain tissue can cause, prevented with **anti-seizure** drugs;
+- **infection** of the wound, prevented with **antibiotics**;
+- **blood clots** in the legs from lying still, prevented with **anticoagulants**.
+P: A clear schedule means doses are not missed or doubled when staff change shifts, side effects and drug **interactions** can be checked, and doses can be reduced step by step (for example, steroids are tapered rather than stopped suddenly). This keeps the patient stable so **rehabilitation** can start as early as possible.
+DNEED: Table of a post-operative drug schedule with drug, purpose, dose and times across 24 hours.
+!: "Drugs after brain surgery are only for pain." Drugs are also given to reduce swelling and to prevent seizures, infection and blood clots.
+M3@2: Why might an anti-seizure drug be included in a post-operative drug schedule after brain surgery? | Surgery can irritate brain tissue and trigger seizures | It reduces the pain felt at the surgical wound | It kills any bacteria that enter the wound | It thins the blood to prevent clots in the legs | Seizures are a known risk after brain surgery, so they are prevented with anti-seizure drugs.
+SA2@2: Give two reasons why steroid doses after brain surgery are written into a schedule and reduced gradually. | A schedule makes sure doses are given on time and not missed, and tapering stops swelling returning and avoids problems from stopping steroids suddenly. | Doses on time / not missed or doubled ; Gradual reduction avoids problems of stopping suddenly / swelling returning
+K: A **post-operative drug schedule** controls **pain**, **swelling**, **seizures**, **infection** and **clots**, and avoids missed doses, so the patient is stable enough for **rehabilitation**.
+H: Sharing information about the plan @3
+P: Patients with brain injuries are cared for by a **multidisciplinary team (MDT)**. Each **healthcare professional** contributes to the plan:
+- **neurosurgeons** and **neurologists**: surgery, diagnosis and medicines;
+- **nurses**: daily care, observations and giving drugs;
+- **physiotherapists** and **occupational therapists**: movement and everyday skills;
+- **speech and language therapists**: speech and swallowing;
+- **psychologists**: memory, mood and behaviour.
+P: **Non-specialists** matter too: the **patient**, **family** and **carers**, the GP, teachers or employers. They see the patient every day and can report changes, help with exercises and support goals.
+P: Information is shared through **MDT meetings**, shared **electronic records**, **discharge letters** to the GP, and clear explanations in plain language for families. Sharing information avoids gaps and repeated tests, keeps everyone working to the same goals and lets problems be acted on quickly. It must follow **confidentiality** rules, with the patient's **consent**.
+DNEED: Diagram of the patient at the centre, linked to healthcare professionals (neurologist, nurse, physiotherapist, speech therapist) and non-specialists (family, carers, GP, employer), with arrows for shared information.
+!: "Only doctors need to know the treatment plan." Families, carers and other professionals help carry it out, so they need clear information too.
+SA2@3: Give two reasons why information about a brain injury patient's treatment plan should be shared between professionals and the family. | So everyone works to the same goals, and so changes in the patient noticed at home can be acted on quickly. | Everyone works to the same goals / consistent care ; Problems spotted and acted on quickly ; Avoids repeated tests / gaps in care ; Family can support therapy at home
+K: The **MDT** and **non-specialists** such as **family** and **carers** contribute to a **personalised treatment plan**; they **share information** through meetings, records and letters, with **consent** and **confidentiality**.
+EXAM4#biology-u15-542-e1@1: Describe the key components of a treatment plan for a patient recovering from a brain injury. | 4 | The plan records the patient's diagnosis and other health conditions. It sets short- and long-term goals agreed with the patient. It lists the treatments, including medicines and therapies, and who is responsible for each. It includes a timeline with review dates so the plan can be updated. | Diagnosis / patient details ; Goals agreed with patient ; Treatments and who is responsible ; Timeline / review dates | Describing only medicines ; Saying the plan never changes |  | Credit personalised to the individual as an alternative point.
+EXAM3#biology-u15-542-e2@2: Explain why a post-operative drug schedule is needed after brain surgery. | 3 | Several drugs are needed for pain, swelling, seizures and infection, such as painkillers, steroids, anti-seizure drugs and antibiotics. A schedule makes sure doses are given at the right times and are not missed or repeated. It also allows interactions and side effects to be checked and drugs to be reduced gradually. | Several drugs needed for pain / swelling / seizures / infection ; Correct doses at correct times, none missed ; Interactions / side effects checked or gradual reduction | Saying only painkillers are needed ; Not explaining the benefit of a schedule |  | Credit keeping the patient stable for rehabilitation.
+EXAM4#biology-u15-542-e3@3: Explain how healthcare professionals and non-specialists contribute to, and share information about, a personalised treatment plan for a brain injury. | 4 | Professionals in the multidisciplinary team, such as physiotherapists and speech therapists, each plan and deliver part of the care. Family and carers support the patient at home and report changes. Information is shared in MDT meetings, shared records and letters to the GP. This keeps everyone working to the same goals, with the patient's consent. | Professionals each contribute their specialism ; Non-specialists support / report changes ; Methods of sharing (meetings, records, letters) ; Benefit: same goals / quick action, with consent | Naming professionals without contributions ; Ignoring non-specialists ; Ignoring confidentiality |  | Two marks for contributions, two for sharing.
+EV: established | Rehabilitation after brain injury is delivered by multidisciplinary teams using individual goal-based plans that are reviewed regularly, and post-operative care after craniotomy commonly includes analgesia, corticosteroids for oedema and seizure prophylaxis.
+T: Treatment plan | A written, personalised plan setting out how a patient's condition will be managed
+T: Post-operative drug schedule | A timetable of drugs, doses and times given after surgery
+T: Multidisciplinary team | A group of professionals from different specialisms who care for one patient
+T: Non-specialist | Someone without medical training, such as a family member or carer, who supports the patient
+T: Rehabilitation | Therapy to help a patient regain skills and independence after injury or illness
+Q: Name three components of a treatment plan. | Diagnosis, goals and treatments (also responsibilities and review dates).
+Q: Why are steroids given after brain surgery? | To reduce swelling of the brain.
+Q: Name two non-specialists who may help with a treatment plan. | Family members and carers.
+Q: Give one way information is shared in a team. | MDT meetings (or shared records, or discharge letters).
+SUM: A personalised treatment plan records the diagnosis, goals, treatments, responsibilities and review dates.
+SUM: A post-operative drug schedule manages pain, swelling, seizures, infection and clots so rehabilitation can begin.
+SUM: Professionals and non-specialists share information about the plan through meetings, records and letters, with consent.
+SRC: OCR, Cambridge Advanced Nationals in Human Biology (H049) specification, section 4.2.1 | standard | 2026-12-10 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: NICE, "Head injury: assessment and early management" (NG232) | guidance | 2026-12-10 | https://www.nice.org.uk/guidance/ng232
+
+## Cellular injury, adaptation and repair
+TIER: AI-checked
+S: Cells are constantly stressed by lack of oxygen, toxins, infection and physical damage. This lesson explains how cells adapt to stress, what happens when they are injured or die, how tissues repair themselves, and why these changes help doctors diagnose disease.
+LV: Level 3 · BTEC National in Applied Human Biology
+O: Describe the causes of cell injury and how cells adapt to stress
+O: Compare reversible and irreversible cell injury, including necrosis and apoptosis
+O: Explain how tissues repair, and why cell changes are useful in diagnosing disease
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.41 @1,2,3
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.222 @1,2,3
+PRE: Health and disease
+H: Causes of injury and cell adaptation @1
+HOOK: A weightlifter's muscles grow, a smoker's airways change their lining, and a heart starved of blood dies in patches. Why do cells respond so differently?
+P: Cells are injured by **hypoxia** (too little oxygen, for example when an artery is blocked), **toxins** and drugs, **infection**, **physical** damage such as heat, cold or radiation, poor **nutrition**, and attack by the person's own **immune system**. Hypoxia is the most common cause, because without oxygen a cell cannot make enough ATP by aerobic respiration.
+P: When the stress is mild or long-lasting, cells can **adapt** so they survive:
+- **Hypertrophy:** cells get bigger, as in heart muscle in someone with high blood pressure or skeletal muscle after training.
+- **Hyperplasia:** cells divide so there are more of them, as in the lining of the uterus each menstrual cycle.
+- **Atrophy:** cells shrink when they are used less or lose their blood or nerve supply, as in muscles in a plaster cast.
+- **Metaplasia:** one mature cell type is replaced by another that copes better, as when ciliated cells in a smoker's airways are replaced by tougher squamous cells.
+DNEED: A row of four small cell diagrams compared with a normal cell: a larger cell (hypertrophy), more cells (hyperplasia), a smaller cell (atrophy) and a change of cell type (metaplasia)
+!: "Adaptation is always good for the patient." Metaplasia protects the airway but loses cilia, and it can be a step towards cancer.
+M1@1: What is hypertrophy? | An increase in the size of cells | An increase in the number of cells | A decrease in the size of cells | Replacement of one cell type by another | In hypertrophy each cell grows larger, as in heart muscle working against high blood pressure.
+M2@1: Why is hypoxia so damaging to cells? | Cells cannot make enough ATP | Cells take in too much glucose | Cells divide too quickly | Cells lose all their DNA at once | Without oxygen aerobic respiration stops, so ATP runs out and pumps and other processes fail.
+K: Cells are injured by **hypoxia**, **toxins**, **infection**, **physical** agents, poor **nutrition** and the **immune system**. They adapt by **hypertrophy**, **hyperplasia**, **atrophy** and **metaplasia**.
+H: Reversible injury and cell death @2
+P: In **reversible injury** the cell is damaged but can recover if the cause is removed. Low ATP stops the sodium-potassium pump, so sodium and water enter and the cell **swells**; fat droplets may build up. If the stress continues, membranes and mitochondria are badly damaged and the injury becomes **irreversible**, so the cell dies.
+- **Necrosis:** unplanned cell death after severe injury. The cell swells and bursts, releasing its contents, which triggers **inflammation**. It is always abnormal, as in a heart attack.
+- **Apoptosis:** programmed cell death. The cell shrinks and breaks into small fragments that phagocytes remove, with no inflammation. It is normal in development and removes damaged or old cells, but too much or too little can cause disease.
+DNEED: A side-by-side diagram of necrosis, with a swollen cell bursting and attracting white blood cells, and apoptosis, with a shrinking cell breaking into small fragments taken up by a phagocyte
+M2@2: Which feature shows that a cell has died by necrosis rather than apoptosis? | The cell bursts and causes inflammation | The cell shrinks into small fragments | The cell is removed with no inflammation | The cell dies as a normal part of development | Necrotic cells swell and release their contents, which triggers inflammation; apoptosis is tidy and quiet.
+SA3@2: Compare necrosis and apoptosis. | Necrosis is unplanned death after severe injury, while apoptosis is programmed. In necrosis the cell swells and bursts, but in apoptosis it shrinks into fragments. Necrosis causes inflammation; apoptosis does not. | Unplanned versus programmed ; Swells and bursts versus shrinks into fragments ; Inflammation versus none
+K: **Reversible injury** causes **swelling** but the cell can recover. **Necrosis** is unplanned death with bursting and **inflammation**; **apoptosis** is **programmed** death with no inflammation.
+H: Tissue repair and diagnosis @3
+P: After injury a tissue repairs in two main ways. In **regeneration**, surviving cells divide to replace lost cells with the same type, restoring normal function. This happens in tissues whose cells divide often, such as skin and the gut lining, and in the liver. In **fibrosis**, the gap is filled with **scar tissue** made of collagen from fibroblasts. A scar holds the tissue together but cannot do the original job, so heart muscle and neurones, which rarely divide, heal with scars after a heart attack or stroke.
+DNEED: A wound healing comparison: skin lining regenerating with new cells of the same type, and heart muscle after a heart attack where dead cells are replaced by a pale collagen scar
+P: Watching these changes is central to **diagnosis**. A **biopsy** looked at under a microscope (**histology**) shows adaptation, necrosis, inflammation or abnormal cells. Damaged cells leak proteins into the blood, so raised **troponin** points to heart muscle damage and raised liver enzymes to liver injury. **Dysplasia**, disordered growth of cells, can be spotted in cervical screening before cancer develops.
+M1@3: Why does heart muscle heal with a scar after a heart attack? | Heart muscle cells rarely divide | Heart muscle cells divide very fast | Scar tissue contracts as well as muscle | The heart has no blood supply | Cardiac muscle cells cannot regenerate, so fibroblasts fill the gap with collagen.
+K: Repair is by **regeneration** (same cell type) or **fibrosis** (**scar tissue**). Doctors diagnose using **biopsy** and **histology**, blood markers such as **troponin**, and screening for **dysplasia**.
+EXAM3#biology-u15-543-e1@1: Explain one advantage and one disadvantage of the change from ciliated to squamous cells in a smoker's airway lining, and name this adaptation. | 3 | This is metaplasia. The squamous cells are tougher, so they resist damage from smoke. But cilia are lost, so mucus is not cleared and infections are more likely. | Metaplasia ; Tougher cells resist damage ; Cilia lost so mucus not cleared | Calling it hyperplasia |  | Name it first, then give one benefit and one cost.
+EXAM2#biology-u15-543-e2@2: Give two differences between necrosis and apoptosis. | 2 | Necrosis is unplanned but apoptosis is programmed. Necrosis causes inflammation but apoptosis causes none. | Unplanned versus programmed ; Inflammation versus none | Describing only one process |  | Make each point a comparison of both processes.
+EXAM3#biology-u15-543-e3@3: Explain how a blood test can help diagnose a heart attack. | 3 | Heart muscle cells die from lack of oxygen. Their membranes break and proteins such as troponin leak into the blood. A raised troponin level shows heart muscle damage. | Cells die from lack of oxygen ; Troponin leaks into the blood ; Raised level shows damage | Saying the test measures oxygen |  | Link cell death to the marker in the blood.
+EV: established | Cells adapt to stress by hypertrophy, hyperplasia, atrophy and metaplasia; severe injury leads to necrosis, while apoptosis is programmed cell death.
+EV: established | Raised blood troponin is used to diagnose damage to heart muscle.
+T: Hypertrophy | An increase in the size of cells
+T: Hyperplasia | An increase in the number of cells
+T: Metaplasia | Replacement of one mature cell type by another
+T: Necrosis | Unplanned cell death after severe injury, causing inflammation
+T: Apoptosis | Programmed cell death with no inflammation
+T: Fibrosis | Repair by forming scar tissue
+Q: What is atrophy? | Shrinking of cells, for example from lack of use.
+Q: How does necrosis differ from apoptosis? | Necrosis is unplanned and causes inflammation; apoptosis is programmed and does not.
+Q: What is regeneration? | Replacement of lost cells by the same cell type.
+SUM: Cells are injured by hypoxia, toxins, infection, physical agents and the immune system.
+SUM: Cells adapt by hypertrophy, hyperplasia, atrophy and metaplasia.
+SUM: Severe injury causes necrosis; apoptosis is programmed cell death.
+SUM: Tissues repair by regeneration or fibrosis, and cell changes help diagnosis.
+SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 1 learning aim A5 Cellular injury and repair | standard | 2026-12-10 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: NHS, "Biopsy": a small sample of tissue is removed and examined under a microscope to help diagnose a condition | secondary | 2026-12-10 | https://www.nhs.uk/conditions/biopsy/
+
+## The role of a physiologist
+TIER: AI-checked
+S: Physiology is the study of how the body's organ systems work. This lesson explains how physiology is applied, and what physiologists do in hospitals and social care, in wellbeing clinics and in sport.
+LV: Level 3 · Cambridge Advanced National in Human Biology
+O: Explain what physiology is and how it is applied to human health
+O: Describe what physiologists do in hospitals and care, wellbeing clinics and sport
+REQ: ocr-cambridge-advanced-national-human-biology-h049:2.1.1.1 @1,2
+PRE: Health and disease
+H: Physiology as an applied science @1
+HOOK: Your heart, lungs and kidneys work together every second. Who measures how well they do it?
+P: **Physiology** studies how the organ systems of the body, such as the **cardiovascular**, **respiratory** and **nervous** systems, carry out their functions and work together to keep conditions inside the body steady (**homeostasis**). It is **applied** when that knowledge is used to measure function in real people, find out when it goes wrong, and plan treatment or training.
+DNEED: A diagram of the body's main organ systems (heart and blood vessels, lungs, nervous system) with arrows showing they work together to keep internal conditions steady
+P: Physiologists take **measurements** and compare them with **normal ranges**. A reading outside the range can signal disease, show how well treatment is working, or show how fit someone is.
+M1@1: What does physiology study? | How organ systems work and interact | The classification of living things | The structure of rocks and soils | How medicines are manufactured | Physiology is about function: how organs and systems do their jobs and keep the body in balance.
+K: **Physiology** is the study of **organ system function**. It is **applied** by measuring function, comparing with **normal ranges**, and using the results for health or performance.
+H: Where physiologists work @2
+P: Physiologists work in several settings:
+- **Health and social care:** **clinical physiologists** in hospitals carry out and interpret tests such as an **ECG** of the heart, **spirometry** for lung function, nerve conduction studies and sleep studies, helping doctors diagnose and monitor conditions such as heart disease, asthma or COPD.
+- **General wellbeing clinics:** health checks of **blood pressure**, **BMI**, cholesterol and fitness, with advice on exercise and lifestyle to prevent disease.
+- **Sports settings:** testing athletes' **VO2 max**, heart rate, lactate and body composition, designing training programmes and monitoring recovery from injury.
+DNEED: Three panels showing a physiologist recording an ECG on a hospital patient, measuring blood pressure in a wellbeing clinic, and testing an athlete on a treadmill with a breathing mask
+DNEED: A spirometry trace graph of volume breathed out against time, comparing a healthy person with a person with COPD, labelled with FEV1 and FVC
+P: In every setting the work is similar: take accurate measurements safely, interpret them, explain them clearly to the person, and pass results to the wider team, such as doctors, nurses, coaches or physiotherapists.
+M2@2: Which test would a clinical physiologist use to check lung function? | Spirometry | An ECG | A urine dipstick | A skin prick test | Spirometry measures how much air a person can breathe out and how fast.
+M3@2: What would a sports physiologist measure to assess aerobic fitness? | VO2 max | Blood group | Eye colour | Bone age | VO2 max is the highest rate at which the body can take in and use oxygen.
+SA3@2: Describe how the work of a physiologist differs between a hospital and a sports setting. | In a hospital they carry out tests such as an ECG or spirometry to help diagnose disease. In sport they measure fitness such as VO2 max. In sport they also design training and monitor recovery from injury. | ECG or spirometry for diagnosis ; Measure fitness such as VO2 max ; Design training or monitor recovery
+K: Physiologists work in **health and social care** (**ECG**, **spirometry**), **wellbeing clinics** (**blood pressure**, **BMI**, lifestyle advice) and **sport** (**VO2 max**, training and recovery).
+EXAM2#biology-u15-544-e1@1: Explain what is meant by applied physiology. | 2 | Physiology is the study of how organ systems function. It is applied when this is used to measure and improve people's health or performance. | Study of organ system function ; Used to measure or improve health or performance | Describing body structure only |  | Define physiology, then say how it is used.
+EXAM3#biology-u15-544-e2@2: Describe the role of a physiologist in a hospital. | 3 | They carry out tests such as an ECG or spirometry. They interpret the results against normal ranges. They report to doctors to help diagnosis or monitoring. | Carry out tests such as ECG or spirometry ; Interpret against normal ranges ; Help diagnosis or monitoring | Saying they perform surgery |  | Give the tests, what they do with results, and why.
+EXAM3#biology-u15-544-e3@2: Describe how a physiologist could support a footballer. | 3 | Measure fitness, for example VO2 max or heart rate. Design a training programme. Monitor recovery from injury. | Measure fitness such as VO2 max ; Design training ; Monitor recovery | Prescribing medicines |  | Give three different tasks in a sports setting.
+EV: established | Clinical physiologists carry out diagnostic tests such as ECGs and spirometry in hospitals.
+T: Physiology | The study of how organ systems function
+T: Clinical physiologist | A healthcare scientist who carries out and interprets tests of body function
+T: Spirometry | A test measuring the volume and speed of air breathed out
+T: VO2 max | The maximum rate at which the body can use oxygen
+Q: What is physiology? | The study of how organ systems work.
+Q: Name a test a clinical physiologist carries out. | An ECG or spirometry.
+Q: What might a physiologist measure in a wellbeing clinic? | Blood pressure, BMI or cholesterol.
+SUM: Physiology is the applied study of how organ systems function.
+SUM: Clinical physiologists carry out tests such as ECGs and spirometry.
+SUM: In wellbeing clinics and sport, physiologists measure fitness and health and give advice.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, physiology topic area 1 | standard | 2026-12-10 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: NHS, "Spirometry": a simple test used to help diagnose and monitor certain lung conditions by measuring how much air you can breathe out in one forced breath | secondary | 2026-12-10 | https://www.nhs.uk/conditions/spirometry/
+
+## Specialist clinics, support groups and food agencies
+TIER: AI-checked
+S: People with long-term disorders need more than a GP. This lesson explains why specialist clinics and nurses exist, how support groups, including slimming groups, help, and what food agencies do to protect health.
+LV: Level 3 · Cambridge Advanced National in Human Biology
+O: Explain why specialist clinics and specialist nurses are used for particular disorders
+O: Explain how support groups and food agencies help people manage and prevent disorders
+REQ: ocr-cambridge-advanced-national-human-biology-h049:4.3.2.1 @1,2
+PRE: Health and disease
+H: Specialist clinics and nurses @1
+HOOK: A child with diabetes sees the same nurse every few months for years. Why not just visit any doctor?
+P: A **specialist clinic** focuses on one disorder, such as a **diabetes clinic**, an asthma clinic, a cystic fibrosis centre or a memory clinic. Staff see many patients with the same condition, so they build up expert knowledge and have the right equipment and tests in one place.
+- **Specialist nurses** (for example diabetes or asthma nurses) give education, check control of the condition, adjust treatment and are a familiar contact between appointments.
+- **Continuity of care:** seeing the same team lets them spot changes early and avoid complications.
+- **Multidisciplinary teams:** doctors, nurses, dietitians and physiotherapists work together on one plan.
+DNEED: A diagram of a patient with diabetes at the centre, linked by arrows to a specialist diabetes nurse, a consultant, a dietitian and a podiatrist in one clinic
+M1@1: Why are specialist clinics useful for long-term disorders? | Staff are experts in one condition | They are open only at the weekend | They remove the need for treatment | They treat only short infections | Focusing on one disorder gives expertise, the right tests and continuity of care.
+K: **Specialist clinics** and **specialist nurses** focus on one disorder, giving **expertise**, **continuity of care**, education and a **multidisciplinary** team.
+H: Support groups and food agencies @2
+P: **Support groups** bring together people with the same condition or goal. They share experiences and practical tips, reduce isolation and give emotional support. Members of a **weight loss group** are helped by regular weigh-ins that give **accountability**, encouragement from others, setting targets and information about healthy eating and exercise, which keeps **motivation** high.
+DNEED: A support group meeting drawn as a circle of people sharing experiences, beside a weight loss group weigh-in with a progress chart of weekly weight
+P: **Food agencies** such as the **Food Standards Agency** protect public health by setting and enforcing rules on **food safety** and hygiene, **labelling**, including the 14 major **allergens**, and food recalls when a product is unsafe. Clear labels help people with allergies, coeliac disease or diabetes choose foods safely.
+M2@2: How does a weight loss group help members lose weight? | Weigh-ins and encouragement | Surgery for every member | Banning all snacks | Testing food for allergens | Accountability, shared goals and support help people stick to changes.
+DNEED: A food label showing ingredients with allergens such as milk, peanuts and gluten in bold, a traffic-light nutrition panel and a use-by date
+SA3@2: Explain how a weight loss group can help a person lose weight. | Regular weigh-ins give accountability. Encouragement from others keeps motivation high. Members get advice on healthy eating and exercise. | Weigh-ins give accountability ; Encouragement keeps motivation ; Advice on healthy eating or exercise
+K: **Support groups** reduce isolation and keep **motivation**; **weight loss groups** use weigh-ins and **accountability**. **Food agencies** enforce **food safety**, **labelling** and **allergen** rules.
+EXAM3#biology-u15-545-e1@1: Explain why a patient with diabetes may be treated at a specialist clinic. | 3 | Staff have expert knowledge of diabetes. The clinic has the right tests in one place. Seeing the same team gives continuity, so complications are spotted early. | Expert knowledge ; Right tests or equipment ; Continuity so problems spotted early | Saying it cures diabetes |  | Give reasons linked to expertise and care over time.
+EXAM2#biology-u15-545-e2@2: Give two ways a support group can help a person with a long-term condition. | 2 | Emotional support so they feel less isolated. Practical advice and motivation from others with the condition. | Emotional support or less isolation ; Practical advice or motivation | Giving medical treatment |  | Think about feelings and practical help.
+EXAM2#biology-u15-545-e3@2: Describe two roles of a food agency in protecting health. | 2 | It enforces food safety and hygiene rules. It sets labelling rules, including allergens. | Food safety or hygiene ; Labelling or allergens | Saying it treats food poisoning |  | Give two different jobs the agency does.
+EV: established | Specialist nurses and clinics support people with long-term conditions such as diabetes and asthma.
+EV: established | In the UK, food labels must highlight 14 major allergens.
+T: Specialist clinic | A clinic focused on one disorder
+T: Specialist nurse | A nurse with expert training in one condition
+T: Support group | A group of people with a shared condition or goal who help one another
+T: Food Standards Agency | The UK agency responsible for food safety and labelling
+Q: Give one benefit of a specialist nurse. | Education and a familiar contact who adjusts treatment.
+Q: How do weight loss groups keep members motivated? | Weigh-ins, targets and encouragement from others.
+Q: What does a food agency check? | Food safety, hygiene and labelling, including allergens.
+SUM: Specialist clinics and nurses give expert, continuous care for one disorder.
+SUM: Support groups give emotional and practical help and keep motivation high.
+SUM: Food agencies protect health through food safety, labelling and allergen rules.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, health and social care providers topic area | standard | 2026-12-10 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: Food Standards Agency, home page: the UK government department responsible for food safety, hygiene and allergen labelling | secondary | 2026-12-10 | https://www.food.gov.uk/
+
 ## The light-dependent reaction
 TIER: AI-checked
 S: Photosynthesis begins when light strikes chlorophyll in the membranes of a chloroplast. This lesson explains how that light energy is turned into chemical energy: photoionisation of chlorophyll, the making of ATP by chemiosmosis, the reduction of NADP, and the splitting of water that releases oxygen.
@@ -13244,6 +13587,46 @@ SUM: Good controls, replicates and statistics make the evidence reliable, but ot
 SRC: OCR, A Level Biology A (H020, H420) specification, section 5.1.5 | standard | 2026-12-08 | https://www.ocr.org.uk/Images/171693-specification-accredited-as-level-gce-biology-a-h020.pdf
 SRC: Wikipedia, Apical dominance | secondary | 2026-12-09 | https://en.wikipedia.org/wiki/Apical_dominance
 
+## Identifying metal ions with spectrometry
+TIER: AI-checked
+S: Laboratories often need to know which metal ions are in a sample of blood, urine, water or food, and how much. This lesson explains the principles of inductively coupled plasma mass spectrometry and atomic emission spectroscopy, and how to choose between them.
+LV: Level 3 · Cambridge Advanced National in Human Biology
+O: Describe the principles of atomic emission spectroscopy and how it identifies metal ions
+O: Describe the principles of ICP-MS and select an appropriate technique for a sample
+REQ: ocr-cambridge-advanced-national-human-biology-h049:3.2.2.9 @1,2
+H: Atomic emission spectroscopy @1
+HOOK: Fireworks glow red, green or lilac depending on the metal inside. Laboratories use the same idea to identify ions.
+P: In **atomic emission spectroscopy (AES)** the sample is sprayed into a flame or a very hot plasma. The heat gives energy to the atoms, so their **electrons** jump to higher energy levels. When the electrons fall back they **emit light** of particular **wavelengths**.
+P: Each element gives its own pattern of wavelengths, an **emission spectrum**, so the wavelengths **identify** the metal. The **intensity** of the light is compared with a **calibration curve** made from standard solutions of known concentration, so the amount can be measured too. AES is used to measure sodium, potassium and calcium ions in blood or urine.
+DNEED: A flow diagram of atomic emission spectroscopy: sample sprayed into a flame, light emitted, split by a grating into lines, detected, with an example line spectrum for sodium
+M1@1: How does atomic emission spectroscopy identify a metal? | Each element emits its own wavelengths of light | Each metal has a different mass to charge ratio only | Metals change the colour of litmus | Metals dissolve at different temperatures | Excited electrons fall back and give out light at wavelengths unique to each element.
+K: **AES** heats a sample so **electrons** are excited and **emit light**. The **wavelengths** identify the element; the **intensity**, against a **calibration curve**, gives its concentration.
+H: ICP-MS and choosing a technique @2
+P: In **inductively coupled plasma mass spectrometry (ICP-MS)**, the sample is sprayed into an argon **plasma** at around 6000 to 10 000 °C, which breaks it into atoms and **ionises** them. The ions pass into a **mass spectrometer**, which separates them by their **mass to charge ratio (m/z)**, and a detector counts each type. The m/z identifies the element, and the number of ions gives the amount.
+DNEED: A flow diagram of ICP-MS: sample sprayed into an argon plasma torch, ions passing into a mass spectrometer that separates them by mass to charge ratio, and a detector feeding a bar chart of elements
+P: A related **instrumental** technique is **atomic absorption spectroscopy (AAS)**: instead of measuring light given out, it shines light of one element's wavelength through the atomised sample and measures how much is absorbed, which is proportional to that element's concentration. AAS measures one element at a time.
+P: ICP-MS is extremely **sensitive**, detecting tiny traces (parts per billion or less), and measures many elements at once. It is chosen for **trace** or **toxic** metals such as **lead** or **mercury** in blood, or trace elements such as zinc and selenium. AES is cheaper and simpler, and is suited to common ions present at higher concentrations, such as sodium and potassium. Judging the **appropriateness** of a technique depends on the **type** of sample **material** (blood, urine, hair, water or food, which may need digesting in acid first), the **concentration** expected, the number of elements, cost and the sample size.
+M2@2: Which technique is best to measure a very low level of lead in a child's blood? | ICP-MS | A flame test by eye | A urine dipstick | A Benedict's test | ICP-MS is sensitive enough to detect traces of toxic metals at very low concentrations.
+DNEED: A calibration curve graph of emission intensity against concentration for standard solutions, with a dotted line reading off the concentration of an unknown sample
+SA3@2: Compare ICP-MS and AES for identifying metal ions. | Both turn the sample into atoms using heat. AES identifies metals by emitted wavelengths, but ICP-MS separates ions by mass to charge ratio. ICP-MS is more sensitive for trace metals, while AES is cheaper. | Both atomise using heat ; Wavelengths versus mass to charge ratio ; ICP-MS more sensitive, AES cheaper
+K: **ICP-MS** ionises atoms in a **plasma** and separates them by **m/z**. It is very **sensitive**, so it suits **trace** and **toxic** metals; **AES** suits common ions at higher concentrations.
+EXAM3#biology-u15-548-e1@1: Explain how atomic emission spectroscopy can measure the concentration of sodium ions in a urine sample. | 3 | Heat excites electrons, which emit light as they fall back. The wavelength identifies sodium. The intensity is compared with a calibration curve from standards to give concentration. | Electrons excited and emit light ; Wavelength identifies sodium ; Intensity against calibration curve | Saying the sample absorbs all colours |  | Cover identification and then measuring how much.
+EXAM2#biology-u15-548-e2@2: State how ICP-MS identifies each element in a sample. | 2 | The plasma ionises the atoms. The ions are separated by mass to charge ratio. | Plasma ionises atoms ; Separated by mass to charge ratio | Saying it uses colour |  | Give the ionising step and the separating step.
+EXAM3#biology-u15-548-e3@2: Explain why ICP-MS is more appropriate than AES for testing drinking water for traces of mercury. | 3 | Mercury is present at a very low concentration. ICP-MS is far more sensitive than AES. It can detect parts per billion, so a toxic level would not be missed. | Very low concentration ; ICP-MS more sensitive ; Detects parts per billion | Saying AES cannot detect metals |  | Link the sample to the sensitivity of each technique.
+EV: established | ICP-MS ionises samples in an argon plasma and separates ions by mass to charge ratio, detecting trace elements at very low concentrations.
+T: Atomic emission spectroscopy (AES) | Identifying elements from the wavelengths of light their excited atoms emit
+T: ICP-MS | Inductively coupled plasma mass spectrometry: ionising a sample in plasma and separating ions by mass to charge ratio
+T: Calibration curve | A graph from standards of known concentration used to find an unknown concentration
+T: Mass to charge ratio | The value a mass spectrometer uses to separate and identify ions
+Q: What identifies an element in AES? | The wavelengths of light it emits.
+Q: What does the plasma do in ICP-MS? | Breaks the sample into atoms and ionises them.
+Q: When is ICP-MS chosen over AES? | For trace or toxic metals at very low concentrations.
+SUM: AES identifies metals from emitted wavelengths and measures them from light intensity.
+SUM: ICP-MS ionises samples in plasma and separates ions by mass to charge ratio.
+SUM: ICP-MS suits trace metals; AES suits common ions at higher concentrations.
+SRC: OCR, Cambridge Advanced National in Human Biology (H049) specification, instrumentation topic area (M1.5) | standard | 2026-12-10 | https://www.ocr.org.uk/Images/697578-specification-cambridge-advanced-national-in-human-biology.pdf
+SRC: Wikipedia, "Inductively coupled plasma mass spectrometry": an argon plasma ionises the sample and a mass spectrometer separates and detects the ions, reaching very low detection limits | secondary | 2026-12-10 | https://en.wikipedia.org/wiki/Inductively_coupled_plasma_mass_spectrometry
+
 ## Trophic levels
 TIER: AI-checked
 S: Ecologists number the steps in a food chain to show how far each organism is from the sun's energy. This lesson sets out the four trophic levels, explains what makes an apex predator, and shows how decomposers feed by digesting their food outside their cells.
@@ -14752,6 +15135,72 @@ SUM: Light meters, thermometers and soil probes measure abiotic factors at each 
 SUM: Compare habitats using the same size and number of random quadrats; a link is a correlation.
 SRC: OCR, GCSE (9–1) Biology A (Gateway Science) J247 specification, topic B6.3 and practical activity group on sampling: quadrats, transects and comparing habitats | standard | 2026-12-10 | https://www.ocr.org.uk/Images/234594-specification-accredited-gcse-gateway-science-suite-biology-a-j247.pdf
 SRC: OpenStax, Biology 2e, section 45.1 "Population Demography": quadrats are used to estimate the size and density of plant populations | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/45-1-population-demography
+
+## Planetary boundaries: safe limits for human impact
+TIER: AI-checked
+S: Your body keeps its internal conditions within safe limits, and scientists have asked whether the whole Earth has limits of its own. This lesson explains the idea of planetary boundaries, where humans stand against them, and how useful the idea is.
+LV: A level · AS and A level
+O: Explain the concept of planetary boundaries and the safe operating space for humanity
+O: Describe the nine planetary boundaries and relate them to human activities
+O: Evaluate the strengths and limitations of the planetary boundaries framework
+REQ: wjec-a-level-biology:section-b.347 @1,2,3
+PRE: Homeostasis, negative and positive feedback
+H: A safe operating space @1
+DNEED: A circle divided into nine wedges, one per planetary boundary, with a green inner zone for the safe operating space, a yellow band for the zone of increasing risk and red beyond; label each wedge.
+HOOK: For about 10 000 years, since farming began, Earth's climate has been unusually stable. Every city and crop field on the planet grew up under those conditions.
+P: In 2009 a group of Earth scientists led by Johan Rockström proposed **planetary boundaries**: limits for nine Earth-system processes that keep the planet in a state like the stable **Holocene** period in which human societies developed.
+P: Inside all the boundaries is a **safe operating space** for humanity. Beyond a boundary lies a **zone of increasing risk**, where the chance of large, damaging and possibly irreversible change grows.
+- Each boundary is set at the cautious end of the range of scientific uncertainty, a little like a speed limit set below the speed at which cars crash.
+- Past a certain point, a system may reach a **tipping point**, where positive feedback drives a change that cannot easily be reversed. For example, melting Arctic ice exposes dark sea that absorbs more heat, which melts more ice.
+M1@1: What does the "safe operating space" mean in the planetary boundaries framework? | The range of conditions inside all nine boundaries | The total area of land that humans are allowed to clear for farming | The layer of the upper atmosphere where most ozone is found | The temperature above which most ecosystems stop working | Staying inside every boundary keeps Earth close to the stable conditions humans developed in.
+K: **Planetary boundaries** mark the edge of a **safe operating space**. Crossing one moves Earth into a **zone of increasing risk**, where **tipping points** may be passed.
+H: The nine boundaries @2
+DNEED: A bar chart of the nine boundaries showing, for each, how far current human pressure lies inside or beyond its limit, with crossed boundaries shaded red.
+P: The nine processes, with examples of the human activities that push on them:
+- **Climate change**: carbon dioxide from burning fossil fuels and deforestation.
+- **Biosphere integrity**: loss of species and genetic diversity through habitat destruction and overexploitation.
+- **Land-system change**: clearing forests for farmland and cities.
+- **Freshwater change**: taking water from rivers and aquifers, and altering soil moisture.
+- **Biogeochemical flows**: nitrogen and phosphorus from fertilisers washing into rivers and seas, causing eutrophication.
+- **Ocean acidification**: carbon dioxide dissolving in seawater and lowering its pH, which harms animals that build calcium carbonate shells.
+- **Stratospheric ozone depletion**: CFCs breaking down the ozone layer.
+- **Atmospheric aerosol loading**: soot and other particles from burning fuel.
+- **Novel entities**: new substances made by humans, such as plastics and pesticides.
+P: By 2023 scientists judged that six of the nine boundaries had been crossed. The ozone layer is an example of recovery: after the Montreal Protocol banned CFCs, ozone depletion moved back inside its boundary.
+M2@2: Which human activity puts most pressure on the biogeochemical flows boundary? | Spreading nitrogen and phosphorus fertilisers on farmland | Releasing CFCs from old and broken refrigerators | Burning coal and gas in large power stations | Dumping plastic waste from ships into the sea | Fertiliser nitrogen and phosphorus run off into water and disturb natural nutrient cycles.
+K: The nine boundaries include **climate change**, **biosphere integrity**, **land-system change**, **freshwater change**, **biogeochemical flows** and **ocean acidification**. Several have already been crossed, but **ozone depletion** shows that action can bring a process back inside its limit.
+H: How useful is the idea? @3
+DNEED: A web of arrows linking land-system change to climate change, biosphere integrity and biogeochemical flows, labelled with the cause of each link.
+P: **Strengths** of the framework:
+- It gives a simple, science-based picture of how close humans are to dangerous change on a global scale.
+- It shows that the processes are linked. Clearing forest (land-system change) also releases carbon dioxide (climate change) and removes habitats (biosphere integrity).
+- It helps governments and businesses set targets, such as limits on carbon emissions.
+P: **Limitations**:
+- The exact position of each boundary is uncertain, and choosing how cautious to be is partly a value judgement.
+- Some processes, such as freshwater use and nutrient run-off, vary from place to place, so one global figure can hide serious local problems.
+- It says how much pressure the planet can take, but not how fairly that pressure should be shared between richer and poorer countries.
+!: "Crossing a boundary means disaster happens straight away." A boundary marks rising risk, not a cliff edge; harm may build up over years.
+M2@3: Why is a single global value a weakness for the freshwater boundary? | Water shortage can be severe in one region while the global total looks safe | Freshwater supplies are not affected by any human activity at all | Water use cannot be measured accurately on a global scale | The total amount of freshwater on Earth is increasing quickly | Freshwater problems are often local, so a global average can hide them.
+SA3@3: Suggest how crossing the land-system change boundary can affect other boundaries. | Clearing forest for farmland releases carbon dioxide, adding to climate change. It destroys habitats, so species and genetic diversity are lost, harming biosphere integrity. Fertiliser use on the new farmland can add to nitrogen and phosphorus run-off. | Releases carbon dioxide / adds to climate change ; Loss of habitats or species / harms biosphere integrity ; More fertiliser run-off / affects biogeochemical flows
+K: The framework links global processes and helps set targets, but its limits are **uncertain**, it can hide **local** problems and it says nothing about **fairness**.
+EXAM3#biology-u15-536-e1@1: Explain what is meant by a planetary boundary. | 3 | A limit set for an Earth-system process → staying inside it keeps Earth in stable Holocene-like conditions (the safe operating space) → beyond it the risk of large or irreversible change increases. | A limit for a global/Earth-system process ; Inside the limits is a safe operating space / stable conditions like the Holocene ; Crossing it increases the risk of large or irreversible change / tipping points | Defining it as a country's border ; Saying crossing it causes instant collapse |  | Accept a named process as an example for the first point.
+EXAM2#biology-u15-536-e2@2: Explain how burning fossil fuels puts pressure on two different planetary boundaries. | 2 | Carbon dioxide released adds to the greenhouse effect → climate change; carbon dioxide dissolves in the oceans and lowers pH → ocean acidification (or soot particles → aerosol loading). | Carbon dioxide adds to the greenhouse effect → climate change ; Carbon dioxide dissolves in seawater and lowers pH → ocean acidification / particles → aerosol loading | Saying fossil fuels cause ozone depletion ; Naming a boundary with no cause |  | Accept soot or particles harming air quality for the aerosol boundary.
+EXAM4#biology-u15-536-e3@3: Evaluate the use of the planetary boundaries framework to guide policy on human impact on the environment. | 4 | It gives a clear, science-based global picture → shows links between processes → but boundary positions are uncertain and partly value judgements → and global values hide local problems and say nothing about fair shares. | Gives a clear / science-based global measure of risk ; Shows that processes are linked / helps set targets ; Boundary positions are uncertain / involve value judgements ; Global values hide local problems or do not address fairness between countries | Only describing the nine boundaries ; Giving only advantages or only disadvantages |  | Maximum 2 marks if only strengths or only limitations are given.
+EV: established | The planetary boundaries framework (Rockström et al. 2009; updated by Steffen et al. 2015 and Richardson et al. 2023) is widely used, although the placing of individual boundaries remains debated.
+T: Planetary boundary | A limit for an Earth-system process, inside which human activity is unlikely to cause dangerous global change
+T: Safe operating space | The range of conditions inside all the planetary boundaries
+T: Holocene | The stable period of Earth's history over the last 10 000 or so years
+T: Tipping point | A threshold beyond which a change becomes self-reinforcing and hard to reverse
+T: Biosphere integrity | The variety and functioning of living things, including genetic diversity
+T: Novel entities | New substances made by humans, such as plastics and synthetic chemicals
+Q: What lies inside all nine planetary boundaries? | A safe operating space for humanity.
+Q: Name a planetary boundary that has moved back inside its limit. | Stratospheric ozone depletion, after CFCs were banned.
+Q: Give one limitation of the planetary boundaries framework. | Boundary positions are uncertain, or global values can hide local problems.
+SUM: Planetary boundaries are limits for nine Earth-system processes that define a safe operating space.
+SUM: Human activities such as fossil fuel use, deforestation and fertiliser use push on these boundaries, and several have been crossed.
+SUM: The framework links processes and guides targets, but its limits are uncertain and it ignores local detail and fairness.
+SRC: WJEC, GCE AS and A Level Biology specification, Unit 3 "Energy, Homeostasis and the Environment", Human impact on the environment | standard | 2026-12-10 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+SRC: Stockholm Resilience Centre, "Planetary boundaries" | secondary | 2026-12-10 | https://www.stockholmresilience.org/research/planetary-boundaries.html
 
 ## Ecosystems and interdependence
 TIER: AI-checked
@@ -30925,6 +31374,7 @@ LV: A level · AS and A level
 O: Explain how a vaccination programme protects a population through herd immunity
 O: Evaluate the ethical issues that must be considered when designing a vaccination programme
 REQ: eduqas-a-level-biology:section-b.467 @1,2
+REQ: wjec-a-level-biology:section-b.482 @2
 PRE: T cells, B cells and antibodies
 H: Protecting a population @1
 DNEED: Two crowds of people, one with few vaccinated and the infection spreading widely, one with most vaccinated and the infection blocked before it reaches an unvaccinated baby
@@ -30942,10 +31392,13 @@ DNEED: Flow chart of vaccine development from animal tests to clinical trials on
 P: Designing a vaccination programme raises **ethical** questions, where the good of the population has to be weighed against the rights of individuals:
 - **Testing**: new vaccines are tested on animals and then in **clinical trials** on volunteers, who take a risk for others' benefit. Volunteers must give **informed consent**, and some may receive a placebo instead of the vaccine.
 - **Side effects**: almost all vaccines carry a small risk of a harmful reaction. Is it right to give a healthy person something that could, rarely, harm them?
+- The balance of benefit and risk can differ between groups. In 2021 a very rare blood-clotting problem was linked to one COVID-19 vaccine, so the UK offered younger adults, who were at low risk from COVID-19, a different vaccine instead.
+- As a disease becomes rare, people see the vaccine's risks but no longer see the disease, so confidence can fall even though the vaccine is still needed.
 - **Compulsion or choice**: should vaccination be **compulsory**? Making it compulsory raises coverage and protects others, but takes away **individual choice**.
 - **Consent for children**: young children can't consent themselves, so parents decide for them.
 - **Priority**: when supplies are limited, who should be vaccinated first: health workers, the elderly, or those most likely to spread the disease?
 - **Cost and access**: should money go on vaccines or other treatments? Should richer countries share vaccines with poorer ones?
+- During the COVID-19 pandemic, richer countries bought large stocks of vaccine early while many poorer countries waited months; schemes such as COVAX aimed to share doses more fairly.
 P: There is rarely one right answer. When you **evaluate**, give arguments **for and against**, and reach a conclusion that weighs them.
 !: "An ethical issue is the same as a scientific question." Science can measure how safe a vaccine is; ethics asks whether it is right to act on that, such as whether to make vaccination compulsory.
 MS2@2: Which are ethical issues in designing a vaccination programme? | Whether vaccination should be compulsory ; Who should be vaccinated first when supply is limited ; Whether volunteers in trials give informed consent | How memory cells are produced ; Which antigen the vaccine contains ; How antibodies bind to antigens | Ethical issues are about what is right, such as compulsion, priority and consent; the others are scientific facts about how vaccines work.
@@ -30968,6 +31421,7 @@ Q: Give one ethical issue with testing new vaccines. | Volunteers or animals tak
 Q: Why is consent an issue when vaccinating children? | Young children can't consent themselves; parents decide.
 Q: Give one argument against compulsory vaccination. | It removes individual choice.
 Q: What must you include when asked to evaluate ethical issues? | Arguments for and against, and a conclusion.
+Q: Why might a vaccine be offered to older adults but not younger ones? | The disease harms older people more, so for them the benefit clearly outweighs the small risk of side effects.
 SUM: Vaccines produce memory cells, so a later infection meets a fast secondary response.
 SUM: Herd immunity protects people who can't be vaccinated by stopping the pathogen spreading.
 SUM: Ethical issues include testing on animals and volunteers, and the risk of side effects.
@@ -30975,6 +31429,53 @@ SUM: Compulsion raises coverage but removes choice; children can't consent thems
 SUM: Deciding priority, cost and global access to vaccines are also ethical questions.
 SRC: Eduqas, GCE A Level Biology specification, Option A "Immunology and disease": ethical considerations in designing vaccination programmes | standard | 2026-12-10 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
 SRC: OpenStax, Microbiology, section 18.5 "Vaccines": how vaccines produce immunity, herd immunity, and concerns about vaccine safety | secondary | 2026-12-10 | https://openstax.org/books/microbiology/pages/18-5-vaccines
+
+## Biosafety levels, cabinets and PPE
+TIER: AI-checked
+S: Scientists who handle bacteria, viruses and human samples must protect themselves, their colleagues and the public. This lesson explains the biosafety classification levels, how biosafety cabinets work, and how to use personal protective equipment.
+LV: Level 3 · BTEC National in Applied Human Biology
+O: Describe the biosafety classification levels and the containment each needs
+O: Explain how biosafety cabinets and personal protective equipment protect people and samples
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.115 @1,2
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.296 @1,2
+H: Biosafety classification levels @1
+HOOK: The same laboratory skills are used to grow harmless yeast and deadly Ebola virus. What has to change?
+P: Biological agents are placed in **hazard groups** by how likely they are to cause disease, how serious it is, whether it spreads to others and whether treatment or a vaccine exists. Each group matches a **containment** or **biosafety level** (BSL or CL):
+- **Level 1:** agents unlikely to cause disease in healthy people, such as non-pathogenic E. coli. Good laboratory practice: handwashing, lab coats, clean benches.
+- **Level 2:** agents that can cause disease but are unlikely to spread, with treatment available, such as Salmonella or Staphylococcus aureus. Restricted access, biohazard signs, and a cabinet for work that makes aerosols.
+- **Level 3:** agents that can cause serious disease and may spread by air, such as the bacterium that causes tuberculosis. Sealed rooms with negative pressure and filtered exhaust, and all work in a cabinet.
+- **Level 4:** agents causing severe, often untreatable disease that spreads easily, such as Ebola virus. Separate buildings, airlocks, full-body positive-pressure suits or class III cabinets.
+M1@1: Which level would be needed for work with the bacterium that causes tuberculosis? | Level 3 | Level 1 | Level 2 | No containment needed | It causes serious disease and spreads through the air, so it needs negative pressure and a cabinet.
+DNEED: A table-style diagram of biosafety levels 1 to 4 with an example agent for each and icons for lab coat, cabinet, negative-pressure room and full-body suit
+K: Agents are graded into **hazard groups** by severity, spread and treatment, matched to **biosafety levels 1 to 4**, from good practice to **negative pressure** labs and **full-body suits**.
+H: Biosafety cabinets and PPE @2
+P: A **biosafety cabinet** is an enclosed workspace with controlled airflow and **HEPA filters**, which trap microbes from the air.
+- **Class I:** air is drawn in at the front, away from the worker, and filtered out. Protects the worker but not the sample.
+- **Class II:** a curtain of inward air protects the worker, and filtered air flows down over the work, protecting the sample too. The most common type.
+- **Class III:** fully sealed; work is done through attached rubber gloves. Used for the most dangerous agents.
+DNEED: Cross-sections of class I, class II and class III biosafety cabinets with arrows showing the direction of airflow and the HEPA filters
+P: **Personal protective equipment (PPE)** includes lab coats or gowns, **gloves**, **eye protection** and, where needed, **respirators** or face shields. It is the last line of defence, used alongside cabinets and safe methods, not instead of them. PPE must fit, be put on before work, be removed carefully to avoid contaminating skin, and be disposed of or decontaminated, with hands washed afterwards.
+M2@2: Why does a class II cabinet protect the sample as well as the worker? | Filtered air flows down over the work | The worker reaches in through sealed gloves | Air blows out towards the worker | It has no filters at all | A downward flow of HEPA-filtered air stops microbes from the room reaching the sample.
+DNEED: A worker wearing PPE with labels for lab coat or gown, gloves, eye protection and respirator, and numbered steps for removing gloves without touching the outside
+SA3@2: Explain how a class II biosafety cabinet protects the worker and the sample. | Air is drawn in at the front, so microbes do not escape to the worker. HEPA-filtered air flows down over the work, protecting the sample. Exhaust air is filtered before it leaves. | Inward air protects worker ; Filtered downflow protects sample ; HEPA filters exhaust air
+K: **Class I** cabinets protect the worker, **class II** protect the worker and sample, and **class III** are sealed. **HEPA filters** trap microbes. **PPE** is the last line of defence and must be removed and disposed of safely.
+EXAM3#biology-u15-549-e1@1: Describe three factors used to place a microorganism in a hazard group. | 3 | The likelihood of disease in people. The severity of the disease. Whether it can spread or has treatment available. | Likelihood of disease ; Severity ; Spread or treatment available | Naming only the size of the microbe |  | Give three different factors linked to risk.
+EXAM2#biology-u15-549-e2@2: Compare a class I and a class II biosafety cabinet. | 2 | Both protect the worker with inward airflow. Only class II protects the sample, with downward filtered air. | Both protect worker ; Only class II protects sample | Saying class I uses sealed gloves |  | Give one similarity and one difference.
+EXAM3#biology-u15-549-e3@2: Explain why PPE should be used alongside a biosafety cabinet rather than instead of it. | 3 | The cabinet controls the hazard at source by filtering microbes from the air. PPE protects only the wearer. PPE can fail or be removed wrongly, so both are needed. | Cabinet controls hazard at source ; PPE protects only wearer ; PPE can fail, so both needed | Saying PPE is not needed |  | Compare what each control protects.
+EV: established | Biological agents are assigned to hazard groups 1 to 4 with matching containment levels.
+EV: established | Class II biosafety cabinets protect the worker, the sample and the environment using HEPA-filtered airflow.
+T: Biosafety level | A set of containment measures matched to the risk of the agents handled
+T: Biosafety cabinet | An enclosed workspace with filtered airflow for handling microbes
+T: HEPA filter | A high-efficiency filter that traps microbes from air
+T: PPE | Personal protective equipment such as gloves, gowns and eye protection
+Q: What does a HEPA filter do? | Traps microbes from the air.
+Q: Which cabinet class is fully sealed? | Class III.
+Q: Give two items of PPE. | Gloves and eye protection.
+SUM: Biological agents are graded into hazard groups matched to biosafety levels 1 to 4.
+SUM: Biosafety cabinets use HEPA-filtered airflow; class II protects worker and sample.
+SUM: PPE is the last line of defence and must be used and removed safely.
+SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 1 biosafety | standard | 2026-12-10 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: Wikipedia, "Biosafety level": the four levels of containment precautions used to isolate dangerous biological agents in a laboratory | secondary | 2026-12-10 | https://en.wikipedia.org/wiki/Biosafety_level
 
 ## Key ideas: energy and the cycling of matter
 TIER: AI-checked
@@ -32846,6 +33347,8 @@ REQ: aqa-a-level-biology:3.1.5.1.a @3
 REQ: aqa-a-level-biology:3.1.5.1.b @3
 REQ: aqa-a-level-biology:3.1.5.1.f @3
 REQ: ocr-a-level-biology-a-h020-h420-2:2.1.3.17 @4
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:ii.36 @4
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:ii.93 @4
 PRE: Monomers, polymers, condensation and hydrolysis
 H: Nucleotides @1
 HOOK: Every instruction for building you is written in an alphabet of just four letters. The letters are bases, and each one sits on a small unit called a nucleotide.
@@ -32869,6 +33372,12 @@ P: A DNA molecule is a **double helix**: two polynucleotide chains twisted aroun
 - **adenine** always pairs with **thymine**, with two hydrogen bonds;
 - **guanine** always pairs with **cytosine**, with three hydrogen bonds.
 D: bio-dna-rna-pairing
+P: DNA can be pulled out of cells in a school lab, for example from onion or strawberry tissue, and made to come out of solution by **precipitation**:
+- Grind the tissue with a solution of **detergent** and **salt**. The detergent breaks up the phospholipid bilayers of the cell surface membrane and the nuclear envelope, so the DNA is released.
+- The salt's Na⁺ ions gather round the negatively charged phosphate groups, so the DNA strands stop repelling each other and can clump together.
+- Filter the mixture, then add a **protease** to digest the histone proteins that DNA is wound round.
+- Trickle ice-cold **ethanol** down the side of the tube so it forms a layer on top. DNA does not dissolve in cold ethanol, so it precipitates where the layers meet as white threads that can be wound onto a glass rod.
+- Keep everything cold, so enzymes that would break the DNA into short pieces work only slowly.
 P: Each pair is a purine with a pyrimidine, so the helix has the same width all along. Because the pairing is specific, the sequence of one strand fixes the sequence of the other: if one strand reads AATTGGCC, its partner reads TTAACCGG. The two strands also run in opposite directions: they are **antiparallel**.
 P: An **RNA** molecule is usually a **single polynucleotide strand**, and it is **relatively short** compared with DNA: messenger RNA, for example, is a copy of just one gene.
 D: bio-dna-rna-al
@@ -32921,6 +33430,7 @@ Q: What bond joins nucleotides into a strand? | A phosphodiester bond, formed by
 Q: Which bases pair in DNA? | Adenine with thymine, and guanine with cytosine.
 Q: What are ribosomes made of? | RNA and proteins.
 Q: How did Chargaff's results support complementary base pairing? | In every species he tested, adenine equalled thymine and guanine equalled cytosine, as expected if A always pairs with T and G with C.
+Q: Why is ice-cold ethanol added when extracting DNA? | DNA is insoluble in cold ethanol, so it precipitates out as visible threads.
 SUM: A nucleotide is a pentose, a phosphate group and a base; DNA has deoxyribose and T, RNA has ribose and U.
 SUM: Condensation forms phosphodiester bonds, joining nucleotides into polynucleotides.
 SUM: DNA is a double helix held by hydrogen bonds between complementary base pairs; RNA is a relatively short, single strand.
@@ -33647,6 +34157,121 @@ SUM: Insulin has two chains joined by disulfide bonds; haemoglobin has four chai
 SRC: Eduqas, GCE A Level Biology specification, "Nucleic acids and their functions": modification and combination of polypeptides after translation | standard | 2026-12-10 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
 SRC: WJEC, GCE AS and A Level Biology specification, "Nucleic acids and their functions": modification and combination of polypeptides after translation | standard | 2026-12-10 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
 SRC: OpenStax, Biology 2e, section 4.4 "The Endomembrane System and Proteins": proteins are modified in the rough endoplasmic reticulum and Golgi apparatus and packaged into vesicles | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins
+
+## ATP as the cell's energy carrier
+TIER: AI-checked
+S: Almost everything a cell does, from pumping ions to building proteins, is powered by one small molecule. This lesson explains why ATP, not glucose, is the energy carrier that cells use, and how the energy it carries is put to work.
+LV: A level · AS and A level
+O: Describe the structure of ATP and explain how its hydrolysis releases energy
+O: Explain why ATP is a suitable immediate energy source and why cells do not use glucose directly
+O: Describe how ATP provides energy for cellular activities
+REQ: eduqas-a-level-biology:section-b.116 @1,2,3
+REQ: wjec-a-level-biology:section-b.135 @1,2,3
+PRE: Monomers, polymers, condensation and hydrolysis
+H: The structure of ATP @1
+HOOK: Your body holds less than 100 g of ATP at any moment, yet you make and break down roughly your own body mass of it every day.
+P: **ATP** (adenosine triphosphate) is a nucleotide derivative made of three parts:
+- the base **adenine**;
+- the pentose sugar **ribose**;
+- a chain of **three phosphate groups**.
+D: bio-atp-al
+P: The enzyme **ATP hydrolase** hydrolyses the bond to the last phosphate group, giving **ADP** and inorganic phosphate (Pᵢ) and releasing about 30 kJ per mole. ATP is remade from ADP and Pᵢ by **ATP synthase** in a condensation reaction, using energy from respiration or photosynthesis.
+M1@1: Which sugar is found in ATP? | Ribose | Deoxyribose | Glucose | Fructose | ATP contains ribose, a pentose sugar with five carbon atoms; deoxyribose is found in DNA.
+K: **ATP** = **adenine** + **ribose** + **three phosphates**. **ATP hydrolase** splits it into **ADP** + **Pᵢ**, releasing energy; **ATP synthase** remakes it.
+H: Why cells use ATP @2
+DNEED: A cycle diagram of ATP ⇌ ADP + Pᵢ, with energy from respiration and photosynthesis entering on the synthase side and energy for cell work leaving on the hydrolase side.
+P: Glucose stores much more energy per molecule, but cells use ATP as their immediate energy source because:
+- hydrolysis of ATP is a **single step** catalysed by one enzyme, so energy is released **quickly**, whereas getting energy from glucose takes many steps;
+- it releases energy in **small, manageable amounts**, matching what a reaction needs, so less is wasted as heat;
+- it is **soluble** and moves easily within the cell to where energy is needed;
+- it is **rapidly remade** from ADP and Pᵢ, so a small pool can be recycled over and over.
+P: ATP is not a long-term store. Energy is stored in molecules such as glycogen, starch and fat, and transferred to ATP when needed. That is why ATP is called the **energy currency** of the cell: it carries energy from where it is released to where it is used.
+M2@2: Why is ATP, rather than glucose, the immediate source of energy in cells? | Its hydrolysis is a single step that releases a small amount of energy quickly | It stores far more energy in each molecule than glucose does | It cannot be broken down by any enzymes in the cell | It is found only inside the mitochondria of cells | One quick step releasing a small packet of energy suits individual reactions.
+K: ATP releases energy **quickly** in **small amounts**, is **soluble** and is **rapidly remade**, so it is the cell's **energy currency**, not a store.
+H: How ATP drives cellular activity @3
+DNEED: ATP at the centre with arrows to five uses: protein synthesis, the sodium–potassium pump, muscle contraction, vesicle secretion and phosphorylation of glucose.
+P: ATP provides energy for:
+- **metabolic processes**: building large molecules such as proteins, DNA and polysaccharides;
+- **active transport**: changing the shape of carrier proteins, as in the sodium–potassium pump in neurones;
+- **movement**: muscle contraction, and movement of cilia and flagella;
+- **secretion**: forming the vesicles that carry substances out of cells;
+- **activation of molecules**: phosphorylation.
+P: In **phosphorylation**, the released phosphate is attached to another molecule, which makes it more reactive or changes its shape. For example, phosphorylating glucose at the start of glycolysis makes it react more easily, and phosphorylating a carrier protein changes its shape in active transport.
+!: "Breaking a bond in ATP releases energy." Breaking any bond takes in energy; energy is released overall because new, more stable bonds form during hydrolysis.
+M1@3: Which process uses ATP to change the shape of a carrier protein? | Active transport | Simple diffusion | Osmosis | Facilitated diffusion through a channel | Active transport moves substances against a gradient, using ATP.
+SA3@3: Describe how ATP provides energy for active transport. | ATP binds to the carrier protein and is hydrolysed to ADP and phosphate. The phosphate attaches to the carrier, changing its shape. This moves the substance across the membrane against its concentration gradient. | ATP hydrolysed (to ADP + Pᵢ) ; Phosphate attaches to / phosphorylates the carrier ; Carrier changes shape, moving the substance against its gradient
+K: ATP powers **synthesis**, **active transport**, **movement** and **secretion**, and **phosphorylates** molecules to make them more reactive.
+EXAM3#biology-u15-538-e1@1: Describe the structure of an ATP molecule. | 3 | Adenine base → joined to the pentose sugar ribose → with a chain of three phosphate groups attached. | Adenine ; Ribose ; Three phosphate groups | Naming deoxyribose ; Naming thymine or "adenosine plus one phosphate" |  | Accept "adenosine plus three phosphates" for two marks.
+EXAM4#biology-u15-538-e2@2: Give reasons why ATP is a suitable energy source for cells. | 4 | Hydrolysis is a single reaction, so energy is released quickly → releases energy in small amounts, suited to individual reactions, so little is wasted → ATP is soluble and easily moved within the cell → it is quickly remade from ADP and Pᵢ. | Single-step hydrolysis / releases energy quickly ; Small amounts of energy / less wasted as heat ; Soluble / easily transported in cell ; Rapidly resynthesised | Saying ATP stores large amounts of energy ; Saying ATP is a long-term store |  | Accept "phosphorylates other molecules, making them more reactive" as an alternative point.
+EXAM3#biology-u15-538-e3@3: Explain how ATP makes molecules more reactive. | 3 | ATP is hydrolysed to ADP and inorganic phosphate → the phosphate is added to another molecule (phosphorylation) → this makes it more reactive or changes its shape, lowering the activation energy of later reactions. | Hydrolysis of ATP to ADP + Pᵢ ; Phosphate added to another molecule / phosphorylation ; Molecule becomes more reactive / changes shape | Saying energy is made ; Saying ATP is used up permanently |  | Accept "lowers activation energy" for the third point.
+EV: established | ATP is the universal energy currency of cells; its hydrolysis is coupled to energy-requiring reactions, and it is continuously recycled from ADP and Pᵢ.
+T: ATP | Adenosine triphosphate, a nucleotide derivative that carries energy within cells
+T: ATP hydrolase | The enzyme that catalyses the hydrolysis of ATP to ADP and Pᵢ
+T: ATP synthase | The enzyme that catalyses the formation of ATP from ADP and Pᵢ
+T: ADP | Adenosine diphosphate, formed when ATP loses a phosphate group
+T: Phosphorylation | Adding a phosphate group to a molecule
+T: Energy currency | A molecule that carries energy from where it is released to where it is used
+Q: What are the products of ATP hydrolysis? | ADP and inorganic phosphate.
+Q: Why is ATP not a good long-term energy store? | It releases only small amounts of energy and is unstable; it is constantly recycled instead.
+Q: Name three cell processes that use ATP. | Active transport, muscle contraction and protein synthesis.
+SUM: ATP is made of adenine, ribose and three phosphate groups.
+SUM: ATP hydrolase breaks ATP into ADP and Pᵢ, releasing energy; ATP synthase remakes it.
+SUM: ATP releases energy quickly in small amounts and is rapidly recycled, so it is the immediate energy source.
+SUM: ATP powers synthesis, active transport, movement and secretion, and phosphorylates molecules.
+SRC: Eduqas, GCE A Level Biology specification, Component 1, "Importance of ATP" | standard | 2026-12-10 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
+SRC: WJEC, GCE AS and A Level Biology specification, Unit 3, "Importance of ATP" | standard | 2026-12-10 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+SRC: OpenStax, Biology 2e, section 6.4 "ATP: Adenosine Triphosphate" | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate
+
+## Intracellular and extracellular enzymes
+TIER: AI-checked
+S: Most enzymes never leave the cell that made them, but some are sent out to work elsewhere. This lesson compares enzymes that act inside cells with those that act outside them, and how extracellular enzymes are released.
+LV: A level · Year 1
+O: Describe the difference between intracellular and extracellular enzymes, with examples
+O: Explain how extracellular enzymes are made and secreted from cells
+REQ: eduqas-a-level-biology:section-b.100 @1,2
+REQ: wjec-a-level-biology:section-b.120 @1,2
+PRE: Enzymes
+H: Inside or outside the cell @1
+HOOK: The enzymes that digest your lunch work in your gut, outside any cell. Why don't they digest the cells that made them?
+P: Enzymes are **globular proteins** that catalyse reactions by lowering the activation energy. They are grouped by where they work:
+- **Intracellular enzymes** act inside the cell that made them, in the cytoplasm or inside organelles. Examples: **catalase**, which breaks down toxic hydrogen peroxide; the enzymes of **respiration** in mitochondria; **DNA polymerase** in the nucleus.
+- **Extracellular enzymes** are secreted and act outside the cell. Examples: **amylase** in saliva and the small intestine; **trypsin** from the pancreas, which digests proteins; enzymes released by fungi and bacteria to digest food in their surroundings (**saprotrophic** nutrition).
+P: So an enzyme acting intracellularly controls the cell's own metabolism, while one acting extracellularly changes the cell's surroundings. The next section shows how extracellular enzymes leave the cell.
+P: Extracellular digestion breaks large molecules such as starch and proteins into small soluble products, such as sugars and amino acids, which are small enough to be absorbed into cells.
+P: Some enzymes are kept safe while being made: trypsin is secreted as inactive **trypsinogen** and only activated in the gut, so it does not digest the pancreas.
+DNEED: Diagram of a cell with intracellular enzymes labelled inside (catalase, respiration enzymes) and extracellular enzymes leaving the cell and digesting large molecules outside.
+DNEED: Diagram of a fungal hypha secreting extracellular enzymes onto food, breaking starch and protein into sugars and amino acids that are absorbed back into the hypha.
+!: "Intracellular enzymes are only found in the cytoplasm." They also work inside organelles, such as the mitochondria and nucleus.
+M1@1: Which of these is an extracellular enzyme? | Amylase in saliva | Catalase in liver cells | DNA polymerase in the nucleus | Respiration enzymes in mitochondria | Amylase is secreted into the mouth and works outside cells; the others work inside the cell that made them.
+SA2@1: Explain why fungi release extracellular enzymes. | Fungi digest large food molecules outside their hyphae into small soluble molecules that can then be absorbed. | Large molecules cannot be absorbed / are insoluble ; Broken into small soluble molecules that are absorbed
+K: **Intracellular enzymes** such as **catalase** work inside cells; **extracellular enzymes** such as **amylase** and **trypsin** are secreted and break down large molecules outside cells.
+H: Making and secreting extracellular enzymes @2
+P: Extracellular enzymes leave the cell by the **secretory pathway**:
+- the enzyme is made by ribosomes on the **rough endoplasmic reticulum** and folds inside it;
+- it travels in a **vesicle** to the **Golgi apparatus**, where it is modified and packaged;
+- secretory vesicles carry it to the cell surface membrane, fuse with it and release the enzyme by **exocytosis**.
+P: Cells that secrete large amounts of enzyme, such as pancreatic cells, have lots of rough ER, a large Golgi apparatus, many mitochondria to supply ATP, and many vesicles.
+DNEED: Flow diagram of the secretory pathway: ribosomes on rough ER, vesicle to Golgi apparatus, secretory vesicle, exocytosis at the cell surface membrane.
+!: "Extracellular enzymes are made outside the cell." All enzymes are made inside cells; extracellular enzymes are made inside and then secreted.
+M3@2: Which process releases an extracellular enzyme from a cell? | Exocytosis | Diffusion through the phospholipid bilayer | Osmosis | Endocytosis | Secretory vesicles fuse with the cell surface membrane and release their contents by exocytosis.
+K: Extracellular enzymes are made on **rough ER**, packaged by the **Golgi apparatus** into **vesicles** and released by **exocytosis**.
+EXAM3#biology-u15-540-e1@1: Describe the difference between intracellular and extracellular enzymes, giving one example of each. | 3 | Intracellular enzymes act inside the cell that makes them, for example catalase. Extracellular enzymes are secreted and act outside the cell, for example amylase. | Intracellular act inside the cell ; Extracellular are secreted / act outside the cell ; Catalase as an intracellular example and amylase as an extracellular example | Saying extracellular enzymes are made outside the cell ; Giving two examples of the same type |  | Both examples are needed for the third mark.
+EXAM4#biology-u15-540-e2@2: Describe how an extracellular enzyme is produced and secreted by a cell. | 4 | The enzyme is made by ribosomes on the rough endoplasmic reticulum. It is transported in a vesicle to the Golgi apparatus, where it is modified and packaged. A secretory vesicle moves to the cell surface membrane. The vesicle fuses with the membrane and releases the enzyme by exocytosis. | Made on ribosomes on rough ER ; Vesicle to Golgi apparatus ; Modified / packaged into secretory vesicles ; Fuses with membrane / exocytosis | Saying the enzyme diffuses out ; Saying the Golgi makes the protein ; Missing the order of organelles |  | Award marks for correct order only.
+EXAM2#biology-u15-540-e3@1: Suggest why trypsin is secreted from the pancreas as inactive trypsinogen. | 2 | Active trypsin would digest proteins in the pancreatic cells that make it. It is only activated in the small intestine, where it is needed. | Prevents digestion of the cells / pancreas that make it ; Activated only where needed (in the gut) | Saying trypsinogen digests starch ; Saying trypsin works inside the cell |  | Accept self-digestion.
+EV: established | Digestive enzymes such as amylase and trypsin are secreted from cells by exocytosis after passing through the rough ER and Golgi apparatus, while enzymes such as catalase act within cells.
+T: Intracellular enzyme | An enzyme that acts inside the cell that made it
+T: Extracellular enzyme | An enzyme that is secreted and acts outside the cell
+T: Exocytosis | Release of substances from a cell when vesicles fuse with the cell surface membrane
+T: Secretory vesicle | A membrane-bound sac that carries substances to the cell surface for release
+Q: Give one example of an intracellular enzyme. | Catalase (or DNA polymerase, or respiration enzymes).
+Q: Give one example of an extracellular enzyme. | Amylase (or trypsin).
+Q: Which organelle packages enzymes for secretion? | The Golgi apparatus.
+Q: How is an extracellular enzyme released? | By exocytosis.
+SUM: Intracellular enzymes work inside cells; extracellular enzymes are secreted and digest large molecules outside cells.
+SUM: Extracellular enzymes pass from the rough ER to the Golgi apparatus and leave the cell by exocytosis.
+SRC: WJEC Eduqas, A Level Biology specification, Component 1, enzymes | standard | 2026-12-10 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+SRC: WJEC, A Level Biology specification, Unit 1, enzymes | standard | 2026-12-10 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+SRC: OpenStax, Biology 2e, 6.5 Enzymes | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/6-5-enzymes
 
 ## Eukaryotic cell structure and organelles
 TIER: AI-checked
@@ -35884,6 +36509,109 @@ SUM: Magnification equals image size divided by actual size.
 SRC: Eduqas, A level Biology specification, Component 2 section on levels of organisation and examining prepared slides | standard | 2026-12-08 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
 SRC: OpenStax, Anatomy and Physiology 2e, section 4.1 "Types of Tissues": epithelial, muscle and connective tissue | secondary | 2026-12-05 | https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues
 SRC: WJEC, A level Biology specification, section on levels of organisation and examining prepared slides | standard | 2026-12-08 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+
+## Cytotoxic T cells and cell-mediated immunity
+TIER: AI-checked
+S: Antibodies cannot reach a virus once it is hidden inside one of your own cells. This lesson explains how T cells recognise infected and cancerous cells by direct contact and destroy them, which is called cell-mediated immunity.
+LV: A level · Year 2
+O: Describe how T cells recognise infected and cancerous cells by direct contact
+O: Explain how cytotoxic T cells destroy pathogens, infected cells and cancer cells
+REQ: eduqas-a-level-biology:section-b.461 @1,2
+REQ: wjec-a-level-biology:section-b.476 @1,2
+PRE: Infection, hosts and disease patterns
+H: Recognising abnormal cells @1
+HOOK: A virus that has entered your cells is out of reach of antibodies in the blood. How does the immune system find and remove it?
+P: **Cell-mediated immunity** is the part of the specific immune response carried out by **T lymphocytes** (T cells), which act by touching other cells rather than by releasing antibodies into the blood. T cells mature in the **thymus**.
+P: T cells only respond to antigens displayed on the surface of a cell:
+- **Antigen-presenting cells**, such as macrophages, engulf a pathogen and display its antigens on their membrane.
+- Body cells infected by a virus show fragments of viral proteins on their surface, bound to **MHC** proteins.
+- **Cancer cells** display abnormal **tumour antigens**, made from mutated or unusual proteins.
+P: Each T cell has **T cell receptors** with one specific shape. When a receptor binds the matching antigen on a presenting cell, that T cell is activated and divides by **mitosis** to form a **clone** (**clonal selection** and **clonal expansion**). The clone contains:
+- **T helper cells**, which release **cytokines** that stimulate B cells, macrophages and cytotoxic T cells;
+- **cytotoxic T cells** (T killer cells), which destroy abnormal cells;
+- **memory T cells**, which stay in the body and give a faster response if the same antigen appears again.
+DNEED: Flow chart of cell-mediated immunity: antigen-presenting cell displays antigen, a T cell with a complementary receptor binds, clonal expansion produces T helper, cytotoxic and memory T cells.
+DNEED: Comparison diagram of three cells displaying antigens to a T cell: a macrophage presenting pathogen antigen, a virus-infected body cell with viral antigen on MHC, and a cancer cell with tumour antigen.
+!: "T cells recognise free viruses in the blood." T cells only recognise antigens presented on the surface of cells; free pathogens are dealt with by antibodies and phagocytes.
+M1@1: How does a T cell recognise a virus-infected body cell? | It binds a viral antigen shown on the cell surface | It detects antibodies released by the infected cell | It engulfs virus particles circulating in the blood | It senses the higher temperature of the infected cell | T cell receptors are complementary to one antigen, which must be presented on a cell surface.
+SA2@1: Explain why only a few T cells respond to a particular pathogen. | Each T cell has receptors of one specific shape, so only the T cells whose receptors are complementary to that pathogen's antigen bind and are activated. | Receptors have a specific shape ; Only complementary T cells bind the antigen / are selected
+K: **Cell-mediated immunity** depends on **T cells** whose specific **receptors** bind antigens presented on cell surfaces; activated T cells undergo **clonal expansion** into **helper**, **cytotoxic** and **memory** cells.
+H: Destroying infected and cancer cells @2
+P: A **cytotoxic T cell** binds directly to a body cell that presents the matching antigen. It then:
+- releases **perforin**, a protein that makes pores in the target cell's surface membrane;
+- passes in enzymes that trigger **apoptosis** (programmed cell death), so the cell breaks down in a controlled way;
+- detaches and moves on to kill further target cells.
+P: Killing infected cells stops viruses from using them to make new virus particles, so the infection cannot spread. Destroying cells that display tumour antigens removes many cancer cells before they form a tumour. The cell remains are cleared by **phagocytes**.
+P: The same process can cause problems: cytotoxic T cells attack **transplanted organs** whose cells carry foreign antigens, which is why transplant patients take **immunosuppressant** drugs.
+DNEED: Diagram of a cytotoxic T cell bound to an infected cell by its receptor and an antigen, releasing perforin that forms pores, leading to apoptosis.
+!: "Cytotoxic T cells make antibodies." Antibodies are made by plasma cells formed from B cells; cytotoxic T cells kill cells by direct contact.
+M3@2: Why must a cytotoxic T cell touch its target to kill it? | It must bind the antigen to release perforin onto it | It must swallow the whole target cell by phagocytosis | It needs to inject antibodies into the target cell | It can only kill cells by blocking their blood supply | Binding to the presented antigen brings the T cell close enough to release perforin and trigger apoptosis.
+K: **Cytotoxic T cells** bind directly to infected or **cancer** cells and release **perforin**, causing **apoptosis**; this stops viruses multiplying and removes abnormal cells.
+EXAM4#biology-u15-539-e1@1: Describe how T cells are activated during a cell-mediated immune response. | 4 | A macrophage engulfs the pathogen and presents its antigens on its surface. A T cell with a complementary receptor binds to the presented antigen. The T cell is activated and divides by mitosis to form a clone. The clone forms T helper cells, cytotoxic T cells and memory T cells. | Antigen presented on a cell surface (e.g. by a macrophage) ; T cell with complementary receptor binds ; Clonal expansion by mitosis ; Forms helper / cytotoxic / memory T cells | Saying T cells bind free pathogens ; Confusing T cells with B cells or plasma cells ; Saying T cells produce antibodies |  | Credit cytokines from T helper cells as an alternative to the last point.
+EXAM3#biology-u15-539-e2@2: Explain how cytotoxic T cells destroy cells infected with a virus. | 3 | The cytotoxic T cell binds to viral antigens presented on the infected cell's surface. It releases perforin, which makes pores in the cell membrane. This leads to apoptosis, so the virus cannot use the cell to replicate. | Binds antigen on infected cell surface ; Releases perforin forming pores in the membrane ; Cell dies by apoptosis so virus cannot replicate | Saying T cells engulf the cell ; Saying T cells release antibodies ; No mention of direct contact |  | Accept enzymes entering through pores for the third point.
+EXAM2#biology-u15-539-e3@2: Suggest why cytotoxic T cells can destroy some cancer cells. | 2 | Cancer cells display abnormal tumour antigens on their surface. Cytotoxic T cells with complementary receptors recognise these antigens and kill the cells. | Cancer cells have abnormal / tumour antigens ; T cells with complementary receptors bind and destroy them | Saying cancer cells are pathogens ; Saying antibodies kill cancer cells |  | Accept apoptosis for destroy.
+EV: established | Cytotoxic T cells recognise antigen presented on MHC class I molecules and kill target cells by releasing perforin and granzymes, which induce apoptosis.
+T: Cell-mediated immunity | Specific immune response in which T cells act by direct contact with cells
+T: Antigen-presenting cell | A cell that displays foreign antigens on its surface for T cells to recognise
+T: Cytotoxic T cell | A T cell that kills infected or cancerous cells by direct contact
+T: Perforin | A protein released by cytotoxic T cells that makes pores in a target cell's membrane
+T: Apoptosis | Programmed, controlled cell death
+T: Clonal expansion | Repeated mitosis of an activated lymphocyte to form many identical cells
+Q: Where do T cells mature? | In the thymus.
+Q: What three types of T cell form after clonal expansion? | T helper cells, cytotoxic T cells and memory T cells.
+Q: What does perforin do? | It makes pores in the target cell's membrane.
+Q: Why can cytotoxic T cells attack a transplanted organ? | Its cells carry foreign antigens.
+SUM: T cells recognise antigens presented on cell surfaces and are activated by clonal selection and expansion.
+SUM: Cytotoxic T cells bind directly to infected and cancer cells and use perforin to trigger apoptosis.
+SRC: WJEC Eduqas, A Level Biology specification, Component 3, immunology | standard | 2026-12-10 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+SRC: WJEC, A Level Biology specification, Unit 4, immunology | standard | 2026-12-10 | https://www.wjec.co.uk/media/mxbh1zaf/wjec-gce-biology-spec-from-2015-e-101025.pdf
+SRC: OpenStax, Biology 2e, 42.2 Adaptive Immune Response | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response
+
+## Antibody structure and function
+TIER: AI-checked
+S: Antibodies are proteins that recognise and help destroy pathogens. This lesson describes the structure of an antibody and explains the ways antibodies protect the body.
+LV: A level · OCR Biology A
+O: Describe the structure of an antibody and relate it to its function
+O: Explain the general functions of antibodies, including agglutination, opsonisation and neutralisation
+REQ: ocr-a-level-biology-a-h020-h420-2:ii.31 @1,2
+REQ: ocr-a-level-biology-a-h020-h420-2:4.1.1.28 @1,2
+REQ: ocr-a-level-biology-b-advancing-biology-h022-h422-2:3.2.2.6 @1,2
+PRE: Health and disease
+H: The structure of an antibody @1
+HOOK: Your body can make millions of different antibodies, yet they all share the same Y shape. How?
+P: An **antibody** (immunoglobulin) is a **glycoprotein** made by **plasma cells**, which come from B lymphocytes. It has **quaternary structure**: four polypeptide chains, two long **heavy chains** and two short **light chains**, held together by **disulfide bridges** to form a Y shape.
+- **Variable region:** the tips of the arms differ in amino acid sequence between antibodies, giving each one a specific **antigen-binding site** that is complementary in shape to one antigen.
+- **Constant region:** the same within a class of antibody; it binds to receptors on phagocytes.
+- **Hinge region:** flexible, so the two binding sites can move apart and attach to antigens on different pathogens.
+DNEED: A Y-shaped antibody showing two heavy and two light chains, disulfide bridges, the variable regions with two antigen-binding sites at the tips, the constant region and the hinge region
+M1@1: Which part of an antibody gives it specificity to one antigen? | The variable region | The constant region | The hinge region | The disulfide bridges | Its amino acid sequence differs between antibodies, giving a binding site complementary to one antigen.
+DNEED: Antibodies with two binding sites linking several bacteria into a clump, beside a single antibody fitting an antigen whose shape is complementary to its binding site
+K: An **antibody** has two **heavy** and two **light** chains joined by **disulfide bridges**. The **variable region** forms two specific **antigen-binding sites**; the **constant region** binds phagocytes; the **hinge** gives flexibility.
+H: How antibodies work @2
+P: Antibodies do not kill pathogens alone; they bind to antigens to form an **antigen-antibody complex** and make pathogens easier to destroy:
+- **Agglutination:** each antibody has two binding sites, so it can link pathogens into clumps that phagocytes engulf more easily and that cannot spread.
+- **Opsonisation:** antibodies act as **opsonins**, coating a pathogen so phagocytes recognise and engulf it faster.
+- **Neutralisation:** antibodies bind to toxins (**antitoxins**) or to the parts of viruses used to enter cells, so they cannot cause harm.
+M2@2: How does agglutination help destroy pathogens? | Clumped pathogens are engulfed more easily | It breaks open each pathogen's membrane | It changes the pathogen's DNA | It makes pathogens divide faster | Two binding sites let antibodies link pathogens together, so phagocytes take in many at once.
+SA2@2: Explain why antibodies have a hinge region. | The hinge is flexible, so the two binding sites can move apart and bind antigens on different pathogens, causing agglutination. | Flexible so binding sites move ; Bind two pathogens or agglutination
+DNEED: Three panels: antibodies clumping bacteria (agglutination), antibodies coating a bacterium being engulfed by a phagocyte (opsonisation), and antitoxins binding toxin molecules (neutralisation)
+K: Antibodies cause **agglutination**, act as **opsonins** for phagocytes, and **neutralise** toxins and viruses as **antitoxins**.
+EXAM3#biology-u15-546-e1@1: Describe the structure of an antibody. | 3 | Four polypeptide chains, two heavy and two light. Chains held by disulfide bridges. A variable region forms the antigen-binding site and a constant region is the same within a class. | Two heavy and two light chains ; Disulfide bridges ; Variable region antigen-binding site and constant region | Calling antibodies carbohydrates |  | Name the chains, how they are joined, then the regions.
+EXAM2#biology-u15-546-e2@1: Explain why an antibody binds only one type of antigen. | 2 | The variable region has a specific amino acid sequence. This gives a binding site complementary in shape to one antigen. | Specific amino acid sequence in variable region ; Complementary shape to one antigen | Saying antibodies and antigens are the same shape |  | Use the word complementary.
+EXAM3#biology-u15-546-e3@2: Describe three ways antibodies help the body destroy pathogens. | 3 | Agglutination clumps pathogens together. Opsonisation marks pathogens for phagocytes. Neutralisation by antitoxin blocks toxins or viruses. | Agglutination ; Opsonisation ; Neutralisation or antitoxin | Saying antibodies engulf pathogens |  | Give three separate functions, each with its effect.
+EV: established | Antibodies are made of two heavy and two light polypeptide chains joined by disulfide bridges, with variable antigen-binding regions.
+T: Antibody | A Y-shaped glycoprotein that binds a specific antigen
+T: Variable region | The part of an antibody that forms the specific antigen-binding site
+T: Opsonin | A molecule that coats a pathogen so phagocytes engulf it more easily
+T: Agglutination | Clumping of pathogens by antibodies
+Q: How many polypeptide chains does an antibody have? | Four: two heavy and two light.
+Q: What holds the chains together? | Disulfide bridges.
+Q: What is an antitoxin? | An antibody that neutralises a toxin.
+SUM: Antibodies are Y-shaped glycoproteins with two heavy and two light chains.
+SUM: The variable region gives each antibody a specific antigen-binding site.
+SUM: Antibodies cause agglutination, opsonisation and neutralisation.
+SRC: OCR, A Level Biology A (H420) specification, section 4.1.1 Communicable diseases, disease prevention and the immune system | standard | 2026-12-10 | https://www.ocr.org.uk/Images/171693-specification-accredited-as-level-gce-biology-a-h020.pdf
+SRC: OCR, A Level Biology B (Advancing Biology) (H422) specification, section 3.2.2 | standard | 2026-12-10 | https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf
 
 ## DNA in prokaryotes, eukaryotes and organelles
 TIER: AI-checked
@@ -38903,6 +39631,120 @@ SUM: Drugs can decrease transmission by blocking receptors or boosting the inhib
 SUM: Repeated drug use can reduce receptor numbers, causing tolerance.
 SRC: Eduqas, GCE A Level Biology specification, "Neural function": how chemicals such as organophosphates and psychoactive drugs affect transmission at synapses | standard | 2026-12-10 | https://www.eduqas.co.uk/media/2ltc54x1/eduqas-a-level-biology-spec-from-2015-e-0110.pdf
 SRC: OpenStax, Biology 2e, section 35.2 "How Neurons Communicate": neurotransmitters, receptors and the removal of neurotransmitter from the synaptic cleft | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate
+
+## Cell signalling with G proteins and cyclic AMP
+TIER: AI-checked
+S: A hormone such as glucagon never enters the liver cells it controls, yet it changes what happens deep inside them. This lesson follows the relay from a receptor on the membrane, through a G protein and a second messenger, to the enzymes that release glucose.
+LV: A level · AS and A level
+O: Describe how a hormone binding to a cell surface receptor activates a G protein
+O: Explain how adenylyl cyclase makes cyclic AMP and why cyclic AMP is called a second messenger
+O: Explain how an enzyme cascade amplifies the signal and leads to the breakdown of glycogen
+REQ: cambridge-cambridge-a-level-biology-9700:14.1.18 @1,2,3
+PRE: Homeostasis, negative and positive feedback
+H: Receptors and G proteins @1
+DNEED: A cell surface membrane with a glucagon molecule binding a receptor, and the linked G protein releasing GDP and binding GTP, then moving to adenylyl cyclase.
+HOOK: A single molecule of glucagon at a liver cell can lead to millions of glucose molecules being released into the blood.
+P: Glucagon and adrenaline are water-soluble hormones, so they cannot cross the phospholipid bilayer. Each binds to a specific **receptor** protein in the cell surface membrane. The hormone is the **first messenger**.
+P: The receptor spans the membrane and is linked on the inside to a **G protein**:
+- When the hormone binds, the receptor changes shape.
+- This activates the G protein: it releases **GDP** and binds **GTP** instead.
+- Part of the activated G protein moves along the membrane to an enzyme, **adenylyl cyclase**, and activates it. So hormone binding causes G-protein activation, leading in turn to the stimulation of adenylyl cyclase.
+M1@1: Why does glucagon need a receptor on the cell surface? | It is water-soluble, so it cannot cross the membrane | It is too small to stay inside the cell | It only works outside the body | It is a lipid that dissolves the membrane | Water-soluble hormones cannot pass through the hydrophobic core of the bilayer.
+K: The hormone (**first messenger**) binds a **receptor**, which activates a **G protein** by swapping **GDP** for **GTP**. The G protein then activates **adenylyl cyclase**.
+H: Cyclic AMP, the second messenger @2
+DNEED: Adenylyl cyclase on the inner face of the membrane converting ATP to cAMP, with cAMP binding and activating protein kinase A, and phosphodiesterase breaking cAMP down.
+P: Active **adenylyl cyclase** converts **ATP** into **cyclic AMP** (**cAMP**). cAMP is made inside the cell and carries the signal onwards, so it is called a **second messenger**.
+P: cAMP binds to and activates **protein kinase A**. A protein kinase is an enzyme that adds a phosphate group from ATP to other proteins, switching them on or off.
+- The signal is switched off when the G protein hydrolyses its GTP back to GDP, and an enzyme called **phosphodiesterase** breaks down cAMP. This lets the cell respond quickly to a change in hormone level.
+M2@2: What does adenylyl cyclase make? | Cyclic AMP from ATP | ATP from cyclic AMP | Glucose from glycogen | GTP from GDP | Adenylyl cyclase converts ATP into the second messenger cAMP.
+K: **Adenylyl cyclase** turns **ATP** into **cAMP**, the **second messenger**, which activates **protein kinase A**. **Phosphodiesterase** breaks cAMP down to end the signal.
+H: The cascade and amplification @3
+DNEED: A branching cascade diagram: one hormone → one receptor → many cAMP → many protein kinase A → more phosphorylase kinase → even more glycogen phosphorylase → huge numbers of glucose molecules.
+P: Protein kinase A starts an **enzyme cascade** in a liver cell:
+- It phosphorylates and activates **phosphorylase kinase**.
+- Phosphorylase kinase activates **glycogen phosphorylase**.
+- Glycogen phosphorylase breaks **glycogen** down to glucose (**glycogenolysis**), and glucose leaves the cell into the blood.
+P: At each step, one active enzyme activates many molecules of the next, so the signal is **amplified**. One hormone molecule can lead to the release of a huge number of glucose molecules, so the response is fast and large.
+!: "The hormone enters the cell and breaks down glycogen itself." The hormone stays outside; cAMP and the enzyme cascade do the work inside.
+M2@3: Why does an enzyme cascade amplify a signal? | Each active enzyme activates many molecules of the next enzyme | Each enzyme is used only once and then destroyed | The hormone is copied many times inside the cell | Glycogen molecules split into hormones | Every step multiplies the number of active molecules.
+SA3@3: Describe how glucagon binding to a liver cell leads to glycogen breakdown. | Glucagon binds to a receptor, which activates a G protein. The G protein activates adenylyl cyclase, which converts ATP to cAMP. cAMP activates protein kinase A, which starts an enzyme cascade that activates glycogen phosphorylase to break glycogen down to glucose. | Receptor activates G protein → adenylyl cyclase ; ATP → cAMP ; cAMP activates protein kinase → cascade → glycogen broken down to glucose
+K: cAMP starts an **enzyme cascade** through **protein kinase A** to **glycogen phosphorylase**, causing **glycogenolysis**. Each step **amplifies** the signal.
+EXAM4#biology-u15-537-e1@1: Describe how glucagon binding to its receptor leads to the production of cyclic AMP. | 4 | Glucagon binds to a specific receptor on the cell surface membrane → the receptor changes shape and activates a G protein → GDP is replaced by GTP and the G protein activates adenylyl cyclase → adenylyl cyclase converts ATP to cAMP. | Binds to specific receptor on cell surface membrane ; Receptor changes shape / activates G protein ; G protein (binds GTP and) activates adenylyl cyclase ; Adenylyl cyclase converts ATP to cAMP | Saying glucagon enters the cell ; Saying glucagon is converted to cAMP |  | Accept "adenylate cyclase".
+EXAM2#biology-u15-537-e2@2: Explain why cyclic AMP is described as a second messenger. | 2 | The hormone is the first messenger and stays outside the cell → cAMP is made inside the cell in response and passes the signal on to protein kinase. | Hormone is the first messenger / does not enter the cell ; cAMP is made inside the cell and carries the signal on (to protein kinase) | Saying cAMP is a hormone ; Saying it is made by the pancreas |  | Both points need the inside/outside contrast to score.
+EXAM3#biology-u15-537-e3@3: Explain how the cyclic AMP pathway allows a small amount of glucagon to cause a large rise in blood glucose. | 3 | cAMP activates protein kinase, which starts an enzyme cascade → each active enzyme activates many molecules of the next → so many glycogen phosphorylase molecules break down glycogen to glucose (amplification). | Protein kinase / enzyme cascade ; Each enzyme activates many of the next ; Amplification → much glycogen broken down to glucose | Saying glucagon is copied ; Saying glucagon itself breaks down glycogen |  | Accept "amplification" in context for the second point.
+EV: established | The glucagon–cAMP–protein kinase A pathway is a well-characterised example of G-protein-coupled receptor signalling; Sutherland received the 1971 Nobel Prize for discovering cAMP as a second messenger.
+T: G protein | A membrane protein, activated when it binds GTP, that relays a signal from a receptor to an enzyme
+T: Adenylyl cyclase | An enzyme that converts ATP into cyclic AMP
+T: Cyclic AMP (cAMP) | A second messenger made from ATP inside a cell
+T: Second messenger | A molecule made inside a cell that passes on the signal from a hormone bound outside
+T: Protein kinase | An enzyme that adds phosphate groups to other proteins, changing their activity
+T: Enzyme cascade | A sequence of enzymes, each activating many of the next, which amplifies a signal
+T: Glycogenolysis | The breakdown of glycogen to glucose
+Q: What does a G protein bind when it is activated? | GTP, in place of GDP.
+Q: Which enzyme does cAMP activate? | Protein kinase A.
+Q: Which enzyme breaks cAMP down? | Phosphodiesterase.
+SUM: A hormone binds a receptor, which activates a G protein.
+SUM: The G protein activates adenylyl cyclase, which turns ATP into the second messenger cAMP.
+SUM: cAMP activates protein kinase A, starting an enzyme cascade that amplifies the signal and breaks down glycogen.
+SRC: Cambridge International AS & A Level Biology (9700) syllabus, section 14.1 "Homeostasis in mammals" | standard | 2026-12-10 | https://www.cambridgeinternational.org/Images/664560-2025-2027-syllabus.pdf
+SRC: OpenStax, Biology 2e, section 9.2 "Propagation of the Signal" | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/9-2-propagation-of-the-signal
+
+## Digestive and excretory systems
+TIER: AI-checked
+S: The digestive system breaks food down and absorbs it; the excretory system removes the waste the body makes. This lesson links the structure of each organ to its function, and shows how disorders of these systems affect health.
+LV: Level 3 · BTEC National in Applied Human Biology
+O: Relate the structure of the organs of the digestive system to digestion and absorption
+O: Relate the structure of the kidney and nephron to excretion and water balance
+O: Explain how disorders of the digestive and excretory systems affect health
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.32 @1,2,3
+REQ: pearson-btec-national-applied-human-biology-2:unit-1.213 @1,2,3
+PRE: Health and disease
+H: The digestive system @1
+HOOK: The small intestine is about six metres long, folded into your abdomen. Why does it need to be so long?
+P: **Digestion** breaks large insoluble molecules into small soluble ones that can be **absorbed**. It is both mechanical (chewing, churning) and chemical (**enzymes**).
+- **Mouth:** teeth break food up; salivary **amylase** starts starch digestion.
+- **Oesophagus:** muscle contractions (**peristalsis**) push food to the stomach.
+- **Stomach:** muscular walls churn food; **hydrochloric acid** kills microbes and gives the low pH for **protease** (pepsin).
+- **Pancreas and liver:** the pancreas releases amylase, protease and **lipase**; the liver makes **bile**, stored in the gall bladder, which neutralises acid and **emulsifies** fats.
+- **Small intestine:** digestion finishes and products are absorbed. **Villi** and microvilli give a huge surface area, walls are one cell thick, and a rich capillary network keeps a steep concentration gradient.
+- **Large intestine:** water is absorbed and faeces are formed; this removal of undigested food is **egestion**, not excretion.
+DNEED: A labelled diagram of the digestive system from mouth to anus, with an enlarged villus showing microvilli, a thin wall, capillaries and a lacteal
+M1@1: How are villi adapted for absorption? | Large area and many capillaries | Thick walls and few capillaries | A smooth surface without folds | They release hydrochloric acid | Microvilli, a one-cell-thick wall and many capillaries make diffusion and active uptake fast.
+K: Food is digested mechanically and by **enzymes** (**amylase**, **protease**, **lipase**), helped by **bile**. **Villi** give a large **surface area** for absorption; the large intestine absorbs **water**.
+H: The excretory system @2
+P: **Excretion** removes waste made by metabolism, such as **urea** (made in the liver from excess amino acids), carbon dioxide and excess water and salts. The **kidneys** filter the blood; urine passes down the **ureters** to the **bladder** and out through the **urethra**.
+P: Each kidney contains about a million **nephrons**:
+- **Ultrafiltration:** high pressure in the **glomerulus** forces water, glucose, salts and urea into **Bowman's capsule**; blood cells and proteins are too big to pass.
+- **Selective reabsorption:** in the proximal tubule all glucose and much water and salt are taken back into the blood.
+DNEED: A diagram of the urinary system showing two kidneys, renal arteries and veins, ureters, bladder and urethra, with arrows showing the path of urine
+- **Water balance:** **ADH** from the pituitary makes the collecting duct more permeable, so more water is reabsorbed when the body is short of water.
+DNEED: A labelled nephron showing the glomerulus, Bowman's capsule, proximal tubule, loop of Henle, distal tubule and collecting duct, with arrows for filtration and reabsorption
+M2@2: Why is there normally no protein in urine? | Proteins are too large to be filtered | Proteins are all reabsorbed in the loop of Henle | Proteins are broken down in the bladder | Proteins are removed by ADH | The filter in the glomerulus lets small molecules through but holds back large proteins and cells.
+K: The **kidneys** excrete **urea**, water and salts. In the **nephron**, **ultrafiltration** at the **glomerulus** is followed by **selective reabsorption**; **ADH** controls water reabsorption.
+H: Disorders and health @3
+P: When structure is damaged, function and health suffer. In **coeliac disease** an immune reaction to gluten flattens the villi, so less surface area means poor absorption, weight loss and anaemia. In **chronic kidney disease**, often caused by diabetes or high blood pressure, fewer working nephrons mean urea and salts build up and protein may leak into urine; severe cases need **dialysis** or a **transplant**. A diet high in fibre and fluid helps the gut, and controlling blood pressure and glucose protects the kidneys.
+M1@3: Why does coeliac disease cause poor absorption of nutrients? | The villi are flattened, reducing surface area | The stomach stops making acid | The kidneys filter out nutrients | Bile is made in the pancreas instead | Damaged villi give less surface area, so fewer nutrients pass into the blood.
+SA3@3: Explain how chronic kidney disease affects health. | Fewer nephrons work, so urea and salts build up in the blood. Protein may leak into urine. Severe cases need dialysis or a transplant. | Urea or salts build up ; Protein in urine ; Dialysis or transplant
+K: **Coeliac disease** flattens **villi**, reducing absorption; **chronic kidney disease** lets **urea** build up and may need **dialysis** or a **transplant**.
+EXAM3#biology-u15-547-e1@1: Explain how the small intestine is adapted for absorbing digested food. | 3 | Villi and microvilli give a large surface area. The wall is one cell thick, a short diffusion distance. A rich blood supply keeps a steep concentration gradient. | Villi or microvilli give large surface area ; Thin wall short distance ; Blood supply keeps gradient | Saying villi digest food |  | Give each feature and how it speeds absorption.
+EXAM3#biology-u15-547-e2@2: Describe how urine is formed in a nephron. | 3 | Ultrafiltration in the glomerulus forces small molecules into Bowman's capsule under high pressure. Glucose and some water and salts are selectively reabsorbed. Water reabsorption in the collecting duct is controlled by ADH. | Ultrafiltration in glomerulus ; Selective reabsorption of glucose ; ADH controls water reabsorption | Saying blood cells are filtered |  | Follow the filtrate through the nephron in order.
+EXAM2#biology-u15-547-e3@3: Explain why a person with chronic kidney disease may need dialysis. | 2 | Their kidneys cannot remove enough urea and salts. Dialysis removes these wastes from the blood instead. | Kidneys cannot remove urea or salts ; Dialysis removes wastes from blood | Saying dialysis repairs the kidney |  | Say what fails, then what dialysis does.
+EV: established | Coeliac disease damages the villi of the small intestine, reducing absorption.
+EV: established | The nephron forms urine by ultrafiltration and selective reabsorption, with ADH controlling water reabsorption.
+T: Villus | A finger-like fold of the small intestine lining that increases surface area
+T: Bile | A liquid from the liver that neutralises acid and emulsifies fats
+T: Nephron | The filtering unit of the kidney
+T: Ultrafiltration | Filtering of small molecules out of the blood under high pressure in the glomerulus
+T: Urea | A nitrogen-containing waste made in the liver from excess amino acids
+Q: What does lipase digest? | Fats into fatty acids and glycerol.
+Q: Where is urea made? | In the liver.
+Q: What does ADH do? | Increases water reabsorption in the collecting duct.
+SUM: Digestion breaks food into small soluble molecules using enzymes and bile.
+SUM: Villi give a large surface area and rich blood supply for absorption.
+SUM: Kidneys excrete urea by ultrafiltration and selective reabsorption, with ADH controlling water.
+SUM: Coeliac disease and chronic kidney disease show how damaged structure harms health.
+SRC: Pearson, BTEC National in Applied Human Biology specification, Unit 1 learning aim A4 Digestive and excretory system | standard | 2026-12-10 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
+SRC: NHS, "Coeliac disease": a condition where your immune system attacks your own tissues when you eat gluten, damaging the gut | secondary | 2026-12-10 | https://www.nhs.uk/conditions/coeliac-disease/
 
 ## Genotype, phenotype and monohybrid inheritance
 TIER: AI-checked

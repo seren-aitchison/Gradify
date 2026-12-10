@@ -2543,6 +2543,11 @@
      "module": "Organisms exchange substances with their environment"
     },
     {
+     "id": "u15-550",
+     "title": "The bell jar model and the evidence on smoking",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
      "id": "u15-118",
      "title": "Key ideas: molecules, cells and organ systems",
      "module": "Organisation"
@@ -3143,6 +3148,31 @@
      "module": "Organisation"
     },
     {
+     "id": "u15-541",
+     "title": "The neurologist's role in brain care",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-542",
+     "title": "Treatment plans for brain injuries and disorders",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-543",
+     "title": "Cellular injury, adaptation and repair",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-544",
+     "title": "The role of a physiologist",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-545",
+     "title": "Specialist clinics, support groups and food agencies",
+     "module": "Organisation"
+    },
+    {
      "id": "u15-198",
      "title": "The light-dependent reaction",
      "module": "Energy transfers in and between organisms"
@@ -3313,6 +3343,11 @@
      "module": "Energy transfers in and between organisms"
     },
     {
+     "id": "u15-548",
+     "title": "Identifying metal ions with spectrometry",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
      "id": "u15-100",
      "title": "Trophic levels",
      "module": "Ecology"
@@ -3415,6 +3450,11 @@
     {
      "id": "u15-523",
      "title": "Sampling organisms in the field",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-536",
+     "title": "Planetary boundaries: safe limits for human impact",
      "module": "Ecology"
     },
     {
@@ -4468,6 +4508,11 @@
      "module": "Infection and response"
     },
     {
+     "id": "u15-549",
+     "title": "Biosafety levels, cabinets and PPE",
+     "module": "Infection and response"
+    },
+    {
      "id": "u15-119",
      "title": "Key ideas: energy and the cycling of matter",
      "module": "Bioenergetics"
@@ -4638,6 +4683,16 @@
      "module": "Biological molecules"
     },
     {
+     "id": "u15-538",
+     "title": "ATP as the cell's energy carrier",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-540",
+     "title": "Intracellular and extracellular enzymes",
+     "module": "Biological molecules"
+    },
+    {
      "id": "u15-105",
      "title": "Eukaryotic cell structure and organelles",
      "module": "Cells"
@@ -4770,6 +4825,16 @@
     {
      "id": "u15-497",
      "title": "Tissues under the microscope",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-539",
+     "title": "Cytotoxic T cells and cell-mediated immunity",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-546",
+     "title": "Antibody structure and function",
      "module": "Cells"
     },
     {
@@ -4965,6 +5030,16 @@
     {
      "id": "u15-525",
      "title": "Drugs, pesticides and synaptic transmission",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-537",
+     "title": "Cell signalling with G proteins and cyclic AMP",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-547",
+     "title": "Digestive and excretory systems",
      "module": "Organisms respond to changes in their internal and external environments"
     },
     {
