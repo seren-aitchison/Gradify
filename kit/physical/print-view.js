@@ -25,10 +25,12 @@ export function openPrintPanel(ctx) {
     <label>Weeks <select name="weeks">${[1, 2, 4, 8, 12].map((n) => `<option ${n === 4 ? "selected" : ""}>${n}</option>`).join("")}</select></label>
     <label class="pc-chk"><input type="checkbox" name="cal"> Include sessions from my other calendar</label>
     <div class="pp-act"><button type="button" class="cp-pill" data-print>Print</button><button value="close" class="cp-pill">Close</button></div>
-    <output data-pp-out aria-live="polite" class="small"></output>${interestHtml()}</form>`;
+    <output data-pp-out aria-live="polite" class="small"></output>
+    <p class="small"><a href="#/print" data-pp-more>Topic sheets and the Momentum tracker</a></p>${interestHtml()}</form>`;
   document.body.append(dlg);
   const say = (t) => { const o = dlg.querySelector("[data-pp-out]"); if (o) o.textContent = t; };
   dlg.addEventListener("close", () => dlg.remove());
+  dlg.querySelector("[data-pp-more]")?.addEventListener("click", () => dlg.close());
   dlg.querySelector("[data-print]").addEventListener("click", async () => {
     const f = dlg.querySelector("form"), q = (n) => f.elements[n];
     const pages = [...dlg.querySelectorAll('input[name="page"]:checked')].map((x) => x.value);

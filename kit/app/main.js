@@ -15,7 +15,8 @@ import { dailyLoopHtml, wireDailyLoop, quietHtml, dayMode } from "./daily-views.
 import { spineContext, updateFab, renderCards, renderWallet, compassCardHtml } from "./cards-view.js";
 import { todayOffer, offerHtml, wireOffer as wireIntelOffer, insightFor, wireInsight } from "./state-views.js";
 import { renderHabits, renderWellbeing, renderFitness, renderAdmin, recoveryNow, recoveryCardHtml, sessionSound } from "./support-views.js";
-import { renderQualifications, renderChapter } from "./record-views.js";
+import { renderQualifications, renderChapter, renderBring } from "./record-views.js";
+import { renderRequest } from "./request-views.js";
 import { renderWork } from "./work-views.js";
 import { renderSocial, renderId, renderConnect, renderPeople, renderCircles, renderProofOfDay, renderSwipe } from "./social-views.js";
 import { renderPrint } from "./print-views.js";
@@ -256,7 +257,7 @@ const routes = { invite: renderInvite, library: renderLibraryRoute, review: rend
   work: (a) => renderSupport((v, c) => renderWork(v, c, a)),
   // the Studio, the small things and vision boards (kit/app/studio-views.js)
   studio: (a, more) => renderSupport((v, c) => renderStudio(v, c, a, more)), vision: (a) => renderSupport((v, c) => renderVision(v, c, a)),
-  qualifications: () => renderSupport(renderQualifications), chapter: () => renderSupport(renderChapter), career: () => renderSupport(renderCareer),
+  qualifications: () => renderSupport(renderQualifications), bring: () => renderSupport(renderBring), request: (a) => renderSupport((v, c) => renderRequest(v, c, a)), chapter: () => renderSupport(renderChapter), career: () => renderSupport(renderCareer),
   ...(LOCAL_EXCHANGE ? { exchange: () => renderSupport(renderExchange) } : {}) };
 // ---------- Section tabs: each LifeOS section's own top bar ----------
 // Every section's page is split into a few panes, shown one at a time from tabs in the top bar (white labels, a

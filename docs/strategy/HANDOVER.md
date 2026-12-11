@@ -11,6 +11,20 @@ This note is for whoever picks up the strategy minutes build, either the owner o
   Local Skills Exchange, going global and physical products in one batch. The same recovery steps apply: list them
   with `git branch -a | grep worktree-agent` and merge any with commits.
 
+## Update: after the push to main (11 Dec 2026)
+
+All writer branches were merged and pushed to `main`; their worktrees are gone. Where both sessions had built the same
+thing, main's version was kept and the duplicate removed: `kit/wallet/ingest.js` (main's `kit/wallet/formats.js` reads
+more formats), `kit/app/skills-views.js` and its `skill_checks` migration (main's Local Exchange), and
+`kit/cards/career/stories.js` and `roles.js` (main's `articulate.js` and `employer.js`). What only one side had is wired
+back in on main's code:
+- `#/bring` (P26): bring in a credential from another issuer, checked with `formats.js` and kept on the Qualifications
+  card (`kit/wallet/bring.js`, `tests/bring.test.mjs`).
+- `#/request/<code>` (P25, `kit/app/request-views.js`) and the "Asking someone for their proof?" form on `verify.html`.
+- RQF, SCQF and EQF levels on each qualification (`kit/cards/qualifications/frameworks.js`).
+- `#/print` is now topic sheets and the Momentum tracker only; week, month, exam-date and divider pages are the Plan's
+  "Print my planner pages" panel (`kit/physical/`). Each links to the other.
+
 ## Where things stand
 
 - **Branch:** `claude/bold-ride-2qe1hf`. Chemistry is complete: AQA GCSE and A level, 134 lessons.

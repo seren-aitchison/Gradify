@@ -44,6 +44,7 @@
     .qr { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
     .qr svg { border-radius: 12px; }
     .empty { text-align: center; padding: 40px 0; }
+    .field { width: 100%; min-height: 44px; font-size: 15px; border-radius: 12px; border: 1px solid var(--line); padding: 0 12px; background: var(--bg); color: var(--fg); box-sizing: border-box; }
   </style>
 
   <!-- module-preload: written by scripts/preload-modules.mjs; run it after changing imports -->
@@ -51,6 +52,7 @@
   <link rel="modulepreload" href="/kit/wallet/qr.js">
   <link rel="modulepreload" href="/kit/wallet/vc.js">
   <link rel="modulepreload" href="/kit/wallet/formats.js">
+  <link rel="modulepreload" href="/kit/wallet/verifier.js">
   <link rel="modulepreload" href="/kit/core/locale.js">
   <link rel="modulepreload" href="/kit/wallet/grade.js">
   <link rel="modulepreload" href="/kit/curriculum/scales.js">
@@ -67,6 +69,7 @@
     import { qrSvg } from "/kit/wallet/qr.js";
     import { ISSUER } from "/kit/wallet/vc.js";
     import { check, exportAs } from "/kit/wallet/formats.js";
+    import { requestFrom, requestLink } from "/kit/wallet/verifier.js";
     import { formatDate, regionFrom } from "/kit/core/locale.js";
     const root = document.getElementById("verify");
     const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -124,6 +127,18 @@
         ${note ? `<section class="box verdict bad"><span class="mark" aria-hidden="true">✕</span><div><p class="sub">${esc(note)}</p></div></section>` : ""}
         <form class="box" data-check><label for="vc"><h2>The credential</h2></label><textarea id="vc" spellcheck="false" placeholder='{ "@context": [...], "type": ["VerifiableCredential", "OpenBadgeCredential"], ... }'></textarea>
           <div class="row" style="margin-top:10px"><button class="pp-btn primary" type="submit">Check it</button><label class="pp-btn" style="display:inline-flex;align-items:center">Choose a file<input type="file" accept=".json,.jwt,.txt,application/json,application/ld+json,text/plain" hidden></label></div></form>`;
+      // the Verifier Trust Signal (P25), asker's side: a request link the holder opens at #/request/<code>
+      root.insertAdjacentHTML("beforeend", `<form class="box" data-ask><h2>Asking someone for their proof?</h2><p class="fine">Make a request link and send it to them. They see who is asking before they choose what to share, and the page they send back shows you as who it was shared with. A request made here isn't signed, so it shows as "not verified"; to show as verified, sign it with a key published on your website.</p>
+          <dl><dt><label for="ask-n">Organisation</label></dt><dd><input id="ask-n" name="n" maxlength="80" required class="field"></dd>
+          <dt><label for="ask-d">Website</label></dt><dd><input id="ask-d" name="d" maxlength="120" placeholder="example.co.uk" class="field"></dd>
+          <dt><label for="ask-p">What for</label></dt><dd><input id="ask-p" name="p" maxlength="200" placeholder="e.g. Apprenticeship application" class="field"></dd></dl>
+          <div class="row" style="margin-top:10px"><button class="pp-btn primary" type="submit">Make the request link</button></div><div data-asked aria-live="polite"></div></form>`);
+      root.querySelector("[data-ask]").addEventListener("submit", (e) => {
+        e.preventDefault(); const fd = new FormData(e.target), out = e.target.querySelector("[data-asked]");
+        let url; try { url = requestLink(requestFrom({ name: fd.get("n"), domain: fd.get("d"), purpose: fd.get("p"), fields: ["assessed", "growth"] }), location.origin); } catch (err) { out.innerHTML = `<p class="fine">${esc(err.message)}</p>`; return; }
+        out.innerHTML = `<p class="fine" style="margin-top:10px">Send this link to the person you're asking. It works for 14 days.</p><textarea readonly style="min-height:80px" aria-label="Request link">${esc(url)}</textarea>`;
+        ga("verifier_request_made", { signed: false });
+      });
       const f = root.querySelector("[data-check]"), ta = root.querySelector("#vc");
       f.querySelector("input[type=file]").addEventListener("change", async (e) => { const file = e.target.files[0]; if (file && file.size < 200000) ta.value = await file.text(); });
       f.addEventListener("submit", (e) => { e.preventDefault(); if (!ta.value.trim()) return form("Paste the whole credential, or choose its file."); show(ta.value, { source: "file" }); });
