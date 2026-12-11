@@ -48,12 +48,14 @@ Deno.serve(async (req) => {
     // what this learner has been sent today, on any device
     const kinds = [...new Set(devices.filter((d) => d.sent_day === day).flatMap((d) => d.sent_kinds || []))];
     const since = new Date(now - 400 * 864e5).toISOString();
-    const [cards, blocks, activity] = await Promise.all([
+    const [cards, blocks, activity, admin] = await Promise.all([
       db.from("cards").select("document_id, topic, reps, last_rating, due_at, suspended").eq("user_id", userId).then((r) => r.data ?? []),
       db.from("plan_blocks").select("day, start_min, end_min, title, cal, done").eq("user_id", userId).gte("day", new Date(now - 864e5).toISOString().slice(0, 10)).lte("day", new Date(now + 22 * 864e5).toISOString().slice(0, 10)).then((r) => r.data ?? []),
       db.from("activity").select("at").eq("user_id", userId).gte("at", since).then((r) => r.data ?? []),
+      // Life Admin tasks for the Opportunity Window (kit/intel/nudges.js adminRemind): only the tasks, nothing else
+      db.from("profiles").select("admin:learner->admin").eq("id", userId).maybeSingle().then((r) => r.data?.admin ?? null, () => null),
     ]);
-    const nudges = decideNudges(summaryFromRows({ cards, blocks, activity, now, tz }), { now, tz, prefs, sent: { day, kinds } });
+    const nudges = decideNudges(summaryFromRows({ cards, blocks, activity, admin, now, tz }), { now, tz, prefs, sent: { day, kinds } });
     // the dots board's morning brief (quietly none before the migration: the query just errors)
     const extra: { kind: string; title: string; body: string; url: string; tag: string }[] = [];
     // the brief the learner asked for stands in for the Morning Door, only when nothing else goes today

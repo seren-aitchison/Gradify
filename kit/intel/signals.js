@@ -14,6 +14,7 @@ import { adaptivePace, peakOffer, fade, fadedMinutes, minimumDose, microGoal, mi
 import { loadBalance, timeDebt, recoveryIntel, oneThing, openTasks, goalGradient, confidenceCheck, isLight, oneThingOn, lightMinutes, pausedNow } from "./load.js";
 import { patternMirror, learningFingerprint, latentGoal } from "./patterns.js";
 import { calibrationOffer, scoreCalibration, calibrationResult } from "./calsession.js";
+import { recalibration } from "./rhythm.js";
 
 /** What the learner set themselves (so Gradify infers nothing about it). */
 export function toldOf({ intel = {}, learner = {} } = {}) {
@@ -78,6 +79,7 @@ export function signalsOf(d = {}) {
     calibrationOffer({ firstAt: Number.isFinite(firstAt) ? firstAt : null, calibration: sig.calibration, now }),
     ...patternMirror({ reviews, concepts, now }),
     latentGoal({ said: d.profile?.site ? [d.profile.site] : [], labels: d.labels || {}, minutes: minutesBySubject({ reviews, cards, docs: d.docs || [], now }), told: sig.told?.focus || null, now }),
+    recalibration({ reviews, dailyMinutes: d.dailyMinutes || 20, now }),
     paceOffer, fd.offer, peakOffer({ reviews, doorMinute: intel.notify?.doorMinute ?? null, now }), fp.advice, confidenceCheck({ reviews, now }).offer,
   ].filter(Boolean);
   const offers = filterOffers(candidates, { answered: sig.answered || {}, told, now });

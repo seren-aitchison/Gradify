@@ -74,6 +74,13 @@ export function wireSignals(view, ctx) {
       case "dose-result": return put({ dose: a.keep ? { ...cur.dose, judged: true } : null });
       case "door": return notify((n) => ({ ...n, doorMinute: a.minute }));
       case "fade": await notify((n) => ({ ...n, kinds: { ...n.kinds, fading: false, session: false } })); return put({ fade: { since: now() } });
+      // Recalibration's yes: the study windows follow the new time (shifted, kept between 6am and 11:30pm), and the
+      // Morning Door with them. The learner can change either back in Settings.
+      case "recal-time": {
+        const it = ctx.intel(), move = (ws) => (ws || []).map((w) => { const len = w.to - w.from, from = Math.max(360, Math.min(1410 - len, w.from + a.shift)); return { from, to: from + len }; });
+        await ctx.saveIntel({ weekday: move(it.weekday), weekend: move(it.weekend) });
+        return notify((n) => ({ ...n, doorMinute: a.minute }));
+      }
       case "pause-card": return put({ paused: { ...(cur.paused || {}), [a.card]: day(a.days) } });
       case "light-day": return put({ light: { day: day() } });
       case "one-thing": return put({ oneThing: { day: day() } });
