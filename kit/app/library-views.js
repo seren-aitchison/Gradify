@@ -1,6 +1,7 @@
 // The library in the app (docs/LIBRARY.md): publish a study pack for review (on its page), see your submissions
 // (#/library), and, for moderators only, review the queue (#/review). Nothing is public until a moderator approves it.
 import { LEVELS, RULES_URL, STATUS_TEXT, submissionProblems, libraryCards, slugFor, submitToLibrary, mySubmissions, withdrawSubmission, isModerator, reviewQueue, reportsFor, moderate } from "../data/library.js";
+import { confirmDestructive } from "../ui/overlay.js";
 
 const ev = (name, p = {}) => { try { globalThis.gradifyConsent?.event(name, p); } catch { /* analytics off */ } };
 
@@ -47,7 +48,7 @@ export async function renderMyLibrary({ view, store, esc, toast, signedIn }) {
       ${["pending", "approved", "changes_requested", "unpublished"].includes(r.status) ? `<button type="button" class="btn btn-ghost btn-sm" data-withdraw="${esc(r.id)}"><span>Withdraw</span></button>` : ""}</li>`).join("")}</ul>` : `<p>You haven't submitted anything yet. Open one of your study packs and choose “Submit to the library”.</p>`}
   </section>`;
   view.querySelectorAll("[data-withdraw]").forEach((b) => b.addEventListener("click", async () => {
-    if (!confirm("Withdraw this pack from the library? It stops being public straight away.")) return;
+    if (!(await confirmDestructive({ title: "Withdraw this pack from the library?", body: "It stops being public straight away.", confirm: "Withdraw it", cancel: "Keep it public" }))) return;
     try { await withdrawSubmission(store, b.dataset.withdraw); toast("Withdrawn."); await renderMyLibrary({ view, store, esc, toast, signedIn }); } catch (e) { toast(esc(e.message)); }
   }));
 }

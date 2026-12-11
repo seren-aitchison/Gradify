@@ -23,6 +23,8 @@ import { lessonItems, packItems, buildDeck, confirmFor, optionsOf, atEnd, swipeS
 import { parseNotes } from "../course/notes.js";
 import { markQuestion } from "../assess/questions.js";
 import { makeAttempt } from "../assess/attempts.js";
+import { confirmDestructive } from "../ui/overlay.js";
+import { toastLine } from "../ui/feedback.js";   // their status lines go to the one toast
 
 const ev_ = (n, p = {}) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
@@ -37,7 +39,7 @@ function wireShield(root, S, after) {
   root.addEventListener("click", async (e) => {
     const b = e.target.closest("[data-shield]"); if (!b) return;
     const kind = b.dataset.shield, what = { person: "this person: no more requests, props or posts from them, and you'll be disconnected", prop: "this prop", post: "this post", circle: "this circle: you'll leave it" }[kind];
-    if (!confirm(`Shield ${what}? They won't be told.`)) return;
+    if (!(await confirmDestructive({ title: `Shield ${what}?`, body: "They won't be told.", confirm: "Shield" }))) return;
     b.disabled = true;
     const r = await S.shield(kind, b.dataset.ref);
     haptic("swipe"); ev_("shield_used", { kind });
@@ -84,7 +86,7 @@ export async function renderSocial(view, c) {
           <label class="sup-check"><input type="checkbox" name="policy"${p.policy ? " checked" : ""}>I agree to the <a href="/community-policy.html" target="_blank" rel="noopener">community policy</a></label></fieldset>` : ""}
       </article>` : `<p class="sup-note">${icon("lock")} Anonymous: no profile, no Gradify ID, nothing to find. You can change this at any time.</p>`}
       <div class="sup-row">${btn("Save", "data-save", true)}${on && me?.profile && me.profile.mode !== "anonymous" ? `<a class="btn btn-ghost pp-btn" href="#/id">${icon("qr")}Your Gradify ID</a><a class="btn btn-ghost pp-btn" href="#/people">${icon("people")}People</a><a class="btn btn-ghost pp-btn" href="#/circles">${icon("compare")}Circles</a>` : ""}</div>
-      <p class="sup-toast" role="status" aria-live="polite"></p>`;
+      `;
   };
   const read = () => {
     const f = root;
@@ -106,7 +108,7 @@ export async function renderSocial(view, c) {
     if (e.target.closest("[data-roll]")) { read(); p.mask = newMask(); draw(); return; }
     if (e.target.closest("[data-save]")) {
       read();
-      const r = await S.save(p), t = view.querySelector(".sup-toast");
+      const r = await S.save(p), t = toastLine();
       if (r?.ok === false) { t.textContent = reasonText(r.reason); return; }
       p = { ...p, ...r, mask: cleanMask(r?.mask || p.mask) };
       ev_(me?.profile ? "social_mode_set" : "social_enabled", { mode: p.mode });
@@ -161,12 +163,12 @@ export async function renderConnect(view, c, code) {
         <div class="soc-check">${fingerprintSvg(token)}<span class="adm-meta">If you're together, check this matches the pattern on their screen.</span></div>
         <p class="sup-sub">They'll see your name and mask, and decide. Nothing else about either of you is shared. Connected people can give each other props and see Proof of Day if they've switched it on.</p>
         <div class="sup-row">${btn("Ask to connect", "data-ask", true)}<a class="btn btn-ghost pp-btn" href="#/today">Not now</a></div>
-        <p class="sup-toast" role="status" aria-live="polite"></p></article>`}
+        </article>`}
   </section>`;
   view.firstElementChild.addEventListener("click", async (e) => {
     const b = e.target.closest("[data-ask]"); if (!b) return;
     b.disabled = true;
-    const r = await S.request(token), t = view.querySelector(".sup-toast");
+    const r = await S.request(token), t = toastLine();
     if (r?.reason === "anonymous") { t.innerHTML = `${esc(reasonText(r.reason))} <a href="#/social">Visibility</a>`; b.disabled = false; return; }
     reply(t, r, "Asked. They'll see it next time they open Gradify."); ev_("connect_requested", { ok: r?.ok !== false });
     if (r?.ok !== false) haptic("success"); else b.disabled = false;
@@ -192,9 +194,8 @@ export async function renderPeople(view, c) {
     ${by("connected").length ? `<ul class="adm-list">${by("connected").map((x) => `<li class="soc-row soc-person" data-item>${who(x)}<span class="sup-row">${btn("Remove", `data-remove="${esc(x.id)}" aria-label="Remove ${esc(x.name)}"`)}${shieldBtn("person", x.id, x.name)}</span>${propFor(x)}</li>`).join("")}</ul>` : `<p class="sup-note">Share your <a href="#/id">Gradify ID</a> with someone you know. They ask, you accept.</p>`}
     ${by("outgoing").length ? `<details class="sup-more"><summary>Waiting for them (${by("outgoing").length} of 10)</summary><ul class="adm-list">${by("outgoing").map((x) => `<li class="soc-row" data-item>${who(x, 32)}${btn("Cancel", `data-remove="${esc(x.id)}"`)}</li>`).join("")}</ul></details>` : ""}
     <div class="sup-row"><a class="btn btn-ghost pp-btn" href="#/id">${icon("qr")}Your Gradify ID</a><a class="btn btn-ghost pp-btn" href="#/circles">${icon("compare")}Circles</a>${by("connected").length ? `<a class="btn btn-ghost pp-btn" href="#/proof-of-day">${icon("sun")}Proof of Day</a>` : ""}</div>
-    <p class="sup-toast" role="status" aria-live="polite"></p>
   </section>`;
-  const root = view.firstElementChild, t = root.querySelector(".sup-toast");
+  const root = view.firstElementChild, t = toastLine();
   wireShield(root, S);
   root.addEventListener("click", async (e) => {
     const b = e.target.closest("[data-accept],[data-decline],[data-remove],[data-prop]"); if (!b) return;
@@ -203,7 +204,7 @@ export async function renderPeople(view, c) {
       const yes = Boolean(b.dataset.accept); await S.answer(b.dataset.accept || b.dataset.decline, yes);
       ev_("connect_answered", { accepted: yes }); haptic(yes ? "success" : "tap"); c.rerender?.(); return;
     }
-    if (b.dataset.remove) { if (!confirm("Remove this connection? They won't be told.")) { b.disabled = false; return; } await S.remove(b.dataset.remove); b.closest("[data-item]")?.remove(); return; }
+    if (b.dataset.remove) { if (!(await confirmDestructive({ title: "Remove this connection?", body: "They won't be told.", confirm: "Remove" }))) { b.disabled = false; return; } await S.remove(b.dataset.remove); b.closest("[data-item]")?.remove(); return; }
     const to = b.dataset.to, reveal = root.querySelector(`[data-reveal="${CSS.escape(to)}"]`)?.checked;
     const r = await S.giveProp(to, b.dataset.prop, reveal);
     // the server always answers ok to a prop (so nobody can probe who blocks them): one prop a day per person
@@ -234,9 +235,8 @@ export async function renderCircles(view, c, id) {
     </form>
     <form class="panel glass sup-card" data-join><h2 class="sup-h">${icon("link")}Join with a code</h2>
       <div class="sup-row"><input class="input" name="code" maxlength="12" autocapitalize="characters" autocomplete="off" placeholder="Circle code" aria-label="Circle code" required>${btn("Join", 'type="submit"', true)}</div></form>
-    <p class="sup-toast" role="status" aria-live="polite"></p>
   </section>`;
-  const root = view.firstElementChild, t = root.querySelector(".sup-toast");
+  const root = view.firstElementChild, t = toastLine();
   root.querySelector('[name="goal"]').addEventListener("change", (e) => { root.querySelector("[data-goal-line]").textContent = GOALS[e.target.value].line; });
   root.addEventListener("submit", async (e) => {
     e.preventDefault(); const f = new FormData(e.target);
@@ -269,7 +269,7 @@ async function renderCircle(view, c, S, id) {
   root.addEventListener("change", (e) => { if (e.target.matches("[data-compare]")) { sessionStorage.setItem(`circle-compare:${id}`, e.target.checked ? "1" : "0"); ev_("circle_compare", { on: e.target.checked }); c.rerender?.(); } });
   root.addEventListener("click", async (e) => {
     if (e.target.closest("[data-copy]")) { try { await navigator.clipboard.writeText(v.code); c.toast?.("Code copied."); } catch { /* no clipboard */ } }
-    if (e.target.closest("[data-leave]") && confirm("Leave this circle? What you've added stays in the total.")) { await S.circleLeave(v.id); location.hash = "#/circles"; }
+    if (e.target.closest("[data-leave]") && (await confirmDestructive({ title: "Leave this circle?", body: "What you've added stays in the total.", confirm: "Leave" }))) { await S.circleLeave(v.id); location.hash = "#/circles"; }
   });
 }
 
@@ -299,7 +299,7 @@ export async function renderProofOfDay(view, c) {
       <p class="adm-meta">Photos are made smaller and saved without location or camera details. Don't include faces or anything private. See the <a href="/community-policy.html" target="_blank" rel="noopener">community policy</a>.</p>
       <div class="soc-photo" hidden></div>
       ${btn("Post for my connections", 'type="submit"', true)}
-      <p class="sup-toast" role="status" aria-live="polite"></p></form>` : `<p class="sup-sub">Study, make a pack or keep a habit, and it'll be here to share.</p>`}
+      </form>` : `<p class="sup-sub">Study, make a pack or keep a habit, and it'll be here to share.</p>`}
     <h2 class="sup-h">${icon("people")}From your people</h2>
     ${feed.length ? `<ul class="soc-feed">${feed.map((f) => `<li class="panel glass sup-card" data-item>${who(f, 36)}<p>${esc(f.artifact?.caption || "")}</p>${f.photo && /^data:image\/jpeg;base64,/.test(f.photo) ? `<img src="${f.photo}" alt="Photo from ${esc(f.name)}" loading="lazy">` : ""}
       <span class="adm-meta">${esc(ago(f.at))}</span><span class="sup-row">${f.mine ? btn("Delete", `data-del="${esc(f.post)}"`) : `${btn(`${icon("heart")}Prop`, `data-prop-post="${esc(f.id)}"`)}${shieldBtn("post", f.post, "this post")}`}</span></li>`).join("")}</ul>` : `<p class="sup-sub">Nothing in the last 48 hours.</p>`}
@@ -310,19 +310,19 @@ export async function renderProofOfDay(view, c) {
     const f = e.target.files?.[0], box = root.querySelector(".soc-photo");
     photo = f ? await photoData(f).catch(() => null) : null;
     box.hidden = !photo; box.innerHTML = photo ? `<img src="${photo}" alt="Your photo">` : "";
-    if (f && !photo) root.querySelector("[data-post] .sup-toast").textContent = reasonText("photo");
+    if (f && !photo) toastLine().textContent = reasonText("photo");
   });
   root.addEventListener("submit", async (e) => {
     e.preventDefault();
     const i = items[Number(new FormData(e.target).get("item")) || 0], card = i.card === "life_admin" ? "habits" : i.card || "learn";
     const r = await S.post(card, { type: i.type, title: String(i.title || "").slice(0, 120), caption: proofCaption(i), grade: i.grade || "self" }, photo);
-    const t = e.target.querySelector(".sup-toast");
+    const t = toastLine();
     reply(t, r, "Posted. Your connections can see it for 48 hours.");
     if (r?.ok !== false) { ev_("proof_posted", { card, photo: Boolean(photo) }); haptic("success"); c.rerender?.(); }
   });
   root.addEventListener("click", async (e) => {
     const d = e.target.closest("[data-del]");
-    if (d && confirm("Delete this post?")) { await S.deletePost(Number(d.dataset.del)); d.closest("[data-item]")?.remove(); }
+    if (d && (await confirmDestructive({ title: "Delete this post?", confirm: "Delete it" }))) { await S.deletePost(Number(d.dataset.del)); d.closest("[data-item]")?.remove(); }
     const pp = e.target.closest("[data-prop-post]");
     if (pp) { await S.giveProp(pp.dataset.propPost, "showed_up", false); pp.disabled = true; pp.textContent = "Sent"; ev_("prop_given", { tag: "showed_up", reveal: false, from: "proof" }); haptic("success"); }
   });
@@ -377,7 +377,7 @@ export async function renderSwipe(view, c, source) {
     root.innerHTML = `${head("layers", "Learn swipe", `From ${title}. Every answer counts as evidence.`, "#/today")}
       <div class="sw-progress" aria-label="Item ${Math.min(st.done + 1, ENDPOINT.items)} of ${ENDPOINT.items}">${Array.from({ length: ENDPOINT.items }, (_, k) => `<i class="${k < st.done ? "is-done" : ""}"></i>`).join("")}</div>
       <div class="sw-stage">${st.deeper ? deeperHtml(st.deeper) : st.confirm && st.confirmNow ? card(st.confirm) : card(it)}</div>
-      <p class="sup-toast" role="status" aria-live="polite"></p>`;
+      `;
     st.shown = Date.now();
   };
   const log = async (it, response, result, context = "review") => {

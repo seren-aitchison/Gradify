@@ -1668,6 +1668,7 @@ Source: https://getgradify.com/vs/validity-vs-reliability/
 - Abiotic factor: A non-living environmental factor (https://getgradify.com/terms/abiotic-factor/)
 - Absolute reference: A cell reference fixed with $, such as $A$1, which doesn't change when the formula is copied (https://getgradify.com/terms/absolute-reference/)
 - Absolute risk: The actual chance of an outcome in a group, such as cases per 1000 people (https://getgradify.com/terms/absolute-risk/)
+- Absorbance: A measure of light absorbed by a sample (https://getgradify.com/terms/absorbance/)
 - Absorption coefficient: The fraction of sound energy a surface absorbs rather than reflects (https://getgradify.com/terms/absorption-coefficient/)
 - Absorption: Small soluble molecules passing from the gut into the blood (https://getgradify.com/terms/absorption/)
 - Abstract: A short summary of a paper (https://getgradify.com/terms/abstract/)

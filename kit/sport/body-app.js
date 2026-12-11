@@ -7,6 +7,8 @@ import { partName } from "./anatomy-parts.js";
 import { stimulus, development, recovery, fitness, muscleSummary, heatColour, hex, meshKeys, dayTime, STIMULUS_TOP } from "./body-intel.js";
 import { openBodyStore, XP } from "./body-store.js";
 import { mountBody, ATTRIBUTION } from "./body-view.js";
+import { confirmDestructive } from "../ui/overlay.js";
+import { toast as gxToast } from "../ui/feedback.js";
 const today = () => new Date().toISOString().slice(0, 10);
 const DAY = 864e5;
 const fmt = (n, d = 1) => (Math.round(n * 10 ** d) / 10 ** d).toLocaleString();
@@ -62,7 +64,7 @@ export async function startBodyApp(root) {
     <span class="bi-status"></span>
   </div>
   <section class="bi-history glass"><h3>Training history</h3><div class="bi-hist"></div></section>
-  <div class="bi-toast" role="status" aria-live="polite" hidden></div>`;
+`;
   const $ = (s) => root.querySelector(s), $$ = (s) => [...root.querySelectorAll(s)];
 
   const { store, user, importError } = await openBodyStore();
@@ -279,7 +281,8 @@ export async function startBodyApp(root) {
   function setDetail(on) { ui.detail = on; const box = $("[data-detail]"); if (box) box.checked = on; view?.detail(on); if (!on && ui.part) { ui.part = null; view?.select(ui.selected); } renderPanel(); }
   function openTab(t) { ui.tab = t; $$(".bi-tabs [data-tab]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === t))); $$(".bi-pane").forEach((p) => (p.hidden = p.dataset.pane !== t)); }
   async function afterChange(msg) { await reload(); repaint(); renderTests(); renderHistory(); toast(msg); }
-  function toast(msg) { const t = $(".bi-toast"); t.textContent = msg; t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => (t.hidden = true), 3200); }
+  // the one toast everywhere (kit/ui/feedback.js): the same place, look and timing as every other tool's
+  function toast(msg) { gxToast(msg, { key: "body" }); }
 
   root.addEventListener("click", async (e) => {
     const b = e.target.closest("button"); if (!b) return;
@@ -301,8 +304,8 @@ export async function startBodyApp(root) {
     else if (b.dataset.act === "addrow") { b.previousElementSibling.insertAdjacentHTML("beforeend", rowHtml()); }
     else if (b.dataset.act === "rmrow") { const rows = b.closest(".bi-rows"); if (rows.children.length > 1) b.closest(".bi-row").remove(); }
     else if (b.dataset.act === "export") { const blob = new Blob([JSON.stringify(await store.exportAll(), null, 2)], { type: "application/json" }); const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `gradify-body-${today()}.json`; a.click(); URL.revokeObjectURL(a.href); }
-    else if (b.dataset.delWorkout) { if (confirm("Delete this workout?")) { await store.deleteWorkout(b.dataset.delWorkout); await afterChange("Workout deleted"); } }
-    else if (b.dataset.delTest) { if (confirm("Delete this result?")) { await store.deleteTest(b.dataset.delTest); await afterChange("Result deleted"); } }
+    else if (b.dataset.delWorkout) { if (await confirmDestructive({ title: "Delete this workout?", body: "It goes from your log for good.", confirm: "Delete the workout" })) { await store.deleteWorkout(b.dataset.delWorkout); await afterChange("Workout deleted"); } }
+    else if (b.dataset.delTest) { if (await confirmDestructive({ title: "Delete this result?", body: "It goes from your results for good.", confirm: "Delete the result" })) { await store.deleteTest(b.dataset.delTest); await afterChange("Result deleted"); } }
   });
   root.addEventListener("change", (e) => {
     const t = e.target;

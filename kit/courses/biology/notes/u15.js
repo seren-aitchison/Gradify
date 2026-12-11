@@ -37700,6 +37700,233 @@ SUM: Plasmodium bursts red blood cells, causing fever and anaemia, and evades im
 SRC: Pearson, BTEC National Applied Human Biology specification, Unit 1 (pathogenic mechanisms of prokaryotes, eukaryotes and acellular pathogens) | standard | 2026-12-10 | https://qualifications.pearson.com/content/dam/pdf/BTEC-Nationals/applied-human-biology/2018/specification-and-sample-assessments/btec-level-3-national-certificate-in-applied-human-biology.pdf
 SRC: OpenStax, Biology 2e, section 21.2 "Virus Infection and Hosts": lytic and lysogenic cycles, and how retroviruses such as HIV insert their DNA into the host genome | secondary | 2026-12-10 | https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts
 
+## Required practical 2: a root tip squash and the mitotic index
+TIER: AI-checked
+S: The tip of a growing root is one of the few places in a plant where you can catch cells in the act of dividing. This lesson takes you through AQA's example method: preparing a stained squash of an onion root tip, finding the stages of mitosis with an optical microscope, and calculating a mitotic index.
+LV: A level · AS and A level
+O: Describe how to prepare a stained root tip squash safely
+O: Find dividing cells in the meristem and identify the stages of mitosis
+O: Calculate a mitotic index and explain what it shows
+REQ: aqa-a-level-biology:3.2.2.RP2 @1,2,3
+PRE: The cell cycle and mitosis
+H: Making the squash @1
+HOOK: The stain in this practical colours the chromosomes dark blue without any heating, so you can see them through an ordinary school microscope.
+P: The cells that divide in a root are in the **meristem**, just behind the very tip. AQA's example uses a root tip from an **onion** or garlic:
+- Stand a beaker on a bench mat, and add about 10 cm³ of **hydrochloric acid** (5 mol dm⁻³).
+- Cut about 2 cm of root tip and put it straight into the acid. Leave it for **15 minutes**.
+- Rinse the root tip in **distilled water**, then cut off the last **1 mm** and put it on a microscope slide.
+- Cover it with **toluidine blue** stain and break it up with a **mounted needle** (macerate it) until the cells are separated and stained dark blue.
+- Add a **cover slip**. Press gently with a folded filter paper to **spread** the cells and **blot** the slide at the same time.
+D: bio-rp2-method-al
+P: The concentrated acid makes sure the cells **die quickly**. Cutting the root just before it goes into the acid stops the cells' reactions, so some cells are fixed part-way through dividing. Toluidine blue stains **nucleic material blue** and other material lilac, so the chromosomes stand out.
+P: **Safety**: 5 mol dm⁻³ hydrochloric acid is **corrosive**. Wear **eye protection**, keep the beaker on a bench mat, and don't carry it around with acid in it.
+!: "Pressing the cover slip spreads the chromosomes out of the cells." Pressing spreads the cells into a thin layer so light can pass through them; the cells stay whole.
+M1@1: Why is the root tip put into hydrochloric acid? | So the cells die quickly and stop dividing | To stain the chromosomes dark blue | To make the cells grow and divide faster | To stick the cells to the microscope slide | Concentrated acid kills the cells quickly, so some are fixed part-way through mitosis.
+SA1@1: Describe how to prepare a stained squash of an onion root tip. | Put the root tip in hydrochloric acid for 15 minutes. Rinse it in distilled water and cut off the last 1 mm. Add toluidine blue and break it up with a mounted needle. Add a cover slip and press gently to spread the cells. | Hydrochloric acid for 15 minutes ; Rinse and cut off the last 1 mm ; Toluidine blue, break up with a mounted needle ; Cover slip, press gently to spread the cells
+K: **Hydrochloric acid** 15 minutes (cells **die quickly**); rinse; last **1 mm**; **toluidine blue** and **mounted needle**; **cover slip**, press to **spread** and blot. Acid is **corrosive**: **eye protection**.
+H: Finding the stages of mitosis @2
+P: Look at the slide with an **optical microscope**, using a ×40 objective lens for the final view:
+- **Meristem** cells are small and square, with the nucleus in the centre. Cells further back are **elongated**, with the nucleus off-centre; they are no longer dividing.
+- It's easy to confuse the two ends of the piece of root, so AQA suggests mounting both ends. The meristem end is the one with small, square cells.
+- Chromosomes stain dark blue. Look for cells in each stage of mitosis, and repeat for **several fields of view**.
+D: bio-mitosis-stages-al
+P: Identify each stage by what the chromosomes are doing:
+- **Prophase**: chromosomes condense and become visible as threads.
+- **Metaphase**: chromosomes line up across the middle of the cell.
+- **Anaphase**: chromatids are pulled apart towards opposite ends of the cell.
+- **Telophase**: two groups of chromosomes at the ends of the cell, with new nuclear envelopes forming.
+!: "Any cells near the end of the root will show mitosis." Only the meristem cells divide; the elongated cells behind it are not dividing, so a squash without meristem shows no mitosis.
+M2@2: How can you tell meristem cells under the microscope? | Small and square, with the nucleus in the centre | Long and thin, with the nucleus at one end | Large, with no nucleus visible at all | Stained lilac, with no blue material in them | Meristem cells are small and square; elongated cells behind them no longer divide.
+SA2@2: Explain why a student's root tip squash showed no cells in mitosis. | The student may have mounted the wrong end of the root. The cells were elongated cells behind the meristem. These cells are no longer dividing. | Mounted the wrong end of the root ; Elongated cells behind the meristem ; No longer dividing
+K: **Meristem**: small, square cells, nucleus central. **Elongated** cells behind it don't divide. Use a **×40 objective** and **several fields of view**; identify **prophase**, **metaphase**, **anaphase**, **telophase**.
+H: The mitotic index @3
+P: The **mitotic index** is the proportion of cells that are dividing:
+- mitotic index = number of cells in stages of mitosis ÷ total number of cells.
+- Give the answer as a decimal. For example, if 8 of 40 cells in a field of view are in mitosis, the mitotic index is 8 ÷ 40 = **0.2**.
+D: bio-mitotic-index-al
+P: To get a reliable value, count the cells in **several fields of view** and add them up. A higher mitotic index means a larger proportion of cells are dividing.
+P: Decide in advance how to count cells that are cut off at the edge of the field of view, for example counting only those cut by the top and left edges, so no cell is counted twice.
+!: "The mitotic index tells you how many cells are in mitosis." It is a proportion: the number in mitosis divided by the total number counted.
+M3@3: In three fields of view, 21 of 150 cells were in mitosis. What is the mitotic index? | 0.14 | 0.21 | 7.1 | 1.4 | Divide the cells in mitosis by the total counted: 21 ÷ 150 = 0.14.
+SA3@3: Explain why the mitotic index should be calculated from several fields of view. | One field of view may not be representative of the tissue. Counting several fields of view gives a larger sample. So the mitotic index is more reliable. | One field may not be representative ; Larger sample ; More reliable
+K: **Mitotic index** = cells in mitosis ÷ total cells. Count **several fields of view**; higher index = more cells **dividing**. Have a rule for cells at the edge.
+EXAM4#biology-u15-568-e1@1: Describe how you would prepare a stained squash of a root tip to see cells in mitosis. | 4 | Put the root tip in hydrochloric acid. Rinse it in distilled water and cut off the tip. Add toluidine blue stain and break the tissue up with a mounted needle. Add a cover slip and press gently to spread the cells. | Hydrochloric acid ; Rinse and cut off the tip ; Toluidine blue and break up the tissue ; Cover slip, press gently to spread the cells | Heating the slide over a Bunsen flame ; Using the whole root |  | Describe means give the steps. One mark for each step.
+EXAM2#biology-u15-568-e2@2: Explain why cells in mitosis are found only near the tip of the root. | 2 | Only the meristem cells are dividing. The cells further back have elongated and are no longer dividing. | Only the meristem cells are dividing ; Cells further back have elongated and are no longer dividing | Saying all root cells divide ; Saying the acid kills the older cells |  | Explain means give reasons. One mark for each point.
+EXAM3#biology-u15-568-e3@3: Calculate the mitotic index if 12 cells out of 96 were in stages of mitosis, and explain what it shows. | 3 | Divide the number of cells in mitosis by the total number of cells, and give the answer as a decimal: 12 ÷ 96 = 0.125. This is the proportion of cells that are dividing. | Divide the number of cells in mitosis by the total number of cells ; Give the answer as a decimal ; The proportion of cells that are dividing | Dividing the total by the number in mitosis ; Saying it is the number of cells dividing |  | One mark for the working, one for the answer, one for the meaning.
+EV: established | AQA's example method for required practical 2: stand a 100 ml beaker on a bench mat with about 10 ml of 5 mol dm⁻³ hydrochloric acid; cut the root tip immediately before putting about 2 cm of it in the acid for 15 minutes; rinse in distilled water in a watch glass; cut off 1 mm of root tip onto a slide; cover with toluidine blue and macerate with a mounted needle until the cells are separated and stained dark blue; add a cover slip and spread and blot with folded filter paper; look for cells in mitosis, with chromosomes stained dark blue, over several fields of view; the acid is corrosive, so wear eye protection; very concentrated acid ensures the cells die quickly; toluidine blue needs no heating, stains nucleic material blue and other material lilac; meristem cells are small and square with the nucleus in the centre, while cells behind the meristem elongate with the nucleus off-centre and no longer divide; mount both ends of the root; a ×40 objective is satisfactory; mitotic index = number of cells in stages of mitosis ÷ total number of cells (AQA A-level Biology practical handbook, required practical 2).
+EV: established | In prophase the chromosomes condense and become visible; in metaphase they line up at the metaphase plate; in anaphase the sister chromatids separate and move to opposite poles; in telophase they arrive at the poles and nuclear envelopes form around them (OpenStax Biology 2e 10.2).
+T: Meristem | A region of a plant, such as a root tip, where cells divide by mitosis
+T: Root tip squash | A slide of root tip cells, stained and pressed into a thin layer
+T: Toluidine blue | A stain that colours nucleic material, including chromosomes, dark blue
+T: Mitotic index | The number of cells in stages of mitosis divided by the total number of cells
+T: Field of view | The area of a slide seen through the microscope at one time
+Q: How long does the root tip stay in the acid? | 15 minutes.
+Q: How much of the root tip is put on the slide? | The last 1 mm.
+Q: What colour does toluidine blue stain chromosomes? | Dark blue.
+Q: What do meristem cells look like? | Small and square, with a central nucleus.
+Q: What is the mitotic index? | Cells in mitosis ÷ total cells.
+Q: Why use several fields of view? | To make the mitotic index more reliable.
+SUM: Acid kills the cells quickly; toluidine blue stains chromosomes dark blue.
+SUM: Press the cover slip to spread the cells into a thin layer.
+SUM: Only meristem cells, small and square with a central nucleus, divide.
+SUM: Mitotic index = cells in mitosis ÷ total cells, from several fields of view.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.2 "All cells arise from other cells", required practical 2 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 2 (root tip squash) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
+SRC: OpenStax, Biology 2e, section 10.2 "The Cell Cycle" | secondary | 2026-12-11 | https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle
+
+## Required practical 3: the water potential of potato tissue
+TIER: AI-checked
+S: You can't measure the water potential inside a potato cell directly, but you can find a sugar solution that matches it. This lesson takes you through AQA's example method: making a dilution series of sucrose, measuring the change in mass of potato chips, and using a calibration curve to find the concentration with the same water potential as the tissue.
+LV: A level · AS and A level
+O: Make a dilution series of sucrose from a stock solution
+O: Describe how to measure the change in mass of potato chips fairly
+O: Calculate percentage change in mass and use a calibration curve to estimate the water potential of the tissue
+REQ: aqa-a-level-biology:3.2.3.RP3 @1,2,3
+PRE: Diffusion, osmosis and water potential
+H: The dilution series @1
+HOOK: In AQA's trial, potato chips gained mass in pure water but lost more than an eighth of their mass in 1.0 mol dm⁻³ sucrose.
+P: In AQA's example, you make **20 cm³** of each of six sucrose concentrations from a **1.0 mol dm⁻³ stock solution** and distilled water:
+- 0.0 mol dm⁻³: 0 cm³ stock + 20 cm³ water.
+- 0.2 mol dm⁻³: 4 cm³ stock + 16 cm³ water.
+- 0.4 mol dm⁻³: 8 cm³ + 12 cm³.
+- 0.6 mol dm⁻³: 12 cm³ + 8 cm³.
+- 0.8 mol dm⁻³: 16 cm³ + 4 cm³.
+- 1.0 mol dm⁻³: 20 cm³ + 0 cm³.
+P: To work out the volume of stock, divide the concentration you want by the concentration of the stock, then multiply by the total volume. For 0.6 mol dm⁻³: 0.6 ÷ 1.0 × 20 = **12 cm³**, made up to 20 cm³ with 8 cm³ of water. Measure with a **graduated pipette** or syringe.
+D: bio-rp3-method-al
+!: "A dilution series and a serial dilution are the same thing." In this dilution series, each concentration is made separately from the stock; in a serial dilution, each solution is made from the one before.
+M1@1: How much 1.0 mol dm⁻³ sucrose is needed to make 20 cm³ of 0.3 mol dm⁻³ solution? | 6 cm³ | 3 cm³ | 14 cm³ | 0.3 cm³ | 0.3 ÷ 1.0 × 20 = 6 cm³, made up with 14 cm³ of water.
+SA1@1: Describe how to make 20 cm³ of 0.4 mol dm⁻³ sucrose solution from a 1.0 mol dm⁻³ stock. | Divide the concentration you want by the concentration of the stock, then multiply by the total volume: 0.4 ÷ 1.0 × 20 = 8 cm³. Measure 8 cm³ of stock with a graduated pipette. Add 12 cm³ of distilled water and mix. | Divide the concentration you want by the concentration of the stock ; Measure 8 cm³ of stock with a graduated pipette ; Add 12 cm³ of distilled water
+K: **Dilution series**: 20 cm³ of each concentration from a **1.0 mol dm⁻³ stock**. Volume of stock = wanted ÷ stock × total. Measure with a **graduated pipette**.
+H: Measuring the change in mass @2
+P: AQA's example method:
+- Stand the tubes of sucrose solution in a **water bath at 30 °C**, and check with a thermometer that they reach 30 °C.
+- Cut six **potato chips** with a potato chip cutter. Remove any peel, and cut them all to the **same length** with a scalpel and ruler on a tile.
+- **Blot** each chip dry with a paper towel, without squeezing it, then **weigh** it.
+- Put each chip into its own tube, and start the timer.
+- After **20 minutes**, remove the chips, blot them dry in the same way, and **reweigh** them.
+P: Why each step matters:
+- The chip cutter gives every chip the same **cross-sectional area**, and cutting them to the same length gives them the same size, so the surface area for osmosis is the same.
+- **Blotting** removes surface water, which would add to the mass without being in the cells. Blot the same way each time.
+- The **water bath** speeds up the movement of water into and out of the tissue, and keeps the temperature the same for every tube. AQA notes that 30 minutes would be better than 20, if time allows.
+!: "Squeeze the chips to get all the water off." Squeezing pushes water out of the cells, which changes their mass; just blot the surface.
+M2@2: Why are the potato chips blotted dry before they are weighed? | To remove surface water that is not in the cells | To stop the chips taking up any more water | To remove sucrose from inside the potato cells | To make the chips lose water by osmosis | Surface water adds mass that isn't in the tissue, so it is removed the same way each time.
+SA2@2: Explain why all the potato chips are cut with the same cutter and to the same length. | The cutter gives the same cross-sectional area. The same length gives the same size of chip. So every chip has the same surface area for osmosis. | Same cross-sectional area ; Same size of chip ; Same surface area for osmosis
+K: **Water bath at 30 °C**. Same **cross-sectional area** and **length**; remove peel; **blot**, don't squeeze; **weigh**, 20 minutes, blot, **reweigh**.
+H: Percentage change and the calibration curve @3
+P: The chips start with slightly different masses, so calculate the **percentage change in mass**, which lets the results be compared fairly: change in mass ÷ initial mass × 100. AQA's sample results, recalculated from the masses they give:
+- 0.0 mol dm⁻³: 6.54 g → 6.81 g, **+4.1%**.
+- 0.2 mol dm⁻³: 6.57 g → 6.63 g, **+0.9%**.
+- 0.4 mol dm⁻³: 6.46 g → 6.17 g, **−4.5%**.
+- 0.6 mol dm⁻³: 6.41 g → 5.96 g, **−7.0%**.
+- 0.8 mol dm⁻³: 6.21 g → 5.57 g, **−10.3%**.
+- 1.0 mol dm⁻³: 6.33 g → 5.53 g, **−12.6%**.
+P: Plot percentage change in mass against sucrose concentration. Where the line crosses **0% change**, there is no net movement of water by osmosis: the solution has the **same water potential** as the potato cells. Here that is at about **0.23 mol dm⁻³** sucrose.
+D: bio-potato-calibration-al
+P: In weaker solutions, water moves **into** the chips by osmosis, because the solution has a higher water potential than the cells. In stronger solutions, the solution has a lower water potential, so water moves **out**.
+D: bio-osmosis-cells
+!: "The potato cells have a water potential of zero where the line crosses the axis." At that point the cells have the same water potential as the sucrose solution, which is negative.
+M3@3: A chip's mass fell from 5.00 g to 4.60 g. What is the percentage change? | −8.0% | −0.4% | −9.2% | +8.0% | Divide the change by the initial mass and multiply by 100: (4.60 − 5.00) ÷ 5.00 × 100 = −8.0%.
+SA3@3: Explain how the graph is used to estimate the water potential of the potato tissue. | Find where the line crosses 0% change in mass. At this concentration there is no net movement of water by osmosis. So the tissue has the same water potential as this sucrose solution. | Where the line crosses 0% change ; No net movement of water by osmosis ; Same water potential as this sucrose solution
+K: **Percentage change** = change ÷ initial × 100. Where the line crosses **0%**, no net osmosis: **same water potential** as that solution. AQA trial: about **0.23 mol dm⁻³**.
+EXAM3#biology-u15-569-e1@1: Calculate the volumes of 1.0 mol dm⁻³ sucrose and water needed to make 20 cm³ of 0.8 mol dm⁻³ sucrose. | 3 | Divide the concentration you want by the concentration of the stock, then multiply by the total volume: 0.8 ÷ 1.0 × 20 = 16 cm³ of stock. Water: 20 − 16 = 4 cm³. | Divide the concentration you want by the concentration of the stock ; 16 cm³ of stock ; 4 cm³ of water | Using 8 cm³ of stock ; Adding 20 cm³ of water |  | One mark for the working, one for each volume.
+EXAM2#biology-u15-569-e2@3: Explain why percentage change in mass is calculated, rather than change in mass. | 2 | The chips start with slightly different masses. Percentage change lets the results be compared fairly. | Start with different masses ; Lets the results be compared fairly | Saying percentages are more accurate ; Saying the balance reads in percent |  | Explain means give reasons. One mark for each point.
+EXAM4#biology-u15-569-e3@2: Describe how you would measure the change in mass of potato chips in a sucrose solution. | 4 | Cut chips to the same size with a cutter and remove the peel. Blot each chip dry and weigh it. Leave it in the sucrose solution in a water bath at 30 °C for 20 minutes. Blot it dry in the same way and reweigh it. | Cut chips to the same size ; Blot dry and weigh ; Water bath at 30 °C for 20 minutes ; Blot and reweigh | Squeezing the chips dry ; Leaving the peel on some chips |  | Describe means give the steps. One mark for each step.
+EV: established | AQA's example method for required practical 3: make 20 cm³ of 0.0 to 1.0 mol dm⁻³ sucrose from a 1.0 mol dm⁻³ solution and water; stand the tubes in a water bath at 30 °C, checked with a thermometer; cut six chips with a potato chip cutter, remove the peel and cut them to the same length with a ruler, scalpel and tile; blot dry without squeezing; weigh, put each in its tube for 20 minutes, blot and reweigh; calculate change in mass and percentage change, plot a graph and find the concentration with the same water potential as the tissue; the chip cutter ensures a constant cross-sectional area; the water bath speeds up diffusion of water, and 30 minutes would be better than 20 if time allows. Sample masses (initial, final): 0.0, 6.54, 6.81; 0.2, 6.57, 6.63; 0.4, 6.46, 6.17; 0.6, 6.41, 5.96; 0.8, 6.21, 5.57; 1.0, 6.33, 5.53 g. The handbook's table gives the 0.4 mol dm⁻³ change as −0.35 g (−5.42%), which does not match these masses (−0.29 g, −4.5%); this lesson recalculates from the masses (AQA A-level Biology practical handbook, required practical 3).
+T: Dilution series | Solutions of different concentrations, each made from a stock solution and water
+T: Percentage change in mass | Change in mass divided by initial mass, times 100
+T: Calibration curve | A graph from known concentrations, used to estimate an unknown value
+T: Water potential | A measure of the tendency of water to move by osmosis; water moves to a lower water potential
+T: Osmosis | The net movement of water across a partially permeable membrane, down a water potential gradient
+Q: What volume of each sucrose solution is made in AQA's method? | 20 cm³.
+Q: At what temperature is the water bath? | 30 °C.
+Q: Why use a potato chip cutter? | To give every chip the same cross-sectional area.
+Q: Why blot the chips? | To remove surface water.
+Q: How is percentage change in mass calculated? | Change ÷ initial mass × 100.
+Q: What does the point where the line crosses 0% show? | The concentration with the same water potential as the tissue.
+SUM: Make a dilution series of sucrose from a stock solution and water.
+SUM: Chips of the same size are blotted, weighed, left 20 minutes at 30 °C, blotted and reweighed.
+SUM: Calculate percentage change in mass, because starting masses differ.
+SUM: Where the line crosses 0%, the solution has the same water potential as the tissue.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.3 "Transport across cell membranes", required practical 3 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 3 (water potential of potato tissue) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
+
+## Required practical 4: the permeability of beetroot membranes
+TIER: AI-checked
+S: Beetroot cells hold a purple pigment that can't get through an undamaged membrane, so the colour that leaks out shows how badly the membranes have been damaged. This lesson takes you through AQA's example method: making colour standards and a calibration curve, soaking beetroot discs in different concentrations of alcohol, and using a colorimeter to compare how much pigment leaks out.
+LV: A level · AS and A level
+O: Make a set of colour standards and a calibration curve from beetroot extract
+O: Describe how to investigate the effect of alcohol concentration on membrane permeability, controlling other variables
+O: Use absorbance readings to compare pigment leakage and explain the results
+REQ: aqa-a-level-biology:3.2.3.RP4 @1,2,3
+PRE: Diffusion, osmosis and water potential
+H: Colour standards and a calibration curve @1
+HOOK: In AQA's trial, two small discs of beetroot in pure ethanol for five minutes turned the liquid almost as dark as a concentrated beetroot extract.
+P: Beetroot cells contain a **purple pigment** in their **vacuoles**. The pigment can't cross undamaged **plasma membranes**. If the membranes are damaged, the pigment **leaks out** and colours the liquid around the cells.
+P: First, make **colour standards** from a concentrated beetroot extract and water, so you can turn a colour into a concentration. Each tube holds **5 cm³**, with equally spaced concentrations from **0%** (pure water) to **100%** (pure extract):
+- 0%: 0 cm³ extract + 5 cm³ water. 20%: 1 cm³ + 4 cm³. 40%: 2 cm³ + 3 cm³.
+- 60%: 3 cm³ + 2 cm³. 80%: 4 cm³ + 1 cm³. 100%: 5 cm³ + 0 cm³.
+- Measure the volumes with a graduated pipette or syringe.
+P: Set the **colorimeter** to zero absorbance with **water**, then measure the **absorbance** of each standard. Plot absorbance against concentration of extract: the **calibration curve**. AQA's sample results at 520 nm:
+- 0%: 0.00. 20%: 0.32. 40%: 0.61. 60%: 0.95. 80%: 1.23. 100%: 1.47.
+!: "The more absorbance, the less pigment." Absorbance rises with the concentration of pigment: a darker solution absorbs more light.
+M1@1: How would you make 5 cm³ of 60% beetroot extract from 100% extract? | 3 cm³ extract + 2 cm³ water | 6 cm³ extract + 4 cm³ water | 2 cm³ extract + 3 cm³ water | 0.6 cm³ extract + 5 cm³ water | 60% of 5 cm³ is 3 cm³ of extract, made up with 2 cm³ of water.
+SA1@1: Explain why colour standards are made before the investigation. | They have known concentrations of pigment. Their absorbances give a calibration curve. So the absorbance of each sample can be turned into a concentration of pigment. | Known concentrations of pigment ; Absorbances give a calibration curve ; Absorbance turned into a concentration
+K: Pigment in **vacuoles** can't cross undamaged **plasma membranes**. **Colour standards**: 5 cm³, 0–100% extract. Zero the **colorimeter** with water; plot **absorbance** against concentration: **calibration curve**.
+H: The alcohol investigation @2
+P: In AQA's example, the named variable is **alcohol concentration**: 100%, 80%, 60%, 40% and 20%.
+- Set up a **water bath at 30 °C**. Put **2 cm³** of each alcohol concentration in a tube with a **bung**, and leave them until the alcohol reaches 30 °C.
+- The beetroot **discs** are cut to an even size, then **rinsed thoroughly** in water. Blot 10 discs with a paper towel to remove excess water.
+- Using **forceps**, put **two discs** in each tube and replace the bung quickly.
+- Leave the tubes in the water bath for **5 minutes**, shaking them gently once every minute.
+- Pour each solution into a clean tube, and measure its **absorbance** with the colorimeter.
+D: bio-rp4-method-al
+P: To make it a fair test, keep the **number and size of discs**, the **volume** of alcohol, the **temperature** and the **time** the same. Use fresh beetroot, not pre-packed or frozen, for the best results.
+P: **Safety**: alcohol is **flammable**, so there must be no naked flames and the room should be well ventilated. Wear **eye protection**, and take care with cork borers and scalpels if you cut your own discs.
+P: The same method works with other variables, such as **temperature** or **detergent** concentration. For detergent, use a clear washing-up liquid, because a coloured one would affect the readings.
+!: "The discs don't need rinsing, because they are all the same." Cut cells release pigment; rinsing removes it, so the colour you measure comes from the intact cells in the experiment.
+M2@2: Why is each tube of alcohol closed with a bung? | To stop the alcohol evaporating | To stop the pigment reacting with air | To keep light out of the tube | To stop the discs floating up | A bung stops alcohol evaporating, which would change its volume and concentration.
+SA2@2: Describe how you would make sure that alcohol concentration is the only variable that changes. | Use the same number and size of beetroot discs. Use the same volume of alcohol. Keep the tubes at the same temperature in a water bath. Leave them for the same time. | Same number and size of discs ; Same volume of alcohol ; Same temperature in a water bath ; Same time
+K: **Water bath at 30 °C**; **2 cm³** alcohol with a **bung**; **two discs**, rinsed and blotted; **5 minutes**, shake every minute; measure **absorbance**. Control **discs**, **volume**, **temperature**, **time**. Alcohol is **flammable**.
+H: Results and explanation @3
+P: AQA's sample results at 30 °C with two discs per tube, absorbance at 520 nm:
+- 20% ethanol: 0.37. 40%: 0.65. 60%: 0.90. 80%: 1.04. 100%: 1.31.
+D: bio-beetroot-ethanol-al
+P: Use the calibration curve to turn each absorbance into a concentration of pigment. For example, 0.65 lies between the 40% standard (0.61) and the 60% standard (0.95), so the solution is about **42%** extract.
+P: The higher the alcohol concentration, the higher the absorbance, so the **more pigment leaked out**. Because the pigment can't cross undamaged membranes, this shows that higher concentrations of alcohol **damage the membranes** more, making them **more permeable**.
+P: If you investigate **temperature** instead, explain your results using what you know about membranes:
+- Membranes are more **fluid** at higher temperatures, and at low temperatures the phospholipids pack closer together, making the membrane more rigid.
+- At high temperatures, membrane **proteins** can **denature**: they change shape and lose their function.
+D: bio-permeability-al
+!: "The alcohol makes the beetroot make more pigment." The amount of pigment in the cells doesn't change; the alcohol damages the membranes, so more of it leaks out.
+M3@3: A solution has an absorbance of 0.95. Using AQA's calibration curve, what is its concentration of extract? | 60% | 95% | 40% | 80% | AQA's 60% standard had an absorbance of 0.95.
+SA3@3: Explain why the absorbance was higher at higher concentrations of alcohol. | More pigment leaked out of the cells. The pigment can't cross undamaged membranes. So higher concentrations of alcohol damaged the membranes more, making them more permeable. | More pigment leaked out ; Can't cross undamaged membranes ; Damaged the membranes more, making them more permeable
+K: Higher alcohol → higher **absorbance** → more **pigment leaked** → membranes more **damaged** and **permeable**. Read concentration from the **calibration curve**. Temperature: more **fluid**; **proteins denature** at high temperatures.
+EXAM3#biology-u15-570-e1@1: Describe how to make a set of six colour standards from 100% beetroot extract, each with a volume of 5 cm³. | 3 | Use equally spaced concentrations from 0% to 100%. Mix the extract with water: for example 1 cm³ of extract and 4 cm³ of water gives 20%. Measure the volumes with a graduated pipette or syringe. | Equally spaced concentrations from 0% to 100% ; Mix extract with water, such as 1 cm³ and 4 cm³ for 20% ; Measure the volumes with a graduated pipette or syringe | Using alcohol to dilute the extract ; Making only two standards |  | Describe means give the steps. One mark for each point.
+EXAM4#biology-u15-570-e2@2: Describe how you would investigate the effect of alcohol concentration on the permeability of beetroot membranes. | 4 | Put 2 cm³ of each alcohol concentration in a tube in a water bath at 30 °C. Add two rinsed beetroot discs of the same size to each tube. Leave for 5 minutes, shaking gently every minute. Measure the absorbance of each solution with a colorimeter. | 2 cm³ of each alcohol concentration in a water bath ; Two rinsed beetroot discs of the same size ; Leave for 5 minutes ; Measure the absorbance with a colorimeter | Heating the alcohol over a Bunsen flame ; Using different numbers of discs |  | Describe means give the steps. One mark for each step.
+EXAM3#biology-u15-570-e3@3: Explain why the absorbance of the solution increased as the alcohol concentration increased. | 3 | More pigment leaked out of the beetroot cells. The pigment can't cross undamaged membranes. So higher alcohol concentrations damaged the membranes more, making them more permeable. | More pigment leaked out ; Can't cross undamaged membranes ; Membranes damaged more, more permeable | Saying alcohol makes more pigment ; Saying alcohol is coloured |  | Explain means give reasons. One mark for each point.
+EV: established | AQA's example method for required practical 4: beetroot contains a purple pigment in its vacuoles that cannot move across undamaged plasma membranes; make six 5 cm³ colour standards, equally spaced from 0% to 100% extract; set up a water bath at 30 °C; put 2 cm³ of 100%, 80%, 60%, 40% and 20% alcohol in tubes with bungs, warmed to 30 °C; blot 10 discs, put two in each tube with forceps and replace the bungs; leave 5 minutes, shaking gently every minute; pour off each solution and compare it with the standards, or measure its absorbance with a colorimeter zeroed with water; discs are evenly sized and rinsed thoroughly in several changes of water; fresh beetroot works best; detergent (clear washing-up liquid) or temperature can be used instead; ethanol: no naked flames, good ventilation, eye protection; care with cork borers and scalpels. Sample results at 520 nm: calibration 0%, 0.00; 20%, 0.32; 40%, 0.61; 60%, 0.95; 80%, 1.23; 100%, 1.47; ethanol at 30 °C with 2 discs per tube: 20%, 0.37; 40%, 0.65; 60%, 0.90; 80%, 1.04; 100%, 1.31 (AQA A-level Biology practical handbook, required practical 4).
+EV: established | Decreasing temperature compresses saturated fatty acid tails, making a dense and fairly rigid membrane; changes in temperature can permanently change a protein's shape, leading to loss of function (denaturation) (OpenStax Biology 2e 5.1 and 3.4).
+T: Permeability | How easily substances can pass through a membrane
+T: Colour standards | Solutions of known pigment concentration used to compare or calibrate colours
+T: Colorimeter | An instrument that measures how much light a coloured solution absorbs
+T: Absorbance | How much light a sample absorbs; higher for darker solutions
+T: Denature | To change shape permanently, so that a protein loses its function
+Q: Where is the pigment in beetroot cells? | In the vacuoles.
+Q: What is the colorimeter zeroed with? | Water.
+Q: At what temperature is AQA's water bath? | 30 °C.
+Q: How long are the discs left in the alcohol? | 5 minutes, shaken every minute.
+Q: Why are the discs rinsed first? | To remove pigment from cut cells.
+Q: What does a higher absorbance show? | More pigment leaked: the membranes are more permeable.
+SUM: Pigment leaks out of beetroot cells only when their membranes are damaged.
+SUM: Colour standards give a calibration curve of absorbance against concentration.
+SUM: Two rinsed discs in 2 cm³ alcohol at 30 °C for 5 minutes; measure absorbance.
+SUM: Higher alcohol concentration gave higher absorbance: the membranes were more permeable.
+SRC: AQA, AS and A-level Biology (7401/7402) specification, version 1.5, section 3.2.3 "Transport across cell membranes", required practical 4 | standard | 2021-11-26 | https://filestore.aqa.org.uk/resources/biology/specifications/AQA-7401-7402-SP-2015.PDF
+SRC: AQA, AS and A-level Biology Required practical handbook, version 2.2, required practical 4 (beetroot membrane permeability) | guidance | 2017-10 | https://filestore.aqa.org.uk/resources/biology/AQA-7401-7402-PHBK
+SRC: OpenStax, Biology 2e, section 5.1 "Components and Structure" | secondary | 2026-12-11 | https://openstax.org/books/biology-2e/pages/5-1-components-and-structure
+SRC: OpenStax, Biology 2e, section 3.4 "Proteins" | secondary | 2026-12-11 | https://openstax.org/books/biology-2e/pages/3-4-proteins
+
 ## DNA in prokaryotes, eukaryotes and organelles
 TIER: AI-checked
 S: Every cell stores its genes in DNA, but the way that DNA is arranged differs between bacteria, the nucleus of a eukaryotic cell, and the mitochondria and chloroplasts inside it. This lesson compares the three.

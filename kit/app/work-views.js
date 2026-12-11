@@ -11,6 +11,8 @@ import { currentSite } from "../core/site.js";
 import { work } from "../data/institutions.js";
 import { KINDS, SEES, NEVER_SEES, LEAVE_LINE, reasonText, cleanCode } from "../institution/rules.js";
 import { statusText, renewals, reminderDue, cleanArtifact, mirror, hasWork } from "../cards/compliance/index.js";
+import { confirmDestructive } from "../ui/overlay.js";
+import { toastLine } from "../ui/feedback.js";   // their status lines go to the one toast
 
 const ev_ = (n, p = {}) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
@@ -65,7 +67,6 @@ export async function renderWork(view, c, arg = "") {
     <h1 id="work-h" class="sup-title">Your work cards</h1>
     ${notes.map((n) => `<p class="sup-note">${esc(n)}</p>`).join("")}
     ${ren.length && !notes.length ? `<p class="sup-note">${esc(ren[0].line)} ${esc(ren[0].why)}</p>` : ""}
-    <p class="sup-toast" role="status" aria-live="polite"></p>
     ${open.length ? `<ul class="sup-list work-list">${open.map(cardHtml).join("")}</ul>` : `<p class="sup-sub">Nothing to do here right now.</p>`}
     ${record.length ? `<h2 class="sup-h2">On your record</h2><ul class="sup-list work-list">${record.map(cardHtml).join("")}</ul>` : ""}
     <h2 class="sup-h2">Where you're a member</h2>
@@ -74,7 +75,7 @@ export async function renderWork(view, c, arg = "") {
     <details class="sup-more"><summary>What an institution can see</summary>${seesList()}<p class="sup-sub">${esc(LEAVE_LINE)}</p></details>
     <form class="sup-row" data-code><label class="sr-only" for="work-code">A code from your school, college or employer</label><input id="work-code" class="input" maxlength="14" placeholder="Code from your school or employer" autocomplete="off">${btn("Join", 'type="submit"')}</form>
   </section>`;
-  const root = view.firstElementChild, say = (t) => { root.querySelector(".sup-toast").textContent = t || ""; };
+  const root = view.firstElementChild, say = (t) => { toastLine().textContent = t || ""; };
   const again = () => c.rerender();
   root.querySelector("[data-code]").addEventListener("submit", (e) => { e.preventDefault(); const k = cleanCode(root.querySelector("#work-code").value); if (k.length === 10) location.hash = `#/work/${k}`; else say("That code should be 10 letters and numbers."); });
   root.addEventListener("click", async (e) => {
@@ -92,7 +93,7 @@ export async function renderWork(view, c, arg = "") {
       if (r?.ok === false) { say(reasonText(r.reason)); t.disabled = false; return; }
       ev_("work_artifact_shared", { on }); again();
     } else if (t.dataset.leave) {
-      if (!confirm(`Leave ${t.dataset.name}? ${LEAVE_LINE}`)) return;
+      if (!(await confirmDestructive({ title: `Leave ${t.dataset.name}?`, body: LEAVE_LINE, confirm: "Leave" }))) return;
       t.disabled = true; const r = await W.leave(t.dataset.leave);
       if (r?.ok === false) { say(reasonText(r.reason)); t.disabled = false; return; }
       haptic("swipe"); ev_("institution_left"); again();
@@ -122,7 +123,6 @@ async function renderJoin(view, c, W, code) {
     <form class="sup-finish" data-join>
       <label><span>The name they'll see</span><input class="input" name="name" maxlength="60" required value="${esc(suggested)}" autocomplete="name"></label>
       <label class="w-check"><input type="checkbox" name="yes" required><span>Yes, I'd like to join ${esc(p.name)} on these terms</span></label>
-      <p class="sup-toast" role="status" aria-live="polite"></p>
       <div class="sup-row"><button class="btn btn-primary pp-btn" type="submit">Join</button><a class="btn btn-ghost pp-btn" href="#/work">Not now</a></div>
     </form>
   </section>`;
@@ -131,7 +131,7 @@ async function renderJoin(view, c, W, code) {
     e.preventDefault(); const d = new FormData(e.target), b = e.target.querySelector("button[type=submit]");
     b.disabled = true;
     const r = await W.join(code, String(d.get("name") || ""), Boolean(d.get("yes")));
-    if (r?.ok === false) { root.querySelector(".sup-toast").textContent = reasonText(r.reason); b.disabled = false; return; }
+    if (r?.ok === false) { toastLine().textContent = reasonText(r.reason); b.disabled = false; return; }
     haptic("saved"); ev_("institution_joined", { kind: p.kind }); location.hash = "#/work";
   });
 }

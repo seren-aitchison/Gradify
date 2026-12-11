@@ -16,6 +16,7 @@
 // The pure parts (dates, times, messages, conditions, drafts) are tested in tests/forms.test.mjs.
 import { esc, ensureStyles, readJson, writeJson } from "./store.js";
 import { uiIcon } from "./icons.js";
+import { askText } from "./overlay.js";
 
 // ---------- dates and times (pure) ----------
 const pad = (n) => String(n).padStart(2, "0");
@@ -344,13 +345,13 @@ export function templates(form, kind, { omit = [], onApply = null, describe = (v
   };
   paint();
   form.addEventListener("input", paint); form.addEventListener("change", paint);
-  bar.addEventListener("click", (e) => {
+  bar.addEventListener("click", async (e) => {
     const list = formTemplates(kind);
     const u = e.target.closest("[data-use]"); if (u) { const t = list[Number(u.dataset.use)]; fill(form, t.values); onApply?.(t.values); paint(); return; }
     const d = e.target.closest("[data-del]"); if (d) { deleteFormTemplate(kind, list[Number(d.dataset.del)].name); paint(); return; }
     if (e.target.closest("[data-save]")) {
       const v = valuesOf(form); for (const k of omit) delete v[k];
-      const name = prompt("Name this quick pick", v.title || ""); if (!name) return;
+      const name = await askText({ title: "Name this quick pick", label: "Name", value: v.title || "" }); if (!name) return;
       saveFormTemplate(kind, name.trim(), v); paint();
     }
   });

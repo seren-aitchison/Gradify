@@ -29304,6 +29304,11 @@
     "course": "biology",
     "unit": "u15",
     "lesson": "Diffusion, osmosis and water potential"
+   },
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 3: the water potential of potato tissue"
    }
   ],
   "renderer": "tonicity",
@@ -29321,6 +29326,11 @@
    },
    {
     "name": "also placed in biology: Diffusion, osmosis and water potential",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
+   },
+   {
+    "name": "also placed in biology: Required practical 3: the water potential of potato tissue",
     "ok": true,
     "detail": "kit/courses/biology/notes/u15.js"
    },
@@ -98922,7 +98932,13 @@
   ],
   "course": "biology",
   "lesson": "The cell cycle and mitosis",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 2: a root tip squash and the mitotic index"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -98935,6 +98951,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 2: a root tip squash and the mitotic index",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -98988,7 +99009,13 @@
   ],
   "course": "biology",
   "lesson": "The cell cycle and mitosis",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 2: a root tip squash and the mitotic index"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -99001,6 +99028,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 2: a root tip squash and the mitotic index",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -100606,7 +100638,13 @@
   ],
   "course": "biology",
   "lesson": "Diffusion, osmosis and water potential",
-  "also": [],
+  "also": [
+   {
+    "course": "biology",
+    "unit": "u15",
+    "lesson": "Required practical 4: the permeability of beetroot membranes"
+   }
+  ],
   "renderer": "anatomy",
   "status": "validated",
   "review": null,
@@ -100619,6 +100657,11 @@
    {
     "name": "the lesson places this diagram (D: line)",
     "ok": true
+   },
+   {
+    "name": "also placed in biology: Required practical 4: the permeability of beetroot membranes",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js"
    },
    {
     "name": "has alt text, a caption and a step-by-step description",
@@ -116034,6 +116077,341 @@
     "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
     "ok": true,
     "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-rp2-method-al": {
+  "title": "Making a root tip squash",
+  "caption": "AQA's example method. Put about 2 cm of onion root tip in 5 mol dm⁻³ hydrochloric acid for 15 minutes, so the cells die quickly. Rinse it in distilled water and cut off the last 1 mm onto a slide. Cover it with toluidine blue and break up the tissue with a mounted needle. Add a cover slip and press gently with folded filter paper to spread the cells into a thin layer and blot.",
+  "alt": "Four numbered panels: a root tip in a beaker of acid with the words 15 minutes; a root tip in a dish of water with a cut line and the words 1 mm; a slide with a blue blob and a mounted needle; a slide with a cover slip, an arrow pressing down and a row of blue cells.",
+  "description": [
+   "Hydrochloric acid for 15 minutes.",
+   "Rinse in distilled water; cut off the last 1 mm.",
+   "Stain with toluidine blue and break up the tissue.",
+   "Add a cover slip and press to spread the cells."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 2: a root tip squash and the mitotic index",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 2: a root tip squash and the mitotic index"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_rp2MethodAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-rp3-method-al": {
+  "title": "Measuring the change in mass of potato chips",
+  "caption": "AQA's example method. Make 20 cm³ of each sucrose concentration, from 0.0 to 1.0 mol dm⁻³, from a 1.0 mol dm⁻³ stock and water. Warm the tubes to 30 °C in a water bath. Cut potato chips to the same size with a chip cutter, then blot and weigh each one. After 20 minutes in its solution, blot each chip and reweigh it, then calculate the percentage change in mass.",
+  "alt": "Four numbered panels: six tubes getting darker from left to right with the words 0 to 1.0; three tubes in a pale blue water bath; three yellow potato chips of equal length with a measuring line; a balance reading 6.17 g with a chip on it.",
+  "description": [
+   "Make a dilution series of sucrose.",
+   "Warm the tubes in a water bath at 30 °C.",
+   "Cut potato chips the same size; blot and weigh.",
+   "After 20 minutes, blot and reweigh."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 3: the water potential of potato tissue",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 3: the water potential of potato tissue"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_rp3MethodAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-rp4-method-al": {
+  "title": "Measuring pigment leakage from beetroot",
+  "caption": "AQA's example method. Make 5 cm³ colour standards from 0% to 100% beetroot extract and plot their absorbances as a calibration curve. Warm 2 cm³ of each alcohol concentration in bunged tubes in a water bath at 30 °C. Add two rinsed, blotted beetroot discs to each tube and leave for 5 minutes, shaking gently every minute. Then measure the absorbance of each solution with a colorimeter.",
+  "alt": "Four numbered panels: six tubes getting more purple from left to right with the words 0–100%; three tubes with grey bungs in a pale blue water bath; a tube with two purple discs and the words 5 min; a colorimeter reading 0.65 beside a purple cuvette.",
+  "description": [
+   "Colour standards and a calibration curve.",
+   "Alcohol in bunged tubes at 30 °C.",
+   "Two discs per tube for 5 minutes.",
+   "Measure the absorbance of each solution."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 4: the permeability of beetroot membranes",
+  "also": [],
+  "renderer": "anatomy",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 4: the permeability of beetroot membranes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "the template \"pic_rp4MethodAL\" is known",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every labelled part is drawn, and has a name and a function",
+    "ok": true,
+    "detail": "4 parts"
+   },
+   {
+    "name": "at least two parts are labelled",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "every label is named in the lesson",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "the steps are in order",
+    "ok": true,
+    "detail": "inOrder"
+   },
+   {
+    "name": "the picture makes at least one checked claim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "760px wide, shown at 93% (labels 14.0px)"
+   }
+  ]
+ },
+ "bio-potato-calibration-al": {
+  "title": "Percentage change in mass of potato chips (AQA sample results)",
+  "caption": "AQA's sample results, recalculated from the masses given: +4.1% in water, +0.9% at 0.2, −4.5% at 0.4, −7.0% at 0.6, −10.3% at 0.8 and −12.6% at 1.0 mol dm⁻³ sucrose. The line crosses 0% change at about 0.23 mol dm⁻³: a solution with the same water potential as the potato cells.",
+  "alt": "A graph of percentage change in mass from −14 to +6 against sucrose concentration from 0 to 1.0 mol dm⁻³. Six points joined by straight lines fall from +4.1 at 0 to −12.6 at 1.0, crossing zero at about 0.23.",
+  "description": [
+   "0.0 mol dm⁻³: +4.1%. 0.2: +0.9%.",
+   "0.4: −4.5%. 0.6: −7.0%.",
+   "0.8: −10.3%. 1.0: −12.6%.",
+   "The line crosses 0% at about 0.23 mol dm⁻³."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 3: the water potential of potato tissue",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 3: the water potential of potato tissue"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "0.0 mol dm⁻³: +4.1%",
+    "ok": true,
+    "detail": "y(0) = 4.13"
+   },
+   {
+    "name": "0.2 mol dm⁻³: +0.9%",
+    "ok": true,
+    "detail": "y(0.2) = 0.91"
+   },
+   {
+    "name": "0.4 mol dm⁻³: -4.5%",
+    "ok": true,
+    "detail": "y(0.4) = -4.49"
+   },
+   {
+    "name": "0.6 mol dm⁻³: -7.0%",
+    "ok": true,
+    "detail": "y(0.6) = -7.02"
+   },
+   {
+    "name": "0.8 mol dm⁻³: -10.3%",
+    "ok": true,
+    "detail": "y(0.8) = -10.31"
+   },
+   {
+    "name": "1.0 mol dm⁻³: -12.6%",
+    "ok": true,
+    "detail": "y(1) = -12.64"
+   },
+   {
+    "name": "crosses 0% at about 0.23 mol dm⁻³",
+    "ok": true,
+    "detail": "0.91+(x-0.2)*-27.0 at 0.23 = 0.1; expected -0.3–0.3"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
+   }
+  ]
+ },
+ "bio-beetroot-ethanol-al": {
+  "title": "Ethanol concentration and pigment leakage (AQA sample results)",
+  "caption": "AQA's sample results at 30 °C with two beetroot discs per tube, measured at 520 nm: absorbance rose from 0.37 in 20% ethanol to 0.65 at 40%, 0.90 at 60%, 1.04 at 80% and 1.31 at 100%. More pigment leaked out at higher ethanol concentrations, so the membranes were more permeable.",
+  "alt": "A graph of absorbance from 0 to 1.6 against ethanol concentration from 0 to 100%. Five points joined by straight lines rise from 0.37 at 20% to 1.31 at 100%.",
+  "description": [
+   "20% ethanol: 0.37. 40%: 0.65.",
+   "60%: 0.90. 80%: 1.04.",
+   "100%: 1.31.",
+   "Higher absorbance means more pigment leaked."
+  ],
+  "course": "biology",
+  "lesson": "Required practical 4: the permeability of beetroot membranes",
+  "also": [],
+  "renderer": "graph",
+  "status": "validated",
+  "review": null,
+  "checks": [
+   {
+    "name": "the lesson exists",
+    "ok": true,
+    "detail": "kit/courses/biology/notes/u15.js: Required practical 4: the permeability of beetroot membranes"
+   },
+   {
+    "name": "the lesson places this diagram (D: line)",
+    "ok": true
+   },
+   {
+    "name": "has alt text, a caption and a step-by-step description",
+    "ok": true
+   },
+   {
+    "name": "20% ethanol: absorbance 0.37",
+    "ok": true,
+    "detail": "y(20) = 0.37"
+   },
+   {
+    "name": "40% ethanol: absorbance 0.65",
+    "ok": true,
+    "detail": "y(40) = 0.65"
+   },
+   {
+    "name": "60% ethanol: absorbance 0.90",
+    "ok": true,
+    "detail": "y(60) = 0.9"
+   },
+   {
+    "name": "80% ethanol: absorbance 1.04",
+    "ok": true,
+    "detail": "y(80) = 1.04"
+   },
+   {
+    "name": "100% ethanol: absorbance 1.31",
+    "ok": true,
+    "detail": "y(100) = 1.31"
+   },
+   {
+    "name": "wide layout legible in the 707px lesson column (at most 960px wide)",
+    "ok": true,
+    "detail": "680px wide, shown at 104% (labels 15.6px)"
    }
   ]
  }

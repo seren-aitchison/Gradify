@@ -13,7 +13,7 @@
 // message reported by three people is hidden for everyone. Blocking someone hides them on this device.
 import { icon } from "../core/icons.js";
 import { esc } from "../core/text.js";
-import { confirmDestructive } from "../ui/overlay.js";
+import { confirmDestructive, askText } from "../ui/overlay.js";
 import { FLAGS } from "../data/features.js";
 import { assessedSummary, credentialReady } from "../wallet/grade.js";
 import { teachSuggestion } from "../wallet/skill.js";
@@ -124,7 +124,7 @@ function chatBox(el, C, room) {
   list.addEventListener("click", async (e) => {
     const li = e.target.closest(".cm-msg"); if (!li) return;
     if (e.target.closest("[data-del]")) { await C.db.from("chat_messages").delete().eq("id", li.dataset.id); li.remove(); }
-    if (e.target.closest("[data-report]")) { const why = prompt("What's wrong with this message? (optional)") ?? null; if (why === null) return; const { error } = await C.db.from("chat_reports").insert({ message_id: +li.dataset.id, reason: why.slice(0, 300) }); C.toast(error && !/duplicate/.test(error.message) ? esc(error.message) : "Reported. Thank you. Messages reported by several people are hidden straight away."); }
+    if (e.target.closest("[data-report]")) { const why = await askText({ title: "Report this message", label: "What's wrong with it? (optional)", confirm: "Report", multiline: true, allowEmpty: true }); if (why === null) return; const { error } = await C.db.from("chat_reports").insert({ message_id: +li.dataset.id, reason: why.slice(0, 300) }); C.toast(error && !/duplicate/.test(error.message) ? esc(error.message) : "Reported. Thank you. Messages reported by several people are hidden straight away."); }
     if (e.target.closest("[data-block]")) { if (!(await confirmDestructive({ title: "Block this person?", body: "You won't see their messages on this device.", confirm: "Block" }))) return; blocked.add(li.dataset.u); write("gradify.community.blocked", [...blocked]); list.querySelectorAll(`[data-u="${CSS.escape(li.dataset.u)}"]`).forEach((x) => x.remove()); }
   });
 }

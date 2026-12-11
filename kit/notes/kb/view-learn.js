@@ -9,6 +9,7 @@ import * as S from "./store.js";
 import * as IO from "./io.js";
 import { docText } from "./bridge.js";
 import * as A from "./ask.js";
+import { confirmDestructive } from "../../ui/overlay.js";
 
 const { esc } = M;
 const $ = (s, el = document) => el.querySelector(s);
@@ -155,7 +156,7 @@ async function guided(main, api, id) {
       <ol class="kb-sections">${g.sections.map((s, i) => `<li><a href="#/notes/guided/${id}/${i}"><b>${esc(s.name)}</b><span class="sub">${s.terms.length} key terms${s.progress?.quiz != null ? ` · quiz ${Math.round(s.progress.quiz * 100)}%` : ""}</span><span class="goal-bar"><i style="width:${mastery(s) * 100}%"></i></span></a></li>`).join("")}</ol>
       <p class="sub">${g.engine === "claude" ? "Sections written by Gradify AI from your source." : "Sections found on this device."} <button type="button" class="kb-linkbtn" id="g-redo">Start again</button></p></div>`;
     $("#g-guide", main)?.addEventListener("click", () => { makeGuide(api, id); guided(main, api, id); });
-    $("#g-redo", main).onclick = () => { if (confirm("Prepare the sections again? Your section progress resets.")) { delete G[id]; api.save(); guided(main, api, id); } };
+    $("#g-redo", main).onclick = async () => { if (await confirmDestructive({ title: "Prepare the sections again?", body: "Your progress through the sections starts again.", confirm: "Prepare again" })) { delete G[id]; api.save(); guided(main, api, id); } };
     return;
   }
   const steps = ORDER[g.fam] || ORDER.new, p = (sec.progress ||= {});

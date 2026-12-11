@@ -26,5 +26,12 @@
    "id": "rises",
    "text": "absorbance rises with temperature"
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Required practical 4: the permeability of beetroot membranes"
+  }
  ]
 }

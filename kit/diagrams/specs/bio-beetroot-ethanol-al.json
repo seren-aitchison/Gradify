@@ -1,0 +1,143 @@
+{
+ "id": "bio-beetroot-ethanol-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 4: the permeability of beetroot membranes",
+ "title": "Ethanol concentration and pigment leakage (AQA sample results)",
+ "caption": "AQA's sample results at 30 °C with two beetroot discs per tube, measured at 520 nm: absorbance rose from 0.37 in 20% ethanol to 0.65 at 40%, 0.90 at 60%, 1.04 at 80% and 1.31 at 100%. More pigment leaked out at higher ethanol concentrations, so the membranes were more permeable.",
+ "alt": "A graph of absorbance from 0 to 1.6 against ethanol concentration from 0 to 100%. Five points joined by straight lines rise from 0.37 at 20% to 1.31 at 100%.",
+ "description": [
+  "20% ethanol: 0.37. 40%: 0.65.",
+  "60%: 0.90. 80%: 1.04.",
+  "100%: 1.31.",
+  "Higher absorbance means more pigment leaked."
+ ],
+ "renderer": "graph",
+ "range": {
+  "x": [
+   0,
+   100
+  ],
+  "y": [
+   0,
+   1.6
+  ]
+ },
+ "ticks": [
+  [
+   20,
+   40,
+   60,
+   80,
+   100
+  ],
+  [
+   0.4,
+   0.8,
+   1.2,
+   1.6
+  ]
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "ethanol concentration / %",
+  "absorbance at 520 nm"
+ ],
+ "points": [
+  {
+   "x": 20,
+   "y": 0.37
+  },
+  {
+   "x": 40,
+   "y": 0.65
+  },
+  {
+   "x": 60,
+   "y": 0.9
+  },
+  {
+   "x": 80,
+   "y": 1.04
+  },
+  {
+   "x": 100,
+   "y": 1.31
+  }
+ ],
+ "curves": [
+  {
+   "expr": "0.37+(x-20)*0.014",
+   "domain": [
+    20,
+    40
+   ],
+   "colour": "a1"
+  },
+  {
+   "expr": "0.65+(x-40)*0.0125",
+   "domain": [
+    40,
+    60
+   ],
+   "colour": "a1"
+  },
+  {
+   "expr": "0.9+(x-60)*0.007",
+   "domain": [
+    60,
+    80
+   ],
+   "colour": "a1"
+  },
+  {
+   "expr": "1.04+(x-80)*0.0135",
+   "domain": [
+    80,
+    100
+   ],
+   "colour": "a1"
+  }
+ ],
+ "checks": [
+  {
+   "type": "point",
+   "expr": "0.37+(x-20)*0.014",
+   "x": 20,
+   "y": 0.37,
+   "name": "20% ethanol: absorbance 0.37"
+  },
+  {
+   "type": "point",
+   "expr": "0.37+(x-20)*0.014",
+   "x": 40,
+   "y": 0.65,
+   "name": "40% ethanol: absorbance 0.65"
+  },
+  {
+   "type": "point",
+   "expr": "0.65+(x-40)*0.0125",
+   "x": 60,
+   "y": 0.9,
+   "name": "60% ethanol: absorbance 0.90"
+  },
+  {
+   "type": "point",
+   "expr": "0.9+(x-60)*0.007",
+   "x": 80,
+   "y": 1.04,
+   "name": "80% ethanol: absorbance 1.04"
+  },
+  {
+   "type": "point",
+   "expr": "1.04+(x-80)*0.0135",
+   "x": 100,
+   "y": 1.31,
+   "name": "100% ethanol: absorbance 1.31"
+  }
+ ]
+}
