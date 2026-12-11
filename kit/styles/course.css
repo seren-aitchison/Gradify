@@ -2990,6 +2990,7 @@ body:has(.co-modal) .cx-dock { visibility: hidden; }
 .ls-card h2, .ls-check h2 { font-size: 15px; margin: 0 0 10px; display: flex; align-items: center; gap: 8px; }
 .ls-objs { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .ls-objs li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 4px 10px; align-items: start; line-height: 1.45; }
+.ls-objs .ls-obtx, .ls-obtag .ls-obtx { min-width: 0; overflow-wrap: anywhere; }
 .ls-objs li small { grid-column: 2; color: var(--mute); font-size: 13px; }
 .ls-ob { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 99px; background: rgba(var(--ink-rgb), .08); font: 700 13px var(--sans); }
 .ls-objs li.ok .ls-ob { background: var(--s-mastered, var(--a)); color: #fff; }
