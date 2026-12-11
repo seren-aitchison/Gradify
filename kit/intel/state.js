@@ -17,6 +17,7 @@
 //   - the only comparison is with the learner's own past; no health or mood words, never a diagnosis;
 //   - "the design is wrong, not the user": friction blames the card or the plan, never the learner;
 //   - a "no" is kept for a month (told beats noticed).
+import { goalDrift, forgotten, serendipity, whisper } from "./goals.js";
 const DAY = 864e5, MIN = 6e4;
 const key = (t) => { const x = new Date(t); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, "0")}-${String(x.getDate()).padStart(2, "0")}`; };
 const pct = (x) => Math.round(x * 100);
@@ -318,9 +319,16 @@ export const resumeCard = (cards = {}, id) => { const p = { ...(cards.paused || 
  */
 export function applyOffer(learner = {}, o, answer, { now = Date.now() } = {}) {
   if (!o) return {};
-  if (answer !== "yes") return { offers: { ...(learner.offers || {}), [o.kind]: key(now + T.declineDays * DAY) } };
-  if (o.yes.action === "pause" && o.yes.card) return { cards: pauseCard(learner.cards || {}, o.yes.card, { now }) };
-  if (o.yes.action === "lighter") return { lighter: { day: key(now), minutes: T.recovery.lighterMinutes } };
+  const rest = (days = T.declineDays) => ({ offers: { ...(learner.offers || {}), [o.kind]: key(now + days * DAY) } });
+  const chosen = answer === "alt" ? o.alt : answer === "yes" ? o.yes : null;
+  if (!chosen) return rest();
+  if (chosen.action === "pause" && chosen.card) return { cards: pauseCard(learner.cards || {}, chosen.card, { now }) };
+  if (chosen.action === "lighter") return { lighter: { day: key(now), minutes: T.recovery.lighterMinutes } };
+  // Goal Drift's yes: the other card becomes primary; the old one stays in the stack (the learner can switch back)
+  if (chosen.action === "primary" && chosen.card) return { cards: { ...(learner.cards || {}), primary: chosen.card }, ...rest() };
+  // Forgetting to Remember: "keep it" is an answer too, so it isn't asked again for two months; "let it go" turns it off
+  if (chosen.action === "keep") return rest(60);
+  if (chosen.action === "habit-off" && chosen.habit) { const h = learner.habits || {}; return { habits: { ...h, off: [...new Set([...(h.off || []), chosen.habit])] }, ...rest(60) }; }
   return {};
 }
 export const declined = (learner = {}, kind, now = Date.now()) => Boolean(learner.offers?.[kind] && learner.offers[kind] >= key(now));
@@ -344,7 +352,11 @@ export function offers(c = {}) {
     timeDebt(sig),
     crossCard(sig, { admin: c.admin || [], usual: Math.max(T.recovery.usualMinutes, c.dailyMinutes || 0) }),
     loadBalance(sig, { active: c.active || [], primary: c.primary, lastUsed: c.lastUsed || {}, paused: learner.cards?.paused || {}, names: c.names || {}, now }),
+    whisper({ tasks: c.admin || [], now }),
     ...friction({ answers, cards: c.cards || [], habits: c.habits || learner.habits || {}, labels: c.habitLabels || {}, now }),
+    serendipity({ answers, cards: c.cards || [], blocks: c.blocks || [], career: Boolean(c.career), now }),
+    goalDrift({ primary: c.primary, active: c.active || [], lastUsed: c.lastUsed || {}, names: c.names || {}, lastAnswer: answers.at(-1)?.t ?? null, now }),
+    forgotten({ habits: c.habits || learner.habits || {}, labels: c.habitLabels || {}, now }),
   ].filter(Boolean).filter((o) => !declined(learner, o.kind, now));
   return { state, quiet: false, list, signals: sig };
 }

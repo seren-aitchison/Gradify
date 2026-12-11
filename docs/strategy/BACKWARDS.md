@@ -515,17 +515,25 @@ card (a pause shows "Nothing is lost" and a Resume button); a day's minutes can 
 **Thresholds as built** are in each file's header (for example Load Balance: 3+ cards and two signs; Fade: three weeks at
 90%+; Micro-Goal: 5 sessions of 5 to 10 minutes). The owner can tune them.
 
-**Not built** (listed honestly): Recovery Loop and Recovery Curve, Rhythm Map-driven Life Admin placement, Opportunity
-Window beyond the door time, Temporal Empathy, Priority Whisper/Opportunity Cost/Confidence Mirror copy, Counterfactual,
-Effort Curve, Trajectory copy, Serendipity, Cross-Card Synthesis, Goal Drift, Forgetting to Remember, Recalibration,
-Generosity. "Habits at 100% vs 5 at 60%" dose comparison needs per-week habit data. The pace "optional review" label
+**Built since (11 Dec 2026):** Goal Drift, Forgetting to Remember (keep / let go / not now), Serendipity (a different
+angle after three stuck days on one topic; interview practice when the Career card is active), Priority Whisper,
+Opportunity Cost and Confidence Mirror for one Life Admin task (`kit/intel/goals.js`, joined to `kit/intel/state.js`
+offers); the Trajectory Predictor, Effort Curve and Counterfactual as weekly Compass insights (`kit/intel/reflect.js`);
+Temporal Empathy as one line under Today's greeting (`framing`). Recovery Loop, Cross-Card Synthesis and Generosity
+were already in `kit/intel/state.js` and `kit/wallet/skill.js`; bounce-back (the Recovery Curve) is an insight in
+`kit/intel/insight.js`. This file's signals are now on Today: they share the one offer slot with `state.js` (which goes
+first, and owns Load Balance, Time Debt, Friction, Unblock, Recovery and drill length), and what the learner agrees to
+(a light day, a dose, a Fade) now sets the day's minutes in `kit/intel/model.js`. Tests: `tests/goals-reflect.test.mjs`.
+
+**Still not built:** Rhythm Map-driven Life Admin placement, Opportunity Window beyond the door time, Recalibration
+(signals.js has the start of it). "Habits at 100% vs 5 at 60%" dose comparison needs per-week habit data. The pace "optional review" label
 (`optionalLabel`) is written and tested but not drawn in the planner.
 
 **Flagged off or partial:**
 - Regenerating a card's explanation needs Gradify AI: Today passes `ai: false`, so the card offer shows the source line
   instead. Turn it on by passing the AI switch into `signalsOf` in `renderToday` once the AI cost model is approved.
-- Friction's "habit always skipped on a weekday" and Load Balance's skipped-habits sign need the habit patterns passed in
-  (`habits` in `signalsOf`); Today does not pass them yet.
+- Friction's "habit always skipped on a weekday" and Load Balance's skipped-habits sign run in `kit/intel/state.js`,
+  which Today passes the habits to; the same two in `signalsOf` are left to it.
 - The Calibration session's diagram-versus-text step is skipped (`format: null`) because cards carry no diagram yet.
 - Live State Detection runs on Today (latest session) and in card ordering through Adaptive Pace; it is not yet a live
   in-session overlay.

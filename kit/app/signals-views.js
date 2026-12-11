@@ -5,11 +5,29 @@
 import { esc } from "../core/text.js";
 import { icon } from "../core/icons.js";
 import { haptic } from "../core/haptics.js";
-import { answerOffer, dayOf, DAY } from "../intel/offers.js";
+import { answerOffer, dayOf, DAY, sessionsOf } from "../intel/offers.js";
+import { signalsOf } from "../intel/signals.js";
+import { microProgress } from "../intel/pace.js";
 import { prefsOf } from "../intel/nudges.js";
 import { savePrefs } from "../core/push.js";
 
 const btn = (label, attrs, primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${esc(label)}</button>`;
+
+// Kinds kit/intel/state.js already asks about on Today (Load Balance, Time Debt, Friction, Unblock, Recovery, drill
+// length): those come from there, so the same question is never asked twice in two wordings.
+const OWNED = /^(load:|friction|unblock|recovery:|pace:drill)/;
+
+/**
+ * The signals for Today from what Today already loaded (M: kit/intel/model.js; X: the spine context). One offer at most,
+ * and only when kit/intel/state.js has nothing to ask (`taken`), so Today still shows a single question.
+ */
+export function todaySignals(X, M, { taken = false, now = Date.now() } = {}) {
+  const sg = signalsOf({ cards: M.cards, reviews: M.reviews, activity: M.activity, blocks: M.blocks, ledger: M.ledger, concepts: M.concepts, docs: M.docs,
+    profile: M.profile, learner: M.learner, intel: M.intel, ramp: M.ramp, states: X.states, primary: X.primary, dailyMinutes: M.dailyMinutes, now });
+  const offers = sg.offers.filter((o) => !OWNED.test(o.id)), one = taken || sg.state === "flow" ? null : [...offers].sort((a, b) => b.rank - a.rank)[0] || null;
+  const saved = M.intel?.signals?.microGoal, progress = saved && sg.microGoal && saved.week === sg.microGoal.week ? microProgress(saved, sessionsOf(M.reviews || [])) : null;
+  return { ...sg, offers, offer: one, stateLine: null, progress };
+}
 
 /** The one offer (and the state's kind word), or "". */
 export function signalsHtml(sg) {
@@ -25,7 +43,7 @@ export function signalsHtml(sg) {
 
 /** The One Thing Filter's whole of Today: one priority, and a way back. */
 export function oneThingHtml(top) {
-  return `<article class="panel glass daily signal one-thing"><span class="kicker">${icon("sparkles")}Just one thing today</span>
+  return `<article class="panel glass daily signal one-thing-day"><span class="kicker">${icon("sparkles")}Just one thing today</span>
     <h2>${esc(top?.title || "Whatever feels easiest")}</h2><p class="sub">Everything else can wait.</p>
     <div class="pp-actions">${top?.href ? `<a class="btn btn-primary pp-btn" href="${esc(top.href)}">Start</a>` : ""}${btn("Show everything", 'data-sig-off="one-thing"')}</div></article>`;
 }
