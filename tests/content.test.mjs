@@ -1009,3 +1009,32 @@ test("a published lesson becomes a provisional link, never coverage, and the spe
   assert.equal(rv.status, "ai-confirmed"); assert.equal(rv.revoked.length, 1, "the revocation stays on record");
   assert.ok(!confirmedTaught(loadStore(fw), "4.1.2.3.a", hash("4.1.2.3.a")), "publishing never restores a verification");
 });
+
+test("high-risk keywords: hyphenated and spaced spellings match alike, and molecule names aren't hazards", async () => {
+  const { riskKeywords } = await import("../scripts/content/loop.mjs");
+  assert.deepEqual(riskKeywords("Proteins are chains of amino-acids."), []);
+  assert.deepEqual(riskKeywords("Phloem carries dissolved sugars and amino acids."), []);
+  assert.deepEqual(riskKeywords("Dilute hydrochloric acid is an irritant."), ["acid"]);
+  assert.deepEqual(riskKeywords("Where to find self harm support"), ["self-harm"]);
+  assert.deepEqual(riskKeywords("Self-harm support"), ["self-harm"]);
+  assert.deepEqual(riskKeywords("Keep a first-aid kit by the sink"), ["first aid"]);
+});
+
+test("the queue doesn't write again a requirement the published unit already has a lesson for", async () => {
+  const { writeFileSync, mkdirSync, existsSync, readFileSync: rf, rmSync } = await import("node:fs");
+  const { publishedReqs } = await import("../scripts/content/queue.mjs");
+  const dir = join(process.env.GRADIFY_OUT, "kit/courses/biology"), f = join(dir, "published.js");
+  const before = existsSync(f) ? rf(f, "utf8") : null;
+  mkdirSync(dir, { recursive: true });
+  try {
+    // the baseline: an empty published unit (earlier tests may have published lessons into the test folder)
+    writeFileSync(f, "export const PUBLISHED = {};\n");
+    const all = topicsFor("aqa-gcse-biology").flatMap((t) => t.reqs.map((r) => r.id)), [a, b] = all;
+    // a lesson from another production route lists a requirement, and one lists a part of another
+    writeFileSync(f, `export const PUBLISHED = ${JSON.stringify({ id: "u99", lessons: { "u99-01": { tier: "AI-checked", reqs: [a] }, "u99-02": { tier: "AI-checked", reqs: [`${b}.ii`] } } })};\n`);
+    assert.ok(publishedReqs("biology").has(a));
+    const left = topicsFor("aqa-gcse-biology").flatMap((t) => t.reqs.map((r) => r.id));
+    assert.ok(!left.includes(a) && !left.includes(b), "published requirements (and a requirement with a published part) aren't queued");
+    assert.equal(left.length, all.length - 2, "everything else still is");
+  } finally { if (before === null) rmSync(f, { force: true }); else writeFileSync(f, before); }
+});
