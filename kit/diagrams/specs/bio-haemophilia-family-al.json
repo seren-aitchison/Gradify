@@ -1,0 +1,26 @@
+{
+ "id": "bio-haemophilia-family-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Sex linkage and X-linked disorders",
+ "title": "How haemophilia passes through a family",
+ "caption": "A carrier mother (XᴴXʰ) and an unaffected father (XᴴY) can have unaffected daughters, carrier daughters, unaffected sons and affected sons (XʰY). An affected son gets Xʰ from his mother.",
+ "alt": "A family tree of figures: a mother with a red dot (carrier) and a father, joined to four children: an unaffected daughter, a carrier daughter, an unaffected son and a red affected son, each with their genotype.",
+ "description": [
+  "Carrier mother.",
+  "Affected son."
+ ],
+ "template": "haemophiliaFamilyAL",
+ "labels": [
+  "carrier mother",
+  "affected son"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "sonFromMother",
+   "text": "from his mother"
+  }
+ ]
+}

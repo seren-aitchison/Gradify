@@ -1,0 +1,39 @@
+{
+ "id": "bio-gcse-sexual-asexual",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Sexual and asexual reproduction",
+ "title": "Sexual and asexual reproduction",
+ "caption": "In sexual reproduction, gametes from two parents fuse at fertilisation, mixing their genetic information, so the offspring vary. In asexual reproduction one parent's cells divide by mitosis, so the offspring are clones.",
+ "alt": "Two panels. Left: a blue fish and a pink fish; a sperm and an egg from them fuse into a fertilised egg, which leads to three offspring fish of different colours and stripes. Right: one green cell divides into two identical cells, then four identical cells.",
+ "description": [
+  "Sexual: two parents' gametes fuse; the offspring vary.",
+  "Asexual: one parent divides by mitosis; the offspring are clones."
+ ],
+ "template": "sexualAsexual",
+ "labels": [
+  "gametes",
+  "fertilisation",
+  "variation",
+  "mitosis",
+  "clones"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "sexualTwoParents",
+   "text": "sexual reproduction has two parents"
+  },
+  {
+   "type": "fact",
+   "id": "asexualOneParent",
+   "text": "asexual reproduction has one parent"
+  },
+  {
+   "type": "fact",
+   "id": "offspringVary",
+   "text": "the offspring of sexual reproduction differ"
+  }
+ ]
+}

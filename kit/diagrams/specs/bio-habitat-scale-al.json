@@ -1,0 +1,28 @@
+{
+ "id": "bio-habitat-scale-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Biodiversity and the index of diversity",
+ "title": "Biodiversity at different scales",
+ "caption": "Biodiversity can be measured in a pond, in a whole woodland or across the Earth.",
+ "alt": "Three panels with arrows between them. A small blue pond with a fish and weed. A woodland of three trees with a rabbit, a bird and a flower. The globe with green continents.",
+ "description": [
+  "Local habitat.",
+  "Ecosystem.",
+  "Earth."
+ ],
+ "template": "habitatScaleAL",
+ "labels": [
+  "local habitat",
+  "ecosystem",
+  "Earth"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three scales are shown"
+  }
+ ]
+}

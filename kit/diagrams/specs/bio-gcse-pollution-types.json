@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-pollution-types",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Biodiversity and pollution",
+ "title": "Pollution of water, air and land",
+ "caption": "Water is polluted by sewage, fertiliser and toxic chemicals; air by smoke and acidic gases; land by landfill and toxic chemicals.",
+ "alt": "Three panels: a pipe pouring green waste into a river with a dead fish; a factory chimney with smoke and an acid rain cloud over a tree; a landfill heap of bin bags with a leaking yellow barrel.",
+ "description": [
+  "Water pollution.",
+  "Air pollution.",
+  "Land pollution."
+ ],
+ "template": "pollutionTypes",
+ "labels": [
+  "water pollution",
+  "air pollution",
+  "land pollution"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three places"
+  }
+ ]
+}

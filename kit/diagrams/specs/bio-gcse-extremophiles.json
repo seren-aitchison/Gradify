@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-extremophiles",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Adaptations",
+ "title": "Extremophiles",
+ "caption": "Extremophiles live in extreme places: bacteria around deep sea vents, at high temperature and pressure; microbes in hot springs near boiling; and microbes in very salty lakes.",
+ "alt": "Three panels: a dark chimney on the deep sea floor with orange bacteria around it; a steaming hot pool with orange microbes; a pink salt lake with white salt crystals and pink microbes.",
+ "description": [
+  "Deep sea vent.",
+  "Hot spring.",
+  "Salt lake."
+ ],
+ "template": "extremophiles",
+ "labels": [
+  "deep sea vent",
+  "hot spring",
+  "salt lake"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three places"
+  }
+ ]
+}

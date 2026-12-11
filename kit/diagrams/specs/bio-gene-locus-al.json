@@ -1,0 +1,30 @@
+{
+ "id": "bio-gene-locus-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genes, loci and the triplet code",
+ "title": "A gene at its locus",
+ "caption": "A pair of chromosomes with the same locus highlighted on each. Zoomed in, the gene is one stretch of the DNA molecule; it codes either for the amino acid sequence of a polypeptide or for a functional RNA such as tRNA.",
+ "alt": "Two banded rods, blue and pink, side by side, with a yellow band at the same height on both. Dashed lines lead to a box showing a double helix with one coloured stretch bracketed as the gene, arrows from it to a chain of purple beads and to an orange tRNA clover-leaf.",
+ "description": [
+  "Chromosome.",
+  "Locus.",
+  "Gene.",
+  "Functional RNA."
+ ],
+ "template": "geneLocusAL",
+ "labels": [
+  "chromosome",
+  "locus",
+  "gene",
+  "functional RNA"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "sameLocus",
+   "text": "the gene sits at the same locus on both chromosomes"
+  }
+ ]
+}

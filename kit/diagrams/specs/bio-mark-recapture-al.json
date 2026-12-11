@@ -1,0 +1,30 @@
+{
+ "id": "bio-mark-recapture-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Estimating population size and RP12",
+ "title": "Mark–release–recapture",
+ "caption": "20 woodlice are caught and marked, released to mix, and later 25 are caught, of which 5 are marked. Population = 20 × 25 ÷ 5 = 100.",
+ "alt": "Three panels: a tray of woodlice each with a yellow dot; many woodlice scattered on soil, a few marked; and a tray of woodlice in which two carry yellow dots; the calculation is written underneath.",
+ "description": [
+  "First sample.",
+  "Release.",
+  "Second sample.",
+  "Recaptured."
+ ],
+ "template": "markRecaptureAL",
+ "labels": [
+  "first sample",
+  "release",
+  "second sample",
+  "recaptured"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "n",
+   "text": "20 × 25 ÷ 5 = 100"
+  }
+ ]
+}

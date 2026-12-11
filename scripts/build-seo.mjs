@@ -26,16 +26,27 @@ import { TOOLS2, tools2Pages } from "./seo/tools2.mjs";
 import { CHECKLISTS, checklistPages } from "./seo/checklists.mjs";
 import { GUIDES2, GROUPS, VS, ALTS, guides2Pages } from "./seo/guides2.mjs";
 import { hubPages, feedXml, CHANGES } from "./seo/hubs.mjs";
+import { ws3Pages } from "./seo/ws3.mjs";
+import { ws5Pages } from "./seo/ws5.mjs";
+import { ws6Pages } from "./seo/ws6.mjs";
+import { ws7Pages } from "./seo/ws7.mjs";
+import { ws8Pages } from "./seo/ws8.mjs";
+import { ws9Pages } from "./seo/ws9.mjs";
+import { ws10Pages } from "./seo/ws10.mjs";
+import { ws11Pages } from "./seo/ws11.mjs";
+import { ws13Pages } from "./seo/ws13.mjs";
 import { clusterPages } from "./seo/clusters.mjs";
 import { libraryIndex, libraryRules } from "./seo/library-pages.mjs";
 import { registry, applySeo } from "./seo/registry.mjs";
-import { featurePages, FEATURE_PAGES } from "./seo/features.mjs";
+import { applyAudience } from "./seo/audience.mjs";
+import { featurePages, FEATURE_PAGES, FEATURE_MOVES, movedPage } from "./seo/features.mjs";
 import { FEATURES, featureSlug } from "../kit/data/features.js";
 import { SITES, slugOf } from "../kit/core/site.js";
 import { withPreloads } from "./preload-modules.mjs";
 import { fileURLToPath } from "node:url";
 
 const root = new URL("../", import.meta.url);
+import { verifiedPages } from "./seo/verified.mjs";
 import { SEO_FOLDERS, SEO_FILES, SEO_SUBSITE_FILES, INDEXNOW_KEY } from "./seo/folders.mjs";
 export { SEO_FOLDERS, SEO_FILES, SEO_SUBSITE_FILES, INDEXNOW_KEY };
 
@@ -231,7 +242,7 @@ ${pick(/^terms\/[^/]+\/index\.html$/).map(([p, h]) => `- ${text(h.match(/<p clas
 export async function outputs() {
   const prog = await programmaticPages();
   const lessons = await lessonPages();
-  const specs = [...lessons, ...featurePages(), ...hubPages(), ...clusterPages(), libraryIndex(), libraryRules(), ...toolPages(), ...tools2Pages(), ...landingPages(), ...checklistPages(), ...guidePages(), ...guides2Pages(), ...comparePages(), ...glossaryPages(), ...templatePages(), ...aboutPages(), ...prog];
+  const specs = [...lessons, ...featurePages(), ...hubPages(), ...ws3Pages(), ...ws5Pages(), ...ws6Pages(), ...ws7Pages(), ...ws8Pages(), ...ws9Pages(), ...ws10Pages(), ...ws11Pages(), ...ws13Pages(), ...clusterPages(), libraryIndex(), libraryRules(), ...toolPages(), ...tools2Pages(), ...landingPages(), ...checklistPages(), ...guidePages(), ...guides2Pages(), ...comparePages(), ...glossaryPages(), ...templatePages(), ...aboutPages(), ...(await verifiedPages()), ...prog];
   const files = new Map(specs.map((s) => [s.path, s.raw ? s.html : page(s)]));
   const courses = prog.filter((p) => /^topics\/[^/]+\/index\.html$/.test(p.path));
   files.set("site-map.html", siteMapPage(specs, courses));
@@ -251,6 +262,7 @@ export async function outputs() {
   for (const [p, html] of files) if (/^(guides|topics|vs|checklists|terms|compare)\/.+\.html$/.test(p) && !html.startsWith("<!doctype html>\n<html lang=\"en-GB\"><head><meta charset")) files.set(p, autoLink(html, `/${p.replace(/index\.html$/, "")}`));
   // each page lists the modules it loads, like every other page (scripts/preload-modules.mjs)
   for (const [p, html] of files) if (p.endsWith(".html")) files.set(p, withPreloads(fileURLToPath(new URL(p, root)), html));
+  for (const [from, to, name] of FEATURE_MOVES) files.set(`features/${from}/index.html`, movedPage(to, name));
   files.set(`${INDEXNOW_KEY}.txt`, `${INDEXNOW_KEY}\n`);
   files.set("llms-full.txt", llmsFull(files));
   for (const [p, html] of await headTagged()) files.set(p, html);
@@ -267,7 +279,7 @@ export async function outputs() {
   // the search identity of every site home (after the course pages, which own their own titles) (scripts/seo/registry.mjs)
   for (const [p, entry] of registry()) {
     const html = files.get(p) ?? await readFile(new URL(p, root), "utf8").catch(() => null); if (html === null) continue;
-    const next = applySeo(html, entry); if (next !== html || files.has(p)) files.set(p, next);
+    const next = applyAudience(applySeo(html, entry), p.split("/")[0]); if (next !== html || files.has(p)) files.set(p, next);
   }
   return files;
 }

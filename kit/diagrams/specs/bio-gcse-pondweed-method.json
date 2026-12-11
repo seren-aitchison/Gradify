@@ -1,0 +1,91 @@
+{
+ "id": "bio-gcse-pondweed-method",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Light intensity and photosynthesis",
+ "title": "Measuring photosynthesis in pondweed",
+ "caption": "Put pondweed in water under an upturned funnel with a measuring cylinder over it. Place a lamp at a measured distance, let the pondweed adjust, then collect or count the oxygen bubbles for a fixed time. Repeat at other distances.",
+ "alt": "Six boxes in order: pondweed under a funnel in water; measuring cylinder full of water over the funnel; lamp at a measured distance; leave the pondweed to adjust; collect or count bubbles for a fixed time; move the lamp and repeat.",
+ "description": [
+  "Put a freshly cut piece of pondweed in a beaker of water, under an upturned funnel.",
+  "Fill a measuring cylinder with water and turn it upside down over the funnel to collect the gas.",
+  "Use a metre rule to put the lamp a measured distance from the pondweed.",
+  "Leave the pondweed for a few minutes at the new light intensity before measuring.",
+  "Measure the volume of gas collected, or count the bubbles, in a fixed time.",
+  "Move the lamp to a new distance and repeat."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "pondweed in water",
+   "sub": "freshly cut, under an upturned funnel",
+   "tone": "a4",
+   "col": 0,
+   "row": 0
+  },
+  {
+   "id": "b",
+   "label": "collect the gas",
+   "sub": "a cylinder full of water over the funnel",
+   "tone": "a1",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "c",
+   "label": "set the distance",
+   "sub": "lamp a measured distance away",
+   "tone": "a2",
+   "col": 2,
+   "row": 0
+  },
+  {
+   "id": "d",
+   "label": "let it adjust",
+   "sub": "a few minutes at each distance",
+   "tone": "a5",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "e",
+   "label": "measure for a fixed time",
+   "sub": "volume of gas, or count bubbles",
+   "tone": "a3",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "f",
+   "label": "move the lamp",
+   "sub": "repeat at other distances",
+   "tone": "a1",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  },
+  {
+   "from": "d",
+   "to": "e"
+  },
+  {
+   "from": "e",
+   "to": "f"
+  }
+ ]
+}

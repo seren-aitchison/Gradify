@@ -1,0 +1,30 @@
+{
+ "id": "bio-ultrafiltration-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Osmoregulation and the nephron",
+ "title": "Ultrafiltration into the Bowman's capsule",
+ "caption": "High hydrostatic pressure in the glomerulus forces small molecules through the capillary endothelium, the basement membrane and the gaps between podocytes. This glomerular filtrate holds water, glucose, urea and ions; blood cells and proteins stay behind.",
+ "alt": "Layers from top to bottom: blood with red cells and proteins, a row of endothelial cells with gaps, a thin blue basement membrane, a row of podocyte feet, then small dots and glucose hexagons in the filtrate below.",
+ "description": [
+  "Capillary endothelium.",
+  "Basement membrane.",
+  "Podocytes.",
+  "Glomerular filtrate."
+ ],
+ "template": "ultrafiltrationAL",
+ "labels": [
+  "capillary endothelium",
+  "basement membrane",
+  "podocytes",
+  "glomerular filtrate"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "selective",
+   "text": "proteins stay in the blood"
+  }
+ ]
+}

@@ -2,6 +2,8 @@
 // (kit/course/course.js), the same engine and lesson renderer that runs every Gradify course. Created by
 // scripts/new-course.mjs from the PsychGradify pattern (content standard 2).
 import { UNITS, TRACKS, PATHS, BLURBS } from "./syllabus.js";
+import { REQS } from "./reqs.js";
+import { tracksFor, QUALIFICATIONS } from "../../tracks/index.js";
 import { QA, WRITTEN_ON } from "./qa.js";
 import { INTERACTIVES } from "./interactives.js";
 import { EVIDENCE } from "./evidence.js";
@@ -11,6 +13,8 @@ export default {
   // who must sign a school off before it counts as published (docs/CURRICULUM_QA.md)
   expert: "a university computer science lecturer",
   units: UNITS, tracks: TRACKS, paths: PATHS, blurbs: BLURBS,
+  // qualification tracks (kit/tracks/): the existing lessons regrouped under AQA's topics by their requirement links
+  qualifications: { tracks: tracksFor("computing"), groups: QUALIFICATIONS.computing, meta: REQS },
   qa: QA, reviewLine: true, writtenOn: WRITTEN_ON,
   // loaded when a lesson's questions are, not with the course page
   questionVersions: () => import("./registry.js").then((m) => m.QUESTIONS), lessonVersions: () => import("./registry.js").then((m) => m.LESSONS),
@@ -27,7 +31,7 @@ export default {
     { id: "whole", title: "Whole course", sub: "Forty mixed questions from every written school.", units: UNITS.map((u) => u.n), format: "science", count: 40, minutes: 60, pass: 0.7 },
   ],
   // the schools whose notes are written (one notes/uNN.js file each)
-  written: ["u01", "u02", "u03", "u04", "u05", "u06"],
+  written: ["u01", "u02", "u03", "u04", "u05", "u06", "u07", "u08", "u09", "u10", "u11", "u12"],
   notes: (unitId) => import(`./notes/${unitId}.js`).then((m) => m.default),
   overview: {
     headline: "How computers think, and how to make them",

@@ -1,0 +1,30 @@
+{
+ "id": "bio-large-organisms-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Surface area to volume ratio and exchange",
+ "title": "How larger organisms exchange enough",
+ "caption": "As an organism gets larger, its surface area to volume ratio falls, so its surface alone can't supply all its cells. Larger organisms are adapted with a flattened shape, specialised exchange surfaces, or a mass transport system.",
+ "alt": "A picture of a large and a small cube at the top, linked to pictures of: a flattened worm; lungs and gills; a heart and blood vessel.",
+ "description": [
+  "Surface area to volume ratio: falls as an organism gets bigger.",
+  "Flattened shape: keeps every cell close to the surface, as in a flatworm.",
+  "Specialised exchange surfaces: lungs and gills give a large surface.",
+  "Mass transport: a heart and blood vessels carry substances to and from the exchange surface."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_largeOrganismsAL",
+ "labels": [
+  "surface area to volume ratio",
+  "flattened shape",
+  "specialised exchange surfaces",
+  "mass transport"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every panel is linked to the top one"
+  }
+ ]
+}

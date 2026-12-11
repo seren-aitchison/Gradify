@@ -1,0 +1,31 @@
+{
+ "id": "bio-diversity-index-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Biodiversity and the index of diversity",
+ "title": "Species richness and the index of diversity",
+ "caption": "Two meadows each have three species and 30 plants. In meadow A there are 10 of each, so d = 870 ÷ 270 = 3.22. In meadow B one species dominates (26, 2, 2), so d = 870 ÷ 654 = 1.33. Their species richness is the same, but meadow A is more diverse.",
+ "alt": "Two green rectangles of scattered plants: pink flowers, yellow flowers and green sprigs. Meadow A has similar numbers of each; meadow B is almost all pink flowers. Under each is the calculation.",
+ "description": [
+  "Species richness.",
+  "Index of diversity."
+ ],
+ "template": "diversityIndexAL",
+ "labels": [
+  "species richness",
+  "index of diversity"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "sameRichness",
+   "text": "both meadows have the same species richness"
+  },
+  {
+   "type": "fact",
+   "id": "evenHigher",
+   "text": "the even meadow has the higher index"
+  }
+ ]
+}

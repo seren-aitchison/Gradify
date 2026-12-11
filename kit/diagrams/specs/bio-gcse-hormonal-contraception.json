@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-hormonal-contraception",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Contraception",
+ "title": "Hormonal contraception",
+ "caption": "Hormonal methods stop eggs maturing or being released.",
+ "alt": "A picture of hormonal methods (stop eggs maturing) at the top, linked to pictures of: oral contraceptive (inhibits FSH); skin patch (injection, implant or patch).",
+ "description": [
+  "Oral contraceptive pills contain hormones that inhibit FSH, so no eggs mature.",
+  "An injection, implant or skin patch releases progesterone slowly, stopping eggs maturing and being released for months or years."
+ ],
+ "template": "pic_hormonalContraception",
+ "labels": [
+  "hormonal methods",
+  "oral contraceptive",
+  "skin patch"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-plant-signs-2",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Detecting and identifying plant diseases",
+ "title": "Signs of plant disease (2)",
+ "caption": "Other signs of disease: stems or leaves that are the wrong shape, leaves that change colour, and pests on the plant.",
+ "alt": "A picture of signs of disease (more to look for) at the top, linked to pictures of: malformed (wrong shape); discolouration (leaves change colour); pests (insects on the plant).",
+ "description": [
+  "Malformed stems or leaves: they grow the wrong shape.",
+  "Discolouration: leaves change colour, for example turning yellow.",
+  "The presence of pests, such as insects."
+ ],
+ "template": "pic_plantSigns2",
+ "labels": [
+  "signs of disease",
+  "malformed",
+  "discolouration",
+  "pests"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

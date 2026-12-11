@@ -78,7 +78,7 @@ test("wired in: the Tools results that landing pages lead to show the same save 
   const main = readFileSync(new URL("../kit/app/main.js", import.meta.url), "utf8");
   // one helper, signed out only, the same panel and the same counting as the deck
   assert.match(main, /function mountSavePrompt\(slot, where, title, line\) \{\n\s+if \(!slot \|\| store\?\.mode === "cloud" \|\| !cloudConfigured\(\)\) return false;/);
-  assert.match(main, /watchSavePrompt\(\$\("#save-panel"\), where\)/);
+  assert.match(main, /watchSavePrompt\((\$|slot\.querySelector)\("#save-panel"\), where\)/);   // the panel in the slot it was drawn in
   assert.match(main, /renderTools\(view, \{[^}]*savePrompt: mountSavePrompt/);
   for (const [f, where] of [["youtube.js", "youtube"], ["converter.js", "convert"]]) {
     const src = readFileSync(new URL(`../kit/tools/${f}`, import.meta.url), "utf8");

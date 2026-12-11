@@ -40,9 +40,9 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Key-term games](https://getgradify.com/features/key-term-games/): Key-term games turn the vocabulary of any lesson, unit or your own flashcard deck into three quick games: Match, Speed round and Missing letters
 - [Interim quizzes](https://getgradify.com/features/interim-quizzes/): Every Gradify course has short quizzes along the way, at the end of each unit, so you know where you stand before you move on
 - [Gradify Tree](https://getgradify.com/features/gradify-tree/): The Gradify Tree grows as you learn, with a branch for every subject you study, so you can see your progress at a glance
-- [Heatmap](https://getgradify.com/features/heatmap/): The heatmap shows every day you've learned across every Gradify site, in one calendar grid, so gaps and streaks are easy to see
+- [Heatmap](https://getgradify.com/features/heatmap/): The heatmap shows every day you've learned across every Gradify site, in one calendar grid, so gaps and good runs are easy to see
 - [XP and levels](https://getgradify.com/features/xp-and-levels/): You earn XP for what you learn on Gradify and level up as it adds up
-- [Streaks](https://getgradify.com/features/streaks/): Gradify counts two kinds of streak: a daily streak for every day in a row you learn something, and a streak of correct answers in a row
+- [Momentum](https://getgradify.com/features/momentum/): Gradify shows Momentum instead of a streak: how many of the last 14 days you learned something, compared with your own 3-month average
 - [Challenges](https://getgradify.com/features/challenges/): Gradify sets daily and weekly challenges across your sites, such as a number of questions or lessons, for XP and rewards
 - [Reward scheme](https://getgradify.com/features/reward-scheme/): Gradify rewards long-term milestones, such as answering 1,000 questions or keeping a 100-day streak, and each one is earned once and kept
 - [Projects for XP](https://getgradify.com/features/projects-for-xp/): Projects for XP are real projects to complete step by step, such as teaching a topic in a 3-minute video
@@ -51,7 +51,7 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Tutors](https://getgradify.com/features/tutors/): In Gradify's community, learners offer to tutor in subjects they know well, and you can ask one for help inside Gradify
 - [Student mentors](https://getgradify.com/features/student-mentors/): Student mentors are students a year or two ahead of you who offer advice, on subjects, applications and what comes next, inside Gradify
 - [Study groups](https://getgradify.com/features/study-groups/): Gradify study groups are private groups with a join code, a chat, members and a weekly leaderboard, for revising together online
-- [Friends and school leaderboards](https://getgradify.com/features/friends-and-school-leaderboards/): Follow your friends with their friend code and compare progress on friends' and school leaderboards in Gradify
+- [Friends and your circle](https://getgradify.com/features/friends-and-your-circle/): Follow your friends with their friend code and see one shared total for the week: what you all did together, and your own part of it
 - [Community chats](https://getgradify.com/features/community-chats/): Gradify has a chat for every subject and site, where learners can ask and answer each other's questions about what they're studying
 - [InternshipGradify](https://getgradify.com/features/internshipgradify/): InternshipGradify lists well-known internship, placement and work experience schemes in the UK, matched to the subjects you study
 
@@ -90,7 +90,7 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 
 ## Free tools
 - [Uni grade calculator (UK degree)](https://getgradify.com/tools/degree-classification-calculator/): Your average, classification and what you need for a First or 2:1.
-- [Final exam grade calculator](https://getgradify.com/tools/final-grade-calculator/): The mark you need on the final to hit your target.
+- [Final exam grade calculator](https://getgradify.com/tools/final-grade-calculator/): The score you need on the final to hit your target.
 - [Weighted grade calculator](https://getgradify.com/tools/weighted-grade-calculator/): Your module average from assessments of different weights.
 - [GPA calculator (4.0 scale)](https://getgradify.com/tools/gpa-calculator/): Semester, cumulative, weighted and unweighted GPA from letter grades and credits.
 - [Exam countdown and revision hours](https://getgradify.com/tools/exam-countdown/): Days to go, real study hours left, and a story card to share.
@@ -106,6 +106,7 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Dissertation word count splitter](https://getgradify.com/tools/dissertation-word-count/): Word targets per chapter, and words a day.
 - [Module grade calculator](https://getgradify.com/tools/module-grade-calculator/): Coursework in: what the exam needs for a 2:1 or First.
 - [Grade boundary checker](https://getgradify.com/tools/grade-boundaries/): Your past-paper score against the boundaries.
+- [Drug calculation practice for nurses](https://getgradify.com/tools/drug-calculation-practice/): Tablets, liquids, IV and drip rates, mg/kg doses: worked answers and practice questions.
 - [Science unit converter](https://getgradify.com/tools/unit-converter/): mol to mmol, µg to mg, cm³ to dm³, with a sanity check.
 - [Molarity calculator](https://getgradify.com/tools/molarity-calculator/): Mass, Mr and volume to moles and mol/dm³, with the working.
 - [Dilution calculator (C₁V₁ = C₂V₂)](https://getgradify.com/tools/dilution-calculator/): Leave one box blank and it solves for it.
@@ -119,7 +120,7 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Chi-squared calculator](https://getgradify.com/tools/chi-squared-calculator/): χ², degrees of freedom and the critical value at p = 0.05.
 - [Specific heat capacity calculator (Q = mcΔT)](https://getgradify.com/tools/specific-heat-capacity-calculator/): Leave one of Q, m, c or ΔT blank and it solves for it.
 - [Significant figures calculator](https://getgradify.com/tools/significant-figures-calculator/): Round to any number of significant figures, with standard form.
-- [UCAS points calculator](https://getgradify.com/tools/ucas-points-calculator/): A levels, AS, EPQ, Highers and BTEC to UCAS Tariff points.
+- [UCAS points calculator](https://getgradify.com/tools/ucas-points-calculator/): A levels, AS, EPQ, T Levels, Highers and BTEC to UCAS Tariff points.
 - [Relative formula mass (Mr) calculator](https://getgradify.com/tools/relative-formula-mass-calculator/): Type a formula, get its Mr and each element's share.
 - [Empirical formula calculator](https://getgradify.com/tools/empirical-formula-calculator/): Masses or percentages to the simplest ratio, and the molecular formula.
 - [Chemical equation balancer](https://getgradify.com/tools/chemical-equation-balancer/): Type an equation, get the smallest whole-number balance.
@@ -136,6 +137,8 @@ Gradify is free to use (no card). Gradify Pro (£10 a month) adds planning and r
 - [Exam stress calm reset](https://getgradify.com/tools/calm-reset/): 60 seconds of paced breathing, then one small task.
 - [Mistake log (error log)](https://getgradify.com/tools/mistake-log/): Log what you got wrong and why; see your pattern.
 - [Syllabus coverage checker](https://getgradify.com/tools/syllabus-checker/): Paste the spec and your notes: see what's missing.
+- [Audit a lesson](https://getgradify.com/tools/audit-a-lesson/): Paste a lesson plan: a score on nine dimensions, flags in plain words, fixes.
+- [Check a flashcard](https://getgradify.com/tools/check-a-flashcard/): Is the answer really in your notes? Paste the card and the notes.
 - [Mark scheme checker](https://getgradify.com/tools/mark-scheme-checker/): Which mark-scheme points your answer mentions.
 - [Citation and reference formatter](https://getgradify.com/tools/citation-helper/): Harvard, APA 7, MLA 9, Chicago, Vancouver and IEEE, with the in-text form.
 - [Essay outline helper](https://getgradify.com/tools/essay-outline-helper/): Turn an essay question into a paragraph plan with word counts.

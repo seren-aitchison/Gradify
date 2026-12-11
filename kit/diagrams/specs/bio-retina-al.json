@@ -1,0 +1,30 @@
+{
+ "id": "bio-retina-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Rods, cones and the human retina",
+ "title": "Rod cells and cone cells in the retina",
+ "caption": "Light passes through the neurones to reach the rod cells and cone cells. Several rods share one bipolar neurone, but each cone has its own. Bipolar neurones connect, through other neurones, to the optic nerve.",
+ "alt": "A section of the retina. Light enters from the left through a layer of neurones. At the back, three rods join one bipolar neurone, while two cones each have their own; fibres lead off to the optic nerve.",
+ "description": [
+  "Rod cells.",
+  "Cone cells.",
+  "Bipolar neurones.",
+  "Optic nerve."
+ ],
+ "template": "retinaAL",
+ "labels": [
+  "rod cells",
+  "cone cells",
+  "bipolar neurones",
+  "optic nerve"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "convergence",
+   "text": "several rods share one bipolar neurone"
+  }
+ ]
+}

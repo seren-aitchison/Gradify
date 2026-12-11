@@ -1,0 +1,35 @@
+{
+ "id": "bio-antigen-variability-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Antigens and phagocytosis",
+ "title": "Antigen variability",
+ "caption": "Memory cells and antibodies fit a virus's red triangular antigens. After a mutation, a new strain has round orange antigens that they don't fit, so the person is ill again; a new vaccine is needed.",
+ "alt": "Three panels. A blue hexagonal virus with red triangles above a memory cell with blue antibodies. The virus with orange circles instead, above the same memory cell, with a red cross. A syringe of orange vaccine above orange antibodies.",
+ "description": [
+  "Antigen.",
+  "Memory cells.",
+  "New strain.",
+  "New vaccine."
+ ],
+ "template": "antigenVariabilityAL",
+ "labels": [
+  "antigen",
+  "memory cells",
+  "new strain",
+  "new vaccine"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "oldFits",
+   "text": "the old antigen fits"
+  },
+  {
+   "type": "fact",
+   "id": "newMisses",
+   "text": "the new antigen doesn't fit"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "bio-gcse-eye-treatments",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Defects of the eye",
+ "title": "Ways to correct sight",
+ "caption": "Spectacles are the usual treatment for myopia and hyperopia. Newer options include contact lenses, laser surgery to reshape the cornea, and replacing the eye's lens.",
+ "alt": "A picture of correct sight at the top, linked to pictures of: spectacles (lenses in front); contact lenses (hard or soft); laser surgery (reshapes the cornea); replacement lens (inside the eye).",
+ "description": [
+  "Spectacle lenses refract light so it focuses on the retina.",
+  "Contact lenses sit on the eye and do the same job.",
+  "Laser surgery changes the shape of the cornea, so it refracts light by the right amount.",
+  "The eye's own lens can be replaced with an artificial one."
+ ],
+ "template": "pic_eyeTreatments",
+ "labels": [
+  "correct sight",
+  "spectacles",
+  "contact lenses",
+  "laser surgery",
+  "replacement lens"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

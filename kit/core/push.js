@@ -48,6 +48,8 @@ export async function savePrefs(store, prefs) {
 }
 
 // ---------- reminders while Gradify is open ----------
+// "None" as the Studio's notification sound (kit/game/studio.js) makes these reminders silent
+const quietSound = () => { try { return JSON.parse(localStorage.getItem("gradify.studio") || "{}")?.sound === "none"; } catch { return false; } };
 let timer = null;
 const readSent = () => { try { return JSON.parse(localStorage.getItem(SENT) || "null"); } catch { return null; } };
 const writeSent = (v) => { try { localStorage.setItem(SENT, JSON.stringify(v)); } catch { /* storage blocked */ } };
@@ -62,7 +64,7 @@ export function startLocalReminders(summary, prefs) {
       const due = decideNudges(s, { now: Date.now(), tz: tz(), prefs: p, sent });
       if (!due.length) return;
       const reg = await navigator.serviceWorker.ready;
-      for (const n of due) await reg.showNotification(n.title, { body: n.body, tag: n.tag, icon: "/assets/icons/icon-192.png", data: { url: `/${n.url}` } });
+      for (const n of due) await reg.showNotification(n.title, { body: n.body, tag: n.tag, icon: "/assets/icons/icon-192.png", silent: quietSound(), data: { url: `/${n.url}` } });
       const { day } = (await import("../intel/nudges.js")).localClock(Date.now(), tz());
       writeSent({ day, kinds: [...(sent?.day === day ? sent.kinds : []), ...due.map((n) => n.kind)] });
     } catch { /* a reminder is never worth an error */ }

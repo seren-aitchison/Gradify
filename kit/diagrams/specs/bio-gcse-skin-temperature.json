@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-skin-temperature",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Controlling body temperature",
+ "title": "The skin when too hot and too cold",
+ "caption": "Too hot: blood vessels near the skin surface dilate and sweat glands release sweat, so more energy is transferred from the skin to the surroundings. Too cold: the vessels constrict and sweating stops, so less energy is lost, and muscles shiver.",
+ "alt": "Two panels of skin in section. Too hot: a wide blood vessel near the surface, sweat on the surface, arrows of energy leaving. Too cold: a narrow blood vessel and no sweat.",
+ "description": [
+  "Too hot: vasodilation and sweating transfer more energy to the surroundings.",
+  "Too cold: vasoconstriction, no sweat, and shivering."
+ ],
+ "template": "skinTemperature",
+ "labels": [
+  "blood vessel",
+  "sweat gland",
+  "sweat"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "hotVesselWider",
+   "text": "the blood vessel is wider when too hot"
+  },
+  {
+   "type": "fact",
+   "id": "sweatOnlyWhenHot",
+   "text": "sweat is released only when too hot"
+  }
+ ]
+}

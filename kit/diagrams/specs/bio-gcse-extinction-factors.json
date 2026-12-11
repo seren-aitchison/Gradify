@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-extinction-factors",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Extinction",
+ "title": "Six causes of extinction",
+ "caption": "A species may become extinct because of a new predator, a new disease, a more successful competitor, habitat loss, climate change or a catastrophic event such as an asteroid strike.",
+ "alt": "Six panels: a predator chasing a mouse; green virus-like particles; two mice by one piece of food; a tree beside cut logs; a thermometer and a hot sun; an asteroid streaking towards the ground.",
+ "description": [
+  "Predators, disease, competition.",
+  "Habitat loss, climate change, catastrophes."
+ ],
+ "template": "extinctionFactors",
+ "labels": [
+  "new predator",
+  "new disease",
+  "competition",
+  "habitat loss",
+  "climate change",
+  "catastrophic event"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "six",
+   "text": "six factors"
+  }
+ ]
+}

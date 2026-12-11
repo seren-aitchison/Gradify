@@ -62,5 +62,12 @@
    "phenotype": "group O",
    "value": 0.25
   }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Genotype, phenotype and monohybrid inheritance"
+  }
  ]
 }

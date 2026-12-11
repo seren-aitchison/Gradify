@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-key-organisation",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Key ideas: molecules, cells and organ systems",
+ "title": "Levels of organisation",
+ "caption": "Cells are grouped into tissues, tissues into organs, and organs into organ systems, which together make up the organism.",
+ "alt": "Numbered picture panels joined by arrows: 1, cells (building blocks); 2, tissue (similar cells); 3, organ (e.g. the stomach); 4, organ system (e.g. digestive system); 5, organism (the whole body).",
+ "description": [
+  "Cells are the building blocks.",
+  "Similar cells form a tissue.",
+  "Tissues work together in an organ, such as the stomach.",
+  "Organs work together in an organ system, such as the digestive system.",
+  "Organ systems together make the organism."
+ ],
+ "template": "pic_keyOrganisation",
+ "labels": [
+  "cells",
+  "tissue",
+  "organ",
+  "organ system",
+  "organism"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

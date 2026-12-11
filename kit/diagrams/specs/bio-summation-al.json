@@ -1,0 +1,28 @@
+{
+ "id": "bio-summation-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cholinergic synapses and the neuromuscular junction",
+ "title": "Summation and inhibition at synapses",
+ "caption": "In spatial summation several presynaptic neurones release transmitter together onto one neurone. In temporal summation one neurone fires many times quickly. An inhibitory synapse lets chloride ions in, making the inside more negative so threshold is harder to reach.",
+ "alt": "Three panels. Three neurones meeting one cell body, each with an impulse; one neurone with three impulses in a row; one normal and one red inhibitory neurone, with Cl⁻ moving into the cell.",
+ "description": [
+  "Spatial summation.",
+  "Temporal summation.",
+  "Inhibitory synapse."
+ ],
+ "template": "summationAL",
+ "labels": [
+  "spatial summation",
+  "temporal summation",
+  "inhibitory synapse"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "summation",
+   "text": "more than one input"
+  }
+ ]
+}

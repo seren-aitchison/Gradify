@@ -1,0 +1,26 @@
+{
+ "id": "bio-gcse-binomial-names",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Classification and the Linnaean system",
+ "title": "Binomial names",
+ "caption": "Lion, tiger and leopard share the genus Panthera: Panthera leo, Panthera tigris, Panthera pardus. The pet cat is Felis catus, a different genus. The genus comes first with a capital letter; the species second.",
+ "alt": "Four cat faces with their scientific names below: a lion, a striped tiger and a spotted leopard inside a dashed box labelled same genus, Panthera; a grey pet cat outside it.",
+ "description": [
+  "Genus first, then species.",
+  "Same genus: closely related."
+ ],
+ "template": "binomialNames",
+ "labels": [
+  "genus",
+  "species"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "threeShareGenus",
+   "text": "three share Panthera"
+  }
+ ]
+}

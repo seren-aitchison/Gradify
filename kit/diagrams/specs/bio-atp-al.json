@@ -1,0 +1,52 @@
+{
+ "id": "bio-atp-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "ATP: hydrolysis and resynthesis",
+ "title": "ATP and ADP",
+ "caption": "ATP is a nucleotide derivative: adenine, ribose and three phosphate groups. Hydrolysis removes the end phosphate (shaded), giving ADP and an inorganic phosphate, Pi; condensation of ADP and Pi makes ATP again.",
+ "alt": "Structures of ATP, with three phosphate groups in a chain, and ADP, with two.",
+ "description": [
+  "ATP: adenine, ribose and three phosphate groups; the end phosphate is shaded.",
+  "ADP: adenine, ribose and two phosphate groups, left when ATP is hydrolysed.",
+  "The phosphate removed is released as inorganic phosphate, Pi."
+ ],
+ "renderer": "structures",
+ "panels": [
+  {
+   "smiles": "Nc1ncnc2c1ncn2[C@H]1[C@H](O)[C@H](O)[C@@H](COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O1",
+   "label": "ATP",
+   "sub": "three phosphate groups",
+   "formula": "C10H16N5O13P3",
+   "highlight": [
+    {
+     "group": "[PX4](=O)([OH])([OH])O",
+     "colour": "a2"
+    }
+   ]
+  },
+  {
+   "smiles": "Nc1ncnc2c1ncn2[C@H]1[C@H](O)[C@H](O)[C@@H](COP(=O)(O)OP(=O)(O)O)O1",
+   "label": "ADP",
+   "sub": "two phosphate groups",
+   "formula": "C10H15N5O10P2"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "The light-dependent reaction"
+  },
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Glycolysis and anaerobic respiration"
+  },
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Oxidative phosphorylation"
+  }
+ ]
+}

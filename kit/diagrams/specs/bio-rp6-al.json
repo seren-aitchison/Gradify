@@ -1,0 +1,42 @@
+{
+ "id": "bio-rp6-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Directional and stabilising selection",
+ "title": "Required practical 6: antimicrobial discs",
+ "caption": "An agar plate covered with a bacterial lawn. Four paper discs hold 0 (water control), 1, 2 and 4% antimicrobial; the clear zones of inhibition widen as the concentration rises. A ruler measures each zone's diameter. The steps of aseptic technique are listed alongside.",
+ "alt": "A round plate of beige bacterial growth with four white discs numbered 0, 1, 2 and 4. Discs 1, 2 and 4 have clear rings of increasing size round them; disc 0 has none. A ruler lies below. A box lists seven numbered steps.",
+ "description": [
+  "Bacterial lawn.",
+  "Antimicrobial disc.",
+  "Zone of inhibition.",
+  "Ruler."
+ ],
+ "template": "rp6AL",
+ "labels": [
+  "bacterial lawn",
+  "antimicrobial disc",
+  "zone of inhibition",
+  "ruler"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "zoneGrows",
+   "text": "higher concentrations give wider zones"
+  },
+  {
+   "type": "fact",
+   "id": "controlNone",
+   "text": "the control disc has no zone"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Required practical 6: antimicrobial substances"
+  }
+ ]
+}

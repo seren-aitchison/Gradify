@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-competition-for",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Ecosystems and interdependence",
+ "title": "What organisms compete for",
+ "caption": "Plants compete for light and space, and for water and mineral ions in the soil. Animals compete for food, mates and territory.",
+ "alt": "Left: a tall tree shading small plants, with roots spreading through soil dotted with blue mineral ions. Right: two birds after one worm; two antlered deer either side of a female; two robins, each in its own dashed patch.",
+ "description": [
+  "Plants: light, space, water, mineral ions.",
+  "Animals: food, mates, territory."
+ ],
+ "template": "competitionFor",
+ "labels": [
+  "light",
+  "mineral ions",
+  "food",
+  "mates",
+  "territory"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "counts",
+   "text": "four plant and three animal resources"
+  }
+ ]
+}

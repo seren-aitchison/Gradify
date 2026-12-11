@@ -1,0 +1,30 @@
+{
+ "id": "bio-resting-potential-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Myelinated motor neurones and the resting potential",
+ "title": "How the resting potential is set up",
+ "caption": "The sodium-potassium pump moves three sodium ions out for every two potassium ions in. Most sodium ion channels are closed, but many potassium ion channels are open, so potassium ions diffuse back out. The inside ends up about −70 mV: the resting potential.",
+ "alt": "A section of axon membrane. A pump carries three Na⁺ out and two K⁺ in; a K⁺ channel lets potassium leak out; a closed Na⁺ channel. Plus signs outside, minus signs inside.",
+ "description": [
+  "Sodium-potassium pump.",
+  "Potassium ion channels.",
+  "Sodium ion channels.",
+  "Resting potential."
+ ],
+ "template": "restingPotentialAL",
+ "labels": [
+  "sodium-potassium pump",
+  "potassium ion channels",
+  "sodium ion channels",
+  "resting potential"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "moreNaOut",
+   "text": "three Na⁺ out for two K⁺ in"
+  }
+ ]
+}

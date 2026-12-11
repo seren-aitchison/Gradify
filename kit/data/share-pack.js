@@ -14,7 +14,11 @@ const clip = (s, n) => String(s ?? "").replace(/\s+/g, " ").trim().slice(0, n);
 export function packData(title, cards) {
   const c = (cards || []).filter((x) => clip(x.front, 1) && clip(x.back, 1) && !x.suspended).slice(0, MAX_CARDS)
     .map((x) => { const row = [clip(x.front, MAX_SIDE), clip(x.back, MAX_SIDE)]; const t = clip(x.topic, 60); if (t && t !== "Cards") row.push(t); return row; });
-  return { v: 1, t: clip(title, MAX_TITLE) || "Study pack", c };
+  // how many of the shared cards Gradify matched to the line of the maker's notes they came from (only for cards made
+  // from notes; course cards and cards typed by hand have no grounding, and then the pack says nothing about it)
+  const kept = (cards || []).filter((x) => clip(x.front, 1) && clip(x.back, 1) && !x.suspended).slice(0, MAX_CARDS);
+  const g = kept.some((x) => x.grounded) ? kept.filter((x) => x.grounded === "yes").length : null;
+  return { v: 1, t: clip(title, MAX_TITLE) || "Study pack", c, ...(g === null ? {} : { g }) };
 }
 
 /** Back from the compact form, checked: anything malformed is dropped, never trusted. Pure. */
@@ -22,7 +26,9 @@ export function cardsFrom(data) {
   if (!data || data.v !== 1 || !Array.isArray(data.c)) return null;
   const cards = data.c.filter((r) => Array.isArray(r) && typeof r[0] === "string" && typeof r[1] === "string").slice(0, MAX_CARDS)
     .map((r) => ({ front: clip(r[0], MAX_SIDE), back: clip(r[1], MAX_SIDE), topic: clip(r[2], 60) || "Cards" })).filter((x) => x.front && x.back);
-  return cards.length ? { title: clip(data.t, MAX_TITLE) || "Study pack", cards } : null;
+  if (!cards.length) return null;
+  const g = Number.isInteger(data.g) && data.g >= 0 && data.g <= cards.length ? data.g : null;
+  return { title: clip(data.t, MAX_TITLE) || "Study pack", cards, ...(g === null ? {} : { checked: { n: g, of: cards.length } }) };
 }
 
 const b64url = (bytes) => { let s = ""; for (const b of bytes) s += String.fromCharCode(b); return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); };

@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-linnaeus-levels",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Classification and the Linnaean system",
+ "title": "From kingdom to species",
+ "caption": "The seven Linnaean levels, narrowing down to the lion: kingdom Animalia, phylum Chordata, class Mammalia, order Carnivora, family Felidae, genus Panthera, species Panthera leo. Each level holds fewer, more similar organisms.",
+ "alt": "Seven stacked bars, each narrower than the one above, like a funnel. The top bar shows a fish, a moth, a worm, a bird, a mouse, a dog and a lion; lower bars show fewer animals, ending with only the lion.",
+ "description": [
+  "Kingdom: all animals.",
+  "Down through phylum, class, order, family, genus.",
+  "Species: lions only."
+ ],
+ "template": "linnaeusLevels",
+ "labels": [
+  "kingdom",
+  "phylum",
+  "class",
+  "order",
+  "family",
+  "genus",
+  "species"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "seven",
+   "text": "seven levels"
+  }
+ ]
+}

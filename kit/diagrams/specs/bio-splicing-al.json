@@ -1,0 +1,33 @@
+{
+ "id": "bio-splicing-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Transcription and splicing of pre-mRNA",
+ "title": "Splicing pre-mRNA",
+ "caption": "Pre-mRNA contains three exons and two introns. The introns loop out and are removed, and the exons are joined to make mature mRNA.",
+ "alt": "Top: three coloured blocks joined by pink lines labelled intron. Middle: the same three blocks closer together with the pink introns hanging below as loops. Bottom right: the three blocks joined end to end.",
+ "description": [
+  "Pre-mRNA.",
+  "Introns removed.",
+  "Exons joined."
+ ],
+ "template": "splicingAL",
+ "labels": [
+  "pre-mRNA",
+  "introns removed",
+  "exons joined"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allExonsKept",
+   "text": "all three exons are kept"
+  },
+  {
+   "type": "fact",
+   "id": "noIntronsLeft",
+   "text": "no introns are left"
+  }
+ ]
+}

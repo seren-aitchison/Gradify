@@ -1,0 +1,35 @@
+{
+ "id": "bio-gcse-gm-crops",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genetic engineering",
+ "title": "What GM crops can do",
+ "caption": "GM crops can resist insect attack, so caterpillars that eat them die; resist herbicides, so weeds can be sprayed without killing the crop; and give bigger fruit. They generally give higher yields.",
+ "alt": "Three panels. Left: a tall GM plant beside a dead, crossed-out caterpillar, and a smaller plant with a live caterpillar. Middle: two crop plants standing among withered weeds under falling spray. Right: a small normal tomato and a large GM tomato.",
+ "description": [
+  "Resist insects.",
+  "Resist weedkiller.",
+  "Bigger fruit."
+ ],
+ "template": "gmCrops",
+ "labels": [
+  "insect attack",
+  "herbicides",
+  "bigger fruits"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "higherYield",
+   "text": "GM crops give higher yields"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Biotechnology and food"
+  }
+ ]
+}

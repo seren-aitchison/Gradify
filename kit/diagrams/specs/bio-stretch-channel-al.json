@@ -1,0 +1,28 @@
+{
+ "id": "bio-stretch-channel-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The Pacinian corpuscle and generator potentials",
+ "title": "Pressure opens stretch-mediated sodium channels",
+ "caption": "With no pressure the stretch-mediated sodium ion channels are too narrow for sodium ions. Pressure deforms the lamellae, the membrane stretches and the channels widen; sodium ions diffuse in, giving a generator potential.",
+ "alt": "Two panels of a membrane. Left: narrow channels, sodium ions outside. Right: a pressing arrow, widened channels and sodium ions moving in.",
+ "description": [
+  "Stretch-mediated sodium ion channels.",
+  "Sodium ions.",
+  "Generator potential."
+ ],
+ "template": "stretchChannelAL",
+ "labels": [
+  "stretch-mediated sodium ion channels",
+  "sodium ions",
+  "generator potential"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "opensUnderPressure",
+   "text": "channels open under pressure"
+  }
+ ]
+}

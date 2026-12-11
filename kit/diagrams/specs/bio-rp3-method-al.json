@@ -1,0 +1,30 @@
+{
+ "id": "bio-rp3-method-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 3: the water potential of potato tissue",
+ "title": "Measuring the change in mass of potato chips",
+ "caption": "AQA's example method. Make 20 cm³ of each sucrose concentration, from 0.0 to 1.0 mol dm⁻³, from a 1.0 mol dm⁻³ stock and water. Warm the tubes to 30 °C in a water bath. Cut potato chips to the same size with a chip cutter, then blot and weigh each one. After 20 minutes in its solution, blot each chip and reweigh it, then calculate the percentage change in mass.",
+ "alt": "Four numbered panels: six tubes getting darker from left to right with the words 0 to 1.0; three tubes in a pale blue water bath; three yellow potato chips of equal length with a measuring line; a balance reading 6.17 g with a chip on it.",
+ "description": [
+  "Make a dilution series of sucrose.",
+  "Warm the tubes in a water bath at 30 °C.",
+  "Cut potato chips the same size; blot and weigh.",
+  "After 20 minutes, blot and reweigh."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_rp3MethodAL",
+ "labels": [
+  "dilution series",
+  "water bath at 30 °C",
+  "potato chips",
+  "reweigh"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

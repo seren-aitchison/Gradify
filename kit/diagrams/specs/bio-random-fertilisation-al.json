@@ -1,0 +1,28 @@
+{
+ "id": "bio-random-fertilisation-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Meiosis and genetic variation",
+ "title": "Random fertilisation",
+ "caption": "Four genetically different sperm and four genetically different eggs give sixteen possible zygotes; which sperm meets which egg is down to chance.",
+ "alt": "A row of four sperm across the top and a column of four eggs down the left, each with coloured marks. A four-by-four grid of zygotes, each with a different set of four coloured bars.",
+ "description": [
+  "Sperm.",
+  "Eggs.",
+  "Zygote."
+ ],
+ "template": "randomFertilisationAL",
+ "labels": [
+  "sperm",
+  "eggs",
+  "zygote"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "combinations",
+   "text": "four sperm and four eggs give sixteen combinations"
+  }
+ ]
+}

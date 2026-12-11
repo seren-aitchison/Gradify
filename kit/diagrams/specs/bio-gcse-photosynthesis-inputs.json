@@ -1,0 +1,48 @@
+{
+ "id": "bio-gcse-photosynthesis-inputs",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Photosynthesis",
+ "title": "What goes into and out of a leaf in photosynthesis",
+ "caption": "Light from the Sun transfers energy to the chloroplasts in the leaf. Carbon dioxide diffuses in from the air and water arrives from the roots up the stem; glucose is made in the leaf and oxygen diffuses out.",
+ "alt": "A plant growing in soil with the Sun at the top left. A yellow dashed arrow runs from the Sun to the leaf. A grey arrow brings carbon dioxide from the air into the leaf, a blue arrow carries water up the stem into it, and a blue arrow leads oxygen out of it. Inside the leaf are green chloroplasts and a small pink hexagon of glucose.",
+ "description": [
+  "Light: from the Sun to the leaf.",
+  "Carbon dioxide: in from the air.",
+  "Water: up from the roots.",
+  "Inside the leaf the chloroplasts make glucose.",
+  "Oxygen: out into the air."
+ ],
+ "template": "photoInputs",
+ "labels": [
+  "light",
+  "water",
+  "chloroplasts",
+  "carbon dioxide",
+  "glucose",
+  "oxygen"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "lightIn",
+   "text": "light goes into the leaf"
+  },
+  {
+   "type": "fact",
+   "id": "co2In",
+   "text": "carbon dioxide goes into the leaf"
+  },
+  {
+   "type": "fact",
+   "id": "oxygenOut",
+   "text": "oxygen comes out of the leaf"
+  },
+  {
+   "type": "fact",
+   "id": "waterUp",
+   "text": "water travels up to the leaf"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-temperature-feedback",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Controlling body temperature",
+ "title": "Keeping body temperature steady",
+ "caption": "Receptors in the thermoregulatory centre and in the skin detect a change in temperature. The thermoregulatory centre sends impulses to effectors, which reverse the change.",
+ "alt": "Picture panels round a loop of arrows: too hot or too cold (too high or too low); then receptors (blood temperature, skin); then thermoregulatory centre (in the brain); then effectors (vessels, sweat, muscles); then back to the start.",
+ "description": [
+  "Body temperature rises or falls from about 37 °C.",
+  "Receptors in the thermoregulatory centre detect blood temperature; skin receptors send impulses too.",
+  "The thermoregulatory centre in the brain processes the information.",
+  "Blood vessels, sweat glands and muscles act to reverse the change."
+ ],
+ "template": "pic_temperatureFeedback",
+ "labels": [
+  "too hot or too cold",
+  "receptors",
+  "thermoregulatory centre",
+  "effectors"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "closesLoop",
+   "text": "the last step leads back to the first"
+  }
+ ]
+}

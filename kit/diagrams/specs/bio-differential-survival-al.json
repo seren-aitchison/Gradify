@@ -1,0 +1,30 @@
+{
+ "id": "bio-differential-survival-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Variation, natural selection and types of selection",
+ "title": "Differential survival and reproduction",
+ "caption": "Predation, disease and competition kill some individuals more than others. The survivors with advantageous alleles have more offspring, so those alleles become more frequent.",
+ "alt": "Four panels: a fox chasing a pale rabbit; a rabbit surrounded by bacteria; two rabbits facing a small patch of grass; and a group of dark rabbits with young.",
+ "description": [
+  "Predation.",
+  "Disease.",
+  "Competition.",
+  "More offspring."
+ ],
+ "template": "differentialSurvivalAL",
+ "labels": [
+  "predation",
+  "disease",
+  "competition",
+  "more offspring"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "predation, disease and competition"
+  }
+ ]
+}

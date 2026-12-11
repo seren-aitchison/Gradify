@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-hiv-aids",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Viral diseases",
+ "title": "From HIV infection to AIDS",
+ "caption": "HIV first causes a flu-like illness. Without antiretroviral drugs, the virus goes on to damage the immune cells. In late-stage HIV, or AIDS, the immune system is so damaged that other infections and cancers can't be fought off.",
+ "alt": "Numbered picture panels joined by arrows: 1, HIV infection (sexual contact or body fluids); 2, flu-like illness (at first); 3, immune cells (attacked unless drugs control it); 4, AIDS (other infections can't be fought).",
+ "description": [
+  "A person is infected with HIV through sexual contact or body fluids such as blood.",
+  "At first, HIV causes a flu-like illness.",
+  "Unless antiretroviral drugs control it, the virus damages immune cells.",
+  "In AIDS, the immune system is so damaged that it can't deal with other infections or cancers."
+ ],
+ "template": "pic_hivAids",
+ "labels": [
+  "HIV infection",
+  "flu-like illness",
+  "immune cells",
+  "AIDS"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

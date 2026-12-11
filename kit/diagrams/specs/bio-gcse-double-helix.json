@@ -1,0 +1,43 @@
+{
+ "id": "bio-gcse-double-helix",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "DNA and the genome",
+ "title": "The structure of DNA",
+ "caption": "DNA is two strands twisted into a double helix. Each strand is a backbone of alternating sugar and phosphate, with a base attached to each sugar; the bases on the two strands link across the middle. A nucleotide is one sugar, one phosphate and one base.",
+ "alt": "Left: a twisted double helix with coloured rungs. Right: an enlarged, untwisted section like a ladder. Each side is a column of orange sugar pentagons and purple phosphate circles; coloured bases labelled A, T, G and C join the sugars across the middle. A dashed box surrounds one sugar with its base, marking a nucleotide.",
+ "description": [
+  "Two strands in a double helix.",
+  "Each strand: alternating sugar and phosphate.",
+  "A base on each sugar: A, C, G or T.",
+  "A nucleotide: sugar + phosphate + base."
+ ],
+ "template": "doubleHelix",
+ "labels": [
+  "double helix",
+  "nucleotide",
+  "sugar",
+  "phosphate",
+  "base"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "fourBases",
+   "text": "there are four bases"
+  },
+  {
+   "type": "fact",
+   "id": "pairsMatch",
+   "text": "the bases pair consistently"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Understanding genetics"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "bio-personalised-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "DNA probes, screening and genetic counselling",
+ "title": "Personalised medicine",
+ "caption": "Two patients with different alleles can have a different drug response. Personalised medicine chooses the drug and dose to suit the patient's genotype.",
+ "alt": "Two panels with a figure and three base tiles. Left: AGT and two blue pills. Right: AAT, with the changed base outlined, and one green pill.",
+ "description": [
+  "Drug response.",
+  "Personalised medicine."
+ ],
+ "template": "personalisedAL",
+ "labels": [
+  "drug response",
+  "personalised medicine"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "differ",
+   "text": "doses differ"
+  }
+ ]
+}

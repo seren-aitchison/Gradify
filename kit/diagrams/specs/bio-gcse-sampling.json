@@ -1,0 +1,31 @@
+{
+ "id": "bio-gcse-sampling",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Health and disease",
+ "title": "A random sample from a population",
+ "caption": "Scientists can't test everyone, so they study a sample. Picking 10 people at random from a population of 100 gives everyone the same chance of being chosen, so the sample is spread across the whole population and is likely to represent it.",
+ "alt": "A grid of 100 small grey figures, 10 rows of 10. Ten figures scattered across different rows are coloured and circled: the random sample.",
+ "description": [
+  "Population: 100 people.",
+  "A random sample of 10, spread across the whole population."
+ ],
+ "template": "sample",
+ "labels": [
+  "population",
+  "sample"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "smaller",
+   "text": "the sample is smaller than the population"
+  },
+  {
+   "type": "fact",
+   "id": "spread",
+   "text": "the random sample comes from many different rows"
+  }
+ ]
+}

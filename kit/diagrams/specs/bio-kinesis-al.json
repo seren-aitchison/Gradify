@@ -1,0 +1,26 @@
+{
+ "id": "bio-kinesis-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Taxes, kineses and simple reflexes",
+ "title": "Woodlice movement in dry and humid air",
+ "caption": "A kinesis is a non-directional response: the rate of movement or turning changes. In dry conditions woodlice move fast and turn often, so they tend to end up in humid conditions, where they slow down and stay.",
+ "alt": "Two paths of a woodlouse. In dry conditions the path is long and zigzags with many turns; in humid conditions it is short and straight.",
+ "description": [
+  "Dry conditions.",
+  "Humid conditions."
+ ],
+ "template": "kinesisAL",
+ "labels": [
+  "dry conditions",
+  "humid conditions"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "moreTurningInDry",
+   "text": "more turning in dry air"
+  }
+ ]
+}

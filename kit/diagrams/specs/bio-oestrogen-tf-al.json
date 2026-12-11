@@ -1,0 +1,32 @@
+{
+ "id": "bio-oestrogen-tf-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Transcription factors, RNA interference and phenotype",
+ "title": "Oestrogen switches on a gene",
+ "caption": "Oestrogen diffuses into the cell and binds to a transcription factor in the cytoplasm. An inhibitor molecule is released, the transcription factor enters the nucleus and binds to the promoter, and RNA polymerase transcribes the gene.",
+ "alt": "A cell with a dashed nucleus. Red triangles of oestrogen enter; one sits on a blue receptor shape as a grey inhibitor drifts away; the blue shape sits on a yellow promoter on DNA in the nucleus, beside a green RNA polymerase producing an orange mRNA.",
+ "description": [
+  "Oestrogen.",
+  "Transcription factor.",
+  "Inhibitor molecule.",
+  "Promoter.",
+  "RNA polymerase."
+ ],
+ "template": "oestrogenTFAL",
+ "labels": [
+  "oestrogen",
+  "transcription factor",
+  "inhibitor molecule",
+  "promoter",
+  "RNA polymerase"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "five",
+   "text": "five steps"
+  }
+ ]
+}

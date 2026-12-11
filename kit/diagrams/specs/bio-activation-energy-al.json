@@ -1,0 +1,93 @@
+{
+ "id": "bio-activation-energy-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "How enzymes work",
+ "title": "An enzyme lowers the activation energy",
+ "caption": "Without an enzyme, the substrate must reach a high energy before it can react: the activation energy. An enzyme provides another route with a lower activation energy, so many more molecules can react at body temperature. The energy of the substrate and products is the same either way.",
+ "alt": "Two energy profiles with the same start and end: without an enzyme the peak is high; with an enzyme it is lower.",
+ "description": [
+  "Without an enzyme: a high peak, a large activation energy.",
+  "With an enzyme: the same substrate and products, but a lower peak, a smaller activation energy.",
+  "So the reaction happens much faster."
+ ],
+ "renderer": "energy-profile",
+ "profiles": [
+  {
+   "title": "without an enzyme",
+   "colour": "a1",
+   "points": [
+    {
+     "x": 0,
+     "e": 50,
+     "kind": "start",
+     "label": "substrate"
+    },
+    {
+     "x": 0.5,
+     "e": 130,
+     "kind": "ts",
+     "label": "peak"
+    },
+    {
+     "x": 1,
+     "e": 10,
+     "kind": "end",
+     "label": "products"
+    }
+   ],
+   "expect": {
+    "ts": 1,
+    "int": 0,
+    "dh": "exothermic"
+   },
+   "ea": [
+    {
+     "from": 0,
+     "to": 1,
+     "label": "Ea",
+     "dx": 0,
+     "anchor": "start"
+    }
+   ]
+  },
+  {
+   "title": "with an enzyme",
+   "colour": "a4",
+   "points": [
+    {
+     "x": 0,
+     "e": 50,
+     "kind": "start",
+     "label": "substrate"
+    },
+    {
+     "x": 0.5,
+     "e": 85,
+     "kind": "ts",
+     "label": "peak"
+    },
+    {
+     "x": 1,
+     "e": 10,
+     "kind": "end",
+     "label": "products"
+    }
+   ],
+   "expect": {
+    "ts": 1,
+    "int": 0,
+    "dh": "exothermic"
+   },
+   "ea": [
+    {
+     "from": 0,
+     "to": 1,
+     "label": "Ea",
+     "dx": 0,
+     "anchor": "start"
+    }
+   ]
+  }
+ ]
+}

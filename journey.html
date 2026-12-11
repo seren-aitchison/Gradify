@@ -15,15 +15,15 @@
   <!-- head-tags: canonical and link previews, added by scripts/build-seo.mjs -->
   <link rel="canonical" href="https://getgradify.com/journey.html">
   <meta property="og:title" content="Your Learning Journey: Progress and Next Steps · Gradify">
-  <meta property="og:description" content="Your Gradify level, streak, daily goal, quests, achievements and progress in every subject, in one place.">
+  <meta property="og:description" content="Your Gradify level, Momentum, daily goal, quests, achievements and progress in every subject, in one place.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://getgradify.com/journey.html">
   <meta property="og:site_name" content="Gradify">
   <meta property="og:image" content="https://getgradify.com/assets/og.png">
   <meta name="twitter:card" content="summary_large_image">
-  <!-- The Journey page: level, XP, streak, goals, quests, the daily challenge, achievements and every subject's
+  <!-- The Journey page: level, XP, Momentum, goals, quests, the daily challenge, achievements and every subject's
        progress, across all Gradify courses on this device (kit/game/, docs/GAMIFICATION.md). -->
-  <meta name="description" content="Your Gradify level, streak, daily goal, quests, achievements and progress in every subject, in one place.">
+  <meta name="description" content="Your Gradify level, Momentum, daily goal, quests, achievements and progress in every subject, in one place.">
   <meta name="theme-color" content="#000000">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.webmanifest">
@@ -60,6 +60,7 @@
   <link rel="modulepreload" href="/kit/ui/icons.js">
   <link rel="modulepreload" href="/kit/ui/overlay.js">
   <link rel="modulepreload" href="/kit/intel/inbox.js">
+  <link rel="modulepreload" href="/kit/game/self.js">
   <link rel="modulepreload" href="/kit/learning/mastery.js">
   <link rel="modulepreload" href="/kit/learning/srs.js">
   <link rel="modulepreload" href="/kit/course/lesson-time.js">
@@ -70,6 +71,15 @@
   <link rel="modulepreload" href="/kit/game/habits.js">
   <link rel="modulepreload" href="/kit/game/dots.js">
   <link rel="modulepreload" href="/kit/game/dots-bridge.js">
+  <link rel="modulepreload" href="/kit/core/glass-icons.js">
+  <link rel="modulepreload" href="/kit/game/kind.js">
+  <link rel="modulepreload" href="/kit/game/collect.js">
+  <link rel="modulepreload" href="/kit/game/stream.js">
+  <link rel="modulepreload" href="/kit/game/story-more.js">
+  <link rel="modulepreload" href="/kit/game/rhythm.js">
+  <link rel="modulepreload" href="/kit/game/tactile.js">
+  <link rel="modulepreload" href="/kit/game/rivals.js">
+  <link rel="modulepreload" href="/kit/game/lifeos.js">
   <link rel="modulepreload" href="/gradify.config.js">
   <link rel="modulepreload" href="/kit/data/billing.js">
   <link rel="modulepreload" href="/kit/data/plan.js">
@@ -113,11 +123,11 @@
     </header>
     <script type="module" src="/kit/core/hubnav.js"></script>
     <!-- /hub-header -->
-    <main id="journey" class="gj"><p class="gj-sub">Loading your journey…</p></main>
+    <main id="journey" class="gj"><p class="sr-only">Loading your journey…</p><section class="dt-board" aria-hidden="true"><div class="dt-skel"><i class="t"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i></div></section></main>
     <!-- hub-footer: written by scripts/sync-headers.mjs; edit it there -->
     <footer class="hub-foot glass">
       <div class="hub-foot-cols">
-        <div class="hub-foot-brand"><b>Gradify™</b><p>Turn your notes into flashcards checked against what you wrote, and revise them at the right time.</p></div>
+        <div class="hub-foot-brand"><b>Gradify™</b><p><b>Checked, not generated.</b> Every flashcard matched to the line of your notes it came from, every course lesson audited. Then you revise them at the right time.</p></div>
         <nav aria-label="Gradify"><b>Gradify</b><a href="/subjects/">Subjects</a><a href="/exam-boards/">Exam boards</a><a href="/explore.html">Explore</a><a href="/pricing.html">Pricing</a><a href="/#find">Gradify sites</a><a href="/journey.html">Journey</a><a href="/app.html">Open Gradify</a></nav>
         <nav aria-label="Free resources"><b>Free resources</b><a href="/features/">Every feature</a><a href="/tools/">Study tools</a><a href="/guides/">Study guides</a><a href="/revision/">Topic revision hubs</a><a href="/library/">Student library</a><a href="/subjects/">All subjects</a><a href="/topics/">Revision topics</a><a href="/study-plan/">Study plans</a><a href="/checklists/">Checklists</a><a href="/questions/">Practice questions</a><a href="/exam-prep/">Exam preparation</a><a href="/exam-traps/">Exam traps</a><a href="/glossary/">Glossary</a><a href="/terms/">Key terms A–Z</a><a href="/vs/">Concept comparisons</a><a href="/research/">Research</a><a href="/templates/">Templates</a><a href="/compare/">Compare apps</a><a href="/changelog/">What's new</a></nav>
         <nav aria-label="Popular tools"><b>Popular tools</b><a href="/tools/degree-classification-calculator/">Degree calculator</a><a href="/tools/final-grade-calculator/">Final grade needed</a><a href="/tools/cram-planner/">Cram planner</a><a href="/tools/study-timer/">Study timer</a><a href="/tools/citation-helper/">Citation helper</a><a href="/pdf-to-flashcards/">PDF to flashcards</a></nav>

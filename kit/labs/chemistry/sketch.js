@@ -17,6 +17,7 @@ import { mountMechanism, restoreNote } from "./reactions/mechanism-ui.js";
 import { mountReaction } from "./reactions/reaction-ui.js";
 import { mount3d } from "./lab3d.js";
 import { challengePanel } from "./ui.js";
+import { confirmDestructive } from "../../ui/overlay.js";
 
 const STORE = "gradify.organicLab", PAGES = "gradify.organicLab.pages", PREFS = "gradify.organicLab.prefs";
 const load = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? d; } catch { return d; } };
@@ -390,11 +391,11 @@ export function mount(el, ctx = {}) {
     box.innerHTML = pages.map((p, i) => { if (p.kind === "mech") { const end = E.replay(p.mech).states.at(-1), d = E.toDrawing(end), size = [132, 88]; return `<div class="osk-page"><button type="button" class="osk-thumb" data-open="${i}" aria-label="Open the mechanism ${esc(p.title)}">${K.render(d.m, { hcount: d.hcount, problems: [], stereo: [] }, K.fit(d.m, size, { max: 22, pad: 0.8 }), size, { palette: pal })}</button><div><b>${esc(p.title)}</b><small>Mechanism · ${p.mech.steps.length} step${p.mech.steps.length === 1 ? "" : "s"} · ${esc(p.at || "")}</small><button type="button" class="lab-try" data-del="${i}">Delete</button></div></div>`; }
       const a = K.analyse(p.mol), size = [132, 88]; return `<div class="osk-page"><button type="button" class="osk-thumb" data-open="${i}" aria-label="Open ${esc(p.title)}">${K.render(p.mol, a, K.fit(p.mol, size, { max: 22, pad: 0.8 }), size, { palette: pal })}</button><div><b>${esc(p.title)}</b><small>${sub(p.formula || a.formula)} · ${esc(p.at || "")}</small>${p.note ? `<p>${esc(p.note)}</p>` : ""}<button type="button" class="lab-try" data-del="${i}">Delete</button></div></div>`; }).join("");
   }
-  $(".osk-pages").addEventListener("click", (e) => {
+  $(".osk-pages").addEventListener("click", async (e) => {
     const o = e.target.closest("[data-open]"), d = e.target.closest("[data-del]");
     if (o && pages[Number(o.dataset.open)].kind === "mech") { setMode("mechanism"); mech.load(null, pages[Number(o.dataset.open)].mech); return; }
     if (o) { const p = pages[Number(o.dataset.open)]; snap(); m = K.clone(p.mol); sel = null; $(".osk-title").value = p.title; $(".osk-note").value = p.note || ""; commit(); fitView(); stage.scrollIntoView?.({ block: "nearest", behavior: "smooth" }); }
-    if (d && confirm("Delete this page from your organic notes?")) { pages.splice(Number(d.dataset.del), 1); save(PAGES, pages); book(); }
+    if (d && (await confirmDestructive({ title: "Delete this page from your organic notes?", body: "Its structure and your note go for good.", confirm: "Delete the page" }))) { pages.splice(Number(d.dataset.del), 1); save(PAGES, pages); book(); }
   });
 
   // ---------- modes: Structure, Mechanism, 3D ----------

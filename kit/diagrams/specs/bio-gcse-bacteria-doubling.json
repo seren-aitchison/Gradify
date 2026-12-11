@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-bacteria-doubling",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Antibiotic-resistant bacteria",
+ "title": "Bacteria multiply fast",
+ "caption": "A bacterium can divide about every 20 minutes. Starting from one: 2 after 20 minutes, 4 after 40, 8 after an hour. Fast reproduction lets bacteria evolve quickly.",
+ "alt": "Four groups of red rod-shaped bacteria with arrows between them: 1 at 0 minutes, 2 at 20, 4 at 40 and 8 at 60 minutes, with a clock.",
+ "description": [
+  "0 min: 1.",
+  "20 min: 2.",
+  "40 min: 4.",
+  "60 min: 8."
+ ],
+ "template": "bacteriaDoubling",
+ "labels": [
+  "dividing",
+  "one hour"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "eightAfterHour",
+   "text": "eight after an hour"
+  }
+ ]
+}

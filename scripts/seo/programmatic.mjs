@@ -8,7 +8,7 @@ import { actionCard } from "../../kit/core/action-card.js";
 // without JavaScript, each linking into the live lesson.
 import { readFile } from "node:fs/promises";
 import { specsFor } from "../../kit/specs/index.js";
-import { esc, related, toc, faq, fitDesc, SUBJECT_FIRST } from "./shell.mjs";
+import { esc, related, toc, faq, fitDesc, SUBJECT_FIRST, flashcardQuiz } from "./shell.mjs";
 import { TERM_EXTRAS } from "./term-extras.mjs";
 import { TERM_SERP } from "./term-serp.mjs";
 import { coverageOf, QUALIFICATIONS, STATUS } from "../../kit/curriculum/coverage.js";
@@ -117,6 +117,7 @@ function unitPage(c, u) {
     schema: [{ "@type": "Course", name: `${c.name}: ${u.title}`, description, url: `https://getgradify.com${c.page}#/learn/${u.id}`, provider: { "@id": "https://getgradify.com/#org" }, isAccessibleForFree: true, inLanguage: "en-GB", hasCourseInstance: { "@type": "CourseInstance", courseMode: "online", courseWorkload: `PT${Math.max(1, Math.round(u.lessons.length * 0.25))}H` }, offers: { "@type": "Offer", price: "0", priceCurrency: "GBP", category: "Free" } },
       ...(terms.length ? [{ "@type": "DefinedTermSet", name: `${u.title} key terms`, hasDefinedTerm: terms.map(([t, d]) => ({ "@type": "DefinedTerm", name: plain(t), description: plain(d) })) }] : []),
       ...(paa.schema ? [paa.schema] : []),
+      ...(sample.length ? [flashcardQuiz(`${u.title} flashcards`, u.title, sample.map((x) => [plain(x.q), plain(x.a)]))].filter(Boolean) : []),
       ...(mcq.length ? [{ "@type": "Quiz", name: `${u.title} quick quiz`, about: u.title, educationalLevel: c.name, hasPart: mcq.map((m) => ({ "@type": "Question", eduQuestionType: "Multiple choice", text: plain(m.q), acceptedAnswer: { "@type": "Answer", text: plain(m.right) } })) }] : [])],
     body: `<div data-topic>
     <h1>${esc(u.title)}: revision notes</h1>
@@ -252,6 +253,8 @@ function subjectsIndex(all) {
     path: "subjects/index.html", title: "All Subjects: Free Revision Notes, Courses and Questions", ogType: "website", updated: "2026-12-01",
     description: fitDesc(`Every subject on Gradify: ${all.length} free courses and ${lessons.toLocaleString("en-GB")} lessons, with revision notes, practice questions, exam traps and study plans.`),
     crumbs: [["Subjects", "subjects/"]],
+    // Google's course list: an ItemList on a summary page, each item the URL of a course page that has its own Course data
+    schema: [{ "@type": "ItemList", name: "Free Gradify courses", itemListElement: all.filter((c) => c.page).map((c, i) => ({ "@type": "ListItem", position: i + 1, url: `https://getgradify.com${c.page}` })) }],
     body: `<h1>All subjects</h1><p class="answer">${all.length} free courses with ${lessons.toLocaleString("en-GB")} lessons. Each subject has revision notes by topic, flashcards, practice questions with answers, its common exam mistakes and week-by-week study plans. Each also says honestly how closely it matches a qualification.</p>
     <div data-study-picker><p><a href="/explore.html#/pathways">Find your exact specification by level, subject and exam board</a> · <a href="/exam-boards/">Browse by exam board</a></p></div>
     ${groups.map(([h, list]) => `<h2>${esc(h)}</h2><ul class="cards">${list.map(row).join("")}</ul>`).join("\n    ")}
@@ -472,10 +475,65 @@ function trapsPage(c) {
     description: `The ${items.length} most common ${c.name} mistakes, topic by topic, from Gradify's course notes: what students get wrong and the right idea instead.`,
     crumbs: [["Subjects", "subjects/"], [c.name, `topics/${c.slug}/`], ["Exam traps", `exam-traps/${c.slug}/`]],
     body: `<h1>${esc(c.name)}: common exam mistakes</h1><p class="answer">These are the mistakes our ${esc(c.name)} lessons warn about most, grouped by topic. Read each trap, then cover it and explain the right idea from memory.</p>
+    ${c.paperTraps?.length ? `<p class="lead">By exam paper: ${c.paperTraps.map(([h, t]) => `<a href="/${h}">${esc(t)}</a>`).join(" · ")}</p>` : ""}
     ${courseCta(c, "traps")}
     ${[...byUnit.entries()].map(([u, list]) => `<h2>${esc(u.title)}</h2><ul class="pits">${list.map((t) => `<li>${inline(t.x)} <small><a href="${c.page}#/lesson/${t.l.id}">From “${esc(t.l.title)}”</a></small></li>`).join("")}</ul>`).join("")}
     ${related("Keep going", [[`topics/${c.slug}/`, `${c.name} topics`, ""], ...(c.hasQ ? [[`questions/${c.slug}/`, `${c.name} practice questions`, ""]] : []), ["guides/mcq-traps/", "Multiple-choice traps", "how distractors are built"], ["tools/mistake-log/", "Mistake log", "track your own errors"]])}`,
   };
+}
+
+// ---------- exam traps by board and paper, from the confirmed spec maps ----------
+// A paper's sections are public spec structure. Only links the content engine has confirmed are used:
+// a map that's still "proposed" (AQA GCSE Chemistry) gets its pages once it's checked.
+const PAPERS = [
+  { map: "aqa-gcse-biology", course: "biology", board: "AQA", level: "GCSE", qual: "GCSE Biology", code: "8461", papers: [["paper-1", "Paper 1", ["4.1", "4.2", "4.3", "4.4"]], ["paper-2", "Paper 2", ["4.5", "4.6", "4.7"]]] },
+  { map: "aqa-a-level-biology", course: "biology", board: "AQA", level: "A level", qual: "A level Biology", code: "7402", papers: [["paper-1", "Paper 1", ["3.1", "3.2", "3.3", "3.4"]], ["paper-2", "Paper 2", ["3.5", "3.6", "3.7", "3.8"]]], note: "Paper 3 draws on every topic, so revise from both pages for it." },
+];
+export const splitPit = (x) => { const m = plain(x).match(/^["“]([^"”]{8,})["”]\s+(.+)$/s); return m ? { wrong: m[1].trim(), right: m[2].trim() } : null; };
+async function paperTrapPages(all) {
+  const out = [];
+  for (const P of PAPERS) {
+    const c = all.find((x) => x.slug === P.course); if (!c) continue;
+    let links, spec; try { links = (await json(`kit/curriculum/maps/${P.map}.json`)).links; spec = await json(`kit/curriculum/specs/${P.map}.json`); } catch { continue; }
+    const secTitle = new Map((spec.sections || []).map((x) => [x.ref, String(x.title || "").replace(/\s*\(A-?\s?level only\)/i, "")]));
+    const byId = new Map(c.units.flatMap((u) => u.lessons.map((l) => [l.id, { l, u }])));
+    const keyCmp = (a, b) => a.split(".").map(Number).reduce((r, n, i) => r || n - (Number(b.split(".")[i]) || 0), 0);
+    const pages = [];
+    for (const [slug, label, secs] of P.papers) {
+      const seen = new Set(), groups = [];
+      for (const sec of secs) {
+        const items = [];
+        for (const k of Object.keys(links).filter((k) => k.startsWith(sec + ".")).sort((a, b) => a.localeCompare(b, "en", { numeric: true }))) {
+          const v = links[k]; if (v.status !== "ai-confirmed" && v.status !== "confirmed") continue;
+          for (const x of v.lessons || []) { if (!x.published || seen.has(x.id) || !byId.has(x.id)) continue; seen.add(x.id);
+            const { l } = byId.get(x.id); for (const pit of l.pits) { const t = splitPit(pit); if (t) items.push({ ...t, l }); } }
+        }
+        if (items.length) groups.push({ sec, title: secTitle.get(sec) || sec, items: items.slice(0, 12) });
+      }
+      const n = groups.reduce((s, g) => s + g.items.length, 0);
+      if (n < 6) continue;
+      pages.push({ P, c, slug, label, groups, n, path: `exam-traps/${P.map}-${slug}/` });
+    }
+    for (const pg of pages) {
+      const { P, c, label, groups, n } = pg, name = `${P.board} ${P.qual} ${label}`;
+      const siblings = pages.filter((x) => x !== pg).map((x) => [x.path, `${P.board} ${P.qual} ${x.label}`, `${x.n} traps`]);
+      out.push({
+        path: `${pg.path}index.html`, ogType: "website",
+        title: firstFit([`${name} Exam Traps: ${n} Common Mistakes`, `${name}: Common Exam Mistakes`, `${name} Exam Traps`]),
+        description: fitDesc(`${n} common mistakes in ${name} (${P.code}), topic by topic, as flashcards: the wrong idea, then the right one, checked against our lessons.`),
+        crumbs: [["Subjects", "subjects/"], ["Exam traps", "exam-traps/"], [name, pg.path]],
+        schema: [{ ...flashcardQuiz(`${name} exam traps`, `${name}`, groups.flatMap((g) => g.items.map((t) => [`What's wrong with this: "${t.wrong}"`, t.right])), P.level),
+          educationalAlignment: [{ "@type": "AlignmentObject", alignmentType: "educationalSubject", targetName: P.qual }, { "@type": "AlignmentObject", alignmentType: "educationalLevel", targetName: P.level }, { "@type": "AlignmentObject", alignmentType: "educationalFramework", educationalFramework: `${P.board} ${P.qual} (${P.code})`, targetName: `${label}: ${groups.map((g) => g.sec).join(", ")}` }] }],
+        body: `<h1>${esc(name)}: common exam mistakes</h1><p class="answer">${n} mistakes students make in ${esc(name)}, grouped by spec topic (${esc(groups.map((g) => g.sec).join(", "))}). Read the wrong idea, say what's wrong with it out loud, then reveal the right one.${P.note ? ` ${esc(P.note)}` : ""}</p>
+    <p class="checked-line"><b>Checked, not generated.</b> Every trap comes from a Gradify lesson that's matched to a point in the ${esc(P.board)} ${esc(P.code)} specification.</p>
+    ${courseCta(c, "traps")}
+    ${groups.map((g) => `<h2>${esc(g.sec)} ${esc(g.title)}</h2><ol class="qbank traps-cards">${g.items.map((t) => `<li><b>“${inline(t.wrong)}”</b><details><summary>What's wrong with it?</summary><p>${inline(t.right)} <small><a href="${c.page}#/lesson/${t.l.id}">From “${esc(t.l.title)}”</a></small></p></details></li>`).join("")}</ol>`).join("")}
+    ${related("Keep going", [...siblings, [`exam-traps/${c.slug}/`, `All ${c.name} exam traps`, ""], ...(c.hasQ ? [[`questions/${c.slug}/`, `${c.name} practice questions`, ""]] : []), ["tools/mistake-log/", "Mistake log", "track your own errors"]])}`,
+      });
+    }
+    c.paperTraps = [...(c.paperTraps || []), ...pages.map((x) => [x.path, `${P.board} ${P.qual} ${x.label}`])];
+  }
+  return out;
 }
 
 export async function programmaticPages() {
@@ -492,6 +550,7 @@ export async function programmaticPages() {
   pages.push(termsHub(terms));
   pages.push(researchPage(all, terms));
   pages.push(subjectsIndex(all));
+  pages.push(...(await paperTrapPages(all)));
   for (const c of all) {
     if (c.hasQ) pages.push(questionsPage(c));
     if (c.hasTraps) pages.push(trapsPage(c));
@@ -507,6 +566,7 @@ export async function programmaticPages() {
     body: `<h1>${name}</h1><p class="lead">${line}</p>${SUBJECT_FIRST}<ul class="cards">${all.filter(has).map((c) => `<li><a href="/${folder}/${c.slug}/">${esc(c.name)}</a><span>${esc(c.site)}</span></li>`).join("")}</ul>` });
   pages.push(hub("questions", "Practice questions", (c) => c.hasQ, "Practice questions with answers and explanations, from foundation recall to stretch. Answer first, then reveal."));
   pages.push(hub("exam-traps", "Exam traps", (c) => c.hasTraps, "The mistakes that cost marks, topic by topic, with the right idea instead."));
+  { const pt = all.flatMap((c) => c.paperTraps || []); const h = pages.find((p) => p.path === "exam-traps/index.html"); if (h && pt.length) h.body = h.body.replace("</p>", `</p><h2>By exam board and paper</h2><ul class="cards">${pt.map(([p, t]) => `<li><a href="/${p}">${esc(t)}</a><span>flashcards</span></li>`).join("")}</ul>`); }
   pages.push({ path: "topics/index.html", title: "Free Revision Topics in 30+ Subjects: Notes and Flashcards · Gradify", description: `Free revision topics from GCSE to university: ${plural(all.reduce((s, c) => s + c.units.length, 0), "topic")} across ${all.length} subjects, each with lessons, key terms and sample flashcards.`, crumbs: [["Subjects", "subjects/"], ["Topics", "topics/"]], ogType: "website",
     body: `<h1>Revision topics</h1><p class="lead">Every topic in Gradify's free courses, with its lessons, key terms and sample flashcards.</p>${SUBJECT_FIRST}<ul class="cards">${all.map((c) => `<li><a href="/topics/${c.slug}/">${esc(c.name)}</a><span>${plural(c.units.length, c.unitWord.toLowerCase())} · ${esc(c.site)}</span></li>`).join("")}</ul>` });
   pages.push({ path: "study-plan/index.html", title: "Free Study Plans: GCSE, A Level and University Revision Timetables · Gradify", description: "Free week-by-week study plans for GCSE, A level, university and professional courses, built from Gradify's lessons, with revision tips for each subject.", crumbs: [["Subjects", "subjects/"], ["Study plans", "study-plan/"]], ogType: "website",

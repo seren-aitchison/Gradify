@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-breeding-examples",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Selective breeding",
+ "title": "What people breed for",
+ "caption": "Examples of characteristics chosen in selective breeding: disease resistance in crops, more meat or milk, a gentle nature in dogs, and large or unusual flowers.",
+ "alt": "Four panels: wheat stalks, two healthy and one spotted with disease; a cow beside a jug of milk; a calm dog with a heart above it; a large pink flower.",
+ "description": [
+  "Disease-resistant crops.",
+  "More meat or milk.",
+  "Gentle dogs.",
+  "Large flowers."
+ ],
+ "template": "breedingExamples",
+ "labels": [
+  "disease resistance",
+  "meat or milk",
+  "gentle nature",
+  "large flowers"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "fourKinds",
+   "text": "four examples"
+  }
+ ]
+}

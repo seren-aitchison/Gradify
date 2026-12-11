@@ -1,0 +1,30 @@
+{
+ "id": "bio-potency-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Totipotent, pluripotent and induced stem cells",
+ "title": "Four levels of stem cell potency",
+ "caption": "Totipotent cells of the early embryo can form any cell. Pluripotent cells of the inner cell mass can form almost any body cell. Multipotent cells in bone marrow form a few blood cell types. Unipotent cells form one type, such as cardiomyocytes.",
+ "alt": "Four panels: four cells of an early embryo; a hollow ball with an inner cluster of purple cells; a bone section with a cell giving rise to three blood cells; a single cell becoming a striped heart muscle cell.",
+ "description": [
+  "Totipotent.",
+  "Pluripotent.",
+  "Multipotent.",
+  "Unipotent."
+ ],
+ "template": "potencyAL",
+ "labels": [
+  "totipotent",
+  "pluripotent",
+  "multipotent",
+  "unipotent"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "order",
+   "text": "pluripotent is second"
+  }
+ ]
+}

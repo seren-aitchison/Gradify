@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-resistance",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Antibiotics and painkillers",
+ "title": "How antibiotic resistance spreads",
+ "caption": "Bacteria vary. An antibiotic kills most of them, but any that happen to be resistant survive and reproduce. Their offspring are resistant too, so a resistant strain builds up and can spread.",
+ "alt": "Numbered picture panels joined by arrows: 1, bacteria vary (a few are resistant); 2, the antibiotic is used (kills the rest); 3, survive and reproduce (offspring resistant); 4, resistant strain (spreads; antibiotic fails).",
+ "description": [
+  "In a population of bacteria, a few happen to be resistant to an antibiotic.",
+  "The antibiotic kills the bacteria that aren't resistant.",
+  "The resistant bacteria survive and reproduce, passing on resistance.",
+  "A resistant strain builds up and spreads, and the antibiotic no longer works against it."
+ ],
+ "template": "pic_resistance",
+ "labels": [
+  "bacteria vary",
+  "the antibiotic is used",
+  "survive and reproduce",
+  "resistant strain"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

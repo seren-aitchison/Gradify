@@ -2,7 +2,7 @@
 // pages (scripts/build-seo.mjs); at deploy, scripts/build-library.mjs rebuilds the index with every approved pack and
 // writes one page per pack (/library/<slug>/). Only packs a moderator approved exist here; each page re-checks on
 // load that it's still published, and says so and stops being indexable if it was taken down since the last build.
-import { esc, SUBJECT_FIRST } from "./shell.mjs";
+import { esc, SUBJECT_FIRST, flashcardQuiz } from "./shell.mjs";
 import { readFileSync, existsSync } from "node:fs";
 
 const catalogue = JSON.parse(readFileSync(new URL("../../kit/api/v1/catalogue.json", import.meta.url), "utf8")).courses;
@@ -50,7 +50,7 @@ export function libraryPage(r, { supabaseUrl, anonKey }) {
   return {
     path: `library/${r.slug}/index.html`, title: `${r.title}: ${level ? `${level} ` : ""}${subject} Flashcards`.slice(0, 70), description: desc, updated: String(r.published_at || U).slice(0, 10), ogType: "article",
     crumbs: [["Library", "library/"], [r.title, `library/${r.slug}/`]],
-    schema: [{ "@type": "LearningResource", name: r.title, description: desc, url: `https://getgradify.com/library/${r.slug}/`, learningResourceType: "Flashcards", educationalLevel: level || undefined, about: subject, isAccessibleForFree: true, inLanguage: "en-GB", publisher: { "@id": "https://getgradify.com/#org" } }],
+    schema: [{ "@type": "LearningResource", name: r.title, description: desc, url: `https://getgradify.com/library/${r.slug}/`, learningResourceType: "Flashcards", educationalLevel: level || undefined, about: subject, isAccessibleForFree: true, inLanguage: "en-GB", publisher: { "@id": "https://getgradify.com/#org" } }, flashcardQuiz(`${r.title} flashcards`, subject, cards.map(([f, b]) => [f, b]), level || undefined)].filter(Boolean),
     body: `<h1>${esc(r.title)}</h1><p class="answer">${esc(r.description || `${cards.length} flashcards on ${subject}${level ? ` at ${level} level` : ""}, made by a student and checked by Gradify before publishing.`)}</p>
     <p class="sub">${esc(subject)}${level ? ` · ${esc(level)}` : ""} · ${cards.length} cards · made by a Gradify student, checked by Gradify. Check anything that matters against your own course.</p>
     <section class="lib-study" aria-label="Study the cards"><p class="lib-pos" id="lib-pos"></p><p class="lib-front" id="lib-front"></p><p class="lib-back" id="lib-back" hidden></p>

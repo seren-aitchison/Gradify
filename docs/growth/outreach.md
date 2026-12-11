@@ -3,7 +3,9 @@
 The owner approved this on 5 Dec 2026. Emails are drafted here, and the owner sends them from Gradify's own mailbox in one
 weekly block.
 
-## How the emails are sent
+Teacher resource lists, the February–May video plan and the data-story proposal are in `brand-authority.md`.
+
+
 
 - One person writes to one person. Nothing is sent automatically, and nothing is sent by a mailing tool.
 - Each email says plainly that it comes from Gradify.

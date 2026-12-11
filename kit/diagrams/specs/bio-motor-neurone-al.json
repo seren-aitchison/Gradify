@@ -1,0 +1,36 @@
+{
+ "id": "bio-motor-neurone-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Myelinated motor neurones and the resting potential",
+ "title": "A myelinated motor neurone",
+ "caption": "A motor neurone has its cell body in the spinal cord with many dendrites; a long axon carries impulses to the muscle. Schwann cells wrap round the axon to form the myelin sheath, with gaps called nodes of Ranvier; the axon ends in axon terminals.",
+ "alt": "A cell body with branching dendrites, and a long axon wrapped in sausage-shaped Schwann cells with small gaps between them, ending in branched terminals on a muscle.",
+ "description": [
+  "Cell body.",
+  "Dendrites.",
+  "Axon.",
+  "Schwann cells.",
+  "Myelin sheath.",
+  "Nodes of Ranvier.",
+  "Axon terminals."
+ ],
+ "template": "motorNeuroneAL",
+ "labels": [
+  "cell body",
+  "dendrites",
+  "axon",
+  "Schwann cells",
+  "myelin sheath",
+  "nodes of Ranvier",
+  "axon terminals"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "myelinated",
+   "text": "the axon is myelinated"
+  }
+ ]
+}

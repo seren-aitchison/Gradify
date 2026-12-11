@@ -1,0 +1,31 @@
+{
+ "id": "bio-gcse-plant-signs",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Detecting and identifying plant diseases",
+ "title": "Signs of plant disease (1)",
+ "caption": "Some signs that a plant is diseased: it grows less than it should, its leaves have spots, parts of it are rotting, or it has unusual growths.",
+ "alt": "A picture of signs of disease (what to look for) at the top, linked to pictures of: stunted growth (smaller than normal); spots on leaves; rot (areas of decay); growths (unusual lumps).",
+ "description": [
+  "Stunted growth: the plant is smaller than it should be.",
+  "Spots on the leaves.",
+  "Areas of decay, or rot.",
+  "Growths: unusual lumps on the plant."
+ ],
+ "template": "pic_plantSigns",
+ "labels": [
+  "signs of disease",
+  "stunted growth",
+  "spots on leaves",
+  "rot",
+  "growths"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

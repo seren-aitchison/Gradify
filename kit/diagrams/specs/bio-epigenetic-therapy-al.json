@@ -1,0 +1,28 @@
+{
+ "id": "bio-epigenetic-therapy-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Epigenetic control of gene expression",
+ "title": "Epigenetics and cancer treatment",
+ "caption": "A tumour suppressor gene that is switched on controls division. Increased methylation silences it, so cells divide uncontrollably. A demethylating drug removes this block and the gene is switched back on.",
+ "alt": "Three panels with a DNA helix: a green gene making mRNA; the same gene greyed out under red CH₃ tags; a capsule beside the green gene making mRNA again.",
+ "description": [
+  "Tumour suppressor gene.",
+  "Increased methylation.",
+  "Demethylating drug."
+ ],
+ "template": "epigeneticTherapyAL",
+ "labels": [
+  "tumour suppressor gene",
+  "increased methylation",
+  "demethylating drug"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "reversible",
+   "text": "the change can be reversed"
+  }
+ ]
+}

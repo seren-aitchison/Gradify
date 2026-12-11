@@ -253,3 +253,13 @@ test("chemistry, maths and biology calculators: moles, titration, quadratics, Pu
   assert.ok(Math.abs(m.simpson({ counts: "10, 10, 10" }).D - 0.6897) < 1e-4);
   assert.ok(Math.abs(m.simpson({ counts: "28 2 1" }).D - 0.1849) < 1e-4);
 });
+
+test("references: an organisation as author is kept whole, in every style", () => {
+  const w = { authors: "Nursing and Midwifery Council", year: "2018", title: "The Code", url: "https://www.nmc.org.uk/standards/code/", accessed: "6 December 2026" };
+  assert.equal(cite("harvard", "web", w).intext, "(Nursing and Midwifery Council, 2018)");
+  assert.match(cite("harvard", "web", w).ref, /^Nursing and Midwifery Council \(2018\) \*The Code\*\. Available at:/);
+  assert.match(cite("apa", "web", w).ref, /^Nursing and Midwifery Council\. \(2018\)\./);
+  assert.equal(cite("mla", "web", w).intext, "(Nursing and Midwifery Council)");
+  // people joined with "and" are still two people
+  assert.equal(cite("harvard", "book", { authors: "Smith, J and Jones, K", year: "2020", title: "T" }).ref, "Smith, J. and Jones, K. (2020) *T*.");
+});

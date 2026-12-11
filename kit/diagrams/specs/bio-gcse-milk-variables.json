@@ -1,0 +1,64 @@
+{
+ "id": "bio-gcse-milk-variables",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Temperature and the decay of milk",
+ "title": "Variables in the milk investigation",
+ "caption": "The independent variable is temperature; the dependent variable is the time for the indicator to turn yellow, used to work out the rate. The volumes of milk, lipase, sodium carbonate and indicator are kept the same.",
+ "alt": "Three boxes: independent variable (temperature); dependent variable (time to turn yellow, then rate); control variables (volumes of milk, lipase, sodium carbonate and indicator; type of milk).",
+ "description": [
+  "Independent variable, the one you change: temperature of the water bath.",
+  "Dependent variable, the one you measure: time to turn yellow, then the rate.",
+  "Control variables, kept the same: volumes of milk, lipase, sodium carbonate and indicator; type of milk."
+ ],
+ "layout": "grid",
+ "nodes": [
+  {
+   "id": "m",
+   "label": "a fair test",
+   "sub": "",
+   "tone": "a4",
+   "col": 1,
+   "row": 0
+  },
+  {
+   "id": "a",
+   "label": "independent variable",
+   "sub": "temperature of the water bath",
+   "tone": "a1",
+   "col": 0,
+   "row": 1
+  },
+  {
+   "id": "b",
+   "label": "dependent variable",
+   "sub": "time to turn yellow, then the rate",
+   "tone": "a2",
+   "col": 1,
+   "row": 1
+  },
+  {
+   "id": "c",
+   "label": "control variables",
+   "sub": "volumes of milk, lipase, sodium carbonate and indicator; type of milk",
+   "tone": "a5",
+   "col": 2,
+   "row": 1
+  }
+ ],
+ "edges": [
+  {
+   "from": "m",
+   "to": "a"
+  },
+  {
+   "from": "m",
+   "to": "b"
+  },
+  {
+   "from": "m",
+   "to": "c"
+  }
+ ]
+}

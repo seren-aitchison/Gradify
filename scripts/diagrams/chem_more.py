@@ -206,7 +206,7 @@ def structures(spec, W, narrow):
         m = mol(p["smiles"])
         for a in m.GetAtoms():
             a.SetAtomMapNum(0)
-        drawn.append(draw_mol(m, bond, {"displayed": p.get("displayed"), "highlight": p.get("highlight", []), "cipLabels": p.get("cipLabels"), "rotate": p.get("rotate")}))
+        drawn.append(draw_mol(m, bond, {"displayed": p.get("displayed"), "highlight": p.get("highlight", []), "cipLabels": p.get("cipLabels"), "rotate": p.get("rotate"), "xy": p.get("xy")}))
     sep = spec.get("between")  # symbols between panels in reading order, e.g. ["+", "→", "+"]
     gap = 44 if sep else 22
     # fit panels into rows no wider than W (scaling a panel down only if it alone is too wide)

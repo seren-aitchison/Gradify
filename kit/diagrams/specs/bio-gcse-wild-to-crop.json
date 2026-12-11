@@ -1,0 +1,26 @@
+{
+ "id": "bio-gcse-wild-to-crop",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Selective breeding",
+ "title": "From wild grass to maize",
+ "caption": "A wild grass with a tiny ear of a few hard grains was bred, over thousands of years of selective breeding, into modern maize with large cobs of hundreds of soft grains.",
+ "alt": "Left: a thin grass stalk topped with a short ear of eight brown grains. An arrow labelled thousands of years of selective breeding leads to a large yellow maize cob packed with grains, wrapped in green leaves.",
+ "description": [
+  "Wild grass: a few hard grains.",
+  "Modern maize: hundreds of grains."
+ ],
+ "template": "wildToCrop",
+ "labels": [
+  "wild plant",
+  "food crop"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "muchBigger",
+   "text": "the crop has many more grains"
+  }
+ ]
+}

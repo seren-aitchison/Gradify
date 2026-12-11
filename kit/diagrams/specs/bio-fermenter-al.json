@@ -1,0 +1,28 @@
+{
+ "id": "bio-fermenter-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Recombinant DNA technology, its uses and gene therapy",
+ "title": "Making insulin in a fermenter",
+ "caption": "GM bacteria with the human insulin gene grow in a fermenter kept at the best conditions. The insulin they make is extracted and purified.",
+ "alt": "A large steel vessel with a stirrer and thermometer, full of green bacteria in yellow broth, and a pipe leading to a small bottle.",
+ "description": [
+  "Fermenter.",
+  "GM bacteria.",
+  "Insulin."
+ ],
+ "template": "fermenterAL",
+ "labels": [
+  "fermenter",
+  "GM bacteria",
+  "insulin"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "insulin",
+   "text": "the product is insulin"
+  }
+ ]
+}

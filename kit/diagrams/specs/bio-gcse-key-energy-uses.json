@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-key-energy-uses",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Key ideas: energy and the cycling of matter",
+ "title": "What the energy from respiration is used for",
+ "caption": "Respiration in every living cell transfers the energy organisms use to build larger molecules, to move and to keep warm.",
+ "alt": "A picture of respiration (in every cell) at the top, linked to pictures of: building larger molecules (e.g. proteins); movement (muscles contract); keeping warm (body temperature).",
+ "description": [
+  "Respiration happens in every living cell.",
+  "Its energy is used to build larger molecules, such as proteins.",
+  "It is used for movement, as muscles contract.",
+  "It is used for keeping warm."
+ ],
+ "template": "pic_keyEnergyUses",
+ "labels": [
+  "respiration",
+  "building larger molecules",
+  "movement",
+  "keeping warm"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

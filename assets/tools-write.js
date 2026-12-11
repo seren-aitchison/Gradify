@@ -4,6 +4,7 @@
 // getgradify.com/checklists/. Pure functions first (tests/seo-tools.test.mjs). Everything stays in the browser.
 import { fmt, esc, longDay, formTool, setNext, NOTES, rowsTool, val, save, load } from "./study-tools.js";
 import { studied } from "./memory.js";
+import { answerSupport, reviewCard } from "../kit/notes/pack.js";
 
 // ---------- keyword coverage (syllabus checker, mark-scheme checker) ----------
 const STOP = new Set("about above after again against also because been before being below between both cannot could did does doing down during each from further have having here into itself just more most must other over same should some such than that their them then there these they this those through under until very were what when where which while will with would your you yours explain describe state outline evaluate discuss compare including example examples using used understand know able the and for are was its not but can has how why use one two all any may who out own per via".split(" "));
@@ -20,7 +21,11 @@ export function coverage(points, text, need = 0.6) {
 }
 
 // ---------- references ----------
-const names = (s) => String(s).split(/;|\band\b|&/).map((x) => x.trim()).filter(Boolean).map((n) => { const [last, first = ""] = n.includes(",") ? n.split(",").map((x) => x.trim()) : [n.split(" ").pop(), n.split(" ").slice(0, -1).join(" ")]; return { last, first, init: first.split(/[\s.-]+/).filter(Boolean).map((p) => `${p[0].toUpperCase()}.`).join(" ") }; });
+// an organisation as author ("Nursing and Midwifery Council", "World Health Organization"): kept whole, never split at "and"
+const ORG_WORD = /\b(council|association|organi[sz]ation|society|department|institute|university|agency|service|office|authority|committee|commission|board|group|foundation|trust|college|government|ministry|centre|center|nhs|bbc|who|ltd|inc)\b/i;
+const person = (n) => { const [last, first = ""] = n.includes(",") ? n.split(",").map((x) => x.trim()) : [n.split(" ").pop(), n.split(" ").slice(0, -1).join(" ")]; return { last, first, init: first.split(/[\s.-]+/).filter(Boolean).map((p) => `${p[0].toUpperCase()}.`).join(" ") }; };
+const names = (s) => String(s).split(";").map((x) => x.trim()).filter(Boolean).flatMap((n) => (!n.includes(",") && ORG_WORD.test(n) ? [{ last: n, first: "", init: "", org: true }] : n.split(/\band\b|&/).map((x) => x.trim()).filter(Boolean).map(person)));
+const li = (x) => (x.init ? `${x.last}, ${x.init}` : x.last);
 // full names for MLA and Chicago: "Roediger, Henry L." (first author) and "Jeffrey D. Karpicke" (the rest)
 const given = (x) => x.first.replace(/\b([A-Z])\b(?!\.)/g, "$1.");
 const inv = (x) => (x.first ? `${x.last}, ${given(x)}` : x.last), fwd = (x) => `${given(x)} ${x.last}`.trim();
@@ -30,7 +35,7 @@ export function cite(style, type, f) {
   const a = names(f.authors || "Anon."), y = f.year || "n.d.", t = f.title || "Untitled", src = f.source || "", vol = f.volume || "", iss = f.issue || "", pp = f.pages || "", link = f.url || f.doi || "", acc = f.accessed || "";
   const doi = f.doi ? (f.doi.startsWith("http") ? f.doi : `https://doi.org/${f.doi}`) : f.url || "";
   if (style === "apa") {
-    const au = joinAll(a.map((x) => `${x.last}, ${x.init}`), ", ", a.length > 1 ? ", & " : "");
+    const au = joinAll(a.map(li), ", ", a.length > 1 ? ", & " : "") + (a.at(-1)?.org ? "." : "");
     const ref = type === "journal" ? `${au} (${y}). ${t}. *${src}*${vol ? `, *${vol}*` : ""}${iss ? `(${iss})` : ""}${pp ? `, ${pp}` : ""}.${doi ? ` ${doi}` : ""}` : type === "book" ? `${au} (${y}). *${t}*${f.edition ? ` (${f.edition} ed.)` : ""}. ${f.publisher || src}.` : `${au} (${y}). *${t}*. ${src ? `${src}. ` : ""}${link}`;
     return { ref, intext: `(${a.length > 2 ? `${a[0].last} et al.` : a.map((x) => x.last).join(" & ")}, ${y})` };
   }
@@ -63,9 +68,41 @@ export function cite(style, type, f) {
     return { ref, intext: fn, label: "First footnote", note: `Add the page you cite before the final full stop${type === "journal" ? `, after a colon: (${y}): 251` : type === "book" ? `, after a comma: ${y}), 251` : ""}. Later notes to the same source can be short: surname, short title, page.` };
   }
   // Harvard (the common UK "Cite Them Right" form)
-  const au = joinAll(a.map((x) => `${x.last}, ${x.init}`), ", ", " and ");
-  const ref = type === "journal" ? `${au} (${y}) '${t}', *${src}*${vol ? `, ${vol}` : ""}${iss ? `(${iss})` : ""}${pp ? `, pp. ${pp}` : ""}.${f.doi ? ` Available at: ${doi}` : ""}` : type === "book" ? `${au} (${y}) *${t}*.${f.edition ? ` ${f.edition} edn.` : ""} ${f.place ? `${f.place}: ` : ""}${f.publisher || src}.` : `${au} (${y}) *${t}*. ${src ? `${src}. ` : ""}Available at: ${link}${acc ? ` (Accessed: ${acc})` : ""}.`;
+  const au = joinAll(a.map(li), ", ", " and ");
+  const ref = type === "journal" ? `${au} (${y}) '${t}', *${src}*${vol ? `, ${vol}` : ""}${iss ? `(${iss})` : ""}${pp ? `, pp. ${pp}` : ""}.${f.doi ? ` Available at: ${doi}` : ""}` : type === "book" ? `${au} (${y}) *${t}*.${f.edition ? ` ${f.edition} edn.` : ""}${f.publisher || src ? ` ${f.place ? `${f.place}: ` : ""}${f.publisher || src}.` : ""}` : `${au} (${y}) *${t}*. ${src ? `${src}. ` : ""}Available at: ${link}${acc ? ` (Accessed: ${acc})` : ""}.`;
   return { ref, intext: `(${a.length > 3 ? `${a[0].last} et al.` : joinAll(a.map((x) => x.last), ", ", " and ")}, ${y})` };
+}
+
+// ---------- Harvard reference list checker (Cite Them Right conventions) ----------
+// order by author (the text before the year), then by year
+const authorOf = (r) => r.split(/\(|\b\d{4}\b/)[0].toLowerCase().replace(/^[^a-z0-9]+/, "").replace(/[\s.,]+$/, "");
+const yearOf = (r) => r.match(/\b(\d{4})/)?.[1] || "";
+const before = (a, b) => authorOf(a) < authorOf(b) || (authorOf(a) === authorOf(b) && yearOf(a) < yearOf(b));
+/**
+ * checks a pasted Harvard reference list, one reference per line. Returns { refs, issues: [{ line, ref, problem }] }.
+ * Finds: no year in brackets, out of alphabetical order, a link without "Available at:", a web link without an access
+ * date (DOIs don't need one), exact duplicates, and the same author and year twice without a, b.
+ */
+export function checkRefList(text) {
+  const refs = String(text).split(/\n+/).map((x) => x.replace(/^\s*(?:\d+[.)]|[•*-])\s*/, "").trim()).filter((x) => x.length > 3);
+  const issues = [], add = (i, problem) => issues.push({ line: i + 1, ref: refs[i], problem });
+  const seen = new Map(), byAuthorYear = new Map();
+  refs.forEach((r, i) => {
+    const year = r.match(/\((\d{4}[a-z]?|n\.d\.[a-z]?)\)/);
+    if (!year) add(i, "No year in brackets after the author, such as (2020) or (n.d.).");
+    if (/https?:\/\/|www\./i.test(r) && !/available at:?/i.test(r)) add(i, "Has a link but no 'Available at:' before it.");
+    if (/available at:?\s*https?:\/\/(?!(dx\.)?doi\.org)/i.test(r) && !/accessed:?/i.test(r)) add(i, "A web link needs the date you accessed it: (Accessed: 6 December 2026).");
+    const key = r.toLowerCase().replace(/\s+/g, " ");
+    if (seen.has(key)) add(i, `Same as reference ${seen.get(key) + 1}: list each source once.`); else seen.set(key, i);
+    if (year) {
+      const ay = `${r.slice(0, r.indexOf("(")).trim().toLowerCase()}|${year[1].replace(/[a-z]$/, "")}`;
+      const prev = byAuthorYear.get(ay);
+      if (prev !== undefined && !/[a-z]$/.test(year[1]) && seen.get(key) === i) add(i, `Same author and year as reference ${prev + 1}: add a and b after the years, such as (2020a) and (2020b).`);
+      if (prev === undefined) byAuthorYear.set(ay, i);
+    }
+    if (i > 0 && before(r, refs[i - 1])) add(i, `Out of alphabetical order: it should come before "${refs[i - 1].slice(0, 40)}…".`);
+  });
+  return { refs, issues };
 }
 
 // ---------- essay outline ----------
@@ -158,6 +195,24 @@ export function deconstruct(question, marks = 4) {
   };
 }
 
+// ---------- check a flashcard: the Notes Studio checker, on one card ----------
+// The same tests every card Gradify makes goes through (kit/notes/pack.js): is the answer in the notes, and is the card
+// itself a good one. Word matching, so "supported" means the notes say it, not that it's true.
+export const CARD_ISSUES = { empty: "The answer is empty.", leak: "The question gives the answer away.", trivial: "The answer is one character: is that the idea you want to remember?", "no-blank": "A fill-in-the-blank card needs a _____ in the question.", vague: "The question starts with \"it\" or \"this\": name the thing, so the card makes sense on its own.", "long-front": "The question is long: one clear question recalls better.", "long-back": "The answer is long: split it into a card per idea.", "yes-no": "It's a yes or no question, which you can guess: ask what, why or how instead.", negative: "The question asks what isn't so, which is easy to misread: ask it the positive way." };
+const sentencesOf = (t) => String(t || "").replace(/\s+/g, " ").split(/(?<=[.!?])\s+(?=[A-Z0-9"“(])/).map((x) => x.trim()).filter((x) => x.length > 3);
+/** @returns {{ verdict: "supported"|"partly"|"missing"|"empty", support: number, line: string, issues: string[] }} */
+export function checkCard(front, back, notes) {
+  front = String(front || "").trim(); back = String(back || "").trim();
+  if (!back || !String(notes || "").trim()) return { verdict: "empty", support: 0, line: "", issues: [] };
+  const kind = front.includes("_____") ? "cloze" : "definition";
+  const support = answerSupport(back, notes, kind);
+  // the line it most likely came from: the sentence that says most of the answer (ties go to the earlier one)
+  let line = "", best = 0;
+  for (const x of sentencesOf(notes)) { const v = answerSupport(back, x, kind); if (v > best) { best = v; line = x; } }
+  const verdict = support >= 0.85 ? "supported" : support >= 0.5 ? "partly" : "missing";
+  return { verdict, support, line: best >= 0.5 ? line : "", issues: front ? reviewCard({ front, back, kind }) : [] };
+}
+
 // ---------- on the page ----------
 const out = (root) => root.querySelector(".result");
 const lines = (s) => String(s || "").split("\n").map((x) => x.trim()).filter(Boolean);
@@ -171,11 +226,28 @@ const TOOLS = {
       setNext(root, gaps ? `fill the ${gaps} gap${gaps === 1 ? "" : "s"} first, then ${NOTES}.` : `${NOTES}, and test yourself on every point.`);
     });
   },
+  cardcheck(root) {
+    formTool(root, "cardcheck", (f) => {
+      const r = checkCard(f.front, f.back, f.notes);
+      if (r.verdict === "empty") { out(root).textContent = "Paste the card's answer and the notes it should come from."; return; }
+      const head = { supported: ["ok", "Supported by your notes", "The notes say what the answer says."], partly: ["part", "Partly supported", "Some of the answer is in the notes and some isn't. Check the words that aren't before you learn it."], missing: ["gap", "Not in your notes", "The notes don't say this. It may still be true, but it isn't what you were given: check it against your textbook or teacher before you learn it."] }[r.verdict];
+      out(root).innerHTML = `<p class="cardcheck ${head[0]}"><span class="big">${head[1]}</span> <small>${Math.round(r.support * 100)}% of the answer's key words are in the notes</small></p><p>${head[2]}</p>${r.line ? `<p><b>Closest line in your notes:</b><br><q>${esc(r.line)}</q></p>` : ""}${r.issues.length ? `<p><b>About the card itself:</b></p><ul>${r.issues.map((x) => `<li>${esc(CARD_ISSUES[x] || x)}</li>`).join("")}</ul>` : f.front?.trim() ? "<p>The card itself reads well: one clear question with an answer it doesn't give away.</p>" : ""}<p class="small">This matches words, so "supported" means your notes say it, not that it's correct. Gradify runs this check on every card it makes from your notes.</p>`;
+      setNext(root, `<a href="/app.html#/new" data-cta="cardcheck-studio">make a whole pack from your notes</a>, every card checked like this one.`);
+    });
+  },
   markscheme(root) {
     formTool(root, "markscheme", (f) => {
       if (!f.scheme?.trim()) { out(root).textContent = "Paste the mark-scheme points, one per line."; return; }
       const r = coverage(f.scheme, f.answer || "", 0.5); out(root).innerHTML = covHtml(r, "mark-scheme points are mentioned in your answer.");
       setNext(root, `<a href="/guides/command-words/">check what the command word wants</a> and <a href="/guides/long-answer-questions/">plan 6- and 8-mark answers</a>.`);
+    });
+  },
+  refcheck(root) {
+    formTool(root, "refcheck", (f) => {
+      if (!String(f.list || "").trim()) { out(root).textContent = "Paste your reference list, one reference per line."; return; }
+      const r = checkRefList(f.list);
+      out(root).innerHTML = r.issues.length ? `<p><b>${r.issues.length} thing${r.issues.length === 1 ? "" : "s"} to check</b> in ${r.refs.length} references:</p><ol>${r.issues.map((x) => `<li><b>Reference ${x.line}:</b> ${esc(x.problem)}<br><small>${esc(x.ref.slice(0, 90))}${x.ref.length > 90 ? "…" : ""}</small></li>`).join("")}</ol>` : `<p><b>No problems found</b> in ${r.refs.length} references.</p>`;
+      out(root).insertAdjacentHTML("beforeend", `<p class="small">This checks order, years, links and duplicates. It can't check that the details are right or match your in-text citations, and some universities' Harvard differs.</p>`);
     });
   },
   cite(root) {

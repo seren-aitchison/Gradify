@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-nerves-hormones",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The endocrine system",
+ "title": "Nerves and hormones compared",
+ "caption": "Nervous responses are fast and short-lived; hormonal responses are slower but last longer.",
+ "alt": "A picture of coordinate the body (two systems) at the top, linked to pictures of: nervous system (fast, short-lived); endocrine system (slower, last longer).",
+ "description": [
+  "Nervous: electrical impulses along neurones; very fast, but the effect is brief.",
+  "Endocrine: hormones carried in the blood; slower, but the effect lasts longer."
+ ],
+ "template": "pic_nervesHormones",
+ "labels": [
+  "coordinate the body",
+  "nervous system",
+  "endocrine system"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

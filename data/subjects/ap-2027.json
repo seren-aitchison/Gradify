@@ -1,0 +1,714 @@
+{
+ "meta": {
+  "checked": "2026-12-07",
+  "sources": {
+   "courses and exams": "College Board AP Students course and assessment pages (apstudents.collegeboard.org/courses/<course>)",
+   "dates": "https://apstudents.collegeboard.org/exam-dates (2027 AP Exam Schedule)"
+  },
+  "note": "units: [number, name, weighting or null when the page gives none, topics]. Weightings are College Board's ranges."
+ },
+ "courses": {
+  "ap-biology": {
+   "format": "This is a hybrid digital exam. You’ll complete multiple-choice questions and view free-response questions in the Bluebook testing app. You’ll handwrite your free-response answers in paper exam booklets.",
+   "duration": "3hrs",
+   "sections": [
+    [
+     "Section I: Multiple Choice",
+     "60 questions",
+     "1hr 30mins",
+     "50% of Score"
+    ],
+    [
+     "Section II: Free Response",
+     "6 questions",
+     "1hr 30mins",
+     "50% of Score"
+    ]
+   ],
+   "parts": [],
+   "units": [
+    [
+     1,
+     "Chemistry of Life",
+     "8%–11%",
+     [
+      "Structure of water hydrogen bonding",
+      "Elements of life",
+      "Carbohydrates",
+      "Lipids",
+      "Nucleic acids",
+      "Proteins"
+     ]
+    ],
+    [
+     2,
+     "Cells",
+     "10%–13%",
+     [
+      "Cellular structure and functions",
+      "Cell size",
+      "Cellular interactions with its environment",
+      "Plasma membrane and membrane transport",
+      "Cell regulatory mechanisms (like osmosis and selective permeability)",
+      "Cellular compartmentalization"
+     ]
+    ],
+    [
+     3,
+     "Cellular Energetics",
+     "12%–16%",
+     [
+      "The structure and function of enzymes",
+      "Cellular energy",
+      "The processes of photosynthesis and cellular respiration"
+     ]
+    ],
+    [
+     4,
+     "Cell Communication and Cell Cycle",
+     "10%–15%",
+     [
+      "Cell communication",
+      "Signal transduction pathways",
+      "Feedback",
+      "Cell cycle and regulation"
+     ]
+    ],
+    [
+     5,
+     "Heredity",
+     "8%–11%",
+     [
+      "Meiosis and genetic diversity",
+      "Mendelian genetics",
+      "Non-mendelian Inheritance",
+      "Environmental effects on phenotype"
+     ]
+    ],
+    [
+     6,
+     "Gene Expression and Regulation",
+     "12%–16%",
+     [
+      "DNA and RNA structure",
+      "DNA replication",
+      "Transcription and RNA processing",
+      "Translation",
+      "Regulation of gene expression",
+      "Gene expression and cell specialization",
+      "Mutations",
+      "Biotechnology"
+     ]
+    ],
+    [
+     7,
+     "Natural Selection",
+     "13%–20%",
+     [
+      "Natural and artificial selection",
+      "Population genetics",
+      "Evidence of evolution and common ancestry",
+      "Phylogeny",
+      "Speciation and variations in populations",
+      "Origin of life on Earth"
+     ]
+    ],
+    [
+     8,
+     "Ecology",
+     "10%–15%",
+     [
+      "Responses to the environment",
+      "Energy flow through ecosystems",
+      "Population ecology and population density",
+      "Community ecology",
+      "Biodiversity",
+      "Disruptions in ecosystems"
+     ]
+    ]
+   ],
+   "name": "AP Biology",
+   "date": "2027-05-03",
+   "url": "https://apstudents.collegeboard.org/courses/ap-biology",
+   "exam_url": "https://apstudents.collegeboard.org/courses/ap-biology/assessment"
+  },
+  "ap-chemistry": {
+   "format": "This is a hybrid digital exam. You’ll complete multiple-choice questions and view free-response questions in the Bluebook testing app. You’ll handwrite your free-response answers in paper exam booklets.",
+   "duration": "3hrs 15mins",
+   "sections": [
+    [
+     "Section I: Multiple Choice",
+     "60 questions",
+     "1hr 30mins",
+     "50% of Score"
+    ],
+    [
+     "Section II: Free Response",
+     "7 questions",
+     "1hr 45mins",
+     "50% of Score"
+    ]
+   ],
+   "parts": [],
+   "units": [
+    [
+     1,
+     "Atomic Structure and Properties",
+     "7%–9%",
+     [
+      "Moles and molar mass",
+      "Mass spectra of elements",
+      "Elemental composition of pure substances",
+      "Composition of mixtures",
+      "Atomic structure and electron configuration",
+      "Photoelectron spectroscopy",
+      "Periodic trends",
+      "Valence electrons and ionic compounds"
+     ]
+    ],
+    [
+     2,
+     "Compound Structure and Properties",
+     "7%–9%",
+     [
+      "Types of chemical bonds",
+      "Intramolecular force and potential energy",
+      "Structure of ionic solids",
+      "Structure of metals and alloys",
+      "Lewis diagrams",
+      "Resonance and formal charge",
+      "VSEPR and hybridization"
+     ]
+    ],
+    [
+     3,
+     "Properties of Substances and Mixtures",
+     "18%–22%",
+     [
+      "Intermolecular forces",
+      "Solids, liquids, and gases",
+      "Kinetic molecular theory",
+      "Solutions and mixtures",
+      "Properties of photons",
+      "Spectroscopy"
+     ]
+    ],
+    [
+     4,
+     "Chemical Reactions",
+     "7%–9%",
+     [
+      "Introduction for reactions",
+      "Net ionic equations",
+      "Representations of reactions",
+      "Physical and chemical changes",
+      "Stoichiometry",
+      "Types of chemical reactions"
+     ]
+    ],
+    [
+     5,
+     "Kinetics",
+     "7%–9%",
+     [
+      "Reaction rate",
+      "Introduction to rate law",
+      "Elementary reactions",
+      "Collision model",
+      "Introduction to reaction mechanisms",
+      "Multistep reaction energy profile",
+      "Catalysis"
+     ]
+    ],
+    [
+     6,
+     "Thermochemistry",
+     "7%–9%",
+     [
+      "Endothermic and exothermic processes",
+      "Heat transfer and thermal equilibrium",
+      "Heat capacity and calorimetry",
+      "Energy of phase changes",
+      "Introduction to enthalpy of reaction",
+      "Enthalpy of formation",
+      "Hess’s law"
+     ]
+    ],
+    [
+     7,
+     "Equilibrium",
+     "7%–9%",
+     [
+      "Introduction to equilibrium",
+      "Calculating the equilibrium constant",
+      "Calculating equilibrium concentrations",
+      "Introduction to Le Châtelier’s principle",
+      "Introduction to solubility equilibria"
+     ]
+    ],
+    [
+     8,
+     "Acids and Bases",
+     "11%–15%",
+     [
+      "Introduction to acids and bases",
+      "pH and pOH of strong acids and bases",
+      "Acid-base reactions and buffers",
+      "Molecular structure of acids and bases",
+      "pH and pK a",
+      "Properties of buffers",
+      "pH and solubility"
+     ]
+    ],
+    [
+     9,
+     "Thermodynamics and Electrochemistry",
+     "7%–9%",
+     [
+      "Introduction to entropy",
+      "Gibbs free energy and thermodynamic favorability",
+      "Thermodynamic and kinetic control",
+      "Free energy and equilibrium",
+      "Free energy of dissolution",
+      "Galvanic (voltaic) and electrolytic cells",
+      "Electrolysis and Faraday’s laws"
+     ]
+    ]
+   ],
+   "name": "AP Chemistry",
+   "date": "2027-05-06",
+   "url": "https://apstudents.collegeboard.org/courses/ap-chemistry",
+   "exam_url": "https://apstudents.collegeboard.org/courses/ap-chemistry/assessment"
+  },
+  "ap-physics-1-algebra-based": {
+   "format": "This is a hybrid digital exam. You’ll complete multiple-choice questions and view free-response questions in the Bluebook testing app. You’ll handwrite your free-response answers in paper exam booklets.",
+   "duration": "3hrs",
+   "sections": [
+    [
+     "Section I: Multiple Choice",
+     "42 Questions",
+     "1hr 25mins",
+     "50% of Score"
+    ],
+    [
+     "Section II: Free Response",
+     "4 Questions",
+     "1hr 35mins",
+     "50% of Score"
+    ]
+   ],
+   "parts": [],
+   "units": [
+    [
+     1,
+     "Kinematics",
+     null,
+     [
+      "Scalars and vectors in one dimension",
+      "Displacement, velocity, and acceleration",
+      "Representing motion",
+      "Reference frames and relative motion",
+      "Vectors and motion in two dimensions"
+     ]
+    ],
+    [
+     2,
+     "Force and Translational Dynamics",
+     null,
+     [
+      "Systems and center of mass",
+      "Forces and free-body diagrams",
+      "Newton’s Third Law",
+      "Newton’s First Law",
+      "Newton’s Second Law",
+      "Gravitational force",
+      "Kinetic and static friction",
+      "Spring forces",
+      "Circular motion"
+     ]
+    ],
+    [
+     3,
+     "Work, Energy, and Power",
+     null,
+     [
+      "Translational kinetic energy",
+      "Work",
+      "Potential energy",
+      "Conservation of energy",
+      "Power"
+     ]
+    ],
+    [
+     4,
+     "Linear Momentum",
+     null,
+     [
+      "Linear momentum",
+      "Change in momentum and impulse",
+      "Conservation of linear momentum",
+      "Elastic and inelastic collisions"
+     ]
+    ],
+    [
+     5,
+     "Torque and Rotational Dynamics",
+     null,
+     [
+      "Rotational kinematics",
+      "Connecting linear and rotational motion",
+      "Torque",
+      "Rotational inertia",
+      "Rotational equilibrium and Newton’s First Law in rotational form",
+      "Newton’s Second Law in rotational form"
+     ]
+    ],
+    [
+     6,
+     "Energy and Momentum of Rotating Systems",
+     null,
+     [
+      "Rotational kinetic energy",
+      "Torque and work",
+      "Angular momentum and angular impulse",
+      "Conservation of angular momentum",
+      "Rolling",
+      "Motion of orbiting satellites"
+     ]
+    ],
+    [
+     7,
+     "Oscillations",
+     null,
+     [
+      "Defining simple harmonic motion (SHM)",
+      "Frequency and period of SHM",
+      "Representing and analyzing SHM",
+      "Energy of simple harmonic oscillators"
+     ]
+    ],
+    [
+     8,
+     "Fluids",
+     null,
+     [
+      "Internal structure and density",
+      "Pressure",
+      "Fluids and Newton’s laws",
+      "Fluids and conservation laws"
+     ]
+    ]
+   ],
+   "name": "AP Physics 1: Algebra-Based",
+   "date": "2027-05-05",
+   "url": "https://apstudents.collegeboard.org/courses/ap-physics-1-algebra-based",
+   "exam_url": "https://apstudents.collegeboard.org/courses/ap-physics-1-algebra-based/assessment"
+  },
+  "ap-calculus-ab": {
+   "format": "This is a hybrid digital exam. You’ll complete multiple-choice questions and view free-response questions in the Bluebook testing app. You’ll handwrite your free-response answers in paper exam booklets.",
+   "duration": "3hrs 10mins",
+   "sections": [
+    [
+     "Section I: Multiple Choice",
+     "42 questions",
+     "1hr 40mins",
+     "50% of Score"
+    ],
+    [
+     "Section II: Free Response",
+     "6 questions",
+     "1hr 30mins",
+     "50% of Score"
+    ]
+   ],
+   "parts": [
+    "Part A: 29 questions | Graphing calculator not permitted (35% of score)",
+    "Part B: 13 questions | Graphing calculator required for some questions (15% of score)",
+    "Part A: 2 problems | Graphing calculator required (16.7% of score)",
+    "Part B: 4 problems | Graphing calculator not permitted (33.3% of score)"
+   ],
+   "units": [
+    [
+     1,
+     "Limits and Continuity",
+     "10%–15%",
+     [
+      "How limits help us to handle change at an instant",
+      "Definition and properties of limits in various representations",
+      "Definitions of continuity of a function at a point and over a domain",
+      "Asymptotes and limits at infinity",
+      "Reasoning using the Squeeze theorem and the Intermediate Value Theorem"
+     ]
+    ],
+    [
+     2,
+     "Differentiation: Definition and Fundamental Properties",
+     "10%–15%",
+     [
+      "Defining the derivative of a function at a point and as a function",
+      "Connecting differentiability and continuity",
+      "Determining derivatives for elementary functions",
+      "Applying differentiation rules"
+     ]
+    ],
+    [
+     3,
+     "Differentiation: Composite, Implicit, and Inverse Functions",
+     "5%–10%",
+     [
+      "The chain rule for differentiating composite functions",
+      "Implicit differentiation",
+      "Differentiation of general and particular inverse functions",
+      "Determining higher-order derivatives of functions"
+     ]
+    ],
+    [
+     4,
+     "Contextual Applications of Differentiation",
+     "10%–15%",
+     [
+      "Identifying relevant mathematical information in verbal representations of real-world problems involving rates of change",
+      "Applying understandings of differentiation to problems involving motion",
+      "Generalizing understandings of motion problems to other situations involving rates of change",
+      "Solving related rates problems",
+      "Local linearity and approximation",
+      "L’Hospital’s rule"
+     ]
+    ],
+    [
+     5,
+     "Analytical Applications of Differentiation",
+     "15%–20%",
+     [
+      "Mean Value Theorem and Extreme Value Theorem",
+      "Derivatives and properties of functions",
+      "How to use the first derivative test, second derivative test, and candidates test",
+      "Sketching graphs of functions and their derivatives",
+      "How to solve optimization problems",
+      "Behaviors of Implicit relations"
+     ]
+    ],
+    [
+     6,
+     "Integration and Accumulation of Change",
+     "15%–20%",
+     [
+      "Using definite integrals to determine accumulated change over an interval",
+      "Approximating integrals using Riemann Sums",
+      "Accumulation functions, the Fundamental Theorem of Calculus, and definite integrals",
+      "Antiderivatives and indefinite integrals",
+      "Properties of integrals and integration techniques"
+     ]
+    ],
+    [
+     7,
+     "Differential Equations",
+     "5%–10%",
+     [
+      "Interpreting verbal descriptions of change as separable differential equations",
+      "Sketching slope fields and families of solution curves",
+      "Solving separable differential equations to find general and particular solutions",
+      "Deriving and applying a model for exponential growth and decay"
+     ]
+    ],
+    [
+     8,
+     "Applications of Integration",
+     "10%–15%",
+     [
+      "Determining the average value of a function using definite integrals",
+      "Modeling particle motion",
+      "Solving accumulation problems",
+      "Finding the area between curves",
+      "Determining volume with cross-sections, the disc method, and the washer method"
+     ]
+    ]
+   ],
+   "name": "AP Calculus AB",
+   "date": "2027-05-10",
+   "url": "https://apstudents.collegeboard.org/courses/ap-calculus-ab",
+   "exam_url": "https://apstudents.collegeboard.org/courses/ap-calculus-ab/assessment"
+  },
+  "ap-statistics": {
+   "format": "This is a fully digital exam. You’ll complete multiple-choice and free-response questions in the Bluebook testing app, with all responses automatically submitted at the end of the exam.",
+   "duration": "3hrs",
+   "sections": [
+    [
+     "Section 1: Multiple Choice",
+     "42 questions",
+     "1hr 30mins",
+     "50% of Score"
+    ],
+    [
+     "Section 2: Free Response",
+     "4 questions",
+     "1hr 30mins",
+     "50% of Score"
+    ]
+   ],
+   "parts": [],
+   "units": [
+    [
+     1,
+     "Exploring One-Variable Data and Collecting Data",
+     null,
+     [
+      "Variables",
+      "Tabular Representation and Summary Statistics for One Categorical Variable",
+      "Graphical Representations for One Categorical Variable",
+      "Graphical Representations for One Quantitative Variable",
+      "Summary Statistics for One Quantitative Variable",
+      "The Investigative Question Revisited and Data Collection",
+      "Random Sampling",
+      "Experimental Design"
+     ]
+    ],
+    [
+     2,
+     "Probability, Random Variables, and Probability Distributions",
+     null,
+     [
+      "Estimating Probabilities Using Simulation",
+      "Introduction to Probability",
+      "Mutually Exclusive Events",
+      "Conditional Probability",
+      "Independent Events and Unions of Events",
+      "Introduction to Random Variables and Probability Distributions",
+      "The Binomial Distribution",
+      "The Normal Distribution"
+     ]
+    ],
+    [
+     3,
+     "Inference for Categorical Data: Proportions",
+     null,
+     [
+      "Estimators",
+      "Sampling Distributions for Sample Proportions",
+      "Constructing a Confidence Interval for a Population Proportion",
+      "Setting Up a Test for a Population Proportion",
+      "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions",
+      "Carrying Out a Test for the Difference Between Two Population Proportions",
+      "Carrying Out a Chi-Square Test for Homogeneity or Independence"
+     ]
+    ],
+    [
+     4,
+     "Inference for Quantitative Data: Means",
+     null,
+     [
+      "Sampling Distributions for Sample Means",
+      "Constructing a Confidence Interval for a Population Mean or Population Mean Difference",
+      "Setting Up a Test for a Population Mean or Population Mean Difference",
+      "Sampling Distributions for the Difference Between Two Sample Means",
+      "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means",
+      "Carrying Out a Test for the Difference Between Two Population Means"
+     ]
+    ],
+    [
+     5,
+     "Regression Analysis",
+     null,
+     [
+      "Graphical Representations Between Two Quantitative Variables",
+      "Correlation",
+      "Linear Regression Models",
+      "Least-Squares Regression"
+     ]
+    ]
+   ],
+   "name": "AP Statistics",
+   "date": "2027-05-11",
+   "url": "https://apstudents.collegeboard.org/courses/ap-statistics",
+   "exam_url": "https://apstudents.collegeboard.org/courses/ap-statistics/assessment"
+  },
+  "ap-psychology": {
+   "format": "This is a fully digital exam. You’ll complete multiple-choice and free-response questions in the Bluebook testing app, with all responses automatically submitted at the end of the exam.",
+   "duration": "2hrs 40mins",
+   "sections": [
+    [
+     "Section I: Multiple Choice",
+     "75 questions",
+     "1hr 30mins",
+     "67% of Score"
+    ],
+    [
+     "Section II: Free Response",
+     "2 questions",
+     "1hr 10mins",
+     "33% of Score"
+    ]
+   ],
+   "parts": [],
+   "units": [
+    [
+     1,
+     "Biological Bases of Behavior",
+     "15%–25%",
+     [
+      "The interaction of inherited traits, environment, and evolution in shaping behavior",
+      "Structures and functions of nervous systems",
+      "Neural firing and the influence of psychoactive substances",
+      "The study of the brain, including its structures and functions",
+      "Sleep",
+      "Sensation"
+     ]
+    ],
+    [
+     2,
+     "Cognition",
+     "15%–25%",
+     [
+      "Perception",
+      "Biases and errors in thinking, creative thinking, and problem-solving strategies",
+      "The cognitive and physiological processes that make up memory",
+      "Forgetting and typical memory errors",
+      "Defining and measuring intelligence and achievement"
+     ]
+    ],
+    [
+     3,
+     "Development and Learning",
+     "15%–25%",
+     [
+      "Research methods used in developmental psychology",
+      "Physical, cognitive, and social-emotional development across the lifespan",
+      "Gender and sexual orientation"
+     ]
+    ],
+    [
+     4,
+     "Social Psychology and Personality",
+     "15%–25%",
+     [
+      "Attribution theory and person perception",
+      "Attitude formation and change",
+      "The psychology of social situations",
+      "Psychodynamic, humanistic, social cognitive, and trait theories of personality",
+      "Motivation",
+      "Emotion"
+     ]
+    ],
+    [
+     5,
+     "Mental and Physical Health",
+     "15%–25%",
+     [
+      "An introduction to health and positive psychology",
+      "Standards for diagnosing and approaches to explaining psychological disorders",
+      "Neurodevelopmental and schizophrenic spectrum disorders",
+      "Bipolar, depressive, anxiety, and obsessive-compulsive disorders",
+      "Dissociative and trauma- and stress-related disorders",
+      "Eating disorders and personality disorders",
+      "Historical developments in psychological treatment",
+      "Modern treatment options and methods"
+     ]
+    ]
+   ],
+   "name": "AP Psychology",
+   "date": "2027-05-14",
+   "url": "https://apstudents.collegeboard.org/courses/ap-psychology",
+   "exam_url": "https://apstudents.collegeboard.org/courses/ap-psychology/assessment"
+  }
+ }
+}

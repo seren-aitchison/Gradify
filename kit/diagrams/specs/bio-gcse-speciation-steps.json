@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-speciation-steps",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Wallace and speciation",
+ "title": "The steps of speciation",
+ "caption": "1: the sea splits one population of mice onto two islands (isolation). 2: each group has its own variation. 3: snow on one island and dark rock on the other select different alleles (natural selection). 4: pale and dark mice can no longer breed together: two species.",
+ "alt": "Four numbered panels, each showing two green islands in blue sea. Grey mice; then mixed shades on each island; then a white mouse by snowy peaks and a dark mouse by dark rock; then three white mice and three dark mice with a red cross between them.",
+ "description": [
+  "Isolation.",
+  "Variation.",
+  "Natural selection.",
+  "New species."
+ ],
+ "template": "speciationSteps",
+ "labels": [
+  "isolation",
+  "variation",
+  "natural selection",
+  "new species"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "fourSteps",
+   "text": "four steps"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "bio-gcse-white-cell-defences",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Human defence systems",
+ "title": "Three ways white blood cells fight pathogens",
+ "caption": "White blood cells destroy pathogens by phagocytosis, make antibodies that target a particular pathogen, and make antitoxins that neutralise the toxins bacteria release.",
+ "alt": "A picture of white blood cells (the immune system) at the top, linked to pictures of: phagocytosis (engulf and digest); antibodies (specific to one pathogen); antitoxins (neutralise toxins).",
+ "description": [
+  "Phagocytosis: some white blood cells engulf and digest pathogens.",
+  "Antibody production: lymphocytes make antibodies that fit the antigens on one particular pathogen.",
+  "Antitoxin production: antitoxins neutralise the toxins that bacteria release."
+ ],
+ "template": "pic_whiteCellDefences",
+ "labels": [
+  "white blood cells",
+  "phagocytosis",
+  "antibodies",
+  "antitoxins"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "bio-methylation-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Epigenetic control of gene expression",
+ "title": "DNA methylation silences a gene",
+ "caption": "When the promoter is unmethylated, transcription factors and RNA polymerase bind and the gene is transcribed. Extra methyl groups on the promoter stop transcription factors binding, so the gene is silenced.",
+ "alt": "Two panels with a DNA helix and a yellow promoter. Left: a blue transcription factor and green RNA polymerase on the DNA making orange mRNA. Right: red CH₃ tags on the promoter and the transcription factor kept off with a red cross.",
+ "description": [
+  "Methyl groups.",
+  "Promoter.",
+  "Transcription factors."
+ ],
+ "template": "methylationAL",
+ "labels": [
+  "methyl groups",
+  "promoter",
+  "transcription factors"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "silenced",
+   "text": "methylation silences"
+  }
+ ]
+}

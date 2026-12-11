@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-malaria-cycle",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Fungal and protist diseases",
+ "title": "How malaria spreads",
+ "caption": "Malaria is caused by a protist. A mosquito that bites an infected person takes in the protist, which develops inside the mosquito. When the mosquito bites someone else, the protist passes into their blood and they become ill.",
+ "alt": "Picture panels round a loop of arrows: mosquito bites (an infected person); then inside the mosquito (the protist develops); then bites another person (the protist is passed on); then malaria (recurrent fever); then back to the start.",
+ "description": [
+  "A mosquito bites a person who has malaria and takes in the protist with their blood.",
+  "The protist develops inside the mosquito.",
+  "The mosquito bites another person, passing the protist into their blood.",
+  "The person develops malaria, with recurring fevers, and can be bitten again."
+ ],
+ "template": "pic_malariaCycle",
+ "labels": [
+  "mosquito bites",
+  "inside the mosquito",
+  "bites another person",
+  "malaria"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "closesLoop",
+   "text": "the last step leads back to the first"
+  }
+ ]
+}

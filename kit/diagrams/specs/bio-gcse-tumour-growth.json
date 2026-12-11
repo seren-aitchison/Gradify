@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-tumour-growth",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cancer",
+ "title": "From a changed cell to a tumour",
+ "caption": "Normal cells divide only when new cells are needed. A change in a cell's genes can stop it controlling its division: it and its daughter cells keep dividing, piling up into a tumour, a mass of abnormal cells.",
+ "alt": "Three drawings with arrows between them. A neat block of twelve square cells; one cell with a red cross on its nucleus; and a dome-shaped pile of many round abnormal cells rising out of a row of normal cells.",
+ "description": [
+  "Normal cells divide only when needed.",
+  "A cell's genes change.",
+  "Uncontrolled growth and division forms a tumour."
+ ],
+ "template": "tumourGrowth",
+ "labels": [
+  "normal cells",
+  "changed cell",
+  "tumour"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "moreCells",
+   "text": "the tumour has more cells than the normal block"
+  }
+ ]
+}

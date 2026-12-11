@@ -1,0 +1,35 @@
+{
+ "id": "bio-triplet-code-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genes, loci and the triplet code",
+ "title": "The triplet code",
+ "caption": "DNA is read three bases at a time with no overlap: TAC CCG AAA TGG gives Met Gly Phe Thr. The code is degenerate: four different triplets all code for glycine. It is universal: TAC codes for methionine in a bacterium, a plant and a human.",
+ "alt": "Top: a row of coloured base tiles bracketed in threes with arrows to four purple amino acid beads, and four groups of three tiles with arrows converging on one bead. Bottom: a bacterium, a plant and a person, each above TAC tiles and an arrow to a Met bead.",
+ "description": [
+  "Triplet.",
+  "Non-overlapping.",
+  "Degenerate.",
+  "Universal."
+ ],
+ "template": "tripletCodeAL",
+ "labels": [
+  "triplet",
+  "non-overlapping",
+  "degenerate",
+  "universal"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "nonOverlap",
+   "text": "each base is in only one triplet"
+  },
+  {
+   "type": "fact",
+   "id": "degenerate",
+   "text": "several triplets code for one amino acid"
+  }
+ ]
+}

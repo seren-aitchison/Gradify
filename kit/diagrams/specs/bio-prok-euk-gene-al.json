@@ -1,0 +1,28 @@
+{
+ "id": "bio-prok-euk-gene-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Transcription and splicing of pre-mRNA",
+ "title": "Transcription in prokaryotes and eukaryotes",
+ "caption": "In a prokaryotic cell, mRNA comes straight from the DNA and ribosomes start on it at once. In a eukaryotic cell, transcription in the nucleus gives pre-mRNA, which is spliced; the mRNA leaves through a nuclear pore to ribosomes in the cytoplasm.",
+ "alt": "Left: a green bacterium with a double helix and an orange strand coming off it, with two grey ribosomes already on it. Right: a purple nucleus with a helix, coloured blocks joined after a pink loop is cut out, and an orange strand leaving through a gap in the envelope to a grey ribosome.",
+ "description": [
+  "Prokaryotic cell.",
+  "Splicing.",
+  "Nuclear pore."
+ ],
+ "template": "prokEukGeneAL",
+ "labels": [
+  "prokaryotic cell",
+  "splicing",
+  "nuclear pore"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "onlyEukSplice",
+   "text": "only the eukaryotic cell splices"
+  }
+ ]
+}

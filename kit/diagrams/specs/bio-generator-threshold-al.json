@@ -1,0 +1,28 @@
+{
+ "id": "bio-generator-threshold-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The Pacinian corpuscle and generator potentials",
+ "title": "Generator potentials and the threshold",
+ "caption": "A weak stimulus gives a small generator potential that stays below threshold, so no impulse. A stronger stimulus gives a larger generator potential that reaches threshold, and an action potential is produced.",
+ "alt": "A graph of membrane potential against time with a dashed threshold line. A small hump stays below it; a larger hump reaches it and a tall spike, the action potential, follows.",
+ "description": [
+  "Generator potential.",
+  "Threshold.",
+  "Action potential."
+ ],
+ "template": "generatorThresholdAL",
+ "labels": [
+  "generator potential",
+  "threshold",
+  "action potential"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "strongerFires",
+   "text": "only the larger potential fires"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "bio-gcse-eye",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The eye",
+ "title": "Inside the eye",
+ "caption": "Light passes through the cornea, which refracts it, and the pupil, the gap in the iris. The lens focuses it on the retina, whose receptors are sensitive to light intensity and colour. The optic nerve carries impulses to the brain. Ciliary muscles and suspensory ligaments change the lens's shape; the white sclera protects the eye.",
+ "alt": "A horizontal section through an eye, light entering from the left: the curved cornea at the front; the iris either side of the pupil; the lens behind it, held by suspensory ligaments from ring-shaped ciliary muscles; the retina lining the back; the optic nerve leaving at the back; the sclera as the outer coat.",
+ "description": [
+  "Cornea: refracts light entering the eye.",
+  "Iris and pupil: control how much light enters.",
+  "Lens, ciliary muscles and suspensory ligaments: focus the light.",
+  "Retina: receptors detect light; optic nerve: carries impulses to the brain.",
+  "Sclera: the white outer layer."
+ ],
+ "template": "eye",
+ "labels": [
+  "cornea",
+  "iris",
+  "pupil",
+  "lens",
+  "ciliary muscles",
+  "suspensory ligaments",
+  "retina",
+  "optic nerve",
+  "sclera"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "corneaAtFront",
+   "text": "the cornea is at the front of the eye"
+  },
+  {
+   "type": "fact",
+   "id": "retinaAtBack",
+   "text": "the retina lines the back of the eye"
+  },
+  {
+   "type": "fact",
+   "id": "lensBehindIris",
+   "text": "the lens is behind the iris"
+  }
+ ]
+}

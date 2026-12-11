@@ -1,0 +1,32 @@
+{
+ "id": "bio-gcse-vaccination-steps",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Vaccination",
+ "title": "How a vaccine protects you",
+ "caption": "A vaccine contains a small amount of a dead or inactive pathogen. White blood cells respond by making antibodies, and the body is left able to respond quickly. If the real pathogen gets in later, the right antibodies are made fast enough to stop you becoming ill.",
+ "alt": "Numbered picture panels joined by arrows: 1, vaccine (dead or inactive pathogen); 2, antibodies made (white blood cells respond); 3, white blood cells (kept, ready to respond); 4, real pathogen (enters later); 5, respond quickly (no illness).",
+ "description": [
+  "A small amount of a dead or inactive form of the pathogen is put into the body.",
+  "White blood cells respond to its antigens by making antibodies.",
+  "The body is now able to respond quickly to that pathogen.",
+  "Later, the real pathogen enters the body.",
+  "White blood cells quickly make the right antibodies, destroying the pathogen before you become ill."
+ ],
+ "template": "pic_vaccinationSteps",
+ "labels": [
+  "vaccine",
+  "antibodies made",
+  "white blood cells",
+  "real pathogen",
+  "respond quickly"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are numbered and shown in order"
+  }
+ ]
+}

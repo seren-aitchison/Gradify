@@ -1,0 +1,27 @@
+{
+ "id": "bio-gcse-insulin-glucagon",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Controlling blood glucose",
+ "title": "Insulin and glucagon",
+ "caption": "Two hormones from the pancreas act in opposite directions. Insulin lowers blood glucose; glucagon raises it.",
+ "alt": "A picture of pancreas (monitors blood glucose) at the top, linked to pictures of: insulin (when glucose is too high); glucagon (when glucose is too low).",
+ "description": [
+  "Too high: insulin makes glucose move into cells; liver and muscle cells convert it to glycogen.",
+  "Too low (Higher): glucagon makes the liver convert glycogen to glucose and release it into the blood."
+ ],
+ "template": "pic_insulinGlucagon",
+ "labels": [
+  "pancreas",
+  "insulin",
+  "glucagon"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every picture links back to the top one"
+  }
+ ]
+}

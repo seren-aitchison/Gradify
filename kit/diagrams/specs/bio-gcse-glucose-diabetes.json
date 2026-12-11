@@ -1,0 +1,111 @@
+{
+ "id": "bio-gcse-glucose-diabetes",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Diabetes",
+ "title": "Blood glucose with and without diabetes",
+ "caption": "After the same meal, blood glucose in a person with untreated Type 1 diabetes starts higher, rises much further and stays high for longer, because too little insulin is made. The numbers are illustrative.",
+ "alt": "A graph of blood glucose against time after a meal, with two curves. Without diabetes: from about 5 up to about 8 and back to 5 within two hours. With untreated diabetes: from about 8 up to about 17 at 80 minutes, still well above 8 at three hours.",
+ "description": [
+  "Without diabetes: a small rise, back to normal in about two hours.",
+  "With untreated diabetes: starts higher, rises much further and stays high.",
+  "The values are illustrative."
+ ],
+ "renderer": "graph",
+ "range": {
+  "x": [
+   0,
+   180
+  ],
+  "y": [
+   0,
+   20
+  ]
+ },
+ "ticks": [
+  [
+   0,
+   30,
+   60,
+   90,
+   120,
+   150,
+   180
+  ],
+  [
+   5,
+   10,
+   15,
+   20
+  ]
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "time after meal / min",
+  "blood glucose / mmol/dm³"
+ ],
+ "curves": [
+  {
+   "expr": "5+3*exp(-((x-45)/30)^2)",
+   "colour": "a1",
+   "domain": [
+    0,
+    180
+   ],
+   "label": "without diabetes",
+   "labelAt": [
+    140,
+    3.5
+   ]
+  },
+  {
+   "expr": "8+9*exp(-((x-80)/70)^2)",
+   "colour": "a2",
+   "domain": [
+    0,
+    180
+   ],
+   "label": "untreated diabetes",
+   "labelAt": [
+    140,
+    17
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "8+9*exp(-((x-80)/70)^2)",
+   "x": 80,
+   "between": [
+    16,
+    18
+   ],
+   "name": "with diabetes the peak is much higher"
+  },
+  {
+   "type": "value",
+   "expr": "8+9*exp(-((x-80)/70)^2)",
+   "x": 180,
+   "between": [
+    8.5,
+    12
+   ],
+   "name": "with diabetes it stays high"
+  },
+  {
+   "type": "value",
+   "expr": "5+3*exp(-((x-45)/30)^2)",
+   "x": 180,
+   "between": [
+    4.5,
+    5.5
+   ],
+   "name": "without diabetes it returns to normal"
+  }
+ ]
+}

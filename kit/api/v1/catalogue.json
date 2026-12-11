@@ -23,8 +23,8 @@
    "accent": "#6aa84f",
    "page": "/scigradify/biology/",
    "units": 15,
-   "lessons": 410,
-   "lessonsWritten": 410,
+   "lessons": 956,
+   "lessonsWritten": 956,
    "syllabus": "/kit/api/v1/courses/biology.json"
   },
   {
@@ -58,9 +58,9 @@
    "status": "live",
    "accent": "#6aa84f",
    "page": "/scigradify/chemistry/",
-   "units": 20,
-   "lessons": 460,
-   "lessonsWritten": 410,
+   "units": 21,
+   "lessons": 594,
+   "lessonsWritten": 594,
    "syllabus": "/kit/api/v1/courses/chemistry.json"
   },
   {
@@ -72,7 +72,7 @@
    "page": "/techgradify/course/",
    "units": 12,
    "lessons": 179,
-   "lessonsWritten": 96,
+   "lessonsWritten": 179,
    "syllabus": "/kit/api/v1/courses/computing.json"
   },
   {

@@ -1,0 +1,28 @@
+{
+ "id": "bio-synapse-drugs-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Cholinergic synapses and the neuromuscular junction",
+ "title": "Three ways a drug can act at a synapse",
+ "caption": "A drug with the same shape as the transmitter can bind and open receptors itself. A drug that blocks receptors stops the transmitter binding. A drug that inhibits the enzyme leaves transmitter in the cleft for longer.",
+ "alt": "Three panels of a postsynaptic membrane with receptors. Orange triangles fill all receptors (more impulses); red blocks sit in two receptors (fewer); a crossed-out enzyme with transmitter dots crowding the cleft (more).",
+ "description": [
+  "Mimics the neurotransmitter.",
+  "Blocks the receptors.",
+  "Inhibits the enzyme."
+ ],
+ "template": "synapseDrugsAL",
+ "labels": [
+  "mimics the neurotransmitter",
+  "blocks the receptors",
+  "inhibits the enzyme"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "threeWays",
+   "text": "three ways"
+  }
+ ]
+}

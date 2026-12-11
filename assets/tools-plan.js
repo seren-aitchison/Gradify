@@ -275,13 +275,14 @@ export function sigFigs({ value, sf }) {
   const [mant, exp] = v.toExponential(n - 1).split("e");
   return { rounded: Number(v.toPrecision(n)).toLocaleString("en-GB", { maximumSignificantDigits: n, minimumSignificantDigits: n, useGrouping: false }), standard: `${mant} × 10^${Number(exp)}`, n };
 }
-// ---------- UCAS Tariff points (UCAS Tariff tables, for qualifications taken from 2017) ----------
+// ---------- UCAS Tariff points (UCAS 2027 Tariff tables, tariff-may-2027_cycle v1.1.4.1, checked 8 December 2026) ----------
 export const UCAS = {
   "A level": { "A*": 56, A: 48, B: 40, C: 32, D: 24, E: 16 },
   "AS level": { A: 20, B: 16, C: 12, D: 10, E: 6 },
   "EPQ": { "A*": 28, A: 24, B: 20, C: 16, D: 12, E: 8 },
   "Scottish Higher": { A: 33, B: 27, C: 21, D: 15 },
   "Scottish Advanced Higher": { A: 56, B: 48, C: 40, D: 32 },
+  "T Level": { "Distinction*": 168, Distinction: 144, Merit: 120, "Pass (core A* to C)": 96, "Pass (core D or E)": 72 },
   "BTEC Extended Diploma": { "D*D*D*": 168, "D*D*D": 160, "D*DD": 152, DDD: 144, DDM: 128, DMM: 112, MMM: 96, MMP: 80, MPP: 64, PPP: 48 },
 };
 /** total UCAS points for a list of "Qualification|Grade" picks (blank picks ignored) */
@@ -508,6 +509,76 @@ export function revisionTimetable({ subjects, weekdayMins = 90, weekendMins = 18
   return { days, block, total, hours: Math.round((total * block) / 6) / 10, bySubject: subs.map((x) => ({ name: x.name, blocks: given.get(x.name), date: ymdOf(x.date) })) };
 }
 export const KIND_TIP = { Learn: "read or watch it, then write what you remember", Recall: "flashcards and a blank-page brain dump", Practice: "exam questions, then mark them", "Final review": "a timed past paper, then your weakest cards" };
+// ---------- nursing drug calculations (the standard formulas taught for NMC numeracy) ----------
+// Practice only: in practice, follow local policy and have calculations independently checked.
+export const DOSE_UNITS = { g: 1e6, mg: 1e3, microgram: 1 };
+const toMcg = (v, u) => Number(v) * (DOSE_UNITS[u] || 1e3);
+const r2 = (x) => Math.round(x * 100) / 100;
+const uName = (u) => (u === "microgram" ? "micrograms" : u);
+/**
+ * kind: tablets | liquid | pump | drip | weight. Returns { answer, unit, steps: [text] } or { error }.
+ *   tablets: want, wantUnit, have, haveUnit                     → tablets = want ÷ have
+ *   liquid:  want, wantUnit, have, haveUnit, volume (mL)          → mL = want ÷ have × volume
+ *   pump:    volume (mL), hours                                    → mL/h = volume ÷ hours
+ *   drip:    volume (mL), hours, dropFactor (drops/mL)             → drops/min = volume × drop factor ÷ minutes
+ *   weight:  perKg, perKgUnit, kg                                  → dose = per kg × weight
+ */
+export function drugCalc(kind, f) {
+  const num = (k) => Number(f[k]);
+  const bad = (k) => !(num(k) > 0);
+  if (kind === "tablets" || kind === "liquid") {
+    if (bad("want") || bad("have") || (kind === "liquid" && bad("volume"))) return { error: "Enter the dose prescribed and the stock strength (more than 0)." };
+    const want = toMcg(f.want, f.wantUnit), have = toMcg(f.have, f.haveUnit), same = f.wantUnit === f.haveUnit;
+    const conv = same ? [] : [`Convert to the same unit: ${f.want} ${uName(f.wantUnit)} = ${r2(want / (DOSE_UNITS[f.haveUnit] || 1e3))} ${uName(f.haveUnit)}.`];
+    if (kind === "tablets") {
+      const t = want / have;
+      return { answer: r2(t), unit: t === 1 ? "tablet" : "tablets", steps: [...conv, `What you want ÷ what you have: ${r2(want / (DOSE_UNITS[f.haveUnit] || 1e3))} ÷ ${f.have} = ${r2(t)}.`], warn: Math.abs(t * 2 - Math.round(t * 2)) > 1e-9 ? "Not a whole or half tablet: check the prescription and the stock, and ask before splitting." : t > 4 ? "More than 4 tablets for one dose is unusual: check the prescription and the stock strength." : "" };
+    }
+    const ml = (want / have) * num("volume");
+    return { answer: r2(ml), unit: "mL", steps: [...conv, `What you want ÷ what you have × the volume it's in: ${r2(want / (DOSE_UNITS[f.haveUnit] || 1e3))} ÷ ${f.have} × ${f.volume} mL = ${r2(ml)} mL.`] };
+  }
+  if (kind === "pump") {
+    if (bad("volume") || bad("hours")) return { error: "Enter the volume and the time (more than 0)." };
+    const rate = num("volume") / num("hours");
+    return { answer: Math.round(rate * 10) / 10, unit: "mL/h", steps: [`Volume ÷ time in hours: ${f.volume} mL ÷ ${f.hours} h = ${Math.round(rate * 10) / 10} mL/h.`] };
+  }
+  if (kind === "drip") {
+    if (bad("volume") || bad("hours") || bad("dropFactor")) return { error: "Enter the volume, the time and the giving set's drop factor." };
+    const mins = num("hours") * 60, d = (num("volume") * num("dropFactor")) / mins;
+    return { answer: Math.round(d), unit: "drops/min", steps: [`Time in minutes: ${f.hours} h × 60 = ${mins} min.`, `Volume × drop factor ÷ minutes: ${f.volume} × ${f.dropFactor} ÷ ${mins} = ${r2(d)}, rounded to ${Math.round(d)} drops a minute.`] };
+  }
+  if (kind === "weight") {
+    if (bad("perKg") || bad("kg")) return { error: "Enter the dose per kg and the weight." };
+    const dose = num("perKg") * num("kg");
+    return { answer: r2(dose), unit: f.perKgUnit || "mg", steps: [`Dose per kg × weight: ${f.perKg} ${f.perKgUnit || "mg"}/kg × ${f.kg} kg = ${r2(dose)} ${f.perKgUnit || "mg"}.`] };
+  }
+  return { error: "Choose a type of calculation." };
+}
+/** a practice question of one kind, with nice numbers: { text, f } (answer with drugCalc(kind, f)) */
+export function drugQuestion(kind, rnd = Math.random) {
+  const pick = (a) => a[Math.floor(rnd() * a.length)];
+  if (kind === "tablets") {
+    const [have, n, mcg] = pick([[500, 2, false], [250, 2, false], [5, 1.5, false], [25, 3, false], [10, 0.5, false], [62.5, 2, true], [125, 2, true], [0.5, 2, false]]);
+    const want = have * n, wantUnit = mcg ? "microgram" : want >= 1000 ? "g" : "mg", wantShown = wantUnit === "g" ? want / 1000 : want;
+    const haveUnit = mcg ? "microgram" : "mg";
+    return { text: `${wantShown} ${wantUnit === "microgram" ? "micrograms" : wantUnit} is prescribed. Tablets are ${have} ${haveUnit === "microgram" ? "micrograms" : "mg"} each. How many tablets do you give?`, f: { want: wantShown, wantUnit, have, haveUnit } };
+  }
+  if (kind === "liquid") {
+    const [have, vol, want] = pick([[250, 5, 375], [125, 5, 200], [100, 5, 150], [40, 1, 30], [5, 5, 7.5], [80, 2, 60], [250, 5, 500]]);
+    return { text: `${want} mg is prescribed. The oral solution is ${have} mg in ${vol} mL. What volume do you give?`, f: { want, wantUnit: "mg", have, haveUnit: "mg", volume: vol } };
+  }
+  if (kind === "pump") {
+    const [v, h] = pick([[1000, 8], [500, 4], [1000, 12], [250, 2], [100, 0.5], [500, 6]]);
+    return { text: `${v} mL of sodium chloride 0.9% is to run over ${h} hours by volumetric pump. What rate do you set, in mL/h?`, f: { volume: v, hours: h } };
+  }
+  if (kind === "drip") {
+    const [v, h, df] = pick([[1000, 8, 20], [500, 4, 20], [1000, 6, 20], [250, 2, 60], [500, 5, 20]]);
+    return { text: `${v} mL is to run over ${h} hours through a giving set with a drop factor of ${df} drops/mL. What's the drip rate in drops per minute?`, f: { volume: v, hours: h, dropFactor: df } };
+  }
+  const [per, kg] = pick([[15, 20], [10, 35], [7.5, 12], [20, 16], [1.5, 70]]);
+  return { text: `A dose of ${per} mg/kg is prescribed for a patient weighing ${kg} kg. What dose is that, in mg?`, f: { perKg: per, perKgUnit: "mg", kg } };
+}
+
 const out = (root) => root.querySelector(".result");
 // "turn this working into flashcards": the calculator's result, as notes, opens in the app ready to make a study pack
 if (typeof document !== "undefined") document.addEventListener("click", (e) => {
@@ -518,6 +589,28 @@ if (typeof document !== "undefined") document.addEventListener("click", (e) => {
 const fx = (v, d = 3) => Number(v).toLocaleString("en-GB", { maximumSignificantDigits: d });
 const saveLink = (t) => ` Or <a href="/app.html#/new" data-save-result="${t}">turn this working into flashcards</a>.`;
 const TOOLS = {
+  drugs(root) {
+    const kind = root.querySelector("[name=kind]");
+    const sync = () => root.querySelectorAll("[data-for]").forEach((el) => { el.hidden = !el.dataset.for.split(" ").includes(kind.value); });
+    kind.addEventListener("change", sync); sync();
+    formTool(root, "drugs", (f) => {
+      const r = drugCalc(f.kind, f.kind === "liquid" ? { ...f, volume: f.per } : f);
+      out(root).innerHTML = r.error ? esc(r.error) : `<span class="big">${fmt(r.answer, 2)} ${esc(r.unit)}</span><ol class="small">${r.steps.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>${r.warn ? `<p><b>Check:</b> ${esc(r.warn)}</p>` : ""}<p class="small">For practice. In clinical practice, follow your local policy and have the calculation independently checked.</p>`;
+    });
+    const q = root.querySelector("[data-q]"), a = root.querySelector("[data-a]"), show = root.querySelector("[data-show]");
+    let cur = null;
+    root.querySelector("[data-new]")?.addEventListener("click", () => {
+      const k = root.querySelector("[name=pkind]").value, kinds = ["tablets", "liquid", "pump", "drip", "weight"];
+      const kk = k === "mixed" ? kinds[Math.floor(Math.random() * kinds.length)] : k;
+      cur = { kind: kk, ...drugQuestion(kk) };
+      q.textContent = cur.text; a.hidden = true; a.innerHTML = ""; show.hidden = false;
+    });
+    show?.addEventListener("click", () => {
+      if (!cur) return;
+      const r = drugCalc(cur.kind, cur.f);
+      a.innerHTML = `<b>${fmt(r.answer, 2)} ${esc(r.unit)}</b><ol class="small">${r.steps.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>`; a.hidden = false; show.hidden = true;
+    });
+  },
   revtable(root) {
     const row = () => `<div class="row"><div><label>Subject</label><input name="name" maxlength="40" placeholder="e.g. Biology"></div><div><label>Exam date</label><input name="date" type="date"></div><div><label>How hard 1–5</label><input name="difficulty" type="number" min="1" max="5" value="3"></div>${del}</div>`;
     const f = (n) => root.querySelector(`[name=${n}]`)?.value;

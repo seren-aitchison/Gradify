@@ -1,0 +1,98 @@
+{
+ "id": "bio-greenhouse-co2-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Limiting factors and agricultural practices",
+ "title": "Carbon dioxide in a closed greenhouse over a day (example data)",
+ "caption": "Made-up example data, shaped like the measurements reviewed by Wang and colleagues (2022). At night the crop only respires, so carbon dioxide builds up in the closed greenhouse. After sunrise photosynthesis takes it up faster than respiration releases it, and by midday the concentration inside is well below the outside air. In the daytime, carbon dioxide is then the limiting factor, which is why growers add it.",
+ "alt": "A graph of carbon dioxide concentration in parts per million against time of day from 0 to 24 hours. A solid curve, inside the greenhouse, starts at about 650 at midnight, falls to about 190 at midday and rises back to about 650 at midnight. A dashed flat line, outside air, stays at 420. The solid curve is below the dashed line from about 6 am to 6 pm.",
+ "description": [
+  "At night: respiration only, so carbon dioxide builds up inside.",
+  "In the day: photosynthesis takes up carbon dioxide faster than respiration releases it.",
+  "Around midday the inside concentration falls well below the outside air.",
+  "Made-up example data."
+ ],
+ "renderer": "graph",
+ "range": {
+  "x": [
+   0,
+   24
+  ],
+  "y": [
+   0,
+   800
+  ]
+ },
+ "ticks": [
+  [
+   6,
+   12,
+   18,
+   24
+  ],
+  [
+   200,
+   400,
+   600,
+   800
+  ]
+ ],
+ "height": [
+  320,
+  300
+ ],
+ "xLabelBelow": true,
+ "axisLabels": [
+  "time of day / hours",
+  "carbon dioxide / ppm"
+ ],
+ "curves": [
+  {
+   "expr": "420+230*cos(6.2832*x/24)",
+   "colour": "a2",
+   "label": "inside the greenhouse",
+   "labelAt": [
+    12,
+    130
+   ]
+  },
+  {
+   "expr": "420",
+   "colour": "a1",
+   "dash": "7 5",
+   "label": "outside air",
+   "labelAt": [
+    3,
+    380
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "type": "value",
+   "expr": "420+230*cos(6.2832*x/24)",
+   "x": 12,
+   "between": [
+    180,
+    200
+   ],
+   "name": "about 190 ppm inside at midday"
+  },
+  {
+   "type": "order",
+   "a": "420",
+   "b": "420+230*cos(6.2832*x/24)",
+   "x": 12,
+   "rel": ">",
+   "name": "inside below outside at midday"
+  },
+  {
+   "type": "order",
+   "a": "420+230*cos(6.2832*x/24)",
+   "b": "420",
+   "x": 1,
+   "rel": ">",
+   "name": "inside above outside at night"
+  }
+ ]
+}

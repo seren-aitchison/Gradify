@@ -1,0 +1,28 @@
+{
+ "id": "bio-fingerprints-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genetic fingerprinting and gel electrophoresis",
+ "title": "Reading genetic fingerprints",
+ "caption": "The crime scene sample's bands match suspect S2 exactly. In a paternity test, every band in the child's fingerprint appears in either the mother's or the father's lane.",
+ "alt": "Two panels of gel lanes. Left: red bands for the scene and blue bands for three suspects, S2 matching. Right: purple mother, green child and orange father lanes.",
+ "description": [
+  "Crime scene.",
+  "Suspects.",
+  "Paternity test."
+ ],
+ "template": "fingerprintsAL",
+ "labels": [
+  "crime scene",
+  "suspects",
+  "paternity test"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inherit",
+   "text": "the child's bands come from the parents"
+  }
+ ]
+}

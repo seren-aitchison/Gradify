@@ -1,0 +1,28 @@
+{
+ "id": "bio-gcse-food-miles",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Food security",
+ "title": "Food moved around the world",
+ "caption": "Foods grown in drier, poorer countries are shipped or flown to richer countries whose diets have changed.",
+ "alt": "Three panels linked by arrows: an avocado tree in dry ground under the sun; a cargo ship with food crates and an aeroplane; a plate of food on a table with a person.",
+ "description": [
+  "Grown far away.",
+  "Shipped or flown.",
+  "Eaten in richer countries."
+ ],
+ "template": "foodMiles",
+ "labels": [
+  "grown far away",
+  "shipped or flown",
+  "eaten in richer countries"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "three",
+   "text": "three stages"
+  }
+ ]
+}

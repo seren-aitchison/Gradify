@@ -1,0 +1,30 @@
+{
+ "id": "bio-rp11-method-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Required practical 11: a glucose calibration curve",
+ "title": "Benedict's test and the colorimeter",
+ "caption": "Add 2 cm³ of Benedict's solution to each tube of standard and each unknown sample. Heat all the tubes together in a water bath at 90 °C for four minutes, then cool. Set the colorimeter to zero absorbance with the 0.0 mmol dm⁻³ tube heated with Benedict's, the blank, then read the absorbance of each sample in a cuvette.",
+ "alt": "Four numbered panels: a blue test tube with an arrow adding 2 cm³; three tubes in a pale blue water bath; a colorimeter reading 0.00 beside a blue cuvette; a colorimeter reading 1.19 beside an orange cuvette.",
+ "description": [
+  "Add 2 cm³ of Benedict's solution to every tube.",
+  "Heat together in a water bath at 90 °C for four minutes.",
+  "Zero the colorimeter with the blank.",
+  "Read the absorbance of each sample."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_rp11MethodAL",
+ "labels": [
+  "Benedict's solution",
+  "water bath at 90 °C",
+  "blank",
+  "absorbance"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "inOrder",
+   "text": "the steps are in order"
+  }
+ ]
+}

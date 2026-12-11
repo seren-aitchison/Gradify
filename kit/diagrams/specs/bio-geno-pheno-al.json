@@ -1,0 +1,32 @@
+{
+ "id": "bio-geno-pheno-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Genotype, phenotype and monohybrid inheritance",
+ "title": "Genotype and environment make the phenotype",
+ "caption": "A homozygous pair carries the same allele at a locus; a heterozygous pair carries different alleles. The phenotype depends on the genotype and on the environment.",
+ "alt": "Three panels: two chromosome pairs, one with matching red bands (RR) and one with red and yellow bands (Rr), with lines marking the locus; a sun, cloud, rain and soil; and two red-flowered plants of different heights.",
+ "description": [
+  "Homozygous.",
+  "Heterozygous.",
+  "Locus.",
+  "Environment.",
+  "Phenotype."
+ ],
+ "template": "genoPhenoAL",
+ "labels": [
+  "homozygous",
+  "heterozygous",
+  "locus",
+  "environment",
+  "phenotype"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "heteroDiffers",
+   "text": "different alleles"
+  }
+ ]
+}

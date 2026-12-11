@@ -1,0 +1,28 @@
+{
+ "id": "bio-transgenic-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Producing DNA fragments for gene technology",
+ "title": "A human gene in a bacterium",
+ "caption": "A human gene is put into a bacterium, making it a transgenic bacterium. Because the genetic code is universal, the bacterium transcribes and translates the gene and makes the human protein, such as insulin.",
+ "alt": "A pink figure, a DNA fragment with a green gene, a green bacterium with its own DNA and a plasmid carrying the gene, and blue protein balls.",
+ "description": [
+  "Human gene.",
+  "Transgenic bacterium.",
+  "Human protein."
+ ],
+ "template": "transgenicAL",
+ "labels": [
+  "human gene",
+  "transgenic bacterium",
+  "human protein"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "universal",
+   "text": "the code is universal"
+  }
+ ]
+}

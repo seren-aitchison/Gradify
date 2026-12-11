@@ -1,0 +1,28 @@
+{
+ "id": "bio-epistasis-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Autosomal linkage and epistasis",
+ "title": "Epistasis in mouse coat colour",
+ "caption": "Gene A codes for enzyme 1, which turns a colourless precursor into an intermediate; gene B codes for enzyme 2, which turns that into pigment. An aa mouse makes no enzyme 1, so it is albino whatever its alleles of gene B.",
+ "alt": "A pathway of three boxes, colourless, intermediate and black pigment, joined by arrows with enzyme 1 (gene A) and enzyme 2 (gene B); below, a black mouse (A_B_), a brown mouse (A_bb) and a white mouse (aa).",
+ "description": [
+  "Precursor.",
+  "Pigment.",
+  "Albino."
+ ],
+ "template": "epistasisAL",
+ "labels": [
+  "precursor",
+  "pigment",
+  "albino"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "masks",
+   "text": "gene A masks gene B"
+  }
+ ]
+}

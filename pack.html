@@ -22,6 +22,9 @@
     .top { max-width: 760px; margin: 0 auto; padding: 18px 16px 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
     .brand { font-weight: 800; font-size: 19px; color: var(--fg); text-decoration: none; letter-spacing: -.01em; }
     main { max-width: 760px; margin: 0 auto; padding: 28px 16px 80px; display: grid; gap: 22px; }
+    .checked-badge { display: inline-block; margin: 10px 0 0; padding: 8px 12px; border-radius: 12px; background: rgba(22, 163, 74, .12); border: 1px solid rgba(22, 163, 74, .35); font-size: 14px; }
+    .checked-badge b { color: #15803d; margin-right: 4px; }
+    @media (prefers-color-scheme: dark) { .checked-badge b { color: #4ade80; } }
     .kicker { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); margin: 0; }
     h1 { font-size: clamp(28px, 5vw, 42px); letter-spacing: -.02em; line-height: 1.1; margin: 6px 0 6px; text-wrap: balance; }
     .sub { color: var(--mute); margin: 0; }
@@ -63,7 +66,7 @@
       ga("pack_open", { cards: pack.cards.length });
       let i = 0, seen = 0, shown = false;
       root.innerHTML = `
-        <div><p class="kicker">A study pack shared with you</p><h1>${esc(pack.title)}</h1><p class="sub">${pack.cards.length} flashcards, made with Gradify from a friend's notes. Study them here, free.</p></div>
+        <div><p class="kicker">A study pack shared with you</p><h1>${esc(pack.title)}</h1><p class="sub">${pack.cards.length} flashcards, made with Gradify from a friend's notes. Study them here, free.</p>${pack.checked?.n ? `<p class="checked-badge"><b><span aria-hidden="true">✓</span> Source-checked</b> ${pack.checked.n === pack.checked.of ? `All ${pack.checked.of} cards were` : `${pack.checked.n} of ${pack.checked.of} cards were`} matched to the line of the notes they came from. <a href="/tools/check-a-flashcard/" data-cta="pack-checked">How the check works</a></p>` : ""}</div>
         <section class="study" aria-label="Study the cards">
           <div class="study-top"><span id="pos"></span><span>Tap “Show answer”, then go on</span></div>
           <div class="bar" aria-hidden="true"><i id="bar"></i></div>

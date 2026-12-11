@@ -14,13 +14,19 @@ const notices = [];
 export const recentNotices = () => [...notices];
 let region = null;
 const TONE_ICON = { ok: "check", info: "sparkles", warn: "alert", undo: "undo" };
-// ⌘Z / Ctrl+Z goes to one notice only: the newest one still on screen that can be undone (one listener for all)
+// ⌘Z / Ctrl+Z undoes one change only, the newest that can still be undone (one listener for all). Each notice with
+// Undo is numbered in the order it was made; a page that keeps changes undoable after their notice has gone
+// (kit/ui/quick-actions.js) says, through setUndoRouter, whether it has a newer one, and then that goes first.
 const undoable = [];
-let undoKeyOn = false;
+let undoKeyOn = false, seq = 0, router = null;
+export const setUndoRouter = (fn) => { router = fn; };
 function onUndoKey(e) {
   if (!(e.key === "z" || e.key === "Z") || !(e.metaKey || e.ctrlKey) || e.shiftKey) return;
   if (e.target.closest?.("input, textarea, [contenteditable]")) return;   // their own undo
-  for (let i = undoable.length - 1; i >= 0; i--) { const n = undoable[i]; if (!n.el.isConnected || n.done()) { undoable.splice(i, 1); continue; } e.preventDefault(); n.undo(); return; }
+  for (let i = undoable.length - 1; i >= 0; i--) if (!undoable[i].el.isConnected || undoable[i].done()) undoable.splice(i, 1);
+  const top = undoable.at(-1);
+  if (router?.(top ? top.seq : -1)) { e.preventDefault(); return; }
+  if (top) { e.preventDefault(); top.undo(); }
 }
 
 function regionEl() {
@@ -47,6 +53,9 @@ export function evictFrom(kids, added) {
   return kids.length > 5 ? kids.find((x) => !x._sticky && x !== added) || kids[0] : null;
 }
 
+/** a stand-in for a screen's own status line (convention 346: one toast). Whatever is written to its textContent
+ *  shows in the one toast instead, as plain text; writing "" (clearing it) shows nothing. */
+export const toastLine = () => ({ set textContent(v) { if (v) toast(String(v)); }, get textContent() { return ""; } });
 export function toast(message, opts = {}) {
   if (typeof document === "undefined") return { close() {} };
   const box = regionEl();
@@ -90,6 +99,7 @@ export function toast(message, opts = {}) {
   const hold = () => { clearTimeout(timer); if (left !== Infinity) left = Math.max(1500, left - (Date.now() - started)); };
   el.addEventListener("pointerenter", hold); el.addEventListener("pointerleave", arm);
   el.addEventListener("focusin", hold); el.addEventListener("focusout", arm);
+  const mySeq = ++seq;
   let undone = false, undoing = false;
   // "Undone" is said only once the undo has really happened; undo() may return false (too late) or fail
   const undo = async () => {
@@ -105,14 +115,15 @@ export function toast(message, opts = {}) {
     toast("Undone", { tone: "ok", key: "gx-undone", timeout: 1800, icon: "undo" });
   };
   if (opts.undo) {
-    undoable.push({ el, undo, done: () => undone || closed });
+    undoable.push({ el, undo, seq: mySeq, done: () => undone || closed });
     if (!undoKeyOn) { undoKeyOn = true; addEventListener("keydown", onUndoKey, true); }
   }
   el.querySelector("[data-undo]")?.addEventListener("click", undo);
   el.querySelector("[data-act]")?.addEventListener("click", () => { close(); opts.action.run(); });
   el.querySelector(".gx-tx").addEventListener("click", () => close());
   arm();
-  return { close, el };
+  // markUndone: the change was undone some other way (⌘Z through quick-actions), so onClose hears undone: true
+  return { close, el, seq: mySeq, markUndone: () => { undone = true; } };
 }
 
 // ---------- the save indicator ----------

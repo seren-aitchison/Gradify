@@ -1,0 +1,30 @@
+{
+ "id": "bio-gcse-biotic-factors",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Abiotic and biotic factors",
+ "title": "Biotic factors",
+ "caption": "Living factors: availability of food, new predators, new pathogens, and being outcompeted, as red squirrels are by grey squirrels.",
+ "alt": "Four panels: a rabbit by grass; a fox chasing a rabbit; a pale rabbit surrounded by green germs; one red squirrel beside two grey squirrels.",
+ "description": [
+  "Food.",
+  "Predators.",
+  "Pathogens.",
+  "Competition."
+ ],
+ "template": "bioticFactors",
+ "labels": [
+  "availability of food",
+  "new predators",
+  "new pathogens",
+  "outcompeting"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "four",
+   "text": "four factors"
+  }
+ ]
+}

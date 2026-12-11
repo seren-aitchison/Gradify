@@ -1,0 +1,30 @@
+{
+ "id": "bio-lung-disease-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Lung disease and risk factors",
+ "title": "How lung diseases reduce gas exchange",
+ "caption": "In fibrosis, the lung tissue becomes stiff, so the lungs expand less easily. In emphysema, mostly caused by smoking, the alveolar walls are destroyed, so the surface area for gas exchange falls. In asthma, inflamed airways narrow, so less air moves in and out.",
+ "alt": "Lungs at the top, linked to pictures of: alveoli with stiff, thick-edged walls; a few large merged air sacs; an airway that narrows.",
+ "description": [
+  "Lung disease: reduces gas exchange or ventilation.",
+  "Fibrosis: the lung tissue becomes stiff.",
+  "Emphysema: alveolar walls destroyed, less surface area.",
+  "Asthma: inflamed airways narrow."
+ ],
+ "renderer": "anatomy",
+ "template": "pic_lungDiseaseAL",
+ "labels": [
+  "lung disease",
+  "fibrosis",
+  "emphysema",
+  "asthma"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "allLinked",
+   "text": "every panel is linked to the top one"
+  }
+ ]
+}

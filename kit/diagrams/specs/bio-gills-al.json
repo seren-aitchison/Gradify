@@ -1,0 +1,30 @@
+{
+ "id": "bio-gills-al",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Gas exchange in fish",
+ "title": "Gill filaments and lamellae",
+ "caption": "Each gill arch carries many thin gill filaments, and each filament is covered in gill lamellae: a very large surface with capillaries close to the water. Blood in the lamellae flows in the opposite direction to the water passing over them.",
+ "alt": "Left: a curved gill arch with many red filaments. Right: one filament enlarged, with rows of lamellae above and below; blue arrows show water flowing right to left, and a red arrow shows blood flowing left to right.",
+ "description": [
+  "Gill filaments: thin plates attached to the gill arch.",
+  "Gill lamellae: many thin folds on each filament, giving a large surface area.",
+  "Water flow: over the lamellae in one direction.",
+  "Blood flow: through the lamellae in the opposite direction."
+ ],
+ "renderer": "anatomy",
+ "template": "gillsAL",
+ "labels": [
+  "gill filaments",
+  "gill lamellae",
+  "water flow",
+  "blood flow"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "counterCurrent",
+   "text": "blood and water flow in opposite directions"
+  }
+ ]
+}

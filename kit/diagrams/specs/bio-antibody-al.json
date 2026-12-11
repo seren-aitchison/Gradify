@@ -1,0 +1,41 @@
+{
+ "id": "bio-antibody-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "T cells, B cells and antibodies",
+ "title": "The structure of an antibody",
+ "caption": "An antibody has two heavy chains and two light chains, held by disulfide bridges. The variable regions at the tips form two antigen-binding sites; the constant region forms the stem.",
+ "alt": "A large Y: two long dark blue heavy chains forming the stem and arms, two shorter pale blue light chains along the outside of the arms, orange variable regions at the tips, yellow disulfide bridges, a dashed circle marking a binding site, and a red antigen on a teal particle fitting the right tip.",
+ "description": [
+  "Heavy chain.",
+  "Light chain.",
+  "Disulfide bridges.",
+  "Variable region.",
+  "Constant region.",
+  "Antigen-binding site.",
+  "Antigen."
+ ],
+ "template": "antibodyAL",
+ "labels": [
+  "heavy chain",
+  "light chain",
+  "disulfide bridges",
+  "variable region",
+  "constant region",
+  "antigen-binding site",
+  "antigen"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "fourChains",
+   "text": "four polypeptide chains"
+  },
+  {
+   "type": "fact",
+   "id": "twoSites",
+   "text": "two binding sites"
+  }
+ ]
+}

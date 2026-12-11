@@ -1,0 +1,55 @@
+{
+ "id": "bio-gcse-leaf-section",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Plant tissues and the leaf",
+ "title": "A leaf in cross-section",
+ "caption": "From top to bottom: a waxy cuticle cuts water loss; the transparent upper epidermis lets light through; tall palisade mesophyll cells, packed with chloroplasts, do most of the photosynthesis; the spongy mesophyll has air spaces for gases to diffuse; a vein holds xylem and phloem; and the lower epidermis has stomata, each between two guard cells, where carbon dioxide enters and water vapour leaves.",
+ "alt": "A slice through a leaf. A thin yellow cuticle on top of a row of clear rectangular cells; below them a row of tall green cells full of chloroplast dots; below those, scattered round green cells with gaps between them and an oval vein holding large blue xylem cells above small orange phloem cells; at the bottom a row of clear cells with a gap between two small green guard cells: the stoma.",
+ "description": [
+  "Waxy cuticle: cuts water loss.",
+  "Upper epidermis: transparent.",
+  "Palisade mesophyll: tall cells full of chloroplasts.",
+  "Spongy mesophyll: rounded cells with air spaces.",
+  "Vein: xylem above, phloem below.",
+  "Lower epidermis with a stoma between two guard cells."
+ ],
+ "template": "leafSection",
+ "labels": [
+  "waxy cuticle",
+  "upper epidermis",
+  "palisade mesophyll",
+  "spongy mesophyll",
+  "air spaces",
+  "xylem",
+  "phloem",
+  "lower epidermis",
+  "guard cells",
+  "stoma"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "palisadeAbove",
+   "text": "the palisade mesophyll lies above the spongy mesophyll"
+  },
+  {
+   "type": "fact",
+   "id": "stomaBelow",
+   "text": "the stoma is in the lower epidermis"
+  },
+  {
+   "type": "fact",
+   "id": "moreChloroplastsOnTop",
+   "text": "the palisade cells hold more chloroplasts than the spongy cells"
+  }
+ ],
+ "also": [
+  {
+   "course": "biology",
+   "unit": "u15",
+   "lesson": "Gas exchange in leaves and xerophytes"
+  }
+ ]
+}

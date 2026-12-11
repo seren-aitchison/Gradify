@@ -1,0 +1,68 @@
+{
+ "id": "bio-gcse-transect-method",
+ "renderer": "flow",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Sampling with quadrats and transects",
+ "title": "Sampling along a transect",
+ "caption": "Run a tape from one habitat to another, such as from under a tree into open ground. Place a quadrat at regular intervals, counting the plants and measuring a factor such as light intensity at each one.",
+ "alt": "Five boxes in a line: lay a tape across the habitat; quadrat at 0 m; count the plants and measure light; move along a fixed distance; repeat to the end.",
+ "description": [
+  "Lay a long tape measure in a straight line across the change in habitat.",
+  "Put a quadrat against the tape at the start.",
+  "Count the plants in the quadrat and measure the factor, such as light intensity.",
+  "Move the quadrat along the tape by a regular interval.",
+  "Repeat to the end of the tape, then plot the number of plants against the factor."
+ ],
+ "layout": "line",
+ "nodes": [
+  {
+   "id": "a",
+   "label": "lay a tape",
+   "sub": "e.g. from a tree into the open",
+   "tone": "a1"
+  },
+  {
+   "id": "b",
+   "label": "quadrat at the start",
+   "sub": "against the tape at 0 m",
+   "tone": "a2"
+  },
+  {
+   "id": "c",
+   "label": "count and measure",
+   "sub": "plants; light with a light meter",
+   "tone": "a4"
+  },
+  {
+   "id": "d",
+   "label": "move along",
+   "sub": "a regular interval, e.g. 2 m",
+   "tone": "a3"
+  },
+  {
+   "id": "e",
+   "label": "repeat to the end",
+   "sub": "then plot the results",
+   "tone": "a5"
+  }
+ ],
+ "edges": [
+  {
+   "from": "a",
+   "to": "b"
+  },
+  {
+   "from": "b",
+   "to": "c"
+  },
+  {
+   "from": "c",
+   "to": "d"
+  },
+  {
+   "from": "d",
+   "to": "e"
+  }
+ ]
+}

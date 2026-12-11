@@ -1,0 +1,28 @@
+{
+ "id": "bio-oncogene-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Tumours, oncogenes and tumour suppressor genes",
+ "title": "Oncogenes and tumour suppressor genes",
+ "caption": "A proto-oncogene's receptor protein only stimulates division when a growth factor binds. A mutated oncogene makes a receptor that is permanently on. A mutated tumour suppressor gene makes no working protein, so nothing slows division.",
+ "alt": "Three panels. A blue receptor in a membrane with a green growth factor on top; a red receptor with a red arrow and no growth factor; grey crossed-out protein circles.",
+ "description": [
+  "Proto-oncogene.",
+  "Oncogene.",
+  "Tumour suppressor gene."
+ ],
+ "template": "oncogeneAL",
+ "labels": [
+  "proto-oncogene",
+  "oncogene",
+  "tumour suppressor gene"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "both",
+   "text": "both kinds of mutation lead to tumours"
+  }
+ ]
+}

@@ -68,9 +68,13 @@ export function planDay({ items = [], day, minutes = 20, intel = INTEL_DEFAULTS,
 }
 
 /**
- * Missed sessions: Gradify's own study blocks whose time has passed without being done. Each moves to the next free
- * slot in the coming week, without taking any day past 125% of the learner's daily time (no cramming).
- * @returns {{ missed: object[], moves: object[], unplaced: object[] }}
+ * Missed sessions, by the replan rules (minutes of the strategy session, "Replan rules"):
+ *   silent    a missed block moves to the next free slot that keeps that day within the learner's daily time: the load
+ *             doesn't go up, so nobody is told off or asked (`moves`);
+ *   prompted  if the only way to fit it is a longer day (up to 125%), it isn't moved: the learner is asked, with the
+ *             numbers ("today is 30 minutes instead of 20"), and decides (`asks`);
+ *   never     raise the load without asking, move the learner's own blocks, or cram past 125%.
+ * @returns {{ missed: object[], moves: object[], asks: object[], unplaced: object[] }}
  */
 export function reschedule({ blocks = [], minutes = 20, intel = INTEL_DEFAULTS, now = Date.now(), horizon = 7 } = {}) {
   const today = dayKey(now), nowMin = minuteOf(now);
@@ -78,23 +82,35 @@ export function reschedule({ blocks = [], minutes = 20, intel = INTEL_DEFAULTS, 
   const missed = blocks.filter((b) => b.auto && !b.done && !b.m?.pinned && !b.m?.prio && !b.m?.rule && (b.cal || "study") === "study" && (b.day < today || (b.day === today && b.end_min <= nowMin)) && b.day >= dayKey(now - 7 * DAY));
   const taken = blocks.filter((b) => !missed.includes(b) && b.day >= today);
   const load = (d) => taken.filter((b) => b.day === d && (b.cal || "study") === "study").reduce((a, b) => a + b.end_min - b.start_min, 0);
-  const moves = [], unplaced = [];
+  const weekday = (d) => new Date(`${d}T12:00:00`).toLocaleDateString("en-GB", { weekday: "long" });
+  const slot = (cap, len) => {
+    for (let k = 0; k < horizon; k++) {
+      const d = dayKey(now + k * DAY);
+      if (load(d) + len > cap) continue;
+      const f = freeIntervals(d, { windows: windowsFor(d, intel), existing: taken, now }).find((x) => x.to - x.from >= len);
+      if (f) return { day: d, start_min: f.from, end_min: f.from + len };
+    }
+    return null;
+  };
+  const moves = [], asks = [], unplaced = [];
   for (const b of [...missed].sort((x, y) => (x.day + x.start_min).localeCompare(y.day + y.start_min))) {
     const len = b.end_min - b.start_min;
-    let done = false;
-    for (let k = 0; k < horizon && !done; k++) {
-      const d = dayKey(now + k * DAY);
-      if (load(d) + len > minutes * 1.25) continue;
-      const f = freeIntervals(d, { windows: windowsFor(d, intel), existing: taken, now }).find((x) => x.to - x.from >= len);
-      if (!f) continue;
-      const to = { day: d, start_min: f.from, end_min: f.from + len };
-      moves.push({ id: b.id, title: b.title, from: { day: b.day, start_min: b.start_min }, to, why: `Missed on ${new Date(`${b.day}T12:00:00`).toLocaleDateString("en-GB", { weekday: "long" })}: moved to the next free time that keeps ${d === today ? "today" : "that day"} within your daily study time.` });
+    const to = slot(minutes, len);
+    if (to) {
+      moves.push({ id: b.id, title: b.title, silent: true, from: { day: b.day, start_min: b.start_min }, to, why: `Missed on ${weekday(b.day)}: moved to free time that keeps ${to.day === today ? "today" : "that day"} within your daily study time.` });
       taken.push({ ...b, ...to });
-      done = true;
+      continue;
     }
-    if (!done) unplaced.push({ id: b.id, title: b.title, why: "No free time this week without overloading a day. It stays in your list instead of being crammed in." });
+    const longer = slot(minutes * 1.25, len);
+    if (longer) {
+      const before = load(longer.day), after = before + len, when = longer.day === today ? "today" : weekday(longer.day);
+      asks.push({ id: b.id, title: b.title, from: { day: b.day, start_min: b.start_min }, to: longer, before, after,
+        line: `You missed ${b.title} on ${weekday(b.day)}. To stay on track, ${when} would be ${after} minutes instead of ${before || minutes}. Want to do that, or leave it for later?` });
+      continue;
+    }
+    unplaced.push({ id: b.id, title: b.title, why: "No free time this week without overloading a day. It stays in your list instead of being crammed in." });
   }
-  return { missed, moves, unplaced };
+  return { missed, moves, asks, unplaced };
 }
 
 export const fmtRange = (b) => `${hhmm(b.start_min)}–${hhmm(b.end_min)}`;

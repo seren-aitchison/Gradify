@@ -1,0 +1,51 @@
+{
+ "id": "bio-gcse-breathing-chart",
+ "renderer": "barchart",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Respiration and exercise",
+ "title": "Breathing rate before, during and after exercise (example data)",
+ "caption": "Made-up example data: 14 breaths per minute at rest, 38 during exercise, 26 two minutes afterwards and 16 five minutes afterwards. Breathing stays fast for a while after exercise, to repay the oxygen debt.",
+ "alt": "A bar chart of breaths per minute. Resting: 14. During exercise: 38. 2 minutes later: 26. 5 minutes later: 16.",
+ "description": [
+  "At rest: 14 breaths per minute.",
+  "During exercise: 38.",
+  "2 minutes after: 26.",
+  "5 minutes after: 16."
+ ],
+ "categories": [
+  "resting",
+  "exercise",
+  "2 min later",
+  "5 min later"
+ ],
+ "values": [
+  14,
+  38,
+  26,
+  16
+ ],
+ "range": {
+  "y": [
+   0,
+   40
+  ]
+ },
+ "ticks": [
+  10,
+  20,
+  30,
+  40
+ ],
+ "axisLabels": [
+  "",
+  "breaths per minute"
+ ],
+ "checks": [
+  {
+   "type": "mode",
+   "value": "exercise",
+   "name": "breathing is fastest during exercise"
+  }
+ ]
+}

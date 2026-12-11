@@ -1,0 +1,30 @@
+{
+ "id": "bio-vaccine-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "Vaccines and active and passive immunity",
+ "title": "How a vaccine protects",
+ "caption": "A vaccine injects antigens; a slow primary response makes antibodies and memory cells; memory cells stay for years; on infection, a fast secondary response destroys the pathogen.",
+ "alt": "Four panels: a syringe and red antigen triangles; a blue B cell, a green T cell and blue antibodies; four purple memory cells; red virus particles, one crossed out, among many antibodies.",
+ "description": [
+  "Vaccine.",
+  "Primary response.",
+  "Memory cells.",
+  "Secondary response."
+ ],
+ "template": "vaccineAL",
+ "labels": [
+  "vaccine",
+  "primary response",
+  "memory cells",
+  "secondary response"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "faster",
+   "text": "the secondary response is faster"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "bio-chi-squared-al",
+ "renderer": "anatomy",
+ "course": "biology",
+ "unit": "u15",
+ "lesson": "The chi-squared test in genetics",
+ "title": "Observed and expected numbers",
+ "caption": "For each phenotype the observed number (solid bar) is compared with the expected number (dashed bar). Here the differences are small, and χ² is about 0.5.",
+ "alt": "Four pairs of bars, solid observed and dashed expected, of 315 and 313, 108 and 104, 101 and 104, and 32 and 35, with a pea picture under each pair and the chi-squared formula below.",
+ "description": [
+  "Observed.",
+  "Expected."
+ ],
+ "template": "chiSquaredAL",
+ "labels": [
+  "observed",
+  "expected"
+ ],
+ "claims": [
+  {
+   "type": "fact",
+   "id": "close",
+   "text": "the differences are small"
+  }
+ ]
+}
