@@ -2453,7 +2453,7 @@
    "id": "u18",
    "n": 18,
    "title": "Medicinal and Pharmaceutical Chemistry",
-   "written": false,
+   "written": true,
    "lessons": [
     {
      "id": "u18-01",
@@ -2709,7 +2709,7 @@
    "id": "u20",
    "n": 20,
    "title": "Computational Chemistry and Chemical Data Science",
-   "written": false,
+   "written": true,
    "lessons": [
     {
      "id": "u20-01",

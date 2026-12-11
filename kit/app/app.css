@@ -2735,3 +2735,11 @@ ul.sup-list:not(.work-list) > li::before { content: "· "; color: var(--mute); }
 .signal-line, .signal-state { margin: 0 0 10px; font-size: 16px; line-height: 1.45; }
 .signal-wrong { background: none; border: 0; padding: 8px 0; min-height: 44px; font: inherit; font-size: 14px; color: inherit; opacity: .75; text-decoration: underline; cursor: pointer; }
 .signal-why summary { cursor: pointer; font-size: 14px; opacity: .75; min-height: 32px; }
+
+/* #/request/<code>: who is asking (kit/app/request-views.js) */
+.rq-good { border-left: 4px solid #16a34a; }
+.rq-warn { border-left: 4px solid #d97706; }
+.rq-bad { border-left: 4px solid #dc2626; }
+.rq-who { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 12px 0; }
+.rq-who dt { font-weight: 600; }
+.rq-who dd { margin: 0; }

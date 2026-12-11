@@ -40,7 +40,7 @@ owner's decision sits behind a flag in `kit/data/features.js` (`FLAGS`) that sta
 
 | Item | Where | Status |
 |---|---|---|
-| P60 practical-skill evidence: a checklist confirmed item by item by a named peer or assessor; graded "Verified by project", never "assessment" | `kit/wallet/skill.js`, `kit/app/skills-views.js` (`#/skills`, `#/skills/check/<token>`), `supabase/migrations/20261225120000_skill_checks.sql` | Built, behind `FLAGS.skillChecks` (off) |
+| P60 practical-skill evidence: a checklist confirmed item by item by a named peer or assessor; graded "Verified by project", never "assessment" | `kit/wallet/skill.js` (rules and the Generosity suggestion, used by `kit/app/community.js`); the screens and table are main's Local Exchange (`kit/exchange/skills.js`, `kit/app/exchange-views.js`, `skill_checks` in `20261218120000_local_exchange.sql`) | Built; the separate `#/skills` screen and its migration were removed when the branches were joined |
 | Video or project evidence kept in the learner's own storage: Gradify keeps a link and an optional SHA-256 fingerprint | same | Built |
 | Generosity Intelligence: one quiet, optional line offering to tutor something mastered, in the existing tutors tab | `kit/wallet/skill.js` `teachSuggestion`, `kit/app/community.js` | Built (subjects now; practical skills once the flag is on) |
 | Printable planner and binder inserts: weekly planner, revision topic sheet, Momentum tracker; A5 or A4; a palette from one colour | `kit/game/inserts.js`, `kit/app/print-views.js` (`#/print`, linked from the plan) | Built, live |
@@ -91,11 +91,13 @@ Each batch appends its own section: what it built, what is behind a flag that st
   approved. The holder picks the fields and approves; the Proof page and the verify page show "Shared with X (site,
   verified). Approved by the holder on <date>", re-checking the signature in the viewer's browser. Verifiers can make an
   unsigned request link on `verify.html`. `scripts/` has no signing tool for employers yet (see below).
-- **Portability Bridge (P26)**: `kit/wallet/ingest.js`, `#/bring`. Reads W3C VC 2.0 and 1.1, Open Badges 3.0, CLR 2.0
-  and Verifiable Presentations (each credential inside on its own), and Gradify's own. Labels: signed by Gradify (with
-  its Evidence Grade); signed by the issuer (signature checks, no Gradify grade, "Gradify can't vouch for the issuer");
-  not verified (self-reported). Only the normalised fields are kept on the learner's record, never the file.
-- **Reverse Verification, narrow reading** (`kit/cards/career/roles.js`, `#/career/role`). The minutes (§14) mean
+- **Portability Bridge (P26)**: `kit/wallet/bring.js` on main's `kit/wallet/formats.js` (the one format reader, also
+  used by `verify.html`), `#/bring`, linked from the Qualifications card. Reads W3C VC 1.1 and 2.0, Open Badges 3.0 and
+  2.0, CLR, VC-JWT, SD-JWT and presentations. A checked credential is kept on the Qualifications card with "Signature
+  checked (format)", never a Gradify Evidence Grade (it stays self-reported); a changed one is refused; an unsigned or
+  hosted one is kept as "not checked". The original is kept (up to 20,000 characters) so it can be shown again.
+  (The earlier separate `kit/wallet/ingest.js` was removed when the branches were joined: two readers was one too many.)
+- **Reverse Verification, narrow reading** (was `kit/cards/career/roles.js`; removed when the branches were joined, in favour of main's `kit/cards/career/employer.js`). The minutes (§14) mean
   employers publishing anonymised, aggregated competency profiles, with candidates seeing what matches and the shortest
   path to the gaps. The roadmap lists it as "not a packet: do not build yet". Built here: the learner pastes what one
   role asks for, and sees privately, on the device, what in their own record matches, how it was proven, and one next

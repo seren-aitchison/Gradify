@@ -2543,6 +2543,11 @@
      "module": "Organisms exchange substances with their environment"
     },
     {
+     "id": "u15-550",
+     "title": "The bell jar model and the evidence on smoking",
+     "module": "Organisms exchange substances with their environment"
+    },
+    {
      "id": "u15-118",
      "title": "Key ideas: molecules, cells and organ systems",
      "module": "Organisation"
@@ -2738,11 +2743,6 @@
      "module": "Organisation"
     },
     {
-     "id": "u15-290",
-     "title": "Gene mutations and disease: albinism and sickle cell anaemia",
-     "module": "Organisation"
-    },
-    {
      "id": "u15-291",
      "title": "Allergies, asthma and anaphylaxis",
      "module": "Organisation"
@@ -2893,6 +2893,16 @@
      "module": "Organisation"
     },
     {
+     "id": "u15-353",
+     "title": "Environmental and occupational effects on fertility",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-363",
+     "title": "Infertility rates and their impact",
+     "module": "Organisation"
+    },
+    {
      "id": "u15-365",
      "title": "Complications of pregnancy",
      "module": "Organisation"
@@ -3018,11 +3028,6 @@
      "module": "Organisation"
     },
     {
-     "id": "u15-448",
-     "title": "Automated titration",
-     "module": "Organisation"
-    },
-    {
      "id": "u15-455",
      "title": "Bones and the skeleton",
      "module": "Organisation"
@@ -3110,6 +3115,96 @@
     {
      "id": "u15-516",
      "title": "Cystic fibrosis and its effects on body systems",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-517",
+     "title": "The blood clotting cascade",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-521",
+     "title": "Genetically modified starch potatoes",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-524",
+     "title": "Cyclins and control of the cell cycle",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-529",
+     "title": "Gibberellins and plant growth",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-530",
+     "title": "Chemical tests for hydrogen and potassium ions",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-531",
+     "title": "Defining health, disease and disorder",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-532",
+     "title": "Obsessive-compulsive disorder",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-541",
+     "title": "The neurologist's role in brain care",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-542",
+     "title": "Treatment plans for brain injuries and disorders",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-543",
+     "title": "Cellular injury, adaptation and repair",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-544",
+     "title": "The role of a physiologist",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-545",
+     "title": "Specialist clinics, support groups and food agencies",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-551",
+     "title": "Water pathways through the root",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-559",
+     "title": "Practical investigations: locust ventilation and fish muscle",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-561",
+     "title": "Alcohol, the liver and the foetus",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-562",
+     "title": "Causes of autoimmune disorders",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-563",
+     "title": "Evaluating treatments for cardiovascular disease",
+     "module": "Organisation"
+    },
+    {
+     "id": "u15-564",
+     "title": "Supporting pregnant women experiencing domestic abuse",
      "module": "Organisation"
     },
     {
@@ -3268,6 +3363,11 @@
      "module": "Energy transfers in and between organisms"
     },
     {
+     "id": "u15-448",
+     "title": "Automated titration",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
      "id": "u15-463",
      "title": "Stages of sewage treatment",
      "module": "Energy transfers in and between organisms"
@@ -3275,6 +3375,11 @@
     {
      "id": "u15-506",
      "title": "Auxin and apical dominance experiments",
+     "module": "Energy transfers in and between organisms"
+    },
+    {
+     "id": "u15-548",
+     "title": "Identifying metal ions with spectrometry",
      "module": "Energy transfers in and between organisms"
     },
     {
@@ -3378,6 +3483,21 @@
      "module": "Ecology"
     },
     {
+     "id": "u15-523",
+     "title": "Sampling organisms in the field",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-536",
+     "title": "Planetary boundaries: safe limits for human impact",
+     "module": "Ecology"
+    },
+    {
+     "id": "u15-560",
+     "title": "Extracting natural resources and habitat destruction",
+     "module": "Ecology"
+    },
+    {
      "id": "u15-89",
      "title": "Ecosystems and interdependence",
      "module": "Ecology"
@@ -3431,6 +3551,96 @@
      "id": "u15-99",
      "title": "Maintaining biodiversity",
      "module": "Ecology"
+    },
+    {
+     "id": "u15-156",
+     "title": "Gene mutations and their effects on polypeptides",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-157",
+     "title": "Totipotent, pluripotent and induced stem cells",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-158",
+     "title": "Transcription factors, RNA interference and phenotype",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-159",
+     "title": "Epigenetic control of gene expression",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-160",
+     "title": "Tumours, oncogenes and tumour suppressor genes",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-161",
+     "title": "Genome projects, genomes and proteomes",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-162",
+     "title": "Producing DNA fragments for gene technology",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-163",
+     "title": "Amplifying DNA by PCR and in host cells",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-164",
+     "title": "Recombinant DNA technology, its uses and gene therapy",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-165",
+     "title": "DNA probes, screening and genetic counselling",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-166",
+     "title": "Genetic fingerprinting and gel electrophoresis",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-420",
+     "title": "Ethics of DNA databases",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-424",
+     "title": "Health screening for different groups",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-425",
+     "title": "Acute and chronic diseases",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-426",
+     "title": "DNA barcoding with organelle genes",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-486",
+     "title": "Genetic testing methods and uses",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-534",
+     "title": "Storing genetic test data securely",
+     "module": "The control of gene expression"
+    },
+    {
+     "id": "u15-535",
+     "title": "Discovering the structure of DNA",
+     "module": "The control of gene expression"
     },
     {
      "id": "u15-221",
@@ -3523,11 +3733,6 @@
      "module": "Homeostasis and response"
     },
     {
-     "id": "u15-353",
-     "title": "Environmental and occupational effects on fertility",
-     "module": "Homeostasis and response"
-    },
-    {
      "id": "u15-354",
      "title": "The male reproductive system",
      "module": "Homeostasis and response"
@@ -3565,11 +3770,6 @@
     {
      "id": "u15-362",
      "title": "Assisted reproduction",
-     "module": "Homeostasis and response"
-    },
-    {
-     "id": "u15-363",
-     "title": "Infertility rates and their impact",
      "module": "Homeostasis and response"
     },
     {
@@ -3675,6 +3875,16 @@
     {
      "id": "u15-49",
      "title": "Seedlings, light and gravity",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-518",
+     "title": "IVF and fertility treatments",
+     "module": "Homeostasis and response"
+    },
+    {
+     "id": "u15-552",
+     "title": "Condoms: barrier contraception and protection from STIs",
      "module": "Homeostasis and response"
     },
     {
@@ -3863,11 +4073,6 @@
      "module": "Inheritance, variation and evolution"
     },
     {
-     "id": "u15-494",
-     "title": "How bacterial offspring come to differ",
-     "module": "Inheritance, variation and evolution"
-    },
-    {
      "id": "u15-495",
      "title": "Cell potency and the cell cycle",
      "module": "Inheritance, variation and evolution"
@@ -3893,6 +4098,11 @@
      "module": "Inheritance, variation and evolution"
     },
     {
+     "id": "u15-533",
+     "title": "Artificial selection",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
      "id": "u15-54",
      "title": "DNA and the genome",
      "module": "Inheritance, variation and evolution"
@@ -3903,8 +4113,23 @@
      "module": "Inheritance, variation and evolution"
     },
     {
+     "id": "u15-554",
+     "title": "Evidence used to classify organisms",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-557",
+     "title": "Human activity and the threat to biodiversity",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
      "id": "u15-56",
      "title": "Genetic inheritance",
+     "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-567",
+     "title": "Pollen tubes and double fertilisation",
      "module": "Inheritance, variation and evolution"
     },
     {
@@ -3976,6 +4201,211 @@
      "id": "u15-70",
      "title": "New models of classification",
      "module": "Inheritance, variation and evolution"
+    },
+    {
+     "id": "u15-235",
+     "title": "Pathogens, parasites and portals of entry",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-264",
+     "title": "Biodiversity as a source of medicines",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-271",
+     "title": "Infection, hosts and disease patterns",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-272",
+     "title": "Virulence factors of pathogens",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-273",
+     "title": "Tuberculosis and Lyme disease",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-274",
+     "title": "Cholera",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-276",
+     "title": "Protist and fungal structure",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-277",
+     "title": "Parasitic diseases",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-283",
+     "title": "Septate fungal hyphae",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-289",
+     "title": "Sources of pathogens",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-293",
+     "title": "Prion diseases",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-305",
+     "title": "Fungal, protozoan and tapeworm infections",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-313",
+     "title": "Lyme disease",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-316",
+     "title": "Medications for health and wellbeing",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-322",
+     "title": "Classifying pharmaceutical drugs",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-324",
+     "title": "Features of the five kingdoms",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-36",
+     "title": "Communicable diseases",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-37",
+     "title": "Viral diseases",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-371",
+     "title": "Fungal hyphae and nutrition",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-38",
+     "title": "Bacterial diseases",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-384",
+     "title": "Fungi: structure and function",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-39",
+     "title": "Fungal and protist diseases",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-394",
+     "title": "Targeted cancer therapies",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-40",
+     "title": "Human defence systems",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-41",
+     "title": "Vaccination",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-417",
+     "title": "The chain of infection",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-42",
+     "title": "Antibiotics and painkillers",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-43",
+     "title": "Discovering and testing new drugs",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-44",
+     "title": "Monoclonal antibodies",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-45",
+     "title": "Detecting and identifying plant diseases",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-46",
+     "title": "Plant defences",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-462",
+     "title": "Liver fluke infection",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-500",
+     "title": "Powdery mildew of barley and crown gall",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-501",
+     "title": "Neutrophils, basophils and mast cells",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-519",
+     "title": "Randomised controlled trials",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-520",
+     "title": "People and phases in drug development",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-526",
+     "title": "The ethics of vaccination programmes",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-549",
+     "title": "Biosafety levels, cabinets and PPE",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-553",
+     "title": "Malaria: cause, spread and control",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-565",
+     "title": "The value of species to people",
+     "module": "Infection and response"
+    },
+    {
+     "id": "u15-566",
+     "title": "Designing and optimising new drug compounds",
+     "module": "Infection and response"
     },
     {
      "id": "u15-01",
@@ -4133,6 +4563,11 @@
      "module": "Cell biology"
     },
     {
+     "id": "u15-494",
+     "title": "How bacterial offspring come to differ",
+     "module": "Cell biology"
+    },
+    {
      "id": "u15-498",
      "title": "Antibiotic age and inhibition results",
      "module": "Cell biology"
@@ -4141,181 +4576,6 @@
      "id": "u15-508",
      "title": "Batch and continuous fermentation",
      "module": "Cell biology"
-    },
-    {
-     "id": "u15-235",
-     "title": "Pathogens, parasites and portals of entry",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-264",
-     "title": "Biodiversity as a source of medicines",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-271",
-     "title": "Infection, hosts and disease patterns",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-272",
-     "title": "Virulence factors of pathogens",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-273",
-     "title": "Tuberculosis and Lyme disease",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-274",
-     "title": "Cholera",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-276",
-     "title": "Protist and fungal structure",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-277",
-     "title": "Parasitic diseases",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-283",
-     "title": "Septate fungal hyphae",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-289",
-     "title": "Sources of pathogens",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-293",
-     "title": "Prion diseases",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-305",
-     "title": "Fungal, protozoan and tapeworm infections",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-313",
-     "title": "Lyme disease",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-316",
-     "title": "Medications for health and wellbeing",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-322",
-     "title": "Classifying pharmaceutical drugs",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-324",
-     "title": "Features of the five kingdoms",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-36",
-     "title": "Communicable diseases",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-37",
-     "title": "Viral diseases",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-371",
-     "title": "Fungal hyphae and nutrition",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-38",
-     "title": "Bacterial diseases",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-384",
-     "title": "Fungi: structure and function",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-39",
-     "title": "Fungal and protist diseases",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-394",
-     "title": "Targeted cancer therapies",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-40",
-     "title": "Human defence systems",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-41",
-     "title": "Vaccination",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-417",
-     "title": "The chain of infection",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-418",
-     "title": "How antimicrobial drugs work",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-42",
-     "title": "Antibiotics and painkillers",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-43",
-     "title": "Discovering and testing new drugs",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-44",
-     "title": "Monoclonal antibodies",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-45",
-     "title": "Detecting and identifying plant diseases",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-46",
-     "title": "Plant defences",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-462",
-     "title": "Liver fluke infection",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-500",
-     "title": "Powdery mildew of barley and crown gall",
-     "module": "Infection and response"
-    },
-    {
-     "id": "u15-501",
-     "title": "Neutrophils, basophils and mast cells",
-     "module": "Infection and response"
     },
     {
      "id": "u15-119",
@@ -4478,6 +4738,26 @@
      "module": "Biological molecules"
     },
     {
+     "id": "u15-527",
+     "title": "Elements in biological compounds",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-528",
+     "title": "Modifying polypeptides after translation",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-538",
+     "title": "ATP as the cell's energy carrier",
+     "module": "Biological molecules"
+    },
+    {
+     "id": "u15-540",
+     "title": "Intracellular and extracellular enzymes",
+     "module": "Biological molecules"
+    },
+    {
      "id": "u15-105",
      "title": "Eukaryotic cell structure and organelles",
      "module": "Cells"
@@ -4563,6 +4843,11 @@
      "module": "Cells"
     },
     {
+     "id": "u15-418",
+     "title": "How antimicrobial drugs work",
+     "module": "Cells"
+    },
+    {
      "id": "u15-444",
      "title": "Centrioles and microtubule organisation",
      "module": "Cells"
@@ -4610,6 +4895,21 @@
     {
      "id": "u15-497",
      "title": "Tissues under the microscope",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-539",
+     "title": "Cytotoxic T cells and cell-mediated immunity",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-546",
+     "title": "Antibody structure and function",
+     "module": "Cells"
+    },
+    {
+     "id": "u15-556",
+     "title": "How pathogens cause disease",
      "module": "Cells"
     },
     {
@@ -4683,8 +4983,18 @@
      "module": "Genetic information, variation and relationships between organisms"
     },
     {
+     "id": "u15-290",
+     "title": "Gene mutations and disease: albinism and sickle cell anaemia",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
      "id": "u15-503",
      "title": "Student's t-test for continuous variation",
+     "module": "Genetic information, variation and relationships between organisms"
+    },
+    {
+     "id": "u15-558",
+     "title": "Transcription: copying a gene in the nucleus",
      "module": "Genetic information, variation and relationships between organisms"
     },
     {
@@ -4793,6 +5103,31 @@
      "module": "Organisms respond to changes in their internal and external environments"
     },
     {
+     "id": "u15-522",
+     "title": "ADH and water reabsorption in the kidney",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-525",
+     "title": "Drugs, pesticides and synaptic transmission",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-537",
+     "title": "Cell signalling with G proteins and cyclic AMP",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-547",
+     "title": "Digestive and excretory systems",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
+     "id": "u15-555",
+     "title": "The structure of the retina",
+     "module": "Organisms respond to changes in their internal and external environments"
+    },
+    {
      "id": "u15-171",
      "title": "Genotype, phenotype and monohybrid inheritance",
      "module": "Genetics, populations, evolution and ecosystems"
@@ -4866,86 +5201,6 @@
      "id": "u15-502",
      "title": "Deflected succession and land management",
      "module": "Genetics, populations, evolution and ecosystems"
-    },
-    {
-     "id": "u15-156",
-     "title": "Gene mutations and their effects on polypeptides",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-157",
-     "title": "Totipotent, pluripotent and induced stem cells",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-158",
-     "title": "Transcription factors, RNA interference and phenotype",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-159",
-     "title": "Epigenetic control of gene expression",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-160",
-     "title": "Tumours, oncogenes and tumour suppressor genes",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-161",
-     "title": "Genome projects, genomes and proteomes",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-162",
-     "title": "Producing DNA fragments for gene technology",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-163",
-     "title": "Amplifying DNA by PCR and in host cells",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-164",
-     "title": "Recombinant DNA technology, its uses and gene therapy",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-165",
-     "title": "DNA probes, screening and genetic counselling",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-166",
-     "title": "Genetic fingerprinting and gel electrophoresis",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-420",
-     "title": "Ethics of DNA databases",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-424",
-     "title": "Health screening for different groups",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-425",
-     "title": "Acute and chronic diseases",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-426",
-     "title": "DNA barcoding with organelle genes",
-     "module": "The control of gene expression"
-    },
-    {
-     "id": "u15-486",
-     "title": "Genetic testing methods and uses",
-     "module": "The control of gene expression"
     }
    ]
   }

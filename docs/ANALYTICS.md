@@ -133,6 +133,7 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `household_claim` | `household.html`; never the name typed | `ok` |
 | `credential_issued`, `credential_revoked`, `credential_downloaded` | `kit/app/record-views.js`, Signed credentials in the wallet | `scope` (`subject`, `all`) on issue; `format` (`ob3`, or `elm` for the Europass copy behind `FLAGS.europassExport`) on download |
 | `verify_open` | `verify.html`; never the credential or its holder | `source` (`link`, `file`), `result` (`genuine`, `expired`, `revoked`, `other_issuer`, `signature`, `key`, `browser`, …) |
+| `credential_brought_checked`, `credential_brought_kept` | `kit/app/record-views.js`, bring in a credential (`#/bring`, P26); never the credential, its issuer or its contents | `format`, `ok`, `reason` on check; `format`, `checked` on keep |
 | `qualification_added` | `kit/app/record-views.js`, the Qualifications card; never the subject or grade | `kind`, `status`, `expires` |
 | `chapter_open`, `chapter_card_shared`, `chapter_card_saved` | `kit/app/record-views.js`, The Chapter | `ready`; `picks` (how many), `format` |
 | `social_enabled`, `social_mode_set` | `kit/app/social-views.js`, Visibility; never the name or mask | `mode` |
@@ -142,14 +143,13 @@ Sent only after consent, through `window.gradifyConsent.event(name, params)`, as
 | `proof_posted` | `kit/app/social-views.js`, Proof of Day; never the caption or photo | `card`, `photo` (true or false) |
 | `shield_used` | `kit/app/social-views.js`, every social surface | `kind` (`person`, `prop`, `post`, `circle`) |
 | `swipe_started`, `swipe_deeper`, `swipe_finished` | `kit/app/social-views.js`, the Learn swipe feed | `source` (`course`, `packs`); `items`, `deeper`, `minutes` on finish |
-| `skill_check_asked`, `skill_check_confirmed` | `kit/app/skills-views.js`, Practical skills (`#/skills`, behind `FLAGS.skillChecks`); never the skill, a link, a name or a token | `route` (`video`, `project`, `in_person`), `items`, `fingerprint` on ask; `all`, `items` on confirm |
-| `teach_suggestion_dismissed` | `kit/app/skills-views.js`, `kit/app/community.js` (tutors tab); never the skill or subject | none |
-| `planner_printed` | `kit/app/print-views.js`, printable inserts (`#/print`); never the plan or topics | `insert` (`week`, `topic`, `momentum`), `paper` |
+| `teach_suggestion_dismissed` | `kit/app/community.js` (tutors tab); never the skill or subject | none |
+| `planner_printed` | `kit/app/print-views.js`, topic sheets and the Momentum tracker (`#/print`); never the topics | `insert` (`topic`, `momentum`), `paper` |
 
 | `career_story_saved` | `kit/app/career-views.js`, Career story drafts; never the question or the text | `from_record` (how many sentences still link to the record) |
 | `career_mirror_turn` | `kit/app/career-views.js`, the Interview Mirror; never the question or the answer | `ai` (true, or false for Gradify's own checks), `n` (turn number) |
 | `career_role_matched` | `kit/app/career-views.js`, Match a role; never what the role asks for | `needs`, `gaps` (how many) |
-| `verifier_request_open`, `verifier_approved` | `kit/app/career-views.js`, a verifier's request; never who is asking | `status` (`verified`, `unverified`, `changed`, `expired`, `invalid`) on open; `verified`, `fields` (how many) on approve |
+| `verifier_request_open`, `verifier_approved` | `kit/app/request-views.js` (`#/request/<code>`), a verifier's request; never who is asking | `status` (`verified`, `unverified`, `changed`, `expired`, `invalid`) on open; `verified`, `fields` (how many) on approve |
 | `verifier_request_made` | `verify.html`, "Asking someone for their proof?"; never the organisation | `signed` (always false from the page) |
 | `credentials_imported` | `kit/app/career-views.js`, Bring in a credential; never the credential or issuer | `n`, `gradify`, `issuer`, `unverified`, `skipped` (counts) |
 

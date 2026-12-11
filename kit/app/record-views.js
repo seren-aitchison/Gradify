@@ -12,6 +12,8 @@ import { qrSvg } from "../wallet/qr.js";
 import { GRADES, gradeOf, gradeLabel, assessedSummary, credentialReady, CREDENTIAL_MIN } from "../wallet/grade.js";
 import { chapter, chapterYear, chapterReady, CARD_PICKS } from "../wallet/chapter.js";
 import { KINDS, STATUSES, ucasPoints, tariff, newQual, expiring, sorted, backing } from "../cards/qualifications/record.js";
+import { levelOf, FRAMEWORKS } from "../cards/qualifications/frameworks.js";
+import { toQual, proofLine, addBrought, REASONS } from "../wallet/bring.js";
 
 const ev_ = (n, p) => { try { globalThis.gradifyConsent?.event(n, p); } catch { /* analytics off */ } };
 const btn = (label, attrs = "", primary = false) => `<button type="button" class="btn ${primary ? "btn-primary" : "btn-ghost"} pp-btn" ${attrs}>${label}</button>`;
@@ -25,10 +27,11 @@ export async function renderQualifications(view, c) {
   const x = c.x, quals = x.learner.quals || [], subs = assessedSummary(c.attempts || [], { names: c.names || {} }).subjects;
   const t = tariff(quals), ex = expiring(quals);
   const row = (q) => {
-    const pts = ucasPoints(q), b = q.status === "achieved" || q.status === "predicted" || q.status === "studying" ? backing(q, subs) : null, e = ex.find((y) => y.id === q.id);
+    const pts = ucasPoints(q), lv = levelOf(q), b = q.status === "achieved" || q.status === "predicted" || q.status === "studying" ? backing(q, subs) : null, e = ex.find((y) => y.id === q.id);
     return `<li class="q-item" data-id="${esc(q.id)}"><div class="q-main"><strong>${esc(q.subject || KINDS[q.kind].label)}</strong>
-      <span class="adm-meta">${esc(KINDS[q.kind].label)}${q.grade ? ` · ${esc(q.grade)}` : ""} · ${esc(STATUSES[q.status])}${q.awarded ? ` · ${fmtDay(q.awarded)}` : ""}${q.issuer ? ` · ${esc(q.issuer)}` : ""}${pts != null ? ` · ${pts} UCAS points` : ""}</span>
+      <span class="adm-meta">${esc(KINDS[q.kind].label)}${q.grade ? ` · ${esc(q.grade)}` : ""} · ${esc(STATUSES[q.status])}${q.awarded ? ` · ${fmtDay(q.awarded)}` : ""}${q.issuer ? ` · ${esc(q.issuer)}` : ""}${pts != null ? ` · ${pts} UCAS points` : ""}${lv ? ` · <abbr title="${esc(`${FRAMEWORKS[lv.fw].name}${lv.eqf ? `; ${FRAMEWORKS.eqf.name}` : ""}`)}">${esc(lv.line)}</abbr>` : ""}</span>
       ${e ? `<span class="adm-nudge">${esc(e.line)}</span>` : q.expires ? `<span class="adm-meta">Valid until ${fmtDay(q.expires)}</span>` : ""}
+      ${q.proof ? `<span class="adm-meta">${q.proof.checked ? icon("check") : ""}${esc(proofLine(q))}</span>` : ""}
       <span class="q-grades">${gradeChip("self")}${b ? ` ${gradeChip("assessment")} <span class="adm-meta">Backed by Gradify: ${esc(b.line)}</span>` : ""}</span></div>
       ${btn("Remove", `data-remove="${esc(q.id)}" aria-label="Remove ${esc(q.subject)}"`)}</li>`;
   };
@@ -36,6 +39,7 @@ export async function renderQualifications(view, c) {
     ${head("badge", "Qualifications", "The record of what you've earned. You add these yourself, so they show as self-reported; where Gradify's marked answers back one, that shows too.")}
     <h1 id="q-h" class="sup-title">${quals.length ? (t.any ? `${t.achieved ? `${t.achieved} UCAS points achieved` : "No UCAS points achieved yet"}${t.predicted > t.achieved ? `, ${t.predicted} with predictions` : ""}.` : `${quals.length} on your record.`) : "Add what you've earned, or what you're working towards."}</h1>
     ${t.any ? `<p class="sup-sub">UCAS Tariff points, from UCAS's tables. Universities often make offers in grades instead, so check each course's entry requirements.</p>` : ""}
+    ${quals.some((q) => levelOf(q)) ? `<p class="sup-sub">Levels are from the official qualification frameworks. An EQF level helps compare across Europe; recognising a qualification is up to whoever receives it.</p>` : ""}
     ${ex.length ? `<div class="sup-note">${ex.map((e) => esc(e.line)).join(". ")}.</div>` : ""}
     ${quals.length ? `<ul class="adm-list">${sorted(quals).map(row).join("")}</ul>` : ""}
     <form class="panel glass sup-card q-form" data-qual>
@@ -51,6 +55,7 @@ export async function renderQualifications(view, c) {
         <div class="sup-row">${btn("Add it", 'type="submit"', true)}</div>
       </div>
     </form>
+    <div class="pp-actions"><a class="btn btn-ghost pp-btn" href="#/bring">${icon("award")}<span>Bring in a credential from elsewhere</span></a></div>
     ${x.deadline ? `<p class="sup-sub">Next deadline: ${esc(x.deadline.title)}, ${x.deadline.days === 0 ? "today" : x.deadline.days === 1 ? "tomorrow" : `in ${x.deadline.days} days`}. <a href="#/plan">Open the plan</a></p>` : ""}
   </section>`;
   const root = view.firstElementChild, form = root.querySelector("[data-qual]");
@@ -65,6 +70,49 @@ export async function renderQualifications(view, c) {
   root.addEventListener("click", async (e) => {
     const r = e.target.closest("[data-remove]"); if (!r) return;
     await save((c.x.learner.quals || []).filter((q) => q.id !== r.dataset.remove)); c.rerender();
+  });
+}
+
+// ---------- #/bring: a credential from another issuer (P26, kit/wallet/bring.js) ----------
+export async function renderBring(view, c) {
+  view.innerHTML = `<section class="sup" aria-labelledby="br-h">
+    <header class="sup-head"><a class="sup-back" href="#/qualifications" aria-label="Back to Qualifications">${icon("x")}</a><span class="kicker">${icon("award")}Bring in a credential</span></header>
+    <h1 id="br-h" class="sup-title">Keep a credential from another issuer with the rest of your record.</h1>
+    <p class="sup-sub">Paste it, or choose the file the issuer gave you: Open Badges 3.0, a Comprehensive Learner Record, a W3C Verifiable Credential (JSON or JWT), an SD-JWT, or an Open Badges 2.0 badge. It's checked here, in your browser, and isn't sent anywhere until you keep it.</p>
+    <form class="panel glass sup-card" data-bring>
+      <label>Credential<textarea class="input" name="raw" rows="6" spellcheck="false" autocomplete="off" placeholder="Paste the whole credential"></textarea></label>
+      <div class="sup-row">${btn("Check it", 'type="submit"', true)}<label class="btn btn-ghost pp-btn">Choose a file<input type="file" accept=".json,.jwt,.txt,application/json,application/ld+json,text/plain" hidden></label></div>
+    </form>
+    <div class="br-out" aria-live="polite"></div>
+  </section>`;
+  const root = view.firstElementChild, form = root.querySelector("[data-bring]"), ta = form.querySelector("textarea"), out = root.querySelector(".br-out");
+  const { check } = await import("../wallet/formats.js"), { ISSUER } = await import("../wallet/vc.js");
+  const fetchDid = async (url, did) => { const r = await fetch(did === ISSUER.id ? "/.well-known/did.json" : url); if (!r.ok) throw new Error("no key"); return r.json(); };
+  let ed = true; try { await crypto.subtle.importKey("raw", new Uint8Array(32), { name: "Ed25519" }, false, ["verify"]); } catch { ed = false; }
+  let q = null;
+  form.querySelector("input[type=file]").addEventListener("change", async (e) => { const f = e.target.files[0]; if (f && f.size < 200000) ta.value = await f.text(); });
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault(); const raw = ta.value.trim();
+    if (!raw) { ta.focus(); return; }
+    const r = ed ? await check(raw, { fetchDid }) : { ok: false, reason: "browser", format: "unknown", summary: null };
+    q = toQual(r, raw);
+    const s = r.summary || {};
+    out.innerHTML = `<div class="panel glass sup-card">
+      <h2 class="sup-h">${r.ok ? `${icon("check")}Signature checked` : q ? "Read, but not checked" : "Can't keep this one"}</h2>
+      ${s.title ? `<p><strong>${esc(s.title)}</strong>${s.says ? `<br><span class="adm-meta">${esc(s.says)}</span>` : ""}</p>` : ""}
+      ${s.issuer || r.issuer ? `<p class="adm-meta">Issued by ${esc(String(s.issuer || r.issuer).replace(/^did:web:/, ""))}${s.issued ? ` · ${fmtDay(String(s.issued).slice(0, 10))}` : ""}${s.until ? ` · valid until ${fmtDay(String(s.until).slice(0, 10))}` : ""} · ${esc(r.label || r.format)}</p>` : ""}
+      ${r.ok ? `<p class="sup-sub">The issuer signed it and it hasn't been changed since.${r.expired ? " It has expired." : ""}${r.notYet ? " It isn't valid yet." : ""}</p>` : r.reason ? `<p class="sup-sub">${esc(REASONS[r.reason] || REASONS.format)}</p>` : ""}
+      ${r.note ? `<p class="sup-sub">${esc(r.note)}</p>` : ""}
+      ${q ? `<div class="sup-row">${btn("Keep it on my record", "data-keep", true)}</div>` : ""}</div>`;
+    ev_("credential_brought_checked", { format: r.format, ok: Boolean(r.ok), reason: r.reason || null });
+  });
+  root.addEventListener("click", async (e) => {
+    if (!e.target.closest("[data-keep]") || !q) return;
+    const next = addBrought(c.x.learner.quals || [], q).slice(-80);
+    c.x.learner = { ...c.x.learner, quals: next };
+    await c.saveLearner({ quals: next }); haptic("saved");
+    ev_("credential_brought_kept", { format: q.proof.format, checked: q.proof.checked });
+    c.toast?.("Kept on your Qualifications card"); location.hash = "#/qualifications";
   });
 }
 
